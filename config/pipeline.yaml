@@ -39,15 +39,41 @@ planning:
   default_language: ja
 
 tts:
-  backend: gemini_tts
+  backend: aivisspeech
   fallback_backend: edge_tts
   fallback_backends:
+    - gemini_tts
     - edge_tts
     - tone_stub
   scene_padding_sec: 0.55
   chapter_card_duration_sec: 2.8
   end_credits_sec: 4.5
   cache_dir: runs/.tts_cache
+  aivisspeech:
+    base_url: http://127.0.0.1:10101
+    # 推奨モデル: 阿井田 茂 (Calm) - 落ち着いたバリトン調の男性ナレーション (ACML 1.0: 商用利用可・クレジット任意)
+    # 代替候補: Lux (ノーマル) -> model_uuid: 3dabea2b-cc10-41da-955b-4618ce84e716 / speaker_id: 2031733024 (ACML 1.0)
+    model_uuid: 47e53151-a378-46f3-abee-ce13aa07feb1
+    speaker_name: "阿井田 茂"
+    style_name: "Calm"
+    speaker_id: 1310138977
+    license: "ACML 1.0"
+    engine_executable: ""
+    auto_start: true
+    auto_install_model: true
+    startup_timeout_sec: 180
+    timeout_sec: 120
+    speed_scale: 0.96
+    pitch_scale: 0.0
+    intonation_scale: 1.0
+    tempo_dynamics_scale: 1.0
+    volume_scale: 1.0
+    pre_phoneme_length: 0.06
+    post_phoneme_length: 0.06
+    enable_sentence_pauses: true
+    sentence_pause_ms: 340
+    question_pause_ms: 520
+    enable_cache: true
   gemini_tts:
     api_key_env: GEMINI_API_KEY
     fallback_api_key_env: GOOGLE_API_KEY
@@ -71,13 +97,6 @@ tts:
     question_pitch: "+0Hz"
     concluding_rate: "-8%"
     concluding_pitch: "-4Hz"
-  aivisspeech:
-    base_url: http://127.0.0.1:10101
-    speaker_id: 888753760
-    speed_scale: 0.96
-    pitch_scale: 0.0
-    intonation_scale: 1.05
-    tempo_dynamics_scale: 1.0
   voicevox:
     base_url: http://127.0.0.1:50021
     speaker_id: 13

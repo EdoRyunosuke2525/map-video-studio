@@ -4,7 +4,7 @@
 
 ## ディレクトリ構成
 
-- `config/pipeline.yaml`: モデル、`agy` CLI、TTS バックエンド（`gemini_tts` Charon / `edge_tts` / `aivisspeech` / `voicevox` / `sapi` / `tone_stub`）、画像/NDL資料取得、GSI多層タイル、動画出力設定
+- `config/pipeline.yaml`: モデル、`agy` CLI、TTS バックエンド（最優先 `aivisspeech` 阿井田 茂 Calm / `gemini_tts` Charon / `edge_tts` / `voicevox` / `sapi` / `tone_stub`）、画像/NDL資料取得、GSI多層タイル、動画出力設定
 - `docs/style_reference.md`: `@tochinoriyuu` チャンネルの構成・ビジュアル・出典表記リファレンス
 - `docs/research_and_upgrade_design.md`: 調査レポート・TTS比較・設計方針
 - `docs/google_earth_workflow.md`: Google Earth 風 3D カメラワーク（Remotion 3D + KML 連携）および DEM 地形断面図ガイド
@@ -27,7 +27,16 @@ cd remotion
 npm install
 ```
 
-Gemini TTS（`Charon`）や外部 API を使う場合は、秘密鍵をコードや Git 追跡ファイルに直接書かず、以下の手順で設定してください。
+### AivisSpeech（最優先ナレーション TTS）のセットアップ
+
+既定ではローカル高品質音声合成 **AivisSpeech**（`阿井田 茂` `Calm` スタイル / `ACML 1.0` 商用利用可・無料）を最優先で使用します。
+ローカルに AivisSpeech または AivisSpeech Engine が未導入の場合は、以下のワンコマンドでエンジン本体と選定モデルを自動セットアップできます（起動中の場合は自動接続、未起動時は自動起動します。未導入環境では `gemini_tts` → `edge_tts` へ自動フォールバックします）：
+
+```powershell
+.venv\Scripts\python.exe pipeline.py setup-aivisspeech
+```
+
+フォールバックや外部 API で Gemini TTS（`Charon`）等を使う場合は、秘密鍵をコードや Git 追跡ファイルに直接書かず、以下の手順で設定してください。
 
 ### ローカル環境での API キー設定（`.env` / `secrets.local.yaml`）
 

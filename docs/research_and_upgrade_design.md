@@ -36,31 +36,32 @@
 
 ---
 
-## 2. 無料 TTS 選択肢の調査・比較と `Charon` 対応設計
+## 2. 無料 TTS 選択肢の調査・比較と AivisSpeech 最優先設計
 
 ### 2.1 無料・低コスト日本語 TTS バックエンド比較
 
 | バックエンド | 主なボイス / モデル | 抑揚・自然さ | 無料枠 / コスト | レート制限・注意点 | 本パイプラインでの位置づけ |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Gemini TTS (`gemini_tts`)** | `Charon` / `gemini-2.5-flash-preview-tts`, `gemini-2.5-pro-preview-tts` | 非常に自然で落ち着いたドキュメンタリー調の抑揚・間合い | Google AI Studio 無料枠あり（`GEMINI_API_KEY` 必要） | 無料枠は **約 2〜3 RPM / 約 10〜15 RPD（モデル別・PT 0時リセット）** と厳しい。503/429 に備えたキャッシュ・間隔制御が必須 | **最優先プライマリ**（キー未設定・枠到達時は自動フォールバック） |
-| **Edge TTS (`edge_tts`)** | `ja-JP-KeitaNeural` / `ja-JP-NanamiNeural` | ニュース・解説向きの自然なニューラル音声。文単位分割＋句点/疑問文ごとの速度・ピッチ・無音間挿入で抑揚を大幅改善可能 | 完全無料（APIキー不要、ネット接続のみ） | 公式商用保証ではない。長時間一括合成で単調になりやすいため文分割＋ffmpeg連結を採用 | **標準フォールバック / 高可用主力** |
-| **AivisSpeech (`aivisspeech`)** | 各種高品質日本語モデル（ローカル HTTP API `127.0.0.1:10101`） | 非常に自然な日本語アクセント・抑揚（`intonationScale` 等調整可） | 完全無料・ローカル完結 | 事前にローカルで AivisSpeech Engine 起動が必要 | **ローカル高品質選択肢** |
+| **AivisSpeech (`aivisspeech`)** | `阿井田 茂 (Calm)`（UUID: `47e53151-a378-46f3-abee-ce13aa07feb1`, `ACML 1.0`） / 代替 `Lux`（`ACML 1.0`） | 非常に自然な日本語アクセント・落ち着いたバリトン調のドキュメンタリー語り（文分割＋無音間挿入・`kana`漢字文脈保持） | **完全無料・ローカル完結**（`ACML 1.0`: 商用利用可・クレジット任意） | 初回のみエンジン導入（`setup-aivisspeech`）とモデル自動取得が必要。未導入環境では自動フォールバック | **最優先プライマリ**（自動起動・モデル自動導入・キャッシュ対応） |
+| **Gemini TTS (`gemini_tts`)** | `Charon` / `gemini-2.5-flash-preview-tts`, `gemini-2.5-pro-preview-tts` | 非常に自然で落ち着いたドキュメンタリー調の抑揚・間合い | Google AI Studio 無料枠あり（`GEMINI_API_KEY` 必要） | 無料枠は **約 2〜3 RPM / 約 10〜15 RPD（モデル別・PT 0時リセット）** と厳しい。503/429 に備えたキャッシュ・間隔制御が必須 | **第1フォールバック**（AivisSpeech 未稼働・未導入時） |
+| **Edge TTS (`edge_tts`)** | `ja-JP-KeitaNeural` / `ja-JP-NanamiNeural` | ニュース・解説向きの自然なニューラル音声。文単位分割＋句点/疑問文ごとの速度・ピッチ・無音間挿入で抑揚を大幅改善可能 | 完全無料（APIキー不要、ネット接続のみ） | 公式商用保証ではない。長時間一括合成で単調になりやすいため文分割＋ffmpeg連結を採用 | **第2フォールバック / 高可用主力** |
 | **VOICEVOX (`voicevox`)** | `speaker_id: 13` 等（ローカル HTTP API `127.0.0.1:50021`） | モーラ単位の精密な抑揚制御が可能 | 完全無料・ローカル完結 | キャラクター性が強く、ドキュメンタリー用途では話速・抑揚調整が重要 | ローカル選択肢 |
 | **Windows SAPI (`sapi`)** | OS 標準日本語音声 | 機械的だが完全オフライン | 無料 | Windows 限定 | オフライン最終手段 |
-| **Tone Stub (`tone_stub`)** | 合成サイン波 | テスト・タイミング検証用 | 無料・完全ローカル | ナレーション音声ではない | CI / オフライン検証用 |
+| **Tone Stub (`tone_stub`)** | 合成サイン波 | テスト・タイミング検証用 | 無料・完全ローカル | ナレーション音声ではない | CI / オフライン最終フォールバック |
 
-### 2.2 Gemini TTS `Charon` 無料枠攻略とフォールバック設計
-1. **プロンプト分離と音声品質**:
-   - スタイル指示（例: 落ち着いたドキュメンタリー語り）とナレーション本文を分離し、指示文が誤読されないプロンプト構造を採用。
-   - `speechConfig.voiceConfig.prebuiltVoiceConfig.voiceName = "Charon"` を指定して 24kHz 16-bit mono PCM を WAV 出力。
-2. **リクエスト節約（キャッシュ＆レート制御）**:
-   - `(model_list, voice, style_prompt, text)` の SHA-256 ハッシュをキーに `runs/.tts_cache/gemini_tts/` へ WAV を永続キャッシュし、再実行・修正時のクォータ消費をゼロ化。
-   - `runs/.tts_cache/gemini_quota_state.json` に米国太平洋時間（PT）日付ごとのモデル別リクエスト数を記録し、`max_rpd_per_model`（既定 12）超過前にモデル切替・安全停止。
-   - `min_request_interval_sec`（既定 21 秒）で 2〜3 RPM 制限を順守。
+### 2.2 AivisSpeech 最優先運用とフォールバック設計
+1. **モデル選定と無料・商用利用ライセンス (`ACML 1.0`)**:
+   - **阿井田 茂 (`Calm`)**（`speaker_id: 1310138977`, `model_uuid: 47e53151-a378-46f3-abee-ce13aa07feb1`, `ACML 1.0`）を既定ナレーターとして採用。落ち着いたバリトンボイスで、地理・歴史ドキュメンタリーの語り口に適し、商用・非商用を問わず無料で利用可能（クレジット表記は任意）。
+   - 代替候補としてスタジオ品質（96kHz/16bit・ITAコーパス学習）の **Lux**（`speaker_id: 2031733024`, `model_uuid: 3dabea2b-cc10-41da-955b-4618ce84e716`, `ACML 1.0`）も設定コメントで案内。
+2. **自動起動・モデル自動インストール・文単位間合い制御**:
+   - ローカルの `AivisSpeech-Engine` 未起動時は自動起動し（未導入環境では `pipeline.py setup-aivisspeech` で取得可能）、対象モデル未導入時は AivisHub API 経由で自動インストールして `style_id` を解決。
+   - 1文ごとに合成して句点（`340ms`）・疑問文/結び（`520ms`）の無音を挟み、`segment_timings` を生成して字幕同期精度を高める。
+   - `runs/.tts_cache/aivisspeech/` へのディスクキャッシュで再実行時の合成時間をゼロ化。
 3. **スティッキー・フォールバック（Sticky Fallback）**:
-   - `voice_stage.py` は `GEMINI_API_KEY` 未設定（`TTSAuthError`）または 429/RPD 上限到達（`TTSQuotaExceededError`）を検知すると、設定された `fallback_backends`（既定 `["edge_tts", "tone_stub"]`）へ切り替え、そのランの残りシーンでもフォールバック先を維持して無駄な失敗リトライを防ぐ。
-4. **`edge_tts` の抑揚・間合い強化**:
-   - 日本語文を `。？！` で文分割し、通常文（`rate="-4%"`, `pitch="-3Hz"`）、疑問文・問いかけ（`question_rate="-7%"`, `question_pitch="+0Hz"`, 後続ポーズ `520ms`）、結び文（`concluding_rate="-8%"`, `concluding_pitch="-4Hz"`）で抑揚を変化させ、`ffmpeg` で自然な無音を挟んで連結する。
+   - `voice_stage.py` は AivisSpeech Engine 未導入・接続不可（`TTSUnavailableError`）、API キー未設定（`TTSAuthError`）、429/RPD 上限到達（`TTSQuotaExceededError`）を検知すると、設定された `fallback_backends`（既定 `["gemini_tts", "edge_tts", "tone_stub"]`）へ切り替え、そのランの残りシーンでもフォールバック先を維持して無駄な失敗リトライを防ぐ。
+4. **Gemini TTS `Charon` / `edge_tts` 連携**:
+   - `gemini_tts` は `(model_list, voice, style_prompt, text)` の SHA-256 ハッシュキャッシュおよび PT 日付ベースの RPD 制御を維持。
+   - `edge_tts` は日本語文を `。？！` で文分割し、通常文・疑問文・結び文で抑揚と無音間を自動調整。
 
 ---
 

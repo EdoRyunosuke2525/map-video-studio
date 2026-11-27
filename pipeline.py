@@ -23,6 +23,7 @@ from src.stages.render_stage import run_render_stage
 from src.stages.script_stage import run_script_stage
 from src.stages.theme_stage import run_theme_stage
 from src.stages.voice_stage import run_voice_stage
+from tts.aivisspeech_setup import setup_aivisspeech
 
 STAGES = [
     "theme",
@@ -34,6 +35,7 @@ STAGES = [
     "remote-render",
     "prepare-remote",
     "fetch-render",
+    "setup-aivisspeech",
     "all",
 ]
 JST = timezone(timedelta(hours=9))
@@ -218,6 +220,11 @@ def main(argv: list[str] | None = None) -> int:
     if stage == "theme":
         run_paths, title, slug = _prepare_run_for_theme_and_plan(cfg, args)
         print(f"[theme] run_id={run_paths.run_id} title={title} slug={slug}", flush=True)
+        return 0
+
+    if stage == "setup-aivisspeech":
+        summary = setup_aivisspeech(cfg)
+        print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
         return 0
 
     if stage in {"plan", "all"}:
