@@ -233,21 +233,22 @@ def create_schematic_placeholder(
     caption: str,
     query: str,
     document_meta: dict[str, Any] | None = None,
+    media_kind: str = "photo",
 ) -> dict[str, Any]:
-    """Generate a clean archival plate card when offline or no licensed match is found."""
+    """Generate a clean editorial archival plate card when offline or no licensed match is found."""
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    img = Image.new("RGB", (1280, 720), (14, 24, 38))
+    img = Image.new("RGB", (1280, 720), (245, 243, 238))
     draw = ImageDraw.Draw(img)
 
     for radius in (120, 220, 320, 440):
         draw.ellipse(
             (640 - radius, 360 - int(radius * 0.65), 640 + radius, 360 + int(radius * 0.65)),
-            outline=(34, 58, 86),
+            outline=(215, 211, 202),
             width=2,
         )
-    draw.rectangle((48, 48, 1232, 672), outline=(250, 204, 21), width=3)
-    draw.rectangle((64, 64, 1216, 656), outline=(71, 85, 105), width=1)
-    draw.rectangle((80, 84, 520, 134), fill=(250, 204, 21))
+    draw.rectangle((48, 48, 1232, 672), outline=(203, 210, 217), width=3)
+    draw.rectangle((64, 64, 1216, 656), outline=(148, 163, 184), width=1)
+    draw.rectangle((80, 84, 520, 134), fill=(22, 32, 44))
 
     font_badge = _load_jp_font(22)
     font_title = _load_jp_font(36)
@@ -256,13 +257,13 @@ def create_schematic_placeholder(
     doc_title = (document_meta or {}).get("title") or caption or query
     doc_pub = (document_meta or {}).get("publisher") or ""
     doc_year = (document_meta or {}).get("year") or ""
-    badge_text = "ARCHIVAL REFERENCE PLATE" if doc_pub else "SCHEMATIC ARCHIVE"
+    badge_text = "ARCHIVAL REFERENCE PLATE" if doc_pub else "SCHEMATIC REFERENCE"
 
-    draw.text((98, 96), badge_text, fill=(15, 23, 42), font=font_badge)
-    draw.text((96, 280), str(doc_title)[:44], fill=(248, 250, 252), font=font_title)
+    draw.text((98, 96), badge_text, fill=(229, 179, 36), font=font_badge)
+    draw.text((96, 280), str(doc_title)[:44], fill=(22, 32, 44), font=font_title)
     if doc_pub or doc_year:
-        draw.text((96, 355), f"機関・資料: {doc_pub} ({doc_year})".strip(), fill=(250, 204, 21), font=font_sub)
-    draw.text((96, 410), f"検索参照: {query}"[:58], fill=(148, 163, 184), font=font_sub)
+        draw.text((96, 355), f"機関・資料: {doc_pub} ({doc_year})".strip(), fill=(43, 95, 143), font=font_sub)
+    draw.text((96, 410), f"検索参照: {query}"[:58], fill=(71, 85, 105), font=font_sub)
     img.save(output_path, format="PNG")
 
     return {
@@ -276,6 +277,8 @@ def create_schematic_placeholder(
         "attribution_text": "参考図版（模式）: 一次資料書誌に基づくローカル生成",
         "retrieved_at": datetime.now(JST).strftime("%Y-%m-%d"),
         "status": "fallback_generated",
+        "media_kind": media_kind,
+        "is_ai_generated": False,
     }
 
 
@@ -289,6 +292,7 @@ def fetch_scene_image(
     prefer_documents: bool = False,
     document_meta: dict[str, Any] | None = None,
     used_urls: set[str] | None = None,
+    media_kind: str = "photo",
 ) -> dict[str, Any]:
     """Search configured free image / archival document sources, download, and return credit record."""
     images_dir.mkdir(parents=True, exist_ok=True)
@@ -383,6 +387,8 @@ def fetch_scene_image(
                         "attribution_text": candidate["attribution_text"],
                         "retrieved_at": retrieved_today,
                         "status": "downloaded",
+                        "media_kind": media_kind,
+                        "is_ai_generated": False,
                     }
             except Exception:  # noqa: BLE001
                 candidate = None
@@ -394,6 +400,7 @@ def fetch_scene_image(
         caption=caption,
         query=query,
         document_meta=document_meta,
+        media_kind=media_kind,
     )
     return {
         "scene_id": scene_id,

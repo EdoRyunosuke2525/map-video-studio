@@ -98,6 +98,7 @@ def build_youtube_description(
         ("■ 公文書・統計・一次資料", {"primary_document", "statistics"}),
         ("■ 自治体史・研究文献・その他資料", {"local_history", "academic_paper", "other"}),
         ("■ 写真・歴史資料クレジット", {"archival_photo"}),
+        ("■ イラスト・図解クレジット", {"ai_illustration"}),
         ("■ BGM・効果音クレジット", {"audio"}),
     ]
     for heading, cats in groups:
@@ -112,7 +113,10 @@ def build_youtube_description(
     # Also note any fallback-generated images or audio not already listed
     if credits_data:
         fallback_items = [
-            img for img in credits_data.get("images", []) if img.get("status") != "downloaded"
+            img
+            for img in credits_data.get("images", [])
+            if img.get("status") not in {"downloaded", "ai_generated"}
+            and img.get("media_kind") != "illustration"
         ]
         if fallback_items:
             lines.append("■ 参考図版（ローカル模式生成）")

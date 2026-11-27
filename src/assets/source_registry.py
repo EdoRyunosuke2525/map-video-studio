@@ -16,6 +16,7 @@ VALID_CATEGORIES = {
     "archival_photo",
     "academic_paper",
     "local_history",
+    "ai_illustration",
     "audio",
     "other",
 }
@@ -201,12 +202,51 @@ def build_sources_registry(
                 citation_text=lit_card.get("citation_text", ""),
             )
 
-    # 4. Downloaded archival images / photos
+    # 4. Downloaded archival images / photos & AI/editorial illustrations
     for img in image_records:
-        if img.get("status") != "downloaded":
+        status = img.get("status", "")
+        media_kind = img.get("media_kind", "")
+        is_ai = bool(img.get("is_ai_generated")) or status == "ai_generated"
+
+        if is_ai:
+            gen_model = img.get("generation_model") or "Gemini Image"
+            prompt_summary = (img.get("generation_prompt") or img.get("query") or "")[:140]
+            _add_entry(
+                category="ai_illustration",
+                title=img.get("title") or img.get("query") or f"{img.get('scene_id', '')} AI図解",
+                publisher=f"AI画像生成 ({gen_model})",
+                year=img.get("year", ""),
+                url="",
+                license_str=img.get("license", "AI Generated Illustration"),
+                retrieved_at=img.get("retrieved_at", today_str),
+                scene_id=img.get("scene_id"),
+                local_path=img.get("local_path", ""),
+                notes=f"{img.get('attribution_text', 'イラスト: AI生成')} / プロンプト要約: {prompt_summary}",
+            )
             continue
+
+        if media_kind == "illustration" and status == "fallback_generated":
+            prompt_summary = (img.get("generation_prompt") or img.get("query") or "")[:140]
+            _add_entry(
+                category="ai_illustration",
+                title=img.get("title") or img.get("query") or f"{img.get('scene_id', '')} 模式図",
+                publisher="map-video-studio（模式図生成）",
+                year=img.get("year", ""),
+                url="",
+                license_str=img.get("license", "Generated local schematic illustration"),
+                retrieved_at=img.get("retrieved_at", today_str),
+                scene_id=img.get("scene_id"),
+                local_path=img.get("local_path", ""),
+                notes=f"{img.get('attribution_text', '模式図: ローカル図解生成')} / 要約: {prompt_summary}",
+            )
+            continue
+
+        if status != "downloaded":
+            continue
+
+        cat = "ai_illustration" if media_kind == "illustration" else "archival_photo"
         _add_entry(
-            category="archival_photo",
+            category=cat,
             title=img.get("title") or img.get("query", ""),
             publisher=f"{img.get('author', 'Unknown')} ({img.get('source_platform', '')})".strip(),
             year=img.get("year", ""),

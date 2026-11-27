@@ -9,6 +9,7 @@ from typing import Any
 from src.assets.audio_fetcher import fetch_audio_assets
 from src.assets.description_builder import build_youtube_description
 from src.assets.geo_processor import build_map_data, write_per_run_asset_script
+from src.assets.illustration_generator import generate_scene_illustration
 from src.assets.image_fetcher import fetch_scene_image
 from src.assets.source_registry import build_sources_registry
 from src.config import PipelineConfig, resolve_ffmpeg_executables
@@ -64,11 +65,34 @@ def run_assets_stage(
     for scene in script_data["scenes"]:
         vspec = scene.get("visual_spec", {})
         vtype = scene.get("visual_type", "")
-        prefer_docs = vtype in {"document_archive", "literature_quote"}
+        raw_media_kind = (vspec.get("media_kind") or "auto").strip().lower()
         doc_meta = vspec.get("document_meta") if isinstance(vspec.get("document_meta"), dict) else None
+        ill_prompt = (vspec.get("illustration_prompt") or "").strip()
+        ill_style = (vspec.get("illustration_style") or "editorial_diagram").strip()
+        callouts = vspec.get("diagram_callouts") if isinstance(vspec.get("diagram_callouts"), list) else []
+
+        is_illustration = vtype == "illustration_diagram" or raw_media_kind == "illustration"
+        prefer_docs = raw_media_kind == "archive" or (
+            raw_media_kind == "auto" and vtype in {"document_archive", "literature_quote"}
+        )
+        effective_media_kind = "illustration" if is_illustration else ("archive" if prefer_docs else "photo")
 
         query = (vspec.get("image_query") or "").strip()
-        if query:
+        if is_illustration and (ill_prompt or query):
+            record = generate_scene_illustration(
+                scene_id=scene["scene_id"],
+                prompt=ill_prompt,
+                query=query,
+                caption=(vspec.get("image_caption") or vspec.get("headline") or query or ill_prompt),
+                style=ill_style,
+                callouts=callouts,
+                images_dir=run_paths.images_dir,
+                assets_config=assets_cfg,
+                role="primary",
+                used_urls=used_urls,
+            )
+            image_records.append(record)
+        elif query:
             record = fetch_scene_image(
                 scene_id=scene["scene_id"],
                 query=query,
@@ -79,22 +103,38 @@ def run_assets_stage(
                 prefer_documents=prefer_docs,
                 document_meta=doc_meta,
                 used_urls=used_urls,
+                media_kind=effective_media_kind,
             )
             image_records.append(record)
 
         sec_query = (vspec.get("secondary_image_query") or "").strip()
         if sec_query:
-            sec_record = fetch_scene_image(
-                scene_id=scene["scene_id"],
-                query=sec_query,
-                caption=(vspec.get("secondary_image_caption") or vspec.get("headline") or sec_query),
-                images_dir=run_paths.images_dir,
-                assets_config=assets_cfg,
-                role="secondary",
-                prefer_documents=prefer_docs,
-                document_meta=doc_meta,
-                used_urls=used_urls,
-            )
+            if is_illustration:
+                sec_record = generate_scene_illustration(
+                    scene_id=scene["scene_id"],
+                    prompt=sec_query,
+                    query=sec_query,
+                    caption=(vspec.get("secondary_image_caption") or vspec.get("headline") or sec_query),
+                    style=ill_style,
+                    callouts=[],
+                    images_dir=run_paths.images_dir,
+                    assets_config=assets_cfg,
+                    role="secondary",
+                    used_urls=used_urls,
+                )
+            else:
+                sec_record = fetch_scene_image(
+                    scene_id=scene["scene_id"],
+                    query=sec_query,
+                    caption=(vspec.get("secondary_image_caption") or vspec.get("headline") or sec_query),
+                    images_dir=run_paths.images_dir,
+                    assets_config=assets_cfg,
+                    role="secondary",
+                    prefer_documents=prefer_docs,
+                    document_meta=doc_meta,
+                    used_urls=used_urls,
+                    media_kind=effective_media_kind,
+                )
             image_records.append(sec_record)
 
     ffmpeg_exe, ffprobe_exe = resolve_ffmpeg_executables(cfg)
@@ -150,6 +190,7 @@ def run_assets_stage(
                 "geo_layers": [g.get("layer") for g in geo_sources],
                 "image_count": len(image_records),
                 "downloaded_count": sum(1 for r in image_records if r["status"] == "downloaded"),
+                "ai_generated_count": sum(1 for r in image_records if r["status"] == "ai_generated"),
                 "audio_count": len(audio_records),
                 "audio_downloaded_count": sum(1 for r in audio_records if r["status"] == "downloaded"),
                 "sources_count": len(sources_data["sources"]),
