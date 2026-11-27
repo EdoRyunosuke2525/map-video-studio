@@ -28,6 +28,7 @@ schemas:
   credits: schemas/credits.schema.json
   sources: schemas/sources.schema.json
   thumbnail: schemas/thumbnail.schema.json
+  youtube_metadata: schemas/youtube_metadata.schema.json
 
 planning:
   target_duration_minutes: 12
@@ -293,3 +294,22 @@ thumbnail:
   height: 720
   composition_id: ThumbnailComposition
   max_total_chars: 22
+
+youtube:
+  category_id: "27"
+  default_language: "ja"
+  default_audio_language: "ja"
+  privacy_status: "private"
+  ai_disclosure_text: "※ 本動画の企画構成・脚本作成・ナレーション音声・一部図解／画像の作成には AI ツールを活用しています。"
+  software_credit: "動画生成・モーショングラフィックス: Remotion / map-video-studio"
+  default_tags:
+    - "地理"
+    - "歴史"
+    - "日本地理"
+    - "都市地理"
+    - "地図解説"
+    - "土地の理由"
+    - "地形"
+    - "雑学"
+    - "教養"
+    - "ドキュメンタリー"

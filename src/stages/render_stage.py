@@ -9,7 +9,7 @@ import subprocess
 from pathlib import Path
 from typing import Any
 
-from src.assets.description_builder import build_youtube_description
+from src.assets.youtube_metadata import write_youtube_metadata_outputs
 from src.config import PipelineConfig, resolve_browser_executable, resolve_ffmpeg_executables
 from src.run_manager import RunPaths, save_run_meta
 
@@ -87,14 +87,15 @@ def run_render_stage(
     )
 
     run_paths.out_dir.mkdir(parents=True, exist_ok=True)
-    desc_text = build_youtube_description(
+    write_youtube_metadata_outputs(
+        cfg,
+        run_paths,
         plan_data=plan_data,
         script_data=script_data,
         timings_data=timings_data,
         sources_data=sources_data,
         credits_data=credits_data,
     )
-    run_paths.description_file.write_text(desc_text, encoding="utf-8")
 
     audio_mix = cfg.assets.get("audio", {}).get("mix", {})
     props_payload = {

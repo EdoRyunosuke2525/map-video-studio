@@ -97,6 +97,14 @@ class RunPaths:
         return self.out_dir / "description.txt"
 
     @property
+    def youtube_metadata_file(self) -> Path:
+        return self.out_dir / "youtube_metadata.json"
+
+    @property
+    def youtube_post_file(self) -> Path:
+        return self.out_dir / "youtube_post.txt"
+
+    @property
     def meta_file(self) -> Path:
         return self.logs_dir / "run_meta.json"
 

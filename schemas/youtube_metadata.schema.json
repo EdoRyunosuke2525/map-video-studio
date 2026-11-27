@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "YouTubeMetadata",
+  "type": "object",
+  "properties": {
+    "generated_at": { "type": "string", "minLength": 1 },
+    "run_id": { "type": "string", "minLength": 1 },
+    "title": { "type": "string", "minLength": 5, "maxLength": 100 },
+    "title_candidates": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 5,
+      "items": { "type": "string", "minLength": 5, "maxLength": 100 }
+    },
+    "description": { "type": "string", "minLength": 20 },
+    "tags": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 30,
+      "items": { "type": "string", "minLength": 1, "maxLength": 60 }
+    },
+    "category_id": { "type": "string", "minLength": 1 },
+    "default_language": { "type": "string", "minLength": 2 },
+    "default_audio_language": { "type": "string", "minLength": 2 },
+    "privacy_status": {
+      "type": "string",
+      "enum": ["private", "unlisted", "public"]
+    },
+    "chapters": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "time": { "type": "string", "minLength": 4 },
+          "seconds": { "type": "integer", "minimum": 0 },
+          "title": { "type": "string", "minLength": 1 }
+        },
+        "required": ["time", "seconds", "title"],
+        "additionalProperties": false
+      }
+    },
+    "video_path": { "type": "string" },
+    "thumbnail_path": { "type": "string" },
+    "ai_disclosure": { "type": "boolean" },
+    "credits_summary": {
+      "type": "object",
+      "properties": {
+        "tts_engine": { "type": "string" },
+        "tts_voice": { "type": "string" },
+        "map_sources": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "software": { "type": "string" }
+      },
+      "required": ["tts_engine", "tts_voice", "map_sources", "software"],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "generated_at",
+    "run_id",
+    "title",
+    "title_candidates",
+    "description",
+    "tags",
+    "category_id",
+    "default_language",
+    "default_audio_language",
+    "privacy_status",
+    "chapters",
+    "video_path",
+    "thumbnail_path",
+    "ai_disclosure",
+    "credits_summary"
+  ],
+  "additionalProperties": false
+}

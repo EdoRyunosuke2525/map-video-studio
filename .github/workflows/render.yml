@@ -170,6 +170,8 @@ jobs:
             runs/${{ steps.meta.outputs.run_id }}/out/video.mp4
             runs/${{ steps.meta.outputs.run_id }}/out/thumbnail.png
             runs/${{ steps.meta.outputs.run_id }}/out/description.txt
+            runs/${{ steps.meta.outputs.run_id }}/out/youtube_metadata.json
+            runs/${{ steps.meta.outputs.run_id }}/out/youtube_post.txt
             runs/${{ steps.meta.outputs.run_id }}/04_assets/sources.json
           retention-days: ${{ steps.meta.outputs.retention_days }}
           if-no-files-found: error
@@ -194,6 +196,8 @@ jobs:
             "runs/${RUN_ID}/out/video.mp4" \
             "runs/${RUN_ID}/out/thumbnail.png" \
             "runs/${RUN_ID}/out/description.txt" \
+            "runs/${RUN_ID}/out/youtube_metadata.json" \
+            "runs/${RUN_ID}/out/youtube_post.txt" \
             --draft \
             --title "Render: ${RUN_ID}" \
             --notes "Automated Remotion render from GitHub Actions run #${{ github.run_id }}."

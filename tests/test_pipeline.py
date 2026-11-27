@@ -2212,5 +2212,158 @@ def test_night_lights_dataset_texture_schema_and_sources(tmp_path: Path) -> None
     assert validate_json(sources_data, cfg.resolve_path(cfg.schemas["sources"])) == []
 
 
+def test_extended_thumbnail_patterns_and_youtube_metadata_export(tmp_path: Path) -> None:
+    from src.assets.description_builder import extract_chapters
+    from src.assets.youtube_metadata import write_youtube_metadata_outputs
+
+    cfg = load_config(load_env=False)
+    thumb_schema = cfg.resolve_path(cfg.schemas["thumbnail"])
+    yt_schema = cfg.resolve_path(cfg.schemas["youtube_metadata"])
+
+    # 1. Validate new illustrated and banner thumbnail patterns against schema
+    for spec in [
+        {
+            "top_hook": "なぜ平地なき急斜面に",
+            "bottom_impact": "長崎40万人都市",
+            "emphasis_word": "40万人",
+            "badge_text": "急斜面43%",
+            "question_mark_accent": True,
+            "selected_scene_id": "s01",
+            "visual_style": "satellite_hook",
+            "color_scheme": "yellow_red",
+            "map_callout": "長崎港 水深45m",
+            "text_layout": "outlined",
+        },
+        {
+            "top_hook": "高台 vs 低地",
+            "bottom_impact": "家賃が高いのは",
+            "emphasis_word": "家賃",
+            "badge_text": "5万件比較",
+            "question_mark_accent": True,
+            "selected_scene_id": "s01",
+            "visual_style": "illustrated_compare",
+            "color_scheme": "yellow_red",
+            "map_callout": "東京23区",
+            "text_layout": "outlined",
+            "illustration_elements": {
+                "motif": "compare_buildings",
+                "pointer_arrow": True,
+                "neighbor_labels": ["埼玉", "千葉"],
+                "compare_items": [
+                    {"label": "高台エリア", "tag_text": "¥？", "scale": "large", "icon": "building", "position": "left", "highlight": True},
+                    {"label": "低地エリア", "tag_text": "¥？", "scale": "large", "icon": "building", "position": "right", "highlight": False},
+                ],
+            },
+        },
+        {
+            "top_hook": "雪の壁の町々に",
+            "bottom_impact": "1824万人も住む",
+            "emphasis_word": "1824万人",
+            "badge_text": "",
+            "question_mark_accent": True,
+            "selected_scene_id": "s01",
+            "visual_style": "banner_impact",
+            "color_scheme": "yellow_red",
+            "map_callout": "日本海側",
+            "text_layout": "banner",
+            "illustration_elements": {"motif": "bullseye_pins"},
+        },
+    ]:
+        assert validate_json(spec, thumb_schema) == []
+
+    # 2. Run assets stage and verify youtube_metadata.json, description.txt, youtube_post.txt
+    run_paths = create_run(tmp_path / "runs", "nagasaki-meta-test", date_str="20261127")
+    script = _sample_script_dict()
+    plan = {
+        "theme": {
+            "title": "なぜ平地なき急斜面に40万人？ 長崎の秘密",
+            "theme_slug": "nagasaki-meta-test",
+            "region": "九州",
+            "target_place": "長崎市",
+            "core_question": "なぜ急斜面だらけの港町に40万人が集まったのか？",
+            "hook_paradox": "市街地の43%が傾斜10度以上の急斜面なのに人口40万人。",
+            "yardstick_rule": "現長崎市域（2020年国勢調査）",
+        },
+        "epistemic_caveats": ["戦国期開港時の細かい住民数は一次史料に欠落があります。"],
+        "primary_sources": [
+            {
+                "title": "長崎市史",
+                "publisher_or_institution": "長崎市",
+                "year": "1925",
+                "category": "local_history",
+                "url": "https://www.city.nagasaki.lg.jp/",
+                "notes": "公式自治体史",
+            }
+        ],
+    }
+    timings = {
+        "fps": 30,
+        "width": 1920,
+        "height": 1080,
+        "audio_backend": "aivisspeech",
+        "total_duration_sec": 40.0,
+        "total_frames": 1200,
+        "scenes": [
+            {
+                "scene_id": sc["scene_id"],
+                "chapter_no": sc["chapter_no"],
+                "show_chapter_card": False,
+                "chapter_card_frames": 0,
+                "audio_file": "",
+                "audio_duration_sec": 10.0,
+                "scene_duration_sec": 10.0,
+                "start_frame": idx * 300,
+                "duration_frames": 300,
+                "subtitle_chunks": [],
+            }
+            for idx, sc in enumerate(script["scenes"])
+        ],
+    }
+    run_paths.plan_file.write_text(json.dumps(plan, ensure_ascii=False), encoding="utf-8")
+    run_paths.script_file.write_text(json.dumps(script, ensure_ascii=False), encoding="utf-8")
+    run_paths.timings_file.write_text(json.dumps(timings, ensure_ascii=False), encoding="utf-8")
+
+    run_assets_stage(cfg, run_paths, enable_network_override=False)
+    assert run_paths.youtube_metadata_file.exists()
+    assert run_paths.youtube_post_file.exists()
+    assert run_paths.description_file.exists()
+
+    # Re-write with thumbnail_spec to check thumbnail hook integration
+    thumb_spec = {
+        "top_hook": "なぜ平地なき急斜面に",
+        "bottom_impact": "長崎40万人都市",
+        "emphasis_word": "40万人",
+        "badge_text": "急斜面43%",
+        "question_mark_accent": True,
+        "selected_scene_id": script["scenes"][0]["scene_id"],
+        "visual_style": "illustrated_map",
+        "color_scheme": "yellow_red",
+        "map_callout": "長崎港",
+    }
+    meta = write_youtube_metadata_outputs(cfg, run_paths, thumbnail_spec=thumb_spec)
+    assert validate_json(meta, yt_schema) == []
+    assert len(meta["title_candidates"]) == 3
+    assert 10 <= len(meta["tags"]) <= 30
+    assert len(", ".join(meta["tags"])) <= 500
+    assert meta["chapters"][0]["time"] == "00:00"
+    assert meta["ai_disclosure"] is True
+    assert "AivisSpeech" in meta["credits_summary"]["tts_engine"]
+
+    chapters = extract_chapters(script, timings)
+    assert chapters[0]["seconds"] == 0
+
+    desc = run_paths.description_file.read_text(encoding="utf-8")
+    assert "■ チャプター（目次）" in desc
+    assert "■ AI ツールの利用について" in desc
+    assert "■ 制作・音声合成・システムクレジット" in desc
+    assert "阿井田 茂" in desc
+    assert "Remotion" in desc
+
+    post_txt = run_paths.youtube_post_file.read_text(encoding="utf-8")
+    assert "【推奨タイトル】" in post_txt
+    assert "【タグ（カンマ区切り・YouTube Studio貼り付け用）】" in post_txt
+
+
+
 
 

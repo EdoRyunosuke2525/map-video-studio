@@ -7,11 +7,11 @@ from datetime import datetime, timedelta, timezone
 from typing import Any
 
 from src.assets.audio_fetcher import fetch_audio_assets
-from src.assets.description_builder import build_youtube_description
 from src.assets.geo_processor import build_map_data, write_per_run_asset_script
 from src.assets.illustration_generator import generate_scene_illustration
 from src.assets.image_fetcher import fetch_scene_image
 from src.assets.source_registry import build_sources_registry
+from src.assets.youtube_metadata import write_youtube_metadata_outputs
 from src.config import PipelineConfig, resolve_ffmpeg_executables
 from src.run_manager import RunPaths, save_run_meta
 from src.schema_validator import assert_valid_json
@@ -173,15 +173,15 @@ def run_assets_stage(
         encoding="utf-8",
     )
 
-    description_text = build_youtube_description(
+    yt_meta = write_youtube_metadata_outputs(
+        cfg,
+        run_paths,
         plan_data=plan_data,
         script_data=script_data,
         timings_data=timings_data,
         sources_data=sources_data,
         credits_data=credits,
     )
-    run_paths.assets_description_file.write_text(description_text, encoding="utf-8")
-    run_paths.description_file.write_text(description_text, encoding="utf-8")
 
     (run_paths.logs_dir / "assets_log.json").write_text(
         json.dumps(

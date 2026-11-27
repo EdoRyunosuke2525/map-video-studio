@@ -16,7 +16,7 @@
 - `.github/workflows/render.yml`: GitHub Actions によるクラウド Remotion レンダリングワークフロー
 - `src/remote_render.py`: 軽量アセット抽出・`render/<run_id>` ブランチ作成・Artifact 取得ヘルパー
 - `runs/<YYYYMMDD>_<theme_slug>/`: 実行ごとの隔離出力フォルダ
-  - `01_plan.json` / `02_script.json` / `03_audio/` / `04_assets/` (`images/`, `maps/`, `earth/*.kml`, `credits.json`, `sources.json`, `map_data.json`, `fetch_assets.py`) / `05_timings.json` / `06_thumbnail.json` / `logs/` / `out/video.mp4` / `out/thumbnail.png` / `out/description.txt`
+  - `01_plan.json` / `02_script.json` / `03_audio/` / `04_assets/` (`images/`, `maps/`, `earth/*.kml`, `credits.json`, `sources.json`, `map_data.json`, `fetch_assets.py`) / `05_timings.json` / `06_thumbnail.json` / `logs/` / `out/video.mp4` / `out/thumbnail.png` / `out/youtube_metadata.json` / `out/description.txt` / `out/youtube_post.txt`
 
 ## セットアップ
 
@@ -142,7 +142,11 @@ npm install
   - `map_hydrology` (`HydrologicalMap`): 陰影起伏図＋OSM/国土地理院の実座標トレース精密水系＋分水路強調帯＋縦アクセントバー統計カード
   - `map_choropleth` (`ChoroplethRankingMap`): 47都道府県コロプレス階級区分図＋沖縄インセット＋左右整列コールアウト
   - `map_night_lights` (`NightLightMap`): NASA VIIRS Black Marble・国勢調査都市人口データに基づく暗背景×暖色光点の夜景ビジュアル＋地域比較数値・定義注記・イメージ注記自動表示
-- **YouTube サムネイル自動生成 (`ThumbnailComposition` / `thumbnail` ステージ)**: `agy` によるパワーワード選定＋象徴的地図背景の `1280×720` PNG 自動書き出し。
+- **YouTube サムネイル自動生成 (`ThumbnailComposition` / `thumbnail` ステージ)**:
+  - `agy` によるパワーワード＆スタイル選定（`satellite_hook`, `illustrated_map`, `illustrated_compare`, `banner_impact`）＋ `1280×720` PNG 自動書き出し。
+  - SVG 外向き独立レイヤー縁取り（`paint-order="stroke fill"` + `Noto Sans JP Black`）により画数の多い漢字でも文字潰れを解消し、ビル群・建物比較タグ・路線矢印などのイラスト図解表現に対応。
+- **YouTube 投稿用メタデータ構造化出力 (`out/youtube_metadata.json` / `out/description.txt` / `out/youtube_post.txt`)**:
+  - クリックされやすいタイトル＆候補3案、実測タイムスタンプ目次（`00:00` 起点）、15〜25個の検索タグ、AI利用明記、一次出典・統計・音声合成（TTS話者）・地図・素材・動画生成ソフトの全クレジットを YouTube Data API v3 連携可能な JSON（`schemas/youtube_metadata.schema.json`）およびコピペ用テキストで自動出力。
 - **ポップ＆視認性の高い日本語タイポグラフィ (`@fontsource`)**: `M PLUS Rounded 1c` / `Zen Maru Gothic` / `Dela Gothic One` / `Noto Sans JP` を同梱。
 - **横軸タイムライン年表 (`TimelineBand`)**: 中央矢印軸上に重要年と簡潔ラベルを配置し、箇条書きを排除した年表を表示。
 - **統計グラフ・地図比較 (`MeshAndChart`)**: 明色カード縦棒グラフ（`bar`：0人起点注記・破線棒・変換点注釈対応）、時系列イベントフラッグ付き推移グラフ（`line`）、地図上のハイライト地域と連動する右下横棒比較（`map_bar`）、横棒ランキング（`horizontal_bar`）、メッシュ表示（`mesh`）。
