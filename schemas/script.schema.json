@@ -50,11 +50,11 @@
               "terrain_profile",
               "document_archive",
               "photo_archive",
+              "illustration_diagram",
               "literature_quote",
               "mesh_chart",
               "timeline",
-              "comparison_split",
-              "summary_card"
+              "comparison_split"
             ]
           },
           "visual_spec": {
@@ -106,6 +106,29 @@
               "image_caption": { "type": "string" },
               "secondary_image_query": { "type": "string" },
               "secondary_image_caption": { "type": "string" },
+              "media_kind": {
+                "type": "string",
+                "enum": ["auto", "photo", "archive", "illustration"]
+              },
+              "illustration_prompt": { "type": "string" },
+              "illustration_style": {
+                "type": "string",
+                "enum": ["editorial_diagram", "historical_scene", "cross_section", "mechanism_map"]
+              },
+              "diagram_callouts": {
+                "type": "array",
+                "maxItems": 3,
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "label": { "type": "string" },
+                    "detail": { "type": "string" },
+                    "highlight": { "type": "boolean" }
+                  },
+                  "required": ["label", "detail", "highlight"],
+                  "additionalProperties": false
+                }
+              },
               "document_meta": {
                 "type": "object",
                 "properties": {

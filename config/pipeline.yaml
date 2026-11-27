@@ -144,6 +144,27 @@ assets:
     api_key_env: PEXELS_API_KEY
   unsplash:
     api_key_env: UNSPLASH_ACCESS_KEY
+  illustration:
+    enabled: true
+    backend: gemini_flash_image
+    fallback_backends:
+      - gemini_imagen
+      - wikimedia_illustration
+      - schematic_svg
+    cache_dir: runs/.illustration_cache
+    enable_cache: true
+    api_key_env: GEMINI_API_KEY
+    fallback_api_key_env: GOOGLE_API_KEY
+    gemini_flash_models:
+      - gemini-2.5-flash-image
+      - gemini-2.0-flash-exp-image-generation
+    imagen_models:
+      - imagen-3.0-generate-002
+    aspect_ratio: "16:9"
+    max_rpd_per_model: 10
+    min_request_interval_sec: 12.0
+    timeout_sec: 90
+    style_prefix: "Editorial Japanese documentary book diagram illustration on warm matte off-white paper (#F5F3EE), clean fine dark charcoal ink line art (#16202C), muted slate blue and terracotta accents, clear visual hierarchy, high legibility, 16:9 widescreen composition, strictly NO text, NO letters, NO numbers, NO watermarks, NO neon glow"
   audio:
     enabled: true
     enable_network_fetch: true

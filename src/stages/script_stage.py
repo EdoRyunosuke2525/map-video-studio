@@ -43,14 +43,15 @@ def validate_script_quality(
         )
 
     summary_count = sum(1 for s in scenes if s.get("visual_type") == "summary_card")
-    if summary_count > 2:
+    if summary_count > 0:
         errors.append(
-            f"Too many slide-like 'summary_card' scenes ({summary_count}); limit to at most 2."
+            f"Generic slide 'summary_card' is deprecated and disallowed (found {summary_count}); use an evidence-first visual_type such as 'illustration_diagram', 'earth_3d', or 'mesh_chart'."
         )
 
     for s in scenes:
-        if s.get("visual_type") == "literature_quote":
-            vspec = s.get("visual_spec", {})
+        vtype = s.get("visual_type")
+        vspec = s.get("visual_spec", {})
+        if vtype == "literature_quote":
             lit = vspec.get("literature_card")
             if not isinstance(lit, dict):
                 errors.append(f"Scene {s.get('scene_id')} has visual_type='literature_quote' without 'literature_card'.")
@@ -60,13 +61,28 @@ def validate_script_quality(
                         errors.append(
                             f"Scene {s.get('scene_id')} literature_card is missing non-empty '{req_key}'."
                         )
+        elif vtype == "illustration_diagram":
+            prompt_text = (vspec.get("illustration_prompt") or "").strip()
+            query_text = (vspec.get("image_query") or "").strip()
+            if not prompt_text and not query_text:
+                errors.append(
+                    f"Scene {s.get('scene_id')} has visual_type='illustration_diagram' without 'illustration_prompt' or 'image_query'."
+                )
+            callouts = vspec.get("diagram_callouts")
+            if isinstance(callouts, list) and len(callouts) > 3:
+                errors.append(
+                    f"Scene {s.get('scene_id')} diagram_callouts has {len(callouts)} items; limit to at most 3."
+                )
 
     if target_minutes >= 8:
         visual_types = {s.get("visual_type") for s in scenes}
         map_styles = {s.get("visual_spec", {}).get("map_style") for s in scenes}
         earth_count = sum(1 for s in scenes if s.get("visual_type") == "earth_3d")
         archive_photo_count = sum(
-            1 for s in scenes if s.get("visual_type") in {"photo_archive", "document_archive", "literature_quote"}
+            1
+            for s in scenes
+            if s.get("visual_type")
+            in {"photo_archive", "document_archive", "literature_quote", "illustration_diagram"}
         )
         lit_count = sum(
             1
@@ -79,7 +95,7 @@ def validate_script_quality(
             errors.append("Must include at least 1 'earth_3d' scene.")
         if archive_photo_count < 3:
             errors.append(
-                f"Must include at least 3 'photo_archive'/'document_archive'/'literature_quote' scenes (got {archive_photo_count})."
+                f"Must include at least 3 'photo_archive'/'document_archive'/'literature_quote'/'illustration_diagram' scenes (got {archive_photo_count})."
             )
         if lit_count < 1:
             errors.append("Must include at least 1 'literature_quote' scene with 'literature_card'.")

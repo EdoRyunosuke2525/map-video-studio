@@ -22,7 +22,11 @@
           "license": { "type": "string" },
           "attribution_text": { "type": "string" },
           "retrieved_at": { "type": "string" },
-          "status": { "type": "string" }
+          "status": { "type": "string" },
+          "media_kind": { "type": "string", "enum": ["photo", "archive", "illustration"] },
+          "is_ai_generated": { "type": "boolean" },
+          "generation_model": { "type": "string" },
+          "generation_prompt": { "type": "string" }
         },
         "required": [
           "scene_id",
