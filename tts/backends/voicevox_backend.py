@@ -19,12 +19,16 @@ class VoicevoxBackend(TTSBackend):
         self,
         base_url: str = "http://127.0.0.1:50021",
         speaker_id: int = 13,
-        speed_scale: float = 1.0,
+        speed_scale: float = 0.96,
+        pitch_scale: float = -0.02,
+        intonation_scale: float = 1.08,
         timeout_sec: int = 30,
     ) -> None:
         self.base_url = base_url.rstrip("/")
         self.speaker_id = speaker_id
         self.speed_scale = speed_scale
+        self.pitch_scale = pitch_scale
+        self.intonation_scale = intonation_scale
         self.timeout_sec = timeout_sec
 
     def synthesize(self, text: str, output_stem: Path) -> TTSResult:
@@ -40,6 +44,8 @@ class VoicevoxBackend(TTSBackend):
             query_resp.raise_for_status()
             audio_query = query_resp.json()
             audio_query["speedScale"] = self.speed_scale
+            audio_query["pitchScale"] = self.pitch_scale
+            audio_query["intonationScale"] = self.intonation_scale
 
             synth_resp = requests.post(
                 f"{self.base_url}/synthesis",

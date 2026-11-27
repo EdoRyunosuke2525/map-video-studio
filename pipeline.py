@@ -56,7 +56,7 @@ def build_parser() -> argparse.ArgumentParser:
         "--tts-backend",
         type=str,
         default=None,
-        help="Override TTS backend (edge_tts, voicevox, sapi, tone_stub).",
+        help="Override TTS backend (gemini_tts, edge_tts, aivisspeech, voicevox, sapi, tone_stub).",
     )
     parser.add_argument(
         "--duration-minutes",

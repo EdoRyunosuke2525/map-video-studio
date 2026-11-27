@@ -1,4 +1,4 @@
-"""Abstract base classes and data models for narration TTS backends."""
+"""Abstract base classes, exceptions, and data models for narration TTS backends."""
 
 from __future__ import annotations
 
@@ -10,6 +10,14 @@ from typing import Any
 
 class TTSBackendError(RuntimeError):
     """Raised when a TTS backend fails to synthesize audio."""
+
+
+class TTSAuthError(TTSBackendError):
+    """Raised when required API credentials are missing or rejected."""
+
+
+class TTSQuotaExceededError(TTSBackendError):
+    """Raised when free-tier RPM/RPD or account quota limits are exhausted."""
 
 
 @dataclass
