@@ -1,0 +1,118 @@
+import React from "react";
+import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { TOCHI_THEME } from "../theme";
+
+interface ChapterCardProps {
+  chapterNo: number;
+  title: string;
+  subtitle: string;
+}
+
+export const ChapterCard: React.FC<ChapterCardProps> = ({ chapterNo, title, subtitle }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+
+  const slideIn = spring({
+    frame,
+    fps,
+    config: { damping: 18, stiffness: 110 },
+  });
+
+  const opacity = interpolate(frame, [0, 8], [0, 1], { extrapolateRight: "clamp" });
+  const barScaleY = interpolate(slideIn, [0, 1], [0.2, 1]);
+  const textX = interpolate(slideIn, [0, 1], [-40, 0]);
+
+  return (
+    <AbsoluteFill
+      style={{
+        background: `radial-gradient(circle at 70% 45%, #1B365D 0%, ${TOCHI_THEME.bgDeep} 72%)`,
+        fontFamily: TOCHI_THEME.fontFamily,
+        justifyContent: "center",
+        padding: "0 130px",
+        opacity,
+        overflow: "hidden",
+      }}
+    >
+      {/* Faint contour circles backdrop */}
+      <svg
+        width={1920}
+        height={1080}
+        viewBox="0 0 1920 1080"
+        style={{ position: "absolute", inset: 0, opacity: 0.16 }}
+      >
+        {[240, 380, 520, 680, 860].map((r) => (
+          <circle
+            key={r}
+            cx={1420}
+            cy={540}
+            r={r}
+            fill="none"
+            stroke={TOCHI_THEME.landBorder}
+            strokeWidth={2}
+            strokeDasharray={r % 160 === 0 ? "12 10" : undefined}
+          />
+        ))}
+      </svg>
+
+      {/* Large faint circular chapter watermark on the right */}
+      <div
+        style={{
+          position: "absolute",
+          right: 140,
+          top: "50%",
+          transform: "translateY(-50%)",
+          width: 420,
+          height: 420,
+          borderRadius: "50%",
+          border: "8px solid rgba(248, 250, 252, 0.08)",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          fontSize: 220,
+          fontWeight: 900,
+          color: "rgba(248, 250, 252, 0.07)",
+        }}
+      >
+        {chapterNo > 0 && chapterNo < 90 ? chapterNo : "★"}
+      </div>
+
+      {/* Left vertical yellow bar + bold title */}
+      <div style={{ display: "flex", alignItems: "stretch", gap: 36, zIndex: 2 }}>
+        <div
+          style={{
+            width: 14,
+            borderRadius: 6,
+            backgroundColor: TOCHI_THEME.accentYellow,
+            transform: `scaleY(${barScaleY})`,
+            transformOrigin: "top",
+          }}
+        />
+        <div style={{ transform: `translateX(${textX}px)`, maxWidth: 1180 }}>
+          <div
+            style={{
+              fontSize: 64,
+              fontWeight: 900,
+              color: TOCHI_THEME.textWhite,
+              lineHeight: 1.28,
+              textShadow: "0 6px 24px rgba(0, 0, 0, 0.6)",
+            }}
+          >
+            {title}
+          </div>
+          {subtitle ? (
+            <div
+              style={{
+                marginTop: 22,
+                fontSize: 32,
+                fontWeight: 500,
+                color: TOCHI_THEME.textMuted,
+              }}
+            >
+              {subtitle}
+            </div>
+          ) : null}
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};

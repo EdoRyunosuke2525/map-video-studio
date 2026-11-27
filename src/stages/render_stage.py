@@ -1,0 +1,139 @@
+"""Render stage: stage run assets for Remotion and render out/video.mp4."""
+
+from __future__ import annotations
+
+import json
+import os
+import shutil
+import subprocess
+from pathlib import Path
+from typing import Any
+
+from src.config import PipelineConfig, resolve_browser_executable, resolve_ffmpeg_executables
+from src.run_manager import RunPaths, save_run_meta
+
+
+def stage_assets_for_remotion(run_paths: RunPaths, remotion_dir: Path) -> Path:
+    """Copy isolated run inputs into remotion/public/run_assets/ for staticFile() bundling."""
+    staging_dir = remotion_dir / "public" / "run_assets"
+    if staging_dir.exists():
+        shutil.rmtree(staging_dir)
+    staging_dir.mkdir(parents=True, exist_ok=True)
+
+    shutil.copy2(run_paths.script_file, staging_dir / "02_script.json")
+    shutil.copy2(run_paths.timings_file, staging_dir / "05_timings.json")
+    if run_paths.plan_file.exists():
+        shutil.copy2(run_paths.plan_file, staging_dir / "01_plan.json")
+
+    if run_paths.audio_dir.exists():
+        shutil.copytree(run_paths.audio_dir, staging_dir / "03_audio", dirs_exist_ok=True)
+    if run_paths.assets_dir.exists():
+        shutil.copytree(run_paths.assets_dir, staging_dir / "04_assets", dirs_exist_ok=True)
+
+    return staging_dir
+
+
+def _resolve_remotion_cli(remotion_dir: Path) -> list[str]:
+    win_cmd = remotion_dir / "node_modules" / ".bin" / "remotion.cmd"
+    if win_cmd.exists():
+        return [str(win_cmd)]
+    posix_bin = remotion_dir / "node_modules" / ".bin" / "remotion"
+    if posix_bin.exists():
+        return [str(posix_bin)]
+    npx_exe = shutil.which("npx.cmd") or shutil.which("npx") or "npx"
+    return [npx_exe, "remotion"]
+
+
+def run_render_stage(cfg: PipelineConfig, run_paths: RunPaths) -> Path:
+    """Render final MP4 video via Remotion into runs/<run_id>/out/video.mp4."""
+    for required in (run_paths.script_file, run_paths.timings_file, run_paths.map_data_file):
+        if not required.exists():
+            raise FileNotFoundError(
+                f"Required input '{required.name}' missing in {run_paths.root}. Run earlier stages first."
+            )
+
+    remotion_dir = cfg.resolve_path(cfg.video.get("remotion_dir", "remotion"))
+    if not (remotion_dir / "node_modules").exists():
+        raise RuntimeError(
+            f"Remotion dependencies are not installed in {remotion_dir}. Run `npm install` in {remotion_dir}."
+        )
+
+    stage_assets_for_remotion(run_paths, remotion_dir)
+
+    script_data = json.loads(run_paths.script_file.read_text(encoding="utf-8"))
+    timings_data = json.loads(run_paths.timings_file.read_text(encoding="utf-8"))
+    map_data = json.loads(run_paths.map_data_file.read_text(encoding="utf-8"))
+    credits_data = (
+        json.loads(run_paths.credits_file.read_text(encoding="utf-8"))
+        if run_paths.credits_file.exists()
+        else {"images": [], "geo_sources": []}
+    )
+
+    props_payload = {
+        "script": script_data,
+        "timings": timings_data,
+        "mapData": map_data,
+        "credits": credits_data,
+        "assetBase": "run_assets",
+    }
+    props_file = run_paths.logs_dir / "remotion_props.json"
+    props_file.write_text(json.dumps(props_payload, ensure_ascii=False), encoding="utf-8")
+
+    run_paths.out_dir.mkdir(parents=True, exist_ok=True)
+    composition_id = str(cfg.video.get("composition_id", "TochiDocumentary"))
+    crf = int(cfg.video.get("crf", 20))
+
+    cmd = [
+        *_resolve_remotion_cli(remotion_dir),
+        "render",
+        "src/index.ts",
+        composition_id,
+        str(run_paths.video_file),
+        f"--props={props_file}",
+        f"--crf={crf}",
+        "--log=info",
+    ]
+    browser_exe = resolve_browser_executable(cfg)
+    if browser_exe:
+        cmd.append(f"--browser-executable={browser_exe}")
+
+    env = os.environ.copy()
+    ffmpeg_exe, ffprobe_exe = resolve_ffmpeg_executables(cfg)
+    extra_bins: list[str] = []
+    if ffmpeg_exe:
+        extra_bins.append(str(Path(ffmpeg_exe).parent))
+    if ffprobe_exe and str(Path(ffprobe_exe).parent) not in extra_bins:
+        extra_bins.append(str(Path(ffprobe_exe).parent))
+    if extra_bins:
+        env["PATH"] = os.pathsep.join(extra_bins) + os.pathsep + env.get("PATH", "")
+
+    proc = subprocess.run(
+        cmd,
+        cwd=str(remotion_dir),
+        env=env,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+        timeout=1800,
+        check=False,
+    )
+    (run_paths.logs_dir / "render.log").write_text(
+        f"CMD: {' '.join(cmd)}\nRETURN: {proc.returncode}\n\n=== STDOUT ===\n{proc.stdout}\n\n=== STDERR ===\n{proc.stderr}\n",
+        encoding="utf-8",
+    )
+
+    if proc.returncode != 0 or not run_paths.video_file.exists():
+        raise RuntimeError(
+            f"Remotion render failed (code={proc.returncode}). Check {run_paths.logs_dir / 'render.log'}"
+        )
+
+    save_run_meta(
+        run_paths,
+        {
+            "last_completed_stage": "render",
+            "video_file": str(run_paths.video_file),
+            "video_size_bytes": run_paths.video_file.stat().st_size,
+        },
+    )
+    return run_paths.video_file

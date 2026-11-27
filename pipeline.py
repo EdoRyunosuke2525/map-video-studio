@@ -1,0 +1,182 @@
+"""CLI entry point for the map-video-studio generation pipeline."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import shutil
+import sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+from src.config import load_config
+from src.run_manager import RunPaths, create_run, open_run, save_run_meta, slugify_theme
+from src.stages.assets_stage import run_assets_stage
+from src.stages.plan_stage import run_plan_stage
+from src.stages.render_stage import run_render_stage
+from src.stages.script_stage import run_script_stage
+from src.stages.theme_stage import run_theme_stage
+from src.stages.voice_stage import run_voice_stage
+
+STAGES = ["theme", "plan", "script", "voice", "assets", "render", "all"]
+JST = timezone(timedelta(hours=9))
+
+
+def build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(
+        prog="pipeline.py",
+        description="Geography & local history documentary video generator (@tochinoriyuu style)",
+    )
+    parser.add_argument(
+        "stage",
+        nargs="?",
+        default="all",
+        choices=STAGES,
+        help="Pipeline stage to execute (default: all)",
+    )
+    parser.add_argument(
+        "--theme",
+        type=str,
+        default=None,
+        help="Explicit video theme. If omitted, `agy` selects a non-duplicate theme from past runs.",
+    )
+    parser.add_argument(
+        "--run-id",
+        type=str,
+        default=None,
+        help="Existing run directory ID (or path) under runs/ to resume or re-run a single stage.",
+    )
+    parser.add_argument(
+        "--config",
+        type=str,
+        default=None,
+        help="Optional path to pipeline.yaml configuration file.",
+    )
+    parser.add_argument(
+        "--tts-backend",
+        type=str,
+        default=None,
+        help="Override TTS backend (edge_tts, voicevox, sapi, tone_stub).",
+    )
+    parser.add_argument(
+        "--duration-minutes",
+        type=float,
+        default=None,
+        help="Override target duration minutes passed to plan/script prompts.",
+    )
+    parser.add_argument(
+        "--offline",
+        action="store_true",
+        help="Disable network downloads during assets stage (use local vector/schematic fallbacks).",
+    )
+    parser.add_argument(
+        "--no-fallback-tts",
+        action="store_true",
+        help="Fail immediately if the primary TTS backend errors instead of using fallback_backend.",
+    )
+    return parser
+
+
+def _prepare_run_for_theme_and_plan(
+    cfg,
+    args: argparse.Namespace,
+) -> tuple[RunPaths, str, str]:
+    """Resolve theme (if new run) and return (run_paths, theme_title, theme_slug)."""
+    if args.run_id:
+        run_paths = open_run(cfg.runs_dir, args.run_id)
+        if run_paths.plan_file.exists():
+            plan = json.loads(run_paths.plan_file.read_text(encoding="utf-8"))
+            theme = plan["theme"]
+            return run_paths, theme["title"], theme["theme_slug"]
+        if args.theme:
+            return run_paths, args.theme.strip(), slugify_theme(args.theme.strip())
+        sel_file = run_paths.logs_dir / "theme_selection.json"
+        if sel_file.exists():
+            sel = json.loads(sel_file.read_text(encoding="utf-8"))["selected_theme"]
+            return run_paths, sel["title"], sel["theme_slug"]
+        raise ValueError(f"Existing run {run_paths.run_id} has no 01_plan.json and --theme was omitted.")
+
+    tmp_logs = cfg.runs_dir / f".tmp_theme_{datetime.now(JST).strftime('%Y%m%d_%H%M%S')}"
+    try:
+        selection = run_theme_stage(cfg, args.theme, tmp_logs)
+        selected = selection["selected_theme"]
+        run_paths = create_run(cfg.runs_dir, selected["theme_slug"])
+        for file_path in tmp_logs.iterdir():
+            if file_path.is_file():
+                shutil.copy2(file_path, run_paths.logs_dir / file_path.name)
+    finally:
+        if tmp_logs.exists():
+            shutil.rmtree(tmp_logs, ignore_errors=True)
+
+    save_run_meta(
+        run_paths,
+        {
+            "theme_title": selected["title"],
+            "theme_slug": selected["theme_slug"],
+            "target_place": selected.get("target_place", ""),
+            "last_completed_stage": "theme",
+        },
+    )
+    return run_paths, selected["title"], selected["theme_slug"]
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = build_parser()
+    args = parser.parse_args(argv)
+    cfg = load_config(args.config)
+    stage = args.stage
+
+    if stage == "theme":
+        run_paths, title, slug = _prepare_run_for_theme_and_plan(cfg, args)
+        print(f"[theme] run_id={run_paths.run_id} title={title} slug={slug}")
+        return 0
+
+    if stage in {"plan", "all"}:
+        run_paths, title, slug = _prepare_run_for_theme_and_plan(cfg, args)
+        print(f"[run] {run_paths.root}")
+        run_plan_stage(cfg, run_paths, title, slug, duration_minutes=args.duration_minutes)
+        print(f"[plan] wrote {run_paths.plan_file}")
+        if stage == "plan":
+            return 0
+    else:
+        if not args.run_id:
+            parser.error(f"--run-id is required when running stage '{stage}' individually.")
+        run_paths = open_run(cfg.runs_dir, args.run_id)
+        print(f"[run] {run_paths.root}")
+
+    if stage in {"script", "all"}:
+        run_script_stage(cfg, run_paths, duration_minutes=args.duration_minutes)
+        print(f"[script] wrote {run_paths.script_file}")
+        if stage == "script":
+            return 0
+
+    if stage in {"voice", "all"}:
+        run_voice_stage(
+            cfg,
+            run_paths,
+            tts_backend_override=args.tts_backend,
+            allow_fallback=not args.no_fallback_tts,
+        )
+        print(f"[voice] wrote {run_paths.timings_file}")
+        if stage == "voice":
+            return 0
+
+    if stage in {"assets", "all"}:
+        run_assets_stage(
+            cfg,
+            run_paths,
+            enable_network_override=False if args.offline else None,
+        )
+        print(f"[assets] wrote {run_paths.credits_file}")
+        if stage == "assets":
+            return 0
+
+    if stage in {"render", "all"}:
+        video_path = run_render_stage(cfg, run_paths)
+        print(f"[render] wrote {video_path}")
+
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

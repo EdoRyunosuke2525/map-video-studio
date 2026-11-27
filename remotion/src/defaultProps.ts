@@ -1,0 +1,88 @@
+import { DocumentaryProps } from "./types";
+
+export const DEFAULT_DOCUMENTARY_PROPS: DocumentaryProps = {
+  assetBase: "run_assets",
+  script: {
+    video_title: "なぜ周りに何もない盆地に31万人？ 旭川テスト",
+    theme_slug: "sample-preview",
+    target_place: "北海道旭川市",
+    map_center: { lat: 43.7706, lon: 142.365, zoom: 7 },
+    scenes: [
+      {
+        scene_id: "s01",
+        chapter_no: 0,
+        chapter_title: "導入",
+        show_chapter_card: false,
+        chapter_subtitle: "",
+        narration: "北海道の旭川市には、およそ31万人が暮らしています。",
+        subtitle_lines: ["北海道の旭川市には、およそ31万人が暮らしています。"],
+        highlight_tokens: ["31万人", "旭川市"],
+        visual_type: "map_elevation",
+        visual_spec: {
+          headline: "周りに何もない盆地に31万人",
+          callout_value: "31万人",
+          callout_label: "札幌に次ぐ北海道第2の都市",
+          highlight_region_name: "上川盆地",
+          image_query: "",
+          image_caption: "",
+          source_citation: "出典: 総務省 国勢調査",
+          map_credit: "地図: 国土地理院 地理院タイルをもとに作成",
+          markers: [{ name: "旭川", lat: 43.7706, lon: 142.365, kind: "city" }],
+          routes: [],
+          chart_data: { chart_type: "none", title: "", unit: "", items: [] },
+          timeline_events: [],
+          counter: {
+            enabled: true,
+            start_value: 0,
+            end_value: 31,
+            prefix: "",
+            suffix: "万人",
+            decimals: 0,
+          },
+        },
+      },
+    ],
+  },
+  timings: {
+    fps: 30,
+    width: 1920,
+    height: 1080,
+    audio_backend: "tone_stub",
+    total_duration_sec: 4,
+    total_frames: 120,
+    scenes: [
+      {
+        scene_id: "s01",
+        chapter_no: 0,
+        show_chapter_card: false,
+        chapter_card_frames: 0,
+        audio_file: "",
+        audio_duration_sec: 3.5,
+        scene_duration_sec: 4,
+        start_frame: 0,
+        duration_frames: 120,
+        subtitle_chunks: [
+          {
+            text: "北海道の旭川市には、およそ31万人が暮らしています。",
+            start_frame: 0,
+            end_frame: 110,
+            highlight_tokens: ["31万人", "旭川市"],
+          },
+        ],
+      },
+    ],
+  },
+  mapData: {
+    width: 1920,
+    height: 1080,
+    map_center: { lat: 43.7706, lon: 142.365, zoom: 7 },
+    gsi_backdrop: "",
+    islands: [],
+    scenes: {},
+  },
+  credits: {
+    generated_at: "",
+    images: [],
+    geo_sources: [],
+  },
+};

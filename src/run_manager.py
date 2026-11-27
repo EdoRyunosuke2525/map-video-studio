@@ -1,0 +1,172 @@
+"""Run directory isolation, slug generation, and past-run indexing."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+from dataclasses import dataclass
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any
+
+JST = timezone(timedelta(hours=9))
+
+
+@dataclass
+class RunPaths:
+    """Standardized artifact paths within a single isolated run folder."""
+
+    run_id: str
+    root: Path
+
+    @property
+    def plan_file(self) -> Path:
+        return self.root / "01_plan.json"
+
+    @property
+    def script_file(self) -> Path:
+        return self.root / "02_script.json"
+
+    @property
+    def audio_dir(self) -> Path:
+        return self.root / "03_audio"
+
+    @property
+    def assets_dir(self) -> Path:
+        return self.root / "04_assets"
+
+    @property
+    def images_dir(self) -> Path:
+        return self.assets_dir / "images"
+
+    @property
+    def maps_dir(self) -> Path:
+        return self.assets_dir / "maps"
+
+    @property
+    def credits_file(self) -> Path:
+        return self.assets_dir / "credits.json"
+
+    @property
+    def map_data_file(self) -> Path:
+        return self.assets_dir / "map_data.json"
+
+    @property
+    def timings_file(self) -> Path:
+        return self.root / "05_timings.json"
+
+    @property
+    def logs_dir(self) -> Path:
+        return self.root / "logs"
+
+    @property
+    def out_dir(self) -> Path:
+        return self.root / "out"
+
+    @property
+    def video_file(self) -> Path:
+        return self.out_dir / "video.mp4"
+
+    @property
+    def meta_file(self) -> Path:
+        return self.logs_dir / "run_meta.json"
+
+    def ensure_dirs(self) -> None:
+        for directory in (
+            self.root,
+            self.audio_dir,
+            self.assets_dir,
+            self.images_dir,
+            self.maps_dir,
+            self.logs_dir,
+            self.out_dir,
+        ):
+            directory.mkdir(parents=True, exist_ok=True)
+
+
+def slugify_theme(text: str, preferred_slug: str | None = None) -> str:
+    """Create a filesystem-safe ASCII slug from preferred_slug or theme text."""
+    candidate = (preferred_slug or "").strip().lower()
+    candidate = re.sub(r"[^a-z0-9-]+", "-", candidate).strip("-")
+    if candidate:
+        return candidate[:48]
+
+    ascii_part = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+    digest = hashlib.sha1(text.encode("utf-8")).hexdigest()[:6]
+    if ascii_part:
+        return f"{ascii_part[:36]}-{digest}"
+    return f"theme-{digest}"
+
+
+def create_run(runs_dir: Path, slug: str, date_str: str | None = None) -> RunPaths:
+    """Create a fresh runs/<YYYYMMDD>_<slug>/ directory avoiding collisions."""
+    runs_dir.mkdir(parents=True, exist_ok=True)
+    today = date_str or datetime.now(JST).strftime("%Y%m%d")
+    base_id = f"{today}_{slug}"
+    candidate = runs_dir / base_id
+    suffix = 2
+    while candidate.exists():
+        candidate = runs_dir / f"{base_id}-{suffix}"
+        suffix += 1
+    run_paths = RunPaths(run_id=candidate.name, root=candidate)
+    run_paths.ensure_dirs()
+    return run_paths
+
+
+def open_run(runs_dir: Path, run_id: str) -> RunPaths:
+    """Open an existing run directory by run_id (or relative/absolute path)."""
+    direct = Path(run_id)
+    root = direct if direct.is_dir() else (runs_dir / run_id)
+    if not root.is_dir():
+        raise FileNotFoundError(f"Run directory not found: {root}")
+    run_paths = RunPaths(run_id=root.name, root=root.resolve())
+    run_paths.ensure_dirs()
+    return run_paths
+
+
+def list_past_runs(runs_dir: Path, exclude_run_id: str | None = None) -> list[dict[str, Any]]:
+    """Collect metadata from prior runs to avoid repeating themes."""
+    if not runs_dir.exists():
+        return []
+    entries: list[dict[str, Any]] = []
+    for item in sorted(runs_dir.iterdir()):
+        if not item.is_dir() or item.name.startswith("."):
+            continue
+        if exclude_run_id and item.name == exclude_run_id:
+            continue
+        record: dict[str, Any] = {"run_id": item.name, "title": "", "theme_slug": "", "target_place": ""}
+        plan_path = item / "01_plan.json"
+        meta_path = item / "logs" / "run_meta.json"
+        if plan_path.exists():
+            try:
+                plan = json.loads(plan_path.read_text(encoding="utf-8"))
+                theme = plan.get("theme", {})
+                record["title"] = theme.get("title", "")
+                record["theme_slug"] = theme.get("theme_slug", "")
+                record["target_place"] = theme.get("target_place", "")
+            except json.JSONDecodeError:
+                pass
+        elif meta_path.exists():
+            try:
+                meta = json.loads(meta_path.read_text(encoding="utf-8"))
+                record["title"] = meta.get("theme_title", "")
+                record["theme_slug"] = meta.get("theme_slug", "")
+                record["target_place"] = meta.get("target_place", "")
+            except json.JSONDecodeError:
+                pass
+        entries.append(record)
+    return entries
+
+
+def save_run_meta(run_paths: RunPaths, updates: dict[str, Any]) -> None:
+    """Merge metadata updates into logs/run_meta.json."""
+    existing: dict[str, Any] = {}
+    if run_paths.meta_file.exists():
+        try:
+            existing = json.loads(run_paths.meta_file.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            existing = {}
+    existing.update(updates)
+    existing["updated_at"] = datetime.now(JST).isoformat()
+    run_paths.meta_file.write_text(json.dumps(existing, ensure_ascii=False, indent=2), encoding="utf-8")
