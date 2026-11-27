@@ -63,6 +63,45 @@
         "required": ["name", "layer", "url", "license", "local_path", "retrieved_at", "scene_ids", "notes"],
         "additionalProperties": false
       }
+    },
+    "audio": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "role": { "type": "string" },
+          "cue_type": { "type": "string" },
+          "query": { "type": "string" },
+          "local_path": { "type": "string" },
+          "source_platform": { "type": "string" },
+          "title": { "type": "string" },
+          "page_url": { "type": "string" },
+          "download_url": { "type": "string" },
+          "author": { "type": "string" },
+          "license": { "type": "string" },
+          "attribution_text": { "type": "string" },
+          "retrieved_at": { "type": "string" },
+          "duration_sec": { "type": "number", "minimum": 0 },
+          "status": { "type": "string" }
+        },
+        "required": [
+          "role",
+          "cue_type",
+          "query",
+          "local_path",
+          "source_platform",
+          "title",
+          "page_url",
+          "download_url",
+          "author",
+          "license",
+          "attribution_text",
+          "retrieved_at",
+          "duration_sec",
+          "status"
+        ],
+        "additionalProperties": false
+      }
     }
   },
   "required": ["generated_at", "images", "geo_sources"],

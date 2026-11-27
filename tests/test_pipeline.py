@@ -11,6 +11,7 @@ from unittest.mock import patch
 import pytest
 
 from src.agy_runner import AgyExecutionError, AgyRunner, extract_json_payload
+from src.assets.audio_fetcher import fetch_audio_assets, search_wikimedia_audio
 from src.assets.description_builder import build_youtube_description
 from src.assets.earth_renderer import (
     decode_gsi_dem_rgb,
@@ -20,7 +21,7 @@ from src.assets.earth_renderer import (
 from src.assets.image_fetcher import fetch_scene_image
 from src.assets.ndl_fetcher import search_ndl_digital
 from src.assets.source_registry import build_sources_registry
-from src.config import load_config
+from src.config import load_config, load_local_env
 from src.run_manager import create_run, list_past_runs, slugify_theme
 from src.schema_validator import validate_json
 from src.stages.assets_stage import run_assets_stage
@@ -1188,3 +1189,184 @@ def test_remote_render_isolated_index_dirty_tree_and_artifact_normalization(tmp_
     assert run_paths.sources_file.read_text(encoding="utf-8") == '{"sources":[]}'
     assert not (run_paths.out_dir / "out").exists()
     assert not (run_paths.out_dir / "04_assets").exists()
+
+
+def test_load_local_env_and_gitignore_secret_protection(tmp_path: Path) -> None:
+    (tmp_path / ".env").write_text(
+        '# comment line\n'
+        'GEMINI_API_KEY="from-dotenv-key"\n'
+        "export PEXELS_API_KEY='from-dotenv-pexels' # inline comment\n",
+        encoding="utf-8",
+    )
+    (tmp_path / "config").mkdir()
+    (tmp_path / "config" / "secrets.local.yaml").write_text(
+        'UNSPLASH_ACCESS_KEY: "from-yaml-unsplash"\n'
+        'GEMINI_API_KEY: "yaml-should-not-override-dotenv"\n',
+        encoding="utf-8",
+    )
+
+    with patch.dict(
+        "os.environ",
+        {"GEMINI_API_KEY": "", "PEXELS_API_KEY": "os-already-set"},
+        clear=False,
+    ):
+        import os
+
+        os.environ.pop("UNSPLASH_ACCESS_KEY", None)
+        loaded = load_local_env(tmp_path, override=False)
+        assert (tmp_path / ".env") in loaded
+        assert (tmp_path / "config" / "secrets.local.yaml") in loaded
+        # Existing OS env vars (even empty string "") must NOT be overwritten when override=False
+        assert os.environ["GEMINI_API_KEY"] == ""
+        assert os.environ["PEXELS_API_KEY"] == "os-already-set"
+        assert os.environ["UNSPLASH_ACCESS_KEY"] == "from-yaml-unsplash"
+
+        os.environ.pop("GEMINI_API_KEY", None)
+        load_local_env(tmp_path, override=False)
+        assert os.environ["GEMINI_API_KEY"] == "from-dotenv-key"
+
+    # Verify .gitignore protects real secret files while keeping .env.example trackable
+    cfg = load_config(load_env=False)
+    for ignored_name in (".env", ".env.local", "config/secrets.local.yaml"):
+        proc = subprocess.run(
+            ["git", "check-ignore", "-q", ignored_name],
+            cwd=str(cfg.repo_root),
+            check=False,
+        )
+        assert proc.returncode == 0, f"{ignored_name} must be ignored by .gitignore"
+
+    example_proc = subprocess.run(
+        ["git", "check-ignore", "-q", ".env.example"],
+        cwd=str(cfg.repo_root),
+        check=False,
+    )
+    assert example_proc.returncode != 0, ".env.example must NOT be ignored by .gitignore"
+
+
+def test_audio_fetcher_offline_and_wikimedia_license_filtering(tmp_path: Path) -> None:
+    cfg = load_config(load_env=False)
+    run_paths = create_run(tmp_path, "test-audio", date_str="20261127")
+    script = _sample_script_dict()
+    run_paths.script_file.write_text(json.dumps(script, ensure_ascii=False), encoding="utf-8")
+
+    # 1. Offline fallback produces playable BGM + 4 SE WAVs and validates credits/sources/description
+    credits = run_assets_stage(cfg, run_paths, enable_network_override=False)
+    audio_list = credits.get("audio", [])
+    assert len(audio_list) == 5
+    roles = {a["role"] for a in audio_list}
+    assert roles == {"bgm", "se_chapter", "se_zoom", "se_chart", "se_emphasis"}
+    for aud in audio_list:
+        assert aud["status"] == "fallback_generated"
+        assert aud["duration_sec"] > 0
+        audio_file = run_paths.root / aud["local_path"]
+        assert audio_file.exists()
+        assert measure_audio_duration(audio_file) > 0
+    assert validate_json(credits, cfg.resolve_path(cfg.schemas["credits"])) == []
+    desc = run_paths.description_file.read_text(encoding="utf-8")
+    assert "BGM・効果音" in desc
+
+    # 2. Mocked Wikimedia audio search rejects CC BY-NC and accepts CC BY / CC0
+    import io
+    import wave
+
+    wav_buf = io.BytesIO()
+    with wave.open(wav_buf, "wb") as wf:
+        wf.setnchannels(1)
+        wf.setsampwidth(2)
+        wf.setframerate(24000)
+        wf.writeframes(b"\x00\x00" * 2400)  # 0.1s WAV
+    dummy_wav = wav_buf.getvalue()
+
+    wiki_audio_payload = {
+        "query": {
+            "pages": {
+                "10": {
+                    "index": 1,
+                    "title": "File:NonCommercial_Track.wav",
+                    "imageinfo": [
+                        {
+                            "mediatype": "AUDIO",
+                            "mime": "audio/wav",
+                            "duration": 35.0,
+                            "url": "https://upload.wikimedia.org/test/nc.wav",
+                            "descriptionurl": "https://commons.wikimedia.org/wiki/File:NonCommercial_Track.wav",
+                            "extmetadata": {
+                                "LicenseShortName": {"value": "CC BY-NC 4.0"},
+                                "Artist": {"value": "NC Author"},
+                            },
+                        }
+                    ],
+                },
+                "11": {
+                    "index": 2,
+                    "title": "File:Bright_Documentary_Theme.wav",
+                    "imageinfo": [
+                        {
+                            "mediatype": "AUDIO",
+                            "mime": "audio/wav",
+                            "duration": 42.0,
+                            "url": "https://upload.wikimedia.org/test/bright.wav",
+                            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Bright_Documentary_Theme.wav",
+                            "extmetadata": {
+                                "LicenseShortName": {"value": "CC BY 4.0"},
+                                "Artist": {"value": "<a href='#'>Sound Maker</a>"},
+                            },
+                        }
+                    ],
+                },
+            }
+        }
+    }
+
+    class DummyAudioResp:
+        def __init__(self, json_data=None, content=b""):
+            self._json = json_data
+            self.content = content
+            self.status_code = 200
+
+        def raise_for_status(self):
+            return None
+
+        def json(self):
+            return self._json
+
+    def fake_audio_get(url, **kwargs):
+        if "api.php" in url:
+            return DummyAudioResp(json_data=wiki_audio_payload)
+        return DummyAudioResp(content=dummy_wav)
+
+    with patch("src.assets.audio_fetcher.requests.get", side_effect=fake_audio_get):
+        hit = search_wikimedia_audio(
+            query="bright documentary",
+            api_url="https://commons.wikimedia.org/w/api.php",
+            user_agent="MapVideoStudio/1.0",
+            allowed_licenses=["Public domain", "CC0", "CC BY", "CC BY-SA"],
+            min_duration_sec=25.0,
+        )
+        assert hit is not None
+        assert hit["title"] == "Bright_Documentary_Theme.wav"
+        assert hit["license"] == "CC BY 4.0"
+        assert hit["author"] == "Sound Maker"
+
+        # Verify fetch_audio_assets records downloaded audio into sources.json and description
+        audio_cfg = json.loads(json.dumps(cfg.assets))
+        audio_cfg["audio"]["cache_dir"] = str(tmp_path / "audio_cache")
+        audio_cfg["audio"]["bgm"]["min_duration_sec"] = 0.05
+        records = fetch_audio_assets(
+            tmp_path / "audio_out",
+            audio_cfg,
+            enable_network_fetch=True,
+        )
+        bgm_rec = next(r for r in records if r["role"] == "bgm")
+        assert bgm_rec["status"] == "downloaded"
+        assert bgm_rec["license"] == "CC BY 4.0"
+
+        sources_with_audio = build_sources_registry(
+            plan_data=None,
+            script_data=script,
+            image_records=[],
+            geo_sources=[],
+            audio_records=records,
+        )
+        assert validate_json(sources_with_audio, cfg.resolve_path(cfg.schemas["sources"])) == []
+        assert any(s["category"] == "audio" for s in sources_with_audio["sources"])

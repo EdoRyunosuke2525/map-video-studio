@@ -16,6 +16,7 @@ VALID_CATEGORIES = {
     "archival_photo",
     "academic_paper",
     "local_history",
+    "audio",
     "other",
 }
 
@@ -38,6 +39,7 @@ def build_sources_registry(
     script_data: dict[str, Any],
     image_records: list[dict[str, Any]],
     geo_sources: list[dict[str, Any]],
+    audio_records: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
     """Consolidate and deduplicate all sources across plan, script, GIS, and downloaded assets."""
     now_iso = datetime.now(JST).isoformat()
@@ -214,6 +216,23 @@ def build_sources_registry(
             scene_id=img.get("scene_id"),
             local_path=img.get("local_path", ""),
             notes=img.get("attribution_text", ""),
+        )
+
+    # 5. Downloaded BGM / SE audio credits
+    for aud in audio_records or []:
+        if aud.get("status") != "downloaded":
+            continue
+        _add_entry(
+            category="audio",
+            title=aud.get("title") or aud.get("query", "") or aud.get("role", ""),
+            publisher=f"{aud.get('author', 'Unknown')} ({aud.get('source_platform', '')})".strip(),
+            year="",
+            url=aud.get("page_url") or aud.get("download_url", ""),
+            license_str=aud.get("license", ""),
+            retrieved_at=aud.get("retrieved_at", today_str),
+            scene_id="global",
+            local_path=aud.get("local_path", ""),
+            notes=aud.get("attribution_text", ""),
         )
 
     sources_list = []

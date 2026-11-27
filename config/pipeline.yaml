@@ -125,6 +125,49 @@ assets:
     api_key_env: PEXELS_API_KEY
   unsplash:
     api_key_env: UNSPLASH_ACCESS_KEY
+  audio:
+    enabled: true
+    enable_network_fetch: true
+    cache_dir: runs/.audio_cache
+    sources:
+      - wikimedia
+      - freesound
+    freesound:
+      api_key_env: FREESOUND_API_KEY
+    bgm:
+      mood: "bright intellectual documentary"
+      queries:
+        - "bright acoustic documentary background music instrumental"
+        - "upbeat piano marimba educational instrumental"
+        - "cheerful light acoustic guitar instrumental"
+        - "pleasant piano instrumental"
+      min_duration_sec: 25
+      max_duration_sec: 600
+    se:
+      chapter:
+        queries:
+          - "soft wooden chime bell"
+          - "marimba chime notification"
+      zoom:
+        queries:
+          - "soft whoosh air transition"
+          - "gentle swoosh sound"
+      chart:
+        queries:
+          - "soft wooden pop click"
+          - "light marimba note"
+      emphasis:
+        queries:
+          - "bright soft bell ding"
+          - "gentle chime ping"
+    mix:
+      bgm_volume: 0.13
+      bgm_ducked_volume: 0.065
+      bgm_fade_in_sec: 1.5
+      bgm_fade_out_sec: 2.5
+      se_volume: 0.22
+      se_during_narration_volume: 0.16
+      narration_volume: 1.0
   gsi:
     geocoding_url: https://msearch.gsi.go.jp/address-search/AddressSearch
     tile_url_template: https://cyberjapandata.gsi.go.jp/xyz/{layer}/{z}/{x}/{y}.{ext}

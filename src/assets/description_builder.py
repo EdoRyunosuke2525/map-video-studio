@@ -98,6 +98,7 @@ def build_youtube_description(
         ("■ 公文書・統計・一次資料", {"primary_document", "statistics"}),
         ("■ 自治体史・研究文献・その他資料", {"local_history", "academic_paper", "other"}),
         ("■ 写真・歴史資料クレジット", {"archival_photo"}),
+        ("■ BGM・効果音クレジット", {"audio"}),
     ]
     for heading, cats in groups:
         items = [s for s in sources if s.get("category") in cats]
@@ -108,7 +109,7 @@ def build_youtube_description(
             lines.append(_format_source_line(item))
         lines.append("")
 
-    # Also note any downloaded credits not already listed
+    # Also note any fallback-generated images or audio not already listed
     if credits_data:
         fallback_items = [
             img for img in credits_data.get("images", []) if img.get("status") != "downloaded"
@@ -117,6 +118,14 @@ def build_youtube_description(
             lines.append("■ 参考図版（ローカル模式生成）")
             for img in fallback_items:
                 lines.append(f"・{img.get('scene_id')}: {img.get('title')} ({img.get('attribution_text')})")
+            lines.append("")
+        fallback_audio = [
+            aud for aud in credits_data.get("audio", []) if aud.get("status") != "downloaded"
+        ]
+        if fallback_audio:
+            lines.append("■ BGM・効果音（ローカル生成音源）")
+            for aud in fallback_audio:
+                lines.append(f"・{aud.get('role')}: {aud.get('title')} ({aud.get('attribution_text')})")
             lines.append("")
 
     return "\n".join(lines).rstrip() + "\n"

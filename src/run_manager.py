@@ -49,6 +49,10 @@ class RunPaths:
         return self.assets_dir / "earth"
 
     @property
+    def assets_audio_dir(self) -> Path:
+        return self.assets_dir / "audio"
+
+    @property
     def credits_file(self) -> Path:
         return self.assets_dir / "credits.json"
 
@@ -96,6 +100,7 @@ class RunPaths:
             self.images_dir,
             self.maps_dir,
             self.earth_dir,
+            self.assets_audio_dir,
             self.logs_dir,
             self.out_dir,
         ):

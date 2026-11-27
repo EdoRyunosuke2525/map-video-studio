@@ -303,6 +303,33 @@ export interface ImageCredit {
   status: string;
 }
 
+export interface AudioCredit {
+  role: string;
+  cue_type: string;
+  query: string;
+  local_path: string;
+  source_platform: string;
+  title: string;
+  page_url: string;
+  download_url: string;
+  author: string;
+  license: string;
+  attribution_text: string;
+  retrieved_at?: string;
+  duration_sec?: number;
+  status: string;
+}
+
+export interface AudioMixConfig {
+  bgm_volume?: number;
+  bgm_ducked_volume?: number;
+  bgm_fade_in_sec?: number;
+  bgm_fade_out_sec?: number;
+  se_volume?: number;
+  se_during_narration_volume?: number;
+  narration_volume?: number;
+}
+
 export interface CreditsData {
   generated_at: string;
   images: ImageCredit[];
@@ -316,6 +343,7 @@ export interface CreditsData {
     scene_ids?: string[];
     notes: string;
   }>;
+  audio?: AudioCredit[];
 }
 
 export interface SourceEntry {
@@ -346,5 +374,6 @@ export interface DocumentaryProps {
   mapData: MapData;
   credits: CreditsData;
   sources?: SourcesData;
+  audioMix?: AudioMixConfig;
   assetBase: string;
 }

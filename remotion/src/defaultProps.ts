@@ -112,11 +112,21 @@ export const DEFAULT_DOCUMENTARY_PROPS: DocumentaryProps = {
     generated_at: "",
     images: [],
     geo_sources: [],
+    audio: [],
   },
   sources: {
     generated_at: "",
     video_title: "",
     target_place: "",
     sources: [],
+  },
+  audioMix: {
+    bgm_volume: 0.13,
+    bgm_ducked_volume: 0.065,
+    bgm_fade_in_sec: 1.5,
+    bgm_fade_out_sec: 2.5,
+    se_volume: 0.22,
+    se_during_narration_volume: 0.16,
+    narration_volume: 1.0,
   },
 };

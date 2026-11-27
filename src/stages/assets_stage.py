@@ -6,11 +6,12 @@ import json
 from datetime import datetime, timedelta, timezone
 from typing import Any
 
+from src.assets.audio_fetcher import fetch_audio_assets
 from src.assets.description_builder import build_youtube_description
 from src.assets.geo_processor import build_map_data, write_per_run_asset_script
 from src.assets.image_fetcher import fetch_scene_image
 from src.assets.source_registry import build_sources_registry
-from src.config import PipelineConfig
+from src.config import PipelineConfig, resolve_ffmpeg_executables
 from src.run_manager import RunPaths, save_run_meta
 from src.schema_validator import assert_valid_json
 
@@ -96,10 +97,20 @@ def run_assets_stage(
             )
             image_records.append(sec_record)
 
+    ffmpeg_exe, ffprobe_exe = resolve_ffmpeg_executables(cfg)
+    audio_records = fetch_audio_assets(
+        assets_audio_dir=run_paths.assets_audio_dir,
+        assets_config=assets_cfg,
+        enable_network_fetch=enable_network,
+        ffmpeg_executable=ffmpeg_exe,
+        ffprobe_executable=ffprobe_exe,
+    )
+
     credits = {
         "generated_at": datetime.now(JST).isoformat(),
         "images": image_records,
         "geo_sources": geo_sources,
+        "audio": audio_records,
     }
     assert_valid_json(credits, cfg.resolve_path(cfg.schemas["credits"]))
     run_paths.credits_file.write_text(
@@ -112,6 +123,7 @@ def run_assets_stage(
         script_data=script_data,
         image_records=image_records,
         geo_sources=geo_sources,
+        audio_records=audio_records,
     )
     sources_schema_rel = cfg.schemas.get("sources")
     if sources_schema_rel:
@@ -138,6 +150,8 @@ def run_assets_stage(
                 "geo_layers": [g.get("layer") for g in geo_sources],
                 "image_count": len(image_records),
                 "downloaded_count": sum(1 for r in image_records if r["status"] == "downloaded"),
+                "audio_count": len(audio_records),
+                "audio_downloaded_count": sum(1 for r in audio_records if r["status"] == "downloaded"),
                 "sources_count": len(sources_data["sources"]),
             },
             ensure_ascii=False,
@@ -150,6 +164,7 @@ def run_assets_stage(
         {
             "last_completed_stage": "assets",
             "image_count": len(image_records),
+            "audio_count": len(audio_records),
             "sources_count": len(sources_data["sources"]),
         },
     )

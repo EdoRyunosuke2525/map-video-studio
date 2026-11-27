@@ -96,12 +96,14 @@ def run_render_stage(
     )
     run_paths.description_file.write_text(desc_text, encoding="utf-8")
 
+    audio_mix = cfg.assets.get("audio", {}).get("mix", {})
     props_payload = {
         "script": script_data,
         "timings": timings_data,
         "mapData": map_data,
         "credits": credits_data,
         "sources": sources_data,
+        "audioMix": audio_mix,
         "assetBase": "run_assets",
     }
     props_file = run_paths.logs_dir / "remotion_props.json"
