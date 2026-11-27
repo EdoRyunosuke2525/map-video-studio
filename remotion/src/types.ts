@@ -614,6 +614,24 @@ export interface ThumbnailCompareItem {
   icon?: "skyscraper" | "building" | "port" | "train" | "house";
   position?: "auto" | "left" | "right" | "center" | "top" | "bottom";
   highlight?: boolean;
+  lat?: number;
+  lon?: number;
+}
+
+export interface ProjectedThumbnailCompareItem extends ThumbnailCompareItem {
+  lat: number;
+  lon: number;
+  x: number;
+  y: number;
+}
+
+export interface ProjectedThumbnailNeighborCity {
+  name: string;
+  lat: number;
+  lon: number;
+  x: number;
+  y: number;
+  pop?: number;
 }
 
 export interface ThumbnailIllustrationElements {
@@ -624,6 +642,7 @@ export interface ThumbnailIllustrationElements {
     | "transit_arrow"
     | "region_highlight"
     | "bullseye_pins";
+  highlight_region_name?: string;
   pointer_arrow?: boolean;
   route_badge?: string;
   neighbor_labels?: string[];
@@ -650,7 +669,13 @@ export interface ThumbnailProps {
   sceneGeo?: ProjectedSceneGeo;
   backdropFallback: string;
   fallbackReliefBackdrop?: string;
+  resolvedBackdropCredit?: string;
+  targetRegionOverlayPath?: string;
   targetRegionPolygons?: [number, number][][];
+  targetRegionCentroid?: { x: number; y: number };
+  targetFocusPoint?: { x: number; y: number; lat: number; lon: number };
+  projectedCompareItems?: ProjectedThumbnailCompareItem[];
+  projectedNeighborCities?: ProjectedThumbnailNeighborCity[];
   videoTitle: string;
   targetPlace: string;
   assetBase: string;

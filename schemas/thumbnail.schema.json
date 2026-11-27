@@ -45,6 +45,7 @@
             "bullseye_pins"
           ]
         },
+        "highlight_region_name": { "type": "string" },
         "pointer_arrow": { "type": "boolean" },
         "route_badge": { "type": "string" },
         "neighbor_labels": {
@@ -69,7 +70,9 @@
                 "type": "string",
                 "enum": ["auto", "left", "right", "center", "top", "bottom"]
               },
-              "highlight": { "type": "boolean" }
+              "highlight": { "type": "boolean" },
+              "lat": { "type": "number" },
+              "lon": { "type": "number" }
             },
             "required": ["label"],
             "additionalProperties": false

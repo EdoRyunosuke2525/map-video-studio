@@ -2364,6 +2364,100 @@ def test_extended_thumbnail_patterns_and_youtube_metadata_export(tmp_path: Path)
     assert "【タグ（カンマ区切り・YouTube Studio貼り付け用）】" in post_txt
 
 
+def test_thumbnail_faithful_map_projection_and_municipality_highlight(tmp_path: Path) -> None:
+    from src.assets.japan_geo import project_to_canvas
+    from src.assets.vector_fetcher import resolve_region_polygons
+    from src.stages.thumbnail_stage import build_thumbnail_props
+
+    # 1. Municipality suffix ('長崎市') must NOT fall back to prefecture polygon ('長崎県') offline
+    muni_rings, muni_src = resolve_region_polygons("長崎市", (32.5, 129.5, 33.2, 130.2), enable_network=False)
+    assert muni_rings == [] and muni_src == "none"
+    pref_rings, pref_src = resolve_region_polygons("長崎県", (32.5, 129.5, 33.2, 130.2), enable_network=False)
+    assert pref_src == "natural_earth_japan" and len(pref_rings) >= 1
+
+    # 2. build_thumbnail_props keeps backdrop, focus, neighbors, compare_items & region polygons on one shared frame
+    cfg = load_config(load_env=False)
+    run_paths = create_run(tmp_path / "runs", "nagasaki-thumb-proj", date_str="20261127")
+    script = _sample_script_dict()
+    script["target_place"] = "長崎市"
+    script["map_center"] = {"lat": 32.7503, "lon": 129.8777, "zoom": 9}
+    script["scenes"][0]["visual_spec"]["map_style"] = "relief"
+    script["scenes"][0]["visual_spec"]["map_view"] = {
+        "lat": 32.85,
+        "lon": 129.85,
+        "zoom": 9,
+        "pitch": 0,
+        "bearing_start": 0,
+        "bearing_end": 0,
+        "camera_motion": "static",
+    }
+    script["scenes"][0]["visual_spec"]["markers"] = [
+        {"name": "長崎市", "lat": 32.7503, "lon": 129.8777, "kind": "city"}
+    ]
+    run_paths.maps_dir.mkdir(parents=True, exist_ok=True)
+    relief_rel = "04_assets/maps/gsi_relief_z9_32_850_129_850.png"
+    (run_paths.root / relief_rel).write_bytes(b"PNGDATA")
+    map_data = {
+        "width": 1920,
+        "height": 1080,
+        "map_center": {"lat": 32.85, "lon": 129.85, "zoom": 9},
+        "gsi_backdrop": relief_rel,
+        "islands": [],
+        "scenes": {
+            script["scenes"][0]["scene_id"]: {
+                "map_style": "relief",
+                "map_view": script["scenes"][0]["visual_spec"]["map_view"],
+                "effective_zoom": 9,
+                "backdrop_path": relief_rel,
+                "markers": [
+                    {"name": "長崎市", "kind": "city", "lat": 32.7503, "lon": 129.8777, "x": 100.0, "y": 100.0}
+                ],
+                "routes": [],
+            }
+        },
+    }
+    run_paths.script_file.write_text(json.dumps(script, ensure_ascii=False), encoding="utf-8")
+    run_paths.map_data_file.write_text(json.dumps(map_data, ensure_ascii=False), encoding="utf-8")
+
+    mock_poly = [[(32.72, 129.82), (32.80, 129.82), (32.80, 129.92), (32.72, 129.92), (32.72, 129.82)]]
+    spec = {
+        "top_hook": "平地なき急斜面に",
+        "bottom_impact": "なぜ40万人集中",
+        "emphasis_word": "40万人",
+        "badge_text": "",
+        "question_mark_accent": True,
+        "selected_scene_id": script["scenes"][0]["scene_id"],
+        "visual_style": "illustrated_compare",
+        "color_scheme": "yellow_red",
+        "map_callout": "長崎市",
+        "illustration_elements": {
+            "motif": "compare_buildings",
+            "highlight_region_name": "長崎市",
+            "neighbor_labels": ["佐世保市"],
+            "compare_items": [
+                {"label": "出島・埋立地", "tag_text": "¥？", "lat": 32.7435, "lon": 129.8731, "highlight": True},
+                {"label": "立山・急斜面", "tag_text": "¥？", "lat": 32.7565, "lon": 129.8860, "highlight": False},
+            ],
+        },
+    }
+    with patch("src.stages.thumbnail_stage.resolve_region_polygons", return_value=(mock_poly, "osm_nominatim")):
+        props = build_thumbnail_props(cfg, run_paths, spec, enable_network=False)
+
+    assert props["fallbackReliefBackdrop"] == relief_rel
+    assert len(props["targetRegionPolygons"]) == 1
+    assert len(props["projectedCompareItems"]) == 2
+    assert len(props["projectedNeighborCities"]) == 1
+
+    # Compare coordinates match project_to_canvas on the exact scene view (32.85, 129.85, 9)
+    exp_x, exp_y = project_to_canvas(32.7435, 129.8731, 32.85, 129.85, 9, 1920, 1080)
+    assert props["projectedCompareItems"][0]["x"] == exp_x
+    assert props["projectedCompareItems"][0]["y"] == exp_y
+    nb_x, nb_y = project_to_canvas(33.1799, 129.7151, 32.85, 129.85, 9, 1920, 1080)
+    assert props["projectedNeighborCities"][0]["x"] == nb_x
+    assert props["projectedNeighborCities"][0]["y"] == nb_y
+
+
+
 
 
 

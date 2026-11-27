@@ -270,13 +270,24 @@ def fetch_overpass_feature(
             f'out geom;'
         )
     elif kind == "region":
-        if not name_rx:
+        clean_reg = _sanitize_feature_name(label)
+        if not clean_reg:
             return []
-        query = (
-            f'[out:json][timeout:{min(20, max(8, timeout_sec))}];'
-            f'(relation["boundary"="administrative"]["name"~"{name_rx}"]({bbox_str}););'
-            f'out geom;'
-        )
+        if clean_reg.endswith(("市", "区", "町", "村", "都", "道", "府", "県")):
+            esc = re.escape(clean_reg)
+            query = (
+                f'[out:json][timeout:{min(20, max(8, timeout_sec))}];'
+                f'(relation["boundary"="administrative"]["name"="{esc}"]({bbox_str}););'
+                f'out geom;'
+            )
+        else:
+            if not name_rx:
+                return []
+            query = (
+                f'[out:json][timeout:{min(20, max(8, timeout_sec))}];'
+                f'(relation["boundary"="administrative"]["name"~"{name_rx}"]({bbox_str}););'
+                f'out geom;'
+            )
     else:
         return []
 
@@ -538,6 +549,116 @@ def resolve_route_geometry(
     return ([raw_wps] if len(raw_wps) >= 2 else []), "waypoints_fallback"
 
 
+def fetch_nominatim_region_polygons(
+    region_name: str,
+    *,
+    cache_dir: Path | None = None,
+    timeout_sec: int = 15,
+) -> list[list[tuple[float, float]]]:
+    """Fetch administrative boundary Polygon/MultiPolygon rings via OSM Nominatim (cached)."""
+    clean = _sanitize_feature_name(region_name)
+    if not clean:
+        return []
+    cache_key = "nominatim_poly_" + hashlib.sha1(clean.encode("utf-8")).hexdigest()[:16]
+    cached = _cache_read(cache_dir, cache_key)
+    if isinstance(cached, list):
+        return [[(float(p[0]), float(p[1])) for p in ring] for ring in cached if len(ring) >= 4]
+
+    headers = {"User-Agent": "MapVideoStudio/1.0 (https://github.com/)"}
+    try:
+        resp = requests.get(
+            "https://nominatim.openstreetmap.org/search",
+            params={
+                "q": clean,
+                "format": "geojson",
+                "polygon_geojson": 1,
+                "countrycodes": "jp",
+                "limit": 4,
+            },
+            headers=headers,
+            timeout=min(15, timeout_sec),
+        )
+        if resp.status_code != 200:
+            return []
+        features = resp.json().get("features", [])
+        # Prefer administrative boundary features with valid Polygon/MultiPolygon
+        features_sorted = sorted(
+            features,
+            key=lambda f: (
+                0
+                if (f.get("properties", {}).get("category") == "boundary" or f.get("properties", {}).get("type") == "administrative")
+                else 1
+            ),
+        )
+        for feat in features_sorted:
+            geom = feat.get("geometry") or {}
+            gtype = geom.get("type")
+            coords = geom.get("coordinates") or []
+            rings: list[list[tuple[float, float]]] = []
+            if gtype == "Polygon" and coords:
+                outer = [(float(p[1]), float(p[0])) for p in coords[0] if len(p) >= 2]
+                if len(outer) >= 4:
+                    if outer[0] != outer[-1]:
+                        outer.append(outer[0])
+                    rings.append(outer)
+            elif gtype == "MultiPolygon" and coords:
+                for poly in coords:
+                    if poly and len(poly[0]) >= 4:
+                        outer = [(float(p[1]), float(p[0])) for p in poly[0] if len(p) >= 2]
+                        if outer[0] != outer[-1]:
+                            outer.append(outer[0])
+                        rings.append(outer)
+            if rings:
+                rings.sort(key=len, reverse=True)
+                rings = rings[:12]
+                _cache_write(cache_dir, cache_key, [[[p[0], p[1]] for p in r] for r in rings])
+                return rings
+    except Exception:  # noqa: BLE001
+        return []
+    return []
+
+
+def geocode_japan_place(
+    query: str,
+    *,
+    geocoding_url: str = "https://msearch.gsi.go.jp/address-search/AddressSearch",
+    cache_dir: Path | None = None,
+    timeout_sec: int = 12,
+) -> tuple[float, float] | None:
+    """Resolve a Japanese place or landmark name to (lat, lon) via GSI AddressSearch (cached)."""
+    clean = " ".join((query or "").split()).strip()
+    if not clean:
+        return None
+    cache_key = "gsi_geo_" + hashlib.sha1(clean.encode("utf-8")).hexdigest()[:16]
+    cached = _cache_read(cache_dir, cache_key)
+    if isinstance(cached, list) and len(cached) == 2:
+        return float(cached[0]), float(cached[1])
+
+    try:
+        resp = requests.get(
+            geocoding_url,
+            params={"q": clean},
+            headers={"User-Agent": "MapVideoStudio/1.0"},
+            timeout=min(12, timeout_sec),
+        )
+        if resp.status_code == 200:
+            hits = resp.json()
+            if isinstance(hits, list) and hits:
+                # Prefer hit whose title matches clean best
+                best = max(
+                    hits,
+                    key=lambda h: 1 if clean in str(h.get("properties", {}).get("title", "")) else 0,
+                )
+                coords = (best.get("geometry") or {}).get("coordinates") or []
+                if len(coords) >= 2:
+                    lat_v, lon_v = float(coords[1]), float(coords[0])
+                    _cache_write(cache_dir, cache_key, [lat_v, lon_v])
+                    return lat_v, lon_v
+    except Exception:  # noqa: BLE001
+        return None
+    return None
+
+
 def resolve_region_polygons(
     region_name: str,
     view_bbox: tuple[float, float, float, float],
@@ -546,13 +667,22 @@ def resolve_region_polygons(
     cache_dir: Path | None = None,
     timeout_sec: int = 20,
 ) -> tuple[list[list[tuple[float, float]]], str]:
-    """Resolve polygon rings (lat, lon) for a prefecture (offline) or municipality (Overpass)."""
-    pref = get_prefecture_record(region_name)
-    if pref and pref.get("polygons"):
-        rings = [[(float(p[0]), float(p[1])) for p in ring] for ring in pref["polygons"]]
-        return rings, "natural_earth_japan"
+    """Resolve polygon rings (lat, lon) for a prefecture (offline) or municipality (Overpass/Nominatim)."""
+    clean = _sanitize_feature_name(region_name)
+    is_municipality = clean.endswith(("市", "区", "町", "村")) and clean not in {
+        "東京都",
+        "北海道",
+        "京都府",
+        "大阪府",
+    }
 
-    if enable_network and region_name.strip():
+    if not is_municipality:
+        pref = get_prefecture_record(clean or region_name)
+        if pref and pref.get("polygons"):
+            rings = [[(float(p[0]), float(p[1])) for p in ring] for ring in pref["polygons"]]
+            return rings, "natural_earth_japan"
+
+    if enable_network and (clean or region_name.strip()):
         stitched = fetch_overpass_feature(
             "region",
             region_name,
@@ -562,7 +692,7 @@ def resolve_region_polygons(
         )
         if stitched:
             rings: list[list[tuple[float, float]]] = []
-            for poly in stitched[:6]:
+            for poly in stitched[:12]:
                 if len(poly) >= 4:
                     closed = list(poly)
                     if closed[0] != closed[-1]:
@@ -570,5 +700,13 @@ def resolve_region_polygons(
                     rings.append(closed)
             if rings:
                 return rings, "osm_overpass"
+
+        nom_rings = fetch_nominatim_region_polygons(
+            clean or region_name,
+            cache_dir=cache_dir,
+            timeout_sec=timeout_sec,
+        )
+        if nom_rings:
+            return nom_rings, "osm_nominatim"
 
     return [], "none"

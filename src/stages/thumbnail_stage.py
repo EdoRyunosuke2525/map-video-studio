@@ -2,15 +2,28 @@
 
 from __future__ import annotations
 
+import copy
 import json
+import math
 import os
 import re
 import subprocess
 from pathlib import Path
 from typing import Any
 
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
+
 from src.agy_runner import AgyExecutionError, AgyRunner
-from src.assets.japan_geo import get_prefecture_record, project_to_canvas
+from src.assets.gsi_tiles import _assemble_mosaic_rgba, fetch_gsi_tile_mosaic, get_layer_spec
+from src.assets.japan_geo import (
+    canvas_bbox_latlon,
+    douglas_peucker_xy,
+    get_prefecture_record,
+    latlon_to_world_pixel,
+    project_to_canvas,
+)
+from src.assets.night_lights import load_japan_cities, lookup_city
+from src.assets.vector_fetcher import geocode_japan_place, resolve_region_polygons
 from src.assets.youtube_metadata import write_youtube_metadata_outputs
 from src.config import PipelineConfig, resolve_browser_executable, resolve_ffmpeg_executables
 from src.prompt_loader import render_prompt_template
@@ -258,12 +271,523 @@ def generate_thumbnail_spec(
     return spec
 
 
+def _resolve_place_latlon(
+    name: str,
+    *,
+    script_data: dict[str, Any],
+    geocoding_url: str,
+    cache_dir: Path | None,
+    enable_network: bool,
+) -> tuple[float, float] | None:
+    """Resolve a place, city, or local landmark to (lat, lon) using markers, city DB, pref DB, and GSI."""
+    clean = " ".join((name or "").split()).strip()
+    if not clean:
+        return None
+    base_clean = re.split(r"[（(\[【・\s]", clean, maxsplit=1)[0].strip()
+
+    # 1. Scene markers across script (most accurate for sub-city landmarks)
+    for sc in script_data.get("scenes", []):
+        for mk in sc.get("visual_spec", {}).get("markers") or []:
+            mname = str(mk.get("name") or "").strip()
+            if not mname:
+                continue
+            if clean == mname or (base_clean and (base_clean == mname or base_clean in mname or mname in base_clean)):
+                if "lat" in mk and "lon" in mk:
+                    return float(mk["lat"]), float(mk["lon"])
+
+    # 2. Bundled 2020 Census cities dataset
+    for q in (clean, base_clean):
+        hit = lookup_city(q)
+        if hit is not None:
+            return float(hit["lat"]), float(hit["lon"])
+
+    # 3. Prefecture centroids (skip when clean explicitly names a ward/town/city unless prefecture)
+    is_muni = (base_clean or clean).endswith(("市", "区", "町", "村")) and (base_clean or clean) not in {
+        "東京都",
+        "北海道",
+        "京都府",
+        "大阪府",
+    }
+    if not is_muni:
+        pref = get_prefecture_record(base_clean or clean)
+        if pref and pref.get("centroid"):
+            return float(pref["centroid"][0]), float(pref["centroid"][1])
+
+    # 4. Cached GSI AddressSearch geocoder
+    if enable_network:
+        for q in (clean, base_clean):
+            hit_ll = geocode_japan_place(q, geocoding_url=geocoding_url, cache_dir=cache_dir)
+            if hit_ll is not None:
+                return hit_ll
+    return None
+
+
+def _reproject_scene_geo(
+    sel_geo: dict[str, Any] | None,
+    view_lat: float,
+    view_lon: float,
+    view_zoom: float,
+    width: int = 1920,
+    height: int = 1080,
+) -> dict[str, Any] | None:
+    """Re-project markers, routes, and regions onto the unified thumbnail map viewport."""
+    if not sel_geo:
+        return None
+    orig_view = sel_geo.get("map_view") or {}
+    orig_z = sel_geo.get("effective_zoom") or orig_view.get("zoom")
+    if (
+        orig_view
+        and abs(float(orig_view.get("lat", view_lat)) - view_lat) < 1e-4
+        and abs(float(orig_view.get("lon", view_lon)) - view_lon) < 1e-4
+        and orig_z is not None
+        and abs(float(orig_z) - float(view_zoom)) < 1e-4
+    ):
+        return sel_geo
+
+    out = copy.deepcopy(sel_geo)
+    out["map_view"] = {**(orig_view or {}), "lat": view_lat, "lon": view_lon, "zoom": int(round(view_zoom))}
+    out["effective_zoom"] = view_zoom
+
+    for mk in out.get("markers", []):
+        if "lat" in mk and "lon" in mk:
+            px, py = project_to_canvas(float(mk["lat"]), float(mk["lon"]), view_lat, view_lon, view_zoom, width, height)
+            mk["x"] = px
+            mk["y"] = py
+
+    for rt in out.get("routes", []):
+        for pt in rt.get("points", []):
+            if "lat" in pt and "lon" in pt:
+                px, py = project_to_canvas(float(pt["lat"]), float(pt["lon"]), view_lat, view_lon, view_zoom, width, height)
+                pt["x"] = px
+                pt["y"] = py
+        for sub in rt.get("sub_paths", []):
+            for pt in sub:
+                if "lat" in pt and "lon" in pt:
+                    px, py = project_to_canvas(float(pt["lat"]), float(pt["lon"]), view_lat, view_lon, view_zoom, width, height)
+                    pt["x"] = px
+                    pt["y"] = py
+
+    return out
+
+
+def build_thumbnail_props(
+    cfg: PipelineConfig,
+    run_paths: RunPaths,
+    thumbnail_spec: dict[str, Any],
+    *,
+    enable_network: bool = True,
+) -> dict[str, Any]:
+    """Assemble pixel-aligned ThumbnailProps so backdrop, region polygons, buildings, and labels share one projection."""
+    script_data = json.loads(run_paths.script_file.read_text(encoding="utf-8"))
+    map_data = json.loads(run_paths.map_data_file.read_text(encoding="utf-8"))
+    scenes_by_id = {sc.get("scene_id"): sc for sc in script_data.get("scenes", [])}
+    sel_id = thumbnail_spec.get("selected_scene_id", "")
+    sel_scene = scenes_by_id.get(sel_id) or _pick_best_map_scene(script_data, map_data)
+    sel_geo = map_data.get("scenes", {}).get(sel_scene.get("scene_id", ""))
+
+    style = str(thumbnail_spec.get("visual_style") or "satellite_hook")
+    is_illustrated = style in {"illustrated_map", "illustrated_compare"}
+    ill_spec = thumbnail_spec.get("illustration_elements") if isinstance(thumbnail_spec.get("illustration_elements"), dict) else {}
+    motif = str(
+        ill_spec.get("motif")
+        or ("compare_buildings" if style == "illustrated_compare" else "region_highlight" if style == "illustrated_map" else "none")
+    )
+
+    gsi_cfg = cfg.assets.get("gsi", {}) if isinstance(cfg.assets, dict) else {}
+    geocoding_url = str(gsi_cfg.get("geocoding_url") or "https://msearch.gsi.go.jp/address-search/AddressSearch")
+    tile_url_tpl = str(gsi_cfg.get("tile_url_template") or "https://cyberjapandata.gsi.go.jp/xyz/{layer}/{z}/{x}/{y}.{ext}")
+    tile_cache_dir = Path(gsi_cfg["tile_cache_dir"]) if gsi_cfg.get("tile_cache_dir") else None
+    vector_cache_dir = Path(gsi_cfg["vector_cache_dir"]) if gsi_cfg.get("vector_cache_dir") else Path("runs/.vector_cache")
+
+    target_place = str(script_data.get("target_place") or "").strip()
+    region_name = str(
+        ill_spec.get("highlight_region_name")
+        or target_place
+        or sel_scene.get("visual_spec", {}).get("highlight_region_name")
+        or ""
+    ).strip()
+
+    # Resolve primary focus coordinates (real city / landmark)
+    focus_ll = _resolve_place_latlon(
+        target_place or region_name,
+        script_data=script_data,
+        geocoding_url=geocoding_url,
+        cache_dir=vector_cache_dir,
+        enable_network=enable_network,
+    )
+    if focus_ll is None and sel_geo and sel_geo.get("markers"):
+        m0 = sel_geo["markers"][0]
+        focus_ll = (float(m0["lat"]), float(m0["lon"]))
+    if focus_ll is None:
+        mc = map_data.get("map_center", {"lat": 35.68, "lon": 139.69})
+        focus_ll = (float(mc["lat"]), float(mc["lon"]))
+
+    # Pre-resolve neighbor labels so regional framing covers target + neighbors cleanly
+    raw_neighbors = [str(n).strip() for n in (ill_spec.get("neighbor_labels") or []) if str(n).strip()]
+    resolved_neighbors: list[tuple[str, float, float, int | None]] = []
+    for nb_name in raw_neighbors[:4]:
+        nb_ll = _resolve_place_latlon(
+            nb_name,
+            script_data=script_data,
+            geocoding_url=geocoding_url,
+            cache_dir=vector_cache_dir,
+            enable_network=enable_network,
+        )
+        if nb_ll is not None:
+            hit_c = lookup_city(nb_name)
+            pop_val = int(hit_c["pop"]) if hit_c and "pop" in hit_c else None
+            resolved_neighbors.append((nb_name, nb_ll[0], nb_ll[1], pop_val))
+
+    # Determine authoritative thumbnail viewport (lat, lon, zoom)
+    orig_view = (sel_geo or {}).get("map_view") or map_data.get("map_center") or {"lat": focus_ll[0], "lon": focus_ll[1], "zoom": 10}
+    view_lat = float(orig_view.get("lat", focus_ll[0]))
+    view_lon = float(orig_view.get("lon", focus_ll[1]))
+    view_zoom = int((sel_geo or {}).get("effective_zoom") or orig_view.get("zoom", 10))
+
+    # Pre-resolve explicit compare_items locations too (in case compare_buildings spans wide coordinates)
+    raw_compare = [c for c in (ill_spec.get("compare_items") or []) if isinstance(c, dict)]
+
+    # If illustrated multi-city skyscrapers, ensure zoom frames target + neighbors comfortably in lower half
+    if is_illustrated and motif == "city_skyscrapers" and (resolved_neighbors or view_zoom > 10):
+        pts_for_frame = [focus_ll] + [(lat, lon) for _, lat, lon, _ in resolved_neighbors]
+        if len(pts_for_frame) >= 2:
+            min_lat = min(p[0] for p in pts_for_frame)
+            max_lat = max(p[0] for p in pts_for_frame)
+            min_lon = min(p[1] for p in pts_for_frame)
+            max_lon = max(p[1] for p in pts_for_frame)
+            c_lon = (min_lon + max_lon) / 2.0
+            c_lat = (min_lat + max_lat) / 2.0
+            fit_z = 10
+            for z_try in range(11, 5, -1):
+                wx1, wy1 = latlon_to_world_pixel(max_lat, min_lon, z_try)
+                wx2, wy2 = latlon_to_world_pixel(min_lat, max_lon, z_try)
+                if (wx2 - wx1) <= 1120 and (wy2 - wy1) <= 460:
+                    fit_z = z_try
+                    break
+            view_zoom = min(10, fit_z)
+            # Nudge camera center north so cities fall cleanly below top-left headline block (y ~ 480..860)
+            view_lon = c_lon
+            view_lat = _shift_center_lat_for_target_y(c_lat, view_zoom, desired_y=610.0)
+        elif view_zoom > 10:
+            view_zoom = 10
+            view_lat = _shift_center_lat_for_target_y(focus_ll[0], view_zoom, desired_y=620.0)
+            view_lon = focus_ll[1]
+    elif is_illustrated and motif == "region_highlight" and view_zoom > 10:
+        view_zoom = 9
+        view_lat = _shift_center_lat_for_target_y(focus_ll[0], view_zoom, desired_y=620.0)
+        view_lon = focus_ll[1]
+
+    # Resolve relief backdrop aligned to (view_lat, view_lon, view_zoom) for illustrated modes
+    fallback_relief = ""
+    backdrop_credit = ""
+    if is_illustrated:
+        # 1. Exact existing scene relief/shaded backdrop?
+        for sc_geo in map_data.get("scenes", {}).values():
+            if not isinstance(sc_geo, dict):
+                continue
+            sv = sc_geo.get("map_view") or {}
+            sz = sc_geo.get("effective_zoom") or sv.get("zoom")
+            if (
+                sc_geo.get("map_style") in {"relief", "shaded_relief_hydro"}
+                and sc_geo.get("backdrop_path")
+                and abs(float(sv.get("lat", 0)) - view_lat) < 0.005
+                and abs(float(sv.get("lon", 0)) - view_lon) < 0.005
+                and sz == view_zoom
+            ):
+                fallback_relief = str(sc_geo["backdrop_path"])
+                backdrop_credit = "地図: 国土地理院 地理院タイル（色別標高図）"
+                break
+
+        # 2. Fetch aligned relief mosaic if online
+        if not fallback_relief and enable_network:
+            safe_lat = f"{view_lat:.3f}".replace("-", "m").replace(".", "_")
+            safe_lon = f"{view_lon:.3f}".replace("-", "m").replace(".", "_")
+            rel_name = f"thumb_relief_z{view_zoom}_{safe_lat}_{safe_lon}.png"
+            out_tex = run_paths.maps_dir / rel_name
+            if out_tex.is_file() and out_tex.stat().st_size > 0:
+                fallback_relief = f"04_assets/maps/{rel_name}"
+                backdrop_credit = "地図: 国土地理院 地理院タイル（色別標高図）"
+            else:
+                spec_rel = get_layer_spec(gsi_cfg, "relief")
+                ok, _ = fetch_gsi_tile_mosaic(
+                    center_lat=view_lat,
+                    center_lon=view_lon,
+                    zoom=view_zoom,
+                    layer="relief",
+                    tile_url_template=tile_url_tpl,
+                    output_path=out_tex,
+                    width=1920,
+                    height=1080,
+                    timeout_sec=int(cfg.assets.get("request_timeout_sec", 20)),
+                    ext=str(spec_rel.get("ext", "png")),
+                    tile_cache_dir=tile_cache_dir,
+                    min_coverage_ratio=0.05,
+                )
+                if ok:
+                    fallback_relief = f"04_assets/maps/{rel_name}"
+                    backdrop_credit = "地図: 国土地理院 地理院タイル（色別標高図）"
+
+        # 3. Offline fallback: snap viewport AND backdrop together to best existing relief scene
+        if not fallback_relief:
+            for pref_style in ("relief", "shaded_relief_hydro", "hillshade", "pale"):
+                for sc_geo in map_data.get("scenes", {}).values():
+                    if isinstance(sc_geo, dict) and sc_geo.get("map_style") == pref_style and sc_geo.get("backdrop_path"):
+                        fallback_relief = str(sc_geo["backdrop_path"])
+                        sv = sc_geo.get("map_view") or {}
+                        if "lat" in sv and "lon" in sv:
+                            view_lat = float(sv["lat"])
+                            view_lon = float(sv["lon"])
+                            view_zoom = int(sc_geo.get("effective_zoom") or sv.get("zoom", view_zoom))
+                        backdrop_credit = f"地図: 国土地理院 地理院タイル（{get_layer_spec(gsi_cfg, pref_style).get('label', pref_style)}）"
+                        break
+                if fallback_relief:
+                    break
+
+    aligned_geo = _reproject_scene_geo(sel_geo, view_lat, view_lon, view_zoom)
+    view_bbox = canvas_bbox_latlon(view_lat, view_lon, view_zoom, 1920, 1080, pad_px=120.0)
+
+    # Project focus point
+    fx, fy = project_to_canvas(focus_ll[0], focus_ll[1], view_lat, view_lon, view_zoom, 1920, 1080)
+    target_focus_point = {"x": fx, "y": fy, "lat": focus_ll[0], "lon": focus_ll[1]}
+
+    # Resolve & project target municipality/region polygon for crimson red highlight
+    target_region_polys: list[list[list[float]]] = []
+    target_centroid: dict[str, float] | None = None
+    reg_src = "none"
+
+    if aligned_geo and aligned_geo.get("regions") and not ill_spec.get("highlight_region_name"):
+        target_region_polys = aligned_geo["regions"][0].get("polygons", [])
+    if not target_region_polys and region_name:
+        rings_ll, reg_src = resolve_region_polygons(
+            region_name,
+            view_bbox,
+            enable_network=enable_network,
+            cache_dir=vector_cache_dir,
+            timeout_sec=int(cfg.assets.get("request_timeout_sec", 20)),
+        )
+        for ring in rings_ll:
+            xy_ring = [
+                project_to_canvas(float(lat), float(lon), view_lat, view_lon, view_zoom, 1920, 1080)
+                for lat, lon in ring
+            ]
+            simp = douglas_peucker_xy(xy_ring, epsilon_px=1.2)
+            if len(simp) >= 4:
+                target_region_polys.append([[round(x, 2), round(y, 2)] for x, y in simp])
+
+    target_region_overlay_rel = ""
+    if target_region_polys:
+        largest = max(target_region_polys, key=len)
+        cx = round(sum(pt[0] for pt in largest) / len(largest), 2)
+        cy = round(sum(pt[1] for pt in largest) / len(largest), 2)
+        target_centroid = {"x": cx, "y": cy}
+        if reg_src in {"osm_overpass", "osm_nominatim"} and backdrop_credit:
+            backdrop_credit = f"{backdrop_credit} / 境界: OpenStreetMap"
+
+        if is_illustrated and enable_network:
+            safe_reg = re.sub(r"[^a-zA-Z0-9_-]+", "", sel_scene.get("scene_id", "s")) or "s"
+            safe_lat = f"{view_lat:.3f}".replace("-", "m").replace(".", "_")
+            safe_lon = f"{view_lon:.3f}".replace("-", "m").replace(".", "_")
+            ov_name = f"thumb_region_{safe_reg}_z{view_zoom}_{safe_lat}_{safe_lon}.png"
+            ov_path = run_paths.maps_dir / ov_name
+            ok_ov = _build_land_clipped_region_overlay(
+                polygons_px=target_region_polys,
+                view_lat=view_lat,
+                view_lon=view_lon,
+                view_zoom=view_zoom,
+                gsi_cfg=gsi_cfg,
+                tile_cache_dir=tile_cache_dir,
+                output_path=ov_path,
+                timeout_sec=int(cfg.assets.get("request_timeout_sec", 20)),
+            )
+            if ok_ov:
+                target_region_overlay_rel = f"04_assets/maps/{ov_name}"
+                # Compute land-only centroid for accurate pointer arrow targeting
+                with Image.open(ov_path) as ov_img:
+                    alpha = ov_img.getchannel("A")
+                    bbox = alpha.getbbox()
+                    if bbox:
+                        target_centroid = {
+                            "x": round((bbox[0] + bbox[2]) / 2.0, 2),
+                            "y": round((bbox[1] + bbox[3]) / 2.0, 2),
+                        }
+
+    # Project neighbor cities (for city_skyscrapers / illustrated_map)
+    projected_neighbors: list[dict[str, Any]] = []
+    for nb_name, nb_lat, nb_lon, pop_val in resolved_neighbors:
+        nx, ny = project_to_canvas(nb_lat, nb_lon, view_lat, view_lon, view_zoom, 1920, 1080)
+        if 80.0 <= nx <= 1840.0 and 160.0 <= ny <= 1020.0:
+            projected_neighbors.append(
+                {
+                    "name": nb_name,
+                    "lat": nb_lat,
+                    "lon": nb_lon,
+                    "x": nx,
+                    "y": ny,
+                    **({"pop": pop_val} if pop_val is not None else {}),
+                }
+            )
+    if motif == "city_skyscrapers" and not projected_neighbors:
+        # Auto-pick up to 3 real cities in viewport from bundled census dataset
+        for city in sorted(load_japan_cities(), key=lambda c: int(c.get("pop", 0)), reverse=True):
+            cname = str(city.get("short_name") or city.get("name") or "")
+            if cname in (target_place or region_name) or (target_place and target_place.rstrip("市町村区") == cname):
+                continue
+            cx, cy = project_to_canvas(float(city["lat"]), float(city["lon"]), view_lat, view_lon, view_zoom, 1920, 1080)
+            if 180.0 <= cx <= 1760.0 and 440.0 <= cy <= 920.0 and math.hypot(cx - fx, cy - fy) >= 130.0:
+                projected_neighbors.append(
+                    {
+                        "name": cname,
+                        "lat": float(city["lat"]),
+                        "lon": float(city["lon"]),
+                        "x": cx,
+                        "y": cy,
+                        "pop": int(city.get("pop", 0)),
+                    }
+                )
+            if len(projected_neighbors) >= 3:
+                break
+
+    # Project compare_items accurately onto the same viewport
+    projected_compare_items: list[dict[str, Any]] = []
+    markers_pool = (aligned_geo or {}).get("markers") or []
+    for idx, item in enumerate(raw_compare):
+        c_lat = item.get("lat")
+        c_lon = item.get("lon")
+        if c_lat is None or c_lon is None:
+            resolved_ll = _resolve_place_latlon(
+                str(item.get("label") or ""),
+                script_data=script_data,
+                geocoding_url=geocoding_url,
+                cache_dir=vector_cache_dir,
+                enable_network=enable_network,
+            )
+            if resolved_ll is not None:
+                c_lat, c_lon = resolved_ll
+            elif idx < len(markers_pool):
+                c_lat = float(markers_pool[idx]["lat"])
+                c_lon = float(markers_pool[idx]["lon"])
+            else:
+                # Local offset around focus spot ONLY if unresolvable
+                c_lat = focus_ll[0] + (0.008 if idx == 1 else -0.008)
+                c_lon = focus_ll[1] + (0.012 if idx == 1 else -0.012)
+        px, py = project_to_canvas(float(c_lat), float(c_lon), view_lat, view_lon, view_zoom, 1920, 1080)
+        projected_compare_items.append(
+            {
+                **item,
+                "lat": float(c_lat),
+                "lon": float(c_lon),
+                "x": px,
+                "y": py,
+            }
+        )
+
+    return {
+        "spec": thumbnail_spec,
+        "scene": sel_scene,
+        "sceneGeo": aligned_geo,
+        "backdropFallback": map_data.get("gsi_backdrop", ""),
+        "fallbackReliefBackdrop": fallback_relief,
+        "resolvedBackdropCredit": backdrop_credit,
+        "targetRegionOverlayPath": target_region_overlay_rel,
+        "targetRegionPolygons": target_region_polys,
+        **({"targetRegionCentroid": target_centroid} if target_centroid else {}),
+        "targetFocusPoint": target_focus_point,
+        "projectedCompareItems": projected_compare_items,
+        "projectedNeighborCities": projected_neighbors,
+        "videoTitle": script_data.get("video_title", ""),
+        "targetPlace": target_place,
+        "assetBase": "run_assets",
+    }
+
+
+def _build_land_clipped_region_overlay(
+    *,
+    polygons_px: list[list[list[float]]],
+    view_lat: float,
+    view_lon: float,
+    view_zoom: int,
+    gsi_cfg: dict[str, Any],
+    tile_cache_dir: Path | None,
+    output_path: Path,
+    timeout_sec: int = 20,
+    width: int = 1920,
+    height: int = 1080,
+) -> bool:
+    """Intersect municipal polygons with GSI pale shoreline mask so red fill covers land only, with double border."""
+    pale_spec = get_layer_spec(gsi_cfg, "pale")
+    tile_tpl = str(gsi_cfg.get("tile_url_template") or "https://cyberjapandata.gsi.go.jp/xyz/{layer}/{z}/{x}/{y}.{ext}")
+    pale_z = min(max(int(view_zoom), int(pale_spec.get("min_zoom", 5))), int(pale_spec.get("max_zoom", 16)))
+    if pale_z != view_zoom:
+        return False
+
+    pale_img, _ = _assemble_mosaic_rgba(
+        center_lat=view_lat,
+        center_lon=view_lon,
+        zoom=view_zoom,
+        layer="pale",
+        tile_url_template=tile_tpl,
+        width=width,
+        height=height,
+        timeout_sec=timeout_sec,
+        ext=str(pale_spec.get("ext", "png")),
+        tile_cache_dir=tile_cache_dir,
+        min_coverage_ratio=0.05,
+    )
+    if pale_img is None:
+        return False
+
+    r, _g, b, a = pale_img.split()
+    blue_excess = ImageChops.subtract(b, r)
+    # In GSI pale tiles, ocean & harbor water have noticeably higher blue than red (B - R >= 14)
+    sea_mask = blue_excess.point(lambda v: 255 if v >= 14 else 0)
+    valid_tile = a.point(lambda v: 255 if v > 16 else 0)
+    land_mask = ImageChops.darker(ImageChops.invert(sea_mask), valid_tile)
+    # Remove single-pixel islands/anti-aliasing noise cleanly
+    land_mask = land_mask.filter(ImageFilter.MinFilter(3)).filter(ImageFilter.MaxFilter(3))
+
+    admin_mask = Image.new("L", (width, height), 0)
+    draw_admin = ImageDraw.Draw(admin_mask)
+    for ring in polygons_px:
+        if len(ring) >= 3:
+            draw_admin.polygon([(float(p[0]), float(p[1])) for p in ring], fill=255)
+
+    region_land = ImageChops.darker(admin_mask, land_mask)
+    if region_land.getbbox() is None:
+        return False
+
+    outer_black = region_land.filter(ImageFilter.MaxFilter(11))
+    mid_white = region_land.filter(ImageFilter.MaxFilter(7))
+
+    overlay = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    black_layer = Image.new("RGBA", (width, height), (8, 14, 24, 235))
+    white_layer = Image.new("RGBA", (width, height), (255, 255, 255, 255))
+    red_layer = Image.new("RGBA", (width, height), (225, 29, 46, 205))
+
+    overlay = Image.composite(black_layer, overlay, outer_black)
+    overlay = Image.composite(white_layer, overlay, mid_white)
+    overlay = Image.composite(red_layer, overlay, region_land)
+
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    overlay.save(output_path, format="PNG")
+    return True
+
+
+def _shift_center_lat_for_target_y(target_lat: float, zoom: float, desired_y: float = 640.0) -> float:
+    """Adjust center latitude so `target_lat` lands around `desired_y` on 1080px canvas."""
+    _, target_wy = latlon_to_world_pixel(target_lat, 139.0, zoom)
+    center_wy = target_wy + (540.0 - desired_y)
+    scale = 256.0 * (2**zoom)
+    n = math.pi - 2.0 * math.pi * (center_wy / scale)
+    return max(-82.0, min(82.0, math.degrees(math.atan(math.sinh(n)))))
+
+
 def render_thumbnail_still(
     cfg: PipelineConfig,
     run_paths: RunPaths,
     thumbnail_spec: dict[str, Any],
     *,
     use_managed_browser: bool | None = None,
+    enable_network: bool = True,
 ) -> Path:
     """Render 1280x720 PNG thumbnail via `remotion still ThumbnailComposition`."""
     for required in (run_paths.script_file, run_paths.map_data_file):
@@ -278,60 +802,14 @@ def render_thumbnail_still(
             f"Remotion dependencies are not installed in {remotion_dir}. Run `npm install` in {remotion_dir}."
         )
 
-    # Ensure assets are staged for staticFile()
-    staging_dir = remotion_dir / "public" / "run_assets"
-    if not (staging_dir / "04_assets" / "map_data.json").exists():
-        stage_assets_for_remotion(run_paths, remotion_dir)
+    props_payload = build_thumbnail_props(
+        cfg,
+        run_paths,
+        thumbnail_spec,
+        enable_network=enable_network,
+    )
+    stage_assets_for_remotion(run_paths, remotion_dir)
 
-    script_data = json.loads(run_paths.script_file.read_text(encoding="utf-8"))
-    map_data = json.loads(run_paths.map_data_file.read_text(encoding="utf-8"))
-    scenes_by_id = {sc.get("scene_id"): sc for sc in script_data.get("scenes", [])}
-    sel_id = thumbnail_spec.get("selected_scene_id", "")
-    sel_scene = scenes_by_id.get(sel_id) or _pick_best_map_scene(script_data, map_data)
-    sel_geo = map_data.get("scenes", {}).get(sel_scene.get("scene_id", ""))
-
-    # Resolve a bright relief backdrop (strictly prefer relief > shaded_relief_hydro > pale) & region polygon fallback
-    fallback_relief = ""
-    for pref_style in ("relief", "shaded_relief_hydro", "hillshade", "pale"):
-        for sc_geo in map_data.get("scenes", {}).values():
-            if isinstance(sc_geo, dict) and sc_geo.get("map_style") == pref_style and sc_geo.get("backdrop_path"):
-                fallback_relief = str(sc_geo["backdrop_path"])
-                break
-        if fallback_relief:
-            break
-
-    target_region_polys: list[list[list[float]]] = []
-    if sel_geo and not sel_geo.get("regions"):
-        view = sel_geo.get("map_view") or {}
-        eff_z = sel_geo.get("effective_zoom") or view.get("zoom")
-        if eff_z and "lat" in view and "lon" in view:
-            candidates = [
-                script_data.get("target_place", ""),
-                sel_scene.get("visual_spec", {}).get("highlight_region_name", ""),
-            ]
-            for cand in candidates:
-                pref = get_prefecture_record(str(cand))
-                if pref:
-                    for ring in pref.get("polygons", []):
-                        xy_ring = [
-                            list(project_to_canvas(float(lat), float(lon), float(view["lat"]), float(view["lon"]), float(eff_z), 1920, 1080))
-                            for lat, lon in ring
-                        ]
-                        if len(xy_ring) >= 4:
-                            target_region_polys.append(xy_ring)
-                    break
-
-    props_payload = {
-        "spec": thumbnail_spec,
-        "scene": sel_scene,
-        "sceneGeo": sel_geo,
-        "backdropFallback": map_data.get("gsi_backdrop", ""),
-        "fallbackReliefBackdrop": fallback_relief,
-        "targetRegionPolygons": target_region_polys,
-        "videoTitle": script_data.get("video_title", ""),
-        "targetPlace": script_data.get("target_place", ""),
-        "assetBase": "run_assets",
-    }
     props_file = run_paths.logs_dir / "thumbnail_props.json"
     props_file.write_text(json.dumps(props_payload, ensure_ascii=False), encoding="utf-8")
 
@@ -415,6 +893,7 @@ def run_thumbnail_stage(
         run_paths,
         spec,
         use_managed_browser=use_managed_browser,
+        enable_network=not offline,
     )
     write_youtube_metadata_outputs(cfg, run_paths, thumbnail_spec=spec)
     save_run_meta(

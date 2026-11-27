@@ -262,23 +262,30 @@ const BannerHeadlineOverlay: React.FC<{
   );
 };
 
-export const ThumbnailComposition: React.FC<ThumbnailProps> = ({
-  spec,
-  scene,
-  sceneGeo,
-  backdropFallback,
-  fallbackReliefBackdrop,
-  targetRegionPolygons,
-  targetPlace,
-  assetBase,
-}) => {
+  export const ThumbnailComposition: React.FC<ThumbnailProps> = (props) => {
+  const {
+    spec,
+    scene,
+    sceneGeo,
+    backdropFallback,
+    fallbackReliefBackdrop,
+    resolvedBackdropCredit,
+    targetRegionOverlayPath,
+    targetRegionPolygons,
+    targetRegionCentroid,
+    targetFocusPoint,
+    projectedCompareItems,
+    projectedNeighborCities,
+    targetPlace,
+    assetBase,
+  } = props;
   useEnsureFontsLoaded();
 
   const style = spec.visual_style;
   const isIllustrated = style === "illustrated_map" || style === "illustrated_compare";
   const isBannerMode = spec.text_layout === "banner" || (spec.text_layout !== "outlined" && style === "banner_impact");
 
-  // Choose brighter relief/map backdrop automatically for illustrated patterns when available
+  // Choose aligned bright relief backdrop when available in illustrated patterns
   const rawBackdrop =
     (isIllustrated && fallbackReliefBackdrop) ||
     sceneGeo?.backdrop_path ||
@@ -297,8 +304,9 @@ export const ThumbnailComposition: React.FC<ThumbnailProps> = ({
   const bottomMainColor = isCyanScheme ? "#FACC15" : isGoldScheme ? "#FFFFFF" : "#FFD600";
   const emphasisColor = isCyanScheme ? "#38BDF8" : isGoldScheme ? "#FDE047" : "#FF3B30";
 
-  const focusX = primaryMarker ? Math.max(760, Math.min(1680, primaryMarker.x)) : 1280;
-  const focusY = primaryMarker ? Math.max(480, Math.min(860, primaryMarker.y)) : 650;
+  // Strictly use real geographic projected coordinate (no fake clamp to ocean/far corner)
+  const focusX = targetFocusPoint?.x ?? targetRegionCentroid?.x ?? primaryMarker?.x ?? 960;
+  const focusY = targetFocusPoint?.y ?? targetRegionCentroid?.y ?? primaryMarker?.y ?? 620;
   const calloutText = spec.map_callout || primaryMarker?.name || targetPlace;
 
   const illSpec = spec.illustration_elements;
@@ -313,14 +321,15 @@ export const ThumbnailComposition: React.FC<ThumbnailProps> = ({
           : "none");
   const showPointerArrow = Boolean(illSpec?.pointer_arrow || motif === "transit_arrow" || style === "illustrated_map");
   const compareItems = illSpec?.compare_items ?? [];
-  const neighborLabels = illSpec?.neighbor_labels ?? [];
+  const neighborCities = projectedNeighborCities ?? [];
+  const mapCreditText = (isIllustrated && resolvedBackdropCredit) || scene?.visual_spec?.map_credit || "";
 
-  // Fallback prefecture polygons if sceneGeo.regions is empty
+  // Prefer projected municipal/target region polygons (falls back to scene regions)
   const effectivePolygons: [number, number][][][] =
-    regions.length > 0
-      ? regions.map((r) => r.polygons)
-      : targetRegionPolygons && targetRegionPolygons.length > 0
-        ? [targetRegionPolygons]
+    targetRegionPolygons && targetRegionPolygons.length > 0
+      ? [targetRegionPolygons]
+      : regions.length > 0
+        ? regions.map((r) => r.polygons)
         : [];
 
   return (
@@ -349,6 +358,21 @@ export const ThumbnailComposition: React.FC<ThumbnailProps> = ({
               : style === "banner_impact"
                 ? "brightness(0.74) contrast(1.14) saturate(0.82)"
                 : "brightness(0.84) contrast(1.22) saturate(1.20)",
+          }}
+        />
+      ) : null}
+
+      {/* Land-clipped Crimson Municipality Highlight Overlay (when GSI shoreline mask was resolved) */}
+      {targetRegionOverlayPath ? (
+        <Img
+          src={staticFile(`${assetBase}/${targetRegionOverlayPath}`)}
+          style={{
+            position: "absolute",
+            inset: 0,
+            width: "100%",
+            height: "100%",
+            objectFit: "cover",
+            pointerEvents: "none",
           }}
         />
       ) : null}
@@ -398,8 +422,9 @@ export const ThumbnailComposition: React.FC<ThumbnailProps> = ({
             })
           : null}
 
-        {/* Highlight regions (crisp crimson red fill + white & black double contour for illustrated/banner modes) */}
-        {effectivePolygons.map((polyGroup, rIdx) => (
+        {/* Highlight regions (crisp SVG polygon fallback when land-clipped PNG overlay is not present) */}
+        {!targetRegionOverlayPath &&
+          effectivePolygons.map((polyGroup, rIdx) => (
           <g key={`th-reg-${rIdx}`}>
             {polyGroup.map((ring, pIdx) => {
               const d = polygonToSvgPath(ring);
@@ -539,89 +564,186 @@ export const ThumbnailComposition: React.FC<ThumbnailProps> = ({
           />
         ) : null}
 
-        {/* Optional neighbor place labels kept clear of pointer arrow & skyscraper cluster */}
-        {neighborLabels.slice(0, 3).map((nl, nIdx) => {
-          const offsets: Array<[number, number]> =
-            motif === "city_skyscrapers"
-              ? [
-                  [-300, 195],
-                  [460, 20],
-                  [-120, 290],
-                ]
-              : showPointerArrow
-                ? [
-                    [-290, 195],
-                    [380, -80],
-                    [-120, 290],
-                  ]
-                : [
-                    [-280, -110],
-                    [290, -70],
-                    [-230, 160],
-                  ];
-          const [ox, oy] = offsets[nIdx % offsets.length];
-          return (
-            <OutlinedSvgLabel
-              key={`nb-${nIdx}`}
-              x={Math.max(180, Math.min(1760, focusX + ox))}
-              y={Math.max(480, Math.min(960, focusY + oy))}
-              text={nl}
-              fontSize={38}
-              fill="#FFFFFF"
-              strokeColor="#080E18"
-              strokeWidth={10}
-            />
-          );
-        })}
-
-        {/* Illustrated Comparison Elements (skyscrapers / buildings with yellow comparison tags) */}
-        {motif === "city_skyscrapers" ? (
-          <g>
-            <IsometricSkyscraperCluster
-              x={Math.max(1060, Math.min(1560, focusX + 60))}
-              y={Math.max(660, Math.min(820, focusY + 40))}
-              scale="large"
-            />
-            {[
-              { dx: -440, dy: -120 },
-              { dx: -410, dy: 140 },
-              { dx: 330, dy: -175 },
-            ].map((off, idx) => (
-              <IsometricSkyscraperCluster
-                key={`sc-sat-${idx}`}
-                x={Math.max(320, Math.min(1760, focusX + off.dx))}
-                y={Math.max(520, Math.min(920, focusY + off.dy))}
-                scale="small"
-              />
-            ))}
-          </g>
-        ) : null}
-
-        {motif === "compare_buildings" ? (
-          <g>
-            {(compareItems.length > 0
-              ? compareItems.slice(0, 2)
-              : [
-                  { label: calloutText || targetPlace, tag_text: "¥？", position: "left" as const },
-                  { label: "周辺エリア", tag_text: "¥？", position: "right" as const },
-                ]
-            ).map((item, idx) => {
-              const cx = item.position === "left" || idx === 0 ? 440 : 1420;
-              const cy = 740;
+        {/* Geographic Neighbor City Labels (pins stay on exact lat/lon; labels avoid focal label box) */}
+        {motif !== "city_skyscrapers" &&
+          (() => {
+            const occupied: Array<{ x: number; y: number; w: number; h: number }> = [];
+            if (calloutText) {
+              const cw = calloutText.length * 46 + 24;
+              const cy = Math.max(490, Math.min(940, focusY - 46));
+              occupied.push({ x: focusX - cw / 2, y: cy - 42, w: cw, h: 52 });
+            }
+            return neighborCities.slice(0, 4).map((nc, nIdx) => {
+              const lw = nc.name.length * 40 + 24;
+              const lh = 44;
+              const candidates = [
+                { x: nc.x, y: nc.y - 24, anchor: "middle" as const, bx: nc.x - lw / 2, by: nc.y - 62 },
+                { x: nc.x + 26, y: nc.y + 18, anchor: "start" as const, bx: nc.x + 26, by: nc.y - 20 },
+                { x: nc.x - 26, y: nc.y + 18, anchor: "end" as const, bx: nc.x - 26 - lw, by: nc.y - 20 },
+                { x: nc.x + 36, y: nc.y + 48, anchor: "start" as const, bx: nc.x + 36, by: nc.y + 10 },
+                { x: nc.x, y: nc.y + 62, anchor: "middle" as const, bx: nc.x - lw / 2, by: nc.y + 24 },
+              ];
+              let chosen: (typeof candidates)[number] | null = null;
+              for (const cand of candidates) {
+                const hits = occupied.some(
+                  (o) => !(cand.bx + lw + 8 <= o.x || o.x + o.w + 8 <= cand.bx || cand.by + lh + 6 <= o.y || o.y + o.h + 6 <= cand.by)
+                );
+                if (!hits) {
+                  chosen = cand;
+                  break;
+                }
+              }
+              if (!chosen) {
+                return <circle key={`nb-city-${nc.name}-${nIdx}`} cx={nc.x} cy={nc.y} r={8} fill="#FFFFFF" stroke="#080E18" strokeWidth={3} />;
+              }
+              occupied.push({ x: chosen.bx, y: chosen.by, w: lw, h: lh });
               return (
-                <IsometricBuildingWithTag
-                  key={`cmp-b-${idx}`}
-                  x={cx}
-                  y={cy}
-                  tagText={item.tag_text || "¥？"}
-                  label={item.label}
-                  tagSide={idx === 0 ? "right" : "left"}
-                  scale={item.scale === "small" ? 0.85 : 1.05}
-                />
+                <g key={`nb-city-${nc.name}-${nIdx}`}>
+                  <circle cx={nc.x} cy={nc.y} r={9} fill="#FFFFFF" stroke="#080E18" strokeWidth={3.5} />
+                  <OutlinedSvgLabel
+                    x={chosen.x}
+                    y={Math.min(975, Math.max(465, chosen.y))}
+                    text={nc.name}
+                    fontSize={38}
+                    fill="#FFFFFF"
+                    strokeColor="#080E18"
+                    strokeWidth={10}
+                    textAnchor={chosen.anchor}
+                  />
+                </g>
               );
-            })}
-          </g>
-        ) : null}
+            });
+          })()}
+
+        {/* City Skyscrapers Motif: Anchor large cluster on real focus city, non-occluded small clusters on real neighbor cities */}
+        {motif === "city_skyscrapers"
+          ? (() => {
+              const visibleNeighbors = neighborCities.slice(0, 4).filter((nc) => {
+                // Hide mini-cluster ONLY if the neighbor physically falls directly inside the tall primary skyscraper silhouette
+                const dx = nc.x - focusX;
+                const dy = nc.y - focusY;
+                const insidePrimaryTower = Math.abs(dx) < 145 && dy > -235 && dy < 75;
+                return !insidePrimaryTower;
+              });
+              return (
+                <g>
+                  {visibleNeighbors.map((nc, idx) => (
+                    <g key={`sc-nb-${nc.name}-${idx}`}>
+                      <IsometricSkyscraperCluster x={nc.x} y={nc.y} scale="small" />
+                      <OutlinedSvgLabel
+                        x={nc.x}
+                        y={Math.min(980, nc.y + 56)}
+                        text={nc.name}
+                        fontSize={36}
+                        fill="#FFFFFF"
+                        strokeColor="#080E18"
+                        strokeWidth={10}
+                      />
+                    </g>
+                  ))}
+                  <IsometricSkyscraperCluster x={focusX} y={focusY} scale="large" />
+                </g>
+              );
+            })()
+          : null}
+
+        {/* Compare Buildings Motif: True geographic pins + leader lines when closely spaced */}
+        {motif === "compare_buildings"
+          ? (() => {
+              const items =
+                projectedCompareItems && projectedCompareItems.length > 0
+                  ? projectedCompareItems.slice(0, 2)
+                  : compareItems.slice(0, 2).map((item, idx) => ({
+                      ...item,
+                      lat: 0,
+                      lon: 0,
+                      x: idx === 0 ? focusX - 110 : focusX + 110,
+                      y: focusY,
+                    }));
+              if (items.length === 0) return null;
+
+              const p0 = items[0];
+              const p1 = items[1];
+              const dist = p1 ? Math.hypot(p1.x - p0.x, p1.y - p0.y) : 999;
+
+              const placements = items.map((item, idx) => {
+                let bx = item.x;
+                let by = Math.max(550, Math.min(820, item.y - 46));
+                let tagSide: "left" | "right" = idx === 0 ? "right" : "left";
+
+                if (p1 && dist < 440) {
+                  const midX = (p0.x + p1.x) / 2;
+                  const midY = (p0.y + p1.y) / 2;
+                  const onLeft = p0.x <= p1.x ? idx === 0 : idx === 1;
+                  const sep = 300;
+                  bx = Math.max(240, Math.min(1680, onLeft ? midX - sep : midX + sep));
+                  by = Math.max(580, Math.min(810, midY - 10));
+                  tagSide = onLeft ? "left" : "right";
+                } else if (p1) {
+                  const isLeftmost = idx === 0 ? p0.x <= p1.x : p1.x < p0.x;
+                  tagSide = isLeftmost ? "right" : "left";
+                }
+                const needsLeader = Math.hypot(bx - item.x, by + 50 - item.y) > 78;
+                return { item, bx, by, tagSide, needsLeader };
+              });
+
+              return (
+                <g>
+                  {/* Dark-cased leader lines connecting buildings to exact geographic pins */}
+                  {placements.map((pl, idx) =>
+                    pl.needsLeader ? (
+                      <g key={`cmp-ldr-${idx}`}>
+                        <line
+                          x1={pl.item.x}
+                          y1={pl.item.y}
+                          x2={pl.bx}
+                          y2={pl.by + 56}
+                          stroke="#080E18"
+                          strokeWidth={9}
+                          strokeLinecap="round"
+                        />
+                        <line
+                          x1={pl.item.x}
+                          y1={pl.item.y}
+                          x2={pl.bx}
+                          y2={pl.by + 56}
+                          stroke="#FFD600"
+                          strokeWidth={4}
+                          strokeLinecap="round"
+                        />
+                      </g>
+                    ) : null
+                  )}
+                  {/* Exact geographic ground pins */}
+                  {placements.map((pl, idx) => (
+                    <g key={`cmp-pin-${idx}`}>
+                      <circle cx={pl.item.x} cy={pl.item.y} r={14} fill="#080E18" />
+                      <circle
+                        cx={pl.item.x}
+                        cy={pl.item.y}
+                        r={10}
+                        fill={pl.item.highlight ? "#DC2626" : "#FFFFFF"}
+                        stroke="#FFFFFF"
+                        strokeWidth={2.5}
+                      />
+                    </g>
+                  ))}
+                  {/* Isometric buildings + yellow comparison tags */}
+                  {placements.map((pl, idx) => (
+                    <IsometricBuildingWithTag
+                      key={`cmp-b-${idx}`}
+                      x={pl.bx}
+                      y={pl.by}
+                      tagText={pl.item.tag_text || "¥？"}
+                      label={pl.item.label}
+                      tagSide={pl.tagSide}
+                      scale={pl.item.scale === "small" ? 0.86 : 1.02}
+                    />
+                  ))}
+                </g>
+              );
+            })()
+          : null}
 
         {/* Bullseye pins (pattern for 2-tier banner or multi-city hubs) */}
         {motif === "bullseye_pins" || style === "banner_impact" ? (
@@ -632,25 +754,34 @@ export const ThumbnailComposition: React.FC<ThumbnailProps> = ({
             ).map((mk, idx) => (
               <BullseyeTargetPin
                 key={`bpin-${idx}`}
-                x={Math.max(180, Math.min(1820, mk.x))}
-                y={Math.max(440, Math.min(960, mk.y))}
+                x={Math.max(120, Math.min(1820, mk.x))}
+                y={Math.max(400, Math.min(980, mk.y))}
                 r={idx === 0 ? 28 : 22}
               />
             ))}
           </g>
         ) : null}
 
-        {/* Bold Yellow Directional Pointer Arrow */}
-        {showPointerArrow ? (
-          <BoldYellowPointerArrow
-            fromX={Math.max(180, focusX - 360)}
-            fromY={Math.max(470, focusY - 120)}
-            toX={focusX - 34}
-            toY={focusY - 12}
-          />
-        ) : null}
+        {/* Bold Yellow Directional Pointer Arrow pointing directly at target red region / focal city */}
+        {showPointerArrow
+          ? (() => {
+              const targetX = targetRegionCentroid?.x ?? focusX;
+              const targetY = targetRegionCentroid?.y ?? focusY;
+              const arrowOnLeft = targetX >= 680;
+              const fromX = arrowOnLeft ? Math.max(160, targetX - 360) : Math.min(1760, targetX + 360);
+              const fromY = Math.max(470, Math.min(820, targetY - 120));
+              return (
+                <BoldYellowPointerArrow
+                  fromX={fromX}
+                  fromY={fromY}
+                  toX={arrowOnLeft ? targetX - 46 : targetX + 46}
+                  toY={targetY - 12}
+                />
+              );
+            })()
+          : null}
 
-        {/* Focal ring + out-of-the-way callout on standard/satellite styles */}
+        {/* Focal ring + callout label anchored directly to projected city */}
         {motif !== "compare_buildings" && motif !== "bullseye_pins" && style !== "banner_impact" ? (
           <>
             {!isIllustrated ? (
@@ -666,22 +797,18 @@ export const ThumbnailComposition: React.FC<ThumbnailProps> = ({
                 />
                 <circle cx={focusX} cy={focusY} r={18} fill="#DC2626" stroke="#FFFFFF" strokeWidth={5} />
               </>
-            ) : (
+            ) : motif !== "city_skyscrapers" ? (
               <circle cx={focusX} cy={focusY} r={15} fill="#FFFFFF" stroke="#0B1220" strokeWidth={5} />
-            )}
+            ) : null}
 
             {calloutText ? (
               isIllustrated ? (
                 <OutlinedSvgLabel
-                  x={
-                    motif === "city_skyscrapers"
-                      ? Math.max(1060, Math.min(1560, focusX + 60))
-                      : Math.min(1560, Math.max(360, focusX))
-                  }
+                  x={Math.min(1680, Math.max(240, focusX))}
                   y={
                     motif === "city_skyscrapers"
-                      ? Math.min(955, Math.max(660, Math.min(820, focusY + 40)) + 108)
-                      : Math.max(520, Math.min(930, focusY - 55))
+                      ? Math.min(970, focusY + 78)
+                      : Math.max(490, Math.min(940, focusY - 46))
                   }
                   text={calloutText}
                   fontSize={48}
@@ -802,7 +929,7 @@ export const ThumbnailComposition: React.FC<ThumbnailProps> = ({
       )}
 
       {/* Subtle bottom-left attribution */}
-      {scene?.visual_spec?.map_credit ? (
+      {mapCreditText ? (
         <div
           style={{
             position: "absolute",
@@ -816,7 +943,7 @@ export const ThumbnailComposition: React.FC<ThumbnailProps> = ({
             zIndex: 12,
           }}
         >
-          {scene.visual_spec.map_credit}
+          {mapCreditText}
         </div>
       ) : null}
     </AbsoluteFill>
