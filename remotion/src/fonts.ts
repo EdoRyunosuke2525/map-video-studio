@@ -44,9 +44,11 @@ export function useEnsureFontsLoaded(): boolean {
 
     const preloadChecks = [
       fontSet.load('900 42px "M PLUS Rounded 1c"', "あいう越後平野信濃川1234567890"),
+      fontSet.load('800 68px "M PLUS Rounded 1c"', "なぜ平地なき急斜面に都市"),
       fontSet.load('900 32px "Zen Maru Gothic"', "あいう都道府県神社数"),
       fontSet.load('400 72px "Dela Gothic One"', "なぜ海抜ゼロメートル"),
       fontSet.load('700 22px "Noto Sans JP"', "出典国土地理院"),
+      fontSet.load('900 96px "Noto Sans JP"', "長崎40万人都市上越新幹線高台家賃雪壁十勝独立"),
     ];
 
     Promise.allSettled([...preloadChecks, fontSet.ready]).then(() => {

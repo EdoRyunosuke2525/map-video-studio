@@ -11,13 +11,73 @@
     "selected_scene_id": { "type": "string", "minLength": 1 },
     "visual_style": {
       "type": "string",
-      "enum": ["coastline_glow", "vector_arrow", "hydrology", "satellite_callout"]
+      "enum": [
+        "satellite_hook",
+        "illustrated_map",
+        "illustrated_compare",
+        "banner_impact",
+        "coastline_glow",
+        "vector_arrow",
+        "hydrology",
+        "satellite_callout"
+      ]
     },
     "color_scheme": {
       "type": "string",
       "enum": ["yellow_red", "gold_white", "cyan_yellow"]
     },
-    "map_callout": { "type": "string" }
+    "map_callout": { "type": "string" },
+    "text_layout": {
+      "type": "string",
+      "enum": ["auto", "outlined", "banner"]
+    },
+    "illustration_elements": {
+      "type": "object",
+      "properties": {
+        "motif": {
+          "type": "string",
+          "enum": [
+            "none",
+            "city_skyscrapers",
+            "compare_buildings",
+            "transit_arrow",
+            "region_highlight",
+            "bullseye_pins"
+          ]
+        },
+        "pointer_arrow": { "type": "boolean" },
+        "route_badge": { "type": "string" },
+        "neighbor_labels": {
+          "type": "array",
+          "maxItems": 4,
+          "items": { "type": "string" }
+        },
+        "compare_items": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": { "type": "string" },
+              "tag_text": { "type": "string" },
+              "scale": { "type": "string", "enum": ["large", "medium", "small"] },
+              "icon": {
+                "type": "string",
+                "enum": ["skyscraper", "building", "port", "train", "house"]
+              },
+              "position": {
+                "type": "string",
+                "enum": ["auto", "left", "right", "center", "top", "bottom"]
+              },
+              "highlight": { "type": "boolean" }
+            },
+            "required": ["label"],
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    }
   },
   "required": [
     "top_hook",

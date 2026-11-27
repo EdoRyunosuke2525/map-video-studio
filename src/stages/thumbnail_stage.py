@@ -10,6 +10,8 @@ from pathlib import Path
 from typing import Any
 
 from src.agy_runner import AgyExecutionError, AgyRunner
+from src.assets.japan_geo import get_prefecture_record, project_to_canvas
+from src.assets.youtube_metadata import write_youtube_metadata_outputs
 from src.config import PipelineConfig, resolve_browser_executable, resolve_ffmpeg_executables
 from src.prompt_loader import render_prompt_template
 from src.run_manager import RunPaths, save_run_meta
@@ -71,14 +73,20 @@ def _pick_best_map_scene(
     return max(scenes, key=_score)
 
 
-def _infer_visual_style(scene: dict[str, Any]) -> str:
+def _infer_visual_style(scene: dict[str, Any], theme: dict[str, Any] | None = None) -> str:
     vtype = scene.get("visual_type", "")
+    core_q = str((theme or {}).get("core_question") or "")
+    title = str((theme or {}).get("title") or "")
     if vtype == "map_hydrology":
         return "hydrology"
     if vtype == "map_vector_compare":
         return "vector_arrow"
     if vtype == "map_coastline_glow":
         return "coastline_glow"
+    if vtype == "map_choropleth" or "比較" in core_q or "家賃" in title or "格差" in title:
+        return "illustrated_compare"
+    if vtype in {"map_elevation", "map_route", "map_standard"}:
+        return "illustrated_map"
     routes = scene.get("visual_spec", {}).get("routes") or []
     if any(r.get("kind") in {"river", "diversion"} for r in routes):
         return "hydrology"
@@ -86,7 +94,7 @@ def _infer_visual_style(scene: dict[str, Any]) -> str:
         return "vector_arrow"
     if any(r.get("kind") == "coastline" for r in routes):
         return "coastline_glow"
-    return "satellite_callout"
+    return "satellite_hook"
 
 
 def _clean_ja_phrase(text: str, max_len: int) -> str:
@@ -157,9 +165,10 @@ def build_fallback_thumbnail_spec(
         "badge_text": badge,
         "question_mark_accent": has_q,
         "selected_scene_id": str(best_scene.get("scene_id") or "s01"),
-        "visual_style": _infer_visual_style(best_scene),
+        "visual_style": _infer_visual_style(best_scene, theme),
         "color_scheme": "yellow_red",
         "map_callout": str(vspec.get("highlight_region_name") or target_place or "")[:10],
+        "text_layout": "auto",
     }
 
 
@@ -281,11 +290,44 @@ def render_thumbnail_still(
     sel_scene = scenes_by_id.get(sel_id) or _pick_best_map_scene(script_data, map_data)
     sel_geo = map_data.get("scenes", {}).get(sel_scene.get("scene_id", ""))
 
+    # Resolve a bright relief backdrop (strictly prefer relief > shaded_relief_hydro > pale) & region polygon fallback
+    fallback_relief = ""
+    for pref_style in ("relief", "shaded_relief_hydro", "hillshade", "pale"):
+        for sc_geo in map_data.get("scenes", {}).values():
+            if isinstance(sc_geo, dict) and sc_geo.get("map_style") == pref_style and sc_geo.get("backdrop_path"):
+                fallback_relief = str(sc_geo["backdrop_path"])
+                break
+        if fallback_relief:
+            break
+
+    target_region_polys: list[list[list[float]]] = []
+    if sel_geo and not sel_geo.get("regions"):
+        view = sel_geo.get("map_view") or {}
+        eff_z = sel_geo.get("effective_zoom") or view.get("zoom")
+        if eff_z and "lat" in view and "lon" in view:
+            candidates = [
+                script_data.get("target_place", ""),
+                sel_scene.get("visual_spec", {}).get("highlight_region_name", ""),
+            ]
+            for cand in candidates:
+                pref = get_prefecture_record(str(cand))
+                if pref:
+                    for ring in pref.get("polygons", []):
+                        xy_ring = [
+                            list(project_to_canvas(float(lat), float(lon), float(view["lat"]), float(view["lon"]), float(eff_z), 1920, 1080))
+                            for lat, lon in ring
+                        ]
+                        if len(xy_ring) >= 4:
+                            target_region_polys.append(xy_ring)
+                    break
+
     props_payload = {
         "spec": thumbnail_spec,
         "scene": sel_scene,
         "sceneGeo": sel_geo,
         "backdropFallback": map_data.get("gsi_backdrop", ""),
+        "fallbackReliefBackdrop": fallback_relief,
+        "targetRegionPolygons": target_region_polys,
         "videoTitle": script_data.get("video_title", ""),
         "targetPlace": script_data.get("target_place", ""),
         "assetBase": "run_assets",
@@ -374,12 +416,14 @@ def run_thumbnail_stage(
         spec,
         use_managed_browser=use_managed_browser,
     )
+    write_youtube_metadata_outputs(cfg, run_paths, thumbnail_spec=spec)
     save_run_meta(
         run_paths,
         {
             "thumbnail_spec_file": str(run_paths.thumbnail_spec_file),
             "thumbnail_file": str(out_path),
             "thumbnail_size_bytes": out_path.stat().st_size,
+            "youtube_metadata_file": str(run_paths.youtube_metadata_file),
         },
     )
     return out_path

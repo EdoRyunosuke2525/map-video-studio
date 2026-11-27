@@ -595,6 +595,41 @@ export interface DocumentaryProps {
   assetBase: string;
 }
 
+export type ThumbnailVisualStyle =
+  | "satellite_hook"
+  | "illustrated_map"
+  | "illustrated_compare"
+  | "banner_impact"
+  | "coastline_glow"
+  | "vector_arrow"
+  | "hydrology"
+  | "satellite_callout";
+
+export type ThumbnailTextLayout = "auto" | "outlined" | "banner";
+
+export interface ThumbnailCompareItem {
+  label: string;
+  tag_text?: string;
+  scale?: "large" | "medium" | "small";
+  icon?: "skyscraper" | "building" | "port" | "train" | "house";
+  position?: "auto" | "left" | "right" | "center" | "top" | "bottom";
+  highlight?: boolean;
+}
+
+export interface ThumbnailIllustrationElements {
+  motif?:
+    | "none"
+    | "city_skyscrapers"
+    | "compare_buildings"
+    | "transit_arrow"
+    | "region_highlight"
+    | "bullseye_pins";
+  pointer_arrow?: boolean;
+  route_badge?: string;
+  neighbor_labels?: string[];
+  compare_items?: ThumbnailCompareItem[];
+}
+
 export interface ThumbnailSpec {
   top_hook: string;
   bottom_impact: string;
@@ -602,9 +637,11 @@ export interface ThumbnailSpec {
   badge_text: string;
   question_mark_accent: boolean;
   selected_scene_id: string;
-  visual_style: "coastline_glow" | "vector_arrow" | "hydrology" | "satellite_callout";
+  visual_style: ThumbnailVisualStyle;
   color_scheme: "yellow_red" | "gold_white" | "cyan_yellow";
   map_callout: string;
+  text_layout?: ThumbnailTextLayout;
+  illustration_elements?: ThumbnailIllustrationElements;
 }
 
 export interface ThumbnailProps {
@@ -612,6 +649,8 @@ export interface ThumbnailProps {
   scene?: ScriptScene;
   sceneGeo?: ProjectedSceneGeo;
   backdropFallback: string;
+  fallbackReliefBackdrop?: string;
+  targetRegionPolygons?: [number, number][][];
   videoTitle: string;
   targetPlace: string;
   assetBase: string;

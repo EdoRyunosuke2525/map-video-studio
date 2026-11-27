@@ -33,8 +33,9 @@ export const TOCHI_THEME = {
   subtitleBg: "rgba(14, 21, 32, 0.88)",
 
   // Pop & high-legibility Japanese typography stacks (bundled via @fontsource + system fallbacks)
+  // Prefer wide-counter Noto Sans JP / M PLUS Rounded 1c Black over Dela Gothic One so dense kanji never crushes inside strokes
   thumbnailFontFamily:
-    "'Dela Gothic One', 'M PLUS Rounded 1c', 'Zen Maru Gothic', 'Noto Sans JP', sans-serif",
+    "'Noto Sans JP', 'M PLUS Rounded 1c', 'Zen Maru Gothic', 'Noto Sans CJK JP', sans-serif",
   displayFontFamily:
     "'M PLUS Rounded 1c', 'Zen Maru Gothic', 'Noto Sans JP', 'Noto Sans CJK JP', 'BIZ UDPGothic', sans-serif",
   subtitleFontFamily:
