@@ -2,10 +2,13 @@ import React from "react";
 import { AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { AudioTrackLayer } from "./components/AudioTrackLayer";
 import { ChapterCard } from "./components/ChapterCard";
+import { ChoroplethRankingMap } from "./components/ChoroplethRankingMap";
+import { CoastlineGlowMap } from "./components/CoastlineGlowMap";
 import { DocumentArchiveView } from "./components/DocumentArchiveView";
 import { Earth3DView } from "./components/Earth3DView";
 import { ElevationLayer } from "./components/ElevationLayer";
 import { HistoricalMapCompare } from "./components/HistoricalMapCompare";
+import { HydrologicalMap } from "./components/HydrologicalMap";
 import { IllustrationDiagramView } from "./components/IllustrationDiagramView";
 import { LiteratureCard } from "./components/LiteratureCard";
 import { MapLayer } from "./components/MapLayer";
@@ -15,6 +18,8 @@ import { RouteAnimation } from "./components/RouteAnimation";
 import { TelopSubtitle } from "./components/TelopSubtitle";
 import { TerrainProfileView } from "./components/TerrainProfileView";
 import { TimelineBand } from "./components/TimelineBand";
+import { VectorCompareMap } from "./components/VectorCompareMap";
+import { useEnsureFontsLoaded } from "./fonts";
 import { FONT_SIZES, SAFE_AREA, TOCHI_THEME } from "./theme";
 import {
   DocumentaryProps,
@@ -398,7 +403,12 @@ const SceneView: React.FC<SceneViewProps> = ({
       ? ""
       : vspec.source_citation;
   const hideNumericHeader =
-    scene.visual_type === "timeline" || scene.visual_type === "literature_quote";
+    scene.visual_type === "timeline" ||
+    scene.visual_type === "literature_quote" ||
+    scene.visual_type === "map_coastline_glow" ||
+    scene.visual_type === "map_vector_compare" ||
+    scene.visual_type === "map_hydrology" ||
+    scene.visual_type === "map_choropleth";
   const compactNumericHeader =
     scene.visual_type === "mesh_chart" ||
     scene.visual_type === "comparison_split" ||
@@ -448,6 +458,42 @@ const SceneView: React.FC<SceneViewProps> = ({
               <HistoricalMapCompare
                 mapData={mapData}
                 sceneGeo={sceneGeo}
+                assetBase={assetBase}
+                durationFrames={contentFrames}
+              />
+            ) : scene.visual_type === "map_coastline_glow" ? (
+              <CoastlineGlowMap
+                mapData={mapData}
+                sceneGeo={sceneGeo}
+                headline={vspec.headline}
+                highlightRegionName={vspec.highlight_region_name}
+                assetBase={assetBase}
+                durationFrames={contentFrames}
+              />
+            ) : scene.visual_type === "map_vector_compare" ? (
+              <VectorCompareMap
+                mapData={mapData}
+                sceneGeo={sceneGeo}
+                headline={vspec.headline}
+                assetBase={assetBase}
+                durationFrames={contentFrames}
+              />
+            ) : scene.visual_type === "map_hydrology" ? (
+              <HydrologicalMap
+                mapData={mapData}
+                sceneGeo={sceneGeo}
+                headline={vspec.headline}
+                highlightRegionName={vspec.highlight_region_name}
+                calloutValue={vspec.callout_value}
+                calloutLabel={vspec.callout_label}
+                assetBase={assetBase}
+                durationFrames={contentFrames}
+              />
+            ) : scene.visual_type === "map_choropleth" ? (
+              <ChoroplethRankingMap
+                mapData={mapData}
+                sceneGeo={sceneGeo}
+                headline={vspec.headline}
                 assetBase={assetBase}
                 durationFrames={contentFrames}
               />
@@ -565,6 +611,7 @@ export const MainVideo: React.FC<DocumentaryProps> = ({
   audioMix,
   assetBase,
 }) => {
+  useEnsureFontsLoaded();
   const narrationVolume = audioMix?.narration_volume ?? 1.0;
   const sceneMap = new Map<string, ScriptScene>();
   for (const sc of script.scenes) {

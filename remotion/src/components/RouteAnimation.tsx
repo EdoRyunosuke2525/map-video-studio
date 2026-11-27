@@ -1,7 +1,8 @@
 import React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
 import { RouteItem } from "../types";
-import { TOCHI_THEME } from "../theme";
+import { MAP_THEME, TOCHI_THEME } from "../theme";
+import { curvedArrowPath, pointsToSmoothSvgPath } from "../utils/geoPath";
 import { estimateTextWidth } from "../utils/layout";
 
 interface RouteAnimationProps {
@@ -12,7 +13,11 @@ interface RouteAnimationProps {
 
 const ROUTE_COLORS: Record<RouteItem["kind"], string> = {
   rail: TOCHI_THEME.accentYellow,
-  river: TOCHI_THEME.accentCyan,
+  river: MAP_THEME.riverCoreBlue,
+  diversion: MAP_THEME.diversionFill,
+  coastline: MAP_THEME.coastGlowMid,
+  vector_arrow: MAP_THEME.vectorArrowRed,
+  tributary: MAP_THEME.tributaryWhite,
   sea: TOCHI_THEME.accentBlue,
   road: TOCHI_THEME.highlightTerracotta,
   border: TOCHI_THEME.highlightRed,
@@ -38,9 +43,8 @@ export const RouteAnimation: React.FC<RouteAnimationProps> = ({
         const pts = route.points ?? [];
         if (pts.length < 2) return null;
 
-        const d = pts
-          .map((pt, pIdx) => `${pIdx === 0 ? "M" : "L"} ${pt.x} ${pt.y}`)
-          .join(" ");
+        const scale = route.stroke_scale ?? 1.0;
+        const d = pointsToSmoothSvgPath(pts);
         const color = ROUTE_COLORS[route.kind] ?? TOCHI_THEME.accentYellow;
 
         const segFloat = progress * (pts.length - 1);
@@ -54,45 +58,158 @@ export const RouteAnimation: React.FC<RouteAnimationProps> = ({
         const fullLabel = route.mode_label ? `${route.label} (${route.mode_label})` : route.label;
         const badgeW = Math.max(180, estimateTextWidth(fullLabel, 23) + 32);
 
+        // Specialized broadcast rendering for vector arrows
+        if (route.kind === "vector_arrow") {
+          const arrow = curvedArrowPath(pts[0], pts[pts.length - 1], Boolean(route.curved));
+          const headScale = interpolate(progress, [0.76, 1.0], [0.2, 1.0], {
+            extrapolateLeft: "clamp",
+            extrapolateRight: "clamp",
+          });
+          return (
+            <g key={`${route.label}-${idx}`}>
+              <path
+                d={arrow.d}
+                fill="none"
+                stroke={MAP_THEME.vectorArrowHalo}
+                strokeWidth={10.5 * scale}
+                strokeLinecap="round"
+                pathLength={1}
+                strokeDasharray="1"
+                strokeDashoffset={1 - progress}
+              />
+              <path
+                d={arrow.d}
+                fill="none"
+                stroke={MAP_THEME.vectorArrowRed}
+                strokeWidth={6 * scale}
+                strokeLinecap="round"
+                pathLength={1}
+                strokeDasharray="1"
+                strokeDashoffset={1 - progress}
+              />
+              {progress > 0.76 ? (
+                <g transform={`translate(${arrow.tip.x}, ${arrow.tip.y}) rotate(${arrow.tipAngleDeg}) scale(${headScale})`}>
+                  <polygon
+                    points="4,0 -20,-12 -15,0 -20,12"
+                    fill={MAP_THEME.vectorArrowRed}
+                    stroke={MAP_THEME.vectorArrowHalo}
+                    strokeWidth={2.4}
+                    strokeLinejoin="round"
+                  />
+                </g>
+              ) : null}
+            </g>
+          );
+        }
+
+        // Specialized dual-stroke hydrological river / diversion rendering
+        if (route.kind === "river" || route.kind === "diversion") {
+          return (
+            <g key={`${route.label}-${idx}`}>
+              {route.kind === "diversion" || route.highlight_band ? (
+                <>
+                  <path
+                    d={d}
+                    fill="none"
+                    stroke={MAP_THEME.diversionStroke}
+                    strokeWidth={26 * scale}
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    opacity={0.8}
+                    pathLength={1}
+                    strokeDasharray="1"
+                    strokeDashoffset={1 - progress}
+                  />
+                  <path
+                    d={d}
+                    fill="none"
+                    stroke={MAP_THEME.diversionFill}
+                    strokeWidth={20 * scale}
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    opacity={0.9}
+                    pathLength={1}
+                    strokeDasharray="1"
+                    strokeDashoffset={1 - progress}
+                  />
+                </>
+              ) : null}
+              <path
+                d={d}
+                fill="none"
+                stroke={MAP_THEME.riverOuterBlue}
+                strokeWidth={13 * scale}
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                pathLength={1}
+                strokeDasharray="1"
+                strokeDashoffset={1 - progress}
+              />
+              <path
+                d={d}
+                fill="none"
+                stroke={MAP_THEME.riverCoreBlue}
+                strokeWidth={7.8 * scale}
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                pathLength={1}
+                strokeDasharray="1"
+                strokeDashoffset={1 - progress}
+              />
+              {progress > 0.7 ? (
+                <path
+                  d={d}
+                  fill="none"
+                  stroke={MAP_THEME.riverFlowShimmer}
+                  strokeWidth={2.8 * scale}
+                  strokeLinecap="round"
+                  strokeDasharray="12 26"
+                  strokeDashoffset={-frame * 1.2}
+                  opacity={0.55}
+                />
+              ) : null}
+            </g>
+          );
+        }
+
         return (
           <g key={`${route.label}-${idx}`}>
-            {/* Outer dark outline for contrast */}
+            {/* Outer casing */}
             <path
               d={d}
               fill="none"
-              stroke="rgba(9, 16, 28, 0.88)"
-              strokeWidth={12}
+              stroke={route.kind === "coastline" ? MAP_THEME.coastGlowOuter : "rgba(9, 16, 28, 0.88)"}
+              strokeWidth={(route.kind === "coastline" ? 16 : 11.5) * scale}
               strokeLinecap="round"
               strokeLinejoin="round"
+              opacity={route.kind === "coastline" ? 0.6 : 1}
               pathLength={1}
               strokeDasharray="1"
               strokeDashoffset={1 - progress}
             />
-            {/* Colored route line */}
+            {/* Colored smooth route line */}
             <path
               d={d}
               fill="none"
-              stroke={color}
-              strokeWidth={6.5}
+              stroke={route.kind === "coastline" ? MAP_THEME.coastGlowCore : color}
+              strokeWidth={(route.kind === "coastline" ? 5 : 6.2) * scale}
               strokeLinecap="round"
               strokeLinejoin="round"
               pathLength={1}
               strokeDasharray={route.kind === "border" ? "0.04 0.02" : "1"}
               strokeDashoffset={route.kind === "border" ? 0 : 1 - progress}
             />
-            {/* Moving lead pulse */}
             {progress > 0.02 && progress < 0.99 ? (
               <circle
                 cx={tipX}
                 cy={tipY}
-                r={9}
-                fill={TOCHI_THEME.textWhite}
+                r={8.5}
+                fill="#FFFFFF"
                 stroke={color}
-                strokeWidth={4}
+                strokeWidth={3.5}
               />
             ) : null}
 
-            {/* Standalone label badge when rendered outside MapLayer joint solver */}
             {showLabels && progress > 0.35 ? (
               <g transform={`translate(${midPt.x}, ${midPt.y - 34})`}>
                 <rect
@@ -100,10 +217,10 @@ export const RouteAnimation: React.FC<RouteAnimationProps> = ({
                   y={-22}
                   width={badgeW}
                   height={42}
-                  rx={9}
-                  fill={TOCHI_THEME.pillDark}
+                  rx={MAP_THEME.cardRadius}
+                  fill={MAP_THEME.cardDarkBg}
                   stroke={color}
-                  strokeWidth={2.5}
+                  strokeWidth={2}
                 />
                 <text
                   x={0}

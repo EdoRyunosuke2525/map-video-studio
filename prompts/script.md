@@ -27,7 +27,12 @@
    - **`earth_3d`（導入・終盤の俯瞰に最低 2 シーン）**: 3D 地形フライイン（`camera_motion: "fly_in"`）または軌道旋回（`"orbit"` / `"pull_out"`）。`map_style: "earth_3d"`, `map_view.pitch` は 42〜62°、`bearing_start` と `bearing_end` に角度差をつける。
    - **`terrain_profile`（地形の高低差検証に最低 1 シーン）**: 上部に測線地図、下部に実標高断面図を固定配置。`routes` に断面測線となる2点以上の `waypoints` を必ず入れ、`map_style` は `"relief"` または `"hillshade"` にする。
    - **`map_historical_compare`（土地の変貌比較に最低 1 シーン）**: 1960〜70年代空中写真と現在のワイプ比較（`map_style: "historical_aerial"`, `map_view.zoom` は `12`〜`14`、かつ `markers` に中心地点を入れる）。
-   - **`map_elevation` / `map_aerial` / `map_standard` / `map_route`（地図主体シーン）**: シーンごとに **`map_style` を意識的に切り替える**（`relief`, `hillshade`, `aerial`, `pale`, `std`, `blank`）。動画全体で **4種類以上の `map_style`** を使うこと。
+   - **`map_coastline_glow`（発光海岸線・広域エリア強調）**: 衛星画像（`map_style: "satellite_dark"`）上で注目海岸線（`routes[].kind: "coastline"`）や対象自治体・地域（`visual_spec.map_overlay.highlight_regions`）をアンバー/ゴールドの二重発光線や透過塗りで浮かび上がらせる。
+   - **`map_vector_compare`（戦略的ルート・ベクトル比較）**: 衛星背景（`map_style: "satellite_dark"`）＋対象都道府県/地域のコーラル二重縁取り（`map_overlay.highlight_regions`）＋白縁付き赤ベクトル矢印（`routes[].kind: "vector_arrow"`, 曲線なら `curved: true`）＋白丸拠点＋引き出し線ラベル＋上部濃紺バナー（`map_overlay.banner_text`）。
+   - **`map_hydrology`（地形陰影＋精密水系・分水路ダイアグラム）**: 陰影起伏ベース（`map_style: "shaded_relief_hydro"`）に実河川の流路（`routes[].kind: "river"`, `osm_query_name` に正式河川名）と分水路・人工水路のオレンジ強調帯（`routes[].kind: "diversion"`, `highlight_band: true`）を描画し、`map_overlay.eyebrow`（英字小見出し）付き濃紺タイトルカードと要所のオレンジ縦バー付き統計カード（`map_overlay.info_cards`）を配置する。
+   - **`map_choropleth`（都道府県コロプレス階級区分図＋整列コールアウト）**: 日本地図上で都道府県別データを色分け表示し、左下沖縄インセット＋左右整列コールアウトカードを表示する（`map_style: "choropleth_grid"`, `map_overlay.eyebrow`, `map_overlay.choropleth_data` を設定し、`items` には全対象県と注目上位県 `highlight: true`, `rank`, `note` を入れる）。
+   - **`map_elevation` / `map_aerial` / `map_standard` / `map_route`（地図主体シーン）**: シーンごとに **`map_style` を意識的に切り替える**（`relief`, `hillshade`, `aerial`, `pale`, `std`, `blank`, `satellite_dark`, `shaded_relief_hydro`）。動画全体で **4種類以上の `map_style`** を使うこと。
+   - **AI臭・クリップアート禁止**: 不自然な絵文字アイコンや装飾図形を置かず、地名マーカーと引き出し線のみで端正に整理すること。
    - **`illustration_diagram`（仕組み・地形形成・産業構造・歴史因果の図解、1〜3シーン推奨）**:
      - 地図や数値だけでは伝わりにくいメカニズム（河川の付け替え・扇状地や低地の成り立ち・港湾や防波堤の構造・治水や交易の仕組み等）を、生成AIイラストまたは図解プレートを画面主役（生成り紙面背景＋大きく配置した図版）として説明するテンプレート。
      - **`media_kind: "illustration"`** を必ず設定する。

@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { MapData, MapStyle, ProjectedSceneGeo } from "../types";
-import { SAFE_AREA, TOCHI_THEME } from "../theme";
+import { SAFE_AREA, TOCHI_THEME, MAP_THEME } from "../theme";
 import { Rect, solveMapLabels } from "../utils/layout";
 
 interface MapLayerProps {
@@ -18,19 +18,13 @@ interface MapLayerProps {
   children?: React.ReactNode;
 }
 
-const MARKER_GLYPH: Record<string, string> = {
-  city: "◎",
-  port: "⚓",
-  station: "🚉",
-  castle: "🏯",
-  factory: "🏭",
-  mountain: "▲",
-  peak: "★",
-};
-
 const ROUTE_COLORS: Record<string, string> = {
   rail: TOCHI_THEME.accentYellow,
-  river: TOCHI_THEME.accentCyan,
+  river: MAP_THEME.riverCoreBlue,
+  diversion: MAP_THEME.diversionFill,
+  coastline: MAP_THEME.coastGlowMid,
+  vector_arrow: MAP_THEME.vectorArrowRed,
+  tributary: MAP_THEME.tributaryWhite,
   sea: TOCHI_THEME.accentBlue,
   road: TOCHI_THEME.highlightTerracotta,
   border: TOCHI_THEME.highlightRed,
@@ -45,6 +39,9 @@ const STYLE_LABELS: Record<MapStyle, string> = {
   aerial: "空中写真（シームレス）",
   historical_aerial: "旧版空中写真比較",
   earth_3d: "3D 空撮地形",
+  satellite_dark: "衛星画像（高コントラスト）",
+  shaded_relief_hydro: "陰影起伏・水系図",
+  choropleth_grid: "都道府県階級区分図",
 };
 
 function getBackdropFilter(style: MapStyle): string {
@@ -58,6 +55,10 @@ function getBackdropFilter(style: MapStyle): string {
       return "contrast(1.22) brightness(0.76) saturate(0.4)";
     case "aerial":
       return "saturate(1.05) contrast(1.06) brightness(0.84)";
+    case "satellite_dark":
+      return "brightness(0.76) contrast(1.12) saturate(0.95)";
+    case "shaded_relief_hydro":
+      return "contrast(1.06) brightness(0.96)";
     default:
       return "saturate(0.92) contrast(1.08) brightness(0.78)";
   }
@@ -259,7 +260,6 @@ export const MapLayer: React.FC<MapLayerProps> = ({
           {!dimForOverlay &&
             solved.markers.map((item) => {
               if (!item.needsLeader) return null;
-              const isPrimary = item.index === 0;
               return (
                 <g key={`mk-leader-${item.index}`}>
                   <line
@@ -267,8 +267,8 @@ export const MapLayer: React.FC<MapLayerProps> = ({
                     y1={item.target.y}
                     x2={item.anchor.x}
                     y2={item.anchor.y}
-                    stroke="rgba(9, 16, 28, 0.9)"
-                    strokeWidth={6}
+                    stroke={MAP_THEME.leaderLineCasing}
+                    strokeWidth={5}
                     strokeLinecap="round"
                   />
                   <line
@@ -276,61 +276,76 @@ export const MapLayer: React.FC<MapLayerProps> = ({
                     y1={item.target.y}
                     x2={item.anchor.x}
                     y2={item.anchor.y}
-                    stroke={isPrimary ? TOCHI_THEME.textWhite : TOCHI_THEME.accentYellow}
-                    strokeWidth={2.8}
+                    stroke={MAP_THEME.leaderLineStroke}
+                    strokeWidth={2.2}
                     strokeLinecap="round"
                   />
                 </g>
               );
             })}
 
-          {/* Marker pins */}
+          {/* Unified geometric double-ring marker pins */}
           {!dimForOverlay &&
             markers.map((mk, idx) => {
               const isPrimary = idx === 0;
               return (
-                <circle
-                  key={`pin-${mk.name}-${idx}`}
-                  cx={mk.x}
-                  cy={mk.y}
-                  r={isPrimary ? 15 : 11}
-                  fill={isPrimary ? TOCHI_THEME.highlightRed : TOCHI_THEME.accentYellow}
-                  stroke={TOCHI_THEME.textWhite}
-                  strokeWidth={3.5}
-                />
+                <g key={`pin-${mk.name}-${idx}`}>
+                  <circle
+                    cx={mk.x}
+                    cy={mk.y}
+                    r={isPrimary ? 12 : 9.5}
+                    fill={MAP_THEME.markerPinOuter}
+                  />
+                  <circle
+                    cx={mk.x}
+                    cy={mk.y}
+                    r={isPrimary ? 8 : 6}
+                    fill={isPrimary ? MAP_THEME.markerPinAccent : MAP_THEME.markerPinInner}
+                    stroke={MAP_THEME.markerPinOuter}
+                    strokeWidth={1.5}
+                  />
+                </g>
               );
             })}
 
-          {/* Collision-free marker label pills */}
+          {/* Collision-free unified dark navy marker label cards (no clip-art emojis) */}
           {!dimForOverlay &&
             solved.markers.map((item) => {
               const mk = markers[item.index];
               const isPrimary = item.index === 0;
-              const glyph = MARKER_GLYPH[mk.kind] ?? "●";
               const lineH = Math.round(item.fontSize * 1.28);
               return (
                 <g key={`mk-label-${mk.name}-${item.index}`}>
+                  <rect
+                    x={item.box.x + 2}
+                    y={item.box.y + 4}
+                    width={item.box.w}
+                    height={item.box.h}
+                    rx={MAP_THEME.cardRadius}
+                    fill="rgba(8, 15, 26, 0.42)"
+                  />
                   <rect
                     x={item.box.x}
                     y={item.box.y}
                     width={item.box.w}
                     height={item.box.h}
-                    rx={10}
-                    fill={isPrimary ? "rgba(168, 46, 40, 0.94)" : "rgba(16, 24, 36, 0.92)"}
-                    stroke={isPrimary ? TOCHI_THEME.textWhite : TOCHI_THEME.accentYellow}
-                    strokeWidth={2.5}
+                    rx={MAP_THEME.cardRadius}
+                    fill={MAP_THEME.cardDarkBg}
+                    stroke={isPrimary ? MAP_THEME.accentOrange : MAP_THEME.cardBorder}
+                    strokeWidth={isPrimary ? 2.2 : 1.6}
                   />
                   {item.lines.map((line, lIdx) => (
                     <text
                       key={lIdx}
-                      x={item.box.x + 16}
+                      x={item.box.x + item.box.w / 2}
                       y={item.box.y + 10 + item.fontSize + lIdx * lineH}
-                      fill={TOCHI_THEME.textWhite}
+                      textAnchor="middle"
+                      fill="#FFFFFF"
                       fontSize={item.fontSize}
-                      fontWeight={isPrimary ? TOCHI_THEME.weightBlack : TOCHI_THEME.weightBold}
+                      fontWeight={TOCHI_THEME.weightBlack}
                       fontFamily={TOCHI_THEME.displayFontFamily}
                     >
-                      {lIdx === 0 ? `${glyph} ${line}` : `　 ${line}`}
+                      {line}
                     </text>
                   ))}
                 </g>

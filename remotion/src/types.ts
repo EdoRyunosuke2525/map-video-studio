@@ -16,9 +16,23 @@ export interface RoutePoint {
 
 export interface RouteItem {
   label: string;
-  kind: "rail" | "river" | "sea" | "road" | "border";
+  kind:
+    | "rail"
+    | "river"
+    | "sea"
+    | "road"
+    | "border"
+    | "coastline"
+    | "diversion"
+    | "vector_arrow"
+    | "tributary";
   mode_label: string;
   points?: RoutePoint[];
+  sub_paths?: RoutePoint[][];
+  curved?: boolean;
+  highlight_band?: boolean;
+  stroke_scale?: number;
+  geometry_source?: string;
 }
 
 export interface ChartItem {
@@ -71,7 +85,10 @@ export type MapStyle =
   | "hillshade"
   | "aerial"
   | "historical_aerial"
-  | "earth_3d";
+  | "earth_3d"
+  | "satellite_dark"
+  | "shaded_relief_hydro"
+  | "choropleth_grid";
 
 export interface MapView {
   lat: number;
@@ -142,6 +159,45 @@ export interface DiagramCallout {
   highlight: boolean;
 }
 
+export interface HighlightRegionSpec {
+  name: string;
+  style?: "coral_contour" | "green_fill" | "amber_glow";
+  fill_color?: string;
+  stroke_color?: string;
+}
+
+export interface InfoCardSpec {
+  title: string;
+  stat_value?: string;
+  subtext?: string;
+  accent_color?: "orange" | "cyan" | "red" | "yellow";
+  lat?: number;
+  lon?: number;
+  prefecture?: string;
+  side?: "auto" | "left" | "right";
+}
+
+export interface ChoroplethItemSpec {
+  prefecture: string;
+  value: number;
+  rank?: number;
+  note?: string;
+  highlight?: boolean;
+  side?: "auto" | "left" | "right";
+}
+
+export interface MapOverlaySpec {
+  eyebrow?: string;
+  banner_text?: string;
+  highlight_regions?: HighlightRegionSpec[];
+  info_cards?: InfoCardSpec[];
+  choropleth_data?: {
+    unit: string;
+    value_label?: string;
+    items: ChoroplethItemSpec[];
+  };
+}
+
 export interface SceneVisualSpec {
   headline: string;
   callout_value: string;
@@ -167,6 +223,7 @@ export interface SceneVisualSpec {
   literature_card?: LiteratureCardData;
   timeline_events: TimelineEvent[];
   counter: CounterConfig;
+  map_overlay?: MapOverlaySpec;
 }
 
 export type VisualType =
@@ -176,6 +233,10 @@ export type VisualType =
   | "map_aerial"
   | "map_standard"
   | "map_historical_compare"
+  | "map_coastline_glow"
+  | "map_vector_compare"
+  | "map_hydrology"
+  | "map_choropleth"
   | "earth_3d"
   | "terrain_profile"
   | "document_archive"
@@ -266,9 +327,54 @@ export interface ElevationProfile {
   points: ElevationPoint[];
 }
 
+export interface ProjectedRegionPolygon {
+  name: string;
+  style?: "coral_contour" | "green_fill" | "amber_glow";
+  fill_color?: string;
+  stroke_color?: string;
+  polygons: [number, number][][];
+}
+
+export interface ProjectedInfoCard {
+  title: string;
+  stat_value: string;
+  subtext: string;
+  accent_color: "orange" | "cyan" | "red" | "yellow";
+  side?: "auto" | "left" | "right";
+  lat?: number;
+  lon?: number;
+  x?: number;
+  y?: number;
+}
+
+export interface ProjectedPrefecture {
+  code: string;
+  name: string;
+  short_name: string;
+  centroid_x: number;
+  centroid_y: number;
+  is_okinawa: boolean;
+  polygons: [number, number][][];
+  inset_box?: { x: number; y: number; w: number; h: number };
+  value: number | null;
+  rank: number | null;
+  note: string;
+  highlight: boolean;
+  side?: "auto" | "left" | "right";
+}
+
+export interface ProjectedChoropleth {
+  unit: string;
+  value_label: string;
+  min_value: number;
+  max_value: number;
+  prefectures: ProjectedPrefecture[];
+}
+
 export interface ProjectedSceneGeo {
   map_style?: MapStyle;
   map_view?: MapView;
+  effective_zoom?: number;
   view_key?: string;
   backdrop_path?: string;
   backdrop_credit?: string;
@@ -289,6 +395,12 @@ export interface ProjectedSceneGeo {
     y: number;
   }>;
   routes: RouteItem[];
+  tributaries?: [number, number][][];
+  regions?: ProjectedRegionPolygon[];
+  info_cards?: ProjectedInfoCard[];
+  choropleth?: ProjectedChoropleth;
+  eyebrow?: string;
+  banner_text?: string;
 }
 
 export interface MapData {
@@ -398,5 +510,27 @@ export interface DocumentaryProps {
   credits: CreditsData;
   sources?: SourcesData;
   audioMix?: AudioMixConfig;
+  assetBase: string;
+}
+
+export interface ThumbnailSpec {
+  top_hook: string;
+  bottom_impact: string;
+  emphasis_word: string;
+  badge_text: string;
+  question_mark_accent: boolean;
+  selected_scene_id: string;
+  visual_style: "coastline_glow" | "vector_arrow" | "hydrology" | "satellite_callout";
+  color_scheme: "yellow_red" | "gold_white" | "cyan_yellow";
+  map_callout: string;
+}
+
+export interface ThumbnailProps {
+  spec: ThumbnailSpec;
+  scene?: ScriptScene;
+  sceneGeo?: ProjectedSceneGeo;
+  backdropFallback: string;
+  videoTitle: string;
+  targetPlace: string;
   assetBase: string;
 }

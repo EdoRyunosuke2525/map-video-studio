@@ -32,16 +32,21 @@ export const TOCHI_THEME = {
   pillDark: "rgba(16, 24, 36, 0.90)",
   subtitleBg: "rgba(14, 21, 32, 0.88)",
 
-  // Explicit Gothic & Mincho stacks covering Windows and Ubuntu CI (fonts-noto-cjk / fonts-noto-cjk-extra)
+  // Pop & high-legibility Japanese typography stacks (bundled via @fontsource + system fallbacks)
+  thumbnailFontFamily:
+    "'Dela Gothic One', 'M PLUS Rounded 1c', 'Zen Maru Gothic', 'Noto Sans JP', sans-serif",
   displayFontFamily:
-    "'Noto Sans JP', 'Noto Sans CJK JP', 'BIZ UDPGothic', 'BIZ UDGothic', 'Yu Gothic UI', 'Meiryo', sans-serif",
+    "'M PLUS Rounded 1c', 'Zen Maru Gothic', 'Noto Sans JP', 'Noto Sans CJK JP', 'BIZ UDPGothic', sans-serif",
+  subtitleFontFamily:
+    "'M PLUS Rounded 1c', 'Zen Maru Gothic', 'Noto Sans JP', 'Noto Sans CJK JP', sans-serif",
   fontFamily:
-    "'Noto Sans JP', 'Noto Sans CJK JP', 'BIZ UDPGothic', 'BIZ UDGothic', 'Yu Gothic UI', 'Meiryo', sans-serif",
+    "'Noto Sans JP', 'Noto Sans CJK JP', 'BIZ UDPGothic', 'Yu Gothic UI', sans-serif",
   serifFontFamily:
     "'Noto Serif JP', 'Noto Serif CJK JP', 'BIZ UDMincho', 'Yu Mincho', 'Hiragino Mincho ProN', serif",
 
-  // Distinct weight hierarchy (avoid 800 on Linux Fontconfig; use 900/700/500/400)
+  // Distinct weight hierarchy
   weightBlack: 900,
+  weightExtraBold: 800,
   weightBold: 700,
   weightMedium: 500,
   weightRegular: 400,
@@ -49,6 +54,67 @@ export const TOCHI_THEME = {
   textOutlineDark: "0 2px 6px rgba(10, 15, 24, 0.85)",
   textOutlineStrong:
     "-1.5px -1.5px 0 rgba(10, 16, 26, 0.88), 1.5px -1.5px 0 rgba(10, 16, 26, 0.88), -1.5px 1.5px 0 rgba(10, 16, 26, 0.88), 1.5px 1.5px 0 rgba(10, 16, 26, 0.88), 0 4px 12px rgba(0, 0, 0, 0.72)",
+  subtitleStrokeShadow:
+    "0 4px 14px rgba(0, 0, 0, 0.78), 0 2px 4px rgba(0, 0, 0, 0.92)",
+} as const;
+
+/**
+ * Unified broadcast-documentary design system tokens for map overlays, cards, lines, and pins.
+ * Enforces consistent margins, corner radii, shadows, and line casings across all map views.
+ */
+export const MAP_THEME = {
+  cardDarkBg: "rgba(24, 38, 56, 0.94)",
+  cardTitleBg: "rgba(30, 46, 66, 0.92)",
+  cardBorder: "rgba(226, 232, 240, 0.22)",
+  cardRadius: 8,
+  cardShadow: "0 10px 26px rgba(8, 15, 26, 0.42)",
+  accentBarWidth: 6,
+  accentOrange: "#F59E0B",
+  accentGoldText: "#FCD34D",
+  accentCyanBar: "#38BDF8",
+  eyebrowGold: "#D8C38A",
+
+  // Pattern 1: Coastline / Region Glow
+  coastGlowOuter: "#F59E0B",
+  coastGlowMid: "#FBBF24",
+  coastGlowCore: "#FEF08A",
+
+  // Pattern 2: Strategic Vector Compare
+  coralFill: "rgba(242, 139, 130, 0.12)",
+  coralGlow: "rgba(242, 139, 130, 0.40)",
+  coralStroke: "#F29B93",
+  vectorArrowRed: "#DC3B24",
+  vectorArrowHalo: "#FFFFFF",
+
+  // Pattern 3: Shaded Relief Hydrology
+  riverOuterBlue: "#1D5B96",
+  riverCoreBlue: "#45B8F5",
+  riverFlowShimmer: "#D6F4FF",
+  tributaryWhite: "rgba(255, 255, 255, 0.76)",
+  diversionFill: "#F5A623",
+  diversionStroke: "#7C4A03",
+
+  // Pattern 4: Choropleth Ranking Map
+  choroplethBgTop: "#9CC5E8",
+  choroplethBgBottom: "#7AAAD6",
+  choroplethGrid: "rgba(255, 255, 255, 0.16)",
+  choroplethRamp: [
+    "#F6D8AE",
+    "#F2B880",
+    "#EB9454",
+    "#DF6B38",
+    "#C94628",
+    "#9E2A1B",
+  ] as readonly string[],
+  choroplethMissing: "#F6E3C5",
+  choroplethBorder: "rgba(255, 255, 255, 0.75)",
+
+  // Unified markers & leader lines
+  markerPinOuter: "#16202C",
+  markerPinInner: "#FFFFFF",
+  markerPinAccent: "#F59E0B",
+  leaderLineCasing: "rgba(10, 18, 30, 0.72)",
+  leaderLineStroke: "#FFFFFF",
 } as const;
 
 export const FONT_SIZES = {
@@ -56,7 +122,7 @@ export const FONT_SIZES = {
   label: 24,
   callout: 28,
   body: 32,
-  subtitle: 40,
+  subtitle: 42,
   headline: 44,
   heroStat: 52,
   chapterTitle: 72,
@@ -68,7 +134,7 @@ export const SAFE_AREA = {
   marginX: 56,
   topHeaderCompact: 128,
   topHeaderFull: 208,
-  bottomReserved: 222, // Clears 2-line 40px subtitle (bottom: 64) + 20px source/credit pills (bottom: 14)
-  subtitleBottom: 64,
+  bottomReserved: 222, // Clears 2-line 42px subtitle (bottom: 64) + 20px source/credit pills (bottom: 14)
+  subtitleBottom: 62,
   creditBottom: 14,
 } as const;

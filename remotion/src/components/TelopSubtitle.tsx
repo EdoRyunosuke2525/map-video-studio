@@ -7,6 +7,7 @@ interface TelopSubtitleProps {
   chunks: SubtitleChunk[];
   sourceCitation: string;
   mapCredit: string;
+  hideWatermark?: boolean;
 }
 
 function renderHighlightedText(text: string, tokens: string[]): React.ReactNode {
@@ -23,9 +24,8 @@ function renderHighlightedText(text: string, tokens: string[]): React.ReactNode 
       <span
         key={`${part}-${idx}`}
         style={{
-          color: isHit ? TOCHI_THEME.accentYellow : TOCHI_THEME.textWhite,
-          fontWeight: isHit ? TOCHI_THEME.weightBlack : TOCHI_THEME.weightBold,
-          textShadow: isHit ? TOCHI_THEME.textOutlineDark : "none",
+          color: isHit ? "#FDE047" : "#FFFFFF",
+          fontWeight: TOCHI_THEME.weightBlack,
         }}
       >
         {part}
@@ -38,6 +38,7 @@ export const TelopSubtitle: React.FC<TelopSubtitleProps> = ({
   chunks,
   sourceCitation,
   mapCredit,
+  hideWatermark = false,
 }) => {
   const frame = useCurrentFrame();
   const activeChunk = chunks.find((c) => frame >= c.start_frame && frame <= c.end_frame);
@@ -45,30 +46,32 @@ export const TelopSubtitle: React.FC<TelopSubtitleProps> = ({
   return (
     <>
       {/* Top-right contour watermark matching @tochinoriyuu */}
-      <div
-        style={{
-          position: "absolute",
-          top: 26,
-          right: 44,
-          width: 64,
-          height: 64,
-          borderRadius: "50%",
-          backgroundColor: "rgba(16, 24, 36, 0.78)",
-          border: `1.5px solid ${TOCHI_THEME.surfaceBorder}`,
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-          zIndex: 30,
-        }}
-      >
-        <svg width={44} height={44} viewBox="0 0 44 44">
-          <circle cx={22} cy={22} r={18} fill="none" stroke="rgba(246,247,249,0.55)" strokeWidth={1.8} />
-          <circle cx={22} cy={22} r={12} fill="none" stroke="rgba(246,247,249,0.78)" strokeWidth={1.8} />
-          <circle cx={22} cy={22} r={5} fill={TOCHI_THEME.accentYellow} />
-        </svg>
-      </div>
+      {!hideWatermark ? (
+        <div
+          style={{
+            position: "absolute",
+            top: 26,
+            right: 44,
+            width: 60,
+            height: 60,
+            borderRadius: "50%",
+            backgroundColor: "rgba(16, 24, 36, 0.72)",
+            border: `1.5px solid ${TOCHI_THEME.surfaceBorder}`,
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            zIndex: 30,
+          }}
+        >
+          <svg width={42} height={42} viewBox="0 0 44 44">
+            <circle cx={22} cy={22} r={18} fill="none" stroke="rgba(246,247,249,0.52)" strokeWidth={1.8} />
+            <circle cx={22} cy={22} r={12} fill="none" stroke="rgba(246,247,249,0.75)" strokeWidth={1.8} />
+            <circle cx={22} cy={22} r={5} fill={TOCHI_THEME.accentYellow} />
+          </svg>
+        </div>
+      ) : null}
 
-      {/* Bottom-center dark pill subtitle */}
+      {/* Bottom-center pop outlined subtitle (TV documentary style without heavy dark box) */}
       {activeChunk ? (
         <div
           style={{
@@ -76,18 +79,21 @@ export const TelopSubtitle: React.FC<TelopSubtitleProps> = ({
             left: "50%",
             bottom: SAFE_AREA.subtitleBottom,
             transform: "translateX(-50%)",
-            maxWidth: 1480,
-            backgroundColor: TOCHI_THEME.subtitleBg,
-            border: `1.5px solid ${TOCHI_THEME.surfaceBorder}`,
-            borderRadius: 12,
-            padding: "13px 34px",
-            fontFamily: TOCHI_THEME.displayFontFamily,
+            maxWidth: 1580,
+            width: "88%",
+            padding: "4px 18px",
+            fontFamily: TOCHI_THEME.subtitleFontFamily,
             fontSize: FONT_SIZES.subtitle,
-            fontWeight: TOCHI_THEME.weightBold,
-            lineHeight: 1.38,
+            fontWeight: TOCHI_THEME.weightBlack,
+            color: "#FFFFFF",
+            lineHeight: 1.36,
+            letterSpacing: "0.02em",
             textAlign: "center",
-            boxShadow: "0 8px 24px rgba(0, 0, 0, 0.45)",
+            WebkitTextStroke: "10px rgba(10, 16, 26, 0.94)",
+            paintOrder: "stroke fill",
+            textShadow: TOCHI_THEME.subtitleStrokeShadow,
             zIndex: 35,
+            pointerEvents: "none",
           }}
         >
           {renderHighlightedText(activeChunk.text, activeChunk.highlight_tokens)}
@@ -105,14 +111,14 @@ export const TelopSubtitle: React.FC<TelopSubtitleProps> = ({
             whiteSpace: "nowrap",
             overflow: "hidden",
             textOverflow: "ellipsis",
-            backgroundColor: TOCHI_THEME.pillDark,
-            border: `1px solid ${TOCHI_THEME.surfaceBorder}`,
-            borderRadius: 7,
-            padding: "6px 16px",
+            backgroundColor: "rgba(14, 22, 34, 0.72)",
+            border: "1px solid rgba(226, 232, 240, 0.16)",
+            borderRadius: 6,
+            padding: "4px 14px",
             fontFamily: TOCHI_THEME.fontFamily,
             fontSize: FONT_SIZES.minCaption,
             fontWeight: TOCHI_THEME.weightMedium,
-            color: TOCHI_THEME.textMuted,
+            color: "rgba(226, 232, 240, 0.88)",
             zIndex: 30,
           }}
         >
@@ -131,14 +137,14 @@ export const TelopSubtitle: React.FC<TelopSubtitleProps> = ({
             whiteSpace: "nowrap",
             overflow: "hidden",
             textOverflow: "ellipsis",
-            backgroundColor: TOCHI_THEME.pillDark,
-            border: `1px solid ${TOCHI_THEME.surfaceBorder}`,
-            borderRadius: 7,
-            padding: "6px 16px",
+            backgroundColor: "rgba(14, 22, 34, 0.72)",
+            border: "1px solid rgba(226, 232, 240, 0.16)",
+            borderRadius: 6,
+            padding: "4px 14px",
             fontFamily: TOCHI_THEME.fontFamily,
             fontSize: FONT_SIZES.minCaption,
             fontWeight: TOCHI_THEME.weightMedium,
-            color: TOCHI_THEME.textMuted,
+            color: "rgba(226, 232, 240, 0.88)",
             zIndex: 30,
           }}
         >

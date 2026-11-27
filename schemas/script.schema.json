@@ -46,6 +46,10 @@
               "map_aerial",
               "map_standard",
               "map_historical_compare",
+              "map_coastline_glow",
+              "map_vector_compare",
+              "map_hydrology",
+              "map_choropleth",
               "earth_3d",
               "terrain_profile",
               "document_archive",
@@ -74,7 +78,10 @@
                   "hillshade",
                   "aerial",
                   "historical_aerial",
-                  "earth_3d"
+                  "earth_3d",
+                  "satellite_dark",
+                  "shaded_relief_hydro",
+                  "choropleth_grid"
                 ]
               },
               "map_view": {
@@ -204,8 +211,15 @@
                   "type": "object",
                   "properties": {
                     "label": { "type": "string" },
-                    "kind": { "type": "string", "enum": ["rail", "river", "sea", "road", "border"] },
+                    "kind": {
+                      "type": "string",
+                      "enum": ["rail", "river", "sea", "road", "border", "coastline", "diversion", "vector_arrow", "tributary"]
+                    },
                     "mode_label": { "type": "string" },
+                    "curved": { "type": "boolean" },
+                    "snap_to_geo": { "type": "boolean" },
+                    "highlight_band": { "type": "boolean" },
+                    "osm_query_name": { "type": "string" },
                     "waypoints": {
                       "type": "array",
                       "minItems": 2,
@@ -341,6 +355,74 @@
                   "decimals": { "type": "integer", "minimum": 0, "maximum": 3 }
                 },
                 "required": ["enabled", "start_value", "end_value", "prefix", "suffix", "decimals"],
+                "additionalProperties": false
+              },
+              "map_overlay": {
+                "type": "object",
+                "properties": {
+                  "eyebrow": { "type": "string" },
+                  "banner_text": { "type": "string" },
+                  "highlight_regions": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "name": { "type": "string" },
+                        "style": {
+                          "type": "string",
+                          "enum": ["coral_contour", "green_fill", "amber_glow"]
+                        },
+                        "fill_color": { "type": "string" },
+                        "stroke_color": { "type": "string" }
+                      },
+                      "required": ["name"],
+                      "additionalProperties": false
+                    }
+                  },
+                  "info_cards": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "title": { "type": "string" },
+                        "stat_value": { "type": "string" },
+                        "subtext": { "type": "string" },
+                        "accent_color": { "type": "string", "enum": ["orange", "cyan", "red", "yellow"] },
+                        "lat": { "type": "number" },
+                        "lon": { "type": "number" },
+                        "prefecture": { "type": "string" },
+                        "side": { "type": "string", "enum": ["auto", "left", "right"] }
+                      },
+                      "required": ["title"],
+                      "additionalProperties": false
+                    }
+                  },
+                  "choropleth_data": {
+                    "type": "object",
+                    "properties": {
+                      "unit": { "type": "string" },
+                      "value_label": { "type": "string" },
+                      "items": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "properties": {
+                            "prefecture": { "type": "string" },
+                            "value": { "type": "number" },
+                            "rank": { "type": "integer", "minimum": 1 },
+                            "note": { "type": "string" },
+                            "highlight": { "type": "boolean" },
+                            "side": { "type": "string", "enum": ["auto", "left", "right"] }
+                          },
+                          "required": ["prefecture", "value"],
+                          "additionalProperties": false
+                        }
+                      }
+                    },
+                    "required": ["unit", "items"],
+                    "additionalProperties": false
+                  }
+                },
                 "additionalProperties": false
               }
             },
