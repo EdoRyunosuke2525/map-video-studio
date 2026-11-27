@@ -10,7 +10,12 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from src.config import load_config
-from src.remote_render import fetch_remote_render, prepare_remote_render
+from src.remote_render import (
+    fetch_remote_render,
+    preflight_remote_render,
+    prepare_remote_render,
+    run_remote_render,
+)
 from src.run_manager import RunPaths, create_run, open_run, save_run_meta, slugify_theme
 from src.stages.assets_stage import run_assets_stage
 from src.stages.plan_stage import run_plan_stage
@@ -26,6 +31,7 @@ STAGES = [
     "voice",
     "assets",
     "render",
+    "remote-render",
     "prepare-remote",
     "fetch-render",
     "all",
@@ -89,6 +95,16 @@ def build_parser() -> argparse.ArgumentParser:
         "--skip-render",
         action="store_true",
         help="When running 'all', stop after 'assets' stage so rendering can be offloaded to GitHub Actions.",
+    )
+    parser.add_argument(
+        "--remote-render",
+        action="store_true",
+        help="Offload rendering to GitHub Actions (stage, push, wait, and download output in one command).",
+    )
+    parser.add_argument(
+        "--keep-remote-branch",
+        action="store_true",
+        help="Keep the temporary render/<run_id> branch after --remote-render / remote-render completes.",
     )
     parser.add_argument(
         "--crf",
@@ -191,6 +207,14 @@ def main(argv: list[str] | None = None) -> int:
     cfg = load_config(args.config)
     stage = args.stage
 
+    if stage == "all" and args.remote_render:
+        preflight_remote_render(
+            cfg.repo_root,
+            require_remote=True,
+            require_gh=True,
+            check_gh_auth=True,
+        )
+
     if stage == "theme":
         run_paths, title, slug = _prepare_run_for_theme_and_plan(cfg, args)
         print(f"[theme] run_id={run_paths.run_id} title={title} slug={slug}", flush=True)
@@ -263,6 +287,20 @@ def main(argv: list[str] | None = None) -> int:
             workflow_run_id=args.workflow_run_id,
         )
         print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
+        return 0
+
+    if stage == "remote-render" or (stage in {"render", "all"} and args.remote_render):
+        summary = run_remote_render(
+            run_paths,
+            cfg.repo_root,
+            include_assets=args.include_assets,
+            branch=args.branch,
+            crf=args.crf if args.crf is not None else 22,
+            concurrency=args.concurrency if args.concurrency is not None else 2,
+            cleanup_branch=not args.keep_remote_branch,
+        )
+        print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
+        print(f"[remote-render] wrote {run_paths.video_file}", flush=True)
         return 0
 
     if stage in {"render", "all"}:

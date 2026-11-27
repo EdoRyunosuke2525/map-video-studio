@@ -56,8 +56,24 @@ Gemini TTS（`Charon`）を使う場合は環境変数 `GEMINI_API_KEY` を設�
 ```
 
 ### 4. クラウドレンダリング運用（ローカルPC司令塔 ＋ GitHub Actions レンダラー）
-ローカルPCのCPU負荷と数十分〜1時間のレンダリング待ちを避けるため、ローカルで企画〜音声・アセットまで生成し、Remotion レンダリングのみを GitHub Actions（`ubuntu-latest`）へ切り出せます。
+ローカルPCのCPU負荷と数十分〜1時間のレンダリング待ちを避けるため、企画〜音声・アセットまでをローカルで生成し、Remotion レンダリングのみを GitHub Actions（`ubuntu-latest`）へ自動オフロードできます（要 Git リモート `origin` 設定・`gh` CLI ログイン済み。一時ブランチは隔離インデックスで `HEAD` から作成するため作業ツリーは切り替えずに実行されますが、未コミットのコード変更をクラウド側へ反映したい場合は先にコミットしてください）。
 
+#### ワンコマンド実行（推奨）
+`--remote-render` を付けるだけで、素材生成 → `render/<run_id>` ブランチへの Push → GitHub Actions の完了待機 → `runs/<run_id>/out/` へのダウンロード → 一時ブランチ削除までを一括実行します。
+
+```powershell
+.venv\Scripts\python.exe pipeline.py all --remote-render
+# テーマ・尺を指定する場合
+.venv\Scripts\python.exe pipeline.py all --theme "テーマ名" --duration-minutes 12 --remote-render
+```
+
+すでに素材生成済みの run をクラウドレンダリングする場合は、以下を実行します：
+
+```powershell
+.venv\Scripts\python.exe pipeline.py render --run-id 20261127_asahikawa --remote-render
+```
+
+#### 手動でステップ実行する場合
 1. **ローカルで素材生成まで実行（レンダリングはスキップ）**:
    ```powershell
    .venv\Scripts\python.exe pipeline.py all --theme "テーマ名" --skip-render

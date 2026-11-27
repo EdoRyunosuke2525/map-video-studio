@@ -946,3 +946,245 @@ def test_render_stage_cli_overrides(tmp_path: Path) -> None:
     assert "--crf=22" in cmd
     assert "--concurrency=2" in cmd
     assert not any(arg.startswith("--browser-executable=") for arg in cmd)
+
+
+def test_single_command_remote_render_flow_and_cli_dispatch(tmp_path: Path) -> None:
+    import pipeline as cli_pipeline
+    from src.remote_render import run_remote_render
+
+    run_paths = create_run(tmp_path, "single-remote", date_str="20261127")
+    run_paths.plan_file.write_text("{}", encoding="utf-8")
+    run_paths.script_file.write_text("{}", encoding="utf-8")
+    run_paths.timings_file.write_text("{}", encoding="utf-8")
+    (run_paths.audio_dir / "s01.mp3").write_bytes(b"ID3MOCK")
+
+    git_calls: list[list[str]] = []
+
+    def fake_git(
+        repo_root: Path,
+        args: list[str],
+        check: bool = True,
+        env: dict[str, str] | None = None,
+    ) -> subprocess.CompletedProcess[str]:
+        git_calls.append(args)
+        if args == ["rev-parse", "--verify", "HEAD"]:
+            return subprocess.CompletedProcess(args, 0, stdout="deadbeef1234\n", stderr="")
+        if args == ["remote", "get-url", "origin"]:
+            return subprocess.CompletedProcess(args, 0, stdout="https://github.com/example/repo.git\n", stderr="")
+        if args == ["status", "--porcelain"]:
+            return subprocess.CompletedProcess(args, 0, stdout="", stderr="")
+        if args == ["rev-parse", "--abbrev-ref", "HEAD"]:
+            return subprocess.CompletedProcess(args, 0, stdout="main\n", stderr="")
+        if args[:2] == ["show-ref", "--verify"]:
+            return subprocess.CompletedProcess(args, 1, stdout="", stderr="")
+        if args == ["write-tree"]:
+            return subprocess.CompletedProcess(args, 0, stdout="tree999\n", stderr="")
+        if args[:1] == ["commit-tree"]:
+            return subprocess.CompletedProcess(args, 0, stdout="abc123def\n", stderr="")
+        if args == ["rev-parse", "HEAD"]:
+            return subprocess.CompletedProcess(args, 0, stdout="abc123def\n", stderr="")
+        return subprocess.CompletedProcess(args, 0, stdout="", stderr="")
+
+    poll_count = {"n": 0}
+
+    def fake_subprocess_run(cmd, **kwargs):
+        if cmd[1:3] == ["run", "list"]:
+            poll_count["n"] += 1
+            status = "in_progress" if poll_count["n"] == 1 else "completed"
+            conclusion = "" if status == "in_progress" else "success"
+            payload = [
+                {
+                    "databaseId": 998877,
+                    "headBranch": f"render/{run_paths.run_id}",
+                    "headSha": "abc123def",
+                    "status": status,
+                    "conclusion": conclusion,
+                    "url": "https://github.com/example/repo/actions/runs/998877",
+                    "createdAt": "2026-11-27T05:00:00Z",
+                }
+            ]
+            return subprocess.CompletedProcess(cmd, 0, stdout=json.dumps(payload), stderr="")
+        if cmd[1:3] == ["run", "download"]:
+            run_paths.out_dir.mkdir(parents=True, exist_ok=True)
+            run_paths.video_file.write_bytes(b"MP4REMOTE")
+            run_paths.description_file.write_text("desc", encoding="utf-8")
+            return subprocess.CompletedProcess(cmd, 0, stdout="", stderr="")
+        raise AssertionError(f"Unexpected subprocess cmd: {cmd}")
+
+    with (
+        patch("src.remote_render.shutil.which", return_value="gh"),
+        patch("src.remote_render._run_git", side_effect=fake_git),
+        patch("src.remote_render.subprocess.run", side_effect=fake_subprocess_run),
+        patch("src.remote_render.time.sleep"),
+    ):
+        result = run_remote_render(
+            run_paths,
+            tmp_path,
+            poll_interval_sec=0.01,
+            cleanup_branch=True,
+        )
+
+    assert result["downloaded"] is True
+    assert result["workflow_run_id"] == "998877"
+    assert result["video_exists"] is True
+    assert ["push", "-u", "origin", f"render/{run_paths.run_id}"] in git_calls
+    assert ["push", "origin", "--delete", f"render/{run_paths.run_id}"] in git_calls
+    assert ["branch", "-D", f"render/{run_paths.run_id}"] in git_calls
+    assert not any(call[:1] == ["checkout"] for call in git_calls)
+
+    with (
+        patch("pipeline.open_run", return_value=run_paths),
+        patch("pipeline.run_remote_render", return_value={"downloaded": True}) as mock_remote,
+        patch("pipeline.run_render_stage") as mock_local,
+    ):
+        rc = cli_pipeline.main(["render", "--run-id", run_paths.run_id, "--remote-render"])
+
+    assert rc == 0
+    mock_remote.assert_called_once()
+    mock_local.assert_not_called()
+
+
+def test_remote_render_isolated_index_dirty_tree_and_artifact_normalization(tmp_path: Path) -> None:
+    import pipeline as cli_pipeline
+    from src import remote_render as rr
+    from src.remote_render import (
+        cleanup_remote_render_branch,
+        fetch_remote_render,
+        preflight_remote_render,
+        prepare_remote_render,
+    )
+
+    repo = tmp_path / "repo"
+    repo.mkdir()
+    subprocess.run(["git", "init", "-b", "main"], cwd=str(repo), check=True, capture_output=True)
+    subprocess.run(["git", "config", "user.name", "Tester"], cwd=str(repo), check=True, capture_output=True)
+    subprocess.run(["git", "config", "user.email", "tester@example.com"], cwd=str(repo), check=True, capture_output=True)
+
+    (repo / "README.md").write_text("initial\n", encoding="utf-8")
+    (repo / ".gitignore").write_text("runs/*/\n", encoding="utf-8")
+    subprocess.run(["git", "add", "README.md", ".gitignore"], cwd=str(repo), check=True, capture_output=True)
+    subprocess.run(["git", "commit", "-m", "init"], cwd=str(repo), check=True, capture_output=True)
+
+    run_paths = create_run(repo / "runs", "dirty-tree-test", date_str="20261127")
+    run_paths.plan_file.write_text("{}", encoding="utf-8")
+    run_paths.script_file.write_text('{"scenes": []}', encoding="utf-8")
+    run_paths.timings_file.write_text('{"total_frames": 30}', encoding="utf-8")
+    (run_paths.audio_dir / "s01.mp3").write_bytes(b"ID3MOCK")
+
+    # Missing origin fails fast in preflight and CLI all --remote-render before plan stage
+    with pytest.raises(RuntimeError, match="origin"):
+        preflight_remote_render(repo, require_remote=True, require_gh=False)
+
+    fake_cfg = load_config()
+    fake_cfg = type(fake_cfg)(raw=fake_cfg.raw, repo_root=repo)
+    with (
+        patch("pipeline.load_config", return_value=fake_cfg),
+        patch("src.remote_render.shutil.which", return_value="gh"),
+        patch("pipeline.run_plan_stage") as mock_plan,
+    ):
+        with pytest.raises(RuntimeError, match="origin"):
+            cli_pipeline.main(["all", "--remote-render"])
+    mock_plan.assert_not_called()
+
+    # Configure origin and make working tree dirty (modified tracked + untracked file)
+    subprocess.run(
+        ["git", "remote", "add", "origin", "https://github.com/example/map-video-studio.git"],
+        cwd=str(repo),
+        check=True,
+        capture_output=True,
+    )
+    (repo / "README.md").write_text("uncommitted local edit\n", encoding="utf-8")
+    (repo / "scratch_note.txt").write_text("untracked\n", encoding="utf-8")
+
+    real_run_git = rr._run_git
+    push_calls: list[list[str]] = []
+
+    def git_with_mocked_push(
+        repo_root: Path,
+        args: list[str],
+        check: bool = True,
+        env: dict[str, str] | None = None,
+    ) -> subprocess.CompletedProcess[str]:
+        if args and args[0] == "push":
+            push_calls.append(args)
+            return subprocess.CompletedProcess(args, 0, stdout="", stderr="")
+        return real_run_git(repo_root, args, check=check, env=env)
+
+    with patch("src.remote_render._run_git", side_effect=git_with_mocked_push):
+        prep1 = prepare_remote_render(run_paths, repo, push=True, trigger=False, dry_run=False)
+        assert prep1["commit_created"] is True
+        assert prep1["pushed"] is True
+        assert any("uncommitted changes" in w for w in prep1["warnings"])
+        assert ["push", "-u", "origin", prep1["branch"]] in push_calls
+
+        # Main branch and dirty working tree files must remain completely untouched
+        current_branch = subprocess.run(
+            ["git", "rev-parse", "--abbrev-ref", "HEAD"],
+            cwd=str(repo),
+            capture_output=True,
+            text=True,
+            check=True,
+        ).stdout.strip()
+        assert current_branch == "main"
+        assert (repo / "README.md").read_text(encoding="utf-8") == "uncommitted local edit\n"
+        assert (repo / "scratch_note.txt").exists()
+
+        # Verify staged run inputs exist on render/<run_id>, while uncommitted README edit does not
+        ls_tree = subprocess.run(
+            ["git", "ls-tree", "-r", "--name-only", f"refs/heads/{prep1['branch']}"],
+            cwd=str(repo),
+            capture_output=True,
+            text=True,
+            check=True,
+        ).stdout
+        assert f"runs/{run_paths.run_id}/02_script.json" in ls_tree
+        assert f"runs/{run_paths.run_id}/03_audio/s01.mp3" in ls_tree
+
+        readme_on_branch = subprocess.run(
+            ["git", "show", f"refs/heads/{prep1['branch']}:README.md"],
+            cwd=str(repo),
+            capture_output=True,
+            text=True,
+            check=True,
+        ).stdout
+        assert readme_on_branch == "initial\n"
+
+        # Re-running with unchanged inputs detects no tree diff
+        prep2 = prepare_remote_render(run_paths, repo, push=True, trigger=False, dry_run=False)
+        assert prep2["commit_created"] is False
+
+        cleanup_remote_render_branch(repo, prep1["branch"], restore_branch=prep1["original_branch"])
+        assert ["push", "origin", "--delete", prep1["branch"]] in push_calls
+
+    local_branches = subprocess.run(
+        ["git", "branch", "--list"],
+        cwd=str(repo),
+        capture_output=True,
+        text=True,
+        check=True,
+    ).stdout
+    assert prep1["branch"] not in local_branches
+
+    # Verify artifact flattening for actions/upload-artifact@v4 multi-path layout
+    def fake_nested_download(cmd, **kwargs):
+        dest_dir = Path(cmd[cmd.index("-D") + 1])
+        (dest_dir / "out").mkdir(parents=True, exist_ok=True)
+        (dest_dir / "04_assets").mkdir(parents=True, exist_ok=True)
+        (dest_dir / "out" / "video.mp4").write_bytes(b"NESTEDMP4")
+        (dest_dir / "out" / "description.txt").write_text("nested desc", encoding="utf-8")
+        (dest_dir / "04_assets" / "sources.json").write_text('{"sources":[]}', encoding="utf-8")
+        return subprocess.CompletedProcess(cmd, 0, stdout="", stderr="")
+
+    with (
+        patch("src.remote_render.shutil.which", return_value="gh"),
+        patch("src.remote_render.subprocess.run", side_effect=fake_nested_download),
+    ):
+        dl = fetch_remote_render(run_paths, repo, workflow_run_id="555111")
+
+    assert dl["video_exists"] is True
+    assert dl["description_exists"] is True
+    assert run_paths.video_file.read_bytes() == b"NESTEDMP4"
+    assert run_paths.description_file.read_text(encoding="utf-8") == "nested desc"
+    assert run_paths.sources_file.read_text(encoding="utf-8") == '{"sources":[]}'
+    assert not (run_paths.out_dir / "out").exists()
+    assert not (run_paths.out_dir / "04_assets").exists()

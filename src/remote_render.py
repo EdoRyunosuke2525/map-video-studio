@@ -3,8 +3,11 @@
 from __future__ import annotations
 
 import json
+import os
 import shutil
 import subprocess
+import tempfile
+import time
 from pathlib import Path
 from typing import Any
 
@@ -98,16 +101,163 @@ def collect_remote_render_files(
     }
 
 
-def _run_git(repo_root: Path, args: list[str], check: bool = True) -> subprocess.CompletedProcess[str]:
-    return subprocess.run(
+def _run_git(
+    repo_root: Path,
+    args: list[str],
+    check: bool = True,
+    env: dict[str, str] | None = None,
+) -> subprocess.CompletedProcess[str]:
+    proc = subprocess.run(
         ["git", *args],
         cwd=str(repo_root),
+        env=env,
         capture_output=True,
         text=True,
         encoding="utf-8",
         errors="replace",
-        check=check,
+        check=False,
     )
+    if check and proc.returncode != 0:
+        detail = (proc.stderr or proc.stdout or "").strip()
+        raise RuntimeError(
+            f"git {' '.join(args)} failed (exit {proc.returncode})"
+            + (f": {detail}" if detail else ".")
+        )
+    return proc
+
+
+def _run_gh(
+    repo_root: Path,
+    gh_exe: str,
+    args: list[str],
+    *,
+    capture_output: bool = True,
+) -> subprocess.CompletedProcess[str]:
+    proc = subprocess.run(
+        [gh_exe, *args],
+        cwd=str(repo_root),
+        capture_output=capture_output,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+        check=False,
+    )
+    if proc.returncode != 0:
+        detail = (proc.stderr or proc.stdout or "").strip()
+        raise RuntimeError(
+            f"gh {' '.join(args)} failed (exit {proc.returncode})"
+            + (f": {detail}" if detail else ".")
+        )
+    return proc
+
+
+def preflight_remote_render(
+    repo_root: Path,
+    *,
+    require_remote: bool = True,
+    require_gh: bool = True,
+    check_gh_auth: bool = False,
+) -> dict[str, str]:
+    """Validate git repository, remote 'origin', and GitHub CLI prerequisites early."""
+    head_proc = _run_git(repo_root, ["rev-parse", "--verify", "HEAD"], check=False)
+    if head_proc.returncode != 0:
+        raise RuntimeError(
+            "Repository has no commits yet. Make an initial commit before using remote render."
+        )
+
+    info: dict[str, str] = {"head_sha": head_proc.stdout.strip()}
+
+    if require_remote:
+        remote_proc = _run_git(repo_root, ["remote", "get-url", "origin"], check=False)
+        if remote_proc.returncode != 0 or not remote_proc.stdout.strip():
+            raise RuntimeError(
+                "Git remote 'origin' is not configured. Add your GitHub repository remote "
+                "(e.g. `git remote add origin https://github.com/<owner>/<repo>.git` and push your main branch) "
+                "before using --remote-render / --push."
+            )
+        info["origin_url"] = remote_proc.stdout.strip()
+
+    if require_gh:
+        gh_exe = shutil.which("gh")
+        if not gh_exe:
+            raise RuntimeError(
+                "`gh` CLI is required for remote rendering. Install GitHub CLI and run `gh auth login`."
+            )
+        info["gh_exe"] = gh_exe
+        if check_gh_auth:
+            auth_proc = subprocess.run(
+                [gh_exe, "auth", "status"],
+                cwd=str(repo_root),
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+                check=False,
+            )
+            combined = f"{auth_proc.stdout}\n{auth_proc.stderr}"
+            if auth_proc.returncode != 0 and "not logged into" in combined.lower():
+                raise RuntimeError(
+                    "GitHub CLI (`gh`) is not authenticated. Run `gh auth login` before using --remote-render."
+                )
+
+    return info
+
+
+def _stage_files_in_isolated_index(
+    repo_root: Path,
+    target_branch: str,
+    files: list[str],
+    commit_message: str,
+    head_sha: str,
+) -> tuple[str, bool]:
+    """Create or update `target_branch` using a temporary index without switching working tree branch."""
+    branch_exists = (
+        _run_git(repo_root, ["show-ref", "--verify", f"refs/heads/{target_branch}"], check=False).returncode
+        == 0
+    )
+    existing_branch_sha = ""
+    if branch_exists:
+        existing_branch_sha = _run_git(
+            repo_root, ["rev-parse", f"refs/heads/{target_branch}"]
+        ).stdout.strip()
+
+    with tempfile.TemporaryDirectory(prefix="remote_render_idx_") as tmp_dir:
+        tmp_index = Path(tmp_dir) / "index"
+        idx_env = os.environ.copy()
+        idx_env["GIT_INDEX_FILE"] = str(tmp_index)
+
+        _run_git(repo_root, ["read-tree", head_sha], env=idx_env)
+        chunk_size = 50
+        for i in range(0, len(files), chunk_size):
+            chunk = files[i : i + chunk_size]
+            _run_git(repo_root, ["add", "-f", "--", *chunk], env=idx_env)
+
+        new_tree_sha = _run_git(repo_root, ["write-tree"], env=idx_env).stdout.strip()
+
+    if branch_exists:
+        existing_tree_sha = _run_git(
+            repo_root, ["rev-parse", f"{existing_branch_sha}^{{tree}}"]
+        ).stdout.strip()
+        if new_tree_sha == existing_tree_sha:
+            return existing_branch_sha, False
+        is_ancestor = (
+            _run_git(
+                repo_root,
+                ["merge-base", "--is-ancestor", head_sha, existing_branch_sha],
+                check=False,
+            ).returncode
+            == 0
+        )
+        parent_sha = existing_branch_sha if is_ancestor else head_sha
+    else:
+        parent_sha = head_sha
+
+    commit_sha = _run_git(
+        repo_root,
+        ["commit-tree", new_tree_sha, "-p", parent_sha, "-m", commit_message],
+    ).stdout.strip()
+    _run_git(repo_root, ["update-ref", f"refs/heads/{target_branch}", commit_sha])
+    return commit_sha, True
 
 
 def prepare_remote_render(
@@ -132,37 +282,73 @@ def prepare_remote_render(
         "dry_run": dry_run,
         "pushed": False,
         "triggered": False,
+        "commit_created": False,
     }
 
     if dry_run:
         return result
 
-    status = _run_git(repo_root, ["status", "--porcelain"]).stdout.strip()
-    if status:
-        raise RuntimeError(
-            "Working tree has uncommitted changes. Commit or stash your code changes before running prepare-remote without --dry-run."
-        )
+    preflight = preflight_remote_render(
+        repo_root,
+        require_remote=push,
+        require_gh=False,
+    )
+    head_sha = preflight["head_sha"]
 
     current_branch = _run_git(repo_root, ["rev-parse", "--abbrev-ref", "HEAD"]).stdout.strip()
-    branch_exists = _run_git(
-        repo_root, ["show-ref", "--verify", f"refs/heads/{target_branch}"], check=False
-    ).returncode == 0
-    if current_branch != target_branch:
-        if branch_exists:
-            _run_git(repo_root, ["checkout", target_branch])
-        else:
-            _run_git(repo_root, ["checkout", "-b", target_branch])
+    result["original_branch"] = current_branch
+    status = _run_git(repo_root, ["status", "--porcelain"]).stdout.strip()
+    commit_message = f"chore(render): stage run inputs for {run_paths.run_id}"
 
-    _run_git(repo_root, ["add", "-f", "--", *manifest["files"]])
-    staged_diff = _run_git(repo_root, ["diff", "--cached", "--name-only"]).stdout.strip()
-    if staged_diff:
-        _run_git(
+    if current_branch == target_branch:
+        if status:
+            raise RuntimeError(
+                f"Currently checked out on target branch '{target_branch}' with uncommitted changes. "
+                "Switch to your main branch or commit/stash changes before running prepare-remote."
+            )
+        _run_git(repo_root, ["add", "-f", "--", *manifest["files"]])
+        staged_diff = _run_git(repo_root, ["diff", "--cached", "--name-only"]).stdout.strip()
+        if staged_diff:
+            _run_git(repo_root, ["commit", "-m", commit_message])
+            result["commit_created"] = True
+        result["head_sha"] = _run_git(repo_root, ["rev-parse", "HEAD"]).stdout.strip()
+    else:
+        if status:
+            dirty_entries = [line.strip() for line in status.splitlines() if line.strip()]
+            preview = ", ".join(dirty_entries[:5])
+            if len(dirty_entries) > 5:
+                preview += f", ... (+{len(dirty_entries) - 5} more)"
+            warning_msg = (
+                f"Working tree has uncommitted changes ({preview}). "
+                f"Staging onto '{target_branch}' from committed HEAD ({head_sha[:7]}); "
+                "uncommitted local edits will not be pushed to GitHub Actions."
+            )
+            result["warnings"].append(warning_msg)
+            print(f"[remote-render] Warning: {warning_msg}", flush=True)
+
+        commit_sha, commit_created = _stage_files_in_isolated_index(
             repo_root,
-            ["commit", "-m", f"chore(render): stage run inputs for {run_paths.run_id}"],
+            target_branch,
+            manifest["files"],
+            commit_message,
+            head_sha,
         )
+        result["head_sha"] = commit_sha
+        result["commit_created"] = commit_created
 
     if push:
-        _run_git(repo_root, ["push", "-u", "origin", target_branch])
+        push_proc = _run_git(repo_root, ["push", "-u", "origin", target_branch], check=False)
+        if push_proc.returncode != 0:
+            detail = (push_proc.stderr or push_proc.stdout or "").strip()
+            if target_branch.startswith("render/") and (
+                "non-fast-forward" in detail.lower() or "fetch first" in detail.lower()
+            ):
+                _run_git(repo_root, ["push", "-u", "--force", "origin", target_branch])
+            else:
+                raise RuntimeError(
+                    f"git push -u origin {target_branch} failed (exit {push_proc.returncode})"
+                    + (f": {detail}" if detail else ".")
+                )
         result["pushed"] = True
 
     if trigger:
@@ -172,9 +358,10 @@ def prepare_remote_render(
                 "`gh` CLI not found; trigger workflow manually or push branch `render/<run_id>`."
             )
         else:
-            subprocess.run(
+            _run_gh(
+                repo_root,
+                gh_exe,
                 [
-                    gh_exe,
                     "workflow",
                     "run",
                     "render.yml",
@@ -189,12 +376,31 @@ def prepare_remote_render(
                     "-f",
                     f"concurrency={concurrency}",
                 ],
-                cwd=str(repo_root),
-                check=True,
+                capture_output=True,
             )
             result["triggered"] = True
 
     return result
+
+
+def _normalize_downloaded_artifact(run_paths: RunPaths) -> None:
+    """Flatten nested out/ or 04_assets/ directories produced by actions/upload-artifact@v4."""
+    nested_out = run_paths.out_dir / "out"
+    if nested_out.is_dir():
+        for item in list(nested_out.iterdir()):
+            if item.is_file():
+                dest = run_paths.out_dir / item.name
+                shutil.move(str(item), str(dest))
+        shutil.rmtree(nested_out, ignore_errors=True)
+
+    nested_assets = run_paths.out_dir / "04_assets"
+    if nested_assets.is_dir():
+        run_paths.assets_dir.mkdir(parents=True, exist_ok=True)
+        for item in list(nested_assets.iterdir()):
+            if item.is_file():
+                dest = run_paths.assets_dir / item.name
+                shutil.move(str(item), str(dest))
+        shutil.rmtree(nested_assets, ignore_errors=True)
 
 
 def fetch_remote_render(
@@ -218,9 +424,10 @@ def fetch_remote_render(
 
     wf_id = workflow_run_id
     if not wf_id:
-        list_proc = subprocess.run(
+        list_proc = _run_gh(
+            repo_root,
+            gh_exe,
             [
-                gh_exe,
                 "run",
                 "list",
                 "--workflow",
@@ -232,11 +439,7 @@ def fetch_remote_render(
                 "--json",
                 "databaseId,headBranch,conclusion,displayTitle,createdAt",
             ],
-            cwd=str(repo_root),
             capture_output=True,
-            text=True,
-            encoding="utf-8",
-            check=True,
         )
         runs = json.loads(list_proc.stdout or "[]")
         expected_branch = f"render/{run_paths.run_id}"
@@ -257,9 +460,10 @@ def fetch_remote_render(
         wf_id = str(matched[0]["databaseId"])
 
     run_paths.out_dir.mkdir(parents=True, exist_ok=True)
-    subprocess.run(
+    _run_gh(
+        repo_root,
+        gh_exe,
         [
-            gh_exe,
             "run",
             "download",
             wf_id,
@@ -268,9 +472,9 @@ def fetch_remote_render(
             "-D",
             str(run_paths.out_dir),
         ],
-        cwd=str(repo_root),
-        check=True,
+        capture_output=True,
     )
+    _normalize_downloaded_artifact(run_paths)
     return {
         "downloaded": True,
         "workflow_run_id": wf_id,
@@ -279,3 +483,215 @@ def fetch_remote_render(
         "video_exists": run_paths.video_file.exists(),
         "description_exists": run_paths.description_file.exists(),
     }
+
+
+def wait_for_remote_render(
+    run_paths: RunPaths,
+    repo_root: Path,
+    *,
+    branch: str | None = None,
+    head_sha: str | None = None,
+    poll_interval_sec: float = 15.0,
+    timeout_sec: float = 5400.0,
+) -> dict[str, Any]:
+    """Poll GitHub Actions `render.yml` until the matching workflow run completes."""
+    gh_exe = shutil.which("gh")
+    if not gh_exe:
+        raise RuntimeError("`gh` CLI not found; cannot wait for remote render workflow.")
+
+    target_branch = branch or f"render/{run_paths.run_id}"
+    deadline = time.monotonic() + timeout_sec
+    last_status: str | None = None
+
+    while True:
+        list_proc = subprocess.run(
+            [
+                gh_exe,
+                "run",
+                "list",
+                "--workflow",
+                "render.yml",
+                "--branch",
+                target_branch,
+                "--limit",
+                "10",
+                "--json",
+                "databaseId,headBranch,headSha,status,conclusion,url,createdAt",
+            ],
+            cwd=str(repo_root),
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            check=False,
+        )
+        if list_proc.returncode != 0:
+            list_proc = _run_gh(
+                repo_root,
+                gh_exe,
+                [
+                    "run",
+                    "list",
+                    "--branch",
+                    target_branch,
+                    "--limit",
+                    "10",
+                    "--json",
+                    "databaseId,workflowName,headBranch,headSha,status,conclusion,url,createdAt",
+                ],
+                capture_output=True,
+            )
+        runs = json.loads(list_proc.stdout or "[]")
+        matched = [
+            r for r in runs
+            if (not head_sha or r.get("headSha") == head_sha)
+        ]
+        if matched:
+            run_info = matched[0]
+            wf_id = str(run_info["databaseId"])
+            status = str(run_info.get("status") or "")
+            conclusion = str(run_info.get("conclusion") or "")
+            url = str(run_info.get("url") or "")
+            if status != last_status:
+                print(
+                    f"[remote-render] workflow run {wf_id} status={status}",
+                    flush=True,
+                )
+                last_status = status
+            if status == "completed":
+                if conclusion != "success":
+                    raise RuntimeError(
+                        f"Remote render workflow {wf_id} failed with conclusion={conclusion}. {url}"
+                    )
+                return {
+                    "workflow_run_id": wf_id,
+                    "status": status,
+                    "conclusion": conclusion,
+                    "url": url,
+                }
+        elif last_status is None:
+            print(
+                f"[remote-render] waiting for workflow run on branch {target_branch}...",
+                flush=True,
+            )
+            last_status = "waiting"
+
+        if time.monotonic() >= deadline:
+            raise TimeoutError(
+                f"Timed out waiting for remote render workflow on branch '{target_branch}'."
+            )
+        time.sleep(poll_interval_sec)
+
+
+def cleanup_remote_render_branch(
+    repo_root: Path,
+    target_branch: str,
+    restore_branch: str | None = None,
+) -> None:
+    """Restore the original branch (if checked out) and delete the temporary remote/local render branch."""
+    current_branch = _run_git(
+        repo_root, ["rev-parse", "--abbrev-ref", "HEAD"], check=False
+    ).stdout.strip()
+    if (
+        restore_branch
+        and restore_branch not in {"HEAD", target_branch}
+        and current_branch == target_branch
+    ):
+        _run_git(repo_root, ["checkout", restore_branch], check=False)
+    _run_git(repo_root, ["push", "origin", "--delete", target_branch], check=False)
+    _run_git(repo_root, ["branch", "-D", target_branch], check=False)
+
+
+def run_remote_render(
+    run_paths: RunPaths,
+    repo_root: Path,
+    *,
+    include_assets: bool = False,
+    branch: str | None = None,
+    crf: int = 22,
+    concurrency: int = 2,
+    poll_interval_sec: float = 15.0,
+    timeout_sec: float = 5400.0,
+    cleanup_branch: bool = True,
+) -> dict[str, Any]:
+    """Stage & push run inputs, wait for GitHub Actions render, download outputs, and clean up."""
+    gh_exe = preflight_remote_render(
+        repo_root,
+        require_remote=True,
+        require_gh=True,
+    )["gh_exe"]
+
+    prep = prepare_remote_render(
+        run_paths,
+        repo_root,
+        include_assets=include_assets,
+        branch=branch,
+        push=True,
+        trigger=False,
+        dry_run=False,
+        crf=crf,
+        concurrency=concurrency,
+    )
+    target_branch = prep["branch"]
+    original_branch = prep.get("original_branch")
+    succeeded = False
+
+    try:
+        if not prep.get("commit_created"):
+            _run_gh(
+                repo_root,
+                gh_exe,
+                [
+                    "workflow",
+                    "run",
+                    "render.yml",
+                    "--ref",
+                    target_branch,
+                    "-f",
+                    f"run_id={run_paths.run_id}",
+                    "-f",
+                    f"refresh_assets={'false' if include_assets else 'true'}",
+                    "-f",
+                    f"crf={crf}",
+                    "-f",
+                    f"concurrency={concurrency}",
+                ],
+                capture_output=True,
+            )
+            prep["triggered"] = True
+
+        wait_res = wait_for_remote_render(
+            run_paths,
+            repo_root,
+            branch=target_branch,
+            head_sha=prep.get("head_sha"),
+            poll_interval_sec=poll_interval_sec,
+            timeout_sec=timeout_sec,
+        )
+        fetch_res = fetch_remote_render(
+            run_paths,
+            repo_root,
+            workflow_run_id=wait_res["workflow_run_id"],
+        )
+        if not fetch_res.get("video_exists"):
+            raise RuntimeError(
+                f"Downloaded artifact '{fetch_res.get('artifact_name')}', "
+                f"but expected video file was not found at {run_paths.video_file}."
+            )
+        succeeded = True
+        return {
+            **prep,
+            "workflow_run_id": wait_res["workflow_run_id"],
+            "workflow_url": wait_res.get("url", ""),
+            "cleaned_up_branch": cleanup_branch,
+            **fetch_res,
+        }
+    finally:
+        if cleanup_branch and succeeded:
+            cleanup_remote_render_branch(repo_root, target_branch, restore_branch=original_branch)
+        elif original_branch and original_branch not in {"HEAD", target_branch}:
+            current_branch = _run_git(
+                repo_root, ["rev-parse", "--abbrev-ref", "HEAD"], check=False
+            ).stdout.strip()
+            if current_branch == target_branch:
+                _run_git(repo_root, ["checkout", original_branch], check=False)
