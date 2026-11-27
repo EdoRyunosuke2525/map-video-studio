@@ -1,7 +1,7 @@
 import React from "react";
 import { Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { DocumentMeta, ImageCredit } from "../types";
-import { SAFE_AREA, TOCHI_THEME } from "../theme";
+import { FONT_SIZES, SAFE_AREA, TOCHI_THEME } from "../theme";
 
 interface DocumentArchiveViewProps {
   credit?: ImageCredit;
@@ -32,8 +32,8 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
 }) => {
   const frame = useCurrentFrame();
   const safeDur = Math.max(durationFrames, 1);
-  const scale = interpolate(frame, [0, safeDur], [1.0, 1.07], { extrapolateRight: "clamp" });
-  const opacity = interpolate(frame, [0, 12], [0, 1], { extrapolateRight: "clamp" });
+  const scale = interpolate(frame, [0, safeDur], [1.0, 1.05], { extrapolateRight: "clamp" });
+  const opacity = interpolate(frame, [0, 10], [0, 1], { extrapolateRight: "clamp" });
 
   if (!credit || !credit.local_path) return null;
 
@@ -41,6 +41,7 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
   const docPub = documentMeta?.publisher || credit.author;
   const docYear = documentMeta?.year || credit.year || "";
   const docTypeLabel = DOC_TYPE_LABELS[documentMeta?.document_type ?? "none"] ?? "一次資料";
+  const showImageBadge = Boolean(credit.is_ai_generated || credit.media_kind === "illustration");
 
   return (
     <div
@@ -48,10 +49,10 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
         position: "absolute",
         left: SAFE_AREA.marginX,
         right: SAFE_AREA.marginX,
-        top: SAFE_AREA.topHeaderFull,
+        top: SAFE_AREA.topHeaderCompact,
         bottom: SAFE_AREA.bottomReserved,
         display: "flex",
-        gap: 28,
+        gap: 24,
         alignItems: "stretch",
         opacity,
         zIndex: 16,
@@ -61,14 +62,14 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
       {/* Large visual archival / field photo frame */}
       <div
         style={{
-          flex: isDocumentMode ? 1.55 : 1.85,
-          borderRadius: 16,
+          flex: isDocumentMode ? 1.6 : 1,
+          borderRadius: 12,
           overflow: "hidden",
           border: isDocumentMode
-            ? `3px solid ${TOCHI_THEME.accentYellow}`
-            : `3px solid ${TOCHI_THEME.textWhite}`,
-          backgroundColor: isDocumentMode ? "#161B22" : TOCHI_THEME.bgDeep,
-          boxShadow: "0 22px 60px rgba(0, 0, 0, 0.7)",
+            ? `2.5px solid ${TOCHI_THEME.accentYellow}`
+            : `2px solid ${TOCHI_THEME.surfaceBorder}`,
+          backgroundColor: isDocumentMode ? "#161D26" : TOCHI_THEME.bgDeep,
+          boxShadow: "0 16px 40px rgba(0, 0, 0, 0.55)",
           position: "relative",
         }}
       >
@@ -81,6 +82,27 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
             transform: `scale(${scale})`,
           }}
         />
+
+        {showImageBadge ? (
+          <div
+            style={{
+              position: "absolute",
+              top: 16,
+              right: 16,
+              backgroundColor: TOCHI_THEME.inkPrimary,
+              color: TOCHI_THEME.textWhite,
+              border: `1.5px solid ${TOCHI_THEME.textWhite}`,
+              borderRadius: 8,
+              padding: "6px 16px",
+              fontFamily: TOCHI_THEME.displayFontFamily,
+              fontSize: 21,
+              fontWeight: TOCHI_THEME.weightBlack,
+            }}
+          >
+            イメージ
+          </div>
+        ) : null}
+
         <div
           style={{
             position: "absolute",
@@ -88,7 +110,7 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
             right: 0,
             bottom: 0,
             padding: "16px 24px",
-            background: "linear-gradient(transparent, rgba(0, 0, 0, 0.92))",
+            background: "linear-gradient(transparent, rgba(16, 24, 36, 0.94))",
             display: "flex",
             justifyContent: "space-between",
             alignItems: "flex-end",
@@ -108,7 +130,7 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
           </div>
           <div
             style={{
-              fontSize: 18,
+              fontSize: FONT_SIZES.minCaption,
               fontWeight: TOCHI_THEME.weightMedium,
               color: TOCHI_THEME.accentYellow,
               whiteSpace: "nowrap",
@@ -123,11 +145,11 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
       {isDocumentMode ? (
         <div
           style={{
-            flex: 0.76,
-            backgroundColor: "rgba(11, 22, 34, 0.94)",
-            border: "2px solid rgba(148, 163, 184, 0.38)",
-            borderRadius: 16,
-            padding: "26px 28px",
+            flex: 0.72,
+            backgroundColor: TOCHI_THEME.surfaceCard,
+            border: `1.5px solid ${TOCHI_THEME.surfaceBorder}`,
+            borderRadius: 12,
+            padding: "24px 26px",
             display: "flex",
             flexDirection: "column",
             justifyContent: "space-between",
@@ -138,25 +160,25 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
               style={{
                 display: "inline-block",
                 backgroundColor: TOCHI_THEME.accentYellow,
-                color: "#0F172A",
-                fontSize: 20,
+                color: TOCHI_THEME.inkPrimary,
+                fontSize: FONT_SIZES.minCaption,
                 fontFamily: TOCHI_THEME.displayFontFamily,
                 fontWeight: TOCHI_THEME.weightBlack,
                 padding: "6px 16px",
-                borderRadius: 8,
-                marginBottom: 18,
+                borderRadius: 6,
+                marginBottom: 16,
               }}
             >
               {docTypeLabel}
             </div>
             <div
               style={{
-                fontSize: 30,
+                fontSize: 28,
                 fontFamily: TOCHI_THEME.displayFontFamily,
                 fontWeight: TOCHI_THEME.weightBlack,
                 color: TOCHI_THEME.textWhite,
                 lineHeight: 1.38,
-                marginBottom: 20,
+                marginBottom: 18,
               }}
             >
               {docTitle}
@@ -164,28 +186,28 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
             <div style={{ display: "flex", flexDirection: "column", gap: 12, fontSize: 21, fontWeight: TOCHI_THEME.weightMedium }}>
               {docPub ? (
                 <div style={{ color: TOCHI_THEME.textMuted }}>
-                  <strong style={{ color: TOCHI_THEME.accentCyan, fontWeight: 800 }}>機関・著者:</strong> {docPub}
+                  <strong style={{ color: TOCHI_THEME.accentCyan, fontWeight: TOCHI_THEME.weightBold }}>機関・著者:</strong> {docPub}
                 </div>
               ) : null}
               {docYear ? (
                 <div style={{ color: TOCHI_THEME.textMuted }}>
-                  <strong style={{ color: TOCHI_THEME.accentCyan, fontWeight: 800 }}>時期・年次:</strong> {docYear}
+                  <strong style={{ color: TOCHI_THEME.accentCyan, fontWeight: TOCHI_THEME.weightBold }}>時期・年次:</strong> {docYear}
                 </div>
               ) : null}
               <div style={{ color: TOCHI_THEME.textMuted }}>
-                <strong style={{ color: TOCHI_THEME.accentCyan, fontWeight: 800 }}>取得元:</strong> {credit.source_platform}
+                <strong style={{ color: TOCHI_THEME.accentCyan, fontWeight: TOCHI_THEME.weightBold }}>取得元:</strong> {credit.source_platform}
               </div>
             </div>
           </div>
 
           <div
             style={{
-              borderTop: "1px solid rgba(148, 163, 184, 0.28)",
+              borderTop: `1px solid ${TOCHI_THEME.surfaceBorder}`,
               paddingTop: 14,
-              fontSize: 18,
+              fontSize: FONT_SIZES.minCaption,
               fontWeight: TOCHI_THEME.weightMedium,
               color: TOCHI_THEME.textMuted,
-              lineHeight: 1.5,
+              lineHeight: 1.45,
             }}
           >
             ライセンス: {credit.license}

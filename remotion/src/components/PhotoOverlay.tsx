@@ -65,10 +65,10 @@ export const PhotoOverlay: React.FC<PhotoOverlayProps> = ({
           gap: 12,
         }}
       >
-        <div style={{ fontSize: 22, fontWeight: 800, color: TOCHI_THEME.textWhite }}>
+        <div style={{ fontSize: 24, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.textWhite }}>
           {caption || credit.title}
         </div>
-        <div style={{ fontSize: 15, color: TOCHI_THEME.accentYellow, whiteSpace: "nowrap" }}>
+        <div style={{ fontSize: 20, fontWeight: TOCHI_THEME.weightMedium, color: TOCHI_THEME.accentYellow, whiteSpace: "nowrap" }}>
           {credit.attribution_text}
         </div>
       </div>

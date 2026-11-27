@@ -1,7 +1,7 @@
 import React from "react";
 import { useCurrentFrame } from "remotion";
 import { SubtitleChunk } from "../types";
-import { SAFE_AREA, TOCHI_THEME } from "../theme";
+import { FONT_SIZES, SAFE_AREA, TOCHI_THEME } from "../theme";
 
 interface TelopSubtitleProps {
   chunks: SubtitleChunk[];
@@ -48,22 +48,22 @@ export const TelopSubtitle: React.FC<TelopSubtitleProps> = ({
       <div
         style={{
           position: "absolute",
-          top: 30,
+          top: 26,
           right: 44,
-          width: 68,
-          height: 68,
+          width: 64,
+          height: 64,
           borderRadius: "50%",
-          backgroundColor: "rgba(11, 22, 34, 0.72)",
-          border: "1.5px solid rgba(248, 250, 252, 0.34)",
+          backgroundColor: "rgba(16, 24, 36, 0.78)",
+          border: `1.5px solid ${TOCHI_THEME.surfaceBorder}`,
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
           zIndex: 30,
         }}
       >
-        <svg width={46} height={46} viewBox="0 0 44 44">
-          <circle cx={22} cy={22} r={18} fill="none" stroke="rgba(248,250,252,0.58)" strokeWidth={1.8} />
-          <circle cx={22} cy={22} r={12} fill="none" stroke="rgba(248,250,252,0.78)" strokeWidth={1.8} />
+        <svg width={44} height={44} viewBox="0 0 44 44">
+          <circle cx={22} cy={22} r={18} fill="none" stroke="rgba(246,247,249,0.55)" strokeWidth={1.8} />
+          <circle cx={22} cy={22} r={12} fill="none" stroke="rgba(246,247,249,0.78)" strokeWidth={1.8} />
           <circle cx={22} cy={22} r={5} fill={TOCHI_THEME.accentYellow} />
         </svg>
       </div>
@@ -78,15 +78,15 @@ export const TelopSubtitle: React.FC<TelopSubtitleProps> = ({
             transform: "translateX(-50%)",
             maxWidth: 1480,
             backgroundColor: TOCHI_THEME.subtitleBg,
-            border: "1.5px solid rgba(148, 163, 184, 0.35)",
-            borderRadius: 16,
-            padding: "14px 36px",
+            border: `1.5px solid ${TOCHI_THEME.surfaceBorder}`,
+            borderRadius: 12,
+            padding: "13px 34px",
             fontFamily: TOCHI_THEME.displayFontFamily,
-            fontSize: 40,
+            fontSize: FONT_SIZES.subtitle,
             fontWeight: TOCHI_THEME.weightBold,
             lineHeight: 1.38,
             textAlign: "center",
-            boxShadow: "0 10px 30px rgba(0, 0, 0, 0.65)",
+            boxShadow: "0 8px 24px rgba(0, 0, 0, 0.45)",
             zIndex: 35,
           }}
         >
@@ -94,23 +94,23 @@ export const TelopSubtitle: React.FC<TelopSubtitleProps> = ({
         </div>
       ) : null}
 
-      {/* Bottom-left primary source pill (Medium 500 for clear weight hierarchy vs bold display) */}
+      {/* Bottom-left primary source pill */}
       {sourceCitation ? (
         <div
           style={{
             position: "absolute",
             left: 36,
             bottom: SAFE_AREA.creditBottom,
-            maxWidth: "46%",
+            maxWidth: "45%",
             whiteSpace: "nowrap",
             overflow: "hidden",
             textOverflow: "ellipsis",
             backgroundColor: TOCHI_THEME.pillDark,
-            border: "1px solid rgba(148, 163, 184, 0.32)",
-            borderRadius: 8,
+            border: `1px solid ${TOCHI_THEME.surfaceBorder}`,
+            borderRadius: 7,
             padding: "6px 16px",
             fontFamily: TOCHI_THEME.fontFamily,
-            fontSize: 19,
+            fontSize: FONT_SIZES.minCaption,
             fontWeight: TOCHI_THEME.weightMedium,
             color: TOCHI_THEME.textMuted,
             zIndex: 30,
@@ -120,23 +120,23 @@ export const TelopSubtitle: React.FC<TelopSubtitleProps> = ({
         </div>
       ) : null}
 
-      {/* Bottom-right map / photo / literature credit pill */}
+      {/* Bottom-right map / photo / literature / illustration credit pill */}
       {mapCredit ? (
         <div
           style={{
             position: "absolute",
             right: 36,
             bottom: SAFE_AREA.creditBottom,
-            maxWidth: "46%",
+            maxWidth: "45%",
             whiteSpace: "nowrap",
             overflow: "hidden",
             textOverflow: "ellipsis",
             backgroundColor: TOCHI_THEME.pillDark,
-            border: "1px solid rgba(148, 163, 184, 0.32)",
-            borderRadius: 8,
+            border: `1px solid ${TOCHI_THEME.surfaceBorder}`,
+            borderRadius: 7,
             padding: "6px 16px",
             fontFamily: TOCHI_THEME.fontFamily,
-            fontSize: 19,
+            fontSize: FONT_SIZES.minCaption,
             fontWeight: TOCHI_THEME.weightMedium,
             color: TOCHI_THEME.textMuted,
             zIndex: 30,

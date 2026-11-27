@@ -27,9 +27,9 @@ export const TerrainProfileView: React.FC<TerrainProfileViewProps> = ({
 
   const svgW = 1680;
   const svgH = 275;
-  const padL = 94;
+  const padL = 96;
   const padR = 48;
-  const padT = 36;
+  const padT = 48;
   const padB = 46;
   const plotW = svgW - padL - padR;
   const plotH = svgH - padT - padB;
@@ -49,6 +49,7 @@ export const TerrainProfileView: React.FC<TerrainProfileViewProps> = ({
   for (const c of coords) {
     if (c.elevation_m > peakCoord.elevation_m) peakCoord = c;
   }
+  const peakTextX = Math.max(padL + 72, Math.min(svgW - padR - 72, peakCoord.x)) - peakCoord.x;
 
   return (
     <div
@@ -58,12 +59,12 @@ export const TerrainProfileView: React.FC<TerrainProfileViewProps> = ({
         right: SAFE_AREA.marginX,
         bottom: SAFE_AREA.bottomReserved,
         height: 365,
-        backgroundColor: "rgba(11, 22, 34, 0.94)",
-        border: `2.5px solid ${TOCHI_THEME.accentYellow}`,
-        borderRadius: 16,
+        backgroundColor: TOCHI_THEME.surfaceCard,
+        border: `2px solid ${TOCHI_THEME.accentYellow}`,
+        borderRadius: 12,
         padding: "18px 28px",
         fontFamily: TOCHI_THEME.displayFontFamily,
-        boxShadow: "0 18px 48px rgba(0, 0, 0, 0.68)",
+        boxShadow: "0 14px 36px rgba(0, 0, 0, 0.52)",
         zIndex: 18,
       }}
     >
@@ -71,7 +72,7 @@ export const TerrainProfileView: React.FC<TerrainProfileViewProps> = ({
         <div style={{ fontSize: 26, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.textWhite }}>
           地形断面図：{profile.start_label || "A"} ━━ {profile.end_label || "B"}（距離 {profile.total_dist_km} km）
         </div>
-        <div style={{ fontSize: 20, color: TOCHI_THEME.accentYellow, fontWeight: 800 }}>
+        <div style={{ fontSize: 20, color: TOCHI_THEME.accentYellow, fontWeight: TOCHI_THEME.weightBold }}>
           最高標高 {Math.round(profile.max_elevation_m)} m / 最低 {Math.round(profile.min_elevation_m)} m ・ {profile.source}
         </div>
       </div>
@@ -99,7 +100,7 @@ export const TerrainProfileView: React.FC<TerrainProfileViewProps> = ({
                 y={y + 6}
                 textAnchor="end"
                 fill={TOCHI_THEME.textMuted}
-                fontSize={19}
+                fontSize={20}
                 fontWeight={TOCHI_THEME.weightBold}
                 fontFamily={TOCHI_THEME.displayFontFamily}
               >
@@ -128,7 +129,7 @@ export const TerrainProfileView: React.FC<TerrainProfileViewProps> = ({
           <g transform={`translate(${peakCoord.x}, ${peakCoord.y})`}>
             <circle r={8} fill={TOCHI_THEME.highlightRed} stroke={TOCHI_THEME.textWhite} strokeWidth={3} />
             <text
-              x={0}
+              x={peakTextX}
               y={-15}
               textAnchor="middle"
               fill={TOCHI_THEME.accentYellow}
@@ -146,7 +147,7 @@ export const TerrainProfileView: React.FC<TerrainProfileViewProps> = ({
           y={svgH - 10}
           fill={TOCHI_THEME.textWhite}
           fontSize={21}
-          fontWeight={800}
+          fontWeight={TOCHI_THEME.weightBold}
           fontFamily={TOCHI_THEME.displayFontFamily}
         >
           0 km ({profile.start_label || "A"})
@@ -157,7 +158,7 @@ export const TerrainProfileView: React.FC<TerrainProfileViewProps> = ({
           textAnchor="end"
           fill={TOCHI_THEME.textWhite}
           fontSize={21}
-          fontWeight={800}
+          fontWeight={TOCHI_THEME.weightBold}
           fontFamily={TOCHI_THEME.displayFontFamily}
         >
           {profile.total_dist_km} km ({profile.end_label || "B"})

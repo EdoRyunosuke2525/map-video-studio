@@ -82,29 +82,29 @@ export const HistoricalMapCompare: React.FC<HistoricalMapCompareProps> = ({
             top: 0,
             bottom: 0,
             left: `${splitPct}%`,
-            width: 6,
-            marginLeft: -3,
+            width: 5,
+            marginLeft: -2.5,
             backgroundColor: TOCHI_THEME.accentYellow,
-            boxShadow: "0 0 24px rgba(250, 204, 21, 0.9)",
+            boxShadow: "0 0 12px rgba(0, 0, 0, 0.55)",
           }}
         />
       </div>
 
-      {/* Era badges cleanly below topHeaderFull */}
+      {/* Era badges cleanly below topHeaderCompact */}
       <div
         style={{
           position: "absolute",
           left: SAFE_AREA.marginX,
-          top: SAFE_AREA.topHeaderFull + 12,
-          backgroundColor: "rgba(9, 16, 28, 0.92)",
-          border: `2.5px solid ${TOCHI_THEME.textWhite}`,
-          borderRadius: 12,
+          top: SAFE_AREA.topHeaderCompact + 12,
+          backgroundColor: TOCHI_THEME.pillDark,
+          border: `2px solid ${TOCHI_THEME.textWhite}`,
+          borderRadius: 10,
           padding: "10px 24px",
           fontFamily: TOCHI_THEME.displayFontFamily,
           fontSize: 28,
           fontWeight: TOCHI_THEME.weightBlack,
           color: TOCHI_THEME.textWhite,
-          boxShadow: "0 10px 28px rgba(0, 0, 0, 0.5)",
+          boxShadow: "0 8px 22px rgba(0, 0, 0, 0.45)",
           zIndex: 22,
         }}
       >
@@ -114,16 +114,16 @@ export const HistoricalMapCompare: React.FC<HistoricalMapCompareProps> = ({
         style={{
           position: "absolute",
           right: SAFE_AREA.marginX,
-          top: SAFE_AREA.topHeaderFull + 12,
+          top: SAFE_AREA.topHeaderCompact + 12,
           backgroundColor: TOCHI_THEME.accentYellow,
-          border: "2.5px solid #0F172A",
-          borderRadius: 12,
+          border: `2px solid ${TOCHI_THEME.inkPrimary}`,
+          borderRadius: 10,
           padding: "10px 24px",
           fontFamily: TOCHI_THEME.displayFontFamily,
           fontSize: 28,
           fontWeight: TOCHI_THEME.weightBlack,
-          color: "#0F172A",
-          boxShadow: "0 10px 28px rgba(0, 0, 0, 0.45)",
+          color: TOCHI_THEME.inkPrimary,
+          boxShadow: "0 8px 22px rgba(0, 0, 0, 0.40)",
           zIndex: 22,
         }}
       >

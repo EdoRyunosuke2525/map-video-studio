@@ -63,9 +63,9 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
     routes,
     obstacles: [
       { x: 36, y: 24, w: 1120, h: 196 },
-      { x: 1380, y: 24, w: 500, h: 190 },
+      { x: 1360, y: 24, w: 520, h: 204 },
     ],
-    bounds: { x: 80, y: 140, w: 1760, h: 720 },
+    bounds: { x: 100, y: 150, w: 1720, h: 700 },
     primaryFontSize: 28,
     secondaryFontSize: 25,
     routeFontSize: 23,
@@ -74,7 +74,7 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
   return (
     <AbsoluteFill
       style={{
-        background: "linear-gradient(180deg, #061224 0%, #0E2342 32%, #0B1622 100%)",
+        background: `linear-gradient(180deg, #0D1724 0%, ${TOCHI_THEME.oceanBlue} 34%, ${TOCHI_THEME.bgDeep} 100%)`,
         overflow: "hidden",
       }}
     >
@@ -271,10 +271,10 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
             <polygon points="20,36 25,20 20,23 15,20" fill={TOCHI_THEME.textMuted} />
           </svg>
           <div>
-            <div style={{ fontSize: 18, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.accentCyan }}>
+            <div style={{ fontSize: 20, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.accentCyan }}>
               3D AERIAL VIEW {highlightRegionName ? `| ${highlightRegionName}` : ""}
             </div>
-            <div style={{ fontSize: 20, color: TOCHI_THEME.textWhite, fontWeight: TOCHI_THEME.weightBold, marginTop: 2 }}>
+            <div style={{ fontSize: 21, color: TOCHI_THEME.textWhite, fontWeight: TOCHI_THEME.weightBold, marginTop: 2 }}>
               {lat.toFixed(3)}°N, {lon.toFixed(3)}°E ・ ALT ~{approxAltKm}km ・ TILT {Math.round(tilt)}°
             </div>
           </div>

@@ -31,8 +31,8 @@ const MARKER_GLYPH: Record<string, string> = {
 const ROUTE_COLORS: Record<string, string> = {
   rail: TOCHI_THEME.accentYellow,
   river: TOCHI_THEME.accentCyan,
-  sea: "#60A5FA",
-  road: "#FB923C",
+  sea: TOCHI_THEME.accentBlue,
+  road: TOCHI_THEME.highlightTerracotta,
   border: TOCHI_THEME.highlightRed,
 };
 
@@ -118,7 +118,7 @@ export const MapLayer: React.FC<MapLayerProps> = ({
       x: 36,
       y: 20,
       w: compactHeader ? 1240 : 1140,
-      h: compactHeader ? 126 : 204,
+      h: compactHeader ? 114 : 196,
     },
     // Top-right watermark + region badge + GIS layer pill
     {
@@ -135,7 +135,7 @@ export const MapLayer: React.FC<MapLayerProps> = ({
     obstacles.push({ x: 1020, y: 360, w: 865, h: 520 });
   }
   if (hasTerrainProfile) {
-    obstacles.push({ x: 48, y: 500, w: 1824, h: 375 });
+    obstacles.push({ x: 48, y: 495, w: 1824, h: 375 });
   }
 
   const solved = solveMapLabels({
@@ -143,10 +143,10 @@ export const MapLayer: React.FC<MapLayerProps> = ({
     routes,
     obstacles,
     bounds: {
-      x: SAFE_AREA.marginX,
-      y: 120,
-      w: SAFE_AREA.width - SAFE_AREA.marginX * 2,
-      h: SAFE_AREA.height - SAFE_AREA.bottomReserved - 120,
+      x: 96,
+      y: 148,
+      w: SAFE_AREA.width - 192,
+      h: SAFE_AREA.height - SAFE_AREA.bottomReserved - 168,
     },
     primaryFontSize: 28,
     secondaryFontSize: 25,
@@ -230,7 +230,7 @@ export const MapLayer: React.FC<MapLayerProps> = ({
               );
             })}
 
-          {primaryMarker ? (
+          {!dimForOverlay && primaryMarker ? (
             <g>
               <circle
                 cx={primaryMarker.x}
@@ -285,20 +285,21 @@ export const MapLayer: React.FC<MapLayerProps> = ({
             })}
 
           {/* Marker pins */}
-          {markers.map((mk, idx) => {
-            const isPrimary = idx === 0;
-            return (
-              <circle
-                key={`pin-${mk.name}-${idx}`}
-                cx={mk.x}
-                cy={mk.y}
-                r={isPrimary ? 15 : 11}
-                fill={isPrimary ? TOCHI_THEME.highlightRed : TOCHI_THEME.accentYellow}
-                stroke={TOCHI_THEME.textWhite}
-                strokeWidth={3.5}
-              />
-            );
-          })}
+          {!dimForOverlay &&
+            markers.map((mk, idx) => {
+              const isPrimary = idx === 0;
+              return (
+                <circle
+                  key={`pin-${mk.name}-${idx}`}
+                  cx={mk.x}
+                  cy={mk.y}
+                  r={isPrimary ? 15 : 11}
+                  fill={isPrimary ? TOCHI_THEME.highlightRed : TOCHI_THEME.accentYellow}
+                  stroke={TOCHI_THEME.textWhite}
+                  strokeWidth={3.5}
+                />
+              );
+            })}
 
           {/* Collision-free marker label pills */}
           {!dimForOverlay &&
@@ -315,7 +316,7 @@ export const MapLayer: React.FC<MapLayerProps> = ({
                     width={item.box.w}
                     height={item.box.h}
                     rx={10}
-                    fill={isPrimary ? "rgba(185, 28, 28, 0.94)" : "rgba(9, 16, 28, 0.92)"}
+                    fill={isPrimary ? "rgba(168, 46, 40, 0.94)" : "rgba(16, 24, 36, 0.92)"}
                     stroke={isPrimary ? TOCHI_THEME.textWhite : TOCHI_THEME.accentYellow}
                     strokeWidth={2.5}
                   />
@@ -326,7 +327,7 @@ export const MapLayer: React.FC<MapLayerProps> = ({
                       y={item.box.y + 10 + item.fontSize + lIdx * lineH}
                       fill={TOCHI_THEME.textWhite}
                       fontSize={item.fontSize}
-                      fontWeight={isPrimary ? TOCHI_THEME.weightBlack : 800}
+                      fontWeight={isPrimary ? TOCHI_THEME.weightBlack : TOCHI_THEME.weightBold}
                       fontFamily={TOCHI_THEME.displayFontFamily}
                     >
                       {lIdx === 0 ? `${glyph} ${line}` : `　 ${line}`}
@@ -415,14 +416,14 @@ export const MapLayer: React.FC<MapLayerProps> = ({
           {highlightRegionName ? (
             <div
               style={{
-                backgroundColor: "rgba(11, 22, 34, 0.92)",
-                border: `2.5px solid ${TOCHI_THEME.highlightTerracotta}`,
-                borderRadius: 12,
-                padding: "10px 20px",
+                backgroundColor: TOCHI_THEME.pillDark,
+                border: `2px solid ${TOCHI_THEME.highlightTerracotta}`,
+                borderRadius: 10,
+                padding: "9px 18px",
                 color: TOCHI_THEME.textWhite,
-                fontSize: 25,
+                fontSize: 24,
                 fontWeight: TOCHI_THEME.weightBlack,
-                boxShadow: "0 8px 24px rgba(0, 0, 0, 0.55)",
+                boxShadow: "0 6px 18px rgba(0, 0, 0, 0.42)",
               }}
             >
               対象区域: <span style={{ color: TOCHI_THEME.accentYellow }}>{highlightRegionName}</span>
@@ -430,11 +431,11 @@ export const MapLayer: React.FC<MapLayerProps> = ({
           ) : null}
           <div
             style={{
-              backgroundColor: "rgba(15, 23, 42, 0.88)",
-              border: "1.5px solid rgba(148, 163, 184, 0.42)",
+              backgroundColor: TOCHI_THEME.pillDark,
+              border: `1.5px solid ${TOCHI_THEME.surfaceBorder}`,
               borderRadius: 999,
               padding: "6px 16px",
-              fontSize: 19,
+              fontSize: 20,
               color: TOCHI_THEME.textMuted,
               fontWeight: TOCHI_THEME.weightBold,
             }}

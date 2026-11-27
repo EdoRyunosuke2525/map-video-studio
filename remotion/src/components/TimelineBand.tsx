@@ -63,8 +63,7 @@ export const TimelineBand: React.FC<TimelineBandProps> = ({
   return (
     <AbsoluteFill
       style={{
-        background:
-          "radial-gradient(circle at 50% 45%, #F8F8F4 0%, #EAE9E2 70%, #D9D8CF 100%)",
+        backgroundColor: TOCHI_THEME.paperBg,
         fontFamily: TOCHI_THEME.displayFontFamily,
         zIndex: 17,
       }}
@@ -75,15 +74,15 @@ export const TimelineBand: React.FC<TimelineBandProps> = ({
           style={{
             position: "absolute",
             left: SAFE_AREA.marginX,
-            top: 34,
+            top: 32,
             maxWidth: 860,
-            backgroundColor: "#1E252D",
+            backgroundColor: TOCHI_THEME.inkPrimary,
             borderRadius: 8,
             padding: "12px 26px 12px 20px",
             display: "flex",
             alignItems: "center",
             gap: 14,
-            boxShadow: "0 8px 22px rgba(0, 0, 0, 0.22)",
+            boxShadow: "0 6px 18px rgba(0, 0, 0, 0.16)",
           }}
         >
           <div
@@ -95,40 +94,40 @@ export const TimelineBand: React.FC<TimelineBandProps> = ({
               flexShrink: 0,
             }}
           />
-          <div style={{ fontSize: 34, fontWeight: TOCHI_THEME.weightBlack, color: "#F8FAFC" }}>
+          <div style={{ fontSize: 34, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.textWhite }}>
             {title}
           </div>
         </div>
       ) : null}
 
-      {/* Top-right white focus chip cleared from watermark */}
+      {/* Top-right paper focus chip cleared from watermark */}
       {topRightTopic ? (
         <div
           style={{
             position: "absolute",
             right: 132,
-            top: 38,
+            top: 36,
             maxWidth: 740,
-            backgroundColor: "#FFFFFF",
-            border: "2px solid #CBD5E1",
-            borderRadius: 10,
-            padding: "10px 26px 10px 20px",
+            backgroundColor: TOCHI_THEME.paperSurface,
+            border: `2px solid ${TOCHI_THEME.paperBorder}`,
+            borderRadius: 8,
+            padding: "10px 24px 10px 18px",
             display: "flex",
             alignItems: "center",
             gap: 12,
-            boxShadow: "0 10px 24px rgba(0, 0, 0, 0.14)",
+            boxShadow: "0 6px 18px rgba(0, 0, 0, 0.10)",
           }}
         >
           <div
             style={{
               width: 7,
-              height: 34,
-              backgroundColor: TOCHI_THEME.accentYellow,
+              height: 32,
+              backgroundColor: TOCHI_THEME.highlightRed,
               borderRadius: 3,
               flexShrink: 0,
             }}
           />
-          <div style={{ fontSize: 31, fontWeight: TOCHI_THEME.weightBlack, color: "#1E293B" }}>
+          <div style={{ fontSize: 30, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.inkPrimary }}>
             {topRightTopic}
           </div>
         </div>
@@ -146,14 +145,14 @@ export const TimelineBand: React.FC<TimelineBandProps> = ({
           y1={axisY}
           x2={activeAxisEnd}
           y2={axisY}
-          stroke="#1E293B"
+          stroke={TOCHI_THEME.inkPrimary}
           strokeWidth={5.5}
           strokeLinecap="round"
         />
         {axisProgress > 0.92 ? (
           <polygon
             points={`${endX + 20},${axisY} ${endX - 10},${axisY - 13} ${endX - 10},${axisY + 13}`}
-            fill="#1E293B"
+            fill={TOCHI_THEME.inkPrimary}
           />
         ) : null}
 
@@ -172,15 +171,15 @@ export const TimelineBand: React.FC<TimelineBandProps> = ({
           return (
             <g key={`${ev.year}-${idx}`} style={{ opacity: reveal }}>
               {/* Tick down from axis */}
-              <line x1={x} y1={axisY} x2={x} y2={axisY + 28} stroke="#1E293B" strokeWidth={4.5} />
+              <line x1={x} y1={axisY} x2={x} y2={axisY + 28} stroke={TOCHI_THEME.inkPrimary} strokeWidth={4.5} />
 
               {/* Highlight dot on axis */}
               <circle
                 cx={x}
                 cy={axisY}
                 r={ev.highlight ? 12 : 7}
-                fill={ev.highlight ? TOCHI_THEME.accentYellow : "#1E293B"}
-                stroke="#1E293B"
+                fill={ev.highlight ? TOCHI_THEME.highlightRed : TOCHI_THEME.inkPrimary}
+                stroke={TOCHI_THEME.inkPrimary}
                 strokeWidth={3.5}
               />
 
@@ -189,7 +188,7 @@ export const TimelineBand: React.FC<TimelineBandProps> = ({
                 x={x}
                 y={axisY + 88}
                 textAnchor="middle"
-                fill="#111827"
+                fill={ev.highlight ? TOCHI_THEME.highlightRed : TOCHI_THEME.inkPrimary}
                 fontSize={count >= 5 ? 44 : 52}
                 fontWeight={TOCHI_THEME.weightBlack}
                 fontFamily={TOCHI_THEME.displayFontFamily}
@@ -203,7 +202,7 @@ export const TimelineBand: React.FC<TimelineBandProps> = ({
                 y1={axisY - 10}
                 x2={cardCenterX}
                 y2={cardBottomY}
-                stroke={ev.highlight ? "#B45309" : "#64748B"}
+                stroke={ev.highlight ? TOCHI_THEME.highlightRed : TOCHI_THEME.inkMuted}
                 strokeWidth={3}
                 strokeDasharray={ev.highlight ? undefined : "6 4"}
               />
@@ -214,17 +213,17 @@ export const TimelineBand: React.FC<TimelineBandProps> = ({
                 y={card.box.y}
                 width={card.box.w}
                 height={card.box.h}
-                rx={14}
-                fill={ev.highlight ? "#FFFFFF" : "rgba(255, 255, 255, 0.94)"}
-                stroke={ev.highlight ? "#111827" : "#64748B"}
-                strokeWidth={ev.highlight ? 4 : 2.5}
+                rx={10}
+                fill={TOCHI_THEME.paperSurface}
+                stroke={ev.highlight ? TOCHI_THEME.highlightRed : TOCHI_THEME.paperBorder}
+                strokeWidth={ev.highlight ? 3.5 : 2}
               />
               <text
                 x={cardCenterX}
                 y={card.box.y + 28}
                 textAnchor="middle"
-                fill="#475569"
-                fontSize={19}
+                fill={ev.highlight ? TOCHI_THEME.highlightRed : TOCHI_THEME.inkSecondary}
+                fontSize={20}
                 fontWeight={TOCHI_THEME.weightBold}
                 fontFamily={TOCHI_THEME.displayFontFamily}
               >
@@ -234,9 +233,9 @@ export const TimelineBand: React.FC<TimelineBandProps> = ({
                 <text
                   key={lIdx}
                   x={cardCenterX}
-                  y={card.box.y + 34 + titleFontSize + lIdx * lineH}
+                  y={card.box.y + 36 + titleFontSize + lIdx * lineH}
                   textAnchor="middle"
-                  fill="#111827"
+                  fill={TOCHI_THEME.inkPrimary}
                   fontSize={titleFontSize}
                   fontWeight={TOCHI_THEME.weightBlack}
                   fontFamily={TOCHI_THEME.displayFontFamily}
@@ -249,7 +248,7 @@ export const TimelineBand: React.FC<TimelineBandProps> = ({
                   x={cardCenterX}
                   y={card.box.y + card.box.h - 14}
                   textAnchor="middle"
-                  fill="#475569"
+                  fill={TOCHI_THEME.inkSecondary}
                   fontSize={20}
                   fontWeight={TOCHI_THEME.weightMedium}
                   fontFamily={TOCHI_THEME.fontFamily}
@@ -271,7 +270,7 @@ export const TimelineBand: React.FC<TimelineBandProps> = ({
             bottom: SAFE_AREA.bottomReserved,
             fontSize: 20,
             fontWeight: TOCHI_THEME.weightMedium,
-            color: "#334155",
+            color: TOCHI_THEME.inkSecondary,
             fontFamily: TOCHI_THEME.fontFamily,
           }}
         >

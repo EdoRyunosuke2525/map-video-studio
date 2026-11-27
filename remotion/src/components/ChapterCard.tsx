@@ -25,7 +25,7 @@ export const ChapterCard: React.FC<ChapterCardProps> = ({ chapterNo, title, subt
   return (
     <AbsoluteFill
       style={{
-        background: `radial-gradient(circle at 70% 45%, #1B365D 0%, ${TOCHI_THEME.bgDeep} 72%)`,
+        background: `radial-gradient(circle at 70% 45%, ${TOCHI_THEME.oceanBlue} 0%, ${TOCHI_THEME.bgDeep} 72%)`,
         fontFamily: TOCHI_THEME.displayFontFamily,
         justifyContent: "center",
         padding: "0 130px",

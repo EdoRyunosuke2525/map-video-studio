@@ -100,6 +100,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends ffmpeg fonts-noto-cjk fonts-noto-cjk-extra
           fc-cache -fv
+          fc-list : family style | grep -i "Noto Sans CJK JP" | head -n 12 || true
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -136,6 +137,7 @@ jobs:
         if: steps.meta.outputs.refresh_assets == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
           FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}

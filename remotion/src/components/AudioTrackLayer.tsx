@@ -28,6 +28,7 @@ const CHART_SE_TYPES = new Set([
   "timeline",
   "terrain_profile",
   "literature_quote",
+  "illustration_diagram",
   "comparison_split",
 ]);
 

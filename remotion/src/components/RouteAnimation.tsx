@@ -13,8 +13,8 @@ interface RouteAnimationProps {
 const ROUTE_COLORS: Record<RouteItem["kind"], string> = {
   rail: TOCHI_THEME.accentYellow,
   river: TOCHI_THEME.accentCyan,
-  sea: "#60A5FA",
-  road: "#FB923C",
+  sea: TOCHI_THEME.accentBlue,
+  road: TOCHI_THEME.highlightTerracotta,
   border: TOCHI_THEME.highlightRed,
 };
 

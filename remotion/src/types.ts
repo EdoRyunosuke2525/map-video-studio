@@ -128,6 +128,20 @@ export interface LiteratureCardData {
   display_style?: "highlight_strip" | "paper_excerpt" | "quote_card";
 }
 
+export type MediaKind = "auto" | "photo" | "archive" | "illustration";
+
+export type IllustrationStyle =
+  | "editorial_diagram"
+  | "historical_scene"
+  | "cross_section"
+  | "mechanism_map";
+
+export interface DiagramCallout {
+  label: string;
+  detail: string;
+  highlight: boolean;
+}
+
 export interface SceneVisualSpec {
   headline: string;
   callout_value: string;
@@ -139,6 +153,10 @@ export interface SceneVisualSpec {
   image_caption: string;
   secondary_image_query: string;
   secondary_image_caption: string;
+  media_kind?: MediaKind;
+  illustration_prompt?: string;
+  illustration_style?: IllustrationStyle;
+  diagram_callouts?: DiagramCallout[];
   document_meta: DocumentMeta;
   source_citation: string;
   source_refs: SourceRef[];
@@ -162,6 +180,7 @@ export type VisualType =
   | "terrain_profile"
   | "document_archive"
   | "photo_archive"
+  | "illustration_diagram"
   | "literature_quote"
   | "mesh_chart"
   | "timeline"
@@ -301,6 +320,10 @@ export interface ImageCredit {
   attribution_text: string;
   retrieved_at?: string;
   status: string;
+  media_kind?: "photo" | "archive" | "illustration";
+  is_ai_generated?: boolean;
+  generation_model?: string;
+  generation_prompt?: string;
 }
 
 export interface AudioCredit {

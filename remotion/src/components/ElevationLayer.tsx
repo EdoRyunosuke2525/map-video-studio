@@ -33,7 +33,7 @@ export const ElevationLayer: React.FC<ElevationLayerProps> = ({ visible }) => {
     >
       <div
         style={{
-          fontSize: 22,
+          fontSize: 23,
           fontWeight: TOCHI_THEME.weightBlack,
           color: TOCHI_THEME.accentYellow,
           marginBottom: 12,
@@ -57,7 +57,7 @@ export const ElevationLayer: React.FC<ElevationLayerProps> = ({ visible }) => {
             />
             <span
               style={{
-                fontSize: 20,
+                fontSize: 21,
                 fontWeight: TOCHI_THEME.weightBold,
                 color: TOCHI_THEME.textWhite,
               }}

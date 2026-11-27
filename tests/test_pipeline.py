@@ -1504,3 +1504,147 @@ def test_audio_fetcher_offline_and_wikimedia_license_filtering(tmp_path: Path) -
         )
         assert validate_json(sources_with_audio, cfg.resolve_path(cfg.schemas["sources"])) == []
         assert any(s["category"] == "audio" for s in sources_with_audio["sources"])
+
+
+def test_illustration_diagram_schema_ai_fallback_and_credits(tmp_path: Path) -> None:
+    from io import BytesIO
+    from PIL import Image
+    from src.assets.illustration_generator import generate_scene_illustration
+
+    cfg = load_config(load_env=False)
+    script = _sample_script_dict()
+    ill_scene = {
+        "scene_id": "s_ill",
+        "chapter_no": 2,
+        "chapter_title": "② 地形形成の仕組み",
+        "show_chapter_card": False,
+        "chapter_subtitle": "",
+        "narration": "大河が運んだ土砂が砂丘にせき止められ、低湿地が広がりました。",
+        "subtitle_lines": ["土砂が砂丘にせき止められ、低湿地が形成されました。"],
+        "highlight_tokens": ["砂丘", "低湿地"],
+        "visual_type": "illustration_diagram",
+        "visual_spec": _make_visual_spec(
+            headline="砂丘と低湿地の形成構造",
+            callout_value="",
+            callout_label="",
+            media_kind="illustration",
+            illustration_prompt="Cross-section of coastal sand dune blocking river sediment forming lowland lagoon",
+            illustration_style="cross_section",
+            diagram_callouts=[
+                {"label": "海岸砂丘", "detail": "波と風で形成された自然堤防", "highlight": False},
+                {"label": "排水停滞", "detail": "海へ抜ける流路が狭まる", "highlight": True},
+                {"label": "低湿地帯", "detail": "泥炭と軟弱地盤が堆積", "highlight": False},
+            ],
+            image_query="river delta cross section diagram",
+            image_caption="河口部の砂丘と低湿地の断面模式",
+            map_credit="",
+        ),
+    }
+    script["scenes"].append(ill_scene)
+    assert validate_json(script, cfg.resolve_path(cfg.schemas["script"])) == []
+
+    # summary_card must be rejected by both schema and validate_script_quality
+    bad_script = json.loads(json.dumps(script))
+    bad_script["scenes"][-1]["visual_type"] = "summary_card"
+    assert validate_json(bad_script, cfg.resolve_path(cfg.schemas["script"])) != []
+    q_errors = validate_script_quality(bad_script, cfg, target_minutes=2.0)
+    assert any("summary_card" in e for e in q_errors)
+
+    # 1. Mocked Gemini Flash Image -> 429 on Flash triggers fallback to Imagen -> PNG + disk cache
+    buf = BytesIO()
+    Image.new("RGB", (64, 64), (245, 243, 238)).save(buf, format="PNG")
+    valid_png_b64 = base64.b64encode(buf.getvalue()).decode("ascii")
+    api_calls: list[str] = []
+
+    class DummyApiResp:
+        def __init__(self, status_code: int, payload: dict):
+            self.status_code = status_code
+            self._payload = payload
+            self.text = json.dumps(payload)
+
+        def json(self):
+            return self._payload
+
+    def fake_ill_post(url, **kwargs):
+        api_calls.append(url)
+        if ":generateContent" in url:
+            return DummyApiResp(429, {"error": "RESOURCE_EXHAUSTED"})
+        if ":predict" in url:
+            return DummyApiResp(200, {"predictions": [{"bytesBase64Encoded": valid_png_b64}]})
+        raise AssertionError(f"Unexpected URL: {url}")
+
+    ill_cfg = json.loads(json.dumps(cfg.assets))
+    ill_cfg["enable_network_fetch"] = True
+    ill_cfg["illustration"]["cache_dir"] = str(tmp_path / "ill_cache")
+    ill_cfg["illustration"]["min_request_interval_sec"] = 0.0
+
+    with patch.dict("os.environ", {"GEMINI_API_KEY": "fake-key"}, clear=False):
+        with patch("src.assets.illustration_generator.requests.post", side_effect=fake_ill_post):
+            rec_ai = generate_scene_illustration(
+                scene_id="s_ill",
+                prompt=ill_scene["visual_spec"]["illustration_prompt"],
+                query=ill_scene["visual_spec"]["image_query"],
+                caption=ill_scene["visual_spec"]["image_caption"],
+                style="cross_section",
+                callouts=ill_scene["visual_spec"]["diagram_callouts"],
+                images_dir=tmp_path / "images_ai",
+                assets_config=ill_cfg,
+            )
+            assert rec_ai["status"] == "ai_generated"
+            assert rec_ai["is_ai_generated"] is True
+            assert rec_ai["media_kind"] == "illustration"
+            assert rec_ai["attribution_text"] == "イラスト: AI生成"
+            assert (tmp_path / "images_ai" / "s_ill_illustration.png").exists()
+            assert any(":predict" in u for u in api_calls)
+
+            # Second identical Imagen call hits cache without extra HTTP requests
+            prev_calls = len(api_calls)
+            ill_cfg_imagen = json.loads(json.dumps(ill_cfg))
+            ill_cfg_imagen["illustration"]["backend"] = "gemini_imagen"
+            rec_cached = generate_scene_illustration(
+                scene_id="s_ill_cached",
+                prompt=ill_scene["visual_spec"]["illustration_prompt"],
+                query=ill_scene["visual_spec"]["image_query"],
+                caption=ill_scene["visual_spec"]["image_caption"],
+                style="cross_section",
+                callouts=ill_scene["visual_spec"]["diagram_callouts"],
+                images_dir=tmp_path / "images_ai",
+                assets_config=ill_cfg_imagen,
+            )
+            assert rec_cached["status"] == "ai_generated"
+            assert len(api_calls) == prev_calls
+
+    # 2. Without API key and offline -> falls back safely to clean editorial SVG diagram
+    run_paths = create_run(tmp_path / "runs", "test-ill-svg", date_str="20261127")
+    run_paths.script_file.write_text(json.dumps(script, ensure_ascii=False), encoding="utf-8")
+    with patch.dict("os.environ", {"GEMINI_API_KEY": "", "GOOGLE_API_KEY": ""}, clear=False):
+        credits = run_assets_stage(cfg, run_paths, enable_network_override=False)
+
+    ill_credit = next(c for c in credits["images"] if c["scene_id"] == "s_ill")
+    assert ill_credit["status"] == "fallback_generated"
+    assert ill_credit["media_kind"] == "illustration"
+    assert ill_credit["is_ai_generated"] is False
+    assert ill_credit["local_path"].endswith(".svg")
+    svg_text = (run_paths.root / ill_credit["local_path"]).read_text(encoding="utf-8")
+    assert "<svg" in svg_text and "河口部の砂丘と低湿地の断面模式" in svg_text
+    assert validate_json(credits, cfg.resolve_path(cfg.schemas["credits"])) == []
+
+    sources_data = json.loads(run_paths.sources_file.read_text(encoding="utf-8"))
+    assert validate_json(sources_data, cfg.resolve_path(cfg.schemas["sources"])) == []
+    assert any(s["category"] == "ai_illustration" for s in sources_data["sources"])
+
+    desc = run_paths.description_file.read_text(encoding="utf-8")
+    assert "■ イラスト・図解クレジット" in desc
+
+    # 3. Verify AI-generated record propagates cleanly into sources.json and credits schema
+    ai_sources = build_sources_registry(
+        plan_data=None,
+        script_data=script,
+        image_records=[rec_ai],
+        geo_sources=[],
+    )
+    assert validate_json(ai_sources, cfg.resolve_path(cfg.schemas["sources"])) == []
+    ai_entry = next(s for s in ai_sources["sources"] if s["category"] == "ai_illustration")
+    assert "AI画像生成" in ai_entry["publisher_or_institution"]
+    assert "イラスト: AI生成" in ai_entry["notes"]
+

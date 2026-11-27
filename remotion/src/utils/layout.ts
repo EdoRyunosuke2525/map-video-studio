@@ -181,7 +181,7 @@ export function solveMapLabels(params: {
     markers,
     routes = [],
     obstacles = [],
-    bounds = { x: 48, y: 148, w: 1824, h: 706 },
+    bounds = { x: 96, y: 148, w: 1728, h: 710 },
     primaryFontSize = 28,
     secondaryFontSize = 25,
     routeFontSize = 23,
@@ -238,12 +238,13 @@ export function solveMapLabels(params: {
       candidates.push({ x: cx, y: cy, needsLeader: false });
     }
 
-    // Rings 2, 3, 4: radial leader callout placements
+    // Rings 2-5: radial leader callout placements
     const radialSpecs = [
       { dist: 62, steps: 12 },
       { dist: 118, steps: 16 },
       { dist: 184, steps: 16 },
       { dist: 250, steps: 16 },
+      { dist: 320, steps: 16 },
     ];
     for (const spec of radialSpecs) {
       for (let s = 0; s < spec.steps; s++) {
@@ -290,6 +291,11 @@ export function solveMapLabels(params: {
       if (dist > 28) {
         for (const prev of placedRects) {
           if (segmentIntersectsRect(mk, anchor, prev, 4)) score += 700;
+        }
+        for (let pIdx = 0; pIdx < pinRects.length; pIdx++) {
+          if (pIdx !== idx && segmentIntersectsRect(mk, anchor, pinRects[pIdx], 4)) {
+            score += 900;
+          }
         }
         for (const [lp1, lp2] of leaderSegments) {
           if (segmentsIntersect(mk, anchor, lp1, lp2)) score += 700;
@@ -487,7 +493,7 @@ export function solveLineChartLayout(params: {
     .filter((entry) => entry.ptIdx >= 0)
     .sort((a, b) => points[a.ptIdx].x - points[b.ptIdx].x);
 
-  const laneYs = [flagZoneTop, flagZoneTop + 54];
+  const laneYs = [flagZoneTop, flagZoneTop + 52, flagZoneTop + 104];
   const flagBoxH = 44;
 
   for (const { ann, ptIdx } of matchedAnns) {
@@ -498,7 +504,7 @@ export function solveLineChartLayout(params: {
 
     let chosenBox: Rect | null = null;
     for (const laneY of laneYs) {
-      const preferredOffsets = [16, -boxW - 16, -boxW / 2, 48, -boxW - 48];
+      const preferredOffsets = [16, -boxW - 16, -boxW / 2, 56, -boxW - 56, 112, -boxW - 112];
       for (const off of preferredOffsets) {
         const bx = Math.max(minX, Math.min(maxX, pt.x + off));
         const cand: Rect = { x: bx, y: laneY, w: boxW, h: flagBoxH };
@@ -511,19 +517,23 @@ export function solveLineChartLayout(params: {
     }
 
     if (!chosenBox) {
-      // Shift horizontally along lane 1 until clear
-      const laneY = laneYs[1];
-      let bx = Math.max(minX, Math.min(maxX, pt.x + 12));
-      for (let step = 0; step < 12; step++) {
-        const cand: Rect = { x: bx, y: laneY, w: boxW, h: flagBoxH };
-        if (!placedFlagBoxes.some((prev) => rectsOverlap(cand, prev, 8))) {
-          chosenBox = cand;
-          break;
+      // Shift horizontally both left and right across lanes until clear
+      for (const laneY of laneYs) {
+        for (let step = 1; step <= 14; step++) {
+          for (const dir of [1, -1]) {
+            const bx = Math.max(minX, Math.min(maxX, pt.x - boxW / 2 + dir * step * 44));
+            const cand: Rect = { x: bx, y: laneY, w: boxW, h: flagBoxH };
+            if (!placedFlagBoxes.some((prev) => rectsOverlap(cand, prev, 8))) {
+              chosenBox = cand;
+              break;
+            }
+          }
+          if (chosenBox) break;
         }
-        bx = Math.min(maxX, bx + 44);
+        if (chosenBox) break;
       }
       if (!chosenBox) {
-        chosenBox = { x: Math.max(minX, Math.min(maxX, pt.x - boxW / 2)), y: laneY, w: boxW, h: flagBoxH };
+        chosenBox = { x: Math.max(minX, Math.min(maxX, pt.x - boxW / 2)), y: laneYs[1], w: boxW, h: flagBoxH };
       }
     }
 
@@ -728,15 +738,18 @@ export function solveTimelineCards(params: {
   const items = events.map((ev, idx) => {
     const titleLines = wrapLabelText(ev.title, 280, titleFontSize, 2);
     const maxLineW = Math.max(
-      estimateTextWidth(ev.year, 19),
+      estimateTextWidth(ev.year, 20),
       ...titleLines.map((ln) => estimateTextWidth(ln, titleFontSize)),
       showDetail && ev.detail ? estimateTextWidth(ev.detail.slice(0, 18), 20) : 0
     );
     const cardW = Math.min(340, Math.max(210, maxLineW + 46));
     const cardH =
-      38 + titleLines.length * Math.round(titleFontSize * 1.25) + (showDetail && ev.detail ? 30 : 10);
+      42 + titleLines.length * Math.round(titleFontSize * 1.25) + (showDetail && ev.detail ? 30 : 12);
     const tier: 0 | 1 = (idx % 2 === 0 ? 0 : 1);
-    const centerY = tier === 0 ? axisY - 120 : axisY - 266;
+    const centerY = tier === 0 ? axisY - 122 : axisY - 274;
+    const minY = 132;
+    const maxY = axisY - 18 - cardH;
+    const cardY = Math.max(minY, Math.min(maxY, centerY - cardH / 2));
     const minX = bounds.left;
     const maxX = Math.max(minX, bounds.right - cardW);
     const x = Math.max(minX, Math.min(maxX, ev.tickX - cardW / 2));
@@ -746,7 +759,7 @@ export function solveTimelineCards(params: {
       titleLines,
       detailText: showDetail && ev.detail ? ev.detail.slice(0, 18) : "",
       tier,
-      box: { x, y: centerY - cardH / 2, w: cardW, h: cardH },
+      box: { x, y: cardY, w: cardW, h: cardH },
     };
   });
 

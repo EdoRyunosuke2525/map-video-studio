@@ -1,7 +1,7 @@
 import React from "react";
 import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { CounterConfig } from "../types";
-import { TOCHI_THEME } from "../theme";
+import { FONT_SIZES, TOCHI_THEME } from "../theme";
 
 interface NumericCounterProps {
   headline: string;
@@ -9,6 +9,7 @@ interface NumericCounterProps {
   calloutLabel: string;
   counter: CounterConfig;
   compact?: boolean;
+  onLightBg?: boolean;
 }
 
 export const NumericCounter: React.FC<NumericCounterProps> = ({
@@ -17,12 +18,13 @@ export const NumericCounter: React.FC<NumericCounterProps> = ({
   calloutLabel,
   counter,
   compact = false,
+  onLightBg = false,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
   const slide = spring({ frame, fps, config: { damping: 18, stiffness: 120 } });
-  const translateY = interpolate(slide, [0, 1], [-16, 0]);
+  const translateY = interpolate(slide, [0, 1], [-12, 0]);
 
   let displayValue = calloutValue;
   if (counter?.enabled) {
@@ -42,7 +44,7 @@ export const NumericCounter: React.FC<NumericCounterProps> = ({
     <div
       style={{
         position: "absolute",
-        top: compact ? 24 : 34,
+        top: compact ? 24 : 32,
         left: 56,
         maxWidth: compact ? 1320 : 1140,
         transform: `translateY(${translateY}px)`,
@@ -50,25 +52,25 @@ export const NumericCounter: React.FC<NumericCounterProps> = ({
         zIndex: 20,
       }}
     >
-      {/* Yellow accent bar + bold headline */}
+      {/* Clean editorial accent bar */}
       <div
         style={{
-          width: compact ? 52 : 70,
-          height: compact ? 5 : 7,
-          backgroundColor: TOCHI_THEME.accentYellow,
-          borderRadius: 4,
+          width: compact ? 52 : 68,
+          height: compact ? 5 : 6,
+          backgroundColor: onLightBg ? TOCHI_THEME.highlightRed : TOCHI_THEME.accentYellow,
+          borderRadius: 3,
           marginBottom: compact ? 6 : 10,
         }}
       />
       {headline ? (
         <div
           style={{
-            fontSize: compact ? 36 : 46,
+            fontSize: compact ? 38 : FONT_SIZES.headline,
             fontWeight: TOCHI_THEME.weightBlack,
-            color: TOCHI_THEME.textWhite,
-            textShadow: TOCHI_THEME.textOutlineStrong,
+            color: onLightBg ? TOCHI_THEME.inkPrimary : TOCHI_THEME.textWhite,
+            textShadow: onLightBg ? "none" : TOCHI_THEME.textOutlineStrong,
             lineHeight: 1.24,
-            marginBottom: compact ? 8 : 14,
+            marginBottom: compact ? 6 : 14,
             letterSpacing: "0.01em",
           }}
         >
@@ -76,20 +78,20 @@ export const NumericCounter: React.FC<NumericCounterProps> = ({
         </div>
       ) : null}
 
-      {/* Paired yellow value pill + navy context pill */}
+      {/* Paired key statistic pill + concise context pill (strictly on full-map / 3D Earth scenes) */}
       {!compact && (displayValue || calloutLabel) ? (
         <div style={{ display: "flex", alignItems: "center", gap: 14, flexWrap: "wrap" }}>
           {displayValue ? (
             <div
               style={{
                 backgroundColor: TOCHI_THEME.accentYellow,
-                color: "#0F172A",
-                fontSize: 36,
+                color: TOCHI_THEME.inkPrimary,
+                fontSize: 34,
                 fontWeight: TOCHI_THEME.weightBlack,
-                padding: "8px 26px",
-                borderRadius: 999,
-                boxShadow: "0 8px 22px rgba(0, 0, 0, 0.5)",
-                border: "2px solid rgba(15, 23, 42, 0.25)",
+                padding: "7px 24px",
+                borderRadius: 8,
+                boxShadow: "0 4px 14px rgba(0, 0, 0, 0.35)",
+                border: "1.5px solid rgba(22, 32, 44, 0.25)",
               }}
             >
               {displayValue}
@@ -100,12 +102,12 @@ export const NumericCounter: React.FC<NumericCounterProps> = ({
               style={{
                 backgroundColor: TOCHI_THEME.pillDark,
                 color: TOCHI_THEME.textWhite,
-                border: "2px solid rgba(248, 250, 252, 0.35)",
-                fontSize: 28,
-                fontWeight: 800,
-                padding: "8px 22px",
-                borderRadius: 999,
-                boxShadow: "0 6px 18px rgba(0, 0, 0, 0.45)",
+                border: `1.5px solid ${TOCHI_THEME.surfaceBorder}`,
+                fontSize: FONT_SIZES.callout,
+                fontWeight: TOCHI_THEME.weightBold,
+                padding: "7px 20px",
+                borderRadius: 8,
+                boxShadow: "0 4px 12px rgba(0, 0, 0, 0.32)",
               }}
             >
               {calloutLabel}

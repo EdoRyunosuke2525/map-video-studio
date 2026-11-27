@@ -71,10 +71,10 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
     const items = chartData.items.slice(0, 6);
     const ticks = [0, 0.5, 1].map((f) => Math.round(axisMax * f));
     const rowStep = 68;
-    const svgW = 780;
+    const svgW = 790;
     const svgH = items.length * rowStep + 48;
-    const labelW = 264;
-    const plotW = 486;
+    const labelW = 258;
+    const plotW = 492;
 
     return (
       <div
@@ -82,13 +82,13 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
           position: "absolute",
           right: 48,
           bottom: SAFE_AREA.bottomReserved,
-          width: 840,
-          backgroundColor: "rgba(12, 26, 48, 0.92)",
-          border: "2.5px solid rgba(248, 250, 252, 0.36)",
-          borderRadius: 18,
-          padding: "24px 30px 22px 30px",
+          width: 850,
+          backgroundColor: TOCHI_THEME.surfaceCard,
+          border: `2px solid ${TOCHI_THEME.surfaceBorder}`,
+          borderRadius: 14,
+          padding: "22px 28px 20px 28px",
           fontFamily: TOCHI_THEME.displayFontFamily,
-          boxShadow: "0 20px 54px rgba(0, 0, 0, 0.68)",
+          boxShadow: "0 16px 40px rgba(0, 0, 0, 0.52)",
           zIndex: 18,
           opacity: interpolate(frame, [0, 10], [0, 1], { extrapolateRight: "clamp" }),
         }}
@@ -105,11 +105,11 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
           <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
             <span
               style={{
-                width: 15,
-                height: 15,
+                width: 14,
+                height: 14,
                 borderRadius: "50%",
                 backgroundColor: TOCHI_THEME.highlightRed,
-                border: "2px solid #FFFFFF",
+                border: "2px solid #F6F7F9",
                 display: "inline-block",
               }}
             />
@@ -118,7 +118,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
             </span>
           </div>
           {unit ? (
-            <span style={{ fontSize: 19, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.textMuted }}>
+            <span style={{ fontSize: 20, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.textMuted }}>
               単位: {unit}
             </span>
           ) : null}
@@ -146,7 +146,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                   y1={34}
                   x2={x}
                   y2={items.length * rowStep + 38}
-                  stroke={i === 0 ? "rgba(248, 250, 252, 0.85)" : "rgba(148, 163, 184, 0.35)"}
+                  stroke={i === 0 ? "rgba(246, 247, 249, 0.8)" : "rgba(148, 163, 184, 0.3)"}
                   strokeWidth={i === 0 ? 2.5 : 1.5}
                 />
               </g>
@@ -160,10 +160,13 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
             });
             const barW = Math.max(10, (item.value / axisMax) * plotW * reveal);
             const rowY = 48 + idx * rowStep;
-            const barFill = item.highlight ? "#EF4444" : "#3B82F6";
+            const barFill = item.highlight ? TOCHI_THEME.highlightRed : TOCHI_THEME.accentBlue;
             const valueText = `${item.value.toLocaleString()}${unit}`;
             const valW = estimateTextWidth(valueText, 23);
             const fitsInside = barW > valW + 26;
+            const textX = fitsInside
+              ? labelW + 14
+              : Math.min(svgW - valW - 10, labelW + barW + 10);
 
             return (
               <g key={`${item.label}-${idx}`}>
@@ -178,9 +181,9 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                 >
                   {item.label}
                 </text>
-                <rect x={labelW} y={rowY + 4} width={barW} height={42} rx={8} fill={barFill} />
+                <rect x={labelW} y={rowY + 4} width={barW} height={42} rx={6} fill={barFill} />
                 <text
-                  x={fitsInside ? labelW + 14 : labelW + barW + 10}
+                  x={textX}
                   y={rowY + 33}
                   fill={TOCHI_THEME.textWhite}
                   fontSize={23}
@@ -198,7 +201,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
           <div
             style={{
               marginTop: 6,
-              fontSize: 19,
+              fontSize: 20,
               color: TOCHI_THEME.textMuted,
               fontWeight: TOCHI_THEME.weightMedium,
               fontFamily: TOCHI_THEME.fontFamily,
@@ -211,7 +214,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
     );
   }
 
-  // 2. LIGHT DOCUMENTARY BAR CHART (off-white rounded card, 0 baseline, dashed bar & collision-free annotations)
+  // 2. LIGHT EDITORIAL BOOK BAR CHART (warm paper card, 0 baseline, dashed bar & collision-free annotations)
   if (chartData.chart_type === "bar") {
     const items = chartData.items.slice(0, 12);
     const svgW = 1680;
@@ -219,7 +222,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
     const zeroLabel = `0${unit}`;
     const padL = Math.max(120, estimateTextWidth(zeroLabel, 25) + 34);
     const padR = 54;
-    const padT = annotations.length > 0 ? 108 : 54;
+    const padT = annotations.length > 0 ? 112 : 54;
     const padB = 116;
     const plotW = svgW - padL - padR;
     const plotH = svgH - padT - padB;
@@ -263,20 +266,21 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
           right: SAFE_AREA.marginX,
           top: SAFE_AREA.topHeaderCompact,
           bottom: SAFE_AREA.bottomReserved,
-          background: "linear-gradient(180deg, #F3F4F1 0%, #E5E7E3 100%)",
-          borderRadius: 18,
+          backgroundColor: TOCHI_THEME.paperBg,
+          border: `2px solid ${TOCHI_THEME.paperBorder}`,
+          borderRadius: 14,
           padding: "24px 40px 20px 40px",
           fontFamily: TOCHI_THEME.displayFontFamily,
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          boxShadow: "0 24px 60px rgba(0, 0, 0, 0.52)",
+          boxShadow: "0 18px 46px rgba(0, 0, 0, 0.38)",
           zIndex: 18,
         }}
       >
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
           <div>
-            <div style={{ fontSize: 36, fontWeight: TOCHI_THEME.weightBlack, color: "#111827" }}>
+            <div style={{ fontSize: 36, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.inkPrimary }}>
               {chartData.title}
             </div>
             {chartData.subtitle ? (
@@ -284,7 +288,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                 style={{
                   fontSize: 21,
                   fontWeight: TOCHI_THEME.weightMedium,
-                  color: "#475569",
+                  color: TOCHI_THEME.inkSecondary,
                   marginTop: 4,
                   fontFamily: TOCHI_THEME.fontFamily,
                 }}
@@ -294,7 +298,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
             ) : null}
           </div>
           {unit ? (
-            <div style={{ fontSize: 21, fontWeight: TOCHI_THEME.weightBold, color: "#334155" }}>
+            <div style={{ fontSize: 21, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.inkSecondary }}>
               {chartData.y_axis_label || `単位: ${unit}`}
             </div>
           ) : null}
@@ -311,19 +315,19 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                   y1={gy}
                   x2={svgW - padR}
                   y2={gy}
-                  stroke="rgba(100, 116, 139, 0.18)"
+                  stroke="rgba(100, 116, 139, 0.2)"
                   strokeWidth={1.5}
                   strokeDasharray="6 6"
                 />
               );
             })}
 
-            <line x1={padL} y1={baseY} x2={svgW - padR} y2={baseY} stroke="#475569" strokeWidth={3} />
+            <line x1={padL} y1={baseY} x2={svgW - padR} y2={baseY} stroke={TOCHI_THEME.inkSecondary} strokeWidth={3} />
             <text
               x={padL - 14}
               y={baseY + 8}
               textAnchor="end"
-              fill="#1E293B"
+              fill={TOCHI_THEME.inkPrimary}
               fontSize={25}
               fontWeight={TOCHI_THEME.weightBlack}
               fontFamily={TOCHI_THEME.displayFontFamily}
@@ -333,12 +337,12 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
 
             {barMeta.map(({ item, idx, slotW, barW, cx, h, y, isDashed }) => {
               const barColor = item.highlight
-                ? "#F59E0B"
+                ? TOCHI_THEME.highlightRed
                 : isDashed
-                  ? "rgba(147, 197, 253, 0.45)"
+                  ? "rgba(43, 95, 143, 0.35)"
                   : idx >= items.length - 2
-                    ? "#2563EB"
-                    : "#93C5FD";
+                    ? TOCHI_THEME.accentBlue
+                    : "#7FA1C3";
 
               const labelFont = items.length >= 8 ? 22 : 26;
               const valFont = items.length >= 8 ? 23 : 27;
@@ -355,7 +359,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                     height={h}
                     rx={3}
                     fill={barColor}
-                    stroke={isDashed ? "#2563EB" : item.highlight ? "#D97706" : "none"}
+                    stroke={isDashed ? TOCHI_THEME.accentBlue : item.highlight ? "#992B25" : "none"}
                     strokeWidth={isDashed ? 2.5 : item.highlight ? 2 : 0}
                     strokeDasharray={isDashed ? "7 5" : undefined}
                   />
@@ -363,7 +367,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                     <polyline
                       points={`${cx - 14},${y - 4} ${cx},${y - 16} ${cx + 14},${y - 4}`}
                       fill="none"
-                      stroke="#1E3A8A"
+                      stroke={TOCHI_THEME.accentBlue}
                       strokeWidth={3.5}
                       strokeLinecap="round"
                       strokeLinejoin="round"
@@ -374,7 +378,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                     x={cx}
                     y={y - (isDashed ? 24 : 12)}
                     textAnchor="middle"
-                    fill="#0F172A"
+                    fill={TOCHI_THEME.inkPrimary}
                     fontSize={valFont}
                     fontWeight={TOCHI_THEME.weightBlack}
                     fontFamily={TOCHI_THEME.displayFontFamily}
@@ -389,7 +393,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                       x={cx}
                       y={baseY + 36 + lIdx * labelLineH}
                       textAnchor="middle"
-                      fill="#111827"
+                      fill={TOCHI_THEME.inkPrimary}
                       fontSize={labelFont}
                       fontWeight={TOCHI_THEME.weightBlack}
                       fontFamily={TOCHI_THEME.displayFontFamily}
@@ -403,8 +407,8 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                       x={cx}
                       y={noteY}
                       textAnchor="middle"
-                      fill="#334155"
-                      fontSize={items.length >= 8 ? 19 : 21}
+                      fill={TOCHI_THEME.inkSecondary}
+                      fontSize={20}
                       fontWeight={TOCHI_THEME.weightMedium}
                       fontFamily={TOCHI_THEME.fontFamily}
                     >
@@ -424,7 +428,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                   y1={ann.targetY}
                   x2={ann.box.x + ann.box.w / 2}
                   y2={ann.box.y + ann.box.h}
-                  stroke="#B45309"
+                  stroke={TOCHI_THEME.highlightTerracotta}
                   strokeWidth={2.5}
                   strokeDasharray="5 3"
                 />
@@ -434,15 +438,15 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                   width={ann.box.w}
                   height={ann.box.h}
                   rx={8}
-                  fill="#FEF3C7"
-                  stroke="#D97706"
+                  fill="#FDF3D7"
+                  stroke={TOCHI_THEME.accentYellow}
                   strokeWidth={2.5}
                 />
                 <text
                   x={ann.box.x + ann.box.w / 2}
                   y={ann.box.y + 25}
                   textAnchor="middle"
-                  fill="#78350F"
+                  fill={TOCHI_THEME.inkPrimary}
                   fontSize={20}
                   fontWeight={TOCHI_THEME.weightBlack}
                   fontFamily={TOCHI_THEME.displayFontFamily}
@@ -459,14 +463,14 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
             style={{
               fontSize: 20,
               fontWeight: TOCHI_THEME.weightMedium,
-              color: "#334155",
+              color: TOCHI_THEME.inkSecondary,
               fontFamily: TOCHI_THEME.fontFamily,
             }}
           >
             {chartData.footnote || "※数値・年次出典は画面下部に記載"}
           </div>
           {chartData.x_axis_label ? (
-            <div style={{ fontSize: 19, fontWeight: TOCHI_THEME.weightBold, color: "#475569" }}>
+            <div style={{ fontSize: 20, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.inkSecondary }}>
               {chartData.x_axis_label}
             </div>
           ) : null}
@@ -483,7 +487,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
     const padL = 128;
     const padR = 96;
     const flagZoneTop = 6;
-    const padT = annotations.length > 0 ? 132 : 48;
+    const padT = annotations.length > 2 ? 168 : annotations.length > 0 ? 132 : 48;
     const padB = 78;
     const plotW = svgW - padL - padR;
     const plotH = svgH - padT - padB;
@@ -514,13 +518,14 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
       annotations,
       plotBounds: { left: padL, right: svgW - padR, top: padT, bottom: baseY },
       flagZoneTop,
-      valueFontSize: 26,
-      highlightFontSize: 36,
-      flagFontSize: 22,
+      valueFontSize: 25,
+      highlightFontSize: 34,
+      flagFontSize: 21,
     });
 
     const d = pts.map((p, i) => `${i === 0 ? "M" : "L"} ${p.x} ${p.y}`).join(" ");
     const drawProgress = interpolate(frame, [0, 32], [0, 1], { extrapolateRight: "clamp" });
+    const xSlotW = items.length > 1 ? plotW / (items.length - 1) : plotW;
 
     return (
       <div
@@ -530,15 +535,15 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
           right: SAFE_AREA.marginX,
           top: SAFE_AREA.topHeaderCompact,
           bottom: SAFE_AREA.bottomReserved,
-          backgroundColor: "rgba(13, 27, 50, 0.92)",
-          border: "2.5px solid rgba(148, 163, 184, 0.36)",
-          borderRadius: 20,
+          backgroundColor: TOCHI_THEME.surfaceCard,
+          border: `2px solid ${TOCHI_THEME.surfaceBorder}`,
+          borderRadius: 14,
           padding: "22px 38px 18px 38px",
           fontFamily: TOCHI_THEME.displayFontFamily,
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          boxShadow: "0 22px 58px rgba(0, 0, 0, 0.58)",
+          boxShadow: "0 18px 46px rgba(0, 0, 0, 0.45)",
           zIndex: 18,
         }}
       >
@@ -578,7 +583,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                     y1={gy}
                     x2={svgW - padR}
                     y2={gy}
-                    stroke={frac === 0 ? "rgba(248,250,252,0.85)" : "rgba(148, 163, 184, 0.22)"}
+                    stroke={frac === 0 ? "rgba(246,247,249,0.85)" : "rgba(148, 163, 184, 0.22)"}
                     strokeWidth={frac === 0 ? 2.5 : 1.5}
                   />
                   <text
@@ -596,7 +601,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
               );
             })}
 
-            <line x1={padL} y1={padT} x2={padL} y2={baseY} stroke="rgba(248,250,252,0.85)" strokeWidth={2.5} />
+            <line x1={padL} y1={padT} x2={padL} y2={baseY} stroke="rgba(246,247,249,0.85)" strokeWidth={2.5} />
             {chartData.x_axis_label ? (
               <text
                 x={svgW - padR + 14}
@@ -618,7 +623,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                 y1={baseY}
                 x2={x}
                 y2={y}
-                stroke="rgba(203, 213, 225, 0.42)"
+                stroke="rgba(203, 213, 225, 0.36)"
                 strokeWidth={3}
               />
             ))}
@@ -627,7 +632,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
             <path
               d={d}
               fill="none"
-              stroke="rgba(248, 250, 252, 0.92)"
+              stroke={TOCHI_THEME.textWhite}
               strokeWidth={4.5}
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -667,8 +672,8 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                     y={flag.box.y}
                     width={flag.box.w}
                     height={flag.box.h}
-                    rx={10}
-                    fill="#F8FAFC"
+                    rx={8}
+                    fill={TOCHI_THEME.paperSurface}
                     stroke={flagColor}
                     strokeWidth={3}
                   />
@@ -676,8 +681,8 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                     x={flag.box.x + flag.box.w / 2}
                     y={flag.box.y + 30}
                     textAnchor="middle"
-                    fill="#0F172A"
-                    fontSize={22}
+                    fill={TOCHI_THEME.inkPrimary}
+                    fontSize={21}
                     fontWeight={TOCHI_THEME.weightBlack}
                     fontFamily={TOCHI_THEME.displayFontFamily}
                   >
@@ -689,31 +694,33 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
 
             {/* Data point circles & X-axis label pills */}
             {pts.map(({ x, y, item, i }) => {
-              const pillW = Math.max(108, estimateTextWidth(item.label, 23) + 28);
+              const xFont = items.length >= 10 ? 20 : 23;
+              const rawPillW = estimateTextWidth(item.label, xFont) + 22;
+              const pillW = Math.min(Math.max(84, rawPillW), Math.max(88, xSlotW - 8));
               return (
                 <g key={`pt-${item.label}-${i}`}>
                   <circle
                     cx={x}
                     cy={y}
                     r={item.highlight ? 13 : 10}
-                    fill={item.highlight ? TOCHI_THEME.highlightRed : "#1E3A8A"}
+                    fill={item.highlight ? TOCHI_THEME.highlightRed : TOCHI_THEME.accentBlue}
                     stroke={TOCHI_THEME.textWhite}
-                    strokeWidth={4}
+                    strokeWidth={3.5}
                   />
                   <rect
                     x={x - pillW / 2}
                     y={baseY + 16}
                     width={pillW}
                     height={40}
-                    rx={12}
-                    fill="rgba(30, 58, 138, 0.8)"
+                    rx={8}
+                    fill="rgba(43, 95, 143, 0.78)"
                   />
                   <text
                     x={x}
-                    y={baseY + 44}
+                    y={baseY + 43}
                     textAnchor="middle"
                     fill={TOCHI_THEME.textWhite}
-                    fontSize={23}
+                    fontSize={xFont}
                     fontWeight={TOCHI_THEME.weightBlack}
                     fontFamily={TOCHI_THEME.displayFontFamily}
                   >
@@ -731,10 +738,10 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                   y={val.box.y}
                   width={val.box.w}
                   height={val.box.h}
-                  rx={8}
-                  fill="rgba(10, 20, 38, 0.82)"
-                  stroke={val.highlight ? "rgba(250, 204, 21, 0.55)" : "rgba(148, 163, 184, 0.28)"}
-                  strokeWidth={val.highlight ? 1.8 : 1}
+                  rx={7}
+                  fill="rgba(16, 24, 36, 0.88)"
+                  stroke={val.highlight ? TOCHI_THEME.accentYellow : "rgba(148, 163, 184, 0.32)"}
+                  strokeWidth={val.highlight ? 2 : 1}
                 />
                 <text
                   x={val.box.x + val.box.w / 2}
@@ -768,7 +775,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
     );
   }
 
-  // 4. HORIZONTAL BAR / MESH
+  // 4. HORIZONTAL BAR / MESH (warm editorial book plate)
   return (
     <div
       style={{
@@ -777,15 +784,15 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
         right: SAFE_AREA.marginX,
         top: SAFE_AREA.topHeaderCompact,
         bottom: SAFE_AREA.bottomReserved,
-        backgroundColor: "rgba(11, 22, 34, 0.94)",
-        border: "2.5px solid rgba(148, 163, 184, 0.32)",
-        borderRadius: 18,
-        padding: "26px 40px",
+        backgroundColor: TOCHI_THEME.paperBg,
+        border: `2px solid ${TOCHI_THEME.paperBorder}`,
+        borderRadius: 14,
+        padding: "24px 40px",
         fontFamily: TOCHI_THEME.displayFontFamily,
         display: "flex",
         flexDirection: "column",
         justifyContent: "space-between",
-        boxShadow: "0 20px 50px rgba(0, 0, 0, 0.55)",
+        boxShadow: "0 18px 44px rgba(0, 0, 0, 0.35)",
         zIndex: 18,
       }}
     >
@@ -795,24 +802,24 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
             style={{
               width: 56,
               height: 6,
-              backgroundColor: TOCHI_THEME.accentYellow,
+              backgroundColor: TOCHI_THEME.highlightRed,
               marginBottom: 8,
               borderRadius: 3,
             }}
           />
-          <div style={{ fontSize: 34, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.textWhite }}>
+          <div style={{ fontSize: 34, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.inkPrimary }}>
             {chartData.title}
           </div>
         </div>
         <div
           style={{
-            backgroundColor: "rgba(30, 41, 59, 0.92)",
-            border: "1.5px solid rgba(148, 163, 184, 0.35)",
-            borderRadius: 999,
-            padding: "8px 20px",
+            backgroundColor: TOCHI_THEME.paperSurface,
+            border: `1.5px solid ${TOCHI_THEME.paperBorder}`,
+            borderRadius: 8,
+            padding: "8px 18px",
             fontSize: 20,
             fontWeight: TOCHI_THEME.weightBold,
-            color: TOCHI_THEME.textMuted,
+            color: TOCHI_THEME.inkSecondary,
           }}
         >
           単位: {unit || "指標"} {sourceCitation ? ` / ${sourceCitation}` : ""}
@@ -835,7 +842,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                     textAlign: "right",
                     fontSize: 26,
                     fontWeight: TOCHI_THEME.weightBold,
-                    color: item.highlight ? TOCHI_THEME.accentYellow : TOCHI_THEME.textWhite,
+                    color: item.highlight ? TOCHI_THEME.highlightRed : TOCHI_THEME.inkPrimary,
                   }}
                 >
                   {item.label}
@@ -844,8 +851,8 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                   style={{
                     flex: 1,
                     height: 42,
-                    backgroundColor: "rgba(30, 41, 59, 0.72)",
-                    borderRadius: 8,
+                    backgroundColor: "#E4E1D8",
+                    borderRadius: 6,
                     overflow: "hidden",
                     position: "relative",
                     display: "flex",
@@ -856,8 +863,8 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                     style={{
                       width: `${pct}%`,
                       height: "100%",
-                      backgroundColor: item.highlight ? TOCHI_THEME.highlightRed : "#3B82F6",
-                      borderRadius: 8,
+                      backgroundColor: item.highlight ? TOCHI_THEME.highlightRed : TOCHI_THEME.accentBlue,
+                      borderRadius: 6,
                     }}
                   />
                 </div>
@@ -866,7 +873,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                     width: 220,
                     fontSize: 26,
                     fontWeight: TOCHI_THEME.weightBlack,
-                    color: item.highlight ? TOCHI_THEME.accentYellow : TOCHI_THEME.textWhite,
+                    color: item.highlight ? TOCHI_THEME.highlightRed : TOCHI_THEME.inkPrimary,
                   }}
                 >
                   {item.value.toLocaleString()} {unit}
@@ -892,30 +899,30 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
               extrapolateRight: "clamp",
             });
             const cellBg = item.highlight
-              ? `rgba(239, 68, 68, ${0.4 + 0.5 * ratio})`
-              : `rgba(250, 204, 21, ${0.18 + 0.55 * ratio})`;
+              ? `rgba(200, 62, 55, ${0.14 + 0.18 * ratio})`
+              : `rgba(43, 95, 143, ${0.08 + 0.16 * ratio})`;
             return (
               <div
                 key={item.label}
                 style={{
                   backgroundColor: cellBg,
                   border: item.highlight
-                    ? `2.5px solid ${TOCHI_THEME.accentYellow}`
-                    : "1.5px solid rgba(148, 163, 184, 0.35)",
-                  borderRadius: 12,
+                    ? `2.5px solid ${TOCHI_THEME.highlightRed}`
+                    : `1.5px solid ${TOCHI_THEME.paperBorder}`,
+                  borderRadius: 10,
                   padding: "18px 20px",
                   opacity: reveal,
                   transform: `scale(${0.92 + 0.08 * reveal})`,
                 }}
               >
-                <div style={{ fontSize: 22, color: TOCHI_THEME.textWhite, fontWeight: TOCHI_THEME.weightBold }}>
+                <div style={{ fontSize: 22, color: TOCHI_THEME.inkPrimary, fontWeight: TOCHI_THEME.weightBold }}>
                   {item.label}
                 </div>
                 <div
                   style={{
                     fontSize: 36,
                     fontWeight: TOCHI_THEME.weightBlack,
-                    color: item.highlight ? TOCHI_THEME.accentYellow : TOCHI_THEME.textWhite,
+                    color: item.highlight ? TOCHI_THEME.highlightRed : TOCHI_THEME.accentBlue,
                     marginTop: 6,
                   }}
                 >
@@ -933,7 +940,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
             marginTop: 10,
             fontSize: 20,
             fontWeight: TOCHI_THEME.weightMedium,
-            color: TOCHI_THEME.textMuted,
+            color: TOCHI_THEME.inkSecondary,
             fontFamily: TOCHI_THEME.fontFamily,
           }}
         >
