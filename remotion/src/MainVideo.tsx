@@ -1,5 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame } from "remotion";
+import { AudioTrackLayer } from "./components/AudioTrackLayer";
 import { ChapterCard } from "./components/ChapterCard";
 import { DocumentArchiveView } from "./components/DocumentArchiveView";
 import { Earth3DView } from "./components/Earth3DView";
@@ -13,7 +14,7 @@ import { RouteAnimation } from "./components/RouteAnimation";
 import { TelopSubtitle } from "./components/TelopSubtitle";
 import { TerrainProfileView } from "./components/TerrainProfileView";
 import { TimelineBand } from "./components/TimelineBand";
-import { TOCHI_THEME } from "./theme";
+import { SAFE_AREA, TOCHI_THEME } from "./theme";
 import {
   DocumentaryProps,
   ImageCredit,
@@ -32,6 +33,7 @@ interface SceneViewProps {
   secondaryImageCredit?: ImageCredit;
   sources?: SourcesData;
   isLastScene: boolean;
+  narrationVolume: number;
   assetBase: string;
 }
 
@@ -62,15 +64,15 @@ const ComparisonSplitPanel: React.FC<{
     <div
       style={{
         position: "absolute",
-        left: 68,
-        right: 68,
-        top: 225,
-        bottom: 195,
+        left: SAFE_AREA.marginX,
+        right: SAFE_AREA.marginX,
+        top: SAFE_AREA.topHeaderCompact,
+        bottom: SAFE_AREA.bottomReserved,
         display: "flex",
         alignItems: "center",
         justifyContent: "space-between",
         gap: 24,
-        fontFamily: TOCHI_THEME.fontFamily,
+        fontFamily: TOCHI_THEME.displayFontFamily,
         zIndex: 15,
       }}
     >
@@ -94,23 +96,23 @@ const ComparisonSplitPanel: React.FC<{
             />
           </div>
         ) : null}
-        <div style={{ padding: "20px 26px" }}>
+        <div style={{ padding: "20px 28px" }}>
           <div
             style={{
               display: "inline-block",
               backgroundColor: "#0F172A",
               border: `2px solid ${TOCHI_THEME.textMuted}`,
               color: TOCHI_THEME.textWhite,
-              fontSize: 23,
-              fontWeight: 900,
-              padding: "4px 16px",
+              fontSize: 27,
+              fontWeight: TOCHI_THEME.weightBlack,
+              padding: "5px 18px",
               borderRadius: 10,
               marginBottom: 10,
             }}
           >
             {leftTitle}
           </div>
-          <div style={{ fontSize: 25, fontWeight: 700, color: TOCHI_THEME.textWhite, lineHeight: 1.45 }}>
+          <div style={{ fontSize: 29, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.textWhite, lineHeight: 1.42 }}>
             {leftBody}
           </div>
         </div>
@@ -118,8 +120,8 @@ const ComparisonSplitPanel: React.FC<{
 
       <div
         style={{
-          fontSize: 60,
-          fontWeight: 900,
+          fontSize: 64,
+          fontWeight: TOCHI_THEME.weightBlack,
           color: TOCHI_THEME.accentYellow,
           textShadow: `0 0 18px ${TOCHI_THEME.highlightRed}`,
         }}
@@ -147,22 +149,22 @@ const ComparisonSplitPanel: React.FC<{
             />
           </div>
         ) : null}
-        <div style={{ padding: "20px 26px" }}>
+        <div style={{ padding: "20px 28px" }}>
           <div
             style={{
               display: "inline-block",
               backgroundColor: TOCHI_THEME.accentYellow,
               color: "#0F172A",
-              fontSize: 23,
-              fontWeight: 900,
-              padding: "4px 16px",
+              fontSize: 27,
+              fontWeight: TOCHI_THEME.weightBlack,
+              padding: "5px 18px",
               borderRadius: 10,
               marginBottom: 10,
             }}
           >
             {rightTitle}
           </div>
-          <div style={{ fontSize: 25, fontWeight: 700, color: TOCHI_THEME.textWhite, lineHeight: 1.45 }}>
+          <div style={{ fontSize: 29, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.textWhite, lineHeight: 1.42 }}>
             {rightBody}
           </div>
         </div>
@@ -186,46 +188,46 @@ const SummaryCardPanel: React.FC<{ scene: ScriptScene }> = ({ scene }) => {
     <div
       style={{
         position: "absolute",
-        left: 92,
-        right: 92,
-        bottom: 195,
-        backgroundColor: "rgba(11, 22, 34, 0.88)",
-        border: `2px solid ${TOCHI_THEME.accentYellow}`,
+        left: SAFE_AREA.marginX + 24,
+        right: SAFE_AREA.marginX + 24,
+        bottom: SAFE_AREA.bottomReserved,
+        backgroundColor: "rgba(11, 22, 34, 0.9)",
+        border: `2.5px solid ${TOCHI_THEME.accentYellow}`,
         borderRadius: 18,
-        padding: "20px 32px",
-        fontFamily: TOCHI_THEME.fontFamily,
+        padding: "22px 34px",
+        fontFamily: TOCHI_THEME.displayFontFamily,
         display: "flex",
         flexDirection: "column",
-        gap: 14,
+        gap: 16,
         zIndex: 15,
       }}
     >
-      <div style={{ fontSize: 24, fontWeight: 900, color: TOCHI_THEME.accentYellow }}>
+      <div style={{ fontSize: 28, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.accentYellow }}>
         {scene.visual_spec.headline || scene.chapter_title || "要点整理"}
       </div>
       <div
         style={{
           display: "grid",
           gridTemplateColumns: `repeat(${Math.min(Math.max(bullets.length, 1), 3)}, 1fr)`,
-          gap: 16,
+          gap: 18,
         }}
       >
         {bullets.slice(0, 3).map((ev, i) => (
           <div
             key={i}
             style={{
-              backgroundColor: "rgba(30, 41, 59, 0.9)",
+              backgroundColor: "rgba(30, 41, 59, 0.92)",
               border: ev.highlight
-                ? `2px solid ${TOCHI_THEME.accentYellow}`
-                : "1px solid rgba(148, 163, 184, 0.35)",
+                ? `2.5px solid ${TOCHI_THEME.accentYellow}`
+                : "1.5px solid rgba(148, 163, 184, 0.4)",
               borderRadius: 12,
-              padding: "12px 16px",
+              padding: "14px 18px",
             }}
           >
-            <div style={{ fontSize: 17, fontWeight: 900, color: TOCHI_THEME.accentYellow, marginBottom: 4 }}>
+            <div style={{ fontSize: 20, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.accentYellow, marginBottom: 6 }}>
               {ev.year}
             </div>
-            <div style={{ fontSize: 22, fontWeight: 800, color: TOCHI_THEME.textWhite, lineHeight: 1.35 }}>
+            <div style={{ fontSize: 26, fontWeight: 800, color: TOCHI_THEME.textWhite, lineHeight: 1.35 }}>
               {ev.title}
             </div>
           </div>
@@ -253,8 +255,8 @@ const EndCreditsOverlay: React.FC<{ sources?: SourcesData }> = ({ sources }) => 
     <AbsoluteFill
       style={{
         backgroundColor: "rgba(8, 15, 26, 0.94)",
-        fontFamily: TOCHI_THEME.fontFamily,
-        padding: "70px 110px",
+        fontFamily: TOCHI_THEME.displayFontFamily,
+        padding: "60px 96px",
         justifyContent: "space-between",
         zIndex: 45,
       }}
@@ -262,17 +264,17 @@ const EndCreditsOverlay: React.FC<{ sources?: SourcesData }> = ({ sources }) => 
       <div>
         <div
           style={{
-            width: 72,
-            height: 6,
+            width: 80,
+            height: 7,
             backgroundColor: TOCHI_THEME.accentYellow,
-            borderRadius: 3,
+            borderRadius: 4,
             marginBottom: 14,
           }}
         />
-        <div style={{ fontSize: 40, fontWeight: 900, color: TOCHI_THEME.textWhite, marginBottom: 8 }}>
+        <div style={{ fontSize: 46, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.textWhite, marginBottom: 8 }}>
           主な出典・参考文献・地図クレジット
         </div>
-        <div style={{ fontSize: 20, color: TOCHI_THEME.textMuted, marginBottom: 28 }}>
+        <div style={{ fontSize: 22, fontWeight: TOCHI_THEME.weightMedium, fontFamily: TOCHI_THEME.fontFamily, color: TOCHI_THEME.textMuted, marginBottom: 24 }}>
           詳細は動画概要欄および 04_assets/sources.json に全件記録しています
         </div>
 
@@ -281,19 +283,19 @@ const EndCreditsOverlay: React.FC<{ sources?: SourcesData }> = ({ sources }) => 
             <div
               key={src.source_id}
               style={{
-                backgroundColor: "rgba(30, 41, 59, 0.72)",
-                border: "1px solid rgba(148, 163, 184, 0.28)",
-                borderRadius: 10,
-                padding: "12px 18px",
+                backgroundColor: "rgba(30, 41, 59, 0.76)",
+                border: "1.5px solid rgba(148, 163, 184, 0.32)",
+                borderRadius: 12,
+                padding: "14px 20px",
               }}
             >
-              <div style={{ fontSize: 18, fontWeight: 800, color: TOCHI_THEME.accentYellow }}>
+              <div style={{ fontSize: 21, fontWeight: 800, color: TOCHI_THEME.accentYellow }}>
                 {src.publisher_or_institution} {src.year ? `(${src.year})` : ""}
               </div>
-              <div style={{ fontSize: 19, fontWeight: 700, color: TOCHI_THEME.textWhite, marginTop: 4 }}>
+              <div style={{ fontSize: 22, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.textWhite, marginTop: 4 }}>
                 {src.title}
               </div>
-              <div style={{ fontSize: 14, color: TOCHI_THEME.textMuted, marginTop: 4 }}>
+              <div style={{ fontSize: 17, fontWeight: TOCHI_THEME.weightMedium, fontFamily: TOCHI_THEME.fontFamily, color: TOCHI_THEME.textMuted, marginTop: 4 }}>
                 {src.license}
               </div>
             </div>
@@ -301,7 +303,7 @@ const EndCreditsOverlay: React.FC<{ sources?: SourcesData }> = ({ sources }) => 
         </div>
       </div>
 
-      <div style={{ fontSize: 28, fontWeight: 900, color: TOCHI_THEME.accentYellow, textAlign: "right" }}>
+      <div style={{ fontSize: 34, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.accentYellow, textAlign: "right" }}>
         それが、この土地の理由です。
       </div>
     </AbsoluteFill>
@@ -317,6 +319,7 @@ const SceneView: React.FC<SceneViewProps> = ({
   secondaryImageCredit,
   sources,
   isLastScene,
+  narrationVolume,
   assetBase,
 }) => {
   const frame = useCurrentFrame();
@@ -376,7 +379,7 @@ const SceneView: React.FC<SceneViewProps> = ({
     <AbsoluteFill style={{ backgroundColor: TOCHI_THEME.bgDeep }}>
       {timing.audio_file ? (
         <Sequence from={cardFrames} durationInFrames={contentFrames}>
-          <Audio src={staticFile(`${assetBase}/${timing.audio_file}`)} />
+          <Audio src={staticFile(`${assetBase}/${timing.audio_file}`)} volume={narrationVolume} />
         </Sequence>
       ) : null}
 
@@ -414,9 +417,17 @@ const SceneView: React.FC<SceneViewProps> = ({
                 assetBase={assetBase}
                 durationFrames={contentFrames}
                 dimForOverlay={hasOverlayPanel}
+                hasElevationLegend={scene.visual_type === "map_elevation"}
+                hasMapBarOverlay={isMapBar}
+                hasTerrainProfile={scene.visual_type === "terrain_profile"}
+                compactHeader={compactNumericHeader}
               >
                 {sceneGeo?.routes ? (
-                  <RouteAnimation routes={sceneGeo.routes} durationFrames={contentFrames} />
+                  <RouteAnimation
+                    routes={sceneGeo.routes}
+                    durationFrames={contentFrames}
+                    showLabels={false}
+                  />
                 ) : null}
               </MapLayer>
             )}
@@ -508,8 +519,10 @@ export const MainVideo: React.FC<DocumentaryProps> = ({
   mapData,
   credits,
   sources,
+  audioMix,
   assetBase,
 }) => {
+  const narrationVolume = audioMix?.narration_volume ?? 1.0;
   const sceneMap = new Map<string, ScriptScene>();
   for (const sc of script.scenes) {
     sceneMap.set(sc.scene_id, sc);
@@ -526,6 +539,13 @@ export const MainVideo: React.FC<DocumentaryProps> = ({
 
   return (
     <AbsoluteFill style={{ backgroundColor: TOCHI_THEME.bgDeep }}>
+      <AudioTrackLayer
+        script={script}
+        timings={timings}
+        credits={credits}
+        audioMix={audioMix}
+        assetBase={assetBase}
+      />
       {timings.scenes.map((timing, idx) => {
         const scene = sceneMap.get(timing.scene_id);
         if (!scene) return null;
@@ -544,6 +564,7 @@ export const MainVideo: React.FC<DocumentaryProps> = ({
               secondaryImageCredit={secondaryCreditMap.get(timing.scene_id)}
               sources={sources}
               isLastScene={idx === timings.scenes.length - 1}
+              narrationVolume={narrationVolume}
               assetBase={assetBase}
             />
           </Sequence>

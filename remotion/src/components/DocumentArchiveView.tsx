@@ -1,7 +1,7 @@
 import React from "react";
 import { Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { DocumentMeta, ImageCredit } from "../types";
-import { TOCHI_THEME } from "../theme";
+import { SAFE_AREA, TOCHI_THEME } from "../theme";
 
 interface DocumentArchiveViewProps {
   credit?: ImageCredit;
@@ -46,10 +46,10 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
     <div
       style={{
         position: "absolute",
-        left: 64,
-        right: 64,
-        top: 215,
-        bottom: 185,
+        left: SAFE_AREA.marginX,
+        right: SAFE_AREA.marginX,
+        top: SAFE_AREA.topHeaderFull,
+        bottom: SAFE_AREA.bottomReserved,
         display: "flex",
         gap: 28,
         alignItems: "stretch",
@@ -87,18 +87,33 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
             left: 0,
             right: 0,
             bottom: 0,
-            padding: "14px 22px",
-            background: "linear-gradient(transparent, rgba(0, 0, 0, 0.9))",
+            padding: "16px 24px",
+            background: "linear-gradient(transparent, rgba(0, 0, 0, 0.92))",
             display: "flex",
             justifyContent: "space-between",
             alignItems: "flex-end",
             gap: 14,
           }}
         >
-          <div style={{ fontSize: 22, fontWeight: 800, color: TOCHI_THEME.textWhite }}>
+          <div
+            style={{
+              fontSize: 26,
+              fontFamily: TOCHI_THEME.displayFontFamily,
+              fontWeight: TOCHI_THEME.weightBlack,
+              color: TOCHI_THEME.textWhite,
+              textShadow: TOCHI_THEME.textOutlineDark,
+            }}
+          >
             {caption || credit.title}
           </div>
-          <div style={{ fontSize: 15, color: TOCHI_THEME.accentYellow, whiteSpace: "nowrap" }}>
+          <div
+            style={{
+              fontSize: 18,
+              fontWeight: TOCHI_THEME.weightMedium,
+              color: TOCHI_THEME.accentYellow,
+              whiteSpace: "nowrap",
+            }}
+          >
             {credit.attribution_text}
           </div>
         </div>
@@ -108,11 +123,11 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
       {isDocumentMode ? (
         <div
           style={{
-            flex: 0.72,
-            backgroundColor: "rgba(11, 22, 34, 0.93)",
-            border: "2px solid rgba(148, 163, 184, 0.35)",
+            flex: 0.76,
+            backgroundColor: "rgba(11, 22, 34, 0.94)",
+            border: "2px solid rgba(148, 163, 184, 0.38)",
             borderRadius: 16,
-            padding: "26px 26px",
+            padding: "26px 28px",
             display: "flex",
             flexDirection: "column",
             justifyContent: "space-between",
@@ -124,9 +139,10 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
                 display: "inline-block",
                 backgroundColor: TOCHI_THEME.accentYellow,
                 color: "#0F172A",
-                fontSize: 17,
-                fontWeight: 900,
-                padding: "5px 14px",
+                fontSize: 20,
+                fontFamily: TOCHI_THEME.displayFontFamily,
+                fontWeight: TOCHI_THEME.weightBlack,
+                padding: "6px 16px",
                 borderRadius: 8,
                 marginBottom: 18,
               }}
@@ -135,37 +151,39 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
             </div>
             <div
               style={{
-                fontSize: 26,
-                fontWeight: 900,
+                fontSize: 30,
+                fontFamily: TOCHI_THEME.displayFontFamily,
+                fontWeight: TOCHI_THEME.weightBlack,
                 color: TOCHI_THEME.textWhite,
-                lineHeight: 1.4,
-                marginBottom: 18,
+                lineHeight: 1.38,
+                marginBottom: 20,
               }}
             >
               {docTitle}
             </div>
-            <div style={{ display: "flex", flexDirection: "column", gap: 10, fontSize: 18 }}>
+            <div style={{ display: "flex", flexDirection: "column", gap: 12, fontSize: 21, fontWeight: TOCHI_THEME.weightMedium }}>
               {docPub ? (
                 <div style={{ color: TOCHI_THEME.textMuted }}>
-                  <strong style={{ color: TOCHI_THEME.accentCyan }}>機関・著者:</strong> {docPub}
+                  <strong style={{ color: TOCHI_THEME.accentCyan, fontWeight: 800 }}>機関・著者:</strong> {docPub}
                 </div>
               ) : null}
               {docYear ? (
                 <div style={{ color: TOCHI_THEME.textMuted }}>
-                  <strong style={{ color: TOCHI_THEME.accentCyan }}>時期・年次:</strong> {docYear}
+                  <strong style={{ color: TOCHI_THEME.accentCyan, fontWeight: 800 }}>時期・年次:</strong> {docYear}
                 </div>
               ) : null}
               <div style={{ color: TOCHI_THEME.textMuted }}>
-                <strong style={{ color: TOCHI_THEME.accentCyan }}>取得元:</strong> {credit.source_platform}
+                <strong style={{ color: TOCHI_THEME.accentCyan, fontWeight: 800 }}>取得元:</strong> {credit.source_platform}
               </div>
             </div>
           </div>
 
           <div
             style={{
-              borderTop: "1px solid rgba(148, 163, 184, 0.25)",
+              borderTop: "1px solid rgba(148, 163, 184, 0.28)",
               paddingTop: 14,
-              fontSize: 15,
+              fontSize: 18,
+              fontWeight: TOCHI_THEME.weightMedium,
               color: TOCHI_THEME.textMuted,
               lineHeight: 1.5,
             }}

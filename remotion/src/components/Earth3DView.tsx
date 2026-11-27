@@ -3,6 +3,7 @@ import { AbsoluteFill, Img, OffthreadVideo, interpolate, staticFile, useCurrentF
 import { MapData, ProjectedSceneGeo } from "../types";
 import { TOCHI_THEME } from "../theme";
 import { RouteAnimation } from "./RouteAnimation";
+import { solveMapLabels } from "../utils/layout";
 
 interface Earth3DViewProps {
   mapData: MapData;
@@ -51,10 +52,24 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
   const textureFile =
     sceneGeo?.earth_texture_path || sceneGeo?.backdrop_path || mapData.gsi_backdrop;
   const markers = sceneGeo?.markers ?? [];
+  const routes = sceneGeo?.routes ?? [];
   const lat = view?.lat ?? mapData.map_center.lat;
   const lon = view?.lon ?? mapData.map_center.lon;
   const zoom = view?.zoom ?? mapData.map_center.zoom;
   const approxAltKm = Math.max(1.2, (40075 / Math.pow(2, zoom)) * 0.55 / scale).toFixed(1);
+
+  const solved3d = solveMapLabels({
+    markers,
+    routes,
+    obstacles: [
+      { x: 36, y: 24, w: 1120, h: 196 },
+      { x: 1380, y: 24, w: 500, h: 190 },
+    ],
+    bounds: { x: 80, y: 140, w: 1760, h: 720 },
+    primaryFontSize: 28,
+    secondaryFontSize: 25,
+    routeFontSize: 23,
+  });
 
   return (
     <AbsoluteFill
@@ -127,50 +142,76 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
                   pointerEvents: "none",
                 }}
               >
-                {sceneGeo?.routes ? (
-                  <RouteAnimation routes={sceneGeo.routes} durationFrames={safeDur} />
+                {routes.length > 0 ? (
+                  <RouteAnimation routes={routes} durationFrames={safeDur} showLabels={false} />
                 ) : null}
+
                 {markers.map((mk, idx) => {
                   const isPrimary = idx === 0;
                   return (
-                    <g key={`${mk.name}-${idx}`} transform={`translate(${mk.x}, ${mk.y})`}>
-                      {/* Target ring on ground */}
-                      <circle
-                        r={isPrimary ? 46 : 22}
-                        fill={isPrimary ? "rgba(239, 68, 68, 0.25)" : "rgba(250, 204, 21, 0.16)"}
-                        stroke={isPrimary ? TOCHI_THEME.highlightRed : TOCHI_THEME.accentYellow}
-                        strokeWidth={3}
-                      />
-                      {/* Vertical stem & counter-rotated badge */}
+                    <circle
+                      key={`3d-ring-${mk.name}-${idx}`}
+                      cx={mk.x}
+                      cy={mk.y}
+                      r={isPrimary ? 46 : 24}
+                      fill={isPrimary ? "rgba(239, 68, 68, 0.25)" : "rgba(250, 204, 21, 0.16)"}
+                      stroke={isPrimary ? TOCHI_THEME.highlightRed : TOCHI_THEME.accentYellow}
+                      strokeWidth={3.5}
+                    />
+                  );
+                })}
+
+                {solved3d.markers.map((item) => {
+                  const mk = markers[item.index];
+                  const isPrimary = item.index === 0;
+                  const cx = item.box.x + item.box.w / 2;
+                  const cy = item.box.y + item.box.h / 2;
+                  const lineH = Math.round(item.fontSize * 1.28);
+                  return (
+                    <g key={`3d-mk-${mk.name}-${item.index}`}>
                       <line
-                        x1={0}
-                        y1={0}
-                        x2={0}
-                        y2={-75}
-                        stroke={TOCHI_THEME.accentYellow}
-                        strokeWidth={4}
+                        x1={mk.x}
+                        y1={mk.y}
+                        x2={item.anchor.x}
+                        y2={item.anchor.y}
+                        stroke="rgba(9, 16, 28, 0.9)"
+                        strokeWidth={6}
+                        strokeLinecap="round"
                       />
-                      <g transform={`translate(0, -82) rotate(${-bearing})`}>
+                      <line
+                        x1={mk.x}
+                        y1={mk.y}
+                        x2={item.anchor.x}
+                        y2={item.anchor.y}
+                        stroke={TOCHI_THEME.accentYellow}
+                        strokeWidth={3.5}
+                        strokeLinecap="round"
+                      />
+                      <g transform={`translate(${cx}, ${cy}) rotate(${-bearing})`}>
                         <rect
-                          x={-95}
-                          y={-22}
-                          width={Math.max(190, mk.name.length * 24 + 44)}
-                          height={40}
-                          rx={9}
-                          fill={isPrimary ? "rgba(185, 28, 28, 0.94)" : TOCHI_THEME.pillDark}
+                          x={-item.box.w / 2}
+                          y={-item.box.h / 2}
+                          width={item.box.w}
+                          height={item.box.h}
+                          rx={10}
+                          fill={isPrimary ? "rgba(185, 28, 28, 0.94)" : "rgba(9, 16, 28, 0.92)"}
                           stroke={TOCHI_THEME.accentYellow}
-                          strokeWidth={2}
+                          strokeWidth={2.5}
                         />
-                        <text
-                          x={-78}
-                          y={6}
-                          fill={TOCHI_THEME.textWhite}
-                          fontSize={22}
-                          fontWeight={900}
-                          fontFamily={TOCHI_THEME.fontFamily}
-                        >
-                          {mk.name}
-                        </text>
+                        {item.lines.map((line, lIdx) => (
+                          <text
+                            key={lIdx}
+                            x={0}
+                            y={-item.box.h / 2 + 10 + item.fontSize + lIdx * lineH}
+                            textAnchor="middle"
+                            fill={TOCHI_THEME.textWhite}
+                            fontSize={item.fontSize}
+                            fontWeight={TOCHI_THEME.weightBlack}
+                            fontFamily={TOCHI_THEME.displayFontFamily}
+                          >
+                            {line}
+                          </text>
+                        ))}
                       </g>
                     </g>
                   );
@@ -196,43 +237,44 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
       <div
         style={{
           position: "absolute",
-          right: 48,
-          top: 118,
+          right: 44,
+          top: 112,
           display: "flex",
           flexDirection: "column",
           alignItems: "flex-end",
           gap: 10,
-          fontFamily: TOCHI_THEME.fontFamily,
+          fontFamily: TOCHI_THEME.displayFontFamily,
           zIndex: 25,
         }}
       >
         <div
           style={{
-            backgroundColor: "rgba(9, 16, 28, 0.88)",
-            border: `2px solid ${TOCHI_THEME.accentCyan}`,
+            backgroundColor: "rgba(9, 16, 28, 0.9)",
+            border: `2.5px solid ${TOCHI_THEME.accentCyan}`,
             borderRadius: 12,
-            padding: "10px 18px",
+            padding: "12px 20px",
             display: "flex",
             alignItems: "center",
             gap: 14,
+            boxShadow: "0 10px 28px rgba(0, 0, 0, 0.5)",
           }}
         >
           {/* Compass Rose */}
           <svg
-            width={40}
-            height={40}
+            width={44}
+            height={44}
             viewBox="0 0 40 40"
             style={{ transform: `rotate(${-bearing}deg)` }}
           >
-            <circle cx={20} cy={20} r={17} fill="none" stroke="rgba(148,163,184,0.5)" strokeWidth={1.5} />
+            <circle cx={20} cy={20} r={17} fill="none" stroke="rgba(148,163,184,0.55)" strokeWidth={1.8} />
             <polygon points="20,4 25,20 20,17 15,20" fill={TOCHI_THEME.highlightRed} />
             <polygon points="20,36 25,20 20,23 15,20" fill={TOCHI_THEME.textMuted} />
           </svg>
           <div>
-            <div style={{ fontSize: 14, fontWeight: 800, color: TOCHI_THEME.accentCyan }}>
+            <div style={{ fontSize: 18, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.accentCyan }}>
               3D AERIAL VIEW {highlightRegionName ? `| ${highlightRegionName}` : ""}
             </div>
-            <div style={{ fontSize: 15, color: TOCHI_THEME.textWhite, fontWeight: 700, marginTop: 2 }}>
+            <div style={{ fontSize: 20, color: TOCHI_THEME.textWhite, fontWeight: TOCHI_THEME.weightBold, marginTop: 2 }}>
               {lat.toFixed(3)}°N, {lon.toFixed(3)}°E ・ ALT ~{approxAltKm}km ・ TILT {Math.round(tilt)}°
             </div>
           </div>

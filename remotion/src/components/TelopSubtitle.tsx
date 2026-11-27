@@ -1,7 +1,7 @@
 import React from "react";
 import { useCurrentFrame } from "remotion";
 import { SubtitleChunk } from "../types";
-import { TOCHI_THEME } from "../theme";
+import { SAFE_AREA, TOCHI_THEME } from "../theme";
 
 interface TelopSubtitleProps {
   chunks: SubtitleChunk[];
@@ -24,6 +24,8 @@ function renderHighlightedText(text: string, tokens: string[]): React.ReactNode 
         key={`${part}-${idx}`}
         style={{
           color: isHit ? TOCHI_THEME.accentYellow : TOCHI_THEME.textWhite,
+          fontWeight: isHit ? TOCHI_THEME.weightBlack : TOCHI_THEME.weightBold,
+          textShadow: isHit ? TOCHI_THEME.textOutlineDark : "none",
         }}
       >
         {part}
@@ -46,22 +48,22 @@ export const TelopSubtitle: React.FC<TelopSubtitleProps> = ({
       <div
         style={{
           position: "absolute",
-          top: 34,
+          top: 30,
           right: 44,
-          width: 64,
-          height: 64,
+          width: 68,
+          height: 68,
           borderRadius: "50%",
-          backgroundColor: "rgba(11, 22, 34, 0.65)",
-          border: "1px solid rgba(248, 250, 252, 0.28)",
+          backgroundColor: "rgba(11, 22, 34, 0.72)",
+          border: "1.5px solid rgba(248, 250, 252, 0.34)",
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
           zIndex: 30,
         }}
       >
-        <svg width={44} height={44} viewBox="0 0 44 44">
-          <circle cx={22} cy={22} r={18} fill="none" stroke="rgba(248,250,252,0.55)" strokeWidth={1.8} />
-          <circle cx={22} cy={22} r={12} fill="none" stroke="rgba(248,250,252,0.75)" strokeWidth={1.8} />
+        <svg width={46} height={46} viewBox="0 0 44 44">
+          <circle cx={22} cy={22} r={18} fill="none" stroke="rgba(248,250,252,0.58)" strokeWidth={1.8} />
+          <circle cx={22} cy={22} r={12} fill="none" stroke="rgba(248,250,252,0.78)" strokeWidth={1.8} />
           <circle cx={22} cy={22} r={5} fill={TOCHI_THEME.accentYellow} />
         </svg>
       </div>
@@ -72,18 +74,19 @@ export const TelopSubtitle: React.FC<TelopSubtitleProps> = ({
           style={{
             position: "absolute",
             left: "50%",
-            bottom: 62,
+            bottom: SAFE_AREA.subtitleBottom,
             transform: "translateX(-50%)",
-            maxWidth: 1360,
+            maxWidth: 1480,
             backgroundColor: TOCHI_THEME.subtitleBg,
-            borderRadius: 14,
-            padding: "12px 30px",
-            fontFamily: TOCHI_THEME.fontFamily,
-            fontSize: 34,
-            fontWeight: 800,
-            lineHeight: 1.42,
+            border: "1.5px solid rgba(148, 163, 184, 0.35)",
+            borderRadius: 16,
+            padding: "14px 36px",
+            fontFamily: TOCHI_THEME.displayFontFamily,
+            fontSize: 40,
+            fontWeight: TOCHI_THEME.weightBold,
+            lineHeight: 1.38,
             textAlign: "center",
-            boxShadow: "0 8px 26px rgba(0, 0, 0, 0.55)",
+            boxShadow: "0 10px 30px rgba(0, 0, 0, 0.65)",
             zIndex: 35,
           }}
         >
@@ -91,23 +94,24 @@ export const TelopSubtitle: React.FC<TelopSubtitleProps> = ({
         </div>
       ) : null}
 
-      {/* Bottom-left primary source pill */}
+      {/* Bottom-left primary source pill (Medium 500 for clear weight hierarchy vs bold display) */}
       {sourceCitation ? (
         <div
           style={{
             position: "absolute",
             left: 36,
-            bottom: 20,
+            bottom: SAFE_AREA.creditBottom,
             maxWidth: "46%",
             whiteSpace: "nowrap",
             overflow: "hidden",
             textOverflow: "ellipsis",
             backgroundColor: TOCHI_THEME.pillDark,
-            border: "1px solid rgba(148, 163, 184, 0.25)",
+            border: "1px solid rgba(148, 163, 184, 0.32)",
             borderRadius: 8,
-            padding: "5px 14px",
+            padding: "6px 16px",
             fontFamily: TOCHI_THEME.fontFamily,
-            fontSize: 16,
+            fontSize: 19,
+            fontWeight: TOCHI_THEME.weightMedium,
             color: TOCHI_THEME.textMuted,
             zIndex: 30,
           }}
@@ -122,17 +126,18 @@ export const TelopSubtitle: React.FC<TelopSubtitleProps> = ({
           style={{
             position: "absolute",
             right: 36,
-            bottom: 20,
+            bottom: SAFE_AREA.creditBottom,
             maxWidth: "46%",
             whiteSpace: "nowrap",
             overflow: "hidden",
             textOverflow: "ellipsis",
             backgroundColor: TOCHI_THEME.pillDark,
-            border: "1px solid rgba(148, 163, 184, 0.25)",
+            border: "1px solid rgba(148, 163, 184, 0.32)",
             borderRadius: 8,
-            padding: "5px 14px",
+            padding: "6px 16px",
             fontFamily: TOCHI_THEME.fontFamily,
-            fontSize: 16,
+            fontSize: 19,
+            fontWeight: TOCHI_THEME.weightMedium,
             color: TOCHI_THEME.textMuted,
             zIndex: 30,
           }}

@@ -26,7 +26,7 @@ export const ChapterCard: React.FC<ChapterCardProps> = ({ chapterNo, title, subt
     <AbsoluteFill
       style={{
         background: `radial-gradient(circle at 70% 45%, #1B365D 0%, ${TOCHI_THEME.bgDeep} 72%)`,
-        fontFamily: TOCHI_THEME.fontFamily,
+        fontFamily: TOCHI_THEME.displayFontFamily,
         justifyContent: "center",
         padding: "0 130px",
         opacity,
@@ -87,14 +87,14 @@ export const ChapterCard: React.FC<ChapterCardProps> = ({ chapterNo, title, subt
             transformOrigin: "top",
           }}
         />
-        <div style={{ transform: `translateX(${textX}px)`, maxWidth: 1180 }}>
+        <div style={{ transform: `translateX(${textX}px)`, maxWidth: 1220 }}>
           <div
             style={{
-              fontSize: 64,
-              fontWeight: 900,
+              fontSize: 72,
+              fontWeight: TOCHI_THEME.weightBlack,
               color: TOCHI_THEME.textWhite,
-              lineHeight: 1.28,
-              textShadow: "0 6px 24px rgba(0, 0, 0, 0.6)",
+              lineHeight: 1.26,
+              textShadow: TOCHI_THEME.textOutlineStrong,
             }}
           >
             {title}
@@ -102,9 +102,10 @@ export const ChapterCard: React.FC<ChapterCardProps> = ({ chapterNo, title, subt
           {subtitle ? (
             <div
               style={{
-                marginTop: 22,
-                fontSize: 32,
-                fontWeight: 500,
+                marginTop: 24,
+                fontSize: 36,
+                fontWeight: TOCHI_THEME.weightMedium,
+                fontFamily: TOCHI_THEME.fontFamily,
                 color: TOCHI_THEME.textMuted,
               }}
             >

@@ -1,7 +1,7 @@
 import React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
 import { ElevationProfile } from "../types";
-import { TOCHI_THEME } from "../theme";
+import { SAFE_AREA, TOCHI_THEME } from "../theme";
 
 interface TerrainProfileViewProps {
   profile?: ElevationProfile | null;
@@ -25,12 +25,12 @@ export const TerrainProfileView: React.FC<TerrainProfileViewProps> = ({
   const minElev = Math.min(0, profile.min_elevation_m);
   const spanElev = Math.max(10, maxElev - minElev);
 
-  const svgW = 1660;
-  const svgH = 260;
-  const padL = 78;
-  const padR = 44;
-  const padT = 26;
-  const padB = 42;
+  const svgW = 1680;
+  const svgH = 275;
+  const padL = 94;
+  const padR = 48;
+  const padT = 36;
+  const padB = 46;
   const plotW = svgW - padL - padR;
   const plotH = svgH - padT - padB;
 
@@ -54,29 +54,29 @@ export const TerrainProfileView: React.FC<TerrainProfileViewProps> = ({
     <div
       style={{
         position: "absolute",
-        left: 64,
-        right: 64,
-        bottom: 175,
-        height: 340,
-        backgroundColor: "rgba(11, 22, 34, 0.93)",
-        border: `2px solid ${TOCHI_THEME.accentYellow}`,
+        left: SAFE_AREA.marginX,
+        right: SAFE_AREA.marginX,
+        bottom: SAFE_AREA.bottomReserved,
+        height: 365,
+        backgroundColor: "rgba(11, 22, 34, 0.94)",
+        border: `2.5px solid ${TOCHI_THEME.accentYellow}`,
         borderRadius: 16,
         padding: "18px 28px",
-        fontFamily: TOCHI_THEME.fontFamily,
-        boxShadow: "0 18px 48px rgba(0, 0, 0, 0.65)",
+        fontFamily: TOCHI_THEME.displayFontFamily,
+        boxShadow: "0 18px 48px rgba(0, 0, 0, 0.68)",
         zIndex: 18,
       }}
     >
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 6 }}>
-        <div style={{ fontSize: 22, fontWeight: 900, color: TOCHI_THEME.textWhite }}>
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 }}>
+        <div style={{ fontSize: 26, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.textWhite }}>
           地形断面図：{profile.start_label || "A"} ━━ {profile.end_label || "B"}（距離 {profile.total_dist_km} km）
         </div>
-        <div style={{ fontSize: 16, color: TOCHI_THEME.accentYellow, fontWeight: 800 }}>
+        <div style={{ fontSize: 20, color: TOCHI_THEME.accentYellow, fontWeight: 800 }}>
           最高標高 {Math.round(profile.max_elevation_m)} m / 最低 {Math.round(profile.min_elevation_m)} m ・ {profile.source}
         </div>
       </div>
 
-      <svg width="100%" height={260} viewBox={`0 0 ${svgW} ${svgH}`}>
+      <svg width="100%" height={275} viewBox={`0 0 ${svgW} ${svgH}`}>
         <defs>
           <linearGradient id="terrainGrad" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stopColor={TOCHI_THEME.highlandBrown} stopOpacity={0.9} />
@@ -88,58 +88,78 @@ export const TerrainProfileView: React.FC<TerrainProfileViewProps> = ({
           </clipPath>
         </defs>
 
-        {/* Gridlines */}
         {[0.25, 0.5, 0.75, 1.0].map((frac) => {
           const y = padT + plotH * (1 - frac);
           const elevLabel = Math.round(minElev + spanElev * frac);
           return (
             <g key={frac}>
-              <line x1={padL} y1={y} x2={svgW - padR} y2={y} stroke="rgba(148, 163, 184, 0.2)" strokeWidth={1} />
-              <text x={padL - 10} y={y + 5} textAnchor="end" fill={TOCHI_THEME.textMuted} fontSize={14}>
+              <line x1={padL} y1={y} x2={svgW - padR} y2={y} stroke="rgba(148, 163, 184, 0.22)" strokeWidth={1.2} />
+              <text
+                x={padL - 12}
+                y={y + 6}
+                textAnchor="end"
+                fill={TOCHI_THEME.textMuted}
+                fontSize={19}
+                fontWeight={TOCHI_THEME.weightBold}
+                fontFamily={TOCHI_THEME.displayFontFamily}
+              >
                 {elevLabel}m
               </text>
             </g>
           );
         })}
 
-        {/* Sea level 0m line */}
         <line
           x1={padL}
           y1={zeroY}
           x2={svgW - padR}
           y2={zeroY}
           stroke={TOCHI_THEME.accentCyan}
-          strokeWidth={2}
+          strokeWidth={2.5}
           strokeDasharray="6 4"
         />
 
         <g clipPath="url(#revealClip)">
           <path d={areaPath} fill="url(#terrainGrad)" />
-          <path d={linePath} fill="none" stroke={TOCHI_THEME.accentYellow} strokeWidth={4} strokeLinejoin="round" />
+          <path d={linePath} fill="none" stroke={TOCHI_THEME.accentYellow} strokeWidth={4.5} strokeLinejoin="round" />
         </g>
 
-        {/* Peak callout */}
         {reveal > 0.75 ? (
           <g transform={`translate(${peakCoord.x}, ${peakCoord.y})`}>
-            <circle r={7} fill={TOCHI_THEME.highlightRed} stroke={TOCHI_THEME.textWhite} strokeWidth={2.5} />
+            <circle r={8} fill={TOCHI_THEME.highlightRed} stroke={TOCHI_THEME.textWhite} strokeWidth={3} />
             <text
               x={0}
-              y={-12}
+              y={-15}
               textAnchor="middle"
               fill={TOCHI_THEME.accentYellow}
-              fontSize={16}
-              fontWeight={900}
+              fontSize={23}
+              fontWeight={TOCHI_THEME.weightBlack}
+              fontFamily={TOCHI_THEME.displayFontFamily}
             >
               {Math.round(peakCoord.elevation_m)}m
             </text>
           </g>
         ) : null}
 
-        {/* Axis endpoints */}
-        <text x={padL} y={svgH - 10} fill={TOCHI_THEME.textWhite} fontSize={16} fontWeight={800}>
+        <text
+          x={padL}
+          y={svgH - 10}
+          fill={TOCHI_THEME.textWhite}
+          fontSize={21}
+          fontWeight={800}
+          fontFamily={TOCHI_THEME.displayFontFamily}
+        >
           0 km ({profile.start_label || "A"})
         </text>
-        <text x={svgW - padR} y={svgH - 10} textAnchor="end" fill={TOCHI_THEME.textWhite} fontSize={16} fontWeight={800}>
+        <text
+          x={svgW - padR}
+          y={svgH - 10}
+          textAnchor="end"
+          fill={TOCHI_THEME.textWhite}
+          fontSize={21}
+          fontWeight={800}
+          fontFamily={TOCHI_THEME.displayFontFamily}
+        >
           {profile.total_dist_km} km ({profile.end_label || "B"})
         </text>
       </svg>

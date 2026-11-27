@@ -1,7 +1,13 @@
 import React from "react";
 import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { ChartAnnotation, ChartData } from "../types";
-import { TOCHI_THEME } from "../theme";
+import { SAFE_AREA, TOCHI_THEME } from "../theme";
+import {
+  estimateTextWidth,
+  solveBarAnnotations,
+  solveLineChartLayout,
+  wrapLabelText,
+} from "../utils/layout";
 
 interface MeshAndChartProps {
   chartData: ChartData;
@@ -60,24 +66,29 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
   const unit = chartData.unit || "";
   const annotations = chartData.annotations ?? [];
 
-  // 1. MAP + HORIZONTAL BAR COMPARISON (Ref Image 7: floating right-bottom panel, un-dimmed map on left)
+  // 1. MAP + HORIZONTAL BAR COMPARISON (floating right-bottom panel, un-dimmed map on left)
   if (chartData.chart_type === "map_bar") {
     const items = chartData.items.slice(0, 6);
     const ticks = [0, 0.5, 1].map((f) => Math.round(axisMax * f));
+    const rowStep = 68;
+    const svgW = 780;
+    const svgH = items.length * rowStep + 48;
+    const labelW = 264;
+    const plotW = 486;
 
     return (
       <div
         style={{
           position: "absolute",
-          right: 52,
-          bottom: 178,
-          width: 780,
-          backgroundColor: "rgba(12, 26, 48, 0.90)",
-          border: "2px solid rgba(248, 250, 252, 0.34)",
+          right: 48,
+          bottom: SAFE_AREA.bottomReserved,
+          width: 840,
+          backgroundColor: "rgba(12, 26, 48, 0.92)",
+          border: "2.5px solid rgba(248, 250, 252, 0.36)",
           borderRadius: 18,
-          padding: "22px 28px 20px 28px",
-          fontFamily: TOCHI_THEME.fontFamily,
-          boxShadow: "0 20px 54px rgba(0, 0, 0, 0.65)",
+          padding: "24px 30px 22px 30px",
+          fontFamily: TOCHI_THEME.displayFontFamily,
+          boxShadow: "0 20px 54px rgba(0, 0, 0, 0.68)",
           zIndex: 18,
           opacity: interpolate(frame, [0, 10], [0, 1], { extrapolateRight: "clamp" }),
         }}
@@ -91,114 +102,108 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
             gap: 12,
           }}
         >
-          <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
             <span
               style={{
-                width: 14,
-                height: 14,
+                width: 15,
+                height: 15,
                 borderRadius: "50%",
                 backgroundColor: TOCHI_THEME.highlightRed,
                 border: "2px solid #FFFFFF",
                 display: "inline-block",
               }}
             />
-            <span style={{ fontSize: 22, fontWeight: 900, color: TOCHI_THEME.textWhite }}>
+            <span style={{ fontSize: 28, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.textWhite }}>
               {chartData.title || highlightRegionName || "比較"}
             </span>
           </div>
           {unit ? (
-            <span style={{ fontSize: 15, fontWeight: 700, color: TOCHI_THEME.textMuted }}>
+            <span style={{ fontSize: 19, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.textMuted }}>
               単位: {unit}
             </span>
           ) : null}
         </div>
 
-        <svg width="100%" height={items.length * 64 + 44} viewBox={`0 0 724 ${items.length * 64 + 44}`}>
-          {(() => {
-            const labelW = 248;
-            const plotW = 452;
+        <svg width="100%" height={svgH} viewBox={`0 0 ${svgW} ${svgH}`}>
+          {ticks.map((t, i) => {
+            const x = labelW + (t / axisMax) * plotW;
             return (
-              <g>
-                {ticks.map((t, i) => {
-                  const x = labelW + (t / axisMax) * plotW;
-                  return (
-                    <g key={i}>
-                      <text
-                        x={x}
-                        y={20}
-                        textAnchor={i === 0 ? "middle" : i === ticks.length - 1 ? "end" : "middle"}
-                        fill={TOCHI_THEME.textWhite}
-                        fontSize={19}
-                        fontWeight={800}
-                        fontFamily={TOCHI_THEME.fontFamily}
-                      >
-                        {formatAxisTick(t, unit)}
-                        {i === ticks.length - 1 && unit ? unit : ""}
-                      </text>
-                      <line
-                        x1={x}
-                        y1={30}
-                        x2={x}
-                        y2={items.length * 64 + 34}
-                        stroke={i === 0 ? "rgba(248, 250, 252, 0.8)" : "rgba(148, 163, 184, 0.35)"}
-                        strokeWidth={i === 0 ? 2 : 1.5}
-                      />
-                    </g>
-                  );
-                })}
-
-                {items.map((item, idx) => {
-                  const reveal = interpolate(frame, [idx * 4 + 4, idx * 4 + 22], [0, 1], {
-                    extrapolateLeft: "clamp",
-                    extrapolateRight: "clamp",
-                  });
-                  const barW = Math.max(8, (item.value / axisMax) * plotW * reveal);
-                  const rowY = 44 + idx * 64;
-                  const barFill = item.highlight ? "#EF4444" : "#3B82F6";
-                  const valueText = `${item.value.toLocaleString()}${unit}`;
-                  const fitsInside = barW > 145;
-
-                  return (
-                    <g key={`${item.label}-${idx}`}>
-                      <text
-                        x={labelW - 14}
-                        y={rowY + 30}
-                        textAnchor="end"
-                        fill={TOCHI_THEME.textWhite}
-                        fontSize={22}
-                        fontWeight={800}
-                        fontFamily={TOCHI_THEME.fontFamily}
-                      >
-                        {item.label}
-                      </text>
-                      <rect
-                        x={labelW}
-                        y={rowY + 4}
-                        width={barW}
-                        height={38}
-                        rx={8}
-                        fill={barFill}
-                      />
-                      <text
-                        x={fitsInside ? labelW + 14 : labelW + barW + 10}
-                        y={rowY + 30}
-                        fill={TOCHI_THEME.textWhite}
-                        fontSize={21}
-                        fontWeight={900}
-                        fontFamily={TOCHI_THEME.fontFamily}
-                      >
-                        {valueText}
-                      </text>
-                    </g>
-                  );
-                })}
+              <g key={i}>
+                <text
+                  x={x}
+                  y={24}
+                  textAnchor={i === 0 ? "middle" : i === ticks.length - 1 ? "end" : "middle"}
+                  fill={TOCHI_THEME.textWhite}
+                  fontSize={21}
+                  fontWeight={TOCHI_THEME.weightBold}
+                  fontFamily={TOCHI_THEME.displayFontFamily}
+                >
+                  {formatAxisTick(t, unit)}
+                  {i === ticks.length - 1 && unit ? unit : ""}
+                </text>
+                <line
+                  x1={x}
+                  y1={34}
+                  x2={x}
+                  y2={items.length * rowStep + 38}
+                  stroke={i === 0 ? "rgba(248, 250, 252, 0.85)" : "rgba(148, 163, 184, 0.35)"}
+                  strokeWidth={i === 0 ? 2.5 : 1.5}
+                />
               </g>
             );
-          })()}
+          })}
+
+          {items.map((item, idx) => {
+            const reveal = interpolate(frame, [idx * 4 + 4, idx * 4 + 22], [0, 1], {
+              extrapolateLeft: "clamp",
+              extrapolateRight: "clamp",
+            });
+            const barW = Math.max(10, (item.value / axisMax) * plotW * reveal);
+            const rowY = 48 + idx * rowStep;
+            const barFill = item.highlight ? "#EF4444" : "#3B82F6";
+            const valueText = `${item.value.toLocaleString()}${unit}`;
+            const valW = estimateTextWidth(valueText, 23);
+            const fitsInside = barW > valW + 26;
+
+            return (
+              <g key={`${item.label}-${idx}`}>
+                <text
+                  x={labelW - 16}
+                  y={rowY + 32}
+                  textAnchor="end"
+                  fill={item.highlight ? TOCHI_THEME.accentYellow : TOCHI_THEME.textWhite}
+                  fontSize={24}
+                  fontWeight={TOCHI_THEME.weightBlack}
+                  fontFamily={TOCHI_THEME.displayFontFamily}
+                >
+                  {item.label}
+                </text>
+                <rect x={labelW} y={rowY + 4} width={barW} height={42} rx={8} fill={barFill} />
+                <text
+                  x={fitsInside ? labelW + 14 : labelW + barW + 10}
+                  y={rowY + 33}
+                  fill={TOCHI_THEME.textWhite}
+                  fontSize={23}
+                  fontWeight={TOCHI_THEME.weightBlack}
+                  fontFamily={TOCHI_THEME.displayFontFamily}
+                >
+                  {valueText}
+                </text>
+              </g>
+            );
+          })}
         </svg>
 
         {chartData.footnote ? (
-          <div style={{ marginTop: 6, fontSize: 15, color: TOCHI_THEME.textMuted, fontWeight: 600 }}>
+          <div
+            style={{
+              marginTop: 6,
+              fontSize: 19,
+              color: TOCHI_THEME.textMuted,
+              fontWeight: TOCHI_THEME.weightMedium,
+              fontFamily: TOCHI_THEME.fontFamily,
+            }}
+          >
             {chartData.footnote}
           </div>
         ) : null}
@@ -206,31 +211,62 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
     );
   }
 
-  // 2. LIGHT DOCUMENTARY BAR CHART (Ref Image 2: off-white rounded card, 0 baseline, dashed bar & footnote)
+  // 2. LIGHT DOCUMENTARY BAR CHART (off-white rounded card, 0 baseline, dashed bar & collision-free annotations)
   if (chartData.chart_type === "bar") {
     const items = chartData.items.slice(0, 12);
-    const svgW = 1640;
-    const svgH = 440;
-    const padL = 96;
+    const svgW = 1680;
+    const svgH = 490;
+    const zeroLabel = `0${unit}`;
+    const padL = Math.max(120, estimateTextWidth(zeroLabel, 25) + 34);
     const padR = 54;
-    const padT = annotations.length > 0 ? 74 : 46;
-    const padB = 92;
+    const padT = annotations.length > 0 ? 108 : 54;
+    const padB = 116;
     const plotW = svgW - padL - padR;
     const plotH = svgH - padT - padB;
     const baseY = padT + plotH;
+
+    const barMeta = items.map((item, idx) => {
+      const slotW = plotW / items.length;
+      const barW = Math.min(136, slotW * 0.56);
+      const cx = padL + slotW * (idx + 0.5);
+      const delayScale = interpolate(frame, [idx * 3, idx * 3 + 18], [0, 1], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      });
+      const h = Math.max(8, (item.value / axisMax) * plotH * entrance * delayScale);
+      const y = baseY - h;
+      const isDashed = Boolean(item.dashed);
+      const ann = annotations.find((a) => a.label === item.label);
+      const valueTopY = y - (isDashed ? 52 : 40);
+      return { item, idx, slotW, barW, cx, h, y, isDashed, ann, valueTopY };
+    });
+
+    const solvedAnns = solveBarAnnotations({
+      bars: barMeta
+        .filter((b) => b.ann)
+        .map((b) => ({
+          barIndex: b.idx,
+          cx: b.cx,
+          targetY: b.valueTopY,
+          text: b.ann!.text,
+          color: b.ann!.color,
+        })),
+      bounds: { left: padL, right: svgW - padR, top: 8 },
+      fontSize: 20,
+    });
 
     return (
       <div
         style={{
           position: "absolute",
-          left: 72,
-          right: 72,
-          top: 175,
-          bottom: 175,
+          left: SAFE_AREA.marginX,
+          right: SAFE_AREA.marginX,
+          top: SAFE_AREA.topHeaderCompact,
+          bottom: SAFE_AREA.bottomReserved,
           background: "linear-gradient(180deg, #F3F4F1 0%, #E5E7E3 100%)",
           borderRadius: 18,
-          padding: "26px 40px 22px 40px",
-          fontFamily: TOCHI_THEME.fontFamily,
+          padding: "24px 40px 20px 40px",
+          fontFamily: TOCHI_THEME.displayFontFamily,
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
@@ -240,25 +276,32 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
       >
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
           <div>
-            <div style={{ fontSize: 30, fontWeight: 900, color: "#111827" }}>
+            <div style={{ fontSize: 36, fontWeight: TOCHI_THEME.weightBlack, color: "#111827" }}>
               {chartData.title}
             </div>
             {chartData.subtitle ? (
-              <div style={{ fontSize: 18, fontWeight: 700, color: "#475569", marginTop: 4 }}>
+              <div
+                style={{
+                  fontSize: 21,
+                  fontWeight: TOCHI_THEME.weightMedium,
+                  color: "#475569",
+                  marginTop: 4,
+                  fontFamily: TOCHI_THEME.fontFamily,
+                }}
+              >
                 {chartData.subtitle}
               </div>
             ) : null}
           </div>
           {unit ? (
-            <div style={{ fontSize: 17, fontWeight: 800, color: "#334155" }}>
+            <div style={{ fontSize: 21, fontWeight: TOCHI_THEME.weightBold, color: "#334155" }}>
               {chartData.y_axis_label || `単位: ${unit}`}
             </div>
           ) : null}
         </div>
 
-        <div style={{ flex: 1, display: "flex", alignItems: "center" }}>
+        <div style={{ flex: 1, display: "flex", alignItems: "center", minHeight: 0 }}>
           <svg width="100%" height="100%" viewBox={`0 0 ${svgW} ${svgH}`}>
-            {/* Subtle horizontal gridlines */}
             {[0.5, 1.0].map((frac) => {
               const gy = baseY - plotH * frac;
               return (
@@ -268,38 +311,27 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                   y1={gy}
                   x2={svgW - padR}
                   y2={gy}
-                  stroke="rgba(100, 116, 139, 0.16)"
+                  stroke="rgba(100, 116, 139, 0.18)"
                   strokeWidth={1.5}
                   strokeDasharray="6 6"
                 />
               );
             })}
 
-            {/* Baseline + 0 unit label */}
-            <line x1={padL} y1={baseY} x2={svgW - padR} y2={baseY} stroke="#64748B" strokeWidth={2.5} />
+            <line x1={padL} y1={baseY} x2={svgW - padR} y2={baseY} stroke="#475569" strokeWidth={3} />
             <text
-              x={padL - 12}
-              y={baseY + 6}
+              x={padL - 14}
+              y={baseY + 8}
               textAnchor="end"
-              fill="#334155"
-              fontSize={22}
-              fontWeight={800}
-              fontFamily={TOCHI_THEME.fontFamily}
+              fill="#1E293B"
+              fontSize={25}
+              fontWeight={TOCHI_THEME.weightBlack}
+              fontFamily={TOCHI_THEME.displayFontFamily}
             >
               0{unit}
             </text>
 
-            {items.map((item, idx) => {
-              const slotW = plotW / items.length;
-              const barW = Math.min(130, slotW * 0.56);
-              const cx = padL + slotW * (idx + 0.5);
-              const delayScale = interpolate(frame, [idx * 3, idx * 3 + 18], [0, 1], {
-                extrapolateLeft: "clamp",
-                extrapolateRight: "clamp",
-              });
-              const h = Math.max(8, (item.value / axisMax) * plotH * entrance * delayScale);
-              const y = baseY - h;
-              const isDashed = Boolean(item.dashed);
+            {barMeta.map(({ item, idx, slotW, barW, cx, h, y, isDashed }) => {
               const barColor = item.highlight
                 ? "#F59E0B"
                 : isDashed
@@ -308,9 +340,11 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                     ? "#2563EB"
                     : "#93C5FD";
 
-              const ann = annotations.find((a) => a.label === item.label);
-              const labelFont = items.length >= 8 ? 20 : 25;
-              const valFont = items.length >= 8 ? 19 : 23;
+              const labelFont = items.length >= 8 ? 22 : 26;
+              const valFont = items.length >= 8 ? 23 : 27;
+              const wrappedLines = wrapLabelText(item.label, slotW * 0.9, labelFont, 2);
+              const labelLineH = Math.round(labelFont * 1.2);
+              const noteY = baseY + 34 + wrappedLines.length * labelLineH;
 
               return (
                 <g key={`${item.label}-${idx}`}>
@@ -319,7 +353,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                     y={y}
                     width={barW}
                     height={h}
-                    rx={2}
+                    rx={3}
                     fill={barColor}
                     stroke={isDashed ? "#2563EB" : item.highlight ? "#D97706" : "none"}
                     strokeWidth={isDashed ? 2.5 : item.highlight ? 2 : 0}
@@ -340,34 +374,38 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                     x={cx}
                     y={y - (isDashed ? 24 : 12)}
                     textAnchor="middle"
-                    fill="#111827"
+                    fill="#0F172A"
                     fontSize={valFont}
-                    fontWeight={900}
-                    fontFamily={TOCHI_THEME.fontFamily}
+                    fontWeight={TOCHI_THEME.weightBlack}
+                    fontFamily={TOCHI_THEME.displayFontFamily}
                   >
                     {item.value.toLocaleString()}
                     {unit}
                   </text>
 
-                  <text
-                    x={cx}
-                    y={baseY + 34}
-                    textAnchor="middle"
-                    fill="#111827"
-                    fontSize={labelFont}
-                    fontWeight={900}
-                    fontFamily={TOCHI_THEME.fontFamily}
-                  >
-                    {item.label}
-                  </text>
+                  {wrappedLines.map((ln, lIdx) => (
+                    <text
+                      key={lIdx}
+                      x={cx}
+                      y={baseY + 36 + lIdx * labelLineH}
+                      textAnchor="middle"
+                      fill="#111827"
+                      fontSize={labelFont}
+                      fontWeight={TOCHI_THEME.weightBlack}
+                      fontFamily={TOCHI_THEME.displayFontFamily}
+                    >
+                      {ln}
+                    </text>
+                  ))}
+
                   {item.note ? (
                     <text
                       x={cx}
-                      y={baseY + 64}
+                      y={noteY}
                       textAnchor="middle"
                       fill="#334155"
-                      fontSize={items.length >= 8 ? 16 : 19}
-                      fontWeight={700}
+                      fontSize={items.length >= 8 ? 19 : 21}
+                      fontWeight={TOCHI_THEME.weightMedium}
                       fontFamily={TOCHI_THEME.fontFamily}
                     >
                       {item.note.startsWith("(") || item.note.startsWith("（")
@@ -375,53 +413,60 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                         : `(${item.note})`}
                     </text>
                   ) : null}
-
-                  {ann ? (
-                    <g>
-                      <line
-                        x1={cx}
-                        y1={y - 36}
-                        x2={cx}
-                        y2={padT - 18}
-                        stroke="#B45309"
-                        strokeWidth={2}
-                        strokeDasharray="4 3"
-                      />
-                      <rect
-                        x={cx - 86}
-                        y={padT - 48}
-                        width={172}
-                        height={30}
-                        rx={8}
-                        fill="#FEF3C7"
-                        stroke="#D97706"
-                        strokeWidth={2}
-                      />
-                      <text
-                        x={cx}
-                        y={padT - 27}
-                        textAnchor="middle"
-                        fill="#78350F"
-                        fontSize={16}
-                        fontWeight={900}
-                        fontFamily={TOCHI_THEME.fontFamily}
-                      >
-                        {ann.text}
-                      </text>
-                    </g>
-                  ) : null}
                 </g>
               );
             })}
+
+            {solvedAnns.map((ann) => (
+              <g key={`bar-ann-${ann.barIndex}`}>
+                <line
+                  x1={ann.cx}
+                  y1={ann.targetY}
+                  x2={ann.box.x + ann.box.w / 2}
+                  y2={ann.box.y + ann.box.h}
+                  stroke="#B45309"
+                  strokeWidth={2.5}
+                  strokeDasharray="5 3"
+                />
+                <rect
+                  x={ann.box.x}
+                  y={ann.box.y}
+                  width={ann.box.w}
+                  height={ann.box.h}
+                  rx={8}
+                  fill="#FEF3C7"
+                  stroke="#D97706"
+                  strokeWidth={2.5}
+                />
+                <text
+                  x={ann.box.x + ann.box.w / 2}
+                  y={ann.box.y + 25}
+                  textAnchor="middle"
+                  fill="#78350F"
+                  fontSize={20}
+                  fontWeight={TOCHI_THEME.weightBlack}
+                  fontFamily={TOCHI_THEME.displayFontFamily}
+                >
+                  {ann.text}
+                </text>
+              </g>
+            ))}
           </svg>
         </div>
 
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-          <div style={{ fontSize: 19, fontWeight: 800, color: "#334155" }}>
+          <div
+            style={{
+              fontSize: 20,
+              fontWeight: TOCHI_THEME.weightMedium,
+              color: "#334155",
+              fontFamily: TOCHI_THEME.fontFamily,
+            }}
+          >
             {chartData.footnote || "※数値・年次出典は画面下部に記載"}
           </div>
           {chartData.x_axis_label ? (
-            <div style={{ fontSize: 16, fontWeight: 700, color: "#475569" }}>
+            <div style={{ fontSize: 19, fontWeight: TOCHI_THEME.weightBold, color: "#475569" }}>
               {chartData.x_axis_label}
             </div>
           ) : null}
@@ -430,15 +475,16 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
     );
   }
 
-  // 3. LINE CHART WITH VERTICAL FLAG MARKERS (Ref Image 4: dark navy glass + yellow flags)
+  // 3. LINE CHART WITH VERTICAL FLAG MARKERS (dedicated top flag lanes + collision-free values)
   if (chartData.chart_type === "line") {
     const items = chartData.items.slice(0, 12);
-    const svgW = 1640;
-    const svgH = 470;
-    const padL = 110;
-    const padR = 70;
-    const padT = 50;
-    const padB = 72;
+    const svgW = 1680;
+    const svgH = 515;
+    const padL = 128;
+    const padR = 96;
+    const flagZoneTop = 6;
+    const padT = annotations.length > 0 ? 132 : 48;
+    const padB = 78;
     const plotW = svgW - padL - padR;
     const plotH = svgH - padT - padB;
     const baseY = padT + plotH;
@@ -446,8 +492,33 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
     const pts = items.map((item, i) => {
       const x = items.length === 1 ? padL + plotW * 0.5 : padL + (i / (items.length - 1)) * plotW;
       const y = baseY - (item.value / axisMax) * plotH;
-      return { x, y, item, i };
+      return {
+        x,
+        y,
+        label: item.label,
+        valueText: `${item.value.toLocaleString()}${unit}`,
+        highlight: Boolean(item.highlight),
+        item,
+        i,
+      };
     });
+
+    const solvedLine = solveLineChartLayout({
+      points: pts.map((p) => ({
+        x: p.x,
+        y: p.y,
+        label: p.label,
+        valueText: p.valueText,
+        highlight: p.highlight,
+      })),
+      annotations,
+      plotBounds: { left: padL, right: svgW - padR, top: padT, bottom: baseY },
+      flagZoneTop,
+      valueFontSize: 26,
+      highlightFontSize: 36,
+      flagFontSize: 22,
+    });
+
     const d = pts.map((p, i) => `${i === 0 ? "M" : "L"} ${p.x} ${p.y}`).join(" ");
     const drawProgress = interpolate(frame, [0, 32], [0, 1], { extrapolateRight: "clamp" });
 
@@ -455,39 +526,47 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
       <div
         style={{
           position: "absolute",
-          left: 72,
-          right: 72,
-          top: 175,
-          bottom: 175,
-          backgroundColor: "rgba(13, 27, 50, 0.90)",
-          border: "2px solid rgba(148, 163, 184, 0.34)",
+          left: SAFE_AREA.marginX,
+          right: SAFE_AREA.marginX,
+          top: SAFE_AREA.topHeaderCompact,
+          bottom: SAFE_AREA.bottomReserved,
+          backgroundColor: "rgba(13, 27, 50, 0.92)",
+          border: "2.5px solid rgba(148, 163, 184, 0.36)",
           borderRadius: 20,
-          padding: "24px 38px 20px 38px",
-          fontFamily: TOCHI_THEME.fontFamily,
+          padding: "22px 38px 18px 38px",
+          fontFamily: TOCHI_THEME.displayFontFamily,
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          boxShadow: "0 22px 58px rgba(0, 0, 0, 0.55)",
+          boxShadow: "0 22px 58px rgba(0, 0, 0, 0.58)",
           zIndex: 18,
         }}
       >
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <div>
-            <div style={{ fontSize: 28, fontWeight: 900, color: TOCHI_THEME.textWhite }}>
+            <div style={{ fontSize: 34, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.textWhite }}>
               {chartData.title}
             </div>
             {chartData.subtitle ? (
-              <div style={{ fontSize: 17, color: TOCHI_THEME.textMuted, marginTop: 2 }}>
+              <div
+                style={{
+                  fontSize: 21,
+                  color: TOCHI_THEME.textMuted,
+                  fontWeight: TOCHI_THEME.weightMedium,
+                  marginTop: 2,
+                  fontFamily: TOCHI_THEME.fontFamily,
+                }}
+              >
                 {chartData.subtitle}
               </div>
             ) : null}
           </div>
-          <div style={{ fontSize: 18, fontWeight: 700, color: TOCHI_THEME.textMuted }}>
+          <div style={{ fontSize: 21, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.textMuted }}>
             {chartData.y_axis_label || (unit ? `単位: ${unit}` : "")}
           </div>
         </div>
 
-        <div style={{ flex: 1 }}>
+        <div style={{ flex: 1, minHeight: 0 }}>
           <svg width="100%" height="100%" viewBox={`0 0 ${svgW} ${svgH}`}>
             {[0, 0.25, 0.5, 0.75, 1.0].map((frac) => {
               const gy = baseY - plotH * frac;
@@ -503,13 +582,13 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                     strokeWidth={frac === 0 ? 2.5 : 1.5}
                   />
                   <text
-                    x={padL - 14}
-                    y={gy + 7}
+                    x={padL - 16}
+                    y={gy + 8}
                     textAnchor="end"
                     fill={TOCHI_THEME.textWhite}
-                    fontSize={20}
-                    fontWeight={800}
-                    fontFamily={TOCHI_THEME.fontFamily}
+                    fontSize={23}
+                    fontWeight={TOCHI_THEME.weightBold}
+                    fontFamily={TOCHI_THEME.displayFontFamily}
                   >
                     {formatAxisTick(tickVal, unit)}
                   </text>
@@ -517,27 +596,39 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
               );
             })}
 
-            {/* Y and X axis lines */}
             <line x1={padL} y1={padT} x2={padL} y2={baseY} stroke="rgba(248,250,252,0.85)" strokeWidth={2.5} />
             {chartData.x_axis_label ? (
               <text
-                x={svgW - padR + 12}
+                x={svgW - padR + 14}
                 y={baseY + 8}
                 fill={TOCHI_THEME.textWhite}
-                fontSize={20}
-                fontWeight={800}
-                fontFamily={TOCHI_THEME.fontFamily}
+                fontSize={22}
+                fontWeight={TOCHI_THEME.weightBold}
+                fontFamily={TOCHI_THEME.displayFontFamily}
               >
                 {chartData.x_axis_label}
               </text>
             ) : null}
 
+            {/* Vertical stems from baseline up to dots */}
+            {pts.map(({ x, y, item, i }) => (
+              <line
+                key={`stem-${item.label}-${i}`}
+                x1={x}
+                y1={baseY}
+                x2={x}
+                y2={y}
+                stroke="rgba(203, 213, 225, 0.42)"
+                strokeWidth={3}
+              />
+            ))}
+
             {/* Animated trend line */}
             <path
               d={d}
               fill="none"
-              stroke="rgba(248, 250, 252, 0.88)"
-              strokeWidth={4}
+              stroke="rgba(248, 250, 252, 0.92)"
+              strokeWidth={4.5}
               strokeLinecap="round"
               strokeLinejoin="round"
               pathLength={1}
@@ -545,110 +636,131 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
               strokeDashoffset={1 - drawProgress}
             />
 
-            {/* Vertical stems, dots, values, and staggered turning-point flags */}
-            {pts.map(({ x, y, item, i }) => {
-              const ann = annotations.find((a) => a.label === item.label);
-              const annIdx = ann ? annotations.indexOf(ann) : -1;
-              const flagY = padT + 20 + (annIdx % 3) * 86;
-              const flagColor = annotationColorHex(ann?.color);
-              const valStr = `${item.value.toLocaleString()}${unit}`;
-              const placeLeft = i > 0 && x > svgW - padR - 140;
+            {/* Turning-point flag poles & cards in dedicated top lanes */}
+            {solvedLine.flags.map((flag) => {
+              const flagColor = annotationColorHex(flag.color);
+              const poleBottomY = flag.pointY - 14;
+              const laneBottomY = flag.box.y + flag.box.h;
+              const boxMidY = flag.box.y + flag.box.h / 2;
+              const connectX =
+                flag.pointX < flag.box.x
+                  ? flag.box.x
+                  : flag.pointX > flag.box.x + flag.box.w
+                    ? flag.box.x + flag.box.w
+                    : flag.pointX;
+              const elbowPath =
+                Math.abs(flag.pointX - connectX) > 4
+                  ? `M ${flag.pointX} ${poleBottomY} L ${flag.pointX} ${boxMidY} L ${connectX} ${boxMidY}`
+                  : `M ${flag.pointX} ${poleBottomY} L ${flag.pointX} ${laneBottomY}`;
 
               return (
-                <g key={`${item.label}-${i}`}>
-                  <line
-                    x1={x}
-                    y1={baseY}
-                    x2={x}
-                    y2={y}
-                    stroke="rgba(203, 213, 225, 0.5)"
+                <g key={`flag-${flag.pointIndex}`}>
+                  <path
+                    d={elbowPath}
+                    fill="none"
+                    stroke={flagColor}
+                    strokeWidth={3.5}
+                    strokeDasharray="6 4"
+                  />
+                  <rect
+                    x={flag.box.x}
+                    y={flag.box.y}
+                    width={flag.box.w}
+                    height={flag.box.h}
+                    rx={10}
+                    fill="#F8FAFC"
+                    stroke={flagColor}
                     strokeWidth={3}
                   />
+                  <text
+                    x={flag.box.x + flag.box.w / 2}
+                    y={flag.box.y + 30}
+                    textAnchor="middle"
+                    fill="#0F172A"
+                    fontSize={22}
+                    fontWeight={TOCHI_THEME.weightBlack}
+                    fontFamily={TOCHI_THEME.displayFontFamily}
+                  >
+                    {flag.text}
+                  </text>
+                </g>
+              );
+            })}
+
+            {/* Data point circles & X-axis label pills */}
+            {pts.map(({ x, y, item, i }) => {
+              const pillW = Math.max(108, estimateTextWidth(item.label, 23) + 28);
+              return (
+                <g key={`pt-${item.label}-${i}`}>
                   <circle
                     cx={x}
                     cy={y}
-                    r={item.highlight ? 12 : 9}
+                    r={item.highlight ? 13 : 10}
                     fill={item.highlight ? TOCHI_THEME.highlightRed : "#1E3A8A"}
                     stroke={TOCHI_THEME.textWhite}
                     strokeWidth={4}
                   />
-
-                  <text
-                    x={item.highlight ? x - 20 : placeLeft ? x - 18 : x + 18}
-                    y={item.highlight ? y - 18 : y + 8}
-                    textAnchor={item.highlight ? "end" : placeLeft ? "end" : "start"}
-                    fill={item.highlight ? TOCHI_THEME.accentYellow : TOCHI_THEME.textWhite}
-                    fontSize={item.highlight ? 36 : 24}
-                    fontWeight={900}
-                    fontFamily={TOCHI_THEME.fontFamily}
-                  >
-                    {valStr}
-                  </text>
-
-                  {/* X-axis label pill */}
                   <rect
-                    x={x - 52}
-                    y={baseY + 14}
-                    width={104}
-                    height={36}
+                    x={x - pillW / 2}
+                    y={baseY + 16}
+                    width={pillW}
+                    height={40}
                     rx={12}
-                    fill="rgba(30, 58, 138, 0.72)"
+                    fill="rgba(30, 58, 138, 0.8)"
                   />
                   <text
                     x={x}
-                    y={baseY + 39}
+                    y={baseY + 44}
                     textAnchor="middle"
                     fill={TOCHI_THEME.textWhite}
-                    fontSize={21}
-                    fontWeight={800}
-                    fontFamily={TOCHI_THEME.fontFamily}
+                    fontSize={23}
+                    fontWeight={TOCHI_THEME.weightBlack}
+                    fontFamily={TOCHI_THEME.displayFontFamily}
                   >
                     {item.label}
                   </text>
-
-                  {/* Vertical turning-point flag pole + white card */}
-                  {ann ? (
-                    <g>
-                      <line
-                        x1={x + 22}
-                        y1={baseY}
-                        x2={x + 22}
-                        y2={flagY}
-                        stroke={flagColor}
-                        strokeWidth={3.5}
-                      />
-                      <polygon
-                        points={`${x + 22},${flagY} ${x + 48},${flagY + 11} ${x + 22},${flagY + 22}`}
-                        fill={flagColor}
-                      />
-                      <rect
-                        x={x + 56}
-                        y={flagY - 4}
-                        width={Math.max(150, ann.text.length * 22 + 34)}
-                        height={44}
-                        rx={10}
-                        fill="#F8FAFC"
-                      />
-                      <text
-                        x={x + 73}
-                        y={flagY + 25}
-                        fill="#0F172A"
-                        fontSize={21}
-                        fontWeight={900}
-                        fontFamily={TOCHI_THEME.fontFamily}
-                      >
-                        {ann.text}
-                      </text>
-                    </g>
-                  ) : null}
                 </g>
               );
             })}
+
+            {/* Collision-free data point value labels */}
+            {solvedLine.values.map((val) => (
+              <g key={`val-${val.pointIndex}`}>
+                <rect
+                  x={val.box.x}
+                  y={val.box.y}
+                  width={val.box.w}
+                  height={val.box.h}
+                  rx={8}
+                  fill="rgba(10, 20, 38, 0.82)"
+                  stroke={val.highlight ? "rgba(250, 204, 21, 0.55)" : "rgba(148, 163, 184, 0.28)"}
+                  strokeWidth={val.highlight ? 1.8 : 1}
+                />
+                <text
+                  x={val.box.x + val.box.w / 2}
+                  y={val.box.y + val.fontSize + 4}
+                  textAnchor="middle"
+                  fill={val.highlight ? TOCHI_THEME.accentYellow : TOCHI_THEME.textWhite}
+                  fontSize={val.fontSize}
+                  fontWeight={TOCHI_THEME.weightBlack}
+                  fontFamily={TOCHI_THEME.displayFontFamily}
+                >
+                  {val.text}
+                </text>
+              </g>
+            ))}
           </svg>
         </div>
 
         {chartData.footnote ? (
-          <div style={{ fontSize: 16, fontWeight: 700, color: TOCHI_THEME.textMuted }}>
+          <div
+            style={{
+              fontSize: 20,
+              fontWeight: TOCHI_THEME.weightMedium,
+              color: TOCHI_THEME.textMuted,
+              fontFamily: TOCHI_THEME.fontFamily,
+            }}
+          >
             {chartData.footnote}
           </div>
         ) : null}
@@ -661,19 +773,19 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
     <div
       style={{
         position: "absolute",
-        left: 72,
-        right: 72,
-        top: 175,
-        bottom: 175,
+        left: SAFE_AREA.marginX,
+        right: SAFE_AREA.marginX,
+        top: SAFE_AREA.topHeaderCompact,
+        bottom: SAFE_AREA.bottomReserved,
         backgroundColor: "rgba(11, 22, 34, 0.94)",
-        border: "2px solid rgba(148, 163, 184, 0.28)",
+        border: "2.5px solid rgba(148, 163, 184, 0.32)",
         borderRadius: 18,
         padding: "26px 40px",
-        fontFamily: TOCHI_THEME.fontFamily,
+        fontFamily: TOCHI_THEME.displayFontFamily,
         display: "flex",
         flexDirection: "column",
         justifyContent: "space-between",
-        boxShadow: "0 20px 50px rgba(0, 0, 0, 0.5)",
+        boxShadow: "0 20px 50px rgba(0, 0, 0, 0.55)",
         zIndex: 18,
       }}
     >
@@ -681,24 +793,25 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
         <div>
           <div
             style={{
-              width: 48,
-              height: 5,
+              width: 56,
+              height: 6,
               backgroundColor: TOCHI_THEME.accentYellow,
               marginBottom: 8,
               borderRadius: 3,
             }}
           />
-          <div style={{ fontSize: 28, fontWeight: 900, color: TOCHI_THEME.textWhite }}>
+          <div style={{ fontSize: 34, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.textWhite }}>
             {chartData.title}
           </div>
         </div>
         <div
           style={{
-            backgroundColor: "rgba(30, 41, 59, 0.9)",
-            border: "1px solid rgba(148, 163, 184, 0.3)",
+            backgroundColor: "rgba(30, 41, 59, 0.92)",
+            border: "1.5px solid rgba(148, 163, 184, 0.35)",
             borderRadius: 999,
-            padding: "7px 18px",
-            fontSize: 17,
+            padding: "8px 20px",
+            fontSize: 20,
+            fontWeight: TOCHI_THEME.weightBold,
             color: TOCHI_THEME.textMuted,
           }}
         >
@@ -718,10 +831,10 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
               <div key={`${item.label}-${idx}`} style={{ display: "flex", alignItems: "center", gap: 20 }}>
                 <div
                   style={{
-                    width: 240,
+                    width: 280,
                     textAlign: "right",
-                    fontSize: 22,
-                    fontWeight: 800,
+                    fontSize: 26,
+                    fontWeight: TOCHI_THEME.weightBold,
                     color: item.highlight ? TOCHI_THEME.accentYellow : TOCHI_THEME.textWhite,
                   }}
                 >
@@ -730,8 +843,8 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                 <div
                   style={{
                     flex: 1,
-                    height: 38,
-                    backgroundColor: "rgba(30, 41, 59, 0.7)",
+                    height: 42,
+                    backgroundColor: "rgba(30, 41, 59, 0.72)",
                     borderRadius: 8,
                     overflow: "hidden",
                     position: "relative",
@@ -750,9 +863,9 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                 </div>
                 <div
                   style={{
-                    width: 190,
-                    fontSize: 22,
-                    fontWeight: 900,
+                    width: 220,
+                    fontSize: 26,
+                    fontWeight: TOCHI_THEME.weightBlack,
                     color: item.highlight ? TOCHI_THEME.accentYellow : TOCHI_THEME.textWhite,
                   }}
                 >
@@ -787,21 +900,21 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                 style={{
                   backgroundColor: cellBg,
                   border: item.highlight
-                    ? `2px solid ${TOCHI_THEME.accentYellow}`
-                    : "1px solid rgba(148, 163, 184, 0.3)",
+                    ? `2.5px solid ${TOCHI_THEME.accentYellow}`
+                    : "1.5px solid rgba(148, 163, 184, 0.35)",
                   borderRadius: 12,
-                  padding: "16px 18px",
+                  padding: "18px 20px",
                   opacity: reveal,
                   transform: `scale(${0.92 + 0.08 * reveal})`,
                 }}
               >
-                <div style={{ fontSize: 18, color: TOCHI_THEME.textWhite, fontWeight: 700 }}>
+                <div style={{ fontSize: 22, color: TOCHI_THEME.textWhite, fontWeight: TOCHI_THEME.weightBold }}>
                   {item.label}
                 </div>
                 <div
                   style={{
-                    fontSize: 30,
-                    fontWeight: 900,
+                    fontSize: 36,
+                    fontWeight: TOCHI_THEME.weightBlack,
                     color: item.highlight ? TOCHI_THEME.accentYellow : TOCHI_THEME.textWhite,
                     marginTop: 6,
                   }}
@@ -815,7 +928,15 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
       )}
 
       {chartData.footnote ? (
-        <div style={{ marginTop: 10, fontSize: 16, fontWeight: 700, color: TOCHI_THEME.textMuted }}>
+        <div
+          style={{
+            marginTop: 10,
+            fontSize: 20,
+            fontWeight: TOCHI_THEME.weightMedium,
+            color: TOCHI_THEME.textMuted,
+            fontFamily: TOCHI_THEME.fontFamily,
+          }}
+        >
           {chartData.footnote}
         </div>
       ) : null}

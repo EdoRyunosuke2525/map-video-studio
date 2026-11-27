@@ -42,33 +42,34 @@ export const NumericCounter: React.FC<NumericCounterProps> = ({
     <div
       style={{
         position: "absolute",
-        top: compact ? 28 : 42,
-        left: 52,
-        maxWidth: compact ? 1320 : 1120,
+        top: compact ? 24 : 34,
+        left: 56,
+        maxWidth: compact ? 1320 : 1140,
         transform: `translateY(${translateY}px)`,
-        fontFamily: TOCHI_THEME.fontFamily,
+        fontFamily: TOCHI_THEME.displayFontFamily,
         zIndex: 20,
       }}
     >
       {/* Yellow accent bar + bold headline */}
       <div
         style={{
-          width: compact ? 48 : 64,
-          height: compact ? 5 : 6,
+          width: compact ? 52 : 70,
+          height: compact ? 5 : 7,
           backgroundColor: TOCHI_THEME.accentYellow,
-          borderRadius: 3,
+          borderRadius: 4,
           marginBottom: compact ? 6 : 10,
         }}
       />
       {headline ? (
         <div
           style={{
-            fontSize: compact ? 30 : 40,
-            fontWeight: 900,
+            fontSize: compact ? 36 : 46,
+            fontWeight: TOCHI_THEME.weightBlack,
             color: TOCHI_THEME.textWhite,
-            textShadow: "0 4px 14px rgba(0, 0, 0, 0.85)",
-            lineHeight: 1.25,
-            marginBottom: compact ? 8 : 16,
+            textShadow: TOCHI_THEME.textOutlineStrong,
+            lineHeight: 1.24,
+            marginBottom: compact ? 8 : 14,
+            letterSpacing: "0.01em",
           }}
         >
           {headline}
@@ -77,17 +78,18 @@ export const NumericCounter: React.FC<NumericCounterProps> = ({
 
       {/* Paired yellow value pill + navy context pill */}
       {!compact && (displayValue || calloutLabel) ? (
-        <div style={{ display: "flex", alignItems: "center", gap: 12, flexWrap: "wrap" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 14, flexWrap: "wrap" }}>
           {displayValue ? (
             <div
               style={{
                 backgroundColor: TOCHI_THEME.accentYellow,
                 color: "#0F172A",
-                fontSize: 30,
-                fontWeight: 900,
-                padding: "8px 22px",
+                fontSize: 36,
+                fontWeight: TOCHI_THEME.weightBlack,
+                padding: "8px 26px",
                 borderRadius: 999,
-                boxShadow: "0 6px 18px rgba(0, 0, 0, 0.45)",
+                boxShadow: "0 8px 22px rgba(0, 0, 0, 0.5)",
+                border: "2px solid rgba(15, 23, 42, 0.25)",
               }}
             >
               {displayValue}
@@ -98,11 +100,12 @@ export const NumericCounter: React.FC<NumericCounterProps> = ({
               style={{
                 backgroundColor: TOCHI_THEME.pillDark,
                 color: TOCHI_THEME.textWhite,
-                border: "1px solid rgba(248, 250, 252, 0.25)",
-                fontSize: 24,
-                fontWeight: 700,
-                padding: "8px 20px",
+                border: "2px solid rgba(248, 250, 252, 0.35)",
+                fontSize: 28,
+                fontWeight: 800,
+                padding: "8px 22px",
                 borderRadius: 999,
+                boxShadow: "0 6px 18px rgba(0, 0, 0, 0.45)",
               }}
             >
               {calloutLabel}

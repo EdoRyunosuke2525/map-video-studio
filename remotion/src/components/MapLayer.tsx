@@ -1,7 +1,8 @@
 import React from "react";
 import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { MapData, MapStyle, ProjectedSceneGeo } from "../types";
-import { TOCHI_THEME } from "../theme";
+import { SAFE_AREA, TOCHI_THEME } from "../theme";
+import { Rect, solveMapLabels } from "../utils/layout";
 
 interface MapLayerProps {
   mapData: MapData;
@@ -10,6 +11,10 @@ interface MapLayerProps {
   assetBase: string;
   durationFrames: number;
   dimForOverlay?: boolean;
+  hasElevationLegend?: boolean;
+  hasMapBarOverlay?: boolean;
+  hasTerrainProfile?: boolean;
+  compactHeader?: boolean;
   children?: React.ReactNode;
 }
 
@@ -21,6 +26,14 @@ const MARKER_GLYPH: Record<string, string> = {
   factory: "🏭",
   mountain: "▲",
   peak: "★",
+};
+
+const ROUTE_COLORS: Record<string, string> = {
+  rail: TOCHI_THEME.accentYellow,
+  river: TOCHI_THEME.accentCyan,
+  sea: "#60A5FA",
+  road: "#FB923C",
+  border: TOCHI_THEME.highlightRed,
 };
 
 const STYLE_LABELS: Record<MapStyle, string> = {
@@ -57,6 +70,10 @@ export const MapLayer: React.FC<MapLayerProps> = ({
   assetBase,
   durationFrames,
   dimForOverlay = false,
+  hasElevationLegend = false,
+  hasMapBarOverlay = false,
+  hasTerrainProfile = false,
+  compactHeader = false,
   children,
 }) => {
   const frame = useCurrentFrame();
@@ -89,27 +106,59 @@ export const MapLayer: React.FC<MapLayerProps> = ({
     (sceneGeo?.view_key && mapData.view_islands?.[sceneGeo.view_key]) || mapData.islands;
 
   const markers = sceneGeo?.markers ?? [];
+  const routes = sceneGeo?.routes ?? [];
   const primaryMarker = markers[0];
   const pulse = 1 + 0.14 * Math.sin(frame * 0.14);
   const showCoarseCoastline = !backdropFile || activeZoom <= 7;
 
-  const placedLabels: Array<{ x: number; y: number }> = [];
-  const markerOffsets = markers.map((mk) => {
-    let dy = -20;
-    for (let step = 0; step < 6; step++) {
-      const candidateY = mk.y + dy;
-      const collides = placedLabels.some(
-        (p) => Math.abs(p.x - mk.x) < 270 && Math.abs(p.y - candidateY) < 46
-      );
-      if (!collides) break;
-      dy =
-        step % 2 === 0
-          ? -20 - (Math.floor(step / 2) + 1) * 48
-          : -20 + (Math.floor(step / 2) + 1) * 48;
-    }
-    placedLabels.push({ x: mk.x, y: mk.y + dy });
-    return dy;
+  // Build UI obstacle rectangles inside the 1920x1080 map canvas
+  const obstacles: Rect[] = [
+    // Top-left NumericCounter header region
+    {
+      x: 36,
+      y: 20,
+      w: compactHeader ? 1240 : 1140,
+      h: compactHeader ? 126 : 204,
+    },
+    // Top-right watermark + region badge + GIS layer pill
+    {
+      x: 1410,
+      y: 24,
+      w: 474,
+      h: highlightRegionName ? 204 : 154,
+    },
+  ];
+  if (hasElevationLegend) {
+    obstacles.push({ x: 1495, y: 226, w: 390, h: 215 });
+  }
+  if (hasMapBarOverlay) {
+    obstacles.push({ x: 1020, y: 360, w: 865, h: 520 });
+  }
+  if (hasTerrainProfile) {
+    obstacles.push({ x: 48, y: 500, w: 1824, h: 375 });
+  }
+
+  const solved = solveMapLabels({
+    markers,
+    routes,
+    obstacles,
+    bounds: {
+      x: SAFE_AREA.marginX,
+      y: 120,
+      w: SAFE_AREA.width - SAFE_AREA.marginX * 2,
+      h: SAFE_AREA.height - SAFE_AREA.bottomReserved - 120,
+    },
+    primaryFontSize: 28,
+    secondaryFontSize: 25,
+    routeFontSize: 23,
   });
+
+  const routeRevealProgress = interpolate(
+    frame,
+    [6, Math.max(24, Math.min(safeDur * 0.65, 90))],
+    [0, 1],
+    { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
+  );
 
   return (
     <AbsoluteFill
@@ -186,7 +235,7 @@ export const MapLayer: React.FC<MapLayerProps> = ({
               <circle
                 cx={primaryMarker.x}
                 cy={primaryMarker.y}
-                r={52 * pulse}
+                r={54 * pulse}
                 fill="rgba(234, 88, 12, 0.20)"
                 stroke={TOCHI_THEME.highlightTerracotta}
                 strokeWidth={3}
@@ -194,7 +243,7 @@ export const MapLayer: React.FC<MapLayerProps> = ({
               <circle
                 cx={primaryMarker.x}
                 cy={primaryMarker.y}
-                r={86}
+                r={88}
                 fill="none"
                 stroke="rgba(250, 204, 21, 0.45)"
                 strokeWidth={2}
@@ -203,93 +252,197 @@ export const MapLayer: React.FC<MapLayerProps> = ({
             </g>
           ) : null}
 
+          {/* Route polylines (rendered via RouteAnimation with showLabels=false) */}
           {children}
 
+          {/* Leader lines for displaced marker labels */}
+          {!dimForOverlay &&
+            solved.markers.map((item) => {
+              if (!item.needsLeader) return null;
+              const isPrimary = item.index === 0;
+              return (
+                <g key={`mk-leader-${item.index}`}>
+                  <line
+                    x1={item.target.x}
+                    y1={item.target.y}
+                    x2={item.anchor.x}
+                    y2={item.anchor.y}
+                    stroke="rgba(9, 16, 28, 0.9)"
+                    strokeWidth={6}
+                    strokeLinecap="round"
+                  />
+                  <line
+                    x1={item.target.x}
+                    y1={item.target.y}
+                    x2={item.anchor.x}
+                    y2={item.anchor.y}
+                    stroke={isPrimary ? TOCHI_THEME.textWhite : TOCHI_THEME.accentYellow}
+                    strokeWidth={2.8}
+                    strokeLinecap="round"
+                  />
+                </g>
+              );
+            })}
+
+          {/* Marker pins */}
           {markers.map((mk, idx) => {
             const isPrimary = idx === 0;
-            const glyph = MARKER_GLYPH[mk.kind] ?? "●";
-            const labelDy = markerOffsets[idx] ?? -20;
-            const pillWidth = Math.max(110, mk.name.length * 22 + 58);
             return (
-              <g key={`${mk.name}-${idx}`} transform={`translate(${mk.x}, ${mk.y})`}>
-                <circle
-                  r={isPrimary ? 13 : 9}
-                  fill={isPrimary ? TOCHI_THEME.highlightRed : TOCHI_THEME.accentYellow}
-                  stroke={TOCHI_THEME.textWhite}
-                  strokeWidth={3}
-                />
-                <g transform={`translate(16, ${labelDy})`}>
-                  <rect
-                    x={0}
-                    y={-12}
-                    width={pillWidth}
-                    height={38}
-                    rx={8}
-                    fill={isPrimary ? "rgba(185, 28, 28, 0.92)" : TOCHI_THEME.pillDark}
-                    stroke={isPrimary ? TOCHI_THEME.textWhite : TOCHI_THEME.accentYellow}
-                    strokeWidth={2}
-                  />
-                  <text
-                    x={14}
-                    y={14}
-                    fill={TOCHI_THEME.textWhite}
-                    fontSize={21}
-                    fontWeight={800}
-                    fontFamily={TOCHI_THEME.fontFamily}
-                  >
-                    {`${glyph} ${mk.name}`}
-                  </text>
-                </g>
-              </g>
+              <circle
+                key={`pin-${mk.name}-${idx}`}
+                cx={mk.x}
+                cy={mk.y}
+                r={isPrimary ? 15 : 11}
+                fill={isPrimary ? TOCHI_THEME.highlightRed : TOCHI_THEME.accentYellow}
+                stroke={TOCHI_THEME.textWhite}
+                strokeWidth={3.5}
+              />
             );
           })}
-        </svg>
 
-        {/* Highlight region + active GIS layer badge (hidden behind full overlay cards) */}
-        {!dimForOverlay ? (
-          <div
-            style={{
-              position: "absolute",
-              right: 52,
-              top: 118,
-              display: "flex",
-              flexDirection: "column",
-              alignItems: "flex-end",
-              gap: 8,
-              fontFamily: TOCHI_THEME.fontFamily,
-            }}
-          >
-            {highlightRegionName ? (
-              <div
-                style={{
-                  backgroundColor: "rgba(11, 22, 34, 0.88)",
-                  border: `2px solid ${TOCHI_THEME.highlightTerracotta}`,
-                  borderRadius: 12,
-                  padding: "9px 18px",
-                  color: TOCHI_THEME.textWhite,
-                  fontSize: 21,
-                  fontWeight: 700,
-                }}
-              >
-                対象区域: <span style={{ color: TOCHI_THEME.accentYellow }}>{highlightRegionName}</span>
-              </div>
-            ) : null}
+          {/* Collision-free marker label pills */}
+          {!dimForOverlay &&
+            solved.markers.map((item) => {
+              const mk = markers[item.index];
+              const isPrimary = item.index === 0;
+              const glyph = MARKER_GLYPH[mk.kind] ?? "●";
+              const lineH = Math.round(item.fontSize * 1.28);
+              return (
+                <g key={`mk-label-${mk.name}-${item.index}`}>
+                  <rect
+                    x={item.box.x}
+                    y={item.box.y}
+                    width={item.box.w}
+                    height={item.box.h}
+                    rx={10}
+                    fill={isPrimary ? "rgba(185, 28, 28, 0.94)" : "rgba(9, 16, 28, 0.92)"}
+                    stroke={isPrimary ? TOCHI_THEME.textWhite : TOCHI_THEME.accentYellow}
+                    strokeWidth={2.5}
+                  />
+                  {item.lines.map((line, lIdx) => (
+                    <text
+                      key={lIdx}
+                      x={item.box.x + 16}
+                      y={item.box.y + 10 + item.fontSize + lIdx * lineH}
+                      fill={TOCHI_THEME.textWhite}
+                      fontSize={item.fontSize}
+                      fontWeight={isPrimary ? TOCHI_THEME.weightBlack : 800}
+                      fontFamily={TOCHI_THEME.displayFontFamily}
+                    >
+                      {lIdx === 0 ? `${glyph} ${line}` : `　 ${line}`}
+                    </text>
+                  ))}
+                </g>
+              );
+            })}
+
+          {/* Collision-free route label pills */}
+          {!dimForOverlay &&
+            routeRevealProgress > 0.35 &&
+            solved.routes.map((item) => {
+              const rt = routes[item.index];
+              const color = ROUTE_COLORS[rt?.kind ?? "rail"] ?? TOCHI_THEME.accentYellow;
+              const lineH = Math.round(item.fontSize * 1.24);
+              return (
+                <g key={`rt-label-${item.index}`}>
+                  {item.needsLeader ? (
+                    <>
+                      <line
+                        x1={item.target.x}
+                        y1={item.target.y}
+                        x2={item.anchor.x}
+                        y2={item.anchor.y}
+                        stroke="rgba(9, 16, 28, 0.9)"
+                        strokeWidth={5.5}
+                        strokeLinecap="round"
+                      />
+                      <line
+                        x1={item.target.x}
+                        y1={item.target.y}
+                        x2={item.anchor.x}
+                        y2={item.anchor.y}
+                        stroke={color}
+                        strokeWidth={2.5}
+                        strokeDasharray="6 4"
+                        strokeLinecap="round"
+                      />
+                    </>
+                  ) : null}
+                  <rect
+                    x={item.box.x}
+                    y={item.box.y}
+                    width={item.box.w}
+                    height={item.box.h}
+                    rx={9}
+                    fill="rgba(9, 16, 28, 0.92)"
+                    stroke={color}
+                    strokeWidth={2.5}
+                  />
+                  {item.lines.map((line, lIdx) => (
+                    <text
+                      key={lIdx}
+                      x={item.box.x + 15}
+                      y={item.box.y + 9 + item.fontSize + lIdx * lineH}
+                      fill={color}
+                      fontSize={item.fontSize}
+                      fontWeight={TOCHI_THEME.weightBlack}
+                      fontFamily={TOCHI_THEME.displayFontFamily}
+                    >
+                      {line}
+                    </text>
+                  ))}
+                </g>
+              );
+            })}
+        </svg>
+      </div>
+
+      {/* Highlight region + active GIS layer badge (pinned outside camera zoom/pan so never clipped) */}
+      {!dimForOverlay ? (
+        <div
+          style={{
+            position: "absolute",
+            right: 44,
+            top: 112,
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "flex-end",
+            gap: 8,
+            fontFamily: TOCHI_THEME.displayFontFamily,
+            zIndex: 22,
+          }}
+        >
+          {highlightRegionName ? (
             <div
               style={{
-                backgroundColor: "rgba(15, 23, 42, 0.84)",
-                border: "1px solid rgba(148, 163, 184, 0.35)",
-                borderRadius: 999,
-                padding: "5px 14px",
-                fontSize: 15,
-                color: TOCHI_THEME.textMuted,
-                fontWeight: 700,
+                backgroundColor: "rgba(11, 22, 34, 0.92)",
+                border: `2.5px solid ${TOCHI_THEME.highlightTerracotta}`,
+                borderRadius: 12,
+                padding: "10px 20px",
+                color: TOCHI_THEME.textWhite,
+                fontSize: 25,
+                fontWeight: TOCHI_THEME.weightBlack,
+                boxShadow: "0 8px 24px rgba(0, 0, 0, 0.55)",
               }}
             >
-              {STYLE_LABELS[mapStyle] ?? mapStyle} / Z{activeZoom}
+              対象区域: <span style={{ color: TOCHI_THEME.accentYellow }}>{highlightRegionName}</span>
             </div>
+          ) : null}
+          <div
+            style={{
+              backgroundColor: "rgba(15, 23, 42, 0.88)",
+              border: "1.5px solid rgba(148, 163, 184, 0.42)",
+              borderRadius: 999,
+              padding: "6px 16px",
+              fontSize: 19,
+              color: TOCHI_THEME.textMuted,
+              fontWeight: TOCHI_THEME.weightBold,
+            }}
+          >
+            {STYLE_LABELS[mapStyle] ?? mapStyle} / Z{activeZoom}
           </div>
-        ) : null}
-      </div>
+        </div>
+      ) : null}
 
       {dimForOverlay ? (
         <AbsoluteFill style={{ backgroundColor: "rgba(9, 16, 28, 0.56)" }} />

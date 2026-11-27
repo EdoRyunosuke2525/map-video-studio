@@ -18,42 +18,52 @@ export const ElevationLayer: React.FC<ElevationLayerProps> = ({ visible }) => {
     <div
       style={{
         position: "absolute",
-        right: 52,
-        top: 190,
+        right: 44,
+        top: 232,
         backgroundColor: TOCHI_THEME.pillDark,
-        border: "1px solid rgba(148, 163, 184, 0.35)",
-        borderRadius: 12,
-        padding: "14px 18px",
-        fontFamily: TOCHI_THEME.fontFamily,
+        border: "1.5px solid rgba(148, 163, 184, 0.42)",
+        borderRadius: 14,
+        padding: "16px 22px",
+        fontFamily: TOCHI_THEME.displayFontFamily,
         color: TOCHI_THEME.textWhite,
-        width: 310,
+        width: 365,
+        boxShadow: "0 12px 32px rgba(0, 0, 0, 0.55)",
+        zIndex: 22,
       }}
     >
       <div
         style={{
-          fontSize: 17,
-          fontWeight: 800,
+          fontSize: 22,
+          fontWeight: TOCHI_THEME.weightBlack,
           color: TOCHI_THEME.accentYellow,
-          marginBottom: 10,
+          marginBottom: 12,
         }}
       >
         標高・地形区分（模式）
       </div>
-      <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+      <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
         {BANDS.map((band) => (
-          <div key={band.label} style={{ display: "flex", alignItems: "center", gap: 10 }}>
+          <div key={band.label} style={{ display: "flex", alignItems: "center", gap: 12 }}>
             <span
               style={{
-                width: 22,
-                height: 16,
+                width: 24,
+                height: 18,
                 borderRadius: 4,
                 backgroundColor: band.color,
-                border: "1px solid rgba(255,255,255,0.45)",
+                border: "1.5px solid rgba(255,255,255,0.55)",
                 display: "inline-block",
                 flexShrink: 0,
               }}
             />
-            <span style={{ fontSize: 16, color: TOCHI_THEME.textMuted }}>{band.label}</span>
+            <span
+              style={{
+                fontSize: 20,
+                fontWeight: TOCHI_THEME.weightBold,
+                color: TOCHI_THEME.textWhite,
+              }}
+            >
+              {band.label}
+            </span>
           </div>
         ))}
       </div>

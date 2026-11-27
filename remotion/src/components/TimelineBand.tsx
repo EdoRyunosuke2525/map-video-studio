@@ -1,7 +1,8 @@
 import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
 import { TimelineEvent } from "../types";
-import { TOCHI_THEME } from "../theme";
+import { SAFE_AREA, TOCHI_THEME } from "../theme";
+import { solveTimelineCards } from "../utils/layout";
 
 interface TimelineBandProps {
   events: TimelineEvent[];
@@ -29,9 +30,9 @@ export const TimelineBand: React.FC<TimelineBandProps> = ({
 
   const svgW = 1920;
   const svgH = 1080;
-  const axisY = 545;
-  const startX = 140;
-  const endX = 1780;
+  const axisY = 565;
+  const startX = 130;
+  const endX = 1790;
   const usableW = endX - startX;
   const activeAxisEnd = startX + usableW * axisProgress;
 
@@ -39,25 +40,46 @@ export const TimelineBand: React.FC<TimelineBandProps> = ({
   const topRightTopic =
     subtitle || highlightEvents[0]?.title || visibleEvents[0]?.title || "";
 
+  const tickPositions = visibleEvents.map((_, idx) => {
+    const frac = count === 1 ? 0.5 : 0.08 + (idx / (count - 1)) * 0.84;
+    return startX + usableW * frac;
+  });
+
+  const titleFontSize = count >= 5 ? 25 : 28;
+  const solvedCards = solveTimelineCards({
+    events: visibleEvents.map((ev, idx) => ({
+      year: ev.year,
+      title: ev.title,
+      detail: ev.detail,
+      highlight: Boolean(ev.highlight),
+      tickX: tickPositions[idx],
+    })),
+    axisY,
+    bounds: { left: SAFE_AREA.marginX, right: SAFE_AREA.width - SAFE_AREA.marginX },
+    titleFontSize,
+    count,
+  });
+
   return (
     <AbsoluteFill
       style={{
         background:
           "radial-gradient(circle at 50% 45%, #F8F8F4 0%, #EAE9E2 70%, #D9D8CF 100%)",
-        fontFamily: TOCHI_THEME.fontFamily,
+        fontFamily: TOCHI_THEME.displayFontFamily,
         zIndex: 17,
       }}
     >
-      {/* Top-left compact title pill with yellow bar (Ref Image 1) */}
+      {/* Top-left compact title pill with yellow bar */}
       {title ? (
         <div
           style={{
             position: "absolute",
-            left: 52,
-            top: 42,
-            backgroundColor: "#262C33",
-            borderRadius: 6,
-            padding: "10px 24px 10px 20px",
+            left: SAFE_AREA.marginX,
+            top: 34,
+            maxWidth: 860,
+            backgroundColor: "#1E252D",
+            borderRadius: 8,
+            padding: "12px 26px 12px 20px",
             display: "flex",
             alignItems: "center",
             gap: 14,
@@ -66,26 +88,30 @@ export const TimelineBand: React.FC<TimelineBandProps> = ({
         >
           <div
             style={{
-              width: 6,
-              height: 30,
+              width: 7,
+              height: 36,
               backgroundColor: TOCHI_THEME.accentYellow,
               borderRadius: 3,
+              flexShrink: 0,
             }}
           />
-          <div style={{ fontSize: 28, fontWeight: 900, color: "#F8FAFC" }}>{title}</div>
+          <div style={{ fontSize: 34, fontWeight: TOCHI_THEME.weightBlack, color: "#F8FAFC" }}>
+            {title}
+          </div>
         </div>
       ) : null}
 
-      {/* Top-right white focus chip with yellow bar (Ref Image 1) */}
+      {/* Top-right white focus chip cleared from watermark */}
       {topRightTopic ? (
         <div
           style={{
             position: "absolute",
-            right: 52,
-            top: 108,
+            right: 132,
+            top: 38,
+            maxWidth: 740,
             backgroundColor: "#FFFFFF",
-            border: "1px solid #CBD5E1",
-            borderRadius: 8,
+            border: "2px solid #CBD5E1",
+            borderRadius: 10,
             padding: "10px 26px 10px 20px",
             display: "flex",
             alignItems: "center",
@@ -95,19 +121,20 @@ export const TimelineBand: React.FC<TimelineBandProps> = ({
         >
           <div
             style={{
-              width: 6,
-              height: 30,
+              width: 7,
+              height: 34,
               backgroundColor: TOCHI_THEME.accentYellow,
               borderRadius: 3,
+              flexShrink: 0,
             }}
           />
-          <div style={{ fontSize: 28, fontWeight: 900, color: "#1E293B" }}>
+          <div style={{ fontSize: 31, fontWeight: TOCHI_THEME.weightBlack, color: "#1E293B" }}>
             {topRightTopic}
           </div>
         </div>
       ) : null}
 
-      {/* Horizontal arrow axis + year ticks + callout cards */}
+      {/* Horizontal arrow axis + year ticks + collision-free callout cards */}
       <svg
         width={svgW}
         height={svgH}
@@ -120,141 +147,132 @@ export const TimelineBand: React.FC<TimelineBandProps> = ({
           x2={activeAxisEnd}
           y2={axisY}
           stroke="#1E293B"
-          strokeWidth={5}
+          strokeWidth={5.5}
           strokeLinecap="round"
         />
         {axisProgress > 0.92 ? (
           <polygon
-            points={`${endX + 18},${axisY} ${endX - 10},${axisY - 12} ${endX - 10},${axisY + 12}`}
+            points={`${endX + 20},${axisY} ${endX - 10},${axisY - 13} ${endX - 10},${axisY + 13}`}
             fill="#1E293B"
           />
         ) : null}
 
         {visibleEvents.map((ev, idx) => {
-          const frac = count === 1 ? 0.5 : 0.08 + (idx / (count - 1)) * 0.84;
-          const x = startX + usableW * frac;
+          const card = solvedCards[idx];
+          const x = tickPositions[idx];
           const cardDelay = idx * 6 + 8;
           const reveal = interpolate(frame, [cardDelay, cardDelay + 12], [0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           });
-
-          // Alternate two vertical tiers above axis so adjacent labels never collide
-          const showCard = ev.highlight || count <= 4 || Boolean(ev.title);
-          const tierOffset = idx % 2 === 0 ? 115 : 225;
-          const cardY = axisY - tierOffset;
-          const cardWidth = Math.min(280, Math.max(170, ev.title.length * 26 + 52));
-          const cardH = ev.detail && count <= 4 ? 104 : 82;
+          const cardCenterX = card.box.x + card.box.w / 2;
+          const cardBottomY = card.box.y + card.box.h;
+          const lineH = Math.round(titleFontSize * 1.25);
 
           return (
             <g key={`${ev.year}-${idx}`} style={{ opacity: reveal }}>
               {/* Tick down from axis */}
-              <line
-                x1={x}
-                y1={axisY}
-                x2={x}
-                y2={axisY + 24}
-                stroke="#1E293B"
-                strokeWidth={4}
-              />
+              <line x1={x} y1={axisY} x2={x} y2={axisY + 28} stroke="#1E293B" strokeWidth={4.5} />
 
               {/* Highlight dot on axis */}
               <circle
                 cx={x}
                 cy={axisY}
-                r={ev.highlight ? 10 : 6}
+                r={ev.highlight ? 12 : 7}
                 fill={ev.highlight ? TOCHI_THEME.accentYellow : "#1E293B"}
                 stroke="#1E293B"
-                strokeWidth={3}
+                strokeWidth={3.5}
               />
 
               {/* Bold dark year below axis */}
               <text
                 x={x}
-                y={axisY + 78}
+                y={axisY + 88}
                 textAnchor="middle"
                 fill="#111827"
-                fontSize={count >= 5 ? 36 : 44}
-                fontWeight={900}
-                fontFamily={TOCHI_THEME.fontFamily}
+                fontSize={count >= 5 ? 44 : 52}
+                fontWeight={TOCHI_THEME.weightBlack}
+                fontFamily={TOCHI_THEME.displayFontFamily}
               >
                 {ev.year}
               </text>
 
-              {/* Event card above axis */}
-              {showCard ? (
-                <g>
-                  <line
-                    x1={x}
-                    y1={axisY - 8}
-                    x2={x}
-                    y2={cardY + cardH / 2}
-                    stroke={ev.highlight ? "#B45309" : "#64748B"}
-                    strokeWidth={2.5}
-                    strokeDasharray={ev.highlight ? undefined : "5 4"}
-                  />
-                  <rect
-                    x={x - cardWidth / 2}
-                    y={cardY - cardH / 2}
-                    width={cardWidth}
-                    height={cardH}
-                    rx={12}
-                    fill={ev.highlight ? "#FFFFFF" : "rgba(255, 255, 255, 0.92)"}
-                    stroke={ev.highlight ? "#111827" : "#64748B"}
-                    strokeWidth={ev.highlight ? 3.5 : 2}
-                  />
-                  <text
-                    x={x}
-                    y={cardY - (ev.detail && count <= 4 ? 20 : 12)}
-                    textAnchor="middle"
-                    fill="#475569"
-                    fontSize={16}
-                    fontWeight={800}
-                    fontFamily={TOCHI_THEME.fontFamily}
-                  >
-                    {ev.year}
-                  </text>
-                  <text
-                    x={x}
-                    y={cardY + (ev.detail && count <= 4 ? 10 : 20)}
-                    textAnchor="middle"
-                    fill="#111827"
-                    fontSize={26}
-                    fontWeight={900}
-                    fontFamily={TOCHI_THEME.fontFamily}
-                  >
-                    {ev.title}
-                  </text>
-                  {ev.detail && count <= 4 ? (
-                    <text
-                      x={x}
-                      y={cardY + 38}
-                      textAnchor="middle"
-                      fill="#475569"
-                      fontSize={15}
-                      fontWeight={700}
-                      fontFamily={TOCHI_THEME.fontFamily}
-                    >
-                      {ev.detail.slice(0, 18)}
-                    </text>
-                  ) : null}
-                </g>
+              {/* Connector line from exact axis tick to resolved card center */}
+              <line
+                x1={x}
+                y1={axisY - 10}
+                x2={cardCenterX}
+                y2={cardBottomY}
+                stroke={ev.highlight ? "#B45309" : "#64748B"}
+                strokeWidth={3}
+                strokeDasharray={ev.highlight ? undefined : "6 4"}
+              />
+
+              {/* Event card */}
+              <rect
+                x={card.box.x}
+                y={card.box.y}
+                width={card.box.w}
+                height={card.box.h}
+                rx={14}
+                fill={ev.highlight ? "#FFFFFF" : "rgba(255, 255, 255, 0.94)"}
+                stroke={ev.highlight ? "#111827" : "#64748B"}
+                strokeWidth={ev.highlight ? 4 : 2.5}
+              />
+              <text
+                x={cardCenterX}
+                y={card.box.y + 28}
+                textAnchor="middle"
+                fill="#475569"
+                fontSize={19}
+                fontWeight={TOCHI_THEME.weightBold}
+                fontFamily={TOCHI_THEME.displayFontFamily}
+              >
+                {ev.year}
+              </text>
+              {card.titleLines.map((ln, lIdx) => (
+                <text
+                  key={lIdx}
+                  x={cardCenterX}
+                  y={card.box.y + 34 + titleFontSize + lIdx * lineH}
+                  textAnchor="middle"
+                  fill="#111827"
+                  fontSize={titleFontSize}
+                  fontWeight={TOCHI_THEME.weightBlack}
+                  fontFamily={TOCHI_THEME.displayFontFamily}
+                >
+                  {ln}
+                </text>
+              ))}
+              {card.detailText ? (
+                <text
+                  x={cardCenterX}
+                  y={card.box.y + card.box.h - 14}
+                  textAnchor="middle"
+                  fill="#475569"
+                  fontSize={20}
+                  fontWeight={TOCHI_THEME.weightMedium}
+                  fontFamily={TOCHI_THEME.fontFamily}
+                >
+                  {card.detailText}
+                </text>
               ) : null}
             </g>
           );
         })}
       </svg>
 
-      {/* Optional concise note at bottom-left above source pill */}
+      {/* Optional concise note cleanly above subtitle/source safe area */}
       {footnote ? (
         <div
           style={{
             position: "absolute",
-            left: 52,
-            bottom: 112,
-            fontSize: 16,
-            fontWeight: 700,
-            color: "#475569",
+            left: SAFE_AREA.marginX,
+            bottom: SAFE_AREA.bottomReserved,
+            fontSize: 20,
+            fontWeight: TOCHI_THEME.weightMedium,
+            color: "#334155",
+            fontFamily: TOCHI_THEME.fontFamily,
           }}
         >
           {footnote}
