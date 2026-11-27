@@ -42,7 +42,7 @@
     },
     "chapters": {
       "type": "array",
-      "minItems": 3,
+      "minItems": 5,
       "items": {
         "type": "object",
         "properties": {
@@ -53,7 +53,7 @@
           "bridge_question": { "type": "string" },
           "key_facts": {
             "type": "array",
-            "minItems": 1,
+            "minItems": 2,
             "items": {
               "type": "object",
               "properties": {
@@ -85,6 +85,36 @@
     },
     "thesis_conclusion": { "type": "string" },
     "next_episode_teaser": { "type": "string" },
+    "primary_sources": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string" },
+          "publisher_or_institution": { "type": "string" },
+          "year": { "type": "string" },
+          "category": {
+            "type": "string",
+            "enum": [
+              "primary_document",
+              "statistics",
+              "historical_map",
+              "modern_map",
+              "aerial_photo",
+              "archival_photo",
+              "academic_paper",
+              "local_history",
+              "other"
+            ]
+          },
+          "url": { "type": "string" },
+          "notes": { "type": "string" }
+        },
+        "required": ["title", "publisher_or_institution", "year", "category", "url", "notes"],
+        "additionalProperties": false
+      }
+    },
     "research_notes": {
       "type": "array",
       "minItems": 1,
@@ -109,6 +139,7 @@
     "epistemic_caveats",
     "thesis_conclusion",
     "next_episode_teaser",
+    "primary_sources",
     "research_notes"
   ],
   "additionalProperties": false

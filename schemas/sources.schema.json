@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StructuredSources",
+  "type": "object",
+  "properties": {
+    "generated_at": { "type": "string" },
+    "video_title": { "type": "string" },
+    "target_place": { "type": "string" },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source_id": { "type": "string" },
+          "category": {
+            "type": "string",
+            "enum": [
+              "primary_document",
+              "statistics",
+              "historical_map",
+              "modern_map",
+              "aerial_photo",
+              "archival_photo",
+              "academic_paper",
+              "local_history",
+              "other"
+            ]
+          },
+          "title": { "type": "string" },
+          "publisher_or_institution": { "type": "string" },
+          "year": { "type": "string" },
+          "url": { "type": "string" },
+          "license": { "type": "string" },
+          "retrieved_at": { "type": "string" },
+          "scene_ids": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "local_path": { "type": "string" },
+          "notes": { "type": "string" }
+        },
+        "required": [
+          "source_id",
+          "category",
+          "title",
+          "publisher_or_institution",
+          "year",
+          "url",
+          "license",
+          "retrieved_at",
+          "scene_ids",
+          "local_path",
+          "notes"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["generated_at", "video_title", "target_place", "sources"],
+  "additionalProperties": false
+}

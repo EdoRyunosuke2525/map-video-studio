@@ -8,11 +8,11 @@ This repository implements an end-to-end documentary video generation pipeline i
    - Read [docs/style_reference.md](docs/style_reference.md) before modifying tone, narrative structure, visual design, or chapter rules.
    - Keep prompts, tone rules, model settings, TTS selection, and video parameters in [config/pipeline.yaml](config/pipeline.yaml) and [prompts/](prompts/) (`theme.md`, `plan.md`, `script.md`) — never hardcode prompt copy or tuning parameters in Python.
 2. **Schema-First Contracts**:
-   - Cross-stage data formats are enforced via JSON Schemas in [schemas/](schemas/) (`theme.schema.json`, `plan.schema.json`, `script.schema.json`, `timings.schema.json`, `credits.schema.json`).
-   - Whenever changing `02_script.json`, `05_timings.json`, `map_data.json`, or `credits.json` structure, update **both** the corresponding schema in `schemas/` and TypeScript interfaces in [remotion/src/types.ts](remotion/src/types.ts).
+   - Cross-stage data formats are enforced via JSON Schemas in [schemas/](schemas/) (`theme.schema.json`, `plan.schema.json`, `script.schema.json`, `timings.schema.json`, `credits.schema.json`, `sources.schema.json`).
+   - Whenever changing `02_script.json`, `05_timings.json`, `map_data.json`, `credits.json`, or `sources.json` structure, update **both** the corresponding schema in `schemas/` and TypeScript interfaces in [remotion/src/types.ts](remotion/src/types.ts).
 3. **Strict Run Isolation (`runs/<YYYYMMDD>_<theme_slug>/`)**:
    - Every pipeline execution must keep all artifacts isolated under its own `runs/<run_id>/` directory:
-     - `01_plan.json`, `02_script.json`, `03_audio/`, `04_assets/` (`images/`, `maps/`, `credits.json`, `map_data.json`, `fetch_assets.py`), `05_timings.json`, `logs/`, `out/video.mp4`.
+     - `01_plan.json`, `02_script.json`, `03_audio/`, `04_assets/` (`images/`, `maps/`, `earth/`, `credits.json`, `sources.json`, `map_data.json`, `fetch_assets.py`), `05_timings.json`, `logs/`, `out/video.mp4`, `out/description.txt`.
    - `runs/` contents (except `runs/.gitkeep`) and `remotion/public/run_assets/` are gitignored. Never manually commit generated videos/audio or write persistent source files into `remotion/public/run_assets/` (it is cleared and repopulated by `stage_assets_for_remotion()` before each render).
 
 ## 2. Repository Map
@@ -22,8 +22,8 @@ This repository implements an end-to-end documentary video generation pipeline i
 - [src/run_manager.py](src/run_manager.py) — Run directory creation, ASCII-safe slugification, and past-run indexing for theme deduplication
 - [src/agy_runner.py](src/agy_runner.py) — Non-interactive `agy` CLI invocation, JSON extraction, schema validation, retries, and `logs/` recording
 - [src/stages/](src/stages/) — Stage runners (`theme_stage.py`, `plan_stage.py`, `script_stage.py`, `voice_stage.py`, `assets_stage.py`, `render_stage.py`)
-- [src/assets/](src/assets/) — Web Mercator projection (`japan_geo.py`), GSI tile mosaic & per-run `fetch_assets.py` writer (`geo_processor.py`), commercial-use free image downloader & license tracker (`image_fetcher.py`)
-- [tts/](tts/) — `TTSBackend` ABC ([tts/base.py](tts/base.py)), factory ([tts/factory.py](tts/factory.py)), duration probe ([tts/audio_probe.py](tts/audio_probe.py)), and backends in [tts/backends/](tts/backends/) (`edge_tts`, `voicevox`, `sapi`, `tone_stub`)
+- [src/assets/](src/assets/) — Web Mercator projection (`japan_geo.py`), GSI tile cache (`gsi_tiles.py`), 3D Earth/KML/DEM (`earth_renderer.py`), GIS processor (`geo_processor.py`), NDL IIIF (`ndl_fetcher.py`), free image fetcher (`image_fetcher.py`), structured sources (`source_registry.py`), YouTube description (`description_builder.py`)
+- [tts/](tts/) — `TTSBackend` ABC ([tts/base.py](tts/base.py)), factory ([tts/factory.py](tts/factory.py)), duration probe ([tts/audio_probe.py](tts/audio_probe.py)), and backends in [tts/backends/](tts/backends/) (`gemini_tts`, `edge_tts`, `aivisspeech`, `voicevox`, `sapi`, `tone_stub`)
 - [remotion/src/](remotion/src/) — Remotion compositions (`Root.tsx`, `MainVideo.tsx`, `theme.ts`, `types.ts`, `components/*.tsx`)
 - [tests/test_pipeline.py](tests/test_pipeline.py) — Pytest unit and integration tests
 

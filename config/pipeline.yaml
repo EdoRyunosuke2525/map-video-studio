@@ -7,7 +7,7 @@ agy:
   executable: agy
   model: ""
   effort: medium
-  timeout_seconds: 300
+  timeout_seconds: 420
   max_retries: 2
   retry_backoff_seconds: 3
   disable_slash_commands: true
@@ -25,27 +25,65 @@ schemas:
   script: schemas/script.schema.json
   timings: schemas/timings.schema.json
   credits: schemas/credits.schema.json
+  sources: schemas/sources.schema.json
 
 planning:
-  target_duration_minutes: 8
+  target_duration_minutes: 12
+  min_duration_minutes: 8
+  max_duration_minutes: 19.5
   chapter_count: 5
-  min_scenes: 8
-  max_scenes: 20
+  min_scenes: 22
+  max_scenes: 36
+  estimated_chars_per_minute: 300
+  enforce_quality_gates: true
   default_language: ja
 
 tts:
-  backend: edge_tts
-  fallback_backend: tone_stub
-  scene_padding_sec: 0.45
-  chapter_card_duration_sec: 2.6
+  backend: gemini_tts
+  fallback_backend: edge_tts
+  fallback_backends:
+    - edge_tts
+    - tone_stub
+  scene_padding_sec: 0.55
+  chapter_card_duration_sec: 2.8
+  end_credits_sec: 4.5
+  cache_dir: runs/.tts_cache
+  gemini_tts:
+    api_key_env: GEMINI_API_KEY
+    fallback_api_key_env: GOOGLE_API_KEY
+    models:
+      - gemini-2.5-flash-preview-tts
+      - gemini-2.5-pro-preview-tts
+    voice: Charon
+    style_prompt: "落ち着いた知的な日本の地理・歴史ドキュメンタリーのナレーターとして、自然な抑揚と聞き取りやすい間合いで、丁寧かつ明瞭に語ってください。"
+    min_request_interval_sec: 21.0
+    max_rpd_per_model: 12
+    timeout_sec: 90
+    enable_cache: true
   edge_tts:
     voice: ja-JP-KeitaNeural
-    rate: "+0%"
-    pitch: "+0Hz"
+    rate: "-4%"
+    pitch: "-3Hz"
+    enable_sentence_pauses: true
+    sentence_pause_ms: 340
+    question_pause_ms: 520
+    question_rate: "-7%"
+    question_pitch: "+0Hz"
+    concluding_rate: "-8%"
+    concluding_pitch: "-4Hz"
+  aivisspeech:
+    base_url: http://127.0.0.1:10101
+    speaker_id: 888753760
+    speed_scale: 0.96
+    pitch_scale: 0.0
+    intonation_scale: 1.05
+    tempo_dynamics_scale: 1.0
   voicevox:
     base_url: http://127.0.0.1:50021
     speaker_id: 13
-    speed_scale: 1.0
+    speed_scale: 0.96
+    pitch_scale: -0.02
+    intonation_scale: 1.08
   sapi:
     voice_name: ""
     rate: 0
@@ -59,7 +97,10 @@ assets:
     - wikimedia
     - pexels
     - unsplash
-  max_images_per_scene: 1
+  document_sources:
+    - ndl
+    - wikimedia
+  max_images_per_scene: 2
   request_timeout_sec: 20
   wikimedia:
     api_url: https://commons.wikimedia.org/w/api.php
@@ -72,21 +113,78 @@ assets:
       - CC-BY
       - CC BY-SA
       - CC-BY-SA
+  ndl:
+    opensearch_url: https://ndlsearch.ndl.go.jp/api/opensearch
+    iiif_manifest_template: https://www.dl.ndl.go.jp/api/iiif/{pid}/manifest.json
+    allowed_license_markers:
+      - iiif_license
+      - publicdomain
+      - creativecommons.org/publicdomain
+      - 保護期間満了
   pexels:
     api_key_env: PEXELS_API_KEY
   unsplash:
     api_key_env: UNSPLASH_ACCESS_KEY
   gsi:
     geocoding_url: https://msearch.gsi.go.jp/address-search/AddressSearch
-    tile_url_template: https://cyberjapandata.gsi.go.jp/xyz/{layer}/{z}/{x}/{y}.png
+    tile_url_template: https://cyberjapandata.gsi.go.jp/xyz/{layer}/{z}/{x}/{y}.{ext}
+    tile_cache_dir: runs/.tile_cache
     default_layer: relief
     default_zoom: 9
+    layers:
+      relief:
+        ext: png
+        min_zoom: 5
+        max_zoom: 15
+        label: "色別標高図"
+      std:
+        ext: png
+        min_zoom: 5
+        max_zoom: 16
+        label: "標準地図"
+      pale:
+        ext: png
+        min_zoom: 5
+        max_zoom: 16
+        label: "淡色地図"
+      blank:
+        ext: png
+        min_zoom: 5
+        max_zoom: 14
+        label: "白地図"
+      hillshademap:
+        ext: png
+        min_zoom: 5
+        max_zoom: 16
+        label: "陰影起伏図"
+      seamlessphoto:
+        ext: jpg
+        min_zoom: 8
+        max_zoom: 17
+        label: "全国最新写真（シームレス）"
+      ort_old10:
+        ext: png
+        min_zoom: 10
+        max_zoom: 17
+        label: "空中写真（1961〜1969年）"
+      gazo1:
+        ext: jpg
+        min_zoom: 10
+        max_zoom: 17
+        label: "国土画像情報（1974〜1978年）"
+      dem_png:
+        ext: png
+        min_zoom: 5
+        max_zoom: 14
+        label: "標高タイル（DEM）"
 
 video:
   fps: 30
   width: 1920
   height: 1080
   crf: 20
+  concurrency: 0
+  render_timeout_sec: 7200
   remotion_dir: remotion
   composition_id: TochiDocumentary
   browser_executable: ""

@@ -43,9 +43,15 @@
               "chapter_card",
               "map_elevation",
               "map_route",
+              "map_aerial",
+              "map_standard",
+              "map_historical_compare",
+              "earth_3d",
+              "terrain_profile",
+              "document_archive",
+              "photo_archive",
               "mesh_chart",
               "timeline",
-              "photo_archive",
               "comparison_split",
               "summary_card"
             ]
@@ -57,9 +63,99 @@
               "callout_value": { "type": "string" },
               "callout_label": { "type": "string" },
               "highlight_region_name": { "type": "string" },
+              "map_style": {
+                "type": "string",
+                "enum": [
+                  "relief",
+                  "std",
+                  "pale",
+                  "blank",
+                  "hillshade",
+                  "aerial",
+                  "historical_aerial",
+                  "earth_3d"
+                ]
+              },
+              "map_view": {
+                "type": "object",
+                "properties": {
+                  "lat": { "type": "number" },
+                  "lon": { "type": "number" },
+                  "zoom": { "type": "integer", "minimum": 5, "maximum": 16 },
+                  "pitch": { "type": "number", "minimum": 0, "maximum": 70 },
+                  "bearing_start": { "type": "number", "minimum": -180, "maximum": 180 },
+                  "bearing_end": { "type": "number", "minimum": -180, "maximum": 180 },
+                  "camera_motion": {
+                    "type": "string",
+                    "enum": ["zoom_in", "zoom_out", "pan", "fly_in", "orbit", "static"]
+                  }
+                },
+                "required": [
+                  "lat",
+                  "lon",
+                  "zoom",
+                  "pitch",
+                  "bearing_start",
+                  "bearing_end",
+                  "camera_motion"
+                ],
+                "additionalProperties": false
+              },
               "image_query": { "type": "string" },
               "image_caption": { "type": "string" },
+              "secondary_image_query": { "type": "string" },
+              "secondary_image_caption": { "type": "string" },
+              "document_meta": {
+                "type": "object",
+                "properties": {
+                  "title": { "type": "string" },
+                  "publisher": { "type": "string" },
+                  "year": { "type": "string" },
+                  "document_type": {
+                    "type": "string",
+                    "enum": [
+                      "none",
+                      "old_map",
+                      "official_record",
+                      "statistics_table",
+                      "historic_photo",
+                      "architecture",
+                      "monument"
+                    ]
+                  }
+                },
+                "required": ["title", "publisher", "year", "document_type"],
+                "additionalProperties": false
+              },
               "source_citation": { "type": "string" },
+              "source_refs": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "title": { "type": "string" },
+                    "publisher_or_institution": { "type": "string" },
+                    "year": { "type": "string" },
+                    "category": {
+                      "type": "string",
+                      "enum": [
+                        "primary_document",
+                        "statistics",
+                        "historical_map",
+                        "modern_map",
+                        "aerial_photo",
+                        "archival_photo",
+                        "academic_paper",
+                        "local_history",
+                        "other"
+                      ]
+                    },
+                    "url": { "type": "string" }
+                  },
+                  "required": ["title", "publisher_or_institution", "year", "category", "url"],
+                  "additionalProperties": false
+                }
+              },
               "map_credit": { "type": "string" },
               "markers": {
                 "type": "array",
@@ -160,9 +256,15 @@
               "callout_value",
               "callout_label",
               "highlight_region_name",
+              "map_style",
+              "map_view",
               "image_query",
               "image_caption",
+              "secondary_image_query",
+              "secondary_image_caption",
+              "document_meta",
               "source_citation",
+              "source_refs",
               "map_credit",
               "markers",
               "routes",

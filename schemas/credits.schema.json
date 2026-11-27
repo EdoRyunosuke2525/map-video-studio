@@ -10,6 +10,7 @@
         "type": "object",
         "properties": {
           "scene_id": { "type": "string" },
+          "role": { "type": "string" },
           "query": { "type": "string" },
           "local_path": { "type": "string" },
           "source_platform": { "type": "string" },
@@ -17,12 +18,15 @@
           "page_url": { "type": "string" },
           "download_url": { "type": "string" },
           "author": { "type": "string" },
+          "year": { "type": "string" },
           "license": { "type": "string" },
           "attribution_text": { "type": "string" },
+          "retrieved_at": { "type": "string" },
           "status": { "type": "string" }
         },
         "required": [
           "scene_id",
+          "role",
           "query",
           "local_path",
           "source_platform",
@@ -30,8 +34,10 @@
           "page_url",
           "download_url",
           "author",
+          "year",
           "license",
           "attribution_text",
+          "retrieved_at",
           "status"
         ],
         "additionalProperties": false
@@ -43,12 +49,18 @@
         "type": "object",
         "properties": {
           "name": { "type": "string" },
+          "layer": { "type": "string" },
           "url": { "type": "string" },
           "license": { "type": "string" },
           "local_path": { "type": "string" },
+          "retrieved_at": { "type": "string" },
+          "scene_ids": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
           "notes": { "type": "string" }
         },
-        "required": ["name", "url", "license", "local_path", "notes"],
+        "required": ["name", "layer", "url", "license", "local_path", "retrieved_at", "scene_ids", "notes"],
         "additionalProperties": false
       }
     }
