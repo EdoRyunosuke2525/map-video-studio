@@ -17,8 +17,14 @@ remotion/public/run_assets/
 npm-debug.log*
 
 # Generated run artifacts & heavy media caches
+# NOTE: On main/master, keep `runs/*/` untracked. When offloading rendering to GitHub Actions,
+# `pipeline.py prepare-remote` force-stages minimal run inputs onto a temporary `render/<run_id>` branch.
 runs/*/
 !runs/.gitkeep
+runs/*/out/
+runs/*/logs/
+runs/.tile_cache/
+runs/.tts_cache/
 .cache/
 tmp/
 *.mp4

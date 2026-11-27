@@ -17,14 +17,16 @@ This repository implements an end-to-end documentary video generation pipeline i
 
 ## 2. Repository Map
 
-- [pipeline.py](pipeline.py) — CLI orchestrator (`theme`, `plan`, `script`, `voice`, `assets`, `render`, `all`)
-- [src/config.py](src/config.py) — YAML config loader and executable auto-discovery (`agy`, `ffmpeg`, `ffprobe`, Chrome/Edge)
+- [pipeline.py](pipeline.py) — CLI orchestrator (`theme`, `plan`, `script`, `voice`, `assets`, `render`, `prepare-remote`, `fetch-render`, `all`; supports `--skip-render`)
+- [src/config.py](src/config.py) — YAML config loader and executable auto-discovery (`agy`, `ffmpeg`, `ffprobe`, Chrome/Edge/Chromium)
 - [src/run_manager.py](src/run_manager.py) — Run directory creation, ASCII-safe slugification, and past-run indexing for theme deduplication
+- [src/remote_render.py](src/remote_render.py) — Lightweight run staging (`render/<run_id>`), size guardrails, and GitHub Actions artifact download
 - [src/agy_runner.py](src/agy_runner.py) — Non-interactive `agy` CLI invocation, JSON extraction, schema validation, retries, and `logs/` recording
 - [src/stages/](src/stages/) — Stage runners (`theme_stage.py`, `plan_stage.py`, `script_stage.py`, `voice_stage.py`, `assets_stage.py`, `render_stage.py`)
 - [src/assets/](src/assets/) — Web Mercator projection (`japan_geo.py`), GSI tile cache (`gsi_tiles.py`), 3D Earth/KML/DEM (`earth_renderer.py`), GIS processor (`geo_processor.py`), NDL IIIF (`ndl_fetcher.py`), free image fetcher (`image_fetcher.py`), structured sources (`source_registry.py`), YouTube description (`description_builder.py`)
 - [tts/](tts/) — `TTSBackend` ABC ([tts/base.py](tts/base.py)), factory ([tts/factory.py](tts/factory.py)), duration probe ([tts/audio_probe.py](tts/audio_probe.py)), and backends in [tts/backends/](tts/backends/) (`gemini_tts`, `edge_tts`, `aivisspeech`, `voicevox`, `sapi`, `tone_stub`)
-- [remotion/src/](remotion/src/) — Remotion compositions (`Root.tsx`, `MainVideo.tsx`, `theme.ts`, `types.ts`, `components/*.tsx`)
+- [remotion/src/](remotion/src/) — Remotion compositions (`Root.tsx`, `MainVideo.tsx`, `theme.ts`, `types.ts`, `components/*.tsx` including `LiteratureCard.tsx`, `MeshAndChart.tsx`, `TimelineBand.tsx`)
+- [.github/workflows/render.yml](.github/workflows/render.yml) — Cloud Remotion rendering workflow (`ubuntu-latest`, `fonts-noto-cjk`, `ffmpeg`, artifact upload)
 - [tests/test_pipeline.py](tests/test_pipeline.py) — Pytest unit and integration tests
 
 ## 3. Environment & Windows-Specific Guardrails

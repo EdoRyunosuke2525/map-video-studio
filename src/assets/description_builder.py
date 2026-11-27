@@ -24,12 +24,18 @@ def _format_source_line(src: dict[str, Any]) -> str:
     year = _clean_single_line(src.get("year", ""))
     url = _clean_single_line(src.get("url", ""))
     lic = _clean_single_line(src.get("license", ""))
+    notes = _clean_single_line(src.get("notes", ""))
+    citation_text = _clean_single_line(src.get("citation_text", ""))
     scenes = [s for s in src.get("scene_ids", []) if s and s != "global"]
 
     head = f"・{pub}『{title}』" if pub and pub != title else f"・{title}"
     if year:
         head += f"（{year}）"
     meta_parts: list[str] = []
+    if notes and notes not in head:
+        meta_parts.append(notes)
+    elif citation_text and title not in citation_text:
+        meta_parts.append(citation_text)
     if lic:
         meta_parts.append(lic)
     if scenes:

@@ -660,3 +660,289 @@ def test_assets_stage_offline_sources_description_and_mocked_fetchers(tmp_path: 
     assert ndl_hit is not None
     assert ndl_hit["source_platform"] == "国立国会図書館デジタルコレクション"
     assert "R0000002" in ndl_hit["download_url"]
+
+
+def test_literature_quote_schema_quality_sources_and_description() -> None:
+    cfg = load_config()
+    script = _sample_script_dict()
+    lit_scene = {
+        "scene_id": "s05",
+        "chapter_no": 2,
+        "chapter_title": "② 開拓と記録",
+        "show_chapter_card": False,
+        "chapter_subtitle": "",
+        "narration": "市の公式記録には、庇付き防波堤の前例がなかったと記されています。",
+        "subtitle_lines": ["公式記録には前例がなかったと記されています。"],
+        "highlight_tokens": ["前例"],
+        "visual_type": "literature_quote",
+        "visual_spec": _make_visual_spec(
+            headline="前例なき防波堤の記録",
+            map_style="std",
+            literature_card={
+                "source_title": "選奨土木遺産 稚内港北防波堤ドームの解説シート",
+                "author_or_institution": "土木学会",
+                "publication_year": "2001",
+                "accessed_year": "2026",
+                "source_category": "primary_document",
+                "excerpt_quote": "土谷は途方に暮れてしまった。なにしろ庇（ひさし）の付いた防波堤など、日本の誰も造った経験がなく、相談する相手もいない。",
+                "key_points": ["国内初設計", "参照前例なし"],
+                "highlight_phrases": ["日本の誰も造った経験がなく"],
+                "commentary_focus": "技術的孤立と独自設計の背景",
+                "citation_text": "資料:「選奨土木遺産 稚内港北防波堤ドームの解説シート」土木学会(閲覧 2026)",
+                "source_url": "https://www.jsce.or.jp/",
+                "page_or_section": "解説シート本文",
+                "display_style": "highlight_strip",
+            },
+        ),
+    }
+    script["scenes"].append(lit_scene)
+    assert validate_json(script, cfg.resolve_path(cfg.schemas["script"])) == []
+
+    # Missing literature_card triggers validation error
+    broken = json.loads(json.dumps(script))
+    del broken["scenes"][-1]["visual_spec"]["literature_card"]
+    errors = validate_script_quality(broken, cfg, target_minutes=2.0)
+    assert any("literature_card" in e for e in errors)
+
+    # Source registry & description integration
+    sources_data = build_sources_registry(
+        plan_data=None,
+        script_data=script,
+        image_records=[],
+        geo_sources=[],
+    )
+    assert validate_json(sources_data, cfg.resolve_path(cfg.schemas["sources"])) == []
+    matched = [s for s in sources_data["sources"] if "北防波堤ドーム" in s["title"]]
+    assert len(matched) == 1
+    assert matched[0]["citation_text"].startswith("資料:")
+
+    desc = build_youtube_description(
+        plan_data=None,
+        script_data=script,
+        timings_data=None,
+        sources_data=sources_data,
+    )
+    assert "選奨土木遺産 稚内港北防波堤ドームの解説シート" in desc
+
+
+def test_enhanced_chart_types_schema_validation() -> None:
+    cfg = load_config()
+    script = _sample_script_dict()
+    script["scenes"] = [
+        {
+            "scene_id": "c_bar",
+            "chapter_no": 1,
+            "chapter_title": "統計",
+            "show_chapter_card": False,
+            "chapter_subtitle": "",
+            "narration": "人口推移です。",
+            "subtitle_lines": ["人口推移です。"],
+            "highlight_tokens": ["31万人"],
+            "visual_type": "mesh_chart",
+            "visual_spec": _make_visual_spec(
+                chart_data={
+                    "chart_type": "bar",
+                    "title": "郡山市の人口",
+                    "subtitle": "市制施行から現在",
+                    "unit": "人",
+                    "x_axis_label": "調査年",
+                    "y_axis_label": "人口",
+                    "footnote": "棒は0人から・棒の間の年は等しくない",
+                    "annotations": [{"label": "1965年", "text": "大合併", "color": "cyan"}],
+                    "items": [
+                        {"label": "1924年", "value": 39003, "highlight": False, "note": "市になる"},
+                        {"label": "1965年", "value": 223183, "highlight": False, "note": "大合併"},
+                        {"label": "1984年", "value": 300000, "highlight": False, "note": "超えた年", "dashed": True},
+                        {"label": "2025年", "value": 312873, "highlight": True, "note": "確定値"},
+                    ],
+                }
+            ),
+        },
+        {
+            "scene_id": "c_line",
+            "chapter_no": 2,
+            "chapter_title": "転換",
+            "show_chapter_card": False,
+            "chapter_subtitle": "",
+            "narration": "漁業規制の影響です。",
+            "subtitle_lines": ["漁業規制の影響です。"],
+            "highlight_tokens": ["200海里"],
+            "visual_type": "mesh_chart",
+            "visual_spec": _make_visual_spec(
+                chart_data={
+                    "chart_type": "line",
+                    "title": "人の数（国勢調査）",
+                    "unit": "人",
+                    "x_axis_label": "年",
+                    "y_axis_label": "人",
+                    "annotations": [
+                        {"label": "1975", "text": "200海里", "color": "yellow"},
+                        {"label": "1990", "text": "鮭・鱒 禁止", "color": "yellow"},
+                    ],
+                    "items": [
+                        {"label": "1947", "value": 26047, "highlight": False},
+                        {"label": "1975", "value": 45817, "highlight": True},
+                        {"label": "1990", "value": 36912, "highlight": False},
+                    ],
+                }
+            ),
+        },
+        {
+            "scene_id": "c_hbar",
+            "chapter_no": 3,
+            "chapter_title": "比較",
+            "show_chapter_card": False,
+            "chapter_subtitle": "",
+            "narration": "都市比較です。",
+            "subtitle_lines": ["都市比較です。"],
+            "highlight_tokens": ["旭川"],
+            "visual_type": "mesh_chart",
+            "visual_spec": _make_visual_spec(
+                chart_data={
+                    "chart_type": "horizontal_bar",
+                    "title": "北海道主要都市人口",
+                    "unit": "万人",
+                    "items": [
+                        {"label": "旭川", "value": 31, "highlight": True},
+                        {"label": "函館", "value": 24, "highlight": False},
+                    ],
+                }
+            ),
+        },
+        {
+            "scene_id": "c_mapbar",
+            "chapter_no": 4,
+            "chapter_title": "地理比較",
+            "show_chapter_card": False,
+            "chapter_subtitle": "",
+            "narration": "根室の人口増加です。",
+            "subtitle_lines": ["根室の人口増加です。"],
+            "highlight_tokens": ["根室町"],
+            "visual_type": "mesh_chart",
+            "visual_spec": _make_visual_spec(
+                highlight_region_name="根室",
+                chart_data={
+                    "chart_type": "map_bar",
+                    "title": "根室町の人口",
+                    "unit": "人",
+                    "items": [
+                        {"label": "1920年 根室町", "value": 15098, "highlight": True},
+                        {"label": "1940年 根室町", "value": 22010, "highlight": True},
+                    ],
+                },
+            ),
+        },
+    ]
+    assert validate_json(script, cfg.resolve_path(cfg.schemas["script"])) == []
+
+
+def test_remote_render_packaging_and_workflow_yaml(tmp_path: Path) -> None:
+    import yaml
+    from src.remote_render import collect_remote_render_files
+
+    run_paths = create_run(tmp_path, "remote-test", date_str="20261127")
+    run_paths.plan_file.write_text("{}", encoding="utf-8")
+    run_paths.script_file.write_text("{}", encoding="utf-8")
+    run_paths.timings_file.write_text("{}", encoding="utf-8")
+    (run_paths.audio_dir / "s01.mp3").write_bytes(b"ID3MOCK")
+    run_paths.map_data_file.write_text("{}", encoding="utf-8")
+    (run_paths.maps_dir / "gsi_relief.png").write_bytes(b"PNGMOCK")
+    (run_paths.assets_dir / "fetch_assets.py").write_text("# local only", encoding="utf-8")
+    run_paths.video_file.write_bytes(b"MP4MOCK")
+    (run_paths.logs_dir / "render.log").write_text("log", encoding="utf-8")
+
+    light = collect_remote_render_files(run_paths, tmp_path, include_assets=False)
+    assert any(f.endswith("02_script.json") for f in light["files"])
+    assert any(f.endswith("05_timings.json") for f in light["files"])
+    assert any(f.endswith("s01.mp3") for f in light["files"])
+    assert not any("04_assets" in f or "out/" in f or "logs/" in f or f.endswith(".mp4") for f in light["files"])
+
+    full = collect_remote_render_files(run_paths, tmp_path, include_assets=True)
+    assert any(f.endswith("map_data.json") for f in full["files"])
+    assert any(f.endswith("gsi_relief.png") for f in full["files"])
+    assert not any(
+        f.endswith("fetch_assets.py") or "out/" in f or "logs/" in f or f.endswith("video.mp4")
+        for f in full["files"]
+    )
+
+    cfg = load_config()
+    wf_path = cfg.repo_root / ".github" / "workflows" / "render.yml"
+    assert wf_path.exists()
+    wf_data = yaml.safe_load(wf_path.read_text(encoding="utf-8"))
+    on_block = wf_data.get("on") or wf_data.get(True)
+    assert "workflow_dispatch" in on_block
+    assert "push" in on_block
+    assert "render/**" in on_block["push"]["branches"]
+    wf_text = wf_path.read_text(encoding="utf-8")
+    assert "fonts-noto-cjk" in wf_text
+    assert "actions/upload-artifact@v4" in wf_text
+
+
+def test_render_stage_cli_overrides(tmp_path: Path) -> None:
+    from src.stages.render_stage import run_render_stage
+
+    cfg = load_config()
+    run_paths = create_run(tmp_path, "render-override", date_str="20261127")
+    script = _sample_script_dict()
+    run_paths.script_file.write_text(json.dumps(script, ensure_ascii=False), encoding="utf-8")
+    timings = {
+        "fps": 30,
+        "width": 1920,
+        "height": 1080,
+        "audio_backend": "tone_stub",
+        "total_duration_sec": 4.0,
+        "total_frames": 120,
+        "scenes": [
+            {
+                "scene_id": "s01",
+                "chapter_no": 0,
+                "show_chapter_card": False,
+                "chapter_card_frames": 0,
+                "audio_file": "",
+                "audio_duration_sec": 3.5,
+                "scene_duration_sec": 4.0,
+                "start_frame": 0,
+                "duration_frames": 120,
+                "subtitle_chunks": [],
+            }
+        ],
+    }
+    run_paths.timings_file.write_text(json.dumps(timings, ensure_ascii=False), encoding="utf-8")
+    run_paths.map_data_file.write_text(
+        json.dumps(
+            {
+                "width": 1920,
+                "height": 1080,
+                "map_center": {"lat": 43.77, "lon": 142.36, "zoom": 8},
+                "gsi_backdrop": "",
+                "islands": [],
+                "view_islands": {},
+                "scenes": {},
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    captured_cmd: dict[str, list[str]] = {}
+
+    def fake_subprocess_run(cmd, **kwargs):
+        captured_cmd["cmd"] = list(cmd)
+        run_paths.video_file.parent.mkdir(parents=True, exist_ok=True)
+        run_paths.video_file.write_bytes(b"MOCKMP4")
+        return subprocess.CompletedProcess(cmd, 0, stdout="ok", stderr="")
+
+    with patch("src.stages.render_stage.stage_assets_for_remotion", return_value=tmp_path / "staged"):
+        with patch("src.stages.render_stage.subprocess.run", side_effect=fake_subprocess_run):
+            out_video = run_render_stage(
+                cfg,
+                run_paths,
+                crf_override=22,
+                concurrency_override=2,
+                use_managed_browser=True,
+            )
+
+    assert out_video.exists()
+    cmd = captured_cmd["cmd"]
+    assert "--crf=22" in cmd
+    assert "--concurrency=2" in cmd
+    assert not any(arg.startswith("--browser-executable=") for arg in cmd)

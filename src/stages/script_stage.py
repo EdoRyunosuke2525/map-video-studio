@@ -48,20 +48,41 @@ def validate_script_quality(
             f"Too many slide-like 'summary_card' scenes ({summary_count}); limit to at most 2."
         )
 
+    for s in scenes:
+        if s.get("visual_type") == "literature_quote":
+            vspec = s.get("visual_spec", {})
+            lit = vspec.get("literature_card")
+            if not isinstance(lit, dict):
+                errors.append(f"Scene {s.get('scene_id')} has visual_type='literature_quote' without 'literature_card'.")
+            else:
+                for req_key in ("source_title", "author_or_institution", "excerpt_quote", "citation_text"):
+                    if not (lit.get(req_key) or "").strip():
+                        errors.append(
+                            f"Scene {s.get('scene_id')} literature_card is missing non-empty '{req_key}'."
+                        )
+
     if target_minutes >= 8:
         visual_types = {s.get("visual_type") for s in scenes}
         map_styles = {s.get("visual_spec", {}).get("map_style") for s in scenes}
         earth_count = sum(1 for s in scenes if s.get("visual_type") == "earth_3d")
         archive_photo_count = sum(
-            1 for s in scenes if s.get("visual_type") in {"photo_archive", "document_archive"}
+            1 for s in scenes if s.get("visual_type") in {"photo_archive", "document_archive", "literature_quote"}
+        )
+        lit_count = sum(
+            1
+            for s in scenes
+            if s.get("visual_type") == "literature_quote"
+            or isinstance(s.get("visual_spec", {}).get("literature_card"), dict)
         )
 
         if earth_count < 1:
             errors.append("Must include at least 1 'earth_3d' scene.")
         if archive_photo_count < 3:
             errors.append(
-                f"Must include at least 3 'photo_archive'/'document_archive' scenes (got {archive_photo_count})."
+                f"Must include at least 3 'photo_archive'/'document_archive'/'literature_quote' scenes (got {archive_photo_count})."
             )
+        if lit_count < 1:
+            errors.append("Must include at least 1 'literature_quote' scene with 'literature_card'.")
         if len(map_styles) < 3:
             errors.append(
                 f"Must use at least 3 distinct map_style values across scenes (got {sorted(map_styles)})."

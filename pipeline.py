@@ -10,6 +10,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from src.config import load_config
+from src.remote_render import fetch_remote_render, prepare_remote_render
 from src.run_manager import RunPaths, create_run, open_run, save_run_meta, slugify_theme
 from src.stages.assets_stage import run_assets_stage
 from src.stages.plan_stage import run_plan_stage
@@ -18,7 +19,17 @@ from src.stages.script_stage import run_script_stage
 from src.stages.theme_stage import run_theme_stage
 from src.stages.voice_stage import run_voice_stage
 
-STAGES = ["theme", "plan", "script", "voice", "assets", "render", "all"]
+STAGES = [
+    "theme",
+    "plan",
+    "script",
+    "voice",
+    "assets",
+    "render",
+    "prepare-remote",
+    "fetch-render",
+    "all",
+]
 JST = timezone(timedelta(hours=9))
 
 
@@ -73,6 +84,60 @@ def build_parser() -> argparse.ArgumentParser:
         "--no-fallback-tts",
         action="store_true",
         help="Fail immediately if the primary TTS backend errors instead of using fallback_backend.",
+    )
+    parser.add_argument(
+        "--skip-render",
+        action="store_true",
+        help="When running 'all', stop after 'assets' stage so rendering can be offloaded to GitHub Actions.",
+    )
+    parser.add_argument(
+        "--crf",
+        type=int,
+        default=None,
+        help="Override video CRF quality for render/prepare-remote.",
+    )
+    parser.add_argument(
+        "--concurrency",
+        type=int,
+        default=None,
+        help="Override Remotion render worker concurrency.",
+    )
+    parser.add_argument(
+        "--managed-browser",
+        action="store_true",
+        help="Use Remotion's managed Chrome Headless Shell instead of local Chrome/Edge executable.",
+    )
+    parser.add_argument(
+        "--include-assets",
+        action="store_true",
+        help="Include 04_assets/ files when staging run inputs for prepare-remote.",
+    )
+    parser.add_argument(
+        "--branch",
+        type=str,
+        default=None,
+        help="Git branch name for prepare-remote (default: render/<run_id>).",
+    )
+    parser.add_argument(
+        "--push",
+        action="store_true",
+        help="Push the staged render branch to origin during prepare-remote.",
+    )
+    parser.add_argument(
+        "--trigger",
+        action="store_true",
+        help="Trigger GitHub Actions render.yml via `gh workflow run` during prepare-remote.",
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Inspect staged files and total size without making git commits/pushes.",
+    )
+    parser.add_argument(
+        "--workflow-run-id",
+        type=str,
+        default=None,
+        help="Specific GitHub Actions run ID for fetch-render.",
     )
     return parser
 
@@ -168,11 +233,46 @@ def main(argv: list[str] | None = None) -> int:
             enable_network_override=False if args.offline else None,
         )
         print(f"[assets] wrote {run_paths.credits_file}", flush=True)
-        if stage == "assets":
+        if stage == "assets" or (stage == "all" and args.skip_render):
+            if args.skip_render:
+                print(
+                    f"[skip-render] Ready for remote render: python pipeline.py prepare-remote --run-id {run_paths.run_id} --dry-run",
+                    flush=True,
+                )
             return 0
 
+    if stage == "prepare-remote":
+        summary = prepare_remote_render(
+            run_paths,
+            cfg.repo_root,
+            include_assets=args.include_assets,
+            branch=args.branch,
+            push=args.push,
+            trigger=args.trigger,
+            dry_run=args.dry_run,
+            crf=args.crf if args.crf is not None else 22,
+            concurrency=args.concurrency if args.concurrency is not None else 2,
+        )
+        print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
+        return 0
+
+    if stage == "fetch-render":
+        summary = fetch_remote_render(
+            run_paths,
+            cfg.repo_root,
+            workflow_run_id=args.workflow_run_id,
+        )
+        print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
+        return 0
+
     if stage in {"render", "all"}:
-        video_path = run_render_stage(cfg, run_paths)
+        video_path = run_render_stage(
+            cfg,
+            run_paths,
+            crf_override=args.crf,
+            concurrency_override=args.concurrency,
+            use_managed_browser=True if args.managed_browser else None,
+        )
         print(f"[render] wrote {video_path}", flush=True)
 
     return 0

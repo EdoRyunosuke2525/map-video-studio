@@ -63,7 +63,7 @@ def run_assets_stage(
     for scene in script_data["scenes"]:
         vspec = scene.get("visual_spec", {})
         vtype = scene.get("visual_type", "")
-        prefer_docs = vtype == "document_archive"
+        prefer_docs = vtype in {"document_archive", "literature_quote"}
         doc_meta = vspec.get("document_meta") if isinstance(vspec.get("document_meta"), dict) else None
 
         query = (vspec.get("image_query") or "").strip()

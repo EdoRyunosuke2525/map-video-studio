@@ -45,7 +45,13 @@ def _resolve_remotion_cli(remotion_dir: Path) -> list[str]:
     return [npx_exe, "remotion"]
 
 
-def run_render_stage(cfg: PipelineConfig, run_paths: RunPaths) -> Path:
+def run_render_stage(
+    cfg: PipelineConfig,
+    run_paths: RunPaths,
+    crf_override: int | None = None,
+    concurrency_override: int | None = None,
+    use_managed_browser: bool | None = None,
+) -> Path:
     """Render final MP4 video via Remotion into runs/<run_id>/out/video.mp4."""
     for required in (run_paths.script_file, run_paths.timings_file, run_paths.map_data_file):
         if not required.exists():
@@ -102,9 +108,14 @@ def run_render_stage(cfg: PipelineConfig, run_paths: RunPaths) -> Path:
     props_file.write_text(json.dumps(props_payload, ensure_ascii=False), encoding="utf-8")
 
     composition_id = str(cfg.video.get("composition_id", "TochiDocumentary"))
-    crf = int(cfg.video.get("crf", 20))
-    concurrency = int(cfg.video.get("concurrency", 0) or 0)
+    crf = int(crf_override if crf_override is not None else cfg.video.get("crf", 20))
+    concurrency = int(concurrency_override if concurrency_override is not None else (cfg.video.get("concurrency", 0) or 0))
     render_timeout_sec = int(cfg.video.get("render_timeout_sec", 3600))
+    managed_browser = (
+        use_managed_browser
+        if use_managed_browser is not None
+        else (os.environ.get("REMOTION_USE_MANAGED_BROWSER", "") == "1")
+    )
 
     cmd = [
         *_resolve_remotion_cli(remotion_dir),
@@ -118,11 +129,12 @@ def run_render_stage(cfg: PipelineConfig, run_paths: RunPaths) -> Path:
     ]
     if concurrency > 0:
         cmd.append(f"--concurrency={concurrency}")
-    browser_exe = resolve_browser_executable(cfg)
-    if browser_exe:
-        cmd.append(f"--browser-executable={browser_exe}")
-        if "headless-shell" not in browser_exe.lower():
-            cmd.append("--chrome-mode=chrome-for-testing")
+    if not managed_browser:
+        browser_exe = resolve_browser_executable(cfg)
+        if browser_exe:
+            cmd.append(f"--browser-executable={browser_exe}")
+            if "headless-shell" not in browser_exe.lower():
+                cmd.append("--chrome-mode=chrome-for-testing")
 
     env = os.environ.copy()
     ffmpeg_exe, ffprobe_exe = resolve_ffmpeg_executables(cfg)
@@ -149,6 +161,14 @@ def run_render_stage(cfg: PipelineConfig, run_paths: RunPaths) -> Path:
         f"CMD: {' '.join(cmd)}\nRETURN: {proc.returncode}\n\n=== STDOUT ===\n{proc.stdout}\n\n=== STDERR ===\n{proc.stderr}\n",
         encoding="utf-8",
     )
+
+    if os.environ.get("CI") == "true" or proc.returncode != 0:
+        tail_out = (proc.stdout or "")[-2500:]
+        tail_err = (proc.stderr or "")[-2500:]
+        if tail_out:
+            print(f"[render stdout tail]\n{tail_out}", flush=True)
+        if tail_err:
+            print(f"[render stderr tail]\n{tail_err}", flush=True)
 
     if proc.returncode != 0 or not run_paths.video_file.exists():
         raise RuntimeError(

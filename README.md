@@ -12,7 +12,9 @@
 - `schemas/`: JSON Schema 定義（`theme`, `plan`, `script`, `timings`, `credits`, `sources`）
 - `src/`: Python パイプライン本体（`agy_runner.py`, `run_manager.py`, `stages/`, `assets/`）
 - `tts/`: 音声合成抽象インターフェース（`base.py`）と無料/APIバックエンド群（`gemini_tts`, `edge_tts`, `aivisspeech`, `voicevox`, `sapi`, `tone_stub`）
-- `remotion/`: Remotion (React + TypeScript) 動画描画エンジン（`Earth3DView`, `TerrainProfileView`, `HistoricalMapCompare`, `DocumentArchiveView`, `MapLayer` 等）
+- `remotion/`: Remotion (React + TypeScript) 動画描画エンジン（`Earth3DView`, `TerrainProfileView`, `HistoricalMapCompare`, `DocumentArchiveView`, `LiteratureCard`, `MeshAndChart`, `TimelineBand`, `MapLayer` 等）
+- `.github/workflows/render.yml`: GitHub Actions によるクラウド Remotion レンダリングワークフロー
+- `src/remote_render.py`: 軽量アセット抽出・`render/<run_id>` ブランチ作成・Artifact 取得ヘルパー
 - `runs/<YYYYMMDD>_<theme_slug>/`: 実行ごとの隔離出力フォルダ
   - `01_plan.json` / `02_script.json` / `03_audio/` / `04_assets/` (`images/`, `maps/`, `earth/*.kml`, `credits.json`, `sources.json`, `map_data.json`, `fetch_assets.py`) / `05_timings.json` / `logs/` / `out/video.mp4` / `out/description.txt`
 
@@ -52,6 +54,41 @@ Gemini TTS（`Charon`）を使う場合は環境変数 `GEMINI_API_KEY` を設�
 .venv\Scripts\python.exe pipeline.py assets --run-id 20261127_asahikawa
 .venv\Scripts\python.exe pipeline.py render --run-id 20261127_asahikawa
 ```
+
+### 4. クラウドレンダリング運用（ローカルPC司令塔 ＋ GitHub Actions レンダラー）
+ローカルPCのCPU負荷と数十分〜1時間のレンダリング待ちを避けるため、ローカルで企画〜音声・アセットまで生成し、Remotion レンダリングのみを GitHub Actions（`ubuntu-latest`）へ切り出せます。
+
+1. **ローカルで素材生成まで実行（レンダリングはスキップ）**:
+   ```powershell
+   .venv\Scripts\python.exe pipeline.py all --theme "テーマ名" --skip-render
+   ```
+2. **軽量入力だけを専用ブランチ `render/<run_id>` にステージング＆Push**:
+   ```powershell
+   # まずは対象ファイルと容量を確認（--dry-run）
+   .venv\Scripts\python.exe pipeline.py prepare-remote --run-id 20261127_asahikawa --dry-run
+
+   # 問題なければ render/<run_id> ブランチへコミット＆Push（自動で render.yml が起動）
+   .venv\Scripts\python.exe pipeline.py prepare-remote --run-id 20261127_asahikawa --push
+   ```
+   - デフォルト（軽量モード）では `01_plan.json`, `02_script.json`, `05_timings.json`, `03_audio/*` のみを Push し、重い地図タイルや画像は GitHub Actions 側で `pipeline.py assets` により再取得します（Git 履歴肥大化を防止）。
+   - 手動配置した 3D Earth 動画（`04_assets/earth/*.mp4`）等も含めたい場合は `--include-assets` を付けてください（`out/` や `logs/`、`fetch_assets.py` は自動除外されます）。
+   - GitHub Actions の無料枠（月2,000分・Artifact 容量制限）に配慮し、`render.yml` の既定値は `crf=22`, `concurrency=2`, `retention-days=7` としています。
+3. **完了後にローカルへ動画・概要欄を取得**:
+   ```powershell
+   # GitHub CLI (gh) を使って Artifact から runs/<run_id>/out/ へ取得
+   .venv\Scripts\python.exe pipeline.py fetch-render --run-id 20261127_asahikawa
+   ```
+   取得後は不要になったリモートの一時ブランチ（`render/<run_id>`）を削除するとリポジトリを綺麗に保てます：
+   ```powershell
+   git push origin --delete render/20261127_asahikawa
+   git branch -D render/20261127_asahikawa
+   ```
+
+## 主なビジュアル表現（図解・グラフ・文献解説）
+
+- **横軸タイムライン年表 (`TimelineBand`)**: 中央矢印軸上に重要年と簡潔ラベルを配置し、箇条書きを排除した年表を表示。
+- **統計グラフ・地図比較 (`MeshAndChart`)**: 明色カード縦棒グラフ（`bar`：0人起点注記・破線棒・変換点注釈対応）、時系列イベントフラッグ付き推移グラフ（`line`）、地図上のハイライト地域と連動する右下横棒比較（`map_bar`）、横棒ランキング（`horizontal_bar`）、メッシュ表示（`mesh`）。
+- **文献・史料解説カード (`LiteratureCard` / `literature_quote`)**: 一次史料・自治体史・統計資料の抜粋文、重要語句ハイライト、解説の焦点、画面右下の出典表記を `04_assets/sources.json`・概要欄と連動して描画。
 
 ## テスト
 

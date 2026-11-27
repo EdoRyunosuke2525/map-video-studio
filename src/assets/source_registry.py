@@ -58,6 +58,7 @@ def build_sources_registry(
         scene_ids: list[str] | None = None,
         local_path: str = "",
         notes: str = "",
+        citation_text: str = "",
     ) -> None:
         clean_title = (title or "").strip()
         if not clean_title:
@@ -69,9 +70,10 @@ def build_sources_registry(
         if scene_id:
             incoming_scenes.append(scene_id)
 
+        clean_citation = (citation_text or "").strip()
         if existing is None:
             dedup_scenes = sorted({s for s in incoming_scenes if s})
-            merged[key] = {
+            entry_dict: dict[str, Any] = {
                 "category": _normalize_category(category),
                 "title": clean_title,
                 "publisher_or_institution": clean_pub or "機関・発行元未記載",
@@ -83,6 +85,9 @@ def build_sources_registry(
                 "local_path": local_path,
                 "notes": notes.strip(),
             }
+            if clean_citation:
+                entry_dict["citation_text"] = clean_citation
+            merged[key] = entry_dict
         else:
             for s in incoming_scenes:
                 if s and s not in existing["scene_ids"]:
@@ -94,6 +99,8 @@ def build_sources_registry(
                 existing["year"] = year.strip()
             if local_path and not existing["local_path"]:
                 existing["local_path"] = local_path
+            if clean_citation and not existing.get("citation_text"):
+                existing["citation_text"] = clean_citation
             if notes and notes.strip() not in existing["notes"]:
                 existing["notes"] = "; ".join(part for part in (existing["notes"], notes.strip()) if part)
 
@@ -169,6 +176,27 @@ def build_sources_registry(
                 license_str="歴史資料・図版参照",
                 retrieved_at=today_str,
                 scene_id=sid,
+            )
+
+        lit_card = vspec.get("literature_card") or {}
+        if isinstance(lit_card, dict) and (lit_card.get("source_title") or "").strip():
+            raw_cat = (lit_card.get("source_category") or "").strip().lower()
+            lit_cat = "primary_document" if raw_cat == "official_record" else _normalize_category(raw_cat, default="primary_document")
+            note_parts = [
+                (lit_card.get("page_or_section") or "").strip(),
+                (lit_card.get("commentary_focus") or "").strip(),
+            ]
+            _add_entry(
+                category=lit_cat,
+                title=lit_card.get("source_title", ""),
+                publisher=lit_card.get("author_or_institution", ""),
+                year=lit_card.get("publication_year", ""),
+                url=lit_card.get("source_url", ""),
+                license_str="文献・一次資料引用（出典明記）",
+                retrieved_at=(lit_card.get("accessed_year") or today_str),
+                scene_id=sid,
+                notes=" / ".join(p for p in note_parts if p),
+                citation_text=lit_card.get("citation_text", ""),
             )
 
     # 4. Downloaded archival images / photos

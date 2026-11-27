@@ -135,4 +135,8 @@ def resolve_browser_executable(cfg: PipelineConfig) -> str | None:
         Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"),
         Path(r"C:\Program Files\Microsoft\Edge\Application\msedge.exe"),
     ]
-    return find_executable(cfg.video.get("browser_executable"), ["chrome", "google-chrome", "msedge"], candidates)
+    return find_executable(
+        cfg.video.get("browser_executable"),
+        ["chrome", "google-chrome", "google-chrome-stable", "chromium", "chromium-browser", "msedge"],
+        candidates,
+    )
