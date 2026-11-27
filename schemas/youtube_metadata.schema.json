@@ -15,10 +15,17 @@
     "description": { "type": "string", "minLength": 20 },
     "tags": {
       "type": "array",
-      "minItems": 10,
-      "maxItems": 30,
+      "minItems": 5,
+      "maxItems": 10,
       "items": { "type": "string", "minLength": 1, "maxLength": 60 }
     },
+    "hashtags": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 5,
+      "items": { "type": "string", "minLength": 2, "maxLength": 40 }
+    },
+    "pinned_comment": { "type": "string" },
     "category_id": { "type": "string", "minLength": 1 },
     "default_language": { "type": "string", "minLength": 2 },
     "default_audio_language": { "type": "string", "minLength": 2 },

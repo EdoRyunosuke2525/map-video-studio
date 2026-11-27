@@ -698,7 +698,7 @@ def test_assets_stage_offline_sources_description_and_mocked_fetchers(tmp_path: 
     sources_data = json.loads(run_paths.sources_file.read_text(encoding="utf-8"))
     assert validate_json(sources_data, cfg.resolve_path(cfg.schemas["sources"])) == []
     desc = run_paths.description_file.read_text(encoding="utf-8")
-    assert "■ チャプター（目次）" in desc
+    assert "【目次】" in desc
     assert "旭川市史" in desc
 
     # Mocked Wikimedia response with real PNG bytes
@@ -1634,7 +1634,8 @@ def test_illustration_diagram_schema_ai_fallback_and_credits(tmp_path: Path) -> 
     assert any(s["category"] == "ai_illustration" for s in sources_data["sources"])
 
     desc = run_paths.description_file.read_text(encoding="utf-8")
-    assert "■ イラスト・図解クレジット" in desc
+    assert "・イラスト：" in desc
+    assert "模式図" in desc
 
     # 3. Verify AI-generated record propagates cleanly into sources.json and credits schema
     ai_sources = build_sources_registry(
@@ -2343,8 +2344,9 @@ def test_extended_thumbnail_patterns_and_youtube_metadata_export(tmp_path: Path)
     meta = write_youtube_metadata_outputs(cfg, run_paths, thumbnail_spec=thumb_spec)
     assert validate_json(meta, yt_schema) == []
     assert len(meta["title_candidates"]) == 3
-    assert 10 <= len(meta["tags"]) <= 30
-    assert len(", ".join(meta["tags"])) <= 500
+    assert 5 <= len(meta["tags"]) <= 10
+    assert 3 <= len(meta["hashtags"]) <= 4
+    assert len(", ".join(meta["tags"])) <= 300
     assert meta["chapters"][0]["time"] == "00:00"
     assert meta["ai_disclosure"] is True
     assert "AivisSpeech" in meta["credits_summary"]["tts_engine"]
@@ -2353,15 +2355,17 @@ def test_extended_thumbnail_patterns_and_youtube_metadata_export(tmp_path: Path)
     assert chapters[0]["seconds"] == 0
 
     desc = run_paths.description_file.read_text(encoding="utf-8")
-    assert "■ チャプター（目次）" in desc
-    assert "■ AI ツールの利用について" in desc
-    assert "■ 制作・音声合成・システムクレジット" in desc
+    assert len(desc) < 5000
+    assert "【目次】" in desc
+    assert "AI の支援" in desc
+    assert "【クレジット】" in desc
     assert "阿井田 茂" in desc
     assert "Remotion" in desc
 
     post_txt = run_paths.youtube_post_file.read_text(encoding="utf-8")
     assert "【推奨タイトル】" in post_txt
-    assert "【タグ（カンマ区切り・YouTube Studio貼り付け用）】" in post_txt
+    assert "【タグ（5〜10個・YouTube Studio貼り付け用）】" in post_txt
+    assert "【ハッシュタグ】" in post_txt
 
 
 def test_thumbnail_faithful_map_projection_and_municipality_highlight(tmp_path: Path) -> None:
@@ -2455,6 +2459,275 @@ def test_thumbnail_faithful_map_projection_and_municipality_highlight(tmp_path: 
     nb_x, nb_y = project_to_canvas(33.1799, 129.7151, 32.85, 129.85, 9, 1920, 1080)
     assert props["projectedNeighborCities"][0]["x"] == nb_x
     assert props["projectedNeighborCities"][0]["y"] == nb_y
+
+
+def test_earth_3d_projection_alignment_and_zoom_sync(tmp_path: Path) -> None:
+    from src.assets.earth_renderer import project_earth_3d_point_to_screen, resolve_earth_3d_zoom
+    from src.assets.geo_processor import build_map_data
+
+    cfg = load_config(load_env=False)
+    gsi_cfg = cfg.assets["gsi"]
+
+    # 1. Zoom sync clamps high/low zooms consistently for Earth3D
+    assert resolve_earth_3d_zoom(12, gsi_cfg) == 12
+    assert resolve_earth_3d_zoom(17, gsi_cfg) == 15
+    assert resolve_earth_3d_zoom(6, gsi_cfg) == 10
+
+    # 2. CSS 3D projection center invariance and rotation/foreshortening behavior
+    center_pt = project_earth_3d_point_to_screen(
+        960.0,
+        540.0,
+        tilt_deg=52.0,
+        bearing_deg=110.0,
+        scale=1.25 * (2400.0 / 2560.0),
+        pan_y=72.0,
+    )
+    assert center_pt["visible"] is True
+    assert center_pt["x"] == pytest.approx(960.0, abs=0.1)
+    assert center_pt["y"] > 540.0  # shifted down by panY=72 with perspective around 42%
+
+    # With bearing=90deg, a point south of center (+Y on map) rotates toward -X (screen left)
+    south_rot = project_earth_3d_point_to_screen(
+        960.0,
+        640.0,
+        tilt_deg=35.0,
+        bearing_deg=90.0,
+        scale=1.0,
+        pan_y=0.0,
+    )
+    assert south_rot["x"] < 960.0
+
+    # 3. Shifted scene view does NOT inherit mismatched global_backdrop_rel offline
+    script = _sample_script_dict()
+    script["map_center"] = {"lat": 32.7503, "lon": 129.8777, "zoom": 12}
+    script["scenes"][0]["visual_spec"]["map_view"]["zoom"] = 16  # clamps to 15
+    script["scenes"][1]["visual_type"] = "map_standard"
+    script["scenes"][1]["visual_spec"]["map_view"] = {
+        "lat": 33.3698,
+        "lon": 129.5532,
+        "zoom": 9,
+        "pitch": 0,
+        "bearing_start": 0,
+        "bearing_end": 0,
+        "camera_motion": "static",
+    }
+    map_data, _ = build_map_data(
+        script_data=script,
+        assets_dir=tmp_path / "assets",
+        gsi_config=gsi_cfg,
+        enable_network_fetch=False,
+    )
+    assert map_data["scenes"]["s01"]["effective_zoom"] == 15
+    assert map_data["scenes"]["s01"]["backdrop_path"] == ""
+    assert map_data["scenes"]["s02"]["backdrop_path"] == ""
+    assert "verification" in map_data
+
+
+def test_geo_verifier_coordinate_snapping_and_land_water(tmp_path: Path) -> None:
+    from PIL import Image
+    from src.assets.geo_verifier import classify_land_water, verify_scene_markers
+    from src.assets.japan_geo import latlon_to_tile, latlon_to_world_pixel
+
+    cfg = load_config(load_env=False)
+    gsi_cfg = cfg.assets["gsi"]
+
+    # 1. City DB snapping fixes drifted city marker while preserving accurate landmark
+    drifted_markers = [
+        {"name": "長崎市", "kind": "city", "lat": 32.7200, "lon": 129.9300},  # ~6km drifted into bay/peninsula
+        {"name": "稲佐山 333m", "kind": "mountain", "lat": 32.7525, "lon": 129.8492},
+    ]
+    with patch("src.assets.geo_verifier.geocode_japan_place", return_value=None):
+        verified, diag = verify_scene_markers(
+            drifted_markers,
+            scene_id="S01",
+            view_lat=32.7503,
+            view_lon=129.8777,
+            eff_z=12,
+            target_place="長崎市",
+            gsi_config=gsi_cfg,
+            tile_cache_dir=None,
+            vector_cache_dir=None,
+            enable_network=False,
+        )
+    assert diag["snapped_count"] == 1
+    assert verified[0]["coord_status"] == "snapped_japan_cities_db"
+    assert verified[0]["lat"] == pytest.approx(32.7503, abs=1e-4)
+    assert verified[0]["lon"] == pytest.approx(129.8777, abs=1e-4)
+    assert verified[1]["coord_status"] == "verified"
+
+    # 2. Land/water classification via cached GSI pale tile (blue sea vs warm land)
+    cache_dir = tmp_path / "tile_cache"
+    lat, lon, zoom = 32.7503, 129.8777, 12
+    wx, wy = latlon_to_world_pixel(lat, lon, zoom)
+    tx, ty = latlon_to_tile(lat, lon, zoom)
+    px_x, px_y = int(wx) % 256, int(wy) % 256
+    tile_path = cache_dir / "pale" / str(zoom) / str(tx) / f"{ty}.png"
+    tile_path.parent.mkdir(parents=True, exist_ok=True)
+    # Paint entire tile water-blue, then paint a 10x10 land patch around (px_x, px_y)
+    tile_img = Image.new("RGBA", (256, 256), (170, 204, 240, 255))
+    for dy in range(-5, 6):
+        for dx in range(-5, 6):
+            sx = min(255, max(0, px_x + dx))
+            sy = min(255, max(0, px_y + dy))
+            tile_img.putpixel((sx, sy), (242, 239, 233, 255))
+    tile_img.save(tile_path, format="PNG")
+
+    assert classify_land_water(lat, lon, zoom, gsi_cfg, cache_dir, enable_network=False) == "land"
+
+    # 3. Script quality gate rejects out-of-Japan coordinates
+    bad_script = _sample_script_dict()
+    bad_script["scenes"][0]["visual_spec"]["markers"][0]["lat"] = 10.0
+    errors = validate_script_quality(bad_script, cfg, target_minutes=2.0)
+    assert any("outside Japan" in e for e in errors)
+
+
+def test_simplified_youtube_description_credits_tags_and_metadata(tmp_path: Path) -> None:
+    from src.assets.description_builder import select_key_sources
+    from src.assets.youtube_metadata import write_youtube_metadata_outputs
+
+    cfg = load_config(load_env=False)
+    yt_schema = cfg.resolve_path(cfg.schemas["youtube_metadata"])
+    run_paths = create_run(tmp_path / "runs", "nagasaki-clean-meta", date_str="20261127")
+
+    script = _sample_script_dict()
+    script["target_place"] = "長崎市"
+    plan = {
+        "theme": {
+            "title": "なぜ平地がほぼない急斜面に40万人？ 長崎市",
+            "theme_slug": "nagasaki-clean-meta",
+            "region": "九州地方（長崎県）",
+            "target_place": "長崎市",
+            "core_question": "なぜ平地の少ない急斜面の入江に40万都市が生まれたのか？",
+            "hook_paradox": "既成市街地の約43%が傾斜10度以上の急斜面でありながら、約40万人が暮らす長崎市。",
+            "yardstick_rule": "現長崎市域の国勢調査人口",
+        },
+        "primary_sources": [
+            {
+                "title": "国勢調査 時系列人口統計（1920年〜2025年）",
+                "publisher_or_institution": "総務省統計局（e-Stat）",
+                "year": "1920-2025",
+                "category": "statistics",
+                "url": "https://www.e-stat.go.jp/",
+                "notes": "人口比較データ",
+            },
+            {
+                "title": "長崎市史（地誌編・通交貿易編）",
+                "publisher_or_institution": "長崎市役所",
+                "year": "1923-1938",
+                "category": "local_history",
+                "url": "https://dl.ndl.go.jp/",
+                "notes": "公式市史",
+            },
+        ],
+    }
+    sources = {
+        "generated_at": "2026-11-27T00:00:00+09:00",
+        "video_title": plan["theme"]["title"],
+        "target_place": "長崎市",
+        "sources": [
+            {
+                "source_id": "SRC-001",
+                "category": "statistics",
+                "title": "国勢調査 時系列人口統計（1920年〜2025年）",
+                "publisher_or_institution": "総務省統計局（e-Stat）",
+                "year": "1920-2025",
+                "url": "https://www.e-stat.go.jp/",
+                "license": "政府標準利用規約",
+                "retrieved_at": "2026-11-27",
+                "scene_ids": ["s01"],
+                "local_path": "",
+                "notes": "主要人口統計",
+            },
+            {
+                "source_id": "SRC-002",
+                "category": "statistics",
+                "title": "国勢調査 2020年・2025年 長崎県市区町村別人口",
+                "publisher_or_institution": "総務省統計局（e-Stat）",
+                "year": "2025",
+                "url": "https://www.e-stat.go.jp/",
+                "license": "一次資料参照",
+                "retrieved_at": "2026-11-27",
+                "scene_ids": ["s02"],
+                "local_path": "",
+                "notes": "",
+            },
+            {
+                "source_id": "SRC-003",
+                "category": "local_history",
+                "title": "長崎市史（地誌編・通交貿易編）",
+                "publisher_or_institution": "長崎市役所",
+                "year": "1923-1938",
+                "url": "https://dl.ndl.go.jp/",
+                "license": "一次資料参照",
+                "retrieved_at": "2026-11-27",
+                "scene_ids": ["s02"],
+                "local_path": "",
+                "notes": "",
+            },
+            {
+                "source_id": "SRC-004",
+                "category": "local_history",
+                "title": "長崎市史（通交貿易編）",
+                "publisher_or_institution": "長崎市役所（国立国会図書館デジタルコレクション所蔵）",
+                "year": "1923-1938",
+                "url": "https://dl.ndl.go.jp/",
+                "license": "一次資料参照",
+                "retrieved_at": "2026-11-27",
+                "scene_ids": ["s03"],
+                "local_path": "",
+                "notes": "",
+            },
+            {
+                "source_id": "SRC-005",
+                "category": "modern_map",
+                "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+                "publisher_or_institution": "国土交通省 国土地理院",
+                "year": "",
+                "url": "https://maps.gsi.go.jp/development/ichiran.html",
+                "license": "国土地理院コンテンツ利用規約",
+                "retrieved_at": "2026-11-27",
+                "scene_ids": ["s01"],
+                "local_path": "",
+                "notes": "",
+            },
+        ],
+    }
+
+    selected = select_key_sources(sources, plan, max_items=8)
+    # Near-duplicate 長崎市史 entries merge cleanly
+    assert sum(1 for s in selected if "長崎市史" in s["title"]) == 1
+
+    run_paths.plan_file.write_text(json.dumps(plan, ensure_ascii=False), encoding="utf-8")
+    run_paths.script_file.write_text(json.dumps(script, ensure_ascii=False), encoding="utf-8")
+    run_paths.sources_file.write_text(json.dumps(sources, ensure_ascii=False), encoding="utf-8")
+
+    meta = write_youtube_metadata_outputs(cfg, run_paths)
+    assert validate_json(meta, yt_schema) == []
+    assert 5 <= len(meta["tags"]) <= 10
+    assert all("（" not in t and "三つの手がかり" not in t for t in meta["tags"])
+    assert 3 <= len(meta["hashtags"]) <= 4
+    assert all(h.startswith("#") for h in meta["hashtags"])
+    assert "九州地方（長崎県）" not in meta["title_candidates"][2]
+
+    desc = meta["description"]
+    assert len(desc) < 2500
+    for required_fragment in (
+        "AI の支援",
+        "合成音声",
+        "調査時点",
+        "コメント欄",
+        "【目次】",
+        "【主な出典】",
+        "【クレジット】",
+        "・声：",
+        "・地図：",
+        "・写真：",
+        "・肖像・資料画像：",
+        "・イラスト：",
+        "・サムネイル：",
+    ):
+        assert required_fragment in desc
+
 
 
 

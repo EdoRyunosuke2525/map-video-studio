@@ -9,9 +9,10 @@ from pathlib import Path
 from typing import Any
 
 from src.assets.description_builder import (
+    build_pinned_comment_memo,
     build_youtube_description,
-    detect_tts_credit,
     extract_chapters,
+    summarize_credits,
 )
 from src.config import PipelineConfig
 from src.run_manager import RunPaths
@@ -20,21 +21,25 @@ from src.schema_validator import assert_valid_json
 JST = timezone(timedelta(hours=9))
 
 DEFAULT_CHANNEL_TAGS = [
-    "地理",
-    "歴史",
     "日本地理",
     "都市地理",
-    "地図解説",
     "土地の理由",
-    "地形",
-    "歴史解説",
-    "雑学",
-    "教養",
-    "ドキュメンタリー",
-    "地方都市",
-    "インフラ",
-    "統計",
+    "地理",
+    "歴史",
 ]
+
+_IGNORED_TAG_TOKENS = {
+    "三つの手がかり",
+    "二つの物差し",
+    "この土地の理由",
+    "検証の物差し",
+    "導入",
+    "まとめ",
+    "急斜面",
+    "天然の防波堤",
+    "ゆっくり解説",
+    "歴史ミステリー",
+}
 
 
 def _clamp_title(text: str, max_len: int = 100) -> str:
@@ -42,6 +47,23 @@ def _clamp_title(text: str, max_len: int = 100) -> str:
     if len(clean) <= max_len:
         return clean
     return clean[: max_len - 1].rstrip("、・ ") + "…"
+
+
+def _extract_clean_region_tags(region_raw: str) -> list[str]:
+    clean = " ".join((region_raw or "").split()).strip()
+    if not clean:
+        return []
+    out: list[str] = []
+    # Extract prefecture/area inside parentheses e.g. "九州地方（長崎県）" -> ["長崎県", "九州"]
+    for inner in re.findall(r"[（(]([^）)]+)[）)]", clean):
+        part = inner.strip()
+        if part:
+            out.append(part)
+    outer = re.sub(r"[（(][^）)]*[）)]", "", clean).strip()
+    outer = re.sub(r"地方$", "", outer).strip()
+    if outer:
+        out.append(outer)
+    return list(dict.fromkeys(out))
 
 
 def generate_title_candidates(
@@ -53,7 +75,8 @@ def generate_title_candidates(
     theme = (plan_data or {}).get("theme", {}) if isinstance(plan_data, dict) else {}
     base_title = str(theme.get("title") or script_data.get("video_title") or "なぜこの街は発展したのか").strip()
     target_place = str(theme.get("target_place") or script_data.get("target_place") or "").strip()
-    region = str(theme.get("region") or "").strip()
+    region_parts = _extract_clean_region_tags(str(theme.get("region") or ""))
+    clean_region = region_parts[0] if region_parts else ""
     short_place = re.sub(r"[市町村区県都]$", "", target_place) if target_place else ""
 
     hook = str((thumbnail_spec or {}).get("top_hook") or "").strip()
@@ -75,7 +98,7 @@ def generate_title_candidates(
 
     # Variant 3: Paradox + place/region framing
     if target_place:
-        place_tag = f"{region}・{target_place}" if region and region not in target_place else target_place
+        place_tag = f"{clean_region}・{target_place}" if clean_region and clean_region not in target_place else target_place
         if stat_str:
             alt = f"なぜ{place_tag}に{stat_str}？地図と一次資料で辿る都市形成の理由"
         else:
@@ -93,7 +116,6 @@ def generate_title_candidates(
             seen.add(c)
             dedup.append(c)
 
-    # Guarantee at least 3 distinct candidates
     fallbacks = [
         _clamp_title(f"{base_title}【地図解説】"),
         _clamp_title(f"【地形と歴史】{target_place or '日本の都市'}が発展した本当の理由"),
@@ -109,19 +131,34 @@ def generate_title_candidates(
     return dedup[0], dedup[:3]
 
 
+def _is_valid_core_tag(token: str) -> bool:
+    clean = " ".join((token or "").split()).strip("「」『』()（）・")
+    if not clean or len(clean) < 2 or len(clean) > 20:
+        return False
+    if clean in _IGNORED_TAG_TOKENS:
+        return False
+    # Reject numbers, percentages, dimensions, survey years, or measurement clauses
+    if re.search(r"[0-9０-９%％]", clean):
+        return False
+    if any(unit in clean for unit in ("メートル", "キロ", "度以上", "万", "億")):
+        return False
+    return True
+
+
 def generate_youtube_tags(
     plan_data: dict[str, Any] | None,
     script_data: dict[str, Any],
     thumbnail_spec: dict[str, Any] | None = None,
     *,
     default_tags: list[str] | None = None,
-    max_tags: int = 24,
-    max_total_chars: int = 460,
+    max_tags: int = 8,
+    max_total_chars: int = 300,
 ) -> list[str]:
-    """Generate 15-25 relevant Japanese YouTube search tags respecting YouTube's character limit."""
+    """Generate 5-10 concise, high-signal Japanese YouTube tags without keyword stuffing."""
+    target_max = max(5, min(10, int(max_tags)))
     theme = (plan_data or {}).get("theme", {}) if isinstance(plan_data, dict) else {}
     target_place = str(theme.get("target_place") or script_data.get("target_place") or "").strip()
-    region = str(theme.get("region") or "").strip()
+    region_tags = _extract_clean_region_tags(str(theme.get("region") or ""))
 
     raw_candidates: list[str] = []
     if target_place:
@@ -131,53 +168,27 @@ def generate_youtube_tags(
             raw_candidates.append(stripped)
         raw_candidates.append(f"{stripped or target_place} 歴史")
         raw_candidates.append(f"{stripped or target_place} 地形")
-    if region:
-        raw_candidates.append(region)
-        raw_candidates.append(f"{region} 地理")
 
-    # Prioritize core channel discovery tags early before scene-level detail tokens
-    for tag in (default_tags if default_tags is not None else DEFAULT_CHANNEL_TAGS)[:6]:
+    for rtag in region_tags[:2]:
+        if _is_valid_core_tag(rtag):
+            raw_candidates.append(rtag)
+
+    # Pick up to 2 genuine geographic markers/phenomena from early scenes (avoid generic phrases)
+    geo_bonus: list[str] = []
+    for sc in script_data.get("scenes", [])[:8]:
+        for mk in sc.get("visual_spec", {}).get("markers") or []:
+            mname = re.split(r"[（(・\s]", str(mk.get("name") or ""), maxsplit=1)[0].strip()
+            if _is_valid_core_tag(mname) and mname != target_place:
+                geo_bonus.append(mname)
+    for gb in list(dict.fromkeys(geo_bonus))[:2]:
+        raw_candidates.append(gb)
+
+    channel_tags = default_tags if default_tags is not None else DEFAULT_CHANNEL_TAGS
+    for tag in channel_tags:
         raw_candidates.append(str(tag).strip())
 
-    if thumbnail_spec:
-        badge = str(thumbnail_spec.get("badge_text") or "").strip()
-        callout = str(thumbnail_spec.get("map_callout") or "").strip()
-        if 2 <= len(badge) <= 18:
-            raw_candidates.append(badge)
-        if 2 <= len(callout) <= 18:
-            raw_candidates.append(callout)
-
-    # Extract meaningful non-numeric topical tokens & region names from scenes
-    numeric_unit_re = re.compile(
-        r"^[約第]?[0-9０-９.,]+(?:\s*(?:%|％|パーセント|万人|億人|千人|人|km²|平方キロメートル|km|m|メートル|度|度以上|年|世紀|倍|件|選))?$"
-    )
-    for sc in script_data.get("scenes", [])[:24]:
-        for tok in sc.get("highlight_tokens") or []:
-            clean_tok = " ".join(str(tok).split()).strip("「」『』()（）・")
-            if (
-                2 <= len(clean_tok) <= 16
-                and not clean_tok.isdigit()
-                and not numeric_unit_re.match(clean_tok)
-            ):
-                raw_candidates.append(clean_tok)
-        h_reg = str(sc.get("visual_spec", {}).get("highlight_region_name") or "").strip()
-        if 2 <= len(h_reg) <= 16:
-            raw_candidates.append(h_reg)
-
-    for tag in (default_tags if default_tags is not None else DEFAULT_CHANNEL_TAGS)[6:]:
-        raw_candidates.append(str(tag).strip())
-
-    # Append curated secondary topical tags so count safely hits >= 15 even on minimal stub scripts
-    for extra in (
-        "日本の地形",
-        "都市の歴史",
-        "郷土史",
-        "地理歴史",
-        "防災",
-        "交通網",
-        "ゆっくり解説",
-        "歴史ミステリー",
-    ):
+    # Safety fallback in case a custom minimal script has few place tokens
+    for extra in ("日本地理", "都市地理", "土地の理由", "地理", "歴史", "地形"):
         raw_candidates.append(extra)
 
     tags: list[str] = []
@@ -185,7 +196,9 @@ def generate_youtube_tags(
     total_chars = 0
     for item in raw_candidates:
         clean = " ".join((item or "").split()).strip()
-        if not clean or len(clean) > 40:
+        if not clean or len(clean) > 30:
+            continue
+        if any(tok in clean for tok in ("（", "）", "(", ")")):
             continue
         key = clean.lower()
         if key in seen_lower:
@@ -196,10 +209,44 @@ def generate_youtube_tags(
         seen_lower.add(key)
         tags.append(clean)
         total_chars += added_cost
-        if len(tags) >= max_tags:
+        if len(tags) >= target_max:
             break
 
     return tags
+
+
+def generate_youtube_hashtags(
+    plan_data: dict[str, Any] | None,
+    script_data: dict[str, Any],
+    tags: list[str],
+    *,
+    max_hashtags: int = 4,
+) -> list[str]:
+    """Select 3-4 concise space-free hashtags for the bottom of the YouTube description."""
+    limit = max(1, min(5, int(max_hashtags)))
+    theme = (plan_data or {}).get("theme", {}) if isinstance(plan_data, dict) else {}
+    target_place = str(theme.get("target_place") or script_data.get("target_place") or "").strip()
+
+    candidates: list[str] = []
+    if target_place:
+        candidates.append(target_place)
+    for t in tags:
+        if " " not in t and "　" not in t:
+            candidates.append(t)
+    for fallback in ("日本地理", "都市地理", "土地の理由"):
+        candidates.append(fallback)
+
+    out: list[str] = []
+    seen: set[str] = set()
+    for cand in candidates:
+        clean = re.sub(r"\s+", "", cand).lstrip("#")
+        if not clean or clean.lower() in seen:
+            continue
+        seen.add(clean.lower())
+        out.append(f"#{clean}")
+        if len(out) >= limit:
+            break
+    return out
 
 
 def build_youtube_metadata(
@@ -222,9 +269,20 @@ def build_youtube_metadata(
     if privacy not in {"private", "unlisted", "public"}:
         privacy = "private"
     default_tags = yt_cfg.get("default_tags") if isinstance(yt_cfg.get("default_tags"), list) else None
-    sw_credit = str(yt_cfg.get("software_credit") or "動画生成・モーショングラフィックス: Remotion / map-video-studio")
+    max_tags = int(yt_cfg.get("max_tags", 8) or 8)
+    max_hashtags = int(yt_cfg.get("max_hashtags", 4) or 4)
 
     voice_log = run_paths.logs_dir / "voice_log.json"
+    chapters = extract_chapters(script_data, timings_data)
+    title, title_candidates = generate_title_candidates(plan_data, script_data, thumbnail_spec)
+    tags = generate_youtube_tags(
+        plan_data,
+        script_data,
+        thumbnail_spec,
+        default_tags=default_tags,
+        max_tags=max_tags,
+    )
+    hashtags = generate_youtube_hashtags(plan_data, script_data, tags, max_hashtags=max_hashtags)
     description = build_youtube_description(
         plan_data=plan_data,
         script_data=script_data,
@@ -233,33 +291,25 @@ def build_youtube_metadata(
         credits_data=credits_data,
         cfg=cfg,
         voice_log_path=voice_log,
+        hashtags=hashtags,
     )
-    chapters = extract_chapters(script_data, timings_data)
-    title, title_candidates = generate_title_candidates(plan_data, script_data, thumbnail_spec)
-    tags = generate_youtube_tags(
-        plan_data,
-        script_data,
-        thumbnail_spec,
-        default_tags=default_tags,
+    pinned_comment = build_pinned_comment_memo(sources_data, credits_data)
+    credit_info = summarize_credits(
+        sources_data,
+        credits_data,
+        timings_data,
+        cfg,
+        voice_log_path=voice_log,
     )
-    tts_engine, tts_voice = detect_tts_credit(timings_data, cfg, voice_log_path=voice_log)
 
-    map_sources: list[str] = []
-    seen_map: set[str] = set()
-    for src in sources_data.get("sources", []):
-        if src.get("category") in {"modern_map", "aerial_photo", "historical_map"}:
-            t = str(src.get("title") or "").strip()
-            if t and t not in seen_map:
-                seen_map.add(t)
-                map_sources.append(t)
-
-    return {
+    payload: dict[str, Any] = {
         "generated_at": datetime.now(JST).isoformat(),
         "run_id": run_paths.run_id,
         "title": title,
         "title_candidates": title_candidates,
         "description": description,
         "tags": tags,
+        "hashtags": hashtags,
         "category_id": category_id,
         "default_language": default_lang,
         "default_audio_language": default_audio_lang,
@@ -269,12 +319,15 @@ def build_youtube_metadata(
         "thumbnail_path": "out/thumbnail.png",
         "ai_disclosure": True,
         "credits_summary": {
-            "tts_engine": tts_engine,
-            "tts_voice": tts_voice,
-            "map_sources": map_sources,
-            "software": sw_credit,
+            "tts_engine": credit_info["tts_engine"],
+            "tts_voice": credit_info["tts_voice"],
+            "map_sources": credit_info["map_sources"],
+            "software": credit_info["software_line"],
         },
     }
+    if pinned_comment:
+        payload["pinned_comment"] = pinned_comment
+    return payload
 
 
 def format_youtube_post_text(metadata: dict[str, Any]) -> str:
@@ -301,8 +354,11 @@ def format_youtube_post_text(metadata: dict[str, Any]) -> str:
             f"・動画ファイル: {metadata.get('video_path', 'out/video.mp4')}",
             f"・サムネイル: {metadata.get('thumbnail_path', 'out/thumbnail.png')}",
             "",
-            "【タグ（カンマ区切り・YouTube Studio貼り付け用）】",
+            "【タグ（5〜10個・YouTube Studio貼り付け用）】",
             ", ".join(metadata.get("tags", [])),
+            "",
+            "【ハッシュタグ】",
+            " ".join(metadata.get("hashtags", [])),
             "",
             "========================================",
             "【概要欄（そのままコピー＆ペースト可）】",
@@ -312,6 +368,17 @@ def format_youtube_post_text(metadata: dict[str, Any]) -> str:
             "",
         ]
     )
+    if metadata.get("pinned_comment"):
+        lines.extend(
+            [
+                "========================================",
+                "【固定コメント用メモ（詳細出典・CC帰属一覧・任意）】",
+                "========================================",
+                "",
+                str(metadata["pinned_comment"]).rstrip(),
+                "",
+            ]
+        )
     return "\n".join(lines)
 
 

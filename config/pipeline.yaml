@@ -300,16 +300,17 @@ youtube:
   default_language: "ja"
   default_audio_language: "ja"
   privacy_status: "private"
-  ai_disclosure_text: "※ 本動画の企画構成・脚本作成・ナレーション音声・一部図解／画像の作成には AI ツールを活用しています。"
-  software_credit: "動画生成・モーショングラフィックス: Remotion / map-video-studio"
+  ai_disclosure_text: "※ 本動画の台本作成には AI の支援を使用し、ナレーションには合成音声を使用しています。"
+  source_policy_note: "※ 地図・写真・資料の出典やイメージ注記は動画内および下記クレジットに記載しています。統計数値は各資料の調査時点に基づいています。"
+  correction_note: "※ 内容に誤りや不足にお気づきの点がありましたら、コメント欄にてお知らせください。"
+  max_key_sources: 8
+  max_tags: 8
+  max_hashtags: 4
+  thumbnail_credit: "国土地理院 地理院タイル等をもとに独自制作"
+  software_credit: "Remotion / map-video-studio"
   default_tags:
-    - "地理"
-    - "歴史"
     - "日本地理"
     - "都市地理"
-    - "地図解説"
     - "土地の理由"
-    - "地形"
-    - "雑学"
-    - "教養"
-    - "ドキュメンタリー"
+    - "地理"
+    - "歴史"

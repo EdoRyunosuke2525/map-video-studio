@@ -1,10 +1,24 @@
-"""Generate @tochinoriyuu-style YouTube description text (out/description.txt)."""
+"""Generate concise @tochinoriyuu-style YouTube description, key sources, and credits."""
 
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 from typing import Any
+
+_KEY_SOURCE_CATEGORIES = {
+    "primary_document",
+    "statistics",
+    "local_history",
+    "academic_paper",
+    "other",
+}
+
+_SKIP_SOURCE_TITLES = {
+    "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+    "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+}
 
 
 def _format_timestamp(seconds: float) -> str:
@@ -18,6 +32,11 @@ def _format_timestamp(seconds: float) -> str:
 
 def _clean_single_line(text: str) -> str:
     return " ".join((text or "").split())
+
+
+def _strip_parentheticals(text: str) -> str:
+    cleaned = re.sub(r"[（(][^）)]*[）)]", "", text or "")
+    return _clean_single_line(cleaned)
 
 
 def extract_chapters(
@@ -117,33 +136,339 @@ def detect_tts_credit(
     return active_backend or "AI音声合成 (TTS)", voice_id or "標準話者"
 
 
-def _format_source_line(src: dict[str, Any]) -> str:
-    pub = _clean_single_line(src.get("publisher_or_institution", ""))
-    title = _clean_single_line(src.get("title", ""))
-    year = _clean_single_line(src.get("year", ""))
-    url = _clean_single_line(src.get("url", ""))
-    lic = _clean_single_line(src.get("license", ""))
-    notes = _clean_single_line(src.get("notes", ""))
-    citation_text = _clean_single_line(src.get("citation_text", ""))
-    scenes = [s for s in src.get("scene_ids", []) if s and s != "global"]
+def _normalize_publisher_stem(pub: str) -> str:
+    clean = _strip_parentheticals(pub)
+    clean = re.sub(r"株式会社|役所|中央防災会議.*|原爆被爆対策部.*", "", clean).strip()
+    clean = re.split(r"[\s・]", clean)[0].strip()
+    return clean or _clean_single_line(pub)
 
-    head = f"・{pub}『{title}』" if pub and pub != title else f"・{title}"
+
+def _normalize_title_stem(title: str) -> str:
+    clean = _strip_parentheticals(title)
+    clean = re.sub(r"[『』「」]", "", clean)
+    clean = re.sub(r"(?:報告書|解説資料|関連資料)$", "", clean).strip()
+    clean = re.split(r"[・／/]", clean)[0].strip()
+    return clean.lower()
+
+
+def _is_archival_historical_map(src: dict[str, Any]) -> bool:
+    if src.get("category") != "historical_map":
+        return False
+    title = _clean_single_line(src.get("title", ""))
+    pub = _clean_single_line(src.get("publisher_or_institution", ""))
+    if "地理院" in pub or "地理院" in title or "ort_old10" in title or "gazo1" in title:
+        return False
+    return True
+
+
+def select_key_sources(
+    sources_data: dict[str, Any],
+    plan_data: dict[str, Any] | None = None,
+    max_items: int = 8,
+) -> list[dict[str, Any]]:
+    """Curate and deduplicate the primary documentary/statistical sources for the description."""
+    raw_sources = sources_data.get("sources", []) or []
+    plan_titles: set[str] = set()
+    if isinstance(plan_data, dict):
+        for ps in plan_data.get("primary_sources", []) or []:
+            t = _normalize_title_stem(str(ps.get("title") or ""))
+            if t:
+                plan_titles.add(t)
+
+    candidates: list[tuple[int, dict[str, Any]]] = []
+    for src in raw_sources:
+        cat = str(src.get("category") or "")
+        title = _clean_single_line(str(src.get("title") or ""))
+        if not title or title in _SKIP_SOURCE_TITLES:
+            continue
+        if "Wikimedia" in str(src.get("publisher_or_institution") or "") or "Wikimedia" in title:
+            continue
+        if cat not in _KEY_SOURCE_CATEGORIES and not _is_archival_historical_map(src):
+            continue
+
+        score = 0
+        if _normalize_title_stem(title) in plan_titles:
+            score += 40
+        if src.get("citation_text"):
+            score += 25
+        if len(src.get("notes") or "") > 35:
+            score += 10
+        score += min(15, len(src.get("scene_ids") or []) * 3)
+        if src.get("url"):
+            score += 4
+        if cat in {"local_history", "primary_document", "statistics"}:
+            score += 5
+        candidates.append((score, src))
+
+    candidates.sort(key=lambda item: item[0], reverse=True)
+
+    curated: list[dict[str, Any]] = []
+    seen_keys: list[tuple[str, str, str]] = []
+    for _score, src in candidates:
+        pub = _clean_single_line(str(src.get("publisher_or_institution") or ""))
+        title = _clean_single_line(str(src.get("title") or ""))
+        pub_stem = _normalize_publisher_stem(pub).lower()
+        t_stem = _normalize_title_stem(title)
+        t_full = re.sub(r"(?:報告書|解説資料|関連資料)$", "", re.sub(r"[\s『』「」（()）]+", "", title)).lower()
+
+        is_dup = False
+        for prev_pub, prev_stem, prev_full in seen_keys:
+            same_pub = pub_stem == prev_pub or (pub_stem and (pub_stem in prev_pub or prev_pub in pub_stem))
+            same_title = (
+                t_stem == prev_stem
+                or (len(t_stem) >= 4 and (t_stem in prev_stem or prev_stem in t_stem))
+                or (len(t_full) >= 6 and (t_full in prev_full or prev_full in t_full))
+            )
+            if same_pub and same_title:
+                is_dup = True
+                break
+            if len(t_stem) >= 6 and t_stem == prev_stem:
+                is_dup = True
+                break
+        if is_dup:
+            continue
+
+        seen_keys.append((pub_stem, t_stem, t_full))
+        clean_pub = _strip_parentheticals(pub) or pub
+        clean_title = _strip_parentheticals(title) if len(title) > 28 else title
+        curated.append(
+            {
+                "publisher": clean_pub,
+                "title": clean_title or title,
+                "year": _clean_single_line(str(src.get("year") or "")),
+                "url": _clean_single_line(str(src.get("url") or "")),
+            }
+        )
+        if len(curated) >= max(1, max_items):
+            break
+
+    return curated
+
+
+def _format_concise_source_line(item: dict[str, str]) -> str:
+    pub = item.get("publisher", "")
+    title = item.get("title", "")
+    year = item.get("year", "")
+    line = f"・{pub}『{title}』" if pub and pub != title else f"・{title}"
     if year:
-        head += f"（{year}）"
-    meta_parts: list[str] = []
-    if notes and notes not in head:
-        meta_parts.append(notes)
-    elif citation_text and title not in citation_text:
-        meta_parts.append(citation_text)
-    if lic:
-        meta_parts.append(lic)
-    if scenes:
-        meta_parts.append(f"使用シーン: {', '.join(scenes)}")
-    if meta_parts:
-        head += f" [{' / '.join(meta_parts)}]"
-    if url:
-        head += f"\n  {url}"
-    return head
+        line += f"（{year}）"
+    return line
+
+
+def summarize_credits(
+    sources_data: dict[str, Any],
+    credits_data: dict[str, Any] | None,
+    timings_data: dict[str, Any] | None,
+    cfg: Any | None = None,
+    voice_log_path: Path | None = None,
+    *,
+    software_credit: str | None = None,
+) -> dict[str, Any]:
+    """Build grouped, concise per-category credits (voice, map, photo, archive, illustration, audio, thumbnail)."""
+    sources = sources_data.get("sources", []) or []
+    yt_cfg = getattr(cfg, "raw", {}).get("youtube", {}) if cfg is not None and isinstance(getattr(cfg, "raw", None), dict) else {}
+
+    # 1. Voice
+    tts_engine, tts_voice = detect_tts_credit(timings_data, cfg, voice_log_path=voice_log_path)
+    voice_line = f"{tts_engine}（{tts_voice}）"
+
+    # 2. Map & GIS data (grouped concisely by provider)
+    map_sources_list: list[str] = []
+    has_gsi_tiles = False
+    has_gsi_dem = False
+    has_gsi_aerial = False
+    has_gsi_vector = False
+    has_esri = False
+    has_viirs = False
+    has_natural_earth = False
+    has_osm = False
+
+    for src in sources:
+        cat = str(src.get("category") or "")
+        title = str(src.get("title") or "")
+        pub = str(src.get("publisher_or_institution") or "")
+        notes = str(src.get("notes") or "")
+        if cat not in {"modern_map", "aerial_photo", "historical_map"}:
+            continue
+        blob = f"{title} {pub} {notes}"
+        if "国土地理院" in blob or "地理院" in blob:
+            has_gsi_tiles = True
+            if "DEM" in blob or "標高" in blob or "dem_png" in blob:
+                has_gsi_dem = True
+            if "写真" in blob or "seamlessphoto" in blob or "ort_old10" in blob or "gazo1" in blob:
+                has_gsi_aerial = True
+            if "ベクトル" in blob or "rvrcl" in blob or "bvmap" in blob:
+                has_gsi_vector = True
+        elif "Esri" in blob:
+            has_esri = True
+        elif "VIIRS" in blob or "NASA" in blob:
+            has_viirs = True
+        elif "Natural Earth" in blob:
+            has_natural_earth = True
+        elif "OpenStreetMap" in blob or "OSM" in blob:
+            has_osm = True
+
+    if has_gsi_tiles:
+        gsi_parts = ["地理院タイル"]
+        if has_gsi_aerial:
+            gsi_parts.append("空中写真")
+        if has_gsi_dem:
+            gsi_parts.append("標高データ")
+        if has_gsi_vector:
+            gsi_parts.append("河川ベクトル")
+        map_sources_list.append(f"国土地理院（{'・'.join(gsi_parts)}）")
+    if has_esri:
+        map_sources_list.append("Esri World Imagery")
+    if has_viirs:
+        map_sources_list.append("NASA VIIRS Black Marble")
+    if has_natural_earth:
+        map_sources_list.append("Natural Earth")
+    if has_osm:
+        map_sources_list.append("OpenStreetMap contributors")
+    if not map_sources_list:
+        map_sources_list.append("国土地理院（地理院タイル）")
+    map_line = " / ".join(map_sources_list)
+
+    # 3. Photos & archival materials
+    images = (credits_data or {}).get("images", []) if isinstance(credits_data, dict) else []
+    photo_platforms: list[str] = []
+    photo_licenses: list[str] = []
+    archive_platforms: list[str] = []
+    archive_licenses: list[str] = []
+    has_ai_illustration = False
+    has_schematic_illustration = False
+    has_downloaded_illustration = False
+
+    for img in images:
+        status = str(img.get("status") or "")
+        media_kind = str(img.get("media_kind") or "photo")
+        platform = str(img.get("source_platform") or "").strip()
+        lic = str(img.get("license") or "").strip()
+        is_ai = bool(img.get("is_ai_generated")) or status == "ai_generated"
+
+        if media_kind == "illustration" or is_ai:
+            if is_ai:
+                has_ai_illustration = True
+            elif status == "downloaded":
+                has_downloaded_illustration = True
+            elif status == "fallback_generated":
+                has_schematic_illustration = True
+            continue
+
+        if status != "downloaded":
+            continue
+
+        if media_kind == "archive":
+            if platform and platform not in archive_platforms:
+                archive_platforms.append(platform)
+            if lic and lic not in archive_licenses:
+                archive_licenses.append(lic)
+        else:
+            if platform and platform not in photo_platforms:
+                photo_platforms.append(platform)
+            if lic and lic not in photo_licenses:
+                photo_licenses.append(lic)
+
+    # Also check sources.json for archival photos/historical maps when credits_data is omitted
+    if not photo_platforms and not archive_platforms:
+        for src in sources:
+            cat = str(src.get("category") or "")
+            pub = str(src.get("publisher_or_institution") or "")
+            lic = str(src.get("license") or "")
+            if cat == "archival_photo":
+                plat = "Wikimedia Commons" if "Wikimedia" in pub else _strip_parentheticals(pub)
+                if plat and plat not in photo_platforms:
+                    photo_platforms.append(plat)
+                if lic and lic not in photo_licenses:
+                    photo_licenses.append(lic)
+            elif _is_archival_historical_map(src):
+                plat = "国立国会図書館デジタルコレクション" if "国立国会図書館" in pub else _strip_parentheticals(pub)
+                if plat and plat not in archive_platforms:
+                    archive_platforms.append(plat)
+            elif cat == "ai_illustration":
+                if "AI" in pub or "AI" in lic:
+                    has_ai_illustration = True
+                elif "模式図" in pub:
+                    has_schematic_illustration = True
+                else:
+                    has_downloaded_illustration = True
+
+    if photo_platforms:
+        lic_note = "・".join(photo_licenses[:3]) if photo_licenses else "CC0 / CC BY-SA 等"
+        photo_line = f"{' / '.join(photo_platforms)}（{lic_note} ※各画像の詳細は動画内・固定コメント参照）"
+    else:
+        photo_line = "動画内の各引用元クレジット表記に準拠"
+
+    if archive_platforms:
+        lic_note = "・".join(archive_licenses[:3]) if archive_licenses else "パブリックドメイン / 公開資料"
+        archive_line = f"{' / '.join(archive_platforms)}（{lic_note}）"
+    else:
+        archive_line = "国立国会図書館デジタルコレクション・自治体史等（動画内に個別記載）"
+
+    ill_parts: list[str] = []
+    if has_ai_illustration:
+        ill_parts.append("一部AI生成イラスト使用（動画内に「イメージ」表記あり）")
+    if has_schematic_illustration:
+        ill_parts.append("模式図イラスト作成（動画内に「イメージ」表記あり）")
+    if has_downloaded_illustration:
+        ill_parts.append("Wikimedia Commons 図版等")
+    illustration_line = " / ".join(ill_parts) if ill_parts else "使用なし（地図・図表中心）"
+
+    # 4. Audio
+    audio_list = (credits_data or {}).get("audio", []) if isinstance(credits_data, dict) else []
+    downloaded_audio = [a for a in audio_list if a.get("status") == "downloaded"]
+    if downloaded_audio:
+        plats = list(dict.fromkeys(str(a.get("source_platform") or "フリー音源") for a in downloaded_audio))
+        audio_line = f"{' / '.join(plats)}（商用利用可・CC0 / CC BY 等）"
+    else:
+        audio_line = "ローカル合成BGM・効果音（商用利用可）"
+
+    # 5. Thumbnail & Software
+    thumb_credit = str(yt_cfg.get("thumbnail_credit") or "国土地理院 地理院タイル等をもとに独自制作").strip()
+    sw_credit = (
+        software_credit
+        or str(yt_cfg.get("software_credit") or "").strip()
+        or "Remotion / map-video-studio"
+    )
+    sw_credit = sw_credit.replace("動画生成・モーショングラフィックス:", "").strip()
+
+    return {
+        "tts_engine": tts_engine,
+        "tts_voice": tts_voice,
+        "voice_line": voice_line,
+        "map_sources": map_sources_list,
+        "map_line": map_line,
+        "photo_line": photo_line,
+        "archive_line": archive_line,
+        "illustration_line": illustration_line,
+        "audio_line": audio_line,
+        "thumbnail_line": thumb_credit,
+        "software_line": sw_credit,
+    }
+
+
+def build_pinned_comment_memo(
+    sources_data: dict[str, Any],
+    credits_data: dict[str, Any] | None = None,
+) -> str:
+    """Build an optional pinned-comment reference note with key URLs and CC BY/SA image attributions."""
+    lines: list[str] = []
+    images = (credits_data or {}).get("images", []) if isinstance(credits_data, dict) else []
+    cc_images = [
+        img
+        for img in images
+        if img.get("status") == "downloaded"
+        and img.get("page_url")
+    ]
+    if cc_images:
+        lines.append("【動画内で使用した写真・図版の詳細クレジット】")
+        for img in cc_images:
+            sid = img.get("scene_id", "")
+            author = _clean_single_line(str(img.get("author") or "Unknown"))
+            lic = _clean_single_line(str(img.get("license") or ""))
+            url = _clean_single_line(str(img.get("page_url") or ""))
+            lines.append(f"・{sid}: {author} ({lic}) {url}")
+    return "\n".join(lines).strip()
 
 
 def build_youtube_description(
@@ -157,21 +482,18 @@ def build_youtube_description(
     voice_log_path: Path | None = None,
     ai_disclosure_text: str | None = None,
     software_credit: str | None = None,
+    hashtags: list[str] | None = None,
+    max_key_sources: int | None = None,
 ) -> str:
-    """Format a YouTube-ready description with hook, chapters, AI disclosure, sources, and full credits."""
+    """Format a concise, reader-friendly YouTube description with notes, chapters, key sources, and credits."""
     lines: list[str] = []
-    title = _clean_single_line(str(script_data.get("video_title") or ""))
     target_place = _clean_single_line(str(script_data.get("target_place") or ""))
+    yt_cfg = getattr(cfg, "raw", {}).get("youtube", {}) if cfg is not None and isinstance(getattr(cfg, "raw", None), dict) else {}
 
-    lines.append(title)
-    lines.append("")
-
-    # 1. Introduction / Hook
+    # 1. Brief intro (1-2 sentences)
     theme = (plan_data or {}).get("theme", {}) if isinstance(plan_data, dict) else {}
     hook_paradox = _clean_single_line(str(theme.get("hook_paradox") or ""))
     core_question = _clean_single_line(str(theme.get("core_question") or ""))
-    yardstick = _clean_single_line(str(theme.get("yardstick_rule") or ""))
-
     if hook_paradox:
         lines.append(hook_paradox)
     if core_question and core_question not in hook_paradox:
@@ -181,98 +503,69 @@ def build_youtube_description(
         lines.append(
             f"{place_label}に人が集まり、街が形づくられた背景を、地形・歴史資料・統計データから解き明かします。"
         )
-    if yardstick:
-        lines.append(f"【検証の物差し】{yardstick}")
     lines.append("")
 
-    # 2. Chapters (00:00 start)
-    lines.append("■ チャプター（目次）")
+    # 2. Concise notes (AI assistance, synthetic voice, source/image policy, survey date, correction invite)
+    ai_note = (
+        ai_disclosure_text
+        or str(yt_cfg.get("ai_disclosure_text") or "").strip()
+        or "※ 本動画の台本作成には AI の支援を使用し、ナレーションには合成音声を使用しています。"
+    )
+    policy_note = (
+        str(yt_cfg.get("source_policy_note") or "").strip()
+        or "※ 地図・写真・資料の出典やイメージ注記は動画内および下記クレジットに記載しています。統計数値は各資料の調査時点に基づいています。"
+    )
+    correction_note = (
+        str(yt_cfg.get("correction_note") or "").strip()
+        or "※ 内容に誤りや不足にお気づきの点がありましたら、コメント欄にてお知らせください。"
+    )
+    lines.append(ai_note)
+    lines.append(policy_note)
+    lines.append(correction_note)
+    lines.append("")
+
+    # 3. Chapters (00:00 start)
+    lines.append("【目次】")
     chapters = extract_chapters(script_data, timings_data)
     for ch in chapters:
         lines.append(f"{ch['time']} {ch['title']}")
     lines.append("")
 
-    # 3. AI utilization disclosure
-    yt_cfg = getattr(cfg, "raw", {}).get("youtube", {}) if cfg is not None and isinstance(getattr(cfg, "raw", None), dict) else {}
-    disclosure = (
-        ai_disclosure_text
-        or str(yt_cfg.get("ai_disclosure_text") or "").strip()
-        or "※ 本動画の企画構成・脚本作成・ナレーション音声・一部図解／画像の作成には AI ツールを活用しています。"
+    # 4. Curated Key Sources (5-8 concise bullets)
+    source_limit = int(max_key_sources or yt_cfg.get("max_key_sources", 8) or 8)
+    key_sources = select_key_sources(sources_data, plan_data, max_items=source_limit)
+    if key_sources:
+        lines.append("【主な出典】")
+        for item in key_sources:
+            lines.append(_format_concise_source_line(item))
+        lines.append("")
+
+    # 5. Concise categorized credits
+    credit_info = summarize_credits(
+        sources_data,
+        credits_data,
+        timings_data,
+        cfg,
+        voice_log_path=voice_log_path,
+        software_credit=software_credit,
     )
-    lines.append("■ AI ツールの利用について")
-    lines.append(disclosure)
-    lines.append("※ 統計・歴史経緯は一次資料・自治体史・公的統計に基づき整理しています。")
-    lines.append("")
+    lines.append("【クレジット】")
+    lines.append(f"・声：{credit_info['voice_line']}")
+    lines.append(f"・地図：{credit_info['map_line']}")
+    lines.append(f"・写真：{credit_info['photo_line']}")
+    lines.append(f"・肖像・資料画像：{credit_info['archive_line']}")
+    lines.append(f"・イラスト：{credit_info['illustration_line']}")
+    lines.append(f"・BGM・効果音：{credit_info['audio_line']}")
+    lines.append(f"・サムネイル：{credit_info['thumbnail_line']}")
+    lines.append(f"・制作：{credit_info['software_line']}")
 
-    # 4. Epistemic caveats
-    if plan_data and plan_data.get("epistemic_caveats"):
-        lines.append("■ 検証上の注記・資料の限界")
-        for caveat in plan_data["epistemic_caveats"]:
-            lines.append(f"・{caveat}")
-        lines.append("")
-
-    # 5. Primary references & sources
-    sources = sources_data.get("sources", [])
-    ref_groups = [
-        ("■ 公文書・統計・一次資料", {"primary_document", "statistics"}),
-        ("■ 自治体史・研究文献・その他資料", {"local_history", "academic_paper", "other"}),
-    ]
-    for heading, cats in ref_groups:
-        items = [s for s in sources if s.get("category") in cats]
-        if not items:
-            continue
-        lines.append(heading)
-        for item in items:
-            lines.append(_format_source_line(item))
-        lines.append("")
-
-    # 6. Credits (Map tiles/vectors, Archival Photos, Illustrations, Audio, TTS, Software)
-    credit_groups = [
-        ("■ 地図・航空写真・標高・地理データ", {"modern_map", "aerial_photo", "historical_map"}),
-        ("■ 写真・歴史資料クレジット", {"archival_photo"}),
-        ("■ イラスト・図解クレジット", {"ai_illustration"}),
-        ("■ BGM・効果音クレジット", {"audio"}),
-    ]
-    for heading, cats in credit_groups:
-        items = [s for s in sources if s.get("category") in cats]
-        if not items:
-            continue
-        lines.append(heading)
-        for item in items:
-            lines.append(_format_source_line(item))
-        lines.append("")
-
-    if credits_data:
-        fallback_items = [
-            img
-            for img in credits_data.get("images", [])
-            if img.get("status") not in {"downloaded", "ai_generated"}
-            and img.get("media_kind") != "illustration"
-        ]
-        if fallback_items:
-            lines.append("■ 参考図版（ローカル模式生成）")
-            for img in fallback_items:
-                lines.append(f"・{img.get('scene_id')}: {img.get('title')} ({img.get('attribution_text')})")
+    if hashtags:
+        clean_tags = [t if t.startswith("#") else f"#{t}" for t in hashtags if str(t).strip()]
+        if clean_tags:
             lines.append("")
-        fallback_audio = [
-            aud for aud in credits_data.get("audio", []) if aud.get("status") != "downloaded"
-        ]
-        if fallback_audio:
-            lines.append("■ BGM・効果音（ローカル生成音源）")
-            for aud in credits_data.get("audio", []):
-                if aud.get("status") != "downloaded":
-                    lines.append(f"・{aud.get('role')}: {aud.get('title')} ({aud.get('attribution_text')})")
-            lines.append("")
+            lines.append(" ".join(clean_tags))
 
-    tts_engine, tts_voice = detect_tts_credit(timings_data, cfg, voice_log_path=voice_log_path)
-    sw_credit = (
-        software_credit
-        or str(yt_cfg.get("software_credit") or "").strip()
-        or "動画生成・モーショングラフィックス: Remotion / map-video-studio"
-    )
-    lines.append("■ 制作・音声合成・システムクレジット")
-    lines.append(f"・ナレーション音声合成: {tts_engine}（話者: {tts_voice}）")
-    lines.append(f"・{sw_credit}")
-    lines.append("")
-
-    return "\n".join(lines).rstrip() + "\n"
+    text = "\n".join(lines).rstrip() + "\n"
+    if len(text) > 4900:
+        text = text[:4895].rstrip() + "\n"
+    return text

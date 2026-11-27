@@ -146,7 +146,7 @@ npm install
   - `agy` によるパワーワード＆スタイル選定（`satellite_hook`, `illustrated_map`, `illustrated_compare`, `banner_impact`）＋ `1280×720` PNG 自動書き出し。
   - SVG 外向き独立レイヤー縁取り（`paint-order="stroke fill"` + `Noto Sans JP Black`）により画数の多い漢字でも文字潰れを解消し、ビル群・建物比較タグ・路線矢印などのイラスト図解表現に対応。
 - **YouTube 投稿用メタデータ構造化出力 (`out/youtube_metadata.json` / `out/description.txt` / `out/youtube_post.txt`)**:
-  - クリックされやすいタイトル＆候補3案、実測タイムスタンプ目次（`00:00` 起点）、15〜25個の検索タグ、AI利用明記、一次出典・統計・音声合成（TTS話者）・地図・素材・動画生成ソフトの全クレジットを YouTube Data API v3 連携可能な JSON（`schemas/youtube_metadata.schema.json`）およびコピペ用テキストで自動出力。
+  - クリックされやすいタイトル＆候補3案、実測タイムスタンプ目次（`00:00` 起点）、厳選した5〜10個の検索タグ＆3〜4個のハッシュタグ、AI支援・合成音声利用の簡潔注記、厳選した主要出典、項目別（声・地図・写真・資料画像・イラスト・サムネイル）クレジットを YouTube Data API v3 連携可能な JSON（`schemas/youtube_metadata.schema.json`）およびコピペ用テキストで自動出力。
 - **ポップ＆視認性の高い日本語タイポグラフィ (`@fontsource`)**: `M PLUS Rounded 1c` / `Zen Maru Gothic` / `Dela Gothic One` / `Noto Sans JP` を同梱。
 - **横軸タイムライン年表 (`TimelineBand`)**: 中央矢印軸上に重要年と簡潔ラベルを配置し、箇条書きを排除した年表を表示。
 - **統計グラフ・地図比較 (`MeshAndChart`)**: 明色カード縦棒グラフ（`bar`：0人起点注記・破線棒・変換点注釈対応）、時系列イベントフラッグ付き推移グラフ（`line`）、地図上のハイライト地域と連動する右下横棒比較（`map_bar`）、横棒ランキング（`horizontal_bar`）、メッシュ表示（`mesh`）。
