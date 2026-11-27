@@ -50,6 +50,7 @@
               "terrain_profile",
               "document_archive",
               "photo_archive",
+              "literature_quote",
               "mesh_chart",
               "timeline",
               "comparison_split",
@@ -203,9 +204,29 @@
               "chart_data": {
                 "type": "object",
                 "properties": {
-                  "chart_type": { "type": "string", "enum": ["none", "bar", "line", "mesh"] },
+                  "chart_type": {
+                    "type": "string",
+                    "enum": ["none", "bar", "horizontal_bar", "line", "mesh", "map_bar"]
+                  },
                   "title": { "type": "string" },
+                  "subtitle": { "type": "string" },
                   "unit": { "type": "string" },
+                  "x_axis_label": { "type": "string" },
+                  "y_axis_label": { "type": "string" },
+                  "footnote": { "type": "string" },
+                  "annotations": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "label": { "type": "string" },
+                        "text": { "type": "string" },
+                        "color": { "type": "string", "enum": ["yellow", "red", "cyan"] }
+                      },
+                      "required": ["label", "text"],
+                      "additionalProperties": false
+                    }
+                  },
                   "items": {
                     "type": "array",
                     "items": {
@@ -213,7 +234,9 @@
                       "properties": {
                         "label": { "type": "string" },
                         "value": { "type": "number" },
-                        "highlight": { "type": "boolean" }
+                        "highlight": { "type": "boolean" },
+                        "note": { "type": "string" },
+                        "dashed": { "type": "boolean" }
                       },
                       "required": ["label", "value", "highlight"],
                       "additionalProperties": false
@@ -221,6 +244,53 @@
                   }
                 },
                 "required": ["chart_type", "title", "unit", "items"],
+                "additionalProperties": false
+              },
+              "literature_card": {
+                "type": "object",
+                "properties": {
+                  "source_title": { "type": "string" },
+                  "author_or_institution": { "type": "string" },
+                  "publication_year": { "type": "string" },
+                  "accessed_year": { "type": "string" },
+                  "source_category": {
+                    "type": "string",
+                    "enum": [
+                      "primary_document",
+                      "local_history",
+                      "statistics",
+                      "academic_paper",
+                      "historical_map",
+                      "official_record",
+                      "other"
+                    ]
+                  },
+                  "excerpt_quote": { "type": "string" },
+                  "key_points": {
+                    "type": "array",
+                    "items": { "type": "string" }
+                  },
+                  "highlight_phrases": {
+                    "type": "array",
+                    "items": { "type": "string" }
+                  },
+                  "commentary_focus": { "type": "string" },
+                  "citation_text": { "type": "string" },
+                  "source_url": { "type": "string" },
+                  "page_or_section": { "type": "string" },
+                  "display_style": {
+                    "type": "string",
+                    "enum": ["highlight_strip", "paper_excerpt", "quote_card"]
+                  }
+                },
+                "required": [
+                  "source_title",
+                  "author_or_institution",
+                  "publication_year",
+                  "excerpt_quote",
+                  "commentary_focus",
+                  "citation_text"
+                ],
                 "additionalProperties": false
               },
               "timeline_events": {
