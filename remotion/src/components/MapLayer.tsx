@@ -46,6 +46,23 @@ export const MapLayer: React.FC<MapLayerProps> = ({
   const markers = sceneGeo?.markers ?? [];
   const primaryMarker = markers[0];
   const pulse = 1 + 0.14 * Math.sin(frame * 0.14);
+  const showCoarseCoastline = !mapData.gsi_backdrop || mapData.map_center.zoom <= 7;
+
+  // Stagger vertical offsets so nearby marker labels do not overlap
+  const placedLabels: Array<{ x: number; y: number }> = [];
+  const markerOffsets = markers.map((mk) => {
+    let dy = -20;
+    for (let step = 0; step < 6; step++) {
+      const candidateY = mk.y + dy;
+      const collides = placedLabels.some(
+        (p) => Math.abs(p.x - mk.x) < 270 && Math.abs(p.y - candidateY) < 46
+      );
+      if (!collides) break;
+      dy = step % 2 === 0 ? -20 - (Math.floor(step / 2) + 1) * 48 : -20 + (Math.floor(step / 2) + 1) * 48;
+    }
+    placedLabels.push({ x: mk.x, y: mk.y + dy });
+    return dy;
+  });
 
   return (
     <AbsoluteFill
@@ -105,20 +122,21 @@ export const MapLayer: React.FC<MapLayerProps> = ({
             />
           ))}
 
-          {/* Projected Japan archipelago islands */}
-          {mapData.islands.map((island) => {
-            const pointsAttr = island.points.map(([x, y]) => `${x},${y}`).join(" ");
-            return (
-              <polygon
-                key={island.name}
-                points={pointsAttr}
-                fill={mapData.gsi_backdrop ? "rgba(30, 41, 59, 0.22)" : TOCHI_THEME.landMuted}
-                stroke={TOCHI_THEME.landBorder}
-                strokeWidth={2.5}
-                strokeLinejoin="round"
-              />
-            );
-          })}
+          {/* Projected Japan archipelago islands (shown at regional/national scale or when offline) */}
+          {showCoarseCoastline &&
+            mapData.islands.map((island) => {
+              const pointsAttr = island.points.map(([x, y]) => `${x},${y}`).join(" ");
+              return (
+                <polygon
+                  key={island.name}
+                  points={pointsAttr}
+                  fill={mapData.gsi_backdrop ? "rgba(30, 41, 59, 0.22)" : TOCHI_THEME.landMuted}
+                  stroke={TOCHI_THEME.landBorder}
+                  strokeWidth={2.5}
+                  strokeLinejoin="round"
+                />
+              );
+            })}
 
           {/* Pulsing target area highlight */}
           {primaryMarker ? (
@@ -150,6 +168,8 @@ export const MapLayer: React.FC<MapLayerProps> = ({
           {markers.map((mk, idx) => {
             const isPrimary = idx === 0;
             const glyph = MARKER_GLYPH[mk.kind] ?? "●";
+            const labelDy = markerOffsets[idx] ?? -20;
+            const pillWidth = Math.max(110, mk.name.length * 22 + 58);
             return (
               <g key={`${mk.name}-${idx}`} transform={`translate(${mk.x}, ${mk.y})`}>
                 <circle
@@ -158,11 +178,11 @@ export const MapLayer: React.FC<MapLayerProps> = ({
                   stroke={TOCHI_THEME.textWhite}
                   strokeWidth={3}
                 />
-                <g transform="translate(16, -20)">
+                <g transform={`translate(16, ${labelDy})`}>
                   <rect
                     x={0}
                     y={-12}
-                    width={Math.max(96, mk.name.length * 24 + 44)}
+                    width={pillWidth}
                     height={38}
                     rx={8}
                     fill={isPrimary ? "rgba(185, 28, 28, 0.92)" : TOCHI_THEME.pillDark}

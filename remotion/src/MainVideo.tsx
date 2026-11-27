@@ -24,10 +24,16 @@ interface SceneViewProps {
 const ComparisonSplitPanel: React.FC<{ scene: ScriptScene }> = ({ scene }) => {
   const events = scene.visual_spec.timeline_events;
   const items = scene.visual_spec.chart_data.items;
-  const leftTitle = events[0]?.year || items[0]?.label || "昔（起点）";
-  const leftBody = events[0]?.detail || (items[0] ? `${items[0].value.toLocaleString()} ${scene.visual_spec.chart_data.unit}` : scene.visual_spec.callout_label);
-  const rightTitle = events[1]?.year || items[1]?.label || "いま（現在）";
-  const rightBody = events[1]?.detail || (items[1] ? `${items[1].value.toLocaleString()} ${scene.visual_spec.chart_data.unit}` : scene.visual_spec.callout_value);
+  const leftTitle = events[0]?.year || items[0]?.label || "Before / 地形の制約";
+  const leftBody =
+    events[0]?.detail ||
+    (items[0] ? `${items[0].value.toLocaleString()} ${scene.visual_spec.chart_data.unit}` : scene.visual_spec.callout_label);
+  const rightTitle = events[1]?.year || items[1]?.label || "After / 転換の結果";
+  const rightBody =
+    events[1]?.detail ||
+    (items[1]
+      ? `${items[1].value.toLocaleString()} ${scene.visual_spec.chart_data.unit}`
+      : scene.subtitle_lines.join(" ") || scene.visual_spec.callout_value);
 
   return (
     <div

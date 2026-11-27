@@ -128,25 +128,25 @@ def main(argv: list[str] | None = None) -> int:
 
     if stage == "theme":
         run_paths, title, slug = _prepare_run_for_theme_and_plan(cfg, args)
-        print(f"[theme] run_id={run_paths.run_id} title={title} slug={slug}")
+        print(f"[theme] run_id={run_paths.run_id} title={title} slug={slug}", flush=True)
         return 0
 
     if stage in {"plan", "all"}:
         run_paths, title, slug = _prepare_run_for_theme_and_plan(cfg, args)
-        print(f"[run] {run_paths.root}")
+        print(f"[run] {run_paths.root}", flush=True)
         run_plan_stage(cfg, run_paths, title, slug, duration_minutes=args.duration_minutes)
-        print(f"[plan] wrote {run_paths.plan_file}")
+        print(f"[plan] wrote {run_paths.plan_file}", flush=True)
         if stage == "plan":
             return 0
     else:
         if not args.run_id:
             parser.error(f"--run-id is required when running stage '{stage}' individually.")
         run_paths = open_run(cfg.runs_dir, args.run_id)
-        print(f"[run] {run_paths.root}")
+        print(f"[run] {run_paths.root}", flush=True)
 
     if stage in {"script", "all"}:
         run_script_stage(cfg, run_paths, duration_minutes=args.duration_minutes)
-        print(f"[script] wrote {run_paths.script_file}")
+        print(f"[script] wrote {run_paths.script_file}", flush=True)
         if stage == "script":
             return 0
 
@@ -157,7 +157,7 @@ def main(argv: list[str] | None = None) -> int:
             tts_backend_override=args.tts_backend,
             allow_fallback=not args.no_fallback_tts,
         )
-        print(f"[voice] wrote {run_paths.timings_file}")
+        print(f"[voice] wrote {run_paths.timings_file}", flush=True)
         if stage == "voice":
             return 0
 
@@ -167,13 +167,13 @@ def main(argv: list[str] | None = None) -> int:
             run_paths,
             enable_network_override=False if args.offline else None,
         )
-        print(f"[assets] wrote {run_paths.credits_file}")
+        print(f"[assets] wrote {run_paths.credits_file}", flush=True)
         if stage == "assets":
             return 0
 
     if stage in {"render", "all"}:
         video_path = run_render_stage(cfg, run_paths)
-        print(f"[render] wrote {video_path}")
+        print(f"[render] wrote {video_path}", flush=True)
 
     return 0
 

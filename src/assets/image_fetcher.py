@@ -36,62 +36,98 @@ def _guess_extension(url: str, mime: str = "") -> str:
     return ".jpg"
 
 
+def _build_query_variants(query: str, caption: str = "") -> list[str]:
+    """Generate progressively simpler search queries for Wikimedia Commons."""
+    variants: list[str] = []
+    words = [w for w in query.strip().split() if w]
+    if words:
+        variants.append(" ".join(words))
+        if len(words) > 3:
+            variants.append(" ".join(words[:3]))
+        if len(words) > 2:
+            variants.append(" ".join(words[:2]))
+    if caption and caption.strip() and caption.strip() not in variants:
+        variants.append(caption.strip()[:40])
+    # Deduplicate while preserving order
+    seen: set[str] = set()
+    return [v for v in variants if not (v in seen or seen.add(v))]
+
+
+def _load_jp_font(size: int) -> ImageFont.ImageFont | ImageFont.FreeTypeFont:
+    """Load a system Japanese TrueType font when available, falling back to default."""
+    candidates = [
+        Path(r"C:\Windows\Fonts\YuGothB.ttc"),
+        Path(r"C:\Windows\Fonts\meiryo.ttc"),
+        Path(r"C:\Windows\Fonts\msgothic.ttc"),
+        Path("/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"),
+    ]
+    for font_path in candidates:
+        if font_path.exists():
+            try:
+                return ImageFont.truetype(str(font_path), size=size)
+            except OSError:
+                continue
+    return ImageFont.load_default()
+
+
 def search_wikimedia_commons(
     query: str,
     api_url: str,
     user_agent: str,
     allowed_licenses: list[str],
     timeout_sec: int = 20,
+    caption: str = "",
 ) -> dict[str, Any] | None:
     """Query Wikimedia Commons for a commercial-use compatible image."""
-    params = {
-        "action": "query",
-        "format": "json",
-        "generator": "search",
-        "gsrsearch": query,
-        "gsrnamespace": 6,
-        "gsrlimit": 8,
-        "prop": "imageinfo",
-        "iiprop": "url|extmetadata|mime|size",
-        "iiurlwidth": 1600,
-    }
     headers = {"User-Agent": user_agent}
-    resp = requests.get(api_url, params=params, headers=headers, timeout=timeout_sec)
-    resp.raise_for_status()
-    payload = resp.json()
-    pages = payload.get("query", {}).get("pages", {})
-    if not pages:
-        return None
-
-    for page in sorted(pages.values(), key=lambda p: p.get("index", 999)):
-        infos = page.get("imageinfo") or []
-        if not infos:
-            continue
-        info = infos[0]
-        mime = info.get("mime", "")
-        if mime not in {"image/jpeg", "image/png", "image/webp"}:
-            continue
-        width = int(info.get("width") or 0)
-        if width < 400:
-            continue
-        extmeta = info.get("extmetadata", {})
-        license_short = _strip_html(extmeta.get("LicenseShortName", {}).get("value", ""))
-        if not _is_license_allowed(license_short, allowed_licenses):
-            continue
-        artist = _strip_html(extmeta.get("Artist", {}).get("value", "")) or "Unknown"
-        download_url = info.get("thumburl") or info.get("url") or ""
-        page_url = info.get("descriptionurl") or f"https://commons.wikimedia.org/wiki/{page.get('title', '')}"
-        title = page.get("title", "").replace("File:", "")
-        return {
-            "source_platform": "Wikimedia Commons",
-            "title": title,
-            "page_url": page_url,
-            "download_url": download_url,
-            "author": artist,
-            "license": license_short,
-            "mime": mime,
-            "attribution_text": f"Photo: {artist} / Wikimedia Commons ({license_short})",
+    for sub_query in _build_query_variants(query, caption=caption):
+        params = {
+            "action": "query",
+            "format": "json",
+            "generator": "search",
+            "gsrsearch": sub_query,
+            "gsrnamespace": 6,
+            "gsrlimit": 8,
+            "prop": "imageinfo",
+            "iiprop": "url|extmetadata|mime|size",
+            "iiurlwidth": 1600,
         }
+        resp = requests.get(api_url, params=params, headers=headers, timeout=timeout_sec)
+        resp.raise_for_status()
+        payload = resp.json()
+        pages = payload.get("query", {}).get("pages", {})
+        if not pages:
+            continue
+
+        for page in sorted(pages.values(), key=lambda p: p.get("index", 999)):
+            infos = page.get("imageinfo") or []
+            if not infos:
+                continue
+            info = infos[0]
+            mime = info.get("mime", "")
+            if mime not in {"image/jpeg", "image/png", "image/webp"}:
+                continue
+            width = int(info.get("width") or 0)
+            if width < 400:
+                continue
+            extmeta = info.get("extmetadata", {})
+            license_short = _strip_html(extmeta.get("LicenseShortName", {}).get("value", ""))
+            if not _is_license_allowed(license_short, allowed_licenses):
+                continue
+            artist = _strip_html(extmeta.get("Artist", {}).get("value", "")) or "Unknown"
+            download_url = info.get("thumburl") or info.get("url") or ""
+            page_url = info.get("descriptionurl") or f"https://commons.wikimedia.org/wiki/{page.get('title', '')}"
+            title = page.get("title", "").replace("File:", "")
+            return {
+                "source_platform": "Wikimedia Commons",
+                "title": title,
+                "page_url": page_url,
+                "download_url": download_url,
+                "author": artist,
+                "license": license_short,
+                "mime": mime,
+                "attribution_text": f"Photo: {artist} / Wikimedia Commons ({license_short})",
+            }
     return None
 
 
@@ -167,10 +203,12 @@ def create_schematic_placeholder(
     draw.rectangle((60, 60, 1220, 660), outline=(250, 204, 21), width=3)
     draw.rectangle((80, 80, 320, 130), fill=(250, 204, 21))
 
-    font = ImageFont.load_default()
-    draw.text((96, 96), "SCHEMATIC ARCHIVE", fill=(15, 23, 42), font=font)
-    draw.text((96, 320), caption[:64] or query[:64], fill=(248, 250, 252), font=font)
-    draw.text((96, 360), f"Query: {query}", fill=(148, 163, 184), font=font)
+    font_badge = _load_jp_font(22)
+    font_title = _load_jp_font(34)
+    font_sub = _load_jp_font(22)
+    draw.text((96, 92), "SCHEMATIC ARCHIVE", fill=(15, 23, 42), font=font_badge)
+    draw.text((96, 310), (caption or query)[:48], fill=(248, 250, 252), font=font_title)
+    draw.text((96, 370), f"Query: {query}", fill=(148, 163, 184), font=font_sub)
     img.save(output_path, format="PNG")
 
     return {
@@ -215,6 +253,7 @@ def fetch_scene_image(
                             )
                         ),
                         timeout_sec=timeout_sec,
+                        caption=caption,
                     )
                 elif source == "pexels":
                     key = os.environ.get(assets_config.get("pexels", {}).get("api_key_env", "PEXELS_API_KEY"), "")
