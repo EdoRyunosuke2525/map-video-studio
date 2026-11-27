@@ -42,6 +42,7 @@ const STYLE_LABELS: Record<MapStyle, string> = {
   satellite_dark: "衛星画像（高コントラスト）",
   shaded_relief_hydro: "陰影起伏・水系図",
   choropleth_grid: "都道府県階級区分図",
+  night_lights: "夜間光・都市分布マップ",
 };
 
 function getBackdropFilter(style: MapStyle): string {
@@ -59,6 +60,8 @@ function getBackdropFilter(style: MapStyle): string {
       return "brightness(0.76) contrast(1.12) saturate(0.95)";
     case "shaded_relief_hydro":
       return "contrast(1.06) brightness(0.96)";
+    case "night_lights":
+      return "contrast(1.05) brightness(0.98)";
     default:
       return "saturate(0.92) contrast(1.08) brightness(0.78)";
   }

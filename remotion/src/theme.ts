@@ -109,6 +109,15 @@ export const MAP_THEME = {
   choroplethMissing: "#F6E3C5",
   choroplethBorder: "rgba(255, 255, 255, 0.75)",
 
+  // Pattern 5: Night Lights & Urban Population Radiance
+  nightBgDeep: "#04070E",
+  nightBorderSubtle: "rgba(222, 184, 102, 0.34)",
+  nightHighlightOuter: "#F59E0B",
+  nightHighlightCore: "#FDE68A",
+  nightHighlightFill: "rgba(245, 158, 11, 0.11)",
+  nightCardBg: "rgba(11, 18, 32, 0.90)",
+  nightCardBorder: "rgba(251, 191, 36, 0.38)",
+
   // Unified markers & leader lines
   markerPinOuter: "#16202C",
   markerPinInner: "#FFFFFF",

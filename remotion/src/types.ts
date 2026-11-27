@@ -88,7 +88,8 @@ export type MapStyle =
   | "earth_3d"
   | "satellite_dark"
   | "shaded_relief_hydro"
-  | "choropleth_grid";
+  | "choropleth_grid"
+  | "night_lights";
 
 export interface MapView {
   lat: number;
@@ -198,6 +199,38 @@ export interface MapOverlaySpec {
   };
 }
 
+export interface NightLightComparisonStat {
+  label: string;
+  value: string;
+  subtext?: string;
+  accent_color?: "amber" | "gold" | "cyan" | "coral";
+  highlight?: boolean;
+  side?: "auto" | "left" | "right";
+}
+
+export interface NightLightFeaturedCitySpec {
+  name: string;
+  lat?: number;
+  lon?: number;
+  population_label?: string;
+  note?: string;
+  highlight?: boolean;
+  reveal_order?: number;
+  side?: "auto" | "left" | "right";
+}
+
+export interface NightLightsSpec {
+  eyebrow?: string;
+  highlight_prefectures?: string[];
+  highlight_region_label?: string;
+  dim_non_highlighted?: boolean;
+  use_viirs_backdrop?: boolean;
+  definition_note?: string;
+  imagery_disclaimer?: string;
+  comparison_stats?: NightLightComparisonStat[];
+  featured_cities?: NightLightFeaturedCitySpec[];
+}
+
 export interface SceneVisualSpec {
   headline: string;
   callout_value: string;
@@ -224,6 +257,7 @@ export interface SceneVisualSpec {
   timeline_events: TimelineEvent[];
   counter: CounterConfig;
   map_overlay?: MapOverlaySpec;
+  night_lights?: NightLightsSpec;
 }
 
 export type VisualType =
@@ -237,6 +271,7 @@ export type VisualType =
   | "map_vector_compare"
   | "map_hydrology"
   | "map_choropleth"
+  | "map_night_lights"
   | "earth_3d"
   | "terrain_profile"
   | "document_archive"
@@ -371,6 +406,52 @@ export interface ProjectedChoropleth {
   prefectures: ProjectedPrefecture[];
 }
 
+export interface ProjectedNightLightPrefecture {
+  name: string;
+  short_name: string;
+  is_highlighted: boolean;
+  centroid_x: number;
+  centroid_y: number;
+  polygons: [number, number][][];
+}
+
+export interface ProjectedNightLightCityDot {
+  name: string;
+  x: number;
+  y: number;
+  pop: number;
+  intensity: number;
+  is_highlighted: boolean;
+}
+
+export interface ProjectedNightLightFeaturedCity {
+  name: string;
+  lat: number;
+  lon: number;
+  x: number;
+  y: number;
+  population_label: string;
+  note: string;
+  highlight: boolean;
+  reveal_order: number;
+  side?: "auto" | "left" | "right";
+}
+
+export interface ProjectedNightLights {
+  eyebrow: string;
+  highlight_region_label: string;
+  highlight_prefectures: string[];
+  dim_non_highlighted: boolean;
+  definition_note: string;
+  imagery_disclaimer: string;
+  texture_path: string;
+  used_viirs: boolean;
+  prefecture_outlines: ProjectedNightLightPrefecture[];
+  city_lights: ProjectedNightLightCityDot[];
+  featured_cities: ProjectedNightLightFeaturedCity[];
+  comparison_stats: NightLightComparisonStat[];
+}
+
 export interface ProjectedSceneGeo {
   map_style?: MapStyle;
   map_view?: MapView;
@@ -399,6 +480,7 @@ export interface ProjectedSceneGeo {
   regions?: ProjectedRegionPolygon[];
   info_cards?: ProjectedInfoCard[];
   choropleth?: ProjectedChoropleth;
+  night_lights?: ProjectedNightLights;
   eyebrow?: string;
   banner_text?: string;
 }

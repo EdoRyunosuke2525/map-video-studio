@@ -13,6 +13,7 @@ import { IllustrationDiagramView } from "./components/IllustrationDiagramView";
 import { LiteratureCard } from "./components/LiteratureCard";
 import { MapLayer } from "./components/MapLayer";
 import { MeshAndChart } from "./components/MeshAndChart";
+import { NightLightMap } from "./components/NightLightMap";
 import { NumericCounter } from "./components/NumericCounter";
 import { RouteAnimation } from "./components/RouteAnimation";
 import { TelopSubtitle } from "./components/TelopSubtitle";
@@ -408,7 +409,8 @@ const SceneView: React.FC<SceneViewProps> = ({
     scene.visual_type === "map_coastline_glow" ||
     scene.visual_type === "map_vector_compare" ||
     scene.visual_type === "map_hydrology" ||
-    scene.visual_type === "map_choropleth";
+    scene.visual_type === "map_choropleth" ||
+    scene.visual_type === "map_night_lights";
   const compactNumericHeader =
     scene.visual_type === "mesh_chart" ||
     scene.visual_type === "comparison_split" ||
@@ -494,6 +496,15 @@ const SceneView: React.FC<SceneViewProps> = ({
                 mapData={mapData}
                 sceneGeo={sceneGeo}
                 headline={vspec.headline}
+                assetBase={assetBase}
+                durationFrames={contentFrames}
+              />
+            ) : scene.visual_type === "map_night_lights" ? (
+              <NightLightMap
+                mapData={mapData}
+                sceneGeo={sceneGeo}
+                headline={vspec.headline}
+                highlightRegionName={vspec.highlight_region_name}
                 assetBase={assetBase}
                 durationFrames={contentFrames}
               />
