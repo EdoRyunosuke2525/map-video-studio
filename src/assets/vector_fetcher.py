@@ -1,0 +1,574 @@
+"""Precision geographic vector acquisition (GSI vector tiles, OSM Overpass, Natural Earth Japan)."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import math
+import re
+from pathlib import Path
+from typing import Any
+
+import requests
+
+from src.assets.gsi_vector import fetch_gsi_bvmap_lines, trace_path_along_segments
+from src.assets.japan_geo import (
+    get_prefecture_record,
+    latlon_to_tile,
+    load_japan_coastlines,
+)
+
+OVERPASS_ENDPOINTS = [
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter",
+]
+
+GSI_RIVER_VECTOR_TEMPLATE = (
+    "https://cyberjapandata.gsi.go.jp/xyz/experimental_rvrcl/{z}/{x}/{y}.geojson"
+)
+
+
+def _sanitize_feature_name(raw: str) -> str:
+    clean = (raw or "").strip()
+    clean = re.split(r"[（(\[【・\s]", clean, maxsplit=1)[0].strip()
+    return clean
+
+
+def _build_name_regex(name: str) -> str:
+    base = _sanitize_feature_name(name)
+    if not base:
+        return ""
+    aliases = [re.escape(base)]
+    if "大河津分水" in base:
+        aliases.extend(["大河津分水路", "大河津分水", "新信濃川"])
+    elif "信濃川" in base:
+        aliases.extend(["信濃川", "千曲川"])
+    elif "利根川" in base:
+        aliases.extend(["利根川", "江戸川"])
+    elif "阿賀野川" in base:
+        aliases.extend(["阿賀野川", "阿賀川"])
+    dedup = list(dict.fromkeys(aliases))
+    return "|".join(dedup)
+
+
+def _cache_read(cache_dir: Path | None, key: str) -> Any | None:
+    if cache_dir is None:
+        return None
+    path = cache_dir / f"{key}.json"
+    if not path.is_file():
+        return None
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def _cache_write(cache_dir: Path | None, key: str, payload: Any) -> None:
+    if cache_dir is None:
+        return
+    try:
+        cache_dir.mkdir(parents=True, exist_ok=True)
+        path = cache_dir / f"{key}.json"
+        path.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
+    except Exception:  # noqa: BLE001
+        pass
+
+
+def stitch_way_segments(
+    ways: list[list[tuple[float, float]]],
+    snap_deg: float = 0.0025,
+) -> list[list[tuple[float, float]]]:
+    """Chain unordered way segments into continuous polylines (sorted longest first)."""
+    remaining = [list(w) for w in ways if len(w) >= 2]
+    if not remaining:
+        return []
+
+    stitched: list[list[tuple[float, float]]] = []
+    while remaining:
+        current = remaining.pop(0)
+        changed = True
+        while changed and remaining:
+            changed = False
+            c_start = current[0]
+            c_end = current[-1]
+            best_idx = -1
+            best_mode = ""
+            best_dist = snap_deg
+
+            for i, seg in enumerate(remaining):
+                s_start = seg[0]
+                s_end = seg[-1]
+                candidates = [
+                    ("append", math.hypot(c_end[0] - s_start[0], c_end[1] - s_start[1])),
+                    ("append_rev", math.hypot(c_end[0] - s_end[0], c_end[1] - s_end[1])),
+                    ("prepend", math.hypot(c_start[0] - s_end[0], c_start[1] - s_end[1])),
+                    ("prepend_rev", math.hypot(c_start[0] - s_start[0], c_start[1] - s_start[1])),
+                ]
+                for mode, dist in candidates:
+                    if dist <= best_dist:
+                        best_dist = dist
+                        best_idx = i
+                        best_mode = mode
+
+            if best_idx != -1:
+                seg = remaining.pop(best_idx)
+                if best_mode == "append":
+                    current.extend(seg[1:] if seg[0] == current[-1] else seg)
+                elif best_mode == "append_rev":
+                    rev = list(reversed(seg))
+                    current.extend(rev[1:] if rev[0] == current[-1] else rev)
+                elif best_mode == "prepend":
+                    current = (seg[:-1] if seg[-1] == current[0] else seg) + current
+                elif best_mode == "prepend_rev":
+                    rev = list(reversed(seg))
+                    current = (rev[:-1] if rev[-1] == current[0] else rev) + current
+                changed = True
+
+        stitched.append(current)
+
+    stitched.sort(
+        key=lambda pts: sum(
+            math.hypot(pts[i + 1][0] - pts[i][0], pts[i + 1][1] - pts[i][1])
+            for i in range(len(pts) - 1)
+        ),
+        reverse=True,
+    )
+    return stitched
+
+
+def clip_polyline_to_waypoints(
+    polyline: list[tuple[float, float]],
+    waypoints: list[tuple[float, float]],
+    max_snap_deg: float = 0.65,
+) -> list[tuple[float, float]]:
+    """Slice a polyline (or closed island coastline ring) to the arc best matching all waypoints."""
+    if len(polyline) < 2 or len(waypoints) < 2:
+        return polyline
+
+    start_wp = waypoints[0]
+    end_wp = waypoints[-1]
+    is_closed = math.hypot(polyline[0][0] - polyline[-1][0], polyline[0][1] - polyline[-1][1]) < 0.05
+    ring = polyline[:-1] if (is_closed and polyline[0] == polyline[-1]) else list(polyline)
+    if len(ring) < 2:
+        return polyline
+
+    best_s_idx = 0
+    best_s_dist = float("inf")
+    best_e_idx = len(ring) - 1
+    best_e_dist = float("inf")
+
+    for idx, (lat, lon) in enumerate(ring):
+        ds = math.hypot(lat - start_wp[0], lon - start_wp[1])
+        if ds < best_s_dist:
+            best_s_dist = ds
+            best_s_idx = idx
+        de = math.hypot(lat - end_wp[0], lon - end_wp[1])
+        if de < best_e_dist:
+            best_e_dist = de
+            best_e_idx = idx
+
+    if best_s_dist > max_snap_deg or best_e_dist > max_snap_deg:
+        return polyline
+
+    if not is_closed:
+        if best_s_idx <= best_e_idx:
+            sliced = ring[best_s_idx : best_e_idx + 1]
+        else:
+            sliced = list(reversed(ring[best_e_idx : best_s_idx + 1]))
+        return sliced if len(sliced) >= 2 else polyline
+
+    # For a closed island coastline ring, evaluate both arcs (CW and CCW) against intermediate waypoints
+    if best_s_idx <= best_e_idx:
+        arc1 = ring[best_s_idx : best_e_idx + 1]
+        arc2 = list(reversed(ring[best_e_idx:] + ring[: best_s_idx + 1]))
+    else:
+        arc1 = list(reversed(ring[best_e_idx : best_s_idx + 1]))
+        arc2 = ring[best_s_idx:] + ring[: best_e_idx + 1]
+
+    guide_wps = waypoints[1:-1] if len(waypoints) >= 3 else [
+        ((start_wp[0] + end_wp[0]) / 2.0, (start_wp[1] + end_wp[1]) / 2.0)
+    ]
+
+    def _arc_fit_score(arc: list[tuple[float, float]]) -> float:
+        if len(arc) < 2:
+            return float("inf")
+        return sum(
+            min(math.hypot(pt[0] - wp[0], pt[1] - wp[1]) for pt in arc)
+            for wp in guide_wps
+        ) / max(1, len(guide_wps))
+
+    chosen = arc1 if _arc_fit_score(arc1) <= _arc_fit_score(arc2) else arc2
+    return chosen if len(chosen) >= 2 else polyline
+
+
+def _parse_overpass_elements(data: dict[str, Any]) -> list[list[tuple[float, float]]]:
+    ways: list[list[tuple[float, float]]] = []
+    for elem in data.get("elements", []):
+        etype = elem.get("type")
+        if etype == "way":
+            geom = elem.get("geometry", [])
+            pts = [(float(p["lat"]), float(p["lon"])) for p in geom if "lat" in p and "lon" in p]
+            if len(pts) >= 2:
+                ways.append(pts)
+        elif etype == "relation":
+            for member in elem.get("members", []):
+                if member.get("type") == "way" and isinstance(member.get("geometry"), list):
+                    role = (member.get("role") or "").lower()
+                    if role in {"inner"}:
+                        continue
+                    pts = [
+                        (float(p["lat"]), float(p["lon"]))
+                        for p in member["geometry"]
+                        if "lat" in p and "lon" in p
+                    ]
+                    if len(pts) >= 2:
+                        ways.append(pts)
+    return ways
+
+
+def fetch_overpass_feature(
+    kind: str,
+    label: str,
+    bbox: tuple[float, float, float, float],
+    *,
+    cache_dir: Path | None = None,
+    timeout_sec: int = 20,
+) -> list[list[tuple[float, float]]]:
+    """Query Overpass API (with local disk cache) for river, rail, coastline, or boundary geometry."""
+    s, w, n, e = bbox
+    name_rx = _build_name_regex(label)
+    bbox_str = f"{s:.4f},{w:.4f},{n:.4f},{e:.4f}"
+
+    if kind in {"river", "diversion"}:
+        if not name_rx:
+            return []
+        query = (
+            f'[out:json][timeout:{min(20, max(8, timeout_sec))}];'
+            f'(way["waterway"~"river|canal"]["name"~"{name_rx}"]({bbox_str});'
+            f'relation["waterway"~"river|canal"]["name"~"{name_rx}"]({bbox_str}););'
+            f'out geom;'
+        )
+    elif kind == "tributary":
+        query = (
+            f'[out:json][timeout:{min(20, max(8, timeout_sec))}];'
+            f'(way["waterway"="river"]({bbox_str}););'
+            f'out geom;'
+        )
+    elif kind == "rail":
+        if not name_rx:
+            return []
+        query = (
+            f'[out:json][timeout:{min(20, max(8, timeout_sec))}];'
+            f'(way["railway"="rail"]["name"~"{name_rx}"]({bbox_str});'
+            f'relation["route"="train"]["name"~"{name_rx}"]({bbox_str}););'
+            f'out geom;'
+        )
+    elif kind == "coastline":
+        query = (
+            f'[out:json][timeout:{min(20, max(8, timeout_sec))}];'
+            f'(way["natural"="coastline"]({bbox_str}););'
+            f'out geom;'
+        )
+    elif kind == "region":
+        if not name_rx:
+            return []
+        query = (
+            f'[out:json][timeout:{min(20, max(8, timeout_sec))}];'
+            f'(relation["boundary"="administrative"]["name"~"{name_rx}"]({bbox_str}););'
+            f'out geom;'
+        )
+    else:
+        return []
+
+    cache_key = "overpass_" + hashlib.sha1(query.encode("utf-8")).hexdigest()[:16]
+    cached = _cache_read(cache_dir, cache_key)
+    if isinstance(cached, list):
+        return [[(float(p[0]), float(p[1])) for p in way] for way in cached]
+
+    headers = {"User-Agent": "MapVideoStudio/1.0"}
+    req_timeout = min(15, timeout_sec)
+    for endpoint in OVERPASS_ENDPOINTS:
+        try:
+            resp = requests.post(endpoint, data={"data": query}, headers=headers, timeout=req_timeout)
+            if resp.status_code != 200:
+                continue
+            payload = resp.json()
+            raw_ways = _parse_overpass_elements(payload)
+            stitched = stitch_way_segments(raw_ways)
+            _cache_write(cache_dir, cache_key, [[[p[0], p[1]] for p in w_pts] for w_pts in stitched])
+            return stitched
+        except Exception:  # noqa: BLE001
+            continue
+
+    return []
+
+
+def fetch_gsi_river_vector_tiles(
+    bbox: tuple[float, float, float, float],
+    zoom: int,
+    *,
+    cache_dir: Path | None = None,
+    timeout_sec: int = 15,
+    river_name: str = "",
+) -> list[list[tuple[float, float]]]:
+    """Fetch GSI experimental river centerline GeoJSON tiles (zoom 14-16) and stitch."""
+    eff_z = min(max(int(zoom), 14), 16)
+    s, w, n, e = bbox
+    tx1, ty2 = latlon_to_tile(s, w, eff_z)
+    tx2, ty1 = latlon_to_tile(n, e, eff_z)
+    min_tx, max_tx = min(tx1, tx2), max(tx1, tx2)
+    min_ty, max_ty = min(ty1, ty2), max(ty1, ty2)
+    if (max_tx - min_tx + 1) * (max_ty - min_ty + 1) > 24:
+        return []
+
+    clean_name = _sanitize_feature_name(river_name)
+    raw_ways: list[list[tuple[float, float]]] = []
+    headers = {"User-Agent": "MapVideoStudio/1.0"}
+
+    for ty in range(min_ty, max_ty + 1):
+        for tx in range(min_tx, max_tx + 1):
+            c_key = f"gsi_rvrcl_{eff_z}_{tx}_{ty}"
+            gj = _cache_read(cache_dir, c_key)
+            if gj is None:
+                url = GSI_RIVER_VECTOR_TEMPLATE.format(z=eff_z, x=tx, y=ty)
+                try:
+                    resp = requests.get(url, headers=headers, timeout=timeout_sec)
+                    if resp.status_code == 200 and resp.content:
+                        gj = resp.json()
+                        _cache_write(cache_dir, c_key, gj)
+                except Exception:  # noqa: BLE001
+                    gj = None
+            if not isinstance(gj, dict):
+                continue
+
+            for feat in gj.get("features", []):
+                props = feat.get("properties", {})
+                if clean_name:
+                    riv_nm = str(props.get("rivNm") or props.get("name") or "")
+                    if riv_nm and clean_name not in riv_nm and riv_nm not in clean_name:
+                        continue
+                geom = feat.get("geometry", {})
+                gtype = geom.get("type")
+                coords = geom.get("coordinates", [])
+                if gtype == "LineString" and len(coords) >= 2:
+                    raw_ways.append([(float(c[1]), float(c[0])) for c in coords if len(c) >= 2])
+                elif gtype == "MultiLineString":
+                    for line in coords:
+                        if len(line) >= 2:
+                            raw_ways.append([(float(c[1]), float(c[0])) for c in line if len(c) >= 2])
+
+    return stitch_way_segments(raw_ways)
+
+
+def fetch_gsi_tributaries(
+    bbox: tuple[float, float, float, float],
+    zoom: int,
+    *,
+    cache_dir: Path | None = None,
+    timeout_sec: int = 15,
+) -> list[list[tuple[float, float]]]:
+    """Fetch and stitch real river centerline network in bbox from GSI experimental_bvmap."""
+    segs = fetch_gsi_bvmap_lines(
+        bbox,
+        zoom,
+        "river",
+        cache_dir=cache_dir,
+        timeout_sec=timeout_sec,
+    )
+    if not segs:
+        return []
+    return stitch_way_segments(segs, snap_deg=0.002)
+
+
+def _coastline_from_archipelago(
+    waypoints: list[tuple[float, float]],
+) -> list[list[tuple[float, float]]]:
+    """Snap coastline waypoints to the bundled Natural Earth Japan archipelago coastline rings."""
+    rings = load_japan_coastlines()
+    if not rings:
+        return []
+    if len(waypoints) < 2:
+        return rings[:2]
+
+    scored: list[tuple[float, list[tuple[float, float]]]] = []
+    for ring in rings:
+        avg_dist = sum(
+            min(math.hypot(pt[0] - wp[0], pt[1] - wp[1]) for pt in ring)
+            for wp in waypoints
+        ) / len(waypoints)
+        scored.append((avg_dist, ring))
+
+    scored.sort(key=lambda item: item[0])
+    best_dist, best_ring = scored[0]
+    if best_dist > 1.2:
+        return []
+    clipped = clip_polyline_to_waypoints(best_ring, waypoints, max_snap_deg=1.2)
+    return [clipped]
+
+
+def resolve_route_geometry(
+    route: dict[str, Any],
+    view_bbox: tuple[float, float, float, float],
+    effective_zoom: int,
+    *,
+    enable_network: bool = True,
+    cache_dir: Path | None = None,
+    timeout_sec: int = 20,
+) -> tuple[list[list[tuple[float, float]]], str]:
+    """Resolve real geographic LineStrings for a route, returning (polylines_latlon, source_tag)."""
+    kind = str(route.get("kind", "rail"))
+    raw_wps = [
+        (float(wp["lat"]), float(wp["lon"]))
+        for wp in route.get("waypoints", [])
+        if isinstance(wp, dict) and "lat" in wp and "lon" in wp
+    ]
+
+    if kind == "vector_arrow" or route.get("snap_to_geo") is False:
+        return ([raw_wps] if len(raw_wps) >= 2 else []), "waypoints_fallback"
+
+    query_name = str(route.get("osm_query_name") or route.get("label") or "").strip()
+
+    if raw_wps:
+        lats = [p[0] for p in raw_wps]
+        lons = [p[1] for p in raw_wps]
+        pad = 0.22 if effective_zoom >= 9 else 0.55
+        search_bbox = (
+            min(view_bbox[0], min(lats) - pad),
+            min(view_bbox[1], min(lons) - pad),
+            max(view_bbox[2], max(lats) + pad),
+            max(view_bbox[3], max(lons) + pad),
+        )
+    else:
+        search_bbox = view_bbox
+
+    # 1. Primary Japanese precision tracing: GSI experimental_bvmap PBF vector network + shortest path
+    if kind in {"river", "diversion", "rail"} and enable_network and len(raw_wps) >= 2:
+        lats = [p[0] for p in raw_wps]
+        lons = [p[1] for p in raw_wps]
+        route_bbox = (
+            min(lats) - 0.06,
+            min(lons) - 0.06,
+            max(lats) + 0.06,
+            max(lons) + 0.06,
+        )
+        bv_zoom = max(effective_zoom, 11)
+        if kind == "rail":
+            bv_segs = fetch_gsi_bvmap_lines(
+                route_bbox,
+                bv_zoom,
+                "railway",
+                cache_dir=cache_dir,
+                timeout_sec=timeout_sec,
+            )
+        else:
+            bv_segs = fetch_gsi_bvmap_lines(
+                route_bbox,
+                bv_zoom,
+                "waterarea",
+                cache_dir=cache_dir,
+                timeout_sec=timeout_sec,
+            ) + fetch_gsi_bvmap_lines(
+                route_bbox,
+                bv_zoom,
+                "river",
+                cache_dir=cache_dir,
+                timeout_sec=timeout_sec,
+            )
+        if bv_segs:
+            traced = trace_path_along_segments(bv_segs, raw_wps, snap_deg=0.05)
+            if len(traced) >= 2:
+                return [traced], "gsi_vector_tile"
+
+    # 2. Fallback: Overpass API (if available) or GSI rvrcl
+    if kind in {"river", "diversion", "rail"} and enable_network and query_name:
+        stitched = fetch_overpass_feature(
+            kind,
+            query_name,
+            search_bbox,
+            cache_dir=cache_dir,
+            timeout_sec=timeout_sec,
+        )
+        if stitched:
+            clipped = (
+                [clip_polyline_to_waypoints(stitched[0], raw_wps)]
+                if raw_wps
+                else stitched[:3]
+            )
+            return clipped, "osm_overpass"
+
+        if kind in {"river", "diversion"} and effective_zoom >= 11:
+            gsi_ways = fetch_gsi_river_vector_tiles(
+                search_bbox,
+                effective_zoom,
+                cache_dir=cache_dir,
+                timeout_sec=timeout_sec,
+                river_name=query_name,
+            )
+            if gsi_ways:
+                clipped = (
+                    [clip_polyline_to_waypoints(gsi_ways[0], raw_wps)]
+                    if raw_wps
+                    else gsi_ways[:3]
+                )
+                return clipped, "gsi_vector_tile"
+
+    # 3. Coastline tracing: Natural Earth Japan archipelago coastline (fast, works offline) + Overpass for local zooms
+    if kind == "coastline":
+        span_deg = max(view_bbox[2] - view_bbox[0], view_bbox[3] - view_bbox[1])
+        if enable_network and span_deg <= 3.5:
+            stitched = fetch_overpass_feature(
+                "coastline",
+                "",
+                search_bbox,
+                cache_dir=cache_dir,
+                timeout_sec=timeout_sec,
+            )
+            if stitched:
+                clipped = (
+                    [clip_polyline_to_waypoints(stitched[0], raw_wps, max_snap_deg=1.0)]
+                    if raw_wps
+                    else stitched[:4]
+                )
+                return clipped, "osm_overpass"
+
+        arch_coast = _coastline_from_archipelago(raw_wps)
+        if arch_coast:
+            return arch_coast, "natural_earth_japan"
+
+    return ([raw_wps] if len(raw_wps) >= 2 else []), "waypoints_fallback"
+
+
+def resolve_region_polygons(
+    region_name: str,
+    view_bbox: tuple[float, float, float, float],
+    *,
+    enable_network: bool = True,
+    cache_dir: Path | None = None,
+    timeout_sec: int = 20,
+) -> tuple[list[list[tuple[float, float]]], str]:
+    """Resolve polygon rings (lat, lon) for a prefecture (offline) or municipality (Overpass)."""
+    pref = get_prefecture_record(region_name)
+    if pref and pref.get("polygons"):
+        rings = [[(float(p[0]), float(p[1])) for p in ring] for ring in pref["polygons"]]
+        return rings, "natural_earth_japan"
+
+    if enable_network and region_name.strip():
+        stitched = fetch_overpass_feature(
+            "region",
+            region_name,
+            view_bbox,
+            cache_dir=cache_dir,
+            timeout_sec=timeout_sec,
+        )
+        if stitched:
+            rings: list[list[tuple[float, float]]] = []
+            for poly in stitched[:6]:
+                if len(poly) >= 4:
+                    closed = list(poly)
+                    if closed[0] != closed[-1]:
+                        closed.append(closed[0])
+                    rings.append(closed)
+            if rings:
+                return rings, "osm_overpass"
+
+    return [], "none"

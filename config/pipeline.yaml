@@ -18,6 +18,7 @@ prompts:
   theme: prompts/theme.md
   plan: prompts/plan.md
   script: prompts/script.md
+  thumbnail: prompts/thumbnail.md
 
 schemas:
   theme: schemas/theme.schema.json
@@ -26,6 +27,7 @@ schemas:
   timings: schemas/timings.schema.json
   credits: schemas/credits.schema.json
   sources: schemas/sources.schema.json
+  thumbnail: schemas/thumbnail.schema.json
 
 planning:
   target_duration_minutes: 12
@@ -212,6 +214,7 @@ assets:
     geocoding_url: https://msearch.gsi.go.jp/address-search/AddressSearch
     tile_url_template: https://cyberjapandata.gsi.go.jp/xyz/{layer}/{z}/{x}/{y}.{ext}
     tile_cache_dir: runs/.tile_cache
+    vector_cache_dir: runs/.vector_cache
     default_layer: relief
     default_zoom: 9
     layers:
@@ -260,6 +263,12 @@ assets:
         min_zoom: 5
         max_zoom: 14
         label: "標高タイル（DEM）"
+      esri_imagery:
+        ext: jpg
+        min_zoom: 2
+        max_zoom: 17
+        label: "Esri World Imagery（衛星画像）"
+        url_template: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"
 
 video:
   fps: 30
@@ -272,3 +281,9 @@ video:
   composition_id: TochiDocumentary
   browser_executable: ""
   ffmpeg_executable: ""
+
+thumbnail:
+  width: 1280
+  height: 720
+  composition_id: ThumbnailComposition
+  max_total_chars: 22

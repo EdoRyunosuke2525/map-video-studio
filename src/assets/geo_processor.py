@@ -1,4 +1,4 @@
-"""GIS/map projection, multi-layer GSI tile fetching, 3D Earth/DEM prep, and per-run script."""
+"""GIS/map projection, multi-layer GSI/Esri tile fetching, vector snapping, 3D Earth/DEM prep, and per-run script."""
 
 from __future__ import annotations
 
@@ -12,11 +12,27 @@ from src.assets.earth_renderer import (
     generate_google_earth_kml,
 )
 from src.assets.gsi_tiles import (
+    build_shaded_relief_hydro_mosaic,
     clamp_zoom_for_layer,
     fetch_gsi_tile_mosaic,
     get_layer_spec,
 )
-from src.assets.japan_geo import JAPAN_ISLANDS, project_to_canvas
+from src.assets.japan_geo import (
+    JAPAN_ISLANDS,
+    canvas_bbox_latlon,
+    douglas_peucker_pixels,
+    douglas_peucker_xy,
+    get_prefecture_record,
+    normalize_prefecture_name,
+    project_prefectures_for_choropleth,
+    project_to_canvas,
+)
+from src.assets.vector_fetcher import (
+    fetch_gsi_tributaries,
+    fetch_overpass_feature,
+    resolve_region_polygons,
+    resolve_route_geometry,
+)
 
 JST = timezone(timedelta(hours=9))
 
@@ -29,6 +45,9 @@ STYLE_TO_GSI_LAYER = {
     "aerial": "seamlessphoto",
     "historical_aerial": "ort_old10",
     "earth_3d": "seamlessphoto",
+    "satellite_dark": "esri_imagery",
+    "shaded_relief_hydro": "shaded_relief_hydro",
+    "choropleth_grid": "none",
 }
 
 
@@ -40,6 +59,12 @@ def _resolve_scene_map_style(scene: dict[str, Any], default_layer: str) -> str:
     vtype = scene.get("visual_type", "")
     if vtype == "earth_3d":
         return "earth_3d"
+    if vtype in {"map_coastline_glow", "map_vector_compare"}:
+        return "satellite_dark"
+    if vtype == "map_hydrology":
+        return "shaded_relief_hydro"
+    if vtype == "map_choropleth":
+        return "choropleth_grid"
     if vtype == "map_aerial":
         return "aerial"
     if vtype == "map_standard":
@@ -101,7 +126,7 @@ def build_map_data(
     width: int = 1920,
     height: int = 1080,
 ) -> tuple[dict[str, Any], list[dict[str, Any]]]:
-    """Project per-scene coordinates, fetch multi-layer GSI backdrops, and build 3D/DEM data."""
+    """Project zoom-aligned vectors, fetch multi-layer GSI/Esri backdrops, and build 3D/DEM/choropleth data."""
     maps_dir = assets_dir / "maps"
     earth_dir = assets_dir / "earth"
     maps_dir.mkdir(parents=True, exist_ok=True)
@@ -122,6 +147,8 @@ def build_map_data(
     )
     tile_cache_cfg = gsi_config.get("tile_cache_dir")
     tile_cache_dir = Path(tile_cache_cfg) if tile_cache_cfg else None
+    vector_cache_cfg = gsi_config.get("vector_cache_dir", "runs/.vector_cache")
+    vector_cache_dir = Path(vector_cache_cfg) if vector_cache_cfg else None
 
     projected_islands = _project_islands_for_view(center_lat, center_lon, zoom, width, height)
     view_islands: dict[str, list[dict[str, Any]]] = {}
@@ -129,24 +156,81 @@ def build_map_data(
     layer_usage: dict[str, dict[str, Any]] = {}
 
     def _record_layer_use(layer_id: str, scene_id: str, local_path: str, note: str = "") -> None:
-        spec = get_layer_spec(gsi_config, layer_id)
-        entry = layer_usage.setdefault(
-            layer_id,
-            {
-                "name": f"国土地理院 地理院タイル（{spec.get('label', layer_id)} / {layer_id}）",
-                "layer": layer_id,
-                "url": "https://maps.gsi.go.jp/development/ichiran.html",
-                "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
-                "local_path": local_path,
-                "retrieved_at": retrieved_today,
-                "scene_ids": [],
-                "notes": note,
-            },
-        )
+        if layer_id == "esri_imagery":
+            entry = layer_usage.setdefault(
+                layer_id,
+                {
+                    "name": "Esri World Imagery（衛星画像タイル）",
+                    "layer": "esri_imagery",
+                    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+                    "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+                    "local_path": local_path,
+                    "retrieved_at": retrieved_today,
+                    "scene_ids": [],
+                    "notes": note or "Satellite backdrop",
+                },
+            )
+        elif layer_id == "osm_overpass":
+            entry = layer_usage.setdefault(
+                layer_id,
+                {
+                    "name": "OpenStreetMap ベクターデータ（河川・海岸線・行政界）",
+                    "layer": "osm_overpass",
+                    "url": "https://www.openstreetmap.org/copyright",
+                    "license": "ODbL (© OpenStreetMap contributors)",
+                    "local_path": local_path,
+                    "retrieved_at": retrieved_today,
+                    "scene_ids": [],
+                    "notes": note or "Overpass API vector centerline/boundary",
+                },
+            )
+        elif layer_id == "gsi_vector_tile":
+            entry = layer_usage.setdefault(
+                layer_id,
+                {
+                    "name": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+                    "layer": "gsi_vector_tile",
+                    "url": "https://maps.gsi.go.jp/development/ichiran.html",
+                    "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+                    "local_path": local_path,
+                    "retrieved_at": retrieved_today,
+                    "scene_ids": [],
+                    "notes": note or "GSI river centerline vector tile",
+                },
+            )
+        elif layer_id == "natural_earth_japan":
+            entry = layer_usage.setdefault(
+                layer_id,
+                {
+                    "name": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+                    "layer": "natural_earth_japan",
+                    "url": "https://www.naturalearthdata.com/",
+                    "license": "Public Domain",
+                    "local_path": local_path,
+                    "retrieved_at": retrieved_today,
+                    "scene_ids": [],
+                    "notes": note or "47-prefecture simplified boundaries",
+                },
+            )
+        else:
+            spec = get_layer_spec(gsi_config, layer_id)
+            entry = layer_usage.setdefault(
+                layer_id,
+                {
+                    "name": f"国土地理院 地理院タイル（{spec.get('label', layer_id)} / {layer_id}）",
+                    "layer": layer_id,
+                    "url": "https://maps.gsi.go.jp/development/ichiran.html",
+                    "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+                    "local_path": local_path,
+                    "retrieved_at": retrieved_today,
+                    "scene_ids": [],
+                    "notes": note,
+                },
+            )
         if scene_id not in entry["scene_ids"]:
             entry["scene_ids"].append(scene_id)
 
-    mosaic_cache: dict[tuple[str, float, float, int, int, int], str] = {}
+    mosaic_cache: dict[tuple[str, float, float, int, int, int], tuple[str, int]] = {}
 
     def _fetch_layer_mosaic_once(
         layer_id: str,
@@ -156,29 +240,33 @@ def build_map_data(
         m_w: int = width,
         m_h: int = height,
         min_cov: float = 0.05,
-    ) -> str:
+        bg_rgba: tuple[int, int, int, int] = (18, 42, 82, 255),
+    ) -> tuple[str, int]:
+        if layer_id == "none":
+            return "", v_zoom
         spec = get_layer_spec(gsi_config, layer_id)
         eff_z = clamp_zoom_for_layer(v_zoom, spec)
         cache_key = (layer_id, round(v_lat, 3), round(v_lon, 3), eff_z, m_w, m_h)
         if cache_key in mosaic_cache:
             return mosaic_cache[cache_key]
         if not enable_network_fetch:
-            return ""
+            return "", eff_z
         safe_lat = f"{v_lat:.3f}".replace("-", "m").replace(".", "_")
         safe_lon = f"{v_lon:.3f}".replace("-", "m").replace(".", "_")
         out_name = f"gsi_{layer_id}_z{eff_z}_{safe_lat}_{safe_lon}.png"
         out_path = maps_dir / out_name
         if out_path.exists() and out_path.stat().st_size > 0:
             rel = f"04_assets/maps/{out_name}"
-            mosaic_cache[cache_key] = rel
-            return rel
+            mosaic_cache[cache_key] = (rel, eff_z)
+            return rel, eff_z
 
+        layer_tpl = str(spec.get("url_template") or tile_url_template)
         ok, _ = fetch_gsi_tile_mosaic(
             center_lat=v_lat,
             center_lon=v_lon,
             zoom=eff_z,
             layer=layer_id,
-            tile_url_template=tile_url_template,
+            tile_url_template=layer_tpl,
             output_path=out_path,
             width=m_w,
             height=m_h,
@@ -186,13 +274,56 @@ def build_map_data(
             ext=str(spec.get("ext", "png")),
             tile_cache_dir=tile_cache_dir,
             min_coverage_ratio=min_cov,
+            background_rgba=bg_rgba,
         )
         rel = f"04_assets/maps/{out_name}" if ok else ""
-        mosaic_cache[cache_key] = rel
-        return rel
+        mosaic_cache[cache_key] = (rel, eff_z)
+        return rel, eff_z
+
+    def _fetch_hydro_composite_once(
+        v_lat: float,
+        v_lon: float,
+        v_zoom: int,
+    ) -> tuple[str, int, list[str]]:
+        hill_spec = get_layer_spec(gsi_config, "hillshademap")
+        pale_spec = get_layer_spec(gsi_config, "pale")
+        eff_z = min(
+            clamp_zoom_for_layer(v_zoom, hill_spec),
+            clamp_zoom_for_layer(v_zoom, pale_spec),
+        )
+        cache_key = ("shaded_relief_hydro", round(v_lat, 3), round(v_lon, 3), eff_z, width, height)
+        if cache_key in mosaic_cache:
+            cached_rel, cached_z = mosaic_cache[cache_key]
+            return cached_rel, cached_z, (["hillshademap", "pale"] if cached_rel else [])
+        if not enable_network_fetch:
+            return "", eff_z, []
+
+        safe_lat = f"{v_lat:.3f}".replace("-", "m").replace(".", "_")
+        safe_lon = f"{v_lon:.3f}".replace("-", "m").replace(".", "_")
+        out_name = f"gsi_shaded_relief_hydro_z{eff_z}_{safe_lat}_{safe_lon}.png"
+        out_path = maps_dir / out_name
+        if out_path.exists() and out_path.stat().st_size > 0:
+            rel = f"04_assets/maps/{out_name}"
+            mosaic_cache[cache_key] = (rel, eff_z)
+            return rel, eff_z, ["hillshademap", "pale"]
+
+        ok, used_layers = build_shaded_relief_hydro_mosaic(
+            center_lat=v_lat,
+            center_lon=v_lon,
+            zoom=eff_z,
+            gsi_config=gsi_config,
+            tile_cache_dir=tile_cache_dir,
+            output_path=out_path,
+            width=width,
+            height=height,
+            timeout_sec=timeout_sec,
+        )
+        rel = f"04_assets/maps/{out_name}" if ok else ""
+        mosaic_cache[cache_key] = (rel, eff_z)
+        return rel, eff_z, used_layers
 
     # Global fallback relief backdrop
-    global_backdrop_rel = _fetch_layer_mosaic_once(default_layer, center_lat, center_lon, zoom)
+    global_backdrop_rel, _ = _fetch_layer_mosaic_once(default_layer, center_lat, center_lon, zoom)
     if global_backdrop_rel:
         _record_layer_use(
             default_layer,
@@ -212,10 +343,62 @@ def build_map_data(
         v_lon = map_view["lon"]
         v_zoom = map_view["zoom"]
 
-        view_key = f"{v_lat:.4f}_{v_lon:.4f}_{v_zoom}"
-        if view_key not in view_islands:
-            view_islands[view_key] = _project_islands_for_view(v_lat, v_lon, v_zoom, width, height)
+        # 1. Resolve backdrop FIRST so we obtain exact effective tile zoom (`eff_z`)
+        gsi_layer = STYLE_TO_GSI_LAYER.get(map_style, default_layer)
+        backdrop_rel = ""
+        backdrop_credit = ""
+        eff_z = v_zoom
 
+        if vtype == "map_choropleth" or map_style == "choropleth_grid":
+            backdrop_rel = ""
+            backdrop_credit = "地図: Natural Earth / 都道府県境界データをもとに作成"
+            eff_z = v_zoom
+        elif vtype != "earth_3d":
+            if gsi_layer == "shaded_relief_hydro":
+                backdrop_rel, eff_z, used_hydro = _fetch_hydro_composite_once(v_lat, v_lon, v_zoom)
+                if backdrop_rel:
+                    backdrop_credit = "地図: 国土地理院 地理院タイル（陰影起伏図・淡色地図）"
+                    for ul in used_hydro:
+                        _record_layer_use(ul, scene_id, backdrop_rel, "Shaded relief hydrology composite")
+            else:
+                bg_rgba = (10, 24, 52, 255) if gsi_layer == "esri_imagery" else (18, 42, 82, 255)
+                backdrop_rel, eff_z = _fetch_layer_mosaic_once(
+                    gsi_layer, v_lat, v_lon, v_zoom, bg_rgba=bg_rgba
+                )
+                if not backdrop_rel and gsi_layer == "esri_imagery":
+                    backdrop_rel, eff_z = _fetch_layer_mosaic_once(
+                        "seamlessphoto", v_lat, v_lon, v_zoom, bg_rgba=bg_rgba
+                    )
+                    if backdrop_rel:
+                        gsi_layer = "seamlessphoto"
+                if not backdrop_rel and gsi_layer not in {"pale", "none"}:
+                    fallback_layer = (
+                        "pale"
+                        if gsi_layer in {"ort_old10", "gazo1", "seamlessphoto", "esri_imagery", "shaded_relief_hydro"}
+                        else default_layer
+                    )
+                    backdrop_rel, eff_z = _fetch_layer_mosaic_once(fallback_layer, v_lat, v_lon, v_zoom)
+                    if backdrop_rel:
+                        gsi_layer = fallback_layer
+                if backdrop_rel:
+                    spec = get_layer_spec(gsi_config, gsi_layer)
+                    if gsi_layer == "esri_imagery":
+                        backdrop_credit = "衛星画像: Esri, Maxar, Earthstar Geographics"
+                    else:
+                        backdrop_credit = f"地図: 国土地理院 地理院タイル（{spec.get('label', gsi_layer)}）"
+                    _record_layer_use(gsi_layer, scene_id, backdrop_rel)
+                else:
+                    # Clamp eff_z to target layer spec even offline so projections stay deterministic
+                    if gsi_layer not in {"none", "shaded_relief_hydro"}:
+                        eff_z = clamp_zoom_for_layer(v_zoom, get_layer_spec(gsi_config, gsi_layer))
+
+        view_key = f"{v_lat:.4f}_{v_lon:.4f}_{eff_z}"
+        if view_key not in view_islands:
+            view_islands[view_key] = _project_islands_for_view(v_lat, v_lon, eff_z, width, height)
+
+        view_bbox = canvas_bbox_latlon(v_lat, v_lon, eff_z, width, height, pad_px=140.0)
+
+        # 2. Project markers using exact `eff_z`
         markers = []
         for mk in vspec.get("markers", []):
             x, y = project_to_canvas(
@@ -223,7 +406,7 @@ def build_map_data(
                 float(mk["lon"]),
                 v_lat,
                 v_lon,
-                v_zoom,
+                eff_z,
                 width,
                 height,
             )
@@ -238,77 +421,232 @@ def build_map_data(
                 }
             )
 
+        # 3. Resolve & project routes using exact `eff_z` + Douglas-Peucker simplification
         routes = []
+        simp_eps = 1.5 if eff_z >= 10 else 2.0
+        stroke_scale = round(max(0.75, min(1.5, eff_z / 10.0)), 2)
+
         for rt in vspec.get("routes", []):
-            pts = []
-            for wp in rt.get("waypoints", []):
-                x, y = project_to_canvas(
-                    float(wp["lat"]),
-                    float(wp["lon"]),
-                    v_lat,
-                    v_lon,
-                    v_zoom,
-                    width,
-                    height,
-                )
-                pts.append({"lat": wp["lat"], "lon": wp["lon"], "x": x, "y": y})
-            routes.append(
-                {
-                    "label": rt["label"],
-                    "kind": rt["kind"],
-                    "mode_label": rt.get("mode_label", ""),
-                    "points": pts,
-                }
+            polylines_ll, geom_src = resolve_route_geometry(
+                rt,
+                view_bbox,
+                eff_z,
+                enable_network=enable_network_fetch,
+                cache_dir=vector_cache_dir,
+                timeout_sec=timeout_sec,
             )
+            if geom_src in {"osm_overpass", "gsi_vector_tile", "natural_earth_japan"}:
+                _record_layer_use(geom_src, scene_id, "04_assets/map_data.json", f"Route: {rt.get('label', '')}")
 
-        # Resolve per-scene map backdrop layer
-        gsi_layer = STYLE_TO_GSI_LAYER.get(map_style, default_layer)
-        backdrop_rel = ""
-        backdrop_credit = ""
-        if vtype != "earth_3d":
-            backdrop_rel = _fetch_layer_mosaic_once(gsi_layer, v_lat, v_lon, v_zoom)
-            if not backdrop_rel and gsi_layer != "pale":
-                fallback_layer = "pale" if gsi_layer in {"ort_old10", "gazo1", "seamlessphoto"} else default_layer
-                backdrop_rel = _fetch_layer_mosaic_once(fallback_layer, v_lat, v_lon, v_zoom)
-                if backdrop_rel:
-                    gsi_layer = fallback_layer
-            if backdrop_rel:
-                spec = get_layer_spec(gsi_config, gsi_layer)
-                backdrop_credit = f"地図: 国土地理院 地理院タイル（{spec.get('label', gsi_layer)}）"
-                _record_layer_use(gsi_layer, scene_id, backdrop_rel)
+            projected_polys: list[list[dict[str, float]]] = []
+            for poly_ll in polylines_ll:
+                raw_pts = []
+                for lat_val, lon_val in poly_ll:
+                    px, py = project_to_canvas(lat_val, lon_val, v_lat, v_lon, eff_z, width, height)
+                    raw_pts.append({"lat": round(lat_val, 5), "lon": round(lon_val, 5), "x": px, "y": py})
+                simp_pts = douglas_peucker_pixels(raw_pts, epsilon_px=simp_eps)
+                if len(simp_pts) >= 2:
+                    projected_polys.append(simp_pts)
 
-        # Historical aerial comparison assets
+            if not projected_polys:
+                # Fallback to raw waypoints if everything filtered out
+                raw_pts = []
+                for wp in rt.get("waypoints", []):
+                    px, py = project_to_canvas(float(wp["lat"]), float(wp["lon"]), v_lat, v_lon, eff_z, width, height)
+                    raw_pts.append({"lat": float(wp["lat"]), "lon": float(wp["lon"]), "x": px, "y": py})
+                if raw_pts:
+                    projected_polys.append(raw_pts)
+
+            primary_pts = projected_polys[0] if projected_polys else []
+            route_entry: dict[str, Any] = {
+                "label": rt["label"],
+                "kind": rt["kind"],
+                "mode_label": rt.get("mode_label", ""),
+                "points": primary_pts,
+                "geometry_source": geom_src,
+                "stroke_scale": stroke_scale,
+            }
+            if len(projected_polys) > 1:
+                route_entry["sub_paths"] = projected_polys[1:]
+            if "curved" in rt:
+                route_entry["curved"] = bool(rt["curved"])
+            if "highlight_band" in rt:
+                route_entry["highlight_band"] = bool(rt["highlight_band"])
+            routes.append(route_entry)
+
+        # 4. Secondary tributary network for hydrological maps
+        tributaries: list[list[list[float]]] = []
+        if vtype == "map_hydrology" and enable_network_fetch:
+            raw_tribs = fetch_gsi_tributaries(
+                view_bbox,
+                eff_z,
+                cache_dir=vector_cache_dir,
+                timeout_sec=timeout_sec,
+            )
+            trib_src = "gsi_vector_tile"
+            if not raw_tribs:
+                raw_tribs = fetch_overpass_feature(
+                    "tributary",
+                    "",
+                    view_bbox,
+                    cache_dir=vector_cache_dir,
+                    timeout_sec=timeout_sec,
+                )
+                trib_src = "osm_overpass"
+            if raw_tribs:
+                _record_layer_use(trib_src, scene_id, "04_assets/map_data.json", "Hydrology tributaries")
+                for trib in raw_tribs[:36]:
+                    xy_pts = [
+                        project_to_canvas(lat_v, lon_v, v_lat, v_lon, eff_z, width, height)
+                        for lat_v, lon_v in trib
+                    ]
+                    simp_xy = douglas_peucker_xy(xy_pts, epsilon_px=1.8)
+                    if len(simp_xy) >= 2:
+                        span_px = sum(
+                            ((simp_xy[i + 1][0] - simp_xy[i][0]) ** 2 + (simp_xy[i + 1][1] - simp_xy[i][1]) ** 2) ** 0.5
+                            for i in range(len(simp_xy) - 1)
+                        )
+                        if span_px >= 42.0:
+                            tributaries.append([[round(px, 2), round(py, 2)] for px, py in simp_xy])
+
+        # 5. Map overlay extensions (regions, info_cards, choropleth)
+        map_overlay = vspec.get("map_overlay") if isinstance(vspec.get("map_overlay"), dict) else {}
+        regions: list[dict[str, Any]] = []
+        for reg in map_overlay.get("highlight_regions", []) or []:
+            reg_name = str(reg.get("name") or "").strip()
+            if not reg_name:
+                continue
+            polys_ll, reg_src = resolve_region_polygons(
+                reg_name,
+                view_bbox,
+                enable_network=enable_network_fetch,
+                cache_dir=vector_cache_dir,
+                timeout_sec=timeout_sec,
+            )
+            if reg_src in {"natural_earth_japan", "osm_overpass"}:
+                _record_layer_use(reg_src, scene_id, "04_assets/map_data.json", f"Region: {reg_name}")
+            proj_rings: list[list[list[float]]] = []
+            for ring in polys_ll:
+                xy_ring = [
+                    project_to_canvas(lat_v, lon_v, v_lat, v_lon, eff_z, width, height)
+                    for lat_v, lon_v in ring
+                ]
+                simp_ring = douglas_peucker_xy(xy_ring, epsilon_px=1.4)
+                if len(simp_ring) >= 4:
+                    proj_rings.append([[round(px, 2), round(py, 2)] for px, py in simp_ring])
+            if proj_rings:
+                regions.append(
+                    {
+                        "name": reg_name,
+                        "style": reg.get("style", "coral_contour"),
+                        "fill_color": reg.get("fill_color", ""),
+                        "stroke_color": reg.get("stroke_color", ""),
+                        "polygons": proj_rings,
+                    }
+                )
+
+        info_cards: list[dict[str, Any]] = []
+        for card in map_overlay.get("info_cards", []) or []:
+            c_lat = card.get("lat")
+            c_lon = card.get("lon")
+            pref_name = str(card.get("prefecture") or "").strip()
+            if (c_lat is None or c_lon is None) and pref_name:
+                pref_rec = get_prefecture_record(pref_name)
+                if pref_rec:
+                    c_lat, c_lon = pref_rec["centroid"]
+            card_out: dict[str, Any] = {
+                "title": str(card.get("title") or ""),
+                "stat_value": str(card.get("stat_value") or ""),
+                "subtext": str(card.get("subtext") or ""),
+                "accent_color": str(card.get("accent_color") or "orange"),
+                "side": str(card.get("side") or "auto"),
+            }
+            if c_lat is not None and c_lon is not None:
+                cx, cy = project_to_canvas(float(c_lat), float(c_lon), v_lat, v_lon, eff_z, width, height)
+                card_out["lat"] = float(c_lat)
+                card_out["lon"] = float(c_lon)
+                card_out["x"] = cx
+                card_out["y"] = cy
+            info_cards.append(card_out)
+
+        choropleth_out: dict[str, Any] | None = None
+        if vtype == "map_choropleth" or isinstance(map_overlay.get("choropleth_data"), dict):
+            choro_spec = map_overlay.get("choropleth_data") if isinstance(map_overlay.get("choropleth_data"), dict) else {}
+            raw_items = choro_spec.get("items") or []
+            by_pref: dict[str, dict[str, Any]] = {}
+            values_list: list[float] = []
+            for item in raw_items:
+                p_name = normalize_prefecture_name(str(item.get("prefecture") or ""))
+                if not p_name:
+                    continue
+                val = float(item.get("value", 0))
+                values_list.append(val)
+                by_pref[p_name] = {
+                    "prefecture": p_name,
+                    "value": val,
+                    "rank": item.get("rank"),
+                    "note": str(item.get("note") or ""),
+                    "highlight": bool(item.get("highlight", False)),
+                    "side": str(item.get("side") or "auto"),
+                }
+
+            pref_geoms = project_prefectures_for_choropleth(width, height)
+            _record_layer_use("natural_earth_japan", scene_id, "04_assets/map_data.json", "47-prefecture choropleth")
+            merged_prefs: list[dict[str, Any]] = []
+            for pg in pref_geoms:
+                matched = by_pref.get(pg["name"])
+                merged_prefs.append(
+                    {
+                        **pg,
+                        "value": matched["value"] if matched else None,
+                        "rank": matched["rank"] if matched else None,
+                        "note": matched["note"] if matched else "",
+                        "highlight": matched["highlight"] if matched else False,
+                        "side": matched["side"] if matched else "auto",
+                    }
+                )
+            min_v = min(values_list) if values_list else 0.0
+            max_v = max(values_list) if values_list else 100.0
+            choropleth_out = {
+                "unit": str(choro_spec.get("unit") or ""),
+                "value_label": str(choro_spec.get("value_label") or ""),
+                "min_value": min_v,
+                "max_value": max_v,
+                "prefectures": merged_prefs,
+            }
+
+        # 6. Historical aerial comparison assets
         compare_before_path = ""
         compare_before_label = "1960〜70年代"
         compare_after_path = ""
         compare_after_label = "現在（最新空中写真）"
         if vtype == "map_historical_compare":
             cmp_zoom = min(max(v_zoom, 11), 15)
-            before_rel = _fetch_layer_mosaic_once("ort_old10", v_lat, v_lon, cmp_zoom, min_cov=0.25)
+            before_rel, _ = _fetch_layer_mosaic_once("ort_old10", v_lat, v_lon, cmp_zoom, min_cov=0.25)
             if before_rel:
                 compare_before_path = before_rel
                 compare_before_label = "1961〜1969年 空中写真"
                 _record_layer_use("ort_old10", scene_id, before_rel)
             else:
-                before_gazo = _fetch_layer_mosaic_once("gazo1", v_lat, v_lon, cmp_zoom, min_cov=0.25)
+                before_gazo, _ = _fetch_layer_mosaic_once("gazo1", v_lat, v_lon, cmp_zoom, min_cov=0.25)
                 if before_gazo:
                     compare_before_path = before_gazo
                     compare_before_label = "1974〜1978年 国土画像情報"
                     _record_layer_use("gazo1", scene_id, before_gazo)
                 else:
-                    compare_before_path = _fetch_layer_mosaic_once("pale", v_lat, v_lon, cmp_zoom)
+                    compare_before_path, _ = _fetch_layer_mosaic_once("pale", v_lat, v_lon, cmp_zoom)
                     compare_before_label = "地形・街区ベース（淡色地図）"
                     if compare_before_path:
                         _record_layer_use("pale", scene_id, compare_before_path)
 
-            after_rel = _fetch_layer_mosaic_once("seamlessphoto", v_lat, v_lon, cmp_zoom, min_cov=0.1)
+            after_rel, _ = _fetch_layer_mosaic_once("seamlessphoto", v_lat, v_lon, cmp_zoom, min_cov=0.1)
             if after_rel:
                 compare_after_path = after_rel
                 _record_layer_use("seamlessphoto", scene_id, after_rel)
             else:
                 compare_after_path = backdrop_rel or global_backdrop_rel
 
-        # Google Earth-style 3D assets
+        # 7. Google Earth-style 3D assets
         earth_texture_path = ""
         earth_kml_path = ""
         earth_video_path = ""
@@ -319,7 +657,7 @@ def build_map_data(
                 title=vspec.get("headline") or scene.get("chapter_title") or scene_id,
                 target_lat=v_lat,
                 target_lon=v_lon,
-                zoom=v_zoom,
+                zoom=eff_z,
                 pitch=map_view["pitch"],
                 bearing_start=map_view["bearing_start"],
                 bearing_end=map_view["bearing_end"],
@@ -338,7 +676,7 @@ def build_map_data(
             ok_tex, used_tex_layers = build_earth_3d_texture(
                 center_lat=v_lat,
                 center_lon=v_lon,
-                zoom=v_zoom,
+                zoom=eff_z,
                 gsi_config=gsi_config,
                 tile_cache_dir=tile_cache_dir,
                 output_path=tex_path,
@@ -352,7 +690,7 @@ def build_map_data(
             else:
                 backdrop_rel = global_backdrop_rel
 
-        # Real GSI DEM elevation profile
+        # 8. Real GSI DEM elevation profile
         elevation_profile: dict[str, Any] | None = None
         if vtype == "terrain_profile":
             if routes and len(routes[0]["points"]) >= 2:
@@ -376,7 +714,7 @@ def build_map_data(
                 start_lon=s_lon,
                 end_lat=e_lat,
                 end_lon=e_lon,
-                zoom=v_zoom,
+                zoom=eff_z,
                 gsi_config=gsi_config,
                 tile_cache_dir=tile_cache_dir,
                 enable_network_fetch=enable_network_fetch,
@@ -387,11 +725,12 @@ def build_map_data(
             if elevation_profile.get("is_real_dem"):
                 _record_layer_use("dem_png", scene_id, "04_assets/map_data.json", "標高断面サンプリング")
 
-        scenes_geo[scene_id] = {
+        scene_entry: dict[str, Any] = {
             "map_style": map_style,
             "map_view": map_view,
+            "effective_zoom": eff_z,
             "view_key": view_key,
-            "backdrop_path": backdrop_rel or global_backdrop_rel,
+            "backdrop_path": "" if (vtype == "map_choropleth" or map_style == "choropleth_grid") else (backdrop_rel or global_backdrop_rel),
             "backdrop_credit": backdrop_credit,
             "compare_before_path": compare_before_path,
             "compare_before_label": compare_before_label,
@@ -404,6 +743,20 @@ def build_map_data(
             "markers": markers,
             "routes": routes,
         }
+        if tributaries:
+            scene_entry["tributaries"] = tributaries
+        if regions:
+            scene_entry["regions"] = regions
+        if info_cards:
+            scene_entry["info_cards"] = info_cards
+        if choropleth_out is not None:
+            scene_entry["choropleth"] = choropleth_out
+        if map_overlay.get("eyebrow"):
+            scene_entry["eyebrow"] = str(map_overlay["eyebrow"])
+        if map_overlay.get("banner_text"):
+            scene_entry["banner_text"] = str(map_overlay["banner_text"])
+
+        scenes_geo[scene_id] = scene_entry
 
     geo_sources: list[dict[str, Any]] = [
         {
