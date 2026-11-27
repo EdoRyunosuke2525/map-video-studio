@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import asyncio
-import re
 import shutil
 import subprocess
 import tempfile
@@ -12,23 +11,7 @@ from typing import Any
 
 from tts.audio_probe import measure_audio_duration
 from tts.base import TTSBackend, TTSBackendError, TTSResult
-
-
-def split_japanese_sentences(text: str) -> list[str]:
-    """Split Japanese narration cleanly on sentence-ending punctuation while keeping delimiters."""
-    cleaned = re.sub(r"\s+", " ", (text or "").strip())
-    if not cleaned:
-        return []
-    parts = re.split(r"(?<=[。！？!?])", cleaned)
-    sentences = [part.strip() for part in parts if part and part.strip()]
-    # Merge tiny trailing punctuation fragments if any
-    merged: list[str] = []
-    for seg in sentences:
-        if merged and re.fullmatch(r"[。！？!?」』）\)]+", seg):
-            merged[-1] += seg
-        else:
-            merged.append(seg)
-    return merged or [cleaned]
+from tts.text_utils import classify_sentence_kind, split_japanese_sentences
 
 
 class EdgeTtsBackend(TTSBackend):
@@ -67,21 +50,10 @@ class EdgeTtsBackend(TTSBackend):
 
     def _classify_sentence_prosody(self, sentence: str, is_last: bool) -> tuple[str, str, int]:
         """Return (rate, pitch, trailing_pause_ms) tailored to documentary phrasing."""
-        stripped = sentence.strip()
-        is_question = (
-            stripped.endswith("？")
-            or stripped.endswith("?")
-            or "でしょうか" in stripped
-            or "ますか。" in stripped
-        )
-        is_concluding = (
-            "この土地の理由" in stripped
-            or "それが、" in stripped
-            or (is_last and stripped.endswith("ます。"))
-        )
-        if is_question:
+        kind = classify_sentence_kind(sentence, is_last)
+        if kind == "question":
             return self.question_rate, self.question_pitch, self.question_pause_ms
-        if is_concluding:
+        if kind == "concluding":
             return self.concluding_rate, self.concluding_pitch, self.question_pause_ms
         return self.rate, self.pitch, self.sentence_pause_ms
 

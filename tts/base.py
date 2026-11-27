@@ -20,6 +20,10 @@ class TTSQuotaExceededError(TTSBackendError):
     """Raised when free-tier RPM/RPD or account quota limits are exhausted."""
 
 
+class TTSUnavailableError(TTSBackendError):
+    """Raised when a local or remote TTS engine/service is unavailable or unreachable."""
+
+
 @dataclass
 class TTSResult:
     """Metadata returned by a TTS backend after generating an audio file."""
@@ -41,3 +45,7 @@ class TTSBackend(ABC):
     def synthesize(self, text: str, output_stem: Path) -> TTSResult:
         """Synthesize `text` to an audio file at `output_stem.with_suffix(file_extension)`."""
         raise NotImplementedError
+
+    def close(self) -> None:
+        """Release any managed resources or subprocesses held by this backend."""
+        return None

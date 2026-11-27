@@ -479,9 +479,143 @@ def test_edge_sentence_splitting_and_aivisspeech_mock(tmp_path: Path) -> None:
 
 def test_tts_factory_supports_all_backends() -> None:
     cfg = load_config()
+    assert cfg.tts["backend"] == "aivisspeech"
+    assert cfg.tts["aivisspeech"]["speaker_id"] == 1310138977
+    assert cfg.tts["aivisspeech"]["model_uuid"] == "47e53151-a378-46f3-abee-ce13aa07feb1"
+    assert cfg.tts["aivisspeech"]["license"] == "ACML 1.0"
+    assert list_available_backends()[0] == "aivisspeech"
     for name in list_available_backends():
         backend = create_tts_backend(cfg.tts, backend_override=name)
         assert backend.name == name
+
+
+def test_aivisspeech_segmented_concat_cache_auto_install_and_sticky_fallback(tmp_path: Path) -> None:
+    import io
+    import wave
+
+    wav_buf = io.BytesIO()
+    with wave.open(wav_buf, "wb") as wf:
+        wf.setnchannels(1)
+        wf.setsampwidth(2)
+        wf.setframerate(24000)
+        wf.writeframes(b"\x01\x00" * 2400)  # 0.1s PCM
+    sample_wav = wav_buf.getvalue()
+
+    state = {"installed": False, "query_kanas": [], "synth_calls": 0}
+
+    class DummyResp:
+        def __init__(self, status_code: int = 200, json_data=None, content: bytes = b""):
+            self.status_code = status_code
+            self._json = json_data
+            self.content = content
+
+        def raise_for_status(self):
+            if self.status_code >= 400:
+                raise RuntimeError(f"HTTP {self.status_code}")
+
+        def json(self):
+            return self._json
+
+    def fake_get(url, **kwargs):
+        if url.endswith("/speakers"):
+            if not state["installed"]:
+                return DummyResp(json_data=[{"name": "まお", "styles": [{"name": "ノーマル", "id": 888753760}]}])
+            return DummyResp(
+                json_data=[
+                    {
+                        "name": "阿井田 茂",
+                        "styles": [
+                            {"name": "ノーマル", "id": 1310138976},
+                            {"name": "Calm", "id": 1310138977},
+                        ],
+                    }
+                ]
+            )
+        return DummyResp(json_data={})
+
+    def fake_post(url, **kwargs):
+        if url.endswith("/aivm_models/install"):
+            assert "47e53151-a378-46f3-abee-ce13aa07feb1" in kwargs["data"]["url"]
+            state["installed"] = True
+            return DummyResp(status_code=204)
+        if url.endswith("/load"):
+            return DummyResp(status_code=204)
+        if "audio_query" in url:
+            return DummyResp(
+                json_data={
+                    "speedScale": 1.0,
+                    "pitchScale": 0.0,
+                    "intonationScale": 1.0,
+                    "tempoDynamicsScale": 1.0,
+                    "volumeScale": 1.0,
+                    "prePhonemeLength": 0.1,
+                    "postPhonemeLength": 0.1,
+                    "kana": "テスト",
+                }
+            )
+        if "synthesis" in url:
+            state["synth_calls"] += 1
+            state["query_kanas"].append(kwargs["json"]["kana"])
+            return DummyResp(content=sample_wav)
+        raise AssertionError(f"Unexpected POST url: {url}")
+
+    aivis = AivisSpeechBackend(
+        auto_start=False,
+        auto_install_model=True,
+        cache_dir=tmp_path / "tts_cache",
+        enable_cache=True,
+        sentence_pause_ms=200,
+        question_pause_ms=400,
+    )
+    text = "なぜこの盆地に街ができたのでしょうか？それが、この土地の理由です。"
+    with (
+        patch("tts.backends.aivisspeech_backend.requests.get", side_effect=fake_get),
+        patch("tts.backends.aivisspeech_backend.requests.post", side_effect=fake_post),
+    ):
+        res1 = aivis.synthesize(text, tmp_path / "out" / "s01")
+        assert res1.audio_path.exists()
+        assert res1.voice_id == "aivis:阿井田 茂(Calm):1310138977"
+        assert state["installed"] is True
+        assert state["synth_calls"] == 2
+        assert state["query_kanas"] == [
+            "なぜこの盆地に街ができたのでしょうか？",
+            "それが、この土地の理由です。",
+        ]
+        assert res1.extra["segmented"] is True
+        assert len(res1.extra["segment_timings"]) == 2
+        assert res1.extra["segment_timings"][0]["pause_ms"] == 400
+        # 0.1s + 0.4s pause + 0.1s = 0.6s
+        assert abs(measure_audio_duration(res1.audio_path) - 0.6) < 0.02
+
+        # Second identical call hits disk cache with zero additional HTTP calls
+        res2 = aivis.synthesize(text, tmp_path / "out" / "s01_cached")
+        assert res2.extra["cache_hit"] is True
+        assert state["synth_calls"] == 2
+        assert len(res2.extra["segment_timings"]) == 2
+
+    # Sticky fallback when AivisSpeech Engine is unavailable (no executable & unreachable)
+    cfg = load_config()
+    cfg.raw["tts"]["fallback_backends"] = ["tone_stub"]
+    cfg.raw["tts"]["fallback_backend"] = "tone_stub"
+    cfg.raw["tts"]["aivisspeech"]["auto_start"] = False
+    cfg.raw["tts"]["aivisspeech"]["enable_cache"] = False
+    run_paths = create_run(tmp_path / "runs", "test-aivis-fallback", date_str="20261127")
+    run_paths.script_file.write_text(json.dumps(_sample_script_dict(), ensure_ascii=False), encoding="utf-8")
+
+    import requests as req_mod
+
+    with (
+        patch("src.stages.voice_stage.resolve_aivisspeech_executable", return_value=None),
+        patch(
+            "tts.backends.aivisspeech_backend.requests.get",
+            side_effect=req_mod.ConnectionError("Connection refused"),
+        ),
+    ):
+        timings_fb = run_voice_stage(cfg, run_paths, tts_backend_override="aivisspeech", allow_fallback=True)
+    assert timings_fb["audio_backend"] == "aivisspeech->tone_stub"
+    voice_log = json.loads((run_paths.logs_dir / "voice_log.json").read_text(encoding="utf-8"))
+    warnings = [item for item in voice_log if "warning" in item]
+    assert len(warnings) == 1  # sticky promotion after scene 1 failure
 
 
 def test_dem_decoding_profile_and_kml_export(tmp_path: Path) -> None:

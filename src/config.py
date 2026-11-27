@@ -214,3 +214,35 @@ def resolve_browser_executable(cfg: PipelineConfig) -> str | None:
         ["chrome", "google-chrome", "google-chrome-stable", "chromium", "chromium-browser", "msedge"],
         candidates,
     )
+
+
+def resolve_aivisspeech_executable(cfg: PipelineConfig) -> str | None:
+    """Locate the local AivisSpeech Engine executable (`run.exe` / `run`) if installed."""
+    aivis_cfg = cfg.tts.get("aivisspeech", {}) if isinstance(cfg.tts, dict) else {}
+    configured = (
+        aivis_cfg.get("engine_executable")
+        or os.environ.get("AIVISSPEECH_ENGINE_EXE")
+        or ""
+    ).strip() or None
+
+    local_app = Path(os.environ.get("LOCALAPPDATA", ""))
+    program_files = Path(os.environ.get("ProgramFiles", r"C:\Program Files"))
+    program_files_x86 = Path(os.environ.get("ProgramFiles(x86)", r"C:\Program Files (x86)"))
+    home = Path.home()
+
+    candidates = [
+        local_app / "AivisSpeech-Engine" / "Windows-x64" / "run.exe",
+        local_app / "AivisSpeech-Engine" / "run.exe",
+        local_app / "Programs" / "AivisSpeech" / "AivisSpeech-Engine" / "run.exe",
+        program_files / "AivisSpeech" / "AivisSpeech-Engine" / "run.exe",
+        program_files_x86 / "AivisSpeech" / "AivisSpeech-Engine" / "run.exe",
+        cfg.repo_root / "tools" / "aivisspeech-engine" / "Windows-x64" / "run.exe",
+        cfg.repo_root / "tools" / "aivisspeech-engine" / "run.exe",
+        Path("/Applications/AivisSpeech.app/Contents/Resources/AivisSpeech-Engine/run"),
+        home / ".local" / "share" / "AivisSpeech-Engine" / "run",
+    ]
+    return find_executable(
+        configured,
+        ["aivisspeech-engine", "aivisspeech-engine.exe"],
+        candidates,
+    )
