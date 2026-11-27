@@ -16,7 +16,7 @@
 - `.github/workflows/render.yml`: GitHub Actions によるクラウド Remotion レンダリングワークフロー
 - `src/remote_render.py`: 軽量アセット抽出・`render/<run_id>` ブランチ作成・Artifact 取得ヘルパー
 - `runs/<YYYYMMDD>_<theme_slug>/`: 実行ごとの隔離出力フォルダ
-  - `01_plan.json` / `02_script.json` / `03_audio/` / `04_assets/` (`images/`, `maps/`, `earth/*.kml`, `credits.json`, `sources.json`, `map_data.json`, `fetch_assets.py`) / `05_timings.json` / `logs/` / `out/video.mp4` / `out/description.txt`
+  - `01_plan.json` / `02_script.json` / `03_audio/` / `04_assets/` (`images/`, `maps/`, `earth/*.kml`, `credits.json`, `sources.json`, `map_data.json`, `fetch_assets.py`) / `05_timings.json` / `06_thumbnail.json` / `logs/` / `out/video.mp4` / `out/thumbnail.png` / `out/description.txt`
 
 ## セットアップ
 
@@ -85,6 +85,7 @@ npm install
 .venv\Scripts\python.exe pipeline.py script --run-id 20261127_asahikawa
 .venv\Scripts\python.exe pipeline.py voice --run-id 20261127_asahikawa --tts-backend edge_tts
 .venv\Scripts\python.exe pipeline.py assets --run-id 20261127_asahikawa
+.venv\Scripts\python.exe pipeline.py thumbnail --run-id 20261127_asahikawa
 .venv\Scripts\python.exe pipeline.py render --run-id 20261127_asahikawa
 ```
 
@@ -135,6 +136,13 @@ npm install
 
 ## 主なビジュアル表現（図解・グラフ・文献解説）
 
+- **テレビ教養番組レベルの高度地図表現**:
+  - `map_coastline_glow` (`CoastlineGlowMap`): 暗い衛星画像上の二重発光海岸線・広域ハイライト
+  - `map_vector_compare` (`VectorCompareMap`): コーラル二重縁取り領域＋白縁赤ベクトル矢印＋引き出し線ラベル
+  - `map_hydrology` (`HydrologicalMap`): 陰影起伏図＋OSM/国土地理院の実座標トレース精密水系＋分水路強調帯＋縦アクセントバー統計カード
+  - `map_choropleth` (`ChoroplethRankingMap`): 47都道府県コロプレス階級区分図＋沖縄インセット＋左右整列コールアウト
+- **YouTube サムネイル自動生成 (`ThumbnailComposition` / `thumbnail` ステージ)**: `agy` によるパワーワード選定＋象徴的地図背景の `1280×720` PNG 自動書き出し。
+- **ポップ＆視認性の高い日本語タイポグラフィ (`@fontsource`)**: `M PLUS Rounded 1c` / `Zen Maru Gothic` / `Dela Gothic One` / `Noto Sans JP` を同梱。
 - **横軸タイムライン年表 (`TimelineBand`)**: 中央矢印軸上に重要年と簡潔ラベルを配置し、箇条書きを排除した年表を表示。
 - **統計グラフ・地図比較 (`MeshAndChart`)**: 明色カード縦棒グラフ（`bar`：0人起点注記・破線棒・変換点注釈対応）、時系列イベントフラッグ付き推移グラフ（`line`）、地図上のハイライト地域と連動する右下横棒比較（`map_bar`）、横棒ランキング（`horizontal_bar`）、メッシュ表示（`mesh`）。
 - **文献・史料解説カード (`LiteratureCard` / `literature_quote`)**: 一次史料・自治体史・統計資料の抜粋文、重要語句ハイライト、解説の焦点、画面右下の出典表記を `04_assets/sources.json`・概要欄と連動して描画。

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ThumbnailSpec",
+  "type": "object",
+  "properties": {
+    "top_hook": { "type": "string", "minLength": 2, "maxLength": 16 },
+    "bottom_impact": { "type": "string", "minLength": 2, "maxLength": 16 },
+    "emphasis_word": { "type": "string" },
+    "badge_text": { "type": "string" },
+    "question_mark_accent": { "type": "boolean" },
+    "selected_scene_id": { "type": "string", "minLength": 1 },
+    "visual_style": {
+      "type": "string",
+      "enum": ["coastline_glow", "vector_arrow", "hydrology", "satellite_callout"]
+    },
+    "color_scheme": {
+      "type": "string",
+      "enum": ["yellow_red", "gold_white", "cyan_yellow"]
+    },
+    "map_callout": { "type": "string" }
+  },
+  "required": [
+    "top_hook",
+    "bottom_impact",
+    "emphasis_word",
+    "badge_text",
+    "question_mark_accent",
+    "selected_scene_id",
+    "visual_style",
+    "color_scheme",
+    "map_callout"
+  ],
+  "additionalProperties": false
+}

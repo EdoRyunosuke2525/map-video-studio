@@ -85,6 +85,14 @@ class RunPaths:
         return self.out_dir / "video.mp4"
 
     @property
+    def thumbnail_spec_file(self) -> Path:
+        return self.root / "06_thumbnail.json"
+
+    @property
+    def thumbnail_file(self) -> Path:
+        return self.out_dir / "thumbnail.png"
+
+    @property
     def description_file(self) -> Path:
         return self.out_dir / "description.txt"
 

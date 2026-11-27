@@ -42,6 +42,8 @@ def collect_remote_render_files(
         selected.append(run_paths.plan_file)
     selected.append(run_paths.script_file)
     selected.append(run_paths.timings_file)
+    if run_paths.thumbnail_spec_file.exists():
+        selected.append(run_paths.thumbnail_spec_file)
     selected.extend(audio_files)
 
     warnings: list[str] = []
@@ -481,6 +483,7 @@ def fetch_remote_render(
         "artifact_name": artifact_name,
         "out_dir": str(run_paths.out_dir),
         "video_exists": run_paths.video_file.exists(),
+        "thumbnail_exists": run_paths.thumbnail_file.exists(),
         "description_exists": run_paths.description_file.exists(),
     }
 

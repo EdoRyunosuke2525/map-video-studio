@@ -153,12 +153,22 @@ jobs:
             --concurrency "${{ steps.meta.outputs.concurrency }}" \
             --managed-browser
 
+      - name: Render YouTube thumbnail (1280x720) with Remotion
+        env:
+          REMOTION_USE_MANAGED_BROWSER: "1"
+        run: |
+          python pipeline.py thumbnail \
+            --run-id "${{ steps.meta.outputs.run_id }}" \
+            --offline \
+            --managed-browser
+
       - name: Upload rendered video and metadata artifact
         uses: actions/upload-artifact@v4
         with:
           name: render-${{ steps.meta.outputs.run_id }}
           path: |
             runs/${{ steps.meta.outputs.run_id }}/out/video.mp4
+            runs/${{ steps.meta.outputs.run_id }}/out/thumbnail.png
             runs/${{ steps.meta.outputs.run_id }}/out/description.txt
             runs/${{ steps.meta.outputs.run_id }}/04_assets/sources.json
           retention-days: ${{ steps.meta.outputs.retention_days }}
@@ -182,6 +192,7 @@ jobs:
           TAG="render-${RUN_ID}-${{ github.run_number }}"
           gh release create "$TAG" \
             "runs/${RUN_ID}/out/video.mp4" \
+            "runs/${RUN_ID}/out/thumbnail.png" \
             "runs/${RUN_ID}/out/description.txt" \
             --draft \
             --title "Render: ${RUN_ID}" \

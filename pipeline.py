@@ -22,6 +22,7 @@ from src.stages.plan_stage import run_plan_stage
 from src.stages.render_stage import run_render_stage
 from src.stages.script_stage import run_script_stage
 from src.stages.theme_stage import run_theme_stage
+from src.stages.thumbnail_stage import generate_thumbnail_spec, run_thumbnail_stage
 from src.stages.voice_stage import run_voice_stage
 from tts.aivisspeech_setup import setup_aivisspeech
 
@@ -31,6 +32,7 @@ STAGES = [
     "script",
     "voice",
     "assets",
+    "thumbnail",
     "render",
     "remote-render",
     "prepare-remote",
@@ -264,6 +266,9 @@ def main(argv: list[str] | None = None) -> int:
             enable_network_override=False if args.offline else None,
         )
         print(f"[assets] wrote {run_paths.credits_file}", flush=True)
+        if stage == "all":
+            generate_thumbnail_spec(cfg, run_paths, offline=bool(args.offline))
+            print(f"[thumbnail-spec] wrote {run_paths.thumbnail_spec_file}", flush=True)
         if stage == "assets" or (stage == "all" and args.skip_render):
             if args.skip_render:
                 print(
@@ -271,6 +276,16 @@ def main(argv: list[str] | None = None) -> int:
                     flush=True,
                 )
             return 0
+
+    if stage == "thumbnail":
+        thumb_path = run_thumbnail_stage(
+            cfg,
+            run_paths,
+            offline=bool(args.offline),
+            use_managed_browser=True if args.managed_browser else None,
+        )
+        print(f"[thumbnail] wrote {thumb_path}", flush=True)
+        return 0
 
     if stage == "prepare-remote":
         summary = prepare_remote_render(
@@ -319,6 +334,14 @@ def main(argv: list[str] | None = None) -> int:
             use_managed_browser=True if args.managed_browser else None,
         )
         print(f"[render] wrote {video_path}", flush=True)
+        if stage == "all":
+            thumb_path = run_thumbnail_stage(
+                cfg,
+                run_paths,
+                offline=bool(args.offline),
+                use_managed_browser=True if args.managed_browser else None,
+            )
+            print(f"[thumbnail] wrote {thumb_path}", flush=True)
 
     return 0
 

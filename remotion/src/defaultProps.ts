@@ -1,4 +1,4 @@
-import { DocumentaryProps } from "./types";
+import { DocumentaryProps, ThumbnailProps } from "./types";
 
 export const DEFAULT_DOCUMENTARY_PROPS: DocumentaryProps = {
   assetBase: "run_assets",
@@ -129,4 +129,24 @@ export const DEFAULT_DOCUMENTARY_PROPS: DocumentaryProps = {
     se_during_narration_volume: 0.16,
     narration_volume: 1.0,
   },
+};
+
+export const DEFAULT_THUMBNAIL_PROPS: ThumbnailProps = {
+  spec: {
+    top_hook: "なぜ何もない盆地に",
+    bottom_impact: "31万人の大都市",
+    emphasis_word: "31万人",
+    badge_text: "北海道第2位",
+    question_mark_accent: true,
+    selected_scene_id: "s01",
+    visual_style: "satellite_callout",
+    color_scheme: "yellow_red",
+    map_callout: "上川盆地・旭川",
+  },
+  scene: DEFAULT_DOCUMENTARY_PROPS.script.scenes[0],
+  sceneGeo: undefined,
+  backdropFallback: "",
+  videoTitle: DEFAULT_DOCUMENTARY_PROPS.script.video_title,
+  targetPlace: DEFAULT_DOCUMENTARY_PROPS.script.target_place,
+  assetBase: "run_assets",
 };
