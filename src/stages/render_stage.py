@@ -96,6 +96,8 @@ def run_render_stage(cfg: PipelineConfig, run_paths: RunPaths) -> Path:
     browser_exe = resolve_browser_executable(cfg)
     if browser_exe:
         cmd.append(f"--browser-executable={browser_exe}")
+        if "headless-shell" not in browser_exe.lower():
+            cmd.append("--chrome-mode=chrome-for-testing")
 
     env = os.environ.copy()
     ffmpeg_exe, ffprobe_exe = resolve_ffmpeg_executables(cfg)

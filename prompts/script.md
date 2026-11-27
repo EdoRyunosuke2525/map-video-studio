@@ -29,6 +29,7 @@
    - `photo_archive`: 街並み・駅・城跡・港湾・風景などの写真表示（**`image_query` に Wikimedia Commons 等で検索しやすい具体的な地名・施設名の英語または日本語クエリ**を入れ、`image_caption` を記載する。写真不要のシーンは `image_query: ""` にする）
    - `comparison_split`: 昔と今／A案とB案の比較
    - `summary_card`: 導入の3つの手がかり提示や最終まとめカード
+   - 動画全体で `map_elevation`、`map_route`、`mesh_chart`、`timeline`、`photo_archive`、`summary_card` をバランスよく組み合わせ、少なくとも1シーンは `photo_archive`（Wikimedia Commons で見つかりやすい具体的な `image_query` 付き）を含めること。
 3. **数値・出典テロップ**:
    - `callout_value`（黄色ピル）と `callout_label`（補足ピル）をシーンごとに具体的に設定する（例: `"31万人"`, `"最寄りの10万人都市まで 100km"`）。
    - `source_citation`（左下: `出典: ...`）と `map_credit`（右下: `地図: 国土地理院 地理院タイルをもとに作成` 等）を必ず記載する。
