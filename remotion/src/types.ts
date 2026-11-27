@@ -50,14 +50,62 @@ export interface CounterConfig {
   decimals: number;
 }
 
+export type MapStyle =
+  | "relief"
+  | "std"
+  | "pale"
+  | "blank"
+  | "hillshade"
+  | "aerial"
+  | "historical_aerial"
+  | "earth_3d";
+
+export interface MapView {
+  lat: number;
+  lon: number;
+  zoom: number;
+  pitch: number;
+  bearing_start: number;
+  bearing_end: number;
+  camera_motion: "zoom_in" | "zoom_out" | "pan" | "fly_in" | "orbit" | "static";
+}
+
+export interface DocumentMeta {
+  title: string;
+  publisher: string;
+  year: string;
+  document_type:
+    | "none"
+    | "old_map"
+    | "official_record"
+    | "statistics_table"
+    | "historic_photo"
+    | "architecture"
+    | "monument";
+}
+
+export interface SourceRef {
+  title: string;
+  publisher_or_institution: string;
+  year: string;
+  category: string;
+  url: string;
+}
+
 export interface SceneVisualSpec {
   headline: string;
   callout_value: string;
   callout_label: string;
   highlight_region_name: string;
+  map_style: MapStyle;
+  map_view: MapView;
   image_query: string;
   image_caption: string;
+  secondary_image_query: string;
+  secondary_image_caption: string;
+  document_meta: DocumentMeta;
   source_citation: string;
+  source_refs: SourceRef[];
   map_credit: string;
   markers: MarkerItem[];
   routes: unknown[];
@@ -70,9 +118,15 @@ export type VisualType =
   | "chapter_card"
   | "map_elevation"
   | "map_route"
+  | "map_aerial"
+  | "map_standard"
+  | "map_historical_compare"
+  | "earth_3d"
+  | "terrain_profile"
+  | "document_archive"
+  | "photo_archive"
   | "mesh_chart"
   | "timeline"
-  | "photo_archive"
   | "comparison_split"
   | "summary_card";
 
@@ -136,7 +190,39 @@ export interface MapIsland {
   points: [number, number][];
 }
 
+export interface ElevationPoint {
+  dist_km: number;
+  elevation_m: number;
+  lat: number;
+  lon: number;
+}
+
+export interface ElevationProfile {
+  total_dist_km: number;
+  dem_zoom: number;
+  source: string;
+  is_real_dem: boolean;
+  min_elevation_m: number;
+  max_elevation_m: number;
+  start_label?: string;
+  end_label?: string;
+  points: ElevationPoint[];
+}
+
 export interface ProjectedSceneGeo {
+  map_style?: MapStyle;
+  map_view?: MapView;
+  view_key?: string;
+  backdrop_path?: string;
+  backdrop_credit?: string;
+  compare_before_path?: string;
+  compare_before_label?: string;
+  compare_after_path?: string;
+  compare_after_label?: string;
+  earth_texture_path?: string;
+  earth_kml_path?: string;
+  earth_video_path?: string;
+  elevation_profile?: ElevationProfile | null;
   markers: Array<{
     name: string;
     kind: MarkerItem["kind"];
@@ -158,11 +244,13 @@ export interface MapData {
   };
   gsi_backdrop: string;
   islands: MapIsland[];
+  view_islands?: Record<string, MapIsland[]>;
   scenes: Record<string, ProjectedSceneGeo>;
 }
 
 export interface ImageCredit {
   scene_id: string;
+  role?: string;
   query: string;
   local_path: string;
   source_platform: string;
@@ -170,8 +258,10 @@ export interface ImageCredit {
   page_url: string;
   download_url: string;
   author: string;
+  year?: string;
   license: string;
   attribution_text: string;
+  retrieved_at?: string;
   status: string;
 }
 
@@ -180,11 +270,35 @@ export interface CreditsData {
   images: ImageCredit[];
   geo_sources: Array<{
     name: string;
+    layer?: string;
     url: string;
     license: string;
     local_path: string;
+    retrieved_at?: string;
+    scene_ids?: string[];
     notes: string;
   }>;
+}
+
+export interface SourceEntry {
+  source_id: string;
+  category: string;
+  title: string;
+  publisher_or_institution: string;
+  year: string;
+  url: string;
+  license: string;
+  retrieved_at: string;
+  scene_ids: string[];
+  local_path: string;
+  notes: string;
+}
+
+export interface SourcesData {
+  generated_at: string;
+  video_title: string;
+  target_place: string;
+  sources: SourceEntry[];
 }
 
 export interface DocumentaryProps {
@@ -192,5 +306,6 @@ export interface DocumentaryProps {
   timings: TimingsData;
   mapData: MapData;
   credits: CreditsData;
+  sources?: SourcesData;
   assetBase: string;
 }

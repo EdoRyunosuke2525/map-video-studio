@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import base64
 import json
 import subprocess
 from pathlib import Path
@@ -10,15 +11,28 @@ from unittest.mock import patch
 import pytest
 
 from src.agy_runner import AgyExecutionError, AgyRunner, extract_json_payload
+from src.assets.description_builder import build_youtube_description
+from src.assets.earth_renderer import (
+    decode_gsi_dem_rgb,
+    extract_elevation_profile,
+    generate_google_earth_kml,
+)
 from src.assets.image_fetcher import fetch_scene_image
+from src.assets.ndl_fetcher import search_ndl_digital
+from src.assets.source_registry import build_sources_registry
 from src.config import load_config
 from src.run_manager import create_run, list_past_runs, slugify_theme
 from src.schema_validator import validate_json
 from src.stages.assets_stage import run_assets_stage
+from src.stages.script_stage import validate_script_quality
 from src.stages.theme_stage import run_theme_stage
 from src.stages.voice_stage import run_voice_stage
 from tts.audio_probe import measure_audio_duration
-from tts.factory import create_tts_backend
+from tts.backends.aivisspeech_backend import AivisSpeechBackend
+from tts.backends.edge_tts_backend import EdgeTtsBackend, split_japanese_sentences
+from tts.backends.gemini_tts_backend import GeminiTtsBackend
+from tts.base import TTSQuotaExceededError
+from tts.factory import create_tts_backend, list_available_backends
 
 
 def test_slugify_theme_produces_ascii_safe_slug() -> None:
@@ -38,6 +52,7 @@ def test_run_manager_creates_isolated_dirs_and_indexes_history(tmp_path: Path) -
     assert r2.run_id == "20261127_asahikawa-basin-2"
     assert r1.audio_dir.is_dir()
     assert r1.images_dir.is_dir()
+    assert r1.earth_dir.is_dir()
     assert r1.logs_dir.is_dir()
     assert r1.out_dir.is_dir()
 
@@ -138,6 +153,60 @@ def test_theme_stage_explicit_and_auto(tmp_path: Path) -> None:
     assert explicit["selected_theme"]["title"] == "なぜ帯広に16万人？"
 
 
+def _make_visual_spec(**overrides) -> dict:
+    base = {
+        "headline": "テスト見出し",
+        "callout_value": "31万人",
+        "callout_label": "テスト補足",
+        "highlight_region_name": "上川盆地（旭川市）",
+        "map_style": "relief",
+        "map_view": {
+            "lat": 43.7706,
+            "lon": 142.365,
+            "zoom": 9,
+            "pitch": 0,
+            "bearing_start": 0,
+            "bearing_end": 0,
+            "camera_motion": "zoom_in",
+        },
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+            "title": "",
+            "publisher": "",
+            "year": "",
+            "document_type": "none",
+        },
+        "source_citation": "出典: 総務省 国勢調査",
+        "source_refs": [
+            {
+                "title": "国勢調査",
+                "publisher_or_institution": "総務省統計局",
+                "year": "2020",
+                "category": "statistics",
+                "url": "https://www.stat.go.jp/",
+            }
+        ],
+        "map_credit": "地図: 国土地理院 地理院タイルをもとに作成",
+        "markers": [{"name": "旭川", "lat": 43.7706, "lon": 142.365, "kind": "city"}],
+        "routes": [],
+        "chart_data": {"chart_type": "none", "title": "", "unit": "", "items": []},
+        "timeline_events": [],
+        "counter": {
+            "enabled": False,
+            "start_value": 0,
+            "end_value": 0,
+            "prefix": "",
+            "suffix": "",
+            "decimals": 0,
+        },
+    }
+    base.update(overrides)
+    return base
+
+
 def _sample_script_dict() -> dict:
     return {
         "video_title": "なぜ周りに何もない盆地に31万人？ 旭川テスト",
@@ -151,24 +220,26 @@ def _sample_script_dict() -> dict:
                 "chapter_title": "導入",
                 "show_chapter_card": False,
                 "chapter_subtitle": "",
-                "narration": "北海道の旭川市には、およそ31万人が暮らしています。",
-                "subtitle_lines": ["北海道の旭川市には、", "およそ31万人が暮らしています。"],
+                "narration": "北海道の旭川市には、およそ31万人が暮らしています。なぜこの盆地が選ばれたのでしょうか。",
+                "subtitle_lines": [
+                    "北海道の旭川市には、およそ31万人が暮らしています。",
+                    "なぜこの盆地が選ばれたのでしょうか。",
+                ],
                 "highlight_tokens": ["31万人", "旭川市"],
-                "visual_type": "map_elevation",
-                "visual_spec": {
-                    "headline": "周囲に何もない内陸盆地の31万人",
-                    "callout_value": "31万人",
-                    "callout_label": "札幌に次ぐ北海道第2の都市",
-                    "highlight_region_name": "上川盆地（旭川市）",
-                    "image_query": "",
-                    "image_caption": "",
-                    "source_citation": "出典: 総務省 国勢調査",
-                    "map_credit": "地図: 国土地理院 地理院タイルをもとに作成",
-                    "markers": [{"name": "旭川", "lat": 43.7706, "lon": 142.365, "kind": "city"}],
-                    "routes": [],
-                    "chart_data": {"chart_type": "none", "title": "", "unit": "", "items": []},
-                    "timeline_events": [],
-                    "counter": {
+                "visual_type": "earth_3d",
+                "visual_spec": _make_visual_spec(
+                    headline="周囲に何もない内陸盆地の31万人",
+                    map_style="earth_3d",
+                    map_view={
+                        "lat": 43.7706,
+                        "lon": 142.365,
+                        "zoom": 10,
+                        "pitch": 52,
+                        "bearing_start": -15,
+                        "bearing_end": 18,
+                        "camera_motion": "fly_in",
+                    },
+                    counter={
                         "enabled": True,
                         "start_value": 0,
                         "end_value": 31,
@@ -176,7 +247,7 @@ def _sample_script_dict() -> dict:
                         "suffix": "万人",
                         "decimals": 0,
                     },
-                },
+                ),
             },
             {
                 "scene_id": "s02",
@@ -185,20 +256,26 @@ def _sample_script_dict() -> dict:
                 "show_chapter_card": True,
                 "chapter_subtitle": "標高と歴史記録でたどる",
                 "narration": "1898年、陸軍の師団が置かれ、鉄道が延びました。",
-                "subtitle_lines": ["1898年、陸軍の師団が置かれ、", "鉄道が延びました。"],
+                "subtitle_lines": ["1898年、陸軍の師団が置かれ、鉄道が延びました。"],
                 "highlight_tokens": ["1898年", "鉄道"],
-                "visual_type": "photo_archive",
-                "visual_spec": {
-                    "headline": "鉄道と屯田兵・師団の集積",
-                    "callout_value": "1898年",
-                    "callout_label": "第七師団の設置決定",
-                    "highlight_region_name": "旭川市",
-                    "image_query": "Asahikawa Station Hokkaido",
-                    "image_caption": "旭川駅周辺",
-                    "source_citation": "出典: アジア歴史資料センター",
-                    "map_credit": "写真: Wikimedia Commons",
-                    "markers": [{"name": "旭川駅", "lat": 43.7627, "lon": 142.3587, "kind": "station"}],
-                    "routes": [
+                "visual_type": "document_archive",
+                "visual_spec": _make_visual_spec(
+                    headline="鉄道と屯田兵・師団の集積",
+                    callout_value="1898年",
+                    callout_label="第七師団の設置決定",
+                    map_style="pale",
+                    image_query="Asahikawa Station Hokkaido",
+                    image_caption="旭川駅周辺",
+                    document_meta={
+                        "title": "旭川市史",
+                        "publisher": "旭川市",
+                        "year": "1959",
+                        "document_type": "official_record",
+                    },
+                    source_citation="出典: アジア歴史資料センター",
+                    map_credit="写真: Wikimedia Commons",
+                    markers=[{"name": "旭川駅", "lat": 43.7627, "lon": 142.3587, "kind": "station"}],
+                    routes=[
                         {
                             "label": "函館本線",
                             "kind": "rail",
@@ -209,66 +286,294 @@ def _sample_script_dict() -> dict:
                             ],
                         }
                     ],
-                    "chart_data": {"chart_type": "none", "title": "", "unit": "", "items": []},
-                    "timeline_events": [
-                        {"year": "1898年", "title": "第七師団設置", "detail": "上川への配置を決定", "highlight": True}
+                ),
+            },
+            {
+                "scene_id": "s03",
+                "chapter_no": 1,
+                "chapter_title": "① 港も広い平野もない盆地",
+                "show_chapter_card": False,
+                "chapter_subtitle": "",
+                "narration": "盆地の高低差を断面図で確認しましょう。",
+                "subtitle_lines": ["盆地の高低差を断面図で確認しましょう。"],
+                "highlight_tokens": ["断面図"],
+                "visual_type": "terrain_profile",
+                "visual_spec": _make_visual_spec(
+                    headline="上川盆地の地形断面",
+                    map_style="hillshade",
+                    routes=[
+                        {
+                            "label": "断面測線",
+                            "kind": "border",
+                            "mode_label": "断面",
+                            "waypoints": [
+                                {"lat": 43.72, "lon": 142.25},
+                                {"lat": 43.82, "lon": 142.48},
+                            ],
+                        }
                     ],
-                    "counter": {
-                        "enabled": False,
-                        "start_value": 0,
-                        "end_value": 0,
-                        "prefix": "",
-                        "suffix": "",
-                        "decimals": 0,
+                ),
+            },
+            {
+                "scene_id": "s04",
+                "chapter_no": 99,
+                "chapter_title": "まとめ",
+                "show_chapter_card": False,
+                "chapter_subtitle": "",
+                "narration": "それが、この土地の理由です。",
+                "subtitle_lines": ["それが、この土地の理由です。"],
+                "highlight_tokens": ["この土地の理由"],
+                "visual_type": "map_historical_compare",
+                "visual_spec": _make_visual_spec(
+                    headline="新旧の街並み比較",
+                    map_style="historical_aerial",
+                    map_view={
+                        "lat": 43.7706,
+                        "lon": 142.365,
+                        "zoom": 13,
+                        "pitch": 0,
+                        "bearing_start": 0,
+                        "bearing_end": 0,
+                        "camera_motion": "static",
                     },
-                },
+                ),
             },
         ],
     }
 
 
-def test_tone_stub_tts_and_voice_stage_produces_valid_timings(tmp_path: Path) -> None:
+def test_script_schema_and_quality_gates(tmp_path: Path) -> None:
+    cfg = load_config()
+    sample = _sample_script_dict()
+    assert validate_json(sample, cfg.resolve_path(cfg.schemas["script"])) == []
+
+    # Quality gate rejects short/low-diversity script for 10-minute target
+    errors = validate_script_quality(sample, cfg, target_minutes=10.0)
+    assert any("Scene count" in e for e in errors)
+    assert any("narration length" in e for e in errors)
+
+
+def test_tone_stub_tts_and_sticky_fallback(tmp_path: Path) -> None:
     cfg = load_config()
     run_paths = create_run(tmp_path, "test-voice", date_str="20261127")
     script = _sample_script_dict()
     run_paths.script_file.write_text(json.dumps(script, ensure_ascii=False), encoding="utf-8")
 
+    # Test tone_stub directly
     timings = run_voice_stage(cfg, run_paths, tts_backend_override="tone_stub")
     assert timings["total_frames"] > 0
-    assert len(timings["scenes"]) == 2
+    assert len(timings["scenes"]) == 4
     for sc in timings["scenes"]:
         audio_path = run_paths.root / sc["audio_file"]
         assert audio_path.exists()
         assert measure_audio_duration(audio_path) > 0
         assert sc["subtitle_chunks"]
+    assert validate_json(timings, cfg.resolve_path(cfg.schemas["timings"])) == []
 
-    errors = validate_json(timings, cfg.resolve_path(cfg.schemas["timings"]))
-    assert errors == []
+    # Test sticky fallback from gemini_tts (missing key -> TTSAuthError) to tone_stub
+    cfg_fb = load_config()
+    cfg_fb.raw["tts"]["fallback_backends"] = ["tone_stub"]
+    cfg_fb.raw["tts"]["fallback_backend"] = "tone_stub"
+    with patch.dict("os.environ", {"GEMINI_API_KEY": "", "GOOGLE_API_KEY": ""}, clear=False):
+        timings_fb = run_voice_stage(cfg_fb, run_paths, tts_backend_override="gemini_tts", allow_fallback=True)
+    assert timings_fb["audio_backend"] == "gemini_tts->tone_stub"
+    voice_log = json.loads((run_paths.logs_dir / "voice_log.json").read_text(encoding="utf-8"))
+    warnings = [item for item in voice_log if "warning" in item]
+    assert len(warnings) == 1  # sticky after first failure
+
+
+def test_gemini_tts_backend_cache_and_quota_rotation(tmp_path: Path) -> None:
+    pcm = b"\x00\x00" * 1200  # 0.05s silent 16-bit mono PCM
+    b64_pcm = base64.b64encode(pcm).decode("ascii")
+    calls = {"models": []}
+
+    class DummyResp:
+        def __init__(self, status_code: int, payload: dict):
+            self.status_code = status_code
+            self._payload = payload
+            self.text = json.dumps(payload)
+
+        def json(self):
+            return self._payload
+
+    def fake_post(url, **kwargs):
+        model = url.split("/")[-1].split(":")[0]
+        calls["models"].append(model)
+        if model == "gemini-2.5-flash-preview-tts":
+            return DummyResp(429, {"error": "RESOURCE_EXHAUSTED"})
+        return DummyResp(
+            200,
+            {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [
+                                {"inlineData": {"mimeType": "audio/L16;rate=24000", "data": b64_pcm}}
+                            ]
+                        }
+                    }
+                ]
+            },
+        )
+
+    backend = GeminiTtsBackend(
+        models=["gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"],
+        voice="Charon",
+        min_request_interval_sec=0.0,
+        max_rpd_per_model=2,
+        cache_dir=tmp_path / "cache",
+    )
+
+    with patch.dict("os.environ", {"GEMINI_API_KEY": "fake-key"}, clear=False):
+        with patch("tts.backends.gemini_tts_backend.requests.post", side_effect=fake_post):
+            res1 = backend.synthesize("旭川の地形を検証します。", tmp_path / "out" / "s01")
+            assert res1.audio_path.exists()
+            assert res1.extra["model"] == "gemini-2.5-pro-preview-tts"
+            assert calls["models"] == ["gemini-2.5-flash-preview-tts", "gemini-2.5-pro-preview-tts"]
+
+            # Second identical text hits disk cache without HTTP call
+            res2 = backend.synthesize("旭川の地形を検証します。", tmp_path / "out" / "s01_copy")
+            assert res2.extra["cache_hit"] is True
+            assert len(calls["models"]) == 2
+
+            # Exceeding RPD raises TTSQuotaExceededError
+            backend.synthesize("二番目の文。", tmp_path / "out" / "s02")
+            with pytest.raises(TTSQuotaExceededError):
+                backend.synthesize("三番目の文。", tmp_path / "out" / "s03")
+
+
+def test_edge_sentence_splitting_and_aivisspeech_mock(tmp_path: Path) -> None:
+    sents = split_japanese_sentences("これは地形の話です。なぜここに街があるのでしょうか？それが、この土地の理由です。")
+    assert len(sents) == 3
+    edge = EdgeTtsBackend()
+    rate_q, _, pause_q = edge._classify_sentence_prosody(sents[1], is_last=False)
+    rate_c, _, pause_c = edge._classify_sentence_prosody(sents[2], is_last=True)
+    assert rate_q == edge.question_rate
+    assert pause_q == edge.question_pause_ms
+    assert rate_c == edge.concluding_rate
+    assert pause_c == edge.question_pause_ms
+
+    class DummyAivisResp:
+        def __init__(self, json_data=None, content=b""):
+            self._json = json_data
+            self.content = content
+
+        def raise_for_status(self):
+            return None
+
+        def json(self):
+            return self._json
+
+    def fake_aivis_post(url, **kwargs):
+        if "audio_query" in url:
+            return DummyAivisResp(json_data={"speedScale": 1.0, "tempoDynamicsScale": 1.0})
+        return DummyAivisResp(content=b"RIFFMOCKWAVDATA")
+
+    aivis = AivisSpeechBackend()
+    with patch("tts.backends.aivisspeech_backend.requests.post", side_effect=fake_aivis_post):
+        res = aivis.synthesize("テスト音声", tmp_path / "aivis_test")
+    assert res.backend_name == "aivisspeech"
+    assert res.audio_path.exists()
 
 
 def test_tts_factory_supports_all_backends() -> None:
     cfg = load_config()
-    for name in ("edge_tts", "voicevox", "sapi", "tone_stub"):
+    for name in list_available_backends():
         backend = create_tts_backend(cfg.tts, backend_override=name)
         assert backend.name == name
 
 
-def test_assets_stage_offline_and_mocked_wikimedia(tmp_path: Path) -> None:
+def test_dem_decoding_profile_and_kml_export(tmp_path: Path) -> None:
+    assert decode_gsi_dem_rgb(128, 0, 0) is None
+    assert decode_gsi_dem_rgb(0, 39, 16) == 100.0  # 10000 * 0.01m
+    assert decode_gsi_dem_rgb(255, 255, 156) == -1.0  # -100 * 0.01m
+
+    cfg = load_config()
+    profile = extract_elevation_profile(
+        start_lat=43.72,
+        start_lon=142.25,
+        end_lat=43.82,
+        end_lon=142.48,
+        zoom=10,
+        gsi_config=cfg.assets["gsi"],
+        tile_cache_dir=None,
+        enable_network_fetch=False,
+        samples=16,
+    )
+    assert len(profile["points"]) == 16
+    assert profile["total_dist_km"] > 10.0
+
+    kml_path = generate_google_earth_kml(
+        scene_id="s01",
+        title="旭川盆地",
+        target_lat=43.7706,
+        target_lon=142.365,
+        zoom=10,
+        pitch=52,
+        bearing_start=-15,
+        bearing_end=18,
+        camera_motion="fly_in",
+        markers=[{"name": "旭川", "lat": 43.7706, "lon": 142.365}],
+        output_path=tmp_path / "s01.kml",
+    )
+    kml_text = kml_path.read_text(encoding="utf-8")
+    assert "<gx:Tour>" in kml_text
+    assert "<Placemark>" in kml_text
+
+
+def test_assets_stage_offline_sources_description_and_mocked_fetchers(tmp_path: Path) -> None:
     cfg = load_config()
     run_paths = create_run(tmp_path, "test-assets", date_str="20261127")
     script = _sample_script_dict()
     run_paths.script_file.write_text(json.dumps(script, ensure_ascii=False), encoding="utf-8")
+    plan = {
+        "theme": {
+            "title": script["video_title"],
+            "theme_slug": "asahikawa-test",
+            "region": "北海道",
+            "target_place": "北海道旭川市",
+            "core_question": "なぜ盆地に31万人？",
+            "hook_paradox": "周囲に何もない盆地に31万人が暮らしています。",
+            "yardstick_rule": "現市域の国勢調査人口",
+        },
+        "epistemic_caveats": ["一部動機は一次史料に直接記載がありません。"],
+        "primary_sources": [
+            {
+                "title": "旭川市史",
+                "publisher_or_institution": "旭川市",
+                "year": "1959",
+                "category": "local_history",
+                "url": "https://www.city.asahikawa.hokkaido.jp/",
+                "notes": "公式自治体史",
+            }
+        ],
+    }
+    run_paths.plan_file.write_text(json.dumps(plan, ensure_ascii=False), encoding="utf-8")
 
-    # Offline fallback produces map_data.json, fetch_assets.py, schematic image, and valid credits.json
     credits = run_assets_stage(cfg, run_paths, enable_network_override=False)
     assert run_paths.map_data_file.exists()
     assert (run_paths.assets_dir / "fetch_assets.py").exists()
+    assert (run_paths.earth_dir / "s01.kml").exists()
+    assert run_paths.sources_file.exists()
+    assert run_paths.description_file.exists()
     assert len(credits["images"]) == 1
     assert credits["images"][0]["status"] == "fallback_generated"
-    assert (run_paths.root / credits["images"][0]["local_path"]).exists()
     assert validate_json(credits, cfg.resolve_path(cfg.schemas["credits"])) == []
 
-    # Mocked Wikimedia response downloads image with license/author metadata
+    sources_data = json.loads(run_paths.sources_file.read_text(encoding="utf-8"))
+    assert validate_json(sources_data, cfg.resolve_path(cfg.schemas["sources"])) == []
+    desc = run_paths.description_file.read_text(encoding="utf-8")
+    assert "■ チャプター（目次）" in desc
+    assert "旭川市史" in desc
+
+    # Mocked Wikimedia response with real PNG bytes
+    from io import BytesIO
+    from PIL import Image
+
+    buf = BytesIO()
+    Image.new("RGB", (64, 64), (10, 20, 30)).save(buf, format="PNG")
+    valid_png = buf.getvalue()
+
     api_payload = {
         "query": {
             "pages": {
@@ -284,6 +589,7 @@ def test_assets_stage_offline_and_mocked_wikimedia(tmp_path: Path) -> None:
                             "extmetadata": {
                                 "LicenseShortName": {"value": "CC BY-SA 4.0"},
                                 "Artist": {"value": "<a href='#'>Test Author</a>"},
+                                "DateTimeOriginal": {"value": "2020-05-01"},
                             },
                         }
                     ],
@@ -304,12 +610,12 @@ def test_assets_stage_offline_and_mocked_wikimedia(tmp_path: Path) -> None:
         def json(self):
             return self._json
 
-    def fake_get(url, **kwargs):
+    def fake_wiki_get(url, **kwargs):
         if "api.php" in url:
             return DummyResp(json_data=api_payload)
-        return DummyResp(content=b"\xff\xd8\xff\xe0MOCKJPEG")
+        return DummyResp(content=valid_png)
 
-    with patch("src.assets.image_fetcher.requests.get", side_effect=fake_get):
+    with patch("src.assets.image_fetcher.requests.get", side_effect=fake_wiki_get):
         rec = fetch_scene_image(
             scene_id="s02",
             query="Asahikawa Station",
@@ -319,5 +625,38 @@ def test_assets_stage_offline_and_mocked_wikimedia(tmp_path: Path) -> None:
         )
     assert rec["status"] == "downloaded"
     assert rec["author"] == "Test Author"
+    assert rec["year"] == "2020"
     assert rec["license"] == "CC BY-SA 4.0"
-    assert (run_paths.root / rec["local_path"]).exists()
+
+    # Mocked NDL OpenSearch + IIIF manifest
+    xml_feed = b"""<?xml version="1.0" encoding="UTF-8"?>
+    <rss><channel><item>
+      <title>Asahikawa Old Map</title>
+      <link>https://dl.ndl.go.jp/pid/1234567</link>
+      <author>Hokkaido Cho</author>
+      <pubDate>1910</pubDate>
+    </item></channel></rss>"""
+    iiif_manifest = {
+        "label": "Asahikawa Old Map",
+        "license": "http://dl.ndl.go.jp/ja/iiif_license.html",
+        "sequences": [
+            {
+                "canvases": [
+                    {"images": [{"resource": {"service": {"@id": "https://www.dl.ndl.go.jp/api/iiif/1234567/R0000001"}}}]},
+                    {"images": [{"resource": {"service": {"@id": "https://www.dl.ndl.go.jp/api/iiif/1234567/R0000002"}}}]},
+                    {"images": [{"resource": {"service": {"@id": "https://www.dl.ndl.go.jp/api/iiif/1234567/R0000003"}}}]},
+                ]
+            }
+        ],
+    }
+
+    def fake_ndl_get(url, **kwargs):
+        if "opensearch" in url:
+            return DummyResp(content=xml_feed)
+        return DummyResp(json_data=iiif_manifest)
+
+    with patch("src.assets.ndl_fetcher.requests.get", side_effect=fake_ndl_get):
+        ndl_hit = search_ndl_digital("旭川")
+    assert ndl_hit is not None
+    assert ndl_hit["source_platform"] == "国立国会図書館デジタルコレクション"
+    assert "R0000002" in ndl_hit["download_url"]

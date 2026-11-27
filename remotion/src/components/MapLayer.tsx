@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
-import { MapData, ProjectedSceneGeo } from "../types";
+import { MapData, MapStyle, ProjectedSceneGeo } from "../types";
 import { TOCHI_THEME } from "../theme";
 
 interface MapLayerProps {
@@ -23,6 +23,33 @@ const MARKER_GLYPH: Record<string, string> = {
   peak: "★",
 };
 
+const STYLE_LABELS: Record<MapStyle, string> = {
+  relief: "色別標高図",
+  std: "標準地図",
+  pale: "淡色地図",
+  blank: "白地図",
+  hillshade: "陰影起伏図",
+  aerial: "空中写真（シームレス）",
+  historical_aerial: "旧版空中写真比較",
+  earth_3d: "3D 空撮地形",
+};
+
+function getBackdropFilter(style: MapStyle): string {
+  switch (style) {
+    case "std":
+    case "pale":
+      return "saturate(0.8) contrast(1.08) brightness(0.76)";
+    case "blank":
+      return "invert(0.86) hue-rotate(180deg) contrast(1.12) brightness(0.78)";
+    case "hillshade":
+      return "contrast(1.22) brightness(0.76) saturate(0.4)";
+    case "aerial":
+      return "saturate(1.05) contrast(1.06) brightness(0.84)";
+    default:
+      return "saturate(0.92) contrast(1.08) brightness(0.78)";
+  }
+}
+
 export const MapLayer: React.FC<MapLayerProps> = ({
   mapData,
   sceneGeo,
@@ -33,22 +60,39 @@ export const MapLayer: React.FC<MapLayerProps> = ({
   children,
 }) => {
   const frame = useCurrentFrame();
-  const zoom = interpolate(frame, [0, Math.max(durationFrames, 1)], [1.0, 1.045], {
-    extrapolateRight: "clamp",
-  });
-  const panX = interpolate(frame, [0, Math.max(durationFrames, 1)], [0, -14], {
-    extrapolateRight: "clamp",
-  });
-  const panY = interpolate(frame, [0, Math.max(durationFrames, 1)], [0, -8], {
-    extrapolateRight: "clamp",
-  });
+  const safeDur = Math.max(durationFrames, 1);
+  const motion = sceneGeo?.map_view?.camera_motion ?? "zoom_in";
+
+  let zoom = 1.02;
+  let panX = 0;
+  let panY = 0;
+  if (motion === "zoom_out") {
+    zoom = interpolate(frame, [0, safeDur], [1.08, 1.0], { extrapolateRight: "clamp" });
+    panX = interpolate(frame, [0, safeDur], [10, -4], { extrapolateRight: "clamp" });
+    panY = interpolate(frame, [0, safeDur], [6, -4], { extrapolateRight: "clamp" });
+  } else if (motion === "pan") {
+    zoom = 1.05;
+    panX = interpolate(frame, [0, safeDur], [22, -22], { extrapolateRight: "clamp" });
+    panY = interpolate(frame, [0, safeDur], [10, -10], { extrapolateRight: "clamp" });
+  } else if (motion === "static") {
+    zoom = 1.0;
+  } else {
+    zoom = interpolate(frame, [0, safeDur], [1.0, 1.065], { extrapolateRight: "clamp" });
+    panX = interpolate(frame, [0, safeDur], [0, -14], { extrapolateRight: "clamp" });
+    panY = interpolate(frame, [0, safeDur], [0, -8], { extrapolateRight: "clamp" });
+  }
+
+  const mapStyle: MapStyle = sceneGeo?.map_style ?? "relief";
+  const backdropFile = sceneGeo?.backdrop_path || mapData.gsi_backdrop;
+  const activeZoom = sceneGeo?.map_view?.zoom ?? mapData.map_center.zoom;
+  const islands =
+    (sceneGeo?.view_key && mapData.view_islands?.[sceneGeo.view_key]) || mapData.islands;
 
   const markers = sceneGeo?.markers ?? [];
   const primaryMarker = markers[0];
   const pulse = 1 + 0.14 * Math.sin(frame * 0.14);
-  const showCoarseCoastline = !mapData.gsi_backdrop || mapData.map_center.zoom <= 7;
+  const showCoarseCoastline = !backdropFile || activeZoom <= 7;
 
-  // Stagger vertical offsets so nearby marker labels do not overlap
   const placedLabels: Array<{ x: number; y: number }> = [];
   const markerOffsets = markers.map((mk) => {
     let dy = -20;
@@ -58,7 +102,10 @@ export const MapLayer: React.FC<MapLayerProps> = ({
         (p) => Math.abs(p.x - mk.x) < 270 && Math.abs(p.y - candidateY) < 46
       );
       if (!collides) break;
-      dy = step % 2 === 0 ? -20 - (Math.floor(step / 2) + 1) * 48 : -20 + (Math.floor(step / 2) + 1) * 48;
+      dy =
+        step % 2 === 0
+          ? -20 - (Math.floor(step / 2) + 1) * 48
+          : -20 + (Math.floor(step / 2) + 1) * 48;
     }
     placedLabels.push({ x: mk.x, y: mk.y + dy });
     return dy;
@@ -80,25 +127,22 @@ export const MapLayer: React.FC<MapLayerProps> = ({
           position: "relative",
         }}
       >
-        {/* Optional real GSI relief tile backdrop */}
-        {mapData.gsi_backdrop ? (
+        {backdropFile ? (
           <Img
-            src={staticFile(`${assetBase}/${mapData.gsi_backdrop}`)}
+            src={staticFile(`${assetBase}/${backdropFile}`)}
             style={{
               position: "absolute",
               inset: 0,
               width: "100%",
               height: "100%",
               objectFit: "cover",
-              opacity: 0.72,
-              filter: "saturate(0.85) contrast(1.08) brightness(0.75)",
+              opacity: mapStyle === "aerial" ? 0.88 : 0.78,
+              filter: getBackdropFilter(mapStyle),
             }}
           />
         ) : null}
 
-        {/* Vector Japan coastlines + graticule */}
         <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}>
-          {/* Latitude / Longitude grid */}
           {[180, 360, 540, 720, 900].map((y) => (
             <line
               key={`h-${y}`}
@@ -122,15 +166,14 @@ export const MapLayer: React.FC<MapLayerProps> = ({
             />
           ))}
 
-          {/* Projected Japan archipelago islands (shown at regional/national scale or when offline) */}
           {showCoarseCoastline &&
-            mapData.islands.map((island) => {
+            islands.map((island) => {
               const pointsAttr = island.points.map(([x, y]) => `${x},${y}`).join(" ");
               return (
                 <polygon
                   key={island.name}
                   points={pointsAttr}
-                  fill={mapData.gsi_backdrop ? "rgba(30, 41, 59, 0.22)" : TOCHI_THEME.landMuted}
+                  fill={backdropFile ? "rgba(30, 41, 59, 0.22)" : TOCHI_THEME.landMuted}
                   stroke={TOCHI_THEME.landBorder}
                   strokeWidth={2.5}
                   strokeLinejoin="round"
@@ -138,7 +181,6 @@ export const MapLayer: React.FC<MapLayerProps> = ({
               );
             })}
 
-          {/* Pulsing target area highlight */}
           {primaryMarker ? (
             <g>
               <circle
@@ -161,10 +203,8 @@ export const MapLayer: React.FC<MapLayerProps> = ({
             </g>
           ) : null}
 
-          {/* Routes or extra SVG layers passed as children */}
           {children}
 
-          {/* Location markers */}
           {markers.map((mk, idx) => {
             const isPrimary = idx === 0;
             const glyph = MARKER_GLYPH[mk.kind] ?? "●";
@@ -205,26 +245,48 @@ export const MapLayer: React.FC<MapLayerProps> = ({
           })}
         </svg>
 
-        {/* Highlight region banner */}
-        {highlightRegionName ? (
+        {/* Highlight region + active GIS layer badge */}
+        <div
+          style={{
+            position: "absolute",
+            right: 52,
+            top: 118,
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "flex-end",
+            gap: 8,
+            fontFamily: TOCHI_THEME.fontFamily,
+          }}
+        >
+          {highlightRegionName ? (
+            <div
+              style={{
+                backgroundColor: "rgba(11, 22, 34, 0.88)",
+                border: `2px solid ${TOCHI_THEME.highlightTerracotta}`,
+                borderRadius: 12,
+                padding: "9px 18px",
+                color: TOCHI_THEME.textWhite,
+                fontSize: 21,
+                fontWeight: 700,
+              }}
+            >
+              対象区域: <span style={{ color: TOCHI_THEME.accentYellow }}>{highlightRegionName}</span>
+            </div>
+          ) : null}
           <div
             style={{
-              position: "absolute",
-              right: 52,
-              top: 120,
-              backgroundColor: "rgba(11, 22, 34, 0.86)",
-              border: `2px solid ${TOCHI_THEME.highlightTerracotta}`,
-              borderRadius: 12,
-              padding: "10px 20px",
-              color: TOCHI_THEME.textWhite,
-              fontFamily: TOCHI_THEME.fontFamily,
-              fontSize: 22,
+              backgroundColor: "rgba(15, 23, 42, 0.84)",
+              border: "1px solid rgba(148, 163, 184, 0.35)",
+              borderRadius: 999,
+              padding: "5px 14px",
+              fontSize: 15,
+              color: TOCHI_THEME.textMuted,
               fontWeight: 700,
             }}
           >
-            対象区域: <span style={{ color: TOCHI_THEME.accentYellow }}>{highlightRegionName}</span>
+            {STYLE_LABELS[mapStyle] ?? mapStyle} / Z{activeZoom}
           </div>
-        ) : null}
+        </div>
       </div>
 
       {dimForOverlay ? (
