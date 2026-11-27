@@ -25,12 +25,25 @@ export interface ChartItem {
   label: string;
   value: number;
   highlight: boolean;
+  note?: string;
+  dashed?: boolean;
+}
+
+export interface ChartAnnotation {
+  label: string;
+  text: string;
+  color?: "yellow" | "red" | "cyan";
 }
 
 export interface ChartData {
-  chart_type: "none" | "bar" | "line" | "mesh";
+  chart_type: "none" | "bar" | "horizontal_bar" | "line" | "mesh" | "map_bar";
   title: string;
+  subtitle?: string;
   unit: string;
+  x_axis_label?: string;
+  y_axis_label?: string;
+  footnote?: string;
+  annotations?: ChartAnnotation[];
   items: ChartItem[];
 }
 
@@ -92,6 +105,29 @@ export interface SourceRef {
   url: string;
 }
 
+export interface LiteratureCardData {
+  source_title: string;
+  author_or_institution: string;
+  publication_year: string;
+  accessed_year?: string;
+  source_category?:
+    | "primary_document"
+    | "local_history"
+    | "statistics"
+    | "academic_paper"
+    | "historical_map"
+    | "official_record"
+    | "other";
+  excerpt_quote: string;
+  key_points?: string[];
+  highlight_phrases?: string[];
+  commentary_focus: string;
+  citation_text: string;
+  source_url?: string;
+  page_or_section?: string;
+  display_style?: "highlight_strip" | "paper_excerpt" | "quote_card";
+}
+
 export interface SceneVisualSpec {
   headline: string;
   callout_value: string;
@@ -110,6 +146,7 @@ export interface SceneVisualSpec {
   markers: MarkerItem[];
   routes: unknown[];
   chart_data: ChartData;
+  literature_card?: LiteratureCardData;
   timeline_events: TimelineEvent[];
   counter: CounterConfig;
 }
@@ -125,6 +162,7 @@ export type VisualType =
   | "terrain_profile"
   | "document_archive"
   | "photo_archive"
+  | "literature_quote"
   | "mesh_chart"
   | "timeline"
   | "comparison_split"
@@ -292,6 +330,7 @@ export interface SourceEntry {
   scene_ids: string[];
   local_path: string;
   notes: string;
+  citation_text?: string;
 }
 
 export interface SourcesData {

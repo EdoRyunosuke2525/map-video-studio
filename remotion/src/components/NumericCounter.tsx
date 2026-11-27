@@ -8,6 +8,7 @@ interface NumericCounterProps {
   calloutValue: string;
   calloutLabel: string;
   counter: CounterConfig;
+  compact?: boolean;
 }
 
 export const NumericCounter: React.FC<NumericCounterProps> = ({
@@ -15,6 +16,7 @@ export const NumericCounter: React.FC<NumericCounterProps> = ({
   calloutValue,
   calloutLabel,
   counter,
+  compact = false,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -40,9 +42,9 @@ export const NumericCounter: React.FC<NumericCounterProps> = ({
     <div
       style={{
         position: "absolute",
-        top: 42,
+        top: compact ? 28 : 42,
         left: 52,
-        maxWidth: 1120,
+        maxWidth: compact ? 1320 : 1120,
         transform: `translateY(${translateY}px)`,
         fontFamily: TOCHI_THEME.fontFamily,
         zIndex: 20,
@@ -51,22 +53,22 @@ export const NumericCounter: React.FC<NumericCounterProps> = ({
       {/* Yellow accent bar + bold headline */}
       <div
         style={{
-          width: 64,
-          height: 6,
+          width: compact ? 48 : 64,
+          height: compact ? 5 : 6,
           backgroundColor: TOCHI_THEME.accentYellow,
           borderRadius: 3,
-          marginBottom: 10,
+          marginBottom: compact ? 6 : 10,
         }}
       />
       {headline ? (
         <div
           style={{
-            fontSize: 40,
+            fontSize: compact ? 30 : 40,
             fontWeight: 900,
             color: TOCHI_THEME.textWhite,
             textShadow: "0 4px 14px rgba(0, 0, 0, 0.85)",
             lineHeight: 1.25,
-            marginBottom: 16,
+            marginBottom: compact ? 8 : 16,
           }}
         >
           {headline}
@@ -74,7 +76,7 @@ export const NumericCounter: React.FC<NumericCounterProps> = ({
       ) : null}
 
       {/* Paired yellow value pill + navy context pill */}
-      {(displayValue || calloutLabel) ? (
+      {!compact && (displayValue || calloutLabel) ? (
         <div style={{ display: "flex", alignItems: "center", gap: 12, flexWrap: "wrap" }}>
           {displayValue ? (
             <div

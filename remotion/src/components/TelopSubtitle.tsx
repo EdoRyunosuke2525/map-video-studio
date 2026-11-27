@@ -72,16 +72,16 @@ export const TelopSubtitle: React.FC<TelopSubtitleProps> = ({
           style={{
             position: "absolute",
             left: "50%",
-            bottom: 72,
+            bottom: 62,
             transform: "translateX(-50%)",
-            maxWidth: 1460,
+            maxWidth: 1360,
             backgroundColor: TOCHI_THEME.subtitleBg,
             borderRadius: 14,
-            padding: "14px 34px",
+            padding: "12px 30px",
             fontFamily: TOCHI_THEME.fontFamily,
-            fontSize: 38,
+            fontSize: 34,
             fontWeight: 800,
-            lineHeight: 1.4,
+            lineHeight: 1.42,
             textAlign: "center",
             boxShadow: "0 8px 26px rgba(0, 0, 0, 0.55)",
             zIndex: 35,
@@ -97,11 +97,15 @@ export const TelopSubtitle: React.FC<TelopSubtitleProps> = ({
           style={{
             position: "absolute",
             left: 36,
-            bottom: 22,
+            bottom: 20,
+            maxWidth: "46%",
+            whiteSpace: "nowrap",
+            overflow: "hidden",
+            textOverflow: "ellipsis",
             backgroundColor: TOCHI_THEME.pillDark,
             border: "1px solid rgba(148, 163, 184, 0.25)",
             borderRadius: 8,
-            padding: "6px 14px",
+            padding: "5px 14px",
             fontFamily: TOCHI_THEME.fontFamily,
             fontSize: 16,
             color: TOCHI_THEME.textMuted,
@@ -112,17 +116,21 @@ export const TelopSubtitle: React.FC<TelopSubtitleProps> = ({
         </div>
       ) : null}
 
-      {/* Bottom-right map / photo credit pill */}
+      {/* Bottom-right map / photo / literature credit pill */}
       {mapCredit ? (
         <div
           style={{
             position: "absolute",
             right: 36,
-            bottom: 22,
+            bottom: 20,
+            maxWidth: "46%",
+            whiteSpace: "nowrap",
+            overflow: "hidden",
+            textOverflow: "ellipsis",
             backgroundColor: TOCHI_THEME.pillDark,
             border: "1px solid rgba(148, 163, 184, 0.25)",
             borderRadius: 8,
-            padding: "6px 14px",
+            padding: "5px 14px",
             fontFamily: TOCHI_THEME.fontFamily,
             fontSize: 16,
             color: TOCHI_THEME.textMuted,

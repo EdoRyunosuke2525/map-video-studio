@@ -245,48 +245,50 @@ export const MapLayer: React.FC<MapLayerProps> = ({
           })}
         </svg>
 
-        {/* Highlight region + active GIS layer badge */}
-        <div
-          style={{
-            position: "absolute",
-            right: 52,
-            top: 118,
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "flex-end",
-            gap: 8,
-            fontFamily: TOCHI_THEME.fontFamily,
-          }}
-        >
-          {highlightRegionName ? (
+        {/* Highlight region + active GIS layer badge (hidden behind full overlay cards) */}
+        {!dimForOverlay ? (
+          <div
+            style={{
+              position: "absolute",
+              right: 52,
+              top: 118,
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "flex-end",
+              gap: 8,
+              fontFamily: TOCHI_THEME.fontFamily,
+            }}
+          >
+            {highlightRegionName ? (
+              <div
+                style={{
+                  backgroundColor: "rgba(11, 22, 34, 0.88)",
+                  border: `2px solid ${TOCHI_THEME.highlightTerracotta}`,
+                  borderRadius: 12,
+                  padding: "9px 18px",
+                  color: TOCHI_THEME.textWhite,
+                  fontSize: 21,
+                  fontWeight: 700,
+                }}
+              >
+                対象区域: <span style={{ color: TOCHI_THEME.accentYellow }}>{highlightRegionName}</span>
+              </div>
+            ) : null}
             <div
               style={{
-                backgroundColor: "rgba(11, 22, 34, 0.88)",
-                border: `2px solid ${TOCHI_THEME.highlightTerracotta}`,
-                borderRadius: 12,
-                padding: "9px 18px",
-                color: TOCHI_THEME.textWhite,
-                fontSize: 21,
+                backgroundColor: "rgba(15, 23, 42, 0.84)",
+                border: "1px solid rgba(148, 163, 184, 0.35)",
+                borderRadius: 999,
+                padding: "5px 14px",
+                fontSize: 15,
+                color: TOCHI_THEME.textMuted,
                 fontWeight: 700,
               }}
             >
-              対象区域: <span style={{ color: TOCHI_THEME.accentYellow }}>{highlightRegionName}</span>
+              {STYLE_LABELS[mapStyle] ?? mapStyle} / Z{activeZoom}
             </div>
-          ) : null}
-          <div
-            style={{
-              backgroundColor: "rgba(15, 23, 42, 0.84)",
-              border: "1px solid rgba(148, 163, 184, 0.35)",
-              borderRadius: 999,
-              padding: "5px 14px",
-              fontSize: 15,
-              color: TOCHI_THEME.textMuted,
-              fontWeight: 700,
-            }}
-          >
-            {STYLE_LABELS[mapStyle] ?? mapStyle} / Z{activeZoom}
           </div>
-        </div>
+        ) : null}
       </div>
 
       {dimForOverlay ? (

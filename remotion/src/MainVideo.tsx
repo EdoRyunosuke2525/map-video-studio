@@ -5,6 +5,7 @@ import { DocumentArchiveView } from "./components/DocumentArchiveView";
 import { Earth3DView } from "./components/Earth3DView";
 import { ElevationLayer } from "./components/ElevationLayer";
 import { HistoricalMapCompare } from "./components/HistoricalMapCompare";
+import { LiteratureCard } from "./components/LiteratureCard";
 import { MapLayer } from "./components/MapLayer";
 import { MeshAndChart } from "./components/MeshAndChart";
 import { NumericCounter } from "./components/NumericCounter";
@@ -175,8 +176,8 @@ const SummaryCardPanel: React.FC<{ scene: ScriptScene }> = ({ scene }) => {
     scene.visual_spec.timeline_events.length > 0
       ? scene.visual_spec.timeline_events
       : scene.subtitle_lines.slice(0, 3).map((line, idx) => ({
-          year: `ポイント ${idx + 1}`,
-          title: line,
+          year: `要点 ${idx + 1}`,
+          title: line.slice(0, 20),
           detail: "",
           highlight: idx === 0,
         }));
@@ -191,16 +192,16 @@ const SummaryCardPanel: React.FC<{ scene: ScriptScene }> = ({ scene }) => {
         backgroundColor: "rgba(11, 22, 34, 0.88)",
         border: `2px solid ${TOCHI_THEME.accentYellow}`,
         borderRadius: 18,
-        padding: "24px 36px",
+        padding: "20px 32px",
         fontFamily: TOCHI_THEME.fontFamily,
         display: "flex",
         flexDirection: "column",
-        gap: 16,
+        gap: 14,
         zIndex: 15,
       }}
     >
       <div style={{ fontSize: 24, fontWeight: 900, color: TOCHI_THEME.accentYellow }}>
-        {scene.chapter_title || "検証ポイント"}：{scene.visual_spec.headline}
+        {scene.visual_spec.headline || scene.chapter_title || "要点整理"}
       </div>
       <div
         style={{
@@ -218,18 +219,15 @@ const SummaryCardPanel: React.FC<{ scene: ScriptScene }> = ({ scene }) => {
                 ? `2px solid ${TOCHI_THEME.accentYellow}`
                 : "1px solid rgba(148, 163, 184, 0.35)",
               borderRadius: 12,
-              padding: "14px 18px",
+              padding: "12px 16px",
             }}
           >
-            <div style={{ fontSize: 18, fontWeight: 900, color: TOCHI_THEME.accentYellow, marginBottom: 6 }}>
+            <div style={{ fontSize: 17, fontWeight: 900, color: TOCHI_THEME.accentYellow, marginBottom: 4 }}>
               {ev.year}
             </div>
-            <div style={{ fontSize: 21, fontWeight: 700, color: TOCHI_THEME.textWhite, lineHeight: 1.4 }}>
+            <div style={{ fontSize: 22, fontWeight: 800, color: TOCHI_THEME.textWhite, lineHeight: 1.35 }}>
               {ev.title}
             </div>
-            {ev.detail ? (
-              <div style={{ fontSize: 16, color: TOCHI_THEME.textMuted, marginTop: 6 }}>{ev.detail}</div>
-            ) : null}
           </div>
         ))}
       </div>
@@ -329,22 +327,50 @@ const SceneView: React.FC<SceneViewProps> = ({
   const audioEndThreshold = cardFrames + Math.ceil(timing.audio_duration_sec * 30) + 18;
   const showEndCredits = isLastScene && frame >= audioEndThreshold && timing.duration_frames - frame <= 145;
 
+  const isMapBar =
+    scene.visual_type === "mesh_chart" && vspec.chart_data?.chart_type === "map_bar";
   const hasOverlayPanel =
-    scene.visual_type === "mesh_chart" ||
+    (scene.visual_type === "mesh_chart" && !isMapBar) ||
     scene.visual_type === "timeline" ||
+    scene.visual_type === "literature_quote" ||
     scene.visual_type === "comparison_split" ||
     scene.visual_type === "summary_card";
 
+  const linkedSource = (sources?.sources ?? []).find(
+    (src) =>
+      src.scene_ids.includes(scene.scene_id) ||
+      (vspec.literature_card?.source_title && src.title === vspec.literature_card.source_title)
+  );
+
   const extraCredits: string[] = [];
-  if (sceneGeo?.backdrop_credit) extraCredits.push(sceneGeo.backdrop_credit);
-  else if (vspec.map_credit) extraCredits.push(vspec.map_credit);
-  if (
-    (scene.visual_type === "photo_archive" || scene.visual_type === "document_archive" || scene.visual_type === "comparison_split") &&
-    imageCredit?.attribution_text
-  ) {
-    extraCredits.push(imageCredit.attribution_text);
+  if (scene.visual_type === "literature_quote") {
+    const litCredit =
+      vspec.literature_card?.citation_text ||
+      linkedSource?.citation_text ||
+      vspec.source_citation;
+    if (litCredit) extraCredits.push(litCredit);
+    if (imageCredit?.attribution_text) extraCredits.push(imageCredit.attribution_text);
+  } else {
+    if (sceneGeo?.backdrop_credit) extraCredits.push(sceneGeo.backdrop_credit);
+    else if (vspec.map_credit) extraCredits.push(vspec.map_credit);
+    if (
+      (scene.visual_type === "photo_archive" ||
+        scene.visual_type === "document_archive" ||
+        scene.visual_type === "comparison_split") &&
+      imageCredit?.attribution_text
+    ) {
+      extraCredits.push(imageCredit.attribution_text);
+    }
   }
   const activeMapCredit = extraCredits.join(" / ");
+  const leftSourceCitation =
+    scene.visual_type === "literature_quote" && activeMapCredit
+      ? ""
+      : vspec.source_citation;
+  const hideNumericHeader =
+    scene.visual_type === "timeline" || scene.visual_type === "literature_quote";
+  const compactNumericHeader =
+    scene.visual_type === "mesh_chart" || scene.visual_type === "comparison_split";
 
   return (
     <AbsoluteFill style={{ backgroundColor: TOCHI_THEME.bgDeep }}>
@@ -405,11 +431,29 @@ const SceneView: React.FC<SceneViewProps> = ({
             ) : null}
 
             {scene.visual_type === "mesh_chart" ? (
-              <MeshAndChart chartData={vspec.chart_data} sourceCitation={vspec.source_citation} />
+              <MeshAndChart
+                chartData={vspec.chart_data}
+                sourceCitation={vspec.source_citation}
+                highlightRegionName={vspec.highlight_region_name}
+              />
             ) : null}
 
             {scene.visual_type === "timeline" ? (
-              <TimelineBand events={vspec.timeline_events} />
+              <TimelineBand
+                events={vspec.timeline_events}
+                title={vspec.headline}
+                subtitle={vspec.callout_label || vspec.callout_value}
+              />
+            ) : null}
+
+            {scene.visual_type === "literature_quote" ? (
+              <LiteratureCard
+                card={vspec.literature_card}
+                imageCredit={imageCredit}
+                linkedSource={linkedSource}
+                assetBase={assetBase}
+                durationFrames={contentFrames}
+              />
             ) : null}
 
             {scene.visual_type === "photo_archive" || scene.visual_type === "document_archive" ? (
@@ -434,12 +478,15 @@ const SceneView: React.FC<SceneViewProps> = ({
 
             {scene.visual_type === "summary_card" ? <SummaryCardPanel scene={scene} /> : null}
 
-            <NumericCounter
-              headline={vspec.headline}
-              calloutValue={vspec.callout_value}
-              calloutLabel={vspec.callout_label}
-              counter={vspec.counter}
-            />
+            {!hideNumericHeader ? (
+              <NumericCounter
+                headline={vspec.headline}
+                calloutValue={vspec.callout_value}
+                calloutLabel={vspec.callout_label}
+                counter={vspec.counter}
+                compact={compactNumericHeader}
+              />
+            ) : null}
           </AbsoluteFill>
         </Sequence>
       )}
@@ -447,7 +494,7 @@ const SceneView: React.FC<SceneViewProps> = ({
       {!inChapterCard && !showEndCredits ? (
         <TelopSubtitle
           chunks={timing.subtitle_chunks}
-          sourceCitation={vspec.source_citation}
+          sourceCitation={leftSourceCitation}
           mapCredit={activeMapCredit}
         />
       ) : null}

@@ -18,4 +18,6 @@ export const TOCHI_THEME = {
   subtitleBg: "rgba(0, 0, 0, 0.72)",
   fontFamily:
     "'Noto Sans JP', 'Yu Gothic UI', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif",
+  serifFontFamily:
+    "'Noto Serif JP', 'Noto Serif CJK JP', 'Yu Mincho', 'Hiragino Mincho ProN', serif",
 } as const;
