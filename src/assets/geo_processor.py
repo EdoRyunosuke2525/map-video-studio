@@ -10,7 +10,9 @@ from src.assets.earth_renderer import (
     build_earth_3d_texture,
     extract_elevation_profile,
     generate_google_earth_kml,
+    resolve_earth_3d_zoom,
 )
+from src.assets.geo_verifier import verify_scene_markers
 from src.assets.gsi_tiles import (
     build_shaded_relief_hydro_mosaic,
     clamp_zoom_for_layer,
@@ -281,14 +283,15 @@ def build_map_data(
             return "", v_zoom
         spec = get_layer_spec(gsi_config, layer_id)
         eff_z = clamp_zoom_for_layer(v_zoom, spec)
-        cache_key = (layer_id, round(v_lat, 3), round(v_lon, 3), eff_z, m_w, m_h)
+        cache_key = (layer_id, round(v_lat, 5), round(v_lon, 5), eff_z, m_w, m_h)
         if cache_key in mosaic_cache:
             return mosaic_cache[cache_key]
         if not enable_network_fetch:
             return "", eff_z
-        safe_lat = f"{v_lat:.3f}".replace("-", "m").replace(".", "_")
-        safe_lon = f"{v_lon:.3f}".replace("-", "m").replace(".", "_")
-        out_name = f"gsi_{layer_id}_z{eff_z}_{safe_lat}_{safe_lon}.png"
+        safe_lat = f"{v_lat:.5f}".replace("-", "m").replace(".", "_")
+        safe_lon = f"{v_lon:.5f}".replace("-", "m").replace(".", "_")
+        size_tag = "" if (m_w == width and m_h == height) else f"_{m_w}x{m_h}"
+        out_name = f"gsi_{layer_id}_z{eff_z}_{safe_lat}_{safe_lon}{size_tag}.png"
         out_path = maps_dir / out_name
         if out_path.exists() and out_path.stat().st_size > 0:
             rel = f"04_assets/maps/{out_name}"
@@ -326,15 +329,15 @@ def build_map_data(
             clamp_zoom_for_layer(v_zoom, hill_spec),
             clamp_zoom_for_layer(v_zoom, pale_spec),
         )
-        cache_key = ("shaded_relief_hydro", round(v_lat, 3), round(v_lon, 3), eff_z, width, height)
+        cache_key = ("shaded_relief_hydro", round(v_lat, 5), round(v_lon, 5), eff_z, width, height)
         if cache_key in mosaic_cache:
             cached_rel, cached_z = mosaic_cache[cache_key]
             return cached_rel, cached_z, (["hillshademap", "pale"] if cached_rel else [])
         if not enable_network_fetch:
             return "", eff_z, []
 
-        safe_lat = f"{v_lat:.3f}".replace("-", "m").replace(".", "_")
-        safe_lon = f"{v_lon:.3f}".replace("-", "m").replace(".", "_")
+        safe_lat = f"{v_lat:.5f}".replace("-", "m").replace(".", "_")
+        safe_lon = f"{v_lon:.5f}".replace("-", "m").replace(".", "_")
         out_name = f"gsi_shaded_relief_hydro_z{eff_z}_{safe_lat}_{safe_lon}.png"
         out_path = maps_dir / out_name
         if out_path.exists() and out_path.stat().st_size > 0:
@@ -358,14 +361,28 @@ def build_map_data(
         return rel, eff_z, used_layers
 
     # Global fallback relief backdrop
-    global_backdrop_rel, _ = _fetch_layer_mosaic_once(default_layer, center_lat, center_lon, zoom)
+    global_backdrop_rel, global_eff_z = _fetch_layer_mosaic_once(default_layer, center_lat, center_lon, zoom)
     if global_backdrop_rel:
         _record_layer_use(
             default_layer,
             "global",
             global_backdrop_rel,
-            f"zoom={zoom}, center=({center_lat}, {center_lon})",
+            f"zoom={global_eff_z}, center=({center_lat}, {center_lon})",
         )
+
+    def _matches_global_view(v_lat: float, v_lon: float, eff_z: int) -> bool:
+        return (
+            abs(v_lat - center_lat) < 1e-3
+            and abs(v_lon - center_lon) < 1e-3
+            and eff_z == global_eff_z
+        )
+
+    target_place = str(script_data.get("target_place") or "")
+    verification_totals = {
+        "total_markers": 0,
+        "snapped_count": 0,
+        "warnings": [],
+    }
 
     scenes_geo: dict[str, Any] = {}
     for scene in script_data.get("scenes", []):
@@ -378,12 +395,16 @@ def build_map_data(
         v_lon = map_view["lon"]
         v_zoom = map_view["zoom"]
 
-        # 1. Resolve backdrop FIRST so we obtain exact effective tile zoom (`eff_z`)
+        # 1. Resolve backdrop & exact effective tile zoom (`eff_z`) FIRST
         gsi_layer = STYLE_TO_GSI_LAYER.get(map_style, default_layer)
         backdrop_rel = ""
         backdrop_credit = ""
         eff_z = v_zoom
         night_lights_out: dict[str, Any] | None = None
+        compare_before_path = ""
+        compare_before_label = "1960〜70年代"
+        compare_after_path = ""
+        compare_after_label = "現在（最新空中写真）"
 
         if vtype == "map_choropleth" or map_style == "choropleth_grid":
             backdrop_rel = ""
@@ -439,7 +460,36 @@ def build_map_data(
                 texture_rel_path=backdrop_rel,
                 used_viirs=viirs_path is not None,
             )
-        elif vtype != "earth_3d":
+        elif vtype == "earth_3d":
+            eff_z = resolve_earth_3d_zoom(v_zoom, gsi_config)
+        elif vtype == "map_historical_compare":
+            raw_cmp_z = min(max(v_zoom, 11), 15)
+            after_rel, after_eff_z = _fetch_layer_mosaic_once("seamlessphoto", v_lat, v_lon, raw_cmp_z, min_cov=0.1)
+            eff_z = after_eff_z
+            before_rel, _ = _fetch_layer_mosaic_once("ort_old10", v_lat, v_lon, eff_z, min_cov=0.25)
+            if before_rel:
+                compare_before_path = before_rel
+                compare_before_label = "1961〜1969年 空中写真"
+                _record_layer_use("ort_old10", scene_id, before_rel)
+            else:
+                before_gazo, _ = _fetch_layer_mosaic_once("gazo1", v_lat, v_lon, eff_z, min_cov=0.25)
+                if before_gazo:
+                    compare_before_path = before_gazo
+                    compare_before_label = "1974〜1978年 国土画像情報"
+                    _record_layer_use("gazo1", scene_id, before_gazo)
+                else:
+                    compare_before_path, _ = _fetch_layer_mosaic_once("pale", v_lat, v_lon, eff_z)
+                    compare_before_label = "地形・街区ベース（淡色地図）"
+                    if compare_before_path:
+                        _record_layer_use("pale", scene_id, compare_before_path)
+
+            if after_rel:
+                compare_after_path = after_rel
+                _record_layer_use("seamlessphoto", scene_id, after_rel)
+                backdrop_credit = "衛星・空中写真: 国土地理院 地理院タイル"
+            elif _matches_global_view(v_lat, v_lon, eff_z):
+                compare_after_path = global_backdrop_rel
+        else:
             if gsi_layer == "shaded_relief_hydro":
                 backdrop_rel, eff_z, used_hydro = _fetch_hydro_composite_once(v_lat, v_lon, v_zoom)
                 if backdrop_rel:
@@ -484,28 +534,24 @@ def build_map_data(
 
         view_bbox = canvas_bbox_latlon(v_lat, v_lon, eff_z, width, height, pad_px=140.0)
 
-        # 2. Project markers using exact `eff_z`
-        markers = []
-        for mk in vspec.get("markers", []):
-            x, y = project_to_canvas(
-                float(mk["lat"]),
-                float(mk["lon"]),
-                v_lat,
-                v_lon,
-                eff_z,
-                width,
-                height,
-            )
-            markers.append(
-                {
-                    "name": mk["name"],
-                    "kind": mk["kind"],
-                    "lat": mk["lat"],
-                    "lon": mk["lon"],
-                    "x": x,
-                    "y": y,
-                }
-            )
+        # 2. Verify, snap if needed, and project markers using exact `eff_z`
+        markers, mk_diag = verify_scene_markers(
+            vspec.get("markers", []),
+            scene_id=scene_id,
+            view_lat=v_lat,
+            view_lon=v_lon,
+            eff_z=eff_z,
+            target_place=target_place,
+            gsi_config=gsi_config,
+            tile_cache_dir=tile_cache_dir,
+            vector_cache_dir=vector_cache_dir,
+            enable_network=enable_network_fetch,
+            width=width,
+            height=height,
+        )
+        verification_totals["total_markers"] += mk_diag["marker_count"]
+        verification_totals["snapped_count"] += mk_diag["snapped_count"]
+        verification_totals["warnings"].extend(mk_diag["warnings"])
 
         # 3. Resolve & project routes using exact `eff_z` + Douglas-Peucker simplification
         routes = []
@@ -701,39 +747,9 @@ def build_map_data(
                 "prefectures": merged_prefs,
             }
 
-        # 6. Historical aerial comparison assets
-        compare_before_path = ""
-        compare_before_label = "1960〜70年代"
-        compare_after_path = ""
-        compare_after_label = "現在（最新空中写真）"
-        if vtype == "map_historical_compare":
-            cmp_zoom = min(max(v_zoom, 11), 15)
-            before_rel, _ = _fetch_layer_mosaic_once("ort_old10", v_lat, v_lon, cmp_zoom, min_cov=0.25)
-            if before_rel:
-                compare_before_path = before_rel
-                compare_before_label = "1961〜1969年 空中写真"
-                _record_layer_use("ort_old10", scene_id, before_rel)
-            else:
-                before_gazo, _ = _fetch_layer_mosaic_once("gazo1", v_lat, v_lon, cmp_zoom, min_cov=0.25)
-                if before_gazo:
-                    compare_before_path = before_gazo
-                    compare_before_label = "1974〜1978年 国土画像情報"
-                    _record_layer_use("gazo1", scene_id, before_gazo)
-                else:
-                    compare_before_path, _ = _fetch_layer_mosaic_once("pale", v_lat, v_lon, cmp_zoom)
-                    compare_before_label = "地形・街区ベース（淡色地図）"
-                    if compare_before_path:
-                        _record_layer_use("pale", scene_id, compare_before_path)
-
-            after_rel, _ = _fetch_layer_mosaic_once("seamlessphoto", v_lat, v_lon, cmp_zoom, min_cov=0.1)
-            if after_rel:
-                compare_after_path = after_rel
-                _record_layer_use("seamlessphoto", scene_id, after_rel)
-            else:
-                compare_after_path = backdrop_rel or global_backdrop_rel
-
         # 7. Google Earth-style 3D assets
         earth_texture_path = ""
+        earth_texture_size = 2560
         earth_kml_path = ""
         earth_video_path = ""
         if vtype == "earth_3d":
@@ -768,13 +784,17 @@ def build_map_data(
                 output_path=tex_path,
                 enable_network_fetch=enable_network_fetch,
                 timeout_sec=timeout_sec,
+                size=earth_texture_size,
             )
             if ok_tex:
                 earth_texture_path = f"04_assets/maps/{tex_name}"
                 for ul in used_tex_layers:
                     _record_layer_use(ul, scene_id, earth_texture_path, "3D Earth texture blend")
+            elif tex_path.exists() and tex_path.stat().st_size > 0:
+                earth_texture_path = f"04_assets/maps/{tex_name}"
             else:
-                backdrop_rel = global_backdrop_rel
+                if _matches_global_view(v_lat, v_lon, eff_z):
+                    backdrop_rel = global_backdrop_rel
 
         # 8. Real GSI DEM elevation profile
         elevation_profile: dict[str, Any] | None = None
@@ -811,12 +831,17 @@ def build_map_data(
             if elevation_profile.get("is_real_dem"):
                 _record_layer_use("dem_png", scene_id, "04_assets/map_data.json", "標高断面サンプリング")
 
+        safe_backdrop = backdrop_rel
+        if not safe_backdrop and vtype not in {"map_choropleth", "earth_3d"} and map_style != "choropleth_grid":
+            if _matches_global_view(v_lat, v_lon, eff_z):
+                safe_backdrop = global_backdrop_rel
+
         scene_entry: dict[str, Any] = {
             "map_style": map_style,
             "map_view": map_view,
             "effective_zoom": eff_z,
             "view_key": view_key,
-            "backdrop_path": "" if (vtype == "map_choropleth" or map_style == "choropleth_grid") else (backdrop_rel or global_backdrop_rel),
+            "backdrop_path": "" if (vtype == "map_choropleth" or map_style == "choropleth_grid") else safe_backdrop,
             "backdrop_credit": backdrop_credit,
             "compare_before_path": compare_before_path,
             "compare_before_label": compare_before_label,
@@ -829,6 +854,9 @@ def build_map_data(
             "markers": markers,
             "routes": routes,
         }
+        if earth_texture_path:
+            scene_entry["earth_texture_size"] = earth_texture_size
+            scene_entry["earth_texture_zoom"] = eff_z
         if tributaries:
             scene_entry["tributaries"] = tributaries
         if regions:
@@ -868,6 +896,12 @@ def build_map_data(
         "islands": projected_islands,
         "view_islands": view_islands,
         "scenes": scenes_geo,
+        "verification": {
+            "total_markers": verification_totals["total_markers"],
+            "snapped_count": verification_totals["snapped_count"],
+            "warning_count": len(verification_totals["warnings"]),
+            "warnings": verification_totals["warnings"],
+        },
     }
     return map_data, geo_sources
 

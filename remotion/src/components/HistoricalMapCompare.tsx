@@ -19,8 +19,16 @@ export const HistoricalMapCompare: React.FC<HistoricalMapCompareProps> = ({
   const frame = useCurrentFrame();
   const safeDur = Math.max(durationFrames, 1);
 
-  const beforePath = sceneGeo?.compare_before_path || sceneGeo?.backdrop_path || mapData.gsi_backdrop;
-  const afterPath = sceneGeo?.compare_after_path || sceneGeo?.backdrop_path || mapData.gsi_backdrop;
+  const mv = sceneGeo?.map_view;
+  const effZoom = sceneGeo?.effective_zoom ?? mv?.zoom ?? mapData.map_center.zoom;
+  const viewMatchesGlobal =
+    !mv ||
+    (Math.abs(mv.lat - mapData.map_center.lat) < 1e-3 &&
+      Math.abs(mv.lon - mapData.map_center.lon) < 1e-3 &&
+      effZoom === mapData.map_center.zoom);
+  const safeFallback = viewMatchesGlobal ? mapData.gsi_backdrop : "";
+  const beforePath = sceneGeo?.compare_before_path || sceneGeo?.backdrop_path || safeFallback;
+  const afterPath = sceneGeo?.compare_after_path || sceneGeo?.backdrop_path || safeFallback;
   const beforeLabel = sceneGeo?.compare_before_label || "1960〜70年代";
   const afterLabel = sceneGeo?.compare_after_label || "現在（最新空中写真）";
 

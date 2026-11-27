@@ -751,14 +751,16 @@ const BannerHeadlineOverlay: React.FC<{
             {(markers.length > 0
               ? markers.slice(0, 5)
               : [{ name: targetPlace, x: focusX, y: focusY, lat: 0, lon: 0, kind: "city" as const }]
-            ).map((mk, idx) => (
-              <BullseyeTargetPin
-                key={`bpin-${idx}`}
-                x={Math.max(120, Math.min(1820, mk.x))}
-                y={Math.max(400, Math.min(980, mk.y))}
-                r={idx === 0 ? 28 : 22}
-              />
-            ))}
+            )
+              .filter((mk) => mk.x >= 40 && mk.x <= 1880 && mk.y >= 40 && mk.y <= 1040)
+              .map((mk, idx) => (
+                <BullseyeTargetPin
+                  key={`bpin-${idx}`}
+                  x={mk.x}
+                  y={mk.y}
+                  r={idx === 0 ? 28 : 22}
+                />
+              ))}
           </g>
         ) : null}
 

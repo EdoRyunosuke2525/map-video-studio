@@ -235,7 +235,15 @@ export const NightLightMap: React.FC<NightLightMapProps> = ({
   const safeDur = Math.max(1, durationFrames);
   const nightData = sceneGeo?.night_lights;
 
-  const textureFile = nightData?.texture_path || sceneGeo?.backdrop_path || mapData.gsi_backdrop;
+  const mv = sceneGeo?.map_view;
+  const effZoom = sceneGeo?.effective_zoom ?? mv?.zoom ?? mapData.map_center.zoom;
+  const viewMatchesGlobal =
+    !mv ||
+    (Math.abs(mv.lat - mapData.map_center.lat) < 1e-3 &&
+      Math.abs(mv.lon - mapData.map_center.lon) < 1e-3 &&
+      effZoom === mapData.map_center.zoom);
+  const textureFile =
+    nightData?.texture_path || sceneGeo?.backdrop_path || (viewMatchesGlobal ? mapData.gsi_backdrop : "");
   const prefectureOutlines = nightData?.prefecture_outlines ?? [];
   const cityLights = nightData?.city_lights ?? [];
   const featuredCities = nightData?.featured_cities ?? [];

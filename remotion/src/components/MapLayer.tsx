@@ -104,8 +104,13 @@ export const MapLayer: React.FC<MapLayerProps> = ({
   }
 
   const mapStyle: MapStyle = sceneGeo?.map_style ?? "relief";
-  const backdropFile = sceneGeo?.backdrop_path || mapData.gsi_backdrop;
-  const activeZoom = sceneGeo?.map_view?.zoom ?? mapData.map_center.zoom;
+  const activeZoom = sceneGeo?.effective_zoom ?? sceneGeo?.map_view?.zoom ?? mapData.map_center.zoom;
+  const viewMatchesGlobal =
+    !sceneGeo?.map_view ||
+    (Math.abs(sceneGeo.map_view.lat - mapData.map_center.lat) < 1e-3 &&
+      Math.abs(sceneGeo.map_view.lon - mapData.map_center.lon) < 1e-3 &&
+      activeZoom === mapData.map_center.zoom);
+  const backdropFile = sceneGeo?.backdrop_path || (viewMatchesGlobal ? mapData.gsi_backdrop : "");
   const islands =
     (sceneGeo?.view_key && mapData.view_islands?.[sceneGeo.view_key]) || mapData.islands;
 

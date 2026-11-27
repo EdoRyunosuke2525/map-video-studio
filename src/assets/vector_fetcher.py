@@ -624,12 +624,13 @@ def geocode_japan_place(
     geocoding_url: str = "https://msearch.gsi.go.jp/address-search/AddressSearch",
     cache_dir: Path | None = None,
     timeout_sec: int = 12,
+    require_term: str = "",
 ) -> tuple[float, float] | None:
     """Resolve a Japanese place or landmark name to (lat, lon) via GSI AddressSearch (cached)."""
     clean = " ".join((query or "").split()).strip()
     if not clean:
         return None
-    cache_key = "gsi_geo_" + hashlib.sha1(clean.encode("utf-8")).hexdigest()[:16]
+    cache_key = "gsi_geo_" + hashlib.sha1(f"{clean}::{require_term}".encode("utf-8")).hexdigest()[:16]
     cached = _cache_read(cache_dir, cache_key)
     if isinstance(cached, list) and len(cached) == 2:
         return float(cached[0]), float(cached[1])
@@ -644,6 +645,14 @@ def geocode_japan_place(
         if resp.status_code == 200:
             hits = resp.json()
             if isinstance(hits, list) and hits:
+                term = (require_term or "").strip()
+                if term:
+                    matched_hits = [
+                        h for h in hits if term in str(h.get("properties", {}).get("title", ""))
+                    ]
+                    if not matched_hits:
+                        return None
+                    hits = matched_hits
                 # Prefer hit whose title matches clean best
                 best = max(
                     hits,

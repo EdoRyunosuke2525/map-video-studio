@@ -544,6 +544,36 @@ def build_thumbnail_props(
                     break
 
     aligned_geo = _reproject_scene_geo(sel_geo, view_lat, view_lon, view_zoom)
+    if aligned_geo and not is_illustrated and not aligned_geo.get("backdrop_path") and aligned_geo.get("earth_texture_path"):
+        safe_lat = f"{view_lat:.5f}".replace("-", "m").replace(".", "_")
+        safe_lon = f"{view_lon:.5f}".replace("-", "m").replace(".", "_")
+        thumb_bg_name = f"thumb_aerial_z{view_zoom}_{safe_lat}_{safe_lon}.png"
+        thumb_bg_path = run_paths.maps_dir / thumb_bg_name
+        if thumb_bg_path.is_file() and thumb_bg_path.stat().st_size > 0:
+            aligned_geo = copy.deepcopy(aligned_geo)
+            aligned_geo["backdrop_path"] = f"04_assets/maps/{thumb_bg_name}"
+        elif enable_network:
+            spec_photo = get_layer_spec(gsi_cfg, "seamlessphoto")
+            photo_z = min(max(int(view_zoom), int(spec_photo.get("min_zoom", 8))), int(spec_photo.get("max_zoom", 17)))
+            ok_bg, _ = fetch_gsi_tile_mosaic(
+                center_lat=view_lat,
+                center_lon=view_lon,
+                zoom=photo_z,
+                layer="seamlessphoto",
+                tile_url_template=tile_tpl,
+                output_path=thumb_bg_path,
+                width=1920,
+                height=1080,
+                timeout_sec=int(cfg.assets.get("request_timeout_sec", 20)),
+                ext=str(spec_photo.get("ext", "jpg")),
+                tile_cache_dir=tile_cache_dir,
+                min_coverage_ratio=0.05,
+            )
+            if ok_bg:
+                aligned_geo = _reproject_scene_geo(sel_geo, view_lat, view_lon, photo_z) or copy.deepcopy(aligned_geo)
+                aligned_geo["backdrop_path"] = f"04_assets/maps/{thumb_bg_name}"
+                view_zoom = photo_z
+
     view_bbox = canvas_bbox_latlon(view_lat, view_lon, view_zoom, 1920, 1080, pad_px=120.0)
 
     # Project focus point

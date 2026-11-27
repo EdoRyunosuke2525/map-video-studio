@@ -194,6 +194,7 @@ def run_assets_stage(
                 "audio_count": len(audio_records),
                 "audio_downloaded_count": sum(1 for r in audio_records if r["status"] == "downloaded"),
                 "sources_count": len(sources_data["sources"]),
+                "geo_verification": map_data.get("verification", {}),
             },
             ensure_ascii=False,
             indent=2,

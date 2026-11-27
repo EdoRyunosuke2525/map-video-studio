@@ -24,7 +24,14 @@ export const CoastlineGlowMap: React.FC<CoastlineGlowMapProps> = ({
 }) => {
   const frame = useCurrentFrame();
   const safeDur = Math.max(1, durationFrames);
-  const backdropFile = sceneGeo?.backdrop_path || mapData.gsi_backdrop;
+  const mv = sceneGeo?.map_view;
+  const effZoom = sceneGeo?.effective_zoom ?? mv?.zoom ?? mapData.map_center.zoom;
+  const viewMatchesGlobal =
+    !mv ||
+    (Math.abs(mv.lat - mapData.map_center.lat) < 1e-3 &&
+      Math.abs(mv.lon - mapData.map_center.lon) < 1e-3 &&
+      effZoom === mapData.map_center.zoom);
+  const backdropFile = sceneGeo?.backdrop_path || (viewMatchesGlobal ? mapData.gsi_backdrop : "");
   const routes = sceneGeo?.routes ?? [];
   const regions = sceneGeo?.regions ?? [];
   const markers = sceneGeo?.markers ?? [];

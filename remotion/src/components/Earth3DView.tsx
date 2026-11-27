@@ -1,8 +1,9 @@
 import React from "react";
 import { AbsoluteFill, Img, OffthreadVideo, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { MapData, ProjectedSceneGeo } from "../types";
-import { TOCHI_THEME } from "../theme";
+import { MAP_THEME, TOCHI_THEME } from "../theme";
 import { RouteAnimation } from "./RouteAnimation";
+import { projectEarth3DPointToScreen } from "../utils/earthProjection";
 import { solveMapLabels } from "../utils/layout";
 
 interface Earth3DViewProps {
@@ -11,6 +12,17 @@ interface Earth3DViewProps {
   highlightRegionName: string;
   assetBase: string;
   durationFrames: number;
+}
+
+function viewMatchesGlobalCenter(mapData: MapData, sceneGeo?: ProjectedSceneGeo): boolean {
+  const mv = sceneGeo?.map_view;
+  if (!mv) return true;
+  const effZoom = sceneGeo?.effective_zoom ?? mv.zoom;
+  return (
+    Math.abs(mv.lat - mapData.map_center.lat) < 1e-3 &&
+    Math.abs(mv.lon - mapData.map_center.lon) < 1e-3 &&
+    effZoom === mapData.map_center.zoom
+  );
 }
 
 export const Earth3DView: React.FC<Earth3DViewProps> = ({
@@ -49,23 +61,64 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
   }
 
   const bearing = interpolate(frame, [0, safeDur], [bStart, bEnd], { extrapolateRight: "clamp" });
-  const textureFile =
-    sceneGeo?.earth_texture_path || sceneGeo?.backdrop_path || mapData.gsi_backdrop;
+  const hasEarthTex = Boolean(sceneGeo?.earth_texture_path);
+  const fallbackBackdrop =
+    sceneGeo?.backdrop_path || (viewMatchesGlobalCenter(mapData, sceneGeo) ? mapData.gsi_backdrop : "");
+  const textureFile = sceneGeo?.earth_texture_path || fallbackBackdrop;
+
+  const stageW = hasEarthTex ? (sceneGeo?.earth_texture_size ?? 2560) : 1920;
+  const stageH = hasEarthTex ? stageW : 1080;
+  const effectiveScale = hasEarthTex ? scale * (2400 / stageW) : scale;
+  const stageLeft = (1920 - stageW) / 2;
+  const stageTop = (1080 - stageH) / 2;
+  const canvasOffsetX = (stageW - 1920) / 2;
+  const canvasOffsetY = (stageH - 1080) / 2;
+
   const markers = sceneGeo?.markers ?? [];
   const routes = sceneGeo?.routes ?? [];
   const lat = view?.lat ?? mapData.map_center.lat;
   const lon = view?.lon ?? mapData.map_center.lon;
-  const zoom = view?.zoom ?? mapData.map_center.zoom;
-  const approxAltKm = Math.max(1.2, (40075 / Math.pow(2, zoom)) * 0.55 / scale).toFixed(1);
+  const effectiveZoom = sceneGeo?.effective_zoom ?? view?.zoom ?? mapData.map_center.zoom;
+  const approxAltKm = Math.max(1.2, ((40075 / Math.pow(2, effectiveZoom)) * 0.55) / scale).toFixed(1);
 
-  const solved3d = solveMapLabels({
-    markers,
-    routes,
+  // Project each marker from 1920x1080 ground-plane coordinates to exact 2D screen coordinates
+  const projectedMarkers = markers.map((mk, idx) => {
+    const screen = projectEarth3DPointToScreen(mk.x, mk.y, {
+      tiltDeg: tilt,
+      bearingDeg: bearing,
+      scale: effectiveScale,
+      panY,
+    });
+    const inViewport =
+      screen.visible &&
+      screen.x >= -40 &&
+      screen.x <= 1960 &&
+      screen.y >= -40 &&
+      screen.y <= 1120;
+    return {
+      origIndex: idx,
+      mk,
+      screen,
+      inViewport,
+    };
+  });
+
+  const visibleMarkers = projectedMarkers.filter((item) => item.inViewport);
+  const screenMarkerInputs = visibleMarkers.map((item) => ({
+    name: item.mk.name,
+    kind: item.mk.kind,
+    x: item.screen.x,
+    y: item.screen.y,
+  }));
+
+  const solved2d = solveMapLabels({
+    markers: screenMarkerInputs,
+    routes: [],
     obstacles: [
-      { x: 36, y: 24, w: 1120, h: 196 },
-      { x: 1360, y: 24, w: 520, h: 204 },
+      { x: 36, y: 20, w: 1120, h: 196 },
+      { x: 1320, y: 24, w: 560, h: 210 },
     ],
-    bounds: { x: 100, y: 150, w: 1720, h: 700 },
+    bounds: { x: 84, y: 148, w: 1752, h: 700 },
     primaryFontSize: 28,
     secondaryFontSize: 25,
     routeFontSize: 23,
@@ -85,25 +138,25 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
         />
       ) : (
         <>
-          {/* Tilted 3D perspective stage */}
+          {/* Tilted 3D perspective stage (absolute positioning avoids flexbox width shrinking) */}
           <div
             style={{
               position: "absolute",
               inset: 0,
               perspective: "1150px",
               perspectiveOrigin: "50% 42%",
-              display: "flex",
-              alignItems: "center",
-              justifyContent: "center",
             }}
           >
             <div
               style={{
-                width: 2400,
-                height: 2400,
-                position: "relative",
+                position: "absolute",
+                left: stageLeft,
+                top: stageTop,
+                width: stageW,
+                height: stageH,
                 transformStyle: "preserve-3d",
-                transform: `translateY(${panY}px) rotateX(${tilt}deg) rotateZ(${bearing}deg) scale(${scale})`,
+                transformOrigin: "50% 50%",
+                transform: `translateY(${panY}px) rotateX(${tilt}deg) rotateZ(${bearing}deg) scale(${effectiveScale})`,
                 boxShadow: "0 40px 120px rgba(0, 0, 0, 0.85)",
               }}
             >
@@ -113,7 +166,7 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
                   style={{
                     width: "100%",
                     height: "100%",
-                    objectFit: "cover",
+                    objectFit: "fill",
                     filter: "saturate(1.08) contrast(1.08) brightness(0.9)",
                   }}
                 />
@@ -128,94 +181,45 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
                 />
               )}
 
-              {/* Map overlay SVG mapped cleanly onto center 1920x1080 region */}
+              {/* Ground-plane SVG mapped 1:1 onto the texture's center 1920x1080 coordinates */}
               <svg
-                width={1920}
-                height={1080}
-                viewBox="0 0 1920 1080"
+                width={stageW}
+                height={stageH}
+                viewBox={`0 0 ${stageW} ${stageH}`}
                 style={{
                   position: "absolute",
-                  left: 240,
-                  top: 660,
-                  transform: "scale(0.9375)",
-                  transformOrigin: "center center",
+                  left: 0,
+                  top: 0,
                   pointerEvents: "none",
                 }}
               >
-                {routes.length > 0 ? (
-                  <RouteAnimation routes={routes} durationFrames={safeDur} showLabels={false} />
-                ) : null}
+                <g transform={`translate(${canvasOffsetX}, ${canvasOffsetY})`}>
+                  {routes.length > 0 ? (
+                    <RouteAnimation routes={routes} durationFrames={safeDur} showLabels={false} />
+                  ) : null}
 
-                {markers.map((mk, idx) => {
-                  const isPrimary = idx === 0;
-                  return (
-                    <circle
-                      key={`3d-ring-${mk.name}-${idx}`}
-                      cx={mk.x}
-                      cy={mk.y}
-                      r={isPrimary ? 46 : 24}
-                      fill={isPrimary ? "rgba(239, 68, 68, 0.25)" : "rgba(250, 204, 21, 0.16)"}
-                      stroke={isPrimary ? TOCHI_THEME.highlightRed : TOCHI_THEME.accentYellow}
-                      strokeWidth={3.5}
-                    />
-                  );
-                })}
-
-                {solved3d.markers.map((item) => {
-                  const mk = markers[item.index];
-                  const isPrimary = item.index === 0;
-                  const cx = item.box.x + item.box.w / 2;
-                  const cy = item.box.y + item.box.h / 2;
-                  const lineH = Math.round(item.fontSize * 1.28);
-                  return (
-                    <g key={`3d-mk-${mk.name}-${item.index}`}>
-                      <line
-                        x1={mk.x}
-                        y1={mk.y}
-                        x2={item.anchor.x}
-                        y2={item.anchor.y}
-                        stroke="rgba(9, 16, 28, 0.9)"
-                        strokeWidth={6}
-                        strokeLinecap="round"
-                      />
-                      <line
-                        x1={mk.x}
-                        y1={mk.y}
-                        x2={item.anchor.x}
-                        y2={item.anchor.y}
-                        stroke={TOCHI_THEME.accentYellow}
-                        strokeWidth={3.5}
-                        strokeLinecap="round"
-                      />
-                      <g transform={`translate(${cx}, ${cy}) rotate(${-bearing})`}>
-                        <rect
-                          x={-item.box.w / 2}
-                          y={-item.box.h / 2}
-                          width={item.box.w}
-                          height={item.box.h}
-                          rx={10}
-                          fill={isPrimary ? "rgba(185, 28, 28, 0.94)" : "rgba(9, 16, 28, 0.92)"}
-                          stroke={TOCHI_THEME.accentYellow}
-                          strokeWidth={2.5}
+                  {markers.map((mk, idx) => {
+                    const isPrimary = idx === 0;
+                    return (
+                      <g key={`3d-ring-${mk.name}-${idx}`}>
+                        <circle
+                          cx={mk.x}
+                          cy={mk.y}
+                          r={isPrimary ? 34 : 22}
+                          fill={isPrimary ? "rgba(239, 68, 68, 0.22)" : "rgba(250, 204, 21, 0.16)"}
+                          stroke={isPrimary ? TOCHI_THEME.highlightRed : TOCHI_THEME.accentYellow}
+                          strokeWidth={3.2}
                         />
-                        {item.lines.map((line, lIdx) => (
-                          <text
-                            key={lIdx}
-                            x={0}
-                            y={-item.box.h / 2 + 10 + item.fontSize + lIdx * lineH}
-                            textAnchor="middle"
-                            fill={TOCHI_THEME.textWhite}
-                            fontSize={item.fontSize}
-                            fontWeight={TOCHI_THEME.weightBlack}
-                            fontFamily={TOCHI_THEME.displayFontFamily}
-                          >
-                            {line}
-                          </text>
-                        ))}
+                        <circle
+                          cx={mk.x}
+                          cy={mk.y}
+                          r={4}
+                          fill={isPrimary ? TOCHI_THEME.highlightRed : TOCHI_THEME.accentYellow}
+                        />
                       </g>
-                    </g>
-                  );
-                })}
+                    );
+                  })}
+                </g>
               </svg>
             </div>
           </div>
@@ -230,6 +234,111 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
               pointerEvents: "none",
             }}
           />
+
+          {/* Screen-space 2D overlay for crisp upright labels, leader lines, and pins */}
+          <svg
+            width={1920}
+            height={1080}
+            viewBox="0 0 1920 1080"
+            style={{
+              position: "absolute",
+              inset: 0,
+              pointerEvents: "none",
+              zIndex: 20,
+            }}
+          >
+            {solved2d.markers.map((item) => {
+              const entry = visibleMarkers[item.index];
+              if (!entry) return null;
+              return (
+                <g key={`3d-leader-${entry.mk.name}-${entry.origIndex}`}>
+                  <line
+                    x1={entry.screen.x}
+                    y1={entry.screen.y}
+                    x2={item.anchor.x}
+                    y2={item.anchor.y}
+                    stroke={MAP_THEME.leaderLineCasing}
+                    strokeWidth={5.2}
+                    strokeLinecap="round"
+                  />
+                  <line
+                    x1={entry.screen.x}
+                    y1={entry.screen.y}
+                    x2={item.anchor.x}
+                    y2={item.anchor.y}
+                    stroke={TOCHI_THEME.accentYellow}
+                    strokeWidth={2.6}
+                    strokeLinecap="round"
+                  />
+                </g>
+              );
+            })}
+
+            {visibleMarkers.map((entry) => {
+              const isPrimary = entry.origIndex === 0;
+              return (
+                <g key={`3d-pin-${entry.mk.name}-${entry.origIndex}`}>
+                  <circle
+                    cx={entry.screen.x}
+                    cy={entry.screen.y}
+                    r={isPrimary ? 10.5 : 8.5}
+                    fill={MAP_THEME.markerPinOuter}
+                  />
+                  <circle
+                    cx={entry.screen.x}
+                    cy={entry.screen.y}
+                    r={isPrimary ? 6.5 : 5.2}
+                    fill={isPrimary ? MAP_THEME.markerPinAccent : MAP_THEME.markerPinInner}
+                    stroke={MAP_THEME.markerPinOuter}
+                    strokeWidth={1.5}
+                  />
+                </g>
+              );
+            })}
+
+            {solved2d.markers.map((item) => {
+              const entry = visibleMarkers[item.index];
+              if (!entry) return null;
+              const isPrimary = entry.origIndex === 0;
+              const lineH = Math.round(item.fontSize * 1.28);
+              return (
+                <g key={`3d-mk-${entry.mk.name}-${entry.origIndex}`}>
+                  <rect
+                    x={item.box.x + 2}
+                    y={item.box.y + 4}
+                    width={item.box.w}
+                    height={item.box.h}
+                    rx={10}
+                    fill="rgba(8, 15, 26, 0.48)"
+                  />
+                  <rect
+                    x={item.box.x}
+                    y={item.box.y}
+                    width={item.box.w}
+                    height={item.box.h}
+                    rx={10}
+                    fill={isPrimary ? "rgba(185, 28, 28, 0.94)" : "rgba(9, 16, 28, 0.92)"}
+                    stroke={TOCHI_THEME.accentYellow}
+                    strokeWidth={2.5}
+                  />
+                  {item.lines.map((line, lIdx) => (
+                    <text
+                      key={lIdx}
+                      x={item.box.x + item.box.w / 2}
+                      y={item.box.y + 10 + item.fontSize + lIdx * lineH}
+                      textAnchor="middle"
+                      fill={TOCHI_THEME.textWhite}
+                      fontSize={item.fontSize}
+                      fontWeight={TOCHI_THEME.weightBlack}
+                      fontFamily={TOCHI_THEME.displayFontFamily}
+                    >
+                      {line}
+                    </text>
+                  ))}
+                </g>
+              );
+            })}
+          </svg>
         </>
       )}
 

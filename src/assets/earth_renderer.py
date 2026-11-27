@@ -125,6 +125,66 @@ def extract_elevation_profile(
     }
 
 
+def resolve_earth_3d_zoom(zoom: int, gsi_config: dict[str, Any]) -> int:
+    """Resolve the exact clamped tile zoom shared by Earth3D texture generation and vector projection."""
+    photo_spec = get_layer_spec(gsi_config, "seamlessphoto")
+    base_zoom = min(max(int(zoom), 10), 15)
+    return clamp_zoom_for_layer(base_zoom, photo_spec)
+
+
+def project_earth_3d_point_to_screen(
+    canvas_x: float,
+    canvas_y: float,
+    *,
+    tilt_deg: float,
+    bearing_deg: float,
+    scale: float,
+    pan_y: float,
+    perspective_px: float = 1150.0,
+    perspective_origin_x: float | None = None,
+    perspective_origin_y: float | None = None,
+    viewport_width: int = 1920,
+    viewport_height: int = 1080,
+) -> dict[str, Any]:
+    """Mirror Earth3DView CSS 3D projection from 1920x1080 ground canvas to 2D screen coordinates."""
+    ox = perspective_origin_x if perspective_origin_x is not None else viewport_width * 0.5
+    oy = perspective_origin_y if perspective_origin_y is not None else viewport_height * 0.42
+
+    u = canvas_x - viewport_width * 0.5
+    v = canvas_y - viewport_height * 0.5
+
+    x1 = u * scale
+    y1 = v * scale
+
+    b_rad = math.radians(bearing_deg)
+    cos_b = math.cos(b_rad)
+    sin_b = math.sin(b_rad)
+    x2 = x1 * cos_b - y1 * sin_b
+    y2 = x1 * sin_b + y1 * cos_b
+
+    t_rad = math.radians(tilt_deg)
+    cos_t = math.cos(t_rad)
+    sin_t = math.sin(t_rad)
+    x3 = x2
+    y3 = y2 * cos_t
+    z3 = y2 * sin_t
+
+    vx = viewport_width * 0.5 + x3
+    vy = viewport_height * 0.5 + y3 + pan_y
+    vz = z3
+
+    denom = perspective_px - vz
+    if denom <= 40.0:
+        return {"x": ox, "y": oy, "depth_scale": 0.0, "visible": False}
+    depth_scale = perspective_px / denom
+    return {
+        "x": round(ox + (vx - ox) * depth_scale, 2),
+        "y": round(oy + (vy - oy) * depth_scale, 2),
+        "depth_scale": round(depth_scale, 4),
+        "visible": True,
+    }
+
+
 def build_earth_3d_texture(
     center_lat: float,
     center_lon: float,
@@ -145,7 +205,7 @@ def build_earth_3d_texture(
     )
     photo_spec = get_layer_spec(gsi_config, "seamlessphoto")
     hill_spec = get_layer_spec(gsi_config, "hillshademap")
-    eff_zoom = min(max(int(zoom), 10), 15)
+    eff_zoom = resolve_earth_3d_zoom(zoom, gsi_config)
 
     photo_tmp = output_path.with_name(f".tmp_{output_path.stem}_photo.png")
     hill_tmp = output_path.with_name(f".tmp_{output_path.stem}_hill.png")
@@ -154,7 +214,7 @@ def build_earth_3d_texture(
     ok_photo, _ = fetch_gsi_tile_mosaic(
         center_lat=center_lat,
         center_lon=center_lon,
-        zoom=clamp_zoom_for_layer(eff_zoom, photo_spec),
+        zoom=eff_zoom,
         layer="seamlessphoto",
         tile_url_template=tile_url_template,
         output_path=photo_tmp,

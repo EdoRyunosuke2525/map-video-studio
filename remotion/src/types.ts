@@ -464,6 +464,8 @@ export interface ProjectedSceneGeo {
   compare_after_path?: string;
   compare_after_label?: string;
   earth_texture_path?: string;
+  earth_texture_size?: number;
+  earth_texture_zoom?: number;
   earth_kml_path?: string;
   earth_video_path?: string;
   elevation_profile?: ElevationProfile | null;
@@ -474,6 +476,7 @@ export interface ProjectedSceneGeo {
     lon: number;
     x: number;
     y: number;
+    coord_status?: string;
   }>;
   routes: RouteItem[];
   tributaries?: [number, number][][];
@@ -497,6 +500,7 @@ export interface MapData {
   islands: MapIsland[];
   view_islands?: Record<string, MapIsland[]>;
   scenes: Record<string, ProjectedSceneGeo>;
+  verification?: Record<string, unknown>;
 }
 
 export interface ImageCredit {

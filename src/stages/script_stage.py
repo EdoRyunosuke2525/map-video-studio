@@ -6,6 +6,8 @@ import json
 from typing import Any
 
 from src.agy_runner import AgyRunner
+from src.assets.earth_renderer import haversine_km
+from src.assets.geo_verifier import is_in_japan_bounds
 from src.config import PipelineConfig
 from src.prompt_loader import render_prompt_template
 from src.run_manager import RunPaths, save_run_meta
@@ -49,8 +51,29 @@ def validate_script_quality(
         )
 
     for s in scenes:
+        sid = s.get("scene_id")
         vtype = s.get("visual_type")
         vspec = s.get("visual_spec", {})
+        mv = vspec.get("map_view")
+        if isinstance(mv, dict) and "lat" in mv and "lon" in mv:
+            mv_lat = float(mv["lat"])
+            mv_lon = float(mv["lon"])
+            if not is_in_japan_bounds(mv_lat, mv_lon):
+                errors.append(
+                    f"Scene {sid} map_view ({mv_lat}, {mv_lon}) is outside Japan coordinate bounds."
+                )
+            mv_zoom = int(mv.get("zoom", 9))
+            for mk in vspec.get("markers") or []:
+                mk_lat = float(mk["lat"])
+                mk_lon = float(mk["lon"])
+                if not is_in_japan_bounds(mk_lat, mk_lon):
+                    errors.append(
+                        f"Scene {sid} marker '{mk.get('name')}' ({mk_lat}, {mk_lon}) is outside Japan coordinate bounds."
+                    )
+                elif mv_zoom >= 11 and haversine_km(mv_lat, mv_lon, mk_lat, mk_lon) > 150.0:
+                    errors.append(
+                        f"Scene {sid} marker '{mk.get('name')}' is >150km from zoomed map_view center (zoom={mv_zoom})."
+                    )
         if vtype == "literature_quote":
             lit = vspec.get("literature_card")
             if not isinstance(lit, dict):
