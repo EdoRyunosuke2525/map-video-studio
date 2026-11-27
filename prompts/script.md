@@ -31,7 +31,14 @@
    - **`map_vector_compare`（戦略的ルート・ベクトル比較）**: 衛星背景（`map_style: "satellite_dark"`）＋対象都道府県/地域のコーラル二重縁取り（`map_overlay.highlight_regions`）＋白縁付き赤ベクトル矢印（`routes[].kind: "vector_arrow"`, 曲線なら `curved: true`）＋白丸拠点＋引き出し線ラベル＋上部濃紺バナー（`map_overlay.banner_text`）。
    - **`map_hydrology`（地形陰影＋精密水系・分水路ダイアグラム）**: 陰影起伏ベース（`map_style: "shaded_relief_hydro"`）に実河川の流路（`routes[].kind: "river"`, `osm_query_name` に正式河川名）と分水路・人工水路のオレンジ強調帯（`routes[].kind: "diversion"`, `highlight_band: true`）を描画し、`map_overlay.eyebrow`（英字小見出し）付き濃紺タイトルカードと要所のオレンジ縦バー付き統計カード（`map_overlay.info_cards`）を配置する。
    - **`map_choropleth`（都道府県コロプレス階級区分図＋整列コールアウト）**: 日本地図上で都道府県別データを色分け表示し、左下沖縄インセット＋左右整列コールアウトカードを表示する（`map_style: "choropleth_grid"`, `map_overlay.eyebrow`, `map_overlay.choropleth_data` を設定し、`items` には全対象県と注目上位県 `highlight: true`, `rank`, `note` を入れる）。
-   - **`map_elevation` / `map_aerial` / `map_standard` / `map_route`（地図主体シーン）**: シーンごとに **`map_style` を意識的に切り替える**（`relief`, `hillshade`, `aerial`, `pale`, `std`, `blank`, `satellite_dark`, `shaded_relief_hydro`）。動画全体で **4種類以上の `map_style`** を使うこと。
+   - **`map_night_lights`（夜景ビジュアル・都市人口輝きマップ）**: 深い黒〜濃紺の地図上に控えめな暖色/ゴールドの行政界と実都市人口・夜間光に基づく光の粒・輝きを描画し、大都市圏と対象地域の都市集積・格差を直感的に対比するテンプレート。`map_style: "night_lights"` と `visual_spec.night_lights` を設定する:
+     - `highlight_prefectures`: 境界線を暖色ゴールドで発光強調したい都道府県名の配列（例: `["青森県", "秋田県", "山形県", "新潟県", "富山県", "石川県", "福井県", "鳥取県", "島根県"]`）。
+     - `highlight_region_label`: 強調エリア名ラベル（例: `"日本海側エリア"`）。`dim_non_highlighted: true` で非対象地域の光を控えめにできる。
+     - `comparison_stats`: 右側（または `side: "left"/"right"`）に並べる地域比較数値カード（`label`, `value`, `subtext`, `accent_color: "amber"|"gold"|"cyan"|"coral"`, `highlight`）。
+     - `featured_cities`: 都市光のビーコンと引き出し線付き人口カードを出す主要都市（`name`, `population_label`, `note`, `highlight`, `reveal_order`）。日本の主要都市は座標を自動解決するため `lat`/`lon` 省略可。
+     - `definition_note`: この画面の比較定義・前提条件（例: `"定義：人口50万人以上の都市（2020年国勢調査）"`）。
+     - `imagery_disclaimer`: 実際の人口・統計データに基づくイメージ表現である旨の自動表示注記（省略時は既定の誠実注記を自動表示）。
+   - **`map_elevation` / `map_aerial` / `map_standard` / `map_route`（地図主体シーン）**: シーンごとに **`map_style` を意識的に切り替える**（`relief`, `hillshade`, `aerial`, `pale`, `std`, `blank`, `satellite_dark`, `shaded_relief_hydro`, `night_lights`）。動画全体で **4種類以上の `map_style`** を使うこと。
    - **AI臭・クリップアート禁止**: 不自然な絵文字アイコンや装飾図形を置かず、地名マーカーと引き出し線のみで端正に整理すること。
    - **`illustration_diagram`（仕組み・地形形成・産業構造・歴史因果の図解、1〜3シーン推奨）**:
      - 地図や数値だけでは伝わりにくいメカニズム（河川の付け替え・扇状地や低地の成り立ち・港湾や防波堤の構造・治水や交易の仕組み等）を、生成AIイラストまたは図解プレートを画面主役（生成り紙面背景＋大きく配置した図版）として説明するテンプレート。

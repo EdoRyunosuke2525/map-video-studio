@@ -2082,4 +2082,135 @@ def test_gsi_vector_mvt_decode_tracing_and_archipelago_coastline() -> None:
     assert not any(abs(lat - 35.5) < 0.3 and abs(lon - 139.8) < 0.3 for lat, lon in polylines[0])
 
 
+def test_night_lights_dataset_texture_schema_and_sources(tmp_path: Path) -> None:
+    from PIL import Image
+    from src.assets.geo_processor import build_map_data
+    from src.assets.japan_geo import normalize_prefecture_name, project_to_canvas
+    from src.assets.night_lights import (
+        DEFAULT_NIGHT_LIGHT_DISCLAIMER,
+        build_night_light_texture,
+        load_japan_cities,
+        lookup_city,
+    )
+
+    cities = load_japan_cities()
+    assert len(cities) >= 160
+    tokyo = lookup_city("東京")
+    niigata = lookup_city("新潟市")
+    kanazawa = lookup_city("金沢")
+    assert tokyo is not None and tokyo["prefecture"] == "東京都" and tokyo["pop"] > 9_000_000
+    assert niigata is not None and niigata["prefecture"] == "新潟県"
+    assert kanazawa is not None and kanazawa["prefecture"] == "石川県"
+    for c in cities:
+        assert normalize_prefecture_name(c["prefecture"]) == c["prefecture"]
+
+    # Offline night-light texture renders deep dark ocean + warm radiance around real cities
+    tex_path = tmp_path / "nl_tex.png"
+    center_lat, center_lon, zoom = 36.6, 137.4, 6
+    build_night_light_texture(
+        center_lat=center_lat,
+        center_lon=center_lon,
+        zoom=zoom,
+        width=1920,
+        height=1080,
+        output_path=tex_path,
+        highlight_prefectures=["新潟県", "石川県"],
+        dim_non_highlighted=False,
+    )
+    assert tex_path.exists()
+    with Image.open(tex_path) as img:
+        assert img.size == (1920, 1080)
+        sea_px = img.getpixel((40, 40))
+        assert max(sea_px[:3]) < 25  # open sea stays deep dark
+        tx, ty = project_to_canvas(tokyo["lat"], tokyo["lon"], center_lat, center_lon, zoom, 1920, 1080)
+        tokyo_px = img.getpixel((int(round(tx)), int(round(ty))))
+        assert tokyo_px[0] > 180 and tokyo_px[0] > tokyo_px[2]  # strong warm glow at Tokyo
+
+    # Schema + build_map_data + credits.schema.json + sources.schema.json validation
+    cfg = load_config()
+    script = _sample_script_dict()
+    script["scenes"].append(
+        {
+            "scene_id": "s_night",
+            "chapter_no": 4,
+            "chapter_title": "都市の光と格差",
+            "show_chapter_card": False,
+            "chapter_subtitle": "",
+            "narration": "夜の光を見ると、太平洋側と日本海側の都市集積の差がはっきり分かります。",
+            "subtitle_lines": ["夜の光を見ると、都市集積の差が分かります。"],
+            "highlight_tokens": ["太平洋側", "日本海側"],
+            "visual_type": "map_night_lights",
+            "visual_spec": _make_visual_spec(
+                headline="夜の光が映す都市分布",
+                map_style="night_lights",
+                map_view={
+                    "lat": 36.6,
+                    "lon": 137.4,
+                    "zoom": 6,
+                    "pitch": 0,
+                    "bearing_start": 0,
+                    "bearing_end": 0,
+                    "camera_motion": "zoom_in",
+                },
+                night_lights={
+                    "eyebrow": "NIGHT LIGHTS COMPARISON",
+                    "highlight_prefectures": ["青森", "秋田", "山形", "新潟", "富山", "石川", "福井", "鳥取", "島根"],
+                    "highlight_region_label": "日本海側エリア",
+                    "dim_non_highlighted": False,
+                    "definition_note": "人口50万人以上の都市を比較（2020年国勢調査）",
+                    "comparison_stats": [
+                        {
+                            "label": "日本海側（本州）",
+                            "value": "1市",
+                            "subtext": "新潟市のみ（約79万人）",
+                            "accent_color": "gold",
+                            "highlight": True,
+                        },
+                        {
+                            "label": "太平洋側・瀬戸内",
+                            "value": "19市",
+                            "subtext": "三大都市圏・県庁所在地など",
+                            "accent_color": "cyan",
+                            "highlight": False,
+                        },
+                    ],
+                    "featured_cities": [
+                        {"name": "新潟市", "population_label": "約79万人", "note": "日本海側最大の都市", "highlight": True, "reveal_order": 0},
+                        {"name": "金沢市", "population_label": "約46万人", "note": "北陸の中核拠点", "highlight": False, "reveal_order": 1},
+                        {"name": "東京特別区部", "population_label": "約973万人", "note": "首都圏の巨大光域", "highlight": False, "reveal_order": 2},
+                    ],
+                },
+            ),
+        }
+    )
+    assert validate_json(script, cfg.resolve_path(cfg.schemas["script"])) == []
+
+    map_data, geo_sources = build_map_data(
+        script_data=script,
+        assets_dir=tmp_path / "assets",
+        gsi_config=cfg.assets["gsi"],
+        enable_network_fetch=False,
+    )
+    nl_scene = map_data["scenes"]["s_night"]
+    assert nl_scene["backdrop_path"] == "04_assets/maps/nightlights_s_night.png"
+    assert (tmp_path / "assets" / "maps" / "nightlights_s_night.png").exists()
+    nl = nl_scene["night_lights"]
+    assert nl["imagery_disclaimer"] == DEFAULT_NIGHT_LIGHT_DISCLAIMER
+    assert "新潟県" in nl["highlight_prefectures"]
+    assert len(nl["featured_cities"]) == 3
+    assert any(p["is_highlighted"] and p["name"] == "新潟県" for p in nl["prefecture_outlines"])
+
+    credits = {"generated_at": "2026-11-27T00:00:00+09:00", "images": [], "geo_sources": geo_sources}
+    assert validate_json(credits, cfg.resolve_path(cfg.schemas["credits"])) == []
+
+    sources_data = build_sources_registry(
+        plan_data=None,
+        script_data=script,
+        image_records=[],
+        geo_sources=geo_sources,
+    )
+    assert validate_json(sources_data, cfg.resolve_path(cfg.schemas["sources"])) == []
+
+
+
 

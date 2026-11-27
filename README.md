@@ -141,6 +141,7 @@ npm install
   - `map_vector_compare` (`VectorCompareMap`): コーラル二重縁取り領域＋白縁赤ベクトル矢印＋引き出し線ラベル
   - `map_hydrology` (`HydrologicalMap`): 陰影起伏図＋OSM/国土地理院の実座標トレース精密水系＋分水路強調帯＋縦アクセントバー統計カード
   - `map_choropleth` (`ChoroplethRankingMap`): 47都道府県コロプレス階級区分図＋沖縄インセット＋左右整列コールアウト
+  - `map_night_lights` (`NightLightMap`): NASA VIIRS Black Marble・国勢調査都市人口データに基づく暗背景×暖色光点の夜景ビジュアル＋地域比較数値・定義注記・イメージ注記自動表示
 - **YouTube サムネイル自動生成 (`ThumbnailComposition` / `thumbnail` ステージ)**: `agy` によるパワーワード選定＋象徴的地図背景の `1280×720` PNG 自動書き出し。
 - **ポップ＆視認性の高い日本語タイポグラフィ (`@fontsource`)**: `M PLUS Rounded 1c` / `Zen Maru Gothic` / `Dela Gothic One` / `Noto Sans JP` を同梱。
 - **横軸タイムライン年表 (`TimelineBand`)**: 中央矢印軸上に重要年と簡潔ラベルを配置し、箇条書きを排除した年表を表示。

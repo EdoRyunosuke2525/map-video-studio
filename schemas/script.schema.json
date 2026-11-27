@@ -50,6 +50,7 @@
               "map_vector_compare",
               "map_hydrology",
               "map_choropleth",
+              "map_night_lights",
               "earth_3d",
               "terrain_profile",
               "document_archive",
@@ -81,7 +82,8 @@
                   "earth_3d",
                   "satellite_dark",
                   "shaded_relief_hydro",
-                  "choropleth_grid"
+                  "choropleth_grid",
+                  "night_lights"
                 ]
               },
               "map_view": {
@@ -421,6 +423,59 @@
                     },
                     "required": ["unit", "items"],
                     "additionalProperties": false
+                  }
+                },
+                "additionalProperties": false
+              },
+              "night_lights": {
+                "type": "object",
+                "properties": {
+                  "eyebrow": { "type": "string" },
+                  "highlight_prefectures": {
+                    "type": "array",
+                    "items": { "type": "string" }
+                  },
+                  "highlight_region_label": { "type": "string" },
+                  "dim_non_highlighted": { "type": "boolean" },
+                  "use_viirs_backdrop": { "type": "boolean" },
+                  "definition_note": { "type": "string" },
+                  "imagery_disclaimer": { "type": "string" },
+                  "comparison_stats": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "label": { "type": "string" },
+                        "value": { "type": "string" },
+                        "subtext": { "type": "string" },
+                        "accent_color": {
+                          "type": "string",
+                          "enum": ["amber", "gold", "cyan", "coral"]
+                        },
+                        "highlight": { "type": "boolean" },
+                        "side": { "type": "string", "enum": ["auto", "left", "right"] }
+                      },
+                      "required": ["label", "value"],
+                      "additionalProperties": false
+                    }
+                  },
+                  "featured_cities": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "name": { "type": "string" },
+                        "lat": { "type": "number" },
+                        "lon": { "type": "number" },
+                        "population_label": { "type": "string" },
+                        "note": { "type": "string" },
+                        "highlight": { "type": "boolean" },
+                        "reveal_order": { "type": "integer", "minimum": 0 },
+                        "side": { "type": "string", "enum": ["auto", "left", "right"] }
+                      },
+                      "required": ["name"],
+                      "additionalProperties": false
+                    }
                   }
                 },
                 "additionalProperties": false

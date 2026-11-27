@@ -27,6 +27,10 @@ from src.assets.japan_geo import (
     project_prefectures_for_choropleth,
     project_to_canvas,
 )
+from src.assets.night_lights import (
+    build_night_light_scene_data,
+    build_night_light_texture,
+)
 from src.assets.vector_fetcher import (
     fetch_gsi_tributaries,
     fetch_overpass_feature,
@@ -48,6 +52,7 @@ STYLE_TO_GSI_LAYER = {
     "satellite_dark": "esri_imagery",
     "shaded_relief_hydro": "shaded_relief_hydro",
     "choropleth_grid": "none",
+    "night_lights": "viirs_black_marble",
 }
 
 
@@ -59,6 +64,8 @@ def _resolve_scene_map_style(scene: dict[str, Any], default_layer: str) -> str:
     vtype = scene.get("visual_type", "")
     if vtype == "earth_3d":
         return "earth_3d"
+    if vtype == "map_night_lights":
+        return "night_lights"
     if vtype in {"map_coastline_glow", "map_vector_compare"}:
         return "satellite_dark"
     if vtype == "map_hydrology":
@@ -196,6 +203,34 @@ def build_map_data(
                     "retrieved_at": retrieved_today,
                     "scene_ids": [],
                     "notes": note or "GSI river centerline vector tile",
+                },
+            )
+        elif layer_id == "viirs_black_marble":
+            entry = layer_usage.setdefault(
+                layer_id,
+                {
+                    "name": "NASA VIIRS Black Marble（夜間光衛星タイル）",
+                    "layer": "viirs_black_marble",
+                    "url": "https://earthdata.nasa.gov/gibs",
+                    "license": "Public Domain (NASA EOSDIS GIBS)",
+                    "local_path": local_path,
+                    "retrieved_at": retrieved_today,
+                    "scene_ids": [],
+                    "notes": note or "VIIRS Black Marble nighttime lights backdrop",
+                },
+            )
+        elif layer_id == "census_city_lights":
+            entry = layer_usage.setdefault(
+                layer_id,
+                {
+                    "name": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+                    "layer": "census_city_lights",
+                    "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+                    "license": "政府標準利用規約（出典明記で商用利用可）",
+                    "local_path": local_path,
+                    "retrieved_at": retrieved_today,
+                    "scene_ids": [],
+                    "notes": note or "2020 Census city population-weighted night radiance",
                 },
             )
         elif layer_id == "natural_earth_japan":
@@ -348,11 +383,62 @@ def build_map_data(
         backdrop_rel = ""
         backdrop_credit = ""
         eff_z = v_zoom
+        night_lights_out: dict[str, Any] | None = None
 
         if vtype == "map_choropleth" or map_style == "choropleth_grid":
             backdrop_rel = ""
             backdrop_credit = "地図: Natural Earth / 都道府県境界データをもとに作成"
             eff_z = v_zoom
+        elif vtype == "map_night_lights" or map_style == "night_lights":
+            eff_z = v_zoom
+            night_spec = vspec.get("night_lights") if isinstance(vspec.get("night_lights"), dict) else {}
+            use_viirs = bool(night_spec.get("use_viirs_backdrop", True))
+            viirs_rel = ""
+            viirs_path: Path | None = None
+            if enable_network_fetch and use_viirs and v_zoom <= 8:
+                viirs_rel, _ = _fetch_layer_mosaic_once(
+                    "viirs_black_marble",
+                    v_lat,
+                    v_lon,
+                    v_zoom,
+                    min_cov=0.01,
+                    bg_rgba=(4, 7, 14, 255),
+                )
+                if viirs_rel:
+                    viirs_path = assets_dir.parent / viirs_rel
+
+            nl_name = f"nightlights_{scene_id}.png"
+            nl_path = maps_dir / nl_name
+            build_night_light_texture(
+                center_lat=v_lat,
+                center_lon=v_lon,
+                zoom=eff_z,
+                width=width,
+                height=height,
+                output_path=nl_path,
+                viirs_backdrop_path=viirs_path,
+                highlight_prefectures=night_spec.get("highlight_prefectures"),
+                dim_non_highlighted=bool(night_spec.get("dim_non_highlighted", False)),
+            )
+            backdrop_rel = f"04_assets/maps/{nl_name}"
+            if viirs_path is not None:
+                backdrop_credit = "夜間光: NASA GIBS VIIRS Black Marble / 人口: 総務省統計局 国勢調査 / 境界: Natural Earth"
+                _record_layer_use("viirs_black_marble", scene_id, viirs_rel or backdrop_rel, "VIIRS Black Marble mosaic")
+            else:
+                backdrop_credit = "夜間光イメージ: 総務省統計局 国勢調査 都市人口データをもとに作成 / 境界: Natural Earth"
+            _record_layer_use("census_city_lights", scene_id, backdrop_rel, "Census city population night-light texture")
+            _record_layer_use("natural_earth_japan", scene_id, "04_assets/map_data.json", "Night-light prefecture boundaries")
+
+            night_lights_out = build_night_light_scene_data(
+                night_spec=night_spec,
+                center_lat=v_lat,
+                center_lon=v_lon,
+                zoom=eff_z,
+                width=width,
+                height=height,
+                texture_rel_path=backdrop_rel,
+                used_viirs=viirs_path is not None,
+            )
         elif vtype != "earth_3d":
             if gsi_layer == "shaded_relief_hydro":
                 backdrop_rel, eff_z, used_hydro = _fetch_hydro_composite_once(v_lat, v_lon, v_zoom)
@@ -751,6 +837,8 @@ def build_map_data(
             scene_entry["info_cards"] = info_cards
         if choropleth_out is not None:
             scene_entry["choropleth"] = choropleth_out
+        if night_lights_out is not None:
+            scene_entry["night_lights"] = night_lights_out
         if map_overlay.get("eyebrow"):
             scene_entry["eyebrow"] = str(map_overlay["eyebrow"])
         if map_overlay.get("banner_text"):

@@ -30,8 +30,10 @@ def _normalize_category(raw: str, default: str = "other") -> str:
 def _infer_geo_category(layer: str) -> str:
     if layer in {"ort_old10", "gazo1"}:
         return "historical_map"
-    if layer == "seamlessphoto":
+    if layer in {"seamlessphoto", "esri_imagery", "viirs_black_marble"}:
         return "aerial_photo"
+    if layer == "census_city_lights":
+        return "statistics"
     return "modern_map"
 
 
@@ -110,10 +112,25 @@ def build_sources_registry(
     # 1. GIS & Map layers
     for gs in geo_sources:
         layer = gs.get("layer", "")
+        gs_name = gs.get("name", "")
+        if "国土地理院" in gs_name:
+            gs_pub = "国土交通省 国土地理院"
+        elif "NASA" in gs_name:
+            gs_pub = "NASA EOSDIS GIBS"
+        elif "総務省" in gs_name:
+            gs_pub = "総務省統計局"
+        elif "Esri" in gs_name:
+            gs_pub = "Esri"
+        elif "OpenStreetMap" in gs_name:
+            gs_pub = "OpenStreetMap contributors"
+        elif "Natural Earth" in gs_name:
+            gs_pub = "Natural Earth"
+        else:
+            gs_pub = "map-video-studio"
         _add_entry(
             category=_infer_geo_category(layer),
-            title=gs.get("name", ""),
-            publisher="国土交通省 国土地理院" if "国土地理院" in gs.get("name", "") else "map-video-studio",
+            title=gs_name,
+            publisher=gs_pub,
             year="",
             url=gs.get("url", ""),
             license_str=gs.get("license", ""),

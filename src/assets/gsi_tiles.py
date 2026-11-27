@@ -29,6 +29,13 @@ DEFAULT_GSI_LAYERS: dict[str, dict[str, Any]] = {
         "label": "Esri World Imagery（衛星画像）",
         "url_template": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
     },
+    "viirs_black_marble": {
+        "ext": "png",
+        "min_zoom": 2,
+        "max_zoom": 8,
+        "label": "NASA VIIRS Black Marble（夜間光）",
+        "url_template": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/VIIRS_Black_Marble/default/2016-01-01/GoogleMapsCompatible_Level8/{z}/{y}/{x}.png",
+    },
 }
 
 
