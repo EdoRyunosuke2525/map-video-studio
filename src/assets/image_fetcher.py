@@ -1,10 +1,12 @@
-"""Commercial-use / license-tracked free image fetcher (Wikimedia Commons, Pexels, Unsplash)."""
+"""Commercial-use / license-tracked free image & historical document fetcher."""
 
 from __future__ import annotations
 
 import html
 import os
 import re
+from datetime import datetime, timedelta, timezone
+from io import BytesIO
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
@@ -12,10 +14,14 @@ from urllib.parse import urlparse
 import requests
 from PIL import Image, ImageDraw, ImageFont
 
+from src.assets.ndl_fetcher import search_ndl_digital
+
+JST = timezone(timedelta(hours=9))
+
 
 def _strip_html(value: str) -> str:
     text = re.sub(r"<[^>]+>", "", value or "")
-    return html.unescape(text).strip()
+    return re.sub(r"\s+", " ", html.unescape(text)).strip()
 
 
 def _is_license_allowed(license_name: str, allowed_prefixes: list[str]) -> bool:
@@ -36,8 +42,13 @@ def _guess_extension(url: str, mime: str = "") -> str:
     return ".jpg"
 
 
+def _extract_year(text: str) -> str:
+    m = re.search(r"\b(1[6-9]\d\d|20\d\d)\b", text or "")
+    return m.group(1) if m else ""
+
+
 def _build_query_variants(query: str, caption: str = "") -> list[str]:
-    """Generate progressively simpler search queries for Wikimedia Commons."""
+    """Generate progressively simpler search queries for Wikimedia Commons / NDL."""
     variants: list[str] = []
     words = [w for w in query.strip().split() if w]
     if words:
@@ -48,13 +59,11 @@ def _build_query_variants(query: str, caption: str = "") -> list[str]:
             variants.append(" ".join(words[:2]))
     if caption and caption.strip() and caption.strip() not in variants:
         variants.append(caption.strip()[:40])
-    # Deduplicate while preserving order
     seen: set[str] = set()
     return [v for v in variants if not (v in seen or seen.add(v))]
 
 
 def _load_jp_font(size: int) -> ImageFont.ImageFont | ImageFont.FreeTypeFont:
-    """Load a system Japanese TrueType font when available, falling back to default."""
     candidates = [
         Path(r"C:\Windows\Fonts\YuGothB.ttc"),
         Path(r"C:\Windows\Fonts\meiryo.ttc"),
@@ -70,6 +79,17 @@ def _load_jp_font(size: int) -> ImageFont.ImageFont | ImageFont.FreeTypeFont:
     return ImageFont.load_default()
 
 
+def _verify_image_bytes(content: bytes) -> bool:
+    if not content or len(content) < 32:
+        return False
+    try:
+        with Image.open(BytesIO(content)) as img:
+            img.verify()
+        return True
+    except Exception:  # noqa: BLE001
+        return False
+
+
 def search_wikimedia_commons(
     query: str,
     api_url: str,
@@ -77,6 +97,7 @@ def search_wikimedia_commons(
     allowed_licenses: list[str],
     timeout_sec: int = 20,
     caption: str = "",
+    used_urls: set[str] | None = None,
 ) -> dict[str, Any] | None:
     """Query Wikimedia Commons for a commercial-use compatible image."""
     headers = {"User-Agent": user_agent}
@@ -87,7 +108,7 @@ def search_wikimedia_commons(
             "generator": "search",
             "gsrsearch": sub_query,
             "gsrnamespace": 6,
-            "gsrlimit": 8,
+            "gsrlimit": 10,
             "prop": "imageinfo",
             "iiprop": "url|extmetadata|mime|size",
             "iiurlwidth": 1600,
@@ -114,9 +135,14 @@ def search_wikimedia_commons(
             license_short = _strip_html(extmeta.get("LicenseShortName", {}).get("value", ""))
             if not _is_license_allowed(license_short, allowed_licenses):
                 continue
-            artist = _strip_html(extmeta.get("Artist", {}).get("value", "")) or "Unknown"
             download_url = info.get("thumburl") or info.get("url") or ""
             page_url = info.get("descriptionurl") or f"https://commons.wikimedia.org/wiki/{page.get('title', '')}"
+            if not download_url or (used_urls and (download_url in used_urls or page_url in used_urls)):
+                continue
+
+            artist = _strip_html(extmeta.get("Artist", {}).get("value", "")) or "Unknown"
+            date_orig = _strip_html(extmeta.get("DateTimeOriginal", {}).get("value", ""))
+            year = _extract_year(date_orig) or _extract_year(page.get("title", ""))
             title = page.get("title", "").replace("File:", "")
             return {
                 "source_platform": "Wikimedia Commons",
@@ -124,101 +150,131 @@ def search_wikimedia_commons(
                 "page_url": page_url,
                 "download_url": download_url,
                 "author": artist,
+                "year": year,
                 "license": license_short,
                 "mime": mime,
-                "attribution_text": f"Photo: {artist} / Wikimedia Commons ({license_short})",
+                "attribution_text": f"資料・写真: {artist} / Wikimedia Commons ({license_short})",
             }
     return None
 
 
-def search_pexels(query: str, api_key: str, timeout_sec: int = 20) -> dict[str, Any] | None:
+def search_pexels(
+    query: str,
+    api_key: str,
+    timeout_sec: int = 20,
+    used_urls: set[str] | None = None,
+) -> dict[str, Any] | None:
     """Query Pexels API when PEXELS_API_KEY is configured."""
     resp = requests.get(
         "https://api.pexels.com/v1/search",
         headers={"Authorization": api_key},
-        params={"query": query, "per_page": 3, "orientation": "landscape"},
+        params={"query": query, "per_page": 5, "orientation": "landscape"},
         timeout=timeout_sec,
     )
     resp.raise_for_status()
     photos = resp.json().get("photos") or []
-    if not photos:
-        return None
-    photo = photos[0]
-    photographer = photo.get("photographer") or "Pexels Contributor"
-    return {
-        "source_platform": "Pexels",
-        "title": photo.get("alt") or query,
-        "page_url": photo.get("url", ""),
-        "download_url": photo.get("src", {}).get("large2x") or photo.get("src", {}).get("large", ""),
-        "author": photographer,
-        "license": "Pexels License (Commercial use allowed)",
-        "mime": "image/jpeg",
-        "attribution_text": f"Photo: {photographer} / Pexels",
-    }
+    for photo in photos:
+        download_url = photo.get("src", {}).get("large2x") or photo.get("src", {}).get("large", "")
+        page_url = photo.get("url", "")
+        if not download_url or (used_urls and download_url in used_urls):
+            continue
+        photographer = photo.get("photographer") or "Pexels Contributor"
+        return {
+            "source_platform": "Pexels",
+            "title": photo.get("alt") or query,
+            "page_url": page_url,
+            "download_url": download_url,
+            "author": photographer,
+            "year": "",
+            "license": "Pexels License (Commercial use allowed)",
+            "mime": "image/jpeg",
+            "attribution_text": f"Photo: {photographer} / Pexels",
+        }
+    return None
 
 
-def search_unsplash(query: str, access_key: str, timeout_sec: int = 20) -> dict[str, Any] | None:
+def search_unsplash(
+    query: str,
+    access_key: str,
+    timeout_sec: int = 20,
+    used_urls: set[str] | None = None,
+) -> dict[str, Any] | None:
     """Query Unsplash API when UNSPLASH_ACCESS_KEY is configured."""
     resp = requests.get(
         "https://api.unsplash.com/search/photos",
         headers={"Authorization": f"Client-ID {access_key}"},
-        params={"query": query, "per_page": 3, "orientation": "landscape"},
+        params={"query": query, "per_page": 5, "orientation": "landscape"},
         timeout=timeout_sec,
     )
     resp.raise_for_status()
     results = resp.json().get("results") or []
-    if not results:
-        return None
-    item = results[0]
-    user_name = item.get("user", {}).get("name") or "Unsplash Photographer"
-    return {
-        "source_platform": "Unsplash",
-        "title": item.get("alt_description") or query,
-        "page_url": item.get("links", {}).get("html", ""),
-        "download_url": item.get("urls", {}).get("regular", ""),
-        "author": user_name,
-        "license": "Unsplash License (Commercial use allowed)",
-        "mime": "image/jpeg",
-        "attribution_text": f"Photo: {user_name} / Unsplash",
-    }
+    for item in results:
+        download_url = item.get("urls", {}).get("regular", "")
+        page_url = item.get("links", {}).get("html", "")
+        if not download_url or (used_urls and download_url in used_urls):
+            continue
+        user_name = item.get("user", {}).get("name") or "Unsplash Photographer"
+        return {
+            "source_platform": "Unsplash",
+            "title": item.get("alt_description") or query,
+            "page_url": page_url,
+            "download_url": download_url,
+            "author": user_name,
+            "year": _extract_year(item.get("created_at", "")),
+            "license": "Unsplash License (Commercial use allowed)",
+            "mime": "image/jpeg",
+            "attribution_text": f"Photo: {user_name} / Unsplash",
+        }
+    return None
 
 
 def create_schematic_placeholder(
     output_path: Path,
     caption: str,
     query: str,
+    document_meta: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
-    """Generate a dark documentary schematic visual card when offline or no photo matches."""
+    """Generate a clean archival plate card when offline or no licensed match is found."""
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    img = Image.new("RGB", (1280, 720), (16, 30, 48))
+    img = Image.new("RGB", (1280, 720), (14, 24, 38))
     draw = ImageDraw.Draw(img)
 
-    # Subtle contour lines
     for radius in (120, 220, 320, 440):
         draw.ellipse(
             (640 - radius, 360 - int(radius * 0.65), 640 + radius, 360 + int(radius * 0.65)),
-            outline=(38, 66, 98),
+            outline=(34, 58, 86),
             width=2,
         )
-    draw.rectangle((60, 60, 1220, 660), outline=(250, 204, 21), width=3)
-    draw.rectangle((80, 80, 320, 130), fill=(250, 204, 21))
+    draw.rectangle((48, 48, 1232, 672), outline=(250, 204, 21), width=3)
+    draw.rectangle((64, 64, 1216, 656), outline=(71, 85, 105), width=1)
+    draw.rectangle((80, 84, 520, 134), fill=(250, 204, 21))
 
     font_badge = _load_jp_font(22)
-    font_title = _load_jp_font(34)
+    font_title = _load_jp_font(36)
     font_sub = _load_jp_font(22)
-    draw.text((96, 92), "SCHEMATIC ARCHIVE", fill=(15, 23, 42), font=font_badge)
-    draw.text((96, 310), (caption or query)[:48], fill=(248, 250, 252), font=font_title)
-    draw.text((96, 370), f"Query: {query}", fill=(148, 163, 184), font=font_sub)
+
+    doc_title = (document_meta or {}).get("title") or caption or query
+    doc_pub = (document_meta or {}).get("publisher") or ""
+    doc_year = (document_meta or {}).get("year") or ""
+    badge_text = "ARCHIVAL REFERENCE PLATE" if doc_pub else "SCHEMATIC ARCHIVE"
+
+    draw.text((98, 96), badge_text, fill=(15, 23, 42), font=font_badge)
+    draw.text((96, 280), str(doc_title)[:44], fill=(248, 250, 252), font=font_title)
+    if doc_pub or doc_year:
+        draw.text((96, 355), f"機関・資料: {doc_pub} ({doc_year})".strip(), fill=(250, 204, 21), font=font_sub)
+    draw.text((96, 410), f"検索参照: {query}"[:58], fill=(148, 163, 184), font=font_sub)
     img.save(output_path, format="PNG")
 
     return {
-        "source_platform": "Local Schematic Generator",
-        "title": caption or query,
+        "source_platform": "Local Archival Plate",
+        "title": str(doc_title),
         "page_url": "",
         "download_url": "",
-        "author": "map-video-studio",
-        "license": "Generated local schematic",
-        "attribution_text": "イメージ（模式図）: 自動生成",
+        "author": doc_pub or "map-video-studio",
+        "year": doc_year,
+        "license": "Generated local archival reference",
+        "attribution_text": "参考図版（模式）: 一次資料書誌に基づくローカル生成",
+        "retrieved_at": datetime.now(JST).strftime("%Y-%m-%d"),
         "status": "fallback_generated",
     }
 
@@ -229,19 +285,46 @@ def fetch_scene_image(
     caption: str,
     images_dir: Path,
     assets_config: dict[str, Any],
+    role: str = "primary",
+    prefer_documents: bool = False,
+    document_meta: dict[str, Any] | None = None,
+    used_urls: set[str] | None = None,
 ) -> dict[str, Any]:
-    """Search configured free image sources, download image, and return credits record."""
+    """Search configured free image / archival document sources, download, and return credit record."""
     images_dir.mkdir(parents=True, exist_ok=True)
     timeout_sec = int(assets_config.get("request_timeout_sec", 20))
     enable_network = bool(assets_config.get("enable_network_fetch", True))
+    retrieved_today = datetime.now(JST).strftime("%Y-%m-%d")
+    stem_name = scene_id if role == "primary" else f"{scene_id}_{role}"
+
+    source_order = (
+        assets_config.get("document_sources", ["ndl", "wikimedia"])
+        if prefer_documents
+        else assets_config.get("image_sources", ["wikimedia", "pexels", "unsplash"])
+    )
 
     candidate: dict[str, Any] | None = None
     if enable_network:
         wiki_cfg = assets_config.get("wikimedia", {})
+        ndl_cfg = assets_config.get("ndl", {})
         user_agent = str(wiki_cfg.get("user_agent", "MapVideoStudio/1.0"))
-        for source in assets_config.get("image_sources", ["wikimedia"]):
+
+        for source in source_order:
             try:
-                if source == "wikimedia":
+                if source == "ndl":
+                    ndl_query = (document_meta or {}).get("title") or query
+                    candidate = search_ndl_digital(
+                        query=ndl_query,
+                        opensearch_url=str(ndl_cfg.get("opensearch_url", "https://ndlsearch.ndl.go.jp/api/opensearch")),
+                        iiif_manifest_template=str(
+                            ndl_cfg.get("iiif_manifest_template", "https://www.dl.ndl.go.jp/api/iiif/{pid}/manifest.json")
+                        ),
+                        allowed_license_markers=list(ndl_cfg.get("allowed_license_markers", [])),
+                        user_agent=user_agent,
+                        timeout_sec=timeout_sec,
+                        used_urls=used_urls,
+                    )
+                elif source == "wikimedia":
                     candidate = search_wikimedia_commons(
                         query=query,
                         api_url=str(wiki_cfg.get("api_url", "https://commons.wikimedia.org/w/api.php")),
@@ -254,29 +337,40 @@ def fetch_scene_image(
                         ),
                         timeout_sec=timeout_sec,
                         caption=caption,
+                        used_urls=used_urls,
                     )
                 elif source == "pexels":
                     key = os.environ.get(assets_config.get("pexels", {}).get("api_key_env", "PEXELS_API_KEY"), "")
                     if key:
-                        candidate = search_pexels(query, key, timeout_sec=timeout_sec)
+                        candidate = search_pexels(query, key, timeout_sec=timeout_sec, used_urls=used_urls)
                 elif source == "unsplash":
                     key = os.environ.get(
                         assets_config.get("unsplash", {}).get("api_key_env", "UNSPLASH_ACCESS_KEY"), ""
                     )
                     if key:
-                        candidate = search_unsplash(query, key, timeout_sec=timeout_sec)
+                        candidate = search_unsplash(query, key, timeout_sec=timeout_sec, used_urls=used_urls)
+
                 if candidate and candidate.get("download_url"):
-                    ext = _guess_extension(candidate["download_url"], candidate.get("mime", ""))
-                    out_file = images_dir / f"{scene_id}{ext}"
                     img_resp = requests.get(
                         candidate["download_url"],
                         headers={"User-Agent": user_agent},
                         timeout=timeout_sec,
                     )
                     img_resp.raise_for_status()
+                    if not _verify_image_bytes(img_resp.content):
+                        candidate = None
+                        continue
+
+                    ext = _guess_extension(candidate["download_url"], candidate.get("mime", ""))
+                    out_file = images_dir / f"{stem_name}{ext}"
                     out_file.write_bytes(img_resp.content)
+                    if used_urls is not None:
+                        used_urls.add(candidate["download_url"])
+                        if candidate.get("page_url"):
+                            used_urls.add(candidate["page_url"])
                     return {
                         "scene_id": scene_id,
+                        "role": role,
                         "query": query,
                         "local_path": f"04_assets/images/{out_file.name}",
                         "source_platform": candidate["source_platform"],
@@ -284,18 +378,26 @@ def fetch_scene_image(
                         "page_url": candidate["page_url"],
                         "download_url": candidate["download_url"],
                         "author": candidate["author"],
+                        "year": candidate.get("year", ""),
                         "license": candidate["license"],
                         "attribution_text": candidate["attribution_text"],
+                        "retrieved_at": retrieved_today,
                         "status": "downloaded",
                     }
             except Exception:  # noqa: BLE001
                 candidate = None
                 continue
 
-    fallback_path = images_dir / f"{scene_id}_schematic.png"
-    meta = create_schematic_placeholder(fallback_path, caption=caption, query=query)
+    fallback_path = images_dir / f"{stem_name}_schematic.png"
+    meta = create_schematic_placeholder(
+        fallback_path,
+        caption=caption,
+        query=query,
+        document_meta=document_meta,
+    )
     return {
         "scene_id": scene_id,
+        "role": role,
         "query": query,
         "local_path": f"04_assets/images/{fallback_path.name}",
         **meta,

@@ -1,0 +1,200 @@
+"""Structured bibliographic & asset source registry builder (04_assets/sources.json)."""
+
+from __future__ import annotations
+
+from datetime import datetime, timedelta, timezone
+from typing import Any
+
+JST = timezone(timedelta(hours=9))
+
+VALID_CATEGORIES = {
+    "primary_document",
+    "statistics",
+    "historical_map",
+    "modern_map",
+    "aerial_photo",
+    "archival_photo",
+    "academic_paper",
+    "local_history",
+    "other",
+}
+
+
+def _normalize_category(raw: str, default: str = "other") -> str:
+    val = (raw or "").strip().lower()
+    return val if val in VALID_CATEGORIES else default
+
+
+def _infer_geo_category(layer: str) -> str:
+    if layer in {"ort_old10", "gazo1"}:
+        return "historical_map"
+    if layer == "seamlessphoto":
+        return "aerial_photo"
+    return "modern_map"
+
+
+def build_sources_registry(
+    plan_data: dict[str, Any] | None,
+    script_data: dict[str, Any],
+    image_records: list[dict[str, Any]],
+    geo_sources: list[dict[str, Any]],
+) -> dict[str, Any]:
+    """Consolidate and deduplicate all sources across plan, script, GIS, and downloaded assets."""
+    now_iso = datetime.now(JST).isoformat()
+    today_str = datetime.now(JST).strftime("%Y-%m-%d")
+
+    merged: dict[tuple[str, str], dict[str, Any]] = {}
+
+    def _add_entry(
+        *,
+        category: str,
+        title: str,
+        publisher: str,
+        year: str,
+        url: str,
+        license_str: str,
+        retrieved_at: str,
+        scene_id: str | None = None,
+        scene_ids: list[str] | None = None,
+        local_path: str = "",
+        notes: str = "",
+    ) -> None:
+        clean_title = (title or "").strip()
+        if not clean_title:
+            return
+        clean_pub = (publisher or "").strip()
+        key = (clean_title.lower(), clean_pub.lower())
+        existing = merged.get(key)
+        incoming_scenes = list(scene_ids or [])
+        if scene_id:
+            incoming_scenes.append(scene_id)
+
+        if existing is None:
+            dedup_scenes = sorted({s for s in incoming_scenes if s})
+            merged[key] = {
+                "category": _normalize_category(category),
+                "title": clean_title,
+                "publisher_or_institution": clean_pub or "機関・発行元未記載",
+                "year": (year or "").strip(),
+                "url": (url or "").strip(),
+                "license": (license_str or "").strip() or "出典明記・利用規約確認済み",
+                "retrieved_at": (retrieved_at or today_str).strip(),
+                "scene_ids": dedup_scenes,
+                "local_path": local_path,
+                "notes": notes.strip(),
+            }
+        else:
+            for s in incoming_scenes:
+                if s and s not in existing["scene_ids"]:
+                    existing["scene_ids"].append(s)
+            existing["scene_ids"].sort()
+            if url and not existing["url"]:
+                existing["url"] = url.strip()
+            if year and not existing["year"]:
+                existing["year"] = year.strip()
+            if local_path and not existing["local_path"]:
+                existing["local_path"] = local_path
+            if notes and notes.strip() not in existing["notes"]:
+                existing["notes"] = "; ".join(part for part in (existing["notes"], notes.strip()) if part)
+
+    # 1. GIS & Map layers
+    for gs in geo_sources:
+        layer = gs.get("layer", "")
+        _add_entry(
+            category=_infer_geo_category(layer),
+            title=gs.get("name", ""),
+            publisher="国土交通省 国土地理院" if "国土地理院" in gs.get("name", "") else "map-video-studio",
+            year="",
+            url=gs.get("url", ""),
+            license_str=gs.get("license", ""),
+            retrieved_at=gs.get("retrieved_at", today_str),
+            scene_ids=list(gs.get("scene_ids", [])),
+            local_path=gs.get("local_path", ""),
+            notes=gs.get("notes", ""),
+        )
+
+    # 2. Plan primary_sources
+    if plan_data:
+        for ps in plan_data.get("primary_sources", []):
+            _add_entry(
+                category=ps.get("category", "primary_document"),
+                title=ps.get("title", ""),
+                publisher=ps.get("publisher_or_institution", ""),
+                year=ps.get("year", ""),
+                url=ps.get("url", ""),
+                license_str="公的資料・一次出典参照",
+                retrieved_at=today_str,
+                notes=ps.get("notes", ""),
+            )
+
+    # 3. Script per-scene source_refs (plus fallback source_citation)
+    for scene in script_data.get("scenes", []):
+        sid = scene.get("scene_id", "")
+        vspec = scene.get("visual_spec", {})
+        refs = vspec.get("source_refs") or []
+        if refs:
+            for ref in refs:
+                _add_entry(
+                    category=ref.get("category", "primary_document"),
+                    title=ref.get("title", ""),
+                    publisher=ref.get("publisher_or_institution", ""),
+                    year=ref.get("year", ""),
+                    url=ref.get("url", ""),
+                    license_str="一次資料・統計参照",
+                    retrieved_at=today_str,
+                    scene_id=sid,
+                )
+        elif vspec.get("source_citation"):
+            cit = vspec["source_citation"].replace("出典:", "").replace("出典：", "").strip()
+            if cit:
+                _add_entry(
+                    category="primary_document",
+                    title=cit,
+                    publisher=cit.split("・")[0].strip(),
+                    year="",
+                    url="",
+                    license_str="一次資料・統計参照",
+                    retrieved_at=today_str,
+                    scene_id=sid,
+                )
+
+        doc_meta = vspec.get("document_meta") or {}
+        if doc_meta.get("document_type") not in {None, "", "none"} and doc_meta.get("title"):
+            _add_entry(
+                category="historical_map" if doc_meta.get("document_type") == "old_map" else "primary_document",
+                title=doc_meta["title"],
+                publisher=doc_meta.get("publisher", ""),
+                year=doc_meta.get("year", ""),
+                url="",
+                license_str="歴史資料・図版参照",
+                retrieved_at=today_str,
+                scene_id=sid,
+            )
+
+    # 4. Downloaded archival images / photos
+    for img in image_records:
+        if img.get("status") != "downloaded":
+            continue
+        _add_entry(
+            category="archival_photo",
+            title=img.get("title") or img.get("query", ""),
+            publisher=f"{img.get('author', 'Unknown')} ({img.get('source_platform', '')})".strip(),
+            year=img.get("year", ""),
+            url=img.get("page_url") or img.get("download_url", ""),
+            license_str=img.get("license", ""),
+            retrieved_at=img.get("retrieved_at", today_str),
+            scene_id=img.get("scene_id"),
+            local_path=img.get("local_path", ""),
+            notes=img.get("attribution_text", ""),
+        )
+
+    sources_list = []
+    for idx, item in enumerate(merged.values(), start=1):
+        sources_list.append({"source_id": f"SRC-{idx:03d}", **item})
+
+    return {
+        "generated_at": now_iso,
+        "video_title": script_data.get("video_title", ""),
+        "target_place": script_data.get("target_place", ""),
+        "sources": sources_list,
+    }

@@ -89,6 +89,7 @@ class AgyRunner:
         prompt_text: str,
         schema_path: Path,
         logs_dir: Path,
+        extra_validator: Callable[[dict[str, Any]], list[str]] | None = None,
     ) -> dict[str, Any]:
         """Run agy non-interactively, validate output against schema_path, and log attempts."""
         logs_dir.mkdir(parents=True, exist_ok=True)
@@ -159,6 +160,8 @@ class AgyRunner:
                 else:
                     parsed = extract_json_payload(stdout)
                     validation_errors = validate_json(parsed, schema_path)
+                    if not validation_errors and extra_validator is not None:
+                        validation_errors = extra_validator(parsed)
                     if not validation_errors:
                         self._write_attempt_log(
                             logs_dir,

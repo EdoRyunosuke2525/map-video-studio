@@ -1,4 +1,4 @@
-"""Script stage: generate 02_script.json from 01_plan.json using agy CLI."""
+"""Script stage: generate 02_script.json from 01_plan.json with duration & visual quality gates."""
 
 from __future__ import annotations
 
@@ -9,6 +9,69 @@ from src.agy_runner import AgyRunner
 from src.config import PipelineConfig
 from src.prompt_loader import render_prompt_template
 from src.run_manager import RunPaths, save_run_meta
+
+
+def validate_script_quality(
+    script_data: dict[str, Any],
+    cfg: PipelineConfig,
+    target_minutes: float,
+) -> list[str]:
+    """Verify narration length, anti-slide limits, and map/document diversity."""
+    errors: list[str] = []
+    planning = cfg.planning
+    scenes = script_data.get("scenes", [])
+    if not scenes:
+        return ["scenes list is empty"]
+
+    chars_per_min = float(planning.get("estimated_chars_per_minute", 300))
+    min_minutes = float(planning.get("min_duration_minutes", 8))
+    configured_min_scenes = int(planning.get("min_scenes", 22))
+
+    # Scale expectations down cleanly only when user explicitly asks for <8 min
+    effective_min_minutes = min(min_minutes, target_minutes) if target_minutes < min_minutes else min_minutes
+    min_chars = int(effective_min_minutes * chars_per_min * 0.85)
+    min_scenes = configured_min_scenes if target_minutes >= 8 else max(4, int(target_minutes * 2.2))
+
+    total_chars = sum(len((s.get("narration") or "").strip()) for s in scenes)
+    if len(scenes) < min_scenes:
+        errors.append(
+            f"Scene count {len(scenes)} is below minimum {min_scenes} for {target_minutes} min target."
+        )
+    if total_chars < min_chars:
+        errors.append(
+            f"Total narration length {total_chars} chars is below {min_chars} chars needed for >={effective_min_minutes} min."
+        )
+
+    summary_count = sum(1 for s in scenes if s.get("visual_type") == "summary_card")
+    if summary_count > 2:
+        errors.append(
+            f"Too many slide-like 'summary_card' scenes ({summary_count}); limit to at most 2."
+        )
+
+    if target_minutes >= 8:
+        visual_types = {s.get("visual_type") for s in scenes}
+        map_styles = {s.get("visual_spec", {}).get("map_style") for s in scenes}
+        earth_count = sum(1 for s in scenes if s.get("visual_type") == "earth_3d")
+        archive_photo_count = sum(
+            1 for s in scenes if s.get("visual_type") in {"photo_archive", "document_archive"}
+        )
+
+        if earth_count < 1:
+            errors.append("Must include at least 1 'earth_3d' scene.")
+        if archive_photo_count < 3:
+            errors.append(
+                f"Must include at least 3 'photo_archive'/'document_archive' scenes (got {archive_photo_count})."
+            )
+        if len(map_styles) < 3:
+            errors.append(
+                f"Must use at least 3 distinct map_style values across scenes (got {sorted(map_styles)})."
+            )
+        if len(visual_types) < 5:
+            errors.append(
+                f"Must use at least 5 distinct visual_type values across scenes (got {sorted(visual_types)})."
+            )
+
+    return errors
 
 
 def run_script_stage(
@@ -23,7 +86,21 @@ def run_script_stage(
 
     plan_text = run_paths.plan_file.read_text(encoding="utf-8")
     style_ref = cfg.resolve_path(cfg.prompts["style_reference"]).read_text(encoding="utf-8")
-    target_minutes = duration_minutes or cfg.planning.get("target_duration_minutes", 8)
+    planning = cfg.planning
+
+    target_minutes = float(duration_minutes or planning.get("target_duration_minutes", 12))
+    min_minutes = float(planning.get("min_duration_minutes", 8))
+    max_minutes = float(planning.get("max_duration_minutes", 19.5))
+    if target_minutes < min_minutes:
+        min_minutes = max(1.0, target_minutes * 0.8)
+
+    chars_per_min = float(planning.get("estimated_chars_per_minute", 300))
+    min_narration_chars = int(min_minutes * chars_per_min)
+    target_narration_chars = int(target_minutes * chars_per_min)
+    max_narration_chars = int(max_minutes * chars_per_min)
+
+    min_scenes = int(planning.get("min_scenes", 22)) if target_minutes >= 8 else max(4, int(target_minutes * 2.2))
+    max_scenes = int(planning.get("max_scenes", 36))
 
     prompt_text = render_prompt_template(
         cfg.resolve_path(cfg.prompts["script"]),
@@ -31,10 +108,22 @@ def run_script_stage(
             "style_reference": style_ref,
             "plan_json": plan_text,
             "target_duration_minutes": target_minutes,
-            "chapter_count": int(cfg.planning.get("chapter_count", 5)),
-            "min_scenes": int(cfg.planning.get("min_scenes", 8)),
-            "max_scenes": int(cfg.planning.get("max_scenes", 20)),
+            "min_duration_minutes": min_minutes,
+            "max_duration_minutes": max_minutes,
+            "chapter_count": int(planning.get("chapter_count", 5)),
+            "min_scenes": min_scenes,
+            "max_scenes": max_scenes,
+            "min_narration_chars": min_narration_chars,
+            "target_narration_chars": target_narration_chars,
+            "max_narration_chars": max_narration_chars,
         },
+    )
+
+    enforce_gates = bool(planning.get("enforce_quality_gates", True))
+    validator = (
+        (lambda data: validate_script_quality(data, cfg, target_minutes))
+        if enforce_gates
+        else None
     )
 
     runner = agy_runner or AgyRunner(cfg)
@@ -43,10 +132,19 @@ def run_script_stage(
         prompt_text=prompt_text,
         schema_path=cfg.resolve_path(cfg.schemas["script"]),
         logs_dir=run_paths.logs_dir,
+        extra_validator=validator,
     )
     run_paths.script_file.write_text(
         json.dumps(script_data, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
-    save_run_meta(run_paths, {"last_completed_stage": "script", "scene_count": len(script_data["scenes"])})
+    total_chars = sum(len((s.get("narration") or "").strip()) for s in script_data["scenes"])
+    save_run_meta(
+        run_paths,
+        {
+            "last_completed_stage": "script",
+            "scene_count": len(script_data["scenes"]),
+            "narration_chars": total_chars,
+        },
+    )
     return script_data

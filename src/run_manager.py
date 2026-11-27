@@ -45,8 +45,20 @@ class RunPaths:
         return self.assets_dir / "maps"
 
     @property
+    def earth_dir(self) -> Path:
+        return self.assets_dir / "earth"
+
+    @property
     def credits_file(self) -> Path:
         return self.assets_dir / "credits.json"
+
+    @property
+    def sources_file(self) -> Path:
+        return self.assets_dir / "sources.json"
+
+    @property
+    def assets_description_file(self) -> Path:
+        return self.assets_dir / "description.txt"
 
     @property
     def map_data_file(self) -> Path:
@@ -69,6 +81,10 @@ class RunPaths:
         return self.out_dir / "video.mp4"
 
     @property
+    def description_file(self) -> Path:
+        return self.out_dir / "description.txt"
+
+    @property
     def meta_file(self) -> Path:
         return self.logs_dir / "run_meta.json"
 
@@ -79,6 +95,7 @@ class RunPaths:
             self.assets_dir,
             self.images_dir,
             self.maps_dir,
+            self.earth_dir,
             self.logs_dir,
             self.out_dir,
         ):

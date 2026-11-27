@@ -1,4 +1,4 @@
-"""Render stage: stage run assets for Remotion and render out/video.mp4."""
+"""Render stage: stage run assets for Remotion, refresh description, and render video.mp4."""
 
 from __future__ import annotations
 
@@ -9,6 +9,7 @@ import subprocess
 from pathlib import Path
 from typing import Any
 
+from src.assets.description_builder import build_youtube_description
 from src.config import PipelineConfig, resolve_browser_executable, resolve_ffmpeg_executables
 from src.run_manager import RunPaths, save_run_meta
 
@@ -60,28 +61,50 @@ def run_render_stage(cfg: PipelineConfig, run_paths: RunPaths) -> Path:
 
     stage_assets_for_remotion(run_paths, remotion_dir)
 
+    plan_data = (
+        json.loads(run_paths.plan_file.read_text(encoding="utf-8"))
+        if run_paths.plan_file.exists()
+        else None
+    )
     script_data = json.loads(run_paths.script_file.read_text(encoding="utf-8"))
     timings_data = json.loads(run_paths.timings_file.read_text(encoding="utf-8"))
     map_data = json.loads(run_paths.map_data_file.read_text(encoding="utf-8"))
     credits_data = (
         json.loads(run_paths.credits_file.read_text(encoding="utf-8"))
         if run_paths.credits_file.exists()
-        else {"images": [], "geo_sources": []}
+        else {"generated_at": "", "images": [], "geo_sources": []}
     )
+    sources_data = (
+        json.loads(run_paths.sources_file.read_text(encoding="utf-8"))
+        if run_paths.sources_file.exists()
+        else {"generated_at": "", "video_title": script_data.get("video_title", ""), "target_place": script_data.get("target_place", ""), "sources": []}
+    )
+
+    run_paths.out_dir.mkdir(parents=True, exist_ok=True)
+    desc_text = build_youtube_description(
+        plan_data=plan_data,
+        script_data=script_data,
+        timings_data=timings_data,
+        sources_data=sources_data,
+        credits_data=credits_data,
+    )
+    run_paths.description_file.write_text(desc_text, encoding="utf-8")
 
     props_payload = {
         "script": script_data,
         "timings": timings_data,
         "mapData": map_data,
         "credits": credits_data,
+        "sources": sources_data,
         "assetBase": "run_assets",
     }
     props_file = run_paths.logs_dir / "remotion_props.json"
     props_file.write_text(json.dumps(props_payload, ensure_ascii=False), encoding="utf-8")
 
-    run_paths.out_dir.mkdir(parents=True, exist_ok=True)
     composition_id = str(cfg.video.get("composition_id", "TochiDocumentary"))
     crf = int(cfg.video.get("crf", 20))
+    concurrency = int(cfg.video.get("concurrency", 0) or 0)
+    render_timeout_sec = int(cfg.video.get("render_timeout_sec", 3600))
 
     cmd = [
         *_resolve_remotion_cli(remotion_dir),
@@ -93,6 +116,8 @@ def run_render_stage(cfg: PipelineConfig, run_paths: RunPaths) -> Path:
         f"--crf={crf}",
         "--log=info",
     ]
+    if concurrency > 0:
+        cmd.append(f"--concurrency={concurrency}")
     browser_exe = resolve_browser_executable(cfg)
     if browser_exe:
         cmd.append(f"--browser-executable={browser_exe}")
@@ -117,7 +142,7 @@ def run_render_stage(cfg: PipelineConfig, run_paths: RunPaths) -> Path:
         text=True,
         encoding="utf-8",
         errors="replace",
-        timeout=1800,
+        timeout=render_timeout_sec,
         check=False,
     )
     (run_paths.logs_dir / "render.log").write_text(
@@ -136,6 +161,7 @@ def run_render_stage(cfg: PipelineConfig, run_paths: RunPaths) -> Path:
             "last_completed_stage": "render",
             "video_file": str(run_paths.video_file),
             "video_size_bytes": run_paths.video_file.stat().st_size,
+            "description_file": str(run_paths.description_file),
         },
     )
     return run_paths.video_file
