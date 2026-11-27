@@ -1,0 +1,194 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VideoScript",
+  "type": "object",
+  "properties": {
+    "video_title": { "type": "string" },
+    "theme_slug": { "type": "string" },
+    "target_place": { "type": "string" },
+    "map_center": {
+      "type": "object",
+      "properties": {
+        "lat": { "type": "number" },
+        "lon": { "type": "number" },
+        "zoom": { "type": "integer", "minimum": 4, "maximum": 14 }
+      },
+      "required": ["lat", "lon", "zoom"],
+      "additionalProperties": false
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "object",
+        "properties": {
+          "scene_id": { "type": "string" },
+          "chapter_no": { "type": "integer", "minimum": 0 },
+          "chapter_title": { "type": "string" },
+          "show_chapter_card": { "type": "boolean" },
+          "chapter_subtitle": { "type": "string" },
+          "narration": { "type": "string" },
+          "subtitle_lines": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string" }
+          },
+          "highlight_tokens": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "visual_type": {
+            "type": "string",
+            "enum": [
+              "chapter_card",
+              "map_elevation",
+              "map_route",
+              "mesh_chart",
+              "timeline",
+              "photo_archive",
+              "comparison_split",
+              "summary_card"
+            ]
+          },
+          "visual_spec": {
+            "type": "object",
+            "properties": {
+              "headline": { "type": "string" },
+              "callout_value": { "type": "string" },
+              "callout_label": { "type": "string" },
+              "highlight_region_name": { "type": "string" },
+              "image_query": { "type": "string" },
+              "image_caption": { "type": "string" },
+              "source_citation": { "type": "string" },
+              "map_credit": { "type": "string" },
+              "markers": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "name": { "type": "string" },
+                    "lat": { "type": "number" },
+                    "lon": { "type": "number" },
+                    "kind": {
+                      "type": "string",
+                      "enum": ["city", "port", "station", "castle", "factory", "mountain", "peak"]
+                    }
+                  },
+                  "required": ["name", "lat", "lon", "kind"],
+                  "additionalProperties": false
+                }
+              },
+              "routes": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "label": { "type": "string" },
+                    "kind": { "type": "string", "enum": ["rail", "river", "sea", "road", "border"] },
+                    "mode_label": { "type": "string" },
+                    "waypoints": {
+                      "type": "array",
+                      "minItems": 2,
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "lat": { "type": "number" },
+                          "lon": { "type": "number" }
+                        },
+                        "required": ["lat", "lon"],
+                        "additionalProperties": false
+                      }
+                    }
+                  },
+                  "required": ["label", "kind", "mode_label", "waypoints"],
+                  "additionalProperties": false
+                }
+              },
+              "chart_data": {
+                "type": "object",
+                "properties": {
+                  "chart_type": { "type": "string", "enum": ["none", "bar", "line", "mesh"] },
+                  "title": { "type": "string" },
+                  "unit": { "type": "string" },
+                  "items": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "label": { "type": "string" },
+                        "value": { "type": "number" },
+                        "highlight": { "type": "boolean" }
+                      },
+                      "required": ["label", "value", "highlight"],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": ["chart_type", "title", "unit", "items"],
+                "additionalProperties": false
+              },
+              "timeline_events": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "year": { "type": "string" },
+                    "title": { "type": "string" },
+                    "detail": { "type": "string" },
+                    "highlight": { "type": "boolean" }
+                  },
+                  "required": ["year", "title", "detail", "highlight"],
+                  "additionalProperties": false
+                }
+              },
+              "counter": {
+                "type": "object",
+                "properties": {
+                  "enabled": { "type": "boolean" },
+                  "start_value": { "type": "number" },
+                  "end_value": { "type": "number" },
+                  "prefix": { "type": "string" },
+                  "suffix": { "type": "string" },
+                  "decimals": { "type": "integer", "minimum": 0, "maximum": 3 }
+                },
+                "required": ["enabled", "start_value", "end_value", "prefix", "suffix", "decimals"],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "headline",
+              "callout_value",
+              "callout_label",
+              "highlight_region_name",
+              "image_query",
+              "image_caption",
+              "source_citation",
+              "map_credit",
+              "markers",
+              "routes",
+              "chart_data",
+              "timeline_events",
+              "counter"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "scene_id",
+          "chapter_no",
+          "chapter_title",
+          "show_chapter_card",
+          "chapter_subtitle",
+          "narration",
+          "subtitle_lines",
+          "highlight_tokens",
+          "visual_type",
+          "visual_spec"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["video_title", "theme_slug", "target_place", "map_center", "scenes"],
+  "additionalProperties": false
+}

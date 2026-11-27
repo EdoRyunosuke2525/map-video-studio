@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ThemeSelection",
+  "type": "object",
+  "properties": {
+    "candidates": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string" },
+          "theme_slug": { "type": "string" },
+          "region": { "type": "string" },
+          "target_place": { "type": "string" },
+          "core_paradox": { "type": "string" },
+          "hypothesis_hook": { "type": "string" },
+          "primary_sources_hint": { "type": "string" },
+          "novelty_reason": { "type": "string" }
+        },
+        "required": [
+          "title",
+          "theme_slug",
+          "region",
+          "target_place",
+          "core_paradox",
+          "hypothesis_hook",
+          "primary_sources_hint",
+          "novelty_reason"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "selected_index": { "type": "integer", "minimum": 0 },
+    "selected_theme": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "theme_slug": { "type": "string" },
+        "region": { "type": "string" },
+        "target_place": { "type": "string" },
+        "core_paradox": { "type": "string" },
+        "key_question": { "type": "string" }
+      },
+      "required": [
+        "title",
+        "theme_slug",
+        "region",
+        "target_place",
+        "core_paradox",
+        "key_question"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": ["candidates", "selected_index", "selected_theme"],
+  "additionalProperties": false
+}

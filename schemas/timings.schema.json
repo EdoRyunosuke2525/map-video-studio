@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "VideoTimings",
+  "type": "object",
+  "properties": {
+    "fps": { "type": "integer", "minimum": 1 },
+    "width": { "type": "integer", "minimum": 320 },
+    "height": { "type": "integer", "minimum": 240 },
+    "audio_backend": { "type": "string" },
+    "total_duration_sec": { "type": "number", "minimum": 0 },
+    "total_frames": { "type": "integer", "minimum": 1 },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "scene_id": { "type": "string" },
+          "chapter_no": { "type": "integer", "minimum": 0 },
+          "show_chapter_card": { "type": "boolean" },
+          "chapter_card_frames": { "type": "integer", "minimum": 0 },
+          "audio_file": { "type": "string" },
+          "audio_duration_sec": { "type": "number", "minimum": 0 },
+          "scene_duration_sec": { "type": "number", "minimum": 0 },
+          "start_frame": { "type": "integer", "minimum": 0 },
+          "duration_frames": { "type": "integer", "minimum": 1 },
+          "subtitle_chunks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "text": { "type": "string" },
+                "start_frame": { "type": "integer", "minimum": 0 },
+                "end_frame": { "type": "integer", "minimum": 1 },
+                "highlight_tokens": {
+                  "type": "array",
+                  "items": { "type": "string" }
+                }
+              },
+              "required": ["text", "start_frame", "end_frame", "highlight_tokens"],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "scene_id",
+          "chapter_no",
+          "show_chapter_card",
+          "chapter_card_frames",
+          "audio_file",
+          "audio_duration_sec",
+          "scene_duration_sec",
+          "start_frame",
+          "duration_frames",
+          "subtitle_chunks"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["fps", "width", "height", "audio_backend", "total_duration_sec", "total_frames", "scenes"],
+  "additionalProperties": false
+}

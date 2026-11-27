@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AssetCredits",
+  "type": "object",
+  "properties": {
+    "generated_at": { "type": "string" },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "scene_id": { "type": "string" },
+          "query": { "type": "string" },
+          "local_path": { "type": "string" },
+          "source_platform": { "type": "string" },
+          "title": { "type": "string" },
+          "page_url": { "type": "string" },
+          "download_url": { "type": "string" },
+          "author": { "type": "string" },
+          "license": { "type": "string" },
+          "attribution_text": { "type": "string" },
+          "status": { "type": "string" }
+        },
+        "required": [
+          "scene_id",
+          "query",
+          "local_path",
+          "source_platform",
+          "title",
+          "page_url",
+          "download_url",
+          "author",
+          "license",
+          "attribution_text",
+          "status"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "geo_sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "url": { "type": "string" },
+          "license": { "type": "string" },
+          "local_path": { "type": "string" },
+          "notes": { "type": "string" }
+        },
+        "required": ["name", "url", "license", "local_path", "notes"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["generated_at", "images", "geo_sources"],
+  "additionalProperties": false
+}

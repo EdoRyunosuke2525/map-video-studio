@@ -1,0 +1,93 @@
+project:
+  name: map-video-studio
+  runs_dir: runs
+  timezone: Asia/Tokyo
+
+agy:
+  executable: agy
+  model: ""
+  effort: medium
+  timeout_seconds: 300
+  max_retries: 2
+  retry_backoff_seconds: 3
+  disable_slash_commands: true
+  extra_args: []
+
+prompts:
+  style_reference: docs/style_reference.md
+  theme: prompts/theme.md
+  plan: prompts/plan.md
+  script: prompts/script.md
+
+schemas:
+  theme: schemas/theme.schema.json
+  plan: schemas/plan.schema.json
+  script: schemas/script.schema.json
+  timings: schemas/timings.schema.json
+  credits: schemas/credits.schema.json
+
+planning:
+  target_duration_minutes: 8
+  chapter_count: 5
+  min_scenes: 8
+  max_scenes: 20
+  default_language: ja
+
+tts:
+  backend: edge_tts
+  fallback_backend: tone_stub
+  scene_padding_sec: 0.45
+  chapter_card_duration_sec: 2.6
+  edge_tts:
+    voice: ja-JP-KeitaNeural
+    rate: "+0%"
+    pitch: "+0Hz"
+  voicevox:
+    base_url: http://127.0.0.1:50021
+    speaker_id: 13
+    speed_scale: 1.0
+  sapi:
+    voice_name: ""
+    rate: 0
+  tone_stub:
+    chars_per_sec: 7.5
+    sample_rate: 24000
+
+assets:
+  enable_network_fetch: true
+  image_sources:
+    - wikimedia
+    - pexels
+    - unsplash
+  max_images_per_scene: 1
+  request_timeout_sec: 20
+  wikimedia:
+    api_url: https://commons.wikimedia.org/w/api.php
+    user_agent: MapVideoStudio/1.0 (contact@example.local)
+    allowed_licenses:
+      - Public domain
+      - PD
+      - CC0
+      - CC BY
+      - CC-BY
+      - CC BY-SA
+      - CC-BY-SA
+  pexels:
+    api_key_env: PEXELS_API_KEY
+  unsplash:
+    api_key_env: UNSPLASH_ACCESS_KEY
+  gsi:
+    geocoding_url: https://msearch.gsi.go.jp/address-search/AddressSearch
+    tile_url_template: https://cyberjapandata.gsi.go.jp/xyz/{layer}/{z}/{x}/{y}.png
+    default_layer: relief
+    default_zoom: 9
+
+video:
+  fps: 30
+  width: 1920
+  height: 1080
+  crf: 20
+  remotion_dir: remotion
+  composition_id: TochiDocumentary
+  browser_executable: ""
+  ffmpeg_executable: ""
