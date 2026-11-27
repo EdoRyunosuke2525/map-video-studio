@@ -1648,3 +1648,438 @@ def test_illustration_diagram_schema_ai_fallback_and_credits(tmp_path: Path) -> 
     assert "AI画像生成" in ai_entry["publisher_or_institution"]
     assert "イラスト: AI生成" in ai_entry["notes"]
 
+
+def test_japan_geo_prefectures_douglas_peucker_and_bbox() -> None:
+    from src.assets.japan_geo import (
+        canvas_bbox_latlon,
+        douglas_peucker_pixels,
+        load_japan_prefectures,
+        normalize_prefecture_name,
+        project_prefectures_for_choropleth,
+    )
+
+    prefs = load_japan_prefectures()
+    assert len(prefs) == 47
+    assert normalize_prefecture_name("新潟") == "新潟県"
+    assert normalize_prefecture_name("大阪") == "大阪府"
+    assert normalize_prefecture_name("Tokyo") == "東京都"
+    assert normalize_prefecture_name("北海道") == "北海道"
+
+    projected = project_prefectures_for_choropleth(1920, 1080)
+    assert len(projected) == 47
+    okinawa = next(p for p in projected if p["code"] == "47")
+    assert okinawa["is_okinawa"] is True
+    assert "inset_box" in okinawa
+    box = okinawa["inset_box"]
+    assert box["x"] <= okinawa["centroid_x"] <= box["x"] + box["w"]
+    assert box["y"] <= okinawa["centroid_y"] <= box["y"] + box["h"]
+
+    # Douglas-Peucker keeps endpoints and collinear middle point is pruned
+    pts = [
+        {"lat": 37.0, "lon": 138.0, "x": 0.0, "y": 0.0},
+        {"lat": 37.1, "lon": 138.1, "x": 50.0, "y": 0.4},
+        {"lat": 37.2, "lon": 138.2, "x": 100.0, "y": 0.0},
+        {"lat": 37.3, "lon": 138.3, "x": 150.0, "y": 40.0},
+    ]
+    simp = douglas_peucker_pixels(pts, epsilon_px=2.0)
+    assert len(simp) == 3
+    assert simp[0]["x"] == 0.0 and simp[-1]["x"] == 150.0
+
+    s, w, n, e = canvas_bbox_latlon(37.65, 138.85, 10, 1920, 1080)
+    assert s < 37.65 < n
+    assert w < 138.85 < e
+
+
+def test_vector_fetcher_stitch_clip_and_overpass_cache(tmp_path: Path) -> None:
+    from src.assets.vector_fetcher import (
+        clip_polyline_to_waypoints,
+        fetch_overpass_feature,
+        resolve_region_polygons,
+        stitch_way_segments,
+    )
+
+    # Stitching handles reversed segments cleanly
+    seg1 = [(37.50, 138.80), (37.55, 138.82)]
+    seg2 = [(37.60, 138.84), (37.55, 138.82)]  # reversed relative to seg1 end
+    stitched = stitch_way_segments([seg1, seg2])
+    assert len(stitched) == 1
+    assert stitched[0][0] == (37.50, 138.80)
+    assert stitched[0][-1] == (37.60, 138.84)
+
+    poly = [(37.40 + i * 0.05, 138.80) for i in range(8)]
+    clipped = clip_polyline_to_waypoints(poly, [(37.65, 138.80), (37.45, 138.80)])
+    assert clipped[0][0] == pytest.approx(37.65, abs=0.01)
+    assert clipped[-1][0] == pytest.approx(37.45, abs=0.01)
+
+    # Mocked Overpass response + disk cache hit
+    calls = {"n": 0}
+
+    class DummyOverpassResp:
+        status_code = 200
+
+        def json(self):
+            return {
+                "elements": [
+                    {
+                        "type": "way",
+                        "geometry": [
+                            {"lat": 37.62, "lon": 138.81},
+                            {"lat": 37.65, "lon": 138.82},
+                            {"lat": 37.69, "lon": 138.80},
+                        ],
+                    }
+                ]
+            }
+
+    def fake_post(url, **kwargs):
+        calls["n"] += 1
+        return DummyOverpassResp()
+
+    cache_dir = tmp_path / "vec_cache"
+    with patch("src.assets.vector_fetcher.requests.post", side_effect=fake_post):
+        res1 = fetch_overpass_feature("river", "信濃川", (37.5, 138.6, 37.9, 139.1), cache_dir=cache_dir)
+        res2 = fetch_overpass_feature("river", "信濃川", (37.5, 138.6, 37.9, 139.1), cache_dir=cache_dir)
+    assert calls["n"] == 1
+    assert len(res1) == 1 and res1 == res2
+
+    # Region polygon resolution for Hokkaido works offline via bundled Natural Earth data
+    rings, src = resolve_region_polygons("北海道", (41.0, 139.0, 46.0, 146.0), enable_network=False)
+    assert src == "natural_earth_japan"
+    assert len(rings) >= 1 and len(rings[0]) >= 4
+
+
+def test_four_new_map_visual_types_schema_and_geo_processor(tmp_path: Path) -> None:
+    from src.assets.geo_processor import build_map_data
+
+    cfg = load_config(load_env=False)
+    script = _sample_script_dict()
+    script["scenes"] = [
+        {
+            "scene_id": "s_coast",
+            "chapter_no": 1,
+            "chapter_title": "日本海側の長い海岸線",
+            "show_chapter_card": False,
+            "chapter_subtitle": "",
+            "narration": "日本海側には長い海岸線が続いています。",
+            "subtitle_lines": ["日本海側には長い海岸線が続いています。"],
+            "highlight_tokens": ["海岸線"],
+            "visual_type": "map_coastline_glow",
+            "visual_spec": _make_visual_spec(
+                headline="日本海側の長い海岸線",
+                map_style="satellite_dark",
+                map_view={
+                    "lat": 37.2,
+                    "lon": 136.5,
+                    "zoom": 6,
+                    "pitch": 0,
+                    "bearing_start": 0,
+                    "bearing_end": 0,
+                    "camera_motion": "static",
+                },
+                routes=[
+                    {
+                        "label": "日本海側海岸線",
+                        "kind": "coastline",
+                        "mode_label": "",
+                        "waypoints": [
+                            {"lat": 34.4, "lon": 131.4},
+                            {"lat": 37.5, "lon": 137.0},
+                            {"lat": 41.2, "lon": 140.4},
+                        ],
+                    }
+                ],
+                map_overlay={"eyebrow": "SEA OF JAPAN"},
+            ),
+        },
+        {
+            "scene_id": "s_vec",
+            "chapter_no": 2,
+            "chapter_title": "北海道の開拓戦略",
+            "show_chapter_card": False,
+            "chapter_subtitle": "",
+            "narration": "函館から石狩平野の札幌へ拠点が移されました。",
+            "subtitle_lines": ["函館から石狩平野の札幌へ拠点が移されました。"],
+            "highlight_tokens": ["函館", "札幌"],
+            "visual_type": "map_vector_compare",
+            "visual_spec": _make_visual_spec(
+                headline="広い島を開拓し北からの脅威に備えるため",
+                map_style="satellite_dark",
+                map_view={
+                    "lat": 42.6,
+                    "lon": 141.6,
+                    "zoom": 7,
+                    "pitch": 0,
+                    "bearing_start": 0,
+                    "bearing_end": 0,
+                    "camera_motion": "static",
+                },
+                markers=[
+                    {"name": "函館（南に偏る）", "lat": 41.7687, "lon": 140.7288, "kind": "port"},
+                    {"name": "石狩平野の中央・札幌", "lat": 43.0618, "lon": 141.3545, "kind": "city"},
+                ],
+                routes=[
+                    {
+                        "label": "開拓ルート",
+                        "kind": "vector_arrow",
+                        "mode_label": "",
+                        "curved": False,
+                        "waypoints": [
+                            {"lat": 41.7687, "lon": 140.7288},
+                            {"lat": 43.0618, "lon": 141.3545},
+                        ],
+                    }
+                ],
+                map_overlay={
+                    "banner_text": "広い島を開拓し 北からの脅威に備えるため",
+                    "highlight_regions": [{"name": "北海道", "style": "coral_contour"}],
+                },
+            ),
+        },
+        {
+            "scene_id": "s_hydro",
+            "chapter_no": 3,
+            "chapter_title": "越後平野と信濃川",
+            "show_chapter_card": False,
+            "chapter_subtitle": "",
+            "narration": "大河津分水路が信濃川の洪水を日本海へ逃がしました。",
+            "subtitle_lines": ["大河津分水路が信濃川の洪水を日本海へ逃がしました。"],
+            "highlight_tokens": ["大河津分水路", "約9km"],
+            "visual_type": "map_hydrology",
+            "visual_spec": _make_visual_spec(
+                headline="越後平野と信濃川",
+                map_style="shaded_relief_hydro",
+                map_view={
+                    "lat": 37.75,
+                    "lon": 138.92,
+                    "zoom": 10,
+                    "pitch": 0,
+                    "bearing_start": 0,
+                    "bearing_end": 0,
+                    "camera_motion": "static",
+                },
+                routes=[
+                    {
+                        "label": "信濃川",
+                        "kind": "river",
+                        "mode_label": "日本一長い川",
+                        "waypoints": [
+                            {"lat": 37.55, "lon": 138.85},
+                            {"lat": 37.92, "lon": 139.05},
+                        ],
+                    },
+                    {
+                        "label": "大河津分水",
+                        "kind": "diversion",
+                        "mode_label": "約9km",
+                        "highlight_band": True,
+                        "waypoints": [
+                            {"lat": 37.60, "lon": 138.82},
+                            {"lat": 37.65, "lon": 138.73},
+                        ],
+                    },
+                ],
+                map_overlay={
+                    "eyebrow": "ECHIGO PLAIN",
+                    "info_cards": [
+                        {
+                            "title": "大河津分水",
+                            "stat_value": "約9km",
+                            "subtext": "日本海へ直接放流",
+                            "accent_color": "orange",
+                            "lat": 37.63,
+                            "lon": 138.77,
+                        }
+                    ],
+                },
+            ),
+        },
+        {
+            "scene_id": "s_choro",
+            "chapter_no": 4,
+            "chapter_title": "都道府県別の比較",
+            "show_chapter_card": False,
+            "chapter_subtitle": "",
+            "narration": "福岡や愛知、千葉で干拓が進みました。",
+            "subtitle_lines": ["福岡や愛知、千葉で干拓が進みました。"],
+            "highlight_tokens": ["福岡", "千葉"],
+            "visual_type": "map_choropleth",
+            "visual_spec": _make_visual_spec(
+                headline="都道府県別の特徴比較",
+                map_style="choropleth_grid",
+                map_view={
+                    "lat": 37.5,
+                    "lon": 137.5,
+                    "zoom": 5,
+                    "pitch": 0,
+                    "bearing_start": 0,
+                    "bearing_end": 0,
+                    "camera_motion": "static",
+                },
+                map_overlay={
+                    "eyebrow": "PREFECTURE RANKING",
+                    "choropleth_data": {
+                        "unit": "件",
+                        "items": [
+                            {"prefecture": "新潟", "value": 4700, "rank": 1, "note": "最大の保有数", "highlight": True},
+                            {"prefecture": "福岡", "value": 3400, "rank": 3, "note": "有明海の干拓", "highlight": True, "side": "left"},
+                            {"prefecture": "沖縄", "value": 120},
+                        ],
+                    },
+                },
+            ),
+        },
+    ]
+    assert validate_json(script, cfg.resolve_path(cfg.schemas["script"])) == []
+
+    map_data, geo_sources = build_map_data(
+        script_data=script,
+        assets_dir=tmp_path / "assets",
+        gsi_config=cfg.assets["gsi"],
+        enable_network_fetch=False,
+    )
+    assert map_data["scenes"]["s_vec"]["regions"][0]["name"] == "北海道"
+    assert map_data["scenes"]["s_hydro"]["info_cards"][0]["stat_value"] == "約9km"
+    assert len(map_data["scenes"]["s_choro"]["choropleth"]["prefectures"]) == 47
+    # Ensure all geo_sources entries strictly satisfy credits.schema.json
+    credits = {"generated_at": "2026-11-27T00:00:00+09:00", "images": [], "geo_sources": geo_sources}
+    assert validate_json(credits, cfg.resolve_path(cfg.schemas["credits"])) == []
+
+
+def test_thumbnail_stage_spec_cli_and_remote_render(tmp_path: Path) -> None:
+    import pipeline as cli_pipeline
+    from src.remote_render import collect_remote_render_files
+    from src.stages.thumbnail_stage import (
+        build_fallback_thumbnail_spec,
+        generate_thumbnail_spec,
+        validate_thumbnail_spec,
+    )
+
+    cfg = load_config(load_env=False)
+    schema_path = cfg.resolve_path(cfg.schemas["thumbnail"])
+    run_paths = create_run(tmp_path / "runs", "thumb-test", date_str="20261127")
+    script = _sample_script_dict()
+    plan = {
+        "theme": {
+            "title": "なぜ海面より低い平野に77万人？ 新潟の秘密",
+            "theme_slug": "niigata-test",
+            "region": "北陸",
+            "target_place": "新潟市",
+            "core_question": "なぜ低湿地に大都市？",
+            "hook_paradox": "海抜0m未満が4分の1",
+            "yardstick_rule": "現市域",
+        }
+    }
+    run_paths.plan_file.write_text(json.dumps(plan, ensure_ascii=False), encoding="utf-8")
+    run_paths.script_file.write_text(json.dumps(script, ensure_ascii=False), encoding="utf-8")
+    (run_paths.audio_dir / "s01.wav").write_bytes(b"RIFF")
+
+    fb = build_fallback_thumbnail_spec(plan, script, None)
+    assert validate_json(fb, schema_path) == []
+    assert validate_thumbnail_spec(fb) == []
+    assert len(fb["top_hook"]) + len(fb["bottom_impact"]) <= 22
+
+    # Mocked agy runner generates 06_thumbnail.json
+    mock_spec = {
+        "top_hook": "なぜ海面より低い街に",
+        "bottom_impact": "77万人の大都市",
+        "emphasis_word": "77万人",
+        "badge_text": "海抜-5m",
+        "question_mark_accent": True,
+        "selected_scene_id": "s01",
+        "visual_style": "hydrology",
+        "color_scheme": "yellow_red",
+        "map_callout": "新潟市・鳥屋野潟",
+    }
+
+    def fake_exec(cmd: list[str], timeout: int) -> subprocess.CompletedProcess[str]:
+        return subprocess.CompletedProcess(
+            cmd, 0, stdout=json.dumps({"structured_output": mock_spec}), stderr=""
+        )
+
+    runner = AgyRunner(cfg, executor=fake_exec, agy_executable="agy-mock")
+    gen = generate_thumbnail_spec(cfg, run_paths, offline=False, force=True, agy_runner=runner)
+    assert gen["emphasis_word"] == "77万人"
+    assert run_paths.thumbnail_spec_file.exists()
+
+    # Check remote_render includes 06_thumbnail.json
+    run_paths.timings_file.write_text("{}", encoding="utf-8")
+    manifest = collect_remote_render_files(run_paths, tmp_path, include_assets=False)
+    assert any(p.endswith("06_thumbnail.json") for p in manifest["files"])
+
+    # Check CLI parser accepts `thumbnail` stage
+    parsed = cli_pipeline.build_parser().parse_args(["thumbnail", "--run-id", "20261127_test", "--offline"])
+    assert parsed.stage == "thumbnail" and parsed.offline is True
+
+
+def test_gsi_vector_mvt_decode_tracing_and_archipelago_coastline() -> None:
+    from src.assets.gsi_vector import decode_mvt_layer_lines, trace_path_along_segments
+    from src.assets.japan_geo import load_japan_coastlines
+    from src.assets.vector_fetcher import resolve_route_geometry
+
+    # Verify MVT protobuf encoder -> decoder round-trip for a river LineString
+    def enc_varint(n: int) -> bytes:
+        out = bytearray()
+        while True:
+            b = n & 0x7F
+            n >>= 7
+            if n:
+                out.append(b | 0x80)
+            else:
+                out.append(b)
+                return bytes(out)
+
+    def zz(v: int) -> int:
+        return (v << 1) ^ (v >> 31)
+
+    def field_bytes(fn: int, payload: bytes) -> bytes:
+        return enc_varint((fn << 3) | 2) + enc_varint(len(payload)) + payload
+
+    def field_uint(fn: int, v: int) -> bytes:
+        return enc_varint((fn << 3) | 0) + enc_varint(v)
+
+    # MoveTo(100, 100), LineTo(+200, +300) -> commands [9, zz(100), zz(100), 10, zz(200), zz(300)]
+    geom_cmds = b"".join(enc_varint(x) for x in [9, zz(100), zz(100), 10, zz(200), zz(300)])
+    feat = field_uint(3, 2) + field_bytes(4, geom_cmds)
+    layer = field_bytes(1, b"river") + field_bytes(2, feat) + field_uint(5, 4096)
+    pbf = field_bytes(3, layer)
+
+    decoded = decode_mvt_layer_lines(pbf, "river", tx=907, ty=398, zoom=10)
+    assert len(decoded) == 1 and len(decoded[0]) == 2
+    assert 37.0 < decoded[0][0][0] < 38.5 and 138.0 < decoded[0][0][1] < 139.5
+
+    # Shortest-path tracing across multi-segment river network with minor gap
+    segs = [
+        [(37.60, 138.80), (37.65, 138.85), (37.70, 138.90)],
+        [(37.702, 138.901), (37.78, 138.96), (37.85, 139.02)],
+        [(37.65, 138.85), (37.66, 138.75)],  # branch
+    ]
+    traced = trace_path_along_segments(segs, [(37.60, 138.80), (37.85, 139.02)], snap_deg=0.04)
+    assert len(traced) >= 5
+    assert traced[0] == (37.60, 138.80)
+    assert traced[-1] == (37.85, 139.02)
+
+    # Archipelago coastline clipping traces Sea of Japan coast (includes Noto Peninsula ~136.9E), not a single prefecture
+    coastlines = load_japan_coastlines()
+    assert len(coastlines) >= 5
+    polylines, src = resolve_route_geometry(
+        {
+            "label": "日本海側海岸線",
+            "kind": "coastline",
+            "waypoints": [
+                {"lat": 34.40, "lon": 131.40},
+                {"lat": 37.40, "lon": 136.90},
+                {"lat": 41.20, "lon": 140.38},
+            ],
+        },
+        (33.0, 129.0, 42.5, 142.0),
+        6,
+        enable_network=False,
+    )
+    assert src == "natural_earth_japan"
+    assert len(polylines) == 1 and len(polylines[0]) > 80
+    # Verify it passes near Noto (~37.4N, 136.9E), NOT Tokyo Bay (139.7E, 35.6N)
+    assert any(abs(lat - 37.4) < 0.4 and abs(lon - 136.9) < 0.4 for lat, lon in polylines[0])
+    assert not any(abs(lat - 35.5) < 0.3 and abs(lon - 139.8) < 0.3 for lat, lon in polylines[0])
+
+
+
