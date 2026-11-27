@@ -98,7 +98,7 @@ jobs:
       - name: Install FFmpeg and Japanese CJK fonts (Sans + Serif)
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends ffmpeg fonts-noto-cjk
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-noto-cjk fonts-noto-cjk-extra
           fc-cache -fv
 
       - name: Set up Python
@@ -134,6 +134,11 @@ jobs:
 
       - name: Prepare GIS & archival assets on runner
         if: steps.meta.outputs.refresh_assets == 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+          FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
         run: python pipeline.py assets --run-id "${{ steps.meta.outputs.run_id }}"
 
       - name: Render video with Remotion

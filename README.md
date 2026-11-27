@@ -27,7 +27,31 @@ cd remotion
 npm install
 ```
 
-Gemini TTS（`Charon`）を使う場合は環境変数 `GEMINI_API_KEY` を設定します（未設定または無料枠到達時は自動で `edge_tts` にフォールバックします）。
+Gemini TTS（`Charon`）や外部 API を使う場合は、秘密鍵をコードや Git 追跡ファイルに直接書かず、以下の手順で設定してください。
+
+### ローカル環境での API キー設定（`.env` / `secrets.local.yaml`）
+
+1. テンプレートをコピーして `.env` を作成します（`.env` は `.gitignore` で除外されているため誤コミットされません）：
+   ```powershell
+   Copy-Item .env.example .env
+   ```
+2. `.env` を開き、`GEMINI_API_KEY=...` に Google AI Studio の API キーを設定します（未設定または無料枠到達時は自動で `edge_tts` にフォールバックします）。
+   - 代替として `config/secrets.local.yaml`（同じく `.gitignore` 対象）に `GEMINI_API_KEY: "..."` の形式で保存しても自動読み込みされます。
+   - 既に OS の環境変数で `GEMINI_API_KEY` が設定されている場合は、そちらが優先されます。
+3. 念のため `git status` で `.env` が追跡対象に含まれていないことを確認してください。
+
+### GitHub Actions での API キー設定（Secrets）
+
+クラウドレンダリング（`.github/workflows/render.yml`）側で API キーを参照する場合は、GitHub リポジトリの **Settings > Secrets and variables > Actions > New repository secret** から以下を登録してください：
+
+- `GEMINI_API_KEY`（Gemini TTS 用）
+- 任意: `FREESOUND_API_KEY`（CC0/CC BY BGM・SE 検索用。未設定時は Wikimedia Commons 及びローカル合成音源を使用）
+- 任意: `PEXELS_API_KEY` / `UNSPLASH_ACCESS_KEY`（フリー写真 API 用）
+
+### BGM・効果音（SE）の自動取得と音量バランス
+
+- `assets` ステージ実行時に、商用利用可能な音源ソース（Wikimedia Commons、任意で Freesound）から「明るく知的なドキュメンタリー向け BGM」および効果音（章切り替え・地図ズーム・図表登場・重要ポイント強調）を自動取得して `04_assets/audio/` および `04_assets/credits.json` に記録します（オフライン時・取得失敗時はローカル合成 WAV に自動フォールバックします）。
+- BGM の通常音量・ナレーション中のダッキング音量・フェード時間・SE 音量は `config/pipeline.yaml` の `assets.audio.mix` で調整できます。
 
 ## 使い方
 

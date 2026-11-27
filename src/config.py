@@ -10,7 +10,79 @@ from typing import Any
 
 import yaml
 
+try:
+    from dotenv import dotenv_values
+except ImportError:  # pragma: no cover - fallback when python-dotenv is not installed
+    dotenv_values = None  # type: ignore[assignment]
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
+
+
+def _parse_env_file_fallback(env_path: Path) -> dict[str, str]:
+    """Minimal .env parser supporting comments, export prefix, and quoted values."""
+    parsed: dict[str, str] = {}
+    for raw_line in env_path.read_text(encoding="utf-8-sig").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#"):
+            continue
+        if line.startswith("export "):
+            line = line[len("export ") :].strip()
+        if "=" not in line:
+            continue
+        key, raw_val = line.split("=", 1)
+        key = key.strip()
+        if not key:
+            continue
+        val = raw_val.strip()
+        if len(val) >= 2 and ((val[0] == val[-1] == '"') or (val[0] == val[-1] == "'")):
+            quote = val[0]
+            val = val[1:-1]
+            if quote == '"':
+                val = val.replace('\\"', '"').replace("\\n", "\n")
+        else:
+            if " #" in val:
+                val = val.split(" #", 1)[0].rstrip()
+        parsed[key] = val
+    return parsed
+
+
+def _apply_env_mapping(mapping: dict[str, str], *, override: bool = False) -> None:
+    for key, value in mapping.items():
+        if not key:
+            continue
+        if override or key not in os.environ:
+            os.environ[key] = value
+
+
+def load_local_env(repo_root: Path = REPO_ROOT, *, override: bool = False) -> list[Path]:
+    """Load local .env files and optional config/secrets.local.yaml without overwriting OS env."""
+    loaded: list[Path] = []
+    for env_name in (".env", ".env.local"):
+        env_path = repo_root / env_name
+        if not env_path.is_file():
+            continue
+        if dotenv_values is not None:
+            raw_values = dotenv_values(env_path)
+            cleaned = {str(k): str(v) for k, v in raw_values.items() if k and v is not None}
+        else:
+            cleaned = _parse_env_file_fallback(env_path)
+        _apply_env_mapping(cleaned, override=override)
+        loaded.append(env_path)
+
+    secrets_yaml = repo_root / "config" / "secrets.local.yaml"
+    if secrets_yaml.is_file():
+        with secrets_yaml.open("r", encoding="utf-8") as fh:
+            data = yaml.safe_load(fh)
+        if isinstance(data, dict):
+            yaml_env: dict[str, str] = {}
+            for k, v in data.items():
+                if v is None or isinstance(v, (dict, list)):
+                    continue
+                yaml_env[str(k)] = str(v)
+            _apply_env_mapping(yaml_env, override=override)
+            loaded.append(secrets_yaml)
+
+    return loaded
 
 
 @dataclass
@@ -57,8 +129,10 @@ class PipelineConfig:
         return path if path.is_absolute() else (self.repo_root / path).resolve()
 
 
-def load_config(config_path: str | Path | None = None) -> PipelineConfig:
+def load_config(config_path: str | Path | None = None, *, load_env: bool = True) -> PipelineConfig:
     """Load YAML config from config/pipeline.yaml or custom path."""
+    if load_env:
+        load_local_env(REPO_ROOT)
     path = Path(config_path) if config_path else REPO_ROOT / "config" / "pipeline.yaml"
     if not path.is_absolute():
         path = (REPO_ROOT / path).resolve()

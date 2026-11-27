@@ -25,6 +25,7 @@ runs/*/out/
 runs/*/logs/
 runs/.tile_cache/
 runs/.tts_cache/
+runs/.audio_cache/
 .cache/
 tmp/
 *.mp4
@@ -38,5 +39,12 @@ tmp/
 .DS_Store
 Thumbs.db
 *.log
+
+# Secrets & local environment files (NEVER commit real API keys)
 .env
 .env.*
+!.env.example
+config/secrets.local.yaml
+config/*.local.yaml
+config/*.local.yml
+*.secrets.yaml
