@@ -70,85 +70,170 @@ def _write_mono_wav(output_path: Path, samples: list[float], sample_rate: int = 
     return round(len(samples) / float(sample_rate), 3)
 
 
-def synthesize_bright_bgm_wav(output_path: Path, duration_sec: float = 16.0) -> float:
-    """Synthesize a bright, warm, seamlessly loopable marimba/electric-piano documentary BGM."""
+DEFAULT_POSITIVE_BGM_KEYWORDS: tuple[str, ...] = (
+    "bright",
+    "upbeat",
+    "cheerful",
+    "uplifting",
+    "optimistic",
+    "acoustic",
+    "marimba",
+    "pizzicato",
+    "documentary",
+    "curious",
+    "pleasant",
+    "sunny",
+    "major",
+    "light",
+    "instrumental",
+)
+
+DEFAULT_NEGATIVE_BGM_KEYWORDS: tuple[str, ...] = (
+    "horror",
+    "funeral",
+    "requiem",
+    "scary",
+    "dark ambient",
+    "sad",
+    "tragic",
+    "melancholy",
+    "grief",
+    "dirge",
+    "speech",
+    "interview",
+    "lecture",
+    "opera",
+    "vocal",
+    "siren",
+)
+
+
+def _score_audio_candidate(
+    title: str,
+    description: str = "",
+    positive_keywords: list[str] | tuple[str, ...] | None = None,
+    negative_keywords: list[str] | tuple[str, ...] | None = None,
+) -> int | None:
+    """Score an audio candidate for bright intellectual mood; returns None if disqualified."""
+    blob = f"{title} {description}".lower()
+    neg_list = negative_keywords if negative_keywords is not None else DEFAULT_NEGATIVE_BGM_KEYWORDS
+    for bad in neg_list:
+        token = str(bad).strip().lower()
+        if token and token in blob:
+            return None
+
+    pos_list = positive_keywords if positive_keywords is not None else DEFAULT_POSITIVE_BGM_KEYWORDS
+    score = 0
+    for good in pos_list:
+        token = str(good).strip().lower()
+        if token and token in blob:
+            score += 2
+    if any(ext in blob for ext in (".wav", ".ogg", ".mp3", ".flac")):
+        score += 1
+    return score
+
+
+def synthesize_bright_bgm_wav(output_path: Path, duration_sec: float = 32.0) -> float:
+    """Synthesize a bright, upbeat, seamlessly loopable acoustic/marimba documentary BGM."""
     sr = SAMPLE_RATE
     total_samples = max(sr, int(round(duration_sec * sr)))
     samples = [0.0] * total_samples
 
-    # 120 BPM -> 0.5s per beat, 0.25s per 8th note, 64 8th notes in 16s
-    # Progression (2 bars each = 4 bars total -> 8s cycle, repeated twice cleanly):
-    # Cmaj7 -> G6 -> Am7 -> Fmaj7
+    # 116 BPM (~0.517s beat, 0.2586s 8th note) in warm D major for uplifting curiosity
+    # 8-bar progression (A: Dmaj7 -> A6 -> Bm7 -> Gmaj7, B: Gmaj7 -> A6 -> F#m7 -> A7sus4)
     chords = [
-        [261.63, 329.63, 392.00, 493.88, 523.25],  # Cmaj7
-        [196.00, 293.66, 392.00, 493.88, 659.25],  # G6
-        [220.00, 261.63, 329.63, 392.00, 523.25],  # Am7
-        [174.61, 261.63, 349.23, 440.00, 523.25],  # Fmaj7
+        [293.66, 369.99, 440.00, 554.37, 587.33],  # Dmaj7
+        [220.00, 329.63, 440.00, 554.37, 659.25],  # A6
+        [246.94, 293.66, 369.99, 440.00, 587.33],  # Bm7
+        [196.00, 293.66, 369.99, 493.88, 587.33],  # Gmaj7
+        [196.00, 293.66, 369.99, 493.88, 659.25],  # Gmaj7(9)
+        [220.00, 329.63, 440.00, 554.37, 659.25],  # A6
+        [185.00, 293.66, 369.99, 440.00, 554.37],  # F#m7
+        [220.00, 329.63, 440.00, 493.88, 587.33],  # A7sus4
     ]
-    arp_pattern = [0, 2, 3, 4, 2, 3, 1, 3]
-    eighth_sec = 0.25
-    eighth_samples = int(eighth_sec * sr)
-    num_eighths = total_samples // eighth_samples
+    arp_pattern = [0, 2, 3, 4, 2, 4, 1, 3]
+    total_eighths = max(16, (total_samples * 4) // sr)
+    eighth_samples = total_samples / float(total_eighths)
+    bar_samples = total_samples / float(len(chords))
 
-    # Gentle warm pad across each 2-second chord window
-    chord_len_samples = int(2.0 * sr)
-    for bar_idx in range(max(1, total_samples // chord_len_samples)):
-        chord = chords[bar_idx % len(chords)]
-        start_i = bar_idx * chord_len_samples
-        end_i = min(total_samples, start_i + chord_len_samples)
+    # 1. Warm sunny harmonic pad + gentle pizzicato bass pulse
+    for bar_idx, chord in enumerate(chords):
+        start_i = int(round(bar_idx * bar_samples))
+        end_i = min(total_samples, int(round((bar_idx + 1) * bar_samples)))
         win_len = max(1, end_i - start_i)
         pad_freqs = (chord[0], chord[1], chord[2])
+        bass_freq = chord[0] * 0.5
         for i in range(start_i, end_i):
             local_t = (i - start_i) / float(win_len)
-            env = math.sin(math.pi * local_t) ** 0.7
+            env = math.sin(math.pi * local_t) ** 0.65
             t = i / float(sr)
             val = 0.0
             for idx_f, freq in enumerate(pad_freqs):
-                weight = 0.045 if idx_f == 0 else 0.03
+                weight = 0.055 if idx_f == 0 else 0.036
                 val += weight * math.sin(2.0 * math.pi * freq * t)
+            # Soft bass pizzicato on beats 1 and 3
+            beat_phase = (local_t * 2.0) % 1.0
+            bass_dt = beat_phase * (win_len / (2.0 * sr))
+            bass_env = min(1.0, bass_dt / 0.008) * math.exp(-bass_dt * 6.5)
+            val += 0.095 * math.sin(2.0 * math.pi * bass_freq * t) * bass_env
             samples[i] += val * env
 
-    # Bright, soft marimba/kalimba-like 8th-note arpeggio
+    # 2. Bright marimba/acoustic-pluck 8th-note arpeggio
     note_dur_samples = int(0.42 * sr)
-    for step in range(num_eighths):
-        chord_idx = (step // 8) % len(chords)
+    for step in range(total_eighths):
+        chord_idx = (step * len(chords) // total_eighths) % len(chords)
         chord = chords[chord_idx]
         freq = chord[arp_pattern[step % len(arp_pattern)]]
-        if step % 8 in (0, 4):
-            freq *= 1.0
-        start_i = step * eighth_samples
+        accent = 1.15 if step % 4 == 0 else 0.88
+        start_i = int(round(step * eighth_samples))
         end_i = min(total_samples, start_i + note_dur_samples)
         for i in range(start_i, end_i):
             dt = (i - start_i) / float(sr)
-            attack = min(1.0, dt / 0.008)
-            decay = math.exp(-dt * 7.2)
-            env = attack * decay
+            env = min(1.0, dt / 0.006) * math.exp(-dt * 7.8) * accent
             tone = (
-                0.14 * math.sin(2.0 * math.pi * freq * dt)
-                + 0.045 * math.sin(2.0 * math.pi * (freq * 2.0) * dt) * math.exp(-dt * 10.0)
-                + 0.015 * math.sin(2.0 * math.pi * (freq * 3.0) * dt) * math.exp(-dt * 15.0)
+                0.15 * math.sin(2.0 * math.pi * freq * dt)
+                + 0.055 * math.sin(2.0 * math.pi * (freq * 2.0) * dt) * math.exp(-dt * 10.5)
+                + 0.02 * math.sin(2.0 * math.pi * (freq * 3.0) * dt) * math.exp(-dt * 16.0)
             )
             samples[i] += tone * env
 
-    # Subtle bright top melody sparkle on beat 1 & 3
+    # 3. Cheerful upper melody sparkle + subtle light off-beat shaker pulse
     sparkle_dur = int(0.55 * sr)
-    melody_notes = [659.25, 783.99, 783.99, 659.25, 880.00, 783.99, 698.46, 659.25]
-    for m_idx in range(num_eighths // 4):
+    melody_notes = [
+        739.99, 880.00, 880.00, 739.99,
+        987.77, 880.00, 783.99, 739.99,
+        783.99, 880.00, 987.77, 880.00,
+        739.99, 659.25, 739.99, 880.00,
+    ]
+    rng = random.Random(2026)
+    shaker_dur = int(0.045 * sr)
+    for m_idx in range(total_eighths // 2):
         freq = melody_notes[m_idx % len(melody_notes)]
-        start_i = m_idx * 4 * eighth_samples
+        start_i = int(round(m_idx * 2 * eighth_samples))
         end_i = min(total_samples, start_i + sparkle_dur)
         for i in range(start_i, end_i):
             dt = (i - start_i) / float(sr)
-            env = min(1.0, dt / 0.01) * math.exp(-dt * 5.2)
+            env = min(1.0, dt / 0.008) * math.exp(-dt * 5.0)
             samples[i] += (
-                0.08 * math.sin(2.0 * math.pi * freq * dt)
-                + 0.02 * math.sin(2.0 * math.pi * (freq * 2.0) * dt) * math.exp(-dt * 12.0)
+                0.09 * math.sin(2.0 * math.pi * freq * dt)
+                + 0.025 * math.sin(2.0 * math.pi * (freq * 2.0) * dt) * math.exp(-dt * 12.0)
             ) * env
 
-    # Normalize cleanly to ~ -15 dBFS peak (~0.178) with smooth loop boundary fade (20ms)
+        # Light soft shaker tick on off-beats
+        if m_idx % 2 == 1:
+            sh_end = min(total_samples, start_i + shaker_dur)
+            prev_n = 0.0
+            for i in range(start_i, sh_end):
+                dt = (i - start_i) / float(sr)
+                w = rng.uniform(-1.0, 1.0)
+                hp = w - prev_n * 0.85
+                prev_n = w
+                samples[i] += hp * 0.016 * math.exp(-dt * 70.0)
+
+    # Normalize cleanly to ~0.58 peak for fuller presence with smooth 25ms loop boundary fade
     peak = max((abs(s) for s in samples), default=1.0)
-    scale = (0.28 / peak) if peak > 0 else 1.0
-    fade_n = min(int(0.02 * sr), total_samples // 8)
+    scale = (0.58 / peak) if peak > 0 else 1.0
+    fade_n = min(int(0.025 * sr), total_samples // 8)
     for i in range(total_samples):
         s = samples[i] * scale
         if i < fade_n:
@@ -161,24 +246,23 @@ def synthesize_bright_bgm_wav(output_path: Path, duration_sec: float = 16.0) -> 
 
 
 def synthesize_se_wav(output_path: Path, cue_type: str) -> float:
-    """Synthesize subtle, clean documentary sound effects (chapter, zoom, chart, emphasis)."""
+    """Synthesize distinct, pleasant documentary sound effects across 8 cue roles."""
     sr = SAMPLE_RATE
     cue = (cue_type or "emphasis").strip().lower()
 
     if cue == "chapter":
-        # Warm ascending two-tone marimba chime (C5 -> G5)
-        dur = 0.50
+        # Warm ascending three-note marimba chime (D5 -> F#5 -> A5)
+        dur = 0.56
         n = int(dur * sr)
         samples = [0.0] * n
-        notes = [(0.0, 523.25), (0.11, 783.99)]
-        for offset_s, freq in notes:
+        for offset_s, freq in [(0.0, 587.33), (0.095, 739.99), (0.19, 880.00)]:
             start_i = int(offset_s * sr)
             for i in range(start_i, n):
                 dt = (i - start_i) / float(sr)
-                env = min(1.0, dt / 0.006) * math.exp(-dt * 7.5)
+                env = min(1.0, dt / 0.006) * math.exp(-dt * 7.2)
                 samples[i] += (
-                    0.34 * math.sin(2.0 * math.pi * freq * dt)
-                    + 0.09 * math.sin(2.0 * math.pi * freq * 2.0 * dt) * math.exp(-dt * 14.0)
+                    0.30 * math.sin(2.0 * math.pi * freq * dt)
+                    + 0.08 * math.sin(2.0 * math.pi * freq * 2.0 * dt) * math.exp(-dt * 14.0)
                 ) * env
     elif cue == "zoom":
         # Gentle band-limited airy whoosh
@@ -196,6 +280,20 @@ def synthesize_se_wav(output_path: Path, cue_type: str) -> float:
             lp1 = lp1 + alpha * (white - lp1)
             lp2 = lp2 + alpha * (lp1 - lp2)
             samples[i] = lp2 * env * 0.65
+    elif cue == "map_reveal":
+        # Crisp radar/map focus ping + soft shimmer (A5 -> E6)
+        dur = 0.42
+        n = int(dur * sr)
+        samples = [0.0] * n
+        for offset_s, freq in [(0.0, 880.00), (0.075, 1318.51)]:
+            start_i = int(offset_s * sr)
+            for i in range(start_i, n):
+                dt = (i - start_i) / float(sr)
+                env = min(1.0, dt / 0.004) * math.exp(-dt * 11.5)
+                samples[i] += (
+                    0.28 * math.sin(2.0 * math.pi * freq * dt)
+                    + 0.06 * math.sin(2.0 * math.pi * freq * 2.0 * dt) * math.exp(-dt * 18.0)
+                ) * env
     elif cue == "chart":
         # Crisp wooden marimba pop (E5 -> B5)
         dur = 0.24
@@ -207,6 +305,48 @@ def synthesize_se_wav(output_path: Path, cue_type: str) -> float:
                 dt = (i - start_i) / float(sr)
                 env = min(1.0, dt / 0.004) * math.exp(-dt * 18.0)
                 samples[i] += 0.34 * math.sin(2.0 * math.pi * freq * dt) * env
+    elif cue == "conclusion":
+        # Warm resolving major chord bell (D5 + F#5 + A5 + D6)
+        dur = 0.72
+        n = int(dur * sr)
+        samples = [0.0] * n
+        for offset_s, freq, amp in [
+            (0.0, 587.33, 0.22),
+            (0.06, 739.99, 0.20),
+            (0.12, 880.00, 0.22),
+            (0.18, 1174.66, 0.24),
+        ]:
+            start_i = int(offset_s * sr)
+            for i in range(start_i, n):
+                dt = (i - start_i) / float(sr)
+                env = min(1.0, dt / 0.008) * math.exp(-dt * 5.2)
+                samples[i] += amp * math.sin(2.0 * math.pi * freq * dt) * env
+    elif cue == "document":
+        # Soft tactile parchment/page brush + subtle low wooden tap
+        dur = 0.28
+        n = int(dur * sr)
+        rng = random.Random(77)
+        samples = [0.0] * n
+        lp = 0.0
+        for i in range(n):
+            dt = i / float(sr)
+            progress = i / float(max(1, n - 1))
+            env = math.sin(math.pi * progress) ** 1.1
+            white = rng.uniform(-1.0, 1.0)
+            lp = lp + 0.18 * (white - lp)
+            tap = 0.16 * math.sin(2.0 * math.pi * 340.0 * dt) * math.exp(-dt * 38.0)
+            samples[i] = (lp * 0.34 * env) + tap
+    elif cue == "timeline":
+        # Light rhythmic 3-tick wooden pizzicato (D5 -> E5 -> F#5)
+        dur = 0.36
+        n = int(dur * sr)
+        samples = [0.0] * n
+        for offset_s, freq in [(0.0, 587.33), (0.09, 659.25), (0.18, 739.99)]:
+            start_i = int(offset_s * sr)
+            for i in range(start_i, n):
+                dt = (i - start_i) / float(sr)
+                env = min(1.0, dt / 0.003) * math.exp(-dt * 20.0)
+                samples[i] += 0.28 * math.sin(2.0 * math.pi * freq * dt) * env
     else:
         # Soft bright emphasis chime (G5 + subtle octave)
         dur = 0.38
@@ -237,8 +377,11 @@ def search_wikimedia_audio(
     min_duration_sec: float = 0.0,
     max_duration_sec: float = 600.0,
     used_urls: set[str] | None = None,
+    positive_keywords: list[str] | tuple[str, ...] | None = None,
+    negative_keywords: list[str] | tuple[str, ...] | None = None,
+    apply_mood_filter: bool = True,
 ) -> dict[str, Any] | None:
-    """Query Wikimedia Commons for a commercial-use compatible audio file."""
+    """Query Wikimedia Commons for a commercial-use compatible audio file ranked by mood."""
     headers = {"User-Agent": user_agent}
     params = {
         "action": "query",
@@ -246,7 +389,7 @@ def search_wikimedia_audio(
         "generator": "search",
         "gsrsearch": f"{query} filetype:audio",
         "gsrnamespace": 6,
-        "gsrlimit": 10,
+        "gsrlimit": 12,
         "prop": "imageinfo",
         "iiprop": "url|extmetadata|mime|size|mediatype",
     }
@@ -256,6 +399,7 @@ def search_wikimedia_audio(
     if not pages:
         return None
 
+    scored_candidates: list[tuple[int, int, dict[str, Any]]] = []
     for page in sorted(pages.values(), key=lambda p: p.get("index", 999)):
         infos = page.get("imageinfo") or []
         if not infos:
@@ -281,7 +425,25 @@ def search_wikimedia_audio(
             continue
         artist = _strip_html(extmeta.get("Artist", {}).get("value", "")) or "Unknown"
         title = str(page.get("title", "")).replace("File:", "")
-        return {
+        desc_text = " ".join(
+            [
+                _strip_html(extmeta.get("ImageDescription", {}).get("value", "")),
+                _strip_html(extmeta.get("ObjectName", {}).get("value", "")),
+                _strip_html(extmeta.get("Categories", {}).get("value", "")),
+            ]
+        )
+        mood_score = 0
+        if apply_mood_filter:
+            sc = _score_audio_candidate(
+                title,
+                desc_text,
+                positive_keywords=positive_keywords,
+                negative_keywords=negative_keywords,
+            )
+            if sc is None:
+                continue
+            mood_score = sc
+        cand = {
             "source_platform": "Wikimedia Commons",
             "title": title,
             "page_url": page_url,
@@ -290,9 +452,15 @@ def search_wikimedia_audio(
             "license": license_short,
             "mime": mime,
             "duration_sec": duration,
+            "mood_score": mood_score,
             "attribution_text": f"音源: {title} / {artist} / Wikimedia Commons ({license_short})",
         }
-    return None
+        scored_candidates.append((mood_score, -int(page.get("index", 999)), cand))
+
+    if not scored_candidates:
+        return None
+    scored_candidates.sort(key=lambda item: (item[0], item[1]), reverse=True)
+    return scored_candidates[0][2]
 
 
 def search_freesound_audio(
@@ -302,6 +470,9 @@ def search_freesound_audio(
     min_duration_sec: float = 0.0,
     max_duration_sec: float = 600.0,
     used_urls: set[str] | None = None,
+    positive_keywords: list[str] | tuple[str, ...] | None = None,
+    negative_keywords: list[str] | tuple[str, ...] | None = None,
+    apply_mood_filter: bool = True,
 ) -> dict[str, Any] | None:
     """Query Freesound APIv2 for CC0 / CC BY audio previews when FREESOUND_API_KEY is set."""
     filter_parts = ['license:("Creative Commons 0" OR "Attribution")']
@@ -315,13 +486,14 @@ def search_freesound_audio(
         params={
             "query": query,
             "filter": " ".join(filter_parts),
-            "fields": "id,name,username,license,url,previews,duration",
-            "page_size": 8,
+            "fields": "id,name,username,license,url,previews,duration,description,tags",
+            "page_size": 10,
         },
         timeout=timeout_sec,
     )
     resp.raise_for_status()
-    for item in resp.json().get("results") or []:
+    scored_candidates: list[tuple[int, int, dict[str, Any]]] = []
+    for idx, item in enumerate(resp.json().get("results") or []):
         previews = item.get("previews") or {}
         download_url = str(previews.get("preview-hq-mp3") or previews.get("preview-lq-mp3") or "")
         page_url = str(item.get("url") or "")
@@ -332,8 +504,21 @@ def search_freesound_audio(
             continue
         author = str(item.get("username") or "Freesound Contributor")
         title = str(item.get("name") or query)
+        tags_str = " ".join(str(t) for t in (item.get("tags") or []))
+        desc_text = f"{item.get('description') or ''} {tags_str}"
+        mood_score = 0
+        if apply_mood_filter:
+            sc = _score_audio_candidate(
+                title,
+                desc_text,
+                positive_keywords=positive_keywords,
+                negative_keywords=negative_keywords,
+            )
+            if sc is None:
+                continue
+            mood_score = sc
         short_lic = "CC0" if "zero" in lic.lower() or "cc0" in lic.lower() else "CC BY"
-        return {
+        cand = {
             "source_platform": "Freesound",
             "title": title,
             "page_url": page_url,
@@ -342,9 +527,15 @@ def search_freesound_audio(
             "license": short_lic,
             "mime": "audio/mpeg",
             "duration_sec": float(item.get("duration") or 0.0),
+            "mood_score": mood_score,
             "attribution_text": f"音源: {title} / {author} / Freesound ({short_lic})",
         }
-    return None
+        scored_candidates.append((mood_score, -idx, cand))
+
+    if not scored_candidates:
+        return None
+    scored_candidates.sort(key=lambda item: (item[0], item[1]), reverse=True)
+    return scored_candidates[0][2]
 
 
 def _transcode_audio_with_ffmpeg(
@@ -429,6 +620,8 @@ def _fetch_single_audio_role(
     used_urls: set[str],
     ffmpeg_executable: str | None,
     ffprobe_executable: str | None,
+    positive_keywords: list[str] | tuple[str, ...] | None = None,
+    negative_keywords: list[str] | tuple[str, ...] | None = None,
 ) -> dict[str, Any]:
     retrieved_today = datetime.now(JST).strftime("%Y-%m-%d")
     audio_cfg = assets_config.get("audio", {})
@@ -460,6 +653,9 @@ def _fetch_single_audio_role(
                             min_duration_sec=min_duration_sec,
                             max_duration_sec=max_duration_sec,
                             used_urls=used_urls,
+                            positive_keywords=positive_keywords,
+                            negative_keywords=negative_keywords,
+                            apply_mood_filter=(cue_type == "bgm"),
                         )
                     elif source == "freesound" and freesound_key:
                         candidate = search_freesound_audio(
@@ -469,6 +665,9 @@ def _fetch_single_audio_role(
                             min_duration_sec=min_duration_sec,
                             max_duration_sec=max_duration_sec,
                             used_urls=used_urls,
+                            positive_keywords=positive_keywords,
+                            negative_keywords=negative_keywords,
+                            apply_mood_filter=(cue_type == "bgm"),
                         )
 
                     if not candidate or not candidate.get("download_url"):
@@ -536,9 +735,9 @@ def _fetch_single_audio_role(
     # Offline / fallback procedural synthesis
     fallback_path = assets_audio_dir / f"{role}.wav"
     if cue_type == "bgm":
-        dur = synthesize_bright_bgm_wav(fallback_path, duration_sec=16.0)
-        title = "Bright Intellectual Documentary Arpeggio (Loop)"
-        attr = "BGM: ローカル合成音源（明朗知性ドキュメンタリー調・商用利用可）"
+        dur = synthesize_bright_bgm_wav(fallback_path, duration_sec=32.0)
+        title = "Bright Upbeat Documentary Arpeggio (Loop)"
+        attr = "BGM: ローカル合成音源（明るく知的なドキュメンタリー調・商用利用可）"
     else:
         dur = synthesize_se_wav(fallback_path, cue_type=cue_type)
         title = f"Documentary SE ({cue_type})"
@@ -585,8 +784,13 @@ def fetch_audio_assets(
     bgm_cfg = audio_cfg.get("bgm", {})
     bgm_queries = list(
         bgm_cfg.get("queries")
-        or ["bright acoustic documentary background music instrumental", "pleasant piano instrumental"]
+        or [
+            "upbeat bright acoustic guitar marimba instrumental",
+            "cheerful uplifting piano pizzicato background music",
+        ]
     )
+    pos_kw = bgm_cfg.get("positive_keywords")
+    neg_kw = bgm_cfg.get("negative_keywords")
     records.append(
         _fetch_single_audio_role(
             role="bgm",
@@ -601,15 +805,21 @@ def fetch_audio_assets(
             used_urls=used_urls,
             ffmpeg_executable=ffmpeg_executable,
             ffprobe_executable=ffprobe_executable,
+            positive_keywords=pos_kw,
+            negative_keywords=neg_kw,
         )
     )
 
     se_cfg = audio_cfg.get("se", {})
     default_se_queries = {
-        "chapter": ["soft wooden chime bell", "marimba chime notification"],
-        "zoom": ["soft whoosh air transition", "gentle swoosh sound"],
-        "chart": ["soft wooden pop click", "light marimba note"],
-        "emphasis": ["bright soft bell ding", "gentle chime ping"],
+        "chapter": ["warm ascending marimba chime bell", "soft wooden chime notification"],
+        "zoom": ["soft airy whoosh camera transition", "gentle swoosh air sound"],
+        "map_reveal": ["bright digital map ping chime", "soft radar sweep chime"],
+        "chart": ["crisp wooden marimba pop click", "light wooden kalimba note"],
+        "emphasis": ["bright soft bell ding", "clean sparkling chime ping"],
+        "conclusion": ["warm harmonic bell chord resolution", "gentle uplifting piano chime chord"],
+        "document": ["soft paper page turn crisp", "light parchment rustle sound"],
+        "timeline": ["soft wooden clock tick chime", "gentle pizzicato pluck sequence"],
     }
     for cue_type, def_queries in default_se_queries.items():
         cue_queries = list((se_cfg.get(cue_type) or {}).get("queries") or def_queries)

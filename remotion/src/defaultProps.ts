@@ -121,13 +121,23 @@ export const DEFAULT_DOCUMENTARY_PROPS: DocumentaryProps = {
     sources: [],
   },
   audioMix: {
-    bgm_volume: 0.13,
-    bgm_ducked_volume: 0.065,
+    bgm_volume: 0.24,
+    bgm_ducked_volume: 0.135,
     bgm_fade_in_sec: 1.5,
     bgm_fade_out_sec: 2.5,
-    se_volume: 0.22,
-    se_during_narration_volume: 0.16,
+    se_volume: 0.24,
+    se_during_narration_volume: 0.15,
     narration_volume: 1.0,
+    se_role_volumes: {
+      chapter: 1.0,
+      conclusion: 0.95,
+      emphasis: 0.85,
+      chart: 0.85,
+      map_reveal: 0.8,
+      timeline: 0.8,
+      zoom: 0.75,
+      document: 0.75,
+    },
   },
 };
 

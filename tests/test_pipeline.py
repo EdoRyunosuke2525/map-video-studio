@@ -22,7 +22,7 @@ from src.assets.image_fetcher import fetch_scene_image
 from src.assets.ndl_fetcher import search_ndl_digital
 from src.assets.source_registry import build_sources_registry
 from src.config import load_config, load_local_env
-from src.run_manager import create_run, list_past_runs, slugify_theme
+from src.run_manager import RunPaths, create_run, list_past_runs, slugify_theme
 from src.schema_validator import validate_json
 from src.stages.assets_stage import run_assets_stage
 from src.stages.script_stage import validate_script_quality
@@ -321,9 +321,9 @@ def _sample_script_dict() -> dict:
                 "chapter_title": "まとめ",
                 "show_chapter_card": False,
                 "chapter_subtitle": "",
-                "narration": "それが、この土地の理由です。",
-                "subtitle_lines": ["それが、この土地の理由です。"],
-                "highlight_tokens": ["この土地の理由"],
+                "narration": "こうして地形と歴史が重なり合い、現在の街の姿が形づくられました。",
+                "subtitle_lines": ["こうして現在の街の姿が形づくられました。"],
+                "highlight_tokens": ["地形", "歴史"],
                 "visual_type": "map_historical_compare",
                 "visual_spec": _make_visual_spec(
                     headline="新旧の街並み比較",
@@ -444,7 +444,7 @@ def test_gemini_tts_backend_cache_and_quota_rotation(tmp_path: Path) -> None:
 
 
 def test_edge_sentence_splitting_and_aivisspeech_mock(tmp_path: Path) -> None:
-    sents = split_japanese_sentences("これは地形の話です。なぜここに街があるのでしょうか？それが、この土地の理由です。")
+    sents = split_japanese_sentences("これは地形の話です。なぜここに街があるのでしょうか？こうして、現在の街が形づくられました。")
     assert len(sents) == 3
     edge = EdgeTtsBackend()
     rate_q, _, pause_q = edge._classify_sentence_prosody(sents[1], is_last=False)
@@ -567,7 +567,7 @@ def test_aivisspeech_segmented_concat_cache_auto_install_and_sticky_fallback(tmp
         sentence_pause_ms=200,
         question_pause_ms=400,
     )
-    text = "なぜこの盆地に街ができたのでしょうか？それが、この土地の理由です。"
+    text = "なぜこの盆地に街ができたのでしょうか？こうして、現在の街が形づくられました。"
     with (
         patch("tts.backends.aivisspeech_backend.requests.get", side_effect=fake_get),
         patch("tts.backends.aivisspeech_backend.requests.post", side_effect=fake_post),
@@ -579,7 +579,7 @@ def test_aivisspeech_segmented_concat_cache_auto_install_and_sticky_fallback(tmp
         assert state["synth_calls"] == 2
         assert state["query_kanas"] == [
             "なぜこの盆地に街ができたのでしょうか？",
-            "それが、この土地の理由です。",
+            "こうして、現在の街が形づくられました。",
         ]
         assert res1.extra["segmented"] is True
         assert len(res1.extra["segment_timings"]) == 2
@@ -1383,12 +1383,22 @@ def test_audio_fetcher_offline_and_wikimedia_license_filtering(tmp_path: Path) -
     script = _sample_script_dict()
     run_paths.script_file.write_text(json.dumps(script, ensure_ascii=False), encoding="utf-8")
 
-    # 1. Offline fallback produces playable BGM + 4 SE WAVs and validates credits/sources/description
+    # 1. Offline fallback produces playable BGM + 8 SE WAVs and validates credits/sources/description
     credits = run_assets_stage(cfg, run_paths, enable_network_override=False)
     audio_list = credits.get("audio", [])
-    assert len(audio_list) == 5
+    assert len(audio_list) == 9
     roles = {a["role"] for a in audio_list}
-    assert roles == {"bgm", "se_chapter", "se_zoom", "se_chart", "se_emphasis"}
+    assert roles == {
+        "bgm",
+        "se_chapter",
+        "se_zoom",
+        "se_map_reveal",
+        "se_chart",
+        "se_emphasis",
+        "se_conclusion",
+        "se_document",
+        "se_timeline",
+    }
     for aud in audio_list:
         assert aud["status"] == "fallback_generated"
         assert aud["duration_sec"] > 0
@@ -2727,6 +2737,605 @@ def test_simplified_youtube_description_credits_tags_and_metadata(tmp_path: Path
         "・サムネイル：",
     ):
         assert required_fragment in desc
+
+
+def test_earth_3d_label_stability_across_camera_motions(tmp_path: Path) -> None:
+    import shutil
+
+    cfg = load_config(load_env=False)
+    remotion_dir = cfg.resolve_path("remotion")
+    tsc_cmd = remotion_dir / "node_modules" / ".bin" / "tsc.cmd"
+    if not tsc_cmd.exists():
+        tsc_cmd = remotion_dir / "node_modules" / ".bin" / "tsc"
+    node_exe = shutil.which("node")
+    if not tsc_cmd.exists() or not node_exe:
+        pytest.skip("Node/tsc unavailable for Remotion label stability verification")
+
+    out_js_dir = tmp_path / "js_out"
+    comp = subprocess.run(
+        [
+            str(tsc_cmd),
+            str(remotion_dir / "src" / "utils" / "earthProjection.ts"),
+            str(remotion_dir / "src" / "utils" / "layout.ts"),
+            "--target",
+            "ES2022",
+            "--module",
+            "commonjs",
+            "--moduleResolution",
+            "node",
+            "--esModuleInterop",
+            "--skipLibCheck",
+            "--outDir",
+            str(out_js_dir),
+        ],
+        cwd=str(remotion_dir),
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert comp.returncode == 0, f"tsc failed: {comp.stdout}\n{comp.stderr}"
+
+    (tmp_path / "package.json").write_text('{"type": "commonjs"}\n', encoding="utf-8")
+    (out_js_dir / "package.json").write_text('{"type": "commonjs"}\n', encoding="utf-8")
+    probe_js = tmp_path / "check_3d_labels.js"
+    probe_js.write_text(
+        """
+const assert = require("assert");
+const path = require("path");
+const {
+  planStableEarth3DMarkerOffsets,
+  solveStableEarth3DLabels,
+} = require(path.join(process.argv[2], "utils", "earthProjection.js"));
+
+const markers = [
+  { name: "旭川中心部", kind: "city", x: 960, y: 540 },
+  { name: "神居古潭", kind: "peak", x: 760, y: 510 },
+  { name: "大雪山旭岳", kind: "mountain", x: 1180, y: 600 },
+  { name: "石狩川合流点", kind: "port", x: 930, y: 470 },
+];
+const obstacles = [
+  { x: 36, y: 20, w: 1120, h: 196 },
+  { x: 1320, y: 24, w: 560, h: 210 },
+];
+const bounds = { x: 84, y: 152, w: 1752, h: 686 };
+
+for (const motion of ["fly_in", "orbit", "zoom_out", "pan", "static"]) {
+  const view = {
+    lat: 43.77,
+    lon: 142.36,
+    zoom: 10,
+    pitch: 52,
+    bearing_start: -24,
+    bearing_end: 24,
+    camera_motion: motion,
+  };
+  const planned = planStableEarth3DMarkerOffsets({
+    markers,
+    durationFrames: 120,
+    view,
+    hasEarthTex: true,
+    earthTextureSize: 2560,
+    obstacles,
+    bounds,
+  });
+  assert.strictEqual(planned.length, markers.length);
+
+  let prevBoxes = null;
+  let maxJump = 0;
+  for (let f = 0; f <= 120; f++) {
+    const solved = solveStableEarth3DLabels({
+      frame: f,
+      durationFrames: 120,
+      markers,
+      plannedOffsets: planned,
+      view,
+      hasEarthTex: true,
+      earthTextureSize: 2560,
+      obstacles,
+      bounds,
+    });
+    assert.strictEqual(solved.length, markers.length);
+    for (let i = 0; i < solved.length; i++) {
+      const b = solved[i].box;
+      assert(b.x >= bounds.x - 0.2 && b.x + b.w <= bounds.x + bounds.w + 0.2, `X out of bounds on ${motion} f=${f}`);
+      assert(b.y >= bounds.y - 0.2 && b.y + b.h <= bounds.y + bounds.h + 0.2, `Y out of bounds on ${motion} f=${f}`);
+      for (let j = i + 1; j < solved.length; j++) {
+        const b2 = solved[j].box;
+        const overlaps = !(
+          b.x + b.w <= b2.x ||
+          b2.x + b2.w <= b.x ||
+          b.y + b.h <= b2.y ||
+          b2.y + b2.h <= b.y
+        );
+        assert(!overlaps, `Overlap on ${motion} f=${f} between ${i} and ${j}`);
+      }
+      if (prevBoxes) {
+        const jump = Math.hypot(b.x - prevBoxes[i].x, b.y - prevBoxes[i].y);
+        if (jump > maxJump) maxJump = jump;
+      }
+    }
+    prevBoxes = solved.map((s) => s.box);
+  }
+  assert(maxJump < 18, `Excessive frame-to-frame label jump (${maxJump}) for ${motion}`);
+}
+console.log("3D_LABELS_OK");
+""",
+        encoding="utf-8",
+    )
+    import os
+
+    node_env = os.environ.copy()
+    node_env["NODE_PATH"] = str(remotion_dir / "node_modules")
+    run_node = subprocess.run(
+        [node_exe, str(probe_js), str(out_js_dir)],
+        cwd=str(remotion_dir),
+        env=node_env,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert run_node.returncode == 0, f"3D label probe failed: {run_node.stdout}\n{run_node.stderr}"
+    assert "3D_LABELS_OK" in run_node.stdout
+
+
+def test_regional_choropleth_scope_crop_and_schema(tmp_path: Path) -> None:
+    from src.assets.geo_processor import build_map_data
+    from src.assets.japan_geo import (
+        JAPAN_REGION_PREFECTURES,
+        project_prefectures_for_choropleth,
+        resolve_choropleth_scope,
+    )
+
+    # 1. Scope inference & Okinawa inset defaults
+    scope_tohoku, focus_tohoku, label_tohoku, ok_tohoku = resolve_choropleth_scope(
+        region_name="東北地方"
+    )
+    assert scope_tohoku == "region"
+    assert focus_tohoku == set(JAPAN_REGION_PREFECTURES["tohoku"][1])
+    assert label_tohoku == "東北地方"
+    assert ok_tohoku is False
+
+    scope_kyushu, focus_kyushu, label_kyushu, ok_kyushu = resolve_choropleth_scope(
+        scope="region", region_name="九州"
+    )
+    assert scope_kyushu == "region"
+    assert len(focus_kyushu) == 7
+    assert "福岡県" in focus_kyushu and "鹿児島県" in focus_kyushu
+    assert ok_kyushu is False
+
+    # 2. Projected Tohoku region is cropped & magnified inside central corridor without Okinawa inset
+    japan_prefs = project_prefectures_for_choropleth(1920, 1080)
+    tohoku_prefs = project_prefectures_for_choropleth(
+        1920,
+        1080,
+        scope="region",
+        region_name="東北",
+        show_context_prefectures=True,
+    )
+    assert all(not p["is_okinawa"] for p in tohoku_prefs)
+    in_scope = [p for p in tohoku_prefs if p["in_scope"]]
+    assert len(in_scope) == 6
+    assert any(not p["in_scope"] for p in tohoku_prefs)  # Neighboring context prefectures included
+
+    # Compare Y span of Tohoku in nationwide vs regional mode (regional should be substantially magnified)
+    jp_miyagi = next(p for p in japan_prefs if p["name"] == "宮城県")
+    rg_miyagi = next(p for p in tohoku_prefs if p["name"] == "宮城県")
+    jp_span = max(pt[1] for pt in jp_miyagi["polygons"][0]) - min(pt[1] for pt in jp_miyagi["polygons"][0])
+    rg_span = max(pt[1] for pt in rg_miyagi["polygons"][0]) - min(pt[1] for pt in rg_miyagi["polygons"][0])
+    assert rg_span > jp_span * 1.8
+
+    # 3. Schema & build_map_data integration for regional choropleth
+    cfg = load_config(load_env=False)
+    script = _sample_script_dict()
+    script["scenes"].append(
+        {
+            "scene_id": "s_tohoku_choro",
+            "chapter_no": 2,
+            "chapter_title": "東北主要県の比較",
+            "show_chapter_card": False,
+            "chapter_subtitle": "",
+            "narration": "東北地方6県の人口を比較してみましょう。",
+            "subtitle_lines": ["東北地方6県の人口を比較してみましょう。"],
+            "highlight_tokens": ["宮城県", "福島県"],
+            "visual_type": "map_choropleth",
+            "visual_spec": _make_visual_spec(
+                headline="東北6県の人口分布",
+                map_style="choropleth_grid",
+                map_view={
+                    "lat": 39.2,
+                    "lon": 140.8,
+                    "zoom": 7,
+                    "pitch": 0,
+                    "bearing_start": 0,
+                    "bearing_end": 0,
+                    "camera_motion": "static",
+                },
+                map_overlay={
+                    "eyebrow": "TOHOKU COMPARISON",
+                    "choropleth_data": {
+                        "unit": "万人",
+                        "value_label": "人口",
+                        "scope": "region",
+                        "region_name": "東北地方",
+                        "scope_label": "東北6県",
+                        "show_context_prefectures": True,
+                        "show_okinawa_inset": False,
+                        "items": [
+                            {"prefecture": "宮城", "value": 230, "rank": 1, "note": "仙台都市圏", "highlight": True},
+                            {"prefecture": "福島", "value": 183, "rank": 2, "note": "郡山・いわき", "highlight": True},
+                            {"prefecture": "青森", "value": 124, "highlight": False},
+                            {"prefecture": "岩手", "value": 121, "highlight": False},
+                            {"prefecture": "山形", "value": 107, "highlight": False},
+                            {"prefecture": "秋田", "value": 96, "rank": 6, "note": "減少顕著", "highlight": True},
+                        ],
+                    },
+                },
+            ),
+        }
+    )
+    assert validate_json(script, cfg.resolve_path(cfg.schemas["script"])) == []
+
+    map_data, _ = build_map_data(
+        script_data=script,
+        assets_dir=tmp_path / "assets",
+        gsi_config=cfg.assets["gsi"],
+        enable_network_fetch=False,
+    )
+    choro = map_data["scenes"]["s_tohoku_choro"]["choropleth"]
+    assert choro["scope"] == "region"
+    assert choro["scope_label"] == "東北6県"
+    assert choro["show_okinawa_inset"] is False
+    assert choro["min_value"] == 96.0 and choro["max_value"] == 230.0
+    assert choro["map_bounds"]["w"] > 100 and choro["map_bounds"]["h"] > 100
+
+
+def test_municipality_and_multi_municipality_outlining(tmp_path: Path) -> None:
+    from src.assets.geo_processor import build_map_data
+    from src.assets.municipality_geo import (
+        extract_municipality_polygons_from_geojson,
+        parse_japanese_admin_name,
+    )
+    from src.assets.vector_fetcher import resolve_region_polygons
+
+    # 1. Admin name parsing handles prefecture + city + designated-city ward + county
+    p1 = parse_japanese_admin_name("新潟県長岡市")
+    assert p1["admin_level"] == "municipality"
+    assert p1["prefecture"] == "新潟県"
+    assert p1["pref_code"] == "15"
+    assert p1["municipality"] == "長岡市"
+
+    p2 = parse_japanese_admin_name("新潟市中央区", prefecture_hint="新潟県")
+    assert p2["admin_level"] == "municipality"
+    assert p2["city"] == "新潟市"
+    assert p2["ward"] == "中央区"
+
+    p3 = parse_japanese_admin_name("福島県双葉郡浪江町")
+    assert p3["admin_level"] == "municipality"
+    assert p3["pref_code"] == "07"
+    assert p3["municipality"] == "浪江町"
+
+    # 2. Local N03 GeoJSON fixture supports single municipality, ward, full designated city & multi-municipality
+    n03_dir = tmp_path / "n03"
+    n03_dir.mkdir(parents=True)
+    n03_sample = {
+        "type": "FeatureCollection",
+        "features": [
+            {
+                "type": "Feature",
+                "properties": {"N03_001": "新潟県", "N03_003": "", "N03_004": "長岡市", "N03_007": "15202"},
+                "geometry": {
+                    "type": "Polygon",
+                    "coordinates": [[[138.80, 37.42], [138.90, 37.42], [138.90, 37.50], [138.80, 37.50], [138.80, 37.42]]],
+                },
+            },
+            {
+                "type": "Feature",
+                "properties": {"N03_001": "新潟県", "N03_003": "新潟市", "N03_004": "中央区", "N03_007": "15103"},
+                "geometry": {
+                    "type": "Polygon",
+                    "coordinates": [[[139.02, 37.90], [139.07, 37.90], [139.07, 37.93], [139.02, 37.93], [139.02, 37.90]]],
+                },
+            },
+            {
+                "type": "Feature",
+                "properties": {"N03_001": "新潟県", "N03_003": "新潟市", "N03_004": "西区", "N03_007": "15107"},
+                "geometry": {
+                    "type": "Polygon",
+                    "coordinates": [[[138.92, 37.84], [139.00, 37.84], [139.00, 37.89], [138.92, 37.89], [138.92, 37.84]]],
+                },
+            },
+        ],
+    }
+    (n03_dir / "N03-21_15_210101.json").write_text(json.dumps(n03_sample, ensure_ascii=False), encoding="utf-8")
+
+    # Designated city aggregates its ward polygons when queried at city level
+    niigata_city_rings = extract_municipality_polygons_from_geojson(n03_sample, "新潟市", prefecture_name="新潟県")
+    assert len(niigata_city_rings) == 2
+
+    # resolve_region_polygons uses local N03 cache even offline
+    nagaoka_rings, src_nagaoka = resolve_region_polygons(
+        "長岡市",
+        (37.2, 138.5, 38.1, 139.2),
+        enable_network=False,
+        prefecture_hint="新潟県",
+        n03_dir=n03_dir,
+    )
+    assert src_nagaoka == "mlit_n03"
+    assert len(nagaoka_rings) == 1 and len(nagaoka_rings[0]) == 5
+
+    # build_map_data handles multi-municipality highlight (N03 + approximate fallback when N03 unavailable)
+    cfg = load_config(load_env=False)
+    gsi_cfg = dict(cfg.assets["gsi"])
+    gsi_cfg["municipality_geojson_dir"] = str(n03_dir)
+    gsi_cfg["vector_cache_dir"] = str(tmp_path / "vec_cache")
+
+    script = _sample_script_dict()
+    script["scenes"].append(
+        {
+            "scene_id": "s_multi_muni",
+            "chapter_no": 1,
+            "chapter_title": "対象自治体の境界",
+            "show_chapter_card": False,
+            "chapter_subtitle": "",
+            "narration": "長岡市、新潟市中央区、そして小千谷市を地図上で確認します。",
+            "subtitle_lines": ["複数の自治体を地図上で枠取りします。"],
+            "highlight_tokens": ["長岡市", "新潟市中央区"],
+            "visual_type": "map_coastline_glow",
+            "visual_spec": _make_visual_spec(
+                headline="複数自治体の枠取り表示",
+                map_style="satellite_dark",
+                map_view={
+                    "lat": 37.65,
+                    "lon": 138.92,
+                    "zoom": 9,
+                    "pitch": 0,
+                    "bearing_start": 0,
+                    "bearing_end": 0,
+                    "camera_motion": "static",
+                },
+                map_overlay={
+                    "highlight_regions": [
+                        {
+                            "name": "新潟県長岡市",
+                            "style": "coral_contour",
+                            "label": "長岡市",
+                            "show_label": True,
+                        },
+                        {
+                            "name": "新潟市中央区",
+                            "prefecture": "新潟県",
+                            "admin_level": "municipality",
+                            "style": "blue_contour",
+                            "label": "新潟市中央区",
+                            "show_label": True,
+                        },
+                        {
+                            "name": "小千谷市",
+                            "prefecture": "新潟県",
+                            "admin_level": "municipality",
+                            "lat": 37.3142,
+                            "lon": 138.7981,
+                            "style": "dashed_outline",
+                            "label": "小千谷市",
+                            "show_label": True,
+                        },
+                    ]
+                },
+            ),
+        }
+    )
+    assert validate_json(script, cfg.resolve_path(cfg.schemas["script"])) == []
+
+    map_data, geo_sources = build_map_data(
+        script_data=script,
+        assets_dir=tmp_path / "assets",
+        gsi_config=gsi_cfg,
+        enable_network_fetch=False,
+    )
+    regs = map_data["scenes"]["s_multi_muni"]["regions"]
+    assert len(regs) == 3
+    assert regs[0]["geometry_source"] == "mlit_n03" and regs[0]["is_approximate"] is False
+    assert regs[1]["geometry_source"] == "mlit_n03" and regs[1]["show_label"] is True
+    assert regs[2]["geometry_source"] == "approximate_fallback" and regs[2]["is_approximate"] is True
+    assert any(gs.get("layer") == "mlit_n03" for gs in geo_sources)
+
+
+def test_forbidden_channel_phrase_validation_and_clean_endings() -> None:
+    from src.assets.youtube_metadata import build_youtube_metadata
+    from src.stages.plan_stage import validate_plan_quality
+
+    cfg = load_config(load_env=False)
+
+    # 1. Script quality gate rejects forbidden phrases in narration, subtitles, title, headline
+    for bad_phrase in (
+        "それが、この土地の理由です。",
+        "それがこの土地の理由です。",
+        "この土地の理由を探ります。",
+        "土地の理由チャンネル",
+        "@tochinoriyuu",
+    ):
+        bad_script = _sample_script_dict()
+        bad_script["scenes"][-1]["narration"] = bad_phrase
+        errors = validate_script_quality(bad_script, cfg, target_minutes=2.0)
+        assert any("forbidden channel phrase" in e for e in errors), f"Failed to catch: {bad_phrase}"
+
+    bad_title_script = _sample_script_dict()
+    bad_title_script["video_title"] = "旭川【土地の理由】"
+    assert any("video_title" in e for e in validate_script_quality(bad_title_script, cfg, target_minutes=2.0))
+
+    # 2. Plan quality gate rejects forbidden phrases too
+    bad_plan = {
+        "theme": {
+            "title": "なぜ旭川に31万人？ 土地の理由",
+            "core_question": "なぜ人が集まったのか",
+            "hook_paradox": "極寒の盆地",
+            "yardstick_rule": "現市域人口",
+        },
+        "chapters": [
+            {"title": "第1章", "hypothesis_to_test": "地形の制約", "bridge_question": "次は歴史へ"}
+        ],
+    }
+    plan_errs = validate_plan_quality(bad_plan)
+    assert len(plan_errs) >= 1
+
+    # 3. Clean natural ending passes quality check (no forbidden errors)
+    clean_script = _sample_script_dict()
+    clean_errs = validate_script_quality(clean_script, cfg, target_minutes=2.0)
+    assert not any("forbidden channel phrase" in e for e in clean_errs)
+
+    # 4. Metadata & Remotion MainVideo.tsx do not emit "土地の理由"
+    run_paths = RunPaths(run_id="20261128_test", root=Path("."))
+    meta = build_youtube_metadata(
+        run_paths=run_paths,
+        plan_data=None,
+        script_data=clean_script,
+        timings_data=None,
+        sources_data={"sources": []},
+        credits_data=None,
+        thumbnail_spec={
+            "top_hook": "なぜ盆地に",
+            "bottom_impact": "旭川31万人",
+            "emphasis_word": "31万人",
+            "badge_text": "内陸都市",
+            "question_mark_accent": True,
+            "selected_scene_id": "s01",
+            "visual_style": "satellite_hook",
+            "color_scheme": "yellow_red",
+            "map_callout": "旭川",
+        },
+        cfg=cfg,
+    )
+    assert all("土地の理由" not in t for t in meta["title_candidates"])
+    assert "土地の理由" not in meta["tags"]
+    assert "#土地の理由" not in meta["hashtags"]
+
+    main_video_tsx = cfg.resolve_path("remotion/src/MainVideo.tsx").read_text(encoding="utf-8")
+    assert "土地の理由" not in main_video_tsx
+
+
+def test_bgm_mood_scoring_loudness_and_eight_se_variations(tmp_path: Path) -> None:
+    import io
+    import wave
+
+    from src.assets.audio_fetcher import (
+        fetch_audio_assets,
+        search_wikimedia_audio,
+        synthesize_bright_bgm_wav,
+        synthesize_se_wav,
+    )
+
+    cfg = load_config(load_env=False)
+    mix_cfg = cfg.assets["audio"]["mix"]
+    assert float(mix_cfg["bgm_volume"]) >= 0.20
+    assert float(mix_cfg["bgm_ducked_volume"]) >= 0.11
+
+    # 1. Mood scoring rejects sad/horror/vocal tracks and picks brighter upbeat track even if indexed later
+    wiki_payload = {
+        "query": {
+            "pages": {
+                "1": {
+                    "index": 1,
+                    "title": "File:Sad_Funeral_Requiem.wav",
+                    "imageinfo": [
+                        {
+                            "mediatype": "AUDIO",
+                            "mime": "audio/wav",
+                            "duration": 45.0,
+                            "url": "https://upload.wikimedia.org/test/sad.wav",
+                            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sad_Funeral_Requiem.wav",
+                            "extmetadata": {
+                                "LicenseShortName": {"value": "CC0"},
+                                "Artist": {"value": "Anon"},
+                            },
+                        }
+                    ],
+                },
+                "2": {
+                    "index": 2,
+                    "title": "File:Neutral_Background_Loop.wav",
+                    "imageinfo": [
+                        {
+                            "mediatype": "AUDIO",
+                            "mime": "audio/wav",
+                            "duration": 45.0,
+                            "url": "https://upload.wikimedia.org/test/neutral.wav",
+                            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Neutral_Background_Loop.wav",
+                            "extmetadata": {
+                                "LicenseShortName": {"value": "CC0"},
+                                "Artist": {"value": "Anon"},
+                            },
+                        }
+                    ],
+                },
+                "3": {
+                    "index": 3,
+                    "title": "File:Bright_Upbeat_Acoustic_Marimba_Documentary.wav",
+                    "imageinfo": [
+                        {
+                            "mediatype": "AUDIO",
+                            "mime": "audio/wav",
+                            "duration": 50.0,
+                            "url": "https://upload.wikimedia.org/test/bright_upbeat.wav",
+                            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Bright_Upbeat_Acoustic_Marimba_Documentary.wav",
+                            "extmetadata": {
+                                "LicenseShortName": {"value": "CC BY 4.0"},
+                                "Artist": {"value": "Bright Studio"},
+                                "ImageDescription": {"value": "Cheerful uplifting instrumental"},
+                            },
+                        }
+                    ],
+                },
+            }
+        }
+    }
+
+    class DummyResp:
+        status_code = 200
+
+        def raise_for_status(self):
+            return None
+
+        def json(self):
+            return wiki_payload
+
+    with patch("src.assets.audio_fetcher.requests.get", return_value=DummyResp()):
+        hit = search_wikimedia_audio(
+            query="upbeat bright documentary",
+            api_url="https://commons.wikimedia.org/w/api.php",
+            user_agent="MapVideoStudio/1.0",
+            allowed_licenses=["Public domain", "CC0", "CC BY"],
+            min_duration_sec=25.0,
+        )
+    assert hit is not None
+    assert hit["title"] == "Bright_Upbeat_Acoustic_Marimba_Documentary.wav"
+
+    # 2. Procedural bright BGM has fuller normalized loudness (> 0.45 peak) and 8 distinct SE WAVs synthesize cleanly
+    bgm_wav = tmp_path / "bgm.wav"
+    bgm_dur = synthesize_bright_bgm_wav(bgm_wav, duration_sec=4.0)
+    assert bgm_dur == pytest.approx(4.0, abs=0.05)
+    with wave.open(str(bgm_wav), "rb") as wf:
+        frames = wf.readframes(wf.getnframes())
+    import struct
+
+    samples = struct.unpack(f"<{len(frames) // 2}h", frames)
+    peak_norm = max(abs(s) for s in samples) / 32767.0
+    assert peak_norm >= 0.45
+
+    se_bytes: dict[str, bytes] = {}
+    for cue in ("chapter", "zoom", "map_reveal", "chart", "emphasis", "conclusion", "document", "timeline"):
+        se_path = tmp_path / f"se_{cue}.wav"
+        dur = synthesize_se_wav(se_path, cue_type=cue)
+        assert dur > 0.15
+        assert measure_audio_duration(se_path) > 0.15
+        se_bytes[cue] = se_path.read_bytes()
+    assert len(set(se_bytes.values())) == 8  # All 8 SE cues are acoustically distinct
+
+    # 3. fetch_audio_assets returns 9 records (bgm + 8 SE roles) and passes credits schema
+    records = fetch_audio_assets(tmp_path / "audio_all", cfg.assets, enable_network_fetch=False)
+    assert len(records) == 9
+    credits = {"generated_at": "2026-11-28T00:00:00+09:00", "images": [], "geo_sources": [], "audio": records}
+    assert validate_json(credits, cfg.resolve_path(cfg.schemas["credits"])) == []
+
 
 
 

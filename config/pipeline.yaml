@@ -178,44 +178,104 @@ assets:
     freesound:
       api_key_env: FREESOUND_API_KEY
     bgm:
-      mood: "bright intellectual documentary"
+      mood: "bright upbeat intellectual documentary"
       queries:
-        - "bright acoustic documentary background music instrumental"
-        - "upbeat piano marimba educational instrumental"
-        - "cheerful light acoustic guitar instrumental"
-        - "pleasant piano instrumental"
+        - "upbeat bright acoustic guitar marimba instrumental"
+        - "cheerful uplifting piano pizzicato background music"
+        - "optimistic light acoustic ukulele instrumental"
+        - "bright curious educational documentary music loop"
+        - "sunny cheerful light piano instrumental"
+      positive_keywords:
+        - "bright"
+        - "upbeat"
+        - "cheerful"
+        - "uplifting"
+        - "optimistic"
+        - "acoustic"
+        - "marimba"
+        - "pizzicato"
+        - "documentary"
+        - "curious"
+        - "pleasant"
+        - "sunny"
+        - "major"
+        - "light"
+      negative_keywords:
+        - "horror"
+        - "funeral"
+        - "requiem"
+        - "scary"
+        - "dark ambient"
+        - "sad"
+        - "tragic"
+        - "melancholy"
+        - "grief"
+        - "dirge"
+        - "speech"
+        - "interview"
+        - "lecture"
+        - "opera"
+        - "vocal"
+        - "siren"
       min_duration_sec: 25
       max_duration_sec: 600
     se:
       chapter:
         queries:
-          - "soft wooden chime bell"
-          - "marimba chime notification"
+          - "warm ascending marimba chime bell"
+          - "soft wooden chime notification"
       zoom:
         queries:
-          - "soft whoosh air transition"
-          - "gentle swoosh sound"
+          - "soft airy whoosh camera transition"
+          - "gentle swoosh air sound"
+      map_reveal:
+        queries:
+          - "bright digital map ping chime"
+          - "soft radar sweep chime"
       chart:
         queries:
-          - "soft wooden pop click"
-          - "light marimba note"
+          - "crisp wooden marimba pop click"
+          - "light wooden kalimba note"
       emphasis:
         queries:
           - "bright soft bell ding"
-          - "gentle chime ping"
+          - "clean sparkling chime ping"
+      conclusion:
+        queries:
+          - "warm harmonic bell chord resolution"
+          - "gentle uplifting piano chime chord"
+      document:
+        queries:
+          - "soft paper page turn crisp"
+          - "light parchment rustle sound"
+      timeline:
+        queries:
+          - "soft wooden clock tick chime"
+          - "gentle pizzicato pluck sequence"
     mix:
-      bgm_volume: 0.13
-      bgm_ducked_volume: 0.065
+      bgm_volume: 0.24
+      bgm_ducked_volume: 0.135
       bgm_fade_in_sec: 1.5
       bgm_fade_out_sec: 2.5
-      se_volume: 0.22
-      se_during_narration_volume: 0.16
+      se_volume: 0.24
+      se_during_narration_volume: 0.15
       narration_volume: 1.0
+      se_role_volumes:
+        chapter: 1.0
+        conclusion: 0.95
+        emphasis: 0.85
+        chart: 0.85
+        map_reveal: 0.80
+        timeline: 0.80
+        zoom: 0.75
+        document: 0.75
   gsi:
     geocoding_url: https://msearch.gsi.go.jp/address-search/AddressSearch
     tile_url_template: https://cyberjapandata.gsi.go.jp/xyz/{layer}/{z}/{x}/{y}.{ext}
     tile_cache_dir: runs/.tile_cache
     vector_cache_dir: runs/.vector_cache
+    municipality_geojson_dir: runs/.vector_cache/n03
+    municipality_geojson_url_template: "https://raw.githubusercontent.com/smartnews-smri/japan-topography/main/data/municipality/geojson/s0010/N03-21_{pref_code}_210101.json"
     default_layer: relief
     default_zoom: 9
     layers:
@@ -311,6 +371,6 @@ youtube:
   default_tags:
     - "日本地理"
     - "都市地理"
-    - "土地の理由"
+    - "日本の地形"
     - "地理"
     - "歴史"

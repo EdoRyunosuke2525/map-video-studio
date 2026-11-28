@@ -25,21 +25,53 @@ interface SeCue {
 
 const CHART_SE_TYPES = new Set([
   "mesh_chart",
-  "timeline",
   "terrain_profile",
-  "literature_quote",
-  "illustration_diagram",
   "comparison_split",
+]);
+
+const DOCUMENT_SE_TYPES = new Set([
+  "document_archive",
+  "literature_quote",
+  "photo_archive",
+  "illustration_diagram",
+]);
+
+const MAP_REVEAL_SE_TYPES = new Set([
+  "map_coastline_glow",
+  "map_vector_compare",
+  "map_hydrology",
+  "map_choropleth",
+  "map_night_lights",
+  "map_historical_compare",
 ]);
 
 const ZOOM_SE_TYPES = new Set([
   "earth_3d",
-  "map_historical_compare",
-  "map_route",
   "map_elevation",
   "map_aerial",
   "map_standard",
+  "map_route",
 ]);
+
+const SE_FALLBACK_CHAIN: Record<string, string[]> = {
+  se_chapter: ["se_chapter", "se_emphasis"],
+  se_conclusion: ["se_conclusion", "se_emphasis", "se_chapter"],
+  se_timeline: ["se_timeline", "se_chart", "se_emphasis"],
+  se_document: ["se_document", "se_chart", "se_emphasis"],
+  se_chart: ["se_chart", "se_emphasis"],
+  se_map_reveal: ["se_map_reveal", "se_zoom", "se_emphasis"],
+  se_zoom: ["se_zoom", "se_map_reveal"],
+  se_emphasis: ["se_emphasis", "se_chart"],
+};
+
+function resolveSeCredit(seByRole: Map<string, AudioCredit>, preferredRole: string): AudioCredit | undefined {
+  const chain = SE_FALLBACK_CHAIN[preferredRole] ?? [preferredRole];
+  for (const role of chain) {
+    const found = seByRole.get(role);
+    if (found) return found;
+  }
+  return undefined;
+}
 
 export const AudioTrackLayer: React.FC<AudioTrackLayerProps> = ({
   script,
@@ -56,12 +88,13 @@ export const AudioTrackLayer: React.FC<AudioTrackLayerProps> = ({
   const fps = Math.max(1, timings.fps || 30);
   const totalFrames = Math.max(1, timings.total_frames || 1);
 
-  const bgmVol = audioMix?.bgm_volume ?? 0.13;
-  const bgmDuckedVol = audioMix?.bgm_ducked_volume ?? 0.065;
+  const bgmVol = audioMix?.bgm_volume ?? 0.24;
+  const bgmDuckedVol = audioMix?.bgm_ducked_volume ?? 0.135;
   const fadeInFrames = Math.max(1, Math.round((audioMix?.bgm_fade_in_sec ?? 1.5) * fps));
   const fadeOutFrames = Math.max(1, Math.round((audioMix?.bgm_fade_out_sec ?? 2.5) * fps));
-  const seVol = audioMix?.se_volume ?? 0.22;
-  const seDuringNarrationVol = audioMix?.se_during_narration_volume ?? 0.16;
+  const seVol = audioMix?.se_volume ?? 0.24;
+  const seDuringNarrationVol = audioMix?.se_during_narration_volume ?? 0.15;
+  const roleVolumes = audioMix?.se_role_volumes ?? {};
 
   const bgmCredit = audioCredits.find((a) => a.role === "bgm" && a.local_path);
   const seByRole = new Map<string, AudioCredit>();
@@ -114,12 +147,37 @@ export const AudioTrackLayer: React.FC<AudioTrackLayerProps> = ({
     return Math.max(0, baseLevel * fadeIn * fadeOut);
   };
 
-  // Build deduplicated SE cue schedule
+  // Build deduplicated, fatigue-controlled SE cue schedule
   const cues: SeCue[] = [];
-  let prevVisualType = "";
-  let lastZoomCueFrame = -9999;
+  let prevContentRole = "";
+  let lastContentSeFrame = -9999;
+  const lastRoleFrame = new Map<string, number>();
 
-  for (const timing of timings.scenes) {
+  const scheduleSe = (key: string, cueFrame: number, preferredRole: string): boolean => {
+    if (cueFrame < 0 || cueFrame >= totalFrames) return false;
+    const audio = resolveSeCredit(seByRole, preferredRole);
+    if (!audio) return false;
+    const cueType = audio.cue_type || preferredRole.replace(/^se_/, "");
+    const roleScale = roleVolumes[cueType] ?? 1.0;
+    const baseVol = isDuringNarration(cueFrame) ? seDuringNarrationVol : seVol;
+    const finalVol = Math.max(0, Math.min(1, baseVol * roleScale));
+    const durFrames = Math.min(
+      Math.max(10, Math.ceil((audio.duration_sec || 0.5) * fps) + 4),
+      totalFrames - cueFrame
+    );
+    if (durFrames <= 0) return false;
+    cues.push({
+      key,
+      frame: cueFrame,
+      durationFrames: durFrames,
+      localPath: audio.local_path,
+      volume: finalVol,
+    });
+    return true;
+  };
+
+  for (let idx = 0; idx < timings.scenes.length; idx++) {
+    const timing = timings.scenes[idx];
     const scene = sceneById.get(timing.scene_id);
     if (!scene) continue;
 
@@ -127,78 +185,50 @@ export const AudioTrackLayer: React.FC<AudioTrackLayerProps> = ({
     const contentStart = timing.start_frame + cardFrames;
 
     if (timing.show_chapter_card && cardFrames > 8) {
-      const chAudio = seByRole.get("se_chapter");
-      if (chAudio) {
-        const cueFrame = timing.start_frame + 2;
-        const durFrames = Math.min(Math.max(12, Math.ceil((chAudio.duration_sec || 0.6) * fps) + 4), totalFrames - cueFrame);
-        if (durFrames > 0) {
-          cues.push({
-            key: `se-ch-${timing.scene_id}`,
-            frame: cueFrame,
-            durationFrames: durFrames,
-            localPath: chAudio.local_path,
-            volume: isDuringNarration(cueFrame) ? seDuringNarrationVol : seVol,
-          });
-        }
-      }
+      scheduleSe(`se-ch-${timing.scene_id}`, timing.start_frame + 2, "se_chapter");
     }
 
-    let firedContentSe = false;
     const vtype = scene.visual_type;
-
-    if (CHART_SE_TYPES.has(vtype)) {
-      const chartAudio = seByRole.get("se_chart");
-      if (chartAudio) {
-        const cueFrame = contentStart + 2;
-        if (cueFrame < totalFrames) {
-          const durFrames = Math.min(Math.max(10, Math.ceil((chartAudio.duration_sec || 0.4) * fps) + 4), totalFrames - cueFrame);
-          cues.push({
-            key: `se-chart-${timing.scene_id}`,
-            frame: cueFrame,
-            durationFrames: durFrames,
-            localPath: chartAudio.local_path,
-            volume: isDuringNarration(cueFrame) ? seDuringNarrationVol : seVol,
-          });
-          firedContentSe = true;
-        }
-      }
-    } else if (ZOOM_SE_TYPES.has(vtype)) {
-      const cueFrame = contentStart + 2;
-      const shouldFireZoom = vtype !== prevVisualType || cueFrame - lastZoomCueFrame >= 180;
-      const zoomAudio = seByRole.get("se_zoom");
-      if (shouldFireZoom && zoomAudio && cueFrame < totalFrames) {
-        const durFrames = Math.min(Math.max(10, Math.ceil((zoomAudio.duration_sec || 0.5) * fps) + 4), totalFrames - cueFrame);
-        cues.push({
-          key: `se-zoom-${timing.scene_id}`,
-          frame: cueFrame,
-          durationFrames: durFrames,
-          localPath: zoomAudio.local_path,
-          volume: isDuringNarration(cueFrame) ? seDuringNarrationVol : seVol,
-        });
-        lastZoomCueFrame = cueFrame;
-        firedContentSe = true;
-      }
-    }
-
+    const isFinal = idx === timings.scenes.length - 1 || scene.chapter_no === 99;
     const hasEmphasis =
       Boolean(scene.visual_spec.counter?.enabled) ||
       Boolean((scene.visual_spec.callout_value || "").trim());
-    if (!firedContentSe && hasEmphasis) {
-      const emphAudio = seByRole.get("se_emphasis");
-      const cueFrame = contentStart + 4;
-      if (emphAudio && cueFrame < totalFrames) {
-        const durFrames = Math.min(Math.max(10, Math.ceil((emphAudio.duration_sec || 0.5) * fps) + 4), totalFrames - cueFrame);
-        cues.push({
-          key: `se-emph-${timing.scene_id}`,
-          frame: cueFrame,
-          durationFrames: durFrames,
-          localPath: emphAudio.local_path,
-          volume: isDuringNarration(cueFrame) ? seDuringNarrationVol : seVol,
-        });
-      }
+
+    let preferredRole = "";
+    let cueOffset = 2;
+    if (isFinal && idx === timings.scenes.length - 1) {
+      preferredRole = "se_conclusion";
+      cueOffset = 3;
+    } else if (vtype === "timeline") {
+      preferredRole = "se_timeline";
+    } else if (DOCUMENT_SE_TYPES.has(vtype)) {
+      preferredRole = "se_document";
+    } else if (CHART_SE_TYPES.has(vtype)) {
+      preferredRole = "se_chart";
+    } else if (MAP_REVEAL_SE_TYPES.has(vtype)) {
+      preferredRole = "se_map_reveal";
+    } else if (ZOOM_SE_TYPES.has(vtype)) {
+      preferredRole = "se_zoom";
+    } else if (hasEmphasis) {
+      preferredRole = "se_emphasis";
+      cueOffset = 4;
     }
 
-    prevVisualType = vtype;
+    if (preferredRole) {
+      const cueFrame = contentStart + cueOffset;
+      const sinceLastAny = cueFrame - lastContentSeFrame;
+      const sinceSameRole = cueFrame - (lastRoleFrame.get(preferredRole) ?? -9999);
+      const allowSameRole = preferredRole !== prevContentRole || sinceSameRole >= 150;
+      const minGapOk = sinceLastAny >= 45 || preferredRole === "se_conclusion";
+
+      if (minGapOk && allowSameRole) {
+        if (scheduleSe(`se-${preferredRole}-${timing.scene_id}`, cueFrame, preferredRole)) {
+          lastContentSeFrame = cueFrame;
+          lastRoleFrame.set(preferredRole, cueFrame);
+          prevContentRole = preferredRole;
+        }
+      }
+    }
   }
 
   return (
