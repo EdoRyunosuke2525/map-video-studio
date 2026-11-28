@@ -4100,6 +4100,28 @@ def test_municipality_polygon_union_inland_river_and_thumbnail_props(tmp_path: P
     assert all(440.0 <= item["y"] <= 900.0 for item in props["projectedCompareItems"])
 
 
+def test_se_volume_boost_and_normalized_synthesis(tmp_path: Path) -> None:
+    import wave
+    import struct
+    from src.assets.audio_fetcher import synthesize_se_wav
+
+    cfg = load_config(load_env=False)
+    mix_cfg = cfg.assets["audio"]["mix"]
+    assert float(mix_cfg["se_volume"]) >= 0.50
+    assert float(mix_cfg["se_during_narration_volume"]) >= 0.30
+    assert all(float(v) >= 0.80 for v in mix_cfg["se_role_volumes"].values())
+
+    wav_path = tmp_path / "se_zoom.wav"
+    dur = synthesize_se_wav(wav_path, "zoom")
+    assert dur > 0.2
+    with wave.open(str(wav_path), "rb") as wf:
+        raw = wf.readframes(wf.getnframes())
+    samples = struct.unpack(f"<{len(raw) // 2}h", raw)
+    peak_norm = max(abs(s) for s in samples) / 32767.0
+    assert 0.70 <= peak_norm <= 0.85
+
+
+
 
 
 

@@ -96,8 +96,8 @@ export const AudioTrackLayer: React.FC<AudioTrackLayerProps> = ({
   const bgmDuckedVol = audioMix?.bgm_ducked_volume ?? 0.125;
   const fadeInFrames = Math.max(1, Math.round((audioMix?.bgm_fade_in_sec ?? 1.2) * fps));
   const fadeOutFrames = Math.max(1, Math.round((audioMix?.bgm_fade_out_sec ?? 2.5) * fps));
-  const seVol = audioMix?.se_volume ?? 0.25;
-  const seDuringNarrationVol = audioMix?.se_during_narration_volume ?? 0.145;
+  const seVol = audioMix?.se_volume ?? 0.58;
+  const seDuringNarrationVol = audioMix?.se_during_narration_volume ?? 0.38;
   const roleVolumes = audioMix?.se_role_volumes ?? {};
 
   const bgmCredit = audioCredits.find((a) => a.role === "bgm" && a.local_path);
@@ -284,7 +284,7 @@ export const AudioTrackLayer: React.FC<AudioTrackLayerProps> = ({
       const midFrame = contentStart + Math.round(0.85 * fps);
       if (midFrame - lastContentSeFrame >= 24) {
         const tickRole = scene.visual_spec.counter?.enabled ? "se_counter_tick" : "se_emphasis";
-        if (scheduleSe(`se-mid-${timing.scene_id}`, midFrame, tickRole, 0.85)) {
+        if (scheduleSe(`se-mid-${timing.scene_id}`, midFrame, tickRole, 0.90)) {
           lastContentSeFrame = midFrame;
           lastRoleFrame.set(tickRole, midFrame);
         }

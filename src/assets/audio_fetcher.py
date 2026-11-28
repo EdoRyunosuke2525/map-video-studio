@@ -427,6 +427,10 @@ def synthesize_se_wav(output_path: Path, cue_type: str) -> float:
     for i in range(fade_n):
         samples[i] *= i / float(max(1, fade_n))
         samples[-1 - i] *= i / float(max(1, fade_n))
+    peak = max((abs(s) for s in samples), default=1.0)
+    if peak > 0:
+        scale = 0.78 / peak
+        samples = [s * scale for s in samples]
     return _write_mono_wav(output_path, samples, sample_rate=sr)
 
 
