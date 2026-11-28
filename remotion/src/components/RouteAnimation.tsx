@@ -3,12 +3,14 @@ import { interpolate, useCurrentFrame } from "remotion";
 import { RouteItem } from "../types";
 import { MAP_THEME, TOCHI_THEME } from "../theme";
 import { curvedArrowPath, pointsToSmoothSvgPath } from "../utils/geoPath";
-import { estimateTextWidth } from "../utils/layout";
+import { estimateTextWidth, Rect } from "../utils/layout";
 
 interface RouteAnimationProps {
   routes: RouteItem[];
   durationFrames: number;
   showLabels?: boolean;
+  obstacles?: Rect[];
+  showCoastlineHighlight?: boolean;
 }
 
 const ROUTE_COLORS: Record<RouteItem["kind"], string> = {
@@ -27,6 +29,8 @@ export const RouteAnimation: React.FC<RouteAnimationProps> = ({
   routes,
   durationFrames,
   showLabels = true,
+  obstacles = [],
+  showCoastlineHighlight = false,
 }) => {
   const frame = useCurrentFrame();
   const drawWindow = Math.max(24, Math.min(durationFrames * 0.65, 90));
@@ -40,6 +44,7 @@ export const RouteAnimation: React.FC<RouteAnimationProps> = ({
   return (
     <g>
       {routes.map((route, idx) => {
+        if (route.kind === "coastline" && !showCoastlineHighlight) return null;
         const pts = route.points ?? [];
         if (pts.length < 2) return null;
 
@@ -58,9 +63,11 @@ export const RouteAnimation: React.FC<RouteAnimationProps> = ({
         const fullLabel = route.mode_label ? `${route.label} (${route.mode_label})` : route.label;
         const badgeW = Math.max(180, estimateTextWidth(fullLabel, 23) + 32);
 
-        // Specialized broadcast rendering for vector arrows
+        // Specialized broadcast rendering for vector arrows (curved cleanly around text boxes)
         if (route.kind === "vector_arrow") {
-          const arrow = curvedArrowPath(pts[0], pts[pts.length - 1], Boolean(route.curved));
+          const arrow = curvedArrowPath(pts[0], pts[pts.length - 1], Boolean(route.curved), {
+            obstacles,
+          });
           const headScale = interpolate(progress, [0.76, 1.0], [0.2, 1.0], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",

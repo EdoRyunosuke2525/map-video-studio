@@ -3,8 +3,8 @@ import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, us
 import { MapData, ProjectedSceneGeo } from "../types";
 import { MAP_THEME, SAFE_AREA, TOCHI_THEME } from "../theme";
 import { curvedArrowPath, pointsToSmoothSvgPath } from "../utils/geoPath";
-import { Rect, solveMapLabels } from "../utils/layout";
-import { RegionHighlightOverlay } from "./RegionHighlightOverlay";
+import { estimateTextWidth, Rect, solveMapLabels } from "../utils/layout";
+import { RegionHighlightOverlay, resolveRegionLabelPlacements } from "./RegionHighlightOverlay";
 
 interface VectorCompareMapProps {
   mapData: MapData;
@@ -45,15 +45,30 @@ export const VectorCompareMap: React.FC<VectorCompareMapProps> = ({
   });
   const bannerEntrance = spring({ frame, fps, config: { damping: 18, stiffness: 120 } });
 
-  const obstacles: Rect[] = [];
+  const uiObstacles: Rect[] = [];
   if (bannerText) {
-    obstacles.push({ x: 360, y: 20, w: 1200, h: 112 });
+    const bannerW = Math.min(1480, Math.max(420, estimateTextWidth(bannerText, 36) + 96));
+    uiObstacles.push({ x: (1920 - bannerW) / 2, y: 20, w: bannerW, h: 98 });
   }
 
+  // Pass 1: initial arrow geometry avoiding UI banners
+  const pass1Routes = routes.map((rt) => {
+    const pts = rt.points ?? [];
+    if (pts.length < 2) return rt;
+    if (rt.kind === "vector_arrow" || pts.length === 2) {
+      const res = curvedArrowPath(pts[0], pts[pts.length - 1], Boolean(rt.curved), {
+        obstacles: uiObstacles,
+      });
+      return { ...rt, sampledPoints: res.samplePoints };
+    }
+    return rt;
+  });
+
+  // Pass 2: solve marker label boxes clear of banners and Pass 1 arrows
   const solved = solveMapLabels({
     markers,
-    routes,
-    obstacles,
+    routes: pass1Routes,
+    obstacles: uiObstacles,
     bounds: {
       x: 84,
       y: 120,
@@ -63,6 +78,33 @@ export const VectorCompareMap: React.FC<VectorCompareMapProps> = ({
     primaryFontSize: 27,
     secondaryFontSize: 26,
     routeFontSize: 22,
+  });
+
+  const placedMarkerBoxes = solved.markers.map((m) => m.box);
+  const regionLabelPlacements = resolveRegionLabelPlacements(regions, [...uiObstacles, ...placedMarkerBoxes]);
+  const regionLabelBoxes = regionLabelPlacements.map((p) => p.box);
+  const arrowObstacles: Rect[] = [...uiObstacles, ...placedMarkerBoxes, ...regionLabelBoxes];
+
+  // Pass 3: finalize arrows routing cleanly around placed label boxes & banners
+  const finalArrowGeoms = routes.map((rt) => {
+    const pts = rt.points ?? [];
+    if (pts.length < 2) return null;
+    if (rt.kind === "vector_arrow" || pts.length === 2) {
+      return {
+        isArrow: true as const,
+        ...curvedArrowPath(pts[0], pts[pts.length - 1], Boolean(rt.curved), {
+          obstacles: arrowObstacles,
+        }),
+      };
+    }
+    const prev = pts[pts.length - 2];
+    const last = pts[pts.length - 1];
+    return {
+      isArrow: false as const,
+      d: pointsToSmoothSvgPath(pts),
+      tip: last,
+      tipAngleDeg: (Math.atan2(last.y - prev.y, last.x - prev.x) * 180) / Math.PI,
+    };
   });
 
   return (
@@ -98,33 +140,16 @@ export const VectorCompareMap: React.FC<VectorCompareMapProps> = ({
 
         <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}>
           {/* Double-stroke region/municipality contours */}
-          <RegionHighlightOverlay regions={regions} />
+          <RegionHighlightOverlay regions={regions} obstacles={[...uiObstacles, ...placedMarkerBoxes]} />
 
           {/* Strategic white-haloed red vector arrows */}
           {routes.map((rt, idx) => {
-            const pts = rt.points ?? [];
-            if (pts.length < 2) return null;
-
-            const isStraightOrCurvedPair = rt.kind === "vector_arrow" || pts.length === 2;
-            let pathD = "";
-            let tipX = pts[pts.length - 1].x;
-            let tipY = pts[pts.length - 1].y;
-            let tipAngle = 0;
-
-            if (isStraightOrCurvedPair) {
-              const p0 = pts[0];
-              const p1 = pts[pts.length - 1];
-              const res = curvedArrowPath(p0, p1, Boolean(rt.curved));
-              pathD = res.d;
-              tipX = res.tip.x;
-              tipY = res.tip.y;
-              tipAngle = res.tipAngleDeg;
-            } else {
-              pathD = pointsToSmoothSvgPath(pts);
-              const prev = pts[pts.length - 2];
-              const last = pts[pts.length - 1];
-              tipAngle = (Math.atan2(last.y - prev.y, last.x - prev.x) * 180) / Math.PI;
-            }
+            const geom = finalArrowGeoms[idx];
+            if (!geom) return null;
+            const pathD = geom.d;
+            const tipX = geom.tip.x;
+            const tipY = geom.tip.y;
+            const tipAngle = geom.tipAngleDeg;
 
             const headScale = interpolate(arrowProgress, [0.76, 1.0], [0.2, 1.0], {
               extrapolateLeft: "clamp",

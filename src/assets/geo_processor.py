@@ -20,12 +20,12 @@ from src.assets.gsi_tiles import (
     get_layer_spec,
 )
 from src.assets.japan_geo import (
-    JAPAN_ISLANDS,
     canvas_bbox_latlon,
     compute_projected_choropleth_bounds,
     douglas_peucker_pixels,
     douglas_peucker_xy,
     get_prefecture_record,
+    load_japan_prefectures,
     normalize_prefecture_name,
     project_prefectures_for_choropleth,
     project_to_canvas,
@@ -113,21 +113,27 @@ def _resolve_scene_view(scene: dict[str, Any], fallback_center: dict[str, Any]) 
     }
 
 
-def _project_islands_for_view(
+def _project_smooth_land_for_view(
     center_lat: float,
     center_lon: float,
     zoom: int,
     width: int,
     height: int,
-) -> list[dict[str, Any]]:
-    projected: list[dict[str, Any]] = []
-    for island in JAPAN_ISLANDS:
-        pts = [
-            list(project_to_canvas(lat, lon, center_lat, center_lon, zoom, width, height))
-            for lat, lon in island["points"]  # type: ignore[index]
-        ]
-        projected.append({"name": island["name"], "points": pts})
-    return projected
+) -> list[list[list[float]]]:
+    """Project smooth Natural Earth Japan prefecture polygons for offline wide-area map fallback."""
+    rings_out: list[list[list[float]]] = []
+    for pref in load_japan_prefectures():
+        for ring in pref.get("polygons") or []:
+            xy = [
+                project_to_canvas(float(pt[0]), float(pt[1]), center_lat, center_lon, zoom, width, height)
+                for pt in ring
+            ]
+            if not any(-200 <= px <= width + 200 and -200 <= py <= height + 200 for px, py in xy):
+                continue
+            simp = douglas_peucker_xy(xy, epsilon_px=1.0)
+            if len(simp) >= 4:
+                rings_out.append([[round(px, 2), round(py, 2)] for px, py in simp])
+    return rings_out
 
 
 def build_map_data(
@@ -166,7 +172,7 @@ def build_map_data(
     n03_dir = Path(n03_cfg) if n03_cfg else ((vector_cache_dir / "n03") if vector_cache_dir else None)
     n03_url_template = str(gsi_config.get("municipality_geojson_url_template") or "").strip()
 
-    projected_islands = _project_islands_for_view(center_lat, center_lon, zoom, width, height)
+    projected_islands: list[dict[str, Any]] = []
     view_islands: dict[str, list[dict[str, Any]]] = {}
 
     layer_usage: dict[str, dict[str, Any]] = {}
@@ -564,9 +570,6 @@ def build_map_data(
                         eff_z = clamp_zoom_for_layer(v_zoom, get_layer_spec(gsi_config, gsi_layer))
 
         view_key = f"{v_lat:.4f}_{v_lon:.4f}_{eff_z}"
-        if view_key not in view_islands:
-            view_islands[view_key] = _project_islands_for_view(v_lat, v_lon, eff_z, width, height)
-
         view_bbox = canvas_bbox_latlon(v_lat, v_lon, eff_z, width, height, pad_px=140.0)
 
         # 2. Verify, snap if needed, and project markers using exact `eff_z`
@@ -589,11 +592,16 @@ def build_map_data(
         verification_totals["warnings"].extend(mk_diag["warnings"])
 
         # 3. Resolve & project routes using exact `eff_z` + Douglas-Peucker simplification
+        # Coastline lines are ONLY emitted when explicitly requested via map_overlay.show_coastline_highlight.
+        map_overlay_raw = vspec.get("map_overlay") if isinstance(vspec.get("map_overlay"), dict) else {}
+        show_coastline_highlight = bool(map_overlay_raw.get("show_coastline_highlight", False))
         routes = []
         simp_eps = 1.5 if eff_z >= 10 else 2.0
         stroke_scale = round(max(0.75, min(1.5, eff_z / 10.0)), 2)
 
         for rt in vspec.get("routes", []):
+            if str(rt.get("kind", "")) == "coastline" and not show_coastline_highlight:
+                continue
             polylines_ll, geom_src = resolve_route_geometry(
                 rt,
                 view_bbox,
@@ -952,6 +960,10 @@ def build_map_data(
             if _matches_global_view(v_lat, v_lon, eff_z):
                 safe_backdrop = global_backdrop_rel
 
+        smooth_land_polygons: list[list[list[float]]] = []
+        if not safe_backdrop and vtype not in {"map_choropleth", "earth_3d", "map_night_lights"} and map_style != "choropleth_grid":
+            smooth_land_polygons = _project_smooth_land_for_view(v_lat, v_lon, eff_z, width, height)
+
         scene_entry: dict[str, Any] = {
             "map_style": map_style,
             "map_view": map_view,
@@ -959,6 +971,7 @@ def build_map_data(
             "view_key": view_key,
             "backdrop_path": "" if (vtype == "map_choropleth" or map_style == "choropleth_grid") else safe_backdrop,
             "backdrop_credit": backdrop_credit,
+            "show_coastline_highlight": show_coastline_highlight,
             "compare_before_path": compare_before_path,
             "compare_before_label": compare_before_label,
             "compare_after_path": compare_after_path,
@@ -970,6 +983,8 @@ def build_map_data(
             "markers": markers,
             "routes": routes,
         }
+        if smooth_land_polygons:
+            scene_entry["smooth_land_polygons"] = smooth_land_polygons
         if earth_texture_path:
             scene_entry["earth_texture_size"] = earth_texture_size
             scene_entry["earth_texture_zoom"] = eff_z

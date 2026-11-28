@@ -2,13 +2,14 @@ import React from "react";
 import { ProjectedRegionPolygon } from "../types";
 import { MAP_THEME, TOCHI_THEME } from "../theme";
 import { polygonToSvgPath } from "../utils/geoPath";
-import { estimateTextWidth } from "../utils/layout";
+import { estimateTextWidth, Rect, rectsOverlap } from "../utils/layout";
 
 interface RegionHighlightOverlayProps {
   regions?: ProjectedRegionPolygon[];
   opacity?: number;
   showLabels?: boolean;
   glowFilterId?: string;
+  obstacles?: Rect[];
 }
 
 const MULTI_REGION_PALETTE = [
@@ -70,15 +71,84 @@ function resolveRegionColors(
   };
 }
 
+export function resolveRegionLabelPlacements(
+  regions: ProjectedRegionPolygon[],
+  obstacles: Rect[] = []
+): Array<{ index: number; reg: ProjectedRegionPolygon; text: string; box: Rect; stroke: string }> {
+  const placed: Rect[] = [...obstacles];
+  const out: Array<{ index: number; reg: ProjectedRegionPolygon; text: string; box: Rect; stroke: string }> = [];
+
+  regions.forEach((reg, rIdx) => {
+    if (!reg.show_label || reg.centroid_x === undefined || reg.centroid_y === undefined) {
+      return;
+    }
+    const text = (reg.label || reg.name || "").trim();
+    if (!text) return;
+    const colors = resolveRegionColors(reg, rIdx, regions.length);
+    const fontSize = 22;
+    const boxW = Math.max(108, estimateTextWidth(text, fontSize) + 28);
+    const boxH = 38;
+    const cx = reg.centroid_x;
+    const cy = reg.centroid_y;
+
+    const candidateOffsets: Array<[number, number]> = [
+      [0, 0],
+      [0, -56],
+      [0, 56],
+      [-(boxW / 2 + 44), 0],
+      [boxW / 2 + 44, 0],
+      [0, -108],
+      [0, 108],
+      [-(boxW / 2 + 64), -52],
+      [boxW / 2 + 64, -52],
+      [-(boxW / 2 + 64), 52],
+      [boxW / 2 + 64, 52],
+    ];
+
+    let bestBox: Rect = {
+      x: Math.max(40, Math.min(1880 - boxW, cx - boxW / 2)),
+      y: Math.max(96, Math.min(820 - boxH, cy - boxH / 2)),
+      w: boxW,
+      h: boxH,
+    };
+    let bestScore = Number.POSITIVE_INFINITY;
+
+    for (const [dx, dy] of candidateOffsets) {
+      const candX = Math.max(40, Math.min(1880 - boxW, cx + dx - boxW / 2));
+      const candY = Math.max(96, Math.min(820 - boxH, cy + dy - boxH / 2));
+      const cand: Rect = { x: candX, y: candY, w: boxW, h: boxH };
+      let score = Math.hypot(dx, dy) * 0.5;
+      for (const obs of placed) {
+        if (rectsOverlap(cand, obs, 10)) {
+          score += 10000;
+        }
+      }
+      if (score < bestScore) {
+        bestScore = score;
+        bestBox = cand;
+      }
+      if (score < 1000) break;
+    }
+
+    placed.push(bestBox);
+    out.push({ index: rIdx, reg, text, box: bestBox, stroke: colors.stroke });
+  });
+
+  return out;
+}
+
 export const RegionHighlightOverlay: React.FC<RegionHighlightOverlayProps> = ({
   regions = [],
   opacity = 1,
   showLabels = true,
   glowFilterId,
+  obstacles = [],
 }) => {
   if (!regions || regions.length === 0) {
     return null;
   }
+
+  const labelPlacements = showLabels ? resolveRegionLabelPlacements(regions, obstacles) : [];
 
   return (
     <g style={{ opacity }}>
@@ -116,53 +186,42 @@ export const RegionHighlightOverlay: React.FC<RegionHighlightOverlayProps> = ({
         );
       })}
 
-      {showLabels &&
-        regions.map((reg, rIdx) => {
-          if (!reg.show_label || reg.centroid_x === undefined || reg.centroid_y === undefined) {
-            return null;
-          }
-          const text = (reg.label || reg.name || "").trim();
-          if (!text) return null;
-          const colors = resolveRegionColors(reg, rIdx, regions.length);
-          const fontSize = 22;
-          const boxW = Math.max(108, estimateTextWidth(text, fontSize) + 28);
-          const boxH = 38;
-          const x = Math.max(40, Math.min(1880 - boxW, reg.centroid_x - boxW / 2));
-          const y = Math.max(96, Math.min(820 - boxH, reg.centroid_y - boxH / 2));
-          return (
-            <g key={`reg-lbl-${reg.name}-${rIdx}`}>
-              <rect
-                x={x + 2}
-                y={y + 3}
-                width={boxW}
-                height={boxH}
-                rx={8}
-                fill="rgba(8, 15, 26, 0.45)"
-              />
-              <rect
-                x={x}
-                y={y}
-                width={boxW}
-                height={boxH}
-                rx={8}
-                fill={MAP_THEME.cardDarkBg}
-                stroke={colors.stroke}
-                strokeWidth={2}
-              />
-              <text
-                x={x + boxW / 2}
-                y={y + 26}
-                textAnchor="middle"
-                fill="#FFFFFF"
-                fontSize={fontSize}
-                fontWeight={TOCHI_THEME.weightBlack}
-                fontFamily={TOCHI_THEME.displayFontFamily}
-              >
-                {text}
-              </text>
-            </g>
-          );
-        })}
+      {labelPlacements.map(({ index: rIdx, reg, text, box, stroke }) => {
+        const fontSize = 22;
+        return (
+          <g key={`reg-lbl-${reg.name}-${rIdx}`}>
+            <rect
+              x={box.x + 2}
+              y={box.y + 3}
+              width={box.w}
+              height={box.h}
+              rx={8}
+              fill="rgba(8, 15, 26, 0.45)"
+            />
+            <rect
+              x={box.x}
+              y={box.y}
+              width={box.w}
+              height={box.h}
+              rx={8}
+              fill={MAP_THEME.cardDarkBg}
+              stroke={stroke}
+              strokeWidth={2}
+            />
+            <text
+              x={box.x + box.w / 2}
+              y={box.y + 26}
+              textAnchor="middle"
+              fill="#FFFFFF"
+              fontSize={fontSize}
+              fontWeight={TOCHI_THEME.weightBlack}
+              fontFamily={TOCHI_THEME.displayFontFamily}
+            >
+              {text}
+            </text>
+          </g>
+        );
+      })}
     </g>
   );
 };

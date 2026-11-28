@@ -1,3 +1,5 @@
+import { curvedArrowPath } from "./geoPath";
+
 export interface Rect {
   x: number;
   y: number;
@@ -150,7 +152,9 @@ export interface MapRouteInput {
   label: string;
   kind: string;
   mode_label?: string;
+  curved?: boolean;
   points?: Array<{ x: number; y: number }>;
+  sampledPoints?: Point[];
 }
 
 export interface SolvedMapLabel {
@@ -196,13 +200,35 @@ export function solveMapLabels(params: {
   });
 
   const routeSegments: Array<[Point, Point]> = [];
+  const arrowSegments: Array<[Point, Point]> = [];
+  const arrowHeadRects: Rect[] = [];
+
   for (const rt of routes) {
-    const pts = rt.points ?? [];
-    for (let i = 0; i < pts.length - 1; i++) {
-      routeSegments.push([
-        { x: pts[i].x, y: pts[i].y },
-        { x: pts[i + 1].x, y: pts[i + 1].y },
-      ]);
+    const pts = rt.sampledPoints && rt.sampledPoints.length >= 2 ? rt.sampledPoints : rt.points ?? [];
+    if (pts.length < 2) continue;
+
+    if (rt.kind === "vector_arrow") {
+      let curvePts = rt.sampledPoints;
+      let tipPt = pts[pts.length - 1];
+      if (!curvePts || curvePts.length < 2) {
+        const arrowRes = curvedArrowPath(pts[0], pts[pts.length - 1], Boolean(rt.curved), { obstacles });
+        curvePts = arrowRes.samplePoints;
+        tipPt = arrowRes.tip;
+      }
+      for (let i = 0; i < curvePts.length - 1; i++) {
+        arrowSegments.push([
+          { x: curvePts[i].x, y: curvePts[i].y },
+          { x: curvePts[i + 1].x, y: curvePts[i + 1].y },
+        ]);
+      }
+      arrowHeadRects.push({ x: tipPt.x - 20, y: tipPt.y - 20, w: 40, h: 40 });
+    } else {
+      for (let i = 0; i < pts.length - 1; i++) {
+        routeSegments.push([
+          { x: pts[i].x, y: pts[i].y },
+          { x: pts[i + 1].x, y: pts[i + 1].y },
+        ]);
+      }
     }
   }
 
@@ -238,13 +264,14 @@ export function solveMapLabels(params: {
       candidates.push({ x: cx, y: cy, needsLeader: false });
     }
 
-    // Rings 2-5: radial leader callout placements
+    // Rings 2-6: radial leader callout placements
     const radialSpecs = [
       { dist: 62, steps: 12 },
       { dist: 118, steps: 16 },
       { dist: 184, steps: 16 },
       { dist: 250, steps: 16 },
       { dist: 320, steps: 16 },
+      { dist: 390, steps: 16 },
     ];
     for (const spec of radialSpecs) {
       for (let s = 0; s < spec.steps; s++) {
@@ -283,12 +310,25 @@ export function solveMapLabels(params: {
           score += pIdx === idx ? 7000 : 6000;
         }
       }
+      for (const [ap1, ap2] of arrowSegments) {
+        if (segmentIntersectsRect(ap1, ap2, box, 14)) {
+          score += 15000;
+        }
+      }
+      for (const ah of arrowHeadRects) {
+        if (rectsOverlap(box, ah, 10)) {
+          score += 12000;
+        }
+      }
       for (const [rp1, rp2] of routeSegments) {
-        if (segmentIntersectsRect(rp1, rp2, box, 6)) {
-          score += 2500;
+        if (segmentIntersectsRect(rp1, rp2, box, 10)) {
+          score += 6500;
         }
       }
       if (dist > 28) {
+        for (const [ap1, ap2] of arrowSegments) {
+          if (segmentsIntersect(mk, anchor, ap1, ap2)) score += 2200;
+        }
         for (const prev of placedRects) {
           if (segmentIntersectsRect(mk, anchor, prev, 4)) score += 700;
         }
@@ -364,8 +404,14 @@ export function solveMapLabels(params: {
       for (const pin of pinRects) {
         if (rectsOverlap(box, pin, 8)) score += 6000;
       }
+      for (const [ap1, ap2] of arrowSegments) {
+        if (segmentIntersectsRect(ap1, ap2, box, 14)) score += 15000;
+      }
+      for (const ah of arrowHeadRects) {
+        if (rectsOverlap(box, ah, 10)) score += 12000;
+      }
       for (const [rp1, rp2] of routeSegments) {
-        if (segmentIntersectsRect(rp1, rp2, box, 6)) score += 2500;
+        if (segmentIntersectsRect(rp1, rp2, box, 10)) score += 6500;
       }
       for (const [lp1, lp2] of leaderSegments) {
         if (segmentsIntersect({ x: px, y: py }, anchor, lp1, lp2)) score += 700;
@@ -398,9 +444,9 @@ export function solveMapLabels(params: {
       }
     }
 
-    if (bestScore >= 9000) {
-      for (const dy of [-180, -90, 0, 90, 180]) {
-        for (const dx of [-460, -340, -220, 220, 340, 460]) {
+    if (bestScore >= 12000) {
+      for (const dy of [-220, -140, -70, 70, 140, 220]) {
+        for (const dx of [-520, -380, -240, 240, 380, 520]) {
           evalRouteCandidate(routeMidPt.x + dx, routeMidPt.y + dy, routeMidPt.x, routeMidPt.y, 120);
         }
       }

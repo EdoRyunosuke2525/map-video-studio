@@ -91,6 +91,14 @@ def validate_script_quality(
                 errors.append(
                     f"Scene {sid} {field_name} contains forbidden channel phrase '{hit}'; use a natural, channel-neutral documentary closing instead."
                 )
+        map_ov = vspec.get("map_overlay") if isinstance(vspec.get("map_overlay"), dict) else {}
+        show_coastline = bool(map_ov.get("show_coastline_highlight", False))
+        for rt in vspec.get("routes") or []:
+            if isinstance(rt, dict) and str(rt.get("kind") or "") == "coastline" and not show_coastline:
+                errors.append(
+                    f"Scene {sid} uses routes[].kind='coastline' without visual_spec.map_overlay.show_coastline_highlight=true; "
+                    "remove the coastline route unless this scene specifically explains a coastline, port, or maritime topic."
+                )
         mv = vspec.get("map_view")
         if isinstance(mv, dict) and "lat" in mv and "lon" in mv:
             mv_lat = float(mv["lat"])

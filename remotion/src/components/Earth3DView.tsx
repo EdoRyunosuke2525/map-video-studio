@@ -171,7 +171,12 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
                   ) : null}
 
                   {routes.length > 0 ? (
-                    <RouteAnimation routes={routes} durationFrames={safeDur} showLabels={false} />
+                    <RouteAnimation
+                      routes={routes}
+                      durationFrames={safeDur}
+                      showLabels={false}
+                      showCoastlineHighlight={Boolean(sceneGeo?.show_coastline_highlight)}
+                    />
                   ) : null}
 
                   {markers.map((mk, idx) => {

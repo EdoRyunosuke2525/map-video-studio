@@ -2,8 +2,10 @@ import React from "react";
 import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { MapData, MapStyle, ProjectedSceneGeo } from "../types";
 import { SAFE_AREA, TOCHI_THEME, MAP_THEME } from "../theme";
+import { curvedArrowPath, polygonToSvgPath } from "../utils/geoPath";
 import { Rect, solveMapLabels } from "../utils/layout";
 import { RegionHighlightOverlay } from "./RegionHighlightOverlay";
+import { RouteAnimation } from "./RouteAnimation";
 
 interface MapLayerProps {
   mapData: MapData;
@@ -52,7 +54,7 @@ function getBackdropFilter(style: MapStyle): string {
     case "pale":
       return "saturate(0.8) contrast(1.08) brightness(0.76)";
     case "blank":
-      return "invert(0.86) hue-rotate(180deg) contrast(1.12) brightness(0.78)";
+      return "invert(0.88) hue-rotate(180deg) saturate(0.5) contrast(1.08) brightness(0.84)";
     case "hillshade":
       return "contrast(1.22) brightness(0.76) saturate(0.4)";
     case "aerial":
@@ -112,15 +114,14 @@ export const MapLayer: React.FC<MapLayerProps> = ({
       Math.abs(sceneGeo.map_view.lon - mapData.map_center.lon) < 1e-3 &&
       activeZoom === mapData.map_center.zoom);
   const backdropFile = sceneGeo?.backdrop_path || (viewMatchesGlobal ? mapData.gsi_backdrop : "");
-  const islands =
-    (sceneGeo?.view_key && mapData.view_islands?.[sceneGeo.view_key]) || mapData.islands;
+  const smoothLandPolygons = sceneGeo?.smooth_land_polygons ?? [];
 
   const markers = sceneGeo?.markers ?? [];
-  const routes = sceneGeo?.routes ?? [];
+  const showCoastline = Boolean(sceneGeo?.show_coastline_highlight);
+  const routes = (sceneGeo?.routes ?? []).filter((rt) => rt.kind !== "coastline" || showCoastline);
   const regions = sceneGeo?.regions ?? [];
   const primaryMarker = markers[0];
   const pulse = 1 + 0.14 * Math.sin(frame * 0.14);
-  const showCoarseCoastline = !backdropFile || activeZoom <= 7;
 
   // Build UI obstacle rectangles inside the 1920x1080 map canvas
   const obstacles: Rect[] = [
@@ -149,9 +150,18 @@ export const MapLayer: React.FC<MapLayerProps> = ({
     obstacles.push({ x: 48, y: 495, w: 1824, h: 375 });
   }
 
+  const routesForSolver = routes.map((rt) => {
+    const pts = rt.points ?? [];
+    if (rt.kind === "vector_arrow" && pts.length >= 2) {
+      const res = curvedArrowPath(pts[0], pts[pts.length - 1], Boolean(rt.curved), { obstacles });
+      return { ...rt, sampledPoints: res.samplePoints };
+    }
+    return rt;
+  });
+
   const solved = solveMapLabels({
     markers,
-    routes,
+    routes: routesForSolver,
     obstacles,
     bounds: {
       x: 96,
@@ -163,6 +173,12 @@ export const MapLayer: React.FC<MapLayerProps> = ({
     secondaryFontSize: 25,
     routeFontSize: 23,
   });
+
+  const labelAndUiObstacles: Rect[] = [
+    ...obstacles,
+    ...solved.markers.map((m) => m.box),
+    ...solved.routes.map((r) => r.box),
+  ];
 
   const routeRevealProgress = interpolate(
     frame,
@@ -226,23 +242,25 @@ export const MapLayer: React.FC<MapLayerProps> = ({
             />
           ))}
 
-          {showCoarseCoastline &&
-            islands.map((island) => {
-              const pointsAttr = island.points.map(([x, y]) => `${x},${y}`).join(" ");
-              return (
-                <polygon
-                  key={island.name}
-                  points={pointsAttr}
-                  fill={backdropFile ? "rgba(30, 41, 59, 0.22)" : TOCHI_THEME.landMuted}
-                  stroke={TOCHI_THEME.landBorder}
-                  strokeWidth={2.5}
-                  strokeLinejoin="round"
-                />
-              );
-            })}
+          {!backdropFile && smoothLandPolygons.length > 0
+            ? smoothLandPolygons.map((ring, idx) => {
+                const d = polygonToSvgPath(ring);
+                if (!d) return null;
+                return (
+                  <path
+                    key={`smooth-land-${idx}`}
+                    d={d}
+                    fill="#334459"
+                    stroke="#647A94"
+                    strokeWidth={1.2}
+                    strokeLinejoin="round"
+                  />
+                );
+              })
+            : null}
 
           {!dimForOverlay && regions.length > 0 ? (
-            <RegionHighlightOverlay regions={regions} />
+            <RegionHighlightOverlay regions={regions} obstacles={labelAndUiObstacles} />
           ) : null}
 
           {!dimForOverlay && primaryMarker ? (
@@ -267,8 +285,18 @@ export const MapLayer: React.FC<MapLayerProps> = ({
             </g>
           ) : null}
 
-          {/* Route polylines (rendered via RouteAnimation with showLabels=false) */}
-          {children}
+          {/* Route polylines & obstacle-aware vector arrows */}
+          {routes.length > 0 ? (
+            <RouteAnimation
+              routes={routes}
+              durationFrames={safeDur}
+              showLabels={false}
+              obstacles={labelAndUiObstacles}
+              showCoastlineHighlight={showCoastline}
+            />
+          ) : (
+            children
+          )}
 
           {/* Leader lines for displaced marker labels */}
           {!dimForOverlay &&

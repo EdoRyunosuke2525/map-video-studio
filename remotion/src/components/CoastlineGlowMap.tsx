@@ -33,7 +33,8 @@ export const CoastlineGlowMap: React.FC<CoastlineGlowMapProps> = ({
       Math.abs(mv.lon - mapData.map_center.lon) < 1e-3 &&
       effZoom === mapData.map_center.zoom);
   const backdropFile = sceneGeo?.backdrop_path || (viewMatchesGlobal ? mapData.gsi_backdrop : "");
-  const routes = sceneGeo?.routes ?? [];
+  const showCoastline = Boolean(sceneGeo?.show_coastline_highlight);
+  const routes = (sceneGeo?.routes ?? []).filter((rt) => rt.kind !== "coastline" || showCoastline);
   const regions = sceneGeo?.regions ?? [];
   const markers = sceneGeo?.markers ?? [];
   const eyebrow = sceneGeo?.eyebrow || (highlightRegionName ? highlightRegionName.toUpperCase() : "");
@@ -125,6 +126,7 @@ export const CoastlineGlowMap: React.FC<CoastlineGlowMapProps> = ({
             regions={regions}
             opacity={regionOpacity}
             glowFilterId="coastOuterGlow"
+            obstacles={[...obstacles, ...solved.markers.map((m) => m.box)]}
           />
 
           {/* Multi-pass glowing amber/gold coastline or highlight curves */}
