@@ -22,17 +22,21 @@ from src.assets.gsi_tiles import (
 from src.assets.japan_geo import (
     JAPAN_ISLANDS,
     canvas_bbox_latlon,
+    compute_projected_choropleth_bounds,
     douglas_peucker_pixels,
     douglas_peucker_xy,
     get_prefecture_record,
     normalize_prefecture_name,
     project_prefectures_for_choropleth,
     project_to_canvas,
+    resolve_choropleth_scope,
 )
 from src.assets.night_lights import (
     build_night_light_scene_data,
     build_night_light_texture,
+    lookup_city,
 )
+from src.assets.municipality_geo import parse_japanese_admin_name
 from src.assets.vector_fetcher import (
     fetch_gsi_tributaries,
     fetch_overpass_feature,
@@ -158,6 +162,9 @@ def build_map_data(
     tile_cache_dir = Path(tile_cache_cfg) if tile_cache_cfg else None
     vector_cache_cfg = gsi_config.get("vector_cache_dir", "runs/.vector_cache")
     vector_cache_dir = Path(vector_cache_cfg) if vector_cache_cfg else None
+    n03_cfg = gsi_config.get("municipality_geojson_dir")
+    n03_dir = Path(n03_cfg) if n03_cfg else ((vector_cache_dir / "n03") if vector_cache_dir else None)
+    n03_url_template = str(gsi_config.get("municipality_geojson_url_template") or "").strip()
 
     projected_islands = _project_islands_for_view(center_lat, center_lon, zoom, width, height)
     view_islands: dict[str, list[dict[str, Any]]] = {}
@@ -247,6 +254,34 @@ def build_map_data(
                     "retrieved_at": retrieved_today,
                     "scene_ids": [],
                     "notes": note or "47-prefecture simplified boundaries",
+                },
+            )
+        elif layer_id == "mlit_n03":
+            entry = layer_usage.setdefault(
+                layer_id,
+                {
+                    "name": "国土数値情報 行政区域データ（国土交通省）",
+                    "layer": "mlit_n03",
+                    "url": "https://nlftp.mlit.go.jp/ksj/",
+                    "license": "政府標準利用規約（出典明記で商用利用可）",
+                    "local_path": local_path,
+                    "retrieved_at": retrieved_today,
+                    "scene_ids": [],
+                    "notes": note or "Municipality administrative boundary polygons",
+                },
+            )
+        elif layer_id == "osm_nominatim":
+            entry = layer_usage.setdefault(
+                layer_id,
+                {
+                    "name": "OpenStreetMap Nominatim 行政区域ポリゴン",
+                    "layer": "osm_nominatim",
+                    "url": "https://www.openstreetmap.org/copyright",
+                    "license": "ODbL (© OpenStreetMap contributors)",
+                    "local_path": local_path,
+                    "retrieved_at": retrieved_today,
+                    "scene_ids": [],
+                    "notes": note or "Administrative boundary GeoJSON",
                 },
             )
         else:
@@ -648,14 +683,47 @@ def build_map_data(
             reg_name = str(reg.get("name") or "").strip()
             if not reg_name:
                 continue
+            pref_hint = str(reg.get("prefecture") or "").strip()
+            muni_code = str(reg.get("municipality_code") or "").strip()
+            req_admin_level = str(reg.get("admin_level") or "auto").strip()
+            parsed_reg = parse_japanese_admin_name(reg_name, prefecture_hint=pref_hint)
+            eff_admin_level = (
+                req_admin_level
+                if req_admin_level in {"prefecture", "municipality"}
+                else (parsed_reg["admin_level"] if parsed_reg["admin_level"] in {"prefecture", "municipality"} else "auto")
+            )
+
+            fb_center: tuple[float, float] | None = None
+            if reg.get("lat") is not None and reg.get("lon") is not None:
+                fb_center = (float(reg["lat"]), float(reg["lon"]))
+            else:
+                muni_clean = parsed_reg["municipality"] or parsed_reg["clean"]
+                for mk in markers:
+                    mk_name = str(mk.get("name") or "")
+                    if muni_clean and (muni_clean in mk_name or mk_name in muni_clean):
+                        fb_center = (float(mk["lat"]), float(mk["lon"]))
+                        break
+                if fb_center is None and muni_clean:
+                    city_hit = lookup_city(muni_clean)
+                    if city_hit is not None:
+                        fb_center = (float(city_hit["lat"]), float(city_hit["lon"]))
+
             polys_ll, reg_src = resolve_region_polygons(
                 reg_name,
                 view_bbox,
                 enable_network=enable_network_fetch,
                 cache_dir=vector_cache_dir,
                 timeout_sec=timeout_sec,
+                prefecture_hint=pref_hint,
+                municipality_code=muni_code,
+                admin_level=eff_admin_level,
+                n03_dir=n03_dir,
+                n03_url_template=n03_url_template,
+                allow_approximate_fallback=True,
+                fallback_center=fb_center,
+                fallback_radius_km=reg.get("fallback_radius_km"),
             )
-            if reg_src in {"natural_earth_japan", "osm_overpass"}:
+            if reg_src in {"natural_earth_japan", "osm_overpass", "mlit_n03", "osm_nominatim"}:
                 _record_layer_use(reg_src, scene_id, "04_assets/map_data.json", f"Region: {reg_name}")
             proj_rings: list[list[list[float]]] = []
             for ring in polys_ll:
@@ -663,19 +731,28 @@ def build_map_data(
                     project_to_canvas(lat_v, lon_v, v_lat, v_lon, eff_z, width, height)
                     for lat_v, lon_v in ring
                 ]
-                simp_ring = douglas_peucker_xy(xy_ring, epsilon_px=1.4)
+                simp_ring = douglas_peucker_xy(xy_ring, epsilon_px=1.2)
                 if len(simp_ring) >= 4:
                     proj_rings.append([[round(px, 2), round(py, 2)] for px, py in simp_ring])
             if proj_rings:
-                regions.append(
-                    {
-                        "name": reg_name,
-                        "style": reg.get("style", "coral_contour"),
-                        "fill_color": reg.get("fill_color", ""),
-                        "stroke_color": reg.get("stroke_color", ""),
-                        "polygons": proj_rings,
-                    }
-                )
+                largest_ring = max(proj_rings, key=len)
+                rcx = round(sum(pt[0] for pt in largest_ring) / len(largest_ring), 2)
+                rcy = round(sum(pt[1] for pt in largest_ring) / len(largest_ring), 2)
+                reg_out: dict[str, Any] = {
+                    "name": reg_name,
+                    "admin_level": eff_admin_level,
+                    "geometry_source": reg_src,
+                    "is_approximate": reg_src == "approximate_fallback",
+                    "label": str(reg.get("label") or reg_name).strip(),
+                    "show_label": bool(reg.get("show_label", False)),
+                    "centroid_x": rcx,
+                    "centroid_y": rcy,
+                    "style": reg.get("style", "coral_contour"),
+                    "fill_color": reg.get("fill_color", ""),
+                    "stroke_color": reg.get("stroke_color", ""),
+                    "polygons": proj_rings,
+                }
+                regions.append(reg_out)
 
         info_cards: list[dict[str, Any]] = []
         for card in map_overlay.get("info_cards", []) or []:
@@ -706,13 +783,13 @@ def build_map_data(
             choro_spec = map_overlay.get("choropleth_data") if isinstance(map_overlay.get("choropleth_data"), dict) else {}
             raw_items = choro_spec.get("items") or []
             by_pref: dict[str, dict[str, Any]] = {}
-            values_list: list[float] = []
+            all_values: list[float] = []
             for item in raw_items:
                 p_name = normalize_prefecture_name(str(item.get("prefecture") or ""))
                 if not p_name:
                     continue
                 val = float(item.get("value", 0))
-                values_list.append(val)
+                all_values.append(val)
                 by_pref[p_name] = {
                     "prefecture": p_name,
                     "value": val,
@@ -722,28 +799,67 @@ def build_map_data(
                     "side": str(item.get("side") or "auto"),
                 }
 
-            pref_geoms = project_prefectures_for_choropleth(width, height)
-            _record_layer_use("natural_earth_japan", scene_id, "04_assets/map_data.json", "47-prefecture choropleth")
+            raw_scope = str(choro_spec.get("scope") or "")
+            raw_reg_name = str(choro_spec.get("region_name") or "")
+            raw_focus = [str(p) for p in (choro_spec.get("focus_prefectures") or []) if str(p).strip()]
+            show_context = bool(choro_spec.get("show_context_prefectures", True))
+            req_okinawa = choro_spec.get("show_okinawa_inset")
+            eff_scope, focus_set, default_scope_label, eff_okinawa = resolve_choropleth_scope(
+                scope=raw_scope,
+                region_name=raw_reg_name,
+                focus_prefectures=raw_focus,
+                show_okinawa_inset=req_okinawa if isinstance(req_okinawa, bool) else None,
+            )
+            scope_label = str(choro_spec.get("scope_label") or "").strip() or (
+                default_scope_label if eff_scope != "japan" else ""
+            )
+
+            pref_geoms = project_prefectures_for_choropleth(
+                width,
+                height,
+                scope=eff_scope,
+                region_name=raw_reg_name,
+                focus_prefectures=raw_focus,
+                show_context_prefectures=show_context,
+                show_okinawa_inset=eff_okinawa,
+            )
+            _record_layer_use(
+                "natural_earth_japan",
+                scene_id,
+                "04_assets/map_data.json",
+                f"Choropleth ({eff_scope}: {scope_label or '全国'})",
+            )
             merged_prefs: list[dict[str, Any]] = []
+            in_scope_values: list[float] = []
             for pg in pref_geoms:
                 matched = by_pref.get(pg["name"])
+                is_in_scope = bool(pg.get("in_scope", True))
+                if matched and is_in_scope:
+                    in_scope_values.append(matched["value"])
                 merged_prefs.append(
                     {
                         **pg,
-                        "value": matched["value"] if matched else None,
-                        "rank": matched["rank"] if matched else None,
-                        "note": matched["note"] if matched else "",
-                        "highlight": matched["highlight"] if matched else False,
-                        "side": matched["side"] if matched else "auto",
+                        "value": matched["value"] if (matched and is_in_scope) else None,
+                        "rank": matched["rank"] if (matched and is_in_scope) else None,
+                        "note": matched["note"] if (matched and is_in_scope) else "",
+                        "highlight": matched["highlight"] if (matched and is_in_scope) else False,
+                        "side": matched["side"] if (matched and is_in_scope) else "auto",
                     }
                 )
-            min_v = min(values_list) if values_list else 0.0
-            max_v = max(values_list) if values_list else 100.0
+            range_vals = in_scope_values if in_scope_values else all_values
+            min_v = min(range_vals) if range_vals else 0.0
+            max_v = max(range_vals) if range_vals else 100.0
             choropleth_out = {
                 "unit": str(choro_spec.get("unit") or ""),
                 "value_label": str(choro_spec.get("value_label") or ""),
                 "min_value": min_v,
                 "max_value": max_v,
+                "scope": eff_scope,
+                "region_name": raw_reg_name,
+                "scope_label": scope_label,
+                "focus_prefectures": sorted(focus_set),
+                "show_okinawa_inset": eff_okinawa,
+                "map_bounds": compute_projected_choropleth_bounds(merged_prefs),
                 "prefectures": merged_prefs,
             }
 

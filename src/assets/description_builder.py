@@ -281,6 +281,7 @@ def summarize_credits(
     has_esri = False
     has_viirs = False
     has_natural_earth = False
+    has_mlit_n03 = False
     has_osm = False
 
     for src in sources:
@@ -299,6 +300,8 @@ def summarize_credits(
                 has_gsi_aerial = True
             if "ベクトル" in blob or "rvrcl" in blob or "bvmap" in blob:
                 has_gsi_vector = True
+        elif "国土数値情報" in blob:
+            has_mlit_n03 = True
         elif "Esri" in blob:
             has_esri = True
         elif "VIIRS" in blob or "NASA" in blob:
@@ -317,6 +320,8 @@ def summarize_credits(
         if has_gsi_vector:
             gsi_parts.append("河川ベクトル")
         map_sources_list.append(f"国土地理院（{'・'.join(gsi_parts)}）")
+    if has_mlit_n03:
+        map_sources_list.append("国土数値情報（行政区域）")
     if has_esri:
         map_sources_list.append("Esri World Imagery")
     if has_viirs:

@@ -370,9 +370,27 @@
                       "type": "object",
                       "properties": {
                         "name": { "type": "string" },
+                        "admin_level": {
+                          "type": "string",
+                          "enum": ["auto", "prefecture", "municipality"]
+                        },
+                        "prefecture": { "type": "string" },
+                        "municipality_code": { "type": "string" },
+                        "label": { "type": "string" },
+                        "show_label": { "type": "boolean" },
+                        "lat": { "type": "number" },
+                        "lon": { "type": "number" },
+                        "fallback_radius_km": { "type": "number", "minimum": 0.5, "maximum": 100 },
                         "style": {
                           "type": "string",
-                          "enum": ["coral_contour", "green_fill", "amber_glow"]
+                          "enum": [
+                            "coral_contour",
+                            "green_fill",
+                            "amber_glow",
+                            "blue_contour",
+                            "purple_contour",
+                            "dashed_outline"
+                          ]
                         },
                         "fill_color": { "type": "string" },
                         "stroke_color": { "type": "string" }
@@ -404,6 +422,15 @@
                     "properties": {
                       "unit": { "type": "string" },
                       "value_label": { "type": "string" },
+                      "scope": { "type": "string", "enum": ["japan", "region", "prefectures"] },
+                      "region_name": { "type": "string" },
+                      "focus_prefectures": {
+                        "type": "array",
+                        "items": { "type": "string" }
+                      },
+                      "scope_label": { "type": "string" },
+                      "show_context_prefectures": { "type": "boolean" },
+                      "show_okinawa_inset": { "type": "boolean" },
                       "items": {
                         "type": "array",
                         "items": {

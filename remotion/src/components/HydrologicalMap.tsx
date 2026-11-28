@@ -4,6 +4,7 @@ import { MapData, ProjectedInfoCard, ProjectedSceneGeo } from "../types";
 import { MAP_THEME, SAFE_AREA, TOCHI_THEME } from "../theme";
 import { pointsToSmoothSvgPath } from "../utils/geoPath";
 import { estimateTextWidth, Point, Rect, rectsOverlap, segmentIntersectsRect, solveMapLabels } from "../utils/layout";
+import { RegionHighlightOverlay } from "./RegionHighlightOverlay";
 
 interface HydrologicalMapProps {
   mapData: MapData;
@@ -129,6 +130,7 @@ export const HydrologicalMap: React.FC<HydrologicalMapProps> = ({
   const backdropFile = sceneGeo?.backdrop_path || (viewMatchesGlobal ? mapData.gsi_backdrop : "");
   const routes = sceneGeo?.routes ?? [];
   const tributaries = sceneGeo?.tributaries ?? [];
+  const regions = sceneGeo?.regions ?? [];
   const markers = sceneGeo?.markers ?? [];
   const eyebrow = sceneGeo?.eyebrow || (highlightRegionName ? highlightRegionName.toUpperCase() : "HYDROLOGICAL MAP");
 
@@ -209,6 +211,8 @@ export const HydrologicalMap: React.FC<HydrologicalMapProps> = ({
         ) : null}
 
         <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}>
+          {regions.length > 0 ? <RegionHighlightOverlay regions={regions} /> : null}
+
           {/* Secondary white tributary network */}
           {tributaries.map((pts, tIdx) => {
             if (pts.length < 2) return null;

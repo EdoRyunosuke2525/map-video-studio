@@ -3,6 +3,7 @@ import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "rem
 import { MapData, MapStyle, ProjectedSceneGeo } from "../types";
 import { SAFE_AREA, TOCHI_THEME, MAP_THEME } from "../theme";
 import { Rect, solveMapLabels } from "../utils/layout";
+import { RegionHighlightOverlay } from "./RegionHighlightOverlay";
 
 interface MapLayerProps {
   mapData: MapData;
@@ -116,6 +117,7 @@ export const MapLayer: React.FC<MapLayerProps> = ({
 
   const markers = sceneGeo?.markers ?? [];
   const routes = sceneGeo?.routes ?? [];
+  const regions = sceneGeo?.regions ?? [];
   const primaryMarker = markers[0];
   const pulse = 1 + 0.14 * Math.sin(frame * 0.14);
   const showCoarseCoastline = !backdropFile || activeZoom <= 7;
@@ -238,6 +240,10 @@ export const MapLayer: React.FC<MapLayerProps> = ({
                 />
               );
             })}
+
+          {!dimForOverlay && regions.length > 0 ? (
+            <RegionHighlightOverlay regions={regions} />
+          ) : null}
 
           {!dimForOverlay && primaryMarker ? (
             <g>

@@ -17,6 +17,12 @@ from src.assets.japan_geo import (
     latlon_to_tile,
     load_japan_coastlines,
 )
+from src.assets.municipality_geo import (
+    build_approximate_municipality_polygon,
+    fetch_mlit_n03_municipality_polygons,
+    parse_japanese_admin_name,
+)
+from src.assets.night_lights import lookup_city
 
 OVERPASS_ENDPOINTS = [
     "https://overpass-api.de/api/interpreter",
@@ -270,10 +276,19 @@ def fetch_overpass_feature(
             f'out geom;'
         )
     elif kind == "region":
-        clean_reg = _sanitize_feature_name(label)
+        parsed = parse_japanese_admin_name(label)
+        clean_reg = parsed["municipality"] or _sanitize_feature_name(label)
         if not clean_reg:
             return []
-        if clean_reg.endswith(("市", "区", "町", "村", "都", "道", "府", "県")):
+        if clean_reg.endswith(("市", "区", "町", "村")) and clean_reg not in {"東京都", "北海道", "京都府", "大阪府"}:
+            esc = re.escape(clean_reg)
+            query = (
+                f'[out:json][timeout:{min(20, max(8, timeout_sec))}];'
+                f'(relation["boundary"="administrative"]["admin_level"~"7|8|9"]["name"="{esc}"]({bbox_str});'
+                f'relation["boundary"="administrative"]["name"="{esc}"]({bbox_str}););'
+                f'out geom;'
+            )
+        elif clean_reg.endswith(("都", "道", "府", "県")):
             esc = re.escape(clean_reg)
             query = (
                 f'[out:json][timeout:{min(20, max(8, timeout_sec))}];'
@@ -675,15 +690,31 @@ def resolve_region_polygons(
     enable_network: bool = True,
     cache_dir: Path | None = None,
     timeout_sec: int = 20,
+    prefecture_hint: str = "",
+    municipality_code: str = "",
+    admin_level: str = "auto",
+    n03_dir: Path | None = None,
+    n03_url_template: str = "",
+    allow_approximate_fallback: bool = False,
+    fallback_center: tuple[float, float] | None = None,
+    fallback_radius_km: float | None = None,
 ) -> tuple[list[list[tuple[float, float]]], str]:
-    """Resolve polygon rings (lat, lon) for a prefecture (offline) or municipality (Overpass/Nominatim)."""
-    clean = _sanitize_feature_name(region_name)
-    is_municipality = clean.endswith(("市", "区", "町", "村")) and clean not in {
-        "東京都",
-        "北海道",
-        "京都府",
-        "大阪府",
-    }
+    """Resolve polygon rings (lat, lon) for a prefecture or municipality (N03/Overpass/Nominatim/fallback)."""
+    parsed = parse_japanese_admin_name(region_name, prefecture_hint=prefecture_hint)
+    clean = parsed["clean"] or _sanitize_feature_name(region_name)
+
+    if admin_level == "prefecture":
+        is_municipality = False
+    elif admin_level == "municipality":
+        is_municipality = True
+    else:
+        is_municipality = (
+            parsed["admin_level"] == "municipality"
+            or (
+                clean.endswith(("市", "区", "町", "村"))
+                and clean not in {"東京都", "北海道", "京都府", "大阪府"}
+            )
+        )
 
     if not is_municipality:
         pref = get_prefecture_record(clean or region_name)
@@ -691,31 +722,107 @@ def resolve_region_polygons(
             rings = [[(float(p[0]), float(p[1])) for p in ring] for ring in pref["polygons"]]
             return rings, "natural_earth_japan"
 
-    if enable_network and (clean or region_name.strip()):
+    muni_name = parsed["municipality"] or clean
+    pref_name = parsed["prefecture"] or prefecture_hint
+    pref_code = parsed["pref_code"]
+    if not pref_name and muni_name:
+        city_rec = lookup_city(muni_name)
+        if city_rec and city_rec.get("prefecture"):
+            pref_name = str(city_rec["prefecture"])
+            p_rec = get_prefecture_record(pref_name)
+            if p_rec:
+                pref_code = str(p_rec["code"]).zfill(2)
+
+    # 1. Local disk cache for resolved municipality rings
+    muni_cache_key = "muni_poly_" + hashlib.sha1(
+        f"{pref_name}::{muni_name}::{municipality_code}".encode("utf-8")
+    ).hexdigest()[:16]
+    if is_municipality and cache_dir is not None:
+        cached = _cache_read(cache_dir, muni_cache_key)
+        if isinstance(cached, dict) and isinstance(cached.get("rings"), list) and cached["rings"]:
+            rings = [[(float(p[0]), float(p[1])) for p in r] for r in cached["rings"] if len(r) >= 4]
+            if rings:
+                return rings, str(cached.get("source") or "mlit_n03")
+
+    # 2. Local or remote MLIT National Land Numerical Information (N03) GeoJSON
+    eff_n03_dir = n03_dir or ((cache_dir / "n03") if cache_dir is not None else None)
+    if is_municipality and (eff_n03_dir is not None or (enable_network and n03_url_template)):
+        n03_rings = fetch_mlit_n03_municipality_polygons(
+            muni_name or region_name,
+            pref_code=pref_code,
+            prefecture_name=pref_name,
+            municipality_code=municipality_code,
+            n03_dir=eff_n03_dir,
+            url_template=n03_url_template,
+            enable_network=enable_network,
+            timeout_sec=timeout_sec,
+        )
+        if n03_rings:
+            if cache_dir is not None:
+                _cache_write(
+                    cache_dir,
+                    muni_cache_key,
+                    {"source": "mlit_n03", "rings": [[[p[0], p[1]] for p in r] for r in n03_rings]},
+                )
+            return n03_rings, "mlit_n03"
+
+    # 3. Online OSM Overpass / Nominatim
+    if enable_network and (muni_name or clean or region_name.strip()):
+        query_target = muni_name or clean or region_name
         stitched = fetch_overpass_feature(
             "region",
-            region_name,
+            query_target,
             view_bbox,
             cache_dir=cache_dir,
             timeout_sec=timeout_sec,
         )
         if stitched:
-            rings: list[list[tuple[float, float]]] = []
-            for poly in stitched[:12]:
+            rings_ov: list[list[tuple[float, float]]] = []
+            for poly in stitched[:16]:
                 if len(poly) >= 4:
                     closed = list(poly)
                     if closed[0] != closed[-1]:
                         closed.append(closed[0])
-                    rings.append(closed)
-            if rings:
-                return rings, "osm_overpass"
+                    rings_ov.append(closed)
+            if rings_ov:
+                if cache_dir is not None:
+                    _cache_write(
+                        cache_dir,
+                        muni_cache_key,
+                        {"source": "osm_overpass", "rings": [[[p[0], p[1]] for p in r] for r in rings_ov]},
+                    )
+                return rings_ov, "osm_overpass"
 
+        nom_query = f"{pref_name} {query_target}".strip() if (pref_name and pref_name not in query_target) else query_target
         nom_rings = fetch_nominatim_region_polygons(
-            clean or region_name,
+            nom_query,
             cache_dir=cache_dir,
             timeout_sec=timeout_sec,
         )
+        if not nom_rings and nom_query != query_target:
+            nom_rings = fetch_nominatim_region_polygons(
+                query_target,
+                cache_dir=cache_dir,
+                timeout_sec=timeout_sec,
+            )
         if nom_rings:
+            if cache_dir is not None:
+                _cache_write(
+                    cache_dir,
+                    muni_cache_key,
+                    {"source": "osm_nominatim", "rings": [[[p[0], p[1]] for p in r] for r in nom_rings]},
+                )
             return nom_rings, "osm_nominatim"
+
+    # 4. Explicit approximate fallback ONLY when requested (e.g., offline video rendering)
+    if allow_approximate_fallback:
+        center = fallback_center
+        if center is None:
+            city_hit = lookup_city(muni_name or clean)
+            if city_hit is not None:
+                center = (float(city_hit["lat"]), float(city_hit["lon"]))
+        if center is not None:
+            radius = float(fallback_radius_km) if fallback_radius_km is not None else 6.5
+            return build_approximate_municipality_polygon(center[0], center[1], radius_km=radius), "approximate_fallback"
 
     return [], "none"

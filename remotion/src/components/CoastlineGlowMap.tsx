@@ -2,8 +2,9 @@ import React from "react";
 import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { MapData, ProjectedSceneGeo } from "../types";
 import { MAP_THEME, SAFE_AREA, TOCHI_THEME } from "../theme";
-import { pointsToSmoothSvgPath, polygonToSvgPath } from "../utils/geoPath";
+import { pointsToSmoothSvgPath } from "../utils/geoPath";
 import { Rect, solveMapLabels } from "../utils/layout";
+import { RegionHighlightOverlay } from "./RegionHighlightOverlay";
 
 interface CoastlineGlowMapProps {
   mapData: MapData;
@@ -119,51 +120,12 @@ export const CoastlineGlowMap: React.FC<CoastlineGlowMapProps> = ({
             </filter>
           </defs>
 
-          {/* Optional region highlights (e.g. translucent green/olive municipality overlays) */}
-          {regions.map((reg, rIdx) => {
-            const isGreen = reg.style === "green_fill";
-            const isAmber = reg.style === "amber_glow";
-            const fill =
-              reg.fill_color ||
-              (isGreen
-                ? "rgba(48, 122, 74, 0.42)"
-                : isAmber
-                  ? "rgba(245, 158, 11, 0.14)"
-                  : MAP_THEME.coralFill);
-            const stroke =
-              reg.stroke_color ||
-              (isGreen ? "#F8FAFC" : isAmber ? MAP_THEME.coastGlowMid : MAP_THEME.coralStroke);
-            return (
-              <g key={`reg-${reg.name}-${rIdx}`} style={{ opacity: regionOpacity }}>
-                {reg.polygons.map((ring, pIdx) => {
-                  const d = polygonToSvgPath(ring);
-                  if (!d) return null;
-                  return (
-                    <g key={pIdx}>
-                      {isAmber ? (
-                        <path
-                          d={d}
-                          fill="none"
-                          stroke={MAP_THEME.coastGlowOuter}
-                          strokeWidth={14}
-                          opacity={0.45}
-                          filter="url(#coastOuterGlow)"
-                          strokeLinejoin="round"
-                        />
-                      ) : null}
-                      <path
-                        d={d}
-                        fill={fill}
-                        stroke={stroke}
-                        strokeWidth={isGreen ? 2.2 : 3}
-                        strokeLinejoin="round"
-                      />
-                    </g>
-                  );
-                })}
-              </g>
-            );
-          })}
+          {/* Optional region highlights (prefectures or single/multiple municipalities) */}
+          <RegionHighlightOverlay
+            regions={regions}
+            opacity={regionOpacity}
+            glowFilterId="coastOuterGlow"
+          />
 
           {/* Multi-pass glowing amber/gold coastline or highlight curves */}
           {routes.map((rt, idx) => {

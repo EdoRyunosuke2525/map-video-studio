@@ -160,9 +160,25 @@ export interface DiagramCallout {
   highlight: boolean;
 }
 
+export type HighlightRegionStyle =
+  | "coral_contour"
+  | "green_fill"
+  | "amber_glow"
+  | "blue_contour"
+  | "purple_contour"
+  | "dashed_outline";
+
 export interface HighlightRegionSpec {
   name: string;
-  style?: "coral_contour" | "green_fill" | "amber_glow";
+  admin_level?: "auto" | "prefecture" | "municipality";
+  prefecture?: string;
+  municipality_code?: string;
+  label?: string;
+  show_label?: boolean;
+  lat?: number;
+  lon?: number;
+  fallback_radius_km?: number;
+  style?: HighlightRegionStyle;
   fill_color?: string;
   stroke_color?: string;
 }
@@ -187,6 +203,8 @@ export interface ChoroplethItemSpec {
   side?: "auto" | "left" | "right";
 }
 
+export type ChoroplethScope = "japan" | "region" | "prefectures";
+
 export interface MapOverlaySpec {
   eyebrow?: string;
   banner_text?: string;
@@ -195,6 +213,12 @@ export interface MapOverlaySpec {
   choropleth_data?: {
     unit: string;
     value_label?: string;
+    scope?: ChoroplethScope;
+    region_name?: string;
+    focus_prefectures?: string[];
+    scope_label?: string;
+    show_context_prefectures?: boolean;
+    show_okinawa_inset?: boolean;
     items: ChoroplethItemSpec[];
   };
 }
@@ -364,7 +388,14 @@ export interface ElevationProfile {
 
 export interface ProjectedRegionPolygon {
   name: string;
-  style?: "coral_contour" | "green_fill" | "amber_glow";
+  admin_level?: "auto" | "prefecture" | "municipality";
+  geometry_source?: string;
+  is_approximate?: boolean;
+  label?: string;
+  show_label?: boolean;
+  centroid_x?: number;
+  centroid_y?: number;
+  style?: HighlightRegionStyle;
   fill_color?: string;
   stroke_color?: string;
   polygons: [number, number][][];
@@ -389,6 +420,7 @@ export interface ProjectedPrefecture {
   centroid_x: number;
   centroid_y: number;
   is_okinawa: boolean;
+  in_scope?: boolean;
   polygons: [number, number][][];
   inset_box?: { x: number; y: number; w: number; h: number };
   value: number | null;
@@ -403,6 +435,12 @@ export interface ProjectedChoropleth {
   value_label: string;
   min_value: number;
   max_value: number;
+  scope?: ChoroplethScope;
+  region_name?: string;
+  scope_label?: string;
+  focus_prefectures?: string[];
+  show_okinawa_inset?: boolean;
+  map_bounds?: { x: number; y: number; w: number; h: number };
   prefectures: ProjectedPrefecture[];
 }
 
@@ -549,6 +587,7 @@ export interface AudioMixConfig {
   se_volume?: number;
   se_during_narration_volume?: number;
   narration_volume?: number;
+  se_role_volumes?: Record<string, number>;
 }
 
 export interface CreditsData {

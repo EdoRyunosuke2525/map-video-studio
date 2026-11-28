@@ -35,7 +35,19 @@ function getChoroplethColor(value: number | null, minVal: number, maxVal: number
   return ramp[idx];
 }
 
-function layoutChoroplethCallouts(highlighted: ProjectedPrefecture[]): PlacedCallout[] {
+function layoutChoroplethCallouts(
+  highlighted: ProjectedPrefecture[],
+  options?: {
+    showOkinawaInset?: boolean;
+    mapBounds?: { x: number; y: number; w: number; h: number };
+    isRegional?: boolean;
+  }
+): PlacedCallout[] {
+  const showOkinawaInset = options?.showOkinawaInset ?? true;
+  const isRegional = options?.isRegional ?? false;
+  const mapBounds = options?.mapBounds;
+  const splitX = mapBounds ? mapBounds.x + mapBounds.w * 0.5 : 940;
+
   const leftList: ProjectedPrefecture[] = [];
   const rightList: ProjectedPrefecture[] = [];
 
@@ -44,15 +56,29 @@ function layoutChoroplethCallouts(highlighted: ProjectedPrefecture[]): PlacedCal
       leftList.push(pref);
     } else if (pref.side === "right") {
       rightList.push(pref);
-    } else if (pref.centroid_x < 940 && !pref.is_okinawa) {
-      // Keep bottom-left Okinawa inset clear: only put western Kyushu/Chugoku on left if above inset
-      if (pref.centroid_y < 630 || leftList.length < 2) {
+    } else if (pref.centroid_x < splitX && !pref.is_okinawa) {
+      if (!showOkinawaInset || pref.centroid_y < 630 || leftList.length < 2) {
         leftList.push(pref);
       } else {
         rightList.push(pref);
       }
     } else {
       rightList.push(pref);
+    }
+  }
+
+  // Balance overflowing columns gently when one side is empty in regional views
+  if (isRegional && leftList.length === 0 && rightList.length >= 4) {
+    rightList.sort((a, b) => a.centroid_x - b.centroid_x);
+    leftList.push(rightList.shift()!);
+    if (rightList.length >= 4) {
+      leftList.push(rightList.shift()!);
+    }
+  } else if (isRegional && rightList.length === 0 && leftList.length >= 4) {
+    leftList.sort((a, b) => b.centroid_x - a.centroid_x);
+    rightList.push(leftList.shift()!);
+    if (leftList.length >= 4) {
+      rightList.push(leftList.shift()!);
     }
   }
 
@@ -63,17 +89,18 @@ function layoutChoroplethCallouts(highlighted: ProjectedPrefecture[]): PlacedCal
   const placed: PlacedCallout[] = [];
   const layoutColumn = (items: ProjectedPrefecture[], side: "left" | "right") => {
     if (items.length === 0) return;
-    const minY = side === "left" ? 210 : 190;
-    const maxBottomY = side === "left" ? 600 : 840; // Reserve bottom-left for Okinawa inset
-    const gap = 20;
+    const minY = isRegional ? 186 : side === "left" ? 210 : 190;
+    const maxBottomY = side === "left" && showOkinawaInset ? 600 : 826;
+    const gap = 18;
+    const maxCardW = isRegional ? 420 : 520;
 
     const prepared = items.map((pref) => {
       const heading = pref.rank ? `${pref.rank}位 ${pref.short_name}` : pref.short_name;
       const subtext = pref.note || (pref.value !== null ? `${pref.value.toLocaleString()}` : "");
-      const hW = estimateTextWidth(heading, 29);
-      const sW = subtext ? estimateTextWidth(subtext, 23) : 0;
-      const w = Math.min(540, Math.max(250, Math.max(hW, sW) + 64));
-      const h = subtext ? 96 : 64;
+      const hW = estimateTextWidth(heading, 28);
+      const sW = subtext ? estimateTextWidth(subtext, 22) : 0;
+      const w = Math.min(maxCardW, Math.max(250, Math.max(hW, sW) + 60));
+      const h = subtext ? 94 : 62;
       return { pref, heading, subtext, w, h };
     });
 
@@ -100,7 +127,14 @@ function layoutChoroplethCallouts(highlighted: ProjectedPrefecture[]): PlacedCal
     }
 
     for (const box of tempBoxes) {
-      const x = side === "left" ? 106 : 1240;
+      const x =
+        side === "left"
+          ? isRegional
+            ? 56
+            : 106
+          : isRegional
+            ? 1920 - 56 - box.w
+            : Math.min(1240, 1920 - 56 - box.w);
       placed.push({
         pref: box.pref,
         x,
@@ -119,6 +153,13 @@ function layoutChoroplethCallouts(highlighted: ProjectedPrefecture[]): PlacedCal
   return placed;
 }
 
+function formatLegendVal(val: number): string {
+  if (!Number.isFinite(val)) return "";
+  if (Math.abs(val) >= 1000) return Math.round(val).toLocaleString();
+  if (Number.isInteger(val)) return String(val);
+  return val.toFixed(1);
+}
+
 export const ChoroplethRankingMap: React.FC<ChoroplethRankingMapProps> = ({
   sceneGeo,
   headline = "",
@@ -131,11 +172,21 @@ export const ChoroplethRankingMap: React.FC<ChoroplethRankingMapProps> = ({
   const minVal = choro?.min_value ?? 0;
   const maxVal = choro?.max_value ?? 100;
   const eyebrow = sceneGeo?.eyebrow || "PREFECTURE RANKING";
+  const isRegional = Boolean(choro?.scope && choro.scope !== "japan");
+  const scopeLabel = (choro?.scope_label || "").trim();
 
-  const highlighted = prefs.filter((p) => p.highlight);
-  const callouts = layoutChoroplethCallouts(highlighted);
   const okinawa = prefs.find((p) => p.is_okinawa);
+  const showOkinawaInset = (choro?.show_okinawa_inset ?? true) && Boolean(okinawa);
   const inset = okinawa?.inset_box ?? { x: 106, y: 664, w: 276, h: 152 };
+
+  const inScopePrefs = prefs.filter((p) => p.in_scope !== false);
+  const contextPrefs = prefs.filter((p) => p.in_scope === false);
+  const highlighted = inScopePrefs.filter((p) => p.highlight);
+  const callouts = layoutChoroplethCallouts(highlighted, {
+    showOkinawaInset,
+    mapBounds: choro?.map_bounds,
+    isRegional,
+  });
 
   return (
     <AbsoluteFill
@@ -169,8 +220,28 @@ export const ChoroplethRankingMap: React.FC<ChoroplethRankingMapProps> = ({
           />
         ))}
 
-        {/* 46 Mainland Prefectures */}
-        {prefs
+        {/* Neighboring context prefectures (muted landmass when zoomed to a specific region) */}
+        {contextPrefs.map((pref) => (
+          <g key={`ctx-${pref.code}`}>
+            {pref.polygons.map((ring, idx) => {
+              const d = polygonToSvgPath(ring);
+              if (!d) return null;
+              return (
+                <path
+                  key={idx}
+                  d={d}
+                  fill="rgba(218, 232, 245, 0.34)"
+                  stroke="rgba(255, 255, 255, 0.42)"
+                  strokeWidth={1.0}
+                  strokeLinejoin="round"
+                />
+              );
+            })}
+          </g>
+        ))}
+
+        {/* In-scope prefectures */}
+        {inScopePrefs
           .filter((p) => !p.is_okinawa)
           .map((pref) => {
             const fill = getChoroplethColor(pref.value, minVal, maxVal);
@@ -184,8 +255,8 @@ export const ChoroplethRankingMap: React.FC<ChoroplethRankingMapProps> = ({
                       key={idx}
                       d={d}
                       fill={fill}
-                      stroke={MAP_THEME.choroplethBorder}
-                      strokeWidth={1.15}
+                      stroke={pref.highlight ? "#FFFFFF" : MAP_THEME.choroplethBorder}
+                      strokeWidth={pref.highlight ? (isRegional ? 2.4 : 1.7) : isRegional ? 1.5 : 1.15}
                       strokeLinejoin="round"
                     />
                   );
@@ -194,45 +265,47 @@ export const ChoroplethRankingMap: React.FC<ChoroplethRankingMapProps> = ({
             );
           })}
 
-        {/* Bottom-left Okinawa inset frame */}
-        <g>
-          <text
-            x={inset.x}
-            y={inset.y - 12}
-            fill="#FFFFFF"
-            fontSize={26}
-            fontWeight={TOCHI_THEME.weightBlack}
-            fontFamily={TOCHI_THEME.displayFontFamily}
-            stroke="rgba(16, 28, 46, 0.72)"
-            strokeWidth={4}
-            paintOrder="stroke fill"
-          >
-            沖縄
-          </text>
-          <rect
-            x={inset.x}
-            y={inset.y}
-            width={inset.w}
-            height={inset.h}
-            fill="rgba(116, 166, 212, 0.42)"
-            stroke="#FFFFFF"
-            strokeWidth={2}
-          />
-          {okinawa?.polygons.map((ring, idx) => {
-            const d = polygonToSvgPath(ring);
-            if (!d) return null;
-            return (
-              <path
-                key={`ok-${idx}`}
-                d={d}
-                fill={getChoroplethColor(okinawa.value, minVal, maxVal)}
-                stroke={MAP_THEME.choroplethBorder}
-                strokeWidth={1.15}
-                strokeLinejoin="round"
-              />
-            );
-          })}
-        </g>
+        {/* Bottom-left Okinawa inset frame (shown for nationwide or when Okinawa is in scope) */}
+        {showOkinawaInset && okinawa ? (
+          <g>
+            <text
+              x={inset.x}
+              y={inset.y - 12}
+              fill="#FFFFFF"
+              fontSize={26}
+              fontWeight={TOCHI_THEME.weightBlack}
+              fontFamily={TOCHI_THEME.displayFontFamily}
+              stroke="rgba(16, 28, 46, 0.72)"
+              strokeWidth={4}
+              paintOrder="stroke fill"
+            >
+              沖縄
+            </text>
+            <rect
+              x={inset.x}
+              y={inset.y}
+              width={inset.w}
+              height={inset.h}
+              fill="rgba(116, 166, 212, 0.42)"
+              stroke="#FFFFFF"
+              strokeWidth={2}
+            />
+            {okinawa.polygons.map((ring, idx) => {
+              const d = polygonToSvgPath(ring);
+              if (!d) return null;
+              return (
+                <path
+                  key={`ok-${idx}`}
+                  d={d}
+                  fill={getChoroplethColor(okinawa.value, minVal, maxVal)}
+                  stroke={MAP_THEME.choroplethBorder}
+                  strokeWidth={1.15}
+                  strokeLinejoin="round"
+                />
+              );
+            })}
+          </g>
+        ) : null}
 
         {/* Leader lines & double-ring markers */}
         {callouts.map((c, idx) => {
@@ -299,15 +372,39 @@ export const ChoroplethRankingMap: React.FC<ChoroplethRankingMapProps> = ({
       >
         <div
           style={{
-            fontFamily: TOCHI_THEME.fontFamily,
-            fontSize: 20,
-            fontWeight: TOCHI_THEME.weightBold,
-            color: MAP_THEME.eyebrowGold,
-            letterSpacing: "0.12em",
+            display: "flex",
+            alignItems: "center",
+            gap: 12,
             marginBottom: 2,
           }}
         >
-          {eyebrow}
+          <span
+            style={{
+              fontFamily: TOCHI_THEME.fontFamily,
+              fontSize: 20,
+              fontWeight: TOCHI_THEME.weightBold,
+              color: MAP_THEME.eyebrowGold,
+              letterSpacing: "0.12em",
+            }}
+          >
+            {eyebrow}
+          </span>
+          {scopeLabel && isRegional ? (
+            <span
+              style={{
+                backgroundColor: "rgba(245, 158, 11, 0.22)",
+                border: `1px solid ${MAP_THEME.accentOrange}`,
+                borderRadius: 6,
+                padding: "1px 10px",
+                fontFamily: TOCHI_THEME.displayFontFamily,
+                fontSize: 20,
+                fontWeight: TOCHI_THEME.weightBlack,
+                color: MAP_THEME.accentGoldText,
+              }}
+            >
+              対象: {scopeLabel}
+            </span>
+          ) : null}
         </div>
         <div
           style={{
@@ -321,6 +418,66 @@ export const ChoroplethRankingMap: React.FC<ChoroplethRankingMapProps> = ({
           {headline || "都道府県別ランキング"}
         </div>
       </div>
+
+      {/* Top-right compact color scale legend */}
+      {choro ? (
+        <div
+          style={{
+            position: "absolute",
+            right: 48,
+            top: 32,
+            backgroundColor: MAP_THEME.cardTitleBg,
+            border: `1px solid ${MAP_THEME.cardBorder}`,
+            borderRadius: MAP_THEME.cardRadius,
+            padding: "10px 18px",
+            boxShadow: MAP_THEME.cardShadow,
+            zIndex: 22,
+            display: "flex",
+            flexDirection: "column",
+            gap: 6,
+          }}
+        >
+          <div
+            style={{
+              fontFamily: TOCHI_THEME.displayFontFamily,
+              fontSize: 20,
+              fontWeight: TOCHI_THEME.weightBold,
+              color: TOCHI_THEME.textWhite,
+              textAlign: "right",
+            }}
+          >
+            {choro.value_label ? `${choro.value_label} (${choro.unit})` : choro.unit || "階級区分"}
+          </div>
+          <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+            <span
+              style={{
+                fontFamily: TOCHI_THEME.fontFamily,
+                fontSize: 20,
+                fontWeight: TOCHI_THEME.weightBold,
+                color: TOCHI_THEME.textMuted,
+              }}
+            >
+              {formatLegendVal(minVal)}
+            </span>
+            <div style={{ display: "flex", borderRadius: 4, overflow: "hidden", border: "1px solid rgba(255,255,255,0.45)" }}>
+              {MAP_THEME.choroplethRamp.map((col, i) => (
+                <div key={i} style={{ width: 26, height: 14, backgroundColor: col }} />
+              ))}
+            </div>
+            <span
+              style={{
+                fontFamily: TOCHI_THEME.fontFamily,
+                fontSize: 20,
+                fontWeight: TOCHI_THEME.weightBold,
+                color: MAP_THEME.accentGoldText,
+              }}
+            >
+              {formatLegendVal(maxVal)}
+              {choro.unit ? choro.unit : ""}
+            </span>
+          </div>
+        </div>
+      ) : null}
 
       {/* Aligned dark navy callout cards with left orange accent bar */}
       {callouts.map((c, idx) => {
@@ -359,7 +516,7 @@ export const ChoroplethRankingMap: React.FC<ChoroplethRankingMapProps> = ({
             <div
               style={{
                 fontFamily: TOCHI_THEME.displayFontFamily,
-                fontSize: 29,
+                fontSize: 28,
                 fontWeight: TOCHI_THEME.weightBlack,
                 color: "#FFFFFF",
                 lineHeight: 1.24,
@@ -371,7 +528,7 @@ export const ChoroplethRankingMap: React.FC<ChoroplethRankingMapProps> = ({
               <div
                 style={{
                   fontFamily: TOCHI_THEME.displayFontFamily,
-                  fontSize: 23,
+                  fontSize: 22,
                   fontWeight: TOCHI_THEME.weightBold,
                   color: MAP_THEME.accentGoldText,
                   lineHeight: 1.28,

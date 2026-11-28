@@ -140,6 +140,7 @@ def project_earth_3d_point_to_screen(
     bearing_deg: float,
     scale: float,
     pan_y: float,
+    pan_x: float = 0.0,
     perspective_px: float = 1150.0,
     perspective_origin_x: float | None = None,
     perspective_origin_y: float | None = None,
@@ -169,7 +170,7 @@ def project_earth_3d_point_to_screen(
     y3 = y2 * cos_t
     z3 = y2 * sin_t
 
-    vx = viewport_width * 0.5 + x3
+    vx = viewport_width * 0.5 + x3 + pan_x
     vy = viewport_height * 0.5 + y3 + pan_y
     vz = z3
 

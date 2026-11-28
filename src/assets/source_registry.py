@@ -123,6 +123,8 @@ def build_sources_registry(
             gs_pub = "Esri"
         elif "OpenStreetMap" in gs_name:
             gs_pub = "OpenStreetMap contributors"
+        elif "国土数値情報" in gs_name:
+            gs_pub = "国土交通省 国土数値情報"
         elif "Natural Earth" in gs_name:
             gs_pub = "Natural Earth"
         else:

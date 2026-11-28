@@ -2,8 +2,9 @@ import React from "react";
 import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { MapData, ProjectedSceneGeo } from "../types";
 import { MAP_THEME, SAFE_AREA, TOCHI_THEME } from "../theme";
-import { curvedArrowPath, pointsToSmoothSvgPath, polygonToSvgPath } from "../utils/geoPath";
+import { curvedArrowPath, pointsToSmoothSvgPath } from "../utils/geoPath";
 import { Rect, solveMapLabels } from "../utils/layout";
+import { RegionHighlightOverlay } from "./RegionHighlightOverlay";
 
 interface VectorCompareMapProps {
   mapData: MapData;
@@ -96,33 +97,8 @@ export const VectorCompareMap: React.FC<VectorCompareMapProps> = ({
         ) : null}
 
         <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}>
-          {/* Coral double-stroke region contours */}
-          {regions.map((reg, rIdx) => (
-            <g key={`vc-reg-${reg.name}-${rIdx}`}>
-              {reg.polygons.map((ring, pIdx) => {
-                const d = polygonToSvgPath(ring);
-                if (!d) return null;
-                return (
-                  <g key={pIdx}>
-                    <path
-                      d={d}
-                      fill="none"
-                      stroke={MAP_THEME.coralGlow}
-                      strokeWidth={13}
-                      strokeLinejoin="round"
-                    />
-                    <path
-                      d={d}
-                      fill={reg.fill_color || MAP_THEME.coralFill}
-                      stroke={reg.stroke_color || MAP_THEME.coralStroke}
-                      strokeWidth={3.2}
-                      strokeLinejoin="round"
-                    />
-                  </g>
-                );
-              })}
-            </g>
-          ))}
+          {/* Double-stroke region/municipality contours */}
+          <RegionHighlightOverlay regions={regions} />
 
           {/* Strategic white-haloed red vector arrows */}
           {routes.map((rt, idx) => {

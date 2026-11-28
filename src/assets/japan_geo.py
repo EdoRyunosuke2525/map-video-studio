@@ -279,22 +279,234 @@ def get_prefecture_record(name: str) -> dict[str, Any] | None:
     return _prefecture_lookup().get(canon.lower())
 
 
+JAPAN_REGION_PREFECTURES: dict[str, tuple[str, list[str]]] = {
+    "tohoku": ("東北地方", ["青森県", "岩手県", "宮城県", "秋田県", "山形県", "福島県"]),
+    "hokkaido": ("北海道", ["北海道"]),
+    "hokkaido_tohoku": ("北海道・東北地方", ["北海道", "青森県", "岩手県", "宮城県", "秋田県", "山形県", "福島県"]),
+    "kanto": ("関東地方", ["茨城県", "栃木県", "群馬県", "埼玉県", "千葉県", "東京都", "神奈川県"]),
+    "chubu": ("中部地方", ["新潟県", "富山県", "石川県", "福井県", "山梨県", "長野県", "岐阜県", "静岡県", "愛知県"]),
+    "hokuriku": ("北陸地方", ["新潟県", "富山県", "石川県", "福井県"]),
+    "koshinetsu": ("甲信越地方", ["新潟県", "山梨県", "長野県"]),
+    "tokai": ("東海地方", ["岐阜県", "静岡県", "愛知県", "三重県"]),
+    "kinki": ("近畿地方", ["三重県", "滋賀県", "京都府", "大阪府", "兵庫県", "奈良県", "和歌山県"]),
+    "chugoku": ("中国地方", ["鳥取県", "島根県", "岡山県", "広島県", "山口県"]),
+    "shikoku": ("四国地方", ["徳島県", "香川県", "愛媛県", "高知県"]),
+    "chugoku_shikoku": ("中国・四国地方", ["鳥取県", "島根県", "岡山県", "広島県", "山口県", "徳島県", "香川県", "愛媛県", "高知県"]),
+    "kyushu": ("九州地方", ["福岡県", "佐賀県", "長崎県", "熊本県", "大分県", "宮崎県", "鹿児島県"]),
+    "kyushu_okinawa": ("九州・沖縄地方", ["福岡県", "佐賀県", "長崎県", "熊本県", "大分県", "宮崎県", "鹿児島県", "沖縄県"]),
+    "japan_sea": ("日本海側エリア", ["北海道", "青森県", "秋田県", "山形県", "新潟県", "富山県", "石川県", "福井県", "京都府", "兵庫県", "鳥取県", "島根県", "山口県"]),
+}
+
+_REGION_ALIAS_TO_KEY: dict[str, str] = {
+    "japan": "japan",
+    "全国": "japan",
+    "日本": "japan",
+    "日本全国": "japan",
+    "tohoku": "tohoku",
+    "東北": "tohoku",
+    "東北地方": "tohoku",
+    "東北6県": "tohoku",
+    "hokkaido": "hokkaido",
+    "北海道": "hokkaido",
+    "北海道地方": "hokkaido",
+    "hokkaido_tohoku": "hokkaido_tohoku",
+    "北海道・東北": "hokkaido_tohoku",
+    "北海道東北": "hokkaido_tohoku",
+    "kanto": "kanto",
+    "関東": "kanto",
+    "関東地方": "kanto",
+    "首都圏": "kanto",
+    "chubu": "chubu",
+    "中部": "chubu",
+    "中部地方": "chubu",
+    "hokuriku": "hokuriku",
+    "北陸": "hokuriku",
+    "北陸地方": "hokuriku",
+    "北陸4県": "hokuriku",
+    "koshinetsu": "koshinetsu",
+    "甲信越": "koshinetsu",
+    "甲信越地方": "koshinetsu",
+    "tokai": "tokai",
+    "東海": "tokai",
+    "東海地方": "tokai",
+    "kinki": "kinki",
+    "kansai": "kinki",
+    "近畿": "kinki",
+    "近畿地方": "kinki",
+    "関西": "kinki",
+    "関西地方": "kinki",
+    "chugoku": "chugoku",
+    "中国": "chugoku",
+    "中国地方": "chugoku",
+    "shikoku": "shikoku",
+    "四国": "shikoku",
+    "四国地方": "shikoku",
+    "chugoku_shikoku": "chugoku_shikoku",
+    "中国・四国": "chugoku_shikoku",
+    "中四国": "chugoku_shikoku",
+    "kyushu": "kyushu",
+    "九州": "kyushu",
+    "九州地方": "kyushu",
+    "九州7県": "kyushu",
+    "kyushu_okinawa": "kyushu_okinawa",
+    "九州・沖縄": "kyushu_okinawa",
+    "九州沖縄": "kyushu_okinawa",
+    "japan_sea": "japan_sea",
+    "日本海側": "japan_sea",
+    "日本海側エリア": "japan_sea",
+}
+
+
+def resolve_choropleth_scope(
+    scope: str = "",
+    region_name: str = "",
+    focus_prefectures: list[str] | None = None,
+    show_okinawa_inset: bool | None = None,
+) -> tuple[str, set[str], str, bool]:
+    """Resolve choropleth display scope, target prefecture set, default scope label, and Okinawa inset flag."""
+    raw_scope = (scope or "").strip().lower()
+    raw_region = (region_name or "").strip()
+    reg_key = _REGION_ALIAS_TO_KEY.get(raw_region.lower(), _REGION_ALIAS_TO_KEY.get(raw_region, ""))
+
+    explicit_focus: set[str] = set()
+    for p in focus_prefectures or []:
+        canon = normalize_prefecture_name(str(p))
+        if canon and get_prefecture_record(canon):
+            explicit_focus.add(canon)
+
+    if not raw_scope:
+        if reg_key and reg_key != "japan":
+            effective_scope = "region"
+        elif explicit_focus:
+            effective_scope = "prefectures"
+        else:
+            effective_scope = "japan"
+    elif raw_scope in {"japan", "region", "prefectures"}:
+        effective_scope = raw_scope
+    else:
+        effective_scope = "japan"
+
+    if effective_scope == "region" and reg_key and reg_key != "japan":
+        default_label, reg_prefs = JAPAN_REGION_PREFECTURES[reg_key]
+        focus_set = set(reg_prefs) | explicit_focus
+    elif effective_scope in {"region", "prefectures"}:
+        if explicit_focus:
+            focus_set = explicit_focus
+            default_label = raw_region or f"対象{len(focus_set)}都道府県"
+        elif reg_key and reg_key != "japan":
+            default_label, reg_prefs = JAPAN_REGION_PREFECTURES[reg_key]
+            focus_set = set(reg_prefs)
+            effective_scope = "region"
+        else:
+            # Graceful fallback if region_name is a single prefecture name
+            pref_rec = get_prefecture_record(raw_region)
+            if pref_rec:
+                focus_set = {str(pref_rec["name"])}
+                default_label = str(pref_rec["name"])
+                effective_scope = "prefectures"
+            else:
+                effective_scope = "japan"
+                focus_set = {str(p["name"]) for p in load_japan_prefectures()}
+                default_label = "全国"
+    else:
+        focus_set = {str(p["name"]) for p in load_japan_prefectures()}
+        default_label = "全国"
+
+    if show_okinawa_inset is not None:
+        effective_okinawa = bool(show_okinawa_inset)
+    else:
+        effective_okinawa = effective_scope == "japan" or ("沖縄県" in focus_set and len(focus_set) > 1)
+
+    return effective_scope, focus_set, default_label, effective_okinawa
+
+
+def compute_projected_choropleth_bounds(projected_prefs: list[dict[str, Any]]) -> dict[str, float]:
+    """Compute bounding box of in-scope projected polygons on the 1920x1080 canvas."""
+    xs: list[float] = []
+    ys: list[float] = []
+    for pref in projected_prefs:
+        if pref.get("in_scope") is False or pref.get("is_okinawa"):
+            continue
+        for ring in pref.get("polygons", []):
+            for pt in ring:
+                if len(pt) >= 2:
+                    xs.append(float(pt[0]))
+                    ys.append(float(pt[1]))
+    if not xs or not ys:
+        return {"x": 480.0, "y": 140.0, "w": 960.0, "h": 760.0}
+    min_x, max_x = min(xs), max(xs)
+    min_y, max_y = min(ys), max(ys)
+    return {
+        "x": round(min_x, 1),
+        "y": round(min_y, 1),
+        "w": round(max(1.0, max_x - min_x), 1),
+        "h": round(max(1.0, max_y - min_y), 1),
+    }
+
+
 def project_prefectures_for_choropleth(
     width: int = 1920,
     height: int = 1080,
+    *,
+    scope: str = "japan",
+    region_name: str = "",
+    focus_prefectures: list[str] | None = None,
+    show_context_prefectures: bool = True,
+    show_okinawa_inset: bool | None = None,
 ) -> list[dict[str, Any]]:
-    """Project all 47 prefectures onto a clean Japan choropleth canvas with Okinawa inset."""
+    """Project all 47 prefectures (nationwide or cropped to a specific region/prefecture subset)."""
     prefs = load_japan_prefectures()
     if not prefs:
         return []
 
-    # Main 46 prefectures projected in Web Mercator centered to leave clean left/right card margins
-    main_zoom = 5.65
-    center_lat = 38.35
-    center_lon = 137.45
-    canvas_offset_y = -24.0
+    effective_scope, focus_set, _default_label, effective_okinawa = resolve_choropleth_scope(
+        scope=scope,
+        region_name=region_name,
+        focus_prefectures=focus_prefectures,
+        show_okinawa_inset=show_okinawa_inset,
+    )
 
-    # Bottom-left Okinawa inset frame matching editorial layout
+    if effective_scope == "japan":
+        main_zoom = 5.65
+        center_lat = 38.35
+        center_lon = 137.45
+        canvas_offset_x = 0.0
+        canvas_offset_y = -24.0
+        simplify_eps = 1.1
+    else:
+        # Compute Mercator zoom-0 bounding box over all in-scope non-Okinawa prefectures
+        # (unless Okinawa itself is the only target)
+        focus_non_ok = [p for p in prefs if p["name"] in focus_set and p.get("code") != "47"]
+        fit_targets = focus_non_ok or [p for p in prefs if p["name"] in focus_set] or prefs
+
+        world_pts: list[tuple[float, float]] = []
+        for pref in fit_targets:
+            for ring in pref.get("polygons", []):
+                for lat, lon in ring:
+                    world_pts.append(latlon_to_world_pixel(float(lat), float(lon), 0.0))
+
+        min_wx = min(pt[0] for pt in world_pts)
+        max_wx = max(pt[0] for pt in world_pts)
+        min_wy = min(pt[1] for pt in world_pts)
+        max_wy = max(pt[1] for pt in world_pts)
+        span_wx = max(1e-6, max_wx - min_wx)
+        span_wy = max(1e-6, max_wy - min_wy)
+
+        # Central safe corridor leaves left/right callout columns and top/bottom bars unobstructed
+        target_w = 820.0
+        target_h = 580.0
+        zoom_x = math.log2(target_w / span_wx)
+        zoom_y = math.log2(target_h / span_wy)
+        main_zoom = round(max(5.8, min(9.2, min(zoom_x, zoom_y))), 3)
+
+        center_wx = (min_wx + max_wx) / 2.0
+        center_wy = (min_wy + max_wy) / 2.0
+        center_lat, center_lon = world_pixel_to_latlon(center_wx, center_wy, 0.0)
+        canvas_offset_x = 0.0
+        canvas_offset_y = -52.0  # Center vertically around y=488 above bottom subtitle reserve
+        simplify_eps = 0.85
+
+    # Bottom-left Okinawa inset frame (used when effective_okinawa is True)
     inset_box = {"x": 106.0, "y": 664.0, "w": 276.0, "h": 152.0}
     okinawa_pref = next((p for p in prefs if p.get("code") == "47"), None)
 
@@ -326,9 +538,19 @@ def project_prefectures_for_choropleth(
     projected: list[dict[str, Any]] = []
     for pref in prefs:
         is_okinawa = pref.get("code") == "47"
+        in_scope = True if effective_scope == "japan" else (pref["name"] in focus_set)
+
+        if effective_scope != "japan":
+            if is_okinawa and not in_scope and not effective_okinawa:
+                continue
+            if not in_scope and not show_context_prefectures:
+                continue
+
+        use_okinawa_inset = is_okinawa and effective_okinawa and not (effective_scope != "japan" and focus_set == {"沖縄県"})
         proj_polys: list[list[list[float]]] = []
+        any_on_canvas = False
         for ring in pref.get("polygons", []):
-            if is_okinawa:
+            if use_okinawa_inset:
                 pts_xy = [
                     (
                         round(ok_off_x + (latlon_to_world_pixel(float(lat), float(lon), 8.0)[0] - ok_min_x) * ok_scale, 2),
@@ -339,23 +561,29 @@ def project_prefectures_for_choropleth(
             else:
                 pts_xy = [
                     (
-                        pt_x,
+                        round(pt_x + canvas_offset_x, 2),
                         round(pt_y + canvas_offset_y, 2),
                     )
                     for lat, lon in ring
                     for pt_x, pt_y in [project_to_canvas(float(lat), float(lon), center_lat, center_lon, main_zoom, width, height)]
                 ]
-            simp_xy = douglas_peucker_xy(pts_xy, epsilon_px=1.1)
+            simp_xy = douglas_peucker_xy(pts_xy, epsilon_px=simplify_eps)
             if len(simp_xy) >= 4:
+                if any(-140.0 <= px <= width + 140.0 and -140.0 <= py <= height + 140.0 for px, py in simp_xy):
+                    any_on_canvas = True
                 proj_polys.append([[round(x, 2), round(y, 2)] for x, y in simp_xy])
 
+        if effective_scope != "japan" and not in_scope and not any_on_canvas:
+            continue
+
         c_lat, c_lon = pref.get("centroid", [36.0, 138.0])
-        if is_okinawa:
+        if use_okinawa_inset:
             wx, wy = latlon_to_world_pixel(float(c_lat), float(c_lon), 8.0)
             cx = round(ok_off_x + (wx - ok_min_x) * ok_scale, 2)
             cy = round(ok_off_y + (wy - ok_min_y) * ok_scale, 2)
         else:
-            cx, raw_cy = project_to_canvas(float(c_lat), float(c_lon), center_lat, center_lon, main_zoom, width, height)
+            raw_cx, raw_cy = project_to_canvas(float(c_lat), float(c_lon), center_lat, center_lon, main_zoom, width, height)
+            cx = round(raw_cx + canvas_offset_x, 2)
             cy = round(raw_cy + canvas_offset_y, 2)
 
         entry: dict[str, Any] = {
@@ -364,10 +592,11 @@ def project_prefectures_for_choropleth(
             "short_name": pref["short_name"],
             "centroid_x": cx,
             "centroid_y": cy,
-            "is_okinawa": is_okinawa,
+            "is_okinawa": use_okinawa_inset,
+            "in_scope": in_scope,
             "polygons": proj_polys,
         }
-        if is_okinawa:
+        if use_okinawa_inset:
             entry["inset_box"] = inset_box
         projected.append(entry)
 

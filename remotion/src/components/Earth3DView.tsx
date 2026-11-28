@@ -1,10 +1,15 @@
-import React from "react";
-import { AbsoluteFill, Img, OffthreadVideo, interpolate, staticFile, useCurrentFrame } from "remotion";
+import React, { useMemo } from "react";
+import { AbsoluteFill, Img, OffthreadVideo, staticFile, useCurrentFrame } from "remotion";
 import { MapData, ProjectedSceneGeo } from "../types";
 import { MAP_THEME, TOCHI_THEME } from "../theme";
 import { RouteAnimation } from "./RouteAnimation";
-import { projectEarth3DPointToScreen } from "../utils/earthProjection";
-import { solveMapLabels } from "../utils/layout";
+import { RegionHighlightOverlay } from "./RegionHighlightOverlay";
+import {
+  computeEarth3DCamera,
+  planStableEarth3DMarkerOffsets,
+  solveStableEarth3DLabels,
+} from "../utils/earthProjection";
+import { Rect } from "../utils/layout";
 
 interface Earth3DViewProps {
   mapData: MapData;
@@ -13,6 +18,13 @@ interface Earth3DViewProps {
   assetBase: string;
   durationFrames: number;
 }
+
+const EARTH_3D_OBSTACLES: Rect[] = [
+  { x: 36, y: 20, w: 1120, h: 196 },
+  { x: 1320, y: 24, w: 560, h: 210 },
+];
+
+const EARTH_3D_BOUNDS: Rect = { x: 84, y: 152, w: 1752, h: 686 };
 
 function viewMatchesGlobalCenter(mapData: MapData, sceneGeo?: ProjectedSceneGeo): boolean {
   const mv = sceneGeo?.map_view;
@@ -35,94 +47,54 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
   const frame = useCurrentFrame();
   const safeDur = Math.max(durationFrames, 1);
   const view = sceneGeo?.map_view;
-  const motion = view?.camera_motion ?? "fly_in";
-  const targetPitch = Math.min(64, Math.max(22, view?.pitch ?? 50));
-  const bStart = view?.bearing_start ?? -18;
-  const bEnd = view?.bearing_end ?? 18;
-
-  let tilt = targetPitch;
-  let scale = 1.24;
-  let panY = 60;
-  if (motion === "fly_in") {
-    tilt = interpolate(frame, [0, safeDur], [18, targetPitch], { extrapolateRight: "clamp" });
-    scale = interpolate(frame, [0, safeDur], [1.02, 1.38], { extrapolateRight: "clamp" });
-    panY = interpolate(frame, [0, safeDur], [10, 90], { extrapolateRight: "clamp" });
-  } else if (motion === "zoom_out") {
-    tilt = interpolate(frame, [0, safeDur], [targetPitch, 18], { extrapolateRight: "clamp" });
-    scale = interpolate(frame, [0, safeDur], [1.36, 1.02], { extrapolateRight: "clamp" });
-    panY = interpolate(frame, [0, safeDur], [90, 12], { extrapolateRight: "clamp" });
-  } else if (motion === "orbit") {
-    tilt = targetPitch;
-    scale = interpolate(frame, [0, safeDur], [1.22, 1.28], { extrapolateRight: "clamp" });
-    panY = 72;
-  } else {
-    tilt = interpolate(frame, [0, safeDur], [targetPitch - 6, targetPitch], { extrapolateRight: "clamp" });
-    scale = interpolate(frame, [0, safeDur], [1.14, 1.3], { extrapolateRight: "clamp" });
-  }
-
-  const bearing = interpolate(frame, [0, safeDur], [bStart, bEnd], { extrapolateRight: "clamp" });
   const hasEarthTex = Boolean(sceneGeo?.earth_texture_path);
   const fallbackBackdrop =
     sceneGeo?.backdrop_path || (viewMatchesGlobalCenter(mapData, sceneGeo) ? mapData.gsi_backdrop : "");
   const textureFile = sceneGeo?.earth_texture_path || fallbackBackdrop;
 
-  const stageW = hasEarthTex ? (sceneGeo?.earth_texture_size ?? 2560) : 1920;
-  const stageH = hasEarthTex ? stageW : 1080;
-  const effectiveScale = hasEarthTex ? scale * (2400 / stageW) : scale;
-  const stageLeft = (1920 - stageW) / 2;
-  const stageTop = (1080 - stageH) / 2;
-  const canvasOffsetX = (stageW - 1920) / 2;
-  const canvasOffsetY = (stageH - 1080) / 2;
+  const cam = computeEarth3DCamera(frame, safeDur, view, hasEarthTex, sceneGeo?.earth_texture_size);
+  const stageLeft = (1920 - cam.stageW) / 2;
+  const stageTop = (1080 - cam.stageH) / 2;
+  const canvasOffsetX = (cam.stageW - 1920) / 2;
+  const canvasOffsetY = (cam.stageH - 1080) / 2;
 
   const markers = sceneGeo?.markers ?? [];
   const routes = sceneGeo?.routes ?? [];
+  const regions = sceneGeo?.regions ?? [];
   const lat = view?.lat ?? mapData.map_center.lat;
   const lon = view?.lon ?? mapData.map_center.lon;
   const effectiveZoom = sceneGeo?.effective_zoom ?? view?.zoom ?? mapData.map_center.zoom;
-  const approxAltKm = Math.max(1.2, ((40075 / Math.pow(2, effectiveZoom)) * 0.55) / scale).toFixed(1);
+  const approxAltKm = Math.max(1.2, ((40075 / Math.pow(2, effectiveZoom)) * 0.55) / cam.scale).toFixed(1);
 
-  // Project each marker from 1920x1080 ground-plane coordinates to exact 2D screen coordinates
-  const projectedMarkers = markers.map((mk, idx) => {
-    const screen = projectEarth3DPointToScreen(mk.x, mk.y, {
-      tiltDeg: tilt,
-      bearingDeg: bearing,
-      scale: effectiveScale,
-      panY,
-    });
-    const inViewport =
-      screen.visible &&
-      screen.x >= -40 &&
-      screen.x <= 1960 &&
-      screen.y >= -40 &&
-      screen.y <= 1120;
-    return {
-      origIndex: idx,
-      mk,
-      screen,
-      inViewport,
-    };
+  const plannedOffsets = useMemo(
+    () =>
+      planStableEarth3DMarkerOffsets({
+        markers,
+        durationFrames: safeDur,
+        view,
+        hasEarthTex,
+        earthTextureSize: sceneGeo?.earth_texture_size,
+        obstacles: EARTH_3D_OBSTACLES,
+        bounds: EARTH_3D_BOUNDS,
+        primaryFontSize: 28,
+        secondaryFontSize: 25,
+      }),
+    [markers, safeDur, view, hasEarthTex, sceneGeo?.earth_texture_size]
+  );
+
+  const solvedLabels = solveStableEarth3DLabels({
+    frame,
+    durationFrames: safeDur,
+    markers,
+    plannedOffsets,
+    view,
+    hasEarthTex,
+    earthTextureSize: sceneGeo?.earth_texture_size,
+    obstacles: EARTH_3D_OBSTACLES,
+    bounds: EARTH_3D_BOUNDS,
   });
 
-  const visibleMarkers = projectedMarkers.filter((item) => item.inViewport);
-  const screenMarkerInputs = visibleMarkers.map((item) => ({
-    name: item.mk.name,
-    kind: item.mk.kind,
-    x: item.screen.x,
-    y: item.screen.y,
-  }));
-
-  const solved2d = solveMapLabels({
-    markers: screenMarkerInputs,
-    routes: [],
-    obstacles: [
-      { x: 36, y: 20, w: 1120, h: 196 },
-      { x: 1320, y: 24, w: 560, h: 210 },
-    ],
-    bounds: { x: 84, y: 148, w: 1752, h: 700 },
-    primaryFontSize: 28,
-    secondaryFontSize: 25,
-    routeFontSize: 23,
-  });
+  const visibleLabels = solvedLabels.filter((item) => item.opacity > 0.01);
 
   return (
     <AbsoluteFill
@@ -143,7 +115,7 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
             style={{
               position: "absolute",
               inset: 0,
-              perspective: "1150px",
+              perspective: `${cam.perspectivePx}px`,
               perspectiveOrigin: "50% 42%",
             }}
           >
@@ -152,11 +124,11 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
                 position: "absolute",
                 left: stageLeft,
                 top: stageTop,
-                width: stageW,
-                height: stageH,
+                width: cam.stageW,
+                height: cam.stageH,
                 transformStyle: "preserve-3d",
                 transformOrigin: "50% 50%",
-                transform: `translateY(${panY}px) rotateX(${tilt}deg) rotateZ(${bearing}deg) scale(${effectiveScale})`,
+                transform: `translate3d(${cam.panX}px, ${cam.panY}px, 0px) rotateX(${cam.tiltDeg}deg) rotateZ(${cam.bearingDeg}deg) scale(${cam.effectiveScale})`,
                 boxShadow: "0 40px 120px rgba(0, 0, 0, 0.85)",
               }}
             >
@@ -183,9 +155,9 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
 
               {/* Ground-plane SVG mapped 1:1 onto the texture's center 1920x1080 coordinates */}
               <svg
-                width={stageW}
-                height={stageH}
-                viewBox={`0 0 ${stageW} ${stageH}`}
+                width={cam.stageW}
+                height={cam.stageH}
+                viewBox={`0 0 ${cam.stageW} ${cam.stageH}`}
                 style={{
                   position: "absolute",
                   left: 0,
@@ -194,6 +166,10 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
                 }}
               >
                 <g transform={`translate(${canvasOffsetX}, ${canvasOffsetY})`}>
+                  {regions.length > 0 ? (
+                    <RegionHighlightOverlay regions={regions} showLabels={false} />
+                  ) : null}
+
                   {routes.length > 0 ? (
                     <RouteAnimation routes={routes} durationFrames={safeDur} showLabels={false} />
                   ) : null}
@@ -235,7 +211,7 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
             }}
           />
 
-          {/* Screen-space 2D overlay for crisp upright labels, leader lines, and pins */}
+          {/* Screen-space 2D overlay for crisp upright, jitter-free labels, leader lines, and pins */}
           <svg
             width={1920}
             height={1080}
@@ -247,14 +223,14 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
               zIndex: 20,
             }}
           >
-            {solved2d.markers.map((item) => {
-              const entry = visibleMarkers[item.index];
-              if (!entry) return null;
+            {visibleLabels.map((item) => {
+              const mk = markers[item.index];
+              if (!mk || !item.needsLeader) return null;
               return (
-                <g key={`3d-leader-${entry.mk.name}-${entry.origIndex}`}>
+                <g key={`3d-leader-${mk.name}-${item.index}`} opacity={item.opacity}>
                   <line
-                    x1={entry.screen.x}
-                    y1={entry.screen.y}
+                    x1={item.pin.x}
+                    y1={item.pin.y}
                     x2={item.anchor.x}
                     y2={item.anchor.y}
                     stroke={MAP_THEME.leaderLineCasing}
@@ -262,8 +238,8 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
                     strokeLinecap="round"
                   />
                   <line
-                    x1={entry.screen.x}
-                    y1={entry.screen.y}
+                    x1={item.pin.x}
+                    y1={item.pin.y}
                     x2={item.anchor.x}
                     y2={item.anchor.y}
                     stroke={TOCHI_THEME.accentYellow}
@@ -274,19 +250,21 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
               );
             })}
 
-            {visibleMarkers.map((entry) => {
-              const isPrimary = entry.origIndex === 0;
+            {visibleLabels.map((item) => {
+              const mk = markers[item.index];
+              if (!mk) return null;
+              const isPrimary = item.index === 0;
               return (
-                <g key={`3d-pin-${entry.mk.name}-${entry.origIndex}`}>
+                <g key={`3d-pin-${mk.name}-${item.index}`} opacity={item.opacity}>
                   <circle
-                    cx={entry.screen.x}
-                    cy={entry.screen.y}
+                    cx={item.pin.x}
+                    cy={item.pin.y}
                     r={isPrimary ? 10.5 : 8.5}
                     fill={MAP_THEME.markerPinOuter}
                   />
                   <circle
-                    cx={entry.screen.x}
-                    cy={entry.screen.y}
+                    cx={item.pin.x}
+                    cy={item.pin.y}
                     r={isPrimary ? 6.5 : 5.2}
                     fill={isPrimary ? MAP_THEME.markerPinAccent : MAP_THEME.markerPinInner}
                     stroke={MAP_THEME.markerPinOuter}
@@ -296,13 +274,13 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
               );
             })}
 
-            {solved2d.markers.map((item) => {
-              const entry = visibleMarkers[item.index];
-              if (!entry) return null;
-              const isPrimary = entry.origIndex === 0;
+            {visibleLabels.map((item) => {
+              const mk = markers[item.index];
+              if (!mk) return null;
+              const isPrimary = item.index === 0;
               const lineH = Math.round(item.fontSize * 1.28);
               return (
-                <g key={`3d-mk-${entry.mk.name}-${entry.origIndex}`}>
+                <g key={`3d-mk-${mk.name}-${item.index}`} opacity={item.opacity}>
                   <rect
                     x={item.box.x + 2}
                     y={item.box.y + 4}
@@ -373,7 +351,7 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
             width={44}
             height={44}
             viewBox="0 0 40 40"
-            style={{ transform: `rotate(${-bearing}deg)` }}
+            style={{ transform: `rotate(${-cam.bearingDeg}deg)` }}
           >
             <circle cx={20} cy={20} r={17} fill="none" stroke="rgba(148,163,184,0.55)" strokeWidth={1.8} />
             <polygon points="20,4 25,20 20,17 15,20" fill={TOCHI_THEME.highlightRed} />
@@ -384,7 +362,7 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
               3D AERIAL VIEW {highlightRegionName ? `| ${highlightRegionName}` : ""}
             </div>
             <div style={{ fontSize: 21, color: TOCHI_THEME.textWhite, fontWeight: TOCHI_THEME.weightBold, marginTop: 2 }}>
-              {lat.toFixed(3)}°N, {lon.toFixed(3)}°E ・ ALT ~{approxAltKm}km ・ TILT {Math.round(tilt)}°
+              {lat.toFixed(3)}°N, {lon.toFixed(3)}°E ・ ALT ~{approxAltKm}km ・ TILT {Math.round(cam.tiltDeg)}°
             </div>
           </div>
         </div>
