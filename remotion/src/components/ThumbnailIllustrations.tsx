@@ -35,6 +35,7 @@ export const OutlinedSvgLabel: React.FC<{
         strokeWidth={strokeWidth}
         strokeLinejoin="round"
         strokeLinecap="round"
+        paintOrder="stroke fill"
         fontSize={fontSize}
         fontWeight={900}
         fontFamily={TOCHI_THEME.thumbnailFontFamily}

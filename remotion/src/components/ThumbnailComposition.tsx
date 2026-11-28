@@ -349,6 +349,251 @@ const BannerHeadlineOverlay: React.FC<{
         : [];
   const secondaryPolys: [number, number][][] = secondaryRegionPolygons ?? [];
 
+  // Compute bounding box of the primary target region for collision-free label/arrow placement
+  let polyMinX = Number.POSITIVE_INFINITY;
+  let polyMinY = Number.POSITIVE_INFINITY;
+  let polyMaxX = Number.NEGATIVE_INFINITY;
+  let polyMaxY = Number.NEGATIVE_INFINITY;
+  for (const polyGroup of effectivePolygons) {
+    for (const ring of polyGroup) {
+      for (const pt of ring) {
+        if (pt[0] < polyMinX) polyMinX = pt[0];
+        if (pt[1] < polyMinY) polyMinY = pt[1];
+        if (pt[0] > polyMaxX) polyMaxX = pt[0];
+        if (pt[1] > polyMaxY) polyMaxY = pt[1];
+      }
+    }
+  }
+  const hasPolyBounds =
+    Number.isFinite(polyMinX) &&
+    Number.isFinite(polyMinY) &&
+    Number.isFinite(polyMaxX) &&
+    Number.isFinite(polyMaxY);
+  const targetCenterX = targetRegionCentroid?.x ?? (hasPolyBounds ? (polyMinX + polyMaxX) / 2 : focusX);
+  const targetCenterY = targetRegionCentroid?.y ?? (hasPolyBounds ? (polyMinY + polyMaxY) / 2 : focusY);
+  const targetPolyBox: Rect = hasPolyBounds
+    ? {
+        x: polyMinX,
+        y: polyMinY,
+        w: Math.max(48, polyMaxX - polyMinX),
+        h: Math.max(48, polyMaxY - polyMinY),
+      }
+    : { x: focusX - 55, y: focusY - 55, w: 110, h: 110 };
+
+  const hasBadge = Boolean(!isBannerMode && spec.badge_text);
+  const headlineSafeY = isBannerMode ? 440 : hasBadge ? 445 : 410;
+  const mapSafeArea: Rect = {
+    x: 48,
+    y: headlineSafeY + 12,
+    w: 1824,
+    h: 985 - (headlineSafeY + 12),
+  };
+
+  // Pre-compute collision-free placements for target callout, pointer arrow, and neighbor labels
+  const useUnifiedOverlayLayout =
+    motif !== "compare_buildings" && motif !== "city_skyscrapers" && motif !== "bullseye_pins" && style !== "banner_impact";
+
+  const baseOccupied: Rect[] = [
+    { x: 0, y: 0, w: 1920, h: headlineSafeY },
+    { x: 0, y: 1005, w: 940, h: 75 },
+    {
+      x: targetPolyBox.x - 16,
+      y: targetPolyBox.y - 16,
+      w: targetPolyBox.w + 32,
+      h: targetPolyBox.h + 32,
+    },
+  ];
+
+  let placedCallout: {
+    cx: number;
+    cy: number;
+    box: Rect;
+    needsLeader: boolean;
+    connectX: number;
+    connectY: number;
+  } | null = null;
+  let placedArrow: { fx: number; fy: number; tx: number; ty: number } | null = null;
+  const placedNeighbors: Array<{
+    name: string;
+    px: number;
+    py: number;
+    lx: number;
+    ly: number;
+    anchor: "start" | "middle" | "end";
+  }> = [];
+
+  if (useUnifiedOverlayLayout) {
+    const occupied: Rect[] = [...baseOccupied];
+
+    // 1. Place target callout pill clear of the target polygon and headline
+    if (calloutText) {
+      const estW = Math.max(220, Math.round(estimateTextWidth(calloutText, 42) * 1.06) + 52);
+      const estH = 68;
+      const tLeft = targetPolyBox.x;
+      const tRight = targetPolyBox.x + targetPolyBox.w;
+      const tTop = targetPolyBox.y;
+      const tBot = targetPolyBox.y + targetPolyBox.h;
+
+      const calloutCandidates: Array<{ cx: number; cy: number }> = [
+        { cx: tRight + estW / 2 + 44, cy: targetCenterY },
+        { cx: tRight + estW / 2 + 36, cy: tBot + 38 },
+        { cx: targetCenterX, cy: tBot + estH / 2 + 40 },
+        { cx: tLeft - estW / 2 - 44, cy: targetCenterY },
+        { cx: tLeft - estW / 2 - 36, cy: tBot + 38 },
+        { cx: targetCenterX, cy: tTop - estH / 2 - 40 },
+        { cx: tRight + estW / 2 + 36, cy: tTop - 34 },
+        { cx: tLeft - estW / 2 - 36, cy: tTop - 34 },
+      ];
+
+      let bestCalloutScore = Number.POSITIVE_INFINITY;
+      let bestCalloutCand = calloutCandidates[0];
+      for (const c of calloutCandidates) {
+        const bx = c.cx - estW / 2;
+        const by = c.cy - estH / 2;
+        const box: Rect = { x: bx, y: by, w: estW, h: estH };
+        let s = Math.hypot(c.cx - targetCenterX, c.cy - targetCenterY) * 0.12;
+        if (bx < mapSafeArea.x) s += 50000 + (mapSafeArea.x - bx) * 20;
+        if (bx + estW > mapSafeArea.x + mapSafeArea.w) {
+          s += 50000 + (bx + estW - (mapSafeArea.x + mapSafeArea.w)) * 20;
+        }
+        if (by < mapSafeArea.y) s += 50000 + (mapSafeArea.y - by) * 20;
+        if (by + estH > mapSafeArea.y + mapSafeArea.h) {
+          s += 50000 + (by + estH - (mapSafeArea.y + mapSafeArea.h)) * 20;
+        }
+        for (const occ of occupied) {
+          if (rectsOverlap(box, occ, 14)) s += 35000;
+        }
+        if (s < bestCalloutScore) {
+          bestCalloutScore = s;
+          bestCalloutCand = c;
+        }
+      }
+
+      const finalBox: Rect = {
+        x: Math.max(mapSafeArea.x, Math.min(mapSafeArea.x + mapSafeArea.w - estW, bestCalloutCand.cx - estW / 2)),
+        y: Math.max(mapSafeArea.y, Math.min(mapSafeArea.y + mapSafeArea.h - estH, bestCalloutCand.cy - estH / 2)),
+        w: estW,
+        h: estH,
+      };
+      const finalCx = finalBox.x + estW / 2;
+      const finalCy = finalBox.y + estH / 2;
+      const connectX = Math.max(finalBox.x, Math.min(finalBox.x + finalBox.w, targetCenterX));
+      const connectY = Math.max(finalBox.y, Math.min(finalBox.y + finalBox.h, targetCenterY));
+      placedCallout = {
+        cx: finalCx,
+        cy: finalCy,
+        box: finalBox,
+        needsLeader: Math.hypot(connectX - targetCenterX, connectY - targetCenterY) > 18,
+        connectX,
+        connectY,
+      };
+      occupied.push(finalBox);
+    }
+
+    // 2. Place bold yellow pointer arrow clear of callout, headline, and polygon center
+    if (showPointerArrow) {
+      const tx = Math.min(1700, Math.max(220, targetCenterX));
+      const ty = Math.min(920, Math.max(headlineSafeY + 60, targetCenterY));
+      const edgePadX = Math.max(46, Math.min(96, targetPolyBox.w * 0.5 + 16));
+      const edgePadY = Math.max(38, Math.min(84, targetPolyBox.h * 0.5 + 14));
+      const arrowCandidates: Array<{ fx: number; fy: number; tx: number; ty: number }> = [
+        { fx: tx - 320, fy: ty - 48, tx: tx - edgePadX, ty: ty - 8 },
+        { fx: tx - 280, fy: ty + 120, tx: tx - edgePadX * 0.85, ty: ty + edgePadY * 0.45 },
+        { fx: tx + 320, fy: ty - 48, tx: tx + edgePadX, ty: ty - 8 },
+        { fx: tx + 280, fy: ty + 120, tx: tx + edgePadX * 0.85, ty: ty + edgePadY * 0.45 },
+        { fx: tx - 220, fy: ty - 165, tx: tx - edgePadX * 0.7, ty: ty - edgePadY * 0.7 },
+        { fx: tx + 220, fy: ty - 165, tx: tx + edgePadX * 0.7, ty: ty - edgePadY * 0.7 },
+        { fx: tx - 220, fy: ty + 185, tx: tx - edgePadX * 0.65, ty: ty + edgePadY * 0.75 },
+        { fx: tx + 220, fy: ty + 185, tx: tx + edgePadX * 0.65, ty: ty + edgePadY * 0.75 },
+      ];
+      let bestArrow = arrowCandidates[0];
+      let bestArrowScore = Number.POSITIVE_INFINITY;
+      for (const c of arrowCandidates) {
+        let s = 0;
+        if (c.fx < 72 || c.fx > 1848) s += 40000;
+        if (c.fy < headlineSafeY + 26 || c.fy > 965) s += 40000;
+        if (placedCallout && segmentIntersectsRect({ x: c.fx, y: c.fy }, { x: c.tx, y: c.ty }, placedCallout.box, 26)) {
+          s += 30000;
+        }
+        // Avoid crossing the bottom-left attribution
+        if (segmentIntersectsRect({ x: c.fx, y: c.fy }, { x: c.tx, y: c.ty }, { x: 0, y: 1005, w: 940, h: 75 }, 16)) {
+          s += 25000;
+        }
+        if (s < bestArrowScore) {
+          bestArrowScore = s;
+          bestArrow = c;
+        }
+        if (s === 0) break;
+      }
+      placedArrow = bestArrow;
+      // Reserve arrow corridor so neighbor labels never cross the arrow
+      const arrMinX = Math.min(bestArrow.fx, bestArrow.tx) - 24;
+      const arrMaxX = Math.max(bestArrow.fx, bestArrow.tx) + 24;
+      const arrMinY = Math.min(bestArrow.fy, bestArrow.ty) - 28;
+      const arrMaxY = Math.max(bestArrow.fy, bestArrow.ty) + 28;
+      occupied.push({
+        x: arrMinX,
+        y: arrMinY,
+        w: arrMaxX - arrMinX,
+        h: arrMaxY - arrMinY,
+      });
+    }
+
+    // 3. Place up to 3 neighbor labels strictly without overlap (omit if obstructed rather than colliding)
+    for (const nc of neighborCities.slice(0, 3)) {
+      if (nc.y < headlineSafeY + 18 || nc.y > 990) continue;
+      if (rectsOverlap({ x: nc.x - 16, y: nc.y - 16, w: 32, h: 32 }, targetPolyBox, 18)) continue;
+
+      const lw = Math.round(estimateTextWidth(nc.name, 38) * 1.06) + 26;
+      const lh = 48;
+      const cands = [
+        { x: nc.x, y: nc.y - 24, anchor: "middle" as const, bx: nc.x - lw / 2, by: nc.y - 62 },
+        { x: nc.x + 24, y: nc.y + 14, anchor: "start" as const, bx: nc.x + 24, by: nc.y - 24 },
+        { x: nc.x - 24, y: nc.y + 14, anchor: "end" as const, bx: nc.x - 24 - lw, by: nc.y - 24 },
+        { x: nc.x, y: nc.y + 56, anchor: "middle" as const, bx: nc.x - lw / 2, by: nc.y + 18 },
+        { x: nc.x + 24, y: nc.y - 26, anchor: "start" as const, bx: nc.x + 24, by: nc.y - 64 },
+        { x: nc.x - 24, y: nc.y - 26, anchor: "end" as const, bx: nc.x - 24 - lw, by: nc.y - 64 },
+      ];
+
+      let chosen: (typeof cands)[number] | null = null;
+      for (const cand of cands) {
+        if (
+          cand.bx < mapSafeArea.x ||
+          cand.bx + lw > mapSafeArea.x + mapSafeArea.w ||
+          cand.by < mapSafeArea.y ||
+          cand.by + lh > mapSafeArea.y + mapSafeArea.h
+        ) {
+          continue;
+        }
+        const candBox: Rect = { x: cand.bx, y: cand.by, w: lw, h: lh };
+        const hits = occupied.some((o) => rectsOverlap(candBox, o, 14));
+        const hitsArrow =
+          placedArrow !== null &&
+          segmentIntersectsRect(
+            { x: placedArrow.fx, y: placedArrow.fy },
+            { x: placedArrow.tx, y: placedArrow.ty },
+            candBox,
+            22
+          );
+        if (!hits && !hitsArrow) {
+          chosen = cand;
+          occupied.push(candBox);
+          break;
+        }
+      }
+      if (chosen) {
+        placedNeighbors.push({
+          name: nc.name,
+          px: nc.x,
+          py: nc.y,
+          lx: chosen.x,
+          ly: chosen.y,
+          anchor: chosen.anchor,
+        });
+      }
+    }
+  }
+
   return (
     <AbsoluteFill
       style={{
@@ -485,11 +730,12 @@ const BannerHeadlineOverlay: React.FC<{
               if (isIllustrated || isBannerMode) {
                 return (
                   <g key={pIdx}>
-                    <path d={d} fill="none" stroke="#080E18" strokeWidth={13} strokeLinejoin="round" />
+                    <path d={d} fill="none" stroke="rgba(250, 204, 21, 0.85)" strokeWidth={22} strokeLinejoin="round" />
+                    <path d={d} fill="none" stroke="#060A12" strokeWidth={13} strokeLinejoin="round" />
                     <path d={d} fill="none" stroke="#FFFFFF" strokeWidth={8} strokeLinejoin="round" />
                     <path
                       d={d}
-                      fill={isBannerMode ? "rgba(220, 38, 38, 0.24)" : "rgba(225, 29, 46, 0.84)"}
+                      fill={isBannerMode ? "rgba(220, 38, 38, 0.28)" : "rgba(235, 24, 48, 0.90)"}
                       stroke={isBannerMode ? "#EF4444" : "#FFFFFF"}
                       strokeWidth={isBannerMode ? 4 : 3}
                       strokeLinejoin="round"
@@ -613,57 +859,24 @@ const BannerHeadlineOverlay: React.FC<{
           />
         ) : null}
 
-        {/* Geographic Neighbor City Labels (hidden in compare_buildings / city_skyscrapers to avoid clutter) */}
-        {motif !== "city_skyscrapers" &&
-          motif !== "compare_buildings" &&
-          (() => {
-            const occupied: Array<{ x: number; y: number; w: number; h: number }> = [];
-            if (calloutText) {
-              const cw = calloutText.length * 46 + 24;
-              const cy = Math.max(490, Math.min(940, focusY - 46));
-              occupied.push({ x: focusX - cw / 2, y: cy - 42, w: cw, h: 52 });
-            }
-            return neighborCities.slice(0, 4).map((nc, nIdx) => {
-              const lw = nc.name.length * 40 + 24;
-              const lh = 44;
-              const candidates = [
-                { x: nc.x, y: nc.y - 24, anchor: "middle" as const, bx: nc.x - lw / 2, by: nc.y - 62 },
-                { x: nc.x + 26, y: nc.y + 18, anchor: "start" as const, bx: nc.x + 26, by: nc.y - 20 },
-                { x: nc.x - 26, y: nc.y + 18, anchor: "end" as const, bx: nc.x - 26 - lw, by: nc.y - 20 },
-                { x: nc.x + 36, y: nc.y + 48, anchor: "start" as const, bx: nc.x + 36, by: nc.y + 10 },
-                { x: nc.x, y: nc.y + 62, anchor: "middle" as const, bx: nc.x - lw / 2, by: nc.y + 24 },
-              ];
-              let chosen: (typeof candidates)[number] | null = null;
-              for (const cand of candidates) {
-                const hits = occupied.some(
-                  (o) => !(cand.bx + lw + 8 <= o.x || o.x + o.w + 8 <= cand.bx || cand.by + lh + 6 <= o.y || o.y + o.h + 6 <= cand.by)
-                );
-                if (!hits) {
-                  chosen = cand;
-                  break;
-                }
-              }
-              if (!chosen) {
-                return <circle key={`nb-city-${nc.name}-${nIdx}`} cx={nc.x} cy={nc.y} r={8} fill="#FFFFFF" stroke="#080E18" strokeWidth={3} />;
-              }
-              occupied.push({ x: chosen.bx, y: chosen.by, w: lw, h: lh });
-              return (
-                <g key={`nb-city-${nc.name}-${nIdx}`}>
-                  <circle cx={nc.x} cy={nc.y} r={9} fill="#FFFFFF" stroke="#080E18" strokeWidth={3.5} />
-                  <OutlinedSvgLabel
-                    x={chosen.x}
-                    y={Math.min(975, Math.max(465, chosen.y))}
-                    text={nc.name}
-                    fontSize={38}
-                    fill="#FFFFFF"
-                    strokeColor="#080E18"
-                    strokeWidth={10}
-                    textAnchor={chosen.anchor}
-                  />
-                </g>
-              );
-            });
-          })()}
+        {/* Collision-free Geographic Neighbor City Labels */}
+        {useUnifiedOverlayLayout
+          ? placedNeighbors.map((nb, nIdx) => (
+              <g key={`nb-city-${nb.name}-${nIdx}`}>
+                <circle cx={nb.px} cy={nb.py} r={9} fill="#FFFFFF" stroke="#080E18" strokeWidth={3.5} />
+                <OutlinedSvgLabel
+                  x={nb.lx}
+                  y={nb.ly}
+                  text={nb.name}
+                  fontSize={38}
+                  fill="#FFFFFF"
+                  strokeColor="#080E18"
+                  strokeWidth={11}
+                  textAnchor={nb.anchor}
+                />
+              </g>
+            ))
+          : null}
 
         {/* City Skyscrapers Motif: Anchor large cluster on real focus city, non-occluded small clusters on real neighbor cities */}
         {motif === "city_skyscrapers"
@@ -923,85 +1136,119 @@ const BannerHeadlineOverlay: React.FC<{
           </g>
         ) : null}
 
-        {/* Bold Yellow Directional Pointer Arrow pointing cleanly at target region (collision-aware, never on compare_buildings) */}
-        {showPointerArrow
-          ? (() => {
-              const targetX = Math.min(1700, Math.max(220, targetRegionCentroid?.x ?? focusX));
-              const targetY = Math.min(920, Math.max(480, targetRegionCentroid?.y ?? focusY));
-              const calloutBox: Rect | null = calloutText
-                ? {
-                    x: Math.min(1680, Math.max(240, focusX)) - (calloutText.length * 46 + 28) / 2,
-                    y:
-                      (motif === "city_skyscrapers"
-                        ? Math.min(970, focusY + 78)
-                        : Math.max(490, Math.min(940, focusY - 46))) - 48,
-                    w: calloutText.length * 46 + 28,
-                    h: 58,
-                  }
-                : null;
-              const candidates: Array<{ fx: number; fy: number; tx: number; ty: number }> = [
-                { fx: targetX - 330, fy: targetY - 64, tx: targetX - 48, ty: targetY - 10 },
-                { fx: targetX + 330, fy: targetY - 64, tx: targetX + 48, ty: targetY - 10 },
-                { fx: targetX - 280, fy: targetY + 115, tx: targetX - 44, ty: targetY + 18 },
-                { fx: targetX + 280, fy: targetY + 115, tx: targetX + 44, ty: targetY + 18 },
-                { fx: targetX - 240, fy: targetY - 170, tx: targetX - 38, ty: targetY - 32 },
-                { fx: targetX + 240, fy: targetY - 170, tx: targetX + 38, ty: targetY - 32 },
-              ];
-              let best = candidates[targetX >= 680 ? 0 : 1];
-              let bestScore = Number.POSITIVE_INFINITY;
-              for (const c of candidates) {
-                let s = 0;
-                if (c.fx < 80 || c.fx > 1840) s += 20000;
-                if (c.fy < 460 || c.fy > 950) s += 20000;
-                if (calloutBox && segmentIntersectsRect({ x: c.fx, y: c.fy }, { x: c.tx, y: c.ty }, calloutBox, 18)) {
-                  s += 15000;
-                }
-                if (s < bestScore) {
-                  bestScore = s;
-                  best = c;
-                }
-                if (s === 0) break;
-              }
-              return (
-                <BoldYellowPointerArrow
-                  fromX={best.fx}
-                  fromY={best.fy}
-                  toX={best.tx}
-                  toY={best.ty}
-                />
-              );
-            })()
-          : null}
+        {/* Bold Yellow Directional Pointer Arrow pointing cleanly at target region (collision-aware) */}
+        {useUnifiedOverlayLayout && placedArrow ? (
+          <BoldYellowPointerArrow
+            fromX={placedArrow.fx}
+            fromY={placedArrow.fy}
+            toX={placedArrow.tx}
+            toY={placedArrow.ty}
+          />
+        ) : showPointerArrow && !useUnifiedOverlayLayout ? (
+          <BoldYellowPointerArrow
+            fromX={Math.max(120, focusX - 310)}
+            fromY={Math.min(920, focusY - 64)}
+            toX={focusX - 48}
+            toY={focusY - 10}
+          />
+        ) : null}
 
-        {/* Focal ring + callout label anchored directly to projected city */}
+        {/* Spotlight Ring + High-Contrast Callout Pill for Target Region */}
         {motif !== "compare_buildings" && motif !== "bullseye_pins" && style !== "banner_impact" ? (
           <>
             {!isIllustrated ? (
               <>
                 <circle
-                  cx={focusX}
-                  cy={focusY}
-                  r={66}
+                  cx={targetCenterX}
+                  cy={targetCenterY}
+                  r={68}
                   fill="rgba(220, 38, 38, 0.24)"
                   stroke="#FFD600"
                   strokeWidth={5}
                   strokeDasharray="16 10"
                 />
-                <circle cx={focusX} cy={focusY} r={18} fill="#DC2626" stroke="#FFFFFF" strokeWidth={5} />
+                <circle cx={targetCenterX} cy={targetCenterY} r={18} fill="#DC2626" stroke="#FFFFFF" strokeWidth={5} />
               </>
             ) : motif !== "city_skyscrapers" ? (
-              <circle cx={focusX} cy={focusY} r={15} fill="#FFFFFF" stroke="#0B1220" strokeWidth={5} />
+              <>
+                {targetPolyBox.w < 240 && targetPolyBox.h < 240 ? (
+                  <g>
+                    <circle
+                      cx={targetCenterX}
+                      cy={targetCenterY}
+                      r={Math.max(76, Math.round(Math.hypot(targetPolyBox.w, targetPolyBox.h) * 0.54 + 22))}
+                      fill="none"
+                      stroke="#080E18"
+                      strokeWidth={11}
+                      strokeDasharray="18 12"
+                    />
+                    <circle
+                      cx={targetCenterX}
+                      cy={targetCenterY}
+                      r={Math.max(76, Math.round(Math.hypot(targetPolyBox.w, targetPolyBox.h) * 0.54 + 22))}
+                      fill="none"
+                      stroke="#FACC15"
+                      strokeWidth={5.5}
+                      strokeDasharray="18 12"
+                    />
+                  </g>
+                ) : null}
+                <circle cx={targetCenterX} cy={targetCenterY} r={14} fill="#FFFFFF" stroke="#0B1220" strokeWidth={5} />
+              </>
             ) : null}
 
             {calloutText ? (
-              isIllustrated ? (
+              useUnifiedOverlayLayout && placedCallout ? (
+                <g>
+                  {placedCallout.needsLeader ? (
+                    <g>
+                      <line
+                        x1={targetCenterX}
+                        y1={targetCenterY}
+                        x2={placedCallout.connectX}
+                        y2={placedCallout.connectY}
+                        stroke="#080E18"
+                        strokeWidth={9}
+                        strokeLinecap="round"
+                      />
+                      <line
+                        x1={targetCenterX}
+                        y1={targetCenterY}
+                        x2={placedCallout.connectX}
+                        y2={placedCallout.connectY}
+                        stroke="#FACC15"
+                        strokeWidth={4.5}
+                        strokeLinecap="round"
+                      />
+                    </g>
+                  ) : null}
+                  <rect
+                    x={placedCallout.box.x}
+                    y={placedCallout.box.y}
+                    width={placedCallout.box.w}
+                    height={placedCallout.box.h}
+                    rx={14}
+                    fill="rgba(9, 17, 31, 0.94)"
+                    stroke="#FACC15"
+                    strokeWidth={4}
+                  />
+                  <text
+                    x={placedCallout.cx}
+                    y={placedCallout.cy + 14}
+                    textAnchor="middle"
+                    fill="#FFFFFF"
+                    fontSize={42}
+                    fontWeight={900}
+                    fontFamily={TOCHI_THEME.thumbnailFontFamily}
+                    letterSpacing="0.04em"
+                  >
+                    {calloutText}
+                  </text>
+                </g>
+              ) : isIllustrated ? (
                 <OutlinedSvgLabel
                   x={Math.min(1680, Math.max(240, focusX))}
-                  y={
-                    motif === "city_skyscrapers"
-                      ? Math.min(970, focusY + 78)
-                      : Math.max(490, Math.min(940, focusY - 46))
-                  }
+                  y={Math.min(970, focusY + 78)}
                   text={calloutText}
                   fontSize={48}
                   fill="#FFFFFF"

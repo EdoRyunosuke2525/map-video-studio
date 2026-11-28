@@ -656,11 +656,17 @@ def build_thumbnail_props(
             view_lon = focus_ll[1]
     elif is_illustrated and motif in {"region_highlight", "transit_arrow"}:
         if view_zoom > 10:
-            view_zoom = 9
-        _, cur_fy = project_to_canvas(focus_ll[0], focus_ll[1], view_lat, view_lon, view_zoom, 1920, 1080)
-        if cur_fy < 470.0 or cur_fy > 880.0:
-            view_lat = _shift_center_lat_for_target_y(focus_ll[0], view_zoom, desired_y=660.0)
+            view_zoom = 10
+        is_muni_target = bool(primary_reg_name_hint := (ill_spec.get("highlight_region_name") or target_place or "").strip()) and primary_reg_name_hint.endswith(("市", "区", "町", "村"))
+        if motif == "region_highlight" and is_muni_target and view_zoom < 10:
+            view_zoom = min(10, view_zoom + 1)
+            view_lat = _shift_center_lat_for_target_y(focus_ll[0], view_zoom, desired_y=670.0)
             view_lon = focus_ll[1]
+        else:
+            _, cur_fy = project_to_canvas(focus_ll[0], focus_ll[1], view_lat, view_lon, view_zoom, 1920, 1080)
+            if cur_fy < 540.0 or cur_fy > 840.0:
+                view_lat = _shift_center_lat_for_target_y(focus_ll[0], view_zoom, desired_y=665.0)
+                view_lon = focus_ll[1]
 
     # Resolve relief backdrop aligned to (view_lat, view_lon, view_zoom) for illustrated modes
     fallback_relief = ""
@@ -879,7 +885,7 @@ def build_thumbnail_props(
                 tile_cache_dir=tile_cache_dir,
                 output_path=ov_path,
                 timeout_sec=int(cfg.assets.get("request_timeout_sec", 20)),
-                fill_rgba=(225, 29, 46, 212),
+                fill_rgba=(235, 24, 48, 234),
             )
             if ok_ov:
                 target_region_overlay_rel = f"04_assets/maps/{ov_name}"
@@ -1117,14 +1123,17 @@ def _build_land_clipped_region_overlay(
     if region_land.getbbox() is None:
         return False
 
-    outer_black = region_land.filter(ImageFilter.MaxFilter(11))
+    outer_gold = region_land.filter(ImageFilter.MaxFilter(21))
+    outer_black = region_land.filter(ImageFilter.MaxFilter(13))
     mid_white = region_land.filter(ImageFilter.MaxFilter(7))
 
     overlay = Image.new("RGBA", (width, height), (0, 0, 0, 0))
-    black_layer = Image.new("RGBA", (width, height), (8, 14, 24, 240))
+    gold_layer = Image.new("RGBA", (width, height), (250, 204, 21, 195))
+    black_layer = Image.new("RGBA", (width, height), (6, 10, 18, 250))
     white_layer = Image.new("RGBA", (width, height), (255, 255, 255, 255))
     fill_layer = Image.new("RGBA", (width, height), fill_rgba)
 
+    overlay = Image.composite(gold_layer, overlay, outer_gold)
     overlay = Image.composite(black_layer, overlay, outer_black)
     overlay = Image.composite(white_layer, overlay, mid_white)
     overlay = Image.composite(fill_layer, overlay, region_land)
