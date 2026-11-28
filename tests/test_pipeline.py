@@ -2752,6 +2752,8 @@ def test_simplified_youtube_description_credits_tags_and_metadata(tmp_path: Path
         "・サムネイル：",
     ):
         assert required_fragment in desc
+    assert desc.index("【目次】") < desc.index("※ 本動画の台本作成には")
+    assert desc.index("※ 内容に誤りや不足") < desc.index("【主な出典】") < desc.index("【クレジット】")
 
 
 def test_earth_3d_label_stability_across_camera_motions(tmp_path: Path) -> None:
@@ -3694,6 +3696,409 @@ def test_channel_identity_and_multi_city_list_format(tmp_path: Path) -> None:
     assert "#見えてくる地理" in meta["hashtags"]
     assert any("郡山市" in t for t in meta["tags"])
     assert all("なぜ日本の都市5選に" not in c for c in meta["title_candidates"])
+
+
+def test_condensed_subtitle_dp_alignment_and_no_early_cutoff(tmp_path: Path) -> None:
+    import math
+    import struct
+    import wave
+
+    from tts.subtitle_sync import align_subtitles_to_audio, detect_wav_speech_envelope
+
+    # 1. Condensed 6-line subtitles aligned to 4 spoken segments (no mid-scene blackout gaps)
+    seg_timings = [
+        {"text": "1965年、北九州市の人口は104万人を超え、九州で圧倒的な1位でした。", "start_sec": 0.0, "end_sec": 7.288},
+        {"text": "一方、同じ県の福岡市は75万人。", "start_sec": 7.628, "end_sec": 11.387},
+        {"text": "ところが60年後、福岡市は約166万人へ倍増し、北九州市は約90万人へ減少しました。", "start_sec": 11.727, "end_sec": 20.13},
+        {"text": "直線距離わずか60キロの隣り合う2大都市で、なぜ76万人もの大逆転が起きたのでしょうか。", "start_sec": 20.47, "end_sec": 27.863},
+    ]
+    sub_lines = [
+        "1965年、北九州市は104万人超で九州1位でした",
+        "一方、同じ県の福岡市は75万人でした",
+        "60年後、福岡市は約166万人へ倍増します",
+        "北九州市は約90万人まで減少しました",
+        "直線距離わずか60キロの隣り合う2大都市で",
+        "なぜ76万人もの大逆転が起きたのでしょうか",
+    ]
+    fps = 30
+    dur_sec = 27.92
+    aud_frames = math.ceil(dur_sec * fps)
+    chunks = align_subtitles_to_audio(
+        subtitle_lines=sub_lines,
+        highlight_tokens=["1965年", "104万人", "75万人"],
+        audio_duration_sec=dur_sec,
+        start_offset_frames=30,
+        audio_frames=aud_frames,
+        fps=fps,
+        segment_timings=seg_timings,
+        trailing_hold_frames=6,
+    )
+    assert len(chunks) == 6
+    assert chunks[0]["start_frame"] == 30
+    for i in range(len(chunks) - 1):
+        gap = chunks[i + 1]["start_frame"] - chunks[i]["end_frame"]
+        assert 0 <= gap <= 5, f"Unexpected subtitle blackout gap {gap} after chunk {i}: {chunks[i]}"
+        assert chunks[i]["end_frame"] > chunks[i]["start_frame"]
+    # Chunk 1 ("一方、同じ県の福岡市は75万人でした") must span segment 1 (~7.6s..11.4s), not end at 6.2s
+    assert chunks[1]["start_frame"] >= 30 + int(7.4 * fps)
+    assert chunks[1]["end_frame"] >= 30 + int(11.2 * fps)
+    # Final subtitle end_frame never cuts off before measured audio finishes
+    assert chunks[-1]["end_frame"] >= 30 + math.ceil(dur_sec * fps)
+
+    # 2. Quiet trailing syllable in WAV is still preserved inside speech_end_sec
+    wav_p = tmp_path / "quiet_tail.wav"
+    sr = 16000
+    loud = [int(18000 * math.sin(2 * math.pi * 440 * i / sr)) for i in range(int(0.8 * sr))]
+    quiet_tail = [int(1100 * math.sin(2 * math.pi * 440 * i / sr)) for i in range(int(0.5 * sr))]
+    pcm = loud + quiet_tail
+    with wave.open(str(wav_p), "wb") as wf:
+        wf.setnchannels(1)
+        wf.setsampwidth(2)
+        wf.setframerate(sr)
+        wf.writeframes(struct.pack(f"<{len(pcm)}h", *pcm))
+    env = detect_wav_speech_envelope(wav_p)
+    assert env is not None
+    assert env["speech_end_sec"] >= 1.24
+
+
+def test_map_arrow_and_region_label_zero_collision(tmp_path: Path) -> None:
+    import shutil
+
+    cfg = load_config(load_env=False)
+    remotion_dir = cfg.resolve_path("remotion")
+    tsc_cmd = remotion_dir / "node_modules" / ".bin" / "tsc.cmd"
+    if not tsc_cmd.exists():
+        tsc_cmd = remotion_dir / "node_modules" / ".bin" / "tsc"
+    node_exe = shutil.which("node")
+    if not tsc_cmd.exists() or not node_exe:
+        pytest.skip("Node/tsc unavailable for map arrow/label collision check")
+
+    out_js_dir = tmp_path / "js_out"
+    comp = subprocess.run(
+        [
+            str(tsc_cmd),
+            str(remotion_dir / "src" / "utils" / "geoPath.ts"),
+            str(remotion_dir / "src" / "utils" / "layout.ts"),
+            "--target",
+            "ES2022",
+            "--module",
+            "commonjs",
+            "--moduleResolution",
+            "node",
+            "--esModuleInterop",
+            "--skipLibCheck",
+            "--outDir",
+            str(out_js_dir),
+        ],
+        cwd=str(remotion_dir),
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    assert comp.returncode == 0, f"tsc failed: {comp.stdout}\n{comp.stderr}"
+    (tmp_path / "package.json").write_text('{"type": "commonjs"}\n', encoding="utf-8")
+    (out_js_dir / "package.json").write_text('{"type": "commonjs"}\n', encoding="utf-8")
+
+    probe_js = tmp_path / "check_map_collisions.js"
+    probe_js.write_text(
+        """
+const assert = require("assert");
+const path = require("path");
+const { curvedArrowPath, segIntersectsRectGeo } = require(path.join(process.argv[2], "utils", "geoPath.js"));
+const {
+  solveMapLabels,
+  resolveRegionLabelPlacements,
+  extractRouteGeometrySegments,
+  rectsOverlap,
+  segmentIntersectsRect,
+} = require(path.join(process.argv[2], "utils", "layout.js"));
+
+function verifyScene(name, { markers, routes, regions, uiObstacles }) {
+  const bounds = { x: 84, y: 120, w: 1752, h: 738 };
+  const pinRects = markers.map((mk, idx) => {
+    const r = idx === 0 ? 22 : 16;
+    return { x: mk.x - r, y: mk.y - r, w: r * 2, h: r * 2 };
+  });
+
+  const pass1Routes = routes.map((rt) => {
+    const pts = rt.points || [];
+    if (rt.kind === "vector_arrow" && pts.length >= 2) {
+      const res = curvedArrowPath(pts[0], pts[pts.length - 1], Boolean(rt.curved), { obstacles: uiObstacles });
+      return { ...rt, sampledPoints: res.samplePoints };
+    }
+    return rt;
+  });
+
+  let solved = solveMapLabels({ markers, routes: pass1Routes, obstacles: uiObstacles, bounds });
+  const geom1 = extractRouteGeometrySegments(pass1Routes, uiObstacles);
+  let regLabels = resolveRegionLabelPlacements(
+    regions,
+    [...uiObstacles, ...solved.markers.map((m) => m.box), ...solved.routes.map((r) => r.box)],
+    { ...geom1, pinRects, bounds }
+  );
+
+  const arrowObs = [
+    ...uiObstacles,
+    ...solved.markers.map((m) => m.box),
+    ...solved.routes.map((r) => r.box),
+    ...regLabels.map((p) => p.box),
+  ];
+
+  const finalRoutes = routes.map((rt) => {
+    const pts = rt.points || [];
+    if (rt.kind === "vector_arrow" && pts.length >= 2) {
+      const res = curvedArrowPath(pts[0], pts[pts.length - 1], Boolean(rt.curved), { obstacles: arrowObs });
+      return { ...rt, sampledPoints: res.samplePoints };
+    }
+    return rt;
+  });
+
+  // Safety re-solve if any finalized arrow shifted near a box
+  const checkBoxes = [
+    ...solved.markers.map((m) => m.box),
+    ...solved.routes.map((r) => r.box),
+    ...regLabels.map((p) => p.box),
+  ];
+  const needResolve = finalRoutes.some((rt) => {
+    if (rt.kind !== "vector_arrow") return false;
+    const pts = rt.sampledPoints || rt.points || [];
+    for (let i = 0; i < pts.length - 1; i++) {
+      for (const b of checkBoxes) {
+        if (segIntersectsRectGeo(pts[i], pts[i + 1], b, 8)) return true;
+      }
+    }
+    return false;
+  });
+  if (needResolve) {
+    solved = solveMapLabels({ markers, routes: finalRoutes, obstacles: uiObstacles, bounds });
+    const geom2 = extractRouteGeometrySegments(finalRoutes, arrowObs);
+    regLabels = resolveRegionLabelPlacements(
+      regions,
+      [...uiObstacles, ...solved.markers.map((m) => m.box), ...solved.routes.map((r) => r.box)],
+      { ...geom2, pinRects, bounds }
+    );
+  }
+
+  const allBoxes = [
+    ...solved.markers.map((m) => ({ kind: "marker", box: m.box })),
+    ...solved.routes.map((r) => ({ kind: "route", box: r.box })),
+    ...regLabels.map((p) => ({ kind: "region", box: p.box })),
+  ];
+
+  // Assert zero box-vs-box overlaps
+  for (let i = 0; i < allBoxes.length; i++) {
+    for (let j = i + 1; j < allBoxes.length; j++) {
+      assert(!rectsOverlap(allBoxes[i].box, allBoxes[j].box, 4),
+        `${name}: box overlap between ${allBoxes[i].kind}[${i}] and ${allBoxes[j].kind}[${j}]`);
+    }
+  }
+
+  // Assert zero arrow/route segment vs label box intersections
+  const finalGeom = extractRouteGeometrySegments(finalRoutes, uiObstacles);
+  for (const seg of [...finalGeom.arrowSegments, ...finalGeom.routeSegments]) {
+    for (const item of allBoxes) {
+      assert(!segmentIntersectsRect(seg[0], seg[1], item.box, 4),
+        `${name}: route/arrow segment intersects ${item.kind} box ${JSON.stringify(item.box)}`);
+    }
+  }
+}
+
+// Scenario 1: Kimitsu steel transfer (2 vector arrows + 3 markers + 2 region labels)
+verifyScene("kimitsu", {
+  uiObstacles: [{ x: 36, y: 20, w: 1140, h: 196 }],
+  markers: [
+    { name: "八幡製鉄所", kind: "factory", x: 550, y: 590 },
+    { name: "大分製鉄所", kind: "factory", x: 630, y: 640 },
+    { name: "君津製鉄所", kind: "factory", x: 1330, y: 390 },
+  ],
+  routes: [
+    {
+      label: "君津製鉄所への配置転換",
+      kind: "vector_arrow",
+      curved: true,
+      points: [{ x: 550, y: 590 }, { x: 1330, y: 390 }],
+    },
+    {
+      label: "大分製鉄所への展開",
+      kind: "vector_arrow",
+      curved: true,
+      points: [{ x: 550, y: 590 }, { x: 630, y: 640 }],
+    },
+  ],
+  regions: [
+    { name: "北九州市", label: "北九州市（八幡）", show_label: true, centroid_x: 550, centroid_y: 590, polygons: [] },
+    { name: "千葉県君津市", label: "千葉県君津市", show_label: true, centroid_x: 1330, centroid_y: 390, polygons: [] },
+  ],
+});
+
+// Scenario 2: Fukuoka vs Kitakyushu (rail polyline + 2 markers + 2 region labels)
+verifyScene("fukuoka_kitakyushu", {
+  uiObstacles: [{ x: 36, y: 20, w: 1140, h: 196 }],
+  markers: [
+    { name: "博多（福岡市）", kind: "city", x: 460, y: 690 },
+    { name: "小倉（北九州市）", kind: "city", x: 890, y: 400 },
+  ],
+  routes: [
+    {
+      label: "山陽新幹線・鹿児島本線（約60km）",
+      kind: "rail",
+      mode_label: "幹線軸",
+      points: [
+        { x: 460, y: 690 },
+        { x: 560, y: 610 },
+        { x: 690, y: 530 },
+        { x: 790, y: 460 },
+        { x: 890, y: 400 },
+      ],
+    },
+  ],
+  regions: [
+    { name: "福岡市", label: "福岡市（単核）", show_label: true, centroid_x: 460, centroid_y: 690, polygons: [] },
+    { name: "北九州市", label: "北九州市（多核）", show_label: true, centroid_x: 890, centroid_y: 400, polygons: [] },
+  ],
+});
+
+console.log("MAP_COLLISIONS_OK");
+""",
+        encoding="utf-8",
+    )
+    run_node = subprocess.run([node_exe, str(probe_js), str(out_js_dir)], capture_output=True, text=True, check=False)
+    assert run_node.returncode == 0, f"Map collision check failed:\n{run_node.stdout}\n{run_node.stderr}"
+    assert "MAP_COLLISIONS_OK" in run_node.stdout
+
+
+def test_municipality_polygon_union_inland_river_and_thumbnail_props(tmp_path: Path) -> None:
+    from PIL import Image, ImageDraw
+    from src.assets.municipality_geo import (
+        dissolve_adjacent_polygon_rings,
+        extract_municipality_polygons_from_geojson,
+    )
+    from src.stages.thumbnail_stage import _build_land_clipped_region_overlay, build_thumbnail_props
+
+    # 1. Adjacent wards dissolve cleanly into a single outer ring without internal shared edges
+    ward_a = [(33.50, 130.30), (33.50, 130.40), (33.60, 130.40), (33.60, 130.30), (33.50, 130.30)]
+    ward_b = [(33.50, 130.40), (33.50, 130.50), (33.60, 130.50), (33.60, 130.40), (33.50, 130.40)]
+    dissolved = dissolve_adjacent_polygon_rings([ward_a, ward_b])
+    assert len(dissolved) == 1
+    assert len(dissolved[0]) == 5  # Unified outer rectangle (4 corners + closing point)
+
+    ward_gj = {
+        "type": "FeatureCollection",
+        "features": [
+            {
+                "type": "Feature",
+                "properties": {"N03_001": "福岡県", "N03_003": "福岡市", "N03_004": "中央区"},
+                "geometry": {"type": "Polygon", "coordinates": [[[p[1], p[0]] for p in ward_a]]},
+            },
+            {
+                "type": "Feature",
+                "properties": {"N03_001": "福岡県", "N03_003": "福岡市", "N03_004": "博多区"},
+                "geometry": {"type": "Polygon", "coordinates": [[[p[1], p[0]] for p in ward_b]]},
+            },
+        ],
+    }
+    extracted = extract_municipality_polygons_from_geojson(ward_gj, "福岡市", prefecture_name="福岡県")
+    assert len(extracted) == 1
+
+    # 2. Land-clipped overlay clips exterior sea while preserving narrow inland blue rivers inside polygon
+    pale_tile = Image.new("RGBA", (1920, 1080), (242, 240, 232, 255))
+    draw = ImageDraw.Draw(pale_tile)
+    draw.rectangle([0, 0, 1919, 320], fill=(120, 175, 235, 255))  # Exterior northern sea
+    draw.line([(960, 200), (960, 760)], fill=(120, 175, 235, 255), width=4)  # Narrow inland river
+
+    ov_path = tmp_path / "ov_test.png"
+    with patch("src.stages.thumbnail_stage._assemble_mosaic_rgba", return_value=(pale_tile, 0)):
+        ok = _build_land_clipped_region_overlay(
+            polygons_px=[[[760, 260], [1160, 260], [1160, 720], [760, 720], [760, 260]]],
+            view_lat=33.6,
+            view_lon=130.4,
+            view_zoom=9,
+            gsi_cfg={"layers": {"pale": {"ext": "png", "min_zoom": 5, "max_zoom": 16}}},
+            tile_cache_dir=None,
+            output_path=ov_path,
+        )
+    assert ok is True
+    with Image.open(ov_path) as ov_im:
+        # Exterior sea pixel inside polygon top (y=275) is clipped transparent; inland river (960, 500) remains filled!
+        assert ov_im.getpixel((900, 275))[3] == 0
+        r_in, g_in, b_in, a_in = ov_im.getpixel((960, 500))
+        assert a_in > 180 and r_in > b_in
+
+    # 3. compare_buildings strips stray scene routes (no mystery blue line) & disables pointer_arrow
+    cfg = load_config(load_env=False)
+    run_paths = create_run(tmp_path / "runs", "cmp-thumb-clean", date_str="20261128")
+    script = _sample_script_dict()
+    script["target_place"] = "福岡市"
+    script["scenes"][0]["visual_spec"]["routes"] = [
+        {
+            "label": "鹿児島本線",
+            "kind": "rail",
+            "mode_label": "新幹線",
+            "waypoints": [{"lat": 33.59, "lon": 130.40}, {"lat": 33.88, "lon": 130.87}],
+        }
+    ]
+    run_paths.script_file.write_text(json.dumps(script, ensure_ascii=False), encoding="utf-8")
+    run_paths.map_data_file.write_text(
+        json.dumps(
+            {
+                "width": 1920,
+                "height": 1080,
+                "map_center": {"lat": 33.7, "lon": 130.6, "zoom": 9},
+                "gsi_backdrop": "",
+                "islands": [],
+                "scenes": {
+                    "s01": {
+                        "map_style": "pale",
+                        "map_view": {"lat": 33.7, "lon": 130.6, "zoom": 9},
+                        "effective_zoom": 9,
+                        "markers": [
+                            {"name": "福岡市", "kind": "city", "lat": 33.59, "lon": 130.40, "x": 700, "y": 600},
+                            {"name": "北九州市", "kind": "city", "lat": 33.88, "lon": 130.87, "x": 1100, "y": 480},
+                        ],
+                        "routes": [
+                            {
+                                "label": "鹿児島本線",
+                                "kind": "rail",
+                                "mode_label": "新幹線",
+                                "points": [
+                                    {"lat": 33.59, "lon": 130.40, "x": 700, "y": 600},
+                                    {"lat": 33.88, "lon": 130.87, "x": 1100, "y": 480},
+                                ],
+                            }
+                        ],
+                    }
+                },
+            },
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
+    thumb_spec = {
+        "top_hook": "なぜ福岡だけ倍増",
+        "bottom_impact": "北九州と76万人差",
+        "emphasis_word": "76万人差",
+        "badge_text": "距離60km",
+        "question_mark_accent": True,
+        "selected_scene_id": "s01",
+        "visual_style": "illustrated_compare",
+        "color_scheme": "yellow_red",
+        "map_callout": "60km",
+        "text_layout": "outlined",
+        "illustration_elements": {
+            "motif": "compare_buildings",
+            "highlight_region_name": "福岡市・北九州市",
+            "pointer_arrow": True,
+            "compare_items": [
+                {"label": "福岡市", "tag_text": "166万人 倍増", "scale": "large", "icon": "skyscraper", "highlight": True, "lat": 33.59, "lon": 130.40},
+                {"label": "北九州市", "tag_text": "90万人 減少", "scale": "small", "icon": "port", "highlight": False, "lat": 33.88, "lon": 130.87},
+            ],
+        },
+    }
+    props = build_thumbnail_props(cfg, run_paths, thumb_spec, enable_network=False)
+    assert props["sceneGeo"]["routes"] == []
+    assert props["spec"]["illustration_elements"]["pointer_arrow"] is False
+    assert all(440.0 <= item["y"] <= 900.0 for item in props["projectedCompareItems"])
+
 
 
 

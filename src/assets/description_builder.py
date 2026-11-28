@@ -521,7 +521,14 @@ def build_youtube_description(
         )
     lines.append("")
 
-    # 2. Concise notes (AI assistance, synthetic voice, source/image policy, survey date, correction invite)
+    # 2. Chapters (00:00 start)
+    lines.append("【目次】")
+    chapters = extract_chapters(script_data, timings_data)
+    for ch in chapters:
+        lines.append(f"{ch['time']} {ch['title']}")
+    lines.append("")
+
+    # 3. Concise notes (AI assistance, synthetic voice, source/image policy, survey date, correction invite)
     ai_note = (
         ai_disclosure_text
         or str(yt_cfg.get("ai_disclosure_text") or "").strip()
@@ -538,13 +545,6 @@ def build_youtube_description(
     lines.append(ai_note)
     lines.append(policy_note)
     lines.append(correction_note)
-    lines.append("")
-
-    # 3. Chapters (00:00 start)
-    lines.append("【目次】")
-    chapters = extract_chapters(script_data, timings_data)
-    for ch in chapters:
-        lines.append(f"{ch['time']} {ch['title']}")
     lines.append("")
 
     # 4. Curated Key Sources (5-8 concise bullets)
