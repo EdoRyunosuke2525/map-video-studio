@@ -270,6 +270,10 @@ def generate_youtube_hashtags(
         clean = re.sub(r"\s+", "", cand).lstrip("#")
         if not clean or clean.lower() in seen:
             continue
+        # Hashtags must be short single tokens (schema maxLength 40 incl. '#');
+        # skip sentence-like candidates such as long target_place strings.
+        if len(clean) > 20 or re.search(r"[（）()・、。,，/／「」『』]", clean):
+            continue
         seen.add(clean.lower())
         out.append(f"#{clean}")
         if len(out) >= limit:
