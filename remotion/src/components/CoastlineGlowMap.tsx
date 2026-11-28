@@ -3,8 +3,12 @@ import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "rem
 import { MapData, ProjectedSceneGeo } from "../types";
 import { MAP_THEME, SAFE_AREA, TOCHI_THEME } from "../theme";
 import { pointsToSmoothSvgPath } from "../utils/geoPath";
-import { Rect, solveMapLabels } from "../utils/layout";
-import { RegionHighlightOverlay } from "./RegionHighlightOverlay";
+import { extractRouteGeometrySegments, Rect, solveMapLabels } from "../utils/layout";
+import {
+  RegionHighlightOverlay,
+  RegionLabelsLayer,
+  resolveRegionLabelPlacements,
+} from "./RegionHighlightOverlay";
 
 interface CoastlineGlowMapProps {
   mapData: MapData;
@@ -66,19 +70,34 @@ export const CoastlineGlowMap: React.FC<CoastlineGlowMapProps> = ({
   if (headline) {
     obstacles.push({ x: 36, y: 24, w: 720, h: 120 });
   }
+  const labelBounds: Rect = {
+    x: 84,
+    y: 96,
+    w: SAFE_AREA.width - 168,
+    h: SAFE_AREA.height - SAFE_AREA.bottomReserved - 96,
+  };
+  const pinRects: Rect[] = markers.map((mk, idx) => {
+    const r = idx === 0 ? 20 : 14;
+    return { x: mk.x - r, y: mk.y - r, w: r * 2, h: r * 2 };
+  });
   const solved = solveMapLabels({
     markers,
-    routes: [],
+    routes,
     obstacles,
-    bounds: {
-      x: 84,
-      y: 96,
-      w: SAFE_AREA.width - 168,
-      h: SAFE_AREA.height - SAFE_AREA.bottomReserved - 96,
-    },
+    bounds: labelBounds,
     primaryFontSize: 26,
     secondaryFontSize: 23,
   });
+  const routeGeom = extractRouteGeometrySegments(routes, obstacles);
+  const regionLabelPlacements = resolveRegionLabelPlacements(
+    regions,
+    [...obstacles, ...solved.markers.map((m) => m.box)],
+    {
+      ...routeGeom,
+      pinRects,
+      bounds: labelBounds,
+    }
+  );
 
   return (
     <AbsoluteFill
@@ -121,12 +140,12 @@ export const CoastlineGlowMap: React.FC<CoastlineGlowMapProps> = ({
             </filter>
           </defs>
 
-          {/* Optional region highlights (prefectures or single/multiple municipalities) */}
+          {/* Optional region highlights (polygons below glowing lines; badges rendered above) */}
           <RegionHighlightOverlay
             regions={regions}
             opacity={regionOpacity}
+            showLabels={false}
             glowFilterId="coastOuterGlow"
-            obstacles={[...obstacles, ...solved.markers.map((m) => m.box)]}
           />
 
           {/* Multi-pass glowing amber/gold coastline or highlight curves */}
@@ -269,6 +288,8 @@ export const CoastlineGlowMap: React.FC<CoastlineGlowMapProps> = ({
               </g>
             );
           })}
+
+          <RegionLabelsLayer placements={regionLabelPlacements} opacity={regionOpacity} />
         </svg>
       </div>
 

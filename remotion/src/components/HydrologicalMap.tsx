@@ -3,8 +3,20 @@ import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, us
 import { MapData, ProjectedInfoCard, ProjectedSceneGeo } from "../types";
 import { MAP_THEME, SAFE_AREA, TOCHI_THEME } from "../theme";
 import { pointsToSmoothSvgPath } from "../utils/geoPath";
-import { estimateTextWidth, Point, Rect, rectsOverlap, segmentIntersectsRect, solveMapLabels } from "../utils/layout";
-import { RegionHighlightOverlay } from "./RegionHighlightOverlay";
+import {
+  estimateTextWidth,
+  extractRouteGeometrySegments,
+  Point,
+  Rect,
+  rectsOverlap,
+  segmentIntersectsRect,
+  solveMapLabels,
+} from "../utils/layout";
+import {
+  RegionHighlightOverlay,
+  RegionLabelsLayer,
+  resolveRegionLabelPlacements,
+} from "./RegionHighlightOverlay";
 
 interface HydrologicalMapProps {
   mapData: MapData;
@@ -171,19 +183,36 @@ export const HydrologicalMap: React.FC<HydrologicalMapProps> = ({
     ...placedInfoCards.map((c) => c.box),
   ];
 
+  const labelBounds: Rect = {
+    x: 56,
+    y: 120,
+    w: SAFE_AREA.width - 112,
+    h: SAFE_AREA.height - SAFE_AREA.bottomReserved - 120,
+  };
+  const pinRects: Rect[] = markers.map((mk, idx) => {
+    const r = idx === 0 ? 18 : 14;
+    return { x: mk.x - r, y: mk.y - r, w: r * 2, h: r * 2 };
+  });
+
   const solvedMarkers = solveMapLabels({
     markers,
     routes,
     obstacles: allObstacles,
-    bounds: {
-      x: 56,
-      y: 120,
-      w: SAFE_AREA.width - 112,
-      h: SAFE_AREA.height - SAFE_AREA.bottomReserved - 120,
-    },
+    bounds: labelBounds,
     primaryFontSize: 25,
     secondaryFontSize: 24,
   });
+
+  const hydroRouteGeom = extractRouteGeometrySegments(routes, allObstacles);
+  const regionLabelPlacements = resolveRegionLabelPlacements(
+    regions,
+    [...allObstacles, ...solvedMarkers.markers.map((m) => m.box)],
+    {
+      ...hydroRouteGeom,
+      pinRects,
+      bounds: labelBounds,
+    }
+  );
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#6C9EC7", overflow: "hidden" }}>
@@ -211,7 +240,7 @@ export const HydrologicalMap: React.FC<HydrologicalMapProps> = ({
         ) : null}
 
         <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}>
-          {regions.length > 0 ? <RegionHighlightOverlay regions={regions} /> : null}
+          {regions.length > 0 ? <RegionHighlightOverlay regions={regions} showLabels={false} /> : null}
 
           {/* Secondary white tributary network */}
           {tributaries.map((pts, tIdx) => {
@@ -396,6 +425,8 @@ export const HydrologicalMap: React.FC<HydrologicalMapProps> = ({
               </g>
             );
           })}
+
+          <RegionLabelsLayer placements={regionLabelPlacements} />
         </svg>
       </div>
 

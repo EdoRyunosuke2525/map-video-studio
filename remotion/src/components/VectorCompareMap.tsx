@@ -2,9 +2,18 @@ import React from "react";
 import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { MapData, ProjectedSceneGeo } from "../types";
 import { MAP_THEME, SAFE_AREA, TOCHI_THEME } from "../theme";
-import { curvedArrowPath, pointsToSmoothSvgPath } from "../utils/geoPath";
-import { estimateTextWidth, Rect, solveMapLabels } from "../utils/layout";
-import { RegionHighlightOverlay, resolveRegionLabelPlacements } from "./RegionHighlightOverlay";
+import { curvedArrowPath, pointsToSmoothSvgPath, segIntersectsRectGeo } from "../utils/geoPath";
+import {
+  estimateTextWidth,
+  extractRouteGeometrySegments,
+  Rect,
+  solveMapLabels,
+} from "../utils/layout";
+import {
+  RegionHighlightOverlay,
+  RegionLabelsLayer,
+  resolveRegionLabelPlacements,
+} from "./RegionHighlightOverlay";
 
 interface VectorCompareMapProps {
   mapData: MapData;
@@ -51,6 +60,17 @@ export const VectorCompareMap: React.FC<VectorCompareMapProps> = ({
     uiObstacles.push({ x: (1920 - bannerW) / 2, y: 20, w: bannerW, h: 98 });
   }
 
+  const labelBounds: Rect = {
+    x: 84,
+    y: 120,
+    w: SAFE_AREA.width - 168,
+    h: SAFE_AREA.height - SAFE_AREA.bottomReserved - 120,
+  };
+  const pinRects: Rect[] = markers.map((mk, idx) => {
+    const r = idx === 0 ? 22 : 16;
+    return { x: mk.x - r, y: mk.y - r, w: r * 2, h: r * 2 };
+  });
+
   // Pass 1: initial arrow geometry avoiding UI banners
   const pass1Routes = routes.map((rt) => {
     const pts = rt.points ?? [];
@@ -65,25 +85,31 @@ export const VectorCompareMap: React.FC<VectorCompareMapProps> = ({
   });
 
   // Pass 2: solve marker label boxes clear of banners and Pass 1 arrows
-  const solved = solveMapLabels({
+  let solved = solveMapLabels({
     markers,
     routes: pass1Routes,
     obstacles: uiObstacles,
-    bounds: {
-      x: 84,
-      y: 120,
-      w: SAFE_AREA.width - 168,
-      h: SAFE_AREA.height - SAFE_AREA.bottomReserved - 120,
-    },
+    bounds: labelBounds,
     primaryFontSize: 27,
     secondaryFontSize: 26,
     routeFontSize: 22,
   });
 
-  const placedMarkerBoxes = solved.markers.map((m) => m.box);
-  const regionLabelPlacements = resolveRegionLabelPlacements(regions, [...uiObstacles, ...placedMarkerBoxes]);
-  const regionLabelBoxes = regionLabelPlacements.map((p) => p.box);
-  const arrowObstacles: Rect[] = [...uiObstacles, ...placedMarkerBoxes, ...regionLabelBoxes];
+  const geom1 = extractRouteGeometrySegments(pass1Routes, uiObstacles);
+  let regionLabelPlacements = resolveRegionLabelPlacements(
+    regions,
+    [...uiObstacles, ...solved.markers.map((m) => m.box)],
+    {
+      ...geom1,
+      pinRects,
+      bounds: labelBounds,
+    }
+  );
+  const arrowObstacles: Rect[] = [
+    ...uiObstacles,
+    ...solved.markers.map((m) => m.box),
+    ...regionLabelPlacements.map((p) => p.box),
+  ];
 
   // Pass 3: finalize arrows routing cleanly around placed label boxes & banners
   const finalArrowGeoms = routes.map((rt) => {
@@ -104,8 +130,46 @@ export const VectorCompareMap: React.FC<VectorCompareMapProps> = ({
       d: pointsToSmoothSvgPath(pts),
       tip: last,
       tipAngleDeg: (Math.atan2(last.y - prev.y, last.x - prev.x) * 180) / Math.PI,
+      samplePoints: pts,
     };
   });
+
+  // Pass 4: if any finalized arrow had to pass near a label box, re-solve labels strictly around final arrow paths
+  const finalBoxes = [...solved.markers.map((m) => m.box), ...regionLabelPlacements.map((p) => p.box)];
+  const hasFinalOverlap = finalArrowGeoms.some((geom) => {
+    const pts = geom?.samplePoints ?? [];
+    for (let i = 0; i < pts.length - 1; i++) {
+      for (const box of finalBoxes) {
+        if (segIntersectsRectGeo(pts[i], pts[i + 1], box, 8)) return true;
+      }
+    }
+    return false;
+  });
+  if (hasFinalOverlap) {
+    const finalRoutesInput = routes.map((rt, idx) => {
+      const g = finalArrowGeoms[idx];
+      return g && g.samplePoints ? { ...rt, sampledPoints: g.samplePoints } : rt;
+    });
+    solved = solveMapLabels({
+      markers,
+      routes: finalRoutesInput,
+      obstacles: uiObstacles,
+      bounds: labelBounds,
+      primaryFontSize: 27,
+      secondaryFontSize: 26,
+      routeFontSize: 22,
+    });
+    const geomFinal = extractRouteGeometrySegments(finalRoutesInput, arrowObstacles);
+    regionLabelPlacements = resolveRegionLabelPlacements(
+      regions,
+      [...uiObstacles, ...solved.markers.map((m) => m.box)],
+      {
+        ...geomFinal,
+        pinRects,
+        bounds: labelBounds,
+      }
+    );
+  }
 
   return (
     <AbsoluteFill
@@ -139,8 +203,8 @@ export const VectorCompareMap: React.FC<VectorCompareMapProps> = ({
         ) : null}
 
         <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ position: "absolute", inset: 0 }}>
-          {/* Double-stroke region/municipality contours */}
-          <RegionHighlightOverlay regions={regions} obstacles={[...uiObstacles, ...placedMarkerBoxes]} />
+          {/* Double-stroke region/municipality contours (polygons below arrows; badges rendered above) */}
+          <RegionHighlightOverlay regions={regions} showLabels={false} />
 
           {/* Strategic white-haloed red vector arrows */}
           {routes.map((rt, idx) => {
@@ -283,6 +347,9 @@ export const VectorCompareMap: React.FC<VectorCompareMapProps> = ({
               </g>
             );
           })}
+
+          {/* Region label cards rendered strictly above arrows & pins */}
+          <RegionLabelsLayer placements={regionLabelPlacements} />
         </svg>
       </div>
 

@@ -2,9 +2,17 @@ import React from "react";
 import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { MapData, MapStyle, ProjectedSceneGeo } from "../types";
 import { SAFE_AREA, TOCHI_THEME, MAP_THEME } from "../theme";
-import { curvedArrowPath, polygonToSvgPath } from "../utils/geoPath";
-import { Rect, solveMapLabels } from "../utils/layout";
-import { RegionHighlightOverlay } from "./RegionHighlightOverlay";
+import { curvedArrowPath, polygonToSvgPath, segIntersectsRectGeo } from "../utils/geoPath";
+import {
+  extractRouteGeometrySegments,
+  Rect,
+  solveMapLabels,
+} from "../utils/layout";
+import {
+  RegionHighlightOverlay,
+  RegionLabelsLayer,
+  resolveRegionLabelPlacements,
+} from "./RegionHighlightOverlay";
 import { RouteAnimation } from "./RouteAnimation";
 
 interface MapLayerProps {
@@ -150,6 +158,17 @@ export const MapLayer: React.FC<MapLayerProps> = ({
     obstacles.push({ x: 48, y: 495, w: 1824, h: 375 });
   }
 
+  const labelBounds: Rect = {
+    x: 96,
+    y: 148,
+    w: SAFE_AREA.width - 192,
+    h: SAFE_AREA.height - SAFE_AREA.bottomReserved - 168,
+  };
+  const pinRects: Rect[] = markers.map((mk, idx) => {
+    const r = idx === 0 ? 22 : 16;
+    return { x: mk.x - r, y: mk.y - r, w: r * 2, h: r * 2 };
+  });
+
   const routesForSolver = routes.map((rt) => {
     const pts = rt.points ?? [];
     if (rt.kind === "vector_arrow" && pts.length >= 2) {
@@ -159,26 +178,88 @@ export const MapLayer: React.FC<MapLayerProps> = ({
     return rt;
   });
 
-  const solved = solveMapLabels({
+  let solved = solveMapLabels({
     markers,
     routes: routesForSolver,
     obstacles,
-    bounds: {
-      x: 96,
-      y: 148,
-      w: SAFE_AREA.width - 192,
-      h: SAFE_AREA.height - SAFE_AREA.bottomReserved - 168,
-    },
+    bounds: labelBounds,
     primaryFontSize: 28,
     secondaryFontSize: 25,
     routeFontSize: 23,
   });
 
-  const labelAndUiObstacles: Rect[] = [
+  const geom1 = extractRouteGeometrySegments(routesForSolver, obstacles);
+  let regionLabelPlacements = resolveRegionLabelPlacements(
+    regions,
+    [...obstacles, ...solved.markers.map((m) => m.box), ...solved.routes.map((r) => r.box)],
+    {
+      ...geom1,
+      pinRects,
+      bounds: labelBounds,
+    }
+  );
+
+  let labelAndUiObstacles: Rect[] = [
     ...obstacles,
     ...solved.markers.map((m) => m.box),
     ...solved.routes.map((r) => r.box),
+    ...regionLabelPlacements.map((p) => p.box),
   ];
+
+  // Re-route vector arrows around placed marker/route/region labels, then re-solve labels if any arrow shifts near a label
+  const routesFinal = routes.map((rt) => {
+    const pts = rt.points ?? [];
+    if (rt.kind === "vector_arrow" && pts.length >= 2) {
+      const res = curvedArrowPath(pts[0], pts[pts.length - 1], Boolean(rt.curved), {
+        obstacles: labelAndUiObstacles,
+      });
+      return { ...rt, sampledPoints: res.samplePoints };
+    }
+    return rt;
+  });
+
+  const allLabelBoxes = [
+    ...solved.markers.map((m) => m.box),
+    ...solved.routes.map((r) => r.box),
+    ...regionLabelPlacements.map((p) => p.box),
+  ];
+  const arrowShiftedHit = routesFinal.some((rt) => {
+    if (rt.kind !== "vector_arrow") return false;
+    const pts = ("sampledPoints" in rt && rt.sampledPoints ? rt.sampledPoints : rt.points) ?? [];
+    for (let i = 0; i < pts.length - 1; i++) {
+      for (const box of allLabelBoxes) {
+        if (segIntersectsRectGeo(pts[i], pts[i + 1], box, 8)) return true;
+      }
+    }
+    return false;
+  });
+  if (arrowShiftedHit) {
+    solved = solveMapLabels({
+      markers,
+      routes: routesFinal,
+      obstacles,
+      bounds: labelBounds,
+      primaryFontSize: 28,
+      secondaryFontSize: 25,
+      routeFontSize: 23,
+    });
+    const geom2 = extractRouteGeometrySegments(routesFinal, labelAndUiObstacles);
+    regionLabelPlacements = resolveRegionLabelPlacements(
+      regions,
+      [...obstacles, ...solved.markers.map((m) => m.box), ...solved.routes.map((r) => r.box)],
+      {
+        ...geom2,
+        pinRects,
+        bounds: labelBounds,
+      }
+    );
+    labelAndUiObstacles = [
+      ...obstacles,
+      ...solved.markers.map((m) => m.box),
+      ...solved.routes.map((r) => r.box),
+      ...regionLabelPlacements.map((p) => p.box),
+    ];
+  }
 
   const routeRevealProgress = interpolate(
     frame,
@@ -260,7 +341,7 @@ export const MapLayer: React.FC<MapLayerProps> = ({
             : null}
 
           {!dimForOverlay && regions.length > 0 ? (
-            <RegionHighlightOverlay regions={regions} obstacles={labelAndUiObstacles} />
+            <RegionHighlightOverlay regions={regions} showLabels={false} />
           ) : null}
 
           {!dimForOverlay && primaryMarker ? (
@@ -452,6 +533,10 @@ export const MapLayer: React.FC<MapLayerProps> = ({
                 </g>
               );
             })}
+
+          {!dimForOverlay && regionLabelPlacements.length > 0 ? (
+            <RegionLabelsLayer placements={regionLabelPlacements} />
+          ) : null}
         </svg>
       </div>
 

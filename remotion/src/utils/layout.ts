@@ -1,3 +1,5 @@
+import { MAP_THEME } from "../theme";
+import { ProjectedRegionPolygon } from "../types";
 import { curvedArrowPath } from "./geoPath";
 
 export interface Rect {
@@ -264,14 +266,14 @@ export function solveMapLabels(params: {
       candidates.push({ x: cx, y: cy, needsLeader: false });
     }
 
-    // Rings 2-6: radial leader callout placements
+    // Rings 2-7: radial leader callout placements
     const radialSpecs = [
-      { dist: 62, steps: 12 },
-      { dist: 118, steps: 16 },
+      { dist: 64, steps: 16 },
+      { dist: 120, steps: 16 },
       { dist: 184, steps: 16 },
-      { dist: 250, steps: 16 },
-      { dist: 320, steps: 16 },
-      { dist: 390, steps: 16 },
+      { dist: 252, steps: 16 },
+      { dist: 324, steps: 16 },
+      { dist: 400, steps: 16 },
     ];
     for (const spec of radialSpecs) {
       for (let s = 0; s < spec.steps; s++) {
@@ -291,54 +293,54 @@ export function solveMapLabels(params: {
     let bestBox: Rect = { x: mk.x + 22, y: mk.y - boxH / 2, w: boxW, h: boxH };
     let bestNeedsLeader = false;
 
-    for (const cand of candidates) {
-      const clamped = clampBoxToBounds(cand.x, cand.y, boxW, boxH, bounds);
+    const evalMarkerCand = (candX: number, candY: number, needsLeader: boolean) => {
+      const clamped = clampBoxToBounds(candX, candY, boxW, boxH, bounds);
       const box: Rect = { x: clamped.x, y: clamped.y, w: boxW, h: boxH };
       const anchor = nearestAnchorOnRect(mk, box);
       const dist = Math.hypot(anchor.x - mk.x, anchor.y - mk.y);
 
-      let score = dist * 1.2 + (cand.needsLeader ? 24 : 0);
+      let score = dist * 1.15 + (needsLeader ? 24 : 0);
 
       for (const prev of placedRects) {
-        if (rectsOverlap(box, prev, 10)) score += 12000;
+        if (rectsOverlap(box, prev, 12)) score += 18000;
       }
       for (const obs of obstacles) {
-        if (rectsOverlap(box, obs, 8)) score += 9000;
+        if (rectsOverlap(box, obs, 10)) score += 14000;
       }
       for (let pIdx = 0; pIdx < pinRects.length; pIdx++) {
-        if (rectsOverlap(box, pinRects[pIdx], 6)) {
-          score += pIdx === idx ? 7000 : 6000;
+        if (rectsOverlap(box, pinRects[pIdx], 10)) {
+          score += pIdx === idx ? 12000 : 10000;
         }
       }
       for (const [ap1, ap2] of arrowSegments) {
-        if (segmentIntersectsRect(ap1, ap2, box, 14)) {
-          score += 15000;
+        if (segmentIntersectsRect(ap1, ap2, box, 18)) {
+          score += 24000;
         }
       }
       for (const ah of arrowHeadRects) {
-        if (rectsOverlap(box, ah, 10)) {
-          score += 12000;
+        if (rectsOverlap(box, ah, 14)) {
+          score += 20000;
         }
       }
       for (const [rp1, rp2] of routeSegments) {
-        if (segmentIntersectsRect(rp1, rp2, box, 10)) {
-          score += 6500;
+        if (segmentIntersectsRect(rp1, rp2, box, 14)) {
+          score += 16000;
         }
       }
       if (dist > 28) {
         for (const [ap1, ap2] of arrowSegments) {
-          if (segmentsIntersect(mk, anchor, ap1, ap2)) score += 2200;
+          if (segmentsIntersect(mk, anchor, ap1, ap2)) score += 2600;
         }
         for (const prev of placedRects) {
-          if (segmentIntersectsRect(mk, anchor, prev, 4)) score += 700;
+          if (segmentIntersectsRect(mk, anchor, prev, 4)) score += 1200;
         }
         for (let pIdx = 0; pIdx < pinRects.length; pIdx++) {
           if (pIdx !== idx && segmentIntersectsRect(mk, anchor, pinRects[pIdx], 4)) {
-            score += 900;
+            score += 1000;
           }
         }
         for (const [lp1, lp2] of leaderSegments) {
-          if (segmentsIntersect(mk, anchor, lp1, lp2)) score += 700;
+          if (segmentsIntersect(mk, anchor, lp1, lp2)) score += 800;
         }
       }
 
@@ -346,6 +348,19 @@ export function solveMapLabels(params: {
         bestScore = score;
         bestBox = box;
         bestNeedsLeader = dist > 26;
+      }
+    };
+
+    for (const cand of candidates) {
+      evalMarkerCand(cand.x, cand.y, cand.needsLeader);
+    }
+
+    // Wide grid fallback when all radial rings collide with arrows/routes/labels
+    if (bestScore >= 10000) {
+      for (const dy of [-260, -180, -100, 100, 180, 260]) {
+        for (const dx of [-520, -360, -200, 200, 360, 520]) {
+          evalMarkerCand(mk.x + dx - boxW / 2, mk.y + dy - boxH / 2, true);
+        }
       }
     }
 
@@ -369,7 +384,7 @@ export function solveMapLabels(params: {
   const routeResults: SolvedMapLabel[] = [];
   for (let rIdx = 0; rIdx < routes.length; rIdx++) {
     const rt = routes[rIdx];
-    const pts = rt.points ?? [];
+    const pts = rt.sampledPoints && rt.sampledPoints.length >= 2 ? rt.sampledPoints : rt.points ?? [];
     if (pts.length < 2) continue;
 
     const fullText = rt.mode_label ? `${rt.label} (${rt.mode_label})` : rt.label;
@@ -396,25 +411,25 @@ export function solveMapLabels(params: {
 
       let score = tPenalty + dist * 0.9;
       for (const prev of placedRects) {
-        if (rectsOverlap(box, prev, 10)) score += 12000;
+        if (rectsOverlap(box, prev, 12)) score += 18000;
       }
       for (const obs of obstacles) {
-        if (rectsOverlap(box, obs, 8)) score += 9000;
+        if (rectsOverlap(box, obs, 10)) score += 14000;
       }
       for (const pin of pinRects) {
-        if (rectsOverlap(box, pin, 8)) score += 6000;
+        if (rectsOverlap(box, pin, 10)) score += 12000;
       }
       for (const [ap1, ap2] of arrowSegments) {
-        if (segmentIntersectsRect(ap1, ap2, box, 14)) score += 15000;
+        if (segmentIntersectsRect(ap1, ap2, box, 18)) score += 24000;
       }
       for (const ah of arrowHeadRects) {
-        if (rectsOverlap(box, ah, 10)) score += 12000;
+        if (rectsOverlap(box, ah, 14)) score += 20000;
       }
       for (const [rp1, rp2] of routeSegments) {
-        if (segmentIntersectsRect(rp1, rp2, box, 10)) score += 6500;
+        if (segmentIntersectsRect(rp1, rp2, box, 14)) score += 16000;
       }
       for (const [lp1, lp2] of leaderSegments) {
-        if (segmentsIntersect({ x: px, y: py }, anchor, lp1, lp2)) score += 700;
+        if (segmentsIntersect({ x: px, y: py }, anchor, lp1, lp2)) score += 800;
       }
 
       if (score < bestScore) {
@@ -841,4 +856,279 @@ export function solveTimelineCards(params: {
   }
 
   return items;
+}
+
+const REGION_MULTI_STROKES = [
+  MAP_THEME.coralStroke,
+  "#38BDF8",
+  "#FBBF24",
+  "#4ADE80",
+  "#C084FC",
+] as const;
+
+export function resolveRegionColors(
+  reg: ProjectedRegionPolygon,
+  index: number,
+  total: number
+): { fill: string; glow: string; stroke: string; strokeWidth: number; dashed: boolean } {
+  const style = reg.style ?? "coral_contour";
+  let fill: string = MAP_THEME.coralFill;
+  let glow: string = MAP_THEME.coralGlow;
+  let stroke: string = MAP_THEME.coralStroke;
+  let strokeWidth = 3.2;
+  let dashed = Boolean(reg.is_approximate);
+
+  if (style === "green_fill") {
+    fill = "rgba(48, 122, 74, 0.40)";
+    glow = "rgba(248, 250, 252, 0.35)";
+    stroke = "#F8FAFC";
+    strokeWidth = 2.6;
+  } else if (style === "amber_glow") {
+    fill = "rgba(245, 158, 11, 0.16)";
+    glow = MAP_THEME.coastGlowOuter;
+    stroke = MAP_THEME.coastGlowMid;
+    strokeWidth = 3.2;
+  } else if (style === "blue_contour") {
+    fill = "rgba(56, 189, 248, 0.16)";
+    glow = "rgba(56, 189, 248, 0.38)";
+    stroke = "#38BDF8";
+  } else if (style === "purple_contour") {
+    fill = "rgba(192, 132, 252, 0.18)";
+    glow = "rgba(192, 132, 252, 0.38)";
+    stroke = "#C084FC";
+  } else if (style === "dashed_outline") {
+    fill = "rgba(245, 158, 11, 0.12)";
+    glow = "rgba(253, 224, 71, 0.32)";
+    stroke = "#FACC15";
+    dashed = true;
+  } else if (total > 1 && !reg.fill_color && !reg.stroke_color) {
+    const palStrokes = REGION_MULTI_STROKES;
+    const palFills = [
+      MAP_THEME.coralFill,
+      "rgba(56, 189, 248, 0.16)",
+      "rgba(245, 158, 11, 0.16)",
+      "rgba(74, 222, 128, 0.16)",
+      "rgba(192, 132, 252, 0.18)",
+    ];
+    const palGlows = [
+      MAP_THEME.coralGlow,
+      "rgba(56, 189, 248, 0.36)",
+      "rgba(245, 158, 11, 0.38)",
+      "rgba(74, 222, 128, 0.34)",
+      "rgba(192, 132, 252, 0.36)",
+    ];
+    const pIdx = index % palStrokes.length;
+    fill = palFills[pIdx];
+    glow = palGlows[pIdx];
+    stroke = palStrokes[pIdx];
+  }
+
+  return {
+    fill: reg.fill_color || fill,
+    glow,
+    stroke: reg.stroke_color || stroke,
+    strokeWidth,
+    dashed,
+  };
+}
+
+export interface RegionLabelPlacement {
+  index: number;
+  reg: ProjectedRegionPolygon;
+  text: string;
+  box: Rect;
+  stroke: string;
+  target: Point;
+  anchor: Point;
+  needsLeader: boolean;
+}
+
+export function resolveRegionLabelPlacements(
+  regions: ProjectedRegionPolygon[],
+  obstacles: Rect[] = [],
+  options?: {
+    routeSegments?: Array<[Point, Point]>;
+    arrowSegments?: Array<[Point, Point]>;
+    arrowHeadRects?: Rect[];
+    pinRects?: Rect[];
+    bounds?: Rect;
+  }
+): RegionLabelPlacement[] {
+  const placed: Rect[] = [...obstacles];
+  const leaderSegments: Array<[Point, Point]> = [];
+  const routeSegments = options?.routeSegments ?? [];
+  const arrowSegments = options?.arrowSegments ?? [];
+  const arrowHeadRects = options?.arrowHeadRects ?? [];
+  const pinRects = options?.pinRects ?? [];
+  const bounds: Rect = options?.bounds ?? { x: 48, y: 108, w: 1824, h: 724 };
+  const out: RegionLabelPlacement[] = [];
+
+  regions.forEach((reg, rIdx) => {
+    if (!reg.show_label || reg.centroid_x === undefined || reg.centroid_y === undefined) {
+      return;
+    }
+    const text = (reg.label || reg.name || "").trim();
+    if (!text) return;
+    const colors = resolveRegionColors(reg, rIdx, regions.length);
+    const fontSize = 22;
+    const boxW = Math.max(112, estimateTextWidth(text, fontSize) + 30);
+    const boxH = 40;
+    const cx = reg.centroid_x;
+    const cy = reg.centroid_y;
+    const target: Point = { x: cx, y: cy };
+
+    const candidates: Array<{ bx: number; by: number; needsLeader: boolean }> = [
+      { bx: cx - boxW / 2, by: cy - boxH / 2, needsLeader: false },
+      { bx: cx - boxW / 2, by: cy - boxH - 22, needsLeader: false },
+      { bx: cx - boxW / 2, by: cy + 22, needsLeader: false },
+      { bx: cx + 22, by: cy - boxH / 2, needsLeader: false },
+      { bx: cx - boxW - 22, by: cy - boxH / 2, needsLeader: false },
+    ];
+
+    const radialRings = [
+      { dist: 58, steps: 12 },
+      { dist: 108, steps: 16 },
+      { dist: 165, steps: 16 },
+      { dist: 228, steps: 16 },
+      { dist: 296, steps: 16 },
+      { dist: 368, steps: 16 },
+    ];
+    for (const ring of radialRings) {
+      for (let s = 0; s < ring.steps; s++) {
+        const angle = (s / ring.steps) * Math.PI * 2;
+        const dx = Math.cos(angle);
+        const dy = Math.sin(angle);
+        const bx = cx + dx * ring.dist - (dx < -0.25 ? boxW : dx > 0.25 ? 0 : boxW / 2);
+        const by = cy + dy * ring.dist - (dy < -0.25 ? boxH : dy > 0.25 ? 0 : boxH / 2);
+        candidates.push({ bx, by, needsLeader: true });
+      }
+    }
+
+    let bestBox: Rect = {
+      x: Math.max(bounds.x, Math.min(bounds.x + bounds.w - boxW, cx - boxW / 2)),
+      y: Math.max(bounds.y, Math.min(bounds.y + bounds.h - boxH, cy - boxH / 2)),
+      w: boxW,
+      h: boxH,
+    };
+    let bestScore = Number.POSITIVE_INFINITY;
+    let bestNeedsLeader = false;
+
+    const evalCand = (bx: number, by: number, needsLeader: boolean) => {
+      const clamped = clampBoxToBounds(bx, by, boxW, boxH, bounds);
+      const cand: Rect = { x: clamped.x, y: clamped.y, w: boxW, h: boxH };
+      const anchor = nearestAnchorOnRect(target, cand);
+      const dist = Math.hypot(anchor.x - cx, anchor.y - cy);
+      let score = dist * 0.9 + (needsLeader ? 18 : 0);
+
+      for (const obs of placed) {
+        if (rectsOverlap(cand, obs, 12)) score += 18000;
+      }
+      for (const pin of pinRects) {
+        if (rectsOverlap(cand, pin, 12)) score += 14000;
+      }
+      for (const [ap1, ap2] of arrowSegments) {
+        if (segmentIntersectsRect(ap1, ap2, cand, 18)) {
+          score += 24000;
+        }
+      }
+      for (const ah of arrowHeadRects) {
+        if (rectsOverlap(cand, ah, 14)) score += 20000;
+      }
+      for (const [rp1, rp2] of routeSegments) {
+        if (segmentIntersectsRect(rp1, rp2, cand, 14)) {
+          score += 16000;
+        }
+      }
+      if (dist > 24) {
+        for (const [ap1, ap2] of arrowSegments) {
+          if (segmentsIntersect(target, anchor, ap1, ap2)) score += 2400;
+        }
+        for (const obs of placed) {
+          if (segmentIntersectsRect(target, anchor, obs, 4)) score += 900;
+        }
+        for (const [lp1, lp2] of leaderSegments) {
+          if (segmentsIntersect(target, anchor, lp1, lp2)) score += 800;
+        }
+      }
+
+      if (score < bestScore) {
+        bestScore = score;
+        bestBox = cand;
+        bestNeedsLeader = dist > 24;
+      }
+    };
+
+    for (const c of candidates) {
+      evalCand(c.bx, c.by, c.needsLeader);
+    }
+
+    if (bestScore >= 12000) {
+      for (const dy of [-240, -160, -90, 90, 160, 240]) {
+        for (const dx of [-460, -300, -180, 180, 300, 460]) {
+          evalCand(cx + dx - boxW / 2, cy + dy - boxH / 2, true);
+        }
+      }
+    }
+
+    const finalAnchor = nearestAnchorOnRect(target, bestBox);
+    placed.push(bestBox);
+    if (bestNeedsLeader) {
+      leaderSegments.push([target, finalAnchor]);
+    }
+    out.push({
+      index: rIdx,
+      reg,
+      text,
+      box: bestBox,
+      stroke: colors.stroke,
+      target,
+      anchor: finalAnchor,
+      needsLeader: bestNeedsLeader,
+    });
+  });
+
+  return out;
+}
+
+export function extractRouteGeometrySegments(
+  routes: MapRouteInput[],
+  obstacles: Rect[] = []
+): {
+  routeSegments: Array<[Point, Point]>;
+  arrowSegments: Array<[Point, Point]>;
+  arrowHeadRects: Rect[];
+} {
+  const routeSegments: Array<[Point, Point]> = [];
+  const arrowSegments: Array<[Point, Point]> = [];
+  const arrowHeadRects: Rect[] = [];
+
+  for (const rt of routes) {
+    const pts = rt.sampledPoints && rt.sampledPoints.length >= 2 ? rt.sampledPoints : rt.points ?? [];
+    if (pts.length < 2) continue;
+
+    if (rt.kind === "vector_arrow") {
+      let curvePts = rt.sampledPoints;
+      let tipPt = pts[pts.length - 1];
+      if (!curvePts || curvePts.length < 2) {
+        const arrowRes = curvedArrowPath(pts[0], pts[pts.length - 1], Boolean(rt.curved), { obstacles });
+        curvePts = arrowRes.samplePoints;
+        tipPt = arrowRes.tip;
+      }
+      for (let i = 0; i < curvePts.length - 1; i++) {
+        arrowSegments.push([
+          { x: curvePts[i].x, y: curvePts[i].y },
+          { x: curvePts[i + 1].x, y: curvePts[i + 1].y },
+        ]);
+      }
+      arrowHeadRects.push({ x: tipPt.x - 20, y: tipPt.y - 20, w: 40, h: 40 });
+    } else {
+      for (let i = 0; i < pts.length - 1; i++) {
+        routeSegments.push([
+          { x: pts[i].x, y: pts[i].y },
+          { x: pts[i + 1].x, y: pts[i + 1].y },
+        ]);
+      }
+    }
+  }
+  return { routeSegments, arrowSegments, arrowHeadRects };
 }

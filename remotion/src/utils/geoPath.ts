@@ -22,7 +22,7 @@ function segmentsCrossGeo(a1: XYPoint, a2: XYPoint, b1: XYPoint, b2: XYPoint): b
   return ((d1 > 0 && d2 < 0) || (d1 < 0 && d2 > 0)) && ((d3 > 0 && d4 < 0) || (d3 < 0 && d4 > 0));
 }
 
-function segIntersectsRectGeo(p1: XYPoint, p2: XYPoint, rect: GeoRect, pad = 0): boolean {
+export function segIntersectsRectGeo(p1: XYPoint, p2: XYPoint, rect: GeoRect, pad = 0): boolean {
   const rx1 = rect.x - pad;
   const ry1 = rect.y - pad;
   const rx2 = rect.x + rect.w + pad;
@@ -63,7 +63,7 @@ export function sampleQuadraticBezier(
   p0: XYPoint,
   cp: XYPoint,
   p1: XYPoint,
-  steps = 16
+  steps = 24
 ): XYPoint[] {
   const pts: XYPoint[] = [];
   const n = Math.max(2, steps);
@@ -73,6 +73,28 @@ export function sampleQuadraticBezier(
     pts.push({
       x: u * u * p0.x + 2 * u * t * cp.x + t * t * p1.x,
       y: u * u * p0.y + 2 * u * t * cp.y + t * t * p1.y,
+    });
+  }
+  return pts;
+}
+
+export function sampleCubicBezier(
+  p0: XYPoint,
+  cp1: XYPoint,
+  cp2: XYPoint,
+  p1: XYPoint,
+  steps = 24
+): XYPoint[] {
+  const pts: XYPoint[] = [];
+  const n = Math.max(2, steps);
+  for (let i = 0; i <= n; i++) {
+    const t = i / n;
+    const u = 1 - t;
+    const u2 = u * u;
+    const t2 = t * t;
+    pts.push({
+      x: u2 * u * p0.x + 3 * u2 * t * cp1.x + 3 * u * t2 * cp2.x + t2 * t * p1.x,
+      y: u2 * u * p0.y + 3 * u2 * t * cp1.y + 3 * u * t2 * cp2.y + t2 * t * p1.y,
     });
   }
   return pts;
@@ -148,6 +170,7 @@ export function curvedArrowPath(
   tip: XYPoint;
   samplePoints: XYPoint[];
   controlPoint: XYPoint;
+  hitCount: number;
 } {
   const rawDx = p1.x - p0.x;
   const rawDy = p1.y - p0.y;
@@ -155,8 +178,8 @@ export function curvedArrowPath(
   const ux = rawDx / rawDist;
   const uy = rawDy / rawDist;
 
-  const startInset = options?.startInset ?? (rawDist > 70 ? 14 : 0);
-  const endInset = options?.endInset ?? (rawDist > 70 ? 16 : 0);
+  const startInset = options?.startInset ?? (rawDist > 60 ? 16 : 0);
+  const endInset = options?.endInset ?? (rawDist > 60 ? 18 : 0);
   const safeInsetTotal = Math.min(rawDist * 0.45, startInset + endInset);
   const sRatio = startInset + endInset > 0 ? safeInsetTotal * (startInset / (startInset + endInset)) : 0;
   const eRatio = startInset + endInset > 0 ? safeInsetTotal * (endInset / (startInset + endInset)) : 0;
@@ -173,13 +196,13 @@ export function curvedArrowPath(
   const midY = (start.y + end.y) / 2;
 
   const obstacles = options?.obstacles ?? [];
-  const pad = options?.pad ?? 14;
-  const bounds: GeoRect = options?.bounds ?? { x: 56, y: 56, w: 1808, h: 808 };
+  const pad = options?.pad ?? 16;
+  const bounds: GeoRect = options?.bounds ?? { x: 56, y: 56, w: 1808, h: 800 };
 
   const base = Math.min(115, Math.max(48, dist * 0.16));
   const candidateOffsets = curved
-    ? [base, -base, base * 1.65, -base * 1.65, base * 2.3, -base * 2.3, base * 3.0, -base * 3.0, 0]
-    : [0, base, -base, base * 1.65, -base * 1.65, base * 2.3, -base * 2.3, base * 3.0, -base * 3.0];
+    ? [base, -base, base * 1.65, -base * 1.65, base * 2.3, -base * 2.3, base * 3.1, -base * 3.1, base * 3.9, -base * 3.9, 0]
+    : [0, base, -base, base * 1.65, -base * 1.65, base * 2.3, -base * 2.3, base * 3.1, -base * 3.1, base * 3.9, -base * 3.9];
 
   // Short-circuit when no obstacles and straight arrow requested
   if (obstacles.length === 0 && (!curved || dist < 40)) {
@@ -189,23 +212,15 @@ export function curvedArrowPath(
       d: `M ${start.x.toFixed(1)} ${start.y.toFixed(1)} L ${end.x.toFixed(1)} ${end.y.toFixed(1)}`,
       tipAngleDeg: angle,
       tip: end,
-      samplePoints: sampleQuadraticBezier(start, cp, end, 16),
+      samplePoints: sampleQuadraticBezier(start, cp, end, 24),
       controlPoint: cp,
+      hitCount: 0,
     };
   }
 
-  let bestScore = Number.POSITIVE_INFINITY;
-  let bestOffset = candidateOffsets[0];
-  let bestCp: XYPoint = { x: midX + nx * bestOffset, y: midY + ny * bestOffset };
-  let bestSamples: XYPoint[] = sampleQuadraticBezier(start, bestCp, end, 16);
-
-  for (let cIdx = 0; cIdx < candidateOffsets.length; cIdx++) {
-    const off = candidateOffsets[cIdx];
-    const cp: XYPoint = { x: midX + nx * off, y: midY + ny * off };
-    const samples = sampleQuadraticBezier(start, cp, end, 16);
+  const scoreSamples = (samples: XYPoint[], penaltyBase: number): { score: number; hits: number } => {
     const tipBox: GeoRect = { x: end.x - 20, y: end.y - 20, w: 40, h: 40 };
-
-    let score = Math.abs(off) * 0.12 + cIdx * 4;
+    let score = penaltyBase;
     let hits = 0;
 
     for (const obs of obstacles) {
@@ -215,7 +230,7 @@ export function curvedArrowPath(
       }
       for (let i = 0; i < samples.length - 1; i++) {
         if (segIntersectsRectGeo(samples[i], samples[i + 1], obs, pad)) {
-          score += 20000;
+          score += 22000;
           hits += 1;
           break;
         }
@@ -232,16 +247,79 @@ export function curvedArrowPath(
         score += 2400;
       }
     }
+    return { score, hits };
+  };
+
+  let bestScore = Number.POSITIVE_INFINITY;
+  let bestHits = Number.POSITIVE_INFINITY;
+  let bestOffset = candidateOffsets[0];
+  let bestCp: XYPoint = { x: midX + nx * bestOffset, y: midY + ny * bestOffset };
+  let bestCubic: { cp1: XYPoint; cp2: XYPoint } | null = null;
+  let bestSamples: XYPoint[] = sampleQuadraticBezier(start, bestCp, end, 24);
+
+  for (let cIdx = 0; cIdx < candidateOffsets.length; cIdx++) {
+    const off = candidateOffsets[cIdx];
+    const cp: XYPoint = { x: midX + nx * off, y: midY + ny * off };
+    const samples = sampleQuadraticBezier(start, cp, end, 24);
+    const { score, hits } = scoreSamples(samples, Math.abs(off) * 0.12 + cIdx * 4);
 
     if (score < bestScore) {
       bestScore = score;
+      bestHits = hits;
       bestOffset = off;
       bestCp = cp;
+      bestCubic = null;
       bestSamples = samples;
     }
     if (hits === 0 && score < 500) {
       break;
     }
+  }
+
+  // Asymmetric cubic Bezier detours when symmetric quadratic arcs still intersect obstacles
+  if (bestHits > 0 && obstacles.length > 0) {
+    const pA: XYPoint = { x: start.x + dx * 0.32, y: start.y + dy * 0.32 };
+    const pB: XYPoint = { x: start.x + dx * 0.68, y: start.y + dy * 0.68 };
+    const mags = [base * 1.4, base * 2.4, base * 3.5, base * 4.5];
+    for (const m1 of mags) {
+      for (const m2 of mags) {
+        for (const s1 of [1, -1]) {
+          for (const s2 of [1, -1]) {
+            const cp1: XYPoint = { x: pA.x + nx * s1 * m1, y: pA.y + ny * s1 * m1 };
+            const cp2: XYPoint = { x: pB.x + nx * s2 * m2, y: pB.y + ny * s2 * m2 };
+            const samples = sampleCubicBezier(start, cp1, cp2, end, 24);
+            const { score, hits } = scoreSamples(samples, 60 + (m1 + m2) * 0.15);
+            if (score < bestScore) {
+              bestScore = score;
+              bestHits = hits;
+              bestCubic = { cp1, cp2 };
+              bestSamples = samples;
+            }
+            if (hits === 0 && score < 600) {
+              break;
+            }
+          }
+          if (bestHits === 0 && bestScore < 600) break;
+        }
+        if (bestHits === 0 && bestScore < 600) break;
+      }
+      if (bestHits === 0 && bestScore < 600) break;
+    }
+  }
+
+  if (bestCubic) {
+    const angle = (Math.atan2(end.y - bestCubic.cp2.y, end.x - bestCubic.cp2.x) * 180) / Math.PI;
+    return {
+      d: `M ${start.x.toFixed(1)} ${start.y.toFixed(1)} C ${bestCubic.cp1.x.toFixed(1)} ${bestCubic.cp1.y.toFixed(1)}, ${bestCubic.cp2.x.toFixed(1)} ${bestCubic.cp2.y.toFixed(1)}, ${end.x.toFixed(1)} ${end.y.toFixed(1)}`,
+      tipAngleDeg: angle,
+      tip: end,
+      samplePoints: bestSamples,
+      controlPoint: {
+        x: (bestCubic.cp1.x + bestCubic.cp2.x) / 2,
+        y: (bestCubic.cp1.y + bestCubic.cp2.y) / 2,
+      },
+      hitCount: bestHits,
+    };
   }
 
   if (Math.abs(bestOffset) < 1e-3) {
@@ -252,6 +330,7 @@ export function curvedArrowPath(
       tip: end,
       samplePoints: bestSamples,
       controlPoint: bestCp,
+      hitCount: bestHits,
     };
   }
 
@@ -262,6 +341,7 @@ export function curvedArrowPath(
     tip: end,
     samplePoints: bestSamples,
     controlPoint: bestCp,
+    hitCount: bestHits,
   };
 }
 
