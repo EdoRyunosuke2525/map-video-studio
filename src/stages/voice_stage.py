@@ -30,6 +30,7 @@ def _build_subtitle_chunks(
     segment_timings: list[dict[str, Any]] | None = None,
     audio_path: Any | None = None,
     audio_duration_sec: float | None = None,
+    trailing_hold_frames: int = 0,
 ) -> list[dict[str, Any]]:
     """Split scene subtitle lines cleanly across the active audio frame window."""
     dur_sec = float(audio_duration_sec) if audio_duration_sec is not None else (audio_frames / float(max(1, fps)))
@@ -42,6 +43,7 @@ def _build_subtitle_chunks(
         audio_frames=audio_frames,
         fps=fps,
         segment_timings=segment_timings,
+        trailing_hold_frames=trailing_hold_frames,
     )
 
 
@@ -160,6 +162,7 @@ def run_voice_stage(
             extra_credits_frames = round(end_credits_sec * fps) if (is_last_scene and end_credits_sec > 0) else 0
             duration_frames = narration_offset_frames + audio_frames + padding_frames + extra_credits_frames
             scene_duration_sec = round(duration_frames / float(fps), 3)
+            trailing_hold_frames = min(padding_frames, round(0.2 * fps))
 
             chunks = _build_subtitle_chunks(
                 subtitle_lines=scene.get("subtitle_lines", [narration]),
@@ -170,6 +173,7 @@ def run_voice_stage(
                 segment_timings=tts_result.extra.get("segment_timings"),
                 audio_path=tts_result.audio_path,
                 audio_duration_sec=measured_sec,
+                trailing_hold_frames=trailing_hold_frames,
             )
 
             rel_audio = f"03_audio/{tts_result.audio_path.name}"

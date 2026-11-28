@@ -12,7 +12,8 @@ from typing import Any
 _SMALL_KANA = set("ゃゅょっぁぃぅぇぉゎャュョッァィゥェォヮヵヶ")
 _PAUSE_STRONG = set("。！？!?")
 _PAUSE_COMMA = set("、,，")
-_IGNORED_CHARS = set(" \t\r\n「」『』（）()【】[]・…—ー")
+_IGNORED_CHARS = set(" \t\r\n「」『』（）()【】[]・…—")
+_UNIT_CHARS = set("万億千百kmｍ年人歳回倍円度")
 
 
 def estimate_spoken_weight(text: str) -> float:
@@ -22,28 +23,34 @@ def estimate_spoken_weight(text: str) -> float:
         return 1.0
 
     weight = 0.0
+    prev_is_digit = False
     for ch in clean:
         code = ord(ch)
+        is_digit = ("0" <= ch <= "9") or ("０" <= ch <= "９")
         if ch in _PAUSE_STRONG:
-            weight += 3.0
+            weight += 3.4
         elif ch in _PAUSE_COMMA:
-            weight += 1.6
+            weight += 1.9
         elif ch in _IGNORED_CHARS:
+            prev_is_digit = False
             continue
         elif ch in _SMALL_KANA:
-            weight += 0.35
+            weight += 0.4
         elif ch == "ー":
-            weight += 0.85
-        elif "0" <= ch <= "9" or "０" <= ch <= "９":
-            weight += 1.9
+            weight += 0.9
+        elif is_digit:
+            weight += 2.1
+        elif prev_is_digit and ch in _UNIT_CHARS:
+            weight += 2.2
         elif ("A" <= ch <= "Z") or ("a" <= ch <= "z"):
-            weight += 1.2
+            weight += 1.25
         elif 0x4E00 <= code <= 0x9FFF:  # CJK Unified Ideographs (Kanji, often ~2 morae)
-            weight += 1.85
+            weight += 1.95
         elif (0x3040 <= code <= 0x309F) or (0x30A0 <= code <= 0x30FF):  # Hiragana / Katakana
             weight += 1.0
         else:
             weight += 1.0
+        prev_is_digit = is_digit
 
     return max(1.0, weight)
 
@@ -144,14 +151,16 @@ def detect_wav_speech_envelope(
     if peak_rms <= 1e-4:
         return {"duration_sec": total_sec, "speech_start_sec": 0.0, "speech_end_sec": total_sec, "pauses": []}
 
-    threshold = max(0.004, peak_rms * 0.075)
+    sorted_rms = sorted(rms_list)
+    p95_rms = sorted_rms[int(0.95 * (len(sorted_rms) - 1))]
+    threshold = max(0.0025, min(peak_rms * 0.05, p95_rms * 0.065))
     active_indices = [idx for idx, r in enumerate(rms_list) if r >= threshold]
     if not active_indices:
         return {"duration_sec": total_sec, "speech_start_sec": 0.0, "speech_end_sec": total_sec, "pauses": []}
 
     win_sec = step_samples / float(framerate)
     speech_start_sec = max(0.0, active_indices[0] * win_sec - 0.02)
-    speech_end_sec = min(total_sec, (active_indices[-1] + 1) * win_sec + 0.03)
+    speech_end_sec = min(total_sec, (active_indices[-1] + 1) * win_sec + 0.06)
 
     pauses: list[float] = []
     min_silence_bins = max(2, int(round(min_silence_sec / win_sec)))
@@ -175,99 +184,197 @@ def detect_wav_speech_envelope(
 
 
 def _strip_for_match(text: str) -> str:
-    return re.sub(r"[\s　]+", "", text or "")
+    return re.sub(r"[\s　。、！？!?,.，．「」『』（）()【】\[\]・…—①②③④⑤⑥⑦⑧⑨⑩]+", "", text or "")
+
+
+def _extract_anchor_tokens(text: str) -> set[str]:
+    clean = re.sub(r"[①②③④⑤⑥⑦⑧⑨⑩\s　]+", "", text or "")
+    nums = set(re.findall(r"[0-9０-９.]+", clean))
+    kanji = set(re.findall(r"[\u4e00-\u9fff]{2,}", clean))
+    return nums | kanji
+
+
+def _text_similarity_score(group_text: str, seg_text: str) -> float:
+    """Measure overlap between a condensed subtitle group and a spoken TTS sentence."""
+    g = _strip_for_match(group_text)
+    s = _strip_for_match(seg_text)
+    if not g or not s:
+        return 0.0
+
+    # 1. Character bigram Dice coefficient
+    g_bi = {g[i : i + 2] for i in range(max(1, len(g) - 1))} if len(g) >= 2 else {g}
+    s_bi = {s[i : i + 2] for i in range(max(1, len(s) - 1))} if len(s) >= 2 else {s}
+    bigram_dice = (2.0 * len(g_bi & s_bi)) / float(max(1, len(g_bi) + len(s_bi)))
+
+    # 2. Numeric & multi-kanji anchor recall
+    g_toks = _extract_anchor_tokens(group_text)
+    s_toks = _extract_anchor_tokens(seg_text)
+    if g_toks:
+        hits = sum(1 for tok in g_toks if tok in s_toks or tok in s)
+        anchor_recall = hits / float(len(g_toks))
+    else:
+        anchor_recall = bigram_dice
+
+    # 3. Edge bonuses (start/end correspondence)
+    edge_bonus = 0.0
+    if len(g) >= 2 and len(s) >= 2 and g[:2] in s[:6]:
+        edge_bonus += 0.12
+    if len(g) >= 2 and len(s) >= 2 and g[-2:] in s[-8:]:
+        edge_bonus += 0.08
+
+    return 0.55 * bigram_dice + 0.45 * anchor_recall + edge_bonus
+
+
+def _split_window_across_lines(
+    group_lines: list[str],
+    t0: float,
+    t1: float,
+    detected_pauses: list[float] | None = None,
+) -> list[tuple[float, float]]:
+    """Distribute a spoken segment window [t0, t1] smoothly across 1..K subtitle lines."""
+    span = max(0.08 * len(group_lines), t1 - t0)
+    eff_t1 = t0 + span
+    if len(group_lines) == 1:
+        return [(t0, eff_t1)]
+
+    weights = [estimate_spoken_weight(ln) for ln in group_lines]
+    total_w = max(1.0, sum(weights))
+    bounds: list[float] = [t0]
+    cum_w = 0.0
+    pauses_in_seg = [p for p in (detected_pauses or []) if t0 + 0.15 < p < eff_t1 - 0.15]
+
+    for idx, w in enumerate(weights[:-1]):
+        cum_w += w
+        raw_t = t0 + span * (cum_w / total_w)
+        tail = group_lines[idx][-1:] if group_lines[idx] else ""
+        if pauses_in_seg and (tail in _PAUSE_STRONG or tail in _PAUSE_COMMA or len(group_lines[idx]) >= 12):
+            nearest = min(pauses_in_seg, key=lambda p: abs(p - raw_t))
+            if abs(nearest - raw_t) <= 0.28 and nearest > bounds[-1] + 0.14:
+                raw_t = nearest
+        remaining = len(group_lines) - 1 - idx
+        min_next = bounds[-1] + 0.10
+        max_next = eff_t1 - 0.10 * remaining
+        bounds.append(max(min_next, min(max_next, raw_t)))
+    bounds.append(eff_t1)
+
+    return [(bounds[i], bounds[i + 1]) for i in range(len(group_lines))]
 
 
 def _align_lines_to_segment_timings(
     lines: list[str],
     segment_timings: list[dict[str, Any]],
+    *,
+    audio_duration_sec: float | None = None,
+    detected_pauses: list[float] | None = None,
 ) -> list[tuple[float, float]] | None:
-    """Map arbitrary subtitle lines onto exact TTS sentence segment windows via character spans."""
+    """Map subtitle lines onto spoken TTS segment windows via monotonic DP + mora weighting."""
     if not lines or not segment_timings:
         return None
 
-    # Exact 1-to-1 fast path
-    if len(segment_timings) == len(lines):
-        return [
-            (
-                float(seg.get("start_sec", 0.0)),
-                max(float(seg.get("start_sec", 0.0)) + 0.05, float(seg.get("end_sec", 0.0))),
-            )
-            for seg in segment_timings
-        ]
-
-    # Build normalized character stream over segment timings
-    seg_spans: list[tuple[int, int, float, float]] = []
-    seg_concat_parts: list[str] = []
-    pos = 0
+    clean_segs: list[tuple[str, float, float]] = []
     for seg in segment_timings:
-        s_txt = _strip_for_match(str(seg.get("text") or ""))
-        if not s_txt:
-            continue
-        s_start = float(seg.get("start_sec", 0.0))
-        s_end = max(s_start + 0.05, float(seg.get("end_sec", s_start + 0.05)))
-        seg_concat_parts.append(s_txt)
-        seg_spans.append((pos, pos + len(s_txt), s_start, s_end))
-        pos += len(s_txt)
-
-    full_seg_str = "".join(seg_concat_parts)
-    if not full_seg_str or not seg_spans:
+        s_txt = str(seg.get("text") or "").strip()
+        s0 = float(seg.get("start_sec", 0.0))
+        s1 = max(s0 + 0.05, float(seg.get("end_sec", s0 + 0.05)))
+        clean_segs.append((s_txt, s0, s1))
+    if not clean_segs:
         return None
 
-    # Map each subtitle line to character interval [line_c0, line_c1] in full_seg_str
-    line_char_spans: list[tuple[int, int]] = []
-    cursor = 0
-    total_chars = len(full_seg_str)
-    for idx, line in enumerate(lines):
-        clean_l = _strip_for_match(line)
-        if not clean_l:
-            line_char_spans.append((cursor, min(total_chars, cursor + 1)))
-            continue
-        found = full_seg_str.find(clean_l, cursor)
-        if found == -1 and len(clean_l) >= 4:
-            found = full_seg_str.find(clean_l[: min(8, len(clean_l))], cursor)
-        if found != -1:
-            start_c = found
-            end_c = min(total_chars, found + len(clean_l))
-        else:
-            start_c = cursor
-            end_c = min(total_chars, cursor + len(clean_l))
-        if idx == len(lines) - 1:
-            end_c = total_chars
-        line_char_spans.append((start_c, max(start_c + 1, end_c)))
-        cursor = max(cursor, end_c)
+    # Rescale segment timings when measured audio file duration differs slightly (e.g. MP3 encode drift)
+    last_seg_end = clean_segs[-1][2]
+    if audio_duration_sec is not None and audio_duration_sec > 0.1 and last_seg_end > 0.1:
+        if abs(audio_duration_sec - last_seg_end) > 0.03:
+            scale = audio_duration_sec / last_seg_end
+            clean_segs = [(txt, s0 * scale, s1 * scale) for txt, s0, s1 in clean_segs]
 
-    def _char_to_sec(char_pos: int, is_end: bool) -> float:
-        clamped = max(0, min(total_chars, char_pos))
-        for c0, c1, t0, t1 in seg_spans:
-            if clamped < c1 or (is_end and clamped <= c1):
-                if clamped <= c0:
-                    return t0
-                # Distribute within this sentence proportionally by mora/char position
-                seg_text = full_seg_str[c0:c1]
-                prefix = seg_text[: clamped - c0]
-                w_all = max(1.0, estimate_spoken_weight(seg_text))
-                w_pre = estimate_spoken_weight(prefix) if prefix else 0.0
-                frac = max(0.0, min(1.0, w_pre / w_all))
-                return t0 + (t1 - t0) * frac
-        return seg_spans[-1][3] if is_end else seg_spans[-1][2]
+    m = len(lines)
+    n = len(clean_segs)
 
-    windows: list[tuple[float, float]] = []
-    for idx, (c0, c1) in enumerate(line_char_spans):
-        t0 = _char_to_sec(c0, False)
-        t1 = _char_to_sec(c1, True)
-        if windows and t0 < windows[-1][1]:
-            t0 = windows[-1][1]
-        if t1 <= t0 + 0.04:
-            t1 = t0 + 0.04
-        windows.append((t0, t1))
+    # Exact 1-to-1 fast path
+    if m == n:
+        return [(s0, s1) for _, s0, s1 in clean_segs]
 
-    # Snap final end to last segment end
-    last_seg_end = seg_spans[-1][3]
-    if windows:
-        last_s, _ = windows[-1]
-        windows[-1] = (last_s, max(last_s + 0.05, last_seg_end))
-    return windows
+    line_weights = [estimate_spoken_weight(ln) for ln in lines]
+    total_line_w = max(1.0, sum(line_weights))
+    seg_durs = [max(0.05, s1 - s0) for _, s0, s1 in clean_segs]
+    total_seg_dur = max(0.1, sum(seg_durs))
+
+    # M > N: partition M subtitle lines into N contiguous non-empty groups matching the N spoken segments
+    if m > n:
+        neg_inf = float("-inf")
+        dp: list[list[float]] = [[neg_inf] * (m + 1) for _ in range(n + 1)]
+        back: list[list[int]] = [[-1] * (m + 1) for _ in range(n + 1)]
+        dp[0][0] = 0.0
+
+        for j in range(1, n + 1):
+            seg_txt, _, _ = clean_segs[j - 1]
+            seg_frac = seg_durs[j - 1] / total_seg_dur
+            min_end = j
+            max_end = m - (n - j)
+            for k in range(min_end, max_end + 1):
+                min_start = j - 1
+                max_start = k - 1
+                for i in range(min_start, max_start + 1):
+                    if dp[j - 1][i] == neg_inf:
+                        continue
+                    grp_txt = "".join(lines[i:k])
+                    sim = _text_similarity_score(grp_txt, seg_txt)
+                    grp_frac = sum(line_weights[i:k]) / total_line_w
+                    dur_pen = abs(grp_frac - seg_frac) * 0.45
+                    score = dp[j - 1][i] + sim - dur_pen
+                    if score > dp[j][k]:
+                        dp[j][k] = score
+                        back[j][k] = i
+
+        # Reconstruct partitions
+        groups: list[tuple[int, int]] = []
+        cur = m
+        for j in range(n, 0, -1):
+            prev = back[j][cur]
+            if prev < 0:
+                return None
+            groups.append((prev, cur))
+            cur = prev
+        groups.reverse()
+
+        windows: list[tuple[float, float]] = []
+        for (i, k), (_, s0, s1) in zip(groups, clean_segs):
+            windows.extend(_split_window_across_lines(lines[i:k], s0, s1, detected_pauses=detected_pauses))
+        return windows
+
+    # M < N: partition N spoken segments into M contiguous non-empty groups matching the M subtitle lines
+    neg_inf = float("-inf")
+    dp_sm: list[list[float]] = [[neg_inf] * (n + 1) for _ in range(m + 1)]
+    back_sm: list[list[int]] = [[-1] * (n + 1) for _ in range(m + 1)]
+    dp_sm[0][0] = 0.0
+
+    for i in range(1, m + 1):
+        l_frac = line_weights[i - 1] / total_line_w
+        min_end = i
+        max_end = n - (m - i)
+        for k in range(min_end, max_end + 1):
+            for s_idx in range(i - 1, k):
+                if dp_sm[i - 1][s_idx] == neg_inf:
+                    continue
+                seg_grp_txt = "".join(clean_segs[x][0] for x in range(s_idx, k))
+                sim = _text_similarity_score(lines[i - 1], seg_grp_txt)
+                dur_frac = sum(seg_durs[s_idx:k]) / total_seg_dur
+                score = dp_sm[i - 1][s_idx] + sim - abs(l_frac - dur_frac) * 0.45
+                if score > dp_sm[i][k]:
+                    dp_sm[i][k] = score
+                    back_sm[i][k] = s_idx
+
+    seg_groups: list[tuple[int, int]] = []
+    cur_s = n
+    for i in range(m, 0, -1):
+        prev_s = back_sm[i][cur_s]
+        if prev_s < 0:
+            return None
+        seg_groups.append((prev_s, cur_s))
+        cur_s = prev_s
+    seg_groups.reverse()
+
+    return [(clean_segs[a][1], clean_segs[b - 1][2]) for a, b in seg_groups]
 
 
 def align_subtitles_to_audio(
@@ -281,34 +388,57 @@ def align_subtitles_to_audio(
     fps: int = 30,
     segment_timings: list[dict[str, Any]] | None = None,
     max_line_chars: int = 30,
+    trailing_hold_frames: int = 0,
 ) -> list[dict[str, Any]]:
     """Produce frame-accurate subtitle chunks synced to actual audio playback & speech pauses."""
     lines = normalize_subtitle_lines(subtitle_lines, max_chars=max_line_chars)
     if not lines:
         return []
 
-    max_end_frame = start_offset_frames + max(1, audio_frames)
+    effective_audio_frames = max(
+        1,
+        int(audio_frames),
+        math.ceil(max(0.0, float(audio_duration_sec)) * fps),
+    )
+    max_end_frame = start_offset_frames + effective_audio_frames + max(0, int(trailing_hold_frames))
+    env = detect_wav_speech_envelope(audio_path) if audio_path is not None else None
+    detected_pauses: list[float] = list(env["pauses"]) if env else []
 
     # 1. Exact TTS segment timing alignment (handles 1:1 and M:N sentence-to-subtitle mapping)
     if segment_timings:
-        seg_windows = _align_lines_to_segment_timings(lines, segment_timings)
+        seg_windows = _align_lines_to_segment_timings(
+            lines,
+            segment_timings,
+            audio_duration_sec=audio_duration_sec,
+            detected_pauses=detected_pauses,
+        )
         if seg_windows and len(seg_windows) == len(lines):
             chunks: list[dict[str, Any]] = []
             cursor = start_offset_frames
             for idx, (line, (t0, t1)) in enumerate(zip(lines, seg_windows)):
-                chunk_start = max(cursor, start_offset_frames + int(round(t0 * fps)))
                 if idx == 0:
-                    chunk_start = max(start_offset_frames, start_offset_frames + int(round(t0 * fps)))
+                    lead_frames = int(round(t0 * fps)) if t0 > 0.15 else 0
+                    chunk_start = max(start_offset_frames, start_offset_frames + lead_frames)
+                else:
+                    chunk_start = max(cursor, start_offset_frames + int(round(t0 * fps)))
                 if idx == len(lines) - 1:
                     chunk_end = max(chunk_start + 1, max_end_frame)
                 else:
                     next_t0 = seg_windows[idx + 1][0]
-                    # Hold subtitle cleanly up to midpoint/start of next line (avoid flicker gaps < 4 frames)
                     gap_sec = next_t0 - t1
-                    effective_end_sec = next_t0 if gap_sec <= 0.16 else t1
+                    if gap_sec <= 0.45:
+                        # Bridge normal inter-sentence pauses smoothly so subtitles never flicker off
+                        effective_end_sec = next_t0
+                    else:
+                        # Linger briefly into longer pauses without crossing the pause boundary
+                        effective_end_sec = min(next_t0 - 0.05, t1 + min(0.14, gap_sec * 0.35))
+                    remaining_lines = len(lines) - 1 - idx
                     chunk_end = max(
                         chunk_start + 1,
-                        min(max_end_frame - (len(lines) - 1 - idx), start_offset_frames + int(round(effective_end_sec * fps))),
+                        min(
+                            max_end_frame - remaining_lines,
+                            start_offset_frames + int(round(effective_end_sec * fps)),
+                        ),
                     )
                 chunks.append(
                     {
@@ -322,14 +452,14 @@ def align_subtitles_to_audio(
             return chunks
 
     # 2. Acoustic WAV speech envelope + mora/punctuation weighted alignment
-    env = detect_wav_speech_envelope(audio_path) if audio_path is not None else None
     speech_start_sec = float(env["speech_start_sec"]) if env else 0.0
     speech_end_sec = float(env["speech_end_sec"]) if env else max(0.2, float(audio_duration_sec))
     if speech_end_sec <= speech_start_sec + 0.15:
         speech_start_sec = 0.0
         speech_end_sec = max(0.2, float(audio_duration_sec))
+    else:
+        speech_end_sec = max(speech_end_sec, max(0.2, float(audio_duration_sec) - 0.12))
 
-    detected_pauses: list[float] = list(env["pauses"]) if env else []
     weights = [estimate_spoken_weight(line) for line in lines]
     total_weight = sum(weights)
     speech_span_sec = max(0.2, speech_end_sec - speech_start_sec)
@@ -345,11 +475,14 @@ def align_subtitles_to_audio(
             nearest = min(detected_pauses, key=lambda p: abs(p - raw_t))
             if abs(nearest - raw_t) <= 0.28 and nearest > boundary_secs[-1] + 0.12:
                 raw_t = nearest
-        boundary_secs.append(max(boundary_secs[-1] + 0.08, min(speech_end_sec - 0.08, raw_t)))
+        remaining = len(lines) - 1 - idx
+        boundary_secs.append(
+            max(boundary_secs[-1] + 0.12, min(speech_end_sec - 0.12 * remaining, raw_t))
+        )
     boundary_secs.append(speech_end_sec)
 
     chunks = []
-    start_f_lead = start_offset_frames + int(round(boundary_secs[0] * fps))
+    start_f_lead = start_offset_frames + (int(round(boundary_secs[0] * fps)) if boundary_secs[0] > 0.15 else 0)
     cursor = max(start_offset_frames, min(max_end_frame - len(lines), start_f_lead))
     for idx, line in enumerate(lines):
         if idx == len(lines) - 1:
