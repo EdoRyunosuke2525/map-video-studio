@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from collections import Counter
 import json
 import math
 import re
@@ -167,6 +168,214 @@ def _feature_matches_municipality(
     return False
 
 
+def _signed_area_lonlat(ring: list[tuple[float, float]]) -> float:
+    """Signed shoelace area in (lon, lat) space; positive means counter-clockwise."""
+    if len(ring) < 3:
+        return 0.0
+    total = 0.0
+    for i in range(len(ring) - 1):
+        lat0, lon0 = ring[i]
+        lat1, lon1 = ring[i + 1]
+        total += lon0 * lat1 - lon1 * lat0
+    return 0.5 * total
+
+
+def _point_on_segment_t(
+    pt: tuple[float, float],
+    a: tuple[float, float],
+    b: tuple[float, float],
+    tol: float = 1.5e-5,
+) -> float | None:
+    """Return parameter t in (0, 1) if pt lies strictly on segment a->b within tol."""
+    min_y, max_y = (a[0], b[0]) if a[0] <= b[0] else (b[0], a[0])
+    min_x, max_x = (a[1], b[1]) if a[1] <= b[1] else (b[1], a[1])
+    if pt[0] < min_y - tol or pt[0] > max_y + tol or pt[1] < min_x - tol or pt[1] > max_x + tol:
+        return None
+    dy = b[0] - a[0]
+    dx = b[1] - a[1]
+    len_sq = dy * dy + dx * dx
+    if len_sq <= 1e-16:
+        return None
+    t = ((pt[0] - a[0]) * dy + (pt[1] - a[1]) * dx) / len_sq
+    if t <= 1e-4 or t >= 1.0 - 1e-4:
+        return None
+    proj_y = a[0] + t * dy
+    proj_x = a[1] + t * dx
+    if math.hypot(pt[0] - proj_y, pt[1] - proj_x) <= tol:
+        return t
+    return None
+
+
+def dissolve_adjacent_polygon_rings(
+    rings: list[list[tuple[float, float]]],
+    snap_decimals: int = 5,
+) -> list[list[tuple[float, float]]]:
+    """Merge adjacent ward/sub-polygon rings into unified outer boundary rings by canceling shared internal edges."""
+    if len(rings) <= 1:
+        return rings
+
+    q_rings: list[list[tuple[float, float]]] = []
+    all_verts: set[tuple[float, float]] = set()
+
+    for raw in rings:
+        if len(raw) < 4:
+            continue
+        closed = list(raw)
+        if closed[0] != closed[-1]:
+            closed.append(closed[0])
+        if _signed_area_lonlat(closed) < 0:
+            closed = list(reversed(closed))
+        q_ring: list[tuple[float, float]] = []
+        for lat, lon in closed:
+            q = (round(float(lat), snap_decimals), round(float(lon), snap_decimals))
+            if not q_ring or q != q_ring[-1]:
+                q_ring.append(q)
+        if len(q_ring) >= 2 and q_ring[0] == q_ring[-1]:
+            q_ring.pop()
+        if len(q_ring) >= 3:
+            q_ring.append(q_ring[0])
+            q_rings.append(q_ring)
+            all_verts.update(q_ring[:-1])
+
+    if len(q_rings) <= 1:
+        return rings
+
+    # Split any segment that passes strictly through another ring's vertex (T-junction handling)
+    verts_list = list(all_verts)
+    split_rings: list[list[tuple[float, float]]] = []
+    for qr in q_rings:
+        new_r: list[tuple[float, float]] = []
+        for i in range(len(qr) - 1):
+            a = qr[i]
+            b = qr[i + 1]
+            new_r.append(a)
+            mids: list[tuple[float, tuple[float, float]]] = []
+            min_y = min(a[0], b[0]) - 2e-5
+            max_y = max(a[0], b[0]) + 2e-5
+            min_x = min(a[1], b[1]) - 2e-5
+            max_x = max(a[1], b[1]) + 2e-5
+            for v in verts_list:
+                if v == a or v == b:
+                    continue
+                if min_y <= v[0] <= max_y and min_x <= v[1] <= max_x:
+                    t = _point_on_segment_t(v, a, b)
+                    if t is not None:
+                        mids.append((t, v))
+            if mids:
+                mids.sort(key=lambda item: item[0])
+                for _, mv in mids:
+                    if mv != new_r[-1]:
+                        new_r.append(mv)
+        if new_r:
+            new_r.append(new_r[0])
+            split_rings.append(new_r)
+
+    edge_counts: Counter[tuple[tuple[float, float], tuple[float, float]]] = Counter()
+    for sr in split_rings:
+        for i in range(len(sr) - 1):
+            u, v = sr[i], sr[i + 1]
+            if u != v:
+                edge_counts[(u, v)] += 1
+
+    # Cancel opposite internal half-edges (u->v against v->u)
+    remaining: Counter[tuple[tuple[float, float], tuple[float, float]]] = Counter()
+    for (u, v), cnt in edge_counts.items():
+        if cnt <= 0:
+            continue
+        opp = edge_counts.get((v, u), 0)
+        net = cnt - opp
+        if net > 0:
+            remaining[(u, v)] = net
+
+    if not remaining:
+        return rings
+
+    adj: dict[tuple[float, float], list[tuple[float, float]]] = {}
+    for (u, v), cnt in remaining.items():
+        adj.setdefault(u, []).extend([v] * cnt)
+
+    def _pick_outermost_next(
+        prev: tuple[float, float],
+        curr: tuple[float, float],
+        cands: list[tuple[float, float]],
+    ) -> int:
+        if len(cands) == 1:
+            return 0
+        in_ang = math.atan2(curr[0] - prev[0], curr[1] - prev[1])
+        best_i = 0
+        best_turn = -1e9
+        for idx, nxt in enumerate(cands):
+            out_ang = math.atan2(nxt[0] - curr[0], nxt[1] - curr[1])
+            # Relative right-most turn in (-pi, pi] keeps CCW outer boundary maximal
+            diff = (out_ang - in_ang + math.pi) % math.tau - math.pi
+            if diff > best_turn:
+                best_turn = diff
+                best_i = idx
+        return best_i
+
+    dissolved: list[list[tuple[float, float]]] = []
+    while adj:
+        start = min(adj.keys())
+        nxt_list = adj.get(start)
+        if not nxt_list:
+            adj.pop(start, None)
+            continue
+        nxt = nxt_list.pop(0)
+        if not nxt_list:
+            adj.pop(start, None)
+
+        walk: list[tuple[float, float]] = [start, nxt]
+        prev = start
+        curr = nxt
+        guard = 0
+        closed_ok = False
+        while guard < 100000:
+            guard += 1
+            if curr == start:
+                closed_ok = True
+                break
+            cands = adj.get(curr)
+            if not cands:
+                break
+            pick_idx = _pick_outermost_next(prev, curr, cands)
+            nx = cands.pop(pick_idx)
+            if not cands:
+                adj.pop(curr, None)
+            walk.append(nx)
+            prev, curr = curr, nx
+
+        if closed_ok and len(walk) >= 4:
+            # Remove strictly collinear vertices along dissolved straight boundaries
+            pts = walk[:-1]
+            pruned: list[tuple[float, float]] = []
+            n_pts = len(pts)
+            for idx in range(n_pts):
+                a = pts[(idx - 1) % n_pts]
+                b = pts[idx]
+                c = pts[(idx + 1) % n_pts]
+                v1y, v1x = b[0] - a[0], b[1] - a[1]
+                v2y, v2x = c[0] - b[0], c[1] - b[1]
+                cross = abs(v1x * v2y - v1y * v2x)
+                dot = v1x * v2x + v1y * v2y
+                if cross <= 1e-11 and dot > 0:
+                    continue
+                pruned.append(b)
+            if len(pruned) >= 3:
+                pruned.append(pruned[0])
+                dissolved.append(pruned)
+            else:
+                dissolved.append(walk)
+
+    if not dissolved:
+        return rings
+
+    scored = [(abs(_signed_area_lonlat(r)), r) for r in dissolved]
+    scored.sort(key=lambda item: item[0], reverse=True)
+    max_area = scored[0][0] if scored else 0.0
+    filtered = [r for area, r in scored if max_area <= 0 or area >= max_area * 0.002]
+    return (filtered or [r for _, r in scored])[:12]
+
+
 def extract_municipality_polygons_from_geojson(
     geojson_obj: dict[str, Any],
     municipality_name: str,
@@ -202,7 +411,10 @@ def extract_municipality_polygons_from_geojson(
         ):
             rings.extend(_geojson_geom_to_rings(feat.get("geometry")))
 
-    rings.sort(key=len, reverse=True)
+    if len(rings) > 1 and not ward_part:
+        rings = dissolve_adjacent_polygon_rings(rings)
+
+    rings.sort(key=lambda r: abs(_signed_area_lonlat(r)) or len(r), reverse=True)
     return rings[:24]
 
 

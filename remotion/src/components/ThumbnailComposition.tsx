@@ -4,13 +4,16 @@ import { useEnsureFontsLoaded } from "../fonts";
 import { MAP_THEME, TOCHI_THEME } from "../theme";
 import { ThumbnailProps } from "../types";
 import { curvedArrowPath, pointsToSmoothSvgPath, polygonToSvgPath } from "../utils/geoPath";
-import { estimateTextWidth } from "../utils/layout";
+import { estimateTextWidth, Rect, rectsOverlap, segmentIntersectsRect } from "../utils/layout";
 import {
   BoldYellowPointerArrow,
+  BuildingIconKind,
   BullseyeTargetPin,
+  computeBuildingWithTagBounds,
   IsometricBuildingWithTag,
   IsometricSkyscraperCluster,
   OutlinedSvgLabel,
+  TagPlacementSide,
   TransitBadge,
 } from "./ThumbnailIllustrations";
 
@@ -275,6 +278,8 @@ const BannerHeadlineOverlay: React.FC<{
     targetRegionOverlayPath,
     targetRegionPolygons,
     targetRegionCentroid,
+    secondaryRegionOverlayPath,
+    secondaryRegionPolygons,
     targetFocusPoint,
     projectedCompareItems,
     projectedNeighborCities,
@@ -321,10 +326,19 @@ const BannerHeadlineOverlay: React.FC<{
         : style === "banner_impact"
           ? "bullseye_pins"
           : "none");
-  const showPointerArrow = Boolean(illSpec?.pointer_arrow || motif === "transit_arrow" || style === "illustrated_map");
+  const showPointerArrow =
+    motif !== "compare_buildings" &&
+    Boolean(illSpec?.pointer_arrow || motif === "transit_arrow" || style === "illustrated_map");
   const compareItems = illSpec?.compare_items ?? [];
   const neighborCities = projectedNeighborCities ?? [];
   const mapCreditText = (isIllustrated && resolvedBackdropCredit) || scene?.visual_spec?.map_credit || "";
+
+  // In illustrated mode, render routes ONLY when motif === "transit_arrow" to prevent unexplained stray lines
+  const visibleRoutes = isIllustrated
+    ? motif === "transit_arrow"
+      ? routes.filter((rt) => rt.kind !== "coastline").slice(0, 1)
+      : []
+    : routes.filter((rt) => rt.kind !== "coastline" || sceneGeo?.show_coastline_highlight);
 
   // Prefer projected municipal/target region polygons (falls back to scene regions)
   const effectivePolygons: [number, number][][][] =
@@ -333,6 +347,7 @@ const BannerHeadlineOverlay: React.FC<{
       : regions.length > 0
         ? regions.map((r) => r.polygons)
         : [];
+  const secondaryPolys: [number, number][][] = secondaryRegionPolygons ?? [];
 
   return (
     <AbsoluteFill
@@ -364,7 +379,20 @@ const BannerHeadlineOverlay: React.FC<{
         />
       ) : null}
 
-      {/* Land-clipped Crimson Municipality Highlight Overlay (when GSI shoreline mask was resolved) */}
+      {/* Land-clipped Municipality Highlight Overlays (secondary cobalt behind primary crimson) */}
+      {secondaryRegionOverlayPath ? (
+        <Img
+          src={staticFile(`${assetBase}/${secondaryRegionOverlayPath}`)}
+          style={{
+            position: "absolute",
+            inset: 0,
+            width: "100%",
+            height: "100%",
+            objectFit: "cover",
+            pointerEvents: "none",
+          }}
+        />
+      ) : null}
       {targetRegionOverlayPath ? (
         <Img
           src={staticFile(`${assetBase}/${targetRegionOverlayPath}`)}
@@ -385,7 +413,7 @@ const BannerHeadlineOverlay: React.FC<{
           position: "absolute",
           inset: 0,
           background: isIllustrated
-            ? "linear-gradient(180deg, rgba(6, 22, 48, 0.36) 0%, rgba(6, 22, 48, 0.06) 44%, rgba(6, 22, 48, 0.02) 100%)"
+            ? "linear-gradient(180deg, rgba(6, 18, 40, 0.48) 0%, rgba(6, 18, 40, 0.14) 34%, rgba(6, 18, 40, 0.0) 52%)"
             : isBannerMode
               ? "linear-gradient(108deg, rgba(6, 12, 24, 0.42) 0%, rgba(6, 12, 24, 0.18) 55%, rgba(6, 12, 24, 0.12) 100%)"
               : "linear-gradient(108deg, rgba(6, 12, 24, 0.84) 0%, rgba(6, 12, 24, 0.52) 48%, rgba(6, 12, 24, 0.12) 100%)",
@@ -424,7 +452,30 @@ const BannerHeadlineOverlay: React.FC<{
             })
           : null}
 
-        {/* Highlight regions (crisp SVG polygon fallback when land-clipped PNG overlay is not present) */}
+        {/* Secondary highlight region (crisp cobalt SVG fallback when land-clipped PNG overlay is not present) */}
+        {!secondaryRegionOverlayPath && secondaryPolys.length > 0 ? (
+          <g>
+            {secondaryPolys.map((ring, pIdx) => {
+              const d = polygonToSvgPath(ring);
+              if (!d) return null;
+              return (
+                <g key={`sec-reg-${pIdx}`}>
+                  <path d={d} fill="none" stroke="#080E18" strokeWidth={12} strokeLinejoin="round" />
+                  <path d={d} fill="none" stroke="#FFFFFF" strokeWidth={7} strokeLinejoin="round" />
+                  <path
+                    d={d}
+                    fill="rgba(37, 99, 235, 0.78)"
+                    stroke="#FFFFFF"
+                    strokeWidth={2.5}
+                    strokeLinejoin="round"
+                  />
+                </g>
+              );
+            })}
+          </g>
+        ) : null}
+
+        {/* Primary highlight region (crisp SVG polygon fallback when land-clipped PNG overlay is not present) */}
         {!targetRegionOverlayPath &&
           effectivePolygons.map((polyGroup, rIdx) => (
           <g key={`th-reg-${rIdx}`}>
@@ -468,9 +519,8 @@ const BannerHeadlineOverlay: React.FC<{
           </g>
         ))}
 
-        {/* Routes (bright sky-blue rail corridor on illustrated_map / red vector / blue river / amber glow) */}
-        {routes.map((rt, idx) => {
-          if (rt.kind === "coastline" && !sceneGeo?.show_coastline_highlight) return null;
+        {/* Routes (gated strictly to transit_arrow in illustrated mode; no mystery lines) */}
+        {visibleRoutes.map((rt, idx) => {
           const pts = rt.points ?? [];
           if (pts.length < 2) return null;
 
@@ -481,14 +531,14 @@ const BannerHeadlineOverlay: React.FC<{
             const startPt = pts[0];
             return (
               <g key={`th-ill-rt-${idx}`}>
-                <path d={d} fill="none" stroke="#0B1220" strokeWidth={24} strokeLinecap="round" strokeLinejoin="round" />
-                <path d={d} fill="none" stroke="#5BC8FA" strokeWidth={14} strokeLinecap="round" strokeLinejoin="round" />
+                <path d={d} fill="none" stroke="#0B1220" strokeWidth={22} strokeLinecap="round" strokeLinejoin="round" />
+                <path d={d} fill="none" stroke="#FBBF24" strokeWidth={12} strokeLinecap="round" strokeLinejoin="round" />
                 {[startPt, midPt, endPt].map((p, sIdx) => (
                   <circle
                     key={`st-${idx}-${sIdx}`}
                     cx={p.x}
                     cy={p.y}
-                    r={11}
+                    r={10}
                     fill="#FFFFFF"
                     stroke="#0B1220"
                     strokeWidth={4}
@@ -552,23 +602,20 @@ const BannerHeadlineOverlay: React.FC<{
           );
         })}
 
-        {/* Optional route badge in illustrated mode (kept clear of skyscraper/building clusters) */}
+        {/* Optional transit badge ONLY when motif === "transit_arrow" */}
         {isIllustrated &&
-        motif !== "compare_buildings" &&
-        (illSpec?.route_badge || (motif !== "city_skyscrapers" && routes[0]?.label)) ? (
+        motif === "transit_arrow" &&
+        (illSpec?.route_badge || visibleRoutes[0]?.label) ? (
           <TransitBadge
-            x={
-              motif === "city_skyscrapers"
-                ? Math.max(360, focusX - 380)
-                : Math.min(1620, Math.max(460, focusX + 220))
-            }
+            x={Math.min(1620, Math.max(460, focusX + 220))}
             y={Math.min(920, Math.max(540, focusY + 180))}
-            text={illSpec?.route_badge || routes[0]?.label || ""}
+            text={illSpec?.route_badge || visibleRoutes[0]?.label || ""}
           />
         ) : null}
 
-        {/* Geographic Neighbor City Labels (pins stay on exact lat/lon; labels avoid focal label box) */}
+        {/* Geographic Neighbor City Labels (hidden in compare_buildings / city_skyscrapers to avoid clutter) */}
         {motif !== "city_skyscrapers" &&
+          motif !== "compare_buildings" &&
           (() => {
             const occupied: Array<{ x: number; y: number; w: number; h: number }> = [];
             if (calloutText) {
@@ -650,7 +697,7 @@ const BannerHeadlineOverlay: React.FC<{
             })()
           : null}
 
-        {/* Compare Buildings Motif: True geographic pins + leader lines when closely spaced */}
+        {/* Compare Buildings Motif: Zoned collision-free placement with leader lines to exact geographic pins */}
         {motif === "compare_buildings"
           ? (() => {
               const items =
@@ -665,42 +712,145 @@ const BannerHeadlineOverlay: React.FC<{
                     }));
               if (items.length === 0) return null;
 
-              const p0 = items[0];
-              const p1 = items[1];
-              const dist = p1 ? Math.hypot(p1.x - p0.x, p1.y - p0.y) : 999;
+              const safeZone: Rect = { x: 42, y: 448, w: 1836, h: 562 };
+              const pinAvoids: Rect[] = items.map((it) => ({
+                x: it.x - 70,
+                y: it.y - 70,
+                w: 140,
+                h: 140,
+              }));
 
-              const placements = items.map((item, idx) => {
-                let bx = item.x;
-                let by = Math.max(550, Math.min(820, item.y - 46));
-                let tagSide: "left" | "right" = idx === 0 ? "right" : "left";
+              const leftIdx = items.length >= 2 && items[1].x < items[0].x ? 1 : 0;
+              const placements: Array<{
+                item: (typeof items)[number];
+                bx: number;
+                by: number;
+                tagSide: TagPlacementSide;
+                scale: number;
+                icon: BuildingIconKind;
+                bounds: Rect;
+                needsLeader: boolean;
+              }> = [];
 
-                if (p1 && dist < 440) {
-                  const midX = (p0.x + p1.x) / 2;
-                  const midY = (p0.y + p1.y) / 2;
-                  const onLeft = p0.x <= p1.x ? idx === 0 : idx === 1;
-                  const sep = 300;
-                  bx = Math.max(240, Math.min(1680, onLeft ? midX - sep : midX + sep));
-                  by = Math.max(580, Math.min(810, midY - 10));
-                  tagSide = onLeft ? "left" : "right";
-                } else if (p1) {
-                  const isLeftmost = idx === 0 ? p0.x <= p1.x : p1.x < p0.x;
-                  tagSide = isLeftmost ? "right" : "left";
+              const placedBoxes: Rect[] = [];
+              const order = items.length >= 2 ? [leftIdx, 1 - leftIdx] : [0];
+
+              for (const idx of order) {
+                const item = items[idx];
+                const isLeft = items.length >= 2 ? idx === leftIdx : item.x < 960;
+                const scale = item.scale === "small" ? 0.88 : 1.02;
+                const icon: BuildingIconKind = (item.icon || "building") as BuildingIconKind;
+                const tagText = item.tag_text || "¥？";
+
+                const candXs = isLeft
+                  ? [
+                      Math.min(480, Math.max(240, item.x - 310)),
+                      Math.min(620, Math.max(260, item.x - 220)),
+                      340,
+                      520,
+                    ]
+                  : [
+                      Math.max(1440, Math.min(1680, item.x + 310)),
+                      Math.max(1300, Math.min(1660, item.x + 220)),
+                      1580,
+                      1400,
+                    ];
+                const candYs = [695, 750, 640, 810];
+                const candSides: TagPlacementSide[] = isLeft
+                  ? ["left", "top", "right"]
+                  : ["right", "top", "left"];
+
+                let bestScore = Number.POSITIVE_INFINITY;
+                let bestChoice = {
+                  bx: candXs[0],
+                  by: candYs[0],
+                  tagSide: candSides[0],
+                  bounds: computeBuildingWithTagBounds({
+                    x: candXs[0],
+                    y: candYs[0],
+                    tagText,
+                    label: item.label,
+                    tagSide: candSides[0],
+                    scale,
+                    icon,
+                  }),
+                };
+
+                for (const tagSide of candSides) {
+                  for (const by of candYs) {
+                    for (const bx of candXs) {
+                      const b = computeBuildingWithTagBounds({
+                        x: bx,
+                        y: by,
+                        tagText,
+                        label: item.label,
+                        tagSide,
+                        scale,
+                        icon,
+                      });
+                      let score =
+                        Math.hypot(bx - item.x, by - item.y) * 0.35 +
+                        (tagSide === "top" ? 35 : 0);
+
+                      // Enforce strict canvas & headline safe zone
+                      if (b.x < safeZone.x) score += 40000 + (safeZone.x - b.x) * 20;
+                      if (b.x + b.w > safeZone.x + safeZone.w) {
+                        score += 40000 + (b.x + b.w - (safeZone.x + safeZone.w)) * 20;
+                      }
+                      if (b.y < safeZone.y) score += 40000 + (safeZone.y - b.y) * 20;
+                      if (b.y + b.h > safeZone.y + safeZone.h) {
+                        score += 40000 + (b.y + b.h - (safeZone.y + safeZone.h)) * 20;
+                      }
+
+                      // Keep clear of the other item's building + tag + label
+                      for (const prev of placedBoxes) {
+                        if (rectsOverlap(b, prev, 28)) score += 35000;
+                      }
+                      // Keep clear of map pins & highlighted city polygons
+                      for (let pIdx = 0; pIdx < pinAvoids.length; pIdx++) {
+                        if (rectsOverlap(b, pinAvoids[pIdx], 12)) {
+                          score += pIdx === idx ? 12000 : 18000;
+                        }
+                      }
+
+                      if (score < bestScore) {
+                        bestScore = score;
+                        bestChoice = { bx, by, tagSide, bounds: b };
+                      }
+                    }
+                  }
                 }
-                const needsLeader = Math.hypot(bx - item.x, by + 50 - item.y) > 78;
-                return { item, bx, by, tagSide, needsLeader };
-              });
+
+                placedBoxes.push(bestChoice.bounds);
+                const needsLeader =
+                  Math.hypot(bestChoice.bx - item.x, bestChoice.by + 48 - item.y) > 74;
+                placements[idx] = {
+                  item,
+                  bx: bestChoice.bx,
+                  by: bestChoice.by,
+                  tagSide: bestChoice.tagSide,
+                  scale,
+                  icon,
+                  bounds: bestChoice.bounds,
+                  needsLeader,
+                };
+              }
 
               return (
                 <g>
-                  {/* Dark-cased leader lines connecting buildings to exact geographic pins */}
-                  {placements.map((pl, idx) =>
-                    pl.needsLeader ? (
+                  {/* Dark-cased leader lines connecting exact geographic pins to each building card */}
+                  {placements.map((pl, idx) => {
+                    if (!pl || !pl.needsLeader) return null;
+                    const connectX = pl.bx >= pl.item.x ? pl.bx - 64 : pl.bx + 64;
+                    const connectY = pl.by + 48;
+                    const lineColor = pl.item.highlight ? "#FFD600" : "#93C5FD";
+                    return (
                       <g key={`cmp-ldr-${idx}`}>
                         <line
                           x1={pl.item.x}
                           y1={pl.item.y}
-                          x2={pl.bx}
-                          y2={pl.by + 56}
+                          x2={connectX}
+                          y2={connectY}
                           stroke="#080E18"
                           strokeWidth={9}
                           strokeLinecap="round"
@@ -708,42 +858,47 @@ const BannerHeadlineOverlay: React.FC<{
                         <line
                           x1={pl.item.x}
                           y1={pl.item.y}
-                          x2={pl.bx}
-                          y2={pl.by + 56}
-                          stroke="#FFD600"
+                          x2={connectX}
+                          y2={connectY}
+                          stroke={lineColor}
                           strokeWidth={4}
                           strokeLinecap="round"
                         />
                       </g>
+                    );
+                  })}
+                  {/* Exact geographic ground pins */}
+                  {placements.map((pl, idx) =>
+                    pl ? (
+                      <g key={`cmp-pin-${idx}`}>
+                        <circle cx={pl.item.x} cy={pl.item.y} r={14} fill="#080E18" />
+                        <circle
+                          cx={pl.item.x}
+                          cy={pl.item.y}
+                          r={9.5}
+                          fill={pl.item.highlight ? "#EF4444" : "#3B82F6"}
+                          stroke="#FFFFFF"
+                          strokeWidth={2.5}
+                        />
+                      </g>
                     ) : null
                   )}
-                  {/* Exact geographic ground pins */}
-                  {placements.map((pl, idx) => (
-                    <g key={`cmp-pin-${idx}`}>
-                      <circle cx={pl.item.x} cy={pl.item.y} r={14} fill="#080E18" />
-                      <circle
-                        cx={pl.item.x}
-                        cy={pl.item.y}
-                        r={10}
-                        fill={pl.item.highlight ? "#DC2626" : "#FFFFFF"}
-                        stroke="#FFFFFF"
-                        strokeWidth={2.5}
+                  {/* Isometric buildings + non-overlapping comparison tags */}
+                  {placements.map((pl, idx) =>
+                    pl ? (
+                      <IsometricBuildingWithTag
+                        key={`cmp-b-${idx}`}
+                        x={pl.bx}
+                        y={pl.by}
+                        tagText={pl.item.tag_text || "¥？"}
+                        label={pl.item.label}
+                        tagSide={pl.tagSide}
+                        scale={pl.scale}
+                        icon={pl.icon}
+                        highlight={pl.item.highlight !== false}
                       />
-                    </g>
-                  ))}
-                  {/* Isometric buildings + yellow comparison tags */}
-                  {placements.map((pl, idx) => (
-                    <IsometricBuildingWithTag
-                      key={`cmp-b-${idx}`}
-                      x={pl.bx}
-                      y={pl.by}
-                      tagText={pl.item.tag_text || "¥？"}
-                      label={pl.item.label}
-                      tagSide={pl.tagSide}
-                      scale={pl.item.scale === "small" ? 0.86 : 1.02}
-                      icon={pl.item.icon || "building"}
-                    />
-                  ))}
+                    ) : null
+                  )}
                 </g>
               );
             })()
@@ -768,20 +923,51 @@ const BannerHeadlineOverlay: React.FC<{
           </g>
         ) : null}
 
-        {/* Bold Yellow Directional Pointer Arrow pointing directly at target red region / focal city (kept below headline safe zone) */}
+        {/* Bold Yellow Directional Pointer Arrow pointing cleanly at target region (collision-aware, never on compare_buildings) */}
         {showPointerArrow
           ? (() => {
-              const targetX = Math.min(1760, Math.max(160, targetRegionCentroid?.x ?? focusX));
-              const targetY = Math.min(920, Math.max(460, targetRegionCentroid?.y ?? focusY));
-              const arrowOnLeft = targetX >= 680;
-              const fromX = arrowOnLeft ? Math.max(150, targetX - 360) : Math.min(1770, targetX + 360);
-              const fromY = Math.max(460, Math.min(820, targetY - 96));
+              const targetX = Math.min(1700, Math.max(220, targetRegionCentroid?.x ?? focusX));
+              const targetY = Math.min(920, Math.max(480, targetRegionCentroid?.y ?? focusY));
+              const calloutBox: Rect | null = calloutText
+                ? {
+                    x: Math.min(1680, Math.max(240, focusX)) - (calloutText.length * 46 + 28) / 2,
+                    y:
+                      (motif === "city_skyscrapers"
+                        ? Math.min(970, focusY + 78)
+                        : Math.max(490, Math.min(940, focusY - 46))) - 48,
+                    w: calloutText.length * 46 + 28,
+                    h: 58,
+                  }
+                : null;
+              const candidates: Array<{ fx: number; fy: number; tx: number; ty: number }> = [
+                { fx: targetX - 330, fy: targetY - 64, tx: targetX - 48, ty: targetY - 10 },
+                { fx: targetX + 330, fy: targetY - 64, tx: targetX + 48, ty: targetY - 10 },
+                { fx: targetX - 280, fy: targetY + 115, tx: targetX - 44, ty: targetY + 18 },
+                { fx: targetX + 280, fy: targetY + 115, tx: targetX + 44, ty: targetY + 18 },
+                { fx: targetX - 240, fy: targetY - 170, tx: targetX - 38, ty: targetY - 32 },
+                { fx: targetX + 240, fy: targetY - 170, tx: targetX + 38, ty: targetY - 32 },
+              ];
+              let best = candidates[targetX >= 680 ? 0 : 1];
+              let bestScore = Number.POSITIVE_INFINITY;
+              for (const c of candidates) {
+                let s = 0;
+                if (c.fx < 80 || c.fx > 1840) s += 20000;
+                if (c.fy < 460 || c.fy > 950) s += 20000;
+                if (calloutBox && segmentIntersectsRect({ x: c.fx, y: c.fy }, { x: c.tx, y: c.ty }, calloutBox, 18)) {
+                  s += 15000;
+                }
+                if (s < bestScore) {
+                  bestScore = s;
+                  best = c;
+                }
+                if (s === 0) break;
+              }
               return (
                 <BoldYellowPointerArrow
-                  fromX={fromX}
-                  fromY={fromY}
-                  toX={arrowOnLeft ? targetX - 46 : targetX + 46}
-                  toY={targetY - 10}
+                  fromX={best.fx}
+                  fromY={best.fy}
+                  toX={best.tx}
+                  toY={best.ty}
                 />
               );
             })()

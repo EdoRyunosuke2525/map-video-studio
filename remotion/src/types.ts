@@ -735,6 +735,9 @@ export interface ThumbnailProps {
   targetRegionOverlayPath?: string;
   targetRegionPolygons?: [number, number][][];
   targetRegionCentroid?: { x: number; y: number };
+  secondaryRegionOverlayPath?: string;
+  secondaryRegionPolygons?: [number, number][][];
+  secondaryRegionCentroid?: { x: number; y: number };
   targetFocusPoint?: { x: number; y: number; lat: number; lon: number };
   projectedCompareItems?: ProjectedThumbnailCompareItem[];
   projectedNeighborCities?: ProjectedThumbnailNeighborCity[];

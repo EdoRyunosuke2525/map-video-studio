@@ -32,10 +32,10 @@ YouTube 長尺ドキュメンタリー（1280×720）のクリック率（CTR）
    - `illustration_elements`（**`"illustrated_map"` / `"illustrated_compare"` では必須級で充実させること**）:
      - `motif`: `"compare_buildings"`（規模差・価格/家賃/立地比較・〇選）| `"city_skyscrapers"`（一極集中・大都市群）| `"transit_arrow"`（新幹線・鉄道・水路ルート＋黄矢印）| `"region_highlight"`（対象地域の赤塗り＋矢印注目）| `"bullseye_pins"`（複数拠点の二重丸ピン群）
      - `highlight_region_name`: 赤・黄ハイライトする中心地域・都市名。
-     - `pointer_arrow`: 注目地点を指す太い黄色矢印を出すなら `true`。
-     - `route_badge`: 路線名・河川名バッジ（例：`上越新幹線`、`大河津分水`）。
+     - `pointer_arrow`: 注目地点を指す太い黄色矢印を出すなら `true`（`compare_buildings` ではイラスト・タグとの重なりを防ぐため必ず `false` にすること）。
+     - `route_badge`: 路線名・河川名バッジ（例：`上越新幹線`、`大河津分水`）。`motif == "transit_arrow"` のときのみ使用。
      - `neighbor_labels`: 周辺地域や紹介都市名の短ラベル（最大3件）。
-     - `compare_items`: 2〜3件の比較対象（`label`: 短名, `tag_text`: `¥？` や `人口差`・数値ラベル, `scale`: `"large"|"medium"|"small"`, `icon`: `"skyscraper"|"building"|"port"|"train"|"house"`, `position`: `"left"|"right"|"center"|"auto"`, `highlight`: boolean）。
+     - `compare_items`: 2〜3件の比較対象（`label`: 短名, `tag_text`: `¥？` や `166万人` 等 **8文字以内推奨**, `scale`: `"large"|"medium"|"small"`, `icon`: `"skyscraper"|"building"|"port"|"train"|"house"`, `position`: `"left"|"right"|"auto"`, `highlight`: boolean）。
 5. **背景シーンと配色**:
    - `selected_scene_id`: 上記候補マップシーン一覧の中から、構図が最も分かりやすいマップシーンの `scene_id` を1つ選ぶ（暗い衛星写真より `map_elevation`, `map_route`, `map_hydrology`, `map_standard`, `map_choropleth` を優先）。
    - `color_scheme`: `"yellow_red"`（白＋黄色＋赤アクセント＋外向き黒縁取り推奨）| `"gold_white"` | `"cyan_yellow"` から選択。

@@ -733,8 +733,8 @@ def resolve_region_polygons(
             if p_rec:
                 pref_code = str(p_rec["code"]).zfill(2)
 
-    # 1. Local disk cache for resolved municipality rings
-    muni_cache_key = "muni_poly_" + hashlib.sha1(
+    # 1. Local disk cache for resolved municipality rings (v2 stores dissolved outer boundaries)
+    muni_cache_key = "muni_poly_v2_" + hashlib.sha1(
         f"{pref_name}::{muni_name}::{municipality_code}".encode("utf-8")
     ).hexdigest()[:16]
     if is_municipality and cache_dir is not None:

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from collections import deque
 import copy
 import json
 import math
@@ -203,7 +204,7 @@ def _build_illustration_elements(
     out: dict[str, Any] = {
         "motif": motif,
         "highlight_region_name": region_hl,
-        "pointer_arrow": motif != "compare_buildings",
+        "pointer_arrow": motif not in {"compare_buildings", "bullseye_pins"},
         "neighbor_labels": neighbor_labels,
     }
     if route_badge:
@@ -580,17 +581,57 @@ def build_thumbnail_props(
             pop_val = int(hit_c["pop"]) if hit_c and "pop" in hit_c else None
             resolved_neighbors.append((nb_name, nb_ll[0], nb_ll[1], pop_val))
 
+    # Pre-resolve explicit compare_items locations too BEFORE framing viewport
+    raw_compare = [c for c in (ill_spec.get("compare_items") or []) if isinstance(c, dict)]
+    resolved_compare_coords: list[tuple[dict[str, Any], float, float]] = []
+    markers_pool = (sel_geo or {}).get("markers") or []
+    for idx, item in enumerate(raw_compare):
+        c_lat = item.get("lat")
+        c_lon = item.get("lon")
+        if c_lat is None or c_lon is None:
+            resolved_ll = _resolve_place_latlon(
+                str(item.get("label") or ""),
+                script_data=script_data,
+                geocoding_url=geocoding_url,
+                cache_dir=vector_cache_dir,
+                enable_network=enable_network,
+            )
+            if resolved_ll is not None:
+                c_lat, c_lon = resolved_ll
+            elif idx < len(markers_pool):
+                c_lat = float(markers_pool[idx]["lat"])
+                c_lon = float(markers_pool[idx]["lon"])
+            else:
+                c_lat = focus_ll[0] + (0.008 if idx == 1 else -0.008)
+                c_lon = focus_ll[1] + (0.012 if idx == 1 else -0.012)
+        resolved_compare_coords.append((item, float(c_lat), float(c_lon)))
+
     # Determine authoritative thumbnail viewport (lat, lon, zoom)
     orig_view = (sel_geo or {}).get("map_view") or map_data.get("map_center") or {"lat": focus_ll[0], "lon": focus_ll[1], "zoom": 10}
     view_lat = float(orig_view.get("lat", focus_ll[0]))
     view_lon = float(orig_view.get("lon", focus_ll[1]))
     view_zoom = int((sel_geo or {}).get("effective_zoom") or orig_view.get("zoom", 10))
 
-    # Pre-resolve explicit compare_items locations too (in case compare_buildings spans wide coordinates)
-    raw_compare = [c for c in (ill_spec.get("compare_items") or []) if isinstance(c, dict)]
-
-    # If illustrated multi-city skyscrapers, ensure zoom frames target + neighbors comfortably in lower half
-    if is_illustrated and motif == "city_skyscrapers" and (resolved_neighbors or view_zoom > 10):
+    # Smart framing for compare_buildings: center both cities in lower-center zone with wide left/right margins
+    if is_illustrated and motif == "compare_buildings" and len(resolved_compare_coords) >= 2:
+        pts_cmp = [(lat, lon) for _, lat, lon in resolved_compare_coords[:2]]
+        min_lat = min(p[0] for p in pts_cmp)
+        max_lat = max(p[0] for p in pts_cmp)
+        min_lon = min(p[1] for p in pts_cmp)
+        max_lon = max(p[1] for p in pts_cmp)
+        c_lon = (min_lon + max_lon) / 2.0
+        c_lat = (min_lat + max_lat) / 2.0
+        fit_z = 9
+        for z_try in range(10, 5, -1):
+            wx1, wy1 = latlon_to_world_pixel(max_lat, min_lon, z_try)
+            wx2, wy2 = latlon_to_world_pixel(min_lat, max_lon, z_try)
+            if (wx2 - wx1) <= 680 and (wy2 - wy1) <= 280:
+                fit_z = z_try
+                break
+        view_zoom = fit_z
+        view_lon = c_lon
+        view_lat = _shift_center_lat_for_target_y(c_lat, view_zoom, desired_y=690.0)
+    elif is_illustrated and motif == "city_skyscrapers" and (resolved_neighbors or view_zoom > 10):
         pts_for_frame = [focus_ll] + [(lat, lon) for _, lat, lon, _ in resolved_neighbors]
         if len(pts_for_frame) >= 2:
             min_lat = min(p[0] for p in pts_for_frame)
@@ -607,17 +648,19 @@ def build_thumbnail_props(
                     fit_z = z_try
                     break
             view_zoom = min(10, fit_z)
-            # Nudge camera center north so cities fall cleanly below top-left headline block (y ~ 480..860)
             view_lon = c_lon
-            view_lat = _shift_center_lat_for_target_y(c_lat, view_zoom, desired_y=610.0)
+            view_lat = _shift_center_lat_for_target_y(c_lat, view_zoom, desired_y=640.0)
         elif view_zoom > 10:
             view_zoom = 10
-            view_lat = _shift_center_lat_for_target_y(focus_ll[0], view_zoom, desired_y=620.0)
+            view_lat = _shift_center_lat_for_target_y(focus_ll[0], view_zoom, desired_y=660.0)
             view_lon = focus_ll[1]
-    elif is_illustrated and motif == "region_highlight" and view_zoom > 10:
-        view_zoom = 9
-        view_lat = _shift_center_lat_for_target_y(focus_ll[0], view_zoom, desired_y=620.0)
-        view_lon = focus_ll[1]
+    elif is_illustrated and motif in {"region_highlight", "transit_arrow"}:
+        if view_zoom > 10:
+            view_zoom = 9
+        _, cur_fy = project_to_canvas(focus_ll[0], focus_ll[1], view_lat, view_lon, view_zoom, 1920, 1080)
+        if cur_fy < 470.0 or cur_fy > 880.0:
+            view_lat = _shift_center_lat_for_target_y(focus_ll[0], view_zoom, desired_y=660.0)
+            view_lon = focus_ll[1]
 
     # Resolve relief backdrop aligned to (view_lat, view_lon, view_zoom) for illustrated modes
     fallback_relief = ""
@@ -707,6 +750,13 @@ def build_thumbnail_props(
         if aligned_geo.get("map_style") in {"satellite_dark", "night_lights", "earth_3d"}:
             aligned_geo["backdrop_path"] = ""
             aligned_geo["earth_texture_path"] = ""
+        # Strip stray routes unless the thumbnail specifically depicts a transit/river route
+        if motif != "transit_arrow":
+            aligned_geo["routes"] = []
+        else:
+            aligned_geo["routes"] = [
+                r for r in (aligned_geo.get("routes") or []) if r.get("kind") != "coastline"
+            ][:1]
     if aligned_geo and not is_illustrated and not aligned_geo.get("backdrop_path") and aligned_geo.get("earth_texture_path"):
         safe_lat = f"{view_lat:.5f}".replace("-", "m").replace(".", "_")
         safe_lon = f"{view_lon:.5f}".replace("-", "m").replace(".", "_")
@@ -743,21 +793,42 @@ def build_thumbnail_props(
     fx, fy = project_to_canvas(focus_ll[0], focus_ll[1], view_lat, view_lon, view_zoom, 1920, 1080)
     target_focus_point = {"x": fx, "y": fy, "lat": focus_ll[0], "lon": focus_ll[1]}
 
-    # Resolve & project target municipality/region polygon for crimson red highlight
-    target_region_polys: list[list[list[float]]] = []
-    target_centroid: dict[str, float] | None = None
-    reg_src = "none"
+    # Resolve & project primary + optional secondary municipality/region polygons (dissolved outer borders)
+    raw_reg_tokens = [
+        tok.strip()
+        for tok in re.split(r"(?:[・、,/]|vs|VS)", region_name)
+        if tok.strip()
+    ]
+    primary_reg_name = raw_reg_tokens[0] if raw_reg_tokens else region_name
+    secondary_reg_name = raw_reg_tokens[1] if len(raw_reg_tokens) >= 2 else ""
 
-    if aligned_geo and aligned_geo.get("regions") and not ill_spec.get("highlight_region_name"):
-        target_region_polys = aligned_geo["regions"][0].get("polygons", [])
-    if not target_region_polys and region_name:
-        rings_ll, reg_src = resolve_region_polygons(
-            region_name,
+    if motif == "compare_buildings" and resolved_compare_coords:
+        cmp_names = [
+            str(item.get("label") or "").strip()
+            for item, _, _ in resolved_compare_coords[:2]
+            if str(item.get("label") or "").strip()
+        ]
+        if cmp_names:
+            primary_reg_name = cmp_names[0]
+            if len(cmp_names) >= 2 and cmp_names[1] != primary_reg_name:
+                secondary_reg_name = cmp_names[1]
+
+    n03_dir = Path(gsi_cfg["municipality_geojson_dir"]) if gsi_cfg.get("municipality_geojson_dir") else (vector_cache_dir / "n03")
+    n03_url_tpl = str(gsi_cfg.get("municipality_geojson_url_template") or "")
+
+    def _resolve_projected_region(reg_label: str) -> tuple[list[list[list[float]]], str]:
+        if not reg_label:
+            return [], "none"
+        rings_ll, src_tag = resolve_region_polygons(
+            reg_label,
             view_bbox,
             enable_network=enable_network,
             cache_dir=vector_cache_dir,
             timeout_sec=int(cfg.assets.get("request_timeout_sec", 20)),
+            n03_dir=n03_dir,
+            n03_url_template=n03_url_tpl,
         )
+        proj_polys: list[list[list[float]]] = []
         for ring in rings_ll:
             xy_ring = [
                 project_to_canvas(float(lat), float(lon), view_lat, view_lon, view_zoom, 1920, 1080)
@@ -765,7 +836,22 @@ def build_thumbnail_props(
             ]
             simp = douglas_peucker_xy(xy_ring, epsilon_px=1.2)
             if len(simp) >= 4:
-                target_region_polys.append([[round(x, 2), round(y, 2)] for x, y in simp])
+                proj_polys.append([[round(x, 2), round(y, 2)] for x, y in simp])
+        return proj_polys, src_tag
+
+    target_region_polys: list[list[list[float]]] = []
+    target_centroid: dict[str, float] | None = None
+    reg_src = "none"
+
+    if primary_reg_name:
+        target_region_polys, reg_src = _resolve_projected_region(primary_reg_name)
+    if not target_region_polys and aligned_geo and aligned_geo.get("regions"):
+        target_region_polys = aligned_geo["regions"][0].get("polygons", [])
+
+    secondary_region_polys: list[list[list[float]]] = []
+    secondary_centroid: dict[str, float] | None = None
+    if secondary_reg_name and secondary_reg_name != primary_reg_name:
+        secondary_region_polys, _ = _resolve_projected_region(secondary_reg_name)
 
     target_region_overlay_rel = ""
     if target_region_polys:
@@ -775,12 +861,14 @@ def build_thumbnail_props(
         target_centroid = {"x": cx, "y": cy}
         if reg_src in {"osm_overpass", "osm_nominatim"} and backdrop_credit:
             backdrop_credit = f"{backdrop_credit} / 境界: OpenStreetMap"
+        elif reg_src == "mlit_n03" and backdrop_credit and "国土数値情報" not in backdrop_credit:
+            backdrop_credit = f"{backdrop_credit} / 行政区域: 国土数値情報"
 
         if is_illustrated and enable_network:
             safe_reg = re.sub(r"[^a-zA-Z0-9_-]+", "", sel_scene.get("scene_id", "s")) or "s"
             safe_lat = f"{view_lat:.3f}".replace("-", "m").replace(".", "_")
             safe_lon = f"{view_lon:.3f}".replace("-", "m").replace(".", "_")
-            ov_name = f"thumb_region_{safe_reg}_z{view_zoom}_{safe_lat}_{safe_lon}.png"
+            ov_name = f"thumb_region_p_{safe_reg}_z{view_zoom}_{safe_lat}_{safe_lon}.png"
             ov_path = run_paths.maps_dir / ov_name
             ok_ov = _build_land_clipped_region_overlay(
                 polygons_px=target_region_polys,
@@ -791,10 +879,10 @@ def build_thumbnail_props(
                 tile_cache_dir=tile_cache_dir,
                 output_path=ov_path,
                 timeout_sec=int(cfg.assets.get("request_timeout_sec", 20)),
+                fill_rgba=(225, 29, 46, 212),
             )
             if ok_ov:
                 target_region_overlay_rel = f"04_assets/maps/{ov_name}"
-                # Compute land-only centroid for accurate pointer arrow targeting
                 with Image.open(ov_path) as ov_img:
                     alpha = ov_img.getchannel("A")
                     bbox = alpha.getbbox()
@@ -803,6 +891,32 @@ def build_thumbnail_props(
                             "x": round((bbox[0] + bbox[2]) / 2.0, 2),
                             "y": round((bbox[1] + bbox[3]) / 2.0, 2),
                         }
+
+    secondary_region_overlay_rel = ""
+    if secondary_region_polys:
+        largest_s = max(secondary_region_polys, key=len)
+        scx = round(sum(pt[0] for pt in largest_s) / len(largest_s), 2)
+        scy = round(sum(pt[1] for pt in largest_s) / len(largest_s), 2)
+        secondary_centroid = {"x": scx, "y": scy}
+        if is_illustrated and enable_network:
+            safe_reg = re.sub(r"[^a-zA-Z0-9_-]+", "", sel_scene.get("scene_id", "s")) or "s"
+            safe_lat = f"{view_lat:.3f}".replace("-", "m").replace(".", "_")
+            safe_lon = f"{view_lon:.3f}".replace("-", "m").replace(".", "_")
+            ov2_name = f"thumb_region_s_{safe_reg}_z{view_zoom}_{safe_lat}_{safe_lon}.png"
+            ov2_path = run_paths.maps_dir / ov2_name
+            ok_ov2 = _build_land_clipped_region_overlay(
+                polygons_px=secondary_region_polys,
+                view_lat=view_lat,
+                view_lon=view_lon,
+                view_zoom=view_zoom,
+                gsi_cfg=gsi_cfg,
+                tile_cache_dir=tile_cache_dir,
+                output_path=ov2_path,
+                timeout_sec=int(cfg.assets.get("request_timeout_sec", 20)),
+                fill_rgba=(37, 99, 235, 198),
+            )
+            if ok_ov2:
+                secondary_region_overlay_rel = f"04_assets/maps/{ov2_name}"
 
     # Project neighbor cities (for city_skyscrapers / illustrated_map)
     projected_neighbors: list[dict[str, Any]] = []
@@ -842,27 +956,7 @@ def build_thumbnail_props(
 
     # Project compare_items accurately onto the same viewport
     projected_compare_items: list[dict[str, Any]] = []
-    markers_pool = (aligned_geo or {}).get("markers") or []
-    for idx, item in enumerate(raw_compare):
-        c_lat = item.get("lat")
-        c_lon = item.get("lon")
-        if c_lat is None or c_lon is None:
-            resolved_ll = _resolve_place_latlon(
-                str(item.get("label") or ""),
-                script_data=script_data,
-                geocoding_url=geocoding_url,
-                cache_dir=vector_cache_dir,
-                enable_network=enable_network,
-            )
-            if resolved_ll is not None:
-                c_lat, c_lon = resolved_ll
-            elif idx < len(markers_pool):
-                c_lat = float(markers_pool[idx]["lat"])
-                c_lon = float(markers_pool[idx]["lon"])
-            else:
-                # Local offset around focus spot ONLY if unresolvable
-                c_lat = focus_ll[0] + (0.008 if idx == 1 else -0.008)
-                c_lon = focus_ll[1] + (0.012 if idx == 1 else -0.012)
+    for item, c_lat, c_lon in resolved_compare_coords:
         px, py = project_to_canvas(float(c_lat), float(c_lon), view_lat, view_lon, view_zoom, 1920, 1080)
         projected_compare_items.append(
             {
@@ -874,8 +968,12 @@ def build_thumbnail_props(
             }
         )
 
+    eff_spec = copy.deepcopy(thumbnail_spec)
+    if motif == "compare_buildings" and isinstance(eff_spec.get("illustration_elements"), dict):
+        eff_spec["illustration_elements"]["pointer_arrow"] = False
+
     return {
-        "spec": thumbnail_spec,
+        "spec": eff_spec,
         "scene": sel_scene,
         "sceneGeo": aligned_geo,
         "backdropFallback": map_data.get("gsi_backdrop", ""),
@@ -884,6 +982,9 @@ def build_thumbnail_props(
         "targetRegionOverlayPath": target_region_overlay_rel,
         "targetRegionPolygons": target_region_polys,
         **({"targetRegionCentroid": target_centroid} if target_centroid else {}),
+        "secondaryRegionOverlayPath": secondary_region_overlay_rel,
+        "secondaryRegionPolygons": secondary_region_polys,
+        **({"secondaryRegionCentroid": secondary_centroid} if secondary_centroid else {}),
         "targetFocusPoint": target_focus_point,
         "projectedCompareItems": projected_compare_items,
         "projectedNeighborCities": projected_neighbors,
@@ -891,6 +992,69 @@ def build_thumbnail_props(
         "targetPlace": target_place,
         "assetBase": "run_assets",
     }
+
+
+def _extract_exterior_sea_mask(
+    raw_sea: Image.Image,
+    admin_mask: Image.Image,
+) -> Image.Image:
+    """Identify only exterior coastal sea pixels touching outside admin_mask, preserving inland rivers/ponds."""
+    w, h = admin_mask.size
+    bbox = admin_mask.getbbox()
+    if bbox is None:
+        return Image.new("L", (w, h), 0)
+
+    # Remove narrow inland river lines (< 7px wide) before finding sea bodies connected to outside ocean
+    wide_sea = raw_sea.filter(ImageFilter.MinFilter(7)).filter(ImageFilter.MaxFilter(7))
+    coastal_sea = ImageChops.darker(wide_sea.filter(ImageFilter.MaxFilter(5)), raw_sea)
+
+    x0 = max(0, bbox[0] - 8)
+    y0 = max(0, bbox[1] - 8)
+    x1 = min(w, bbox[2] + 8)
+    y1 = min(h, bbox[3] + 8)
+    cw = x1 - x0
+    ch = y1 - y0
+    if cw <= 0 or ch <= 0:
+        return Image.new("L", (w, h), 0)
+
+    sea_bytes = coastal_sea.crop((x0, y0, x1, y1)).tobytes()
+    adm_bytes = admin_mask.crop((x0, y0, x1, y1)).tobytes()
+    ext = bytearray(cw * ch)
+    q: deque[int] = deque()
+
+    for idx in range(cw * ch):
+        if sea_bytes[idx] > 127 and adm_bytes[idx] <= 127:
+            ext[idx] = 255
+            q.append(idx)
+
+    while q:
+        cur = q.popleft()
+        cx = cur % cw
+        cy = cur // cw
+        if cx > 0:
+            n = cur - 1
+            if ext[n] == 0 and sea_bytes[n] > 127:
+                ext[n] = 255
+                q.append(n)
+        if cx + 1 < cw:
+            n = cur + 1
+            if ext[n] == 0 and sea_bytes[n] > 127:
+                ext[n] = 255
+                q.append(n)
+        if cy > 0:
+            n = cur - cw
+            if ext[n] == 0 and sea_bytes[n] > 127:
+                ext[n] = 255
+                q.append(n)
+        if cy + 1 < ch:
+            n = cur + cw
+            if ext[n] == 0 and sea_bytes[n] > 127:
+                ext[n] = 255
+                q.append(n)
+
+    out = Image.new("L", (w, h), 0)
+    out.paste(Image.frombytes("L", (cw, ch), bytes(ext)), (x0, y0))
+    return out
 
 
 def _build_land_clipped_region_overlay(
@@ -905,8 +1069,9 @@ def _build_land_clipped_region_overlay(
     timeout_sec: int = 20,
     width: int = 1920,
     height: int = 1080,
+    fill_rgba: tuple[int, int, int, int] = (225, 29, 46, 212),
 ) -> bool:
-    """Intersect municipal polygons with GSI pale shoreline mask so red fill covers land only, with double border."""
+    """Intersect municipal polygons with exterior coastal sea mask so inland rivers never punch holes."""
     pale_spec = get_layer_spec(gsi_cfg, "pale")
     tile_tpl = str(gsi_cfg.get("tile_url_template") or "https://cyberjapandata.gsi.go.jp/xyz/{layer}/{z}/{x}/{y}.{ext}")
     pale_z = min(max(int(view_zoom), int(pale_spec.get("min_zoom", 5))), int(pale_spec.get("max_zoom", 16)))
@@ -931,20 +1096,24 @@ def _build_land_clipped_region_overlay(
 
     r, _g, b, a = pale_img.split()
     blue_excess = ImageChops.subtract(b, r)
-    # In GSI pale tiles, ocean & harbor water have noticeably higher blue than red (B - R >= 14)
-    sea_mask = blue_excess.point(lambda v: 255 if v >= 14 else 0)
-    valid_tile = a.point(lambda v: 255 if v > 16 else 0)
-    land_mask = ImageChops.darker(ImageChops.invert(sea_mask), valid_tile)
-    # Remove single-pixel islands/anti-aliasing noise cleanly
-    land_mask = land_mask.filter(ImageFilter.MinFilter(3)).filter(ImageFilter.MaxFilter(3))
+    # In GSI pale tiles, ocean & harbor water have noticeably higher blue than red (B - R >= 16)
+    raw_sea = ImageChops.darker(
+        blue_excess.point(lambda v: 255 if v >= 16 else 0),
+        a.point(lambda v: 255 if v > 16 else 0),
+    )
 
     admin_mask = Image.new("L", (width, height), 0)
     draw_admin = ImageDraw.Draw(admin_mask)
     for ring in polygons_px:
         if len(ring) >= 3:
             draw_admin.polygon([(float(p[0]), float(p[1])) for p in ring], fill=255)
+    # Seal any sub-pixel polygon edge seams
+    admin_mask = admin_mask.filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.MinFilter(3))
 
-    region_land = ImageChops.darker(admin_mask, land_mask)
+    exterior_sea = _extract_exterior_sea_mask(raw_sea, admin_mask)
+    region_land = ImageChops.darker(admin_mask, ImageChops.invert(exterior_sea))
+    # Smooth 1px coastline speckles cleanly
+    region_land = region_land.filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.MinFilter(3))
     if region_land.getbbox() is None:
         return False
 
@@ -952,13 +1121,13 @@ def _build_land_clipped_region_overlay(
     mid_white = region_land.filter(ImageFilter.MaxFilter(7))
 
     overlay = Image.new("RGBA", (width, height), (0, 0, 0, 0))
-    black_layer = Image.new("RGBA", (width, height), (8, 14, 24, 235))
+    black_layer = Image.new("RGBA", (width, height), (8, 14, 24, 240))
     white_layer = Image.new("RGBA", (width, height), (255, 255, 255, 255))
-    red_layer = Image.new("RGBA", (width, height), (225, 29, 46, 205))
+    fill_layer = Image.new("RGBA", (width, height), fill_rgba)
 
     overlay = Image.composite(black_layer, overlay, outer_black)
     overlay = Image.composite(white_layer, overlay, mid_white)
-    overlay = Image.composite(red_layer, overlay, region_land)
+    overlay = Image.composite(fill_layer, overlay, region_land)
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
     overlay.save(output_path, format="PNG")

@@ -1,5 +1,6 @@
 import React from "react";
 import { TOCHI_THEME } from "../theme";
+import { estimateTextWidth, Rect } from "../utils/layout";
 
 /**
  * Clean 2-layer outlined SVG label where stroke is drawn behind fill so kanji counters never crush.
@@ -133,18 +134,160 @@ export const IsometricSkyscraperCluster: React.FC<{
   );
 };
 
+export type BuildingIconKind = "skyscraper" | "building" | "port" | "train" | "house";
+export type TagPlacementSide = "left" | "right" | "top";
+
+function getIconLocalExtent(icon: BuildingIconKind): {
+  left: number;
+  right: number;
+  top: number;
+  bottom: number;
+} {
+  if (icon === "port") {
+    return { left: -102, right: 106, top: -132, bottom: 82 };
+  }
+  if (icon === "train") {
+    return { left: -104, right: 104, top: -106, bottom: 72 };
+  }
+  if (icon === "house") {
+    return { left: -82, right: 98, top: -108, bottom: 76 };
+  }
+  if (icon === "skyscraper") {
+    return { left: -74, right: 86, top: -162, bottom: 82 };
+  }
+  return { left: -74, right: 80, top: -116, bottom: 78 };
+}
+
+function getTagGeometry(
+  tagText: string,
+  icon: BuildingIconKind,
+  tagPlacement: TagPlacementSide
+): {
+  tagW: number;
+  tagH: number;
+  tagX: number;
+  tagY: number;
+  fontSize: number;
+  anchorX: number;
+  anchorY: number;
+} {
+  const clean = (tagText || "").trim();
+  let fontSize = clean.length >= 7 ? 33 : clean.length >= 5 ? 36 : 42;
+  let estW = estimateTextWidth(clean, fontSize);
+  while (fontSize > 26 && estW + 64 > 340) {
+    fontSize -= 2;
+    estW = estimateTextWidth(clean, fontSize);
+  }
+  const tagW = Math.max(148, estW + 64);
+  const tagH = Math.max(66, Math.round(fontSize * 1.65));
+  const ext = getIconLocalExtent(icon);
+
+  if (tagPlacement === "top") {
+    const tagX = -tagW / 2;
+    const tagY = ext.top - tagH - 18;
+    return {
+      tagW,
+      tagH,
+      tagX,
+      tagY,
+      fontSize,
+      anchorX: 0,
+      anchorY: ext.top + 8,
+    };
+  }
+  if (tagPlacement === "left") {
+    const tagX = ext.left - 30 - tagW;
+    const tagY = -Math.round(tagH * 0.56);
+    return {
+      tagW,
+      tagH,
+      tagX,
+      tagY,
+      fontSize,
+      anchorX: ext.left + 8,
+      anchorY: 0,
+    };
+  }
+  const tagX = ext.right + 30;
+  const tagY = -Math.round(tagH * 0.56);
+  return {
+    tagW,
+    tagH,
+    tagX,
+    tagY,
+    fontSize,
+    anchorX: ext.right - 8,
+    anchorY: 0,
+  };
+}
+
+export function computeBuildingWithTagBounds(params: {
+  x: number;
+  y: number;
+  tagText?: string;
+  label?: string;
+  tagSide?: TagPlacementSide;
+  scale?: number;
+  icon?: BuildingIconKind;
+}): Rect {
+  const {
+    x,
+    y,
+    tagText = "¥？",
+    label = "",
+    tagSide = "right",
+    scale = 1.0,
+    icon = "building",
+  } = params;
+  const ext = getIconLocalExtent(icon);
+  let minX = ext.left;
+  let maxX = ext.right;
+  let minY = ext.top;
+  let maxY = ext.bottom;
+
+  if ((tagText || "").trim()) {
+    const tg = getTagGeometry(tagText, icon, tagSide);
+    minX = Math.min(minX, tg.tagX - 6);
+    maxX = Math.max(maxX, tg.tagX + tg.tagW + 6);
+    minY = Math.min(minY, tg.tagY - 6);
+    maxY = Math.max(maxY, tg.tagY + tg.tagH + 6);
+  }
+  if ((label || "").trim()) {
+    const lw = estimateTextWidth(label, 36) + 28;
+    minX = Math.min(minX, -lw / 2);
+    maxX = Math.max(maxX, lw / 2);
+    maxY = Math.max(maxY, 132);
+  }
+  return {
+    x: x + minX * scale,
+    y: y + minY * scale,
+    w: (maxX - minX) * scale,
+    h: (maxY - minY) * scale,
+  };
+}
+
 /**
- * Isometric building with bright yellow comparison tag (e.g. ¥?, population, rent comparison).
+ * Isometric building with bright yellow/slate comparison tag (zero overlap between icon, tag, and label).
  */
 export const IsometricBuildingWithTag: React.FC<{
   x: number;
   y: number;
   tagText?: string;
   label?: string;
-  tagSide?: "left" | "right";
+  tagSide?: TagPlacementSide;
   scale?: number;
-  icon?: "skyscraper" | "building" | "port" | "train" | "house";
-}> = ({ x, y, tagText = "¥？", label = "", tagSide = "right", scale = 1.0, icon = "building" }) => {
+  icon?: BuildingIconKind;
+  highlight?: boolean;
+}> = ({
+  x,
+  y,
+  tagText = "¥？",
+  label = "",
+  tagSide = "right",
+  scale = 1.0,
+  icon = "building",
+  highlight = true,
+}) => {
   const w = icon === "skyscraper" ? 86 : icon === "house" ? 88 : 78;
   const d = icon === "house" ? 58 : 54;
   const h = icon === "skyscraper" ? 196 : icon === "house" ? 96 : 152;
@@ -160,14 +303,13 @@ export const IsometricBuildingWithTag: React.FC<{
   };
 
   const { mainPart, qPart } = renderTagContent(tagText);
-  const tagW = Math.max(150, tagText.length * 36 + 68);
-  const tagH = 88;
-  const tagX = tagSide === "right" ? 48 : -84 - tagW;
-  const tagY = -62;
+  const tg = getTagGeometry(tagText, icon, tagSide);
+  const tagBg = highlight ? "#FFD600" : "#F1F5F9";
+  const tagStroke = highlight ? "#0B1220" : "#1E293B";
 
   return (
     <g transform={`translate(${x}, ${y}) scale(${scale})`}>
-      <ellipse cx={0} cy={70} rx={104} ry={24} fill="rgba(4, 9, 18, 0.36)" />
+      <ellipse cx={0} cy={70} rx={96} ry={22} fill="rgba(4, 9, 18, 0.34)" />
       {icon === "port" ? (
         <g>
           {/* Harbor quay + cargo crane + vessel */}
@@ -201,7 +343,7 @@ export const IsometricBuildingWithTag: React.FC<{
           />
           <polygon
             points={`${tx + w},${ty + d * 0.42} ${tx + w + d},${ty} ${tx + w + d},${ty - h} ${tx + w},${ty + d * 0.42 - h}`}
-            fill={icon === "house" ? "#FDE68A" : "#D1D5DB"}
+            fill={icon === "house" ? "#FDE68A" : "#CBD5E1"}
             stroke="#0F172A"
             strokeWidth={4}
             strokeLinejoin="round"
@@ -217,7 +359,7 @@ export const IsometricBuildingWithTag: React.FC<{
           ) : (
             <polygon
               points={`${tx},${ty - h} ${tx + w},${ty + d * 0.42 - h} ${tx + w + d},${ty - h} ${tx + d},${ty - d * 0.42 - h}`}
-              fill="#E5E7EB"
+              fill="#E2E8F0"
               stroke="#0F172A"
               strokeWidth={4}
               strokeLinejoin="round"
@@ -235,10 +377,10 @@ export const IsometricBuildingWithTag: React.FC<{
                   y={wy}
                   width={13}
                   height={13}
-                  fill="#93C5FD"
+                  fill="#60A5FA"
                   stroke="#1E293B"
                   strokeWidth={1.5}
-                  transform={`skewY(15)`}
+                  transform="skewY(15)"
                 />
               );
             })
@@ -248,68 +390,117 @@ export const IsometricBuildingWithTag: React.FC<{
         </g>
       )}
 
-      {/* Hanging tag cord & price/stat tag */}
+      {/* Non-overlapping hanging/top stat comparison tag */}
       {tagText ? (
         <g>
-          <line
-            x1={tagSide === "right" ? tx + w + 8 : tx + 10}
-            y1={ty - h + 34}
-            x2={tagSide === "right" ? tagX + 18 : tagX + tagW - 18}
-            y2={tagY + tagH / 2}
-            stroke="#0F172A"
-            strokeWidth={4}
-          />
-          {tagSide === "right" ? (
-            <polygon
-              points={`${tagX + 26},${tagY} ${tagX + tagW},${tagY} ${tagX + tagW},${tagY + tagH} ${tagX + 26},${tagY + tagH} ${tagX},${tagY + tagH / 2}`}
-              fill="#FFD600"
-              stroke="#0B1220"
-              strokeWidth={5}
-              strokeLinejoin="round"
-            />
+          {tagSide === "top" ? (
+            <>
+              <line
+                x1={tg.anchorX}
+                y1={tg.anchorY}
+                x2={0}
+                y2={tg.tagY + tg.tagH}
+                stroke="#0F172A"
+                strokeWidth={4.5}
+              />
+              <rect
+                x={tg.tagX + 3}
+                y={tg.tagY + 5}
+                width={tg.tagW}
+                height={tg.tagH}
+                rx={14}
+                fill="rgba(0,0,0,0.38)"
+              />
+              <rect
+                x={tg.tagX}
+                y={tg.tagY}
+                width={tg.tagW}
+                height={tg.tagH}
+                rx={14}
+                fill={tagBg}
+                stroke={tagStroke}
+                strokeWidth={5}
+              />
+              <text
+                x={0}
+                y={tg.tagY + tg.tagH * 0.67}
+                textAnchor="middle"
+                fill="#0F172A"
+                fontSize={tg.fontSize}
+                fontWeight={900}
+                fontFamily={TOCHI_THEME.thumbnailFontFamily}
+              >
+                {mainPart}
+                {qPart ? (
+                  <tspan fill="#DC2626" stroke="#FFFFFF" strokeWidth={4} paintOrder="stroke fill">
+                    {qPart}
+                  </tspan>
+                ) : null}
+              </text>
+            </>
           ) : (
-            <polygon
-              points={`${tagX},${tagY} ${tagX + tagW - 26},${tagY} ${tagX + tagW},${tagY + tagH / 2} ${tagX + tagW - 26},${tagY + tagH} ${tagX},${tagY + tagH}`}
-              fill="#FFD600"
-              stroke="#0B1220"
-              strokeWidth={5}
-              strokeLinejoin="round"
-            />
+            <>
+              <line
+                x1={tg.anchorX}
+                y1={tg.anchorY}
+                x2={tagSide === "right" ? tg.tagX + 18 : tg.tagX + tg.tagW - 18}
+                y2={tg.tagY + tg.tagH / 2}
+                stroke="#0F172A"
+                strokeWidth={4.5}
+              />
+              {tagSide === "right" ? (
+                <polygon
+                  points={`${tg.tagX + 26},${tg.tagY} ${tg.tagX + tg.tagW},${tg.tagY} ${tg.tagX + tg.tagW},${tg.tagY + tg.tagH} ${tg.tagX + 26},${tg.tagY + tg.tagH} ${tg.tagX},${tg.tagY + tg.tagH / 2}`}
+                  fill={tagBg}
+                  stroke={tagStroke}
+                  strokeWidth={5}
+                  strokeLinejoin="round"
+                />
+              ) : (
+                <polygon
+                  points={`${tg.tagX},${tg.tagY} ${tg.tagX + tg.tagW - 26},${tg.tagY} ${tg.tagX + tg.tagW},${tg.tagY + tg.tagH / 2} ${tg.tagX + tg.tagW - 26},${tg.tagY + tg.tagH} ${tg.tagX},${tg.tagY + tg.tagH}`}
+                  fill={tagBg}
+                  stroke={tagStroke}
+                  strokeWidth={5}
+                  strokeLinejoin="round"
+                />
+              )}
+              <circle
+                cx={tagSide === "right" ? tg.tagX + 18 : tg.tagX + tg.tagW - 18}
+                cy={tg.tagY + tg.tagH / 2}
+                r={6}
+                fill="#FFFFFF"
+                stroke={tagStroke}
+                strokeWidth={3}
+              />
+              <text
+                x={tg.tagX + tg.tagW / 2 + (tagSide === "right" ? 8 : -8)}
+                y={tg.tagY + tg.tagH * 0.67}
+                textAnchor="middle"
+                fill="#0F172A"
+                fontSize={tg.fontSize}
+                fontWeight={900}
+                fontFamily={TOCHI_THEME.thumbnailFontFamily}
+              >
+                {mainPart}
+                {qPart ? (
+                  <tspan fill="#DC2626" stroke="#FFFFFF" strokeWidth={4} paintOrder="stroke fill">
+                    {qPart}
+                  </tspan>
+                ) : null}
+              </text>
+            </>
           )}
-          <circle
-            cx={tagSide === "right" ? tagX + 18 : tagX + tagW - 18}
-            cy={tagY + tagH / 2}
-            r={6}
-            fill="#FFFFFF"
-            stroke="#0B1220"
-            strokeWidth={3}
-          />
-          <text
-            x={tagX + tagW / 2 + (tagSide === "right" ? 8 : -8)}
-            y={tagY + 60}
-            textAnchor="middle"
-            fill="#0F172A"
-            fontSize={44}
-            fontWeight={900}
-            fontFamily={TOCHI_THEME.thumbnailFontFamily}
-          >
-            {mainPart}
-            {qPart ? (
-              <tspan fill="#DC2626" stroke="#FFFFFF" strokeWidth={4} paintOrder="stroke fill">
-                {qPart}
-              </tspan>
-            ) : null}
-          </text>
         </g>
       ) : null}
 
       {label ? (
         <OutlinedSvgLabel
           x={0}
-          y={110}
+          y={114}
           text={label}
           fontSize={36}
-          fill="#FFFFFF"
+          fill={highlight ? "#FEF08A" : "#FFFFFF"}
           strokeColor="#080E18"
           strokeWidth={10}
         />
