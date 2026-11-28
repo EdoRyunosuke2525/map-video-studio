@@ -13,6 +13,22 @@ from src.prompt_loader import render_prompt_template
 from src.run_manager import RunPaths, save_run_meta
 
 
+FORBIDDEN_CHANNEL_PHRASES: tuple[str, ...] = (
+    "土地の理由",
+    "とちのりゆう",
+    "tochinoriyuu",
+)
+
+
+def find_forbidden_channel_phrases(text: str) -> list[str]:
+    """Return any forbidden third-party channel names or catchphrases found in text."""
+    raw = (text or "").strip()
+    if not raw:
+        return []
+    lowered = raw.lower()
+    return [phrase for phrase in FORBIDDEN_CHANNEL_PHRASES if phrase.lower() in lowered]
+
+
 def validate_script_quality(
     script_data: dict[str, Any],
     cfg: PipelineConfig,
@@ -50,10 +66,31 @@ def validate_script_quality(
             f"Generic slide 'summary_card' is deprecated and disallowed (found {summary_count}); use an evidence-first visual_type such as 'illustration_diagram', 'earth_3d', or 'mesh_chart'."
         )
 
+    for hit in find_forbidden_channel_phrases(str(script_data.get("video_title") or "")):
+        errors.append(
+            f"Forbidden third-party channel phrase '{hit}' in video_title; replace with a natural geography/history title."
+        )
+
     for s in scenes:
         sid = s.get("scene_id")
         vtype = s.get("visual_type")
         vspec = s.get("visual_spec", {})
+
+        text_checks: list[tuple[str, str]] = [
+            ("narration", str(s.get("narration") or "")),
+            ("chapter_title", str(s.get("chapter_title") or "")),
+            ("visual_spec.headline", str(vspec.get("headline") or "")),
+            ("visual_spec.callout_label", str(vspec.get("callout_label") or "")),
+        ]
+        for line in s.get("subtitle_lines") or []:
+            text_checks.append(("subtitle_lines", str(line)))
+        for tok in s.get("highlight_tokens") or []:
+            text_checks.append(("highlight_tokens", str(tok)))
+        for field_name, field_val in text_checks:
+            for hit in find_forbidden_channel_phrases(field_val):
+                errors.append(
+                    f"Scene {sid} {field_name} contains forbidden channel phrase '{hit}'; use a natural, channel-neutral documentary closing instead."
+                )
         mv = vspec.get("map_view")
         if isinstance(mv, dict) and "lat" in mv and "lon" in mv:
             mv_lat = float(mv["lat"])

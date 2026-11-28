@@ -133,7 +133,7 @@ def build_fallback_thumbnail_spec(
 ) -> dict[str, Any]:
     """Build a crisp deterministic high-CTR thumbnail spec without external LLM calls."""
     theme = (plan_data or {}).get("theme", {})
-    title = str(theme.get("title") or script_data.get("video_title") or "土地の理由").strip()
+    title = str(theme.get("title") or script_data.get("video_title") or "日本の地理と歴史").strip()
     target_place = str(theme.get("target_place") or script_data.get("target_place") or "").strip()
 
     best_scene = _pick_best_map_scene(script_data, map_data)

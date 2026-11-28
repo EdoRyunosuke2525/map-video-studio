@@ -33,9 +33,13 @@ def classify_sentence_kind(sentence: str, is_last: bool) -> str:
     if is_question:
         return "question"
     is_concluding = (
-        "この土地の理由" in stripped
-        or "それが、" in stripped
-        or (is_last and stripped.endswith("ます。"))
+        "こうして、" in stripped
+        or "このように、" in stripped
+        or "形づくられ" in stripped
+        or "成り立ち" in stripped
+        or "物語っています" in stripped
+        or "残されています" in stripped
+        or (is_last and stripped.endswith(("ます。", "でした。", "でしょう。")))
     )
     if is_concluding:
         return "concluding"

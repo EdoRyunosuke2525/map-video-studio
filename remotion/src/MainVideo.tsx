@@ -330,7 +330,7 @@ const EndCreditsOverlay: React.FC<{ sources?: SourcesData }> = ({ sources }) => 
       </div>
 
       <div style={{ fontSize: 34, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.accentYellow, textAlign: "right" }}>
-        それが、この土地の理由です。
+        地形と歴史が織りなす、街の成り立ち。
       </div>
     </AbsoluteFill>
   );

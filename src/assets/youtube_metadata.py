@@ -23,7 +23,7 @@ JST = timezone(timedelta(hours=9))
 DEFAULT_CHANNEL_TAGS = [
     "日本地理",
     "都市地理",
-    "土地の理由",
+    "日本の地形",
     "地理",
     "歴史",
 ]
@@ -32,6 +32,7 @@ _IGNORED_TAG_TOKENS = {
     "三つの手がかり",
     "二つの物差し",
     "この土地の理由",
+    "土地の理由",
     "検証の物差し",
     "導入",
     "まとめ",
@@ -93,7 +94,7 @@ def generate_title_candidates(
         if target_place and target_place not in combo and (short_place and short_place not in combo):
             combo = f"{combo}｜{target_place}の歴史と地形"
         else:
-            combo = f"{combo}【土地の理由】"
+            combo = f"{combo}【地理・歴史解説】"
         candidates.append(_clamp_title(combo))
 
     # Variant 3: Paradox + place/region framing
@@ -188,7 +189,7 @@ def generate_youtube_tags(
         raw_candidates.append(str(tag).strip())
 
     # Safety fallback in case a custom minimal script has few place tokens
-    for extra in ("日本地理", "都市地理", "土地の理由", "地理", "歴史", "地形"):
+    for extra in ("日本地理", "都市地理", "日本の地形", "地理", "歴史", "地形"):
         raw_candidates.append(extra)
 
     tags: list[str] = []
@@ -233,7 +234,7 @@ def generate_youtube_hashtags(
     for t in tags:
         if " " not in t and "　" not in t:
             candidates.append(t)
-    for fallback in ("日本地理", "都市地理", "土地の理由"):
+    for fallback in ("日本地理", "都市地理", "日本の地形"):
         candidates.append(fallback)
 
     out: list[str] = []

@@ -9,6 +9,27 @@ from src.agy_runner import AgyRunner
 from src.config import PipelineConfig
 from src.prompt_loader import render_prompt_template
 from src.run_manager import RunPaths, save_run_meta
+from src.stages.script_stage import find_forbidden_channel_phrases
+
+
+def validate_plan_quality(plan_data: dict[str, Any]) -> list[str]:
+    """Reject third-party channel names/catchphrases in generated plan fields."""
+    errors: list[str] = []
+    theme = plan_data.get("theme", {}) if isinstance(plan_data, dict) else {}
+    for key in ("title", "core_question", "hook_paradox", "yardstick_rule"):
+        for hit in find_forbidden_channel_phrases(str(theme.get(key) or "")):
+            errors.append(
+                f"Plan theme.{key} contains forbidden channel phrase '{hit}'; use channel-neutral documentary phrasing."
+            )
+    for idx, ch in enumerate(plan_data.get("chapters", []) or []):
+        if not isinstance(ch, dict):
+            continue
+        for key in ("title", "hypothesis_to_test", "bridge_question"):
+            for hit in find_forbidden_channel_phrases(str(ch.get(key) or "")):
+                errors.append(
+                    f"Plan chapters[{idx}].{key} contains forbidden channel phrase '{hit}'; use channel-neutral documentary phrasing."
+                )
+    return errors
 
 
 def run_plan_stage(
@@ -41,6 +62,7 @@ def run_plan_stage(
         prompt_text=prompt_text,
         schema_path=cfg.resolve_path(cfg.schemas["plan"]),
         logs_dir=run_paths.logs_dir,
+        extra_validator=validate_plan_quality if bool(cfg.planning.get("enforce_quality_gates", True)) else None,
     )
     run_paths.plan_file.write_text(json.dumps(plan, ensure_ascii=False, indent=2), encoding="utf-8")
     save_run_meta(
