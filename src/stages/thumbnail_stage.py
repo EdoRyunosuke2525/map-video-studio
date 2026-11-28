@@ -20,6 +20,7 @@ from src.assets.japan_geo import (
     douglas_peucker_xy,
     get_prefecture_record,
     latlon_to_world_pixel,
+    load_japan_prefectures,
     project_to_canvas,
 )
 from src.assets.night_lights import load_japan_cities, lookup_city
@@ -32,17 +33,24 @@ from src.schema_validator import validate_json
 from src.stages.render_stage import _resolve_remotion_cli, stage_assets_for_remotion
 
 MAP_VISUAL_PRIORITY = {
-    "map_hydrology": 10,
-    "map_vector_compare": 9,
-    "map_coastline_glow": 9,
-    "earth_3d": 8,
-    "map_elevation": 7,
-    "map_route": 6,
-    "map_aerial": 6,
-    "map_historical_compare": 5,
+    "map_elevation": 10,
+    "map_route": 9,
+    "map_hydrology": 9,
+    "map_standard": 8,
+    "map_choropleth": 8,
+    "map_vector_compare": 7,
+    "earth_3d": 6,
+    "map_aerial": 5,
+    "map_coastline_glow": 5,
     "terrain_profile": 5,
-    "map_standard": 4,
-    "map_choropleth": 4,
+    "map_historical_compare": 4,
+}
+
+DARK_SATELLITE_STYLES = {
+    "satellite_hook",
+    "satellite_callout",
+    "coastline_glow",
+    "vector_arrow",
 }
 
 
@@ -86,28 +94,123 @@ def _pick_best_map_scene(
     return max(scenes, key=_score)
 
 
-def _infer_visual_style(scene: dict[str, Any], theme: dict[str, Any] | None = None) -> str:
+def _is_compare_theme(
+    scene: dict[str, Any],
+    theme: dict[str, Any] | None = None,
+    plan_data: dict[str, Any] | None = None,
+    script_data: dict[str, Any] | None = None,
+) -> bool:
     vtype = scene.get("visual_type", "")
-    core_q = str((theme or {}).get("core_question") or "")
-    title = str((theme or {}).get("title") or "")
-    if vtype == "map_hydrology":
-        return "hydrology"
-    if vtype == "map_vector_compare":
-        return "vector_arrow"
-    if vtype == "map_coastline_glow":
-        return "coastline_glow"
-    if vtype == "map_choropleth" or "比較" in core_q or "家賃" in title or "格差" in title:
+    theme_obj = theme if theme is not None else ((plan_data or {}).get("theme") or {})
+    fmt = str(theme_obj.get("format_type") or (script_data or {}).get("format_type") or "")
+    if fmt in {"multi_city_list", "versus_compare"}:
+        return True
+    blob = " ".join(
+        [
+            str(theme_obj.get("title") or ""),
+            str(theme_obj.get("core_question") or ""),
+            str((script_data or {}).get("video_title") or ""),
+        ]
+    )
+    if vtype == "map_choropleth" or re.search(r"([0-9０-９]+選|ランキング|比較|対決|格差|家賃|vs|VS|一番|なぜ.*より)", blob):
+        return True
+    return False
+
+
+def _infer_visual_style(
+    scene: dict[str, Any],
+    theme: dict[str, Any] | None = None,
+    plan_data: dict[str, Any] | None = None,
+    script_data: dict[str, Any] | None = None,
+    default_style: str = "illustrated_map",
+) -> str:
+    if _is_compare_theme(scene, theme, plan_data, script_data):
         return "illustrated_compare"
-    if vtype in {"map_elevation", "map_route", "map_standard"}:
-        return "illustrated_map"
-    routes = scene.get("visual_spec", {}).get("routes") or []
-    if any(r.get("kind") in {"river", "diversion"} for r in routes):
-        return "hydrology"
-    if any(r.get("kind") == "vector_arrow" for r in routes):
-        return "vector_arrow"
-    if any(r.get("kind") == "coastline" for r in routes):
-        return "coastline_glow"
-    return "satellite_hook"
+    if default_style in {"illustrated_map", "illustrated_compare", "banner_impact"}:
+        return default_style
+    return "illustrated_map"
+
+
+def _build_illustration_elements(
+    *,
+    style: str,
+    theme: dict[str, Any],
+    script_data: dict[str, Any],
+    best_scene: dict[str, Any],
+    target_place: str,
+    callout_val: str,
+) -> dict[str, Any]:
+    vspec = best_scene.get("visual_spec", {})
+    routes = vspec.get("routes") or []
+    markers = vspec.get("markers") or []
+    featured = [str(p).strip() for p in (theme.get("featured_places") or script_data.get("featured_places") or []) if str(p).strip()]
+    title_blob = str(theme.get("title") or script_data.get("video_title") or "")
+    region_hl = str(vspec.get("highlight_region_name") or target_place or (featured[0] if featured else "")).strip()
+
+    has_rail_or_route = any(r.get("kind") in {"rail", "river", "diversion", "road", "sea"} for r in routes)
+    is_urban_pop = any(k in title_blob for k in ("万人", "大都市", "集中", "一極", "人口"))
+
+    if style == "illustrated_compare":
+        motif = "compare_buildings"
+    elif has_rail_or_route:
+        motif = "transit_arrow"
+    elif is_urban_pop:
+        motif = "city_skyscrapers"
+    else:
+        motif = "region_highlight"
+
+    neighbor_labels: list[str] = []
+    seen_nb = {target_place.rstrip("市町村区")}
+    for name_cand in [*featured, *(str(m.get("name") or "") for m in markers)]:
+        short = re.split(r"[（(・\s]", name_cand, maxsplit=1)[0].strip()
+        if not short or short.rstrip("市町村区") in seen_nb:
+            continue
+        seen_nb.add(short.rstrip("市町村区"))
+        neighbor_labels.append(short[:8])
+        if len(neighbor_labels) >= 3:
+            break
+
+    route_badge = ""
+    for r in routes:
+        lbl = str(r.get("label") or "").strip()
+        if lbl and r.get("kind") != "coastline":
+            route_badge = lbl[:10]
+            break
+
+    compare_items: list[dict[str, Any]] = []
+    if motif == "compare_buildings":
+        primary_label = (featured[0] if featured else target_place or "中心地")[:8]
+        secondary_label = (featured[1] if len(featured) > 1 else (neighbor_labels[0] if neighbor_labels else "周辺地域"))[:8]
+        compare_items = [
+            {
+                "label": primary_label,
+                "tag_text": callout_val[:6] if callout_val else "¥？",
+                "scale": "large",
+                "icon": "port" if "港" in title_blob else ("train" if has_rail_or_route else "skyscraper"),
+                "position": "left",
+                "highlight": True,
+            },
+            {
+                "label": secondary_label,
+                "tag_text": "比較",
+                "scale": "small",
+                "icon": "house" if "家賃" in title_blob else "building",
+                "position": "right",
+                "highlight": False,
+            },
+        ]
+
+    out: dict[str, Any] = {
+        "motif": motif,
+        "highlight_region_name": region_hl,
+        "pointer_arrow": motif != "compare_buildings",
+        "neighbor_labels": neighbor_labels,
+    }
+    if route_badge:
+        out["route_badge"] = route_badge
+    if compare_items:
+        out["compare_items"] = compare_items
+    return out
 
 
 def _clean_ja_phrase(text: str, max_len: int) -> str:
@@ -169,7 +272,21 @@ def build_fallback_thumbnail_spec(
 
     num_match = re.search(r"[0-9０-９.,万億千百kmｍ%％\-－]+", bottom_impact)
     emphasis = num_match.group(0) if num_match else ""
-    badge = callout_val[:8] if callout_val else (target_place[:6] or "徹底解説")
+    list_badge_match = re.search(r"([0-9０-９]+選)", title)
+    badge = (
+        list_badge_match.group(1)
+        if list_badge_match
+        else (callout_val[:8] if callout_val else (target_place[:6] or "図解"))
+    )
+    inferred_style = _infer_visual_style(best_scene, theme, plan_data, script_data)
+    ill_elements = _build_illustration_elements(
+        style=inferred_style,
+        theme=theme,
+        script_data=script_data,
+        best_scene=best_scene,
+        target_place=target_place,
+        callout_val=callout_val,
+    )
 
     return {
         "top_hook": top_hook,
@@ -178,10 +295,11 @@ def build_fallback_thumbnail_spec(
         "badge_text": badge,
         "question_mark_accent": has_q,
         "selected_scene_id": str(best_scene.get("scene_id") or "s01"),
-        "visual_style": _infer_visual_style(best_scene, theme),
+        "visual_style": inferred_style,
         "color_scheme": "yellow_red",
         "map_callout": str(vspec.get("highlight_region_name") or target_place or "")[:10],
-        "text_layout": "auto",
+        "text_layout": "outlined",
+        "illustration_elements": ill_elements,
     }
 
 
@@ -263,6 +381,30 @@ def generate_thumbnail_spec(
     valid_ids = {sc.get("scene_id") for sc in script_data.get("scenes", [])}
     if spec.get("selected_scene_id") not in valid_ids and script_data.get("scenes"):
         spec["selected_scene_id"] = _pick_best_map_scene(script_data, map_data).get("scene_id", "s01")
+
+    prefer_illustrated = bool(thumb_cfg.get("prefer_illustrated", True))
+    allow_satellite = bool(thumb_cfg.get("allow_satellite_styles", False))
+    if prefer_illustrated and not allow_satellite:
+        scenes_by_id = {sc.get("scene_id"): sc for sc in script_data.get("scenes", [])}
+        sel_sc = scenes_by_id.get(spec.get("selected_scene_id", "")) or _pick_best_map_scene(script_data, map_data)
+        theme_obj = (plan_data or {}).get("theme", {})
+        cur_style = str(spec.get("visual_style") or "")
+        if cur_style in DARK_SATELLITE_STYLES or cur_style not in {"illustrated_map", "illustrated_compare", "banner_impact"}:
+            has_cmp = bool((spec.get("illustration_elements") or {}).get("compare_items"))
+            spec["visual_style"] = (
+                "illustrated_compare"
+                if (has_cmp or _is_compare_theme(sel_sc, theme_obj, plan_data, script_data))
+                else str(thumb_cfg.get("default_style") or "illustrated_map")
+            )
+        if spec.get("visual_style") in {"illustrated_map", "illustrated_compare"} and not spec.get("illustration_elements"):
+            spec["illustration_elements"] = _build_illustration_elements(
+                style=spec["visual_style"],
+                theme=theme_obj,
+                script_data=script_data,
+                best_scene=sel_sc,
+                target_place=str(theme_obj.get("target_place") or script_data.get("target_place") or ""),
+                callout_val=str(sel_sc.get("visual_spec", {}).get("callout_value") or ""),
+            )
 
     run_paths.thumbnail_spec_file.write_text(
         json.dumps(spec, ensure_ascii=False, indent=2),
@@ -385,7 +527,7 @@ def build_thumbnail_props(
     sel_scene = scenes_by_id.get(sel_id) or _pick_best_map_scene(script_data, map_data)
     sel_geo = map_data.get("scenes", {}).get(sel_scene.get("scene_id", ""))
 
-    style = str(thumbnail_spec.get("visual_style") or "satellite_hook")
+    style = str(thumbnail_spec.get("visual_style") or "illustrated_map")
     is_illustrated = style in {"illustrated_map", "illustrated_compare"}
     ill_spec = thumbnail_spec.get("illustration_elements") if isinstance(thumbnail_spec.get("illustration_elements"), dict) else {}
     motif = str(
@@ -527,9 +669,9 @@ def build_thumbnail_props(
                     fallback_relief = f"04_assets/maps/{rel_name}"
                     backdrop_credit = "地図: 国土地理院 地理院タイル（色別標高図）"
 
-        # 3. Offline fallback: snap viewport AND backdrop together to best existing relief scene
+        # 3. Offline fallback: snap viewport AND backdrop together to existing BRIGHT relief/pale scene only
         if not fallback_relief:
-            for pref_style in ("relief", "shaded_relief_hydro", "hillshade", "pale"):
+            for pref_style in ("relief", "shaded_relief_hydro", "pale", "std"):
                 for sc_geo in map_data.get("scenes", {}).values():
                     if isinstance(sc_geo, dict) and sc_geo.get("map_style") == pref_style and sc_geo.get("backdrop_path"):
                         fallback_relief = str(sc_geo["backdrop_path"])
@@ -543,7 +685,28 @@ def build_thumbnail_props(
                 if fallback_relief:
                     break
 
+        # 4. Synthesize a vivid bright illustrated Japan map PNG when offline with no relief/pale tiles
+        if not fallback_relief:
+            safe_lat = f"{view_lat:.3f}".replace("-", "m").replace(".", "_")
+            safe_lon = f"{view_lon:.3f}".replace("-", "m").replace(".", "_")
+            bright_name = f"thumb_bright_fallback_z{view_zoom}_{safe_lat}_{safe_lon}.png"
+            bright_path = run_paths.maps_dir / bright_name
+            if _build_bright_illustrated_fallback_map(
+                view_lat=view_lat,
+                view_lon=view_lon,
+                view_zoom=view_zoom,
+                output_path=bright_path,
+            ):
+                fallback_relief = f"04_assets/maps/{bright_name}"
+                backdrop_credit = "地図: Natural Earth 都道府県境界をもとに独自制作"
+
     aligned_geo = _reproject_scene_geo(sel_geo, view_lat, view_lon, view_zoom)
+    if is_illustrated and aligned_geo:
+        aligned_geo = copy.deepcopy(aligned_geo)
+        # Never leak dark satellite / night-lights texture into bright illustrated thumbnails
+        if aligned_geo.get("map_style") in {"satellite_dark", "night_lights", "earth_3d"}:
+            aligned_geo["backdrop_path"] = ""
+            aligned_geo["earth_texture_path"] = ""
     if aligned_geo and not is_illustrated and not aligned_geo.get("backdrop_path") and aligned_geo.get("earth_texture_path"):
         safe_lat = f"{view_lat:.5f}".replace("-", "m").replace(".", "_")
         safe_lon = f"{view_lon:.5f}".replace("-", "m").replace(".", "_")
@@ -560,7 +723,7 @@ def build_thumbnail_props(
                 center_lon=view_lon,
                 zoom=photo_z,
                 layer="seamlessphoto",
-                tile_url_template=tile_tpl,
+                tile_url_template=tile_url_tpl,
                 output_path=thumb_bg_path,
                 width=1920,
                 height=1080,
@@ -802,6 +965,46 @@ def _build_land_clipped_region_overlay(
     return True
 
 
+def _build_bright_illustrated_fallback_map(
+    *,
+    view_lat: float,
+    view_lon: float,
+    view_zoom: int,
+    output_path: Path,
+    width: int = 1920,
+    height: int = 1080,
+) -> bool:
+    """Render a vivid bright cobalt-ocean & warm-terrain Japan map PNG for offline illustrated thumbnails."""
+    img = Image.new("RGB", (width, height), (20, 120, 232))
+    draw = ImageDraw.Draw(img)
+
+    # Subtle bathymetry highlight toward center & clean cartographic grid lines
+    for y in range(0, height, 120):
+        draw.line([(0, y), (width, y)], fill=(36, 136, 240), width=2)
+    for x in range(0, width, 160):
+        draw.line([(x, 0), (x, height)], fill=(36, 136, 240), width=2)
+
+    prefs = load_japan_prefectures()
+    if not prefs:
+        return False
+
+    for pref in prefs:
+        for ring in pref.get("polygons") or []:
+            pts = [
+                project_to_canvas(float(pt[0]), float(pt[1]), view_lat, view_lon, view_zoom, width, height)
+                for pt in ring
+            ]
+            if len(pts) < 3:
+                continue
+            if not any(-240 <= px <= width + 240 and -240 <= py <= height + 240 for px, py in pts):
+                continue
+            draw.polygon(pts, fill=(238, 235, 206), outline=(52, 108, 160))
+
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(output_path, format="PNG")
+    return True
+
+
 def _shift_center_lat_for_target_y(target_lat: float, zoom: float, desired_y: float = 640.0) -> float:
     """Adjust center latitude so `target_lat` lands around `desired_y` on 1080px canvas."""
     _, target_wy = latlon_to_world_pixel(target_lat, 139.0, zoom)
@@ -838,7 +1041,8 @@ def render_thumbnail_still(
         thumbnail_spec,
         enable_network=enable_network,
     )
-    stage_assets_for_remotion(run_paths, remotion_dir)
+    shared_audio_rel = str(cfg.assets.get("audio", {}).get("shared_dir") or "assets/audio")
+    stage_assets_for_remotion(run_paths, remotion_dir, shared_audio_dir=cfg.resolve_path(shared_audio_rel))
 
     props_file = run_paths.logs_dir / "thumbnail_props.json"
     props_file.write_text(json.dumps(props_payload, ensure_ascii=False), encoding="utf-8")

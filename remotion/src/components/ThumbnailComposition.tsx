@@ -101,6 +101,7 @@ const OutlinedHeadlineSvg: React.FC<{
           strokeWidth={topStrokeW}
           strokeLinejoin="round"
           strokeLinecap="round"
+          paintOrder="stroke fill"
           fontSize={topFont}
           fontWeight={900}
           fontFamily={TOCHI_THEME.thumbnailFontFamily}
@@ -131,6 +132,7 @@ const OutlinedHeadlineSvg: React.FC<{
           strokeWidth={bottomStrokeW}
           strokeLinejoin="round"
           strokeLinecap="round"
+          paintOrder="stroke fill"
           fontSize={bottomFont}
           fontWeight={900}
           fontFamily={TOCHI_THEME.thumbnailFontFamily}
@@ -468,6 +470,7 @@ const BannerHeadlineOverlay: React.FC<{
 
         {/* Routes (bright sky-blue rail corridor on illustrated_map / red vector / blue river / amber glow) */}
         {routes.map((rt, idx) => {
+          if (rt.kind === "coastline" && !sceneGeo?.show_coastline_highlight) return null;
           const pts = rt.points ?? [];
           if (pts.length < 2) return null;
 
@@ -738,6 +741,7 @@ const BannerHeadlineOverlay: React.FC<{
                       label={pl.item.label}
                       tagSide={pl.tagSide}
                       scale={pl.item.scale === "small" ? 0.86 : 1.02}
+                      icon={pl.item.icon || "building"}
                     />
                   ))}
                 </g>
@@ -764,20 +768,20 @@ const BannerHeadlineOverlay: React.FC<{
           </g>
         ) : null}
 
-        {/* Bold Yellow Directional Pointer Arrow pointing directly at target red region / focal city */}
+        {/* Bold Yellow Directional Pointer Arrow pointing directly at target red region / focal city (kept below headline safe zone) */}
         {showPointerArrow
           ? (() => {
-              const targetX = targetRegionCentroid?.x ?? focusX;
-              const targetY = targetRegionCentroid?.y ?? focusY;
+              const targetX = Math.min(1760, Math.max(160, targetRegionCentroid?.x ?? focusX));
+              const targetY = Math.min(920, Math.max(460, targetRegionCentroid?.y ?? focusY));
               const arrowOnLeft = targetX >= 680;
-              const fromX = arrowOnLeft ? Math.max(160, targetX - 360) : Math.min(1760, targetX + 360);
-              const fromY = Math.max(470, Math.min(820, targetY - 120));
+              const fromX = arrowOnLeft ? Math.max(150, targetX - 360) : Math.min(1770, targetX + 360);
+              const fromY = Math.max(460, Math.min(820, targetY - 96));
               return (
                 <BoldYellowPointerArrow
                   fromX={fromX}
                   fromY={fromY}
                   toX={arrowOnLeft ? targetX - 46 : targetX + 46}
-                  toY={targetY - 12}
+                  toY={targetY - 10}
                 />
               );
             })()
@@ -887,23 +891,23 @@ const BannerHeadlineOverlay: React.FC<{
         </svg>
       </div>
 
-      {/* Optional top-left red pill badge in outlined modes */}
+      {/* Optional top-left red pill badge in outlined modes (highlights '〇選' listicle count too) */}
       {!isBannerMode && spec.badge_text ? (
         <div
           style={{
             position: "absolute",
             left: 44,
             top: 26,
-            backgroundColor: "#DC2626",
-            color: "#FFFFFF",
-            border: "3px solid #FFFFFF",
-            borderRadius: 10,
-            padding: "4px 22px",
+            backgroundColor: /[0-9０-９]+選/.test(spec.badge_text) ? "#FFD600" : "#DC2626",
+            color: /[0-9０-９]+選/.test(spec.badge_text) ? "#0F172A" : "#FFFFFF",
+            border: /[0-9０-９]+選/.test(spec.badge_text) ? "3.5px solid #0F172A" : "3px solid #FFFFFF",
+            borderRadius: /[0-9０-９]+選/.test(spec.badge_text) ? 999 : 10,
+            padding: "4px 24px",
             fontFamily: TOCHI_THEME.thumbnailFontFamily,
-            fontSize: 30,
+            fontSize: 32,
             fontWeight: 900,
             letterSpacing: "0.04em",
-            boxShadow: "0 8px 20px rgba(0, 0, 0, 0.65)",
+            boxShadow: "0 8px 20px rgba(0, 0, 0, 0.55)",
             zIndex: 14,
           }}
         >

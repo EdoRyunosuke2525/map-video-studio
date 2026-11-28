@@ -143,10 +143,11 @@ export const IsometricBuildingWithTag: React.FC<{
   label?: string;
   tagSide?: "left" | "right";
   scale?: number;
-}> = ({ x, y, tagText = "¥？", label = "", tagSide = "right", scale = 1.0 }) => {
-  const w = 78;
-  const d = 54;
-  const h = 152;
+  icon?: "skyscraper" | "building" | "port" | "train" | "house";
+}> = ({ x, y, tagText = "¥？", label = "", tagSide = "right", scale = 1.0, icon = "building" }) => {
+  const w = icon === "skyscraper" ? 86 : icon === "house" ? 88 : 78;
+  const d = icon === "house" ? 58 : 54;
+  const h = icon === "skyscraper" ? 196 : icon === "house" ? 96 : 152;
   const tx = -66;
   const ty = 48;
 
@@ -167,50 +168,85 @@ export const IsometricBuildingWithTag: React.FC<{
   return (
     <g transform={`translate(${x}, ${y}) scale(${scale})`}>
       <ellipse cx={0} cy={70} rx={104} ry={24} fill="rgba(4, 9, 18, 0.36)" />
-      {/* Isometric building */}
-      <polygon
-        points={`${tx},${ty} ${tx + w},${ty + d * 0.42} ${tx + w},${ty + d * 0.42 - h} ${tx},${ty - h}`}
-        fill="#FFFFFF"
-        stroke="#0F172A"
-        strokeWidth={4}
-        strokeLinejoin="round"
-      />
-      <polygon
-        points={`${tx + w},${ty + d * 0.42} ${tx + w + d},${ty} ${tx + w + d},${ty - h} ${tx + w},${ty + d * 0.42 - h}`}
-        fill="#D1D5DB"
-        stroke="#0F172A"
-        strokeWidth={4}
-        strokeLinejoin="round"
-      />
-      <polygon
-        points={`${tx},${ty - h} ${tx + w},${ty + d * 0.42 - h} ${tx + w + d},${ty - h} ${tx + d},${ty - d * 0.42 - h}`}
-        fill="#E5E7EB"
-        stroke="#0F172A"
-        strokeWidth={4}
-        strokeLinejoin="round"
-      />
-      {/* Window grid */}
-      {[0, 1, 2, 3, 4].map((row) =>
-        [0, 1, 2].map((col) => {
-          const wx = tx + 11 + col * 20;
-          const wy = ty - h + 18 + row * 24 + col * 4.5;
-          return (
-            <rect
-              key={`bw-${row}-${col}`}
-              x={wx}
-              y={wy}
-              width={13}
-              height={13}
-              fill="#93C5FD"
-              stroke="#1E293B"
-              strokeWidth={1.5}
-              transform={`skewY(15)`}
+      {icon === "port" ? (
+        <g>
+          {/* Harbor quay + cargo crane + vessel */}
+          <polygon points="-92,56 76,56 96,24 -72,24" fill="#CBD5E1" stroke="#0F172A" strokeWidth={4} strokeLinejoin="round" />
+          <polygon points="-92,56 76,56 76,74 -92,74" fill="#64748B" stroke="#0F172A" strokeWidth={4} strokeLinejoin="round" />
+          <path d="M -52 24 L -52 -118 L 48 -98" fill="none" stroke="#EA580C" strokeWidth={12} strokeLinecap="round" strokeLinejoin="round" />
+          <path d="M -52 -118 L 48 -98" fill="none" stroke="#FDBA74" strokeWidth={5} strokeLinecap="round" />
+          <line x1={18} y1={-104} x2={18} y2={-24} stroke="#0F172A" strokeWidth={4} />
+          <rect x={-4} y={-24} width={44} height={28} rx={4} fill="#EF4444" stroke="#0F172A" strokeWidth={3.5} />
+          <polygon points="-14,42 82,42 64,66 -2,66" fill="#1E3A8A" stroke="#0F172A" strokeWidth={3.5} strokeLinejoin="round" />
+        </g>
+      ) : icon === "train" ? (
+        <g>
+          {/* Stylized high-speed bullet train front */}
+          <rect x={-96} y={48} width={192} height={14} rx={5} fill="#334155" stroke="#0F172A" strokeWidth={3.5} />
+          <path d="M -78 48 L -78 -36 Q -78 -86 -16 -96 L 62 -96 Q 82 -96 82 -68 L 82 48 Z" fill="#F8FAFC" stroke="#0F172A" strokeWidth={4.5} strokeLinejoin="round" />
+          <path d="M -76 2 L 80 2" stroke="#2563EB" strokeWidth={12} />
+          <path d="M -58 -68 L 54 -68 L 62 -30 L -64 -30 Z" fill="#1E293B" stroke="#0F172A" strokeWidth={3} strokeLinejoin="round" />
+          <circle cx={-48} cy={24} r={8} fill="#FACC15" stroke="#0F172A" strokeWidth={2.5} />
+          <circle cx={52} cy={24} r={8} fill="#FACC15" stroke="#0F172A" strokeWidth={2.5} />
+        </g>
+      ) : (
+        <g>
+          {/* Isometric building / skyscraper / house */}
+          <polygon
+            points={`${tx},${ty} ${tx + w},${ty + d * 0.42} ${tx + w},${ty + d * 0.42 - h} ${tx},${ty - h}`}
+            fill={icon === "house" ? "#FEF3C7" : "#FFFFFF"}
+            stroke="#0F172A"
+            strokeWidth={4}
+            strokeLinejoin="round"
+          />
+          <polygon
+            points={`${tx + w},${ty + d * 0.42} ${tx + w + d},${ty} ${tx + w + d},${ty - h} ${tx + w},${ty + d * 0.42 - h}`}
+            fill={icon === "house" ? "#FDE68A" : "#D1D5DB"}
+            stroke="#0F172A"
+            strokeWidth={4}
+            strokeLinejoin="round"
+          />
+          {icon === "house" ? (
+            <polygon
+              points={`${tx - 10},${ty - h} ${tx + w / 2},${ty - h - 54} ${tx + w + d + 10},${ty - h} ${tx + w},${ty + d * 0.42 - h}`}
+              fill="#DC2626"
+              stroke="#0F172A"
+              strokeWidth={4}
+              strokeLinejoin="round"
             />
-          );
-        })
+          ) : (
+            <polygon
+              points={`${tx},${ty - h} ${tx + w},${ty + d * 0.42 - h} ${tx + w + d},${ty - h} ${tx + d},${ty - d * 0.42 - h}`}
+              fill="#E5E7EB"
+              stroke="#0F172A"
+              strokeWidth={4}
+              strokeLinejoin="round"
+            />
+          )}
+          {/* Window grid */}
+          {Array.from({ length: icon === "skyscraper" ? 6 : icon === "house" ? 2 : 5 }, (_, row) =>
+            [0, 1, 2].map((col) => {
+              const wx = tx + 11 + col * 20;
+              const wy = ty - h + 18 + row * 24 + col * 4.5;
+              return (
+                <rect
+                  key={`bw-${row}-${col}`}
+                  x={wx}
+                  y={wy}
+                  width={13}
+                  height={13}
+                  fill="#93C5FD"
+                  stroke="#1E293B"
+                  strokeWidth={1.5}
+                  transform={`skewY(15)`}
+                />
+              );
+            })
+          )}
+          {/* Door */}
+          <rect x={tx + 24} y={ty - 14} width={22} height={24} fill="#64748B" stroke="#0F172A" strokeWidth={2.5} />
+        </g>
       )}
-      {/* Door */}
-      <rect x={tx + 24} y={ty - 14} width={22} height={24} fill="#64748B" stroke="#0F172A" strokeWidth={2.5} />
 
       {/* Hanging tag cord & price/stat tag */}
       {tagText ? (
