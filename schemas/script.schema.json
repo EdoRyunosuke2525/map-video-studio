@@ -6,6 +6,14 @@
     "video_title": { "type": "string" },
     "theme_slug": { "type": "string" },
     "target_place": { "type": "string" },
+    "format_type": {
+      "type": "string",
+      "enum": ["single_deep_dive", "multi_city_list", "versus_compare", "boundary_mystery"]
+    },
+    "featured_places": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
     "map_center": {
       "type": "object",
       "properties": {
@@ -27,6 +35,9 @@
           "chapter_title": { "type": "string" },
           "show_chapter_card": { "type": "boolean" },
           "chapter_subtitle": { "type": "string" },
+          "item_index": { "type": "integer", "minimum": 1 },
+          "item_total": { "type": "integer", "minimum": 1 },
+          "item_label": { "type": "string" },
           "narration": { "type": "string" },
           "subtitle_lines": {
             "type": "array",
@@ -364,6 +375,7 @@
                 "properties": {
                   "eyebrow": { "type": "string" },
                   "banner_text": { "type": "string" },
+                  "show_coastline_highlight": { "type": "boolean" },
                   "highlight_regions": {
                     "type": "array",
                     "items": {

@@ -9,6 +9,8 @@
     "audio_backend": { "type": "string" },
     "total_duration_sec": { "type": "number", "minimum": 0 },
     "total_frames": { "type": "integer", "minimum": 1 },
+    "intro_lead_in_sec": { "type": "number", "minimum": 0 },
+    "intro_lead_in_frames": { "type": "integer", "minimum": 0 },
     "scenes": {
       "type": "array",
       "minItems": 1,
@@ -24,6 +26,7 @@
           "scene_duration_sec": { "type": "number", "minimum": 0 },
           "start_frame": { "type": "integer", "minimum": 0 },
           "duration_frames": { "type": "integer", "minimum": 1 },
+          "narration_offset_frames": { "type": "integer", "minimum": 0 },
           "subtitle_chunks": {
             "type": "array",
             "items": {

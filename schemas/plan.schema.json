@@ -12,7 +12,15 @@
         "target_place": { "type": "string" },
         "core_question": { "type": "string" },
         "hook_paradox": { "type": "string" },
-        "yardstick_rule": { "type": "string" }
+        "yardstick_rule": { "type": "string" },
+        "format_type": {
+          "type": "string",
+          "enum": ["single_deep_dive", "multi_city_list", "versus_compare", "boundary_mystery"]
+        },
+        "featured_places": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
       },
       "required": [
         "title",
@@ -51,6 +59,8 @@
           "subtitle": { "type": "string" },
           "hypothesis_to_test": { "type": "string" },
           "bridge_question": { "type": "string" },
+          "featured_place": { "type": "string" },
+          "rank_or_index": { "type": "integer", "minimum": 0 },
           "key_facts": {
             "type": "array",
             "minItems": 2,

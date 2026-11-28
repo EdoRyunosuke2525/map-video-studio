@@ -205,9 +205,16 @@ export interface ChoroplethItemSpec {
 
 export type ChoroplethScope = "japan" | "region" | "prefectures";
 
+export type VideoFormatType =
+  | "single_deep_dive"
+  | "multi_city_list"
+  | "versus_compare"
+  | "boundary_mystery";
+
 export interface MapOverlaySpec {
   eyebrow?: string;
   banner_text?: string;
+  show_coastline_highlight?: boolean;
   highlight_regions?: HighlightRegionSpec[];
   info_cards?: InfoCardSpec[];
   choropleth_data?: {
@@ -313,6 +320,9 @@ export interface ScriptScene {
   chapter_title: string;
   show_chapter_card: boolean;
   chapter_subtitle: string;
+  item_index?: number;
+  item_total?: number;
+  item_label?: string;
   narration: string;
   subtitle_lines: string[];
   highlight_tokens: string[];
@@ -324,6 +334,8 @@ export interface ScriptData {
   video_title: string;
   theme_slug: string;
   target_place: string;
+  format_type?: VideoFormatType;
+  featured_places?: string[];
   map_center: {
     lat: number;
     lon: number;
@@ -349,6 +361,7 @@ export interface SceneTiming {
   scene_duration_sec: number;
   start_frame: number;
   duration_frames: number;
+  narration_offset_frames?: number;
   subtitle_chunks: SubtitleChunk[];
 }
 
@@ -359,6 +372,8 @@ export interface TimingsData {
   audio_backend: string;
   total_duration_sec: number;
   total_frames: number;
+  intro_lead_in_sec?: number;
+  intro_lead_in_frames?: number;
   scenes: SceneTiming[];
 }
 
@@ -497,6 +512,8 @@ export interface ProjectedSceneGeo {
   view_key?: string;
   backdrop_path?: string;
   backdrop_credit?: string;
+  show_coastline_highlight?: boolean;
+  smooth_land_polygons?: [number, number][][];
   compare_before_path?: string;
   compare_before_label?: string;
   compare_after_path?: string;
@@ -577,6 +594,8 @@ export interface AudioCredit {
   retrieved_at?: string;
   duration_sec?: number;
   status: string;
+  shared?: boolean;
+  source_file?: string;
 }
 
 export interface AudioMixConfig {

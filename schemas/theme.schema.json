@@ -16,7 +16,15 @@
           "core_paradox": { "type": "string" },
           "hypothesis_hook": { "type": "string" },
           "primary_sources_hint": { "type": "string" },
-          "novelty_reason": { "type": "string" }
+          "novelty_reason": { "type": "string" },
+          "format_type": {
+            "type": "string",
+            "enum": ["single_deep_dive", "multi_city_list", "versus_compare", "boundary_mystery"]
+          },
+          "featured_places": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
         },
         "required": [
           "title",
@@ -40,7 +48,15 @@
         "region": { "type": "string" },
         "target_place": { "type": "string" },
         "core_paradox": { "type": "string" },
-        "key_question": { "type": "string" }
+        "key_question": { "type": "string" },
+        "format_type": {
+          "type": "string",
+          "enum": ["single_deep_dive", "multi_city_list", "versus_compare", "boundary_mystery"]
+        },
+        "featured_places": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
       },
       "required": [
         "title",

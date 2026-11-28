@@ -86,7 +86,9 @@
           "attribution_text": { "type": "string" },
           "retrieved_at": { "type": "string" },
           "duration_sec": { "type": "number", "minimum": 0 },
-          "status": { "type": "string" }
+          "status": { "type": "string" },
+          "shared": { "type": "boolean" },
+          "source_file": { "type": "string" }
         },
         "required": [
           "role",

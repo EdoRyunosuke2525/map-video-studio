@@ -1,5 +1,7 @@
 project:
   name: map-video-studio
+  channel_name: "見えてくる地理"
+  channel_tagline: "地図と地形、一次資料を重ねて見ると、街の成り立ちが見えてくる。"
   runs_dir: runs
   timezone: Asia/Tokyo
 
@@ -49,6 +51,7 @@ tts:
     - edge_tts
     - tone_stub
   scene_padding_sec: 0.55
+  intro_lead_in_sec: 1.0
   chapter_card_duration_sec: 2.8
   end_credits_sec: 4.5
   cache_dir: runs/.tts_cache
@@ -171,6 +174,11 @@ assets:
   audio:
     enabled: true
     enable_network_fetch: true
+    shared_dir: assets/audio
+    bgm_dir: assets/audio/bgm
+    se_dir: assets/audio/se
+    manifest_file: assets/audio/library_manifest.json
+    user_credits_file: assets/audio/credits.json
     cache_dir: runs/.audio_cache
     sources:
       - wikimedia
@@ -224,10 +232,18 @@ assets:
         queries:
           - "warm ascending marimba chime bell"
           - "soft wooden chime notification"
+      page_turn:
+        queries:
+          - "clean paper page turn book flip"
+          - "crisp notebook page turn sound"
       zoom:
         queries:
           - "soft airy whoosh camera transition"
           - "gentle swoosh air sound"
+      map_pan:
+        queries:
+          - "light smooth air swipe transition"
+          - "soft wind pan swoosh"
       map_reveal:
         queries:
           - "bright digital map ping chime"
@@ -236,6 +252,14 @@ assets:
         queries:
           - "crisp wooden marimba pop click"
           - "light wooden kalimba note"
+      counter_tick:
+        queries:
+          - "clean soft crystal tick ping"
+          - "light marimba digital blip"
+      card_pop:
+        queries:
+          - "soft warm wooden pop bubble"
+          - "gentle marimba double tap"
       emphasis:
         queries:
           - "bright soft bell ding"
@@ -253,22 +277,26 @@ assets:
           - "soft wooden clock tick chime"
           - "gentle pizzicato pluck sequence"
     mix:
-      bgm_volume: 0.24
-      bgm_ducked_volume: 0.135
-      bgm_fade_in_sec: 1.5
+      bgm_volume: 0.22
+      bgm_ducked_volume: 0.125
+      bgm_fade_in_sec: 1.2
       bgm_fade_out_sec: 2.5
-      se_volume: 0.24
-      se_during_narration_volume: 0.15
+      se_volume: 0.25
+      se_during_narration_volume: 0.145
       narration_volume: 1.0
       se_role_volumes:
         chapter: 1.0
+        page_turn: 0.90
         conclusion: 0.95
-        emphasis: 0.85
+        emphasis: 0.88
         chart: 0.85
-        map_reveal: 0.80
-        timeline: 0.80
-        zoom: 0.75
-        document: 0.75
+        card_pop: 0.84
+        map_reveal: 0.84
+        timeline: 0.82
+        document: 0.80
+        zoom: 0.78
+        map_pan: 0.76
+        counter_tick: 0.72
   gsi:
     geocoding_url: https://msearch.gsi.go.jp/address-search/AddressSearch
     tile_url_template: https://cyberjapandata.gsi.go.jp/xyz/{layer}/{z}/{x}/{y}.{ext}
@@ -354,8 +382,12 @@ thumbnail:
   height: 720
   composition_id: ThumbnailComposition
   max_total_chars: 22
+  default_style: illustrated_map
+  prefer_illustrated: true
+  allow_satellite_styles: false
 
 youtube:
+  channel_name: "見えてくる地理"
   category_id: "27"
   default_language: "ja"
   default_audio_language: "ja"
@@ -369,6 +401,7 @@ youtube:
   thumbnail_credit: "国土地理院 地理院タイル等をもとに独自制作"
   software_credit: "Remotion / map-video-studio"
   default_tags:
+    - "見えてくる地理"
     - "日本地理"
     - "都市地理"
     - "日本の地形"
