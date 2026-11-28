@@ -301,7 +301,7 @@ const EndCreditsOverlay: React.FC<{ sources?: SourcesData }> = ({ sources }) => 
           主な出典・参考文献・図版クレジット
         </div>
         <div style={{ fontSize: 21, fontWeight: TOCHI_THEME.weightMedium, fontFamily: TOCHI_THEME.fontFamily, color: TOCHI_THEME.textMuted, marginBottom: 24 }}>
-          詳細は動画概要欄および 04_assets/sources.json に全件記録しています
+          詳細は動画概要欄に全件記録しています
         </div>
 
         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "14px 32px" }}>
