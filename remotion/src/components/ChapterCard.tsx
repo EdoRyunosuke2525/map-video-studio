@@ -6,9 +6,19 @@ interface ChapterCardProps {
   chapterNo: number;
   title: string;
   subtitle: string;
+  itemIndex?: number;
+  itemTotal?: number;
+  itemLabel?: string;
 }
 
-export const ChapterCard: React.FC<ChapterCardProps> = ({ chapterNo, title, subtitle }) => {
+export const ChapterCard: React.FC<ChapterCardProps> = ({
+  chapterNo,
+  title,
+  subtitle,
+  itemIndex,
+  itemTotal,
+  itemLabel,
+}) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -73,7 +83,7 @@ export const ChapterCard: React.FC<ChapterCardProps> = ({ chapterNo, title, subt
           color: "rgba(248, 250, 252, 0.07)",
         }}
       >
-        {chapterNo > 0 && chapterNo < 90 ? chapterNo : "★"}
+        {itemIndex && itemTotal ? `${itemIndex}` : chapterNo > 0 && chapterNo < 90 ? chapterNo : "★"}
       </div>
 
       {/* Left vertical yellow bar + bold title */}
@@ -88,6 +98,25 @@ export const ChapterCard: React.FC<ChapterCardProps> = ({ chapterNo, title, subt
           }}
         />
         <div style={{ transform: `translateX(${textX}px)`, maxWidth: 1220 }}>
+          {itemIndex && itemTotal ? (
+            <div
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: 12,
+                backgroundColor: TOCHI_THEME.accentYellow,
+                color: TOCHI_THEME.inkPrimary,
+                borderRadius: 999,
+                padding: "6px 22px",
+                fontSize: 26,
+                fontWeight: TOCHI_THEME.weightBlack,
+                marginBottom: 18,
+                boxShadow: "0 6px 16px rgba(0, 0, 0, 0.35)",
+              }}
+            >
+              <span>{itemLabel || `第${itemIndex}選 / 全${itemTotal}選`}</span>
+            </div>
+          ) : null}
           <div
             style={{
               fontSize: 72,
@@ -110,6 +139,29 @@ export const ChapterCard: React.FC<ChapterCardProps> = ({ chapterNo, title, subt
               }}
             >
               {subtitle}
+            </div>
+          ) : null}
+          {itemIndex && itemTotal ? (
+            <div style={{ display: "flex", alignItems: "center", gap: 10, marginTop: 26 }}>
+              {Array.from({ length: Math.min(12, itemTotal) }, (_, i) => {
+                const active = i + 1 === itemIndex;
+                const passed = i + 1 < itemIndex;
+                return (
+                  <div
+                    key={i}
+                    style={{
+                      width: active ? 40 : 18,
+                      height: 10,
+                      borderRadius: 999,
+                      backgroundColor: active
+                        ? TOCHI_THEME.accentYellow
+                        : passed
+                          ? "rgba(253, 224, 71, 0.52)"
+                          : "rgba(255, 255, 255, 0.22)",
+                    }}
+                  />
+                );
+              })}
             </div>
           ) : null}
         </div>

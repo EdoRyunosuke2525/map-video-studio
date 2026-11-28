@@ -421,14 +421,24 @@ def summarize_credits(
 
     # 4. Audio
     audio_list = (credits_data or {}).get("audio", []) if isinstance(credits_data, dict) else []
-    downloaded_audio = [a for a in audio_list if a.get("status") == "downloaded"]
-    if downloaded_audio:
-        plats = list(dict.fromkeys(str(a.get("source_platform") or "フリー音源") for a in downloaded_audio))
-        audio_line = f"{' / '.join(plats)}（商用利用可・CC0 / CC BY 等）"
+    licensed_audio = [
+        a for a in audio_list if a.get("status") in {"downloaded", "user_local", "reused_shared"}
+    ]
+    if licensed_audio:
+        plats = list(dict.fromkeys(str(a.get("source_platform") or "フリー音源") for a in licensed_audio))
+        bgm_entry = next((a for a in licensed_audio if a.get("role") == "bgm"), None)
+        if bgm_entry and bgm_entry.get("status") == "user_local":
+            bgm_title = str(bgm_entry.get("title") or "").strip()
+            bgm_author = str(bgm_entry.get("author") or "").strip()
+            bgm_note = f"{bgm_title}（{bgm_author}）" if bgm_title and bgm_author else (bgm_title or "ユーザー配置BGM")
+            audio_line = f"{bgm_note} / 効果音: {' / '.join(plats)}"
+        else:
+            audio_line = f"{' / '.join(plats)}（商用利用可・CC0 / CC BY 等）"
     else:
         audio_line = "ローカル合成BGM・効果音（商用利用可）"
 
     # 5. Thumbnail & Software
+    channel_name = str(yt_cfg.get("channel_name") or "見えてくる地理").strip()
     thumb_credit = str(yt_cfg.get("thumbnail_credit") or "国土地理院 地理院タイル等をもとに独自制作").strip()
     sw_credit = (
         software_credit
@@ -438,6 +448,7 @@ def summarize_credits(
     sw_credit = sw_credit.replace("動画生成・モーショングラフィックス:", "").strip()
 
     return {
+        "channel_name": channel_name,
         "tts_engine": tts_engine,
         "tts_voice": tts_voice,
         "voice_line": voice_line,
@@ -555,6 +566,7 @@ def build_youtube_description(
         software_credit=software_credit,
     )
     lines.append("【クレジット】")
+    lines.append(f"・チャンネル：{credit_info['channel_name']}")
     lines.append(f"・声：{credit_info['voice_line']}")
     lines.append(f"・地図：{credit_info['map_line']}")
     lines.append(f"・写真：{credit_info['photo_line']}")

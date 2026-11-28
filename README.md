@@ -1,6 +1,6 @@
 # map-video-studio
 
-地理・土地の歴史解説動画（`@tochinoriyuu` スタイル）を、企画・脚本・ナレーション・多層GIS地図/3D Earth/歴史資料収集・出典構造化・Remotion レンダリングまで一貫生成するパイプラインです。
+YouTube チャンネル **「見えてくる地理」** 向けの地理・土地の歴史解説ドキュメンタリー動画パイプラインです。企画（単一都市深掘り／「〇選」複数都市比較／2都市対比／境界ミステリー）・脚本・音声・多層GIS地図/3D Earth/歴史資料収集・出典構造化・明るいイラスト図解サムネイル・Remotion レンダリングまで一貫生成します。
 
 ## ディレクトリ構成
 
@@ -57,10 +57,12 @@ npm install
 - 任意: `FREESOUND_API_KEY`（CC0/CC BY BGM・SE 検索用。未設定時は Wikimedia Commons 及びローカル合成音源を使用）
 - 任意: `PEXELS_API_KEY` / `UNSPLASH_ACCESS_KEY`（フリー写真 API 用）
 
-### BGM・効果音（SE）の自動取得と音量バランス
+### BGM・効果音（SE）の共通一元管理と音量バランス
 
-- `assets` ステージ実行時に、商用利用可能な音源ソース（Wikimedia Commons、任意で Freesound）から「明るく知的なドキュメンタリー向け BGM」および効果音（章切り替え・地図ズーム・図表登場・重要ポイント強調）を自動取得して `04_assets/audio/` および `04_assets/credits.json` に記録します（オフライン時・取得失敗時はローカル合成 WAV に自動フォールバックします）。
-- BGM の通常音量・ナレーション中のダッキング音量・フェード時間・SE 音量は `config/pipeline.yaml` の `assets.audio.mix` で調整できます。
+- すべてのランでファイルを重複保存せず、プロジェクト共通フォルダ **`assets/audio/`**（`assets/audio/bgm/`, `assets/audio/se/`）に BGM・効果音を一元管理します（各ラン側の `04_assets/credits.json` には参照パスとクレジットのみ記録）。
+- **BGMer 等の外部 BGM を使う場合**: ダウンロードした `.mp3` / `.wav` ファイルを `assets/audio/bgm/` に置くだけで全動画から自動優先利用されます（詳細は `assets/audio/README.md`）。
+- 効果音は **12種類**（`chapter`, `page_turn`, `zoom`, `map_pan`, `map_reveal`, `chart`, `counter_tick`, `card_pop`, `emphasis`, `document`, `timeline`, `conclusion`）を備え、シーン展開やページめくり・数値強調に合わせて自動再生されます。
+- 動画冒頭には約 **1.0秒の導入力間（`tts.intro_lead_in_sec`）** を設けてからナレーションを開始し、BGM 音量・ダッキング・SE 音量は `config/pipeline.yaml` の `assets.audio.mix` で調整できます。
 
 ## 使い方
 
@@ -143,8 +145,7 @@ npm install
   - `map_choropleth` (`ChoroplethRankingMap`): 47都道府県コロプレス階級区分図＋沖縄インセット＋左右整列コールアウト
   - `map_night_lights` (`NightLightMap`): NASA VIIRS Black Marble・国勢調査都市人口データに基づく暗背景×暖色光点の夜景ビジュアル＋地域比較数値・定義注記・イメージ注記自動表示
 - **YouTube サムネイル自動生成 (`ThumbnailComposition` / `thumbnail` ステージ)**:
-  - `agy` によるパワーワード＆スタイル選定（`satellite_hook`, `illustrated_map`, `illustrated_compare`, `banner_impact`）＋ `1280×720` PNG 自動書き出し。
-  - SVG 外向き独立レイヤー縁取り（`paint-order="stroke fill"` + `Noto Sans JP Black`）により画数の多い漢字でも文字潰れを解消し、ビル群・建物比較タグ・路線矢印などのイラスト図解表現に対応。
+  - **明るい色別標高図・地図＋イラストベース（`illustrated_map` / `illustrated_compare`）をデフォルト最優先**とし、対象地域の赤塗り強調・太い路線/水路・太い黄色矢印・建物/港/新幹線イラストや比較タグ（`¥？`, `7選`等）＋外向き黒縁取り（`paint-order="stroke fill"` + `Noto Sans JP Black`）で `1280×720` PNG を自動書き出し。
 - **YouTube 投稿用メタデータ構造化出力 (`out/youtube_metadata.json` / `out/description.txt` / `out/youtube_post.txt`)**:
   - クリックされやすいタイトル＆候補3案、実測タイムスタンプ目次（`00:00` 起点）、厳選した5〜10個の検索タグ＆3〜4個のハッシュタグ、AI支援・合成音声利用の簡潔注記、厳選した主要出典、項目別（声・地図・写真・資料画像・イラスト・サムネイル）クレジットを YouTube Data API v3 連携可能な JSON（`schemas/youtube_metadata.schema.json`）およびコピペ用テキストで自動出力。
 - **ポップ＆視認性の高い日本語タイポグラフィ (`@fontsource`)**: `M PLUS Rounded 1c` / `Zen Maru Gothic` / `Dela Gothic One` / `Noto Sans JP` を同梱。

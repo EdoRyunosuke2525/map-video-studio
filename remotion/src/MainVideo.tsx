@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { AudioTrackLayer } from "./components/AudioTrackLayer";
 import { ChapterCard } from "./components/ChapterCard";
 import { ChoroplethRankingMap } from "./components/ChoroplethRankingMap";
@@ -330,7 +330,7 @@ const EndCreditsOverlay: React.FC<{ sources?: SourcesData }> = ({ sources }) => 
       </div>
 
       <div style={{ fontSize: 34, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.accentYellow, textAlign: "right" }}>
-        地形と歴史が織りなす、街の成り立ち。
+        地図と歴史を重ねると、街の姿が見えてくる。
       </div>
     </AbsoluteFill>
   );
@@ -349,11 +349,14 @@ const SceneView: React.FC<SceneViewProps> = ({
   assetBase,
 }) => {
   const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
   const cardFrames = timing.show_chapter_card ? timing.chapter_card_frames : 0;
+  const narrationOffset = timing.narration_offset_frames ?? cardFrames;
   const inChapterCard = cardFrames > 0 && frame < cardFrames;
   const vspec = scene.visual_spec;
   const contentFrames = Math.max(1, timing.duration_frames - cardFrames);
-  const audioEndThreshold = cardFrames + Math.ceil(timing.audio_duration_sec * 30) + 18;
+  const narrationFrames = Math.max(1, timing.duration_frames - narrationOffset);
+  const audioEndThreshold = narrationOffset + Math.ceil(timing.audio_duration_sec * fps) + 18;
   const showEndCredits = isLastScene && frame >= audioEndThreshold && timing.duration_frames - frame <= 145;
 
   const isMapBar =
@@ -424,7 +427,7 @@ const SceneView: React.FC<SceneViewProps> = ({
   return (
     <AbsoluteFill style={{ backgroundColor: TOCHI_THEME.bgDeep }}>
       {timing.audio_file ? (
-        <Sequence from={cardFrames} durationInFrames={contentFrames}>
+        <Sequence from={narrationOffset} durationInFrames={narrationFrames}>
           <Audio src={staticFile(`${assetBase}/${timing.audio_file}`)} volume={narrationVolume} />
         </Sequence>
       ) : null}
@@ -434,6 +437,9 @@ const SceneView: React.FC<SceneViewProps> = ({
           chapterNo={scene.chapter_no}
           title={scene.chapter_title}
           subtitle={scene.chapter_subtitle}
+          itemIndex={scene.item_index}
+          itemTotal={scene.item_total}
+          itemLabel={scene.item_label}
         />
       ) : showEndCredits ? (
         <EndCreditsOverlay sources={sources} />
@@ -526,6 +532,7 @@ const SceneView: React.FC<SceneViewProps> = ({
                     routes={sceneGeo.routes}
                     durationFrames={contentFrames}
                     showLabels={false}
+                    showCoastlineHighlight={Boolean(sceneGeo?.show_coastline_highlight)}
                   />
                 ) : null}
               </MapLayer>
@@ -601,6 +608,28 @@ const SceneView: React.FC<SceneViewProps> = ({
           </AbsoluteFill>
         </Sequence>
       )}
+
+      {!inChapterCard && !showEndCredits && scene.item_index && scene.item_total ? (
+        <div
+          style={{
+            position: "absolute",
+            right: 118,
+            top: 34,
+            backgroundColor: "rgba(16, 24, 36, 0.86)",
+            border: `2px solid ${TOCHI_THEME.accentYellow}`,
+            borderRadius: 999,
+            padding: "6px 18px",
+            fontFamily: TOCHI_THEME.displayFontFamily,
+            fontSize: 22,
+            fontWeight: TOCHI_THEME.weightBlack,
+            color: TOCHI_THEME.accentYellow,
+            boxShadow: "0 6px 16px rgba(0, 0, 0, 0.42)",
+            zIndex: 31,
+          }}
+        >
+          {scene.item_label || `${scene.item_index} / ${scene.item_total}`}
+        </div>
+      ) : null}
 
       {!inChapterCard && !showEndCredits ? (
         <TelopSubtitle

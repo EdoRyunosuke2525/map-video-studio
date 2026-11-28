@@ -21,6 +21,7 @@ from src.schema_validator import assert_valid_json
 JST = timezone(timedelta(hours=9))
 
 DEFAULT_CHANNEL_TAGS = [
+    "見えてくる地理",
     "日本地理",
     "都市地理",
     "日本の地形",
@@ -76,6 +77,13 @@ def generate_title_candidates(
     theme = (plan_data or {}).get("theme", {}) if isinstance(plan_data, dict) else {}
     base_title = str(theme.get("title") or script_data.get("video_title") or "なぜこの街は発展したのか").strip()
     target_place = str(theme.get("target_place") or script_data.get("target_place") or "").strip()
+    format_type = str(theme.get("format_type") or script_data.get("format_type") or "").strip()
+    featured_places = [
+        str(p).strip()
+        for p in (theme.get("featured_places") or script_data.get("featured_places") or [])
+        if str(p).strip()
+    ]
+    is_listicle = format_type == "multi_city_list" or bool(re.search(r"[0-9０-９]+選", base_title))
     region_parts = _extract_clean_region_tags(str(theme.get("region") or ""))
     clean_region = region_parts[0] if region_parts else ""
     short_place = re.sub(r"[市町村区県都]$", "", target_place) if target_place else ""
@@ -87,18 +95,28 @@ def generate_title_candidates(
 
     candidates: list[str] = [_clamp_title(base_title)]
 
-    # Variant 2: Thumb hook combo + place
+    # Variant 2: Thumb hook combo + place (or listicle framing)
     if hook and impact:
         q_suffix = "？" if (thumbnail_spec or {}).get("question_mark_accent") and not impact.endswith(("？", "?")) else ""
         combo = f"{hook}{impact}{q_suffix}"
-        if target_place and target_place not in combo and (short_place and short_place not in combo):
+        if is_listicle:
+            places_hint = "・".join(featured_places[:3])
+            combo = f"{combo}（{places_hint}ほか）【地理解説】" if places_hint else f"{combo}【日本の都市比較】"
+        elif target_place and target_place not in combo and (short_place and short_place not in combo):
             combo = f"{combo}｜{target_place}の歴史と地形"
         else:
             combo = f"{combo}【地理・歴史解説】"
         candidates.append(_clamp_title(combo))
 
-    # Variant 3: Paradox + place/region framing
-    if target_place:
+    # Variant 3: Listicle / Paradox framing
+    if is_listicle:
+        list_n = re.search(r"([0-9０-９]+選)", base_title)
+        n_tag = list_n.group(1) if list_n else (f"{len(featured_places)}選" if featured_places else "まとめ")
+        places_preview = "・".join(featured_places[:3])
+        if places_preview:
+            candidates.append(_clamp_title(f"【日本地理{n_tag}】{places_preview}…地図で見える共通の理由"))
+        candidates.append(_clamp_title(f"{base_title}｜地形と歴史データで徹底比較"))
+    elif target_place:
         place_tag = f"{clean_region}・{target_place}" if clean_region and clean_region not in target_place else target_place
         if stat_str:
             alt = f"なぜ{place_tag}に{stat_str}？地図と一次資料で辿る都市形成の理由"
@@ -107,7 +125,7 @@ def generate_title_candidates(
         candidates.append(_clamp_title(alt))
 
     # Variant 4: Analytical documentary phrasing
-    if short_place:
+    if not is_listicle and short_place:
         candidates.append(_clamp_title(f"【地理解説】{target_place or short_place}の謎を地形図と統計で徹底検証"))
 
     dedup: list[str] = []
@@ -159,16 +177,25 @@ def generate_youtube_tags(
     target_max = max(5, min(10, int(max_tags)))
     theme = (plan_data or {}).get("theme", {}) if isinstance(plan_data, dict) else {}
     target_place = str(theme.get("target_place") or script_data.get("target_place") or "").strip()
+    featured_places = [
+        str(p).strip()
+        for p in (theme.get("featured_places") or script_data.get("featured_places") or [])
+        if str(p).strip()
+    ]
     region_tags = _extract_clean_region_tags(str(theme.get("region") or ""))
 
     raw_candidates: list[str] = []
-    if target_place:
+    if target_place and not re.search(r"[0-9０-９]+選", target_place):
         raw_candidates.append(target_place)
         stripped = re.sub(r"[市町村区]$", "", target_place).strip()
         if stripped and stripped != target_place:
             raw_candidates.append(stripped)
         raw_candidates.append(f"{stripped or target_place} 歴史")
         raw_candidates.append(f"{stripped or target_place} 地形")
+
+    for fp in featured_places[:4]:
+        if _is_valid_core_tag(fp):
+            raw_candidates.append(fp)
 
     for rtag in region_tags[:2]:
         if _is_valid_core_tag(rtag):
@@ -228,8 +255,8 @@ def generate_youtube_hashtags(
     theme = (plan_data or {}).get("theme", {}) if isinstance(plan_data, dict) else {}
     target_place = str(theme.get("target_place") or script_data.get("target_place") or "").strip()
 
-    candidates: list[str] = []
-    if target_place:
+    candidates: list[str] = ["見えてくる地理"]
+    if target_place and not re.search(r"[0-9０-９]+選", target_place):
         candidates.append(target_place)
     for t in tags:
         if " " not in t and "　" not in t:
@@ -335,7 +362,7 @@ def format_youtube_post_text(metadata: dict[str, Any]) -> str:
     """Render a copy-paste-ready human posting sheet combining title, tags, and description."""
     lines: list[str] = [
         "========================================",
-        "YouTube 投稿用メタデータ（自動生成）",
+        "YouTube 投稿用メタデータ（見えてくる地理 / 自動生成）",
         "========================================",
         "",
         "【推奨タイトル】",

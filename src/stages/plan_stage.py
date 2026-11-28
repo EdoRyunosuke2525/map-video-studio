@@ -71,6 +71,8 @@ def run_plan_stage(
             "theme_title": plan["theme"]["title"],
             "theme_slug": plan["theme"]["theme_slug"],
             "target_place": plan["theme"]["target_place"],
+            "format_type": plan["theme"].get("format_type", "single_deep_dive"),
+            "featured_places": plan["theme"].get("featured_places", []),
             "last_completed_stage": "plan",
         },
     )

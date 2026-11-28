@@ -1379,35 +1379,47 @@ def test_load_local_env_and_gitignore_secret_protection(tmp_path: Path) -> None:
 
 def test_audio_fetcher_offline_and_wikimedia_license_filtering(tmp_path: Path) -> None:
     cfg = load_config(load_env=False)
-    run_paths = create_run(tmp_path, "test-audio", date_str="20261127")
+    shared_dir = tmp_path / "shared_audio_root"
+    cfg.assets["audio"]["shared_dir"] = str(shared_dir)
+    run_paths = create_run(tmp_path / "runs", "test-audio", date_str="20261127")
     script = _sample_script_dict()
     run_paths.script_file.write_text(json.dumps(script, ensure_ascii=False), encoding="utf-8")
 
-    # 1. Offline fallback produces playable BGM + 8 SE WAVs and validates credits/sources/description
+    # 1. Offline fallback writes once to shared audio dir (no per-run duplication!) and validates credits/sources/description
     credits = run_assets_stage(cfg, run_paths, enable_network_override=False)
     audio_list = credits.get("audio", [])
-    assert len(audio_list) == 9
+    assert len(audio_list) == 13
     roles = {a["role"] for a in audio_list}
     assert roles == {
         "bgm",
         "se_chapter",
+        "se_page_turn",
         "se_zoom",
+        "se_map_pan",
         "se_map_reveal",
         "se_chart",
+        "se_counter_tick",
+        "se_card_pop",
         "se_emphasis",
         "se_conclusion",
         "se_document",
         "se_timeline",
     }
+    # Zero audio files duplicated inside run's 04_assets/audio/
+    assert list(run_paths.assets_audio_dir.glob("*")) == []
     for aud in audio_list:
         assert aud["status"] == "fallback_generated"
+        assert aud["shared"] is True
+        assert aud["local_path"].startswith("shared_audio/")
         assert aud["duration_sec"] > 0
-        audio_file = run_paths.root / aud["local_path"]
+        rel_sub = aud["local_path"][len("shared_audio/") :]
+        audio_file = shared_dir / rel_sub
         assert audio_file.exists()
         assert measure_audio_duration(audio_file) > 0
     assert validate_json(credits, cfg.resolve_path(cfg.schemas["credits"])) == []
     desc = run_paths.description_file.read_text(encoding="utf-8")
     assert "BGM・効果音" in desc
+    assert "見えてくる地理" in desc
 
     # 2. Mocked Wikimedia audio search rejects CC BY-NC and accepts CC BY / CC0
     import io
@@ -1495,15 +1507,18 @@ def test_audio_fetcher_offline_and_wikimedia_license_filtering(tmp_path: Path) -
         # Verify fetch_audio_assets records downloaded audio into sources.json and description
         audio_cfg = json.loads(json.dumps(cfg.assets))
         audio_cfg["audio"]["cache_dir"] = str(tmp_path / "audio_cache")
+        audio_cfg["audio"]["shared_dir"] = str(tmp_path / "shared_audio_dl")
         audio_cfg["audio"]["bgm"]["min_duration_sec"] = 0.05
         records = fetch_audio_assets(
-            tmp_path / "audio_out",
+            None,
             audio_cfg,
+            shared_audio_dir=tmp_path / "shared_audio_dl",
             enable_network_fetch=True,
         )
         bgm_rec = next(r for r in records if r["role"] == "bgm")
         assert bgm_rec["status"] == "downloaded"
         assert bgm_rec["license"] == "CC BY 4.0"
+        assert bgm_rec["local_path"].startswith("shared_audio/bgm/")
 
         sources_with_audio = build_sources_registry(
             plan_data=None,
@@ -1799,7 +1814,7 @@ def test_four_new_map_visual_types_schema_and_geo_processor(tmp_path: Path) -> N
                         ],
                     }
                 ],
-                map_overlay={"eyebrow": "SEA OF JAPAN"},
+                map_overlay={"eyebrow": "SEA OF JAPAN", "show_coastline_highlight": True},
             ),
         },
         {
@@ -3322,19 +3337,364 @@ def test_bgm_mood_scoring_loudness_and_eight_se_variations(tmp_path: Path) -> No
     assert peak_norm >= 0.45
 
     se_bytes: dict[str, bytes] = {}
-    for cue in ("chapter", "zoom", "map_reveal", "chart", "emphasis", "conclusion", "document", "timeline"):
+    all_se_cues = (
+        "chapter",
+        "page_turn",
+        "zoom",
+        "map_pan",
+        "map_reveal",
+        "chart",
+        "counter_tick",
+        "card_pop",
+        "emphasis",
+        "conclusion",
+        "document",
+        "timeline",
+    )
+    for cue in all_se_cues:
         se_path = tmp_path / f"se_{cue}.wav"
         dur = synthesize_se_wav(se_path, cue_type=cue)
         assert dur > 0.15
         assert measure_audio_duration(se_path) > 0.15
         se_bytes[cue] = se_path.read_bytes()
-    assert len(set(se_bytes.values())) == 8  # All 8 SE cues are acoustically distinct
+    assert len(set(se_bytes.values())) == 12  # All 12 SE cues are acoustically distinct
 
-    # 3. fetch_audio_assets returns 9 records (bgm + 8 SE roles) and passes credits schema
-    records = fetch_audio_assets(tmp_path / "audio_all", cfg.assets, enable_network_fetch=False)
-    assert len(records) == 9
+    # 3. fetch_audio_assets returns 13 records (bgm + 12 SE roles) in shared dir and passes credits schema
+    records = fetch_audio_assets(
+        None,
+        cfg.assets,
+        shared_audio_dir=tmp_path / "shared_audio_all",
+        enable_network_fetch=False,
+    )
+    assert len(records) == 13
     credits = {"generated_at": "2026-11-28T00:00:00+09:00", "images": [], "geo_sources": [], "audio": records}
     assert validate_json(credits, cfg.resolve_path(cfg.schemas["credits"])) == []
+
+
+def test_coastline_gating_blank_map_and_arrow_label_avoidance(tmp_path: Path) -> None:
+    from src.assets.geo_processor import build_map_data
+
+    cfg = load_config(load_env=False)
+    script = _sample_script_dict()
+    # Add two vector/coastline scenes: one WITHOUT show_coastline_highlight, one WITH it
+    script["scenes"].extend(
+        [
+            {
+                "scene_id": "s_inland_no_coast",
+                "chapter_no": 1,
+                "chapter_title": "内陸盆地の地図",
+                "show_chapter_card": False,
+                "chapter_subtitle": "",
+                "narration": "内陸盆地では海岸線ラインを出しません。",
+                "subtitle_lines": ["内陸盆地では海岸線ラインを出しません。"],
+                "highlight_tokens": ["内陸盆地"],
+                "visual_type": "map_coastline_glow",
+                "visual_spec": _make_visual_spec(
+                    headline="内陸盆地テスト",
+                    map_style="blank",
+                    routes=[
+                        {
+                            "label": "不要な海岸線",
+                            "kind": "coastline",
+                            "mode_label": "",
+                            "waypoints": [{"lat": 37.5, "lon": 137.0}, {"lat": 38.0, "lon": 139.0}],
+                        }
+                    ],
+                ),
+            },
+            {
+                "scene_id": "s_port_with_coast",
+                "chapter_no": 2,
+                "chapter_title": "港湾と海岸線",
+                "show_chapter_card": False,
+                "chapter_subtitle": "",
+                "narration": "港湾の発展を海岸線とともに見ます。",
+                "subtitle_lines": ["港湾の発展を海岸線とともに見ます。"],
+                "highlight_tokens": ["港湾"],
+                "visual_type": "map_coastline_glow",
+                "visual_spec": _make_visual_spec(
+                    headline="港湾の海岸線",
+                    map_style="satellite_dark",
+                    routes=[
+                        {
+                            "label": "日本海側海岸線",
+                            "kind": "coastline",
+                            "mode_label": "",
+                            "waypoints": [{"lat": 34.4, "lon": 131.4}, {"lat": 37.5, "lon": 137.0}],
+                        }
+                    ],
+                    map_overlay={"show_coastline_highlight": True},
+                ),
+            },
+        ]
+    )
+
+    # Validation rejects kind='coastline' when show_coastline_highlight is omitted
+    q_errors = validate_script_quality(script, cfg, target_minutes=2.0)
+    assert any("s_inland_no_coast" in e and "show_coastline_highlight" in e for e in q_errors)
+
+    # geo_processor strips unflagged coastline routes and provides smooth land polygons instead of coarse islands
+    map_data, _ = build_map_data(
+        script_data=script,
+        assets_dir=tmp_path / "assets",
+        gsi_config=cfg.assets["gsi"],
+        enable_network_fetch=False,
+    )
+    assert map_data["islands"] == []
+    assert map_data["scenes"]["s_inland_no_coast"]["show_coastline_highlight"] is False
+    assert map_data["scenes"]["s_inland_no_coast"]["routes"] == []
+    assert len(map_data["scenes"]["s_inland_no_coast"].get("smooth_land_polygons") or []) > 0
+    assert map_data["scenes"]["s_port_with_coast"]["show_coastline_highlight"] is True
+    assert len(map_data["scenes"]["s_port_with_coast"]["routes"]) == 1
+
+    # MapLayer.tsx must not contain the old jagged showCoarseCoastline polygon renderer
+    map_layer_tsx = cfg.resolve_path("remotion/src/components/MapLayer.tsx").read_text(encoding="utf-8")
+    assert "showCoarseCoastline" not in map_layer_tsx
+    assert "smoothLandPolygons" in map_layer_tsx
+
+
+def test_bright_illustrated_thumbnail_default_and_offline_map(tmp_path: Path) -> None:
+    from PIL import Image
+    from src.stages.thumbnail_stage import (
+        build_fallback_thumbnail_spec,
+        build_thumbnail_props,
+        generate_thumbnail_spec,
+    )
+
+    cfg = load_config(load_env=False)
+    run_paths = create_run(tmp_path / "runs", "thumb-bright", date_str="20261128")
+    script = _sample_script_dict()
+    plan = {
+        "theme": {
+            "title": "地形が極端すぎる日本の都市7選！ 地図で見える共通点",
+            "theme_slug": "extreme-cities-7",
+            "region": "全国",
+            "target_place": "日本の都市7選",
+            "core_question": "なぜ極端な地形に大都市が？",
+            "hook_paradox": "危険や不便を抱えながら栄えた7都市",
+            "yardstick_rule": "人口10万人以上・地形制約指標",
+            "format_type": "multi_city_list",
+            "featured_places": ["旭川市", "新潟市", "長崎市", "金沢市", "甲府市", "松本市", "青森市"],
+        }
+    }
+    run_paths.plan_file.write_text(json.dumps(plan, ensure_ascii=False), encoding="utf-8")
+    run_paths.script_file.write_text(json.dumps(script, ensure_ascii=False), encoding="utf-8")
+    run_paths.map_data_file.write_text(
+        json.dumps({"width": 1920, "height": 1080, "map_center": script["map_center"], "gsi_backdrop": "", "islands": [], "scenes": {}}, ensure_ascii=False),
+        encoding="utf-8",
+    )
+
+    fb = build_fallback_thumbnail_spec(plan, script, None)
+    assert fb["visual_style"] in {"illustrated_map", "illustrated_compare"}
+    assert fb["badge_text"] == "7選"
+    assert fb["illustration_elements"]["motif"] == "compare_buildings"
+    assert validate_json(fb, cfg.resolve_path(cfg.schemas["thumbnail"])) == []
+
+    # Even if agy outputs satellite_hook, prefer_illustrated converts it to bright illustrated style
+    def fake_exec(cmd: list[str], timeout: int) -> subprocess.CompletedProcess[str]:
+        return subprocess.CompletedProcess(
+            cmd,
+            0,
+            stdout=json.dumps(
+                {
+                    "structured_output": {
+                        "top_hook": "地形がヤバすぎる",
+                        "bottom_impact": "日本の都市7選",
+                        "emphasis_word": "7選",
+                        "badge_text": "7選",
+                        "question_mark_accent": False,
+                        "selected_scene_id": "s01",
+                        "visual_style": "satellite_hook",
+                        "color_scheme": "yellow_red",
+                        "map_callout": "旭川・長崎",
+                    }
+                }
+            ),
+            stderr="",
+        )
+
+    runner = AgyRunner(cfg, executor=fake_exec, agy_executable="agy-mock")
+    gen = generate_thumbnail_spec(cfg, run_paths, offline=False, force=True, agy_runner=runner)
+    assert gen["visual_style"] in {"illustrated_map", "illustrated_compare"}
+    assert gen.get("illustration_elements")
+
+    props = build_thumbnail_props(cfg, run_paths, gen, enable_network=False)
+    assert props["fallbackReliefBackdrop"].startswith("04_assets/maps/thumb_bright_fallback_")
+    bg_path = run_paths.root / props["fallbackReliefBackdrop"]
+    assert bg_path.is_file()
+    with Image.open(bg_path) as im:
+        assert im.size == (1920, 1080)
+
+
+def test_intro_lead_in_subtitle_sync_and_shared_bgm_staging(tmp_path: Path) -> None:
+    import wave
+    from src.remote_render import collect_remote_render_files
+    from src.stages.render_stage import stage_assets_for_remotion
+    from tts.subtitle_sync import align_subtitles_to_audio, detect_wav_speech_envelope
+
+    cfg = load_config(load_env=False)
+    run_paths = create_run(tmp_path / "runs", "sync-leadin-test", date_str="20261128")
+    script = _sample_script_dict()
+    script["scenes"].append(
+        {
+            "scene_id": "s02",
+            "chapter_no": 1,
+            "chapter_title": "第1章 地形の確認",
+            "show_chapter_card": True,
+            "chapter_subtitle": "周囲の山々と盆地",
+            "narration": "周囲を山に囲まれた盆地です。冬は厳しい寒さになります。",
+            "subtitle_lines": [
+                "周囲を山に囲まれた盆地です。",
+                "冬は厳しい寒さになります。",
+            ],
+            "highlight_tokens": ["盆地"],
+            "visual_type": "map_elevation",
+            "visual_spec": _make_visual_spec(),
+        }
+    )
+    run_paths.script_file.write_text(json.dumps(script, ensure_ascii=False), encoding="utf-8")
+
+    # 1. Verify ~1s intro lead-in on scene 0 & subtitle offset alignment
+    timings = run_voice_stage(cfg, run_paths, tts_backend_override="tone_stub", allow_fallback=False)
+    assert timings["intro_lead_in_sec"] == pytest.approx(1.0, abs=0.01)
+    assert timings["intro_lead_in_frames"] == 30
+    s0, s1 = timings["scenes"][:2]
+    assert s0["narration_offset_frames"] == 30
+    assert s0["subtitle_chunks"][0]["start_frame"] >= 30
+    assert s1["start_frame"] == s0["duration_frames"]
+    assert s1["narration_offset_frames"] == s1["chapter_card_frames"]
+
+    # 2. Verify M:N subtitle-to-segment alignment preserves sentence pause boundaries without drift
+    seg_timings = [
+        {"text": "北海道の旭川市には、およそ31万人が暮らしています。", "start_sec": 0.0, "end_sec": 2.4},
+        {"text": "なぜこの盆地が選ばれたのでしょうか。", "start_sec": 2.9, "end_sec": 4.8},
+    ]
+    chunks = align_subtitles_to_audio(
+        subtitle_lines=[
+            "北海道の旭川市には、",
+            "およそ31万人が暮らしています。",
+            "なぜこの盆地が選ばれたのでしょうか。",
+        ],
+        highlight_tokens=["31万人"],
+        audio_duration_sec=4.8,
+        start_offset_frames=30,
+        audio_frames=144,
+        fps=30,
+        segment_timings=seg_timings,
+    )
+    assert len(chunks) == 3
+    assert chunks[0]["start_frame"] == 30
+    assert chunks[1]["end_frame"] <= 30 + round(2.9 * 30)
+    assert chunks[2]["start_frame"] >= 30 + round(2.85 * 30)
+    assert chunks[2]["end_frame"] == 30 + 144
+
+    # 3. Verify WAV envelope speech detector finds leading/trailing silence and mid pause
+    wav_p = tmp_path / "env_test.wav"
+    import struct
+
+    sr = 16000
+    tone = [int(12000 * __import__("math").sin(2 * 3.14159 * 440 * i / sr)) for i in range(int(0.4 * sr))]
+    sil_200 = [0] * int(0.25 * sr)
+    pcm = sil_200 + tone + sil_200 + tone + sil_200
+    with wave.open(str(wav_p), "wb") as wf:
+        wf.setnchannels(1)
+        wf.setsampwidth(2)
+        wf.setframerate(sr)
+        wf.writeframes(struct.pack(f"<{len(pcm)}h", *pcm))
+    env = detect_wav_speech_envelope(wav_p)
+    assert env is not None
+    assert 0.15 <= env["speech_start_sec"] <= 0.30
+    assert 1.15 <= env["speech_end_sec"] <= 1.38
+    assert any(0.60 <= p <= 0.95 for p in env["pauses"])
+
+    # 4. Verify user-placed BGMer file in shared folder is picked up, staged for Remotion, and included for remote render
+    shared_dir = tmp_path / "shared_audio"
+    (shared_dir / "bgm").mkdir(parents=True)
+    bgmer_file = shared_dir / "bgm" / "BGMer_sunny_doc.wav"
+    with wave.open(str(bgmer_file), "wb") as wf:
+        wf.setnchannels(1)
+        wf.setsampwidth(2)
+        wf.setframerate(sr)
+        wf.writeframes(b"\x00\x00" * (sr * 2))
+    (shared_dir / "credits.json").write_text(
+        json.dumps({"bgm": {"title": "Sunny Doc", "author": "BGMer", "source_platform": "BGMer"}}, ensure_ascii=False),
+        encoding="utf-8",
+    )
+    cfg.assets["audio"]["shared_dir"] = str(shared_dir)
+    credits = run_assets_stage(cfg, run_paths, enable_network_override=False)
+    bgm_cred = next(a for a in credits["audio"] if a["role"] == "bgm")
+    assert bgm_cred["status"] == "user_local"
+    assert bgm_cred["title"] == "Sunny Doc"
+    assert bgm_cred["local_path"] == "shared_audio/bgm/BGMer_sunny_doc.wav"
+
+    remotion_dir = tmp_path / "remotion_mock"
+    remotion_dir.mkdir()
+    staged = stage_assets_for_remotion(run_paths, remotion_dir, shared_audio_dir=shared_dir)
+    assert (staged / "shared_audio" / "bgm" / "BGMer_sunny_doc.wav").is_file()
+    assert (staged / "shared_audio" / "se" / "se_page_turn.wav").is_file()
+
+    manifest = collect_remote_render_files(run_paths, tmp_path, include_assets=False)
+    assert any("BGMer_sunny_doc.wav" in p for p in manifest["files"])
+
+
+def test_channel_identity_and_multi_city_list_format(tmp_path: Path) -> None:
+    from src.assets.youtube_metadata import build_youtube_metadata
+
+    cfg = load_config(load_env=False)
+    theme_payload = {
+        "candidates": [
+            {
+                "title": "県庁所在地じゃないのに県内最大都市5選！ 地図で見える逆転の法則",
+                "theme_slug": "non-capital-largest-cities-5",
+                "region": "全国",
+                "target_place": "日本の都市5選",
+                "core_paradox": "県庁所在地ではないのに人口1位",
+                "hypothesis_hook": "交通結節点と産業立地が行政中心を上回った",
+                "primary_sources_hint": "国勢調査・鉄道史",
+                "novelty_reason": "複数都市比較",
+                "format_type": "multi_city_list",
+                "featured_places": ["郡山市", "浜松市", "高崎市", "姫路市", "北九州市"],
+            }
+            for _ in range(3)
+        ],
+        "selected_index": 0,
+        "selected_theme": {
+            "title": "県庁所在地じゃないのに県内最大都市5選！ 地図で見える逆転の法則",
+            "theme_slug": "non-capital-largest-cities-5",
+            "region": "全国",
+            "target_place": "日本の都市5選",
+            "core_paradox": "県庁所在地ではないのに人口1位",
+            "key_question": "なぜ県庁のない街が最大都市になったのか",
+            "format_type": "multi_city_list",
+            "featured_places": ["郡山市", "浜松市", "高崎市", "姫路市", "北九州市"],
+        },
+    }
+    assert validate_json(theme_payload, cfg.resolve_path(cfg.schemas["theme"])) == []
+
+    script = _sample_script_dict()
+    script["video_title"] = "県庁所在地じゃないのに県内最大都市5選！ 地図で見える逆転の法則"
+    script["format_type"] = "multi_city_list"
+    script["featured_places"] = ["郡山市", "浜松市", "高崎市", "姫路市", "北九州市"]
+    script["scenes"][0]["item_index"] = 1
+    script["scenes"][0]["item_total"] = 5
+    script["scenes"][0]["item_label"] = "第1選 / 郡山市"
+    assert validate_json(script, cfg.resolve_path(cfg.schemas["script"])) == []
+
+    run_paths = create_run(tmp_path / "runs", "non-capital-5", date_str="20261128")
+    meta = build_youtube_metadata(
+        run_paths=run_paths,
+        plan_data={"theme": {**theme_payload["selected_theme"], "hook_paradox": "県庁所在地ではないのに人口1位の街", "core_question": "なぜ逆転が起きたのか"}},
+        script_data=script,
+        timings_data=None,
+        sources_data={"sources": []},
+        credits_data=None,
+        cfg=cfg,
+    )
+    assert "見えてくる地理" in meta["description"]
+    assert "#見えてくる地理" in meta["hashtags"]
+    assert any("郡山市" in t for t in meta["tags"])
+    assert all("なぜ日本の都市5選に" not in c for c in meta["title_candidates"])
+
 
 
 
