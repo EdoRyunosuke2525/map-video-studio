@@ -14,8 +14,22 @@ from src.config import PipelineConfig, resolve_browser_executable, resolve_ffmpe
 from src.run_manager import RunPaths, save_run_meta
 
 
-def stage_assets_for_remotion(run_paths: RunPaths, remotion_dir: Path) -> Path:
-    """Copy isolated run inputs into remotion/public/run_assets/ for staticFile() bundling."""
+def _link_or_copy(src: Path, dest: Path) -> None:
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    if dest.exists():
+        dest.unlink()
+    try:
+        os.link(src, dest)
+    except OSError:
+        shutil.copy2(src, dest)
+
+
+def stage_assets_for_remotion(
+    run_paths: RunPaths,
+    remotion_dir: Path,
+    shared_audio_dir: Path | None = None,
+) -> Path:
+    """Stage isolated run inputs & referenced shared audio into remotion/public/run_assets/."""
     staging_dir = remotion_dir / "public" / "run_assets"
     if staging_dir.exists():
         shutil.rmtree(staging_dir)
@@ -30,6 +44,29 @@ def stage_assets_for_remotion(run_paths: RunPaths, remotion_dir: Path) -> Path:
         shutil.copytree(run_paths.audio_dir, staging_dir / "03_audio", dirs_exist_ok=True)
     if run_paths.assets_dir.exists():
         shutil.copytree(run_paths.assets_dir, staging_dir / "04_assets", dirs_exist_ok=True)
+
+    # Stage only the shared BGM/SE files referenced by credits.json (hardlinked when possible)
+    repo_root = remotion_dir.parent
+    eff_shared_audio = shared_audio_dir or (repo_root / "assets" / "audio")
+    if run_paths.credits_file.is_file():
+        try:
+            credits_obj = json.loads(run_paths.credits_file.read_text(encoding="utf-8"))
+        except Exception:  # noqa: BLE001
+            credits_obj = {}
+        for aud in credits_obj.get("audio") or []:
+            if not isinstance(aud, dict):
+                continue
+            loc = str(aud.get("local_path") or "").replace("\\", "/").lstrip("/")
+            if not loc.startswith("shared_audio/"):
+                continue
+            rel_sub = loc[len("shared_audio/") :]
+            candidates = [eff_shared_audio / rel_sub]
+            if aud.get("source_file"):
+                sf = Path(str(aud["source_file"]))
+                candidates.append(sf if sf.is_absolute() else (repo_root / sf))
+            src_file = next((c for c in candidates if c.is_file()), None)
+            if src_file is not None:
+                _link_or_copy(src_file, staging_dir / "shared_audio" / rel_sub)
 
     return staging_dir
 
@@ -65,7 +102,8 @@ def run_render_stage(
             f"Remotion dependencies are not installed in {remotion_dir}. Run `npm install` in {remotion_dir}."
         )
 
-    stage_assets_for_remotion(run_paths, remotion_dir)
+    shared_audio_rel = str(cfg.assets.get("audio", {}).get("shared_dir") or "assets/audio")
+    stage_assets_for_remotion(run_paths, remotion_dir, shared_audio_dir=cfg.resolve_path(shared_audio_rel))
 
     plan_data = (
         json.loads(run_paths.plan_file.read_text(encoding="utf-8"))

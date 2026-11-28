@@ -277,9 +277,9 @@ def build_sources_registry(
             notes=img.get("attribution_text", ""),
         )
 
-    # 5. Downloaded BGM / SE audio credits
+    # 5. Downloaded or user-placed BGM / SE audio credits
     for aud in audio_records or []:
-        if aud.get("status") != "downloaded":
+        if aud.get("status") not in {"downloaded", "user_local", "reused_shared"}:
             continue
         _add_entry(
             category="audio",

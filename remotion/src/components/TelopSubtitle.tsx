@@ -41,7 +41,11 @@ export const TelopSubtitle: React.FC<TelopSubtitleProps> = ({
   hideWatermark = false,
 }) => {
   const frame = useCurrentFrame();
-  const activeChunk = chunks.find((c) => frame >= c.start_frame && frame <= c.end_frame);
+  const activeChunk = chunks.find((c, idx) =>
+    idx === chunks.length - 1
+      ? frame >= c.start_frame && frame <= c.end_frame
+      : frame >= c.start_frame && frame < c.end_frame
+  );
 
   return (
     <>

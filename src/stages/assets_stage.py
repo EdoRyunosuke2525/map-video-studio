@@ -138,9 +138,13 @@ def run_assets_stage(
             image_records.append(sec_record)
 
     ffmpeg_exe, ffprobe_exe = resolve_ffmpeg_executables(cfg)
+    shared_audio_rel = str(assets_cfg.get("audio", {}).get("shared_dir") or "assets/audio")
+    shared_audio_dir = cfg.resolve_path(shared_audio_rel)
     audio_records = fetch_audio_assets(
-        assets_audio_dir=run_paths.assets_audio_dir,
+        assets_audio_dir=None,
         assets_config=assets_cfg,
+        shared_audio_dir=shared_audio_dir,
+        repo_root=cfg.repo_root,
         enable_network_fetch=enable_network,
         ffmpeg_executable=ffmpeg_exe,
         ffprobe_executable=ffprobe_exe,

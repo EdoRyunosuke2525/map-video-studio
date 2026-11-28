@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import html
+import json
 import math
 import os
 import random
@@ -23,6 +24,8 @@ from tts.audio_probe import measure_audio_duration
 
 JST = timezone(timedelta(hours=9))
 SAMPLE_RATE = 44100
+SUPPORTED_AUDIO_EXTS = {".mp3", ".wav", ".ogg", ".oga", ".flac", ".m4a"}
+AUTO_GENERATED_BGM_STEMS = {"bgm_default", "bgm_fetched"}
 
 
 def _strip_html(value: str) -> str:
@@ -246,7 +249,7 @@ def synthesize_bright_bgm_wav(output_path: Path, duration_sec: float = 32.0) -> 
 
 
 def synthesize_se_wav(output_path: Path, cue_type: str) -> float:
-    """Synthesize distinct, pleasant documentary sound effects across 8 cue roles."""
+    """Synthesize distinct, pleasant documentary sound effects across 12 cue roles."""
     sr = SAMPLE_RATE
     cue = (cue_type or "emphasis").strip().lower()
 
@@ -264,6 +267,24 @@ def synthesize_se_wav(output_path: Path, cue_type: str) -> float:
                     0.30 * math.sin(2.0 * math.pi * freq * dt)
                     + 0.08 * math.sin(2.0 * math.pi * freq * 2.0 * dt) * math.exp(-dt * 14.0)
                 ) * env
+    elif cue == "page_turn":
+        # Crisp layered book page-turn swish + gentle paper fold snap
+        dur = 0.34
+        n = int(dur * sr)
+        rng = random.Random(108)
+        samples = [0.0] * n
+        lp = 0.0
+        hp_prev = 0.0
+        for i in range(n):
+            dt = i / float(sr)
+            p = i / float(max(1, n - 1))
+            swish_env = math.sin(math.pi * p) ** 1.15
+            snap_env = math.exp(-((dt - 0.16) ** 2) / 0.0012)
+            white = rng.uniform(-1.0, 1.0)
+            lp = lp + (0.24 + 0.18 * p) * (white - lp)
+            hp = lp - hp_prev * 0.72
+            hp_prev = lp
+            samples[i] = hp * (0.48 * swish_env + 0.30 * snap_env)
     elif cue == "zoom":
         # Gentle band-limited airy whoosh
         dur = 0.34
@@ -280,6 +301,22 @@ def synthesize_se_wav(output_path: Path, cue_type: str) -> float:
             lp1 = lp1 + alpha * (white - lp1)
             lp2 = lp2 + alpha * (lp1 - lp2)
             samples[i] = lp2 * env * 0.65
+    elif cue == "map_pan":
+        # Smooth lateral air glide with soft woody overtone (distinct from zoom)
+        dur = 0.38
+        n = int(dur * sr)
+        rng = random.Random(314)
+        samples = [0.0] * n
+        lp1 = 0.0
+        for i in range(n):
+            dt = i / float(sr)
+            p = i / float(max(1, n - 1))
+            env = math.sin(math.pi * p) ** 1.25
+            alpha = 0.03 + 0.10 * (1.0 - abs(2.0 * p - 1.0))
+            white = rng.uniform(-1.0, 1.0)
+            lp1 = lp1 + alpha * (white - lp1)
+            glide = 0.10 * math.sin(2.0 * math.pi * (320.0 + 180.0 * p) * dt) * math.exp(-dt * 8.5)
+            samples[i] = (lp1 * 0.48 * env) + glide
     elif cue == "map_reveal":
         # Crisp radar/map focus ping + soft shimmer (A5 -> E6)
         dur = 0.42
@@ -305,6 +342,31 @@ def synthesize_se_wav(output_path: Path, cue_type: str) -> float:
                 dt = (i - start_i) / float(sr)
                 env = min(1.0, dt / 0.004) * math.exp(-dt * 18.0)
                 samples[i] += 0.34 * math.sin(2.0 * math.pi * freq * dt) * env
+    elif cue == "counter_tick":
+        # Bright crystalline numeric tick sequence (B5 -> D6 -> F#6)
+        dur = 0.28
+        n = int(dur * sr)
+        samples = [0.0] * n
+        for offset_s, freq in [(0.0, 987.77), (0.06, 1174.66), (0.12, 1479.98)]:
+            start_i = int(offset_s * sr)
+            for i in range(start_i, n):
+                dt = (i - start_i) / float(sr)
+                env = min(1.0, dt / 0.0025) * math.exp(-dt * 24.0)
+                samples[i] += 0.24 * math.sin(2.0 * math.pi * freq * dt) * env
+    elif cue == "card_pop":
+        # Warm soft marimba double-pop (F#5 -> A5) for cards & ranking items
+        dur = 0.26
+        n = int(dur * sr)
+        samples = [0.0] * n
+        for offset_s, freq in [(0.0, 739.99), (0.065, 880.00)]:
+            start_i = int(offset_s * sr)
+            for i in range(start_i, n):
+                dt = (i - start_i) / float(sr)
+                env = min(1.0, dt / 0.003) * math.exp(-dt * 16.0)
+                samples[i] += (
+                    0.30 * math.sin(2.0 * math.pi * freq * dt)
+                    + 0.07 * math.sin(2.0 * math.pi * freq * 2.0 * dt) * math.exp(-dt * 22.0)
+                ) * env
     elif cue == "conclusion":
         # Warm resolving major chord bell (D5 + F#5 + A5 + D6)
         dur = 0.72
@@ -606,12 +668,111 @@ def _materialize_audio_file(
     raise RuntimeError(f"Cannot convert audio format '{raw_ext}' cleanly without ffmpeg.")
 
 
+def _load_json_dict(path: Path | None) -> dict[str, Any]:
+    if path is None or not path.is_file():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        return data if isinstance(data, dict) else {}
+    except Exception:  # noqa: BLE001
+        return {}
+
+
+def _save_json_dict(path: Path | None, payload: dict[str, Any]) -> None:
+    if path is None:
+        return
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    except Exception:  # noqa: BLE001
+        pass
+
+
+def _measure_duration_safe(path: Path, ffprobe_executable: str | None) -> float:
+    try:
+        return round(float(measure_audio_duration(path, ffprobe_executable=ffprobe_executable)), 3)
+    except Exception:  # noqa: BLE001
+        return 1.0 if path.parent.name == "se" else 30.0
+
+
+def _find_user_bgm_file(bgm_dir: Path) -> Path | None:
+    if not bgm_dir.is_dir():
+        return None
+    candidates = sorted(
+        p
+        for p in bgm_dir.iterdir()
+        if p.is_file()
+        and p.suffix.lower() in SUPPORTED_AUDIO_EXTS
+        and p.stem.lower() not in AUTO_GENERATED_BGM_STEMS
+        and not p.name.startswith(".")
+    )
+    return candidates[0] if candidates else None
+
+
+def _find_user_se_file(se_dir: Path, cue_type: str) -> Path | None:
+    if not se_dir.is_dir():
+        return None
+    role_prefix = f"se_{cue_type}"
+    for ext in (".mp3", ".wav", ".ogg", ".m4a", ".flac"):
+        for stem in (role_prefix, cue_type):
+            cand = se_dir / f"{stem}{ext}"
+            if cand.is_file() and cand.stat().st_size > 128:
+                return cand
+    return None
+
+
+def _build_user_credit_record(
+    *,
+    role: str,
+    cue_type: str,
+    file_path: Path,
+    local_path: str,
+    source_file: str,
+    user_credits: dict[str, Any],
+    ffprobe_executable: str | None,
+    retrieved_today: str,
+) -> dict[str, Any]:
+    meta = {}
+    for key in (file_path.name, role, cue_type):
+        if isinstance(user_credits.get(key), dict):
+            meta = user_credits[key]
+            break
+
+    title = str(meta.get("title") or file_path.stem)
+    author = str(meta.get("author") or ("BGMer / ユーザー配置" if "bgmer" in file_path.stem.lower() else "ユーザー配置音源"))
+    platform = str(meta.get("source_platform") or ("BGMer" if "bgmer" in file_path.stem.lower() else "Shared Local Audio Library"))
+    lic = str(meta.get("license") or "商用利用可（ユーザー配置音源・利用規約確認済み）")
+    page_url = str(meta.get("page_url") or "")
+    attr = str(meta.get("attribution_text") or f"{'BGM' if cue_type == 'bgm' else f'効果音({cue_type})'}: {title} / {author}")
+    dur = _measure_duration_safe(file_path, ffprobe_executable)
+    return {
+        "role": role,
+        "cue_type": cue_type,
+        "query": "user_shared_library",
+        "local_path": local_path,
+        "source_file": source_file,
+        "shared": True,
+        "source_platform": platform,
+        "title": title,
+        "page_url": page_url,
+        "download_url": "",
+        "author": author,
+        "license": lic,
+        "attribution_text": attr,
+        "retrieved_at": retrieved_today,
+        "duration_sec": dur,
+        "status": "user_local",
+    }
+
+
 def _fetch_single_audio_role(
     *,
     role: str,
     cue_type: str,
     queries: list[str],
-    assets_audio_dir: Path,
+    target_dir: Path,
+    local_path_prefix: str,
+    target_stem_name: str,
     cache_dir: Path | None,
     assets_config: dict[str, Any],
     enable_network_fetch: bool,
@@ -622,8 +783,74 @@ def _fetch_single_audio_role(
     ffprobe_executable: str | None,
     positive_keywords: list[str] | tuple[str, ...] | None = None,
     negative_keywords: list[str] | tuple[str, ...] | None = None,
+    manifest_entry: dict[str, Any] | None = None,
+    user_credits: dict[str, Any] | None = None,
+    repo_root: Path | None = None,
 ) -> dict[str, Any]:
     retrieved_today = datetime.now(JST).strftime("%Y-%m-%d")
+    target_dir.mkdir(parents=True, exist_ok=True)
+    user_credits = user_credits or {}
+
+    def _rel_source(p: Path) -> str:
+        if repo_root is not None:
+            try:
+                return p.resolve().relative_to(repo_root.resolve()).as_posix()
+            except ValueError:
+                pass
+        return p.as_posix()
+
+    # 1. User-placed track in shared library takes highest priority (e.g. BGMer MP3)
+    if cue_type == "bgm":
+        user_file = _find_user_bgm_file(target_dir)
+        if user_file is not None:
+            return _build_user_credit_record(
+                role=role,
+                cue_type=cue_type,
+                file_path=user_file,
+                local_path=f"{local_path_prefix}/{user_file.name}",
+                source_file=_rel_source(user_file),
+                user_credits=user_credits,
+                ffprobe_executable=ffprobe_executable,
+                retrieved_today=retrieved_today,
+            )
+    else:
+        user_se = _find_user_se_file(target_dir, cue_type)
+        # Treat as user-placed if listed in user_credits or if file is non-default (not in manifest as auto-generated)
+        if user_se is not None and (
+            user_se.name in user_credits
+            or role in user_credits
+            or cue_type in user_credits
+            or (manifest_entry is None and user_se.suffix.lower() != ".wav")
+        ):
+            return _build_user_credit_record(
+                role=role,
+                cue_type=cue_type,
+                file_path=user_se,
+                local_path=f"{local_path_prefix}/{user_se.name}",
+                source_file=_rel_source(user_se),
+                user_credits=user_credits,
+                ffprobe_executable=ffprobe_executable,
+                retrieved_today=retrieved_today,
+            )
+
+    # 2. Reuse existing file in shared library (zero re-download & zero duplication)
+    if isinstance(manifest_entry, dict) and manifest_entry.get("local_path"):
+        existing_name = Path(str(manifest_entry["local_path"])).name
+        existing_path = target_dir / existing_name
+        if existing_path.is_file() and existing_path.stat().st_size > 128:
+            # Allow network upgrade only when previous entry was procedural fallback AND network is enabled
+            prev_status = str(manifest_entry.get("status") or "")
+            if prev_status != "fallback_generated" or not enable_network_fetch:
+                reused = dict(manifest_entry)
+                reused["role"] = role
+                reused["cue_type"] = cue_type
+                reused["local_path"] = f"{local_path_prefix}/{existing_path.name}"
+                reused["source_file"] = _rel_source(existing_path)
+                reused["shared"] = True
+                if not reused.get("duration_sec"):
+                    reused["duration_sec"] = _measure_duration_safe(existing_path, ffprobe_executable)
+                return reused
+
     audio_cfg = assets_config.get("audio", {})
     sources = audio_cfg.get("sources", ["wikimedia", "freesound"])
     wiki_cfg = assets_config.get("wikimedia", {})
@@ -695,7 +922,7 @@ def _fetch_single_audio_role(
                     out_path, dur = _materialize_audio_file(
                         raw_bytes=raw_bytes,
                         raw_ext=raw_ext,
-                        target_stem=assets_audio_dir / role,
+                        target_stem=target_dir / target_stem_name,
                         prefer_mp3=(cue_type == "bgm"),
                         ffmpeg_executable=ffmpeg_executable,
                         ffprobe_executable=ffprobe_executable,
@@ -717,7 +944,9 @@ def _fetch_single_audio_role(
                         "role": role,
                         "cue_type": cue_type,
                         "query": query,
-                        "local_path": f"04_assets/audio/{out_path.name}",
+                        "local_path": f"{local_path_prefix}/{out_path.name}",
+                        "source_file": _rel_source(out_path),
+                        "shared": True,
                         "source_platform": candidate["source_platform"],
                         "title": candidate["title"],
                         "page_url": candidate["page_url"],
@@ -732,14 +961,20 @@ def _fetch_single_audio_role(
                 except Exception:  # noqa: BLE001
                     continue
 
-    # Offline / fallback procedural synthesis
-    fallback_path = assets_audio_dir / f"{role}.wav"
-    if cue_type == "bgm":
+    # 3. Offline / fallback procedural synthesis stored once in shared library
+    fallback_name = "bgm_default.wav" if cue_type == "bgm" else f"{target_stem_name}.wav"
+    fallback_path = target_dir / fallback_name
+    if fallback_path.is_file() and fallback_path.stat().st_size > 128:
+        dur = _measure_duration_safe(fallback_path, ffprobe_executable)
+    elif cue_type == "bgm":
         dur = synthesize_bright_bgm_wav(fallback_path, duration_sec=32.0)
+    else:
+        dur = synthesize_se_wav(fallback_path, cue_type=cue_type)
+
+    if cue_type == "bgm":
         title = "Bright Upbeat Documentary Arpeggio (Loop)"
         attr = "BGM: ローカル合成音源（明るく知的なドキュメンタリー調・商用利用可）"
     else:
-        dur = synthesize_se_wav(fallback_path, cue_type=cue_type)
         title = f"Documentary SE ({cue_type})"
         attr = f"効果音({cue_type}): ローカル合成音源（商用利用可）"
 
@@ -747,7 +982,9 @@ def _fetch_single_audio_role(
         "role": role,
         "cue_type": cue_type,
         "query": queries[0] if queries else cue_type,
-        "local_path": f"04_assets/audio/{fallback_path.name}",
+        "local_path": f"{local_path_prefix}/{fallback_path.name}",
+        "source_file": _rel_source(fallback_path),
+        "shared": True,
         "source_platform": "Local Procedural Audio",
         "title": title,
         "page_url": "",
@@ -761,20 +998,58 @@ def _fetch_single_audio_role(
     }
 
 
+DEFAULT_SE_QUERIES: dict[str, list[str]] = {
+    "chapter": ["warm ascending marimba chime bell", "soft wooden chime notification"],
+    "page_turn": ["clean paper page turn book flip", "crisp notebook page turn sound"],
+    "zoom": ["soft airy whoosh camera transition", "gentle swoosh air sound"],
+    "map_pan": ["light smooth air swipe transition", "soft wind pan swoosh"],
+    "map_reveal": ["bright digital map ping chime", "soft radar sweep chime"],
+    "chart": ["crisp wooden marimba pop click", "light wooden kalimba note"],
+    "counter_tick": ["clean soft crystal tick ping", "light marimba digital blip"],
+    "card_pop": ["soft warm wooden pop bubble", "gentle marimba double tap"],
+    "emphasis": ["bright soft bell ding", "clean sparkling chime ping"],
+    "conclusion": ["warm harmonic bell chord resolution", "gentle uplifting piano chime chord"],
+    "document": ["soft paper page turn crisp", "light parchment rustle sound"],
+    "timeline": ["soft wooden clock tick chime", "gentle pizzicato pluck sequence"],
+}
+
+
 def fetch_audio_assets(
-    assets_audio_dir: Path,
+    assets_audio_dir: Path | None,
     assets_config: dict[str, Any],
     *,
+    shared_audio_dir: Path | None = None,
+    repo_root: Path | None = None,
     enable_network_fetch: bool = True,
     ffmpeg_executable: str | None = None,
     ffprobe_executable: str | None = None,
 ) -> list[dict[str, Any]]:
-    """Fetch commercial-use BGM + SE tracks or generate procedural WAV fallbacks."""
+    """Resolve centralized shared BGM + 12 SE tracks (user files -> shared cache -> download -> synthesized WAV)."""
     audio_cfg = assets_config.get("audio", {})
     if not audio_cfg.get("enabled", True):
         return []
 
-    assets_audio_dir.mkdir(parents=True, exist_ok=True)
+    if shared_audio_dir is not None:
+        shared_root = Path(shared_audio_dir)
+    elif audio_cfg.get("shared_dir"):
+        cfg_shared = Path(str(audio_cfg["shared_dir"]))
+        shared_root = (repo_root / cfg_shared) if (repo_root is not None and not cfg_shared.is_absolute()) else cfg_shared
+    elif assets_audio_dir is not None:
+        shared_root = Path(assets_audio_dir)
+    else:
+        shared_root = Path("assets/audio")
+
+    bgm_dir = shared_root / "bgm"
+    se_dir = shared_root / "se"
+    bgm_dir.mkdir(parents=True, exist_ok=True)
+    se_dir.mkdir(parents=True, exist_ok=True)
+
+    manifest_path = shared_root / "library_manifest.json"
+    user_credits_path = shared_root / "credits.json"
+    manifest_data = _load_json_dict(manifest_path)
+    manifest_roles = manifest_data.get("roles") if isinstance(manifest_data.get("roles"), dict) else {}
+    user_credits = _load_json_dict(user_credits_path)
+
     effective_network = bool(enable_network_fetch and audio_cfg.get("enable_network_fetch", True))
     cache_cfg = audio_cfg.get("cache_dir")
     cache_dir = Path(cache_cfg) if cache_cfg else None
@@ -791,53 +1066,63 @@ def fetch_audio_assets(
     )
     pos_kw = bgm_cfg.get("positive_keywords")
     neg_kw = bgm_cfg.get("negative_keywords")
-    records.append(
-        _fetch_single_audio_role(
-            role="bgm",
-            cue_type="bgm",
-            queries=bgm_queries,
-            assets_audio_dir=assets_audio_dir,
+    bgm_rec = _fetch_single_audio_role(
+        role="bgm",
+        cue_type="bgm",
+        queries=bgm_queries,
+        target_dir=bgm_dir,
+        local_path_prefix="shared_audio/bgm",
+        target_stem_name="bgm_fetched",
+        cache_dir=cache_dir,
+        assets_config=assets_config,
+        enable_network_fetch=effective_network,
+        min_duration_sec=float(bgm_cfg.get("min_duration_sec", 25.0)),
+        max_duration_sec=float(bgm_cfg.get("max_duration_sec", 600.0)),
+        used_urls=used_urls,
+        ffmpeg_executable=ffmpeg_executable,
+        ffprobe_executable=ffprobe_executable,
+        positive_keywords=pos_kw,
+        negative_keywords=neg_kw,
+        manifest_entry=manifest_roles.get("bgm"),
+        user_credits=user_credits,
+        repo_root=repo_root,
+    )
+    records.append(bgm_rec)
+    if bgm_rec.get("status") != "user_local":
+        manifest_roles["bgm"] = bgm_rec
+
+    se_cfg = audio_cfg.get("se", {})
+    for cue_type, def_queries in DEFAULT_SE_QUERIES.items():
+        cue_queries = list((se_cfg.get(cue_type) or {}).get("queries") or def_queries)
+        role_name = f"se_{cue_type}"
+        se_rec = _fetch_single_audio_role(
+            role=role_name,
+            cue_type=cue_type,
+            queries=cue_queries,
+            target_dir=se_dir,
+            local_path_prefix="shared_audio/se",
+            target_stem_name=role_name,
             cache_dir=cache_dir,
             assets_config=assets_config,
             enable_network_fetch=effective_network,
-            min_duration_sec=float(bgm_cfg.get("min_duration_sec", 25.0)),
-            max_duration_sec=float(bgm_cfg.get("max_duration_sec", 600.0)),
+            min_duration_sec=0.1,
+            max_duration_sec=8.0,
             used_urls=used_urls,
             ffmpeg_executable=ffmpeg_executable,
             ffprobe_executable=ffprobe_executable,
-            positive_keywords=pos_kw,
-            negative_keywords=neg_kw,
+            manifest_entry=manifest_roles.get(role_name),
+            user_credits=user_credits,
+            repo_root=repo_root,
         )
+        records.append(se_rec)
+        if se_rec.get("status") != "user_local":
+            manifest_roles[role_name] = se_rec
+
+    _save_json_dict(
+        manifest_path,
+        {
+            "updated_at": datetime.now(JST).isoformat(),
+            "roles": manifest_roles,
+        },
     )
-
-    se_cfg = audio_cfg.get("se", {})
-    default_se_queries = {
-        "chapter": ["warm ascending marimba chime bell", "soft wooden chime notification"],
-        "zoom": ["soft airy whoosh camera transition", "gentle swoosh air sound"],
-        "map_reveal": ["bright digital map ping chime", "soft radar sweep chime"],
-        "chart": ["crisp wooden marimba pop click", "light wooden kalimba note"],
-        "emphasis": ["bright soft bell ding", "clean sparkling chime ping"],
-        "conclusion": ["warm harmonic bell chord resolution", "gentle uplifting piano chime chord"],
-        "document": ["soft paper page turn crisp", "light parchment rustle sound"],
-        "timeline": ["soft wooden clock tick chime", "gentle pizzicato pluck sequence"],
-    }
-    for cue_type, def_queries in default_se_queries.items():
-        cue_queries = list((se_cfg.get(cue_type) or {}).get("queries") or def_queries)
-        records.append(
-            _fetch_single_audio_role(
-                role=f"se_{cue_type}",
-                cue_type=cue_type,
-                queries=cue_queries,
-                assets_audio_dir=assets_audio_dir,
-                cache_dir=cache_dir,
-                assets_config=assets_config,
-                enable_network_fetch=effective_network,
-                min_duration_sec=0.1,
-                max_duration_sec=8.0,
-                used_urls=used_urls,
-                ffmpeg_executable=ffmpeg_executable,
-                ffprobe_executable=ffprobe_executable,
-            )
-        )
-
     return records

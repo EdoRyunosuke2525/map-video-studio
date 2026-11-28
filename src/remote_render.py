@@ -46,6 +46,25 @@ def collect_remote_render_files(
         selected.append(run_paths.thumbnail_spec_file)
     selected.extend(audio_files)
 
+    # Include any user-placed shared audio tracks (e.g. BGMer) referenced by credits.json (<= 20 MB)
+    if run_paths.credits_file.is_file():
+        try:
+            credits_obj = json.loads(run_paths.credits_file.read_text(encoding="utf-8"))
+        except Exception:  # noqa: BLE001
+            credits_obj = {}
+        for aud in credits_obj.get("audio") or []:
+            if not isinstance(aud, dict) or aud.get("status") != "user_local":
+                continue
+            sf = str(aud.get("source_file") or "")
+            if not sf:
+                continue
+            sf_path = Path(sf) if Path(sf).is_absolute() else (repo_root / sf)
+            if sf_path.is_file() and sf_path.stat().st_size <= 20 * 1024 * 1024:
+                selected.append(sf_path)
+        user_credits_file = repo_root / "assets" / "audio" / "credits.json"
+        if user_credits_file.is_file():
+            selected.append(user_credits_file)
+
     warnings: list[str] = []
     earth_mp4s = (
         sorted(run_paths.earth_dir.glob("*.mp4"))

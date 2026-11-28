@@ -18,6 +18,7 @@ from tts.base import (
     TTSUnavailableError,
 )
 from tts.factory import create_tts_backend
+from tts.subtitle_sync import align_subtitles_to_audio
 
 
 def _build_subtitle_chunks(
@@ -27,55 +28,21 @@ def _build_subtitle_chunks(
     audio_frames: int,
     fps: int = 30,
     segment_timings: list[dict[str, Any]] | None = None,
+    audio_path: Any | None = None,
+    audio_duration_sec: float | None = None,
 ) -> list[dict[str, Any]]:
     """Split scene subtitle lines cleanly across the active audio frame window."""
-    lines = [line.strip() for line in subtitle_lines if line.strip()]
-    if not lines:
-        return []
-
-    if segment_timings and len(segment_timings) == len(lines):
-        chunks: list[dict[str, Any]] = []
-        cursor = card_frames
-        max_end = card_frames + audio_frames
-        for idx, (line, seg) in enumerate(zip(lines, segment_timings)):
-            if idx == len(lines) - 1:
-                end_frame = max(cursor + 1, max_end)
-            else:
-                seg_end = card_frames + round(float(seg.get("end_sec", 0.0)) * fps)
-                end_frame = max(cursor + 1, min(max_end, seg_end))
-            chunks.append(
-                {
-                    "text": line,
-                    "start_frame": cursor,
-                    "end_frame": end_frame,
-                    "highlight_tokens": highlight_tokens,
-                }
-            )
-            cursor = end_frame
-        return chunks
-
-    weights = [max(len(line), 1) for line in lines]
-    total_weight = sum(weights)
-    cursor = card_frames
-    chunks = []
-    for idx, (line, weight) in enumerate(zip(lines, weights)):
-        if idx == len(lines) - 1:
-            end_frame = max(cursor + 1, card_frames + audio_frames)
-        else:
-            span = max(1, round(audio_frames * (weight / total_weight)))
-            end_frame = min(card_frames + audio_frames, cursor + span)
-            if end_frame <= cursor:
-                end_frame = cursor + 1
-        chunks.append(
-            {
-                "text": line,
-                "start_frame": cursor,
-                "end_frame": end_frame,
-                "highlight_tokens": highlight_tokens,
-            }
-        )
-        cursor = end_frame
-    return chunks
+    dur_sec = float(audio_duration_sec) if audio_duration_sec is not None else (audio_frames / float(max(1, fps)))
+    return align_subtitles_to_audio(
+        subtitle_lines=subtitle_lines,
+        highlight_tokens=highlight_tokens,
+        audio_path=audio_path,
+        audio_duration_sec=dur_sec,
+        start_offset_frames=card_frames,
+        audio_frames=audio_frames,
+        fps=fps,
+        segment_timings=segment_timings,
+    )
 
 
 def _build_fallback_chain(tts_cfg: dict[str, Any], active_name: str) -> list[str]:
@@ -119,6 +86,8 @@ def run_voice_stage(
     width = int(cfg.video.get("width", 1920))
     height = int(cfg.video.get("height", 1080))
     padding_sec = float(tts_cfg.get("scene_padding_sec", 0.55))
+    intro_lead_in_sec = max(0.0, float(tts_cfg.get("intro_lead_in_sec", 1.0)))
+    intro_lead_in_frames = max(0, round(intro_lead_in_sec * fps))
     chapter_card_sec = float(tts_cfg.get("chapter_card_duration_sec", 2.8))
     end_credits_sec = float(tts_cfg.get("end_credits_sec", 0.0))
 
@@ -183,20 +152,24 @@ def run_voice_stage(
             measured_sec = measure_audio_duration(tts_result.audio_path, ffprobe_executable=ffprobe_exe)
             show_card = bool(scene.get("show_chapter_card", False))
             card_frames = round(chapter_card_sec * fps) if show_card else 0
+            lead_in_frames = intro_lead_in_frames if (idx == 0 and not show_card) else 0
+            narration_offset_frames = card_frames + lead_in_frames
             audio_frames = max(fps, math.ceil(measured_sec * fps))
             padding_frames = max(0, round(padding_sec * fps))
             is_last_scene = idx == len(scenes_list) - 1
             extra_credits_frames = round(end_credits_sec * fps) if (is_last_scene and end_credits_sec > 0) else 0
-            duration_frames = card_frames + audio_frames + padding_frames + extra_credits_frames
+            duration_frames = narration_offset_frames + audio_frames + padding_frames + extra_credits_frames
             scene_duration_sec = round(duration_frames / float(fps), 3)
 
             chunks = _build_subtitle_chunks(
                 subtitle_lines=scene.get("subtitle_lines", [narration]),
                 highlight_tokens=scene.get("highlight_tokens", []),
-                card_frames=card_frames,
+                card_frames=narration_offset_frames,
                 audio_frames=audio_frames,
                 fps=fps,
                 segment_timings=tts_result.extra.get("segment_timings"),
+                audio_path=tts_result.audio_path,
+                audio_duration_sec=measured_sec,
             )
 
             rel_audio = f"03_audio/{tts_result.audio_path.name}"
@@ -206,6 +179,7 @@ def run_voice_stage(
                     "chapter_no": int(scene.get("chapter_no", 0)),
                     "show_chapter_card": show_card,
                     "chapter_card_frames": card_frames,
+                    "narration_offset_frames": narration_offset_frames,
                     "audio_file": rel_audio,
                     "audio_duration_sec": round(measured_sec, 3),
                     "scene_duration_sec": scene_duration_sec,
@@ -241,6 +215,8 @@ def run_voice_stage(
         "audio_backend": used_backend_name,
         "total_duration_sec": round(current_frame / float(fps), 3),
         "total_frames": max(1, current_frame),
+        "intro_lead_in_sec": round(intro_lead_in_sec, 3),
+        "intro_lead_in_frames": intro_lead_in_frames,
         "scenes": timed_scenes,
     }
     assert_valid_json(timings, cfg.resolve_path(cfg.schemas["timings"]))
