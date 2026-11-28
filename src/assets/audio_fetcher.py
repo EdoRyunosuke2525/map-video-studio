@@ -20,6 +20,7 @@ from urllib.parse import urlparse
 
 import requests
 
+from src.file_lock import atomic_write_text, file_lock
 from tts.audio_probe import measure_audio_duration
 
 JST = timezone(timedelta(hours=9))
@@ -686,8 +687,7 @@ def _save_json_dict(path: Path | None, payload: dict[str, Any]) -> None:
     if path is None:
         return
     try:
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        atomic_write_text(path, json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     except Exception:  # noqa: BLE001
         pass
 
@@ -1048,85 +1048,86 @@ def fetch_audio_assets(
     bgm_dir.mkdir(parents=True, exist_ok=True)
     se_dir.mkdir(parents=True, exist_ok=True)
 
-    manifest_path = shared_root / "library_manifest.json"
-    user_credits_path = shared_root / "credits.json"
-    manifest_data = _load_json_dict(manifest_path)
-    manifest_roles = manifest_data.get("roles") if isinstance(manifest_data.get("roles"), dict) else {}
-    user_credits = _load_json_dict(user_credits_path)
+    with file_lock(shared_root / ".audio_library.lock", timeout_sec=120.0):
+        manifest_path = shared_root / "library_manifest.json"
+        user_credits_path = shared_root / "credits.json"
+        manifest_data = _load_json_dict(manifest_path)
+        manifest_roles = manifest_data.get("roles") if isinstance(manifest_data.get("roles"), dict) else {}
+        user_credits = _load_json_dict(user_credits_path)
 
-    effective_network = bool(enable_network_fetch and audio_cfg.get("enable_network_fetch", True))
-    cache_cfg = audio_cfg.get("cache_dir")
-    cache_dir = Path(cache_cfg) if cache_cfg else None
-    used_urls: set[str] = set()
-    records: list[dict[str, Any]] = []
+        effective_network = bool(enable_network_fetch and audio_cfg.get("enable_network_fetch", True))
+        cache_cfg = audio_cfg.get("cache_dir")
+        cache_dir = Path(cache_cfg) if cache_cfg else None
+        used_urls: set[str] = set()
+        records: list[dict[str, Any]] = []
 
-    bgm_cfg = audio_cfg.get("bgm", {})
-    bgm_queries = list(
-        bgm_cfg.get("queries")
-        or [
-            "upbeat bright acoustic guitar marimba instrumental",
-            "cheerful uplifting piano pizzicato background music",
-        ]
-    )
-    pos_kw = bgm_cfg.get("positive_keywords")
-    neg_kw = bgm_cfg.get("negative_keywords")
-    bgm_rec = _fetch_single_audio_role(
-        role="bgm",
-        cue_type="bgm",
-        queries=bgm_queries,
-        target_dir=bgm_dir,
-        local_path_prefix="shared_audio/bgm",
-        target_stem_name="bgm_fetched",
-        cache_dir=cache_dir,
-        assets_config=assets_config,
-        enable_network_fetch=effective_network,
-        min_duration_sec=float(bgm_cfg.get("min_duration_sec", 25.0)),
-        max_duration_sec=float(bgm_cfg.get("max_duration_sec", 600.0)),
-        used_urls=used_urls,
-        ffmpeg_executable=ffmpeg_executable,
-        ffprobe_executable=ffprobe_executable,
-        positive_keywords=pos_kw,
-        negative_keywords=neg_kw,
-        manifest_entry=manifest_roles.get("bgm"),
-        user_credits=user_credits,
-        repo_root=repo_root,
-    )
-    records.append(bgm_rec)
-    if bgm_rec.get("status") != "user_local":
-        manifest_roles["bgm"] = bgm_rec
-
-    se_cfg = audio_cfg.get("se", {})
-    for cue_type, def_queries in DEFAULT_SE_QUERIES.items():
-        cue_queries = list((se_cfg.get(cue_type) or {}).get("queries") or def_queries)
-        role_name = f"se_{cue_type}"
-        se_rec = _fetch_single_audio_role(
-            role=role_name,
-            cue_type=cue_type,
-            queries=cue_queries,
-            target_dir=se_dir,
-            local_path_prefix="shared_audio/se",
-            target_stem_name=role_name,
+        bgm_cfg = audio_cfg.get("bgm", {})
+        bgm_queries = list(
+            bgm_cfg.get("queries")
+            or [
+                "upbeat bright acoustic guitar marimba instrumental",
+                "cheerful uplifting piano pizzicato background music",
+            ]
+        )
+        pos_kw = bgm_cfg.get("positive_keywords")
+        neg_kw = bgm_cfg.get("negative_keywords")
+        bgm_rec = _fetch_single_audio_role(
+            role="bgm",
+            cue_type="bgm",
+            queries=bgm_queries,
+            target_dir=bgm_dir,
+            local_path_prefix="shared_audio/bgm",
+            target_stem_name="bgm_fetched",
             cache_dir=cache_dir,
             assets_config=assets_config,
             enable_network_fetch=effective_network,
-            min_duration_sec=0.1,
-            max_duration_sec=8.0,
+            min_duration_sec=float(bgm_cfg.get("min_duration_sec", 25.0)),
+            max_duration_sec=float(bgm_cfg.get("max_duration_sec", 600.0)),
             used_urls=used_urls,
             ffmpeg_executable=ffmpeg_executable,
             ffprobe_executable=ffprobe_executable,
-            manifest_entry=manifest_roles.get(role_name),
+            positive_keywords=pos_kw,
+            negative_keywords=neg_kw,
+            manifest_entry=manifest_roles.get("bgm"),
             user_credits=user_credits,
             repo_root=repo_root,
         )
-        records.append(se_rec)
-        if se_rec.get("status") != "user_local":
-            manifest_roles[role_name] = se_rec
+        records.append(bgm_rec)
+        if bgm_rec.get("status") != "user_local":
+            manifest_roles["bgm"] = bgm_rec
 
-    _save_json_dict(
-        manifest_path,
-        {
-            "updated_at": datetime.now(JST).isoformat(),
-            "roles": manifest_roles,
-        },
-    )
+        se_cfg = audio_cfg.get("se", {})
+        for cue_type, def_queries in DEFAULT_SE_QUERIES.items():
+            cue_queries = list((se_cfg.get(cue_type) or {}).get("queries") or def_queries)
+            role_name = f"se_{cue_type}"
+            se_rec = _fetch_single_audio_role(
+                role=role_name,
+                cue_type=cue_type,
+                queries=cue_queries,
+                target_dir=se_dir,
+                local_path_prefix="shared_audio/se",
+                target_stem_name=role_name,
+                cache_dir=cache_dir,
+                assets_config=assets_config,
+                enable_network_fetch=effective_network,
+                min_duration_sec=0.1,
+                max_duration_sec=8.0,
+                used_urls=used_urls,
+                ffmpeg_executable=ffmpeg_executable,
+                ffprobe_executable=ffprobe_executable,
+                manifest_entry=manifest_roles.get(role_name),
+                user_credits=user_credits,
+                repo_root=repo_root,
+            )
+            records.append(se_rec)
+            if se_rec.get("status") != "user_local":
+                manifest_roles[role_name] = se_rec
+
+        _save_json_dict(
+            manifest_path,
+            {
+                "updated_at": datetime.now(JST).isoformat(),
+                "roles": manifest_roles,
+            },
+        )
     return records

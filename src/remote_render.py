@@ -11,6 +11,7 @@ import time
 from pathlib import Path
 from typing import Any
 
+from src.file_lock import file_lock
 from src.run_manager import RunPaths
 
 _EXCLUDED_ASSET_FILENAMES = {"fetch_assets.py"}
@@ -122,22 +123,42 @@ def collect_remote_render_files(
     }
 
 
+def _git_lock_path(repo_root: Path) -> Path:
+    git_dir = repo_root / ".git"
+    if git_dir.is_dir():
+        return git_dir / "remote_render.lock"
+    return repo_root / ".remote_render.lock"
+
+
 def _run_git(
     repo_root: Path,
     args: list[str],
     check: bool = True,
     env: dict[str, str] | None = None,
 ) -> subprocess.CompletedProcess[str]:
-    proc = subprocess.run(
-        ["git", *args],
-        cwd=str(repo_root),
-        env=env,
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-        errors="replace",
-        check=False,
-    )
+    retry_delays = (0.3, 0.7, 1.5)
+    proc: subprocess.CompletedProcess[str] | None = None
+    for attempt in range(len(retry_delays) + 1):
+        proc = subprocess.run(
+            ["git", *args],
+            cwd=str(repo_root),
+            env=env,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            check=False,
+        )
+        if proc.returncode == 0:
+            return proc
+        detail_lower = (proc.stderr or proc.stdout or "").lower()
+        is_lock_err = any(
+            tok in detail_lower for tok in ("index.lock", "cannot lock ref", "unable to create")
+        )
+        if not is_lock_err or attempt >= len(retry_delays):
+            break
+        time.sleep(retry_delays[attempt])
+    assert proc is not None
     if check and proc.returncode != 0:
         detail = (proc.stderr or proc.stdout or "").strip()
         raise RuntimeError(
@@ -309,68 +330,69 @@ def prepare_remote_render(
     if dry_run:
         return result
 
-    preflight = preflight_remote_render(
-        repo_root,
-        require_remote=push,
-        require_gh=False,
-    )
-    head_sha = preflight["head_sha"]
-
-    current_branch = _run_git(repo_root, ["rev-parse", "--abbrev-ref", "HEAD"]).stdout.strip()
-    result["original_branch"] = current_branch
-    status = _run_git(repo_root, ["status", "--porcelain"]).stdout.strip()
-    commit_message = f"chore(render): stage run inputs for {run_paths.run_id}"
-
-    if current_branch == target_branch:
-        if status:
-            raise RuntimeError(
-                f"Currently checked out on target branch '{target_branch}' with uncommitted changes. "
-                "Switch to your main branch or commit/stash changes before running prepare-remote."
-            )
-        _run_git(repo_root, ["add", "-f", "--", *manifest["files"]])
-        staged_diff = _run_git(repo_root, ["diff", "--cached", "--name-only"]).stdout.strip()
-        if staged_diff:
-            _run_git(repo_root, ["commit", "-m", commit_message])
-            result["commit_created"] = True
-        result["head_sha"] = _run_git(repo_root, ["rev-parse", "HEAD"]).stdout.strip()
-    else:
-        if status:
-            dirty_entries = [line.strip() for line in status.splitlines() if line.strip()]
-            preview = ", ".join(dirty_entries[:5])
-            if len(dirty_entries) > 5:
-                preview += f", ... (+{len(dirty_entries) - 5} more)"
-            warning_msg = (
-                f"Working tree has uncommitted changes ({preview}). "
-                f"Staging onto '{target_branch}' from committed HEAD ({head_sha[:7]}); "
-                "uncommitted local edits will not be pushed to GitHub Actions."
-            )
-            result["warnings"].append(warning_msg)
-            print(f"[remote-render] Warning: {warning_msg}", flush=True)
-
-        commit_sha, commit_created = _stage_files_in_isolated_index(
+    with file_lock(_git_lock_path(repo_root), timeout_sec=120.0):
+        preflight = preflight_remote_render(
             repo_root,
-            target_branch,
-            manifest["files"],
-            commit_message,
-            head_sha,
+            require_remote=push,
+            require_gh=False,
         )
-        result["head_sha"] = commit_sha
-        result["commit_created"] = commit_created
+        head_sha = preflight["head_sha"]
 
-    if push:
-        push_proc = _run_git(repo_root, ["push", "-u", "origin", target_branch], check=False)
-        if push_proc.returncode != 0:
-            detail = (push_proc.stderr or push_proc.stdout or "").strip()
-            if target_branch.startswith("render/") and (
-                "non-fast-forward" in detail.lower() or "fetch first" in detail.lower()
-            ):
-                _run_git(repo_root, ["push", "-u", "--force", "origin", target_branch])
-            else:
+        current_branch = _run_git(repo_root, ["rev-parse", "--abbrev-ref", "HEAD"]).stdout.strip()
+        result["original_branch"] = current_branch
+        status = _run_git(repo_root, ["status", "--porcelain"]).stdout.strip()
+        commit_message = f"chore(render): stage run inputs for {run_paths.run_id}"
+
+        if current_branch == target_branch:
+            if status:
                 raise RuntimeError(
-                    f"git push -u origin {target_branch} failed (exit {push_proc.returncode})"
-                    + (f": {detail}" if detail else ".")
+                    f"Currently checked out on target branch '{target_branch}' with uncommitted changes. "
+                    "Switch to your main branch or commit/stash changes before running prepare-remote."
                 )
-        result["pushed"] = True
+            _run_git(repo_root, ["add", "-f", "--", *manifest["files"]])
+            staged_diff = _run_git(repo_root, ["diff", "--cached", "--name-only"]).stdout.strip()
+            if staged_diff:
+                _run_git(repo_root, ["commit", "-m", commit_message])
+                result["commit_created"] = True
+            result["head_sha"] = _run_git(repo_root, ["rev-parse", "HEAD"]).stdout.strip()
+        else:
+            if status:
+                dirty_entries = [line.strip() for line in status.splitlines() if line.strip()]
+                preview = ", ".join(dirty_entries[:5])
+                if len(dirty_entries) > 5:
+                    preview += f", ... (+{len(dirty_entries) - 5} more)"
+                warning_msg = (
+                    f"Working tree has uncommitted changes ({preview}). "
+                    f"Staging onto '{target_branch}' from committed HEAD ({head_sha[:7]}); "
+                    "uncommitted local edits will not be pushed to GitHub Actions."
+                )
+                result["warnings"].append(warning_msg)
+                print(f"[remote-render] Warning: {warning_msg}", flush=True)
+
+            commit_sha, commit_created = _stage_files_in_isolated_index(
+                repo_root,
+                target_branch,
+                manifest["files"],
+                commit_message,
+                head_sha,
+            )
+            result["head_sha"] = commit_sha
+            result["commit_created"] = commit_created
+
+        if push:
+            push_proc = _run_git(repo_root, ["push", "-u", "origin", target_branch], check=False)
+            if push_proc.returncode != 0:
+                detail = (push_proc.stderr or push_proc.stdout or "").strip()
+                if target_branch.startswith("render/") and (
+                    "non-fast-forward" in detail.lower() or "fetch first" in detail.lower()
+                ):
+                    _run_git(repo_root, ["push", "-u", "--force", "origin", target_branch])
+                else:
+                    raise RuntimeError(
+                        f"git push -u origin {target_branch} failed (exit {push_proc.returncode})"
+                        + (f": {detail}" if detail else ".")
+                    )
+            result["pushed"] = True
 
     if trigger:
         gh_exe = shutil.which("gh")
@@ -611,17 +633,18 @@ def cleanup_remote_render_branch(
     restore_branch: str | None = None,
 ) -> None:
     """Restore the original branch (if checked out) and delete the temporary remote/local render branch."""
-    current_branch = _run_git(
-        repo_root, ["rev-parse", "--abbrev-ref", "HEAD"], check=False
-    ).stdout.strip()
-    if (
-        restore_branch
-        and restore_branch not in {"HEAD", target_branch}
-        and current_branch == target_branch
-    ):
-        _run_git(repo_root, ["checkout", restore_branch], check=False)
-    _run_git(repo_root, ["push", "origin", "--delete", target_branch], check=False)
-    _run_git(repo_root, ["branch", "-D", target_branch], check=False)
+    with file_lock(_git_lock_path(repo_root), timeout_sec=120.0):
+        current_branch = _run_git(
+            repo_root, ["rev-parse", "--abbrev-ref", "HEAD"], check=False
+        ).stdout.strip()
+        if (
+            restore_branch
+            and restore_branch not in {"HEAD", target_branch}
+            and current_branch == target_branch
+        ):
+            _run_git(repo_root, ["checkout", restore_branch], check=False)
+        _run_git(repo_root, ["push", "origin", "--delete", target_branch], check=False)
+        _run_git(repo_root, ["branch", "-D", target_branch], check=False)
 
 
 def run_remote_render(

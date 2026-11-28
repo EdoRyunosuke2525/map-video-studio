@@ -11,6 +11,8 @@ from typing import Any
 
 import requests
 
+from src.file_lock import atomic_write_text
+
 from src.assets.gsi_vector import fetch_gsi_bvmap_lines, trace_path_along_segments
 from src.assets.japan_geo import (
     get_prefecture_record,
@@ -73,9 +75,8 @@ def _cache_write(cache_dir: Path | None, key: str, payload: Any) -> None:
     if cache_dir is None:
         return
     try:
-        cache_dir.mkdir(parents=True, exist_ok=True)
         path = cache_dir / f"{key}.json"
-        path.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
+        atomic_write_text(path, json.dumps(payload, ensure_ascii=False))
     except Exception:  # noqa: BLE001
         pass
 

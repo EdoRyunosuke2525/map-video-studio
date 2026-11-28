@@ -138,15 +138,19 @@ def slugify_theme(text: str, preferred_slug: str | None = None) -> str:
 
 
 def create_run(runs_dir: Path, slug: str, date_str: str | None = None) -> RunPaths:
-    """Create a fresh runs/<YYYYMMDD>_<slug>/ directory avoiding collisions."""
+    """Create a fresh runs/<YYYYMMDD>_<slug>/ directory atomically avoiding parallel collisions."""
     runs_dir.mkdir(parents=True, exist_ok=True)
     today = date_str or datetime.now(JST).strftime("%Y%m%d")
     base_id = f"{today}_{slug}"
-    candidate = runs_dir / base_id
-    suffix = 2
-    while candidate.exists():
-        candidate = runs_dir / f"{base_id}-{suffix}"
-        suffix += 1
+    suffix = 1
+    while True:
+        name = base_id if suffix == 1 else f"{base_id}-{suffix}"
+        candidate = runs_dir / name
+        try:
+            candidate.mkdir(parents=False, exist_ok=False)
+            break
+        except FileExistsError:
+            suffix += 1
     run_paths = RunPaths(run_id=candidate.name, root=candidate)
     run_paths.ensure_dirs()
     return run_paths

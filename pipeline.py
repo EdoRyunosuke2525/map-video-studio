@@ -4,12 +4,15 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import shutil
 import sys
+import uuid
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from src.config import load_config
+from src.file_lock import file_lock
 from src.remote_render import (
     fetch_remote_render,
     preflight_remote_render,
@@ -181,27 +184,30 @@ def _prepare_run_for_theme_and_plan(
             return run_paths, sel["title"], sel["theme_slug"]
         raise ValueError(f"Existing run {run_paths.run_id} has no 01_plan.json and --theme was omitted.")
 
-    tmp_logs = cfg.runs_dir / f".tmp_theme_{datetime.now(JST).strftime('%Y%m%d_%H%M%S')}"
-    try:
-        selection = run_theme_stage(cfg, args.theme, tmp_logs)
-        selected = selection["selected_theme"]
-        run_paths = create_run(cfg.runs_dir, selected["theme_slug"])
-        for file_path in tmp_logs.iterdir():
-            if file_path.is_file():
-                shutil.copy2(file_path, run_paths.logs_dir / file_path.name)
-    finally:
-        if tmp_logs.exists():
-            shutil.rmtree(tmp_logs, ignore_errors=True)
-
-    save_run_meta(
-        run_paths,
-        {
-            "theme_title": selected["title"],
-            "theme_slug": selected["theme_slug"],
-            "target_place": selected.get("target_place", ""),
-            "last_completed_stage": "theme",
-        },
+    tmp_logs = cfg.runs_dir / (
+        f".tmp_theme_{datetime.now(JST).strftime('%Y%m%d_%H%M%S')}_{os.getpid()}_{uuid.uuid4().hex[:6]}"
     )
+    with file_lock(cfg.runs_dir / ".theme_select.lock", timeout_sec=180.0):
+        try:
+            selection = run_theme_stage(cfg, args.theme, tmp_logs)
+            selected = selection["selected_theme"]
+            run_paths = create_run(cfg.runs_dir, selected["theme_slug"])
+            for file_path in tmp_logs.iterdir():
+                if file_path.is_file():
+                    shutil.copy2(file_path, run_paths.logs_dir / file_path.name)
+        finally:
+            if tmp_logs.exists():
+                shutil.rmtree(tmp_logs, ignore_errors=True)
+
+        save_run_meta(
+            run_paths,
+            {
+                "theme_title": selected["title"],
+                "theme_slug": selected["theme_slug"],
+                "target_place": selected.get("target_place", ""),
+                "last_completed_stage": "theme",
+            },
+        )
     return run_paths, selected["title"], selected["theme_slug"]
 
 

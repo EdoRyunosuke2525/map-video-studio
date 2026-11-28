@@ -10,6 +10,8 @@ from typing import Any
 import requests
 from PIL import Image, ImageChops, ImageFilter, ImageOps
 
+from src.file_lock import atomic_write_bytes
+
 from src.assets.japan_geo import latlon_to_tile, latlon_to_world_pixel
 
 DEFAULT_GSI_LAYERS: dict[str, dict[str, Any]] = {
@@ -88,8 +90,7 @@ def fetch_gsi_tile_cached(
             return None
         img = Image.open(BytesIO(resp.content)).convert("RGBA")
         if cache_path is not None:
-            cache_path.parent.mkdir(parents=True, exist_ok=True)
-            cache_path.write_bytes(resp.content)
+            atomic_write_bytes(cache_path, resp.content)
         return img
     except Exception:  # noqa: BLE001
         return None

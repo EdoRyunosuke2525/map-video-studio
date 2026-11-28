@@ -4121,6 +4121,38 @@ def test_se_volume_boost_and_normalized_synthesis(tmp_path: Path) -> None:
     assert 0.70 <= peak_norm <= 0.85
 
 
+def test_parallel_create_run_file_lock_and_atomic_write(tmp_path: Path) -> None:
+    from concurrent.futures import ThreadPoolExecutor
+    from src.file_lock import atomic_write_text, file_lock
+
+    runs_dir = tmp_path / "runs"
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        results = list(
+            pool.map(
+                lambda _: create_run(runs_dir, "same-slug", date_str="20261128").run_id,
+                range(8),
+            )
+        )
+    assert len(set(results)) == 8
+    assert sorted(results) == [
+        "20261128_same-slug",
+        "20261128_same-slug-2",
+        "20261128_same-slug-3",
+        "20261128_same-slug-4",
+        "20261128_same-slug-5",
+        "20261128_same-slug-6",
+        "20261128_same-slug-7",
+        "20261128_same-slug-8",
+    ]
+
+    lock_file = tmp_path / "shared.lock"
+    target_file = tmp_path / "shared.json"
+    with file_lock(lock_file, timeout_sec=5.0):
+        atomic_write_text(target_file, '{"ok": true}')
+    assert json.loads(target_file.read_text(encoding="utf-8")) == {"ok": True}
+
+
+
 
 
 
