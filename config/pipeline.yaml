@@ -7,8 +7,8 @@ project:
 
 agy:
   executable: agy
-  model: ""
-  effort: medium
+  model: "gemini-4-hydrogen-medium"
+  effort: ""
   timeout_seconds: 420
   max_retries: 2
   retry_backoff_seconds: 3
