@@ -3,14 +3,16 @@
 from __future__ import annotations
 
 import json
+import re
 from typing import Any
 
-from src.agy_runner import AgyRunner
 from src.assets.earth_renderer import haversine_km
 from src.assets.geo_verifier import is_in_japan_bounds
 from src.config import PipelineConfig
+from src.duration_profile import DurationProfile, compute_duration_profile, resolve_target_minutes, scale_timeout
+from src.llm_runner import BaseLLMRunner, create_llm_runner
 from src.prompt_loader import render_prompt_template
-from src.run_manager import RunPaths, save_run_meta
+from src.run_manager import RunPaths, load_run_meta, save_run_meta
 
 
 FORBIDDEN_CHANNEL_PHRASES: tuple[str, ...] = (
@@ -18,6 +20,24 @@ FORBIDDEN_CHANNEL_PHRASES: tuple[str, ...] = (
     "とちのりゆう",
     "tochinoriyuu",
 )
+
+GREETING_OPENERS: tuple[str, ...] = (
+    "こんにちは",
+    "こんばんは",
+    "どうも",
+    "今回は",
+    "今日は",
+    "このチャンネル",
+    "皆さん",
+    "みなさん",
+)
+
+_KANA_READING_RE = re.compile(r"^[ぁ-ゟ゠-ヿー・ 　]+$")
+
+
+def is_kana_reading(text: str) -> bool:
+    """True when `text` consists only of hiragana/katakana (plus ー・ and spaces)."""
+    return bool(_KANA_READING_RE.match((text or "").strip()))
 
 
 def find_forbidden_channel_phrases(text: str) -> list[str]:
@@ -33,22 +53,19 @@ def validate_script_quality(
     script_data: dict[str, Any],
     cfg: PipelineConfig,
     target_minutes: float,
+    profile: DurationProfile | None = None,
 ) -> list[str]:
-    """Verify narration length, anti-slide limits, and map/document diversity."""
+    """Verify narration length, anti-slide limits, map/document diversity and story beats."""
     errors: list[str] = []
     planning = cfg.planning
     scenes = script_data.get("scenes", [])
     if not scenes:
         return ["scenes list is empty"]
 
-    chars_per_min = float(planning.get("estimated_chars_per_minute", 300))
-    min_minutes = float(planning.get("min_duration_minutes", 8))
-    configured_min_scenes = int(planning.get("min_scenes", 22))
-
-    # Scale expectations down cleanly only when user explicitly asks for <8 min
-    effective_min_minutes = min(min_minutes, target_minutes) if target_minutes < min_minutes else min_minutes
-    min_chars = int(effective_min_minutes * chars_per_min * 0.85)
-    min_scenes = configured_min_scenes if target_minutes >= 8 else max(4, int(target_minutes * 2.2))
+    prof = profile or compute_duration_profile(target_minutes, planning)
+    gate_tolerance = float(planning.get("narration_gate_tolerance", 0.85))
+    min_chars = int(prof.min_narration_chars * gate_tolerance)
+    min_scenes = prof.min_scenes
 
     total_chars = sum(len((s.get("narration") or "").strip()) for s in scenes)
     if len(scenes) < min_scenes:
@@ -57,8 +74,33 @@ def validate_script_quality(
         )
     if total_chars < min_chars:
         errors.append(
-            f"Total narration length {total_chars} chars is below {min_chars} chars needed for >={effective_min_minutes} min."
+            f"Total narration length {total_chars} chars is below {min_chars} chars needed for >={prof.min_minutes} min."
         )
+    if prof.tier == "long" and total_chars > int(prof.max_narration_chars * 1.08):
+        errors.append(
+            f"Total narration length {total_chars} chars exceeds {int(prof.max_narration_chars * 1.08)} chars "
+            f"for a {target_minutes} min target; trim repetition instead of padding."
+        )
+
+    first_narr = str(scenes[0].get("narration") or "").strip()
+    for opener in GREETING_OPENERS:
+        if first_narr.startswith(opener):
+            errors.append(
+                f"Scene {scenes[0].get('scene_id')} opens with a greeting/preamble ('{opener}…'); "
+                "start with the paradox, number or mystery instead."
+            )
+            break
+
+    overrides = script_data.get("reading_overrides")
+    if isinstance(overrides, list):
+        for idx, item in enumerate(overrides):
+            if not isinstance(item, dict):
+                continue
+            reading = str(item.get("reading") or "")
+            if not is_kana_reading(reading):
+                errors.append(
+                    f"reading_overrides[{idx}] ('{item.get('surface')}') reading '{reading}' must be hiragana/katakana only."
+                )
 
     summary_count = sum(1 for s in scenes if s.get("visual_type") == "summary_card")
     if summary_count > 0:
@@ -159,85 +201,134 @@ def validate_script_quality(
             or isinstance(s.get("visual_spec", {}).get("literature_card"), dict)
         )
 
+        min_archive = 3 if prof.tier != "long" else 5
+        min_lit = 1 if prof.tier != "long" else 2
+
         if earth_count < 1:
             errors.append("Must include at least 1 'earth_3d' scene.")
-        if archive_photo_count < 3:
+        if archive_photo_count < min_archive:
             errors.append(
-                f"Must include at least 3 'photo_archive'/'document_archive'/'literature_quote'/'illustration_diagram' scenes (got {archive_photo_count})."
+                f"Must include at least {min_archive} 'photo_archive'/'document_archive'/'literature_quote'/'illustration_diagram' scenes (got {archive_photo_count})."
             )
-        if lit_count < 1:
-            errors.append("Must include at least 1 'literature_quote' scene with 'literature_card'.")
-        if len(map_styles) < 3:
+        if lit_count < min_lit:
+            errors.append(f"Must include at least {min_lit} 'literature_quote' scene(s) with 'literature_card'.")
+        if len(map_styles) < prof.min_distinct_map_styles:
             errors.append(
-                f"Must use at least 3 distinct map_style values across scenes (got {sorted(map_styles)})."
+                f"Must use at least {prof.min_distinct_map_styles} distinct map_style values across scenes "
+                f"(got {sorted(str(m) for m in map_styles)})."
             )
-        if len(visual_types) < 5:
+        if len(visual_types) < prof.min_distinct_visual_types:
             errors.append(
-                f"Must use at least 5 distinct visual_type values across scenes (got {sorted(visual_types)})."
+                f"Must use at least {prof.min_distinct_visual_types} distinct visual_type values across scenes "
+                f"(got {sorted(str(v) for v in visual_types)})."
+            )
+
+        # Story-driven retention beats (see prompts/script.md 「物語ドライブ」).
+        errors.extend(validate_story_beats(scenes, prof))
+        if "reading_overrides" not in script_data:
+            errors.append(
+                "Missing top-level 'reading_overrides'. List difficult place/person/facility/document names "
+                "with kana readings (use [] only if there are none)."
             )
 
     return errors
+
+
+def validate_story_beats(scenes: list[dict[str, Any]], prof: DurationProfile) -> list[str]:
+    """Check the cold open → re-hooks → aha reveal → viewer question retention structure."""
+    errors: list[str] = []
+    beats = [str(s.get("story_beat") or "") for s in scenes]
+    if not any(beats):
+        return [
+            "No scene has 'story_beat'. Tag every scene (cold_open, clue, evidence, episode, rehook, "
+            "aha_reveal, payoff, viewer_question, conclusion …)."
+        ]
+    if beats[0] != "cold_open":
+        errors.append("The first scene must have story_beat='cold_open' (mystery/paradox first, no greeting).")
+    if "aha_reveal" not in beats:
+        errors.append("Add at least one story_beat='aha_reveal' scene where overlaid maps/data resolve the mystery.")
+    rehooks = beats.count("rehook")
+    if rehooks < prof.retention_beats:
+        errors.append(
+            f"Need {prof.retention_beats} story_beat='rehook' scene(s) in the middle of the video (got {rehooks})."
+        )
+    if rehooks and prof.retention_beats >= 2:
+        n = len(beats)
+        positions = [i / max(1, n - 1) for i, b in enumerate(beats) if b == "rehook"]
+        if not any(0.2 <= pos <= 0.5 for pos in positions) or not any(0.5 < pos <= 0.85 for pos in positions):
+            errors.append(
+                "Place re-hooks around 1/3 and 2/3 of the video (story_beat='rehook' in both halves of the body)."
+            )
+    if "viewer_question" not in beats:
+        errors.append("Add a story_beat='viewer_question' scene that invites viewers to comment (near the end).")
+    return errors
+
+
+def _resolve_script_profile(
+    cfg: PipelineConfig,
+    run_paths: RunPaths,
+    plan: dict[str, Any],
+    duration_minutes: float | None,
+    length_preset: str | None,
+) -> DurationProfile:
+    if duration_minutes is None and not length_preset:
+        meta_minutes = load_run_meta(run_paths).get("target_duration_minutes")
+        if meta_minutes:
+            duration_minutes = float(meta_minutes)
+    target = resolve_target_minutes(cfg.planning, duration_minutes, length_preset)
+    theme = plan.get("theme", {}) if isinstance(plan, dict) else {}
+    fmt = str(theme.get("format_type") or "")
+    item_count: int | None = None
+    if fmt == "multi_city_list":
+        item_count = len([c for c in plan.get("chapters", []) or [] if isinstance(c, dict)]) or len(
+            theme.get("featured_places") or []
+        ) or None
+    return compute_duration_profile(target, cfg.planning, format_type=fmt, item_count=item_count)
 
 
 def run_script_stage(
     cfg: PipelineConfig,
     run_paths: RunPaths,
     duration_minutes: float | None = None,
-    agy_runner: AgyRunner | None = None,
+    agy_runner: BaseLLMRunner | None = None,
+    length_preset: str | None = None,
 ) -> dict[str, Any]:
     """Generate and validate 02_script.json from 01_plan.json."""
     if not run_paths.plan_file.exists():
         raise FileNotFoundError(f"01_plan.json not found in {run_paths.root}. Run 'plan' stage first.")
 
     plan_text = run_paths.plan_file.read_text(encoding="utf-8")
+    plan_obj = json.loads(plan_text)
     style_ref = cfg.resolve_path(cfg.prompts["style_reference"]).read_text(encoding="utf-8")
-    planning = cfg.planning
-
-    target_minutes = float(duration_minutes or planning.get("target_duration_minutes", 12))
-    min_minutes = float(planning.get("min_duration_minutes", 8))
-    max_minutes = float(planning.get("max_duration_minutes", 19.5))
-    if target_minutes < min_minutes:
-        min_minutes = max(1.0, target_minutes * 0.8)
-
-    chars_per_min = float(planning.get("estimated_chars_per_minute", 300))
-    min_narration_chars = int(min_minutes * chars_per_min)
-    target_narration_chars = int(target_minutes * chars_per_min)
-    max_narration_chars = int(max_minutes * chars_per_min)
-
-    min_scenes = int(planning.get("min_scenes", 22)) if target_minutes >= 8 else max(4, int(target_minutes * 2.2))
-    max_scenes = int(planning.get("max_scenes", 36))
+    profile = _resolve_script_profile(cfg, run_paths, plan_obj, duration_minutes, length_preset)
+    (run_paths.logs_dir / "duration_profile.json").write_text(
+        json.dumps(profile.as_prompt_vars(), ensure_ascii=False, indent=2), encoding="utf-8"
+    )
 
     prompt_text = render_prompt_template(
         cfg.resolve_path(cfg.prompts["script"]),
         {
             "style_reference": style_ref,
             "plan_json": plan_text,
-            "target_duration_minutes": target_minutes,
-            "min_duration_minutes": min_minutes,
-            "max_duration_minutes": max_minutes,
-            "chapter_count": int(planning.get("chapter_count", 5)),
-            "min_scenes": min_scenes,
-            "max_scenes": max_scenes,
-            "min_narration_chars": min_narration_chars,
-            "target_narration_chars": target_narration_chars,
-            "max_narration_chars": max_narration_chars,
+            **profile.as_prompt_vars(),
         },
     )
 
-    enforce_gates = bool(planning.get("enforce_quality_gates", True))
+    enforce_gates = bool(cfg.planning.get("enforce_quality_gates", True))
     validator = (
-        (lambda data: validate_script_quality(data, cfg, target_minutes))
+        (lambda data: validate_script_quality(data, cfg, profile.target_minutes, profile))
         if enforce_gates
         else None
     )
 
-    runner = agy_runner or AgyRunner(cfg)
+    runner = agy_runner or create_llm_runner(cfg)
     script_data = runner.run_json_prompt(
         stage="script",
         prompt_text=prompt_text,
         schema_path=cfg.resolve_path(cfg.schemas["script"]),
         logs_dir=run_paths.logs_dir,
         extra_validator=validator,
+        timeout_override=scale_timeout(runner.base_timeout(), profile, "script"),
     )
     run_paths.script_file.write_text(
         json.dumps(script_data, ensure_ascii=False, indent=2),
@@ -250,6 +341,9 @@ def run_script_stage(
             "last_completed_stage": "script",
             "scene_count": len(script_data["scenes"]),
             "narration_chars": total_chars,
+            "target_duration_minutes": profile.target_minutes,
+            "duration_tier": profile.tier,
+            "estimated_duration_minutes": round(total_chars / profile.chars_per_minute, 1),
         },
     )
     return script_data

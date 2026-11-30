@@ -14,6 +14,24 @@
       "type": "array",
       "items": { "type": "string" }
     },
+    "reading_overrides": {
+      "description": "Per-video pronunciation hints applied only to TTS input (subtitles keep the original kanji).",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "surface": { "type": "string", "minLength": 1, "maxLength": 40 },
+          "reading": { "type": "string", "minLength": 1, "maxLength": 60 },
+          "kind": {
+            "type": "string",
+            "enum": ["place", "person", "facility", "document", "term", "other"]
+          },
+          "note": { "type": "string" }
+        },
+        "required": ["surface", "reading"],
+        "additionalProperties": false
+      }
+    },
     "map_center": {
       "type": "object",
       "properties": {
@@ -38,6 +56,26 @@
           "item_index": { "type": "integer", "minimum": 1 },
           "item_total": { "type": "integer", "minimum": 1 },
           "item_label": { "type": "string" },
+          "story_beat": {
+            "description": "Narrative role of the scene used to design retention (hook, re-hook, aha reveal, payoff...).",
+            "type": "string",
+            "enum": [
+              "cold_open",
+              "yardstick",
+              "misconception",
+              "clue",
+              "evidence",
+              "episode",
+              "scale_compare",
+              "twist",
+              "rehook",
+              "aha_reveal",
+              "counter_argument",
+              "payoff",
+              "viewer_question",
+              "conclusion"
+            ]
+          },
           "narration": { "type": "string" },
           "subtitle_lines": {
             "type": "array",

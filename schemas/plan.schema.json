@@ -61,6 +61,8 @@
           "bridge_question": { "type": "string" },
           "featured_place": { "type": "string" },
           "rank_or_index": { "type": "integer", "minimum": 0 },
+          "mini_mystery": { "type": "string" },
+          "concrete_episode": { "type": "string" },
           "key_facts": {
             "type": "array",
             "minItems": 2,
@@ -87,6 +89,51 @@
         ],
         "additionalProperties": false
       }
+    },
+    "narrative_arc": {
+      "description": "Story-driven retention design: myth-busting cold open, mystery, map-overlay aha moment, re-hooks, payoff and comment prompt.",
+      "type": "object",
+      "properties": {
+        "cold_open_mystery": { "type": "string" },
+        "myth_to_bust": { "type": "string" },
+        "aha_reveal": { "type": "string" },
+        "planted_callbacks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "setup": { "type": "string" },
+              "payoff": { "type": "string" }
+            },
+            "required": ["setup", "payoff"],
+            "additionalProperties": false
+          }
+        },
+        "rehook_points": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "after_chapter": { "type": "integer", "minimum": 0 },
+              "teaser": { "type": "string" }
+            },
+            "required": ["after_chapter", "teaser"],
+            "additionalProperties": false
+          }
+        },
+        "scale_comparisons": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "human_episodes": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "present_day_link": { "type": "string" },
+        "viewer_question": { "type": "string" }
+      },
+      "required": ["cold_open_mystery", "myth_to_bust", "aha_reveal", "rehook_points", "viewer_question"],
+      "additionalProperties": false
     },
     "epistemic_caveats": {
       "type": "array",

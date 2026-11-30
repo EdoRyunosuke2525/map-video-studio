@@ -12,6 +12,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from src.config import load_config
+from src.duration_profile import resolve_target_minutes
+from src.llm_runner import BaseLLMRunner, create_llm_runner
 from src.file_lock import file_lock
 from src.remote_render import (
     fetch_remote_render,
@@ -86,7 +88,27 @@ def build_parser() -> argparse.ArgumentParser:
         "--duration-minutes",
         type=float,
         default=None,
-        help="Override target duration minutes passed to plan/script prompts.",
+        help=(
+            "Target video length in minutes (3-20). >=14 min switches to the long-form profile "
+            "(more chapters, deeper evidence, mid-video re-hooks, scaled LLM/render timeouts)."
+        ),
+    )
+    parser.add_argument(
+        "--length",
+        dest="length_preset",
+        type=str,
+        default=None,
+        choices=["short", "standard", "long", "extended"],
+        help="Named duration preset from planning.duration_presets (e.g. long=16 min, extended=18 min).",
+    )
+    parser.add_argument(
+        "--llm-backend",
+        "--runner",
+        dest="llm_backend",
+        type=str,
+        default=None,
+        choices=["agy", "claude"],
+        help="LLM CLI for theme/plan/script/thumbnail stages (default: llm.backend in config/pipeline.yaml, normally 'agy').",
     )
     parser.add_argument(
         "--offline",
@@ -168,6 +190,7 @@ def build_parser() -> argparse.ArgumentParser:
 def _prepare_run_for_theme_and_plan(
     cfg,
     args: argparse.Namespace,
+    llm_runner: BaseLLMRunner | None = None,
 ) -> tuple[RunPaths, str, str]:
     """Resolve theme (if new run) and return (run_paths, theme_title, theme_slug)."""
     if args.run_id:
@@ -189,7 +212,7 @@ def _prepare_run_for_theme_and_plan(
     )
     with file_lock(cfg.runs_dir / ".theme_select.lock", timeout_sec=180.0):
         try:
-            selection = run_theme_stage(cfg, args.theme, tmp_logs)
+            selection = run_theme_stage(cfg, args.theme, tmp_logs, agy_runner=llm_runner)
             selected = selection["selected_theme"]
             run_paths = create_run(cfg.runs_dir, selected["theme_slug"])
             for file_path in tmp_logs.iterdir():
@@ -216,6 +239,12 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     cfg = load_config(args.config)
     stage = args.stage
+    if args.duration_minutes is not None or args.length_preset:
+        try:
+            resolve_target_minutes(cfg.planning, args.duration_minutes, args.length_preset)
+        except ValueError as exc:
+            parser.error(str(exc))
+    llm_runner = create_llm_runner(cfg, args.llm_backend)
 
     if stage == "all" and args.remote_render:
         preflight_remote_render(
@@ -226,7 +255,7 @@ def main(argv: list[str] | None = None) -> int:
         )
 
     if stage == "theme":
-        run_paths, title, slug = _prepare_run_for_theme_and_plan(cfg, args)
+        run_paths, title, slug = _prepare_run_for_theme_and_plan(cfg, args, llm_runner)
         print(f"[theme] run_id={run_paths.run_id} title={title} slug={slug}", flush=True)
         return 0
 
@@ -236,9 +265,17 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     if stage in {"plan", "all"}:
-        run_paths, title, slug = _prepare_run_for_theme_and_plan(cfg, args)
-        print(f"[run] {run_paths.root}", flush=True)
-        run_plan_stage(cfg, run_paths, title, slug, duration_minutes=args.duration_minutes)
+        run_paths, title, slug = _prepare_run_for_theme_and_plan(cfg, args, llm_runner)
+        print(f"[run] {run_paths.root} (llm={llm_runner.name})", flush=True)
+        run_plan_stage(
+            cfg,
+            run_paths,
+            title,
+            slug,
+            duration_minutes=args.duration_minutes,
+            agy_runner=llm_runner,
+            length_preset=args.length_preset,
+        )
         print(f"[plan] wrote {run_paths.plan_file}", flush=True)
         if stage == "plan":
             return 0
@@ -249,7 +286,13 @@ def main(argv: list[str] | None = None) -> int:
         print(f"[run] {run_paths.root}", flush=True)
 
     if stage in {"script", "all"}:
-        run_script_stage(cfg, run_paths, duration_minutes=args.duration_minutes)
+        run_script_stage(
+            cfg,
+            run_paths,
+            duration_minutes=args.duration_minutes,
+            agy_runner=llm_runner,
+            length_preset=args.length_preset,
+        )
         print(f"[script] wrote {run_paths.script_file}", flush=True)
         if stage == "script":
             return 0
@@ -273,7 +316,7 @@ def main(argv: list[str] | None = None) -> int:
         )
         print(f"[assets] wrote {run_paths.credits_file}", flush=True)
         if stage == "all":
-            generate_thumbnail_spec(cfg, run_paths, offline=bool(args.offline))
+            generate_thumbnail_spec(cfg, run_paths, offline=bool(args.offline), agy_runner=llm_runner)
             print(f"[thumbnail-spec] wrote {run_paths.thumbnail_spec_file}", flush=True)
         if stage == "assets" or (stage == "all" and args.skip_render):
             if args.skip_render:
@@ -289,6 +332,7 @@ def main(argv: list[str] | None = None) -> int:
             run_paths,
             offline=bool(args.offline),
             use_managed_browser=True if args.managed_browser else None,
+            agy_runner=llm_runner,
         )
         print(f"[thumbnail] wrote {thumb_path}", flush=True)
         return 0
@@ -346,6 +390,7 @@ def main(argv: list[str] | None = None) -> int:
                 run_paths,
                 offline=bool(args.offline),
                 use_managed_browser=True if args.managed_browser else None,
+                agy_runner=llm_runner,
             )
             print(f"[thumbnail] wrote {thumb_path}", flush=True)
 

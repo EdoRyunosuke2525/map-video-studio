@@ -212,3 +212,14 @@ def save_run_meta(run_paths: RunPaths, updates: dict[str, Any]) -> None:
     existing.update(updates)
     existing["updated_at"] = datetime.now(JST).isoformat()
     run_paths.meta_file.write_text(json.dumps(existing, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def load_run_meta(run_paths: RunPaths) -> dict[str, Any]:
+    """Read logs/run_meta.json (empty dict when missing or unreadable)."""
+    if not run_paths.meta_file.exists():
+        return {}
+    try:
+        data = json.loads(run_paths.meta_file.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+    return data if isinstance(data, dict) else {}

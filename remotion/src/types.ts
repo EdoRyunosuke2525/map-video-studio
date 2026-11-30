@@ -314,6 +314,30 @@ export type VisualType =
   | "comparison_split"
   | "summary_card";
 
+export type StoryBeat =
+  | "cold_open"
+  | "yardstick"
+  | "misconception"
+  | "clue"
+  | "evidence"
+  | "episode"
+  | "scale_compare"
+  | "twist"
+  | "rehook"
+  | "aha_reveal"
+  | "counter_argument"
+  | "payoff"
+  | "viewer_question"
+  | "conclusion";
+
+/** Per-video pronunciation hint; applied only to TTS input, never to on-screen subtitles. */
+export interface ReadingOverride {
+  surface: string;
+  reading: string;
+  kind?: "place" | "person" | "facility" | "document" | "term" | "other";
+  note?: string;
+}
+
 export interface ScriptScene {
   scene_id: string;
   chapter_no: number;
@@ -323,6 +347,7 @@ export interface ScriptScene {
   item_index?: number;
   item_total?: number;
   item_label?: string;
+  story_beat?: StoryBeat;
   narration: string;
   subtitle_lines: string[];
   highlight_tokens: string[];
@@ -336,6 +361,7 @@ export interface ScriptData {
   target_place: string;
   format_type?: VideoFormatType;
   featured_places?: string[];
+  reading_overrides?: ReadingOverride[];
   map_center: {
     lat: number;
     lon: number;
@@ -711,7 +737,12 @@ export interface ThumbnailIllustrationElements {
   compare_items?: ThumbnailCompareItem[];
 }
 
+export type ThumbnailConcept = "map_focus" | "illustration_compare" | "hook_banner";
+
 export interface ThumbnailSpec {
+  variant_id?: string;
+  concept?: ThumbnailConcept;
+  rationale?: string;
   top_hook: string;
   bottom_impact: string;
   emphasis_word: string;
@@ -723,6 +754,30 @@ export interface ThumbnailSpec {
   map_callout: string;
   text_layout?: ThumbnailTextLayout;
   illustration_elements?: ThumbnailIllustrationElements;
+}
+
+/** Stored 06_thumbnail.json: top-level mirrors the recommended variant. */
+export interface ThumbnailSpecFile extends ThumbnailSpec {
+  variants?: ThumbnailSpec[];
+  recommended_index?: number;
+}
+
+/** Numbered place pin projected from the thumbnail's own framing (e.g. every city of a 「〇選」 list). */
+export interface ProjectedThumbnailPin {
+  name: string;
+  lat: number;
+  lon: number;
+  x: number;
+  y: number;
+  rank: number;
+}
+
+export interface ThumbnailFramingReport {
+  subjects: number;
+  motif: string;
+  issues: string[];
+  remaining_issues: string[];
+  notes: string[];
 }
 
 export interface ThumbnailProps {
@@ -741,6 +796,9 @@ export interface ThumbnailProps {
   targetFocusPoint?: { x: number; y: number; lat: number; lon: number };
   projectedCompareItems?: ProjectedThumbnailCompareItem[];
   projectedNeighborCities?: ProjectedThumbnailNeighborCity[];
+  projectedPins?: ProjectedThumbnailPin[];
+  mapView?: { lat: number; lon: number; zoom: number };
+  framingReport?: ThumbnailFramingReport;
   videoTitle: string;
   targetPlace: string;
   assetBase: string;

@@ -11,6 +11,7 @@ from typing import Any
 
 from src.assets.youtube_metadata import write_youtube_metadata_outputs
 from src.config import PipelineConfig, resolve_browser_executable, resolve_ffmpeg_executables
+from src.duration_profile import render_timeout_seconds
 from src.run_manager import RunPaths, save_run_meta
 
 
@@ -151,7 +152,14 @@ def run_render_stage(
     composition_id = str(cfg.video.get("composition_id", "TochiDocumentary"))
     crf = int(crf_override if crf_override is not None else cfg.video.get("crf", 20))
     concurrency = int(concurrency_override if concurrency_override is not None else (cfg.video.get("concurrency", 0) or 0))
-    render_timeout_sec = int(cfg.video.get("render_timeout_sec", 3600))
+    total_duration_sec: float | None = None
+    try:
+        total_duration_sec = float(
+            json.loads(run_paths.timings_file.read_text(encoding="utf-8")).get("total_duration_sec") or 0
+        ) or None
+    except (OSError, ValueError):
+        total_duration_sec = None
+    render_timeout_sec = render_timeout_seconds(cfg.video, total_duration_sec)
     managed_browser = (
         use_managed_browser
         if use_managed_browser is not None

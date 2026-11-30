@@ -647,6 +647,21 @@ def cleanup_remote_render_branch(
         _run_git(repo_root, ["branch", "-D", target_branch], check=False)
 
 
+def remote_wait_timeout_seconds(run_paths: RunPaths) -> float:
+    """Wait budget for the GitHub Actions render: 90 min floor, scaled for 15-18 min long-form videos.
+
+    Mirrors `timeout-minutes` in .github/workflows/render.yml (180 min cap).
+    """
+    floor = 5400.0
+    try:
+        total_sec = float(json.loads(run_paths.timings_file.read_text(encoding="utf-8")).get("total_duration_sec") or 0)
+    except (OSError, ValueError):
+        total_sec = 0.0
+    # ~7.5 min of CI wall-clock per video minute (concurrency=2) + 20 min setup/assets/upload.
+    scaled = (total_sec / 60.0) * 450.0 + 1200.0
+    return float(min(10800.0, max(floor, scaled)))
+
+
 def run_remote_render(
     run_paths: RunPaths,
     repo_root: Path,
@@ -656,10 +671,12 @@ def run_remote_render(
     crf: int = 22,
     concurrency: int = 2,
     poll_interval_sec: float = 15.0,
-    timeout_sec: float = 5400.0,
+    timeout_sec: float | None = None,
     cleanup_branch: bool = True,
 ) -> dict[str, Any]:
     """Stage & push run inputs, wait for GitHub Actions render, download outputs, and clean up."""
+    if timeout_sec is None:
+        timeout_sec = remote_wait_timeout_seconds(run_paths)
     gh_exe = preflight_remote_render(
         repo_root,
         require_remote=True,

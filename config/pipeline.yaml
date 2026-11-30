@@ -5,6 +5,11 @@ project:
   runs_dir: runs
   timezone: Asia/Tokyo
 
+# LLM CLI used for theme / plan / script / thumbnail stages.
+# `agy` (default) or `claude` (Claude Code CLI). Override per run with `--llm-backend claude`.
+llm:
+  backend: agy
+
 agy:
   executable: agy
   model: "gemini-4-hydrogen-medium"
@@ -13,6 +18,25 @@ agy:
   max_retries: 2
   retry_backoff_seconds: 3
   disable_slash_commands: true
+  extra_args: []
+
+# Claude Code CLI (`claude -p`). Prompt is sent on stdin, tools are disabled (`--tools ""`),
+# sessions are not persisted, and the JSON Schema is passed inline via --json-schema when it is
+# small enough for the command line (the schema is always embedded in the prompt as well).
+claude:
+  executable: claude
+  model: "opus"            # alias (fable / opus / sonnet / haiku) or full model ID
+  fallback_model: ""       # e.g. "sonnet"
+  effort: ""               # low / medium / high / xhigh / max (empty = CLI default)
+  timeout_seconds: 600
+  max_retries: 2
+  retry_backoff_seconds: 3
+  tools: ""                # "" disables all built-in tools for pure JSON generation
+  disable_slash_commands: true
+  use_json_schema_flag: true
+  max_inline_schema_chars: 16000
+  max_budget_usd: ""       # optional per-call spend cap
+  append_system_prompt: ""
   extra_args: []
 
 prompts:
@@ -30,12 +54,26 @@ schemas:
   credits: schemas/credits.schema.json
   sources: schemas/sources.schema.json
   thumbnail: schemas/thumbnail.schema.json
+  thumbnail_variants: schemas/thumbnail_variants.schema.json
   youtube_metadata: schemas/youtube_metadata.schema.json
 
 planning:
   target_duration_minutes: 12
   min_duration_minutes: 8
   max_duration_minutes: 19.5
+  # Accepted range for --duration-minutes (validated in src/duration_profile.py)
+  allowed_min_minutes: 3
+  allowed_max_minutes: 20
+  # >= this many minutes switches to the long-form profile (more chapters, deeper key facts,
+  # mid-video re-hooks, scaled LLM timeouts) instead of stretching each chapter.
+  long_form_threshold_minutes: 14
+  scenes_per_minute: 2.35
+  # Named presets for --length (target minutes)
+  duration_presets:
+    short: 6
+    standard: 12
+    long: 16
+    extended: 18
   chapter_count: 5
   min_scenes: 22
   max_scenes: 36
@@ -55,6 +93,14 @@ tts:
   chapter_card_duration_sec: 2.8
   end_credits_sec: 4.5
   cache_dir: runs/.tts_cache
+  # Pronunciation fixes applied ONLY to the text sent to TTS (subtitles keep kanji).
+  # Merges config/pronunciation_dict.yaml with per-video `reading_overrides` from 02_script.json.
+  pronunciation:
+    enabled: true
+    dictionary_file: config/pronunciation_dict.yaml
+    # Optional extra user dictionary (gitignored) for local additions
+    local_dictionary_file: config/pronunciation_dict.local.yaml
+    script_overrides: true
   aivisspeech:
     base_url: http://127.0.0.1:10101
     # 推奨モデル: 阿井田 茂 (Calm) - 落ち着いたバリトン調の男性ナレーション (ACML 1.0: 商用利用可・クレジット任意)
@@ -80,6 +126,12 @@ tts:
     sentence_pause_ms: 340
     question_pause_ms: 520
     enable_cache: true
+    # How readings are applied for AivisSpeech:
+    #   substitute -> replace surface with kana before /audio_query (most reliable, default)
+    #   user_dict  -> register words via /user_dict_word (keeps kanji context for prosody);
+    #                 falls back to substitute when registration fails
+    #   both       -> register words AND substitute
+    pronunciation_strategy: substitute
   gemini_tts:
     api_key_env: GEMINI_API_KEY
     fallback_api_key_env: GOOGLE_API_KEY
@@ -372,6 +424,8 @@ video:
   crf: 20
   concurrency: 0
   render_timeout_sec: 7200
+  # Long-form scaling: timeout = max(render_timeout_sec, video_minutes * this + 600)
+  render_timeout_per_video_minute_sec: 480
   remotion_dir: remotion
   composition_id: TochiDocumentary
   browser_executable: ""
@@ -385,6 +439,15 @@ thumbnail:
   default_style: illustrated_map
   prefer_illustrated: true
   allow_satellite_styles: false
+  # Number of thumbnail variants to design & render (2-3). The recommended one is also
+  # written to out/thumbnail.png for youtube_metadata.json compatibility.
+  variant_count: 3
+  # Framing safe area on the 1920x1080 projection canvas (text bands excluded)
+  safe_area:
+    x0: 140
+    y0: 300
+    x1: 1780
+    y1: 1000
 
 youtube:
   channel_name: "見えてくる地理"
