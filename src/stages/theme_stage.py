@@ -7,7 +7,7 @@ import re
 from pathlib import Path
 from typing import Any
 
-from src.agy_runner import AgyRunner
+from src.llm_runner import BaseLLMRunner, create_llm_runner
 from src.config import PipelineConfig
 from src.prompt_loader import render_prompt_template
 from src.run_manager import list_past_runs, slugify_theme
@@ -41,7 +41,7 @@ def run_theme_stage(
     cfg: PipelineConfig,
     theme_arg: str | None,
     logs_dir: Path,
-    agy_runner: AgyRunner | None = None,
+    agy_runner: BaseLLMRunner | None = None,
 ) -> dict[str, Any]:
     """Resolve theme either directly from CLI --theme or automatically via agy CLI."""
     logs_dir.mkdir(parents=True, exist_ok=True)
@@ -77,7 +77,7 @@ def run_theme_stage(
             "past_runs": format_past_runs(past_runs),
         },
     )
-    runner = agy_runner or AgyRunner(cfg)
+    runner = agy_runner or create_llm_runner(cfg)
     result = runner.run_json_prompt(
         stage="theme",
         prompt_text=prompt_text,
@@ -89,7 +89,7 @@ def run_theme_stage(
         selected.get("title", "auto-theme"),
         preferred_slug=selected.get("theme_slug"),
     )
-    payload = {"mode": "auto_agy", **result}
+    payload = {"mode": f"auto_{runner.name}", **result}
     (logs_dir / "theme_selection.json").write_text(
         json.dumps(payload, ensure_ascii=False, indent=2),
         encoding="utf-8",
