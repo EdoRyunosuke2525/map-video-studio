@@ -21,7 +21,15 @@ from src.remote_render import (
     prepare_remote_render,
     run_remote_render,
 )
-from src.run_manager import RunPaths, create_run, open_run, save_run_meta, slugify_theme
+from src.run_manager import (
+    RunPaths,
+    create_run,
+    find_theme_conflict,
+    list_past_runs,
+    open_run,
+    save_run_meta,
+    slugify_theme,
+)
 from src.stages.assets_stage import run_assets_stage
 from src.stages.plan_stage import run_plan_stage
 from src.stages.render_stage import run_render_stage
@@ -46,6 +54,8 @@ STAGES = [
     "all",
 ]
 JST = timezone(timedelta(hours=9))
+THEME_SELECTION_MAX_ROUNDS = 3
+THEME_CLAIM_LOCK_TIMEOUT_SEC = 120.0
 
 
 def build_parser() -> argparse.ArgumentParser:
@@ -207,29 +217,50 @@ def _prepare_run_for_theme_and_plan(
             return run_paths, sel["title"], sel["theme_slug"]
         raise ValueError(f"Existing run {run_paths.run_id} has no 01_plan.json and --theme was omitted.")
 
-    tmp_logs = cfg.runs_dir / (
-        f".tmp_theme_{datetime.now(JST).strftime('%Y%m%d_%H%M%S')}_{os.getpid()}_{uuid.uuid4().hex[:6]}"
-    )
-    with file_lock(cfg.runs_dir / ".theme_select.lock", timeout_sec=180.0):
+    # Optimistic concurrency: the (slow) LLM theme selection runs without holding the lock so
+    # several `pipeline.py all` processes can select in parallel. Only the claim — duplicate
+    # check + run directory creation + run_meta — is serialized, and a theme that a parallel
+    # process claimed in the meantime triggers a re-selection that sees the new run.
+    max_rounds = 1 if args.theme else THEME_SELECTION_MAX_ROUNDS
+    for round_no in range(1, max_rounds + 1):
+        known_run_ids = {entry["run_id"] for entry in list_past_runs(cfg.runs_dir)}
+        tmp_logs = cfg.runs_dir / (
+            f".tmp_theme_{datetime.now(JST).strftime('%Y%m%d_%H%M%S')}_{os.getpid()}_{uuid.uuid4().hex[:6]}"
+        )
         try:
             selection = run_theme_stage(cfg, args.theme, tmp_logs, agy_runner=llm_runner)
             selected = selection["selected_theme"]
-            run_paths = create_run(cfg.runs_dir, selected["theme_slug"])
-            for file_path in tmp_logs.iterdir():
-                if file_path.is_file():
-                    shutil.copy2(file_path, run_paths.logs_dir / file_path.name)
+            with file_lock(cfg.runs_dir / ".theme_select.lock", timeout_sec=THEME_CLAIM_LOCK_TIMEOUT_SEC):
+                conflict = None if args.theme else find_theme_conflict(cfg.runs_dir, selected, known_run_ids)
+                if conflict is None or round_no == max_rounds:
+                    if conflict is not None:
+                        print(
+                            f"[theme] warning: '{selected['title']}' overlaps run {conflict['run_id']}; "
+                            "keeping it after the last re-selection attempt.",
+                            flush=True,
+                        )
+                    run_paths = create_run(cfg.runs_dir, selected["theme_slug"])
+                    for file_path in tmp_logs.iterdir():
+                        if file_path.is_file():
+                            shutil.copy2(file_path, run_paths.logs_dir / file_path.name)
+                    save_run_meta(
+                        run_paths,
+                        {
+                            "theme_title": selected["title"],
+                            "theme_slug": selected["theme_slug"],
+                            "target_place": selected.get("target_place", ""),
+                            "last_completed_stage": "theme",
+                            "pid": os.getpid(),
+                        },
+                    )
+                    break
         finally:
             if tmp_logs.exists():
                 shutil.rmtree(tmp_logs, ignore_errors=True)
-
-        save_run_meta(
-            run_paths,
-            {
-                "theme_title": selected["title"],
-                "theme_slug": selected["theme_slug"],
-                "target_place": selected.get("target_place", ""),
-                "last_completed_stage": "theme",
-            },
+        print(
+            f"[theme] '{selected['title']}' was just claimed by run {conflict['run_id']}; "
+            f"re-selecting ({round_no + 1}/{max_rounds})",
+            flush=True,
         )
     return run_paths, selected["title"], selected["theme_slug"]
 

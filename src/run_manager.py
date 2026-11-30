@@ -223,3 +223,31 @@ def load_run_meta(run_paths: RunPaths) -> dict[str, Any]:
     except (OSError, json.JSONDecodeError):
         return {}
     return data if isinstance(data, dict) else {}
+
+
+def _norm_theme_text(value: Any) -> str:
+    return re.sub(r"\s+", "", str(value or "")).lower()
+
+
+def find_theme_conflict(
+    runs_dir: Path,
+    selected: dict[str, Any],
+    known_run_ids: set[str] | None = None,
+) -> dict[str, Any] | None:
+    """Return a run that already claims `selected` (same slug or title), else None.
+
+    Runs created after `known_run_ids` was snapshotted (i.e. parallel pipeline processes) also
+    conflict when they target the same place, so concurrent runs never cover the same subject.
+    """
+    slug = _norm_theme_text(selected.get("theme_slug"))
+    title = _norm_theme_text(selected.get("title"))
+    place = _norm_theme_text(selected.get("target_place"))
+    for entry in list_past_runs(runs_dir):
+        if slug and _norm_theme_text(entry.get("theme_slug")) == slug:
+            return entry
+        if title and _norm_theme_text(entry.get("title")) == title:
+            return entry
+        is_concurrent = known_run_ids is not None and entry["run_id"] not in known_run_ids
+        if is_concurrent and place and _norm_theme_text(entry.get("target_place")) == place:
+            return entry
+    return None

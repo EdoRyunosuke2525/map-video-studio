@@ -16,6 +16,9 @@ from src.run_manager import RunPaths
 
 _EXCLUDED_ASSET_FILENAMES = {"fetch_assets.py"}
 _EXCLUDED_RUN_SUBDIRS = {"out", "logs", ".tile_cache", ".tts_cache"}
+# Parallel `--remote-render` processes share one git repository; the lock covers staging and
+# `git push`, which can take minutes for audio-heavy runs, so waiters need a generous timeout.
+GIT_LOCK_TIMEOUT_SEC = 1800.0
 
 
 def collect_remote_render_files(
@@ -153,7 +156,8 @@ def _run_git(
             return proc
         detail_lower = (proc.stderr or proc.stdout or "").lower()
         is_lock_err = any(
-            tok in detail_lower for tok in ("index.lock", "cannot lock ref", "unable to create")
+            tok in detail_lower
+            for tok in ("index.lock", "cannot lock ref", "could not lock", "unable to create")
         )
         if not is_lock_err or attempt >= len(retry_delays):
             break
@@ -330,7 +334,7 @@ def prepare_remote_render(
     if dry_run:
         return result
 
-    with file_lock(_git_lock_path(repo_root), timeout_sec=120.0):
+    with file_lock(_git_lock_path(repo_root), timeout_sec=GIT_LOCK_TIMEOUT_SEC):
         preflight = preflight_remote_render(
             repo_root,
             require_remote=push,
@@ -633,7 +637,7 @@ def cleanup_remote_render_branch(
     restore_branch: str | None = None,
 ) -> None:
     """Restore the original branch (if checked out) and delete the temporary remote/local render branch."""
-    with file_lock(_git_lock_path(repo_root), timeout_sec=120.0):
+    with file_lock(_git_lock_path(repo_root), timeout_sec=GIT_LOCK_TIMEOUT_SEC):
         current_branch = _run_git(
             repo_root, ["rev-parse", "--abbrev-ref", "HEAD"], check=False
         ).stdout.strip()
