@@ -12,6 +12,7 @@ import {
   computeBuildingWithTagBounds,
   IsometricBuildingWithTag,
   IsometricSkyscraperCluster,
+  NumberedCityPin,
   OutlinedSvgLabel,
   TagPlacementSide,
   TransitBadge,
@@ -283,6 +284,7 @@ const BannerHeadlineOverlay: React.FC<{
     targetFocusPoint,
     projectedCompareItems,
     projectedNeighborCities,
+    projectedPins,
     targetPlace,
     assetBase,
   } = props;
@@ -291,10 +293,12 @@ const BannerHeadlineOverlay: React.FC<{
   const style = spec.visual_style;
   const isIllustrated = style === "illustrated_map" || style === "illustrated_compare";
   const isBannerMode = spec.text_layout === "banner" || (spec.text_layout !== "outlined" && style === "banner_impact");
+  // Banner thumbnails now share the bright, subject-framed relief map with illustrated ones.
+  const usesBrightMap = isIllustrated || style === "banner_impact";
 
-  // Choose aligned bright relief backdrop when available in illustrated patterns
+  // Choose aligned bright relief backdrop (framed from the thumbnail's own subjects)
   const rawBackdrop =
-    (isIllustrated && fallbackReliefBackdrop) ||
+    (usesBrightMap && fallbackReliefBackdrop) ||
     sceneGeo?.backdrop_path ||
     sceneGeo?.earth_texture_path ||
     backdropFallback ||
@@ -328,10 +332,11 @@ const BannerHeadlineOverlay: React.FC<{
           : "none");
   const showPointerArrow =
     motif !== "compare_buildings" &&
+    motif !== "bullseye_pins" &&
     Boolean(illSpec?.pointer_arrow || motif === "transit_arrow" || style === "illustrated_map");
   const compareItems = illSpec?.compare_items ?? [];
   const neighborCities = projectedNeighborCities ?? [];
-  const mapCreditText = (isIllustrated && resolvedBackdropCredit) || scene?.visual_spec?.map_credit || "";
+  const mapCreditText = (usesBrightMap && resolvedBackdropCredit) || scene?.visual_spec?.map_credit || "";
 
   // In illustrated mode, render routes ONLY when motif === "transit_arrow" to prevent unexplained stray lines
   const visibleRoutes = isIllustrated
@@ -371,6 +376,44 @@ const BannerHeadlineOverlay: React.FC<{
     Number.isFinite(polyMaxY);
   const targetCenterX = targetRegionCentroid?.x ?? (hasPolyBounds ? (polyMinX + polyMaxX) / 2 : focusX);
   const targetCenterY = targetRegionCentroid?.y ?? (hasPolyBounds ? (polyMinY + polyMaxY) / 2 : focusY);
+  const pins = (projectedPins ?? []).filter((p) => p.x >= 40 && p.x <= 1880 && p.y >= 40 && p.y <= 1040);
+  const pinHeadlineSafeY = isBannerMode ? 440 : spec.badge_text ? 445 : 410;
+  // Place each pin label on the free side (above / below / right / left) of its pin.
+  const pinLabelPlacements: Array<{ rank: number; side: "above" | "below" | "right" | "left" }> = (() => {
+    const placed: Rect[] = pins.map((p) => ({ x: p.x - 36, y: p.y - 36, w: 72, h: 72 }));
+    const out: Array<{ rank: number; side: "above" | "below" | "right" | "left" }> = [];
+    for (const pin of [...pins].sort((a, b) => a.rank - b.rank)) {
+      const fs = pin.rank === 1 ? 44 : 38;
+      const lw = Math.round(estimateTextWidth(pin.name, fs) * 1.08) + 24;
+      const lh = fs + 14;
+      const r = pin.rank === 1 ? 34 : 28;
+      const cands: Array<{ side: "above" | "below" | "right" | "left"; box: Rect }> = [
+        { side: "above", box: { x: pin.x - lw / 2, y: pin.y - r - 18 - fs, w: lw, h: lh } },
+        { side: "below", box: { x: pin.x - lw / 2, y: pin.y + r + 6, w: lw, h: lh } },
+        { side: "right", box: { x: pin.x + r + 12, y: pin.y - lh / 2, w: lw, h: lh } },
+        { side: "left", box: { x: pin.x - r - 12 - lw, y: pin.y - lh / 2, w: lw, h: lh } },
+      ];
+      let best = cands[0];
+      let bestScore = Number.POSITIVE_INFINITY;
+      for (const c of cands) {
+        let sc = 0;
+        if (c.box.y < pinHeadlineSafeY || c.box.y + c.box.h > 1000 || c.box.x < 30 || c.box.x + c.box.w > 1890) sc += 1000;
+        for (const o of placed) if (rectsOverlap(c.box, o, 6)) sc += 100;
+        if (sc < bestScore) {
+          bestScore = sc;
+          best = c;
+        }
+        if (sc === 0) break;
+      }
+      placed.push(best.box);
+      out.push({ rank: pin.rank, side: best.side });
+    }
+    return out;
+  })();
+  const pinCenterX = pins.length ? pins.reduce((acc, p) => acc + p.x, 0) / pins.length : targetCenterX;
+  const pinCenterY = pins.length ? pins.reduce((acc, p) => acc + p.y, 0) / pins.length : targetCenterY;
+  const spotlightX = Math.min(1700, Math.max(220, motif === "bullseye_pins" ? pinCenterX : targetCenterX));
+  const spotlightY = Math.min(960, Math.max(480, motif === "bullseye_pins" ? pinCenterY : targetCenterY));
   const targetPolyBox: Rect = hasPolyBounds
     ? {
         x: polyMinX,
@@ -393,9 +436,24 @@ const BannerHeadlineOverlay: React.FC<{
   const useUnifiedOverlayLayout =
     motif !== "compare_buildings" && motif !== "city_skyscrapers" && motif !== "bullseye_pins" && style !== "banner_impact";
 
+  // Transit badge is reserved up-front so callouts / neighbor labels never sit on top of it.
+  const transitBadgeText =
+    isIllustrated && motif === "transit_arrow" ? illSpec?.route_badge || visibleRoutes[0]?.label || "" : "";
+  const transitBadgePos = transitBadgeText
+    ? {
+        x: Math.min(1620, Math.max(460, focusX + 220)),
+        y: Math.min(920, Math.max(540, focusY + 180)),
+        w: Math.max(170, transitBadgeText.length * 34 + 44),
+        h: 58,
+      }
+    : null;
+
   const baseOccupied: Rect[] = [
     { x: 0, y: 0, w: 1920, h: headlineSafeY },
     { x: 0, y: 1005, w: 940, h: 75 },
+    ...(transitBadgePos
+      ? [{ x: transitBadgePos.x - transitBadgePos.w / 2 - 10, y: transitBadgePos.y - 39, w: transitBadgePos.w + 20, h: 78 }]
+      : []),
     {
       x: targetPolyBox.x - 16,
       y: targetPolyBox.y - 16,
@@ -599,7 +657,7 @@ const BannerHeadlineOverlay: React.FC<{
       style={{
         width: 1280,
         height: 720,
-        background: isIllustrated
+        background: usesBrightMap
           ? "linear-gradient(160deg, #0D6AE0 0%, #0952B8 100%)"
           : "radial-gradient(circle at 68% 52%, #17365D 0%, #0A1628 75%)",
         overflow: "hidden",
@@ -618,7 +676,7 @@ const BannerHeadlineOverlay: React.FC<{
             filter: isIllustrated
               ? "brightness(1.06) contrast(1.12) saturate(1.24)"
               : style === "banner_impact"
-                ? "brightness(0.74) contrast(1.14) saturate(0.82)"
+                ? "brightness(0.95) contrast(1.10) saturate(1.10)"
                 : "brightness(0.84) contrast(1.22) saturate(1.20)",
           }}
         />
@@ -665,6 +723,18 @@ const BannerHeadlineOverlay: React.FC<{
           pointerEvents: "none",
         }}
       />
+
+      {/* Subject spotlight: gently darken edges so the eye lands on the red region / pins first */}
+      {usesBrightMap ? (
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            background: `radial-gradient(ellipse 62% 58% at ${((spotlightX / 1920) * 100).toFixed(1)}% ${((spotlightY / 1080) * 100).toFixed(1)}%, rgba(0,0,0,0) 55%, rgba(4, 12, 28, 0.30) 100%)`,
+            pointerEvents: "none",
+          }}
+        />
+      ) : null}
 
       {/* Scaled 1920x1080 GIS & Illustration Layer */}
       <svg
@@ -849,14 +919,8 @@ const BannerHeadlineOverlay: React.FC<{
         })}
 
         {/* Optional transit badge ONLY when motif === "transit_arrow" */}
-        {isIllustrated &&
-        motif === "transit_arrow" &&
-        (illSpec?.route_badge || visibleRoutes[0]?.label) ? (
-          <TransitBadge
-            x={Math.min(1620, Math.max(460, focusX + 220))}
-            y={Math.min(920, Math.max(540, focusY + 180))}
-            text={illSpec?.route_badge || visibleRoutes[0]?.label || ""}
-          />
+        {transitBadgePos ? (
+          <TransitBadge x={transitBadgePos.x} y={transitBadgePos.y} text={transitBadgeText} />
         ) : null}
 
         {/* Collision-free Geographic Neighbor City Labels */}
@@ -1119,21 +1183,34 @@ const BannerHeadlineOverlay: React.FC<{
 
         {/* Bullseye pins (pattern for 2-tier banner or multi-city hubs) */}
         {motif === "bullseye_pins" || style === "banner_impact" ? (
-          <g>
-            {(markers.length > 0
-              ? markers.slice(0, 5)
-              : [{ name: targetPlace, x: focusX, y: focusY, lat: 0, lon: 0, kind: "city" as const }]
-            )
-              .filter((mk) => mk.x >= 40 && mk.x <= 1880 && mk.y >= 40 && mk.y <= 1040)
-              .map((mk, idx) => (
-                <BullseyeTargetPin
-                  key={`bpin-${idx}`}
-                  x={mk.x}
-                  y={mk.y}
-                  r={idx === 0 ? 28 : 22}
+          pins.length >= 2 ? (
+            <g>
+              {pins.map((pin) => (
+                <NumberedCityPin
+                  key={`npin-${pin.rank}`}
+                  x={pin.x}
+                  y={pin.y}
+                  rank={pin.rank}
+                  name={pin.name}
+                  labelSide={pinLabelPlacements.find((pl) => pl.rank === pin.rank)?.side ?? "above"}
+                  emphasize={pin.rank === 1}
                 />
               ))}
-          </g>
+            </g>
+          ) : (
+            <g>
+              {(usesBrightMap
+                ? [{ name: targetPlace, x: pins[0]?.x ?? focusX, y: pins[0]?.y ?? focusY }]
+                : markers.length > 0
+                  ? markers.slice(0, 5)
+                  : [{ name: targetPlace, x: focusX, y: focusY }]
+              )
+                .filter((mk) => mk.x >= 40 && mk.x <= 1880 && mk.y >= 40 && mk.y <= 1040)
+                .map((mk, idx) => (
+                  <BullseyeTargetPin key={`bpin-${idx}`} x={mk.x} y={mk.y} r={idx === 0 ? 30 : 22} />
+                ))}
+            </g>
+          )
         ) : null}
 
         {/* Bold Yellow Directional Pointer Arrow pointing cleanly at target region (collision-aware) */}

@@ -357,6 +357,19 @@ def build_youtube_metadata(
             "software": credit_info["software_line"],
         },
     }
+    variant_list = [v for v in ((thumbnail_spec or {}).get("variants") or []) if isinstance(v, dict)]
+    if variant_list:
+        rec_idx = int((thumbnail_spec or {}).get("recommended_index") or 0)
+        payload["thumbnail_variants"] = [
+            {
+                "index": i + 1,
+                "path": f"out/thumbnail_{i + 1}.png",
+                "concept": str(v.get("concept") or ""),
+                "text": f"{v.get('top_hook', '')} / {v.get('bottom_impact', '')}",
+                "recommended": i == rec_idx,
+            }
+            for i, v in enumerate(variant_list)
+        ]
     if pinned_comment:
         payload["pinned_comment"] = pinned_comment
     return payload
@@ -385,6 +398,10 @@ def format_youtube_post_text(metadata: dict[str, Any]) -> str:
             f"・カテゴリID: {metadata.get('category_id', '27')} / 言語: {metadata.get('default_language', 'ja')}",
             f"・動画ファイル: {metadata.get('video_path', 'out/video.mp4')}",
             f"・サムネイル: {metadata.get('thumbnail_path', 'out/thumbnail.png')}",
+            *[
+                f"  - 案{v['index']}{'（推奨）' if v.get('recommended') else ''}: {v['path']} [{v.get('concept', '')}] {v.get('text', '')}"
+                for v in metadata.get("thumbnail_variants", [])
+            ],
             "",
             "【タグ（5〜10個・YouTube Studio貼り付け用）】",
             ", ".join(metadata.get("tags", [])),

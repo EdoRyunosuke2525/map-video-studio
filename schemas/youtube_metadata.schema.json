@@ -49,6 +49,22 @@
     },
     "video_path": { "type": "string" },
     "thumbnail_path": { "type": "string" },
+    "thumbnail_variants": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "properties": {
+          "index": { "type": "integer", "minimum": 1 },
+          "path": { "type": "string" },
+          "concept": { "type": "string" },
+          "text": { "type": "string" },
+          "recommended": { "type": "boolean" }
+        },
+        "required": ["index", "path", "concept", "recommended"],
+        "additionalProperties": false
+      }
+    },
     "ai_disclosure": { "type": "boolean" },
     "credits_summary": {
       "type": "object",

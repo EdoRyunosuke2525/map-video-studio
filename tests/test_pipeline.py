@@ -2016,15 +2016,36 @@ def test_thumbnail_stage_spec_cli_and_remote_render(tmp_path: Path) -> None:
         "color_scheme": "yellow_red",
         "map_callout": "新潟市・鳥屋野潟",
     }
+    mock_variants = {
+        "variants": [
+            {**mock_spec, "variant_id": "v1", "concept": "map_focus", "rationale": "地図で場所を伝える"},
+            {
+                **mock_spec,
+                "variant_id": "v2",
+                "concept": "hook_banner",
+                "visual_style": "banner_impact",
+                "text_layout": "banner",
+                "top_hook": "海面より低い",
+                "bottom_impact": "77万人都市",
+                "rationale": "数字で殴る",
+            },
+        ],
+        "recommended_index": 0,
+    }
 
     def fake_exec(cmd: list[str], timeout: int) -> subprocess.CompletedProcess[str]:
         return subprocess.CompletedProcess(
-            cmd, 0, stdout=json.dumps({"structured_output": mock_spec}), stderr=""
+            cmd, 0, stdout=json.dumps({"structured_output": mock_variants}), stderr=""
         )
 
     runner = AgyRunner(cfg, executor=fake_exec, agy_executable="agy-mock")
     gen = generate_thumbnail_spec(cfg, run_paths, offline=False, force=True, agy_runner=runner)
     assert gen["emphasis_word"] == "77万人"
+    # Dark 'hydrology' style is mapped back to the concept's bright illustrated layout
+    assert gen["visual_style"] == "illustrated_map"
+    assert [v["concept"] for v in gen["variants"]] == ["map_focus", "hook_banner"]
+    assert gen["recommended_index"] == 0
+    assert validate_json(gen, schema_path) == []
     assert run_paths.thumbnail_spec_file.exists()
 
     # Check remote_render includes 06_thumbnail.json
@@ -3500,15 +3521,35 @@ def test_bright_illustrated_thumbnail_default_and_offline_map(tmp_path: Path) ->
             stdout=json.dumps(
                 {
                     "structured_output": {
-                        "top_hook": "地形がヤバすぎる",
-                        "bottom_impact": "日本の都市7選",
-                        "emphasis_word": "7選",
-                        "badge_text": "7選",
-                        "question_mark_accent": False,
-                        "selected_scene_id": "s01",
-                        "visual_style": "satellite_hook",
-                        "color_scheme": "yellow_red",
-                        "map_callout": "旭川・長崎",
+                        "variants": [
+                            {
+                                "variant_id": "v1",
+                                "concept": "map_focus",
+                                "top_hook": "地形がヤバすぎる",
+                                "bottom_impact": "日本の都市7選",
+                                "emphasis_word": "7選",
+                                "badge_text": "7選",
+                                "question_mark_accent": False,
+                                "selected_scene_id": "s01",
+                                "visual_style": "satellite_hook",
+                                "color_scheme": "yellow_red",
+                                "map_callout": "旭川・長崎",
+                            },
+                            {
+                                "variant_id": "v2",
+                                "concept": "illustration_compare",
+                                "top_hook": "極端な地形なのに",
+                                "bottom_impact": "なぜ大都市？",
+                                "emphasis_word": "大都市",
+                                "badge_text": "7選",
+                                "question_mark_accent": True,
+                                "selected_scene_id": "s01",
+                                "visual_style": "illustrated_compare",
+                                "color_scheme": "yellow_red",
+                                "map_callout": "旭川",
+                            },
+                        ],
+                        "recommended_index": 0,
                     }
                 }
             ),

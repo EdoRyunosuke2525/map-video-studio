@@ -565,6 +565,59 @@ export const BullseyeTargetPin: React.FC<{ x: number; y: number; r?: number }> =
 );
 
 /**
+ * Numbered bullseye pin + outlined name label for 「〇選」 multi-city thumbnails.
+ * `labelSide` lets the caller alternate labels above/below to avoid collisions.
+ */
+export const NumberedCityPin: React.FC<{
+  x: number;
+  y: number;
+  rank: number;
+  name: string;
+  labelSide: "above" | "below" | "right" | "left";
+  emphasize?: boolean;
+}> = ({ x, y, rank, name, labelSide, emphasize = false }) => {
+  const r = emphasize ? 34 : 28;
+  const fontSize = emphasize ? 44 : 38;
+  const labelY =
+    labelSide === "above"
+      ? y - r - 18
+      : labelSide === "below"
+        ? y + r + fontSize + 6
+        : y + Math.round(fontSize * 0.36);
+  const labelX = labelSide === "right" ? x + r + 12 : labelSide === "left" ? x - r - 12 : x;
+  const anchor: "start" | "middle" | "end" = labelSide === "right" ? "start" : labelSide === "left" ? "end" : "middle";
+  return (
+    <g>
+      <circle cx={x} cy={y + 4} r={r + 4} fill="rgba(0,0,0,0.42)" />
+      <circle cx={x} cy={y} r={r} fill={emphasize ? "#DC2626" : "#FFD600"} stroke="#0F172A" strokeWidth={5} />
+      <text
+        x={x}
+        y={y + Math.round(r * 0.42)}
+        textAnchor="middle"
+        fill={emphasize ? "#FFFFFF" : "#0F172A"}
+        fontSize={Math.round(r * 1.25)}
+        fontWeight={900}
+        fontFamily={TOCHI_THEME.thumbnailFontFamily}
+      >
+        {rank}
+      </text>
+      {name ? (
+        <OutlinedSvgLabel
+          x={labelX}
+          y={labelY}
+          text={name}
+          fontSize={fontSize}
+          fill="#FFFFFF"
+          strokeColor="#080E18"
+          strokeWidth={11}
+          textAnchor={anchor}
+        />
+      ) : null}
+    </g>
+  );
+};
+
+/**
  * Sky-blue or white rounded transit badge (e.g. 上越新幹線).
  */
 export const TransitBadge: React.FC<{

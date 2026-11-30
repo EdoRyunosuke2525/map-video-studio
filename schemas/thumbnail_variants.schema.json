@@ -1,0 +1,204 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ThumbnailVariants",
+  "description": "LLM output for the thumbnail stage: 2-3 distinct thumbnail designs plus the recommended one.",
+  "type": "object",
+  "properties": {
+    "variants": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "properties": {
+          "variant_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 12
+          },
+          "concept": {
+            "type": "string",
+            "enum": [
+              "map_focus",
+              "illustration_compare",
+              "hook_banner"
+            ],
+            "description": "map_focus = accurate map + red region/pins; illustration_compare = building/tag contrast; hook_banner = bold 2-tier banner hook"
+          },
+          "rationale": {
+            "type": "string",
+            "maxLength": 200
+          },
+          "top_hook": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 16
+          },
+          "bottom_impact": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 16
+          },
+          "emphasis_word": {
+            "type": "string"
+          },
+          "badge_text": {
+            "type": "string"
+          },
+          "question_mark_accent": {
+            "type": "boolean"
+          },
+          "selected_scene_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "visual_style": {
+            "type": "string",
+            "enum": [
+              "satellite_hook",
+              "illustrated_map",
+              "illustrated_compare",
+              "banner_impact",
+              "coastline_glow",
+              "vector_arrow",
+              "hydrology",
+              "satellite_callout"
+            ]
+          },
+          "color_scheme": {
+            "type": "string",
+            "enum": [
+              "yellow_red",
+              "gold_white",
+              "cyan_yellow"
+            ]
+          },
+          "map_callout": {
+            "type": "string"
+          },
+          "text_layout": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "outlined",
+              "banner"
+            ]
+          },
+          "illustration_elements": {
+            "type": "object",
+            "properties": {
+              "motif": {
+                "type": "string",
+                "enum": [
+                  "none",
+                  "city_skyscrapers",
+                  "compare_buildings",
+                  "transit_arrow",
+                  "region_highlight",
+                  "bullseye_pins"
+                ]
+              },
+              "highlight_region_name": {
+                "type": "string"
+              },
+              "pointer_arrow": {
+                "type": "boolean"
+              },
+              "route_badge": {
+                "type": "string"
+              },
+              "neighbor_labels": {
+                "type": "array",
+                "maxItems": 4,
+                "items": {
+                  "type": "string"
+                }
+              },
+              "compare_items": {
+                "type": "array",
+                "maxItems": 4,
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "label": {
+                      "type": "string"
+                    },
+                    "tag_text": {
+                      "type": "string"
+                    },
+                    "scale": {
+                      "type": "string",
+                      "enum": [
+                        "large",
+                        "medium",
+                        "small"
+                      ]
+                    },
+                    "icon": {
+                      "type": "string",
+                      "enum": [
+                        "skyscraper",
+                        "building",
+                        "port",
+                        "train",
+                        "house"
+                      ]
+                    },
+                    "position": {
+                      "type": "string",
+                      "enum": [
+                        "auto",
+                        "left",
+                        "right",
+                        "center",
+                        "top",
+                        "bottom"
+                      ]
+                    },
+                    "highlight": {
+                      "type": "boolean"
+                    },
+                    "lat": {
+                      "type": "number"
+                    },
+                    "lon": {
+                      "type": "number"
+                    }
+                  },
+                  "required": [
+                    "label"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "concept",
+          "top_hook",
+          "bottom_impact",
+          "emphasis_word",
+          "badge_text",
+          "question_mark_accent",
+          "selected_scene_id",
+          "visual_style",
+          "color_scheme",
+          "map_callout"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "recommended_index": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 2
+    }
+  },
+  "required": [
+    "variants",
+    "recommended_index"
+  ],
+  "additionalProperties": false
+}

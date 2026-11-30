@@ -49,7 +49,9 @@ permissions:
 jobs:
   render-video:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    # 15-18 min long-form videos (~32k frames) need more than 90 min at concurrency=2.
+    # Keep in sync with src/remote_render.py::remote_wait_timeout_seconds (180 min cap).
+    timeout-minutes: 180
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -143,9 +145,21 @@ jobs:
           FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
         run: python pipeline.py assets --run-id "${{ steps.meta.outputs.run_id }}"
 
+      - name: Report video length and free resources
+        shell: bash
+        run: |
+          python - <<'EOF'
+          import json, pathlib
+          t = json.loads(pathlib.Path("runs/${{ steps.meta.outputs.run_id }}/05_timings.json").read_text(encoding="utf-8"))
+          print(f"total_duration_sec={t.get('total_duration_sec')} total_frames={t.get('total_frames')} scenes={len(t.get('scenes', []))}")
+          EOF
+          nproc; free -h; df -h .
+
       - name: Render video with Remotion
         env:
           REMOTION_USE_MANAGED_BROWSER: "1"
+          # Long-form renders bundle 40+ scenes of map data; give the Node bundler/renderer headroom.
+          NODE_OPTIONS: "--max-old-space-size=6144"
         run: |
           python pipeline.py render \
             --run-id "${{ steps.meta.outputs.run_id }}" \
@@ -153,13 +167,15 @@ jobs:
             --concurrency "${{ steps.meta.outputs.concurrency }}" \
             --managed-browser
 
-      - name: Render YouTube thumbnail (1280x720) with Remotion
+      # Renders every variant in 06_thumbnail.json (out/thumbnail_<n>.png + out/thumbnail.png).
+      # No --offline: the staged 06_thumbnail.json is reused (no LLM call), but GSI relief/pale
+      # tiles must be fetched so the map is framed on the thumbnail's own subjects.
+      - name: Render YouTube thumbnails (1280x720, 2-3 variants) with Remotion
         env:
           REMOTION_USE_MANAGED_BROWSER: "1"
         run: |
           python pipeline.py thumbnail \
             --run-id "${{ steps.meta.outputs.run_id }}" \
-            --offline \
             --managed-browser
 
       - name: Upload rendered video and metadata artifact
@@ -169,6 +185,7 @@ jobs:
           path: |
             runs/${{ steps.meta.outputs.run_id }}/out/video.mp4
             runs/${{ steps.meta.outputs.run_id }}/out/thumbnail.png
+            runs/${{ steps.meta.outputs.run_id }}/out/thumbnail_*.png
             runs/${{ steps.meta.outputs.run_id }}/out/description.txt
             runs/${{ steps.meta.outputs.run_id }}/out/youtube_metadata.json
             runs/${{ steps.meta.outputs.run_id }}/out/youtube_post.txt

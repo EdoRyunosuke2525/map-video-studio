@@ -8,13 +8,13 @@ import json
 import math
 import os
 import re
+import shutil
 import subprocess
 from pathlib import Path
 from typing import Any
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
-from src.agy_runner import AgyExecutionError, AgyRunner
 from src.assets.gsi_tiles import _assemble_mosaic_rgba, fetch_gsi_tile_mosaic, get_layer_spec
 from src.assets.japan_geo import (
     canvas_bbox_latlon,
@@ -25,9 +25,17 @@ from src.assets.japan_geo import (
     project_to_canvas,
 )
 from src.assets.night_lights import load_japan_cities, lookup_city
+from src.assets.thumbnail_framing import (
+    SafeBox,
+    fit_viewport,
+    points_inside,
+    subject_points_from_rings,
+    validate_thumbnail_geometry,
+)
 from src.assets.vector_fetcher import geocode_japan_place, resolve_region_polygons
 from src.assets.youtube_metadata import write_youtube_metadata_outputs
 from src.config import PipelineConfig, resolve_browser_executable, resolve_ffmpeg_executables
+from src.llm_runner import BaseLLMRunner, LLMExecutionError, create_llm_runner
 from src.prompt_loader import render_prompt_template
 from src.run_manager import RunPaths, save_run_meta
 from src.schema_validator import validate_json
@@ -161,13 +169,13 @@ def _build_illustration_elements(
         motif = "region_highlight"
 
     neighbor_labels: list[str] = []
-    seen_nb = {target_place.rstrip("市町村区")}
+    seen_nb = {_short_place_label(target_place).rstrip("市町村区")}
     for name_cand in [*featured, *(str(m.get("name") or "") for m in markers)]:
-        short = re.split(r"[（(・\s]", name_cand, maxsplit=1)[0].strip()
+        short = _short_place_label(name_cand)
         if not short or short.rstrip("市町村区") in seen_nb:
             continue
         seen_nb.add(short.rstrip("市町村区"))
-        neighbor_labels.append(short[:8])
+        neighbor_labels.append(short)
         if len(neighbor_labels) >= 3:
             break
 
@@ -180,8 +188,8 @@ def _build_illustration_elements(
 
     compare_items: list[dict[str, Any]] = []
     if motif == "compare_buildings":
-        primary_label = (featured[0] if featured else target_place or "中心地")[:8]
-        secondary_label = (featured[1] if len(featured) > 1 else (neighbor_labels[0] if neighbor_labels else "周辺地域"))[:8]
+        primary_label = _short_place_label(featured[0] if featured else target_place or "中心地")
+        secondary_label = _short_place_label(featured[1] if len(featured) > 1 else (neighbor_labels[0] if neighbor_labels else "周辺地域"))
         compare_items = [
             {
                 "label": primary_label,
@@ -315,76 +323,169 @@ def _summarize_scenes_for_prompt(script_data: dict[str, Any]) -> str:
     return "\n".join(rows[:36])
 
 
-def generate_thumbnail_spec(
-    cfg: PipelineConfig,
-    run_paths: RunPaths,
-    *,
-    offline: bool = False,
-    force: bool = False,
-    agy_runner: AgyRunner | None = None,
+VARIANT_CONCEPTS: tuple[str, ...] = ("map_focus", "illustration_compare", "hook_banner")
+CONCEPT_STYLE = {
+    "map_focus": "illustrated_map",
+    "illustration_compare": "illustrated_compare",
+    "hook_banner": "banner_impact",
+}
+
+
+def _fit_copy(top: str, bottom: str, max_total: int = 22) -> tuple[str, str]:
+    top = _clean_ja_phrase(top, 11)
+    bottom = _clean_ja_phrase(bottom, max(5, min(11, max_total - len(top))))
+    return top, bottom
+
+
+def build_fallback_thumbnail_variants(
+    plan_data: dict[str, Any] | None,
+    script_data: dict[str, Any],
+    map_data: dict[str, Any] | None = None,
+    count: int = 3,
 ) -> dict[str, Any]:
-    """Generate (or reuse) 06_thumbnail.json using agy, with deterministic offline fallback."""
-    if not run_paths.script_file.exists():
-        raise FileNotFoundError(f"02_script.json not found in {run_paths.root}. Run 'script' stage first.")
+    """Deterministic 2-3 variant set (map focus / illustration compare / hook banner)."""
+    base = build_fallback_thumbnail_spec(plan_data, script_data, map_data)
+    theme = (plan_data or {}).get("theme", {})
+    fmt = str(theme.get("format_type") or script_data.get("format_type") or "")
+    featured = [str(p).strip() for p in (theme.get("featured_places") or script_data.get("featured_places") or []) if str(p).strip()]
+    target_place = str(theme.get("target_place") or script_data.get("target_place") or "").strip()
+    best_scene = _pick_best_map_scene(script_data, map_data)
+    callout_val = str(best_scene.get("visual_spec", {}).get("callout_value") or "").strip()
 
-    schema_rel = cfg.schemas.get("thumbnail", "schemas/thumbnail.schema.json")
-    schema_path = cfg.resolve_path(schema_rel)
-
-    if run_paths.thumbnail_spec_file.exists() and not force:
-        existing = json.loads(run_paths.thumbnail_spec_file.read_text(encoding="utf-8"))
-        if not validate_json(existing, schema_path):
-            return existing
-
-    plan_data = (
-        json.loads(run_paths.plan_file.read_text(encoding="utf-8"))
-        if run_paths.plan_file.exists()
-        else None
+    # 1) map_focus: accurate map; multi-city lists show every city as numbered pins.
+    base["top_hook"], base["bottom_impact"] = _fit_copy(base["top_hook"], base["bottom_impact"])
+    v_map = copy.deepcopy(base)
+    v_map["visual_style"] = "illustrated_map"
+    v_map["text_layout"] = "outlined"
+    map_el = _build_illustration_elements(
+        style="illustrated_map",
+        theme=theme,
+        script_data=script_data,
+        best_scene=best_scene,
+        target_place=target_place,
+        callout_val=callout_val,
     )
-    script_data = json.loads(run_paths.script_file.read_text(encoding="utf-8"))
-    map_data = (
-        json.loads(run_paths.map_data_file.read_text(encoding="utf-8"))
-        if run_paths.map_data_file.exists()
-        else None
+    if fmt == "multi_city_list" and len(featured) >= 3:
+        map_el["motif"] = "bullseye_pins"
+        map_el["pointer_arrow"] = False
+        map_el.pop("route_badge", None)
+    v_map["illustration_elements"] = map_el
+
+    # 2) illustration_compare: two concrete places with size-contrasting buildings + tags.
+    v_cmp = copy.deepcopy(base)
+    v_cmp["visual_style"] = "illustrated_compare"
+    v_cmp["text_layout"] = "outlined"
+    cmp_theme = dict(theme)
+    if fmt == "multi_city_list" and len(featured) >= 2:
+        cmp_theme["featured_places"] = [featured[0], featured[-1]]
+    v_cmp["illustration_elements"] = _build_illustration_elements(
+        style="illustrated_compare",
+        theme=cmp_theme,
+        script_data=script_data,
+        best_scene=best_scene,
+        target_place=target_place,
+        callout_val=callout_val,
     )
-
-    thumb_cfg = cfg.raw.get("thumbnail", {}) if isinstance(cfg.raw, dict) else {}
-    max_chars = int(thumb_cfg.get("max_total_chars", 22))
-    prompt_rel = cfg.prompts.get("thumbnail", "prompts/thumbnail.md")
-    prompt_path = cfg.resolve_path(prompt_rel)
-
-    spec: dict[str, Any] | None = None
-    if not offline and prompt_path.exists():
-        plan_json_text = json.dumps(plan_data or {}, ensure_ascii=False, indent=2)
-        scenes_summary = _summarize_scenes_for_prompt(script_data)
-        prompt_text = render_prompt_template(
-            prompt_path,
-            {
-                "plan_json": plan_json_text,
-                "scenes_summary": scenes_summary,
-            },
+    cmp_labels = [
+        _short_place_label(str(it.get("label") or ""), 6)
+        for it in v_cmp["illustration_elements"].get("compare_items") or []
+    ]
+    if len(cmp_labels) >= 2 and all(cmp_labels[:2]):
+        top = f"{cmp_labels[0]}と{cmp_labels[1]}"
+        v_cmp["top_hook"], v_cmp["bottom_impact"] = _fit_copy(
+            top if len(top) <= 11 else f"{cmp_labels[0]}vs{cmp_labels[1]}", "明暗を分けたのは"
         )
-        runner = agy_runner or AgyRunner(cfg)
-        try:
-            spec = runner.run_json_prompt(
-                stage="thumbnail",
-                prompt_text=prompt_text,
-                schema_path=schema_path,
-                logs_dir=run_paths.logs_dir,
-                extra_validator=lambda d: validate_thumbnail_spec(d, max_total_chars=max_chars + 2),
-            )
-        except (AgyExecutionError, FileNotFoundError):
-            spec = None
+        v_cmp["emphasis_word"] = "明暗"
+        v_cmp["question_mark_accent"] = True
 
-    if spec is None:
-        spec = build_fallback_thumbnail_spec(plan_data, script_data, map_data)
+    # 3) hook_banner: blunt 2-tier banner with the core question and the gap number.
+    v_ban = copy.deepcopy(base)
+    v_ban["visual_style"] = "banner_impact"
+    v_ban["text_layout"] = "banner"
+    core_q = str(theme.get("hook_paradox") or theme.get("core_question") or "").strip()
+    if core_q:
+        top, bottom = _fit_copy(core_q.rstrip("？?"), base["bottom_impact"])
+        if top == v_map["top_hook"]:
+            top, bottom = _fit_copy(str(theme.get("core_question") or core_q).rstrip("？?"), base["bottom_impact"])
+        v_ban["top_hook"], v_ban["bottom_impact"] = top, bottom
+        v_ban["question_mark_accent"] = True
+    v_ban["illustration_elements"] = {
+        "motif": "bullseye_pins",
+        "highlight_region_name": base.get("illustration_elements", {}).get("highlight_region_name", target_place),
+        "pointer_arrow": False,
+        "neighbor_labels": [],
+    }
 
-    # Ensure selected_scene_id actually exists in script scenes
+    variants = [v_map, v_cmp, v_ban]
+    rationales = [
+        "地図上の対象地域（赤塗り/ピン）で『どこの話か』を0.5秒で伝える",
+        "建物サイズ差とタグで規模・格差のギャップを直感的に見せる",
+        "問い＋数字の2段バナーで一覧画面でも最も目立たせる",
+    ]
+    for i, (v, concept) in enumerate(zip(variants, VARIANT_CONCEPTS)):
+        v["variant_id"] = f"v{i + 1}"
+        v["concept"] = concept
+        v["rationale"] = rationales[i]
+    count = max(1, min(3, int(count)))
+    recommended = 1 if fmt == "versus_compare" else 0
+    variants = variants[:count]
+    return {"variants": variants, "recommended_index": min(recommended, len(variants) - 1)}
+
+
+def validate_thumbnail_variants(payload: dict[str, Any], max_total_chars: int = 24) -> list[str]:
+    """Per-variant copy checks plus diversity (distinct concepts/styles, no duplicated copy)."""
+    errors: list[str] = []
+    variants = [v for v in (payload.get("variants") or []) if isinstance(v, dict)]
+    for i, v in enumerate(variants):
+        errors.extend(f"variants[{i}]: {e}" for e in validate_thumbnail_spec(v, max_total_chars=max_total_chars))
+    concepts = [str(v.get("concept") or "") for v in variants]
+    if len(set(concepts)) < len(concepts):
+        errors.append("Each variant must use a different concept (map_focus / illustration_compare / hook_banner).")
+    copies = [f"{v.get('top_hook')}|{v.get('bottom_impact')}" for v in variants]
+    if len(set(copies)) < len(copies):
+        errors.append("Variants must not reuse identical top_hook + bottom_impact copy; change the angle per variant.")
+    rec = payload.get("recommended_index")
+    if isinstance(rec, int) and not (0 <= rec < len(variants)):
+        errors.append(f"recommended_index {rec} is out of range for {len(variants)} variants.")
+    return errors
+
+
+def normalize_thumbnail_payload(payload: dict[str, Any]) -> dict[str, Any]:
+    """Return the stored 06_thumbnail.json shape: recommended variant mirrored at top level."""
+    if isinstance(payload.get("variants"), list) and payload["variants"]:
+        variants = [copy.deepcopy(v) for v in payload["variants"] if isinstance(v, dict)]
+        rec = int(payload.get("recommended_index") or 0)
+        rec = rec if 0 <= rec < len(variants) else 0
+    else:
+        single = {k: v for k, v in payload.items() if k not in {"variants", "recommended_index"}}
+        single.setdefault("concept", "map_focus" if single.get("visual_style") != "banner_impact" else "hook_banner")
+        single.setdefault("variant_id", "v1")
+        variants, rec = [single], 0
+    primary = copy.deepcopy(variants[rec])
+    return {**primary, "variants": variants, "recommended_index": rec}
+
+
+def _postprocess_variant(
+    spec: dict[str, Any],
+    *,
+    script_data: dict[str, Any],
+    plan_data: dict[str, Any] | None,
+    map_data: dict[str, Any] | None,
+    thumb_cfg: dict[str, Any],
+) -> dict[str, Any]:
+    spec = copy.deepcopy(spec)
     valid_ids = {sc.get("scene_id") for sc in script_data.get("scenes", [])}
     if spec.get("selected_scene_id") not in valid_ids and script_data.get("scenes"):
         spec["selected_scene_id"] = _pick_best_map_scene(script_data, map_data).get("scene_id", "s01")
 
     prefer_illustrated = bool(thumb_cfg.get("prefer_illustrated", True))
     allow_satellite = bool(thumb_cfg.get("allow_satellite_styles", False))
+    concept_style = CONCEPT_STYLE.get(str(spec.get("concept") or ""))
+    if concept_style and not allow_satellite and str(spec.get("visual_style") or "") not in CONCEPT_STYLE.values():
+        # The concept decides the layout family; dark/satellite styles are mapped back to it.
+        spec["visual_style"] = concept_style
+        if concept_style == "banner_impact":
+            spec["text_layout"] = "banner"
     if prefer_illustrated and not allow_satellite:
         scenes_by_id = {sc.get("scene_id"): sc for sc in script_data.get("scenes", [])}
         sel_sc = scenes_by_id.get(spec.get("selected_scene_id", "")) or _pick_best_map_scene(script_data, map_data)
@@ -406,12 +507,83 @@ def generate_thumbnail_spec(
                 target_place=str(theme_obj.get("target_place") or script_data.get("target_place") or ""),
                 callout_val=str(sel_sc.get("visual_spec", {}).get("callout_value") or ""),
             )
-
-    run_paths.thumbnail_spec_file.write_text(
-        json.dumps(spec, ensure_ascii=False, indent=2),
-        encoding="utf-8",
-    )
+    concept = str(spec.get("concept") or "")
+    if concept not in CONCEPT_STYLE:
+        style = str(spec.get("visual_style") or "")
+        spec["concept"] = {v: k for k, v in CONCEPT_STYLE.items()}.get(style, "map_focus")
     return spec
+
+
+def generate_thumbnail_spec(
+    cfg: PipelineConfig,
+    run_paths: RunPaths,
+    *,
+    offline: bool = False,
+    force: bool = False,
+    agy_runner: BaseLLMRunner | None = None,
+) -> dict[str, Any]:
+    """Generate (or reuse) 06_thumbnail.json with 2-3 design variants.
+
+    Top-level fields mirror the recommended variant for backwards compatibility
+    (youtube_metadata, older tooling); `variants` holds every design.
+    """
+    if not run_paths.script_file.exists():
+        raise FileNotFoundError(f"02_script.json not found in {run_paths.root}. Run 'script' stage first.")
+
+    schema_path = cfg.resolve_path(cfg.schemas.get("thumbnail", "schemas/thumbnail.schema.json"))
+    variants_schema_path = cfg.resolve_path(
+        cfg.schemas.get("thumbnail_variants", "schemas/thumbnail_variants.schema.json")
+    )
+
+    if run_paths.thumbnail_spec_file.exists() and not force:
+        existing = json.loads(run_paths.thumbnail_spec_file.read_text(encoding="utf-8"))
+        if not validate_json(existing, schema_path):
+            return normalize_thumbnail_payload(existing)
+
+    plan_data = json.loads(run_paths.plan_file.read_text(encoding="utf-8")) if run_paths.plan_file.exists() else None
+    script_data = json.loads(run_paths.script_file.read_text(encoding="utf-8"))
+    map_data = json.loads(run_paths.map_data_file.read_text(encoding="utf-8")) if run_paths.map_data_file.exists() else None
+
+    thumb_cfg = cfg.raw.get("thumbnail", {}) if isinstance(cfg.raw, dict) else {}
+    max_chars = int(thumb_cfg.get("max_total_chars", 22))
+    variant_count = max(1, min(3, int(thumb_cfg.get("variant_count", 3))))
+    prompt_path = cfg.resolve_path(cfg.prompts.get("thumbnail", "prompts/thumbnail.md"))
+
+    payload: dict[str, Any] | None = None
+    if not offline and prompt_path.exists():
+        prompt_text = render_prompt_template(
+            prompt_path,
+            {
+                "plan_json": json.dumps(plan_data or {}, ensure_ascii=False, indent=2),
+                "scenes_summary": _summarize_scenes_for_prompt(script_data),
+                "variant_count": variant_count,
+            },
+        )
+        runner = agy_runner or create_llm_runner(cfg)
+        try:
+            payload = runner.run_json_prompt(
+                stage="thumbnail",
+                prompt_text=prompt_text,
+                schema_path=variants_schema_path,
+                logs_dir=run_paths.logs_dir,
+                extra_validator=lambda d: validate_thumbnail_variants(d, max_total_chars=max_chars + 2),
+            )
+        except (LLMExecutionError, FileNotFoundError):
+            payload = None
+
+    if payload is None:
+        payload = build_fallback_thumbnail_variants(plan_data, script_data, map_data, count=variant_count)
+
+    variants = [
+        _postprocess_variant(v, script_data=script_data, plan_data=plan_data, map_data=map_data, thumb_cfg=thumb_cfg)
+        for v in (payload.get("variants") or [])[:variant_count]
+        if isinstance(v, dict)
+    ]
+    stored = normalize_thumbnail_payload(
+        {"variants": variants, "recommended_index": int(payload.get("recommended_index") or 0)}
+    )
+    run_paths.thumbnail_spec_file.write_text(json.dumps(stored, ensure_ascii=False, indent=2), encoding="utf-8")
+    return stored
 
 
 def _resolve_place_latlon(
@@ -513,6 +685,23 @@ def _reproject_scene_geo(
     return out
 
 
+def _project(lat: float, lon: float, view_lat: float, view_lon: float, zoom: float) -> tuple[float, float]:
+    return project_to_canvas(lat, lon, view_lat, view_lon, zoom, 1920, 1080)
+
+
+def _short_place_label(name: str, max_len: int = 8) -> str:
+    raw = str(name or "").strip()
+    paren = re.search(r"[（(]([^）)]+)[）)]", raw)
+    if paren and paren.group(1).strip().endswith("駅"):
+        return paren.group(1).strip()[:max_len]
+    base = re.split(r"[（(・\s/]", raw, maxsplit=1)[0].strip()
+    # Drop prefecture prefix for compact labels: 「三重県津市」→「津市」
+    m = re.match(r"^(?:.{2,3}?[都道府県])(.+[市区町村])$", base)
+    if m:
+        base = m.group(1)
+    return base[:max_len]
+
+
 def build_thumbnail_props(
     cfg: PipelineConfig,
     run_paths: RunPaths,
@@ -520,20 +709,37 @@ def build_thumbnail_props(
     *,
     enable_network: bool = True,
 ) -> dict[str, Any]:
-    """Assemble pixel-aligned ThumbnailProps so backdrop, region polygons, buildings, and labels share one projection."""
+    """Assemble pixel-aligned ThumbnailProps framed from the thumbnail's own subjects.
+
+    The viewport is derived from what the thumbnail draws (red region, compare cities, pins,
+    arrow target) via `fit_viewport`, so the backdrop map, highlight overlay, illustrations and
+    labels always describe the same place. Unresolvable subjects are dropped rather than being
+    replaced with unrelated scene markers.
+    """
     script_data = json.loads(run_paths.script_file.read_text(encoding="utf-8"))
     map_data = json.loads(run_paths.map_data_file.read_text(encoding="utf-8"))
+    plan_data = (
+        json.loads(run_paths.plan_file.read_text(encoding="utf-8")) if run_paths.plan_file.exists() else {}
+    )
+    theme = (plan_data or {}).get("theme") or {}
     scenes_by_id = {sc.get("scene_id"): sc for sc in script_data.get("scenes", [])}
     sel_id = thumbnail_spec.get("selected_scene_id", "")
     sel_scene = scenes_by_id.get(sel_id) or _pick_best_map_scene(script_data, map_data)
     sel_geo = map_data.get("scenes", {}).get(sel_scene.get("scene_id", ""))
 
+    thumb_cfg = cfg.raw.get("thumbnail", {}) if isinstance(cfg.raw, dict) else {}
+    safe = SafeBox.from_config(thumb_cfg)
+    framing_notes: list[str] = []
+
     style = str(thumbnail_spec.get("visual_style") or "illustrated_map")
     is_illustrated = style in {"illustrated_map", "illustrated_compare"}
-    ill_spec = thumbnail_spec.get("illustration_elements") if isinstance(thumbnail_spec.get("illustration_elements"), dict) else {}
+    uses_bright_map = is_illustrated or style == "banner_impact"
+    ill_spec = dict(thumbnail_spec.get("illustration_elements") or {}) if isinstance(
+        thumbnail_spec.get("illustration_elements"), dict
+    ) else {}
     motif = str(
         ill_spec.get("motif")
-        or ("compare_buildings" if style == "illustrated_compare" else "region_highlight" if style == "illustrated_map" else "none")
+        or ("compare_buildings" if style == "illustrated_compare" else "region_highlight" if style == "illustrated_map" else "bullseye_pins" if style == "banner_impact" else "none")
     )
 
     gsi_cfg = cfg.assets.get("gsi", {}) if isinstance(cfg.assets, dict) else {}
@@ -541,8 +747,26 @@ def build_thumbnail_props(
     tile_url_tpl = str(gsi_cfg.get("tile_url_template") or "https://cyberjapandata.gsi.go.jp/xyz/{layer}/{z}/{x}/{y}.{ext}")
     tile_cache_dir = Path(gsi_cfg["tile_cache_dir"]) if gsi_cfg.get("tile_cache_dir") else None
     vector_cache_dir = Path(gsi_cfg["vector_cache_dir"]) if gsi_cfg.get("vector_cache_dir") else Path("runs/.vector_cache")
+    n03_dir = Path(gsi_cfg["municipality_geojson_dir"]) if gsi_cfg.get("municipality_geojson_dir") else (vector_cache_dir / "n03")
+    n03_url_tpl = str(gsi_cfg.get("municipality_geojson_url_template") or "")
+    timeout_sec = int(cfg.assets.get("request_timeout_sec", 20))
 
-    target_place = str(script_data.get("target_place") or "").strip()
+    def _resolve(name: str) -> tuple[float, float] | None:
+        return _resolve_place_latlon(
+            name,
+            script_data=script_data,
+            geocoding_url=geocoding_url,
+            cache_dir=vector_cache_dir,
+            enable_network=enable_network,
+        )
+
+    target_place = str(script_data.get("target_place") or theme.get("target_place") or "").strip()
+    format_type = str(theme.get("format_type") or script_data.get("format_type") or "")
+    featured = [
+        str(p).strip()
+        for p in (theme.get("featured_places") or script_data.get("featured_places") or [])
+        if str(p).strip()
+    ]
     region_name = str(
         ill_spec.get("highlight_region_name")
         or target_place
@@ -550,129 +774,130 @@ def build_thumbnail_props(
         or ""
     ).strip()
 
-    # Resolve primary focus coordinates (real city / landmark)
-    focus_ll = _resolve_place_latlon(
-        target_place or region_name,
-        script_data=script_data,
-        geocoding_url=geocoding_url,
-        cache_dir=vector_cache_dir,
-        enable_network=enable_network,
-    )
+    # ---- 1. Resolve subjects in lat/lon (never invent coordinates) -------------------------
+    raw_reg_tokens = [tok.strip() for tok in re.split(r"(?:[・、,/]|vs|VS)", region_name) if tok.strip()]
+    primary_reg_name = raw_reg_tokens[0] if raw_reg_tokens else region_name
+    secondary_reg_name = raw_reg_tokens[1] if len(raw_reg_tokens) >= 2 else ""
+
+    focus_ll = _resolve(primary_reg_name) or (_resolve(target_place) if target_place else None)
+
+    resolved_compare: list[tuple[dict[str, Any], float, float]] = []
+    dropped_compare: list[str] = []
+    for item in [c for c in (ill_spec.get("compare_items") or []) if isinstance(c, dict)]:
+        c_lat, c_lon = item.get("lat"), item.get("lon")
+        if c_lat is None or c_lon is None:
+            ll = _resolve(str(item.get("label") or ""))
+            if ll is None:
+                dropped_compare.append(str(item.get("label") or ""))
+                continue
+            c_lat, c_lon = ll
+        resolved_compare.append((item, float(c_lat), float(c_lon)))
+    if dropped_compare:
+        framing_notes.append(f"dropped unresolvable compare items: {', '.join(dropped_compare)}")
+
+    if motif == "compare_buildings" and len(resolved_compare) < 2:
+        framing_notes.append("compare_buildings needs 2 resolvable places; switched to region_highlight")
+        motif = "region_highlight"
+        ill_spec["motif"] = motif
+        ill_spec["pointer_arrow"] = True
+        if resolved_compare and focus_ll is None:
+            focus_ll = (resolved_compare[0][1], resolved_compare[0][2])
+    if motif == "compare_buildings":
+        cmp_names = [str(it.get("label") or "").strip() for it, _, _ in resolved_compare[:2]]
+        if cmp_names and cmp_names[0]:
+            primary_reg_name = cmp_names[0]
+            secondary_reg_name = cmp_names[1] if len(cmp_names) > 1 and cmp_names[1] != cmp_names[0] else ""
+            focus_ll = (resolved_compare[0][1], resolved_compare[0][2])
+
+    # Pins: multi-city list videos show every featured city (or the explicit neighbor list).
+    pin_names: list[str] = []
+    if motif == "bullseye_pins" or style == "banner_impact":
+        pin_names = featured[:7] if featured else []
+    resolved_pins: list[tuple[str, float, float]] = []
+    for nm in pin_names:
+        ll = _resolve(nm)
+        if ll is not None:
+            resolved_pins.append((_short_place_label(nm), ll[0], ll[1]))
+    if motif == "bullseye_pins" and not resolved_pins and focus_ll is not None:
+        resolved_pins.append((_short_place_label(primary_reg_name or target_place), focus_ll[0], focus_ll[1]))
+
+    if focus_ll is None and resolved_pins:
+        focus_ll = (resolved_pins[0][1], resolved_pins[0][2])
     if focus_ll is None and sel_geo and sel_geo.get("markers"):
         m0 = sel_geo["markers"][0]
         focus_ll = (float(m0["lat"]), float(m0["lon"]))
+        framing_notes.append("focus fell back to selected scene marker")
     if focus_ll is None:
         mc = map_data.get("map_center", {"lat": 35.68, "lon": 139.69})
         focus_ll = (float(mc["lat"]), float(mc["lon"]))
+        framing_notes.append("focus fell back to map_center")
 
-    # Pre-resolve neighbor labels so regional framing covers target + neighbors cleanly
+    # Region polygons in lat/lon BEFORE framing so the red fill drives the viewport.
+    search_bbox = canvas_bbox_latlon(focus_ll[0], focus_ll[1], 8, 1920, 1080, pad_px=0.0)
+
+    def _region_rings(label: str) -> tuple[list[list[tuple[float, float]]], str]:
+        if not label:
+            return [], "none"
+        try:
+            return resolve_region_polygons(
+                label,
+                search_bbox,
+                enable_network=enable_network,
+                cache_dir=vector_cache_dir,
+                timeout_sec=timeout_sec,
+                n03_dir=n03_dir,
+                n03_url_template=n03_url_tpl,
+            )
+        except Exception:  # noqa: BLE001 - region lookup is best effort
+            return [], "none"
+
+    draws_region = uses_bright_map and motif in {"region_highlight", "transit_arrow", "city_skyscrapers", "compare_buildings"}
+    primary_rings, reg_src = _region_rings(primary_reg_name) if (draws_region or not uses_bright_map) else ([], "none")
+    secondary_rings, _ = _region_rings(secondary_reg_name) if (draws_region and secondary_reg_name) else ([], "none")
+
     raw_neighbors = [str(n).strip() for n in (ill_spec.get("neighbor_labels") or []) if str(n).strip()]
     resolved_neighbors: list[tuple[str, float, float, int | None]] = []
     for nb_name in raw_neighbors[:4]:
-        nb_ll = _resolve_place_latlon(
-            nb_name,
-            script_data=script_data,
-            geocoding_url=geocoding_url,
-            cache_dir=vector_cache_dir,
-            enable_network=enable_network,
-        )
+        nb_ll = _resolve(nb_name)
         if nb_ll is not None:
             hit_c = lookup_city(nb_name)
             pop_val = int(hit_c["pop"]) if hit_c and "pop" in hit_c else None
             resolved_neighbors.append((nb_name, nb_ll[0], nb_ll[1], pop_val))
 
-    # Pre-resolve explicit compare_items locations too BEFORE framing viewport
-    raw_compare = [c for c in (ill_spec.get("compare_items") or []) if isinstance(c, dict)]
-    resolved_compare_coords: list[tuple[dict[str, Any], float, float]] = []
-    markers_pool = (sel_geo or {}).get("markers") or []
-    for idx, item in enumerate(raw_compare):
-        c_lat = item.get("lat")
-        c_lon = item.get("lon")
-        if c_lat is None or c_lon is None:
-            resolved_ll = _resolve_place_latlon(
-                str(item.get("label") or ""),
-                script_data=script_data,
-                geocoding_url=geocoding_url,
-                cache_dir=vector_cache_dir,
-                enable_network=enable_network,
-            )
-            if resolved_ll is not None:
-                c_lat, c_lon = resolved_ll
-            elif idx < len(markers_pool):
-                c_lat = float(markers_pool[idx]["lat"])
-                c_lon = float(markers_pool[idx]["lon"])
-            else:
-                c_lat = focus_ll[0] + (0.008 if idx == 1 else -0.008)
-                c_lon = focus_ll[1] + (0.012 if idx == 1 else -0.012)
-        resolved_compare_coords.append((item, float(c_lat), float(c_lon)))
+    # ---- 2. Subject-driven framing -----------------------------------------------------------
+    subjects: list[tuple[float, float]] = []
+    if motif == "compare_buildings":
+        subjects = [(lat, lon) for _, lat, lon in resolved_compare[:3]]
+    elif motif == "bullseye_pins" or (style == "banner_impact" and resolved_pins):
+        subjects = [(lat, lon) for _, lat, lon in resolved_pins] or [focus_ll]
+    else:
+        subjects = [focus_ll] + subject_points_from_rings(primary_rings)
+        if secondary_rings:
+            subjects += subject_points_from_rings(secondary_rings)
 
-    # Determine authoritative thumbnail viewport (lat, lon, zoom)
-    orig_view = (sel_geo or {}).get("map_view") or map_data.get("map_center") or {"lat": focus_ll[0], "lon": focus_ll[1], "zoom": 10}
-    view_lat = float(orig_view.get("lat", focus_ll[0]))
-    view_lon = float(orig_view.get("lon", focus_ll[1]))
-    view_zoom = int((sel_geo or {}).get("effective_zoom") or orig_view.get("zoom", 10))
+    if uses_bright_map:
+        is_muni = primary_reg_name.endswith(("市", "区", "町", "村"))
+        framing = fit_viewport(
+            subjects,
+            safe=safe,
+            min_zoom=5,
+            max_zoom=11 if motif in {"region_highlight", "transit_arrow"} else 10,
+            single_point_zoom=10 if is_muni else 9,
+        )
+        view_lat, view_lon, view_zoom = framing.lat, framing.lon, framing.zoom
+        framing_notes.extend(framing.notes)
+    else:
+        orig_view = (sel_geo or {}).get("map_view") or map_data.get("map_center") or {"lat": focus_ll[0], "lon": focus_ll[1], "zoom": 10}
+        view_lat = float(orig_view.get("lat", focus_ll[0]))
+        view_lon = float(orig_view.get("lon", focus_ll[1]))
+        view_zoom = int((sel_geo or {}).get("effective_zoom") or orig_view.get("zoom", 10))
 
-    # Smart framing for compare_buildings: center both cities in lower-center zone with wide left/right margins
-    if is_illustrated and motif == "compare_buildings" and len(resolved_compare_coords) >= 2:
-        pts_cmp = [(lat, lon) for _, lat, lon in resolved_compare_coords[:2]]
-        min_lat = min(p[0] for p in pts_cmp)
-        max_lat = max(p[0] for p in pts_cmp)
-        min_lon = min(p[1] for p in pts_cmp)
-        max_lon = max(p[1] for p in pts_cmp)
-        c_lon = (min_lon + max_lon) / 2.0
-        c_lat = (min_lat + max_lat) / 2.0
-        fit_z = 9
-        for z_try in range(10, 5, -1):
-            wx1, wy1 = latlon_to_world_pixel(max_lat, min_lon, z_try)
-            wx2, wy2 = latlon_to_world_pixel(min_lat, max_lon, z_try)
-            if (wx2 - wx1) <= 680 and (wy2 - wy1) <= 280:
-                fit_z = z_try
-                break
-        view_zoom = fit_z
-        view_lon = c_lon
-        view_lat = _shift_center_lat_for_target_y(c_lat, view_zoom, desired_y=690.0)
-    elif is_illustrated and motif == "city_skyscrapers" and (resolved_neighbors or view_zoom > 10):
-        pts_for_frame = [focus_ll] + [(lat, lon) for _, lat, lon, _ in resolved_neighbors]
-        if len(pts_for_frame) >= 2:
-            min_lat = min(p[0] for p in pts_for_frame)
-            max_lat = max(p[0] for p in pts_for_frame)
-            min_lon = min(p[1] for p in pts_for_frame)
-            max_lon = max(p[1] for p in pts_for_frame)
-            c_lon = (min_lon + max_lon) / 2.0
-            c_lat = (min_lat + max_lat) / 2.0
-            fit_z = 10
-            for z_try in range(11, 5, -1):
-                wx1, wy1 = latlon_to_world_pixel(max_lat, min_lon, z_try)
-                wx2, wy2 = latlon_to_world_pixel(min_lat, max_lon, z_try)
-                if (wx2 - wx1) <= 1120 and (wy2 - wy1) <= 460:
-                    fit_z = z_try
-                    break
-            view_zoom = min(10, fit_z)
-            view_lon = c_lon
-            view_lat = _shift_center_lat_for_target_y(c_lat, view_zoom, desired_y=640.0)
-        elif view_zoom > 10:
-            view_zoom = 10
-            view_lat = _shift_center_lat_for_target_y(focus_ll[0], view_zoom, desired_y=660.0)
-            view_lon = focus_ll[1]
-    elif is_illustrated and motif in {"region_highlight", "transit_arrow"}:
-        if view_zoom > 10:
-            view_zoom = 10
-        is_muni_target = bool(primary_reg_name_hint := (ill_spec.get("highlight_region_name") or target_place or "").strip()) and primary_reg_name_hint.endswith(("市", "区", "町", "村"))
-        if motif == "region_highlight" and is_muni_target and view_zoom < 10:
-            view_zoom = min(10, view_zoom + 1)
-            view_lat = _shift_center_lat_for_target_y(focus_ll[0], view_zoom, desired_y=670.0)
-            view_lon = focus_ll[1]
-        else:
-            _, cur_fy = project_to_canvas(focus_ll[0], focus_ll[1], view_lat, view_lon, view_zoom, 1920, 1080)
-            if cur_fy < 540.0 or cur_fy > 840.0:
-                view_lat = _shift_center_lat_for_target_y(focus_ll[0], view_zoom, desired_y=665.0)
-                view_lon = focus_ll[1]
-
-    # Resolve relief backdrop aligned to (view_lat, view_lon, view_zoom) for illustrated modes
+    # ---- 3. Backdrop aligned to the computed viewport ---------------------------------------
     fallback_relief = ""
     backdrop_credit = ""
-    if is_illustrated:
-        # 1. Exact existing scene relief/shaded backdrop?
+    if uses_bright_map:
+        safe_lat = f"{view_lat:.3f}".replace("-", "m").replace(".", "_")
+        safe_lon = f"{view_lon:.3f}".replace("-", "m").replace(".", "_")
         for sc_geo in map_data.get("scenes", {}).values():
             if not isinstance(sc_geo, dict):
                 continue
@@ -689,16 +914,13 @@ def build_thumbnail_props(
                 backdrop_credit = "地図: 国土地理院 地理院タイル（色別標高図）"
                 break
 
-        # 2. Fetch aligned relief mosaic if online
-        if not fallback_relief and enable_network:
-            safe_lat = f"{view_lat:.3f}".replace("-", "m").replace(".", "_")
-            safe_lon = f"{view_lon:.3f}".replace("-", "m").replace(".", "_")
+        if not fallback_relief:
             rel_name = f"thumb_relief_z{view_zoom}_{safe_lat}_{safe_lon}.png"
             out_tex = run_paths.maps_dir / rel_name
             if out_tex.is_file() and out_tex.stat().st_size > 0:
                 fallback_relief = f"04_assets/maps/{rel_name}"
                 backdrop_credit = "地図: 国土地理院 地理院タイル（色別標高図）"
-            else:
+            elif enable_network:
                 spec_rel = get_layer_spec(gsi_cfg, "relief")
                 ok, _ = fetch_gsi_tile_mosaic(
                     center_lat=view_lat,
@@ -709,7 +931,7 @@ def build_thumbnail_props(
                     output_path=out_tex,
                     width=1920,
                     height=1080,
-                    timeout_sec=int(cfg.assets.get("request_timeout_sec", 20)),
+                    timeout_sec=timeout_sec,
                     ext=str(spec_rel.get("ext", "png")),
                     tile_cache_dir=tile_cache_dir,
                     min_coverage_ratio=0.05,
@@ -718,23 +940,27 @@ def build_thumbnail_props(
                     fallback_relief = f"04_assets/maps/{rel_name}"
                     backdrop_credit = "地図: 国土地理院 地理院タイル（色別標高図）"
 
-        # 3. Offline fallback: snap viewport AND backdrop together to existing BRIGHT relief/pale scene only
+        # Offline: reuse an existing bright scene backdrop ONLY if every subject is inside its frame.
         if not fallback_relief:
             for pref_style in ("relief", "shaded_relief_hydro", "pale", "std"):
                 for sc_geo in map_data.get("scenes", {}).values():
-                    if isinstance(sc_geo, dict) and sc_geo.get("map_style") == pref_style and sc_geo.get("backdrop_path"):
-                        fallback_relief = str(sc_geo["backdrop_path"])
-                        sv = sc_geo.get("map_view") or {}
-                        if "lat" in sv and "lon" in sv:
-                            view_lat = float(sv["lat"])
-                            view_lon = float(sv["lon"])
-                            view_zoom = int(sc_geo.get("effective_zoom") or sv.get("zoom", view_zoom))
-                        backdrop_credit = f"地図: 国土地理院 地理院タイル（{get_layer_spec(gsi_cfg, pref_style).get('label', pref_style)}）"
-                        break
+                    if not (isinstance(sc_geo, dict) and sc_geo.get("map_style") == pref_style and sc_geo.get("backdrop_path")):
+                        continue
+                    sv = sc_geo.get("map_view") or {}
+                    if "lat" not in sv or "lon" not in sv:
+                        continue
+                    cand_lat, cand_lon = float(sv["lat"]), float(sv["lon"])
+                    cand_zoom = int(sc_geo.get("effective_zoom") or sv.get("zoom", view_zoom))
+                    if not points_inside(subjects, cand_lat, cand_lon, cand_zoom, safe, margin=60):
+                        continue
+                    fallback_relief = str(sc_geo["backdrop_path"])
+                    view_lat, view_lon, view_zoom = cand_lat, cand_lon, cand_zoom
+                    backdrop_credit = f"地図: 国土地理院 地理院タイル（{get_layer_spec(gsi_cfg, pref_style).get('label', pref_style)}）"
+                    framing_notes.append(f"offline: reused scene backdrop ({pref_style}) containing all subjects")
+                    break
                 if fallback_relief:
                     break
 
-        # 4. Synthesize a vivid bright illustrated Japan map PNG when offline with no relief/pale tiles
         if not fallback_relief:
             safe_lat = f"{view_lat:.3f}".replace("-", "m").replace(".", "_")
             safe_lon = f"{view_lon:.3f}".replace("-", "m").replace(".", "_")
@@ -748,22 +974,29 @@ def build_thumbnail_props(
             ):
                 fallback_relief = f"04_assets/maps/{bright_name}"
                 backdrop_credit = "地図: Natural Earth 都道府県境界をもとに独自制作"
+                framing_notes.append("offline: synthesized bright map at subject framing")
 
     aligned_geo = _reproject_scene_geo(sel_geo, view_lat, view_lon, view_zoom)
-    if is_illustrated and aligned_geo:
+    if uses_bright_map and aligned_geo:
         aligned_geo = copy.deepcopy(aligned_geo)
-        # Never leak dark satellite / night-lights texture into bright illustrated thumbnails
         if aligned_geo.get("map_style") in {"satellite_dark", "night_lights", "earth_3d"}:
             aligned_geo["backdrop_path"] = ""
             aligned_geo["earth_texture_path"] = ""
-        # Strip stray routes unless the thumbnail specifically depicts a transit/river route
+        # Scene markers/regions belong to another framing; never draw them on the thumbnail.
+        aligned_geo["markers"] = []
+        aligned_geo["regions"] = []
         if motif != "transit_arrow":
             aligned_geo["routes"] = []
         else:
-            aligned_geo["routes"] = [
-                r for r in (aligned_geo.get("routes") or []) if r.get("kind") != "coastline"
-            ][:1]
-    if aligned_geo and not is_illustrated and not aligned_geo.get("backdrop_path") and aligned_geo.get("earth_texture_path"):
+            kept = []
+            for r in aligned_geo.get("routes") or []:
+                if r.get("kind") == "coastline":
+                    continue
+                pts = r.get("points") or []
+                if pts and any(safe.contains(float(p.get("x", -1)), float(p.get("y", -1)), margin=200) for p in pts):
+                    kept.append(r)
+            aligned_geo["routes"] = kept[:1]
+    if aligned_geo and not uses_bright_map and not aligned_geo.get("backdrop_path") and aligned_geo.get("earth_texture_path"):
         safe_lat = f"{view_lat:.5f}".replace("-", "m").replace(".", "_")
         safe_lon = f"{view_lon:.5f}".replace("-", "m").replace(".", "_")
         thumb_bg_name = f"thumb_aerial_z{view_zoom}_{safe_lat}_{safe_lon}.png"
@@ -783,7 +1016,7 @@ def build_thumbnail_props(
                 output_path=thumb_bg_path,
                 width=1920,
                 height=1080,
-                timeout_sec=int(cfg.assets.get("request_timeout_sec", 20)),
+                timeout_sec=timeout_sec,
                 ext=str(spec_photo.get("ext", "jpg")),
                 tile_cache_dir=tile_cache_dir,
                 min_coverage_ratio=0.05,
@@ -793,90 +1026,41 @@ def build_thumbnail_props(
                 aligned_geo["backdrop_path"] = f"04_assets/maps/{thumb_bg_name}"
                 view_zoom = photo_z
 
-    view_bbox = canvas_bbox_latlon(view_lat, view_lon, view_zoom, 1920, 1080, pad_px=120.0)
-
-    # Project focus point
-    fx, fy = project_to_canvas(focus_ll[0], focus_ll[1], view_lat, view_lon, view_zoom, 1920, 1080)
+    # ---- 4. Project subjects onto the final viewport ------------------------------------------
+    fx, fy = _project(focus_ll[0], focus_ll[1], view_lat, view_lon, view_zoom)
     target_focus_point = {"x": fx, "y": fy, "lat": focus_ll[0], "lon": focus_ll[1]}
 
-    # Resolve & project primary + optional secondary municipality/region polygons (dissolved outer borders)
-    raw_reg_tokens = [
-        tok.strip()
-        for tok in re.split(r"(?:[・、,/]|vs|VS)", region_name)
-        if tok.strip()
-    ]
-    primary_reg_name = raw_reg_tokens[0] if raw_reg_tokens else region_name
-    secondary_reg_name = raw_reg_tokens[1] if len(raw_reg_tokens) >= 2 else ""
-
-    if motif == "compare_buildings" and resolved_compare_coords:
-        cmp_names = [
-            str(item.get("label") or "").strip()
-            for item, _, _ in resolved_compare_coords[:2]
-            if str(item.get("label") or "").strip()
-        ]
-        if cmp_names:
-            primary_reg_name = cmp_names[0]
-            if len(cmp_names) >= 2 and cmp_names[1] != primary_reg_name:
-                secondary_reg_name = cmp_names[1]
-
-    n03_dir = Path(gsi_cfg["municipality_geojson_dir"]) if gsi_cfg.get("municipality_geojson_dir") else (vector_cache_dir / "n03")
-    n03_url_tpl = str(gsi_cfg.get("municipality_geojson_url_template") or "")
-
-    def _resolve_projected_region(reg_label: str) -> tuple[list[list[list[float]]], str]:
-        if not reg_label:
-            return [], "none"
-        rings_ll, src_tag = resolve_region_polygons(
-            reg_label,
-            view_bbox,
-            enable_network=enable_network,
-            cache_dir=vector_cache_dir,
-            timeout_sec=int(cfg.assets.get("request_timeout_sec", 20)),
-            n03_dir=n03_dir,
-            n03_url_template=n03_url_tpl,
-        )
-        proj_polys: list[list[list[float]]] = []
-        for ring in rings_ll:
-            xy_ring = [
-                project_to_canvas(float(lat), float(lon), view_lat, view_lon, view_zoom, 1920, 1080)
-                for lat, lon in ring
-            ]
+    def _project_rings(rings: list[list[tuple[float, float]]]) -> list[list[list[float]]]:
+        out: list[list[list[float]]] = []
+        for ring in rings:
+            xy_ring = [_project(float(lat), float(lon), view_lat, view_lon, view_zoom) for lat, lon in ring]
             simp = douglas_peucker_xy(xy_ring, epsilon_px=1.2)
             if len(simp) >= 4:
-                proj_polys.append([[round(x, 2), round(y, 2)] for x, y in simp])
-        return proj_polys, src_tag
+                out.append([[round(x, 2), round(y, 2)] for x, y in simp])
+        return out
 
-    target_region_polys: list[list[list[float]]] = []
-    target_centroid: dict[str, float] | None = None
-    reg_src = "none"
-
-    if primary_reg_name:
-        target_region_polys, reg_src = _resolve_projected_region(primary_reg_name)
-    if not target_region_polys and aligned_geo and aligned_geo.get("regions"):
+    target_region_polys = _project_rings(primary_rings)
+    secondary_region_polys = _project_rings(secondary_rings)
+    if not target_region_polys and not uses_bright_map and aligned_geo and aligned_geo.get("regions"):
         target_region_polys = aligned_geo["regions"][0].get("polygons", [])
 
-    secondary_region_polys: list[list[list[float]]] = []
-    secondary_centroid: dict[str, float] | None = None
-    if secondary_reg_name and secondary_reg_name != primary_reg_name:
-        secondary_region_polys, _ = _resolve_projected_region(secondary_reg_name)
-
+    target_centroid: dict[str, float] | None = None
     target_region_overlay_rel = ""
+    safe_tag = f"{view_lat:.3f}_{view_lon:.3f}".replace("-", "m").replace(".", "_")
     if target_region_polys:
         largest = max(target_region_polys, key=len)
-        cx = round(sum(pt[0] for pt in largest) / len(largest), 2)
-        cy = round(sum(pt[1] for pt in largest) / len(largest), 2)
-        target_centroid = {"x": cx, "y": cy}
+        target_centroid = {
+            "x": round(sum(pt[0] for pt in largest) / len(largest), 2),
+            "y": round(sum(pt[1] for pt in largest) / len(largest), 2),
+        }
         if reg_src in {"osm_overpass", "osm_nominatim"} and backdrop_credit:
             backdrop_credit = f"{backdrop_credit} / 境界: OpenStreetMap"
         elif reg_src == "mlit_n03" and backdrop_credit and "国土数値情報" not in backdrop_credit:
             backdrop_credit = f"{backdrop_credit} / 行政区域: 国土数値情報"
-
         if is_illustrated and enable_network:
-            safe_reg = re.sub(r"[^a-zA-Z0-9_-]+", "", sel_scene.get("scene_id", "s")) or "s"
-            safe_lat = f"{view_lat:.3f}".replace("-", "m").replace(".", "_")
-            safe_lon = f"{view_lon:.3f}".replace("-", "m").replace(".", "_")
-            ov_name = f"thumb_region_p_{safe_reg}_z{view_zoom}_{safe_lat}_{safe_lon}.png"
+            ov_name = f"thumb_region_p_{_slug_ascii(primary_reg_name)}_z{view_zoom}_{safe_tag}.png"
             ov_path = run_paths.maps_dir / ov_name
-            ok_ov = _build_land_clipped_region_overlay(
+            if _build_land_clipped_region_overlay(
                 polygons_px=target_region_polys,
                 view_lat=view_lat,
                 view_lon=view_lon,
@@ -884,33 +1068,30 @@ def build_thumbnail_props(
                 gsi_cfg=gsi_cfg,
                 tile_cache_dir=tile_cache_dir,
                 output_path=ov_path,
-                timeout_sec=int(cfg.assets.get("request_timeout_sec", 20)),
+                timeout_sec=timeout_sec,
                 fill_rgba=(235, 24, 48, 234),
-            )
-            if ok_ov:
+            ):
                 target_region_overlay_rel = f"04_assets/maps/{ov_name}"
                 with Image.open(ov_path) as ov_img:
-                    alpha = ov_img.getchannel("A")
-                    bbox = alpha.getbbox()
+                    bbox = ov_img.getchannel("A").getbbox()
                     if bbox:
                         target_centroid = {
                             "x": round((bbox[0] + bbox[2]) / 2.0, 2),
                             "y": round((bbox[1] + bbox[3]) / 2.0, 2),
                         }
 
+    secondary_centroid: dict[str, float] | None = None
     secondary_region_overlay_rel = ""
     if secondary_region_polys:
         largest_s = max(secondary_region_polys, key=len)
-        scx = round(sum(pt[0] for pt in largest_s) / len(largest_s), 2)
-        scy = round(sum(pt[1] for pt in largest_s) / len(largest_s), 2)
-        secondary_centroid = {"x": scx, "y": scy}
+        secondary_centroid = {
+            "x": round(sum(pt[0] for pt in largest_s) / len(largest_s), 2),
+            "y": round(sum(pt[1] for pt in largest_s) / len(largest_s), 2),
+        }
         if is_illustrated and enable_network:
-            safe_reg = re.sub(r"[^a-zA-Z0-9_-]+", "", sel_scene.get("scene_id", "s")) or "s"
-            safe_lat = f"{view_lat:.3f}".replace("-", "m").replace(".", "_")
-            safe_lon = f"{view_lon:.3f}".replace("-", "m").replace(".", "_")
-            ov2_name = f"thumb_region_s_{safe_reg}_z{view_zoom}_{safe_lat}_{safe_lon}.png"
+            ov2_name = f"thumb_region_s_{_slug_ascii(secondary_reg_name)}_z{view_zoom}_{safe_tag}.png"
             ov2_path = run_paths.maps_dir / ov2_name
-            ok_ov2 = _build_land_clipped_region_overlay(
+            if _build_land_clipped_region_overlay(
                 polygons_px=secondary_region_polys,
                 view_lat=view_lat,
                 view_lon=view_lon,
@@ -918,20 +1099,18 @@ def build_thumbnail_props(
                 gsi_cfg=gsi_cfg,
                 tile_cache_dir=tile_cache_dir,
                 output_path=ov2_path,
-                timeout_sec=int(cfg.assets.get("request_timeout_sec", 20)),
+                timeout_sec=timeout_sec,
                 fill_rgba=(37, 99, 235, 198),
-            )
-            if ok_ov2:
+            ):
                 secondary_region_overlay_rel = f"04_assets/maps/{ov2_name}"
 
-    # Project neighbor cities (for city_skyscrapers / illustrated_map)
     projected_neighbors: list[dict[str, Any]] = []
     for nb_name, nb_lat, nb_lon, pop_val in resolved_neighbors:
-        nx, ny = project_to_canvas(nb_lat, nb_lon, view_lat, view_lon, view_zoom, 1920, 1080)
-        if 80.0 <= nx <= 1840.0 and 160.0 <= ny <= 1020.0:
+        nx, ny = _project(nb_lat, nb_lon, view_lat, view_lon, view_zoom)
+        if 80.0 <= nx <= 1840.0 and safe.y0 - 20 <= ny <= 1020.0:
             projected_neighbors.append(
                 {
-                    "name": nb_name,
+                    "name": _short_place_label(nb_name),
                     "lat": nb_lat,
                     "lon": nb_lon,
                     "x": nx,
@@ -939,50 +1118,44 @@ def build_thumbnail_props(
                     **({"pop": pop_val} if pop_val is not None else {}),
                 }
             )
+        else:
+            framing_notes.append(f"neighbor '{nb_name}' outside frame; label omitted")
     if motif == "city_skyscrapers" and not projected_neighbors:
-        # Auto-pick up to 3 real cities in viewport from bundled census dataset
         for city in sorted(load_japan_cities(), key=lambda c: int(c.get("pop", 0)), reverse=True):
             cname = str(city.get("short_name") or city.get("name") or "")
             if cname in (target_place or region_name) or (target_place and target_place.rstrip("市町村区") == cname):
                 continue
-            cx, cy = project_to_canvas(float(city["lat"]), float(city["lon"]), view_lat, view_lon, view_zoom, 1920, 1080)
+            cx, cy = _project(float(city["lat"]), float(city["lon"]), view_lat, view_lon, view_zoom)
             if 180.0 <= cx <= 1760.0 and 440.0 <= cy <= 920.0 and math.hypot(cx - fx, cy - fy) >= 130.0:
                 projected_neighbors.append(
-                    {
-                        "name": cname,
-                        "lat": float(city["lat"]),
-                        "lon": float(city["lon"]),
-                        "x": cx,
-                        "y": cy,
-                        "pop": int(city.get("pop", 0)),
-                    }
+                    {"name": cname, "lat": float(city["lat"]), "lon": float(city["lon"]), "x": cx, "y": cy, "pop": int(city.get("pop", 0))}
                 )
             if len(projected_neighbors) >= 3:
                 break
 
-    # Project compare_items accurately onto the same viewport
     projected_compare_items: list[dict[str, Any]] = []
-    for item, c_lat, c_lon in resolved_compare_coords:
-        px, py = project_to_canvas(float(c_lat), float(c_lon), view_lat, view_lon, view_zoom, 1920, 1080)
-        projected_compare_items.append(
-            {
-                **item,
-                "lat": float(c_lat),
-                "lon": float(c_lon),
-                "x": px,
-                "y": py,
-            }
-        )
+    for item, c_lat, c_lon in resolved_compare:
+        px, py = _project(c_lat, c_lon, view_lat, view_lon, view_zoom)
+        projected_compare_items.append({**item, "lat": c_lat, "lon": c_lon, "x": px, "y": py})
+
+    projected_pins: list[dict[str, Any]] = []
+    for idx, (pname, plat, plon) in enumerate(resolved_pins):
+        px, py = _project(plat, plon, view_lat, view_lon, view_zoom)
+        if safe.contains(px, py, margin=40):
+            projected_pins.append({"name": pname, "lat": plat, "lon": plon, "x": px, "y": py, "rank": idx + 1})
+        else:
+            framing_notes.append(f"pin '{pname}' outside frame; omitted")
 
     eff_spec = copy.deepcopy(thumbnail_spec)
-    if motif == "compare_buildings" and isinstance(eff_spec.get("illustration_elements"), dict):
+    eff_spec["illustration_elements"] = ill_spec
+    if motif == "compare_buildings":
         eff_spec["illustration_elements"]["pointer_arrow"] = False
 
-    return {
+    props: dict[str, Any] = {
         "spec": eff_spec,
         "scene": sel_scene,
         "sceneGeo": aligned_geo,
-        "backdropFallback": map_data.get("gsi_backdrop", ""),
+        "backdropFallback": "" if uses_bright_map else map_data.get("gsi_backdrop", ""),
         "fallbackReliefBackdrop": fallback_relief,
         "resolvedBackdropCredit": backdrop_credit,
         "targetRegionOverlayPath": target_region_overlay_rel,
@@ -994,10 +1167,42 @@ def build_thumbnail_props(
         "targetFocusPoint": target_focus_point,
         "projectedCompareItems": projected_compare_items,
         "projectedNeighborCities": projected_neighbors,
+        "projectedPins": projected_pins,
         "videoTitle": script_data.get("video_title", ""),
         "targetPlace": target_place,
         "assetBase": "run_assets",
+        "mapView": {"lat": round(view_lat, 6), "lon": round(view_lon, 6), "zoom": view_zoom},
     }
+
+    # ---- 5. Consistency gate: never point at something that is not on the map ---------------
+    issues = validate_thumbnail_geometry(props, safe) if uses_bright_map else []
+    if issues:
+        if any("highlight region" in i or "centroid" in i for i in issues):
+            props["targetRegionOverlayPath"] = ""
+            props["targetRegionPolygons"] = []
+            props.pop("targetRegionCentroid", None)
+        if any("focus point" in i or "centroid" in i or "highlight region" in i for i in issues):
+            eff_spec["illustration_elements"]["pointer_arrow"] = False
+        props["projectedCompareItems"] = [
+            it for it in props["projectedCompareItems"] if safe.contains(float(it["x"]), float(it["y"]), margin=60)
+        ]
+    props["framingReport"] = {
+        "subjects": len(subjects),
+        "motif": motif,
+        "issues": issues,
+        "remaining_issues": validate_thumbnail_geometry(props, safe) if uses_bright_map else [],
+        "notes": framing_notes,
+    }
+    return props
+
+
+def _slug_ascii(text: str) -> str:
+    raw = re.sub(r"[^a-zA-Z0-9_-]+", "", text or "")
+    if raw:
+        return raw[:24]
+    import hashlib
+
+    return hashlib.sha1((text or "x").encode("utf-8")).hexdigest()[:10]
 
 
 def _extract_exterior_sea_mask(
@@ -1199,8 +1404,12 @@ def render_thumbnail_still(
     *,
     use_managed_browser: bool | None = None,
     enable_network: bool = True,
+    output_path: Path | None = None,
+    props_name: str = "thumbnail_props.json",
+    stage_assets: bool = True,
+    props_payload: dict[str, Any] | None = None,
 ) -> Path:
-    """Render 1280x720 PNG thumbnail via `remotion still ThumbnailComposition`."""
+    """Render one 1280x720 PNG thumbnail via `remotion still ThumbnailComposition`."""
     for required in (run_paths.script_file, run_paths.map_data_file):
         if not required.exists():
             raise FileNotFoundError(
@@ -1213,16 +1422,19 @@ def render_thumbnail_still(
             f"Remotion dependencies are not installed in {remotion_dir}. Run `npm install` in {remotion_dir}."
         )
 
-    props_payload = build_thumbnail_props(
-        cfg,
-        run_paths,
-        thumbnail_spec,
-        enable_network=enable_network,
-    )
-    shared_audio_rel = str(cfg.assets.get("audio", {}).get("shared_dir") or "assets/audio")
-    stage_assets_for_remotion(run_paths, remotion_dir, shared_audio_dir=cfg.resolve_path(shared_audio_rel))
+    out_file = output_path or run_paths.thumbnail_file
+    if props_payload is None:
+        props_payload = build_thumbnail_props(
+            cfg,
+            run_paths,
+            thumbnail_spec,
+            enable_network=enable_network,
+        )
+    if stage_assets:
+        shared_audio_rel = str(cfg.assets.get("audio", {}).get("shared_dir") or "assets/audio")
+        stage_assets_for_remotion(run_paths, remotion_dir, shared_audio_dir=cfg.resolve_path(shared_audio_rel))
 
-    props_file = run_paths.logs_dir / "thumbnail_props.json"
+    props_file = run_paths.logs_dir / props_name
     props_file.write_text(json.dumps(props_payload, ensure_ascii=False), encoding="utf-8")
 
     run_paths.out_dir.mkdir(parents=True, exist_ok=True)
@@ -1239,7 +1451,7 @@ def render_thumbnail_still(
         "still",
         "src/index.ts",
         comp_id,
-        str(run_paths.thumbnail_file),
+        str(out_file),
         f"--props={props_file}",
         "--log=info",
     ]
@@ -1271,16 +1483,17 @@ def render_thumbnail_still(
         timeout=300,
         check=False,
     )
-    (run_paths.logs_dir / "thumbnail_render.log").write_text(
+    log_name = props_name.replace("_props", "_render").replace(".json", ".log")
+    (run_paths.logs_dir / log_name).write_text(
         f"CMD: {' '.join(cmd)}\nRETURN: {proc.returncode}\n\n=== STDOUT ===\n{proc.stdout}\n\n=== STDERR ===\n{proc.stderr}\n",
         encoding="utf-8",
     )
 
-    if proc.returncode != 0 or not run_paths.thumbnail_file.exists():
+    if proc.returncode != 0 or not out_file.exists():
         raise RuntimeError(
-            f"Remotion thumbnail still failed (code={proc.returncode}). Check {run_paths.logs_dir / 'thumbnail_render.log'}"
+            f"Remotion thumbnail still failed (code={proc.returncode}). Check {run_paths.logs_dir / log_name}"
         )
-    return run_paths.thumbnail_file
+    return out_file
 
 
 def run_thumbnail_stage(
@@ -1290,9 +1503,9 @@ def run_thumbnail_stage(
     offline: bool = False,
     force_spec: bool = False,
     use_managed_browser: bool | None = None,
-    agy_runner: AgyRunner | None = None,
+    agy_runner: BaseLLMRunner | None = None,
 ) -> Path:
-    """Generate thumbnail spec (06_thumbnail.json) and render out/thumbnail.png."""
+    """Generate 06_thumbnail.json (2-3 variants), render out/thumbnail_<n>.png and out/thumbnail.png."""
     spec = generate_thumbnail_spec(
         cfg,
         run_paths,
@@ -1300,21 +1513,66 @@ def run_thumbnail_stage(
         force=force_spec,
         agy_runner=agy_runner,
     )
-    out_path = render_thumbnail_still(
-        cfg,
-        run_paths,
-        spec,
-        use_managed_browser=use_managed_browser,
-        enable_network=not offline,
+    variants = [v for v in (spec.get("variants") or [spec]) if isinstance(v, dict)]
+    rec_idx = int(spec.get("recommended_index") or 0)
+    rendered: dict[int, Path] = {}
+    errors: dict[int, str] = {}
+    framing: list[dict[str, Any]] = []
+
+    # Phase 1: build every variant's props first (they write new backdrop/overlay PNGs into
+    # 04_assets/maps), then stage assets for Remotion once so every file is reachable.
+    prepared: dict[int, dict[str, Any]] = {}
+    for idx, variant in enumerate(variants):
+        try:
+            prepared[idx] = build_thumbnail_props(cfg, run_paths, variant, enable_network=not offline)
+            framing.append(
+                {"index": idx + 1, "concept": variant.get("concept"), **(prepared[idx].get("framingReport") or {})}
+            )
+        except Exception as exc:  # noqa: BLE001 - keep the remaining variants
+            errors[idx] = f"{type(exc).__name__}: {exc}"
+    if prepared:
+        remotion_dir = cfg.resolve_path(cfg.video.get("remotion_dir", "remotion"))
+        shared_audio_rel = str(cfg.assets.get("audio", {}).get("shared_dir") or "assets/audio")
+        stage_assets_for_remotion(run_paths, remotion_dir, shared_audio_dir=cfg.resolve_path(shared_audio_rel))
+
+    # Phase 2: render each variant still.
+    for idx, props in prepared.items():
+        try:
+            rendered[idx] = render_thumbnail_still(
+                cfg,
+                run_paths,
+                variants[idx],
+                use_managed_browser=use_managed_browser,
+                enable_network=not offline,
+                output_path=run_paths.out_dir / f"thumbnail_{idx + 1}.png",
+                props_name=f"thumbnail_props_{idx + 1}.json",
+                stage_assets=False,
+                props_payload=props,
+            )
+        except Exception as exc:  # noqa: BLE001 - keep rendering the remaining variants
+            errors[idx] = f"{type(exc).__name__}: {exc}"
+
+    if not rendered:
+        raise RuntimeError(f"All thumbnail variants failed to render: {errors}")
+    best_idx = rec_idx if rec_idx in rendered else min(rendered)
+    shutil.copy2(rendered[best_idx], run_paths.thumbnail_file)
+    if best_idx != rec_idx:
+        spec = normalize_thumbnail_payload({"variants": variants, "recommended_index": best_idx})
+        run_paths.thumbnail_spec_file.write_text(json.dumps(spec, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    (run_paths.logs_dir / "thumbnail_framing_report.json").write_text(
+        json.dumps({"variants": framing, "render_errors": errors}, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     write_youtube_metadata_outputs(cfg, run_paths, thumbnail_spec=spec)
     save_run_meta(
         run_paths,
         {
             "thumbnail_spec_file": str(run_paths.thumbnail_spec_file),
-            "thumbnail_file": str(out_path),
-            "thumbnail_size_bytes": out_path.stat().st_size,
+            "thumbnail_file": str(run_paths.thumbnail_file),
+            "thumbnail_variants": [str(rendered[i]) for i in sorted(rendered)],
+            "thumbnail_recommended_index": best_idx,
+            "thumbnail_size_bytes": run_paths.thumbnail_file.stat().st_size,
             "youtube_metadata_file": str(run_paths.youtube_metadata_file),
         },
     )
-    return out_path
+    return run_paths.thumbnail_file
