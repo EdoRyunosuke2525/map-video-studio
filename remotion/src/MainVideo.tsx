@@ -21,6 +21,7 @@ import { TerrainProfileView } from "./components/TerrainProfileView";
 import { TimelineBand } from "./components/TimelineBand";
 import { VectorCompareMap } from "./components/VectorCompareMap";
 import { useEnsureFontsLoaded } from "./fonts";
+import { fitTextToBox } from "./utils/textFit";
 import { FONT_SIZES, SAFE_AREA, TOCHI_THEME } from "./theme";
 import {
   DocumentaryProps,
@@ -43,6 +44,139 @@ interface SceneViewProps {
   narrationVolume: number;
   assetBase: string;
 }
+
+const SPLIT_PANEL_GAP = 20;
+const SPLIT_ARROW_WIDTH = 56;
+const SPLIT_CARD_PAD_X = 28;
+
+/**
+ * Images that carry baked-in text (generated reference plates, schematic diagrams,
+ * archival documents) must never be cropped by `object-fit: cover`, otherwise the
+ * left/right edges of their headings are cut off when two cards sit side by side.
+ */
+const shouldContainImage = (credit?: ImageCredit): boolean => {
+  if (!credit) return false;
+  if (credit.status === "fallback_generated") return true;
+  if (credit.media_kind === "illustration" || credit.media_kind === "archive") return true;
+  return /\.svg$/i.test(credit.local_path || "");
+};
+
+const SplitCard: React.FC<{
+  title: string;
+  body: string;
+  credit?: ImageCredit;
+  assetBase: string;
+  cardWidthPx: number;
+  accent: boolean;
+}> = ({ title, body, credit, assetBase, cardWidthPx, accent }) => {
+  const textWidth = Math.max(200, cardWidthPx - SPLIT_CARD_PAD_X * 2);
+  // Title pill has its own 16px side padding + 2px border on each side.
+  const titleFit = fitTextToBox(title, { maxWidthPx: textWidth - 36, maxLines: 2, maxFontPx: 26, minFontPx: 20 });
+  const bodyFit = fitTextToBox(body, { maxWidthPx: textWidth, maxLines: 2, maxFontPx: 27, minFontPx: 20 });
+  const contain = shouldContainImage(credit);
+  const showBadge = Boolean(credit?.is_ai_generated || credit?.media_kind === "illustration");
+
+  return (
+    <div
+      style={{
+        width: cardWidthPx,
+        minWidth: 0,
+        height: "100%",
+        backgroundColor: TOCHI_THEME.surfaceCard,
+        border: accent ? `2.5px solid ${TOCHI_THEME.accentYellow}` : `2px solid ${TOCHI_THEME.surfaceBorder}`,
+        borderRadius: 12,
+        overflow: "hidden",
+        display: "flex",
+        flexDirection: "column",
+        justifyContent: credit?.local_path ? "flex-start" : "center",
+        boxSizing: "border-box",
+      }}
+    >
+      {credit?.local_path ? (
+        <div
+          style={{
+            flex: 1,
+            minHeight: 0,
+            position: "relative",
+            overflow: "hidden",
+            backgroundColor: contain ? "#F5F3EE" : TOCHI_THEME.bgDeep,
+            padding: contain ? 12 : 0,
+            boxSizing: "border-box",
+          }}
+        >
+          <Img
+            src={staticFile(`${assetBase}/${credit.local_path}`)}
+            style={{
+              width: "100%",
+              height: "100%",
+              objectFit: contain ? "contain" : "cover",
+              objectPosition: "center center",
+              display: "block",
+            }}
+          />
+          {showBadge ? (
+            <div
+              style={{
+                position: "absolute",
+                top: 14,
+                right: 14,
+                backgroundColor: TOCHI_THEME.inkPrimary,
+                color: TOCHI_THEME.textWhite,
+                border: `1.5px solid ${TOCHI_THEME.textWhite}`,
+                borderRadius: 6,
+                padding: "4px 14px",
+                fontSize: 20,
+                fontWeight: TOCHI_THEME.weightBlack,
+              }}
+            >
+              イメージ
+            </div>
+          ) : null}
+        </div>
+      ) : null}
+      <div style={{ padding: `16px ${SPLIT_CARD_PAD_X}px 18px`, minWidth: 0, flexShrink: 0 }}>
+        <div
+          style={{
+            display: "inline-block",
+            maxWidth: "100%",
+            boxSizing: "border-box",
+            backgroundColor: accent ? TOCHI_THEME.accentYellow : TOCHI_THEME.bgDeep,
+            border: accent ? "none" : `1.5px solid ${TOCHI_THEME.textMuted}`,
+            color: accent ? TOCHI_THEME.inkPrimary : TOCHI_THEME.textWhite,
+            fontSize: titleFit.fontSize,
+            fontWeight: TOCHI_THEME.weightBlack,
+            lineHeight: 1.3,
+            padding: "5px 16px",
+            borderRadius: 8,
+            marginBottom: 8,
+            overflowWrap: "anywhere",
+            wordBreak: "break-word",
+          }}
+        >
+          {titleFit.lines.map((ln, i) => (
+            <div key={i}>{ln}</div>
+          ))}
+        </div>
+        {bodyFit.lines.length ? (
+          <div
+            style={{
+              fontSize: bodyFit.fontSize,
+              fontWeight: TOCHI_THEME.weightBold,
+              color: TOCHI_THEME.textWhite,
+              lineHeight: 1.4,
+              overflowWrap: "anywhere",
+              wordBreak: "break-word",
+            }}
+          >
+            {bodyFit.lines.map((ln, i) => (
+              <div key={i}>{ln}</div>
+            ))}
+          </div>
+        ) : null}
+      </div>
+    </div>
+  );
+};
 
 const ComparisonSplitPanel: React.FC<{
   scene: ScriptScene;
@@ -67,12 +201,8 @@ const ComparisonSplitPanel: React.FC<{
       ? `${items[1].value.toLocaleString()} ${scene.visual_spec.chart_data.unit}`
       : scene.visual_spec.callout_value);
 
-  const showPrimaryBadge = Boolean(
-    primaryCredit?.is_ai_generated || primaryCredit?.media_kind === "illustration"
-  );
-  const showSecondaryBadge = Boolean(
-    secondaryCredit?.is_ai_generated || secondaryCredit?.media_kind === "illustration"
-  );
+  const panelWidth = SAFE_AREA.width - SAFE_AREA.marginX * 2;
+  const cardWidthPx = Math.floor((panelWidth - SPLIT_ARROW_WIDTH - SPLIT_PANEL_GAP * 2) / 2);
 
   return (
     <div
@@ -85,74 +215,24 @@ const ComparisonSplitPanel: React.FC<{
         display: "flex",
         alignItems: "center",
         justifyContent: "space-between",
-        gap: 20,
+        gap: SPLIT_PANEL_GAP,
         fontFamily: TOCHI_THEME.displayFontFamily,
         zIndex: 15,
       }}
     >
+      <SplitCard
+        title={leftTitle}
+        body={leftBody || ""}
+        credit={primaryCredit}
+        assetBase={assetBase}
+        cardWidthPx={cardWidthPx}
+        accent={false}
+      />
       <div
         style={{
-          flex: 1,
-          height: "100%",
-          backgroundColor: TOCHI_THEME.surfaceCard,
-          border: `2px solid ${TOCHI_THEME.surfaceBorder}`,
-          borderRadius: 12,
-          overflow: "hidden",
-          display: "flex",
-          flexDirection: "column",
-          justifyContent: primaryCredit?.local_path ? "flex-start" : "center",
-        }}
-      >
-        {primaryCredit?.local_path ? (
-          <div style={{ flex: 1, position: "relative", overflow: "hidden" }}>
-            <Img
-              src={staticFile(`${assetBase}/${primaryCredit.local_path}`)}
-              style={{ width: "100%", height: "100%", objectFit: "cover" }}
-            />
-            {showPrimaryBadge ? (
-              <div
-                style={{
-                  position: "absolute",
-                  top: 14,
-                  right: 14,
-                  backgroundColor: TOCHI_THEME.inkPrimary,
-                  color: TOCHI_THEME.textWhite,
-                  border: `1.5px solid ${TOCHI_THEME.textWhite}`,
-                  borderRadius: 6,
-                  padding: "4px 14px",
-                  fontSize: 20,
-                  fontWeight: TOCHI_THEME.weightBlack,
-                }}
-              >
-                イメージ
-              </div>
-            ) : null}
-          </div>
-        ) : null}
-        <div style={{ padding: "18px 24px" }}>
-          <div
-            style={{
-              display: "inline-block",
-              backgroundColor: TOCHI_THEME.bgDeep,
-              border: `1.5px solid ${TOCHI_THEME.textMuted}`,
-              color: TOCHI_THEME.textWhite,
-              fontSize: 25,
-              fontWeight: TOCHI_THEME.weightBlack,
-              padding: "5px 16px",
-              borderRadius: 8,
-              marginBottom: 8,
-            }}
-          >
-            {leftTitle}
-          </div>
-          <div style={{ fontSize: 27, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.textWhite, lineHeight: 1.4 }}>
-            {leftBody}
-          </div>
-        </div>
-      </div>
-
-      <div
-        style={{
+          width: SPLIT_ARROW_WIDTH,
+          flexShrink: 0,
+          textAlign: "center",
           fontSize: 52,
           fontWeight: TOCHI_THEME.weightBlack,
           color: TOCHI_THEME.accentYellow,
@@ -160,66 +240,14 @@ const ComparisonSplitPanel: React.FC<{
       >
         →
       </div>
-
-      <div
-        style={{
-          flex: 1,
-          height: "100%",
-          backgroundColor: TOCHI_THEME.surfaceCard,
-          border: `2.5px solid ${TOCHI_THEME.accentYellow}`,
-          borderRadius: 12,
-          overflow: "hidden",
-          display: "flex",
-          flexDirection: "column",
-          justifyContent: secondaryCredit?.local_path ? "flex-start" : "center",
-        }}
-      >
-        {secondaryCredit?.local_path ? (
-          <div style={{ flex: 1, position: "relative", overflow: "hidden" }}>
-            <Img
-              src={staticFile(`${assetBase}/${secondaryCredit.local_path}`)}
-              style={{ width: "100%", height: "100%", objectFit: "cover" }}
-            />
-            {showSecondaryBadge ? (
-              <div
-                style={{
-                  position: "absolute",
-                  top: 14,
-                  right: 14,
-                  backgroundColor: TOCHI_THEME.inkPrimary,
-                  color: TOCHI_THEME.textWhite,
-                  border: `1.5px solid ${TOCHI_THEME.textWhite}`,
-                  borderRadius: 6,
-                  padding: "4px 14px",
-                  fontSize: 20,
-                  fontWeight: TOCHI_THEME.weightBlack,
-                }}
-              >
-                イメージ
-              </div>
-            ) : null}
-          </div>
-        ) : null}
-        <div style={{ padding: "18px 24px" }}>
-          <div
-            style={{
-              display: "inline-block",
-              backgroundColor: TOCHI_THEME.accentYellow,
-              color: TOCHI_THEME.inkPrimary,
-              fontSize: 25,
-              fontWeight: TOCHI_THEME.weightBlack,
-              padding: "5px 16px",
-              borderRadius: 8,
-              marginBottom: 8,
-            }}
-          >
-            {rightTitle}
-          </div>
-          <div style={{ fontSize: 27, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.textWhite, lineHeight: 1.4 }}>
-            {rightBody}
-          </div>
-        </div>
-      </div>
+      <SplitCard
+        title={rightTitle}
+        body={rightBody || ""}
+        credit={secondaryCredit}
+        assetBase={assetBase}
+        cardWidthPx={cardWidthPx}
+        accent
+      />
     </div>
   );
 };

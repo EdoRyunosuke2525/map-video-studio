@@ -1,0 +1,110 @@
+/**
+ * Lightweight, deterministic text-fit helpers for Japanese editorial cards.
+ *
+ * Remotion renders headless, so we avoid DOM measurement and instead estimate glyph
+ * advance widths: CJK / full-width glyphs ≈ 1.0em, ASCII digits/latin ≈ 0.58em,
+ * narrow punctuation ≈ 0.35em. The estimate is intentionally slightly conservative
+ * so that text sized with it never touches the card edge.
+ */
+
+const NARROW_PUNCT = new Set([" ", ".", ",", ":", ";", "'", "\"", "|", "!", "(", ")", "[", "]"]);
+
+export const estimateCharEm = (ch: string): number => {
+  const code = ch.codePointAt(0) ?? 0;
+  if (NARROW_PUNCT.has(ch)) return 0.35;
+  if (code < 0x80) return 0.6;
+  // Half-width katakana
+  if (code >= 0xff61 && code <= 0xff9f) return 0.55;
+  return 1.0;
+};
+
+export const estimateTextWidthEm = (text: string): number => {
+  let total = 0;
+  for (const ch of Array.from(text || "")) {
+    total += estimateCharEm(ch);
+  }
+  return total;
+};
+
+/** Characters that must not start a line (Japanese kinsoku shori, simplified). */
+const NO_LINE_START = new Set(Array.from("、。，．,.）)」』】〕〉》ー・：；？！?!ぁぃぅぇぉっゃゅょァィゥェォッャュョ%％"));
+
+const TOKEN_RE = /[A-Za-z0-9０-９][A-Za-z0-9０-９.,:%％²³_\-]*|[\s\S]/gu;
+
+/** Split into wrap units; latin/digit runs such as `1,765` or `10km` stay unbroken. */
+export const tokenizeForWrap = (text: string): string[] => (text || "").match(TOKEN_RE) ?? [];
+
+/** Wrap text into lines whose estimated width ≤ maxEm, honouring basic kinsoku rules. */
+export const wrapTextByEm = (text: string, maxEm: number): string[] => {
+  const tokens = tokenizeForWrap((text || "").replace(/\s+/g, " ").trim());
+  const lines: string[] = [];
+  let cur = "";
+  for (const tok of tokens) {
+    const candidate = cur + tok;
+    if (cur && estimateTextWidthEm(candidate) > maxEm) {
+      if (NO_LINE_START.has(Array.from(tok)[0])) {
+        // Hang the forbidden-start char on the current line instead of starting a new one.
+        lines.push(candidate.trimEnd());
+        cur = "";
+        continue;
+      }
+      lines.push(cur.trimEnd());
+      cur = tok === " " ? "" : tok;
+      // Split a single over-long token (very long number / latin word) by characters.
+      while (cur && estimateTextWidthEm(cur) > maxEm && Array.from(cur).length > 1) {
+        const chars = Array.from(cur);
+        let cut = chars.length - 1;
+        while (cut > 1 && estimateTextWidthEm(chars.slice(0, cut).join("")) > maxEm) cut -= 1;
+        lines.push(chars.slice(0, cut).join(""));
+        cur = chars.slice(cut).join("");
+      }
+      continue;
+    }
+    cur = candidate;
+  }
+  if (cur.trim()) lines.push(cur.trim());
+  return lines;
+};
+
+export interface FitTextOptions {
+  maxWidthPx: number;
+  maxLines: number;
+  maxFontPx: number;
+  minFontPx: number;
+  /** Extra safety ratio applied to maxWidthPx (default 0.94). */
+  safety?: number;
+}
+
+export interface FitTextResult {
+  fontSize: number;
+  lines: string[];
+  truncated: boolean;
+}
+
+/**
+ * Pick the largest font size (between minFontPx and maxFontPx) at which `text`
+ * wraps into ≤ maxLines inside maxWidthPx. When even the minimum size overflows,
+ * the last line is ellipsized so the card frame is never exceeded.
+ */
+export const fitTextToBox = (text: string, opts: FitTextOptions): FitTextResult => {
+  const safety = opts.safety ?? 0.94;
+  const usable = Math.max(1, opts.maxWidthPx * safety);
+  const clean = (text || "").trim();
+  if (!clean) return { fontSize: opts.maxFontPx, lines: [], truncated: false };
+
+  for (let size = opts.maxFontPx; size >= opts.minFontPx; size -= 1) {
+    const lines = wrapTextByEm(clean, usable / size);
+    if (lines.length <= opts.maxLines) {
+      return { fontSize: size, lines, truncated: false };
+    }
+  }
+  const size = opts.minFontPx;
+  const maxEm = usable / size;
+  const lines = wrapTextByEm(clean, maxEm).slice(0, opts.maxLines);
+  let last = lines[lines.length - 1] || "";
+  while (last && estimateTextWidthEm(`${last}…`) > maxEm) {
+    last = Array.from(last).slice(0, -1).join("");
+  }
+  lines[lines.length - 1] = `${last}…`;
+  return { fontSize: size, lines, truncated: true };
+};

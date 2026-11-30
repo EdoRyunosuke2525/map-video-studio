@@ -18,6 +18,7 @@ import requests
 from PIL import Image
 
 from src.assets.image_fetcher import search_wikimedia_commons
+from src.assets.text_layout import fit_text_estimated
 
 JST = timezone(timedelta(hours=9))
 PT_TIMEZONE = timezone(timedelta(hours=-8))
@@ -329,12 +330,15 @@ def create_editorial_svg_diagram(
 ) -> dict[str, Any]:
     """Generate a clean, calm book-style SVG schematic diagram as offline/quota fallback."""
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    safe_title = _xml_escape((title or caption or "構造図解")[:32])
-    safe_caption = _xml_escape((caption or title or "地形・歴史構造の模式図")[:48])
+    title_fit = fit_text_estimated(
+        str(title or caption or "構造図解"), max_width_px=1380, max_lines=1, max_size=36, min_size=26
+    )
+    safe_title = _xml_escape(title_fit.lines[0] if title_fit.lines else "構造図解")
+    title_size = title_fit.size
     nodes = [
         {
-            "label": _xml_escape(str(c.get("label") or "")[:16]),
-            "detail": _xml_escape(str(c.get("detail") or "")[:22]),
+            "label": str(c.get("label") or ""),
+            "detail": str(c.get("detail") or ""),
             "highlight": bool(c.get("highlight", False)),
         }
         for c in (callouts or [])[:3]
@@ -390,12 +394,26 @@ def create_editorial_svg_diagram(
             stroke = "#C83E37" if is_hi else "#CBD2D9"
             stroke_w = "3.5" if is_hi else "2"
             bar_fill = "#C83E37" if is_hi else "#2B5F8F"
-            card_boxes.append(
-                f'  <rect x="{bx}" y="310" width="380" height="320" rx="14" fill="#FCFBF8" stroke="{stroke}" stroke-width="{stroke_w}"/>\n'
-                f'  <rect x="{bx}" y="310" width="380" height="12" rx="4" fill="{bar_fill}"/>\n'
-                f'  <text x="{bx + 28}" y="400" fill="#16202C" font-size="34" font-weight="900">{node["label"]}</text>\n'
-                f'  <text x="{bx + 28}" y="460" fill="#475569" font-size="24" font-weight="500">{node["detail"]}</text>'
-            )
+            # 380px card with 28px inner padding on both sides -> 324px usable text column.
+            label_fit = fit_text_estimated(node["label"], max_width_px=324, max_lines=2, max_size=34, min_size=24)
+            detail_fit = fit_text_estimated(node["detail"], max_width_px=324, max_lines=3, max_size=24, min_size=19)
+            parts = [
+                f'  <rect x="{bx}" y="310" width="380" height="320" rx="14" fill="#FCFBF8" stroke="{stroke}" stroke-width="{stroke_w}"/>',
+                f'  <rect x="{bx}" y="310" width="380" height="12" rx="4" fill="{bar_fill}"/>',
+            ]
+            ty = 380 + label_fit.size
+            for ln in label_fit.lines:
+                parts.append(
+                    f'  <text x="{bx + 28}" y="{ty}" fill="#16202C" font-size="{label_fit.size}" font-weight="900">{_xml_escape(ln)}</text>'
+                )
+                ty += round(label_fit.size * 1.25)
+            ty += 18
+            for ln in detail_fit.lines:
+                parts.append(
+                    f'  <text x="{bx + 28}" y="{ty}" fill="#475569" font-size="{detail_fit.size}" font-weight="500">{_xml_escape(ln)}</text>'
+                )
+                ty += round(detail_fit.size * 1.4)
+            card_boxes.append(chr(10).join(parts))
 
     svg_text = f"""<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
   <defs>
@@ -412,7 +430,7 @@ def create_editorial_svg_diagram(
   <rect width="1600" height="900" fill="#F5F3EE"/>
   <rect x="40" y="40" width="1520" height="820" rx="16" fill="#F5F3EE" stroke="#CBD2D9" stroke-width="2"/>
   <rect x="88" y="84" width="10" height="54" rx="4" fill="#E5B324"/>
-  <text x="116" y="124" fill="#16202C" font-size="36" font-weight="900">{safe_title}</text>
+  <text x="116" y="124" fill="#16202C" font-size="{title_size}" font-weight="900">{safe_title}</text>
 {visual_svg}
 {chr(10).join(card_boxes)}
 </svg>

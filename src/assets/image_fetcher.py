@@ -6,6 +6,7 @@ import html
 import os
 import re
 from datetime import datetime, timedelta, timezone
+from functools import lru_cache
 from io import BytesIO
 from pathlib import Path
 from typing import Any
@@ -15,6 +16,7 @@ import requests
 from PIL import Image, ImageDraw, ImageFont
 
 from src.assets.ndl_fetcher import search_ndl_digital
+from src.assets.text_layout import estimate_text_em, fit_text
 
 JST = timezone(timedelta(hours=9))
 
@@ -63,12 +65,14 @@ def _build_query_variants(query: str, caption: str = "") -> list[str]:
     return [v for v in variants if not (v in seen or seen.add(v))]
 
 
+@lru_cache(maxsize=64)
 def _load_jp_font(size: int) -> ImageFont.ImageFont | ImageFont.FreeTypeFont:
     candidates = [
         Path(r"C:\Windows\Fonts\YuGothB.ttc"),
         Path(r"C:\Windows\Fonts\meiryo.ttc"),
         Path(r"C:\Windows\Fonts\msgothic.ttc"),
         Path("/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"),
+        Path("/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"),
     ]
     for font_path in candidates:
         if font_path.exists():
@@ -76,7 +80,18 @@ def _load_jp_font(size: int) -> ImageFont.ImageFont | ImageFont.FreeTypeFont:
                 return ImageFont.truetype(str(font_path), size=size)
             except OSError:
                 continue
-    return ImageFont.load_default()
+    try:
+        return ImageFont.load_default(size=size)
+    except TypeError:  # Pillow < 10.1
+        return ImageFont.load_default()
+
+
+def _measure_with_font(text: str, size: int) -> float:
+    font = _load_jp_font(size)
+    try:
+        return float(font.getlength(text))
+    except AttributeError:  # pragma: no cover - bitmap default font
+        return estimate_text_em(text) * size
 
 
 def _verify_image_bytes(content: bytes) -> bool:
@@ -228,6 +243,26 @@ def search_unsplash(
     return None
 
 
+# Plate geometry: text is confined to a central "card-safe" column so that even when the
+# 16:9 plate is shown inside a narrow comparison card (or centre-cropped to ~4:3) nothing
+# touches the frame edge.
+PLATE_W, PLATE_H = 1280, 720
+PLATE_SAFE_X0, PLATE_SAFE_X1 = 176, 1104
+
+
+def layout_placeholder_text(
+    title: str,
+    publisher_line: str,
+    query_line: str,
+) -> dict[str, Any]:
+    """Compute fitted font sizes and wrapped lines for a reference plate (pure, testable)."""
+    max_w = PLATE_SAFE_X1 - PLATE_SAFE_X0
+    title_fit = fit_text(title, max_width=max_w, max_lines=3, max_size=46, min_size=26, measure_at=_measure_with_font)
+    pub_fit = fit_text(publisher_line, max_width=max_w, max_lines=2, max_size=26, min_size=20, measure_at=_measure_with_font)
+    query_fit = fit_text(query_line, max_width=max_w, max_lines=2, max_size=22, min_size=18, measure_at=_measure_with_font)
+    return {"title": title_fit, "publisher": pub_fit, "query": query_fit, "max_width": max_w}
+
+
 def create_schematic_placeholder(
     output_path: Path,
     caption: str,
@@ -237,7 +272,7 @@ def create_schematic_placeholder(
 ) -> dict[str, Any]:
     """Generate a clean editorial archival plate card when offline or no licensed match is found."""
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    img = Image.new("RGB", (1280, 720), (245, 243, 238))
+    img = Image.new("RGB", (PLATE_W, PLATE_H), (245, 243, 238))
     draw = ImageDraw.Draw(img)
 
     for radius in (120, 220, 320, 440):
@@ -246,29 +281,47 @@ def create_schematic_placeholder(
             outline=(215, 211, 202),
             width=2,
         )
-    draw.rectangle((48, 48, 1232, 672), outline=(203, 210, 217), width=3)
-    draw.rectangle((64, 64, 1216, 656), outline=(148, 163, 184), width=1)
-    draw.rectangle((80, 84, 520, 134), fill=(22, 32, 44))
+    draw.rectangle((48, 48, PLATE_W - 48, PLATE_H - 48), outline=(203, 210, 217), width=3)
+    draw.rectangle((64, 64, PLATE_W - 64, PLATE_H - 64), outline=(148, 163, 184), width=1)
 
-    font_badge = _load_jp_font(22)
-    font_title = _load_jp_font(36)
-    font_sub = _load_jp_font(22)
-
-    doc_title = (document_meta or {}).get("title") or caption or query
-    doc_pub = (document_meta or {}).get("publisher") or ""
-    doc_year = (document_meta or {}).get("year") or ""
+    doc_title = str((document_meta or {}).get("title") or caption or query or "参考図版")
+    doc_pub = str((document_meta or {}).get("publisher") or "")
+    doc_year = str((document_meta or {}).get("year") or "")
     badge_text = "ARCHIVAL REFERENCE PLATE" if doc_pub else "SCHEMATIC REFERENCE"
+    pub_line = f"機関・資料: {doc_pub} ({doc_year})".strip() if (doc_pub or doc_year) else ""
+    query_line = f"検索参照: {query}" if query else ""
 
-    draw.text((98, 96), badge_text, fill=(229, 179, 36), font=font_badge)
-    draw.text((96, 280), str(doc_title)[:44], fill=(22, 32, 44), font=font_title)
-    if doc_pub or doc_year:
-        draw.text((96, 355), f"機関・資料: {doc_pub} ({doc_year})".strip(), fill=(43, 95, 143), font=font_sub)
-    draw.text((96, 410), f"検索参照: {query}"[:58], fill=(71, 85, 105), font=font_sub)
+    layout = layout_placeholder_text(doc_title, pub_line, query_line)
+
+    # Badge: measured, centred inside the safe column.
+    badge_size = 22
+    badge_w = _measure_with_font(badge_text, badge_size)
+    badge_x0 = (PLATE_W - badge_w) / 2 - 20
+    draw.rectangle((badge_x0, 112, badge_x0 + badge_w + 40, 158), fill=(22, 32, 44))
+    draw.text((badge_x0 + 20, 135), badge_text, fill=(229, 179, 36), font=_load_jp_font(badge_size), anchor="lm")
+
+    blocks: list[tuple[list[str], int, tuple[int, int, int], float]] = []
+    t = layout["title"]
+    blocks.append((t.lines, t.size, (22, 32, 44), 1.32))
+    if layout["publisher"].lines:
+        blocks.append((layout["publisher"].lines, layout["publisher"].size, (43, 95, 143), 1.35))
+    if layout["query"].lines:
+        blocks.append((layout["query"].lines, layout["query"].size, (71, 85, 105), 1.35))
+
+    gap = 26
+    total_h = sum(len(lines) * size * lh for lines, size, _, lh in blocks) + gap * (len(blocks) - 1)
+    y = max(190.0, (PLATE_H - total_h) / 2 + 40)
+    for lines, size, color, lh in blocks:
+        font = _load_jp_font(size)
+        for line in lines:
+            draw.text((PLATE_W / 2, y + size / 2), line, fill=color, font=font, anchor="mm")
+            y += size * lh
+        y += gap
     img.save(output_path, format="PNG")
 
     return {
         "source_platform": "Local Archival Plate",
-        "title": str(doc_title),
+        "title": doc_title,
         "page_url": "",
         "download_url": "",
         "author": doc_pub or "map-video-studio",
