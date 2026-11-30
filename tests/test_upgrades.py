@@ -620,3 +620,80 @@ def test_multi_city_thumbnail_frames_its_own_subjects_not_scene_backdrop(tmp_pat
     props3 = build_thumbnail_props(cfg, rp, cmp_variant, enable_network=False)
     assert props3["spec"]["illustration_elements"]["motif"] == "region_highlight"
     assert any("dropped unresolvable" in n for n in props3["framingReport"]["notes"])
+
+
+# --------------------------------------------------------------------------------------------
+# 7. parallel `pipeline.py all --llm-backend claude` runs
+# --------------------------------------------------------------------------------------------
+
+
+def test_claude_stage_overrides_pick_model_per_stage(tmp_path: Path) -> None:
+    cfg = load_config(load_env=False)
+    runner = ClaudeRunner(cfg, executable="claude-mock")
+    schema = cfg.resolve_path(cfg.schemas["theme"])
+
+    def model_args(stage: str) -> tuple[str, str, str | None]:
+        cmd, _ = runner.build_command(
+            stage=stage, attempt=1, prompt_text="p", schema_path=schema, timeout_sec=60, logs_dir=tmp_path
+        )
+        fallback = cmd[cmd.index("--fallback-model") + 1] if "--fallback-model" in cmd else None
+        return cmd[cmd.index("--model") + 1], cmd[cmd.index("--effort") + 1], fallback
+
+    overrides = cfg.raw["claude"]["stage_overrides"]
+    assert model_args("theme") == (cfg.raw["claude"]["model"], cfg.raw["claude"]["effort"], None)
+    assert model_args("plan")[1] == overrides["plan"]["effort"]
+    assert model_args("script") == (
+        overrides["script"]["model"], overrides["script"]["effort"], overrides["script"]["fallback_model"]
+    )
+    assert "stage_overrides" not in runner.stage_settings("script")
+
+
+def _make_run(runs_dir: Path, run_id: str, title: str, slug: str, place: str) -> None:
+    (runs_dir / run_id / "logs").mkdir(parents=True)
+    (runs_dir / run_id / "logs" / "run_meta.json").write_text(
+        json.dumps({"theme_title": title, "theme_slug": slug, "target_place": place}, ensure_ascii=False),
+        encoding="utf-8",
+    )
+
+
+def test_find_theme_conflict_checks_slug_title_and_concurrent_place(tmp_path: Path) -> None:
+    from src.run_manager import find_theme_conflict
+
+    _make_run(tmp_path, "20261130_old", "旭川の謎", "asahikawa", "旭川市")
+    sel = {"title": "別テーマ", "theme_slug": "other", "target_place": "旭川市"}
+    # Same place as an *older* run is allowed (a new angle on a known city) ...
+    assert find_theme_conflict(tmp_path, sel, {"20261130_old"}) is None
+    # ... but not when that run was started concurrently with this selection.
+    assert find_theme_conflict(tmp_path, sel, set())["run_id"] == "20261130_old"
+    assert find_theme_conflict(tmp_path, {"title": "旭川 の謎", "theme_slug": "x"}, None)["run_id"] == "20261130_old"
+    assert find_theme_conflict(tmp_path, {"title": "x", "theme_slug": "asahikawa"}, None) is not None
+
+
+def test_theme_selection_reselects_when_parallel_run_claims_theme(tmp_path: Path) -> None:
+    cfg = load_config(load_env=False)
+    runs_dir = tmp_path / "runs"
+    runs_dir.mkdir()
+    raw = json.loads(json.dumps(cfg.raw))
+    raw["project"]["runs_dir"] = str(runs_dir)
+    cfg2 = type(cfg)(raw=raw, repo_root=cfg.repo_root)
+    assert cfg2.runs_dir == runs_dir
+    picks = iter([
+        {"title": "旭川の謎", "theme_slug": "asahikawa", "target_place": "旭川市"},
+        {"title": "函館の坂", "theme_slug": "hakodate", "target_place": "函館市"},
+    ])
+
+    def fake_theme_stage(_cfg, _theme, logs_dir, agy_runner=None):
+        logs_dir.mkdir(parents=True, exist_ok=True)
+        selected = next(picks)
+        if selected["theme_slug"] == "asahikawa":
+            # A parallel process claims the same theme while this LLM call is in flight.
+            _make_run(runs_dir, "20261130_asahikawa", "旭川の謎", "asahikawa", "旭川市")
+        (logs_dir / "theme_selection.json").write_text("{}", encoding="utf-8")
+        return {"selected_theme": selected}
+
+    args = cli_pipeline.build_parser().parse_args(["theme"])
+    with patch("pipeline.run_theme_stage", side_effect=fake_theme_stage):
+        run_paths, title, slug = cli_pipeline._prepare_run_for_theme_and_plan(cfg2, args, None)
+    assert (title, slug) == ("函館の坂", "hakodate")
+    assert run_paths.root.parent == runs_dir and (run_paths.logs_dir / "theme_selection.json").exists()
+    assert not list(runs_dir.glob(".tmp_theme_*"))

@@ -413,6 +413,15 @@ class ClaudeRunner(BaseLLMRunner):
         merged.update(raw.get("claude") or {})
         return merged
 
+    def stage_settings(self, stage: str) -> dict[str, Any]:
+        """`claude:` settings with `claude.stage_overrides.<stage>` applied (model / effort / ...)."""
+        merged = dict(self.settings)
+        overrides = merged.pop("stage_overrides", None) or {}
+        stage_cfg = overrides.get(stage) if isinstance(overrides, dict) else None
+        if isinstance(stage_cfg, dict):
+            merged.update(stage_cfg)
+        return merged
+
     def resolve_executable(self) -> str:
         return resolve_claude_executable(self.cfg)
 
@@ -426,7 +435,7 @@ class ClaudeRunner(BaseLLMRunner):
         timeout_sec: int,
         logs_dir: Path,
     ) -> tuple[list[str], str | None]:
-        st = self.settings
+        st = self.stage_settings(stage)
         schema_obj = json.loads(schema_path.read_text(encoding="utf-8"))
         # The CLI's validator rejects unknown meta-schema URIs (e.g. draft 2020-12), so the
         # inline copy drops `$schema` / `$id`. Local validation still uses the full schema file.
@@ -455,7 +464,7 @@ class ClaudeRunner(BaseLLMRunner):
             cmd.extend(["--json-schema", schema_min])
         if st.get("model"):
             cmd.extend(["--model", str(st["model"])])
-        if st.get("fallback_model"):
+        if st.get("fallback_model") and str(st.get("fallback_model")) != str(st.get("model") or ""):
             cmd.extend(["--fallback-model", str(st["fallback_model"])])
         if st.get("effort"):
             cmd.extend(["--effort", str(st["effort"])])

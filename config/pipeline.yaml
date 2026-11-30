@@ -25,9 +25,21 @@ agy:
 # small enough for the command line (the schema is always embedded in the prompt as well).
 claude:
   executable: claude
-  model: "opus"            # alias (fable / opus / sonnet / haiku) or full model ID
-  fallback_model: ""       # e.g. "sonnet"
-  effort: ""               # low / medium / high / xhigh / max (empty = CLI default)
+  # Model selection balances quality against Claude plan usage limits (which parallel runs
+  # multiply). Sonnet 5.5 handles the short structured stages (theme / plan / thumbnail) at
+  # about half of Opus' usage; only the long-form narration script — the most quality-sensitive
+  # output, one call per video — runs on Opus 5.5. Fable is avoided: it costs 2x Opus for little
+  # gain on JSON generation. Per-stage keys in `stage_overrides` replace the defaults below.
+  model: "sonnet"          # alias (fable / opus / sonnet / haiku) or full model ID
+  fallback_model: ""       # used when the primary model is overloaded (ignored if equal to model)
+  effort: "medium"         # low / medium / high / xhigh / max (empty = CLI default)
+  stage_overrides:
+    plan:
+      effort: "high"       # research structure + key facts; worth deeper reasoning
+    script:
+      model: "opus"        # Opus 5.5: long Japanese narration, story beats, quality gates
+      effort: "medium"     # Opus 5.5 default; `high` costs noticeably more usage per video
+      fallback_model: "sonnet"
   timeout_seconds: 600
   max_retries: 2
   retry_backoff_seconds: 3
