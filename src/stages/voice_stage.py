@@ -18,7 +18,9 @@ from tts.base import (
     TTSUnavailableError,
 )
 from tts.factory import create_tts_backend
+from tts.pronunciation import PronunciationDictionary, build_pronunciation_dictionary, sentence_signature
 from tts.subtitle_sync import align_subtitles_to_audio
+from tts.text_utils import split_japanese_sentences
 
 
 def _build_subtitle_chunks(
@@ -59,6 +61,52 @@ def _build_fallback_chain(tts_cfg: dict[str, Any], active_name: str) -> list[str
     return names
 
 
+def restore_segment_texts(
+    segment_timings: list[dict[str, Any]] | None,
+    original_text: str,
+    tts_text: str,
+) -> list[dict[str, Any]] | None:
+    """Map TTS segment texts (with kana readings) back to the original kanji sentences.
+
+    Subtitle alignment compares subtitle lines against segment texts, so segments must carry
+    the on-screen wording. Readings never change punctuation, so sentence splits line up 1:1.
+    """
+    if not segment_timings or original_text == tts_text:
+        return segment_timings
+    orig_sents = split_japanese_sentences(original_text)
+    tts_sents = split_japanese_sentences(tts_text)
+    if len(orig_sents) != len(tts_sents) or len(orig_sents) != len(segment_timings):
+        return segment_timings
+    restored: list[dict[str, Any]] = []
+    for seg, orig, spoken in zip(segment_timings, orig_sents, tts_sents):
+        item = dict(seg)
+        if str(item.get("text") or "").strip() == spoken.strip():
+            item["tts_text"] = item.get("text")
+            item["text"] = orig
+        restored.append(item)
+    return restored
+
+
+def prepare_tts_text(
+    narration: str,
+    dictionary: PronunciationDictionary | None,
+    skip_surfaces: set[str] | None = None,
+) -> tuple[str, list[dict[str, Any]]]:
+    """Apply reading substitutions for TTS only; guarantees identical sentence punctuation."""
+    if dictionary is None or not len(dictionary):
+        return narration, []
+    active = dictionary
+    if skip_surfaces:
+        active = PronunciationDictionary(
+            {k: v for k, v in dictionary.entries.items() if k not in skip_surfaces}
+        )
+    result = active.apply(narration)
+    if sentence_signature(result.text) != sentence_signature(narration):
+        # Should never happen (readings are kana-only), but never risk shifting pauses.
+        return narration, []
+    return result.text, result.as_log()
+
+
 def run_voice_stage(
     cfg: PipelineConfig,
     run_paths: RunPaths,
@@ -84,6 +132,27 @@ def run_voice_stage(
     fallback_names = _build_fallback_chain(tts_cfg, active_backend.name)
     cached_backends: dict[str, TTSBackend] = {active_backend.name: active_backend}
 
+    pron_dict = build_pronunciation_dictionary(tts_cfg, script_data, cfg.resolve_path)
+    # Backends with an engine-side user dictionary (AivisSpeech) may keep kanji in the text.
+    engine_dict_surfaces: dict[str, set[str]] = {}
+
+    def _engine_registered(backend: TTSBackend) -> set[str]:
+        if backend.name in engine_dict_surfaces:
+            return engine_dict_surfaces[backend.name]
+        registered: set[str] = set()
+        register = getattr(backend, "register_pronunciations", None)
+        if pron_dict is not None and len(pron_dict) and callable(register):
+            try:
+                registered = set(register(list(pron_dict.entries.values())) or [])
+            except Exception:  # noqa: BLE001 - dictionary registration is best effort
+                registered = set()
+        engine_dict_surfaces[backend.name] = registered
+        return registered
+
+    def _tts_text_for(backend: TTSBackend, narration_text: str) -> tuple[str, list[dict[str, Any]]]:
+        skip = _engine_registered(backend) if getattr(backend, "keeps_kanji_for_registered", False) else set()
+        return prepare_tts_text(narration_text, pron_dict, skip_surfaces=skip)
+
     fps = int(cfg.video.get("fps", 30))
     width = int(cfg.video.get("width", 1920))
     height = int(cfg.video.get("height", 1080))
@@ -106,8 +175,9 @@ def run_voice_stage(
             output_stem = run_paths.audio_dir / scene_id
 
             backend_used = active_backend
+            tts_text, applied_readings = _tts_text_for(active_backend, narration)
             try:
-                tts_result = active_backend.synthesize(narration, output_stem)
+                tts_result = active_backend.synthesize(tts_text, output_stem)
             except TTSBackendError as exc:
                 if not allow_fallback or not fallback_names:
                     raise
@@ -127,7 +197,8 @@ def run_voice_stage(
                         )
                     fb_backend = cached_backends[fb_name]
                     try:
-                        tts_result = fb_backend.synthesize(narration, output_stem)
+                        tts_text, applied_readings = _tts_text_for(fb_backend, narration)
+                        tts_result = fb_backend.synthesize(tts_text, output_stem)
                         backend_used = fb_backend
                         voice_logs.append(
                             {
@@ -170,7 +241,9 @@ def run_voice_stage(
                 card_frames=narration_offset_frames,
                 audio_frames=audio_frames,
                 fps=fps,
-                segment_timings=tts_result.extra.get("segment_timings"),
+                segment_timings=restore_segment_texts(
+                    tts_result.extra.get("segment_timings"), narration, tts_text
+                ),
                 audio_path=tts_result.audio_path,
                 audio_duration_sec=measured_sec,
                 trailing_hold_frames=trailing_hold_frames,
@@ -200,6 +273,8 @@ def run_voice_stage(
                     "audio_file": rel_audio,
                     "audio_duration_sec": round(measured_sec, 3),
                     "duration_frames": duration_frames,
+                    "applied_readings": applied_readings,
+                    **({"tts_text": tts_text} if tts_text != narration else {}),
                     "extra": tts_result.extra,
                 }
             )
@@ -238,6 +313,10 @@ def run_voice_stage(
             "last_completed_stage": "voice",
             "audio_backend": used_backend_name,
             "total_duration_sec": timings["total_duration_sec"],
+            "pronunciation_entries": len(pron_dict) if pron_dict is not None else 0,
+            "pronunciation_applied": sorted(
+                {r["surface"] for log in voice_logs for r in (log.get("applied_readings") or [])}
+            ),
         },
     )
     return timings

@@ -49,6 +49,7 @@ Thumbs.db
 .env.*
 !.env.example
 config/secrets.local.yaml
+config/pronunciation_dict.local.yaml
 config/*.local.yaml
 config/*.local.yml
 *.secrets.yaml

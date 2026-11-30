@@ -61,6 +61,9 @@ def create_tts_backend(
             engine_log_path=cache_dir / "aivisspeech_engine.log",
             cache_dir=cache_dir,
             enable_cache=bool(params.get("enable_cache", True)),
+            pronunciation_strategy=str(params.get("pronunciation_strategy", "substitute")),
+            user_dict_accent_type=int(params.get("user_dict_accent_type", 0)),
+            user_dict_priority=int(params.get("user_dict_priority", 7)),
         )
     if backend_name == "gemini_tts":
         params = tts_config.get("gemini_tts", {})

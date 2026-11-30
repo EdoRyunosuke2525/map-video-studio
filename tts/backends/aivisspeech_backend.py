@@ -9,6 +9,7 @@ import os
 import shutil
 import subprocess
 import time
+import unicodedata
 import wave
 from pathlib import Path
 from typing import Any
@@ -17,6 +18,7 @@ from urllib.parse import urlparse
 import requests
 
 from tts.base import TTSBackend, TTSBackendError, TTSResult, TTSUnavailableError
+from tts.pronunciation import hiragana_to_katakana
 from tts.text_utils import classify_sentence_kind, split_japanese_sentences
 
 DEFAULT_MODEL_UUID = "47e53151-a378-46f3-abee-ce13aa07feb1"
@@ -133,8 +135,15 @@ class AivisSpeechBackend(TTSBackend):
         engine_log_path: Path | str | None = None,
         cache_dir: Path | str | None = None,
         enable_cache: bool = False,
+        pronunciation_strategy: str = "substitute",
+        user_dict_accent_type: int = 0,
+        user_dict_priority: int = 7,
     ) -> None:
         self.base_url = base_url.rstrip("/")
+        strategy = (pronunciation_strategy or "substitute").strip().lower()
+        self.pronunciation_strategy = strategy if strategy in {"substitute", "user_dict", "both"} else "substitute"
+        self.user_dict_accent_type = max(0, int(user_dict_accent_type))
+        self.user_dict_priority = min(10, max(0, int(user_dict_priority)))
         self.speaker_id = int(speaker_id)
         self.model_uuid = (model_uuid or "").strip()
         self.speaker_name = (speaker_name or "").strip()
@@ -164,6 +173,72 @@ class AivisSpeechBackend(TTSBackend):
         self._resolved_voice_label: str = ""
         self._managed_process: subprocess.Popen[bytes] | None = None
         self._engine_log_handle: Any = None
+
+    @property
+    def keeps_kanji_for_registered(self) -> bool:
+        """With `user_dict`, registered words stay in kanji so BERT prosody keeps full context."""
+        return self.pronunciation_strategy == "user_dict"
+
+    def register_pronunciations(self, entries: list[Any]) -> set[str]:
+        """Register readings in the AivisSpeech Engine user dictionary (VOICEVOX-compatible API).
+
+        Returns the surfaces whose reading is guaranteed by the engine dictionary. Only active
+        for `pronunciation_strategy` `user_dict` / `both`; `substitute` performs no engine calls.
+        Registration failures are swallowed so callers fall back to text substitution.
+        """
+        if self.pronunciation_strategy == "substitute" or not entries:
+            return set()
+        try:
+            self._ensure_ready()
+            resp = requests.get(f"{self.base_url}/user_dict", timeout=10)
+            resp.raise_for_status()
+            payload = resp.json()
+            existing = payload if isinstance(payload, dict) else {}
+        except (requests.RequestException, ValueError, TTSBackendError):
+            return set()
+
+        def _norm(text: str) -> str:
+            # Engine stores surfaces as full-width; compare on NFKC-normalised text.
+            return unicodedata.normalize("NFKC", text or "")
+
+        existing_by_surface = {
+            _norm(str(w.get("surface") or "")): str(w.get("pronunciation") or "")
+            for w in existing.values()
+            if isinstance(w, dict)
+        }
+        registered: set[str] = set()
+        for entry in entries:
+            surface = str(getattr(entry, "surface", "") or "")
+            reading = str(getattr(entry, "reading", "") or "")
+            if not surface or not reading:
+                continue
+            # Guarded entries depend on context; the engine dictionary cannot express that.
+            if any(
+                getattr(entry, attr, None)
+                for attr in ("not_before", "not_after", "no_kanji_before", "no_kanji_after")
+            ):
+                continue
+            pron = hiragana_to_katakana(reading).replace("・", "")
+            if existing_by_surface.get(_norm(surface)) == pron:
+                registered.add(surface)
+                continue
+            try:
+                add = requests.post(
+                    f"{self.base_url}/user_dict_word",
+                    params={
+                        "surface": surface,
+                        "pronunciation": pron,
+                        "accent_type": self.user_dict_accent_type,
+                        "word_type": "PROPER_NOUN",
+                        "priority": self.user_dict_priority,
+                    },
+                    timeout=10,
+                )
+                if add.status_code < 300:
+                    registered.add(surface)
+            except requests.RequestException:
+                continue
+        return registered
 
     def _cache_key(self, text: str) -> str:
         payload = json.dumps(
