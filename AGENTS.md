@@ -6,7 +6,7 @@ This repository implements an end-to-end documentary video generation pipeline i
 
 1. **Follow `@tochinoriyuu` Reference & Externalized Configuration**:
    - Read [docs/style_reference.md](docs/style_reference.md) before modifying tone, narrative structure, visual design, or chapter rules.
-   - Keep prompts, tone rules, model settings, TTS selection, and video parameters in [config/pipeline.yaml](config/pipeline.yaml) and [prompts/](prompts/) (`theme.md`, `plan.md`, `script.md`) — never hardcode prompt copy or tuning parameters in Python.
+   - Keep prompts, tone rules, model settings, TTS selection, and video parameters in [config/pipeline.yaml](config/pipeline.yaml) and [prompts/](prompts/) (`theme.md`, `plan.md`, `script.md`, `thumbnail.md`) — never hardcode prompt copy or tuning parameters in Python.
 2. **Schema-First Contracts**:
    - Cross-stage data formats are enforced via JSON Schemas in [schemas/](schemas/) (`theme.schema.json`, `plan.schema.json`, `script.schema.json`, `timings.schema.json`, `credits.schema.json`, `sources.schema.json`).
    - Whenever changing `02_script.json`, `05_timings.json`, `map_data.json`, `credits.json`, or `sources.json` structure, update **both** the corresponding schema in `schemas/` and TypeScript interfaces in [remotion/src/types.ts](remotion/src/types.ts).
@@ -17,17 +17,18 @@ This repository implements an end-to-end documentary video generation pipeline i
 
 ## 2. Repository Map
 
-- [pipeline.py](pipeline.py) — CLI orchestrator (`theme`, `plan`, `script`, `voice`, `assets`, `render`, `prepare-remote`, `fetch-render`, `all`; supports `--skip-render`)
+- [pipeline.py](pipeline.py) — CLI orchestrator (`theme`, `plan`, `script`, `voice`, `assets`, `thumbnail`, `render`, `prepare-remote`, `fetch-render`, `all`; supports `--skip-render`, `--duration-minutes` / `--length`, `--llm-backend {agy,claude}`)
 - [src/config.py](src/config.py) — YAML config loader and executable auto-discovery (`agy`, `ffmpeg`, `ffprobe`, Chrome/Edge/Chromium)
 - [src/run_manager.py](src/run_manager.py) — Run directory creation, ASCII-safe slugification, and past-run indexing for theme deduplication
 - [src/remote_render.py](src/remote_render.py) — Lightweight run staging (`render/<run_id>`), size guardrails, and GitHub Actions artifact download
-- [src/agy_runner.py](src/agy_runner.py) — Non-interactive `agy` CLI invocation, JSON extraction, schema validation, retries, and `logs/` recording
+- [src/llm_runner.py](src/llm_runner.py) — Shared non-interactive LLM runner contract (`BaseLLMRunner`) with `AgyRunner` and `ClaudeRunner`: JSON extraction, schema validation, quality-gate retries, `logs/<stage>_<runner>_attempt_<n>.json`. [src/agy_runner.py](src/agy_runner.py) is a backwards-compatible re-export.
+- [src/duration_profile.py](src/duration_profile.py) — Single source of truth for length budgets (chapters, scenes, narration chars, key facts, re-hooks, LLM/render timeouts) incl. the 15–18 min long-form profile
 - [src/stages/](src/stages/) — Stage runners (`theme_stage.py`, `plan_stage.py`, `script_stage.py`, `voice_stage.py`, `assets_stage.py`, `render_stage.py`)
 - [src/assets/](src/assets/) — Web Mercator projection (`japan_geo.py`), GSI tile cache (`gsi_tiles.py`), 3D Earth/KML/DEM (`earth_renderer.py`), GIS processor (`geo_processor.py`), NDL IIIF (`ndl_fetcher.py`), free image fetcher (`image_fetcher.py`), structured sources (`source_registry.py`), YouTube description (`description_builder.py`)
-- [tts/](tts/) — `TTSBackend` ABC ([tts/base.py](tts/base.py)), factory ([tts/factory.py](tts/factory.py)), duration probe ([tts/audio_probe.py](tts/audio_probe.py)), and backends in [tts/backends/](tts/backends/) (`gemini_tts`, `edge_tts`, `aivisspeech`, `voicevox`, `sapi`, `tone_stub`)
+- [tts/](tts/) — `TTSBackend` ABC ([tts/base.py](tts/base.py)), factory ([tts/factory.py](tts/factory.py)), duration probe ([tts/audio_probe.py](tts/audio_probe.py)), TTS-only reading dictionary ([tts/pronunciation.py](tts/pronunciation.py) + [config/pronunciation_dict.yaml](config/pronunciation_dict.yaml)), and backends in [tts/backends/](tts/backends/) (`gemini_tts`, `edge_tts`, `aivisspeech`, `voicevox`, `sapi`, `tone_stub`)
 - [remotion/src/](remotion/src/) — Remotion compositions (`Root.tsx`, `MainVideo.tsx`, `theme.ts`, `types.ts`, `components/*.tsx` including `LiteratureCard.tsx`, `MeshAndChart.tsx`, `TimelineBand.tsx`)
 - [.github/workflows/render.yml](.github/workflows/render.yml) — Cloud Remotion rendering workflow (`ubuntu-latest`, `fonts-noto-cjk`, `ffmpeg`, artifact upload)
-- [tests/test_pipeline.py](tests/test_pipeline.py) — Pytest unit and integration tests
+- [tests/test_pipeline.py](tests/test_pipeline.py), [tests/test_upgrades.py](tests/test_upgrades.py) — Pytest unit and integration tests
 
 ## 3. Environment & Windows-Specific Guardrails
 
@@ -38,6 +39,9 @@ This repository implements an end-to-end documentary video generation pipeline i
   - Ensure any `--json-schema` file is UTF-8 **without BOM** (`encoding="utf-8"` in Python; avoid PowerShell `Set-Content -Encoding utf8` which emits a BOM).
   - Do not combine `--mode plan` with `--disable-slash-commands`.
   - When prompts exceed ~20 KB, `AgyRunner` writes the prompt to `logs/<stage>_prompt_attempt_<n>.txt` and passes a file reference to `-p`.
+- **LLM CLI backends (`agy` / `claude`)**:
+  - Default is `llm.backend: agy`; switch per run with `--llm-backend claude` (alias `--runner`). Stages accept any `BaseLLMRunner` via their `agy_runner=` parameter — in new code obtain runners with `create_llm_runner(cfg, backend)` instead of instantiating `AgyRunner` directly.
+  - `claude` runs as `claude -p --output-format json --tools "" --no-session-persistence --disable-slash-commands`, with the prompt on **stdin** (no Windows command-line limit) and the schema embedded in the prompt; it is also passed inline via `--json-schema` only when ≤ `claude.max_inline_schema_chars`. Envelope parsing handles `structured_output`, `result` and `is_error`.
 - **Remotion + Local Chrome**:
   - When passing a system Chrome/Edge binary via `--browser-executable`, also pass `--chrome-mode=chrome-for-testing` (already handled in [src/stages/render_stage.py](src/stages/render_stage.py)).
 - **Offline / Sandboxed Testing**:
@@ -48,6 +52,11 @@ This repository implements an end-to-end documentary video generation pipeline i
 
 - **Adding a TTS backend**: Subclass `TTSBackend` in `tts/backends/<name>_backend.py`, implement `synthesize(text, output_stem) -> TTSResult`, register it in `tts/factory.py`, and add config defaults under `tts:` in `config/pipeline.yaml`.
 - **Adding visual scene types**: Add the enum value to `schemas/script.schema.json` and `remotion/src/types.ts`, document usage in `prompts/script.md`, and handle rendering in `remotion/src/MainVideo.tsx`.
+- **Pronunciation fixes**: Add readings to `config/pronunciation_dict.yaml` (kana only; use `not_before` / `not_after` / `no_kanji_before` / `allow_after` guards for ambiguous surfaces). Readings are applied only to TTS input in `voice_stage.py`; subtitles and segment timings keep the original kanji. Per-video readings come from `reading_overrides` in `02_script.json`.
+- **Duration / long-form**: Change length budgets in `config/pipeline.yaml` → `planning` and `src/duration_profile.py`; prompts receive them as `{{min_scenes}}`, `{{target_scenes}}`, `{{retention_beats}}`, `{{long_form_guidance}}`, etc. Keep `.github/workflows/render.yml` `timeout-minutes` in sync with `remote_wait_timeout_seconds()`.
+- **Thumbnails**: `06_thumbnail.json` stores `variants` (1–3; concepts `map_focus` / `illustration_compare` / `hook_banner`) plus `recommended_index`; top-level fields mirror the recommended variant. Map framing must come from the thumbnail's own subjects (`src/assets/thumbnail_framing.py`); never reuse a scene backdrop that does not contain every drawn subject.
+- **Story beats**: Scripts tag every scene with `story_beat`; for ≥8 min videos the quality gate requires a `cold_open`, mid-video `rehook`s, an `aha_reveal` and a `viewer_question` (see `validate_story_beats`).
+- **Generated text plates**: Use `src/assets/text_layout.py` (Python) / `remotion/src/utils/textFit.ts` (Remotion) for wrapping and auto-shrinking Japanese text; never place text near plate edges or show text-bearing images with `object-fit: cover`.
 - **Asset attribution**: Every image downloaded in `assets_stage.py` must record license and author metadata into `04_assets/credits.json` and pass `schemas/credits.schema.json`. Only commercial-use-allowed licenses (Public Domain, CC0, CC BY, CC BY-SA, etc.) are permitted from Wikimedia Commons.
 
 ## 5. Verification & Git Workflow

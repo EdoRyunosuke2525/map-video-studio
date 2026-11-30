@@ -4,19 +4,20 @@ YouTube チャンネル **「見えてくる地理」** 向けの地理・土地
 
 ## ディレクトリ構成
 
-- `config/pipeline.yaml`: モデル、`agy` CLI、TTS バックエンド（最優先 `aivisspeech` 阿井田 茂 Calm / `gemini_tts` Charon / `edge_tts` / `voicevox` / `sapi` / `tone_stub`）、画像/NDL資料取得、GSI多層タイル、動画出力設定
+- `config/pipeline.yaml`: モデル、LLM CLI（`llm.backend`: `agy` 既定 / `claude`）、TTS バックエンド（最優先 `aivisspeech` 阿井田 茂 Calm / `gemini_tts` Charon / `edge_tts` / `voicevox` / `sapi` / `tone_stub`）、画像/NDL資料取得、GSI多層タイル、動画出力設定
 - `docs/style_reference.md`: `@tochinoriyuu` チャンネルの構成・ビジュアル・出典表記リファレンス
 - `docs/research_and_upgrade_design.md`: 調査レポート・TTS比較・設計方針
 - `docs/google_earth_workflow.md`: Google Earth 風 3D カメラワーク（Remotion 3D + KML 連携）および DEM 地形断面図ガイド
-- `prompts/`: 外部化されたプロンプト（`theme.md`, `plan.md`, `script.md`）
+- `config/pronunciation_dict.yaml`: TTS 読み辞書（字幕は漢字のまま、音声合成にだけ正しい読みを適用。個人追加は `config/pronunciation_dict.local.yaml`）
+- `prompts/`: 外部化されたプロンプト（`theme.md`, `plan.md`, `script.md`, `thumbnail.md`）
 - `schemas/`: JSON Schema 定義（`theme`, `plan`, `script`, `timings`, `credits`, `sources`）
-- `src/`: Python パイプライン本体（`agy_runner.py`, `run_manager.py`, `stages/`, `assets/`）
+- `src/`: Python パイプライン本体（`llm_runner.py`（`agy` / `claude` 共通ランナー）, `duration_profile.py`（尺→章数・シーン数・文字数・タイムアウト）, `run_manager.py`, `stages/`, `assets/`）
 - `tts/`: 音声合成抽象インターフェース（`base.py`）と無料/APIバックエンド群（`gemini_tts`, `edge_tts`, `aivisspeech`, `voicevox`, `sapi`, `tone_stub`）
 - `remotion/`: Remotion (React + TypeScript) 動画描画エンジン（`Earth3DView`, `TerrainProfileView`, `HistoricalMapCompare`, `DocumentArchiveView`, `LiteratureCard`, `MeshAndChart`, `TimelineBand`, `MapLayer` 等）
 - `.github/workflows/render.yml`: GitHub Actions によるクラウド Remotion レンダリングワークフロー
 - `src/remote_render.py`: 軽量アセット抽出・`render/<run_id>` ブランチ作成・Artifact 取得ヘルパー
 - `runs/<YYYYMMDD>_<theme_slug>/`: 実行ごとの隔離出力フォルダ
-  - `01_plan.json` / `02_script.json` / `03_audio/` / `04_assets/` (`images/`, `maps/`, `earth/*.kml`, `credits.json`, `sources.json`, `map_data.json`, `fetch_assets.py`) / `05_timings.json` / `06_thumbnail.json` / `logs/` / `out/video.mp4` / `out/thumbnail.png` / `out/youtube_metadata.json` / `out/description.txt` / `out/youtube_post.txt`
+  - `01_plan.json` / `02_script.json` / `03_audio/` / `04_assets/` (`images/`, `maps/`, `earth/*.kml`, `credits.json`, `sources.json`, `map_data.json`, `fetch_assets.py`) / `05_timings.json` / `06_thumbnail.json`（2〜3案） / `logs/` / `out/video.mp4` / `out/thumbnail.png`（推奨案） / `out/thumbnail_1.png`〜`thumbnail_3.png` / `out/youtube_metadata.json` / `out/description.txt` / `out/youtube_post.txt`
 
 ## セットアップ
 
@@ -66,8 +67,8 @@ npm install
 
 ## 使い方
 
-### 1. 全自動実行（テーマ自動選定 〜 8〜20分弱の動画・概要欄出力）
-`--theme` を省略すると、`runs/` 配下の過去実行履歴との重複を避けつつ `agy` CLI でテーマ候補5案から1案を選定して全工程を実行します。
+### 1. 全自動実行（テーマ自動選定 〜 8〜18分の動画・概要欄出力）
+`--theme` を省略すると、`runs/` 配下の過去実行履歴との重複を避けつつ LLM CLI（既定 `agy`、`--llm-backend claude` で Claude Code）でテーマ候補5案から1案を選定して全工程を実行します。
 
 ```powershell
 .venv\Scripts\python.exe pipeline.py all
@@ -90,6 +91,40 @@ npm install
 .venv\Scripts\python.exe pipeline.py thumbnail --run-id 20261127_asahikawa
 .venv\Scripts\python.exe pipeline.py render --run-id 20261127_asahikawa
 ```
+
+### 3-2. 長尺（15〜18分）動画の生成
+`--duration-minutes`（3〜20分）または `--length`（`short`=6 / `standard`=12 / `long`=16 / `extended`=18 分）で尺を指定します。14分以上は**長尺プロファイル**に切り替わり、章数（6〜7章）・シーン数（約35〜45）・目標ナレーション文字数（分×300字）・各章の具体的事実数・中盤の再フック回数・LLM/レンダリングのタイムアウトが自動計算されます（`src/duration_profile.py`、設定は `config/pipeline.yaml` の `planning`）。水増しではなく「具体事例・資料検証・比較・別解検討」の章追加で尺を満たすよう、プロンプトと品質ゲートが調整されています。GitHub Actions の `render.yml` も長尺向けに `timeout-minutes: 180` と Node のメモリ上限拡張を設定済みです。
+
+```powershell
+.venv\Scripts\python.exe pipeline.py all --theme "テーマ名" --length extended
+.venv\Scripts\python.exe pipeline.py all --theme "テーマ名" --duration-minutes 16 --remote-render
+```
+
+### 3-3. LLM CLI の切り替え（`agy` / `claude`）
+テーマ選定・企画・脚本・サムネイル設計の LLM 呼び出しは、`agy`（既定）とローカルの **Claude Code CLI（`claude`）** を切り替えられます。どちらでも JSON 抽出・JSON Schema 検証・品質ゲート・リトライ・`logs/<stage>_<runner>_attempt_<n>.json` への記録は共通です（`src/llm_runner.py`）。
+
+```powershell
+# 1回だけ claude を使う
+.venv\Scripts\python.exe pipeline.py all --theme "テーマ名" --llm-backend claude
+# 個別ステージでも指定可能（--runner は別名）
+.venv\Scripts\python.exe pipeline.py script --run-id 20261130_xxx --runner claude
+```
+
+常に `claude` を使う場合は `config/pipeline.yaml` の `llm.backend: claude` に変更します。`claude:` セクションで `model`（`opus` / `sonnet` / フルモデルID）、`effort`、`timeout_seconds`、`max_budget_usd` などを調整できます。
+- 実行コマンド: `claude -p --output-format json --tools "" --no-session-persistence --disable-slash-commands [--json-schema <inline>] [--model ...]`
+- プロンプトは**標準入力**で渡すため、Windows のコマンドライン長制限（約32K文字）に影響されません。JSON Schema はプロンプト末尾にも埋め込み、`claude.max_inline_schema_chars` 以下のスキーマは `--json-schema` でも渡します。
+- 事前に `claude` でログイン（または `ANTHROPIC_API_KEY` を設定）しておいてください。
+
+### 3-4. TTS の読み間違い対策（例: 弘前→ひろさき）
+字幕は漢字のまま、音声合成に渡すテキストだけに正しい読みを適用します。
+1. 共通辞書 `config/pronunciation_dict.yaml`（要注意地名・地理用語・人物を収録。`表記: よみ` を追記するだけで反映。誤置換を防ぐ `not_before` / `no_kanji_before` 等のガード付き）
+2. 個人用辞書 `config/pronunciation_dict.local.yaml`（gitignore 済み、同じ書式）
+3. 脚本ごとの `02_script.json` → `reading_overrides`（脚本生成時に LLM が難読地名・人名・史料名の読みを出力）
+
+後のものが優先されます。適用結果は `logs/voice_log.json` の `applied_readings` / `tts_text` で確認できます。AivisSpeech では `tts.aivisspeech.pronunciation_strategy` で `substitute`（既定・かな置換）/ `user_dict`（エンジンのユーザー辞書に登録し漢字の文脈を保持）/ `both` を選べます。
+
+### 3-5. サムネイル 2〜3 案の同時生成
+`thumbnail` ステージは「地図フォーカス型（`map_focus`）」「イラスト対比型（`illustration_compare`）」「2段バナー型（`hook_banner`）」の最大3案を設計し、`out/thumbnail_1.png`〜`thumbnail_3.png` と推奨案の `out/thumbnail.png` を出力します（案数は `thumbnail.variant_count`）。背景地図の位置・ズームは**サムネイルに描く赤塗り地域・比較拠点・番号ピンの座標から逆算**してフレーミングし、画面外の赤塗りや対象外を指す矢印は自動で検出・除去されます（検証結果は `logs/thumbnail_framing_report.json`）。
 
 ### 4. クラウドレンダリング運用（ローカルPC司令塔 ＋ GitHub Actions レンダラー）
 ローカルPCのCPU負荷と数十分〜1時間のレンダリング待ちを避けるため、企画〜音声・アセットまでをローカルで生成し、Remotion レンダリングのみを GitHub Actions（`ubuntu-latest`）へ自動オフロードできます（要 Git リモート `origin` 設定・`gh` CLI ログイン済み。一時ブランチは隔離インデックスで `HEAD` から作成するため作業ツリーは切り替えずに実行されますが、未コミットのコード変更をクラウド側へ反映したい場合は先にコミットしてください）。
