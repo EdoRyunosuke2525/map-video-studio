@@ -504,6 +504,16 @@
                 },
                 "additionalProperties": false
               },
+              "transition": {
+                "description": "Scene entry transition. Omit or use auto to derive it from visual_type/story_beat.",
+                "type": "string",
+                "enum": ["auto", "none", "fade", "push", "slide_up", "slide_left", "wipe", "flash"]
+              },
+              "beat_badge": {
+                "description": "Short retention cue pill shown above the headline (<=12 chars). Omit to derive from story_beat; empty string hides it.",
+                "type": "string",
+                "maxLength": 12
+              },
               "night_lights": {
                 "type": "object",
                 "properties": {

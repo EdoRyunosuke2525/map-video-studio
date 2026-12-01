@@ -14,7 +14,7 @@
    - 同範囲の `hillshademap`（陰影起伏図）を約 22% オーバーレイ合成し、3D 傾斜時の地形立体感を強化。
    - タイルは `runs/.tile_cache/` にキャッシュされるため、再実行時のネットワーク負荷を抑制します。
 2. **Remotion 3D 透視カメラリグ（`remotion/src/components/Earth3DView.tsx`）**:
-   - `perspective(1150px)` 空間上で `pitch`（俯角 0〜70°）、`bearing_start -> bearing_end`（方位角回転）、`camera_motion`（`fly_in`, `orbit`, `pull_out`, `pan`）を補間。
+   - `perspective(1150px)` 空間上で `pitch`（俯角 0〜70°）、`bearing_start -> bearing_end`（方位角回転）、`camera_motion`（`fly_in`, `orbit`, `zoom_out`, `pan`）を補間。
    - 地平線の大気ヘイズ、立体ピン（地面接地点＋垂直ステム＋ラベル）、コンパス＆テレメトリ HUD（高度・俯角・方位・緯度経度）を重畳表示。
 3. **実標高データによる地形断面図（`terrain_profile`）**:
    - 2 点の `waypoints` 間を 48 サンプルに分割し、国土地理院 `dem_png`（標高タイル）の RGB 値から標高（m）を直接デコードして SVG 断面図を描画します。

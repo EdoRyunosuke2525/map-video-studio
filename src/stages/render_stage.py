@@ -145,6 +145,8 @@ def run_render_stage(
         "sources": sources_data,
         "audioMix": audio_mix,
         "assetBase": "run_assets",
+        # Thin per-chapter progress bar along the top edge (video.show_chapter_progress).
+        "showChapterProgress": bool(cfg.video.get("show_chapter_progress", True)),
     }
     props_file = run_paths.logs_dir / "remotion_props.json"
     props_file.write_text(json.dumps(props_payload, ensure_ascii=False), encoding="utf-8")

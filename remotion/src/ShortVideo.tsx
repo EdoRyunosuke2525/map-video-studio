@@ -2,6 +2,7 @@ import React from "react";
 import {
   AbsoluteFill,
   Audio,
+  Easing,
   Img,
   interpolate,
   Sequence,
@@ -12,7 +13,7 @@ import {
 } from "remotion";
 import { useEnsureFontsLoaded } from "./fonts";
 import { SceneView } from "./MainVideo";
-import { TOCHI_THEME } from "./theme";
+import { FONT_SIZES, TOCHI_THEME } from "./theme";
 import {
   ImageCredit,
   ScriptScene,
@@ -41,18 +42,23 @@ const PANEL_H = Math.round(1080 * PANEL_SCALE);
 const SAFE_X0 = 60;
 const SAFE_X1 = 930;
 const CAPTION_TOP = 1215;
+/** Story-progress bar between the hook headline and the scene panel. */
+const PROGRESS_TOP = 478;
+const PROGRESS_H = 10;
+/** Segment change punch-in (frames). */
+const PUNCH_FRAMES = 9;
 
 const OUTLINE_SHADOW =
   "0 0 2px #000, 3px 3px 0 #000, -3px -3px 0 #000, 3px -3px 0 #000, -3px 3px 0 #000, 0 3px 0 #000, 0 -3px 0 #000, 3px 0 0 #000, -3px 0 0 #000, 0 8px 18px rgba(0,0,0,0.55)";
 
-const sceneTimingFor = (seg: ShortSegmentTiming): SceneTiming => ({
+const sceneTimingFor = (seg: ShortSegmentTiming, fps: number): SceneTiming => ({
   scene_id: seg.visual_scene_id,
   chapter_no: 0,
   show_chapter_card: false,
   chapter_card_frames: 0,
   audio_file: "",
   audio_duration_sec: seg.audio_duration_sec,
-  scene_duration_sec: seg.duration_frames / 30,
+  scene_duration_sec: seg.duration_frames / fps,
   start_frame: 0,
   duration_frames: seg.duration_frames,
   narration_offset_frames: 0,
@@ -159,20 +165,27 @@ const HookHeadline: React.FC<{ text: string; small?: boolean }> = ({ text, small
   );
 };
 
+const FACT_PILL_MAX_W = SAFE_X1 - SAFE_X0;
+
 const FactPill: React.FC<{ text?: string }> = ({ text }) => {
   const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
   if (!text) return null;
-  const o = interpolate(frame, [4, 12], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  // Long on-screen facts used to overflow (nowrap at a fixed 50px, ~15 chars max) under the
+  // right-hand Shorts buttons; fit inside the safe column instead (≤2 lines).
+  const fit = fitTextToBox(text, { maxWidthPx: FACT_PILL_MAX_W - 2 * 34 - 8, maxLines: 2, maxFontPx: 50, minFontPx: 36 });
+  const s = spring({ frame: frame - 4, fps, config: { damping: 12, stiffness: 190 } });
   return (
     <div
       style={{
         position: "absolute",
         top: PANEL_TOP + PANEL_H + 22,
-        left: 0,
-        width: SAFE_X1 + SAFE_X0,
+        left: SAFE_X0,
+        width: FACT_PILL_MAX_W,
         display: "flex",
         justifyContent: "center",
-        opacity: o,
+        opacity: Math.min(1, Math.max(0, s) * 1.5),
+        transform: `scale(${0.7 + 0.3 * Math.max(0, s)})`,
       }}
     >
       <div
@@ -180,27 +193,76 @@ const FactPill: React.FC<{ text?: string }> = ({ text }) => {
           background: "#E0162B",
           color: "#FFFFFF",
           border: "4px solid #FFFFFF",
-          borderRadius: 999,
+          borderRadius: fit.lines.length > 1 ? 32 : 999,
           padding: "8px 34px",
           fontFamily: TOCHI_THEME.thumbnailFontFamily,
           fontWeight: 900,
-          fontSize: 50,
+          fontSize: fit.fontSize,
+          lineHeight: 1.18,
+          textAlign: "center",
           boxShadow: "0 8px 18px rgba(0,0,0,0.45)",
-          whiteSpace: "nowrap",
+          maxWidth: FACT_PILL_MAX_W,
+          boxSizing: "border-box",
         }}
       >
-        {text}
+        {fit.lines.map((ln, i) => (
+          <div key={i}>{ln}</div>
+        ))}
       </div>
+    </div>
+  );
+};
+
+/** Segmented story-progress bar: one block per narration segment, current one filling up. */
+const StoryProgress: React.FC<{ segments: ShortSegmentTiming[]; endFrame: number }> = ({ segments, endFrame }) => {
+  const frame = useCurrentFrame();
+  if (segments.length < 2 || frame >= endFrame) return null;
+  const gap = 10;
+  const total = SAFE_X1 - SAFE_X0;
+  return (
+    <div style={{ position: "absolute", left: SAFE_X0, top: PROGRESS_TOP, width: total, height: PROGRESS_H, display: "flex", gap }}>
+      {segments.map((seg) => {
+        const fill = Math.max(0, Math.min(1, (frame - seg.start_frame) / Math.max(1, seg.duration_frames)));
+        return (
+          <div
+            key={seg.index}
+            style={{
+              flex: 1,
+              height: "100%",
+              borderRadius: 999,
+              background: "rgba(255,255,255,0.28)",
+              overflow: "hidden",
+              boxShadow: "0 2px 6px rgba(0,0,0,0.35)",
+            }}
+          >
+            <div style={{ width: `${fill * 100}%`, height: "100%", background: "#FFE14D", borderRadius: 999 }} />
+          </div>
+        );
+      })}
     </div>
   );
 };
 
 const ScenePanel: React.FC<{ props: ShortVideoProps; seg: ShortSegmentTiming; scene: ScriptScene }> = ({ props, seg, scene }) => {
   const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
   const primary = props.credits.images.find((c) => c.scene_id === scene.scene_id && c.role !== "secondary");
   const secondary = props.credits.images.find((c) => c.scene_id === scene.scene_id && c.role === "secondary");
-  const zoom = interpolate(frame, [0, seg.duration_frames], [1.0, 1.06], { extrapolateRight: "clamp" });
-  const enter = interpolate(frame, [0, 6], [0, 1], { extrapolateRight: "clamp" });
+  // Punch-in on every segment change (scale overshoot settling into the slow push), plus a
+  // brief white flash on cuts after the first — gives the vertical edit a visible beat.
+  const drift = interpolate(frame, [0, seg.duration_frames], [1.0, 1.06], {
+    extrapolateRight: "clamp",
+    easing: Easing.inOut(Easing.quad),
+  });
+  const punch = interpolate(frame, [0, PUNCH_FRAMES], [1.09, 1.0], {
+    extrapolateRight: "clamp",
+    easing: Easing.out(Easing.cubic),
+  });
+  const zoom = drift * punch;
+  // Only the first segment fades in; later cuts stay opaque (a fade dipped the panel to the
+  // blurred background and read as a muddy flicker) and get the punch + flash instead.
+  const enter = seg.index > 0 ? 1 : interpolate(frame, [0, 6], [0, 1], { extrapolateRight: "clamp" });
+  const flash = seg.index > 0 ? interpolate(frame, [0, 1, 8], [0, 0.42, 0], { extrapolateRight: "clamp" }) : 0;
   return (
     <div
       style={{
@@ -229,7 +291,7 @@ const ScenePanel: React.FC<{ props: ShortVideoProps; seg: ShortSegmentTiming; sc
       >
         <SceneView
           scene={scene}
-          timing={sceneTimingFor(seg)}
+          timing={sceneTimingFor(seg, fps)}
           mapData={props.mapData}
           sceneGeo={props.mapData.scenes?.[scene.scene_id]}
           imageCredit={primary}
@@ -240,17 +302,20 @@ const ScenePanel: React.FC<{ props: ShortVideoProps; seg: ShortSegmentTiming; sc
           visualOnly
         />
       </div>
+      {flash > 0 ? <AbsoluteFill style={{ backgroundColor: "#FFFFFF", opacity: flash }} /> : null}
       {seg.credit_line ? (
+        /* Left-aligned inside the safe column: the old right-aligned 17px credit sat under the
+           Shorts like/comment buttons and below the legibility floor. */
         <div
           style={{
             position: "absolute",
-            right: 10,
-            bottom: 6,
+            left: SAFE_X0,
+            bottom: 8,
             fontFamily: TOCHI_THEME.fontFamily,
-            fontSize: 17,
-            color: "rgba(255,255,255,0.9)",
-            textShadow: "0 1px 3px #000",
-            maxWidth: SHORT_W - 20,
+            fontSize: FONT_SIZES.minCaption,
+            color: "rgba(255,255,255,0.92)",
+            textShadow: "0 1px 3px #000, 0 0 6px rgba(0,0,0,0.8)",
+            maxWidth: SAFE_X1 - SAFE_X0,
             whiteSpace: "nowrap",
             overflow: "hidden",
             textOverflow: "ellipsis",
@@ -357,6 +422,7 @@ export const ShortVideo: React.FC<ShortVideoProps> = (props) => {
       <Sequence from={0} durationInFrames={Math.max(1, timeline.end_card_start_frame)}>
         <HookHeadline text={short.hook_text} />
       </Sequence>
+      <StoryProgress segments={timeline.segments} endFrame={Math.max(1, timeline.end_card_start_frame)} />
       {timeline.end_card_frames > 0 ? (
         <Sequence from={timeline.end_card_start_frame} durationInFrames={timeline.end_card_frames}>
           <EndCard cta={short.cta_text} mainTitle={props.mainTitle} channelName={props.channelName} />

@@ -1,4 +1,4 @@
-import { interpolate } from "remotion";
+import { Easing, interpolate } from "remotion";
 import { MapView } from "../types";
 import {
   estimateTextWidth,
@@ -89,6 +89,11 @@ export function computeEarth3DCamera(
   const targetPitch = Math.min(64, Math.max(22, view?.pitch ?? 50));
   const bStart = view?.bearing_start ?? -18;
   const bEnd = view?.bearing_end ?? 18;
+  // Eased camera time: fly-ins decelerate into the target, other moves ease in-out
+  // (linear 3D camera moves read as mechanical). Screen projections use the same state.
+  const camT = clampedFrame / safeDur;
+  const camFrame =
+    safeDur * (motion === "fly_in" ? Easing.out(Easing.cubic)(camT) : Easing.inOut(Easing.sin)(camT));
 
   let tiltDeg = targetPitch;
   let scale = 1.24;
@@ -97,26 +102,26 @@ export function computeEarth3DCamera(
   let bearingDeg = bStart;
 
   if (motion === "fly_in") {
-    tiltDeg = interpolate(clampedFrame, [0, safeDur], [18, targetPitch], { extrapolateRight: "clamp" });
-    scale = interpolate(clampedFrame, [0, safeDur], [1.02, 1.38], { extrapolateRight: "clamp" });
-    panY = interpolate(clampedFrame, [0, safeDur], [10, 90], { extrapolateRight: "clamp" });
-    bearingDeg = interpolate(clampedFrame, [0, safeDur], [bStart, bEnd], { extrapolateRight: "clamp" });
+    tiltDeg = interpolate(camFrame, [0, safeDur], [18, targetPitch], { extrapolateRight: "clamp" });
+    scale = interpolate(camFrame, [0, safeDur], [1.02, 1.38], { extrapolateRight: "clamp" });
+    panY = interpolate(camFrame, [0, safeDur], [10, 90], { extrapolateRight: "clamp" });
+    bearingDeg = interpolate(camFrame, [0, safeDur], [bStart, bEnd], { extrapolateRight: "clamp" });
   } else if (motion === "zoom_out") {
-    tiltDeg = interpolate(clampedFrame, [0, safeDur], [targetPitch, 18], { extrapolateRight: "clamp" });
-    scale = interpolate(clampedFrame, [0, safeDur], [1.36, 1.02], { extrapolateRight: "clamp" });
-    panY = interpolate(clampedFrame, [0, safeDur], [90, 12], { extrapolateRight: "clamp" });
-    bearingDeg = interpolate(clampedFrame, [0, safeDur], [bStart, bEnd], { extrapolateRight: "clamp" });
+    tiltDeg = interpolate(camFrame, [0, safeDur], [targetPitch, 18], { extrapolateRight: "clamp" });
+    scale = interpolate(camFrame, [0, safeDur], [1.36, 1.02], { extrapolateRight: "clamp" });
+    panY = interpolate(camFrame, [0, safeDur], [90, 12], { extrapolateRight: "clamp" });
+    bearingDeg = interpolate(camFrame, [0, safeDur], [bStart, bEnd], { extrapolateRight: "clamp" });
   } else if (motion === "orbit") {
     tiltDeg = targetPitch;
-    scale = interpolate(clampedFrame, [0, safeDur], [1.22, 1.28], { extrapolateRight: "clamp" });
+    scale = interpolate(camFrame, [0, safeDur], [1.22, 1.28], { extrapolateRight: "clamp" });
     panY = 72;
-    bearingDeg = interpolate(clampedFrame, [0, safeDur], [bStart, bEnd], { extrapolateRight: "clamp" });
+    bearingDeg = interpolate(camFrame, [0, safeDur], [bStart, bEnd], { extrapolateRight: "clamp" });
   } else if (motion === "pan") {
     tiltDeg = targetPitch;
-    scale = interpolate(clampedFrame, [0, safeDur], [1.22, 1.26], { extrapolateRight: "clamp" });
-    panX = interpolate(clampedFrame, [0, safeDur], [36, -36], { extrapolateRight: "clamp" });
-    panY = interpolate(clampedFrame, [0, safeDur], [56, 68], { extrapolateRight: "clamp" });
-    bearingDeg = interpolate(clampedFrame, [0, safeDur], [bStart, bEnd], { extrapolateRight: "clamp" });
+    scale = interpolate(camFrame, [0, safeDur], [1.22, 1.26], { extrapolateRight: "clamp" });
+    panX = interpolate(camFrame, [0, safeDur], [36, -36], { extrapolateRight: "clamp" });
+    panY = interpolate(camFrame, [0, safeDur], [56, 68], { extrapolateRight: "clamp" });
+    bearingDeg = interpolate(camFrame, [0, safeDur], [bStart, bEnd], { extrapolateRight: "clamp" });
   } else if (motion === "static") {
     tiltDeg = targetPitch;
     scale = 1.24;
@@ -124,12 +129,12 @@ export function computeEarth3DCamera(
     panY = 60;
     bearingDeg = bStart;
   } else {
-    tiltDeg = interpolate(clampedFrame, [0, safeDur], [targetPitch - 6, targetPitch], {
+    tiltDeg = interpolate(camFrame, [0, safeDur], [targetPitch - 6, targetPitch], {
       extrapolateRight: "clamp",
     });
-    scale = interpolate(clampedFrame, [0, safeDur], [1.14, 1.3], { extrapolateRight: "clamp" });
-    panY = interpolate(clampedFrame, [0, safeDur], [46, 68], { extrapolateRight: "clamp" });
-    bearingDeg = interpolate(clampedFrame, [0, safeDur], [bStart, bEnd], { extrapolateRight: "clamp" });
+    scale = interpolate(camFrame, [0, safeDur], [1.14, 1.3], { extrapolateRight: "clamp" });
+    panY = interpolate(camFrame, [0, safeDur], [46, 68], { extrapolateRight: "clamp" });
+    bearingDeg = interpolate(camFrame, [0, safeDur], [bStart, bEnd], { extrapolateRight: "clamp" });
   }
 
   const stageW = hasEarthTex ? (earthTextureSize ?? 2560) : 1920;

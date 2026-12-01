@@ -31,6 +31,7 @@
 9. **`payoff`**: `planted_callbacks` の伏線を回収するシーンでは、序盤の場面を一言で思い出させてから意味を明かす（「冒頭で見た、あの不思議な住宅街。その正体がこれです」）。
 10. **`viewer_question`（終盤に1回・必須）**: `narrative_arc.viewer_question` をそのまま使い、コメントしたくなる具体的な問いにする。
 11. **`conclusion`**: 核心の一文回答＋今の街の風景とのつながり（`present_day_link`）で短く締める。結びの定型文を2つ以上重ねない。
+12. **画面演出は `story_beat` から自動**: シーン遷移（章頭＝ワイプ、`aha_reveal`/`twist`＝白フラッシュ、地図＝プッシュイン、図表＝スライド）と見出し上の小バッジ（`viewer_question`→「Q. 考えてみよう」、`aha_reveal`→「答え」、`misconception`→「よくある誤解」等）は自動付与されるので通常は書かない。意図的に変える時だけ `visual_spec.transition`（`fade`/`push`/`slide_up`/`slide_left`/`wipe`/`flash`/`none`）や `visual_spec.beat_badge`（12字以内、`""` で非表示）を指定する。
 
 ### 避けるべき「教科書口調」
 - 「まずは地形から見ていきます」「次に歴史を見ていきましょう」「いかがでしたか」「〜について解説します」のような進行アナウンスは使わず、**問いと発見で次の話題へ移る**。
@@ -54,7 +55,7 @@
    - 字幕（`subtitle_lines`）は **14〜26 文字前後**の簡潔な区切りにし、ナレーション文節・句読点と対応させる（1文を無理に長くせず、話の区切りと一致させることで音声と字幕が自然に同期する）。
 
 2. **シーン役割ごとの固定画面テンプレート（全シーンを以下から選択）**:
-   - **`earth_3d`（導入・終盤の俯瞰に最低 2 シーン）**: 3D 地形フライイン（`camera_motion: "fly_in"`）または軌道旋回（`"orbit"` / `"pull_out"`）。`map_style: "earth_3d"`, `map_view.pitch` は 42〜62°、`bearing_start` と `bearing_end` に角度差をつける。
+   - **`earth_3d`（導入・終盤の俯瞰に最低 2 シーン）**: 3D 地形フライイン（`camera_motion: "fly_in"`）または軌道旋回（`"orbit"`）／引き（`"zoom_out"`）。`map_style: "earth_3d"`, `map_view.pitch` は 42〜62°、`bearing_start` と `bearing_end` に角度差をつける。
    - **`terrain_profile`（地形の高低差検証に最低 1 シーン）**: 上部に測線地図、下部に実標高断面図を固定配置。`routes` に断面測線となる2点以上の `waypoints` を必ず入れ、`map_style` は `"relief"` または `"hillshade"` にする。
    - **`map_historical_compare`（土地の変貌比較に最低 1 シーン）**: 1960〜70年代空中写真と現在のワイプ比較（`map_style: "historical_aerial"`, `map_view.zoom` は `12`〜`14`、かつ `markers` に中心地点を入れる）。
    - **`map_coastline_glow`（海岸・港湾・海運・砂丘・干拓の解説シーン限定！）**:

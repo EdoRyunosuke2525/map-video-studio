@@ -78,5 +78,5 @@
 
 ### 3.2 Google Earth 風 3D カメラワーク（ローカル再現・自動レンダリング両立）
 - 詳細は [docs/google_earth_workflow.md](google_earth_workflow.md) を参照。
-- **標準ローカル自動生成**: GSI `seamlessphoto` と `hillshademap` を合成した高解像度 2560×2560 テクスチャを生成し、Remotion の `Earth3DView` で CSS 3D 透視投影（`perspective` + `rotateX(tilt)` + `rotateZ(bearing)` + `scale` + 地平線大気グラデーション + 3Dピン + HUD）による `fly_in` / `orbit` / `pull_out` / `pan` カメラワークを完全ローカル・決定論的にレンダリングする。
+- **標準ローカル自動生成**: GSI `seamlessphoto` と `hillshademap` を合成した高解像度 2560×2560 テクスチャを生成し、Remotion の `Earth3DView` で CSS 3D 透視投影（`perspective` + `rotateX(tilt)` + `rotateZ(bearing)` + `scale` + 地平線大気グラデーション + 3Dピン + HUD）による `fly_in` / `orbit` / `zoom_out` / `pan` カメラワークを完全ローカル・決定論的にレンダリングする。
 - **外部 Google Earth Pro / Studio 連携**: 同時に各 `earth_3d` シーン向けに Google Earth 互換 `<gx:Tour>` KML ファイル（`04_assets/earth/<scene_id>.kml`）を自動出力し、ユーザーが Google Earth Studio 等で書き出した MP4 を `04_assets/earth/<scene_id>.mp4` に置いた場合は自動的に `<OffthreadVideo>` へ差し替えて合成できる。

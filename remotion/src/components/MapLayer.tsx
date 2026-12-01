@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { MapData, MapStyle, ProjectedSceneGeo } from "../types";
 import { SAFE_AREA, TOCHI_THEME, MAP_THEME } from "../theme";
 import { curvedArrowPath, polygonToSvgPath, segIntersectsRectGeo } from "../utils/geoPath";
@@ -95,23 +95,43 @@ export const MapLayer: React.FC<MapLayerProps> = ({
   const safeDur = Math.max(durationFrames, 1);
   const motion = sceneGeo?.map_view?.camera_motion ?? "zoom_in";
 
+  // Camera moves use an ease-in-out curve instead of linear interpolation (linear Ken Burns
+  // reads as mechanical drift). Magnitudes stay ≤ ~6.5% so pre-solved label/obstacle
+  // positions remain valid. `fly_in` and `orbit` now get their own moves instead of
+  // silently falling back to `zoom_in`.
+  const camEase = Easing.inOut(Easing.cubic);
+  const camOpts = { extrapolateLeft: "clamp" as const, extrapolateRight: "clamp" as const, easing: camEase };
   let zoom = 1.02;
   let panX = 0;
   let panY = 0;
+  let rotate = 0;
   if (motion === "zoom_out") {
-    zoom = interpolate(frame, [0, safeDur], [1.08, 1.0], { extrapolateRight: "clamp" });
-    panX = interpolate(frame, [0, safeDur], [10, -4], { extrapolateRight: "clamp" });
-    panY = interpolate(frame, [0, safeDur], [6, -4], { extrapolateRight: "clamp" });
+    zoom = interpolate(frame, [0, safeDur], [1.08, 1.0], camOpts);
+    panX = interpolate(frame, [0, safeDur], [10, -4], camOpts);
+    panY = interpolate(frame, [0, safeDur], [6, -4], camOpts);
   } else if (motion === "pan") {
     zoom = 1.05;
-    panX = interpolate(frame, [0, safeDur], [22, -22], { extrapolateRight: "clamp" });
-    panY = interpolate(frame, [0, safeDur], [10, -10], { extrapolateRight: "clamp" });
+    panX = interpolate(frame, [0, safeDur], [22, -22], camOpts);
+    panY = interpolate(frame, [0, safeDur], [10, -10], camOpts);
   } else if (motion === "static") {
     zoom = 1.0;
+  } else if (motion === "fly_in") {
+    // Fast approach that settles early (ease-out), then holds for reading.
+    const settle = Math.max(2, Math.min(safeDur, 75));
+    zoom = interpolate(frame, [0, settle], [1.0, 1.065], {
+      extrapolateLeft: "clamp",
+      extrapolateRight: "clamp",
+      easing: Easing.out(Easing.cubic),
+    });
+    panY = interpolate(frame, [0, settle], [12, -6], { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  } else if (motion === "orbit") {
+    zoom = 1.045;
+    rotate = interpolate(frame, [0, safeDur], [-0.9, 0.9], camOpts);
+    panX = interpolate(frame, [0, safeDur], [8, -8], camOpts);
   } else {
-    zoom = interpolate(frame, [0, safeDur], [1.0, 1.065], { extrapolateRight: "clamp" });
-    panX = interpolate(frame, [0, safeDur], [0, -14], { extrapolateRight: "clamp" });
-    panY = interpolate(frame, [0, safeDur], [0, -8], { extrapolateRight: "clamp" });
+    zoom = interpolate(frame, [0, safeDur], [1.0, 1.065], camOpts);
+    panX = interpolate(frame, [0, safeDur], [0, -14], camOpts);
+    panY = interpolate(frame, [0, safeDur], [0, -8], camOpts);
   }
 
   const mapStyle: MapStyle = sceneGeo?.map_style ?? "relief";
@@ -279,7 +299,7 @@ export const MapLayer: React.FC<MapLayerProps> = ({
         style={{
           width: 1920,
           height: 1080,
-          transform: `translate(${panX}px, ${panY}px) scale(${zoom})`,
+          transform: `translate(${panX}px, ${panY}px) scale(${zoom}) rotate(${rotate}deg)`,
           transformOrigin: "center center",
           position: "relative",
         }}

@@ -1,6 +1,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { TOCHI_THEME } from "../theme";
+import { fitTextToBox } from "../utils/textFit";
 
 interface ChapterCardProps {
   chapterNo: number;
@@ -31,6 +32,11 @@ export const ChapterCard: React.FC<ChapterCardProps> = ({
   const opacity = interpolate(frame, [0, 8], [0, 1], { extrapolateRight: "clamp" });
   const barScaleY = interpolate(slideIn, [0, 1], [0.2, 1]);
   const textX = interpolate(slideIn, [0, 1], [-40, 0]);
+  // Long chapter titles used to wrap into 3+ lines at a fixed 72px; fit to ≤2 lines instead.
+  const titleFit = fitTextToBox(title || "", { maxWidthPx: 1220, maxLines: 2, maxFontPx: 72, minFontPx: 50 });
+  const subtitleFit = fitTextToBox(subtitle || "", { maxWidthPx: 1220, maxLines: 2, maxFontPx: 36, minFontPx: 28 });
+  const showChapterEyebrow = !(itemIndex && itemTotal) && chapterNo > 0 && chapterNo < 90;
+  const eyebrowIn = interpolate(frame, [4, 14], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
 
   return (
     <AbsoluteFill
@@ -117,28 +123,51 @@ export const ChapterCard: React.FC<ChapterCardProps> = ({
               <span>{itemLabel || `第${itemIndex}選 / 全${itemTotal}選`}</span>
             </div>
           ) : null}
+          {showChapterEyebrow ? (
+            <div
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: 14,
+                marginBottom: 14,
+                opacity: eyebrowIn,
+                fontSize: 28,
+                fontWeight: TOCHI_THEME.weightBlack,
+                letterSpacing: "0.12em",
+                color: TOCHI_THEME.accentYellow,
+              }}
+            >
+              <span>{`CHAPTER ${String(chapterNo).padStart(2, "0")}`}</span>
+              <span style={{ width: 48, height: 3, backgroundColor: TOCHI_THEME.accentYellow, opacity: 0.7 }} />
+              <span style={{ letterSpacing: "0.04em" }}>{`第${chapterNo}章`}</span>
+            </div>
+          ) : null}
           <div
             style={{
-              fontSize: 72,
+              fontSize: titleFit.fontSize,
               fontWeight: TOCHI_THEME.weightBlack,
               color: TOCHI_THEME.textWhite,
               lineHeight: 1.26,
               textShadow: TOCHI_THEME.textOutlineStrong,
             }}
           >
-            {title}
+            {titleFit.lines.map((ln, i) => (
+              <div key={i}>{ln}</div>
+            ))}
           </div>
-          {subtitle ? (
+          {subtitleFit.lines.length ? (
             <div
               style={{
                 marginTop: 24,
-                fontSize: 36,
+                fontSize: subtitleFit.fontSize,
                 fontWeight: TOCHI_THEME.weightMedium,
                 fontFamily: TOCHI_THEME.fontFamily,
                 color: TOCHI_THEME.textMuted,
               }}
             >
-              {subtitle}
+              {subtitleFit.lines.map((ln, i) => (
+                <div key={i}>{ln}</div>
+              ))}
             </div>
           ) : null}
           {itemIndex && itemTotal ? (

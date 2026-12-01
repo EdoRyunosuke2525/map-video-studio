@@ -29,9 +29,19 @@ export const estimateTextWidthEm = (text: string): number => {
 /** Characters that must not start a line (Japanese kinsoku shori, simplified). */
 const NO_LINE_START = new Set(Array.from("、。，．,.）)」』】〕〉》ー・：；？！?!ぁぃぅぇぉっゃゅょァィゥェォッャュョ%％"));
 
-const TOKEN_RE = /[A-Za-z0-9０-９][A-Za-z0-9０-９.,:%％²³_\-]*|[\s\S]/gu;
+/**
+ * Counters / units that read as one word with the number before them ("4県", "1594年",
+ * "700個", "3.7倍"). A line break between the digits and the counter ("…湿地に4 / 県の線")
+ * is a classic Japanese typesetting error, so the counter is glued to the digit run.
+ */
+const COUNTER_CHARS = "県市町村区郡都道府州国人万億兆千百年月日回位倍個分秒時本件台割歳階番号条ヶ箇所軒隻両基頭羽枚冊点度%％";
 
-/** Split into wrap units; latin/digit runs such as `1,765` or `10km` stay unbroken. */
+const TOKEN_RE = new RegExp(
+  `[A-Za-z0-9０-９][A-Za-z0-9０-９.,:%％²³_\\-]*[${COUNTER_CHARS}]{0,2}|[\\s\\S]`,
+  "gu"
+);
+
+/** Split into wrap units; latin/digit runs such as `1,765`, `10km` or `4県` stay unbroken. */
 export const tokenizeForWrap = (text: string): string[] => (text || "").match(TOKEN_RE) ?? [];
 
 /** Wrap text into lines whose estimated width ≤ maxEm, honouring basic kinsoku rules. */
@@ -66,6 +76,12 @@ export const wrapTextByEm = (text: string, maxEm: number): string[] => {
   return lines;
 };
 
+const ORPHAN_IGNORE = /[、。，．,.！？!?」』）)…ー・\s]/gu;
+
+/** True for a wrapped last line with ≤ 2 meaningful glyphs (punctuation ignored). */
+export const isOrphanLine = (line: string): boolean =>
+  Array.from((line || "").replace(ORPHAN_IGNORE, "")).length <= 2;
+
 export interface FitTextOptions {
   maxWidthPx: number;
   maxLines: number;
@@ -95,6 +111,14 @@ export const fitTextToBox = (text: string, opts: FitTextOptions): FitTextResult 
   for (let size = opts.maxFontPx; size >= opts.minFontPx; size -= 1) {
     const lines = wrapTextByEm(clean, usable / size);
     if (lines.length <= opts.maxLines) {
+      if (lines.length > 1 && isOrphanLine(lines[lines.length - 1])) {
+        // A 1–2 glyph last line ("…集まるの / は、") looks broken; accept a slightly smaller
+        // size if it removes the orphan line, otherwise keep this layout.
+        for (let s2 = size - 1; s2 >= opts.minFontPx; s2 -= 1) {
+          const tighter = wrapTextByEm(clean, usable / s2);
+          if (tighter.length < lines.length) return { fontSize: s2, lines: tighter, truncated: false };
+        }
+      }
       return { fontSize: size, lines, truncated: false };
     }
   }
@@ -108,3 +132,4 @@ export const fitTextToBox = (text: string, opts: FitTextOptions): FitTextResult 
   lines[lines.length - 1] = `${last}…`;
   return { fontSize: size, lines, truncated: true };
 };
+

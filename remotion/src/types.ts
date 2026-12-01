@@ -289,7 +289,24 @@ export interface SceneVisualSpec {
   counter: CounterConfig;
   map_overlay?: MapOverlaySpec;
   night_lights?: NightLightsSpec;
+  /** Scene entry transition; omitted / "auto" picks one from visual_type + story_beat. */
+  transition?: SceneTransitionType;
+  /**
+   * Small retention cue pill above the headline (e.g. "Q. 考えてみよう", "答え").
+   * Omitted → derived from story_beat; "" → hidden.
+   */
+  beat_badge?: string;
 }
+
+export type SceneTransitionType =
+  | "auto"
+  | "none"
+  | "fade"
+  | "push"
+  | "slide_up"
+  | "slide_left"
+  | "wipe"
+  | "flash";
 
 export type VisualType =
   | "chapter_card"
@@ -681,6 +698,8 @@ export interface DocumentaryProps {
   sources?: SourcesData;
   audioMix?: AudioMixConfig;
   assetBase: string;
+  /** Thin segmented chapter-progress bar along the top edge (default: true). */
+  showChapterProgress?: boolean;
 }
 
 export type ThumbnailVisualStyle =

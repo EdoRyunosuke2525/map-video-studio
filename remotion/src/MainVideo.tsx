@@ -1,7 +1,20 @@
 import React from "react";
-import { AbsoluteFill, Audio, Img, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import {
+  AbsoluteFill,
+  Audio,
+  Easing,
+  Img,
+  interpolate,
+  Sequence,
+  spring,
+  staticFile,
+  useCurrentFrame,
+  useVideoConfig,
+} from "remotion";
 import { AudioTrackLayer } from "./components/AudioTrackLayer";
 import { ChapterCard } from "./components/ChapterCard";
+import { buildChapterSpans, ChapterProgressBar } from "./components/ChapterProgressBar";
+import { resolveSceneTransition, SceneTransitionIn } from "./components/SceneTransition";
 import { ChoroplethRankingMap } from "./components/ChoroplethRankingMap";
 import { CoastlineGlowMap } from "./components/CoastlineGlowMap";
 import { DocumentArchiveView } from "./components/DocumentArchiveView";
@@ -21,6 +34,7 @@ import { TerrainProfileView } from "./components/TerrainProfileView";
 import { TimelineBand } from "./components/TimelineBand";
 import { VectorCompareMap } from "./components/VectorCompareMap";
 import { useEnsureFontsLoaded } from "./fonts";
+import { resolveBeatBadge } from "./utils/storyBeats";
 import { fitTextToBox } from "./utils/textFit";
 import { FONT_SIZES, SAFE_AREA, TOCHI_THEME } from "./theme";
 import {
@@ -73,7 +87,13 @@ const SplitCard: React.FC<{
   assetBase: string;
   cardWidthPx: number;
   accent: boolean;
-}> = ({ title, body, credit, assetBase, cardWidthPx, accent }) => {
+  /** Entry: -1 slides in from the left, +1 from the right; delay in frames. */
+  enterFrom?: -1 | 1;
+  enterDelay?: number;
+}> = ({ title, body, credit, assetBase, cardWidthPx, accent, enterFrom = -1, enterDelay = 0 }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const enter = spring({ frame: frame - enterDelay, fps, config: { damping: 17, stiffness: 120 } });
   const textWidth = Math.max(200, cardWidthPx - SPLIT_CARD_PAD_X * 2);
   // Title pill has its own 16px side padding + 2px border on each side.
   const titleFit = fitTextToBox(title, { maxWidthPx: textWidth - 36, maxLines: 2, maxFontPx: 26, minFontPx: 20 });
@@ -95,6 +115,9 @@ const SplitCard: React.FC<{
         flexDirection: "column",
         justifyContent: credit?.local_path ? "flex-start" : "center",
         boxSizing: "border-box",
+        opacity: Math.min(1, enter * 1.4),
+        transform: `translateX(${(1 - enter) * 90 * enterFrom}px)`,
+        boxShadow: accent ? `0 0 ${Math.round(26 * enter)}px rgba(229, 179, 36, 0.35)` : undefined,
       }}
     >
       {credit?.local_path ? (
@@ -208,6 +231,14 @@ const ComparisonSplitPanel: React.FC<{
 
   const panelWidth = SAFE_AREA.width - SAFE_AREA.marginX * 2;
   const cardWidthPx = Math.floor((panelWidth - SPLIT_ARROW_WIDTH - SPLIT_PANEL_GAP * 2) / 2);
+  const frame = useCurrentFrame();
+  // Left card → arrow → right card: the arrow "draws" the comparison once the left side is read.
+  const arrowIn = interpolate(frame, [12, 24], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+    easing: Easing.out(Easing.back(1.6)),
+  });
+  const arrowNudge = 6 * Math.sin(Math.max(0, frame - 24) * 0.16);
 
   return (
     <div
@@ -232,6 +263,8 @@ const ComparisonSplitPanel: React.FC<{
         assetBase={assetBase}
         cardWidthPx={cardWidthPx}
         accent={false}
+        enterFrom={-1}
+        enterDelay={0}
       />
       <div
         style={{
@@ -241,6 +274,9 @@ const ComparisonSplitPanel: React.FC<{
           fontSize: 52,
           fontWeight: TOCHI_THEME.weightBlack,
           color: TOCHI_THEME.accentYellow,
+          opacity: arrowIn,
+          transform: `translateX(${arrowNudge * arrowIn}px) scale(${0.4 + 0.6 * arrowIn})`,
+          textShadow: "0 4px 14px rgba(0, 0, 0, 0.5)",
         }}
       >
         →
@@ -252,6 +288,8 @@ const ComparisonSplitPanel: React.FC<{
         assetBase={assetBase}
         cardWidthPx={cardWidthPx}
         accent
+        enterFrom={1}
+        enterDelay={20}
       />
     </div>
   );
@@ -457,6 +495,15 @@ export const SceneView: React.FC<SceneViewProps> = ({
     scene.visual_type === "illustration_diagram" ||
     scene.visual_type === "terrain_profile";
   const isLightHeader = scene.visual_type === "illustration_diagram";
+  const transitionType = visualOnly
+    ? "none"
+    : resolveSceneTransition({
+        requested: vspec.transition,
+        visualType: scene.visual_type,
+        storyBeat: scene.story_beat,
+        afterChapterCard: cardFrames > 0,
+      });
+  const beatBadge = visualOnly ? "" : resolveBeatBadge(vspec.beat_badge, scene.story_beat);
 
   return (
     <AbsoluteFill style={{ backgroundColor: TOCHI_THEME.bgDeep }}>
@@ -479,7 +526,7 @@ export const SceneView: React.FC<SceneViewProps> = ({
         <EndCreditsOverlay sources={sources} />
       ) : (
         <Sequence from={cardFrames} durationInFrames={contentFrames}>
-          <AbsoluteFill>
+          <SceneTransitionIn type={transitionType}>
             {scene.visual_type === "illustration_diagram" ? (
               <IllustrationDiagramView
                 credit={imageCredit}
@@ -637,9 +684,10 @@ export const SceneView: React.FC<SceneViewProps> = ({
                 counter={vspec.counter}
                 compact={compactNumericHeader}
                 onLightBg={isLightHeader}
+                badge={beatBadge}
               />
             ) : null}
-          </AbsoluteFill>
+          </SceneTransitionIn>
         </Sequence>
       )}
 
@@ -684,8 +732,10 @@ export const MainVideo: React.FC<DocumentaryProps> = ({
   sources,
   audioMix,
   assetBase,
+  showChapterProgress = true,
 }) => {
   useEnsureFontsLoaded();
+  const chapterSpans = React.useMemo(() => buildChapterSpans(timings.scenes), [timings.scenes]);
   const narrationVolume = audioMix?.narration_volume ?? 1.0;
   const sceneMap = new Map<string, ScriptScene>();
   for (const sc of script.scenes) {
@@ -734,6 +784,7 @@ export const MainVideo: React.FC<DocumentaryProps> = ({
           </Sequence>
         );
       })}
+      <ChapterProgressBar spans={chapterSpans} hidden={!showChapterProgress} />
     </AbsoluteFill>
   );
 };
