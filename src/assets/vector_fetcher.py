@@ -410,27 +410,17 @@ def fetch_gsi_tributaries(
 def _coastline_from_archipelago(
     waypoints: list[tuple[float, float]],
 ) -> list[list[tuple[float, float]]]:
-    """Snap coastline waypoints to the bundled Natural Earth Japan archipelago coastline rings."""
-    rings = load_japan_coastlines()
-    if not rings:
-        return []
+    """Coarse offline fallback: the Natural Earth arc of the described stretch only.
+
+    Never returns a whole island ring (the old behaviour when the end waypoints did not snap,
+    which drew glowing lines along unrelated shores).
+    """
+    from src.assets.coastline_tracer import coarse_coast_arc
+
     if len(waypoints) < 2:
-        return rings[:2]
-
-    scored: list[tuple[float, list[tuple[float, float]]]] = []
-    for ring in rings:
-        avg_dist = sum(
-            min(math.hypot(pt[0] - wp[0], pt[1] - wp[1]) for pt in ring)
-            for wp in waypoints
-        ) / len(waypoints)
-        scored.append((avg_dist, ring))
-
-    scored.sort(key=lambda item: item[0])
-    best_dist, best_ring = scored[0]
-    if best_dist > 1.2:
         return []
-    clipped = clip_polyline_to_waypoints(best_ring, waypoints, max_snap_deg=1.2)
-    return [clipped]
+    arc = coarse_coast_arc(waypoints)
+    return [arc] if arc else []
 
 
 def resolve_route_geometry(
@@ -539,28 +529,33 @@ def resolve_route_geometry(
                 )
                 return clipped, "gsi_vector_tile"
 
-    # 3. Coastline tracing: Natural Earth Japan archipelago coastline (fast, works offline) + Overpass for local zooms
-    if kind == "coastline":
+    # 3. Coastline: GSI 1/2,500 vector coastline traced along the waypoints (pixel-aligned with the
+    #    GSI backdrops) → OSM coastline inside the same corridor → coarse Natural Earth arc.
+    #    Every source is limited to the described stretch; nothing outside it is drawn.
+    if kind == "coastline" and len(raw_wps) >= 2:
+        from src.assets.coastline_tracer import corridor_clip, resolve_gsi_coastline, trace_coastline
+
+        if effective_zoom >= 9:
+            polys, method = resolve_gsi_coastline(
+                raw_wps, cache_dir=cache_dir, enable_network=enable_network, timeout_sec=timeout_sec
+            )
+            if polys:
+                return polys, ("gsi_coastline" if method == "traced" else "gsi_coastline_corridor")
         span_deg = max(view_bbox[2] - view_bbox[0], view_bbox[3] - view_bbox[1])
         if enable_network and span_deg <= 3.5:
-            stitched = fetch_overpass_feature(
-                "coastline",
-                "",
-                search_bbox,
-                cache_dir=cache_dir,
-                timeout_sec=timeout_sec,
-            )
-            if stitched:
-                clipped = (
-                    [clip_polyline_to_waypoints(stitched[0], raw_wps, max_snap_deg=1.0)]
-                    if raw_wps
-                    else stitched[:4]
-                )
-                return clipped, "osm_overpass"
+            ways = fetch_overpass_feature("coastline", "", search_bbox, cache_dir=cache_dir, timeout_sec=timeout_sec)
+            if ways:
+                traced = trace_coastline(ways, raw_wps, snap_deg=0.05)
+                if traced:
+                    return [traced], "osm_overpass"
+                pieces = corridor_clip(ways, raw_wps, radius_deg=0.02)
+                if pieces:
+                    return pieces, "osm_overpass"
 
         arch_coast = _coastline_from_archipelago(raw_wps)
         if arch_coast:
             return arch_coast, "natural_earth_japan"
+        return ([raw_wps], "waypoints_fallback")
 
     return ([raw_wps] if len(raw_wps) >= 2 else []), "waypoints_fallback"
 

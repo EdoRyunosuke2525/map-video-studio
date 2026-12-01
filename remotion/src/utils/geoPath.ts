@@ -105,6 +105,30 @@ export function sampleCubicBezier(
  * Catmull-Rom to cubic Bezier segments so natural river/coastline bends render fluidly
  * without overshooting sharp turns.
  */
+/** Straight-segment path with 0.1 px precision (for dense survey geometry such as coastlines). */
+export function pointsToLinearSvgPath(points: XYPoint[]): string {
+  if (!points || points.length === 0) return "";
+  return points
+    .map((p, i) => `${i === 0 ? "M" : "L"} ${p.x.toFixed(1)} ${p.y.toFixed(1)}`)
+    .join(" ");
+}
+
+/**
+ * Dense, survey-grade polylines (median segment < `denseSegmentPx`) are drawn as exact straight
+ * segments; Catmull-Rom smoothing would round off piers and headlands and overshoot by pixels.
+ * Sparse hand-placed waypoints keep the smooth curve.
+ */
+export function pointsToGeoSvgPath(points: XYPoint[], denseSegmentPx = 14): string {
+  if (!points || points.length < 3) return pointsToSmoothSvgPath(points);
+  const lens: number[] = [];
+  for (let i = 1; i < points.length; i++) {
+    lens.push(Math.hypot(points[i].x - points[i - 1].x, points[i].y - points[i - 1].y));
+  }
+  lens.sort((a, b) => a - b);
+  const median = lens[Math.floor(lens.length / 2)];
+  return median < denseSegmentPx ? pointsToLinearSvgPath(points) : pointsToSmoothSvgPath(points);
+}
+
 export function pointsToSmoothSvgPath(points: XYPoint[], tension = 0.5): string {
   if (!points || points.length === 0) return "";
   if (points.length === 1) return `M ${points[0].x} ${points[0].y}`;

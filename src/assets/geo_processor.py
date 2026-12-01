@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import math
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -12,6 +13,7 @@ from src.assets.earth_renderer import (
     generate_google_earth_kml,
     resolve_earth_3d_zoom,
 )
+from src.assets.coastline_verifier import verify_coastline
 from src.assets.geo_verifier import verify_scene_markers
 from src.assets.gsi_tiles import (
     build_shaded_relief_hydro_mosaic,
@@ -220,6 +222,20 @@ def build_map_data(
                     "notes": note or "GSI river centerline vector tile",
                 },
             )
+        elif layer_id == "gsi_coastline":
+            entry = layer_usage.setdefault(
+                layer_id,
+                {
+                    "name": "国土地理院 最適化ベクトルタイル（海岸線 / experimental_bvmap coastline）",
+                    "layer": "gsi_coastline",
+                    "url": "https://maps.gsi.go.jp/development/vt.html",
+                    "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+                    "local_path": local_path,
+                    "retrieved_at": retrieved_today,
+                    "scene_ids": [],
+                    "notes": note or "High-detail coastline (z14) traced along the script waypoints",
+                },
+            )
         elif layer_id == "viirs_black_marble":
             entry = layer_usage.setdefault(
                 layer_id,
@@ -424,6 +440,7 @@ def build_map_data(
         "snapped_count": 0,
         "warnings": [],
     }
+    coastline_reports: list[dict[str, Any]] = []
 
     scenes_geo: dict[str, Any] = {}
     for scene in script_data.get("scenes", []):
@@ -596,6 +613,7 @@ def build_map_data(
         map_overlay_raw = vspec.get("map_overlay") if isinstance(vspec.get("map_overlay"), dict) else {}
         show_coastline_highlight = bool(map_overlay_raw.get("show_coastline_highlight", False))
         routes = []
+        coast_checks: list[tuple[dict[str, Any], list[list[dict[str, float]]], str]] = []
         simp_eps = 1.5 if eff_z >= 10 else 2.0
         stroke_scale = round(max(0.75, min(1.5, eff_z / 10.0)), 2)
 
@@ -612,17 +630,38 @@ def build_map_data(
             )
             if geom_src in {"osm_overpass", "gsi_vector_tile", "natural_earth_japan"}:
                 _record_layer_use(geom_src, scene_id, "04_assets/map_data.json", f"Route: {rt.get('label', '')}")
+            elif geom_src.startswith("gsi_coastline"):
+                _record_layer_use("gsi_coastline", scene_id, "04_assets/map_data.json", f"Coastline: {rt.get('label', '')}")
 
+            is_coast = str(rt.get("kind", "")) == "coastline"
             projected_polys: list[list[dict[str, float]]] = []
             for poly_ll in polylines_ll:
                 raw_pts = []
                 for lat_val, lon_val in poly_ll:
                     px, py = project_to_canvas(lat_val, lon_val, v_lat, v_lon, eff_z, width, height)
-                    raw_pts.append({"lat": round(lat_val, 5), "lon": round(lon_val, 5), "x": px, "y": py})
-                simp_pts = douglas_peucker_pixels(raw_pts, epsilon_px=simp_eps)
+                    raw_pts.append({"lat": round(lat_val, 6), "lon": round(lon_val, 6), "x": px, "y": py})
+                if is_coast:
+                    # Keep sub-pixel detail at close zooms (the exact shape is the point), but drop
+                    # rock/breakwater hairs below the backdrop's own generalisation at wide zooms.
+                    from src.assets.coastline_tracer import despike_pixels
+
+                    raw_pts = despike_pixels(raw_pts, max_spike_px=4.0 if eff_z >= 13 else 9.0)
+                    simp_pts = douglas_peucker_pixels(raw_pts, epsilon_px=0.5 if eff_z >= 12 else 0.9)
+                    if len(simp_pts) >= 2 and sum(
+                        math.hypot(b["x"] - a["x"], b["y"] - a["y"]) for a, b in zip(simp_pts, simp_pts[1:])
+                    ) < 12.0:
+                        simp_pts = []  # sub-12px crumbs (piers, rocks) only add noise
+                else:
+                    simp_pts = douglas_peucker_pixels(raw_pts, epsilon_px=simp_eps)
                 if len(simp_pts) >= 2:
                     projected_polys.append(simp_pts)
 
+            if is_coast and (not projected_polys or geom_src == "waypoints_fallback"):
+                verification_totals["warnings"].append(
+                    f"{scene_id} coastline '{rt.get('label', '')}': no coastline data along the waypoints; line omitted "
+                    "(check that the waypoints lie on the shore)"
+                )
+                continue
             if not projected_polys:
                 # Fallback to raw waypoints if everything filtered out
                 raw_pts = []
@@ -647,6 +686,8 @@ def build_map_data(
                 route_entry["curved"] = bool(rt["curved"])
             if "highlight_band" in rt:
                 route_entry["highlight_band"] = bool(rt["highlight_band"])
+            if is_coast:
+                coast_checks.append((rt, projected_polys, geom_src))
             routes.append(route_entry)
 
         # 4. Secondary tributary network for hydrological maps
@@ -960,6 +1001,20 @@ def build_map_data(
             if _matches_global_view(v_lat, v_lon, eff_z):
                 safe_backdrop = global_backdrop_rel
 
+        # Coastline verification: scope vs. the waypoints and registration vs. the real backdrop.
+        for rt, polys, geom_src in coast_checks:
+            wps_px = [
+                project_to_canvas(float(wp["lat"]), float(wp["lon"]), v_lat, v_lon, eff_z, width, height)
+                for wp in rt.get("waypoints", [])
+                if isinstance(wp, dict) and "lat" in wp and "lon" in wp
+            ]
+            backdrop_file = assets_dir.parent / safe_backdrop if safe_backdrop else None
+            check = verify_coastline(polys, wps_px, backdrop=backdrop_file, width=width, height=height)
+            check.update({"scene_id": scene_id, "label": rt.get("label", ""), "geometry_source": geom_src, "effective_zoom": eff_z})
+            coastline_reports.append(check)
+            for msg in check["warnings"]:
+                verification_totals["warnings"].append(f"{scene_id} coastline '{rt.get('label', '')}': {msg}")
+
         smooth_land_polygons: list[list[list[float]]] = []
         if not safe_backdrop and vtype not in {"map_choropleth", "earth_3d", "map_night_lights"} and map_style != "choropleth_grid":
             smooth_land_polygons = _project_smooth_land_for_view(v_lat, v_lon, eff_z, width, height)
@@ -1034,6 +1089,14 @@ def build_map_data(
             "warnings": verification_totals["warnings"],
         },
     }
+    if coastline_reports:
+        from src.file_lock import atomic_write_text
+        import json as _json
+
+        atomic_write_text(
+            assets_dir / "coastline_check.json",
+            _json.dumps({"scenes": coastline_reports}, ensure_ascii=False, indent=2),
+        )
     return map_data, geo_sources
 
 

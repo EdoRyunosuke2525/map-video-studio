@@ -79,6 +79,7 @@ export const MAP_THEME = {
   coastGlowOuter: "#F59E0B",
   coastGlowMid: "#FBBF24",
   coastGlowCore: "#FEF08A",
+  coastCasing: "#3B1D05",
 
   // Pattern 2: Strategic Vector Compare
   coralFill: "rgba(242, 139, 130, 0.12)",

@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { MapData, ProjectedSceneGeo } from "../types";
 import { MAP_THEME, SAFE_AREA, TOCHI_THEME } from "../theme";
-import { pointsToSmoothSvgPath } from "../utils/geoPath";
+import { pointsToGeoSvgPath } from "../utils/geoPath";
 import { extractRouteGeometrySegments, Rect, solveMapLabels } from "../utils/layout";
 import {
   RegionHighlightOverlay,
@@ -155,51 +155,42 @@ export const CoastlineGlowMap: React.FC<CoastlineGlowMapProps> = ({
             return (
               <g key={`glow-rt-${rt.label}-${idx}`}>
                 {allPolys.map((poly, pIdx) => {
-                  const d = pointsToSmoothSvgPath(poly);
+                  // Exact survey geometry: dense coastlines are drawn as straight segments.
+                  const d = pointsToGeoSvgPath(poly);
                   const tipIdx = Math.min(poly.length - 1, Math.floor(drawProgress * (poly.length - 1)));
                   const tipPt = poly[tipIdx];
+                  const dash = {
+                    pathLength: 1,
+                    strokeDasharray: "1",
+                    strokeDashoffset: 1 - drawProgress,
+                    fill: "none",
+                    strokeLinecap: "round" as const,
+                    strokeLinejoin: "round" as const,
+                  };
                   return (
                     <g key={pIdx}>
-                      {/* Outer wide amber glow */}
+                      {/* Soft outer amber halo (kept narrow so the real shore stays readable) */}
                       <path
                         d={d}
-                        fill="none"
+                        {...dash}
                         stroke={MAP_THEME.coastGlowOuter}
-                        strokeWidth={24 * scale}
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        opacity={0.58}
+                        strokeWidth={16 * scale}
+                        opacity={0.42}
                         filter="url(#coastOuterGlow)"
-                        pathLength={1}
-                        strokeDasharray="1"
-                        strokeDashoffset={1 - drawProgress}
                       />
                       {/* Mid warm gold glow */}
                       <path
                         d={d}
-                        fill="none"
+                        {...dash}
                         stroke={MAP_THEME.coastGlowMid}
-                        strokeWidth={11.5 * scale}
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        opacity={0.86}
+                        strokeWidth={8 * scale}
+                        opacity={0.8}
                         filter="url(#coastMidGlow)"
-                        pathLength={1}
-                        strokeDasharray="1"
-                        strokeDashoffset={1 - drawProgress}
                       />
-                      {/* Crisp bright core line */}
-                      <path
-                        d={d}
-                        fill="none"
-                        stroke={MAP_THEME.coastGlowCore}
-                        strokeWidth={4.6 * scale}
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        pathLength={1}
-                        strokeDasharray="1"
-                        strokeDashoffset={1 - drawProgress}
-                      />
+                      {/* Dark casing: separates the line from bright sand / aerial photos */}
+                      <path d={d} {...dash} stroke={MAP_THEME.coastCasing} strokeWidth={5.6 * scale} opacity={0.78} />
+                      {/* Crisp bright core line, exactly on the surveyed shore */}
+                      <path d={d} {...dash} stroke={MAP_THEME.coastGlowCore} strokeWidth={2.8 * scale} />
                       {drawProgress > 0.03 && drawProgress < 0.99 && tipPt ? (
                         <circle
                           cx={tipPt.x}
