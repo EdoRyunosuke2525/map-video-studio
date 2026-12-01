@@ -104,6 +104,18 @@ npm install
 .venv\Scripts\python.exe pipeline.py all --theme "なぜ周りに何もない盆地に31万人？ 旭川の成り立ち" --duration-minutes 12
 ```
 
+`--theme` を日本語で直接指定しても、`run_id` は**内容が一目で分かる ASCII 名**になります（LLM 呼び出しなし。`src/theme_slug.py` が `config/slug_dictionary.yaml` の地名ローマ字・地理キーワード・都道府県の英語名から生成）。同じテーマを続けて実行すると `-2`, `-3` が付き、`--slug` で任意の名前も指定できます。
+
+| `--theme` | `run_id`（例） |
+| --- | --- |
+| 仙台一極集中 | `20261202_sendai-concentration` |
+| 長野 vs 松本 | `20261202_nagano-vs-matsumoto` |
+| なぜ駅が1つもない？ 14万人の街5選 | `20261202_no-station-towns-5` |
+| 東京の暮らしやすい路線5選 | `20261202_tokyo-livable-rail-lines-5` |
+| 熊本・阿蘇地下水 | `20261202_kumamoto-aso-groundwater` |
+
+（従来は `20261201_5-1ad0a6` / `theme-3b62f5` のようなハッシュ名になっていました。新しい地名やキーワードは `config/slug_dictionary.yaml` に追記するだけで反映されます。）
+
 ### 3. ステージ単位での個別実行・再実行
 
 ```powershell
@@ -147,8 +159,26 @@ npm install
 
 後のものが優先されます。適用結果は `logs/voice_log.json` の `applied_readings` / `tts_text` で確認できます。AivisSpeech では `tts.aivisspeech.pronunciation_strategy` で `substitute`（既定・かな置換）/ `user_dict`（エンジンのユーザー辞書に登録し漢字の文脈を保持）/ `both` を選べます。
 
-### 3-5. サムネイル 2〜3 案の同時生成
-`thumbnail` ステージは「地図フォーカス型（`map_focus`）」「イラスト対比型（`illustration_compare`）」「2段バナー型（`hook_banner`）」の最大3案を設計し、`out/thumbnail_1.png`〜`thumbnail_3.png` と推奨案の `out/thumbnail.png` を出力します（案数は `thumbnail.variant_count`）。背景地図の位置・ズームは**サムネイルに描く赤塗り地域・比較拠点・番号ピンの座標から逆算**してフレーミングし、画面外の赤塗りや対象外を指す矢印は自動で検出・除去されます（検証結果は `logs/thumbnail_framing_report.json`）。
+### 3-5. サムネイル 3 案（テイスト別）の同時生成と CTR 自動選定
+`thumbnail` ステージは構図・配色・訴求軸がはっきり異なる3案を作り、`out/thumbnail_1.png`〜`thumbnail_3.png` をレンダリングしたうえで **CTR スコアが最も高い案を `out/thumbnail.png`（＝YouTube にアップロードされる画像）に確定**します。
+
+| 案 | `concept` | 見た目 | 訴求軸 |
+| --- | --- | --- | --- |
+| 1 | `map_focus` | 明るい色別標高図＋赤塗り／番号ピン、黄赤の縁取り文字 | 場所の不思議さ（どこ？） |
+| 2 | `illustration_compare` | 左に数値カード（14.2万人／駅0 等）＋右に淡い地図、シアン×黄 | 数字・構造の差 |
+| 3 | `hook_banner` | 暗いデュオトーン地図＋白帯/赤帯の2段バナー、金×白 | 意外性・問い |
+
+- **背景のタイル切れを根絶**（`src/assets/thumbnail_backdrop.py`）: 低ズームでは色別標高図タイルが日本周辺にしか無く、欠けたタイルが濃紺の帯（「海が途中で切れる」）になっていました。背景は連続した海のグラデーション＋日本の陸地マスク＋標高タイルで合成し、タイルが欠ける場合は標高を陸地だけに使うため、直線のタイル境界が海に出ません。描画後の画像は `detect_backdrop_defects`（端の単色帯・長い直線の色段差を検出）で自動検査します。
+- **沖縄など遠隔地のインセット**（`plan_inset_framing`）: 対象都市が離れた複数の群（例: 沖縄3市＋関東2市）に分かれ、全部を1枚に入れるとズームが2段以上下がる場合は、主要な群を読めるズーム（例: z5→z9〜10）で大きく見せ、残りを右下の枠付き小窓（ラベル「沖縄」「関東」等）に拡大表示します。
+- **文字と地図の衝突防止**: 見出しブロックは y≈445（1920×1080 換算）まで占めるため、地図の安全領域を `thumbnail.safe_area.y0: 470` に修正（旧 300 ではピン①②や「神栖市」が見出しの下に潜っていた）。ピンのラベルは見出し・インセット・他ラベルを避けて配置し、インセット内のピンのラベルは枠内に収めます。見出しと同じ語のバッジ（「14万人の街5選」＋「5選」）は自動で非表示、意味の薄い右上の◎エンブレムは廃止しました。
+- **CTR スコア**（`src/assets/thumbnail_ctr.py`、0〜100）＝ コピー規則 45%（スマホで読める文字数・数字・地名・問い/落差・ジャンル適合・誇張語なし・バッジ重複なし・タイトル丸写しなし）＋ 実レンダリング品質 40%（タイル帯/継ぎ目・枠外/欠けた被写体・情報密度・海だらけの引き画）＋ LLM 自己評価 15%（同じ呼び出しで出す `ctr_estimate`、追加の LLM 呼び出しなし）。各案のスコアと理由は `06_thumbnail.json`（`variants[].ctr`, `ctr_selection`）、`logs/thumbnail_framing_report.json`、`out/youtube_post.txt` に記録され、アップロード時は `recommended_index` の `thumbnail_<n>.png` を送信して台帳に `thumbnail_file` / `thumbnail_ctr_score` を残します。
+- **既存ランの作り直し**:
+```powershell
+# 既存の 06_thumbnail.json を新レイアウト（タイル補完・インセット・テイスト別・CTR 再採点）で描き直す（LLM なし）
+.venv\Scripts\python.exe pipeline.py thumbnail --run-id 20261201_zero-station-big-cities-5 --render-only
+# LLM に新基準の3案＋タイトル候補を作り直させる
+.venv\Scripts\python.exe pipeline.py thumbnail --run-id 20261201_zero-station-big-cities-5 --regenerate
+```
 
 #### 都道府県境・市町村境の線（境界が主題の動画）
 県境・飛び地・「4県が接する」・隣接市町村の対比など**境界そのものが証拠になるテーマ**では、サムネイル地図に行政界の線と県名・市町村名ラベルを自動で重ねます（例: 渡良瀬遊水地＝埼玉・群馬・栃木・茨城の4県境が赤塗り地域に収束）。
@@ -161,6 +191,8 @@ npm install
 - スマホ一覧で切れない**冒頭28文字に数字・問い・対比・地名**があるか、全体 28〜52 文字か
 - サムネイル文言（`top_hook`/`bottom_impact`）の**丸写しを減点**（サムネ＝視覚的な疑問、タイトル＝数字・地名・謎の輪郭で補完）
 - 「衝撃」「ヤバい」「誰も知らない」等の誇張語・他チャンネル名は大幅減点
+- **ジャンル別の勝ちパターン**（`GENRE_HEAD_RULES`）: 冒頭28字に `why_paradox`＝なぜ＋逆説、`ranking_list`＝〇選、`versus`＝A vs B／明暗、`border_mystery`＝県境・飛び地、`rise_and_fall`＝かつての栄光と転落、`infrastructure_fork`＝駅・新幹線・港、`hidden_terrain`＝足元の地形 があるかを加点（ジャンルは企画の `format_type` から推定）
+- **最初の10字**に地名・数字・問いがない、「〜について」「徹底解説」「〜の歴史」などの説明調、【】・！？などの記号の多用を減点。サムネイルが見せない2つ目の事実（別の数字・地名）をタイトル前半で補うと加点
 `out/youtube_metadata.json` の `title_candidates` と `title_analysis`（型・スコア・スマホ表示の先頭28文字・狙い）、`out/youtube_post.txt` に一覧されます。
 
 ### 3-7. YouTube Shorts（縦型 1〜2 本）の自動生成
@@ -196,9 +228,25 @@ npm install
 .venv\Scripts\python.exe pipeline.py llm-usage --run-id 20261201_watarase-river-border-mystery
 ```
 
+### 3-8b. ナレーション音声の自然さ（TTS）
+実際の AivisSpeech 出力を `tts/audio_metrics.py`（話速・無音・ピーク・クリップ・語尾切れ・音量差）で計測しながら調整しています。
+
+| 項目 | 変更前 | 変更後 |
+| --- | --- | --- |
+| 話速（ポーズ込み） | 約336字/分（早口） | 約308字/分（`speed_scale` 0.96→0.86） |
+| ピーク／クリップ | 0.0 dBFS・各シーンで音割れ | −2 dBFS 前後・0 |
+| シーン間の音量差 | 0.65 dB | 0.03 dB（話声 −16.5 dBFS に統一） |
+| 語尾切れ | 0 | 0（無音トリムは余白 220ms を残す） |
+
+- **1本の動画で声が変わらない**: 並列実行時に別プロセスが共有の AivisSpeech Engine を終了させ（`ConnectionResetError`）、Gemini（クォータ切れ）→ Edge と途中で3種類の声に切り替わる事故が過去7本で起きていました。エンジンは終了させず（`keep_engine_running`）、接続断は再起動・再試行（`engine_retries`）してから初めてフォールバックし、それでも混在した場合は最終的な音声エンジンで全シーンを合成し直します（`tts.single_voice_per_video`）。
+- **読み上げ前処理**（字幕は元のまま、`tts/text_normalize.py`）: `-2m`→「マイナス2メートル」（従来はマイナスが消えていた）、`東京〜横浜`→「東京から横浜」、`——`/`……`/`（）`→自然な間、`vs`→「たい」。文末記号（。？！）は変えないので字幕同期は崩れません。
+- **間（ポーズ）の設計**（`tts.prosody`）: 文の間 400ms、問いの後 640ms、短い断定文の後 480ms、`aha_reveal`/`twist` では答えの一文の直前に 760ms の溜め、シーン末の余白は `story_beat` 別（問いかけ 1.1 秒、種明かし 0.95 秒など、`tts.beat_padding_sec`）。読点の間は `pause_length_scale` 1.15、抑揚 1.08・緩急 1.08。
+- **仕上げ**（`tts.finish`）: 文ごとのつなぎ目に 8ms のフェード（クリックノイズ防止）、シーン単位で同じゲインをかけて話声を −16.5 dBFS に揃え、ソフトリミッターで −1.5 dBFS を超えないようにします。BGM のダッキング量（`bgm_ducked_volume` 0.105）も合わせて調整済みです。
+
 ### 3-9. 脚本の品質ルール（未確認の告知を削る・視聴維持率）
 - **「〜は、この動画では確かめられていません」等を読み上げない**: 事実を捏造しない原則は維持したまま、確認できない論点は「断定しない」ではなく「語らない」に変更（`docs/style_reference.md` / `prompts/plan.md` / `prompts/script.md`）。企画の `epistemic_caveats` は「台本で言及しない論点」のメモ扱い。
 - **自動修正＋品質ゲート**: `autofix_script` が「この動画では〜確かめられていません」型のメタ免責文を必ず削除し、その他の「確認できません／見方が分かれる」系は動画全体で `planning.max_unverified_sentences`（既定 1）文まで残して削除（字幕も再生成）。それでも残る場合だけゲートで再生成。
+- **最後まで見てしまう構成**: 冒頭30秒以内に「最後まで見ると何が分かるか」を約束して `aha_reveal` で回収、「常識的な予想→データでの裏切り→地図上の決定的証拠→人の判断のドラマ→今の街の痕跡」のうねり、画面の変化を一緒に覗き込む語り（指差し・タメ・短い断定・身近な比喩）。〇選は後半ほど意外な順に並べ、都市ごとに入り方を変え（章カードがあるので「第N選は〜」で始めない）、最後に全都市の共通法則を回収します。過去の〇選6本はすべて同じ書き出しの繰り返しだったため、`validate_list_variety` が同様の書き出しを検出して `run_meta.json` の `script_warnings` に記録します（再生成はしない＝コスト増なし）。
 - **AVD（平均視聴時間）向けの台本ルール**: 冒頭30〜45秒で「答えの輪郭の先出し・画面で見える違和感・身近な比較」により自分事化、章ごとに「仮説が崩れる→新しい地図/史料→さらに深い謎」の階段状展開で小さな答えを渡す、論文調の接続詞と要約の言い直しを禁止して数字の落差と地図の変化を言葉で指差す、まとめは要約の重複を削って最後の1文まで新しい発見で締める。
 
 ### 4. クラウドレンダリング運用（ローカルPC司令塔 ＋ GitHub Actions レンダラー）
