@@ -2494,18 +2494,22 @@ def test_thumbnail_faithful_map_projection_and_municipality_highlight(tmp_path: 
     with patch("src.stages.thumbnail_stage.resolve_region_polygons", return_value=(mock_poly, "osm_nominatim")):
         props = build_thumbnail_props(cfg, run_paths, spec, enable_network=False)
 
-    assert props["fallbackReliefBackdrop"] == relief_rel
+    # The backdrop is the seamless map rendered at the thumbnail's OWN viewport (never a reused
+    # scene backdrop with a different framing), so every overlay shares that projection.
+    mv = props["mapView"]
+    assert props["fallbackReliefBackdrop"].startswith(f"04_assets/maps/thumb_seamless_z{mv['zoom']}_")
+    assert (run_paths.root / props["fallbackReliefBackdrop"]).is_file()
     assert len(props["targetRegionPolygons"]) == 1
     assert len(props["projectedCompareItems"]) == 2
-    assert len(props["projectedNeighborCities"]) == 1
+    # decorative neighbour labels are only kept when they fall inside the subject framing
+    assert len(props["projectedNeighborCities"]) <= 1
 
-    # Compare coordinates match project_to_canvas on the exact scene view (32.85, 129.85, 9)
-    exp_x, exp_y = project_to_canvas(32.7435, 129.8731, 32.85, 129.85, 9, 1920, 1080)
-    assert props["projectedCompareItems"][0]["x"] == exp_x
-    assert props["projectedCompareItems"][0]["y"] == exp_y
-    nb_x, nb_y = project_to_canvas(33.1799, 129.7151, 32.85, 129.85, 9, 1920, 1080)
-    assert props["projectedNeighborCities"][0]["x"] == nb_x
-    assert props["projectedNeighborCities"][0]["y"] == nb_y
+    exp_x, exp_y = project_to_canvas(32.7435, 129.8731, mv["lat"], mv["lon"], mv["zoom"], 1920, 1080)
+    assert props["projectedCompareItems"][0]["x"] == pytest.approx(exp_x, abs=0.05)
+    assert props["projectedCompareItems"][0]["y"] == pytest.approx(exp_y, abs=0.05)
+    for nb in props["projectedNeighborCities"]:
+        nb_x, nb_y = project_to_canvas(nb["lat"], nb["lon"], mv["lat"], mv["lon"], mv["zoom"], 1920, 1080)
+        assert nb["x"] == pytest.approx(nb_x, abs=0.05) and nb["y"] == pytest.approx(nb_y, abs=0.05)
 
 
 def test_earth_3d_projection_alignment_and_zoom_sync(tmp_path: Path) -> None:
@@ -3564,7 +3568,7 @@ def test_bright_illustrated_thumbnail_default_and_offline_map(tmp_path: Path) ->
     assert gen.get("illustration_elements")
 
     props = build_thumbnail_props(cfg, run_paths, gen, enable_network=False)
-    assert props["fallbackReliefBackdrop"].startswith("04_assets/maps/thumb_bright_fallback_")
+    assert props["fallbackReliefBackdrop"].startswith("04_assets/maps/thumb_seamless_")
     bg_path = run_paths.root / props["fallbackReliefBackdrop"]
     assert bg_path.is_file()
     with Image.open(bg_path) as im:

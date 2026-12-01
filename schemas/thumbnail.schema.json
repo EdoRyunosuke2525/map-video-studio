@@ -166,6 +166,18 @@
       "type": "string",
       "maxLength": 200
     },
+    "ctr_estimate": {"type": "integer", "minimum": 1, "maximum": 10, "description": "LLM self-estimate of click appeal on a phone home feed (1-10), used as 15% of the CTR score."},
+    "ctr_reason": {"type": "string", "maxLength": 60},
+    "ctr": {
+      "type": "object",
+      "description": "Score written by src/assets/thumbnail_ctr.py after rendering (0-100 + breakdown).",
+      "properties": {
+        "score": {"type": "number"},
+        "breakdown": {"type": "object", "additionalProperties": {"type": "number"}},
+        "notes": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    },
     "variants": {
       "type": "array",
       "minItems": 1,
@@ -178,6 +190,17 @@
       "type": "integer",
       "minimum": 0,
       "maximum": 2
+    },
+    "ctr_selection": {
+      "type": "object",
+      "description": "How out/thumbnail.png was chosen: per-variant CTR scores and the winner.",
+      "properties": {
+        "method": {"type": "string"},
+        "selected_index": {"type": "integer", "minimum": 0},
+        "scores": {"type": "array", "items": {"type": "number"}},
+        "reason": {"type": "string"}
+      },
+      "additionalProperties": false
     },
     "boundary_overlay": {
       "type": "object",
@@ -308,6 +331,18 @@
         "rationale": {
           "type": "string",
           "maxLength": 200
+        },
+        "ctr_estimate": {"type": "integer", "minimum": 1, "maximum": 10, "description": "LLM self-estimate of click appeal on a phone home feed (1-10), used as 15% of the CTR score."},
+        "ctr_reason": {"type": "string", "maxLength": 60},
+        "ctr": {
+          "type": "object",
+          "description": "Score written by src/assets/thumbnail_ctr.py after rendering (0-100 + breakdown).",
+          "properties": {
+            "score": {"type": "number"},
+            "breakdown": {"type": "object", "additionalProperties": {"type": "number"}},
+            "notes": {"type": "array", "items": {"type": "string"}}
+          },
+          "additionalProperties": false
         },
         "top_hook": {
           "type": "string",

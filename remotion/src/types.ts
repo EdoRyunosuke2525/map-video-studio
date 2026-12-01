@@ -732,6 +732,8 @@ export interface ProjectedThumbnailCompareItem extends ThumbnailCompareItem {
   lon: number;
   x: number;
   y: number;
+  /** Drawn inside the inset window (remote subject, e.g. Okinawa) as a compact pin + tag. */
+  in_inset?: boolean;
 }
 
 export interface ProjectedThumbnailNeighborCity {
@@ -741,6 +743,7 @@ export interface ProjectedThumbnailNeighborCity {
   x: number;
   y: number;
   pop?: number;
+  in_inset?: boolean;
 }
 
 export interface ThumbnailIllustrationElements {
@@ -837,6 +840,19 @@ export interface ProjectedThumbnailPin {
   x: number;
   y: number;
   rank: number;
+  in_inset?: boolean;
+}
+
+/** Bordered inset window for remote subjects (src/assets/thumbnail_framing.plan_inset_framing). */
+export interface ThumbnailInsetMap {
+  imagePath: string;
+  /** Box on the 1920x1080 projection canvas. */
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+  label: string;
+  zoom: number;
 }
 
 export interface ThumbnailFramingReport {
@@ -864,6 +880,7 @@ export interface ThumbnailProps {
   projectedCompareItems?: ProjectedThumbnailCompareItem[];
   projectedNeighborCities?: ProjectedThumbnailNeighborCity[];
   projectedPins?: ProjectedThumbnailPin[];
+  insetMap?: ThumbnailInsetMap;
   boundaryOverlay?: ThumbnailBoundaryOverlay;
   mapView?: { lat: number; lon: number; zoom: number };
   framingReport?: ThumbnailFramingReport;

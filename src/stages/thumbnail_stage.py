@@ -25,7 +25,10 @@ from src.assets.japan_geo import (
     project_to_canvas,
 )
 from src.assets.night_lights import load_japan_cities, lookup_city
+from src.assets.thumbnail_backdrop import build_seamless_backdrop, detect_backdrop_defects
 from src.assets.thumbnail_framing import (
+    InsetPlan,
+    plan_inset_framing,
     SafeBox,
     fit_viewport,
     points_inside,
@@ -325,6 +328,43 @@ CONCEPT_STYLE = {
     "hook_banner": "banner_impact",
 }
 
+# Art direction per concept: the three variants must LOOK different at a glance (map / data / impact).
+CONCEPT_ART = {
+    "map_focus": {"visual_style": "illustrated_map", "text_layout": "outlined", "color_scheme": "yellow_red"},
+    "illustration_compare": {"visual_style": "illustrated_compare", "text_layout": "outlined", "color_scheme": "cyan_yellow"},
+    "hook_banner": {"visual_style": "banner_impact", "text_layout": "banner", "color_scheme": "gold_white"},
+}
+CONCEPT_ORDER = ("map_focus", "illustration_compare", "hook_banner")
+
+
+def diversify_variants(variants: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Give every variant its own concept + art direction (style, text layout, colour scheme).
+
+    LLM output and older 06_thumbnail.json files often repeated a concept or kept the same
+    style/colours, so 3 "variants" looked like one picture three times.
+    """
+    out = [copy.deepcopy(v) for v in variants]
+    used: list[str] = []
+    for v in out:
+        c = str(v.get("concept") or "")
+        if c not in CONCEPT_ART or c in used:
+            c = next((k for k in CONCEPT_ORDER if k not in used), "map_focus")
+        v["concept"] = c
+        used.append(c)
+        v.update(CONCEPT_ART[c])
+        ill = v.get("illustration_elements") if isinstance(v.get("illustration_elements"), dict) else {}
+        if c == "illustration_compare" and ill.get("motif") not in {"compare_buildings", "bullseye_pins"}:
+            ill = {**ill, "motif": "compare_buildings" if len(ill.get("compare_items") or []) >= 2 else ill.get("motif") or "bullseye_pins"}
+            v["illustration_elements"] = ill
+    return out
+
+
+def concept_safe_box(safe: SafeBox, concept: str) -> SafeBox:
+    """Map area per concept: the infographic variant keeps the left-bottom for its data cards."""
+    if concept == "illustration_compare":
+        return SafeBox(x0=max(safe.x0, 780.0), y0=safe.y0, x1=safe.x1, y1=safe.y1)
+    return safe
+
 
 def _fit_copy(top: str, bottom: str, max_total: int = 22) -> tuple[str, str]:
     top = _clean_ja_phrase(top, 11)
@@ -585,6 +625,7 @@ def generate_thumbnail_spec(
                 "plan_json": compact_json(summarize_plan_for_thumbnail(plan_data)),
                 "scenes_summary": _summarize_scenes_for_prompt(script_data),
                 "variant_count": variant_count,
+                "genre_title_rule": _genre_title_rule(run_paths, plan_data),
             },
         )
         runner = agy_runner or create_llm_runner(cfg)
@@ -721,6 +762,36 @@ def _project(lat: float, lon: float, view_lat: float, view_lon: float, zoom: flo
     return project_to_canvas(lat, lon, view_lat, view_lon, zoom, 1920, 1080)
 
 
+_REGION_BY_PREF_CODE = (
+    [(1, 1, "北海道"), (2, 7, "東北"), (8, 14, "関東"), (15, 23, "中部"), (24, 30, "近畿"),
+     (31, 35, "中国"), (36, 39, "四国"), (40, 46, "九州"), (47, 47, "沖縄")]
+)
+
+
+def _nearest_prefecture(lat: float, lon: float) -> dict[str, Any] | None:
+    best, best_d = None, float("inf")
+    for pref in load_japan_prefectures():
+        c = pref.get("centroid") or []
+        if len(c) >= 2:
+            d = (float(c[0]) - lat) ** 2 + (float(c[1]) - lon) ** 2
+            if d < best_d:
+                best, best_d = pref, d
+    return best
+
+
+def _inset_label(points: list[tuple[float, float]]) -> str:
+    """「沖縄」 for one prefecture, the region (「関東」) when the inset spans several prefectures."""
+    prefs = [p for p in (_nearest_prefecture(a, b) for a, b in points) if p]
+    if not prefs:
+        return ""
+    codes = {int(str(p.get("code") or "0")) for p in prefs}
+    if len(codes) == 1:
+        name = str(prefs[0].get("short_name") or prefs[0].get("name") or "")
+        return name if name == "北海道" else re.sub(r"[都府県]$", "", name)
+    regions = {r for c in codes for lo, hi, r in _REGION_BY_PREF_CODE if lo <= c <= hi}
+    return regions.pop() if len(regions) == 1 else ""
+
+
 def _short_place_label(name: str, max_len: int = 8) -> str:
     raw = str(name or "").strip()
     paren = re.search(r"[（(]([^）)]+)[）)]", raw)
@@ -760,7 +831,7 @@ def build_thumbnail_props(
     sel_geo = map_data.get("scenes", {}).get(sel_scene.get("scene_id", ""))
 
     thumb_cfg = cfg.raw.get("thumbnail", {}) if isinstance(cfg.raw, dict) else {}
-    safe = SafeBox.from_config(thumb_cfg)
+    safe = concept_safe_box(SafeBox.from_config(thumb_cfg), str(thumbnail_spec.get("concept") or ""))
     framing_notes: list[str] = []
 
     style = str(thumbnail_spec.get("visual_style") or "illustrated_map")
@@ -907,6 +978,7 @@ def build_thumbnail_props(
         if secondary_rings:
             subjects += subject_points_from_rings(secondary_rings)
 
+    inset_plan: InsetPlan | None = None
     if uses_bright_map:
         is_muni = primary_reg_name.endswith(("市", "区", "町", "村"))
         framing = fit_viewport(
@@ -916,6 +988,14 @@ def build_thumbnail_props(
             max_zoom=11 if motif in {"region_highlight", "transit_arrow"} else 10,
             single_point_zoom=10 if is_muni else 9,
         )
+        # Remote clusters (Okinawa, Ogasawara, …) go into an inset instead of shrinking the main map.
+        if len(subjects) >= 2 and (motif in {"bullseye_pins", "compare_buildings"} or style == "banner_impact"):
+            inset_plan = plan_inset_framing(subjects, safe=safe, min_zoom=5, max_zoom=10, single_point_zoom=9)
+            if inset_plan.inset_box is not None:
+                framing = inset_plan.main
+                framing_notes.extend(inset_plan.notes)
+            else:
+                inset_plan = None
         view_lat, view_lon, view_zoom = framing.lat, framing.lon, framing.zoom
         framing_notes.extend(framing.notes)
     else:
@@ -927,86 +1007,32 @@ def build_thumbnail_props(
     # ---- 3. Backdrop aligned to the computed viewport ---------------------------------------
     fallback_relief = ""
     backdrop_credit = ""
+    backdrop_report: dict[str, Any] = {}
     if uses_bright_map:
+        # Seamless backdrop: continuous sea + Japan land mask + relief tiles (never a tile-gap band).
         safe_lat = f"{view_lat:.3f}".replace("-", "m").replace(".", "_")
         safe_lon = f"{view_lon:.3f}".replace("-", "m").replace(".", "_")
-        for sc_geo in map_data.get("scenes", {}).values():
-            if not isinstance(sc_geo, dict):
-                continue
-            sv = sc_geo.get("map_view") or {}
-            sz = sc_geo.get("effective_zoom") or sv.get("zoom")
-            if (
-                sc_geo.get("map_style") in {"relief", "shaded_relief_hydro"}
-                and sc_geo.get("backdrop_path")
-                and abs(float(sv.get("lat", 0)) - view_lat) < 0.005
-                and abs(float(sv.get("lon", 0)) - view_lon) < 0.005
-                and sz == view_zoom
-            ):
-                fallback_relief = str(sc_geo["backdrop_path"])
-                backdrop_credit = "地図: 国土地理院 地理院タイル（色別標高図）"
-                break
-
-        if not fallback_relief:
-            rel_name = f"thumb_relief_z{view_zoom}_{safe_lat}_{safe_lon}.png"
-            out_tex = run_paths.maps_dir / rel_name
-            if out_tex.is_file() and out_tex.stat().st_size > 0:
-                fallback_relief = f"04_assets/maps/{rel_name}"
-                backdrop_credit = "地図: 国土地理院 地理院タイル（色別標高図）"
-            elif enable_network:
-                spec_rel = get_layer_spec(gsi_cfg, "relief")
-                ok, _ = fetch_gsi_tile_mosaic(
-                    center_lat=view_lat,
-                    center_lon=view_lon,
-                    zoom=view_zoom,
-                    layer="relief",
-                    tile_url_template=tile_url_tpl,
-                    output_path=out_tex,
-                    width=1920,
-                    height=1080,
-                    timeout_sec=timeout_sec,
-                    ext=str(spec_rel.get("ext", "png")),
-                    tile_cache_dir=tile_cache_dir,
-                    min_coverage_ratio=0.05,
-                )
-                if ok:
-                    fallback_relief = f"04_assets/maps/{rel_name}"
-                    backdrop_credit = "地図: 国土地理院 地理院タイル（色別標高図）"
-
-        # Offline: reuse an existing bright scene backdrop ONLY if every subject is inside its frame.
-        if not fallback_relief:
-            for pref_style in ("relief", "shaded_relief_hydro", "pale", "std"):
-                for sc_geo in map_data.get("scenes", {}).values():
-                    if not (isinstance(sc_geo, dict) and sc_geo.get("map_style") == pref_style and sc_geo.get("backdrop_path")):
-                        continue
-                    sv = sc_geo.get("map_view") or {}
-                    if "lat" not in sv or "lon" not in sv:
-                        continue
-                    cand_lat, cand_lon = float(sv["lat"]), float(sv["lon"])
-                    cand_zoom = int(sc_geo.get("effective_zoom") or sv.get("zoom", view_zoom))
-                    if not points_inside(subjects, cand_lat, cand_lon, cand_zoom, safe, margin=60):
-                        continue
-                    fallback_relief = str(sc_geo["backdrop_path"])
-                    view_lat, view_lon, view_zoom = cand_lat, cand_lon, cand_zoom
-                    backdrop_credit = f"地図: 国土地理院 地理院タイル（{get_layer_spec(gsi_cfg, pref_style).get('label', pref_style)}）"
-                    framing_notes.append(f"offline: reused scene backdrop ({pref_style}) containing all subjects")
-                    break
-                if fallback_relief:
-                    break
-
-        if not fallback_relief:
-            safe_lat = f"{view_lat:.3f}".replace("-", "m").replace(".", "_")
-            safe_lon = f"{view_lon:.3f}".replace("-", "m").replace(".", "_")
-            bright_name = f"thumb_bright_fallback_z{view_zoom}_{safe_lat}_{safe_lon}.png"
-            bright_path = run_paths.maps_dir / bright_name
-            if _build_bright_illustrated_fallback_map(
-                view_lat=view_lat,
-                view_lon=view_lon,
-                view_zoom=view_zoom,
-                output_path=bright_path,
-            ):
-                fallback_relief = f"04_assets/maps/{bright_name}"
-                backdrop_credit = "地図: Natural Earth 都道府県境界をもとに独自制作"
-                framing_notes.append("offline: synthesized bright map at subject framing")
+        rel_name = f"thumb_seamless_z{view_zoom}_{safe_lat}_{safe_lon}.png"
+        out_tex = run_paths.maps_dir / rel_name
+        spec_rel = get_layer_spec(gsi_cfg, "relief")
+        backdrop_report = build_seamless_backdrop(
+            view_lat=view_lat,
+            view_lon=view_lon,
+            zoom=int(view_zoom),
+            output_path=out_tex,
+            tile_url_template=tile_url_tpl,
+            tile_cache_dir=tile_cache_dir,
+            timeout_sec=timeout_sec,
+            ext=str(spec_rel.get("ext", "png")),
+            enable_network=enable_network,
+        )
+        fallback_relief = f"04_assets/maps/{rel_name}"
+        backdrop_credit = (
+            "地図: 国土地理院 地理院タイル（色別標高図）を加工"
+            if backdrop_report.get("mode") != "offline_land_mask"
+            else "地図: Natural Earth 都道府県境界をもとに独自制作"
+        )
+        framing_notes.append(f"backdrop: seamless ({backdrop_report.get('mode')}, tile coverage {backdrop_report.get('coverage')})")
 
     aligned_geo = _reproject_scene_geo(sel_geo, view_lat, view_lon, view_zoom)
     if uses_bright_map and aligned_geo:
@@ -1060,6 +1086,14 @@ def build_thumbnail_props(
 
     # ---- 4. Project subjects onto the final viewport ------------------------------------------
     fx, fy = _project(focus_ll[0], focus_ll[1], view_lat, view_lon, view_zoom)
+    if inset_plan is not None and any(
+        abs(subjects[i][0] - focus_ll[0]) < 1e-6 and abs(subjects[i][1] - focus_ll[1]) < 1e-6 for i in inset_plan.inset_indices
+    ):
+        # The focus subject lives in the inset: no arrow / spotlight on the main map for it.
+        fx, fy = safe.cx, safe.cy
+        eff_ill = ill_spec
+        eff_ill["pointer_arrow"] = False
+        framing_notes.append("focus subject is shown in the inset")
     target_focus_point = {"x": fx, "y": fy, "lat": focus_ll[0], "lon": focus_ll[1]}
 
     def _project_rings(rings: list[list[tuple[float, float]]]) -> list[list[list[float]]]:
@@ -1170,8 +1204,78 @@ def build_thumbnail_props(
         px, py = _project(c_lat, c_lon, view_lat, view_lon, view_zoom)
         projected_compare_items.append({**item, "lat": c_lat, "lon": c_lon, "x": px, "y": py})
 
+    # ---- 4a. Inset window for remote subjects (own seamless backdrop, own zoom) -----------------
+    inset_props: dict[str, Any] | None = None
+    inset_subject_idx: set[int] = set(inset_plan.inset_indices) if inset_plan else set()
+    if inset_plan is not None and inset_plan.inset_box and inset_plan.inset_framing:
+        ib_x, ib_y, ib_w, ib_h = inset_plan.inset_box
+        inf = inset_plan.inset_framing
+        in_name = f"thumb_inset_z{inf.zoom}_{inf.lat:.3f}_{inf.lon:.3f}.png".replace("-", "m")
+        in_name = in_name.replace(".png", "").replace(".", "_") + ".png"
+        spec_rel = get_layer_spec(gsi_cfg, "relief")
+        build_seamless_backdrop(
+            view_lat=inf.lat,
+            view_lon=inf.lon,
+            zoom=int(inf.zoom),
+            output_path=run_paths.maps_dir / in_name,
+            width=int(ib_w),
+            height=int(ib_h),
+            tile_url_template=tile_url_tpl,
+            tile_cache_dir=tile_cache_dir,
+            timeout_sec=timeout_sec,
+            ext=str(spec_rel.get("ext", "png")),
+            enable_network=enable_network,
+        )
+        inset_props = {
+            "imagePath": f"04_assets/maps/{in_name}",
+            "x": ib_x,
+            "y": ib_y,
+            "w": ib_w,
+            "h": ib_h,
+            "label": _inset_label([subjects[i] for i in inset_plan.inset_indices]),
+            "zoom": int(inf.zoom),
+        }
+
+    def _project_inset(lat: float, lon: float) -> tuple[float, float] | None:
+        if inset_props is None or inset_plan is None or inset_plan.inset_framing is None:
+            return None
+        inf = inset_plan.inset_framing
+        ix, iy = project_to_canvas(lat, lon, inf.lat, inf.lon, inf.zoom, int(inset_props["w"]), int(inset_props["h"]))
+        if not (0 <= ix <= inset_props["w"] and 0 <= iy <= inset_props["h"]):
+            return None
+        return inset_props["x"] + ix, inset_props["y"] + iy
+
+    if inset_props is not None:
+        for item in projected_compare_items:
+            idx = next((k for k, (it, _a, _b) in enumerate(resolved_compare[:3]) if it is item or it.get("label") == item.get("label")), None)
+            if idx is not None and idx in inset_subject_idx:
+                pt = _project_inset(float(item["lat"]), float(item["lon"]))
+                if pt is not None:
+                    item["x"], item["y"] = pt
+                    item["in_inset"] = True
+        for nb in list(projected_neighbors):
+            pt = _project_inset(float(nb["lat"]), float(nb["lon"]))
+            if pt is not None:
+                nb["x"], nb["y"] = pt
+                nb["in_inset"] = True
+        # neighbor labels that were dropped as off-frame may belong in the inset
+        for nb_name, nb_lat, nb_lon, pop_val in resolved_neighbors:
+            if any(n.get("lat") == nb_lat and n.get("lon") == nb_lon for n in projected_neighbors):
+                continue
+            pt = _project_inset(nb_lat, nb_lon)
+            if pt is not None:
+                projected_neighbors.append(
+                    {"name": _short_place_label(nb_name), "lat": nb_lat, "lon": nb_lon, "x": pt[0], "y": pt[1], "in_inset": True,
+                     **({"pop": pop_val} if pop_val is not None else {})}
+                )
+
     projected_pins: list[dict[str, Any]] = []
     for idx, (pname, plat, plon) in enumerate(resolved_pins):
+        if idx in inset_subject_idx:
+            pt = _project_inset(plat, plon)
+            if pt is not None:
+                projected_pins.append({"name": pname, "lat": plat, "lon": plon, "x": pt[0], "y": pt[1], "rank": idx + 1, "in_inset": True})
+                continue
         px, py = _project(plat, plon, view_lat, view_lon, view_zoom)
         if safe.contains(px, py, margin=40):
             projected_pins.append({"name": pname, "lat": plat, "lon": plon, "x": px, "y": py, "rank": idx + 1})
@@ -1182,7 +1286,9 @@ def build_thumbnail_props(
     boundary_overlay: dict[str, Any] | None = None
     boundary_spec = thumbnail_spec.get("boundary_overlay")
     if uses_bright_map and isinstance(boundary_spec, dict) and boundary_spec.get("mode", "auto") != "off":
-        blocked: list[tuple[float, float, float, float]] = [(0.0, 0.0, 1920.0, 330.0)]  # headline band
+        blocked: list[tuple[float, float, float, float]] = [(0.0, 0.0, 1920.0, safe.y0 - 20.0)]  # headline band
+        if inset_props is not None:
+            blocked.append((inset_props["x"] - 20, inset_props["y"] - 20, inset_props["x"] + inset_props["w"] + 20, inset_props["y"] + inset_props["h"] + 20))
         for poly in target_region_polys + secondary_region_polys:
             if poly:
                 xs = [pt[0] for pt in poly]
@@ -1243,6 +1349,7 @@ def build_thumbnail_props(
         "projectedCompareItems": projected_compare_items,
         "projectedNeighborCities": projected_neighbors,
         "projectedPins": projected_pins,
+        **({"insetMap": inset_props} if inset_props else {}),
         **({"boundaryOverlay": boundary_overlay} if boundary_overlay else {}),
         "videoTitle": script_data.get("video_title", ""),
         "targetPlace": target_place,
@@ -1260,7 +1367,9 @@ def build_thumbnail_props(
         if any("focus point" in i or "centroid" in i or "highlight region" in i for i in issues):
             eff_spec["illustration_elements"]["pointer_arrow"] = False
         props["projectedCompareItems"] = [
-            it for it in props["projectedCompareItems"] if safe.contains(float(it["x"]), float(it["y"]), margin=60)
+            it
+            for it in props["projectedCompareItems"]
+            if it.get("in_inset") or safe.contains(float(it["x"]), float(it["y"]), margin=60)
         ]
     props["framingReport"] = {
         "subjects": len(subjects),
@@ -1580,17 +1689,31 @@ def run_thumbnail_stage(
     force_spec: bool = False,
     use_managed_browser: bool | None = None,
     agy_runner: BaseLLMRunner | None = None,
+    render_only: bool = False,
 ) -> Path:
-    """Generate 06_thumbnail.json (2-3 variants), render out/thumbnail_<n>.png and out/thumbnail.png."""
+    """Generate 06_thumbnail.json (2-3 variants), render out/thumbnail_<n>.png, pick the best CTR one.
+
+    ``force_spec`` (``--regenerate``) always asks the LLM for fresh variants + titles;
+    ``render_only`` re-renders an existing 06_thumbnail.json with the current layout rules (no LLM).
+    Every variant gets its own art direction (``diversify_variants``) and a CTR score
+    (``src/assets/thumbnail_ctr.py``: copy rules + rendered-image QA + the LLM estimate); the winner
+    becomes ``recommended_index`` and ``out/thumbnail.png`` -- the file the YouTube upload sends.
+    """
+    from src.assets.thumbnail_ctr import pick_best, score_variant
+
+    if render_only and not run_paths.thumbnail_spec_file.exists():
+        raise FileNotFoundError(
+            f"--render-only needs {run_paths.thumbnail_spec_file}; run 'thumbnail' (or --regenerate) first."
+        )
     spec = generate_thumbnail_spec(
         cfg,
         run_paths,
-        offline=offline,
-        force=force_spec,
+        offline=offline or render_only,
+        force=force_spec and not render_only,
         agy_runner=agy_runner,
     )
-    variants = [v for v in (spec.get("variants") or [spec]) if isinstance(v, dict)]
-    rec_idx = int(spec.get("recommended_index") or 0)
+    variants = diversify_variants([v for v in (spec.get("variants") or [spec]) if isinstance(v, dict)])
+    llm_rec = int(spec.get("recommended_index") or 0)
     rendered: dict[int, Path] = {}
     errors: dict[int, str] = {}
     framing: list[dict[str, Any]] = []
@@ -1630,16 +1753,52 @@ def run_thumbnail_stage(
 
     if not rendered:
         raise RuntimeError(f"All thumbnail variants failed to render: {errors}")
-    best_idx = rec_idx if rec_idx in rendered else min(rendered)
-    shutil.copy2(rendered[best_idx], run_paths.thumbnail_file)
-    if best_idx != rec_idx:
-        spec = normalize_thumbnail_payload({"variants": variants, "recommended_index": best_idx})
-        run_paths.thumbnail_spec_file.write_text(json.dumps(spec, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    (run_paths.logs_dir / "thumbnail_framing_report.json").write_text(
-        json.dumps({"variants": framing, "render_errors": errors}, ensure_ascii=False, indent=2), encoding="utf-8"
+    # Phase 3: CTR scoring on the rendered frames and selection of out/thumbnail.png.
+    plan_data = json.loads(run_paths.plan_file.read_text(encoding="utf-8")) if run_paths.plan_file.exists() else {}
+    theme = (plan_data or {}).get("theme") or {}
+    places = [str(theme.get("target_place") or "")] + [str(x) for x in theme.get("featured_places") or []]
+    scores: dict[int, dict[str, Any]] = {}
+    for idx in rendered:
+        scores[idx] = score_variant(
+            variants[idx],
+            prepared.get(idx),
+            rendered[idx],
+            genre=_run_genre(run_paths),
+            places=places,
+            video_title=str(theme.get("title") or ""),
+        )
+        variants[idx]["ctr"] = scores[idx]
+    best_idx = pick_best(scores, llm_recommended=llm_rec)
+    shutil.copy2(rendered[best_idx], run_paths.thumbnail_file)
+    bd = scores[best_idx]["breakdown"]
+    reason = (
+        f"variant {best_idx + 1} ({variants[best_idx].get('concept')}) scored {scores[best_idx]['score']} "
+        f"(rules {bd.get('rules')}, render {bd.get('render')}"
+        + (f", llm {bd['llm']}" if "llm" in bd else "")
+        + ")"
     )
-    write_youtube_metadata_outputs(cfg, run_paths, thumbnail_spec=spec)
+    stored = normalize_thumbnail_payload({**spec, "variants": variants, "recommended_index": best_idx})
+    stored["ctr_selection"] = {
+        "method": "rules45+render40+llm15",
+        "selected_index": best_idx,
+        "scores": [scores[i]["score"] if i in scores else 0.0 for i in range(len(variants))],
+        "reason": reason,
+    }
+    run_paths.thumbnail_spec_file.write_text(json.dumps(stored, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"[thumbnail] CTR pick: {reason}", flush=True)
+
+    report = {
+        "variants": framing,
+        "render_errors": errors,
+        "ctr": {str(i + 1): scores[i] for i in scores},
+        "selected": best_idx + 1,
+    }
+    (run_paths.logs_dir / "thumbnail_framing_report.json").write_text(
+        json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    write_youtube_metadata_outputs(cfg, run_paths, thumbnail_spec=stored)
+    _append_thumbnail_selection(run_paths, variants, scores, best_idx)
     save_run_meta(
         run_paths,
         {
@@ -1647,8 +1806,56 @@ def run_thumbnail_stage(
             "thumbnail_file": str(run_paths.thumbnail_file),
             "thumbnail_variants": [str(rendered[i]) for i in sorted(rendered)],
             "thumbnail_recommended_index": best_idx,
+            "thumbnail_ctr_scores": {str(i + 1): scores[i]["score"] for i in scores},
             "thumbnail_size_bytes": run_paths.thumbnail_file.stat().st_size,
             "youtube_metadata_file": str(run_paths.youtube_metadata_file),
         },
     )
     return run_paths.thumbnail_file
+
+
+def _genre_title_rule(run_paths: RunPaths, plan_data: dict[str, Any] | None) -> str:
+    from src.assets.title_optimizer import GENRE_HEAD_RULES, infer_genre
+
+    genre = _run_genre(run_paths) or infer_genre(plan_data)
+    rule = GENRE_HEAD_RULES.get(genre)
+    return f"`{genre}` = 冒頭に「{rule['label']}」" if rule else "冒頭に地名＋数字＋問い／逆説"
+
+
+def _run_genre(run_paths: RunPaths) -> str:
+    for path in (run_paths.logs_dir / "theme_selection.json", run_paths.meta_file):
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        g = (data.get("selected_theme") or {}).get("genre") or data.get("genre")
+        if g:
+            return str(g)
+    return ""
+
+
+THUMB_SELECTION_MARKER = "■ サムネイル（CTRスコアで自動選定"
+
+
+def _append_thumbnail_selection(
+    run_paths: RunPaths, variants: list[dict[str, Any]], scores: dict[int, dict[str, Any]], best_idx: int
+) -> None:
+    """Add (or replace) the CTR comparison of the variants in out/youtube_post.txt."""
+    post = run_paths.youtube_post_file
+    lines = [THUMB_SELECTION_MARKER + "。アップロードされるのは ★ の案）"]
+    for i, v in enumerate(variants):
+        if i not in scores:
+            continue
+        mark = "★" if i == best_idx else "・"
+        notes = "、".join(scores[i]["notes"][:3]) or "問題なし"
+        lines.append(
+            f"{mark} 案{i + 1} [{v.get('concept')}] {v.get('top_hook', '')}／{v.get('bottom_impact', '')}"
+            f" → {scores[i]['score']}点（{notes}） thumbnail_{i + 1}.png"
+        )
+    try:
+        existing = post.read_text(encoding="utf-8") if post.is_file() else ""
+        if THUMB_SELECTION_MARKER in existing:
+            existing = existing[: existing.index(THUMB_SELECTION_MARKER)]
+        post.write_text(existing.rstrip() + "\n\n" + "\n".join(lines) + "\n", encoding="utf-8")
+    except OSError:
+        pass

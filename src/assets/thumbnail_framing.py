@@ -154,6 +154,106 @@ def fit_viewport(
     return Framing(lat=lat, lon=lon, zoom=int(chosen), subject_count=len(pts), fits=fits, notes=notes)
 
 
+@dataclass
+class InsetPlan:
+    """Main framing + an optional inset window for a remote subject cluster (e.g. Okinawa)."""
+
+    main: Framing
+    main_safe: SafeBox
+    main_indices: list[int]
+    inset_indices: list[int] = field(default_factory=list)
+    inset_box: tuple[float, float, float, float] | None = None  # x, y, w, h on the 1920x1080 canvas
+    inset_framing: Framing | None = None
+    notes: list[str] = field(default_factory=list)
+
+
+def _cluster(points: list[tuple[float, float]], link_deg: float) -> list[list[int]]:
+    """Single-linkage clusters (degree distance) of subject points."""
+    groups: list[list[int]] = []
+    seen: set[int] = set()
+    for i in range(len(points)):
+        if i in seen:
+            continue
+        stack, group = [i], []
+        seen.add(i)
+        while stack:
+            k = stack.pop()
+            group.append(k)
+            for j in range(len(points)):
+                if j not in seen and math.hypot(points[j][0] - points[k][0], points[j][1] - points[k][1]) <= link_deg:
+                    seen.add(j)
+                    stack.append(j)
+        groups.append(sorted(group))
+    return groups
+
+
+def plan_inset_framing(
+    points: list[tuple[float, float]],
+    *,
+    safe: SafeBox,
+    min_zoom: int = 5,
+    max_zoom: int = 10,
+    single_point_zoom: int = 9,
+    link_deg: float = 3.2,
+    min_zoom_gain: int = 2,
+    inset_size: tuple[float, float] = (560.0, 380.0),
+    inset_margin: float = 36.0,
+    credit_reserve: float = 64.0,
+) -> InsetPlan:
+    """Frame the main cluster at a readable zoom and move remote subjects into an inset.
+
+    Okinawa + Kanto in one Web Mercator frame forces zoom 5 and leaves ~70 % empty ocean with a
+    tiny main island under the headline. When dropping the remote cluster(s) gains at least
+    ``min_zoom_gain`` zoom levels, the main cluster is framed alone (inside the safe area minus
+    the inset) and the remote subjects go into a bordered inset window (bottom-right).
+    """
+    full = fit_viewport(points, safe=safe, min_zoom=min_zoom, max_zoom=max_zoom, single_point_zoom=single_point_zoom)
+    groups = _cluster(points, link_deg)
+    if len(groups) < 2:
+        return InsetPlan(main=full, main_safe=safe, main_indices=list(range(len(points))))
+    groups.sort(key=lambda g: (len(g), max(points[i][0] for i in g)), reverse=True)
+    main_idx = groups[0]
+    remote_idx = [i for g in groups[1:] for i in g]
+    iw, ih = inset_size
+    box = (CANVAS_W - inset_margin - iw, CANVAS_H - credit_reserve - ih, iw, ih)
+    main_safe = SafeBox(x0=safe.x0, y0=safe.y0, x1=min(safe.x1, box[0] - 40.0), y1=safe.y1)
+    main = fit_viewport([points[i] for i in main_idx], safe=main_safe, min_zoom=min_zoom, max_zoom=max_zoom, single_point_zoom=single_point_zoom)
+    if main.zoom - full.zoom < min_zoom_gain:
+        return InsetPlan(main=full, main_safe=safe, main_indices=list(range(len(points))), notes=["remote cluster close enough; no inset"])
+    inset_safe = SafeBox(x0=0.0, y0=0.0, x1=iw, y1=ih)
+    inset_pts = [points[i] for i in remote_idx]
+    # fit inside the inset with its own padding (inset coordinates centred on the inset box)
+    inset = _fit_box(inset_pts, iw, ih, min_zoom=min_zoom + 1, max_zoom=9, single_point_zoom=9)
+    return InsetPlan(
+        main=main,
+        main_safe=main_safe,
+        main_indices=main_idx,
+        inset_indices=remote_idx,
+        inset_box=box,
+        inset_framing=inset,
+        notes=[f"remote subjects {remote_idx} moved to an inset (main zoom {main.zoom} vs {full.zoom} for all)"],
+    )
+
+
+def _fit_box(points: list[tuple[float, float]], w: float, h: float, *, min_zoom: int, max_zoom: int, single_point_zoom: int, pad: float = 70.0) -> Framing:
+    lats = [p[0] for p in points]
+    lons = [p[1] for p in points]
+    if max(lats) - min(lats) < 1e-6 and max(lons) - min(lons) < 1e-6:
+        z = single_point_zoom
+    else:
+        z = min_zoom
+        for cand in range(max_zoom, min_zoom - 1, -1):
+            x1, y1 = latlon_to_world_pixel(max(lats), min(lons), cand)
+            x2, y2 = latlon_to_world_pixel(min(lats), max(lons), cand)
+            if (x2 - x1) <= w - 2 * pad and (y2 - y1) <= h - 2 * pad:
+                z = cand
+                break
+    bx1, by1 = latlon_to_world_pixel(max(lats), min(lons), z)
+    bx2, by2 = latlon_to_world_pixel(min(lats), max(lons), z)
+    lat, lon = _world_to_latlon((bx1 + bx2) / 2.0, (by1 + by2) / 2.0, z)
+    return Framing(lat=lat, lon=lon, zoom=int(z), subject_count=len(points), fits=True)
+
+
 def points_inside(
     points: list[tuple[float, float]],
     view_lat: float,
@@ -224,12 +324,28 @@ def validate_thumbnail_geometry(props: dict[str, Any], safe: SafeBox | None = No
     if centroid and not (0 <= float(centroid.get("x", -1)) <= CANVAS_W and 0 <= float(centroid.get("y", -1)) <= CANVAS_H):
         issues.append("arrow/region target centroid is outside the frame")
 
+    inset = props.get("insetMap") or None
+
+    def _in_inset(item: dict[str, Any]) -> bool:
+        if not inset:
+            return False
+        x, y = float(item.get("x", -1)), float(item.get("y", -1))
+        return inset["x"] <= x <= inset["x"] + inset["w"] and inset["y"] <= y <= inset["y"] + inset["h"]
+
     for item in props.get("projectedCompareItems") or []:
-        if not safe.contains(float(item.get("x", -1)), float(item.get("y", -1)), margin=60):
+        if item.get("in_inset"):
+            if not _in_inset(item):
+                issues.append(f"compare item '{item.get('label')}' is outside its inset")
+        elif not safe.contains(float(item.get("x", -1)), float(item.get("y", -1)), margin=60):
             issues.append(f"compare item '{item.get('label')}' is outside the map safe area")
     for pin in props.get("projectedPins") or []:
-        if not safe.contains(float(pin.get("x", -1)), float(pin.get("y", -1)), margin=40):
+        if pin.get("in_inset"):
+            if not _in_inset(pin):
+                issues.append(f"pin '{pin.get('name')}' is outside its inset")
+        elif not safe.contains(float(pin.get("x", -1)), float(pin.get("y", -1)), margin=40):
             issues.append(f"pin '{pin.get('name')}' is outside the map safe area")
+        elif _in_inset(pin):
+            issues.append(f"pin '{pin.get('name')}' is hidden under the inset")
     for nb in props.get("projectedNeighborCities") or []:
         if not (0 <= float(nb.get("x", -1)) <= CANVAS_W and 0 <= float(nb.get("y", -1)) <= CANVAS_H):
             issues.append(f"neighbor label '{nb.get('name')}' is outside the frame")

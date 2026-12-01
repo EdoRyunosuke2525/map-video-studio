@@ -43,6 +43,8 @@
         "last_error": { "type": "string" },
         "thumbnail_status": { "type": "string", "enum": ["set", "failed", "skipped"] },
         "thumbnail_error": { "type": "string" },
+        "thumbnail_file": { "type": "string", "description": "out/thumbnail_<n>.png chosen by the CTR scorer (06_thumbnail.json recommended_index)" },
+        "thumbnail_ctr_score": { "type": "number" },
         "main_video_id": { "type": "string" },
         "related_video_status": {
           "type": "string",

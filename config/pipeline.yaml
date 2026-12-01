@@ -587,7 +587,7 @@ thumbnail:
   # Framing safe area on the 1920x1080 projection canvas (text bands excluded)
   safe_area:
     x0: 140
-    y0: 300
+    y0: 470     # headline block (top hook + impact line + badge) ends at y≈445 on this canvas
     x1: 1780
     y1: 1000
 

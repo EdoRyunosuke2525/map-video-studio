@@ -269,6 +269,94 @@ const BannerHeadlineOverlay: React.FC<{
   );
 };
 
+const InfographicPanel: React.FC<{
+  cards: Array<{ rank: number; label: string; value: string }>;
+  fallbackValue: string;
+  fallbackLabel: string;
+}> = ({ cards, fallbackValue, fallbackLabel }) => {
+  const list = cards.length > 0 ? cards : fallbackValue ? [{ rank: 0, label: fallbackLabel, value: fallbackValue }] : [];
+  if (list.length === 0) return null;
+  const compact = list.length > 3;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: 30,
+        top: 318,
+        width: 470,
+        display: "flex",
+        flexDirection: "column",
+        gap: compact ? 8 : 12,
+        zIndex: 11,
+      }}
+    >
+      {list.map((c) => (
+        <div
+          key={`card-${c.rank}-${c.label}`}
+          style={{
+            display: "flex",
+            alignItems: "center",
+            gap: 14,
+            backgroundColor: "#FFFFFF",
+            border: "3px solid #0F172A",
+            borderRadius: 12,
+            padding: compact ? "4px 14px" : "8px 16px",
+            boxShadow: "0 6px 0 #0F172A",
+          }}
+        >
+          {c.rank > 0 ? (
+            <div
+              style={{
+                minWidth: compact ? 38 : 46,
+                height: compact ? 38 : 46,
+                borderRadius: 999,
+                backgroundColor: "#FFD600",
+                border: "3px solid #0F172A",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                fontFamily: TOCHI_THEME.thumbnailFontFamily,
+                fontWeight: 900,
+                fontSize: compact ? 22 : 26,
+                color: "#0F172A",
+              }}
+            >
+              {c.rank}
+            </div>
+          ) : null}
+          <div
+            style={{
+              fontFamily: TOCHI_THEME.thumbnailFontFamily,
+              fontWeight: 900,
+              fontSize: compact ? 26 : 30,
+              color: "#0F172A",
+              whiteSpace: "nowrap",
+              overflow: "hidden",
+              textOverflow: "clip",
+              flex: 1,
+            }}
+          >
+            {c.label}
+          </div>
+          {c.value ? (
+            <div
+              style={{
+                fontFamily: TOCHI_THEME.thumbnailFontFamily,
+                fontWeight: 900,
+                fontSize: compact ? 28 : 36,
+                color: "#DC2626",
+                whiteSpace: "nowrap",
+              }}
+            >
+              {c.value}
+            </div>
+          ) : null}
+        </div>
+      ))}
+    </div>
+  );
+};
+
   export const ThumbnailComposition: React.FC<ThumbnailProps> = (props) => {
   const {
     spec,
@@ -286,6 +374,7 @@ const BannerHeadlineOverlay: React.FC<{
     projectedCompareItems,
     projectedNeighborCities,
     projectedPins,
+    insetMap,
     boundaryOverlay,
     targetPlace,
     assetBase,
@@ -293,7 +382,16 @@ const BannerHeadlineOverlay: React.FC<{
   useEnsureFontsLoaded();
 
   const style = spec.visual_style;
+  // A 「5選」 badge next to 「14万人の街5選」 says the same thing twice: drop the badge then.
+  const badgeText =
+    spec.badge_text && !`${spec.top_hook || ""}${spec.bottom_impact || ""}`.includes(spec.badge_text.trim())
+      ? spec.badge_text
+      : "";
   const isIllustrated = style === "illustrated_map" || style === "illustrated_compare";
+  // Art direction per concept so the 3 variants read as 3 different pictures:
+  //   map_focus → bright map / illustration_compare → infographic cards / hook_banner → dark impact
+  const tone: "map" | "infographic" | "impact" =
+    spec.concept === "illustration_compare" ? "infographic" : spec.concept === "hook_banner" ? "impact" : "map";
   const isBannerMode = spec.text_layout === "banner" || (spec.text_layout !== "outlined" && style === "banner_impact");
   // Banner thumbnails now share the bright, subject-framed relief map with illustrated ones.
   const usesBrightMap = isIllustrated || style === "banner_impact";
@@ -379,7 +477,8 @@ const BannerHeadlineOverlay: React.FC<{
   const targetCenterX = targetRegionCentroid?.x ?? (hasPolyBounds ? (polyMinX + polyMaxX) / 2 : focusX);
   const targetCenterY = targetRegionCentroid?.y ?? (hasPolyBounds ? (polyMinY + polyMaxY) / 2 : focusY);
   const pins = (projectedPins ?? []).filter((p) => p.x >= 40 && p.x <= 1880 && p.y >= 40 && p.y <= 1040);
-  const pinHeadlineSafeY = isBannerMode ? 440 : spec.badge_text ? 445 : 410;
+  const pinHeadlineSafeY = isBannerMode ? 440 : badgeText ? 445 : 410;
+  const insetRect: Rect | null = insetMap ? { x: insetMap.x - 12, y: insetMap.y - 12, w: insetMap.w + 24, h: insetMap.h + 24 } : null;
   // Place each pin label on the free side (above / below / right / left) of its pin.
   const pinLabelPlacements: Array<{ rank: number; side: "above" | "below" | "right" | "left" }> = (() => {
     const placed: Rect[] = pins.map((p) => ({ x: p.x - 36, y: p.y - 36, w: 72, h: 72 }));
@@ -401,6 +500,13 @@ const BannerHeadlineOverlay: React.FC<{
         let sc = 0;
         if (c.box.y < pinHeadlineSafeY || c.box.y + c.box.h > 1000 || c.box.x < 30 || c.box.x + c.box.w > 1890) sc += 1000;
         for (const o of placed) if (rectsOverlap(c.box, o, 6)) sc += 100;
+        if (insetRect) {
+          const inside =
+            c.box.x >= insetRect.x && c.box.y >= insetRect.y &&
+            c.box.x + c.box.w <= insetRect.x + insetRect.w && c.box.y + c.box.h <= insetRect.y + insetRect.h;
+          // inset pins keep their labels inside the inset; main-map labels never cover it
+          if (pin.in_inset ? !inside : rectsOverlap(c.box, insetRect, 4)) sc += 500;
+        }
         if (sc < bestScore) {
           bestScore = sc;
           best = c;
@@ -425,7 +531,7 @@ const BannerHeadlineOverlay: React.FC<{
       }
     : { x: focusX - 55, y: focusY - 55, w: 110, h: 110 };
 
-  const hasBadge = Boolean(!isBannerMode && spec.badge_text);
+  const hasBadge = Boolean(!isBannerMode && badgeText);
   const headlineSafeY = isBannerMode ? 440 : hasBadge ? 445 : 410;
   const mapSafeArea: Rect = {
     x: 48,
@@ -675,11 +781,16 @@ const BannerHeadlineOverlay: React.FC<{
             width: "100%",
             height: "100%",
             objectFit: "cover",
-            filter: isIllustrated
-              ? "brightness(1.06) contrast(1.12) saturate(1.24)"
-              : style === "banner_impact"
-                ? "brightness(0.95) contrast(1.10) saturate(1.10)"
-                : "brightness(0.84) contrast(1.22) saturate(1.20)",
+            filter:
+              tone === "infographic"
+                ? "brightness(1.14) contrast(0.96) saturate(0.62)"
+                : tone === "impact"
+                  ? "brightness(0.52) contrast(1.32) saturate(0.72)"
+                  : isIllustrated
+                    ? "brightness(1.06) contrast(1.12) saturate(1.24)"
+                    : style === "banner_impact"
+                      ? "brightness(0.95) contrast(1.10) saturate(1.10)"
+                      : "brightness(0.84) contrast(1.22) saturate(1.20)",
           }}
         />
       ) : null}
@@ -729,6 +840,21 @@ const BannerHeadlineOverlay: React.FC<{
         }}
       />
 
+      {/* Tone wash: warm paper for the infographic variant, deep navy duotone for the impact variant */}
+      {tone !== "map" ? (
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            background:
+              tone === "infographic"
+                ? "linear-gradient(90deg, rgba(250,247,240,0.92) 0%, rgba(250,247,240,0.78) 34%, rgba(250,247,240,0.18) 52%, rgba(250,247,240,0.06) 100%)"
+                : "radial-gradient(ellipse 70% 70% at 70% 62%, rgba(10,22,48,0.0) 0%, rgba(6,12,30,0.55) 100%), linear-gradient(180deg, rgba(8,16,40,0.35) 0%, rgba(8,16,40,0.05) 60%)",
+            pointerEvents: "none",
+          }}
+        />
+      ) : null}
+
       {/* Subject spotlight: gently darken edges so the eye lands on the red region / pins first */}
       {usesBrightMap ? (
         <div
@@ -741,12 +867,55 @@ const BannerHeadlineOverlay: React.FC<{
         />
       ) : null}
 
+      {/* Remote-subject inset (e.g. Okinawa): bordered window with its own seamless map */}
+      {insetMap ? (
+        <div
+          style={{
+            position: "absolute",
+            left: (insetMap.x * 2) / 3,
+            top: (insetMap.y * 2) / 3,
+            width: (insetMap.w * 2) / 3,
+            height: (insetMap.h * 2) / 3,
+            border: "4px solid #FFFFFF",
+            outline: "2.5px solid #0F172A",
+            borderRadius: 10,
+            overflow: "hidden",
+            boxShadow: "0 10px 26px rgba(0,0,0,0.5)",
+            zIndex: 2,
+          }}
+        >
+          <Img
+            src={staticFile(`${assetBase}/${insetMap.imagePath}`)}
+            style={{ width: "100%", height: "100%", objectFit: "fill", filter: "brightness(1.06) contrast(1.1) saturate(1.2)" }}
+          />
+          {insetMap.label ? (
+            <div
+              style={{
+                position: "absolute",
+                left: 8,
+                top: 8,
+                backgroundColor: "#0F172A",
+                color: "#FFFFFF",
+                padding: "2px 12px",
+                borderRadius: 6,
+                fontFamily: TOCHI_THEME.thumbnailFontFamily,
+                fontSize: 22,
+                fontWeight: 900,
+                letterSpacing: "0.04em",
+              }}
+            >
+              {insetMap.label}
+            </div>
+          ) : null}
+        </div>
+      ) : null}
+
       {/* Scaled 1920x1080 GIS & Illustration Layer */}
       <svg
         width={1280}
         height={720}
         viewBox="0 0 1920 1080"
-        style={{ position: "absolute", inset: 0 }}
+        style={{ position: "absolute", inset: 0, zIndex: 3 }}
       >
         <defs>
           <filter id="thumbGlow" x="-30%" y="-30%" width="160%" height="160%">
@@ -980,7 +1149,21 @@ const BannerHeadlineOverlay: React.FC<{
           : null}
 
         {/* Compare Buildings Motif: Zoned collision-free placement with leader lines to exact geographic pins */}
-        {motif === "compare_buildings"
+        {tone === "infographic" && motif === "compare_buildings"
+          ? (projectedCompareItems ?? []).slice(0, 3).map((it, idx) => (
+              <NumberedCityPin
+                key={`info-pin-${idx}`}
+                x={it.x}
+                y={it.y}
+                rank={idx + 1}
+                name={it.label}
+                labelSide={it.in_inset ? "below" : "above"}
+                emphasize={idx === 0}
+              />
+            ))
+          : null}
+
+        {motif === "compare_buildings" && tone !== "infographic"
           ? (() => {
               const items =
                 projectedCompareItems && projectedCompareItems.length > 0
@@ -995,12 +1178,15 @@ const BannerHeadlineOverlay: React.FC<{
               if (items.length === 0) return null;
 
               const safeZone: Rect = { x: 42, y: 448, w: 1836, h: 562 };
-              const pinAvoids: Rect[] = items.map((it) => ({
-                x: it.x - 70,
-                y: it.y - 70,
-                w: 140,
-                h: 140,
-              }));
+              const pinAvoids: Rect[] = [
+                ...items.map((it) => ({
+                  x: it.x - 70,
+                  y: it.y - 70,
+                  w: 140,
+                  h: 140,
+                })),
+                ...(insetRect ? [insetRect] : []),
+              ];
 
               const leftIdx = items.length >= 2 && items[1].x < items[0].x ? 1 : 0;
               const placements: Array<{
@@ -1370,56 +1556,17 @@ const BannerHeadlineOverlay: React.FC<{
       {/* Prefecture / municipality name labels: above red fill & arrows, below the headline */}
       {usesBrightMap ? <BoundaryLabelsLayer overlay={boundaryOverlay} width={1280} height={720} /> : null}
 
-      {/* Top-right contour channel emblem */}
-      <div
-        style={{
-          position: "absolute",
-          top: 26,
-          right: 28,
-          width: 58,
-          height: 58,
-          borderRadius: "50%",
-          backgroundColor: isIllustrated ? "#FFFFFF" : "rgba(16, 24, 36, 0.80)",
-          border: isIllustrated ? "2.5px solid #0F172A" : "2px solid rgba(255, 255, 255, 0.45)",
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-          boxShadow: "0 6px 14px rgba(0,0,0,0.42)",
-          zIndex: 16,
-        }}
-      >
-        <svg width={40} height={40} viewBox="0 0 44 44">
-          <circle
-            cx={22}
-            cy={22}
-            r={18}
-            fill="none"
-            stroke={isIllustrated ? "rgba(15,23,42,0.55)" : "rgba(255,255,255,0.65)"}
-            strokeWidth={2}
-          />
-          <circle
-            cx={22}
-            cy={22}
-            r={11}
-            fill="none"
-            stroke={isIllustrated ? "rgba(15,23,42,0.8)" : "rgba(255,255,255,0.85)"}
-            strokeWidth={2}
-          />
-          <circle cx={22} cy={22} r={5} fill="#EAB308" />
-        </svg>
-      </div>
-
       {/* Optional top-left red pill badge in outlined modes (highlights '〇選' listicle count too) */}
-      {!isBannerMode && spec.badge_text ? (
+      {!isBannerMode && badgeText ? (
         <div
           style={{
             position: "absolute",
             left: 44,
             top: 26,
-            backgroundColor: /[0-9０-９]+選/.test(spec.badge_text) ? "#FFD600" : "#DC2626",
-            color: /[0-9０-９]+選/.test(spec.badge_text) ? "#0F172A" : "#FFFFFF",
-            border: /[0-9０-９]+選/.test(spec.badge_text) ? "3.5px solid #0F172A" : "3px solid #FFFFFF",
-            borderRadius: /[0-9０-９]+選/.test(spec.badge_text) ? 999 : 10,
+            backgroundColor: /[0-9０-９]+選/.test(badgeText) ? "#FFD600" : "#DC2626",
+            color: /[0-9０-９]+選/.test(badgeText) ? "#0F172A" : "#FFFFFF",
+            border: /[0-9０-９]+選/.test(badgeText) ? "3.5px solid #0F172A" : "3px solid #FFFFFF",
+            borderRadius: /[0-9０-９]+選/.test(badgeText) ? 999 : 10,
             padding: "4px 24px",
             fontFamily: TOCHI_THEME.thumbnailFontFamily,
             fontSize: 32,
@@ -1429,7 +1576,7 @@ const BannerHeadlineOverlay: React.FC<{
             zIndex: 14,
           }}
         >
-          {spec.badge_text}
+          {badgeText}
         </div>
       ) : null}
 
@@ -1448,9 +1595,22 @@ const BannerHeadlineOverlay: React.FC<{
           bottomColor={bottomMainColor}
           emphasisColor={emphasisColor}
           questionMark={Boolean(spec.question_mark_accent)}
-          hasBadge={Boolean(spec.badge_text)}
+          hasBadge={Boolean(badgeText)}
         />
       )}
+
+      {/* Infographic stat cards (left-bottom; the map is framed to the right of them) */}
+      {tone === "infographic" ? (
+        <InfographicPanel
+          cards={
+            (projectedCompareItems ?? []).length > 0
+              ? (projectedCompareItems ?? []).slice(0, 3).map((it, i) => ({ rank: i + 1, label: it.label, value: it.tag_text || "" }))
+              : (projectedPins ?? []).slice(0, 5).map((p) => ({ rank: p.rank, label: p.name, value: "" }))
+          }
+          fallbackValue={spec.emphasis_word || spec.map_callout || ""}
+          fallbackLabel={spec.map_callout || targetPlace}
+        />
+      ) : null}
 
       {/* Subtle bottom-left attribution */}
       {mapCreditText ? (

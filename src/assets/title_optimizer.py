@@ -25,6 +25,26 @@ _NUM_RE = re.compile(r"[0-9０-９]+(?:[.,][0-9０-９]+)?\s*(?:万人|億人|�
 _QUESTION_RE = re.compile(r"(なぜ|どうして|何が|なに|？|\?)")
 _CONTRAST_RE = re.compile(r"(のに|なのに|vs|VS|ＶＳ|より|逆転|明暗|差|半分|倍|消えた|なかった|ない)")
 
+# Genre "winning syntax" (src/theme_genres.py slugs): what the first 28 characters should carry.
+GENRE_HEAD_RULES: dict[str, dict[str, Any]] = {
+    "why_paradox": {"need": r"(なぜ|どうして)", "bonus": r"(のに|なのに|[0-9０-９]+万?人)", "label": "なぜ＋地名＋数字の逆説"},
+    "ranking_list": {"need": r"[0-9０-９]+選", "bonus": r"(なのに|ない|だけ|共通|法則|意外)", "label": "条件の落差＋〇選"},
+    "versus": {"need": r"(vs|VS|ＶＳ|と.{1,8}(の差|の明暗|で)|より|明暗|分かれ)", "bonus": r"(なぜ|？)", "label": "A vs B／明暗"},
+    "border_mystery": {"need": r"(県境|市境|境界|飛び地|境目)", "bonus": r"(なぜ|？|川|渡らず)", "label": "奇妙な境界＋なぜ"},
+    "rise_and_fall": {"need": r"(かつて|日本一|県内一|抜かれ|転落|逆転|衰退|消え)", "bonus": r"[0-9０-９]", "label": "かつての栄光と今の落差"},
+    "infrastructure_fork": {"need": r"(駅|新幹線|鉄道|線路|港|空港|道路|高速)", "bonus": r"(なぜ|ない|通らない|避け|曲が)", "label": "インフラの不自然さ"},
+    "hidden_terrain": {"need": r"(川|谷|盛土|地形|湖|沼|干拓|埋め立て|暗渠|消えた)", "bonus": r"(下|足元|昔|かつて|知らない|なぜ)", "label": "足元に隠れた地形"},
+}
+GENRE_BY_FORMAT = {
+    "multi_city_list": "ranking_list",
+    "versus_compare": "versus",
+    "boundary_mystery": "border_mystery",
+    "single_deep_dive": "why_paradox",
+}
+# Mechanical / explanatory phrasing that reads like a generated or textbook title.
+STIFF_PHRASES = ("について", "を徹底解説", "徹底解説", "とは何か", "の歴史", "を解説", "を考察", "その理由とは", "の真相とは")
+_SYMBOL_RE = re.compile(r"[【】「」『』｜|!！?？…・〜～:：/／]")
+
 PATTERN_LABELS = {
     "question": "疑問型",
     "number_gap": "数字ギャップ型",
@@ -61,17 +81,52 @@ def _thumb_phrases(thumbnail_specs: Iterable[dict[str, Any]] | None) -> list[str
     return phrases
 
 
+def infer_genre(plan_data: dict[str, Any] | None) -> str:
+    theme = (plan_data or {}).get("theme", {}) if isinstance(plan_data, dict) else {}
+    return str(theme.get("genre") or GENRE_BY_FORMAT.get(str(theme.get("format_type") or ""), ""))
+
+
 def score_title(
     title: str,
     *,
     place_names: Iterable[str] = (),
     thumbnail_specs: Iterable[dict[str, Any]] | None = None,
+    genre: str = "",
 ) -> dict[str, Any]:
     """Return {score, head, pattern, notes} for a candidate title (higher is better)."""
     t = _clean(title)
     head = t[:MOBILE_HEAD_CHARS]
     notes: list[str] = []
     score = 50.0
+    rule = GENRE_HEAD_RULES.get(genre)
+    if rule:
+        if re.search(rule["need"], head):
+            score += 8
+            notes.append(f"ジャンルの型（{rule['label']}）")
+        elif re.search(rule["need"], t):
+            score += 2
+            notes.append("ジャンルの決め手が後半にある")
+        else:
+            score -= 8
+            notes.append(f"ジャンルの型が弱い（{rule['label']}）")
+        if re.search(rule["bonus"], head):
+            score += 3
+    # The first ~10 characters must already hook (feed thumbnails cut very early on small phones).
+    first = t[:10]
+    if not (_NUM_RE.search(first) or _QUESTION_RE.search(first) or any(p in first for p in _short_places(place_names))):
+        score -= 5
+        notes.append("最初の10字に地名・数字・問いがない")
+    stiff = [w for w in STIFF_PHRASES if w in t]
+    if stiff:
+        score -= 6 * len(stiff)
+        notes.append("説明調: " + "/".join(stiff))
+    symbols = len(_SYMBOL_RE.findall(t))
+    if symbols > 4:
+        score -= (symbols - 4) * 2.5
+        notes.append(f"記号が多い({symbols})")
+    if t.count("？") + t.count("?") > 2:
+        score -= 4
+        notes.append("？の連発")
     n = len(t)
     if IDEAL_MIN <= n <= IDEAL_MAX:
         score += 8
@@ -90,9 +145,7 @@ def score_title(
     if _CONTRAST_RE.search(head):
         score += 6
         notes.append("冒頭に対比・逆説")
-    places = [p for p in (_clean(x) for x in place_names) if len(p) >= 2]
-    short_places = {re.sub(r"[都道府県市町村区郡]$", "", p) for p in places} | set(places)
-    short_places = {p for p in short_places if len(p) >= 2}
+    short_places = _short_places(place_names)
     if any(p in head for p in short_places):
         score += 10
         notes.append("冒頭に地名")
@@ -116,6 +169,14 @@ def score_title(
     if copied:
         score -= 6 * len(copied)
         notes.append("サムネ文言の丸写し: " + "/".join(copied))
+    # Title × thumbnail: reward a hook the thumbnail does NOT already show (a 2nd number / place).
+    thumb_text = "".join(_thumb_phrases(thumbnail_specs))
+    if thumb_text:
+        extra_nums = [m.group(0) for m in _NUM_RE.finditer(head) if m.group(0) not in thumb_text]
+        extra_places = [p for p in short_places if p in head and p not in thumb_text]
+        if extra_nums or extra_places:
+            score += 4
+            notes.append("サムネに無い情報で補完")
     return {
         "title": t,
         "score": round(score, 1),
@@ -124,6 +185,12 @@ def score_title(
         "length": n,
         "notes": notes,
     }
+
+
+def _short_places(place_names: Iterable[str]) -> set[str]:
+    places = [p for p in (_clean(x) for x in place_names) if len(p) >= 2]
+    short = {re.sub(r"[都道府県市町村区郡]$", "", p) for p in places} | set(places)
+    return {p for p in short if len(p) >= 2}
 
 
 def _first_number(texts: Iterable[str]) -> str:
@@ -178,8 +245,10 @@ def select_titles(
     thumbnail_spec: dict[str, Any] | None = None,
     *,
     max_candidates: int = 5,
+    genre: str | None = None,
 ) -> tuple[str, list[str], list[dict[str, Any]]]:
     """Return (recommended title, 3-5 candidates, analysis rows) ranked by CTR heuristics."""
+    genre = genre if genre is not None else infer_genre(plan_data)
     theme = (plan_data or {}).get("theme", {}) if isinstance(plan_data, dict) else {}
     places = [theme.get("target_place"), script_data.get("target_place"), *(theme.get("featured_places") or [])]
     place_tokens: list[str] = []
@@ -209,7 +278,7 @@ def select_titles(
         if len(title) < 5 or key in seen:
             continue
         seen.add(key)
-        row = score_title(title, place_names=place_tokens, thumbnail_specs=thumb_variants)
+        row = score_title(title, place_names=place_tokens, thumbnail_specs=thumb_variants, genre=genre)
         if opt.get("source") == "llm":
             row["score"] = round(row["score"] + 4 + (4 if opt.get("llm_recommended") else 0), 1)
         row["pattern"] = opt.get("pattern") or row["pattern"]

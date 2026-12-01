@@ -188,17 +188,42 @@ def _load_json(path: Path) -> dict[str, Any] | None:
     return data if isinstance(data, dict) else None
 
 
+def selected_main_thumbnail(run_paths: RunPaths) -> tuple[Path | None, dict[str, Any]]:
+    """The CTR-selected thumbnail (06_thumbnail.json ``recommended_index`` → out/thumbnail_<n>.png).
+
+    Falls back to out/thumbnail.png (older runs / single-variant specs). Returns (path, info).
+    """
+    info: dict[str, Any] = {}
+    spec = _load_json(run_paths.thumbnail_spec_file) or {}
+    rec = spec.get("recommended_index")
+    if isinstance(rec, int):
+        cand = run_paths.out_dir / f"thumbnail_{rec + 1}.png"
+        variants = spec.get("variants") or []
+        info = {
+            "variant": rec + 1,
+            "concept": (variants[rec] or {}).get("concept") if rec < len(variants) else None,
+            "ctr_score": ((variants[rec] or {}).get("ctr") or {}).get("score") if rec < len(variants) else None,
+        }
+        if cand.is_file():
+            return cand, {**info, "file": cand.name}
+    if run_paths.thumbnail_file.is_file():
+        return run_paths.thumbnail_file, {**info, "file": run_paths.thumbnail_file.name}
+    return None, info
+
+
 def collect_upload_items(run_paths: RunPaths, *, include_main: bool = True, include_shorts: bool = True) -> list[dict[str, Any]]:
     """main first, then Shorts in short_id order. Each item: kind, video, thumbnail, meta, meta_file."""
     items: list[dict[str, Any]] = []
     if include_main:
         meta = _load_json(run_paths.youtube_metadata_file)
         if run_paths.video_file.is_file() and meta:
+            thumb, thumb_info = selected_main_thumbnail(run_paths)
             items.append(
                 {
                     "kind": MAIN_KIND,
                     "video": run_paths.video_file,
-                    "thumbnail": run_paths.thumbnail_file if run_paths.thumbnail_file.is_file() else None,
+                    "thumbnail": thumb,
+                    "thumbnail_info": thumb_info,
                     "meta": meta,
                     "meta_file": run_paths.youtube_metadata_file,
                 }
@@ -607,8 +632,17 @@ def run_upload_stage(
                 try:
                     thumb = prepare_thumbnail(item["thumbnail"], int(settings["thumbnail_max_bytes"]), run_paths.logs_dir)
                     client.set_thumbnail(video_id, thumb)
-                    update_entry(ledger, kind, thumbnail_status="set")
+                    tinfo = item.get("thumbnail_info") or {}
+                    update_entry(
+                        ledger,
+                        kind,
+                        thumbnail_status="set",
+                        **({"thumbnail_file": str(tinfo.get("file"))} if tinfo.get("file") else {}),
+                        **({"thumbnail_ctr_score": float(tinfo["ctr_score"])} if tinfo.get("ctr_score") is not None else {}),
+                    )
                     record["thumbnail"] = "set"
+                    if tinfo:
+                        record["thumbnail_selected"] = tinfo
                 except Exception as exc:  # noqa: BLE001
                     msg = redact(exc)
                     update_entry(ledger, kind, thumbnail_status="failed", thumbnail_error=msg)

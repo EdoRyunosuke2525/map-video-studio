@@ -251,12 +251,12 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--render-only",
         action="store_true",
-        help="shorts: render the existing 07_shorts spec/audio only (no LLM / TTS; used by GitHub Actions).",
+        help="shorts: render the existing 07_shorts spec/audio only (no LLM / TTS; used by GitHub Actions). thumbnail: re-render the existing 06_thumbnail.json with the current layout + CTR scoring (no LLM).",
     )
     parser.add_argument(
         "--regenerate",
         action="store_true",
-        help="shorts: re-design 07_shorts/shorts.json with the LLM even if it already exists.",
+        help="shorts: re-design 07_shorts/shorts.json with the LLM even if it already exists. thumbnail: ask the LLM for 3 fresh variants + title options even if 06_thumbnail.json exists.",
     )
     upload_toggle = parser.add_mutually_exclusive_group()
     upload_toggle.add_argument(
@@ -662,6 +662,8 @@ def main(argv: list[str] | None = None) -> int:
             offline=bool(args.offline),
             use_managed_browser=True if args.managed_browser else None,
             agy_runner=llm_runner,
+            force_spec=bool(args.regenerate),
+            render_only=bool(args.render_only),
         )
         print(f"[thumbnail] wrote {thumb_path}", flush=True)
         return 0
