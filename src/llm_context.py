@@ -33,6 +33,7 @@ DEFAULT_STYLE_SECTIONS: dict[str, list[str]] = {
 }
 
 _ANNOTATION_KEYS = {"description", "$comment", "examples", "$schema", "$id"}
+LLM_OPTIONAL_KEY = "x-llm-optional"
 
 
 # --------------------------------------------------------------------------------------------
@@ -157,7 +158,16 @@ def slim_schema(schema: Any) -> Any:
         schema = _inline_local_refs(schema, schema["$defs"])
     if isinstance(schema, dict):
         out: dict[str, Any] = {}
+        # `x-llm-optional`: fields the stage's autofix fills deterministically. They stay required
+        # in the canonical schema (local validation runs after autofix) but the model may omit
+        # them, so it never spends output tokens on empty placeholders / derivable copies.
+        llm_optional = set(schema.get(LLM_OPTIONAL_KEY) or [])
         for key, value in schema.items():
+            if key == LLM_OPTIONAL_KEY:
+                continue
+            if key == "required" and isinstance(value, list) and llm_optional:
+                out[key] = [name for name in value if name not in llm_optional]
+                continue
             if key in _ANNOTATION_KEYS and not isinstance(value, dict):
                 continue
             if key == "properties" and isinstance(value, dict):

@@ -35,6 +35,63 @@ GREETING_OPENERS: tuple[str, ...] = (
 
 _KANA_READING_RE = re.compile(r"^[ぁ-ゟ゠-ヿー・ 　]+$")
 
+# "Not verified" boilerplate that used to appear 2-4x per video ("…は、この動画では確かめられて
+# いません」「ここから先は、見方が分かれるところです」). The narration should tell what the sources
+# DO show; unverifiable points are left out instead of being announced.
+UNVERIFIED_RE = re.compile(
+    r"(確かめられ(て)?(い)?ません|確かめられない|確かめきれ|確認(でき|され)(て)?(い)?ません|確認できない|"
+    r"分かっていません|わかっていません|はっきりしません|はっきりしていません|定かではありません|定かでありません|"
+    r"(記録|資料|史料|文書)(は|が)(見つかって|残って)いません|見方が分かれ|断定できません|言い切れません)"
+)
+META_VIDEO_RE = re.compile(r"この動画(内|の中|で|では|内では)")
+_SENTENCE_SPLIT_RE = re.compile(r"(?<=[。！？!?])")
+
+
+def is_unverified_disclaimer(sentence: str) -> bool:
+    """True for a sentence whose point is that something is NOT verified / disputed."""
+    return bool(UNVERIFIED_RE.search(sentence or ""))
+
+
+def find_unverified_disclaimers(scenes: list[dict[str, Any]]) -> list[tuple[str, str]]:
+    """(scene_id, sentence) for every not-verified boilerplate sentence in the narration."""
+    hits: list[tuple[str, str]] = []
+    for sc in scenes:
+        for sentence in _SENTENCE_SPLIT_RE.split(str(sc.get("narration") or "")):
+            if sentence.strip() and is_unverified_disclaimer(sentence):
+                hits.append((str(sc.get("scene_id") or ""), sentence.strip()))
+    return hits
+
+
+def strip_unverified_disclaimers(scenes: list[dict[str, Any]], allowance: int = 1) -> list[str]:
+    """Remove not-verified boilerplate sentences from the narration (deterministic autofix).
+
+    Sentences that talk about "this video" not having verified something are always removed;
+    the first `allowance` other disclaimers are kept (a genuinely contested point, said once).
+    A scene never loses its last sentence. Returns the removed sentences (for logs/tests).
+    """
+    from src.script_compaction import derive_subtitle_lines
+
+    removed: list[str] = []
+    kept = 0
+    for sc in scenes:
+        narration = str(sc.get("narration") or "")
+        sentences = [s for s in _SENTENCE_SPLIT_RE.split(narration) if s.strip()]
+        out: list[str] = []
+        for i, sentence in enumerate(sentences):
+            if is_unverified_disclaimer(sentence):
+                meta = bool(META_VIDEO_RE.search(sentence))
+                remaining = len(out) + (len(sentences) - i - 1)
+                if (meta or kept >= allowance) and remaining > 0:
+                    removed.append(sentence.strip())
+                    continue
+                kept += 1
+            out.append(sentence)
+        new_text = "".join(out).strip()
+        if new_text != narration.strip():
+            sc["narration"] = new_text
+            sc["subtitle_lines"] = derive_subtitle_lines(new_text)
+    return removed
+
 
 def is_kana_reading(text: str) -> bool:
     """True when `text` consists only of hiragana/katakana (plus ー・ and spaces)."""
@@ -102,6 +159,16 @@ def validate_script_quality(
                 errors.append(
                     f"reading_overrides[{idx}] ('{item.get('surface')}') reading '{reading}' must be hiragana/katakana only."
                 )
+
+    allowance = int(planning.get("max_unverified_sentences", 1))
+    disclaimers = find_unverified_disclaimers(scenes)
+    meta_hits = [(sid, sent) for sid, sent in disclaimers if META_VIDEO_RE.search(sent)]
+    if len(disclaimers) > allowance or meta_hits:
+        shown = "; ".join(f"{sid}: 「{sent[:40]}」" for sid, sent in (meta_hits or disclaimers)[:4])
+        errors.append(
+            f"Narration announces unverified points {len(disclaimers)}x (max {allowance}, never 'この動画では…'): {shown}. "
+            "Drop these sentences and tell what the sources DO show instead (rewrite the scene around a verified fact)."
+        )
 
     summary_count = sum(1 for s in scenes if s.get("visual_type") == "summary_card")
     if summary_count > 0:
@@ -235,14 +302,28 @@ def validate_script_quality(
     return errors
 
 
-def autofix_script(script_data: dict[str, Any]) -> dict[str, Any]:
+def autofix_script(
+    script_data: dict[str, Any],
+    plan: dict[str, Any] | None = None,
+    unverified_allowance: int = 1,
+) -> dict[str, Any]:
     """Deterministically repair slips that would otherwise trigger a full (Opus) regeneration.
 
-    Only mechanical, content-neutral fixes: never invents narration, facts or scenes.
+    Only mechanical, content-neutral fixes: never invents narration, facts or scenes. It also
+    fills every field the compact output contract lets the model omit (subtitle lines, source
+    refs from ``source_ids``, map credits, empty placeholders — see ``src/script_compaction.py``)
+    and removes "not verified in this video" boilerplate sentences.
     """
+    from src.script_compaction import fill_script_defaults
+
     if not isinstance(script_data, dict):
         return script_data
     data = script_data
+    scenes_all = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    removed = strip_unverified_disclaimers(scenes_all, unverified_allowance)
+    if removed:
+        print(f"[script] autofix: removed {len(removed)} 'not verified' boilerplate sentence(s)", flush=True)
+    fill_script_defaults(data, plan)
     overrides = data.get("reading_overrides")
     if overrides is None:
         data["reading_overrides"] = []
@@ -348,15 +429,22 @@ def run_script_stage(
         json.dumps(profile.as_prompt_vars(), ensure_ascii=False, indent=2), encoding="utf-8"
     )
 
+    from src.script_compaction import format_source_catalog
+
+    # primary_sources reach the model once, as a numbered catalog without URLs / notes; scenes
+    # cite them by index (`source_ids`) and autofix expands the full refs from the plan.
+    plan_for_prompt = {k: v for k, v in plan_obj.items() if k != "primary_sources"}
     prompt_text = render_prompt_template(
         cfg.resolve_path(cfg.prompts["script"]),
         {
             "style_reference": style_ref,
             # Minified: the plan is ~30% smaller without indentation; content is unchanged.
-            "plan_json": compact_json(plan_obj),
+            "plan_json": compact_json(plan_for_prompt),
+            "source_catalog": format_source_catalog(plan_obj),
             **profile.as_prompt_vars(),
         },
     )
+    allowance = int(cfg.planning.get("max_unverified_sentences", 1))
 
     enforce_gates = bool(cfg.planning.get("enforce_quality_gates", True))
     validator = (
@@ -373,7 +461,7 @@ def run_script_stage(
         logs_dir=run_paths.logs_dir,
         extra_validator=validator,
         timeout_override=scale_timeout(runner.base_timeout(), profile, "script"),
-        autofix=autofix_script,
+        autofix=lambda data: autofix_script(data, plan_obj, allowance),
     )
     run_paths.script_file.write_text(
         json.dumps(script_data, ensure_ascii=False, indent=2),

@@ -210,6 +210,11 @@
                 "additionalProperties": false
               },
               "source_citation": { "type": "string" },
+              "source_ids": {
+                "description": "Indices into the numbered source catalog given in the script prompt (01_plan.json primary_sources). autofix_script expands them into source_refs, so the model never re-types titles/URLs.",
+                "type": "array",
+                "items": { "type": "integer", "minimum": 0 }
+              },
               "source_refs": {
                 "type": "array",
                 "items": {
@@ -589,9 +594,27 @@
               "timeline_events",
               "counter"
             ],
+            "x-llm-optional": [
+              "callout_value",
+              "callout_label",
+              "highlight_region_name",
+              "image_query",
+              "image_caption",
+              "secondary_image_query",
+              "secondary_image_caption",
+              "document_meta",
+              "source_refs",
+              "map_credit",
+              "markers",
+              "routes",
+              "chart_data",
+              "timeline_events",
+              "counter"
+            ],
             "additionalProperties": false
           }
         },
+        "x-llm-optional": ["show_chapter_card", "chapter_subtitle", "subtitle_lines"],
         "required": [
           "scene_id",
           "chapter_no",

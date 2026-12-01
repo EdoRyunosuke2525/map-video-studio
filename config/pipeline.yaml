@@ -73,7 +73,7 @@ prompts:
   style_sections:
     theme: ["rules", "1", "2:タイトル"]
     plan: ["rules", "1", "2:タイトル", "3", "5"]
-    script: ["rules", "1", "3", "4", "5"]
+    script: ["rules", "1", "3", "4:脱スライド", "5"]  # 4.1 colours / 4.3 component list are renderer-only
     thumbnail: ["rules", "2:サムネイル"]
     shorts: ["rules", "1"]
 
@@ -183,6 +183,9 @@ planning:
   max_scenes: 36
   estimated_chars_per_minute: 300
   enforce_quality_gates: true
+  # "…は、この動画では確かめられていません" style sentences: autofix removes them (always for
+  # "この動画では…" meta disclaimers); at most this many contested-point sentences remain.
+  max_unverified_sentences: 1
   default_language: ja
 
 tts:

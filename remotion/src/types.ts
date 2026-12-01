@@ -279,6 +279,8 @@ export interface SceneVisualSpec {
   diagram_callouts?: DiagramCallout[];
   document_meta: DocumentMeta;
   source_citation: string;
+  /** Indices into 01_plan.json primary_sources; expanded into source_refs by autofix_script. */
+  source_ids?: number[];
   source_refs: SourceRef[];
   map_credit: string;
   markers: MarkerItem[];
