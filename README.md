@@ -9,15 +9,16 @@ YouTube チャンネル **「見えてくる地理」** 向けの地理・土地
 - `docs/research_and_upgrade_design.md`: 調査レポート・TTS比較・設計方針
 - `docs/google_earth_workflow.md`: Google Earth 風 3D カメラワーク（Remotion 3D + KML 連携）および DEM 地形断面図ガイド
 - `config/pronunciation_dict.yaml`: TTS 読み辞書（字幕は漢字のまま、音声合成にだけ正しい読みを適用。個人追加は `config/pronunciation_dict.local.yaml`）
-- `prompts/`: 外部化されたプロンプト（`theme.md`, `plan.md`, `script.md`, `thumbnail.md`）
-- `schemas/`: JSON Schema 定義（`theme`, `plan`, `script`, `timings`, `credits`, `sources`）
+- `prompts/`: 外部化されたプロンプト（`theme.md`, `plan.md`, `script.md`, `thumbnail.md`, `shorts.md`）
+- `schemas/`: JSON Schema 定義（`theme`, `plan`, `script`, `timings`, `credits`, `sources`, `thumbnail(_variants)`, `youtube_metadata`, `shorts`, `short_metadata`）
 - `src/`: Python パイプライン本体（`llm_runner.py`（`agy` / `claude` 共通ランナー）, `duration_profile.py`（尺→章数・シーン数・文字数・タイムアウト）, `run_manager.py`, `stages/`, `assets/`）
 - `tts/`: 音声合成抽象インターフェース（`base.py`）と無料/APIバックエンド群（`gemini_tts`, `edge_tts`, `aivisspeech`, `voicevox`, `sapi`, `tone_stub`）
 - `remotion/`: Remotion (React + TypeScript) 動画描画エンジン（`Earth3DView`, `TerrainProfileView`, `HistoricalMapCompare`, `DocumentArchiveView`, `LiteratureCard`, `MeshAndChart`, `TimelineBand`, `MapLayer` 等）
 - `.github/workflows/render.yml`: GitHub Actions によるクラウド Remotion レンダリングワークフロー
 - `src/remote_render.py`: 軽量アセット抽出・`render/<run_id>` ブランチ作成・Artifact 取得ヘルパー
 - `runs/<YYYYMMDD>_<theme_slug>/`: 実行ごとの隔離出力フォルダ
-  - `01_plan.json` / `02_script.json` / `03_audio/` / `04_assets/` (`images/`, `maps/`, `earth/*.kml`, `credits.json`, `sources.json`, `map_data.json`, `fetch_assets.py`) / `05_timings.json` / `06_thumbnail.json`（2〜3案） / `logs/` / `out/video.mp4` / `out/thumbnail.png`（推奨案） / `out/thumbnail_1.png`〜`thumbnail_3.png` / `out/youtube_metadata.json` / `out/description.txt` / `out/youtube_post.txt`
+  - `01_plan.json` / `02_script.json` / `03_audio/` / `04_assets/` (`images/`, `maps/`, `earth/*.kml`, `credits.json`, `sources.json`, `map_data.json`, `fetch_assets.py`) / `05_timings.json` / `06_thumbnail.json`（2〜3案＋タイトル候補） / `logs/`（`llm_usage.jsonl` 含む） / `out/video.mp4` / `out/thumbnail.png`（推奨案） / `out/thumbnail_1.png`〜`thumbnail_3.png` / `out/youtube_metadata.json` / `out/description.txt` / `out/youtube_post.txt`
+  - Shorts: `07_shorts/shorts.json`（全本数の設計）, `07_shorts/<short_id>/audio/seg_NN.wav`, `07_shorts/<short_id>/timeline.json` → 成果物は `out/shorts/<short_id>/video.mp4`（1080×1920）/ `thumbnail.png`（縦型カバー）/ `youtube_metadata.json` / `youtube_post.txt`
 
 ## セットアップ
 
@@ -112,7 +113,7 @@ npm install
 
 常に `claude` を使う場合は `config/pipeline.yaml` の `llm.backend: claude` に変更します。`claude:` セクションで `model`（`opus` / `sonnet` / フルモデルID）、`effort`、`timeout_seconds`、`max_budget_usd` などを調整できます。
 - 実行コマンド: `claude -p --output-format json --tools "" --no-session-persistence --disable-slash-commands [--json-schema <inline>] [--model ...]`
-- プロンプトは**標準入力**で渡すため、Windows のコマンドライン長制限（約32K文字）に影響されません。JSON Schema はプロンプト末尾にも埋め込み、`claude.max_inline_schema_chars` 以下のスキーマは `--json-schema` でも渡します。
+- プロンプトは**標準入力**で渡すため、Windows のコマンドライン長制限（約32K文字）に影響されません。`claude.max_inline_schema_chars` 以下のスキーマは注釈を除いたスリム版を `--json-schema`（構造化出力のツール定義）**だけ**で渡し、プロンプトへの二重埋め込みはしません（超える場合のみプロンプトに埋め込み。`claude.embed_schema_in_prompt: true` で従来動作）。
 - 事前に `claude` でログイン（または `ANTHROPIC_API_KEY` を設定）しておいてください。
 
 ### 3-4. TTS の読み間違い対策（例: 弘前→ひろさき）
@@ -125,6 +126,46 @@ npm install
 
 ### 3-5. サムネイル 2〜3 案の同時生成
 `thumbnail` ステージは「地図フォーカス型（`map_focus`）」「イラスト対比型（`illustration_compare`）」「2段バナー型（`hook_banner`）」の最大3案を設計し、`out/thumbnail_1.png`〜`thumbnail_3.png` と推奨案の `out/thumbnail.png` を出力します（案数は `thumbnail.variant_count`）。背景地図の位置・ズームは**サムネイルに描く赤塗り地域・比較拠点・番号ピンの座標から逆算**してフレーミングし、画面外の赤塗りや対象外を指す矢印は自動で検出・除去されます（検証結果は `logs/thumbnail_framing_report.json`）。
+
+#### 都道府県境・市町村境の線（境界が主題の動画）
+県境・飛び地・「4県が接する」・隣接市町村の対比など**境界そのものが証拠になるテーマ**では、サムネイル地図に行政界の線と県名・市町村名ラベルを自動で重ねます（例: 渡良瀬遊水地＝埼玉・群馬・栃木・茨城の4県境が赤塗り地域に収束）。
+- 06_thumbnail.json の各案に `boundary_overlay`（`mode`: `on`/`off`/`auto`、`level`: `prefecture`/`municipality`/`both`、`emphasize`: 強調する県・市町村、`line_style`: `white_casing_dark_dash`（既定）/`white_casing_dark_solid`/`white_casing_red_dash`、`show_labels`, `label_names`）。LLM が指定しない場合はテーマ文（県境・飛び地・合併・「〇県」）と `format_type` から自動判定し、境界が主題でない動画では描画しません（過密防止）。
+- 線は国土数値情報（N03 行政区域、`runs/.vector_cache/n03/` に県単位キャッシュ）からサムネイル自身のフレーミングで投影・クリップし、県ごとの簡略化差は近接判定で1本に統合、海岸線は除外します（オフライン時は Natural Earth の県境で代替）。
+- レイヤー順: 地図タイル → 境界線（白い太縁＋濃紺破線） → 赤塗り・矢印 → 県名ラベル（見出し帯・赤塗り・他ラベルを避けて配置） → タイトル文字。出典表記に「行政区域: 国土数値情報」を自動追記します。
+
+### 3-6. YouTube タイトルの CTR 最適化
+タイトルはサムネイル設計と**同じ1回の LLM 呼び出し**で 3〜5 案（`question` 疑問型 / `number_gap` 数字ギャップ型 / `contrast` 対比型 / `list` 〇選型 / `reveal` 種明かし予告型）を生成し、`src/assets/title_optimizer.py` が次の基準でスコアリングして推奨タイトルを選びます。
+- スマホ一覧で切れない**冒頭28文字に数字・問い・対比・地名**があるか、全体 28〜52 文字か
+- サムネイル文言（`top_hook`/`bottom_impact`）の**丸写しを減点**（サムネ＝視覚的な疑問、タイトル＝数字・地名・謎の輪郭で補完）
+- 「衝撃」「ヤバい」「誰も知らない」等の誇張語・他チャンネル名は大幅減点
+`out/youtube_metadata.json` の `title_candidates` と `title_analysis`（型・スコア・スマホ表示の先頭28文字・狙い）、`out/youtube_post.txt` に一覧されます。
+
+### 3-7. YouTube Shorts（縦型 1〜2 本）の自動生成
+長尺の企画・脚本・アセット・読み辞書を流用し、本編へ誘導する Shorts（1080×1920、約35〜55秒）を生成します。
+- **1本＝1つの驚き**: 1本目は冒頭の最大の謎、2本目は中盤の意外な事実・比較など、切り口とシーンが重ならない 1〜2 本を**1回の LLM 呼び出し**でまとめて設計（`07_shorts/shorts.json`）。
+- 冒頭1〜2秒のフック見出し、`tts/pronunciation.py` の読み辞書＋`reading_overrides` を適用したテンポの良いナレーション、上下・右側の Shorts UI を避けたセーフエリア（見出し → 本編シーンの地図/図版パネル → 数字ピル → 大きな字幕）、ラストの「続きは本編で」カード。
+- `out/shorts/<short_id>/` に動画・縦型カバー画像・`youtube_metadata.json`（`#Shorts` 付きタイトル、本編への導線、主な出典・クレジット簡潔版）・`youtube_post.txt` を出力します。
+
+```powershell
+# 既存ラン（01_plan.json / 02_script.json がある run）から Shorts だけを生成
+.venv\Scripts\python.exe pipeline.py shorts --run-id 20261201_watarase-river-border-mystery --count 2 --llm-backend claude
+# クラウドでレンダリング（設計・ナレーションはローカル、描画のみ GitHub Actions → out/shorts/ へ自動ダウンロード）
+.venv\Scripts\python.exe pipeline.py shorts --run-id 20261201_watarase-river-border-mystery --remote-render
+# 全自動実行では既定で Shorts も生成（shorts.enabled）。--no-shorts で無効化、--shorts-count 1 で1本
+.venv\Scripts\python.exe pipeline.py all --remote-render --shorts-count 1
+```
+既存の設計を作り直す場合は `--regenerate`、描画だけやり直す場合は `--render-only` を付けます。設定は `config/pipeline.yaml` の `shorts:`（秒数・文字数予算・TTS 速度・BGM 音量・ハッシュタグ）。
+
+### 3-8. AI 使用量（トークン・呼び出し回数）の最適化
+- **スタイルガイドはステージ別抜粋**（`prompts.style_sections`）: 全文 ≈10K 字 → テーマ ≈4K / サムネ ≈1.5K 字。`full` で全文に戻せます。
+- **前段 JSON はダイジェスト/ミニファイ**: サムネイルは企画の要約（≈2K 字、従来は整形済み全文 ≈15K 字）、脚本は minify した企画 JSON、Shorts はシーン要約（ナレーション冒頭150字）だけを渡します。
+- **JSON Schema は1回だけ**: `claude` は `--json-schema`（注釈除去・`$ref` 展開済みスリム版）のみ、`agy` も `logs/<stage>.schema.min.json` のスリム版を渡します。
+- **リトライ削減**: 機械的に直せる不備（`reading_overrides` 欠落、図解吹き出し4件以上、海岸線ルートの誤指定、範囲外マーカー等）は `autofix` で修正してから検証し、高価な脚本（Opus）の再生成を回避。リトライ時の修正指示はプロンプト末尾に追記し、重複を除いて最大25件に圧縮（プロンプト前方一致でキャッシュが効く）。
+- **モデル配分**: 脚本のみ Opus、テーマ/企画/サムネ/Shorts は Sonnet（`claude.stage_overrides`、`agy.stage_overrides` も同形式で指定可）。Shorts 1〜2 本は1回の呼び出し、タイトル案はサムネイル呼び出しに同梱（追加呼び出しゼロ）。
+- **使用量の確認**: 各呼び出しの入出力トークン・コストは `logs/llm_usage.jsonl` に記録され、次で集計できます。
+```powershell
+.venv\Scripts\python.exe pipeline.py llm-usage --run-id 20261201_watarase-river-border-mystery
+```
 
 ### 4. クラウドレンダリング運用（ローカルPC司令塔 ＋ GitHub Actions レンダラー）
 ローカルPCのCPU負荷と数十分〜1時間のレンダリング待ちを避けるため、企画〜音声・アセットまでをローカルで生成し、Remotion レンダリングのみを GitHub Actions（`ubuntu-latest`）へ自動オフロードできます（要 Git リモート `origin` 設定・`gh` CLI ログイン済み。一時ブランチは隔離インデックスで `HEAD` から作成するため作業ツリーは切り替えずに実行されますが、未コミットのコード変更をクラウド側へ反映したい場合は先にコミットしてください）。
@@ -160,6 +201,7 @@ npm install
    - デフォルト（軽量モード）では `01_plan.json`, `02_script.json`, `05_timings.json`, `03_audio/*` のみを Push し、重い地図タイルや画像は GitHub Actions 側で `pipeline.py assets` により再取得します（Git 履歴肥大化を防止）。
    - 手動配置した 3D Earth 動画（`04_assets/earth/*.mp4`）等も含めたい場合は `--include-assets` を付けてください（`out/` や `logs/`、`fetch_assets.py` は自動除外されます）。
    - GitHub Actions の無料枠（月2,000分・Artifact 容量制限）に配慮し、`render.yml` の既定値は `crf=22`, `concurrency=2`, `retention-days=7` としています。
+   - Shorts を含める場合は `07_shorts/`（設計・ナレーション音声・タイムライン）もステージングされ、`render_request.json`（`main` / `shorts` / `all`）でワークフローの描画対象が決まります（手動起動時は `render_target` 入力）。
 3. **完了後にローカルへ動画・概要欄を取得**:
    ```powershell
    # GitHub CLI (gh) を使って Artifact から runs/<run_id>/out/ へ取得
