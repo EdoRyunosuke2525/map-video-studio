@@ -10,6 +10,7 @@ from src.assets.earth_renderer import haversine_km
 from src.assets.geo_verifier import is_in_japan_bounds
 from src.config import PipelineConfig
 from src.duration_profile import DurationProfile, compute_duration_profile, resolve_target_minutes, scale_timeout
+from src.llm_context import compact_json, load_stage_style_reference
 from src.llm_runner import BaseLLMRunner, create_llm_runner
 from src.prompt_loader import render_prompt_template
 from src.run_manager import RunPaths, load_run_meta, save_run_meta
@@ -234,6 +235,48 @@ def validate_script_quality(
     return errors
 
 
+def autofix_script(script_data: dict[str, Any]) -> dict[str, Any]:
+    """Deterministically repair slips that would otherwise trigger a full (Opus) regeneration.
+
+    Only mechanical, content-neutral fixes: never invents narration, facts or scenes.
+    """
+    if not isinstance(script_data, dict):
+        return script_data
+    data = script_data
+    overrides = data.get("reading_overrides")
+    if overrides is None:
+        data["reading_overrides"] = []
+    elif isinstance(overrides, list):
+        data["reading_overrides"] = [
+            o for o in overrides if not isinstance(o, dict) or is_kana_reading(str(o.get("reading") or ""))
+        ]
+    scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
+    if scenes and str(scenes[0].get("story_beat") or "") in {"", "clue", "evidence", "hook", "intro"}:
+        scenes[0]["story_beat"] = "cold_open"
+    for sc in scenes:
+        vspec = sc.get("visual_spec")
+        if not isinstance(vspec, dict):
+            continue
+        callouts = vspec.get("diagram_callouts")
+        if isinstance(callouts, list) and len(callouts) > 3:
+            vspec["diagram_callouts"] = callouts[:3]
+        map_ov = vspec.get("map_overlay") if isinstance(vspec.get("map_overlay"), dict) else {}
+        if isinstance(vspec.get("routes"), list) and not bool(map_ov.get("show_coastline_highlight", False)):
+            vspec["routes"] = [
+                r for r in vspec["routes"] if not (isinstance(r, dict) and str(r.get("kind") or "") == "coastline")
+            ]
+        if isinstance(vspec.get("markers"), list):
+            kept = []
+            for mk in vspec["markers"]:
+                try:
+                    if is_in_japan_bounds(float(mk["lat"]), float(mk["lon"])):
+                        kept.append(mk)
+                except (KeyError, TypeError, ValueError):
+                    kept.append(mk)  # let schema validation report malformed markers
+            vspec["markers"] = kept
+    return data
+
+
 def validate_story_beats(scenes: list[dict[str, Any]], prof: DurationProfile) -> list[str]:
     """Check the cold open → re-hooks → aha reveal → viewer question retention structure."""
     errors: list[str] = []
@@ -299,7 +342,7 @@ def run_script_stage(
 
     plan_text = run_paths.plan_file.read_text(encoding="utf-8")
     plan_obj = json.loads(plan_text)
-    style_ref = cfg.resolve_path(cfg.prompts["style_reference"]).read_text(encoding="utf-8")
+    style_ref = load_stage_style_reference(cfg, "script")
     profile = _resolve_script_profile(cfg, run_paths, plan_obj, duration_minutes, length_preset)
     (run_paths.logs_dir / "duration_profile.json").write_text(
         json.dumps(profile.as_prompt_vars(), ensure_ascii=False, indent=2), encoding="utf-8"
@@ -309,7 +352,8 @@ def run_script_stage(
         cfg.resolve_path(cfg.prompts["script"]),
         {
             "style_reference": style_ref,
-            "plan_json": plan_text,
+            # Minified: the plan is ~30% smaller without indentation; content is unchanged.
+            "plan_json": compact_json(plan_obj),
             **profile.as_prompt_vars(),
         },
     )
@@ -329,6 +373,7 @@ def run_script_stage(
         logs_dir=run_paths.logs_dir,
         extra_validator=validator,
         timeout_override=scale_timeout(runner.base_timeout(), profile, "script"),
+        autofix=autofix_script,
     )
     run_paths.script_file.write_text(
         json.dumps(script_data, ensure_ascii=False, indent=2),

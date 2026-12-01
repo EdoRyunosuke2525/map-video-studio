@@ -25,6 +25,7 @@ from abc import ABC, abstractmethod
 from pathlib import Path
 from typing import Any, Callable
 
+from src.llm_context import compact_json, slim_schema
 from src.schema_validator import validate_json
 
 SUPPORTED_LLM_BACKENDS = ("agy", "claude")
@@ -159,8 +160,9 @@ class BaseLLMRunner(ABC):
         schema_path: Path,
         timeout_sec: int,
         logs_dir: Path,
+        retry_feedback: str = "",
     ) -> tuple[list[str], str | None]:
-        """Return (argv, stdin_text) for one attempt."""
+        """Return (argv, stdin_text) for one attempt (`retry_feedback` goes at the very end)."""
 
     def parse_stdout(self, stdout: str) -> Any:
         return extract_json_payload(stdout)
@@ -180,6 +182,61 @@ class BaseLLMRunner(ABC):
     def base_timeout(self) -> int:
         return int(self.settings.get("timeout_seconds", 300))
 
+    def stage_settings(self, stage: str) -> dict[str, Any]:
+        """Backend settings with `<backend>.stage_overrides.<stage>` applied (model / effort / ...)."""
+        merged = dict(self.settings)
+        overrides = merged.pop("stage_overrides", None) or {}
+        stage_cfg = overrides.get(stage) if isinstance(overrides, dict) else None
+        if isinstance(stage_cfg, dict):
+            merged.update(stage_cfg)
+        return merged
+
+    def slim_schema_text(self, schema_path: Path) -> str:
+        """Minified schema without annotation keywords (`description`, `$schema`, `$id`, ...)."""
+        schema_obj = json.loads(schema_path.read_text(encoding="utf-8"))
+        return compact_json(slim_schema(schema_obj))
+
+    @staticmethod
+    def format_retry_feedback(errors: list[str] | str, attempt: int, limit: int = 25) -> str:
+        """Deduplicated, capped validation feedback appended at the END of the prompt.
+
+        Appending (instead of rewriting the prompt) keeps the long prompt prefix byte-identical
+        between attempts, so Claude's automatic prompt cache serves the retry at ~10% input cost.
+        """
+        items = errors.splitlines() if isinstance(errors, str) else list(errors)
+        uniq = list(dict.fromkeys(e.strip() for e in items if e and e.strip()))
+        shown = uniq[:limit]
+        more = f"\n- …ほか {len(uniq) - limit} 件（同種の問題をすべて直すこと）" if len(uniq) > limit else ""
+        bullet = "\n".join(f"- {e}" for e in shown)
+        return (
+            f"\n\n## 前回出力の修正指示（Attempt {attempt}）\n"
+            "前回の出力は次の検証エラーで不合格になりました。指摘箇所だけを直し、合格していた部分の内容・事実・構成は維持したうえで、"
+            "有効なJSONのみを返してください:\n"
+            f"{bullet}{more}\n"
+        )
+
+    @staticmethod
+    def extract_usage(stdout: str) -> dict[str, Any]:
+        """Token/cost usage reported by the CLI envelope (claude: usage/modelUsage/total_cost_usd)."""
+        try:
+            env = json.loads((stdout or "").strip())
+        except (json.JSONDecodeError, ValueError):
+            return {}
+        if not isinstance(env, dict):
+            return {}
+        usage = env.get("usage") if isinstance(env.get("usage"), dict) else {}
+        out: dict[str, Any] = {
+            k: usage.get(k)
+            for k in ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens", "output_tokens")
+            if usage.get(k) is not None
+        }
+        if isinstance(env.get("modelUsage"), dict):
+            out["models"] = sorted(env["modelUsage"].keys())
+        for key in ("total_cost_usd", "num_turns"):
+            if env.get(key) is not None:
+                out[key] = env[key]
+        return out
+
     def run_json_prompt(
         self,
         stage: str,
@@ -188,26 +245,26 @@ class BaseLLMRunner(ABC):
         logs_dir: Path,
         extra_validator: Callable[[dict[str, Any]], list[str]] | None = None,
         timeout_override: int | None = None,
+        autofix: Callable[[dict[str, Any]], dict[str, Any] | None] | None = None,
     ) -> dict[str, Any]:
-        """Run the CLI non-interactively, validate the JSON output and log every attempt."""
+        """Run the CLI non-interactively, validate the JSON output and log every attempt.
+
+        `autofix` deterministically repairs trivially fixable output (missing empty arrays,
+        over-long callout lists, ...) BEFORE validation, so such slips never cost a full
+        regeneration (a script retry re-runs the most expensive model call of the pipeline).
+        """
         logs_dir.mkdir(parents=True, exist_ok=True)
         (logs_dir / f"{stage}_prompt.txt").write_text(prompt_text, encoding="utf-8")
 
-        settings = self.settings
+        settings = self.stage_settings(stage)
         max_retries = int(settings.get("max_retries", 2))
         backoff_sec = float(settings.get("retry_backoff_seconds", 3))
         timeout_sec = int(timeout_override or self.base_timeout())
 
         last_error = ""
         for attempt in range(1, max_retries + 2):
-            effective_prompt = prompt_text
-            if last_error:
-                effective_prompt = (
-                    f"{prompt_text}\n\n"
-                    f"## 前回出力の修正指示（Attempt {attempt}）\n"
-                    f"前回の出力は次の検証エラーで不合格になりました。必ず修正して有効なJSONのみを返してください:\n"
-                    f"{last_error}\n"
-                )
+            retry_feedback = self.format_retry_feedback(last_error, attempt) if last_error else ""
+            effective_prompt = prompt_text + retry_feedback
 
             started = time.monotonic()
             returncode = -1
@@ -221,10 +278,11 @@ class BaseLLMRunner(ABC):
                 cmd, stdin_text = self.build_command(
                     stage=stage,
                     attempt=attempt,
-                    prompt_text=effective_prompt,
+                    prompt_text=prompt_text,
                     schema_path=schema_path,
                     timeout_sec=timeout_sec,
                     logs_dir=logs_dir,
+                    retry_feedback=retry_feedback,
                 )
                 proc = self._invoke(cmd, timeout_sec + 15, stdin_text)
                 returncode = proc.returncode
@@ -234,13 +292,17 @@ class BaseLLMRunner(ABC):
                     last_error = f"{self.name} exited with code {returncode}: {stderr.strip() or stdout.strip()[:2000]}"
                 else:
                     parsed = self.parse_stdout(stdout)
+                    if autofix is not None and isinstance(parsed, dict):
+                        fixed = autofix(parsed)
+                        if isinstance(fixed, dict):
+                            parsed = fixed
                     validation_errors = validate_json(parsed, schema_path)
                     if not validation_errors and extra_validator is not None:
                         validation_errors = extra_validator(parsed)
                     if not validation_errors:
                         self._write_attempt_log(
                             logs_dir, stage, attempt, cmd, returncode, stdout, stderr, parsed, [],
-                            time.monotonic() - started,
+                            time.monotonic() - started, prompt_chars=len(effective_prompt),
                         )
                         return parsed
                     last_error = "\n".join(validation_errors[:40])
@@ -252,6 +314,7 @@ class BaseLLMRunner(ABC):
             self._write_attempt_log(
                 logs_dir, stage, attempt, cmd, returncode, stdout, stderr, parsed,
                 validation_errors or [last_error], time.monotonic() - started,
+                prompt_chars=len(effective_prompt),
             )
             if attempt <= max_retries:
                 time.sleep(backoff_sec * attempt)
@@ -272,6 +335,7 @@ class BaseLLMRunner(ABC):
         parsed: Any,
         errors: list[str],
         elapsed_sec: float,
+        prompt_chars: int = 0,
     ) -> None:
         redacted_cmd = [
             "<prompt>" if i > 0 and cmd[i - 1] in {"-p", "--print"} and not part.startswith("-") else part
@@ -293,8 +357,23 @@ class BaseLLMRunner(ABC):
             "stdout": stdout,
             "parsed": parsed,
         }
+        usage = self.extract_usage(stdout)
+        if usage:
+            log_record["usage"] = usage
         log_path = logs_dir / f"{stage}_{self.name}_attempt_{attempt}.json"
         log_path.write_text(json.dumps(log_record, ensure_ascii=False, indent=2), encoding="utf-8")
+        # One line per CLI call so `pipeline.py llm-usage` can total calls / tokens per run.
+        ledger = {
+            "stage": stage,
+            "runner": self.name,
+            "attempt": attempt,
+            "ok": not errors,
+            "elapsed_sec": round(elapsed_sec, 1),
+            "prompt_chars": prompt_chars,
+            **usage,
+        }
+        with (logs_dir / "llm_usage.jsonl").open("a", encoding="utf-8") as fh:
+            fh.write(json.dumps(ledger, ensure_ascii=False) + "\n")
 
 
 # --------------------------------------------------------------------------------------------
@@ -333,9 +412,18 @@ class AgyRunner(BaseLLMRunner):
         schema_path: Path,
         timeout_sec: int,
         logs_dir: Path,
+        retry_feedback: str = "",
     ) -> tuple[list[str], str | None]:
-        agy_cfg = self.settings
+        agy_cfg = self.stage_settings(stage)
+        prompt_text = prompt_text + retry_feedback
         cli_prompt = prompt_text
+        # agy reads the schema from a file: hand it a slim copy (no annotations), UTF-8 w/o BOM.
+        slim_schema_path = logs_dir / f"{stage}.schema.min.json"
+        if bool(agy_cfg.get("slim_schema", True)):
+            slim_schema_path.write_text(self.slim_schema_text(schema_path), encoding="utf-8")
+            schema_arg = slim_schema_path
+        else:
+            schema_arg = schema_path
         if len(prompt_text) > self.inline_prompt_limit:
             prompt_file = logs_dir / f"{stage}_prompt_attempt_{attempt}.txt"
             prompt_file.write_text(prompt_text, encoding="utf-8")
@@ -350,7 +438,7 @@ class AgyRunner(BaseLLMRunner):
             "--output-format",
             "json",
             "--json-schema",
-            str(schema_path),
+            str(schema_arg),
             "--print-timeout",
             f"{timeout_sec}s",
         ]
@@ -413,15 +501,6 @@ class ClaudeRunner(BaseLLMRunner):
         merged.update(raw.get("claude") or {})
         return merged
 
-    def stage_settings(self, stage: str) -> dict[str, Any]:
-        """`claude:` settings with `claude.stage_overrides.<stage>` applied (model / effort / ...)."""
-        merged = dict(self.settings)
-        overrides = merged.pop("stage_overrides", None) or {}
-        stage_cfg = overrides.get(stage) if isinstance(overrides, dict) else None
-        if isinstance(stage_cfg, dict):
-            merged.update(stage_cfg)
-        return merged
-
     def resolve_executable(self) -> str:
         return resolve_claude_executable(self.cfg)
 
@@ -434,23 +513,32 @@ class ClaudeRunner(BaseLLMRunner):
         schema_path: Path,
         timeout_sec: int,
         logs_dir: Path,
+        retry_feedback: str = "",
     ) -> tuple[list[str], str | None]:
         st = self.stage_settings(stage)
-        schema_obj = json.loads(schema_path.read_text(encoding="utf-8"))
         # The CLI's validator rejects unknown meta-schema URIs (e.g. draft 2020-12), so the
-        # inline copy drops `$schema` / `$id`. Local validation still uses the full schema file.
-        cli_schema = {k: v for k, v in schema_obj.items() if k not in {"$schema", "$id"}}
-        schema_min = json.dumps(cli_schema, ensure_ascii=False, separators=(",", ":"))
+        # inline copy drops `$schema` / `$id` (and other annotation-only keywords such as
+        # `description`). Local validation still uses the full schema file.
+        schema_min = self.slim_schema_text(schema_path)
         max_inline = int(st.get("max_inline_schema_chars", 16000))
         pass_inline = bool(st.get("use_json_schema_flag", True)) and len(schema_min) <= max_inline
 
-        stdin_prompt = (
-            f"{prompt_text}\n\n"
-            "## 出力フォーマット（厳守）\n"
-            "次の JSON Schema に厳密に一致する JSON オブジェクトを1つだけ出力してください。"
-            "前置き・説明文・Markdown のコードフェンスは付けないでください。\n"
-            f"```json\n{schema_min}\n```\n"
-        )
+        if pass_inline and not bool(st.get("embed_schema_in_prompt", False)):
+            # The schema already reaches the model as the structured-output tool definition;
+            # embedding it in the prompt too doubled the schema's input tokens on every call.
+            format_block = (
+                "## 出力フォーマット（厳守）\n"
+                "--json-schema で渡した JSON Schema に厳密に一致する JSON オブジェクトを1つだけ、構造化出力として返してください。"
+                "前置き・説明文・Markdown のコードフェンスは付けないでください。\n"
+            )
+        else:
+            format_block = (
+                "## 出力フォーマット（厳守）\n"
+                "次の JSON Schema に厳密に一致する JSON オブジェクトを1つだけ出力してください。"
+                "前置き・説明文・Markdown のコードフェンスは付けないでください。\n"
+                f"```json\n{schema_min}\n```\n"
+            )
+        stdin_prompt = f"{prompt_text}\n\n{format_block}{retry_feedback}"
         cmd = [
             self._get_executable(),
             "-p",
