@@ -16,7 +16,7 @@ YouTube チャンネル **「見えてくる地理」** 向けの地理・土地
 - `remotion/`: Remotion (React + TypeScript) 動画描画エンジン（`Earth3DView`, `TerrainProfileView`, `HistoricalMapCompare`, `DocumentArchiveView`, `LiteratureCard`, `MeshAndChart`, `TimelineBand`, `MapLayer` 等）
 - `.github/workflows/render.yml`: GitHub Actions によるクラウド Remotion レンダリングワークフロー
 - `src/remote_render.py`: 軽量アセット抽出・`render/<run_id>` ブランチ作成・Artifact 取得ヘルパー
-- `src/stages/upload_stage.py` / `src/youtube_*.py`: YouTube Data API v3 予約投稿（スケジュール計算・台帳・OAuth/再開可能アップロード）
+- `src/stages/upload_stage.py` / `src/youtube_*.py`: YouTube Data API v3 アップロード（既定は本編限定公開／予約投稿モード・スケジュール計算・台帳・OAuth/再開可能アップロード）
 - `secrets/`（gitignore）: YouTube OAuth クライアント `youtube_client_secret.json` とトークン `youtube_token.json`
 - `runs/<YYYYMMDD>_<theme_slug>/`: 実行ごとの隔離出力フォルダ
   - `01_plan.json` / `02_script.json` / `03_audio/` / `04_assets/` (`images/`, `maps/`, `earth/*.kml`, `credits.json`, `sources.json`, `map_data.json`, `fetch_assets.py`) / `05_timings.json` / `06_thumbnail.json`（2〜3案＋タイトル候補） / `logs/`（`llm_usage.jsonl` 含む） / `out/video.mp4` / `out/thumbnail.png`（推奨案） / `out/thumbnail_1.png`〜`thumbnail_3.png` / `out/youtube_metadata.json` / `out/description.txt` / `out/youtube_post.txt`
@@ -77,6 +77,26 @@ npm install
 ```powershell
 .venv\Scripts\python.exe pipeline.py all
 ```
+
+#### 動画ジャンルを指定してテーマを自動選定（`--genre` / 別名 `--format`）
+テーマは任せつつ「〜はなぜ？系」「〜〇選系」などの**形式だけ**を指定できます。候補5案はすべてそのジャンルに合致するものだけになり（Python 側でも `format_type` × `hook_angle` × タイトル型 × 地名数を検証し、外れた案は不合格・選定対象外）、未指定時は従来どおり履歴のジャンル内訳を見て自動でバランスを取ります。
+
+| `--genre` | 日本語の別名（例） | 内容 | 主な形式 |
+| --- | --- | --- | --- |
+| `why_paradox` | なぜ / 深掘り / 逆説 | 「なぜ〜に〇万人？」単一都市・極限立地の深掘り | `single_deep_dive` |
+| `ranking_list` | 〇選 / 選 / ランキング | 同じ物差しで5〜7都市を比較し共通法則を回収 | `multi_city_list` |
+| `versus` | vs / 比較 / 対決 | A vs B、2都市・2地域の明暗と分岐点 | `versus_compare` |
+| `border_mystery` | 境界 / 県境 / 飛び地 | 不自然な県境・飛び地を旧河道・古地図で解く | `boundary_mystery` |
+| `rise_and_fall` | 逆転 / 衰退 / 日本一 | かつての県内一・日本一の転落と転機 | `single_deep_dive` / `versus_compare` |
+| `infrastructure_fork` | 交通 / 鉄道 / 新幹線 / 港 | 鉄道・港・道路がなぜそこを通った／通らなかったか | 単一・対比・〇選 |
+| `hidden_terrain` | 地形 / 暗渠 / 消えた / 干拓 | 足元の旧河道・谷埋め盛土・消えた湖 | `single_deep_dive` / `multi_city_list` |
+
+```powershell
+.venv\Scripts\python.exe pipeline.py all --genre ranking_list
+.venv\Scripts\python.exe pipeline.py theme --genre 飛び地
+.venv\Scripts\python.exe pipeline.py --list-genres
+```
+ジャンル定義（別名・形式・切り口・タイトル型・地名数・構成の型）は `config/pipeline.yaml` の `theme_genres` にあり、追加・調整はコード変更なしで行えます。選ばれたジャンルは `logs/theme_selection.json` / `run_meta.json` に記録され、企画（plan）にも「構成の型」として渡ります。
 
 ### 2. テーマ・尺・TTSを指定して一貫生成
 
@@ -165,10 +185,21 @@ npm install
 - **JSON Schema は1回だけ**: `claude` は `--json-schema`（注釈除去・`$ref` 展開済みスリム版）のみ、`agy` も `logs/<stage>.schema.min.json` のスリム版を渡します。
 - **リトライ削減**: 機械的に直せる不備（`reading_overrides` 欠落、図解吹き出し4件以上、海岸線ルートの誤指定、範囲外マーカー等）は `autofix` で修正してから検証し、高価な脚本（Opus）の再生成を回避。リトライ時の修正指示はプロンプト末尾に追記し、重複を除いて最大25件に圧縮（プロンプト前方一致でキャッシュが効く）。
 - **モデル配分**: 脚本のみ Opus、テーマ/企画/サムネ/Shorts は Sonnet（`claude.stage_overrides`、`agy.stage_overrides` も同形式で指定可）。Shorts 1〜2 本は1回の呼び出し、タイトル案はサムネイル呼び出しに同梱（追加呼び出しゼロ）。
+- **脚本の出力トークン削減（コンパクト出力契約）**: 最も高価な脚本呼び出し（Opus の出力）で、判断の要らないフィールドを LLM に書かせません。スキーマの `x-llm-optional`（LLM へ渡すスキーマでだけ必須を外す）＋ `src/script_compaction.py` の自動補完で、`02_script.json` の形式は従来と完全に同じです。
+  - `subtitle_lines` はナレーションの句読点・助詞から 14〜26 字で決定論的に生成
+  - 出典は企画の `primary_sources` を番号付きカタログ（URL・メモなし）で渡し、シーンは `source_ids: [0, 2]` で参照 → `source_refs` を自動展開
+  - `map_credit` は `map_style` から自動、`show_chapter_card` / `chapter_subtitle` は章頭から自動、未使用の空プレースホルダ（`counter` / `chart_data` / `document_meta` / `timeline_events` / 画像クエリ等）は省略可
+  - 脚本プロンプトのスタイルガイド抜粋から描画専用部分（配色・フォント・コンポーネント一覧）を除外（`4:脱スライド` のみ）
+  - 実測（既存 12 ランの平均、同一推定器）: **脚本の出力 ≈22.5K → ≈16.0K トークン（−29%）**、脚本の入力（プロンプト＋スキーマ）≈22.1K → ≈21.3K（−3%、AVD ルール追加後でも減少）
 - **使用量の確認**: 各呼び出しの入出力トークン・コストは `logs/llm_usage.jsonl` に記録され、次で集計できます。
 ```powershell
 .venv\Scripts\python.exe pipeline.py llm-usage --run-id 20261201_watarase-river-border-mystery
 ```
+
+### 3-9. 脚本の品質ルール（未確認の告知を削る・視聴維持率）
+- **「〜は、この動画では確かめられていません」等を読み上げない**: 事実を捏造しない原則は維持したまま、確認できない論点は「断定しない」ではなく「語らない」に変更（`docs/style_reference.md` / `prompts/plan.md` / `prompts/script.md`）。企画の `epistemic_caveats` は「台本で言及しない論点」のメモ扱い。
+- **自動修正＋品質ゲート**: `autofix_script` が「この動画では〜確かめられていません」型のメタ免責文を必ず削除し、その他の「確認できません／見方が分かれる」系は動画全体で `planning.max_unverified_sentences`（既定 1）文まで残して削除（字幕も再生成）。それでも残る場合だけゲートで再生成。
+- **AVD（平均視聴時間）向けの台本ルール**: 冒頭30〜45秒で「答えの輪郭の先出し・画面で見える違和感・身近な比較」により自分事化、章ごとに「仮説が崩れる→新しい地図/史料→さらに深い謎」の階段状展開で小さな答えを渡す、論文調の接続詞と要約の言い直しを禁止して数字の落差と地図の変化を言葉で指差す、まとめは要約の重複を削って最後の1文まで新しい発見で締める。
 
 ### 4. クラウドレンダリング運用（ローカルPC司令塔 ＋ GitHub Actions レンダラー）
 ローカルPCのCPU負荷と数十分〜1時間のレンダリング待ちを避けるため、企画〜音声・アセットまでをローカルで生成し、Remotion レンダリングのみを GitHub Actions（`ubuntu-latest`）へ自動オフロードできます（要 Git リモート `origin` 設定・`gh` CLI ログイン済み。一時ブランチは隔離インデックスで `HEAD` から作成するため作業ツリーは切り替えずに実行されますが、未コミットのコード変更をクラウド側へ反映したい場合は先にコミットしてください）。
@@ -216,8 +247,19 @@ npm install
    git branch -D render/20261127_asahikawa
    ```
 
-### 5. YouTube 自動アップロード（予約投稿・Shorts スケジュール・本編との紐づけ）
-YouTube Data API v3（`videos.insert` の再開可能アップロード＋`thumbnails.set`）で、長尺本編と Shorts を **`status.publishAt` による予約投稿**でアップロードします（実装: `src/stages/upload_stage.py`, `src/youtube_schedule.py`, `src/youtube_ledger.py`, `src/youtube_client.py`）。
+### 5. YouTube 自動アップロード（既定は限定公開・予約投稿も可・本編との紐づけ）
+YouTube Data API v3（`videos.insert` の再開可能アップロード＋`thumbnails.set`）で、長尺本編と Shorts をアップロードします（実装: `src/stages/upload_stage.py`, `src/youtube_schedule.py`, `src/youtube_ledger.py`, `src/youtube_client.py`）。
+
+**既定の挙動：長尺本編は「限定公開（`unlisted`）」で即時アップロード**されます（`youtube_upload.main_mode: unlisted`）。URL を知っている人だけが見られる状態で内容を確認し、YouTube Studio で公開・予約に切り替える運用です。Shorts は既定で本編に合わせます（`shorts_mode: follow_main` → 本編が限定公開なら Shorts も限定公開）。
+
+| やりたいこと | 指定方法 |
+| --- | --- |
+| 本編を限定公開で即時アップロード（既定） | 何も付けない（`--unlisted` で設定に関わらず強制） |
+| 予約投稿（`private` + `publishAt`、次の空き日 18:00 JST） | `--schedule`、または `--publish-at` / `--publish-date` / `--publish-time` を指定（いずれも予約モードになる）。常に予約にするなら `youtube_upload.main_mode: schedule` |
+| 本編は限定公開のまま Shorts だけ予約 | `youtube_upload.shorts_mode: schedule`（本編に `publishAt` が無いので、Shorts の枠は本編のアップロード時刻＝台帳の `uploaded_at`／初回は現在時刻を起点に計算） |
+| すべて即時・任意の公開設定 | `--no-schedule --privacy public`（`private` / `unlisted` / `public`） |
+
+本編が限定公開でも Shorts の概要欄への本編 URL 追記・台帳の `main_video_id` 記録・後からの再リンクは予約時と同じく行われ、限定公開の本編は他ランの予約日の重複判定に数えません。
 
 #### 5-1. 初回セットアップ（OAuth 2.0 認証）
 1. [Google Cloud Console](https://console.cloud.google.com/) でプロジェクトを作成し、**YouTube Data API v3** を有効化します。
@@ -239,9 +281,11 @@ YouTube Data API v3（`videos.insert` の再開可能アップロード＋`thumb
 ```powershell
 # まずは予定だけ確認（API も認証も使わない）
 .venv\Scripts\python.exe pipeline.py upload --run-id 20261128_kitayama-enclave-village-mystery --dry-run
-# 本番（日付・時刻を省略すると「台帳に本編が入っていない直近の日」の 18:00 JST）
+# 本番（既定：本編・Shorts とも限定公開で即時アップロード）
 .venv\Scripts\python.exe pipeline.py upload --run-id 20261128_kitayama-enclave-village-mystery
-# 公開日時を指定（JST）。YYYY-MM-DD / HH:MM / "YYYY-MM-DD HH:MM" / ISO 8601（+09:00, Z 可）
+# 予約投稿（日付・時刻を省略すると「台帳に本編が予約されていない直近の日」の 18:00 JST）
+.venv\Scripts\python.exe pipeline.py upload --run-id 20261128_kitayama-enclave-village-mystery --schedule
+# 公開日時を指定して予約（JST）。YYYY-MM-DD / HH:MM / "YYYY-MM-DD HH:MM" / ISO 8601（+09:00, Z 可）
 .venv\Scripts\python.exe pipeline.py upload --run-id 20261128_kitayama-enclave-village-mystery --publish-at 2026-12-24
 .venv\Scripts\python.exe pipeline.py upload --run-id 20261128_kitayama-enclave-village-mystery --publish-date 2026-12-24 --publish-time 20:00
 # 本編だけ / Shorts だけ（Shorts は台帳または --main-video-id の本編に紐づけ）
@@ -253,8 +297,10 @@ YouTube Data API v3（`videos.insert` の再開可能アップロード＋`thumb
 
 #### 5-3. 使い方②：動画生成時に自動アップロード
 ```powershell
-# 1回だけ有効化（ローカルレンダリング → サムネイル → Shorts → YouTube 予約投稿まで完走）
+# 1回だけ有効化（ローカルレンダリング → サムネイル → Shorts → YouTube 限定公開アップロードまで完走）
 .venv\Scripts\python.exe pipeline.py all --upload
+# 予約投稿で完走させる場合
+.venv\Scripts\python.exe pipeline.py all --upload --schedule
 # GitHub Actions レンダリング併用：完了待ち → 成果物を out/ へ回収 → そのまま予約投稿
 .venv\Scripts\python.exe pipeline.py all --remote-render --auto-upload --publish-at 2026-12-24
 # 回収だけ後から行った場合も --upload で続けて投稿
@@ -263,7 +309,7 @@ YouTube Data API v3（`videos.insert` の再開可能アップロード＋`thumb
 - 常に自動投稿する場合は `config/pipeline.yaml` の `youtube_upload.enabled: true`（既定は安全のため `false`）。`--no-upload` で1回だけ無効化できます。`enabled` が効くのは `all` のみで、`render` / `remote-render` / `fetch-render` / `shorts` は `--upload` を明示したときだけ投稿します。
 - アップロードに失敗しても動画ファイルは残り、終了コード 1 と再実行コマンド（`pipeline.py upload --run-id ...`）が表示されます。台帳によりアップロード済みの分は再投稿されません。
 
-#### 5-4. 予約時刻のルール（JST `Asia/Tokyo` → RFC 3339 `+09:00`）
+#### 5-4. 予約時刻のルール（予約モード時。JST `Asia/Tokyo` → RFC 3339 `+09:00`）
 | 対象 | 既定の公開時刻 |
 | --- | --- |
 | 長尺本編 | **18:00**。日付未指定なら「今から `min_lead_minutes`（60分）以上先」かつ「他ランの台帳で本編が予約されていない」最も近い日 |
@@ -287,7 +333,8 @@ YouTube Data API v3（`videos.insert` の再開可能アップロード＋`thumb
 ## 主なビジュアル表現（図解・グラフ・文献解説）
 
 - **テレビ教養番組レベルの高度地図表現**:
-  - `map_coastline_glow` (`CoastlineGlowMap`): 暗い衛星画像上の二重発光海岸線・広域ハイライト
+  - `map_coastline_glow` (`CoastlineGlowMap`): 発光海岸線・広域ハイライト。海岸線は**国土地理院 最適化ベクトルタイルの `coastline` レイヤー（z14、1/2,500 相当）**を台本の waypoints に沿ってトレース（`src/assets/coastline_tracer.py`）。背景の地理院タイルと同じ測量データなのでピクセル単位で重なり、取得するのは対象区間の回廊内タイルだけ（湾全体や別の岸は描かない）。河口・港口の切れ目は経路探索にだけ使い描画では途切れさせ、広域ズームでは岩礁などの毛羽を除去。密な測量線は平滑化せず直線で描き、濃色の縁取り＋細いコア線で砂浜・航空写真上でも読める。取得できない場合は OSM 海岸線（同じ回廊内）→ Natural Earth の該当区間のみ、の順にフォールバックし、どれも無ければ線を描かずに警告（旧実装の「島全体の輪郭を描く」「waypoints を直線で結ぶ」は廃止）。
+    - **検証**: assets ステージが各シーンで `04_assets/coastline_check.json` を出力。①範囲チェック（画面外率・waypoints 範囲からのはみ出し率）②背景画像との位置合わせ（線の法線方向に色の段差＝陸海境界を探し、中央値ずれ・2px 以内率・系統的ずれベクトル）。基準外は `map_data.json` の `verification.warnings` に記録。実フレーム確認では東京湾（航空写真 z13）・鳥取砂丘（色別標高図 z14）・三保（陰影起伏図 z13）で系統ずれ ≤1.1px。z10 の標準地図はタイル側が総描されているため警告になる（台本プロンプトは z11〜14 を推奨）。
   - `map_vector_compare` (`VectorCompareMap`): コーラル二重縁取り領域＋白縁赤ベクトル矢印＋引き出し線ラベル
   - `map_hydrology` (`HydrologicalMap`): 陰影起伏図＋OSM/国土地理院の実座標トレース精密水系＋分水路強調帯＋縦アクセントバー統計カード
   - `map_choropleth` (`ChoroplethRankingMap`): 47都道府県コロプレス階級区分図＋沖縄インセット＋左右整列コールアウト
