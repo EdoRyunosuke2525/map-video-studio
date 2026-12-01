@@ -358,6 +358,35 @@ def autofix_script(
     return data
 
 
+def validate_list_variety(script_data: dict[str, Any]) -> list[str]:
+    """〇選 videos: the city chapters must not open with the same template (「第N選は〜。人口は〜」).
+
+    Compares the first sentence of each city chapter: 3+ chapters starting with the same 4
+    characters (after digits → N) are flagged (cheap, deterministic; logged as a warning).
+    """
+    if str(script_data.get("format_type") or "") != "multi_city_list":
+        return []
+    openings: list[str] = []
+    seen_chapters: set[Any] = set()
+    for sc in script_data.get("scenes") or []:
+        ch = sc.get("chapter_no")
+        if ch in (0, 99, None) or ch in seen_chapters:
+            continue
+        seen_chapters.add(ch)
+        first = _SENTENCE_SPLIT_RE.split(str(sc.get("narration") or "").strip())[0]
+        openings.append(re.sub(r"[0-9０-９一二三四五六七八九十]+", "N", first))
+    if len(openings) < 3:
+        return []
+    heads = [o[:4] for o in openings if len(o) >= 4]  # 「第N選は」「第Nの街」: the template part
+    repeated = {h for h in heads if heads.count(h) >= 3}
+    if repeated:
+        return [
+            "〇選 city chapters open with the same template "
+            f"({', '.join(sorted(repeated))}…); vary the entry per city (a number / a person / an old map / today's street)."
+        ]
+    return []
+
+
 def validate_story_beats(scenes: list[dict[str, Any]], prof: DurationProfile) -> list[str]:
     """Check the cold open → re-hooks → aha reveal → viewer question retention structure."""
     errors: list[str] = []
@@ -468,6 +497,10 @@ def run_script_stage(
         encoding="utf-8",
     )
     total_chars = sum(len((s.get("narration") or "").strip()) for s in script_data["scenes"])
+    # Soft checks: logged (and visible in run_meta) instead of forcing a full Opus regeneration.
+    warnings = validate_list_variety(script_data)
+    for w in warnings:
+        print(f"[script] warning: {w}", flush=True)
     save_run_meta(
         run_paths,
         {
@@ -477,6 +510,7 @@ def run_script_stage(
             "target_duration_minutes": profile.target_minutes,
             "duration_tier": profile.tier,
             "estimated_duration_minutes": round(total_chars / profile.chars_per_minute, 1),
+            "script_warnings": warnings,
         },
     )
     return script_data
