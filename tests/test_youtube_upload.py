@@ -31,6 +31,7 @@ from src.stages.upload_stage import (
 from src.youtube_client import YouTubeUploadError, redact
 from src.youtube_ledger import load_ledger, scheduled_main_times
 from src.youtube_schedule import (
+    resolve_upload_modes,
     JST,
     DEFAULT_SCHEDULE,
     build_schedule,
@@ -228,6 +229,17 @@ class FakeYouTubeClient:
 
 @pytest.fixture()
 def cfg(tmp_path):
+    """Scheduled-upload configuration (``main_mode: schedule``) used by the scheduling tests."""
+    c = load_config(load_env=False)
+    c.raw = copy.deepcopy(c.raw)
+    c.raw["project"]["runs_dir"] = str(tmp_path / "runs")
+    c.raw.setdefault("youtube_upload", {})["main_mode"] = "schedule"
+    return c
+
+
+@pytest.fixture()
+def default_cfg(tmp_path):
+    """The shipped configuration: main video unlisted, Shorts follow the main video."""
     c = load_config(load_env=False)
     c.raw = copy.deepcopy(c.raw)
     c.raw["project"]["runs_dir"] = str(tmp_path / "runs")
@@ -577,3 +589,99 @@ def test_real_client_probes_discovery_document_offline():
     assert client.related_video_field(candidates) is None
     # ... but the probe does find real fields, so a future field would be picked up automatically.
     assert client.related_video_field(["containsSyntheticMedia"]) == ("status", "containsSyntheticMedia")
+
+
+# ------------------------------------------------------------------------------------------
+# Default: long-form main video uploaded immediately as unlisted (限定公開)
+# ------------------------------------------------------------------------------------------
+
+
+def test_shipped_default_is_unlisted_main_and_shorts_follow():
+    s = upload_settings(load_config(load_env=False))
+    assert s["main_mode"] == "unlisted" and s["main_privacy_status"] == "unlisted"
+    assert s["shorts_mode"] == "follow_main"
+    modes = resolve_upload_modes(s)
+    assert (modes.main_scheduled, modes.shorts_scheduled) == (False, False)
+    assert (modes.main_privacy, modes.shorts_privacy) == ("unlisted", "unlisted")
+
+
+def test_mode_resolution_precedence():
+    s = upload_settings(load_config(load_env=False))
+    assert resolve_upload_modes(s, publish_at="2026-12-24").main_scheduled is True
+    assert resolve_upload_modes(s, publish_date="2026-12-24").shorts_scheduled is True
+    assert resolve_upload_modes(s, schedule=True).main_scheduled is True
+    sched = {**s, "main_mode": "schedule"}
+    assert resolve_upload_modes(sched).main_scheduled is True
+    assert resolve_upload_modes(sched, schedule=False).main_scheduled is False
+    nos = resolve_upload_modes(sched, no_schedule=True, privacy="public")
+    assert (nos.main_scheduled, nos.shorts_scheduled, nos.main_privacy) == (False, False, "public")
+    # Shorts can be scheduled while the main video stays unlisted.
+    mixed = resolve_upload_modes({**s, "shorts_mode": "schedule"})
+    assert (mixed.main_scheduled, mixed.shorts_scheduled) == (False, True)
+    # follow_main keeps following a main video uploaded earlier (ledger), unless overridden.
+    assert resolve_upload_modes(s, main_already_scheduled=True).shorts_scheduled is True
+    assert resolve_upload_modes(sched, main_already_scheduled=False).shorts_scheduled is False
+    with pytest.raises(ValueError):
+        resolve_upload_modes({**s, "main_mode": "sometimes"})
+
+
+def test_default_upload_is_unlisted_without_publish_at(default_cfg):
+    rp = make_run(default_cfg)
+    client = FakeYouTubeClient()
+    summary = run_upload_stage(default_cfg, rp, client=client, now=NOW)
+    main, s1, s2 = client.inserts()
+    for body in (main, s1, s2):
+        assert body["status"]["privacyStatus"] == "unlisted"
+        assert "publishAt" not in body["status"]
+    # Shorts still link to the main video via the description, and the ledger records it all.
+    vid = summary["main_video_id"]
+    assert vid and f"https://www.youtube.com/watch?v={vid}" in s1["snippet"]["description"]
+    ledger = load_ledger(rp.root, rp.run_id)
+    assert ledger["entries"]["main"]["privacy_status"] == "unlisted"
+    assert ledger["entries"]["main"]["publish_at"] == ""
+    assert ledger["entries"]["short_01"]["main_video_id"] == vid
+    meta = json.loads(rp.youtube_metadata_file.read_text(encoding="utf-8"))
+    assert meta["privacy_status"] == "unlisted" and meta["youtube_video_id"] == vid
+    assert summary["schedule"]["modes"]["main"] == "unlisted"
+    # An unlisted main video never blocks another run's schedule date.
+    assert scheduled_main_times(default_cfg.runs_dir) == []
+
+
+def test_unlisted_main_with_scheduled_shorts_does_not_need_publish_at(default_cfg):
+    default_cfg.raw["youtube_upload"]["shorts_mode"] = "schedule"
+    rp = make_run(default_cfg)
+    client = FakeYouTubeClient()
+    run_upload_stage(default_cfg, rp, client=client, now=NOW)
+    main, s1, s2 = client.inserts()
+    assert main["status"] == {**main["status"], "privacyStatus": "unlisted"} and "publishAt" not in main["status"]
+    # Anchored on "now" (09:00): same day 19:00 and next day 12:00, private until publishAt.
+    assert [b["status"]["publishAt"] for b in (s1, s2)] == ["2026-12-05T19:00:00+09:00", "2026-12-06T12:00:00+09:00"]
+    assert all(b["status"]["privacyStatus"] == "private" for b in (s1, s2))
+
+
+def test_shorts_added_later_to_an_unlisted_main_anchor_on_its_upload_time(default_cfg):
+    default_cfg.raw["youtube_upload"]["shorts_mode"] = "schedule"
+    rp = make_run(default_cfg)
+    run_upload_stage(default_cfg, rp, client=FakeYouTubeClient(), now=NOW, include_shorts=False)
+    entry = load_ledger(rp.root, rp.run_id)["entries"]["main"]
+    assert entry["publish_at"] == "" and entry["uploaded_at"]
+    client = FakeYouTubeClient()
+    later = jst(2026, 12, 9, 8, 0)
+    summary = run_upload_stage(default_cfg, rp, client=client, now=later)
+    times = [b["status"]["publishAt"] for b in client.inserts()]
+    assert len(times) == 2 and all(t >= "2026-12-09T09:00:00+09:00" for t in times)
+    assert times[0] < times[1]
+    assert summary["items"][0]["action"] == "skipped_already_uploaded"
+
+
+def test_cli_schedule_flag_switches_to_publish_at(default_cfg, monkeypatch, capsys):
+    rp = make_run(default_cfg)
+    monkeypatch.setattr(pipeline, "load_config", lambda *_a, **_k: default_cfg)
+    assert pipeline.main(["upload", "--run-id", rp.run_id, "--dry-run"]) == 0
+    out = capsys.readouterr().out
+    assert '"main_publish_at": null' in out and '"privacy_status": "unlisted"' in out
+    assert pipeline.main(["upload", "--run-id", rp.run_id, "--dry-run", "--schedule"]) == 0
+    out = capsys.readouterr().out
+    assert '"privacy_status": "private"' in out and "T18:00:00+09:00" in out
+    args = pipeline.build_parser().parse_args(["upload", "--run-id", "x", "--unlisted"])
+    assert args.schedule is False

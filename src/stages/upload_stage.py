@@ -1,4 +1,9 @@
-"""YouTube upload stage: scheduled (``publishAt``) uploads of the main video and its Shorts.
+"""YouTube upload stage: the main video and its Shorts, unlisted by default or scheduled.
+
+Default (``youtube_upload.main_mode: unlisted``): the long-form main video is uploaded right away
+as **unlisted** (限定公開) so it can be reviewed before it goes public; Shorts follow it
+(``shorts_mode: follow_main``). ``main_mode: schedule`` or ``--schedule`` / ``--publish-at`` /
+``--publish-date`` / ``--publish-time`` switch to ``private`` + ``publishAt`` scheduling.
 
 Order is always **main → short_01 → short_02**: the main video's ``videoId`` is fixed first and
 then attached to every Short (API related-video field when the API exposes one, otherwise the
@@ -49,7 +54,13 @@ from src.youtube_ledger import (
     scheduled_main_times,
     update_entry,
 )
-from src.youtube_schedule import JST, build_schedule, schedule_settings, to_rfc3339
+from src.youtube_schedule import (
+    JST,
+    build_schedule,
+    resolve_upload_modes,
+    schedule_settings,
+    to_rfc3339,
+)
 
 MAIN_URL_PLACEHOLDER = "本編のURLは公開後にここへ追記してください"
 MAIN_KIND = "main"
@@ -60,7 +71,10 @@ TAGS_MAX_CHARS = 450  # API limit is 500 (tags with spaces count their quotes)
 DEFAULT_UPLOAD_SETTINGS: dict[str, Any] = {
     "enabled": False,
     "include_shorts": True,
-    "privacy_status": "private",
+    "main_mode": "unlisted",
+    "shorts_mode": "follow_main",
+    "main_privacy_status": "unlisted",
+    "privacy_status": "unlisted",
     "notify_subscribers": True,
     "self_declared_made_for_kids": False,
     "contains_synthetic_media": False,
@@ -349,6 +363,7 @@ def run_upload_stage(
     include_main: bool = True,
     privacy: str | None = None,
     no_schedule: bool = False,
+    schedule: bool | None = None,
     main_video_id: str | None = None,
     force: bool = False,
     dry_run: bool = False,
@@ -360,7 +375,6 @@ def run_upload_stage(
     yt_cfg = cfg.raw.get("youtube", {}) if isinstance(cfg.raw, dict) else {}
     sched_cfg = schedule_settings(settings.get("schedule"))
     want_shorts = bool(settings.get("include_shorts", True)) if include_shorts is None else bool(include_shorts)
-    privacy = privacy or str(settings.get("privacy_status") or "private")
     ledger_schema = cfg.resolve_path(cfg.schemas.get("publish_ledger", "schemas/publish_ledger.schema.json"))
 
     items = collect_upload_items(run_paths, include_main=include_main, include_shorts=want_shorts)
@@ -380,16 +394,32 @@ def run_upload_stage(
         short_items = [it for it in items if it["kind"] != MAIN_KIND]
         has_main_item = any(it["kind"] == MAIN_KIND for it in items)
 
+        main_done = is_uploaded(main_entry) and not force
+        modes = resolve_upload_modes(
+            settings,
+            schedule=schedule,
+            publish_at=publish_at,
+            publish_date=publish_date,
+            publish_time=publish_time,
+            no_schedule=no_schedule,
+            privacy=privacy,
+            main_already_scheduled=bool(main_entry.get("publish_at")) if main_done else None,
+        )
+
         existing_main_at = None
-        if is_uploaded(main_entry) and not force:
+        if main_done:
             existing_main_at = main_entry.get("publish_at") or main_entry.get("uploaded_at")
         elif not has_main_item and main_id:
             existing_main_at = (main_entry or {}).get("publish_at") or to_rfc3339(now)
 
-        if no_schedule:
-            plan_dict = {"main_publish_at": None, "shorts_publish_at": [None] * len(short_items), "notes": ["no schedule (immediate)"]}
-            main_at = None
-            shorts_at: list[datetime | None] = [None] * len(short_items)
+        main_at: datetime | None = None
+        shorts_at: list[datetime | None] = [None] * len(short_items)
+        if not modes.main_scheduled and not (modes.shorts_scheduled and short_items):
+            plan_dict: dict[str, Any] = {
+                "main_publish_at": None,
+                "shorts_publish_at": [None] * len(short_items),
+                "notes": [f"immediate upload: main={modes.main_privacy}, shorts={modes.shorts_privacy} ({modes.reason})"],
+            }
         else:
             plan = build_schedule(
                 sched_cfg,
@@ -400,11 +430,17 @@ def run_upload_stage(
                 time_override=publish_time,
                 taken_main_times=scheduled_main_times(cfg.runs_dir, exclude_run_id=run_paths.run_id),
                 existing_main_publish_at=existing_main_at,
+                main_scheduled=modes.main_scheduled,
             )
             plan_dict = plan.as_dict()
-            main_at = plan.main_publish_at
-            shorts_at = list(plan.shorts_publish_at)
-            # Shorts already uploaded keep their slot; later Shorts must still follow them.
+            plan_dict["notes"].insert(0, f"mode: {modes.reason}")
+            main_at = plan.main_publish_at if modes.main_scheduled else None
+            if modes.shorts_scheduled:
+                # Shorts already uploaded keep their slot; later Shorts must still follow them.
+                shorts_at = list(plan.shorts_publish_at)
+            else:
+                plan_dict["shorts_publish_at"] = [None] * len(short_items)
+        plan_dict["modes"] = modes.as_dict()
         for note in plan_dict["notes"]:
             print(f"[upload] schedule: {note}", flush=True)
 
@@ -478,7 +514,7 @@ def run_upload_stage(
                 settings,
                 yt_cfg,
                 publish_at=target_at,
-                privacy=privacy,
+                privacy=modes.main_privacy if kind == MAIN_KIND else modes.shorts_privacy,
                 main_video_id=link_main_id,
                 related_field=related_field,
             )
@@ -580,7 +616,12 @@ def run_upload_stage(
                     print(f"[upload] {kind}: thumbnail not set ({msg}); upload itself succeeded", flush=True)
                 save()
 
-            fields = {"youtube_video_id": video_id, "youtube_url": url, "publish_at": body["status"].get("publishAt") or ""}
+            fields = {
+                "youtube_video_id": video_id,
+                "youtube_url": url,
+                "publish_at": body["status"].get("publishAt") or "",
+                "privacy_status": body["status"]["privacyStatus"],
+            }
             desc = None
             if kind != MAIN_KIND and link_main_id:
                 fields.update({"main_video_id": link_main_id, "main_video_url": watch_url(link_main_id)})

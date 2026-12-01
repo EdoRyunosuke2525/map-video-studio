@@ -239,7 +239,7 @@ def build_parser() -> argparse.ArgumentParser:
         const=True,
         default=None,
         help=(
-            "Upload to YouTube (scheduled) after the video is ready: end of 'all', after "
+            "Upload to YouTube after the video is ready (main video unlisted by default, see --schedule): end of 'all', after "
             "'render' / 'remote-render' / 'fetch-render' / 'shorts' (default: youtube_upload.enabled, 'all' only)."
         ),
     )
@@ -257,8 +257,9 @@ def build_parser() -> argparse.ArgumentParser:
         type=str,
         default=None,
         help=(
-            "upload: main video publish time in JST. 'YYYY-MM-DD' (18:00 that day), 'HH:MM' (next free day), "
-            "'YYYY-MM-DD HH:MM', or ISO 8601 with offset. Default: next free day at 18:00 JST."
+            "upload: schedule the main video (private + publishAt) at this JST time instead of the default "
+            "unlisted upload. 'YYYY-MM-DD' (18:00 that day), 'HH:MM' (next free day), 'YYYY-MM-DD HH:MM', "
+            "or ISO 8601 with offset."
         ),
     )
     parser.add_argument("--publish-date", dest="publish_date", type=str, default=None, help="upload: main video date (YYYY-MM-DD, JST).")
@@ -268,9 +269,33 @@ def build_parser() -> argparse.ArgumentParser:
         type=str,
         default=None,
         choices=["private", "unlisted", "public"],
-        help="upload: privacy for --no-schedule uploads (scheduled uploads are private until publishAt).",
+        help=(
+            "upload: privacy of immediate (unscheduled) uploads; default unlisted "
+            "(youtube_upload.main_privacy_status). Scheduled uploads are private until publishAt."
+        ),
     )
-    parser.add_argument("--no-schedule", action="store_true", help="upload: upload now without publishAt (uses --privacy).")
+    schedule_toggle = parser.add_mutually_exclusive_group()
+    schedule_toggle.add_argument(
+        "--schedule",
+        dest="schedule",
+        action="store_const",
+        const=True,
+        default=None,
+        help=(
+            "upload: schedule the main video (private + publishAt, next free day 18:00 JST) and its Shorts "
+            "instead of the default immediate unlisted upload (same as youtube_upload.main_mode: schedule)."
+        ),
+    )
+    schedule_toggle.add_argument(
+        "--unlisted",
+        dest="schedule",
+        action="store_const",
+        const=False,
+        help="upload: force the immediate unlisted upload even if youtube_upload.main_mode is 'schedule'.",
+    )
+    parser.add_argument(
+        "--no-schedule", action="store_true", help="upload: upload everything now without publishAt (uses --privacy)."
+    )
     parser.add_argument(
         "--main-video-id",
         type=str,
@@ -402,6 +427,7 @@ def _upload(cfg, run_paths: RunPaths, args: argparse.Namespace, *, include_short
         include_main=not args.shorts_only,
         privacy=args.privacy,
         no_schedule=bool(args.no_schedule),
+        schedule=args.schedule,
         main_video_id=args.main_video_id,
         force=bool(args.force_upload),
         dry_run=bool(args.dry_run),

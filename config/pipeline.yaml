@@ -490,7 +490,7 @@ youtube:
   category_id: "27"
   default_language: "ja"
   default_audio_language: "ja"
-  privacy_status: "private"
+  privacy_status: "unlisted"   # recorded in youtube_metadata.json; matches youtube_upload.main_mode default
   ai_disclosure_text: "※ 本動画の台本作成には AI の支援を使用し、ナレーションには合成音声を使用しています。"
   source_policy_note: "※ 地図・写真・資料の出典やイメージ注記は動画内および下記クレジットに記載しています。統計数値は各資料の調査時点に基づいています。"
   correction_note: "※ 内容に誤りや不足にお気づきの点がありましたら、コメント欄にてお知らせください。"
@@ -545,7 +545,17 @@ shorts:
 youtube_upload:
   enabled: false           # auto-upload at the end of `all` (CLI --upload / --no-upload win)
   include_shorts: true     # also upload out/shorts/short_0N/ (CLI --with-shorts / --no-shorts win)
-  privacy_status: private  # used only for --no-schedule uploads; scheduled uploads are private until publishAt
+  # Default: upload the long-form main video NOW as unlisted (限定公開) so it can be checked before
+  # going public. `schedule` = private + publishAt (next free day 18:00 JST, rules below). The CLI
+  # flags --schedule / --publish-at / --publish-date / --publish-time switch one invocation to
+  # scheduling, --unlisted forces the immediate unlisted upload.
+  main_mode: unlisted        # unlisted | schedule
+  main_privacy_status: unlisted  # privacyStatus of an immediate main upload (--privacy overrides)
+  # Shorts: follow_main = unlisted when the main video is unlisted, scheduled when it is scheduled;
+  # schedule = always scheduled (anchored on the main upload time when the main has no publishAt);
+  # unlisted = always immediate.
+  shorts_mode: follow_main
+  privacy_status: unlisted   # privacy for --no-schedule uploads (everything immediate)
   notify_subscribers: true
   self_declared_made_for_kids: false
   # status.containsSyntheticMedia ("altered or synthetic content" label). The narration is a

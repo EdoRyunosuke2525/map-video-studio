@@ -4,6 +4,17 @@ All times are computed in JST (``Asia/Tokyo`` = fixed ``+09:00``, Japan has no D
 RFC 3339 strings with an explicit offset (``2026-12-05T18:00:00+09:00``), which is what the
 YouTube Data API v3 ``status.publishAt`` field expects.
 
+Upload modes (``youtube_upload.main_mode`` / ``shorts_mode``, see :func:`resolve_upload_modes`):
+
+* default: the long-form main video is uploaded **immediately as unlisted** (限定公開) so it can be
+  checked before going public; no ``publishAt`` is set. Shorts follow the main video
+  (``shorts_mode: follow_main`` → unlisted as well).
+* scheduled: ``main_mode: schedule`` or any of ``--schedule`` / ``--publish-at`` /
+  ``--publish-date`` / ``--publish-time`` → ``private`` + ``publishAt`` with the rules below.
+* ``shorts_mode: schedule`` schedules the Shorts even when the main video is unlisted; their
+  slots are then anchored on the main video's upload time (or "now"), never on a missing
+  ``publishAt``.
+
 Rules (defaults, all overridable in ``config/pipeline.yaml`` → ``youtube_upload.schedule``):
 
 * main video: 18:00 JST. Without an explicit date the first day whose 18:00 slot is at least
@@ -39,6 +50,9 @@ DEFAULT_SCHEDULE: dict[str, Any] = {
     "start_date": "",
     "search_days": 60,
 }
+
+MAIN_MODES = ("unlisted", "schedule")
+SHORTS_MODES = ("follow_main", "schedule", "unlisted")
 
 _TIME_RE = re.compile(r"^(\d{1,2}):(\d{2})$")
 _DATE_RE = re.compile(r"^(\d{4})[-/](\d{1,2})[-/](\d{1,2})$")
@@ -240,6 +254,73 @@ def plan_shorts_publish_at(
     return out, notes
 
 
+@dataclass
+class UploadModes:
+    """Resolved per-invocation upload behaviour."""
+
+    main_scheduled: bool
+    shorts_scheduled: bool
+    main_privacy: str  # privacyStatus for an unscheduled main upload
+    shorts_privacy: str  # privacyStatus for unscheduled Shorts
+    reason: str
+
+    def as_dict(self) -> dict[str, Any]:
+        return {
+            "main": "schedule" if self.main_scheduled else self.main_privacy,
+            "shorts": "schedule" if self.shorts_scheduled else self.shorts_privacy,
+            "reason": self.reason,
+        }
+
+
+def resolve_upload_modes(
+    settings: dict[str, Any],
+    *,
+    schedule: bool | None = None,
+    publish_at: str | None = None,
+    publish_date: str | None = None,
+    publish_time: str | None = None,
+    no_schedule: bool = False,
+    privacy: str | None = None,
+    main_already_scheduled: bool | None = None,
+) -> UploadModes:
+    """Decide scheduled vs immediate (unlisted) uploads for the main video and its Shorts.
+
+    Precedence: ``--no-schedule`` (everything immediate with ``--privacy``) > explicit schedule
+    request (``--schedule`` or any publish date/time option) > ``youtube_upload.main_mode``.
+    ``main_already_scheduled`` (from the ledger) keeps ``shorts_mode: follow_main`` consistent
+    with a main video uploaded in an earlier invocation.
+    """
+    main_mode = str(settings.get("main_mode") or "unlisted").strip().lower()
+    if main_mode not in MAIN_MODES:
+        raise ValueError(f"youtube_upload.main_mode must be one of {MAIN_MODES} (got '{main_mode}')")
+    shorts_mode = str(settings.get("shorts_mode") or "follow_main").strip().lower()
+    if shorts_mode not in SHORTS_MODES:
+        raise ValueError(f"youtube_upload.shorts_mode must be one of {SHORTS_MODES} (got '{shorts_mode}')")
+    main_privacy = str(privacy or settings.get("main_privacy_status") or "unlisted")
+    shorts_privacy = str(privacy or settings.get("shorts_privacy_status") or main_privacy)
+
+    if no_schedule:
+        return UploadModes(False, False, str(privacy or settings.get("privacy_status") or main_privacy),
+                           str(privacy or settings.get("privacy_status") or shorts_privacy), "--no-schedule")
+    explicit = bool(schedule) or any(v for v in (publish_at, publish_date, publish_time))
+    if explicit:
+        main_scheduled, reason = True, "schedule requested on the command line"
+    elif schedule is False:
+        main_scheduled, reason = False, "--unlisted / schedule disabled on the command line"
+    else:
+        main_scheduled, reason = main_mode == "schedule", f"youtube_upload.main_mode={main_mode}"
+    if main_already_scheduled is not None and not explicit:
+        main_scheduled = bool(main_already_scheduled)
+        reason += "; main video already uploaded " + ("with publishAt" if main_already_scheduled else "without publishAt")
+    if shorts_mode == "schedule":
+        shorts_scheduled = schedule is not False
+    elif shorts_mode == "unlisted":
+        shorts_scheduled = False
+    else:
+        shorts_scheduled = main_scheduled
+    return UploadModes(main_scheduled, shorts_scheduled, main_privacy, shorts_privacy, reason)
+
+
 def build_schedule(
     settings: dict[str, Any],
     *,
@@ -250,9 +331,26 @@ def build_schedule(
     time_override: str | None = None,
     taken_main_times: Iterable[str] = (),
     existing_main_publish_at: str | None = None,
+    main_scheduled: bool = True,
 ) -> SchedulePlan:
-    """Full plan. ``existing_main_publish_at`` (already uploaded main) pins the main slot."""
+    """Full plan. ``existing_main_publish_at`` (already uploaded main) pins the main slot.
+
+    With ``main_scheduled=False`` the main video is uploaded immediately (unlisted): the plan has
+    no main ``publishAt`` and Shorts slots are anchored on the main upload time (``existing_main_
+    publish_at``, e.g. the ledger's ``uploaded_at``) or on ``now``.
+    """
     notes: list[str] = []
+    if not main_scheduled:
+        anchor = now.astimezone(JST)
+        if existing_main_publish_at:
+            try:
+                anchor = datetime.fromisoformat(existing_main_publish_at.replace("Z", "+00:00")).astimezone(JST)
+            except ValueError:
+                notes.append(f"unparseable main upload time '{existing_main_publish_at}'; Shorts anchored on now")
+        notes.append("main video uploaded immediately (no publishAt); Shorts slots anchored on its upload time")
+        shorts, short_notes = plan_shorts_publish_at(settings, anchor, shorts_count, now=now)
+        notes.extend(short_notes)
+        return SchedulePlan(main_publish_at=None, shorts_publish_at=shorts, notes=notes)
     if existing_main_publish_at:
         main_dt = datetime.fromisoformat(existing_main_publish_at.replace("Z", "+00:00")).astimezone(JST)
         notes.append("main video already scheduled/uploaded; Shorts follow its publish day")
