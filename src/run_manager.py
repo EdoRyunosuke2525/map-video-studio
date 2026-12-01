@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import hashlib
 import json
 import re
 from dataclasses import dataclass
@@ -149,17 +148,20 @@ class RunPaths:
 
 
 def slugify_theme(text: str, preferred_slug: str | None = None) -> str:
-    """Create a filesystem-safe ASCII slug from preferred_slug or theme text."""
-    candidate = (preferred_slug or "").strip().lower()
-    candidate = re.sub(r"[^a-z0-9-]+", "-", candidate).strip("-")
-    if candidate:
-        return candidate[:48]
+    """Filesystem-safe, human-readable ASCII slug from preferred_slug or the (Japanese) theme text.
 
-    ascii_part = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
-    digest = hashlib.sha1(text.encode("utf-8")).hexdigest()[:6]
-    if ascii_part:
-        return f"{ascii_part[:36]}-{digest}"
-    return f"theme-{digest}"
+    A usable ``preferred_slug`` (LLM theme stage / ``--slug``) wins. Otherwise the theme text is
+    turned into ``place-keyword[-N]`` words via ``src/theme_slug.py`` (dictionary based, no LLM),
+    e.g. 「なぜ駅が1つもない？ 14万人の街5選」 → ``no-station-towns-5``.
+    """
+    from src.theme_slug import readable_slug
+
+    candidate = (preferred_slug or "").strip().lower()
+    candidate = re.sub(r"[^a-z0-9-]+", "-", candidate)
+    candidate = re.sub(r"-{2,}", "-", candidate).strip("-")
+    if candidate and re.search(r"[a-z]{3,}", candidate):
+        return candidate[:48].strip("-")
+    return readable_slug(text)
 
 
 def create_run(runs_dir: Path, slug: str, date_str: str | None = None) -> RunPaths:

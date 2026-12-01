@@ -98,6 +98,15 @@ def build_parser() -> argparse.ArgumentParser:
         ),
     )
     parser.add_argument(
+        "--slug",
+        type=str,
+        default=None,
+        help=(
+            "Optional ASCII slug for a new run (run_id = <YYYYMMDD>_<slug>), e.g. --slug nagano-vs-matsumoto. "
+            "Default: derived from the theme (Japanese place names / keywords → romaji, no LLM call)."
+        ),
+    )
+    parser.add_argument(
         "--list-genres",
         action="store_true",
         help="Print the video genre catalog (config/pipeline.yaml → theme_genres) and exit.",
@@ -358,7 +367,7 @@ def _prepare_run_for_theme_and_plan(
             theme = plan["theme"]
             return run_paths, theme["title"], theme["theme_slug"]
         if args.theme:
-            return run_paths, args.theme.strip(), slugify_theme(args.theme.strip())
+            return run_paths, args.theme.strip(), slugify_theme(args.theme.strip(), preferred_slug=args.slug)
         sel_file = run_paths.logs_dir / "theme_selection.json"
         if sel_file.exists():
             sel = json.loads(sel_file.read_text(encoding="utf-8"))["selected_theme"]
@@ -380,6 +389,8 @@ def _prepare_run_for_theme_and_plan(
                 cfg, args.theme, tmp_logs, agy_runner=llm_runner, genre=getattr(args, "genre_obj", None)
             )
             selected = selection["selected_theme"]
+            if getattr(args, "slug", None):
+                selected["theme_slug"] = slugify_theme(selected.get("title", ""), preferred_slug=args.slug)
             with file_lock(cfg.runs_dir / ".theme_select.lock", timeout_sec=THEME_CLAIM_LOCK_TIMEOUT_SEC):
                 conflict = None if args.theme else find_theme_conflict(cfg.runs_dir, selected, known_run_ids)
                 if conflict is None or round_no == max_rounds:

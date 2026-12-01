@@ -39,11 +39,12 @@ from tts.factory import create_tts_backend, list_available_backends
 def test_slugify_theme_produces_ascii_safe_slug() -> None:
     assert slugify_theme("任意のテーマ", preferred_slug="Asahikawa Basin!") == "asahikawa-basin"
     pure_ja = slugify_theme("なぜ盆地に人が住むのか")
-    assert pure_ja.startswith("theme-")
+    assert pure_ja == "basin-population" or pure_ja.startswith("basin")
     assert pure_ja.isascii()
-    mixed_ja = slugify_theme("なぜ周りに何もない盆地に31万人？")
-    assert mixed_ja.startswith("31-")
-    assert mixed_ja.isascii()
+    mixed_ja = slugify_theme("なぜ周りに何もない盆地に31万人？ 旭川の成り立ち")
+    assert mixed_ja == "asahikawa-basin"
+    # hash-like LLM slugs are not "preferred": the readable fallback wins
+    assert slugify_theme("長野vs松本", preferred_slug="5-1ad0a6") == "nagano-vs-matsumoto"
 
 
 def test_run_manager_creates_isolated_dirs_and_indexes_history(tmp_path: Path) -> None:
