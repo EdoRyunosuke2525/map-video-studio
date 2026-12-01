@@ -16,8 +16,11 @@ YouTube チャンネル **「見えてくる地理」** 向けの地理・土地
 - `remotion/`: Remotion (React + TypeScript) 動画描画エンジン（`Earth3DView`, `TerrainProfileView`, `HistoricalMapCompare`, `DocumentArchiveView`, `LiteratureCard`, `MeshAndChart`, `TimelineBand`, `MapLayer` 等）
 - `.github/workflows/render.yml`: GitHub Actions によるクラウド Remotion レンダリングワークフロー
 - `src/remote_render.py`: 軽量アセット抽出・`render/<run_id>` ブランチ作成・Artifact 取得ヘルパー
+- `src/stages/upload_stage.py` / `src/youtube_*.py`: YouTube Data API v3 予約投稿（スケジュール計算・台帳・OAuth/再開可能アップロード）
+- `secrets/`（gitignore）: YouTube OAuth クライアント `youtube_client_secret.json` とトークン `youtube_token.json`
 - `runs/<YYYYMMDD>_<theme_slug>/`: 実行ごとの隔離出力フォルダ
   - `01_plan.json` / `02_script.json` / `03_audio/` / `04_assets/` (`images/`, `maps/`, `earth/*.kml`, `credits.json`, `sources.json`, `map_data.json`, `fetch_assets.py`) / `05_timings.json` / `06_thumbnail.json`（2〜3案＋タイトル候補） / `logs/`（`llm_usage.jsonl` 含む） / `out/video.mp4` / `out/thumbnail.png`（推奨案） / `out/thumbnail_1.png`〜`thumbnail_3.png` / `out/youtube_metadata.json` / `out/description.txt` / `out/youtube_post.txt`
+  - `publish_ledger.json`: YouTube アップロード台帳（本編/Shorts の videoId・予約時刻・関連動画連携状態。二重投稿防止）
   - Shorts: `07_shorts/shorts.json`（全本数の設計）, `07_shorts/<short_id>/audio/seg_NN.wav`, `07_shorts/<short_id>/timeline.json` → 成果物は `out/shorts/<short_id>/video.mp4`（1080×1920）/ `thumbnail.png`（縦型カバー）/ `youtube_metadata.json` / `youtube_post.txt`
 
 ## セットアップ
@@ -213,6 +216,74 @@ npm install
    git branch -D render/20261127_asahikawa
    ```
 
+### 5. YouTube 自動アップロード（予約投稿・Shorts スケジュール・本編との紐づけ）
+YouTube Data API v3（`videos.insert` の再開可能アップロード＋`thumbnails.set`）で、長尺本編と Shorts を **`status.publishAt` による予約投稿**でアップロードします（実装: `src/stages/upload_stage.py`, `src/youtube_schedule.py`, `src/youtube_ledger.py`, `src/youtube_client.py`）。
+
+#### 5-1. 初回セットアップ（OAuth 2.0 認証）
+1. [Google Cloud Console](https://console.cloud.google.com/) でプロジェクトを作成し、**YouTube Data API v3** を有効化します。
+2. 「OAuth 同意画面」を設定し（外部・テストユーザーに投稿先チャンネルの Google アカウントを追加）、「認証情報 → OAuth クライアント ID → **デスクトップ アプリ**」を作成して JSON をダウンロードします。
+3. ダウンロードした JSON を **`secrets/youtube_client_secret.json`** に保存します（`secrets/`・`client_secret*.json`・`*youtube_token*.json` は `.gitignore` 済み。保存先は環境変数 `YOUTUBE_CLIENT_SECRET_FILE` / `YOUTUBE_TOKEN_FILE` か `youtube_upload.auth` で変更可）。
+4. 一度だけ認証してトークンを保存します：
+   ```powershell
+   .venv\Scripts\python.exe pipeline.py youtube-auth
+   ```
+   - ブラウザが開き、許可するとリフレッシュトークン付きの `secrets/youtube_token.json` が作成されます（以後は自動更新）。
+   - **ヘッドレス環境**（ブラウザの無いサーバー等）では `--headless` を付けると認可 URL が表示されます。別の端末のブラウザで開いて許可し、最後に表示される `http://localhost:1/?...` の URL（ページはエラー表示で問題ありません）を貼り付けてください。ローカル PC で作った `secrets/youtube_token.json` を安全な経路でコピーしても構いません。
+5. 注意点
+   - 未審査（Unverified）の API プロジェクトからのアップロードは YouTube 側で**非公開に固定**されます。予約公開を使うには [API 監査](https://support.google.com/youtube/contact/yt_api_form) を通すか、本番前に限定公開で動作確認してください。
+   - カスタムサムネイル（`thumbnails.set`）は電話番号確認済みのチャンネルが必要です（失敗してもアップロード自体は成功扱いで、台帳に `thumbnail_status: failed` を記録）。2 MB を超える PNG は自動で JPEG に再圧縮します。
+   - 既定のクォータは 1 日 10,000 ユニットで、`videos.insert` は 1 本あたり大きく消費します（本編＋Shorts 2本＝3回の insert）。
+   - トークン・クライアントシークレットはログ・エラー・台帳に出力されません（`redact()` でアクセストークン／リフレッシュトークン／`client_secret`／認可コードを伏せ字化）。
+
+#### 5-2. 使い方①：既に作成済みのランをアップロード
+```powershell
+# まずは予定だけ確認（API も認証も使わない）
+.venv\Scripts\python.exe pipeline.py upload --run-id 20261128_kitayama-enclave-village-mystery --dry-run
+# 本番（日付・時刻を省略すると「台帳に本編が入っていない直近の日」の 18:00 JST）
+.venv\Scripts\python.exe pipeline.py upload --run-id 20261128_kitayama-enclave-village-mystery
+# 公開日時を指定（JST）。YYYY-MM-DD / HH:MM / "YYYY-MM-DD HH:MM" / ISO 8601（+09:00, Z 可）
+.venv\Scripts\python.exe pipeline.py upload --run-id 20261128_kitayama-enclave-village-mystery --publish-at 2026-12-24
+.venv\Scripts\python.exe pipeline.py upload --run-id 20261128_kitayama-enclave-village-mystery --publish-date 2026-12-24 --publish-time 20:00
+# 本編だけ / Shorts だけ（Shorts は台帳または --main-video-id の本編に紐づけ）
+.venv\Scripts\python.exe pipeline.py upload --run-id 20261128_kitayama-enclave-village-mystery --no-shorts
+.venv\Scripts\python.exe pipeline.py upload --run-id 20261128_kitayama-enclave-village-mystery --shorts-only --main-video-id AbCdEfGhIjk
+```
+- アップロード対象: `out/video.mp4`＋`out/youtube_metadata.json`（タイトル・概要欄・タグ・カテゴリ）＋`out/thumbnail.png`、および `out/shorts/short_0N/`（`video.mp4`＋`youtube_metadata.json`）。
+- そのほか: `--no-schedule --privacy unlisted`（予約せず即時アップロード）、`--force-upload`（台帳上アップロード済みでも再投稿＝新しい動画になる）、`--schedule-at`（`--publish-at` の別名）。
+
+#### 5-3. 使い方②：動画生成時に自動アップロード
+```powershell
+# 1回だけ有効化（ローカルレンダリング → サムネイル → Shorts → YouTube 予約投稿まで完走）
+.venv\Scripts\python.exe pipeline.py all --upload
+# GitHub Actions レンダリング併用：完了待ち → 成果物を out/ へ回収 → そのまま予約投稿
+.venv\Scripts\python.exe pipeline.py all --remote-render --auto-upload --publish-at 2026-12-24
+# 回収だけ後から行った場合も --upload で続けて投稿
+.venv\Scripts\python.exe pipeline.py fetch-render --run-id 20261201_xxx --upload
+```
+- 常に自動投稿する場合は `config/pipeline.yaml` の `youtube_upload.enabled: true`（既定は安全のため `false`）。`--no-upload` で1回だけ無効化できます。`enabled` が効くのは `all` のみで、`render` / `remote-render` / `fetch-render` / `shorts` は `--upload` を明示したときだけ投稿します。
+- アップロードに失敗しても動画ファイルは残り、終了コード 1 と再実行コマンド（`pipeline.py upload --run-id ...`）が表示されます。台帳によりアップロード済みの分は再投稿されません。
+
+#### 5-4. 予約時刻のルール（JST `Asia/Tokyo` → RFC 3339 `+09:00`）
+| 対象 | 既定の公開時刻 |
+| --- | --- |
+| 長尺本編 | **18:00**。日付未指定なら「今から `min_lead_minutes`（60分）以上先」かつ「他ランの台帳で本編が予約されていない」最も近い日 |
+| Shorts 2本 | 1本目 = 本編と**同じ日の 19:00**、2本目 = **翌日 12:00** |
+| Shorts 1本 | `single_short_slot`（既定: 同じ日の 19:00） |
+
+- 安全ガード: Shorts は本編の `min_gap_after_main_minutes`（60分）以上後・Shorts 同士は `min_gap_between_shorts_minutes`（120分）以上空けて**必ず本編より後**に公開されます（例: 本編 20:30 指定 → Shorts1 21:30 / Shorts2 翌12:00、本編 23:30 → Shorts1 翌0:30 / Shorts2 翌12:00）。既に公開済みの本編に後から Shorts を足す場合、過ぎた枠は時刻を保ったまま翌日以降へ繰り下げます。
+- 予約投稿は API 仕様どおり `privacyStatus: private` ＋ `publishAt` で登録され、指定時刻に YouTube が自動公開します。時刻・枠は `youtube_upload.schedule` で変更できます。
+
+#### 5-5. 本編 → Shorts 2本の「関連動画」連携
+1. 必ず **① 本編をアップロードして `videoId` を確定 → ② その `main_video_id` を Shorts 1本目・2本目に付けて順にアップロード** します（並列ランのアップロードは `runs/.youtube_upload.lock` で直列化）。
+2. **API での関連動画設定**: YouTube Data API v3（同梱ディスカバリー文書 rev. 20261104 で確認）の `Video` リソースには Shorts の「関連動画」を指定するフィールドがありません（YouTube Studio の UI でのみ設定可能）。そこで実行時に API のディスカバリー文書を調べ、`youtube_upload.related_video.api_field_candidates`（`relatedVideoId` 等）に該当するフィールドが将来追加されていれば自動でそのフィールドに本編 ID をセットします（台帳 `related_video_status: api_linked`）。
+3. **フォールバック（現行 API ではこちら）**: Shorts の概要欄の「▶ 本編（フル解説）」直下にあるプレースホルダー行を `https://www.youtube.com/watch?v=<main_video_id>` に置き換えてアップロードし（`description_linked`）、理由を `related_video_reason` に記録します。`out/shorts/short_0N/youtube_metadata.json`（`main_video_id` / `main_video_url` / `youtube_video_id` / `publish_at`）と `youtube_post.txt` にも反映されるので、YouTube Studio で関連動画を手動設定する際の確認に使えます。
+4. 本編 ID が分からない状態で Shorts だけ先に上げた場合は `pending_main_video` として記録され、後で本編をアップロード（または `--main-video-id` 指定で再実行）すると `videos.update` で Shorts の概要欄に本編 URL を追記して再紐づけします。既存ランで本編が台帳にあれば、Shorts 生成時点で概要欄に本編 URL が直接入ります。
+
+#### 5-6. 台帳 `runs/<run_id>/publish_ledger.json`（二重投稿防止）
+- `main` / `short_01` / `short_02` ごとに `status`（`uploading` / `uploaded` / `failed`）・`video_id`・`url`・`publish_at`・`privacy_status`・`main_video_id`・`related_video_status` / `related_video_reason`・`thumbnail_status`・`attempts`・`last_error`・動画ファイルの指紋（サイズ＋先頭 8 MiB の SHA-256）を記録します（`schemas/publish_ledger.schema.json`）。
+- `uploaded` 済みはスキップ、`failed` は再実行で再試行、`uploading` のまま中断したものは**二重投稿の恐れがあるためスキップ**（YouTube Studio で確認後 `--force-upload`）。
+- 台帳はラン直下に置くため `fetch-render` の `out/` 上書きでも消えません。自動日付決定は全ランの台帳を走査して本編が重ならない日を選びます。
+
 ## 主なビジュアル表現（図解・グラフ・文献解説）
 
 - **テレビ教養番組レベルの高度地図表現**:
@@ -229,6 +300,23 @@ npm install
 - **横軸タイムライン年表 (`TimelineBand`)**: 中央矢印軸上に重要年と簡潔ラベルを配置し、箇条書きを排除した年表を表示。
 - **統計グラフ・地図比較 (`MeshAndChart`)**: 明色カード縦棒グラフ（`bar`：0人起点注記・破線棒・変換点注釈対応）、時系列イベントフラッグ付き推移グラフ（`line`）、地図上のハイライト地域と連動する右下横棒比較（`map_bar`）、横棒ランキング（`horizontal_bar`）、メッシュ表示（`mesh`）。
 - **文献・史料解説カード (`LiteratureCard` / `literature_quote`)**: 一次史料・自治体史・統計資料の抜粋文、重要語句ハイライト、解説の焦点、画面右下の出典表記を `04_assets/sources.json`・概要欄と連動して描画。
+
+### 演出・グラフィックの改善（シーン遷移・章プログレス・Shorts のメリハリ）
+- **シーン遷移（`SceneTransition`）**: 従来はシーン境界がすべてハードカットでした。`visual_spec.transition`（`auto` / `none` / `fade` / `push` / `slide_up` / `slide_left` / `wipe` / `flash`、省略時 `auto`）で切り替え方を指定できます。`auto` の場合は次のように自動で選ばれます。
+  - 章カード直後 → 黄色の縁が走る `wipe`
+  - `aha_reveal` / `twist` → 白フラッシュ＋パンチイン（`flash`）
+  - 比較 → `slide_left`、地図・3D → `push`、グラフ・カード → `slide_up`、それ以外 → `fade`
+- **ストーリービート・バッジ**: 見出し左上に「Q. 考えてみよう」「よくある誤解」「意外な事実」「ここからが核心」「答え」「別の見方」「まとめ」を `story_beat` から自動表示します。文言は `visual_spec.beat_badge`（12字以内、`""` で非表示）で上書きできます。見出しを持たない地図タイプ（年表・文献カード・発光海岸線ほか）には表示されません。
+- **章プログレスバー（`ChapterProgressBar`）**: 画面上端に章ごとのセグメントバーを表示し、現在の章が黄色で埋まっていきます。`video.show_chapter_progress` で ON/OFF を切り替えます。
+- **カメラワーク**: 2D 地図のカメラ（`MapLayer`）と 3D Earth に緩急（イーズイン／アウト）を付けました。これまで `zoom_in` と同じ動きになっていた `fly_in`（減速して止まる）と `orbit`（±0.9°回転）も、それぞれ本来の動きをするようになりました。ラベル配置が崩れないよう、拡大率は 6.5% 以内です。
+- **数値・比較の演出**: 数値は減速しながら確定し、確定時にポップ＋グロー（等幅数字）で強調します。比較分割では、左カード → 矢印 → 右カードの順に登場します。
+- **はみ出し対策（`textFit`）**: 見出し・章タイトルとサブタイトル・Shorts の数字ピルを 2 行以内に自動縮小します。日本語の改行で「4 / 県」「700 / 個分」のように数字と助数詞が分かれないようにし、末尾 1〜2 字だけの孤立行も防ぎます。
+- **Shorts**:
+  - フック直下にストーリー進行バーを追加しました。
+  - 2カット目以降は暗転フェードをやめ、パンチイン＋フラッシュに変更しました。
+  - 数字ピルとクレジットを右側 UI（いいね・コメント欄）を避けたセーフエリアに収め、クレジットは最小 20px にしました。
+  - 30fps 決め打ちだったタイミング計算を、実際の fps で計算するよう修正しました。
+- **プロンプト修正**: `prompts/script.md` に、スキーマで不正な `camera_motion: "pull_out"` を指示していた箇所がありました。これを `zoom_out` に直し、脚本の強制リトライの原因を取り除きました。
 
 ## テスト
 
