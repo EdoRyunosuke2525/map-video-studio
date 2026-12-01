@@ -208,6 +208,15 @@
         ],
         "additionalProperties": false
       }
+    },
+    "youtube_video_id": {
+      "type": "string"
+    },
+    "youtube_url": {
+      "type": "string"
+    },
+    "publish_at": {
+      "type": "string"
     }
   },
   "required": [

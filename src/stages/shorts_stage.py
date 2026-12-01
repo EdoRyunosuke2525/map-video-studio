@@ -565,6 +565,25 @@ def synthesize_shorts_audio(
 # --------------------------------------------------------------------------------------------
 
 
+# The upload stage replaces this line with the main video's URL once its videoId is known.
+MAIN_URL_PLACEHOLDER_LINE = "　※ 本編のURLは公開後にここへ追記してください（関連動画にも設定推奨）"
+
+
+def known_main_video_id(run_paths: RunPaths) -> str:
+    """Main videoId from runs/<id>/publish_ledger.json (if the long-form video was uploaded)."""
+    ledger_file = run_paths.root / "publish_ledger.json"
+    if not ledger_file.is_file():
+        return ""
+    try:
+        ledger = json.loads(ledger_file.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return ""
+    main = (ledger.get("entries") or {}).get("main") or {}
+    if main.get("status") == "uploaded" and main.get("video_id"):
+        return str(main["video_id"])
+    return str(ledger.get("main_video_id") or "")
+
+
 def build_short_metadata(
     cfg: PipelineConfig,
     run_paths: RunPaths,
@@ -580,6 +599,8 @@ def build_short_metadata(
     timings = _load_json(run_paths.timings_file)
     credit = summarize_credits(sources, credits, timings, cfg, voice_log_path=run_paths.logs_dir / "voice_log.json")
     main_title = main_video_title(run_paths, plan_data, script_data)
+    main_id = known_main_video_id(run_paths)
+    main_url = f"https://www.youtube.com/watch?v={main_id}" if main_id else ""
 
     hashtags: list[str] = []
     for tag in list(short.get("hashtags") or []) + list(settings.get("default_hashtags") or []):
@@ -599,7 +620,7 @@ def build_short_metadata(
         str(short.get("description_lead") or "").strip(),
         "",
         f"▶ 本編（フル解説）: {main_title}",
-        "　※ 本編のURLは公開後にここへ追記してください（関連動画にも設定推奨）",
+        f"　{main_url}" if main_url else MAIN_URL_PLACEHOLDER_LINE,
         "",
         "【主な出典】",
         *(key_sources or ["・国土地理院 地理院タイル ほか（本編の概要欄に詳細）"]),
@@ -632,6 +653,7 @@ def build_short_metadata(
         "main_video_title": main_title,
         "source_scene_ids": sorted(used_scene_ids),
         "ai_disclosure": True,
+        **({"main_video_id": main_id, "main_video_url": main_url} if main_id else {}),
     }
 
 

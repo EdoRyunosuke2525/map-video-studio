@@ -37,7 +37,9 @@ from src.stages.script_stage import run_script_stage
 from src.stages.shorts_stage import run_shorts_stage, shorts_settings
 from src.stages.theme_stage import run_theme_stage
 from src.stages.thumbnail_stage import generate_thumbnail_spec, run_thumbnail_stage
+from src.stages.upload_stage import run_upload_stage, upload_settings
 from src.stages.voice_stage import run_voice_stage
+from src.youtube_client import YouTubeUploadError, redact
 from tts.aivisspeech_setup import setup_aivisspeech
 
 STAGES = [
@@ -54,6 +56,8 @@ STAGES = [
     "fetch-render",
     "setup-aivisspeech",
     "llm-usage",
+    "upload",
+    "youtube-auth",
     "all",
 ]
 JST = timezone(timedelta(hours=9))
@@ -226,6 +230,68 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="shorts: re-design 07_shorts/shorts.json with the LLM even if it already exists.",
     )
+    upload_toggle = parser.add_mutually_exclusive_group()
+    upload_toggle.add_argument(
+        "--upload",
+        "--auto-upload",
+        dest="auto_upload",
+        action="store_const",
+        const=True,
+        default=None,
+        help=(
+            "Upload to YouTube (scheduled) after the video is ready: end of 'all', after "
+            "'render' / 'remote-render' / 'fetch-render' / 'shorts' (default: youtube_upload.enabled, 'all' only)."
+        ),
+    )
+    upload_toggle.add_argument(
+        "--no-upload",
+        dest="auto_upload",
+        action="store_const",
+        const=False,
+        help="Never upload to YouTube in this invocation (overrides youtube_upload.enabled).",
+    )
+    parser.add_argument(
+        "--publish-at",
+        "--schedule-at",
+        dest="publish_at",
+        type=str,
+        default=None,
+        help=(
+            "upload: main video publish time in JST. 'YYYY-MM-DD' (18:00 that day), 'HH:MM' (next free day), "
+            "'YYYY-MM-DD HH:MM', or ISO 8601 with offset. Default: next free day at 18:00 JST."
+        ),
+    )
+    parser.add_argument("--publish-date", dest="publish_date", type=str, default=None, help="upload: main video date (YYYY-MM-DD, JST).")
+    parser.add_argument("--publish-time", dest="publish_time", type=str, default=None, help="upload: main video time (HH:MM JST, default 18:00).")
+    parser.add_argument(
+        "--privacy",
+        type=str,
+        default=None,
+        choices=["private", "unlisted", "public"],
+        help="upload: privacy for --no-schedule uploads (scheduled uploads are private until publishAt).",
+    )
+    parser.add_argument("--no-schedule", action="store_true", help="upload: upload now without publishAt (uses --privacy).")
+    parser.add_argument(
+        "--main-video-id",
+        type=str,
+        default=None,
+        help="upload: videoId of an already-published main video to link the Shorts to (if not in the ledger).",
+    )
+    parser.add_argument(
+        "--shorts-only",
+        action="store_true",
+        help="upload: upload only the Shorts (link them to the main video from the ledger / --main-video-id).",
+    )
+    parser.add_argument(
+        "--force-upload",
+        action="store_true",
+        help="upload: upload again even if publish_ledger.json says it was already uploaded (creates a new video).",
+    )
+    parser.add_argument(
+        "--headless",
+        action="store_true",
+        help="youtube-auth: copy/paste OAuth flow for machines without a local browser.",
+    )
     parser.add_argument(
         "--workflow-run-id",
         type=str,
@@ -325,6 +391,44 @@ def _run_shorts(cfg, run_paths: RunPaths, args: argparse.Namespace, llm_runner: 
     return summary
 
 
+def _upload(cfg, run_paths: RunPaths, args: argparse.Namespace, *, include_shorts: bool | None) -> dict:
+    summary = run_upload_stage(
+        cfg,
+        run_paths,
+        publish_at=args.publish_at,
+        publish_date=args.publish_date,
+        publish_time=args.publish_time,
+        include_shorts=include_shorts,
+        include_main=not args.shorts_only,
+        privacy=args.privacy,
+        no_schedule=bool(args.no_schedule),
+        main_video_id=args.main_video_id,
+        force=bool(args.force_upload),
+        dry_run=bool(args.dry_run),
+    )
+    print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
+    return summary
+
+
+def _maybe_auto_upload(cfg, run_paths: RunPaths, args: argparse.Namespace, *, include_shorts: bool | None, config_default: bool) -> int:
+    """Auto-upload hook used after rendering. Returns a process exit code."""
+    enabled = args.auto_upload if args.auto_upload is not None else config_default
+    if not enabled:
+        return 0
+    print(f"[upload] auto-upload to YouTube for {run_paths.run_id}", flush=True)
+    try:
+        _upload(cfg, run_paths, args, include_shorts=include_shorts)
+    except (YouTubeUploadError, ValueError, TimeoutError) as exc:
+        print(
+            f"[upload] ERROR: {redact(exc)}\n[upload] Rendered files are kept; retry with: "
+            f".venv\\Scripts\\python.exe pipeline.py upload --run-id {run_paths.run_id}",
+            file=sys.stderr,
+            flush=True,
+        )
+        return 1
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
@@ -341,6 +445,8 @@ def main(argv: list[str] | None = None) -> int:
         if args.with_shorts is not None
         else bool(shorts_settings(cfg).get("enabled", True))
     )
+
+    upload_cfg_enabled = bool(upload_settings(cfg).get("enabled", False))
 
     if stage == "all" and args.remote_render:
         preflight_remote_render(
@@ -361,6 +467,30 @@ def main(argv: list[str] | None = None) -> int:
         from src.llm_usage import summarize_llm_usage
 
         print(json.dumps(summarize_llm_usage(open_run(cfg.runs_dir, args.run_id).logs_dir), ensure_ascii=False, indent=2), flush=True)
+        return 0
+
+    if stage == "youtube-auth":
+        from src.youtube_client import auth_paths, load_credentials
+
+        settings = upload_settings(cfg)
+        try:
+            load_credentials(cfg.repo_root, settings, interactive=True, headless=bool(args.headless))
+        except YouTubeUploadError as exc:
+            print(f"[youtube-auth] ERROR: {exc}", file=sys.stderr, flush=True)
+            return 1
+        _secret, token = auth_paths(cfg.repo_root, settings)
+        print(f"[youtube-auth] OK (token: {token})", flush=True)
+        return 0
+
+    if stage == "upload":
+        if not args.run_id:
+            parser.error("--run-id is required for 'upload'.")
+        run_paths = open_run(cfg.runs_dir, args.run_id)
+        try:
+            _upload(cfg, run_paths, args, include_shorts=args.with_shorts)
+        except (YouTubeUploadError, ValueError, TimeoutError) as exc:
+            print(f"[upload] ERROR: {redact(exc)}", file=sys.stderr, flush=True)
+            return 1
         return 0
 
     if stage == "setup-aivisspeech":
@@ -448,10 +578,10 @@ def main(argv: list[str] | None = None) -> int:
                 target="shorts",
             )
             print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
-            return 0
+            return _maybe_auto_upload(cfg, run_paths, args, include_shorts=True, config_default=False)
         summary = _run_shorts(cfg, run_paths, args, llm_runner, render=True)
         print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
-        return 0
+        return _maybe_auto_upload(cfg, run_paths, args, include_shorts=True, config_default=False)
 
     if stage == "thumbnail":
         thumb_path = run_thumbnail_stage(
@@ -486,7 +616,9 @@ def main(argv: list[str] | None = None) -> int:
             workflow_run_id=args.workflow_run_id,
         )
         print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
-        return 0
+        if not summary.get("downloaded"):
+            return 0
+        return _maybe_auto_upload(cfg, run_paths, args, include_shorts=args.with_shorts, config_default=False)
 
     if stage == "remote-render" or (stage in {"render", "all"} and args.remote_render):
         has_shorts = run_paths.shorts_spec_file.exists() and (stage != "all" or want_shorts)
@@ -502,7 +634,13 @@ def main(argv: list[str] | None = None) -> int:
         )
         print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
         print(f"[remote-render] wrote {run_paths.video_file}", flush=True)
-        return 0
+        return _maybe_auto_upload(
+            cfg,
+            run_paths,
+            args,
+            include_shorts=has_shorts,
+            config_default=stage == "all" and upload_cfg_enabled,
+        )
 
     if stage in {"render", "all"}:
         video_path = run_render_stage(
@@ -524,6 +662,13 @@ def main(argv: list[str] | None = None) -> int:
             print(f"[thumbnail] wrote {thumb_path}", flush=True)
             if want_shorts:
                 _run_shorts(cfg, run_paths, args, llm_runner, render=True)
+        return _maybe_auto_upload(
+            cfg,
+            run_paths,
+            args,
+            include_shorts=want_shorts if stage == "all" else args.with_shorts,
+            config_default=stage == "all" and upload_cfg_enabled,
+        )
 
     return 0
 

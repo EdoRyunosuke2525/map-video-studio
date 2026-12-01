@@ -89,6 +89,7 @@ schemas:
   youtube_metadata: schemas/youtube_metadata.schema.json
   shorts: schemas/shorts.schema.json
   short_metadata: schemas/short_metadata.schema.json
+  publish_ledger: schemas/publish_ledger.schema.json
 
 planning:
   target_duration_minutes: 12
@@ -461,6 +462,8 @@ video:
   render_timeout_per_video_minute_sec: 480
   remotion_dir: remotion
   composition_id: TochiDocumentary
+  # Thin segmented chapter-progress bar along the top edge of the long-form video.
+  show_chapter_progress: true
   browser_executable: ""
   ffmpeg_executable: ""
 
@@ -532,3 +535,50 @@ shorts:
       speed_scale: 1.06
     edge_tts:
       rate: "+2%"
+
+# YouTube Data API v3 auto-upload (videos.insert + thumbnails.set, scheduled via status.publishAt).
+#   Existing run:  pipeline.py upload --run-id <id> [--publish-at 2026-12-05] [--no-shorts] [--dry-run]
+#   While creating: pipeline.py all --upload   (or set enabled: true; --no-upload overrides)
+# Order is always main -> short_01 -> short_02 so the main videoId is known before each Short is
+# uploaded. State (video ids, publish times, related-video link status) is kept per run in
+# runs/<run_id>/publish_ledger.json to prevent double uploads. OAuth files stay in secrets/ (gitignored).
+youtube_upload:
+  enabled: false           # auto-upload at the end of `all` (CLI --upload / --no-upload win)
+  include_shorts: true     # also upload out/shorts/short_0N/ (CLI --with-shorts / --no-shorts win)
+  privacy_status: private  # used only for --no-schedule uploads; scheduled uploads are private until publishAt
+  notify_subscribers: true
+  self_declared_made_for_kids: false
+  # status.containsSyntheticMedia ("altered or synthetic content" label). The narration is a
+  # synthetic voice but nothing depicts realistic people/events, so it is off by default.
+  contains_synthetic_media: false
+  set_thumbnail: true          # thumbnails.set for the main video (requires a verified channel)
+  shorts_set_thumbnail: false  # YouTube ignores custom thumbnails on most Shorts; cover is in the video
+  thumbnail_max_bytes: 2000000 # larger PNGs are re-encoded as JPEG before upload (API limit 2 MB)
+  chunk_size_mb: 16            # resumable upload chunk size
+  max_retries: 8               # retries for 5xx / network errors (exponential backoff)
+  lock_timeout_sec: 21600      # uploads from parallel runs are serialized via runs/.youtube_upload.lock
+  schedule:
+    main_time: "18:00"         # JST default publish time of the long-form video
+    shorts_slots:              # 2 Shorts: same day 19:00, next day 12:00 (relative to the main video's day)
+      - {day_offset: 0, time: "19:00"}
+      - {day_offset: 1, time: "12:00"}
+    single_short_slot: {day_offset: 0, time: "19:00"}  # when the run has only one Short
+    min_lead_minutes: 60       # every slot must be at least this far in the future
+    min_gap_after_main_minutes: 60      # Shorts never go live before / right at the main video
+    min_gap_between_shorts_minutes: 120
+    max_main_per_day: 1        # auto dates skip days already holding a main video in any ledger
+    start_date: ""             # optional earliest auto date (YYYY-MM-DD)
+    search_days: 60
+  related_video:
+    # Field names probed in the live API discovery document (Video snippet/status/contentDetails).
+    # The Data API v3 (discovery rev 20261104) has none, so the fallback below is used and the
+    # reason is recorded in the ledger; the probe makes the pipeline adopt such a field automatically.
+    api_field_candidates: ["relatedVideoId", "relatedVideo", "shortsRelatedVideoId", "linkedVideoId"]
+    description_link: true          # put https://www.youtube.com/watch?v=<main_video_id> in each Short's description
+    relink_existing_shorts: true    # videos.update Shorts uploaded before the main videoId was known
+  auth:
+    client_secret_file: secrets/youtube_client_secret.json  # env YOUTUBE_CLIENT_SECRET_FILE overrides
+    token_file: secrets/youtube_token.json                  # env YOUTUBE_TOKEN_FILE overrides
+    scopes:
+      - https://www.googleapis.com/auth/youtube.upload
+      - https://www.googleapis.com/auth/youtube

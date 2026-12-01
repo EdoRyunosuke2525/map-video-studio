@@ -125,6 +125,11 @@ class RunPaths:
         return self.shorts_out_dir / short_id
 
     @property
+    def publish_ledger_file(self) -> Path:
+        """YouTube upload ledger (run root, so fetch-render's out/ refresh never clobbers it)."""
+        return self.root / "publish_ledger.json"
+
+    @property
     def meta_file(self) -> Path:
         return self.logs_dir / "run_meta.json"
 

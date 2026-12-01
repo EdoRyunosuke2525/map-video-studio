@@ -53,3 +53,9 @@ config/pronunciation_dict.local.yaml
 config/*.local.yaml
 config/*.local.yml
 *.secrets.yaml
+
+# YouTube OAuth client / tokens (pipeline.py youtube-auth) — never commit
+secrets/
+client_secret*.json
+*youtube_token*.json
+runs/publish_ledger*.json

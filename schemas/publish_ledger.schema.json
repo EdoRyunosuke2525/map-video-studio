@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PublishLedger",
+  "description": "runs/<run_id>/publish_ledger.json — YouTube upload state per run (main video + Shorts). Never contains credentials.",
+  "type": "object",
+  "properties": {
+    "version": { "type": "integer", "minimum": 1 },
+    "run_id": { "type": "string", "minLength": 1 },
+    "updated_at": { "type": "string" },
+    "main_video_id": { "type": "string" },
+    "entries": {
+      "type": "object",
+      "propertyNames": { "pattern": "^(main|short_0[1-9])$" },
+      "additionalProperties": { "$ref": "#/$defs/entry" }
+    }
+  },
+  "required": ["version", "run_id", "entries"],
+  "additionalProperties": false,
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "properties": {
+        "kind": { "type": "string", "pattern": "^(main|short_0[1-9])$" },
+        "status": { "type": "string", "enum": ["planned", "uploading", "uploaded", "failed"] },
+        "video_id": { "type": "string" },
+        "url": { "type": "string" },
+        "title": { "type": "string" },
+        "publish_at": { "type": "string", "description": "RFC 3339 (JST +09:00); empty when published immediately" },
+        "privacy_status": { "type": "string", "enum": ["private", "unlisted", "public"] },
+        "video_path": { "type": "string" },
+        "file": {
+          "type": "object",
+          "properties": {
+            "size": { "type": "integer", "minimum": 0 },
+            "sha256_head": { "type": "string" }
+          },
+          "additionalProperties": false
+        },
+        "attempts": { "type": "integer", "minimum": 0 },
+        "started_at": { "type": "string" },
+        "uploaded_at": { "type": "string" },
+        "updated_at": { "type": "string" },
+        "last_error": { "type": "string" },
+        "thumbnail_status": { "type": "string", "enum": ["set", "failed", "skipped"] },
+        "thumbnail_error": { "type": "string" },
+        "main_video_id": { "type": "string" },
+        "related_video_status": {
+          "type": "string",
+          "enum": ["api_linked", "description_linked", "pending_main_video", "failed", "not_applicable"]
+        },
+        "related_video_reason": { "type": "string" }
+      },
+      "required": ["kind"],
+      "additionalProperties": false
+    }
+  }
+}
