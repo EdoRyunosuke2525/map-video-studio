@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ShortsSpec",
+  "description": "07_shorts/shorts.json: 1-2 vertical YouTube Shorts cut from one long-form run (one LLM call designs all of them).",
+  "type": "object",
+  "properties": {
+    "generated_at": { "type": "string" },
+    "source": { "type": "string" },
+    "shorts": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "properties": {
+          "short_id": { "type": "string", "pattern": "^short_0[1-9]$" },
+          "angle": {
+            "type": "string",
+            "enum": ["cold_open_mystery", "aha_reveal", "myth_bust", "comparison", "surprising_number"]
+          },
+          "source_scene_ids": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 8,
+            "items": { "type": "string" }
+          },
+          "hook_text": { "type": "string", "minLength": 4, "maxLength": 20 },
+          "cover_top": { "type": "string", "minLength": 2, "maxLength": 12 },
+          "cover_bottom": { "type": "string", "minLength": 2, "maxLength": 14 },
+          "cover_emphasis": { "type": "string", "maxLength": 10 },
+          "title": { "type": "string", "minLength": 8, "maxLength": 100 },
+          "description_lead": { "type": "string", "minLength": 10, "maxLength": 240 },
+          "hashtags": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 6,
+            "items": { "type": "string", "pattern": "^#[^\\s#]{1,30}$" }
+          },
+          "segments": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 8,
+            "items": {
+              "type": "object",
+              "properties": {
+                "narration": { "type": "string", "minLength": 6, "maxLength": 140 },
+                "caption_lines": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 5,
+                  "items": { "type": "string", "minLength": 1, "maxLength": 24 }
+                },
+                "visual_scene_id": { "type": "string", "minLength": 1 },
+                "on_screen_text": { "type": "string", "maxLength": 14 },
+                "emphasis": { "type": "array", "maxItems": 3, "items": { "type": "string", "maxLength": 12 } }
+              },
+              "required": ["narration", "caption_lines", "visual_scene_id"],
+              "additionalProperties": false
+            }
+          },
+          "cta_text": { "type": "string", "minLength": 2, "maxLength": 18 },
+          "reading_overrides": {
+            "type": "array",
+            "maxItems": 12,
+            "items": {
+              "type": "object",
+              "properties": {
+                "surface": { "type": "string", "minLength": 1 },
+                "reading": { "type": "string", "minLength": 1 }
+              },
+              "required": ["surface", "reading"],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "short_id",
+          "angle",
+          "source_scene_ids",
+          "hook_text",
+          "cover_top",
+          "cover_bottom",
+          "title",
+          "description_lead",
+          "hashtags",
+          "segments",
+          "cta_text"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["shorts"],
+  "additionalProperties": false
+}

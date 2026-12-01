@@ -1,4 +1,4 @@
-import { DocumentaryProps, ThumbnailProps } from "./types";
+import { DocumentaryProps, ShortVideoProps, ThumbnailProps } from "./types";
 
 export const DEFAULT_DOCUMENTARY_PROPS: DocumentaryProps = {
   assetBase: "run_assets",
@@ -169,5 +169,54 @@ export const DEFAULT_THUMBNAIL_PROPS: ThumbnailProps = {
   backdropFallback: "",
   videoTitle: DEFAULT_DOCUMENTARY_PROPS.script.video_title,
   targetPlace: DEFAULT_DOCUMENTARY_PROPS.script.target_place,
+  assetBase: "run_assets",
+};
+
+export const DEFAULT_SHORT_PROPS: ShortVideoProps = {
+  short: {
+    short_id: "short_01",
+    angle: "cold_open_mystery",
+    source_scene_ids: [DEFAULT_DOCUMENTARY_PROPS.script.scenes[0]?.scene_id ?? "s01"],
+    hook_text: "なぜここに街が？",
+    cover_top: "なぜここに",
+    cover_bottom: "街ができた？",
+    title: "なぜここに街ができた？ #Shorts",
+    description_lead: "地図を重ねると見えてくる街の成り立ち。",
+    hashtags: ["#Shorts"],
+    segments: [
+      {
+        narration: "地図を重ねると、街の成り立ちが見えてきます。",
+        caption_lines: ["地図を重ねると", "街の成り立ちが見えてくる"],
+        visual_scene_id: DEFAULT_DOCUMENTARY_PROPS.script.scenes[0]?.scene_id ?? "s01",
+      },
+    ],
+    cta_text: "続きは本編で",
+  },
+  timeline: {
+    short_id: "short_01",
+    fps: 30,
+    width: 1080,
+    height: 1920,
+    total_frames: 60,
+    total_duration_sec: 2,
+    segments: [
+      {
+        index: 0,
+        start_frame: 0,
+        duration_frames: 45,
+        audio_file: "",
+        audio_duration_sec: 1.5,
+        visual_scene_id: DEFAULT_DOCUMENTARY_PROPS.script.scenes[0]?.scene_id ?? "s01",
+        subtitle_chunks: [],
+      },
+    ],
+    end_card_start_frame: 45,
+    end_card_frames: 15,
+  },
+  script: DEFAULT_DOCUMENTARY_PROPS.script,
+  mapData: DEFAULT_DOCUMENTARY_PROPS.mapData,
+  credits: DEFAULT_DOCUMENTARY_PROPS.credits,
+  mainTitle: DEFAULT_DOCUMENTARY_PROPS.script.video_title,
+  channelName: "見えてくる地理",
   assetBase: "run_assets",
 };

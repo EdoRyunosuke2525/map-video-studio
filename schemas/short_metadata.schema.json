@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ShortYouTubeMetadata",
+  "description": "out/shorts/<short_id>/youtube_metadata.json for one vertical YouTube Short.",
+  "type": "object",
+  "properties": {
+    "generated_at": { "type": "string", "minLength": 1 },
+    "run_id": { "type": "string", "minLength": 1 },
+    "short_id": { "type": "string", "pattern": "^short_0[1-9]$" },
+    "angle": { "type": "string" },
+    "title": { "type": "string", "minLength": 5, "maxLength": 100, "pattern": "(?i)#shorts" },
+    "description": { "type": "string", "minLength": 20 },
+    "hashtags": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 5,
+      "items": { "type": "string", "pattern": "^#[^\\s#]{1,30}$" }
+    },
+    "tags": { "type": "array", "maxItems": 10, "items": { "type": "string" } },
+    "category_id": { "type": "string" },
+    "default_language": { "type": "string" },
+    "privacy_status": { "type": "string", "enum": ["private", "unlisted", "public"] },
+    "duration_sec": { "type": "number", "minimum": 0, "maximum": 180 },
+    "video_path": { "type": "string" },
+    "thumbnail_path": { "type": "string" },
+    "main_video_title": { "type": "string" },
+    "source_scene_ids": { "type": "array", "items": { "type": "string" } },
+    "ai_disclosure": { "type": "boolean" }
+  },
+  "required": ["run_id", "short_id", "title", "description", "hashtags", "video_path", "thumbnail_path", "main_video_title"],
+  "additionalProperties": false
+}

@@ -107,6 +107,114 @@ def prepare_tts_text(
     return result.text, result.as_log()
 
 
+class NarrationSynthesizer:
+    """TTS with sticky fallback + TTS-only reading dictionary, shared by voice and shorts stages.
+
+    `synthesize(narration, output_stem)` returns (TTSResult, tts_text, applied_readings,
+    backend_used). Kana readings are applied only to the text sent to the engine; callers keep
+    the original kanji for subtitles.
+    """
+
+    def __init__(
+        self,
+        cfg: PipelineConfig,
+        script_data: dict[str, Any] | None,
+        *,
+        tts_backend_override: str | None = None,
+        allow_fallback: bool = True,
+        tts_cfg: dict[str, Any] | None = None,
+    ) -> None:
+        self.ffmpeg_exe, self.ffprobe_exe = resolve_ffmpeg_executables(cfg)
+        self.aivis_exe = resolve_aivisspeech_executable(cfg)
+        self.tts_cfg = tts_cfg if tts_cfg is not None else cfg.tts
+        self.allow_fallback = allow_fallback
+        self.active_backend: TTSBackend = create_tts_backend(
+            self.tts_cfg,
+            backend_override=tts_backend_override,
+            ffmpeg_executable=self.ffmpeg_exe,
+            ffprobe_executable=self.ffprobe_exe,
+            aivisspeech_executable=self.aivis_exe,
+        )
+        self.fallback_names = _build_fallback_chain(self.tts_cfg, self.active_backend.name)
+        self.cached_backends: dict[str, TTSBackend] = {self.active_backend.name: self.active_backend}
+        self.pron_dict = build_pronunciation_dictionary(self.tts_cfg, script_data, cfg.resolve_path)
+        self.engine_dict_surfaces: dict[str, set[str]] = {}
+        self.backend_transitions: list[str] = [self.active_backend.name]
+        self.warnings: list[dict[str, Any]] = []
+
+    def _engine_registered(self, backend: TTSBackend) -> set[str]:
+        if backend.name in self.engine_dict_surfaces:
+            return self.engine_dict_surfaces[backend.name]
+        registered: set[str] = set()
+        register = getattr(backend, "register_pronunciations", None)
+        if self.pron_dict is not None and len(self.pron_dict) and callable(register):
+            try:
+                registered = set(register(list(self.pron_dict.entries.values())) or [])
+            except Exception:  # noqa: BLE001 - dictionary registration is best effort
+                registered = set()
+        self.engine_dict_surfaces[backend.name] = registered
+        return registered
+
+    def tts_text_for(self, backend: TTSBackend, narration_text: str) -> tuple[str, list[dict[str, Any]]]:
+        skip = self._engine_registered(backend) if getattr(backend, "keeps_kanji_for_registered", False) else set()
+        return prepare_tts_text(narration_text, self.pron_dict, skip_surfaces=skip)
+
+    @property
+    def used_backend_name(self) -> str:
+        return "->".join(self.backend_transitions)
+
+    def synthesize(self, narration: str, output_stem: Any, label: str = "") -> tuple[Any, str, list[dict[str, Any]], TTSBackend]:
+        backend_used = self.active_backend
+        tts_text, applied_readings = self.tts_text_for(self.active_backend, narration)
+        try:
+            return self.active_backend.synthesize(tts_text, output_stem), tts_text, applied_readings, backend_used
+        except TTSBackendError as exc:
+            if not self.allow_fallback or not self.fallback_names:
+                raise
+            sticky_promote = isinstance(exc, (TTSAuthError, TTSQuotaExceededError, TTSUnavailableError))
+            last_fb_exc: Exception = exc
+            for fb_name in list(self.fallback_names):
+                if fb_name not in self.cached_backends:
+                    self.cached_backends[fb_name] = create_tts_backend(
+                        self.tts_cfg,
+                        backend_override=fb_name,
+                        ffmpeg_executable=self.ffmpeg_exe,
+                        ffprobe_executable=self.ffprobe_exe,
+                        aivisspeech_executable=self.aivis_exe,
+                    )
+                fb_backend = self.cached_backends[fb_name]
+                try:
+                    tts_text, applied_readings = self.tts_text_for(fb_backend, narration)
+                    result = fb_backend.synthesize(tts_text, output_stem)
+                    self.warnings.append(
+                        {
+                            "scene_id": label,
+                            "warning": (
+                                f"Backend '{self.active_backend.name}' failed ({exc}); "
+                                f"fell back to '{fb_backend.name}'"
+                                f"{' (sticky for remaining scenes)' if sticky_promote else ''}"
+                            ),
+                        }
+                    )
+                    if fb_backend.name not in self.backend_transitions:
+                        self.backend_transitions.append(fb_backend.name)
+                    if sticky_promote:
+                        self.active_backend = fb_backend
+                        self.fallback_names = [n for n in self.fallback_names if n != fb_name]
+                    return result, tts_text, applied_readings, fb_backend
+                except TTSBackendError as fb_exc:
+                    last_fb_exc = fb_exc
+                    continue
+            raise last_fb_exc
+
+    def close(self) -> None:
+        for backend in self.cached_backends.values():
+            try:
+                backend.close()
+            except Exception:  # noqa: BLE001
+                pass
+
+
 def run_voice_stage(
     cfg: PipelineConfig,
     run_paths: RunPaths,
@@ -118,40 +226,12 @@ def run_voice_stage(
         raise FileNotFoundError(f"02_script.json not found in {run_paths.root}. Run 'script' stage first.")
 
     script_data = json.loads(run_paths.script_file.read_text(encoding="utf-8"))
-    ffmpeg_exe, ffprobe_exe = resolve_ffmpeg_executables(cfg)
-    aivis_exe = resolve_aivisspeech_executable(cfg)
-
-    tts_cfg = cfg.tts
-    active_backend: TTSBackend = create_tts_backend(
-        tts_cfg,
-        backend_override=tts_backend_override,
-        ffmpeg_executable=ffmpeg_exe,
-        ffprobe_executable=ffprobe_exe,
-        aivisspeech_executable=aivis_exe,
+    synth = NarrationSynthesizer(
+        cfg, script_data, tts_backend_override=tts_backend_override, allow_fallback=allow_fallback
     )
-    fallback_names = _build_fallback_chain(tts_cfg, active_backend.name)
-    cached_backends: dict[str, TTSBackend] = {active_backend.name: active_backend}
-
-    pron_dict = build_pronunciation_dictionary(tts_cfg, script_data, cfg.resolve_path)
-    # Backends with an engine-side user dictionary (AivisSpeech) may keep kanji in the text.
-    engine_dict_surfaces: dict[str, set[str]] = {}
-
-    def _engine_registered(backend: TTSBackend) -> set[str]:
-        if backend.name in engine_dict_surfaces:
-            return engine_dict_surfaces[backend.name]
-        registered: set[str] = set()
-        register = getattr(backend, "register_pronunciations", None)
-        if pron_dict is not None and len(pron_dict) and callable(register):
-            try:
-                registered = set(register(list(pron_dict.entries.values())) or [])
-            except Exception:  # noqa: BLE001 - dictionary registration is best effort
-                registered = set()
-        engine_dict_surfaces[backend.name] = registered
-        return registered
-
-    def _tts_text_for(backend: TTSBackend, narration_text: str) -> tuple[str, list[dict[str, Any]]]:
-        skip = _engine_registered(backend) if getattr(backend, "keeps_kanji_for_registered", False) else set()
-        return prepare_tts_text(narration_text, pron_dict, skip_surfaces=skip)
+    ffprobe_exe = synth.ffprobe_exe
+    tts_cfg = synth.tts_cfg
+    pron_dict = synth.pron_dict
 
     fps = int(cfg.video.get("fps", 30))
     width = int(cfg.video.get("width", 1920))
@@ -165,7 +245,6 @@ def run_voice_stage(
     voice_logs: list[dict[str, Any]] = []
     timed_scenes: list[dict[str, Any]] = []
     current_frame = 0
-    backend_transitions: list[str] = [active_backend.name]
     scenes_list = script_data["scenes"]
 
     try:
@@ -174,53 +253,11 @@ def run_voice_stage(
             narration = scene["narration"]
             output_stem = run_paths.audio_dir / scene_id
 
-            backend_used = active_backend
-            tts_text, applied_readings = _tts_text_for(active_backend, narration)
-            try:
-                tts_result = active_backend.synthesize(tts_text, output_stem)
-            except TTSBackendError as exc:
-                if not allow_fallback or not fallback_names:
-                    raise
-                sticky_promote = isinstance(
-                    exc, (TTSAuthError, TTSQuotaExceededError, TTSUnavailableError)
-                )
-                tts_result = None
-                last_fb_exc: Exception = exc
-                for fb_name in list(fallback_names):
-                    if fb_name not in cached_backends:
-                        cached_backends[fb_name] = create_tts_backend(
-                            tts_cfg,
-                            backend_override=fb_name,
-                            ffmpeg_executable=ffmpeg_exe,
-                            ffprobe_executable=ffprobe_exe,
-                            aivisspeech_executable=aivis_exe,
-                        )
-                    fb_backend = cached_backends[fb_name]
-                    try:
-                        tts_text, applied_readings = _tts_text_for(fb_backend, narration)
-                        tts_result = fb_backend.synthesize(tts_text, output_stem)
-                        backend_used = fb_backend
-                        voice_logs.append(
-                            {
-                                "scene_id": scene_id,
-                                "warning": (
-                                    f"Backend '{active_backend.name}' failed ({exc}); "
-                                    f"fell back to '{fb_backend.name}'"
-                                    f"{' (sticky for remaining scenes)' if sticky_promote else ''}"
-                                ),
-                            }
-                        )
-                        if fb_backend.name not in backend_transitions:
-                            backend_transitions.append(fb_backend.name)
-                        if sticky_promote:
-                            active_backend = fb_backend
-                            fallback_names = [n for n in fallback_names if n != fb_name]
-                        break
-                    except TTSBackendError as fb_exc:
-                        last_fb_exc = fb_exc
-                        continue
-                if tts_result is None:
-                    raise last_fb_exc
+            tts_result, tts_text, applied_readings, backend_used = synth.synthesize(
+                narration, output_stem, label=scene_id
+            )
+            while synth.warnings:
+                voice_logs.append(synth.warnings.pop(0))
 
             measured_sec = measure_audio_duration(tts_result.audio_path, ffprobe_executable=ffprobe_exe)
             show_card = bool(scene.get("show_chapter_card", False))
@@ -280,13 +317,9 @@ def run_voice_stage(
             )
             current_frame += duration_frames
     finally:
-        for backend in cached_backends.values():
-            try:
-                backend.close()
-            except Exception:  # noqa: BLE001
-                pass
+        synth.close()
 
-    used_backend_name = "->".join(backend_transitions)
+    used_backend_name = synth.used_backend_name
     timings = {
         "fps": fps,
         "width": width,

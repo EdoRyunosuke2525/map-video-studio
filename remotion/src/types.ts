@@ -739,6 +739,50 @@ export interface ThumbnailIllustrationElements {
 
 export type ThumbnailConcept = "map_focus" | "illustration_compare" | "hook_banner";
 
+export type BoundaryLineStyle = "white_casing_dark_dash" | "white_casing_dark_solid" | "white_casing_red_dash";
+
+/** Requested administrative boundary layer (06_thumbnail.json, per variant). */
+export interface ThumbnailBoundarySpec {
+  mode?: "auto" | "on" | "off";
+  level?: "prefecture" | "municipality" | "both";
+  emphasize?: string[];
+  line_style?: BoundaryLineStyle;
+  show_labels?: boolean;
+  label_names?: string[];
+}
+
+export interface ThumbnailBoundaryLine {
+  level: "prefecture" | "municipality";
+  emphasized: boolean;
+  /** 1920x1080 projection canvas coordinates. */
+  points: [number, number][];
+}
+
+export interface ThumbnailBoundaryLabel {
+  name: string;
+  label: string;
+  x: number;
+  y: number;
+  level: "prefecture" | "municipality";
+  emphasized: boolean;
+}
+
+/** Projected boundary lines + labels computed by src/assets/admin_boundaries.py. */
+export interface ThumbnailBoundaryOverlay {
+  level: "prefecture" | "municipality" | "both";
+  line_style: BoundaryLineStyle;
+  lines: ThumbnailBoundaryLine[];
+  labels: ThumbnailBoundaryLabel[];
+  source: "mlit_n03" | "natural_earth";
+  credit?: string;
+}
+
+export interface YouTubeTitleOption {
+  title: string;
+  pattern: "question" | "number_gap" | "contrast" | "list" | "reveal";
+  rationale?: string;
+}
+
 export interface ThumbnailSpec {
   variant_id?: string;
   concept?: ThumbnailConcept;
@@ -754,12 +798,14 @@ export interface ThumbnailSpec {
   map_callout: string;
   text_layout?: ThumbnailTextLayout;
   illustration_elements?: ThumbnailIllustrationElements;
+  boundary_overlay?: ThumbnailBoundarySpec;
 }
 
 /** Stored 06_thumbnail.json: top-level mirrors the recommended variant. */
 export interface ThumbnailSpecFile extends ThumbnailSpec {
   variants?: ThumbnailSpec[];
   recommended_index?: number;
+  youtube_titles?: { options: YouTubeTitleOption[]; recommended_index?: number };
 }
 
 /** Numbered place pin projected from the thumbnail's own framing (e.g. every city of a 「〇選」 list). */
@@ -797,9 +843,88 @@ export interface ThumbnailProps {
   projectedCompareItems?: ProjectedThumbnailCompareItem[];
   projectedNeighborCities?: ProjectedThumbnailNeighborCity[];
   projectedPins?: ProjectedThumbnailPin[];
+  boundaryOverlay?: ThumbnailBoundaryOverlay;
   mapView?: { lat: number; lon: number; zoom: number };
   framingReport?: ThumbnailFramingReport;
   videoTitle: string;
   targetPlace: string;
   assetBase: string;
+}
+
+// --------------------------------------------------------------------------------------------
+// YouTube Shorts (vertical 1080x1920). Mirrors schemas/shorts.schema.json + the timeline that
+// src/stages/shorts_stage.py writes to runs/<run_id>/07_shorts/<short_id>/timeline.json.
+// --------------------------------------------------------------------------------------------
+
+export type ShortAngle = "cold_open_mystery" | "aha_reveal" | "myth_bust" | "comparison" | "surprising_number";
+
+export interface ShortSegmentSpec {
+  narration: string;
+  caption_lines: string[];
+  visual_scene_id: string;
+  on_screen_text?: string;
+  emphasis?: string[];
+}
+
+export interface ShortSpec {
+  short_id: string;
+  angle: ShortAngle;
+  source_scene_ids: string[];
+  hook_text: string;
+  cover_top: string;
+  cover_bottom: string;
+  cover_emphasis?: string;
+  title: string;
+  description_lead: string;
+  hashtags: string[];
+  segments: ShortSegmentSpec[];
+  cta_text: string;
+  reading_overrides?: ReadingOverride[];
+}
+
+export interface ShortsSpecFile {
+  generated_at?: string;
+  source?: string;
+  shorts: ShortSpec[];
+}
+
+export interface ShortSegmentTiming {
+  index: number;
+  start_frame: number;
+  duration_frames: number;
+  audio_file: string;
+  audio_duration_sec: number;
+  visual_scene_id: string;
+  on_screen_text?: string;
+  credit_line?: string;
+  subtitle_chunks: SubtitleChunk[];
+}
+
+export interface ShortTimeline {
+  short_id: string;
+  fps: number;
+  width: number;
+  height: number;
+  total_frames: number;
+  total_duration_sec: number;
+  segments: ShortSegmentTiming[];
+  end_card_start_frame: number;
+  end_card_frames: number;
+  audio_backend?: string;
+}
+
+export interface ShortVideoProps {
+  short: ShortSpec;
+  timeline: ShortTimeline;
+  script: ScriptData;
+  mapData: MapData;
+  credits: CreditsData;
+  mainTitle: string;
+  channelName: string;
+  assetBase: string;
+  bgmPath?: string;
+  bgmVolume?: number;
+  /** Cover still only: backdrop image (relative to assetBase) behind the cover text. */
+  coverBackdrop?: string;
+  coverSceneId?: string;
 }

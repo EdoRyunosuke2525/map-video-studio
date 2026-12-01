@@ -27,6 +27,11 @@ on:
         required: false
         default: "7"
         type: string
+      render_target:
+        description: "What to render: main (long-form + thumbnails), shorts (07_shorts only) or all"
+        required: false
+        default: ""
+        type: string
       upload_release:
         description: "Also attach video.mp4 to a Draft GitHub Release"
         required: false
@@ -38,6 +43,8 @@ on:
     paths:
       - "runs/**/02_script.json"
       - "runs/**/05_timings.json"
+      - "runs/**/07_shorts/shorts.json"
+      - "runs/**/render_request.json"
 
 concurrency:
   group: render-${{ inputs.run_id || github.ref_name }}
@@ -76,6 +83,22 @@ jobs:
             exit 1
           fi
 
+          # main | shorts | all — workflow input first, then the staged render_request.json
+          # (push-triggered runs have no inputs), else main.
+          TARGET="${{ inputs.render_target }}"
+          if [[ -z "$TARGET" && -f "runs/${RUN_ID}/render_request.json" ]]; then
+            TARGET=$(python -c "import json,sys; print(json.load(open(sys.argv[1], encoding='utf-8')).get('target', 'main'))" "runs/${RUN_ID}/render_request.json")
+          fi
+          [[ -n "$TARGET" ]] || TARGET="main"
+          case "$TARGET" in main|shorts|all) ;; *) echo "ERROR: unknown render_target '$TARGET'" >&2; exit 1 ;; esac
+          if [[ "$TARGET" != "main" && ! -f "runs/${RUN_ID}/07_shorts/shorts.json" ]]; then
+            echo "ERROR: render_target=$TARGET but runs/${RUN_ID}/07_shorts/shorts.json is missing." >&2
+            exit 1
+          fi
+          RENDER_MAIN=false; RENDER_SHORTS=false
+          [[ "$TARGET" == "main" || "$TARGET" == "all" ]] && RENDER_MAIN=true
+          [[ "$TARGET" == "shorts" || "$TARGET" == "all" ]] && RENDER_SHORTS=true
+
           REFRESH_ASSETS="${{ inputs.refresh_assets }}"
           if [[ -z "$REFRESH_ASSETS" ]]; then
             REFRESH_ASSETS="false"
@@ -96,6 +119,9 @@ jobs:
           echo "crf=${CRF}" >> "$GITHUB_OUTPUT"
           echo "concurrency=${CONCURRENCY}" >> "$GITHUB_OUTPUT"
           echo "retention_days=${RETENTION_DAYS}" >> "$GITHUB_OUTPUT"
+          echo "render_target=${TARGET}" >> "$GITHUB_OUTPUT"
+          echo "render_main=${RENDER_MAIN}" >> "$GITHUB_OUTPUT"
+          echo "render_shorts=${RENDER_SHORTS}" >> "$GITHUB_OUTPUT"
 
       - name: Install FFmpeg and Japanese CJK fonts (Sans + Serif)
         run: |
@@ -156,6 +182,7 @@ jobs:
           nproc; free -h; df -h .
 
       - name: Render video with Remotion
+        if: steps.meta.outputs.render_main == 'true'
         env:
           REMOTION_USE_MANAGED_BROWSER: "1"
           # Long-form renders bundle 40+ scenes of map data; give the Node bundler/renderer headroom.
@@ -171,11 +198,25 @@ jobs:
       # No --offline: the staged 06_thumbnail.json is reused (no LLM call), but GSI relief/pale
       # tiles must be fetched so the map is framed on the thumbnail's own subjects.
       - name: Render YouTube thumbnails (1280x720, 2-3 variants) with Remotion
+        if: steps.meta.outputs.render_main == 'true'
         env:
           REMOTION_USE_MANAGED_BROWSER: "1"
         run: |
           python pipeline.py thumbnail \
             --run-id "${{ steps.meta.outputs.run_id }}" \
+            --managed-browser
+
+      # Shorts are designed + narrated locally (07_shorts/ is staged); the runner only renders
+      # the vertical videos + covers and writes out/shorts/<short_id>/youtube_* metadata.
+      - name: Render YouTube Shorts (1080x1920) with Remotion
+        if: steps.meta.outputs.render_shorts == 'true'
+        env:
+          REMOTION_USE_MANAGED_BROWSER: "1"
+          NODE_OPTIONS: "--max-old-space-size=6144"
+        run: |
+          python pipeline.py shorts \
+            --run-id "${{ steps.meta.outputs.run_id }}" \
+            --render-only \
             --managed-browser
 
       - name: Upload rendered video and metadata artifact
@@ -189,6 +230,7 @@ jobs:
             runs/${{ steps.meta.outputs.run_id }}/out/description.txt
             runs/${{ steps.meta.outputs.run_id }}/out/youtube_metadata.json
             runs/${{ steps.meta.outputs.run_id }}/out/youtube_post.txt
+            runs/${{ steps.meta.outputs.run_id }}/out/shorts/
             runs/${{ steps.meta.outputs.run_id }}/04_assets/sources.json
           retention-days: ${{ steps.meta.outputs.retention_days }}
           if-no-files-found: error
@@ -203,7 +245,7 @@ jobs:
           if-no-files-found: ignore
 
       - name: Optionally attach output to Draft Release
-        if: inputs.upload_release == true
+        if: inputs.upload_release == true && steps.meta.outputs.render_main == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -223,11 +265,14 @@ jobs:
         shell: bash
         run: |
           RUN_ID="${{ steps.meta.outputs.run_id }}"
-          VIDEO_SIZE=$(du -h "runs/${RUN_ID}/out/video.mp4" | cut -f1)
+          VIDEO_SIZE=$(du -h "runs/${RUN_ID}/out/video.mp4" 2>/dev/null | cut -f1 || echo "n/a")
+          SHORTS=$(ls runs/${RUN_ID}/out/shorts/*/video.mp4 2>/dev/null | wc -l)
           {
             echo "### Remotion Render Complete"
             echo "- **Run ID**: \`${RUN_ID}\`"
+            echo "- **Target**: ${{ steps.meta.outputs.render_target }}"
             echo "- **Video Size**: ${VIDEO_SIZE} (CRF=${{ steps.meta.outputs.crf }})"
+            echo "- **Shorts**: ${SHORTS}"
             echo "- **Artifact**: \`render-${RUN_ID}\` (retention: ${{ steps.meta.outputs.retention_days }} days)"
             echo ""
             echo "Download locally with:"

@@ -34,6 +34,7 @@ from src.stages.assets_stage import run_assets_stage
 from src.stages.plan_stage import run_plan_stage
 from src.stages.render_stage import run_render_stage
 from src.stages.script_stage import run_script_stage
+from src.stages.shorts_stage import run_shorts_stage, shorts_settings
 from src.stages.theme_stage import run_theme_stage
 from src.stages.thumbnail_stage import generate_thumbnail_spec, run_thumbnail_stage
 from src.stages.voice_stage import run_voice_stage
@@ -46,11 +47,13 @@ STAGES = [
     "voice",
     "assets",
     "thumbnail",
+    "shorts",
     "render",
     "remote-render",
     "prepare-remote",
     "fetch-render",
     "setup-aivisspeech",
+    "llm-usage",
     "all",
 ]
 JST = timezone(timedelta(hours=9))
@@ -188,6 +191,41 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="Inspect staged files and total size without making git commits/pushes.",
     )
+    shorts_toggle = parser.add_mutually_exclusive_group()
+    shorts_toggle.add_argument(
+        "--with-shorts",
+        dest="with_shorts",
+        action="store_const",
+        const=True,
+        default=None,
+        help="Also generate YouTube Shorts after 'all' (default: shorts.enabled in config).",
+    )
+    shorts_toggle.add_argument(
+        "--no-shorts",
+        dest="with_shorts",
+        action="store_const",
+        const=False,
+        help="Skip YouTube Shorts generation in 'all'.",
+    )
+    parser.add_argument(
+        "--shorts-count",
+        "--count",
+        dest="shorts_count",
+        type=int,
+        default=None,
+        choices=[1, 2],
+        help="Number of Shorts to cut (1 or 2; default shorts.count in config).",
+    )
+    parser.add_argument(
+        "--render-only",
+        action="store_true",
+        help="shorts: render the existing 07_shorts spec/audio only (no LLM / TTS; used by GitHub Actions).",
+    )
+    parser.add_argument(
+        "--regenerate",
+        action="store_true",
+        help="shorts: re-design 07_shorts/shorts.json with the LLM even if it already exists.",
+    )
     parser.add_argument(
         "--workflow-run-id",
         type=str,
@@ -249,6 +287,9 @@ def _prepare_run_for_theme_and_plan(
                             "theme_title": selected["title"],
                             "theme_slug": selected["theme_slug"],
                             "target_place": selected.get("target_place", ""),
+                            "format_type": selected.get("format_type", ""),
+                            "hook_angle": selected.get("hook_angle", ""),
+                            "region": selected.get("region", ""),
                             "last_completed_stage": "theme",
                             "pid": os.getpid(),
                         },
@@ -265,6 +306,25 @@ def _prepare_run_for_theme_and_plan(
     return run_paths, selected["title"], selected["theme_slug"]
 
 
+def _run_shorts(cfg, run_paths: RunPaths, args: argparse.Namespace, llm_runner: BaseLLMRunner, *, render: bool) -> dict:
+    summary = run_shorts_stage(
+        cfg,
+        run_paths,
+        count=args.shorts_count,
+        agy_runner=llm_runner,
+        offline=bool(args.offline),
+        tts_backend_override=args.tts_backend,
+        allow_fallback=not args.no_fallback_tts,
+        render=render,
+        render_only=bool(args.render_only),
+        force=bool(args.regenerate),
+        use_managed_browser=True if args.managed_browser else None,
+    )
+    for item in summary.get("shorts", []):
+        print(f"[shorts] {item['short_id']}: {item['title']} ({item['duration_sec']:.1f}s) -> {item['out_dir']}", flush=True)
+    return summary
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
@@ -276,6 +336,11 @@ def main(argv: list[str] | None = None) -> int:
         except ValueError as exc:
             parser.error(str(exc))
     llm_runner = create_llm_runner(cfg, args.llm_backend)
+    want_shorts = (
+        bool(args.with_shorts)
+        if args.with_shorts is not None
+        else bool(shorts_settings(cfg).get("enabled", True))
+    )
 
     if stage == "all" and args.remote_render:
         preflight_remote_render(
@@ -288,6 +353,14 @@ def main(argv: list[str] | None = None) -> int:
     if stage == "theme":
         run_paths, title, slug = _prepare_run_for_theme_and_plan(cfg, args, llm_runner)
         print(f"[theme] run_id={run_paths.run_id} title={title} slug={slug}", flush=True)
+        return 0
+
+    if stage == "llm-usage":
+        if not args.run_id:
+            parser.error("--run-id is required for 'llm-usage'.")
+        from src.llm_usage import summarize_llm_usage
+
+        print(json.dumps(summarize_llm_usage(open_run(cfg.runs_dir, args.run_id).logs_dir), ensure_ascii=False, indent=2), flush=True)
         return 0
 
     if stage == "setup-aivisspeech":
@@ -349,6 +422,9 @@ def main(argv: list[str] | None = None) -> int:
         if stage == "all":
             generate_thumbnail_spec(cfg, run_paths, offline=bool(args.offline), agy_runner=llm_runner)
             print(f"[thumbnail-spec] wrote {run_paths.thumbnail_spec_file}", flush=True)
+            if want_shorts and (args.skip_render or args.remote_render):
+                # Spec + narration are produced locally (LLM, local TTS); rendering happens remotely.
+                _run_shorts(cfg, run_paths, args, llm_runner, render=False)
         if stage == "assets" or (stage == "all" and args.skip_render):
             if args.skip_render:
                 print(
@@ -356,6 +432,26 @@ def main(argv: list[str] | None = None) -> int:
                     flush=True,
                 )
             return 0
+
+    if stage == "shorts":
+        if args.remote_render:
+            if not args.render_only:
+                _run_shorts(cfg, run_paths, args, llm_runner, render=False)
+            summary = run_remote_render(
+                run_paths,
+                cfg.repo_root,
+                include_assets=args.include_assets,
+                branch=args.branch,
+                crf=args.crf if args.crf is not None else 22,
+                concurrency=args.concurrency if args.concurrency is not None else 2,
+                cleanup_branch=not args.keep_remote_branch,
+                target="shorts",
+            )
+            print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
+            return 0
+        summary = _run_shorts(cfg, run_paths, args, llm_runner, render=True)
+        print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
+        return 0
 
     if stage == "thumbnail":
         thumb_path = run_thumbnail_stage(
@@ -393,6 +489,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     if stage == "remote-render" or (stage in {"render", "all"} and args.remote_render):
+        has_shorts = run_paths.shorts_spec_file.exists() and (stage != "all" or want_shorts)
         summary = run_remote_render(
             run_paths,
             cfg.repo_root,
@@ -401,6 +498,7 @@ def main(argv: list[str] | None = None) -> int:
             crf=args.crf if args.crf is not None else 22,
             concurrency=args.concurrency if args.concurrency is not None else 2,
             cleanup_branch=not args.keep_remote_branch,
+            target="all" if has_shorts else "main",
         )
         print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
         print(f"[remote-render] wrote {run_paths.video_file}", flush=True)
@@ -424,6 +522,8 @@ def main(argv: list[str] | None = None) -> int:
                 agy_runner=llm_runner,
             )
             print(f"[thumbnail] wrote {thumb_path}", flush=True)
+            if want_shorts:
+                _run_shorts(cfg, run_paths, args, llm_runner, render=True)
 
     return 0
 

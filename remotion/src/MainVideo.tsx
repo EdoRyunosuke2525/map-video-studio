@@ -32,7 +32,7 @@ import {
   SourcesData,
 } from "./types";
 
-interface SceneViewProps {
+export interface SceneViewProps {
   scene: ScriptScene;
   timing: SceneTiming;
   mapData: DocumentaryProps["mapData"];
@@ -43,6 +43,11 @@ interface SceneViewProps {
   isLastScene: boolean;
   narrationVolume: number;
   assetBase: string;
+  /**
+   * Visual layer only (used by the vertical ShortVideo): no narration audio, chapter card,
+   * subtitles, end credits or item badge — the Short supplies its own audio and captions.
+   */
+  visualOnly?: boolean;
 }
 
 const SPLIT_PANEL_GAP = 20;
@@ -364,7 +369,7 @@ const EndCreditsOverlay: React.FC<{ sources?: SourcesData }> = ({ sources }) => 
   );
 };
 
-const SceneView: React.FC<SceneViewProps> = ({
+export const SceneView: React.FC<SceneViewProps> = ({
   scene,
   timing,
   mapData,
@@ -375,17 +380,18 @@ const SceneView: React.FC<SceneViewProps> = ({
   isLastScene,
   narrationVolume,
   assetBase,
+  visualOnly = false,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const cardFrames = timing.show_chapter_card ? timing.chapter_card_frames : 0;
-  const narrationOffset = timing.narration_offset_frames ?? cardFrames;
+  const cardFrames = timing.show_chapter_card && !visualOnly ? timing.chapter_card_frames : 0;
+  const narrationOffset = visualOnly ? 0 : (timing.narration_offset_frames ?? cardFrames);
   const inChapterCard = cardFrames > 0 && frame < cardFrames;
   const vspec = scene.visual_spec;
   const contentFrames = Math.max(1, timing.duration_frames - cardFrames);
   const narrationFrames = Math.max(1, timing.duration_frames - narrationOffset);
   const audioEndThreshold = narrationOffset + Math.ceil(timing.audio_duration_sec * fps) + 18;
-  const showEndCredits = isLastScene && frame >= audioEndThreshold && timing.duration_frames - frame <= 145;
+  const showEndCredits = !visualOnly && isLastScene && frame >= audioEndThreshold && timing.duration_frames - frame <= 145;
 
   const isMapBar =
     scene.visual_type === "mesh_chart" && vspec.chart_data?.chart_type === "map_bar";
@@ -454,7 +460,7 @@ const SceneView: React.FC<SceneViewProps> = ({
 
   return (
     <AbsoluteFill style={{ backgroundColor: TOCHI_THEME.bgDeep }}>
-      {timing.audio_file ? (
+      {timing.audio_file && !visualOnly ? (
         <Sequence from={narrationOffset} durationInFrames={narrationFrames}>
           <Audio src={staticFile(`${assetBase}/${timing.audio_file}`)} volume={narrationVolume} />
         </Sequence>
@@ -637,7 +643,7 @@ const SceneView: React.FC<SceneViewProps> = ({
         </Sequence>
       )}
 
-      {!inChapterCard && !showEndCredits && scene.item_index && scene.item_total ? (
+      {!visualOnly && !inChapterCard && !showEndCredits && scene.item_index && scene.item_total ? (
         <div
           style={{
             position: "absolute",
@@ -659,7 +665,7 @@ const SceneView: React.FC<SceneViewProps> = ({
         </div>
       ) : null}
 
-      {!inChapterCard && !showEndCredits ? (
+      {!visualOnly && !inChapterCard && !showEndCredits ? (
         <TelopSubtitle
           chunks={timing.subtitle_chunks}
           sourceCitation={leftSourceCitation}

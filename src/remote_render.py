@@ -19,14 +19,32 @@ _EXCLUDED_RUN_SUBDIRS = {"out", "logs", ".tile_cache", ".tts_cache"}
 # Parallel `--remote-render` processes share one git repository; the lock covers staging and
 # `git push`, which can take minutes for audio-heavy runs, so waiters need a generous timeout.
 GIT_LOCK_TIMEOUT_SEC = 1800.0
+RENDER_TARGETS = ("main", "shorts", "all")
+RENDER_REQUEST_FILENAME = "render_request.json"
+
+
+def write_render_request(run_paths: RunPaths, target: str) -> Path:
+    """`runs/<run_id>/render_request.json` tells a push-triggered workflow what to render."""
+    if target not in RENDER_TARGETS:
+        raise ValueError(f"Unknown render target '{target}'. Use one of {RENDER_TARGETS}.")
+    path = run_paths.root / RENDER_REQUEST_FILENAME
+    path.write_text(json.dumps({"target": target}, ensure_ascii=False) + "\n", encoding="utf-8")
+    return path
 
 
 def collect_remote_render_files(
     run_paths: RunPaths,
     repo_root: Path,
     include_assets: bool = False,
+    target: str = "main",
 ) -> dict[str, Any]:
-    """Collect run files needed for GitHub Actions rendering while excluding heavy/local artifacts."""
+    """Collect run files needed for GitHub Actions rendering while excluding heavy/local artifacts.
+
+    `target`: "main" (long-form video + thumbnails), "shorts" (07_shorts spec/audio only) or
+    "all". Shorts are always narrated locally, so their audio + timelines are staged.
+    """
+    if target not in RENDER_TARGETS:
+        raise ValueError(f"Unknown render target '{target}'. Use one of {RENDER_TARGETS}.")
     for required in (run_paths.script_file, run_paths.timings_file):
         if not required.exists():
             raise FileNotFoundError(
@@ -36,10 +54,19 @@ def collect_remote_render_files(
     audio_files = sorted(
         p for p in run_paths.audio_dir.rglob("*") if p.is_file()
     ) if run_paths.audio_dir.exists() else []
-    if not audio_files:
+    if target == "shorts":
+        audio_files = []  # the long-form narration is not needed to render Shorts
+    elif not audio_files:
         raise FileNotFoundError(
             f"No synthesized audio files found in {run_paths.audio_dir}. Run 'voice' stage first."
         )
+    shorts_files: list[Path] = []
+    if target in {"shorts", "all"}:
+        if not run_paths.shorts_spec_file.exists():
+            raise FileNotFoundError(
+                f"{run_paths.shorts_spec_file} not found. Run `pipeline.py shorts --run-id {run_paths.run_id}` first."
+            )
+        shorts_files = sorted(p for p in run_paths.shorts_dir.rglob("*") if p.is_file())
 
     selected: list[Path] = []
     if run_paths.plan_file.exists():
@@ -49,6 +76,10 @@ def collect_remote_render_files(
     if run_paths.thumbnail_spec_file.exists():
         selected.append(run_paths.thumbnail_spec_file)
     selected.extend(audio_files)
+    selected.extend(shorts_files)
+    request_file = run_paths.root / RENDER_REQUEST_FILENAME
+    if request_file.exists():
+        selected.append(request_file)
 
     # Include any user-placed shared audio tracks (e.g. BGMer) referenced by credits.json (<= 20 MB)
     if run_paths.credits_file.is_file():
@@ -117,6 +148,7 @@ def collect_remote_render_files(
 
     return {
         "run_id": run_paths.run_id,
+        "target": target,
         "include_assets": include_assets,
         "files": rel_paths,
         "file_count": len(rel_paths),
@@ -317,9 +349,12 @@ def prepare_remote_render(
     dry_run: bool = False,
     crf: int = 22,
     concurrency: int = 2,
+    target: str = "main",
 ) -> dict[str, Any]:
     """Stage run inputs onto a dedicated render/<run_id> branch for GitHub Actions rendering."""
-    manifest = collect_remote_render_files(run_paths, repo_root, include_assets=include_assets)
+    if not dry_run:
+        write_render_request(run_paths, target)
+    manifest = collect_remote_render_files(run_paths, repo_root, include_assets=include_assets, target=target)
     target_branch = branch or f"render/{run_paths.run_id}"
 
     result: dict[str, Any] = {
@@ -422,6 +457,8 @@ def prepare_remote_render(
                     f"crf={crf}",
                     "-f",
                     f"concurrency={concurrency}",
+                    "-f",
+                    f"render_target={target}",
                 ],
                 capture_output=True,
             )
@@ -435,9 +472,12 @@ def _normalize_downloaded_artifact(run_paths: RunPaths) -> None:
     nested_out = run_paths.out_dir / "out"
     if nested_out.is_dir():
         for item in list(nested_out.iterdir()):
+            dest = run_paths.out_dir / item.name
             if item.is_file():
-                dest = run_paths.out_dir / item.name
                 shutil.move(str(item), str(dest))
+            elif item.is_dir():
+                # e.g. out/shorts/<short_id>/... — merge into the existing tree
+                shutil.copytree(item, dest, dirs_exist_ok=True)
         shutil.rmtree(nested_out, ignore_errors=True)
 
     nested_assets = run_paths.out_dir / "04_assets"
@@ -528,6 +568,9 @@ def fetch_remote_render(
         "artifact_name": artifact_name,
         "out_dir": str(run_paths.out_dir),
         "video_exists": run_paths.video_file.exists(),
+        "shorts_videos": sorted(
+            p.relative_to(run_paths.root).as_posix() for p in run_paths.shorts_out_dir.glob("short_*/video.mp4")
+        ),
         "thumbnail_exists": run_paths.thumbnail_file.exists(),
         "description_exists": run_paths.description_file.exists(),
     }
@@ -663,6 +706,8 @@ def remote_wait_timeout_seconds(run_paths: RunPaths) -> float:
         total_sec = 0.0
     # ~7.5 min of CI wall-clock per video minute (concurrency=2) + 20 min setup/assets/upload.
     scaled = (total_sec / 60.0) * 450.0 + 1200.0
+    if run_paths.shorts_spec_file.exists():
+        scaled += 900.0  # 1-2 vertical Shorts (~1 min each) + covers
     return float(min(10800.0, max(floor, scaled)))
 
 
@@ -677,6 +722,7 @@ def run_remote_render(
     poll_interval_sec: float = 15.0,
     timeout_sec: float | None = None,
     cleanup_branch: bool = True,
+    target: str = "main",
 ) -> dict[str, Any]:
     """Stage & push run inputs, wait for GitHub Actions render, download outputs, and clean up."""
     if timeout_sec is None:
@@ -697,6 +743,7 @@ def run_remote_render(
         dry_run=False,
         crf=crf,
         concurrency=concurrency,
+        target=target,
     )
     target_branch = prep["branch"]
     original_branch = prep.get("original_branch")
@@ -721,6 +768,8 @@ def run_remote_render(
                     f"crf={crf}",
                     "-f",
                     f"concurrency={concurrency}",
+                    "-f",
+                    f"render_target={target}",
                 ],
                 capture_output=True,
             )
@@ -739,7 +788,12 @@ def run_remote_render(
             repo_root,
             workflow_run_id=wait_res["workflow_run_id"],
         )
-        if not fetch_res.get("video_exists"):
+        if target in {"shorts", "all"} and not fetch_res.get("shorts_videos"):
+            raise RuntimeError(
+                f"Downloaded artifact '{fetch_res.get('artifact_name')}', but no Shorts were found under "
+                f"{run_paths.shorts_out_dir}."
+            )
+        if target != "shorts" and not fetch_res.get("video_exists"):
             raise RuntimeError(
                 f"Downloaded artifact '{fetch_res.get('artifact_name')}', "
                 f"but expected video file was not found at {run_paths.video_file}."
