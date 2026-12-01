@@ -105,6 +105,26 @@ class RunPaths:
         return self.out_dir / "youtube_post.txt"
 
     @property
+    def shorts_dir(self) -> Path:
+        """Intermediate Shorts artifacts: 07_shorts/shorts.json + <short_id>/{audio,timeline.json}."""
+        return self.root / "07_shorts"
+
+    @property
+    def shorts_spec_file(self) -> Path:
+        return self.shorts_dir / "shorts.json"
+
+    @property
+    def shorts_out_dir(self) -> Path:
+        """Final Shorts deliverables: out/shorts/<short_id>/{video.mp4,thumbnail.png,youtube_*}."""
+        return self.out_dir / "shorts"
+
+    def short_work_dir(self, short_id: str) -> Path:
+        return self.shorts_dir / short_id
+
+    def short_out_dir(self, short_id: str) -> Path:
+        return self.shorts_out_dir / short_id
+
+    @property
     def meta_file(self) -> Path:
         return self.logs_dir / "run_meta.json"
 
@@ -180,6 +200,13 @@ def list_past_runs(runs_dir: Path, exclude_run_id: str | None = None) -> list[di
         record: dict[str, Any] = {"run_id": item.name, "title": "", "theme_slug": "", "target_place": ""}
         plan_path = item / "01_plan.json"
         meta_path = item / "logs" / "run_meta.json"
+        meta: dict[str, Any] = {}
+        if meta_path.exists():
+            try:
+                loaded = json.loads(meta_path.read_text(encoding="utf-8"))
+                meta = loaded if isinstance(loaded, dict) else {}
+            except (OSError, json.JSONDecodeError):
+                meta = {}
         if plan_path.exists():
             try:
                 plan = json.loads(plan_path.read_text(encoding="utf-8"))
@@ -187,16 +214,17 @@ def list_past_runs(runs_dir: Path, exclude_run_id: str | None = None) -> list[di
                 record["title"] = theme.get("title", "")
                 record["theme_slug"] = theme.get("theme_slug", "")
                 record["target_place"] = theme.get("target_place", "")
+                record["format_type"] = theme.get("format_type", "")
+                record["region"] = theme.get("region", "")
             except json.JSONDecodeError:
                 pass
-        elif meta_path.exists():
-            try:
-                meta = json.loads(meta_path.read_text(encoding="utf-8"))
-                record["title"] = meta.get("theme_title", "")
-                record["theme_slug"] = meta.get("theme_slug", "")
-                record["target_place"] = meta.get("target_place", "")
-            except json.JSONDecodeError:
-                pass
+        elif meta:
+            record["title"] = meta.get("theme_title", "")
+            record["theme_slug"] = meta.get("theme_slug", "")
+            record["target_place"] = meta.get("target_place", "")
+        for key in ("format_type", "hook_angle", "region"):
+            if not record.get(key) and meta.get(key):
+                record[key] = meta.get(key)
         entries.append(record)
     return entries
 

@@ -2,10 +2,39 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "ThemeSelection",
   "type": "object",
+  "$defs": {
+    "format_type": {
+      "type": "string",
+      "enum": ["single_deep_dive", "multi_city_list", "versus_compare", "boundary_mystery"]
+    },
+    "hook_angle": {
+      "type": "string",
+      "enum": [
+        "extreme_site_big_city",
+        "unnatural_border",
+        "fallen_number_one",
+        "infrastructure_fork",
+        "hidden_terrain_trap",
+        "vanished_place",
+        "counterintuitive_stat",
+        "other"
+      ]
+    },
+    "reveal_layers": {
+      "type": "array",
+      "maxItems": 4,
+      "items": {
+        "type": "string",
+        "enum": ["elevation", "hydrology", "boundary", "aerial_old_new", "old_map", "statistics", "transport"]
+      }
+    },
+    "score": { "type": "integer", "minimum": 1, "maximum": 5 }
+  },
   "properties": {
     "candidates": {
       "type": "array",
       "minItems": 3,
+      "maxItems": 6,
       "items": {
         "type": "object",
         "properties": {
@@ -15,15 +44,29 @@
           "target_place": { "type": "string" },
           "core_paradox": { "type": "string" },
           "hypothesis_hook": { "type": "string" },
+          "key_question": { "type": "string" },
           "primary_sources_hint": { "type": "string" },
           "novelty_reason": { "type": "string" },
-          "format_type": {
-            "type": "string",
-            "enum": ["single_deep_dive", "multi_city_list", "versus_compare", "boundary_mystery"]
-          },
+          "thumbnail_hook": { "type": "string", "maxLength": 24 },
+          "format_type": { "$ref": "#/$defs/format_type" },
+          "hook_angle": { "$ref": "#/$defs/hook_angle" },
+          "reveal_layers": { "$ref": "#/$defs/reveal_layers" },
           "featured_places": {
             "type": "array",
             "items": { "type": "string" }
+          },
+          "scores": {
+            "type": "object",
+            "properties": {
+              "gap": { "$ref": "#/$defs/score" },
+              "myth_bust": { "$ref": "#/$defs/score" },
+              "map_reveal": { "$ref": "#/$defs/score" },
+              "relatability": { "$ref": "#/$defs/score" },
+              "verifiability": { "$ref": "#/$defs/score" },
+              "freshness": { "$ref": "#/$defs/score" }
+            },
+            "required": ["gap", "myth_bust", "map_reveal", "relatability", "verifiability", "freshness"],
+            "additionalProperties": false
           }
         },
         "required": [
@@ -49,10 +92,10 @@
         "target_place": { "type": "string" },
         "core_paradox": { "type": "string" },
         "key_question": { "type": "string" },
-        "format_type": {
-          "type": "string",
-          "enum": ["single_deep_dive", "multi_city_list", "versus_compare", "boundary_mystery"]
-        },
+        "format_type": { "$ref": "#/$defs/format_type" },
+        "hook_angle": { "$ref": "#/$defs/hook_angle" },
+        "reveal_layers": { "$ref": "#/$defs/reveal_layers" },
+        "thumbnail_hook": { "type": "string", "maxLength": 24 },
         "featured_places": {
           "type": "array",
           "items": { "type": "string" }
