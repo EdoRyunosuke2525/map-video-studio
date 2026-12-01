@@ -91,10 +91,23 @@ def prepare_tts_text(
     narration: str,
     dictionary: PronunciationDictionary | None,
     skip_surfaces: set[str] | None = None,
+    normalize: bool = True,
 ) -> tuple[str, list[dict[str, Any]]]:
-    """Apply reading substitutions for TTS only; guarantees identical sentence punctuation."""
+    """Apply reading substitutions + number/symbol normalisation for TTS only.
+
+    Readings never change punctuation (checked); the normaliser may add 「、」 pauses but never
+    adds or removes sentence enders, so segment ↔ subtitle alignment is unaffected.
+    """
+    from tts.text_normalize import normalize_for_tts, sentence_enders
+
+    def _norm(text: str) -> str:
+        if not normalize:
+            return text
+        out = normalize_for_tts(text)
+        return out if sentence_enders(out) == sentence_enders(text) else text
+
     if dictionary is None or not len(dictionary):
-        return narration, []
+        return _norm(narration), []
     active = dictionary
     if skip_surfaces:
         active = PronunciationDictionary(
@@ -103,8 +116,8 @@ def prepare_tts_text(
     result = active.apply(narration)
     if sentence_signature(result.text) != sentence_signature(narration):
         # Should never happen (readings are kana-only), but never risk shifting pauses.
-        return narration, []
-    return result.text, result.as_log()
+        return _norm(narration), []
+    return _norm(result.text), result.as_log()
 
 
 class NarrationSynthesizer:
@@ -157,14 +170,44 @@ class NarrationSynthesizer:
 
     def tts_text_for(self, backend: TTSBackend, narration_text: str) -> tuple[str, list[dict[str, Any]]]:
         skip = self._engine_registered(backend) if getattr(backend, "keeps_kanji_for_registered", False) else set()
-        return prepare_tts_text(narration_text, self.pron_dict, skip_surfaces=skip)
+        return prepare_tts_text(
+            narration_text,
+            self.pron_dict,
+            skip_surfaces=skip,
+            normalize=bool(self.tts_cfg.get("text_normalization", True)),
+        )
+
+    def _apply_prosody(self, backend: TTSBackend, beat: str) -> None:
+        """Hand story-beat pacing hints (tts.prosody) to backends that support them."""
+        if not hasattr(backend, "prosody"):
+            return
+        speeds = (self.tts_cfg.get("prosody") or {}).get("beat_speed") or {}
+        backend.prosody = {"beat": beat, "speed_mult": float(speeds.get(beat, 1.0))} if beat else None
 
     @property
     def used_backend_name(self) -> str:
         return "->".join(self.backend_transitions)
 
-    def synthesize(self, narration: str, output_stem: Any, label: str = "") -> tuple[Any, str, list[dict[str, Any]], TTSBackend]:
+    def force_backend(self, name: str) -> None:
+        """Pin one backend for every scene (used by the single-voice-per-video pass)."""
+        if name not in self.cached_backends:
+            self.cached_backends[name] = create_tts_backend(
+                self.tts_cfg,
+                backend_override=name,
+                ffmpeg_executable=self.ffmpeg_exe,
+                ffprobe_executable=self.ffprobe_exe,
+                aivisspeech_executable=self.aivis_exe,
+            )
+        self.active_backend = self.cached_backends[name]
+        self.allow_fallback = False
+        self.backend_transitions = [name]
+
+    def synthesize(
+        self, narration: str, output_stem: Any, label: str = "", beat: str = ""
+    ) -> tuple[Any, str, list[dict[str, Any]], TTSBackend]:
         backend_used = self.active_backend
+        for backend in self.cached_backends.values():
+            self._apply_prosody(backend, beat)
         tts_text, applied_readings = self.tts_text_for(self.active_backend, narration)
         try:
             return self.active_backend.synthesize(tts_text, output_stem), tts_text, applied_readings, backend_used
@@ -183,6 +226,7 @@ class NarrationSynthesizer:
                         aivisspeech_executable=self.aivis_exe,
                     )
                 fb_backend = self.cached_backends[fb_name]
+                self._apply_prosody(fb_backend, beat)
                 try:
                     tts_text, applied_readings = self.tts_text_for(fb_backend, narration)
                     result = fb_backend.synthesize(tts_text, output_stem)
@@ -246,76 +290,100 @@ def run_voice_stage(
     timed_scenes: list[dict[str, Any]] = []
     current_frame = 0
     scenes_list = script_data["scenes"]
+    single_voice = bool(tts_cfg.get("single_voice_per_video", True))
+    beat_padding = dict(tts_cfg.get("beat_padding_sec") or {})
+    carried_logs: list[dict[str, Any]] = []
 
     try:
-        for idx, scene in enumerate(scenes_list):
-            scene_id = scene["scene_id"]
-            narration = scene["narration"]
-            output_stem = run_paths.audio_dir / scene_id
+        for pass_no in (1, 2):
+            voice_logs = list(carried_logs)
+            timed_scenes = []
+            current_frame = 0
+            for idx, scene in enumerate(scenes_list):
+                scene_id = scene["scene_id"]
+                narration = scene["narration"]
+                output_stem = run_paths.audio_dir / scene_id
 
-            tts_result, tts_text, applied_readings, backend_used = synth.synthesize(
-                narration, output_stem, label=scene_id
-            )
-            while synth.warnings:
-                voice_logs.append(synth.warnings.pop(0))
+                beat = str(scene.get("story_beat") or "")
+                tts_result, tts_text, applied_readings, backend_used = synth.synthesize(
+                    narration, output_stem, label=scene_id, beat=beat
+                )
+                while synth.warnings:
+                    voice_logs.append(synth.warnings.pop(0))
 
-            measured_sec = measure_audio_duration(tts_result.audio_path, ffprobe_executable=ffprobe_exe)
-            show_card = bool(scene.get("show_chapter_card", False))
-            card_frames = round(chapter_card_sec * fps) if show_card else 0
-            lead_in_frames = intro_lead_in_frames if (idx == 0 and not show_card) else 0
-            narration_offset_frames = card_frames + lead_in_frames
-            audio_frames = max(fps, math.ceil(measured_sec * fps))
-            padding_frames = max(0, round(padding_sec * fps))
-            is_last_scene = idx == len(scenes_list) - 1
-            extra_credits_frames = round(end_credits_sec * fps) if (is_last_scene and end_credits_sec > 0) else 0
-            duration_frames = narration_offset_frames + audio_frames + padding_frames + extra_credits_frames
-            scene_duration_sec = round(duration_frames / float(fps), 3)
-            trailing_hold_frames = min(padding_frames, round(0.2 * fps))
+                measured_sec = measure_audio_duration(tts_result.audio_path, ffprobe_executable=ffprobe_exe)
+                show_card = bool(scene.get("show_chapter_card", False))
+                card_frames = round(chapter_card_sec * fps) if show_card else 0
+                lead_in_frames = intro_lead_in_frames if (idx == 0 and not show_card) else 0
+                narration_offset_frames = card_frames + lead_in_frames
+                audio_frames = max(fps, math.ceil(measured_sec * fps))
+                # Longer silence after questions / reveals lets the point land (tts.beat_padding_sec).
+                padding_frames = max(0, round(float(beat_padding.get(beat, padding_sec)) * fps))
+                is_last_scene = idx == len(scenes_list) - 1
+                extra_credits_frames = round(end_credits_sec * fps) if (is_last_scene and end_credits_sec > 0) else 0
+                duration_frames = narration_offset_frames + audio_frames + padding_frames + extra_credits_frames
+                scene_duration_sec = round(duration_frames / float(fps), 3)
+                trailing_hold_frames = min(padding_frames, round(0.2 * fps))
 
-            chunks = _build_subtitle_chunks(
-                subtitle_lines=scene.get("subtitle_lines", [narration]),
-                highlight_tokens=scene.get("highlight_tokens", []),
-                card_frames=narration_offset_frames,
-                audio_frames=audio_frames,
-                fps=fps,
-                segment_timings=restore_segment_texts(
-                    tts_result.extra.get("segment_timings"), narration, tts_text
-                ),
-                audio_path=tts_result.audio_path,
-                audio_duration_sec=measured_sec,
-                trailing_hold_frames=trailing_hold_frames,
-            )
+                chunks = _build_subtitle_chunks(
+                    subtitle_lines=scene.get("subtitle_lines", [narration]),
+                    highlight_tokens=scene.get("highlight_tokens", []),
+                    card_frames=narration_offset_frames,
+                    audio_frames=audio_frames,
+                    fps=fps,
+                    segment_timings=restore_segment_texts(
+                        tts_result.extra.get("segment_timings"), narration, tts_text
+                    ),
+                    audio_path=tts_result.audio_path,
+                    audio_duration_sec=measured_sec,
+                    trailing_hold_frames=trailing_hold_frames,
+                )
 
-            rel_audio = f"03_audio/{tts_result.audio_path.name}"
-            timed_scenes.append(
-                {
-                    "scene_id": scene_id,
-                    "chapter_no": int(scene.get("chapter_no", 0)),
-                    "show_chapter_card": show_card,
-                    "chapter_card_frames": card_frames,
-                    "narration_offset_frames": narration_offset_frames,
-                    "audio_file": rel_audio,
-                    "audio_duration_sec": round(measured_sec, 3),
-                    "scene_duration_sec": scene_duration_sec,
-                    "start_frame": current_frame,
-                    "duration_frames": duration_frames,
-                    "subtitle_chunks": chunks,
-                }
-            )
-            voice_logs.append(
-                {
-                    "scene_id": scene_id,
-                    "backend": backend_used.name,
-                    "voice_id": tts_result.voice_id,
-                    "audio_file": rel_audio,
-                    "audio_duration_sec": round(measured_sec, 3),
-                    "duration_frames": duration_frames,
-                    "applied_readings": applied_readings,
-                    **({"tts_text": tts_text} if tts_text != narration else {}),
-                    "extra": tts_result.extra,
-                }
-            )
-            current_frame += duration_frames
+                rel_audio = f"03_audio/{tts_result.audio_path.name}"
+                timed_scenes.append(
+                    {
+                        "scene_id": scene_id,
+                        "chapter_no": int(scene.get("chapter_no", 0)),
+                        "show_chapter_card": show_card,
+                        "chapter_card_frames": card_frames,
+                        "narration_offset_frames": narration_offset_frames,
+                        "audio_file": rel_audio,
+                        "audio_duration_sec": round(measured_sec, 3),
+                        "scene_duration_sec": scene_duration_sec,
+                        "start_frame": current_frame,
+                        "duration_frames": duration_frames,
+                        "subtitle_chunks": chunks,
+                    }
+                )
+                voice_logs.append(
+                    {
+                        "scene_id": scene_id,
+                        "backend": backend_used.name,
+                        "voice_id": tts_result.voice_id,
+                        "audio_file": rel_audio,
+                        "audio_duration_sec": round(measured_sec, 3),
+                        "duration_frames": duration_frames,
+                        "story_beat": beat,
+                        "applied_readings": applied_readings,
+                        **({"tts_text": tts_text} if tts_text != narration else {}),
+                        "extra": tts_result.extra,
+                    }
+                )
+                current_frame += duration_frames
+            used = {log["backend"] for log in voice_logs if log.get("backend")}
+            if pass_no == 1 and single_voice and len(used) > 1:
+                # A fallback switched the narrator mid-video. Re-voice every scene with the
+                # backend that finished the run so the whole video keeps ONE voice.
+                final = synth.active_backend.name
+                carried_logs = [log for log in voice_logs if "warning" in log] + [
+                    {
+                        "scene_id": "*",
+                        "warning": f"mixed narrator voices {sorted(used)}; re-synthesized every scene with '{final}' (tts.single_voice_per_video)",
+                    }
+                ]
+                synth.force_backend(final)
+                continue
+            break
     finally:
         synth.close()
 

@@ -3266,7 +3266,8 @@ def test_bgm_mood_scoring_loudness_and_eight_se_variations(tmp_path: Path) -> No
     cfg = load_config(load_env=False)
     mix_cfg = cfg.assets["audio"]["mix"]
     assert float(mix_cfg["bgm_volume"]) >= 0.20
-    assert float(mix_cfg["bgm_ducked_volume"]) >= 0.11
+    # narration is finished to -16.5 dBFS speech RMS (tts.finish); ducked BGM follows (~-1.5 dB)
+    assert 0.09 <= float(mix_cfg["bgm_ducked_volume"]) <= 0.13
 
     # 1. Mood scoring rejects sad/horror/vocal tracks and picks brighter upbeat track even if indexed later
     wiki_payload = {

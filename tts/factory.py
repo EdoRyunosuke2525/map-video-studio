@@ -64,6 +64,11 @@ def create_tts_backend(
             pronunciation_strategy=str(params.get("pronunciation_strategy", "substitute")),
             user_dict_accent_type=int(params.get("user_dict_accent_type", 0)),
             user_dict_priority=int(params.get("user_dict_priority", 7)),
+            pause_length_scale=float(params.get("pause_length_scale", 1.0)),
+            keep_engine_running=bool(params.get("keep_engine_running", True)),
+            engine_retries=int(params.get("engine_retries", 2)),
+            finish=dict(tts_config.get("finish") or {}) or None,
+            prosody=dict(tts_config.get("prosody") or {}) or None,
         )
     if backend_name == "gemini_tts":
         params = tts_config.get("gemini_tts", {})

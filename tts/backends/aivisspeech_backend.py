@@ -18,8 +18,9 @@ from urllib.parse import urlparse
 import requests
 
 from tts.base import TTSBackend, TTSBackendError, TTSResult, TTSUnavailableError
+from tts.audio_post import finish_segments
 from tts.pronunciation import hiragana_to_katakana
-from tts.text_utils import classify_sentence_kind, split_japanese_sentences
+from tts.text_utils import plan_sentence_pauses, split_japanese_sentences
 
 DEFAULT_MODEL_UUID = "47e53151-a378-46f3-abee-ce13aa07feb1"
 DEFAULT_SPEAKER_ID = 1310138977
@@ -54,25 +55,33 @@ def _read_wav_pcm(wav_bytes: bytes) -> tuple[tuple[int, int, int], bytes, float]
 def _concat_wav_segments(
     segments: list[tuple[str, bytes, int, str]],
     output_path: Path,
+    finish: dict[str, Any] | None = None,
 ) -> tuple[float, list[dict[str, Any]]]:
-    """Concatenate sentence WAV payloads with exact silence pauses and return (total_sec, segment_timings)."""
+    """Concatenate sentence WAV payloads with exact silence pauses and return (total_sec, segment_timings).
+
+    With ``finish`` (tts/audio_post.py) every segment gets click-free edges and the whole scene
+    one shared gain + soft limiter, so levels are even and nothing clips.
+    """
     if not segments:
         raise TTSBackendError("No audio segments to concatenate.")
 
-    base_params: tuple[int, int, int] | None = None
+    decoded = [_read_wav_pcm(wav) for _t, wav, _p, _k in segments]
+    base_params: tuple[int, int, int] = decoded[0][0]
+    for params, _f, _d in decoded:
+        if params != base_params:
+            raise TTSBackendError(
+                f"Inconsistent WAV parameters across segments: expected {base_params}, got {params}"
+            )
+    frames_list = [f for _p, f, _d in decoded]
+    if finish and finish.get("enabled", True) and base_params[0] == 1 and base_params[1] == 2:
+        frames_list, _info = finish_segments(frames_list, base_params[2], finish)
+    bytes_per_sec = float(base_params[0] * base_params[1] * base_params[2])
     pcm_chunks: list[bytes] = []
     segment_timings: list[dict[str, Any]] = []
     cursor_sec = 0.0
 
-    for idx, (sentence_text, wav_bytes, pause_ms, kind) in enumerate(segments):
-        params, frames, dur_sec = _read_wav_pcm(wav_bytes)
-        if base_params is None:
-            base_params = params
-        elif params != base_params:
-            raise TTSBackendError(
-                f"Inconsistent WAV parameters across segments: expected {base_params}, got {params}"
-            )
-
+    for idx, ((sentence_text, _wav, pause_ms, kind), frames) in enumerate(zip(segments, frames_list)):
+        dur_sec = len(frames) / bytes_per_sec
         pcm_chunks.append(frames)
         segment_timings.append(
             {
@@ -124,6 +133,7 @@ class AivisSpeechBackend(TTSBackend):
         volume_scale: float = 1.0,
         pre_phoneme_length: float = 0.06,
         post_phoneme_length: float = 0.06,
+        pause_length_scale: float = 1.0,
         enable_sentence_pauses: bool = True,
         sentence_pause_ms: int = 340,
         question_pause_ms: int = 520,
@@ -138,6 +148,10 @@ class AivisSpeechBackend(TTSBackend):
         pronunciation_strategy: str = "substitute",
         user_dict_accent_type: int = 0,
         user_dict_priority: int = 7,
+        keep_engine_running: bool = True,
+        engine_retries: int = 2,
+        finish: dict[str, Any] | None = None,
+        prosody: dict[str, Any] | None = None,
     ) -> None:
         self.base_url = base_url.rstrip("/")
         strategy = (pronunciation_strategy or "substitute").strip().lower()
@@ -155,6 +169,15 @@ class AivisSpeechBackend(TTSBackend):
         self.volume_scale = float(volume_scale)
         self.pre_phoneme_length = max(0.0, float(pre_phoneme_length))
         self.post_phoneme_length = max(0.0, float(post_phoneme_length))
+        self.pause_length_scale = max(0.3, float(pause_length_scale))
+        # A shared local engine may serve parallel runs: never kill it on close() by default
+        # (killing it mid-run was the cause of mixed narrator voices inside one video).
+        self.keep_engine_running = bool(keep_engine_running)
+        self.engine_retries = max(0, int(engine_retries))
+        self.finish = dict(finish) if finish else None
+        # Pause / pacing rules (tts.prosody) + per-call hints set by NarrationSynthesizer.
+        self.prosody_rules: dict[str, Any] = dict(prosody or {})
+        self.prosody: dict[str, Any] | None = None
         self.enable_sentence_pauses = bool(enable_sentence_pauses)
         self.sentence_pause_ms = int(sentence_pause_ms)
         self.question_pause_ms = int(question_pause_ms)
@@ -257,6 +280,10 @@ class AivisSpeechBackend(TTSBackend):
                 "enable_sentence_pauses": self.enable_sentence_pauses,
                 "sentence_pause_ms": self.sentence_pause_ms,
                 "question_pause_ms": self.question_pause_ms,
+                "pause_length_scale": self.pause_length_scale,
+                "finish": self.finish,
+                "prosody_rules": self.prosody_rules,
+                "prosody": self.prosody,
                 "text": text,
             },
             ensure_ascii=False,
@@ -427,6 +454,33 @@ class AivisSpeechBackend(TTSBackend):
         speaker_id: int,
         *,
         is_segmented: bool = False,
+        speed_mult: float = 1.0,
+    ) -> bytes:
+        """One sentence, retried through an engine restart on connection loss (never a voice switch)."""
+        attempt = 0
+        while True:
+            try:
+                return self._synthesize_segment_once(text, speaker_id, is_segmented=is_segmented, speed_mult=speed_mult)
+            except TTSUnavailableError:
+                if attempt >= self.engine_retries:
+                    raise
+                attempt += 1
+                time.sleep(2.0 * attempt)
+                self._ready_verified = False
+                try:
+                    self._ensure_ready()  # auto-starts the local engine again when allowed
+                    speaker_id = self._resolved_speaker_id or speaker_id
+                except TTSBackendError:
+                    if attempt >= self.engine_retries:
+                        raise
+
+    def _synthesize_segment_once(
+        self,
+        text: str,
+        speaker_id: int,
+        *,
+        is_segmented: bool = False,
+        speed_mult: float = 1.0,
     ) -> bytes:
         try:
             query_resp = requests.post(
@@ -438,13 +492,15 @@ class AivisSpeechBackend(TTSBackend):
             audio_query = query_resp.json()
             # Keep full kanji context in `kana` so AivisSpeech uses Style-Bert-VITS2 natural prosody.
             audio_query["kana"] = text
-            audio_query["speedScale"] = self.speed_scale
+            audio_query["speedScale"] = round(self.speed_scale * speed_mult, 4)
             audio_query["pitchScale"] = self.pitch_scale
             audio_query["intonationScale"] = self.intonation_scale
             if "tempoDynamicsScale" in audio_query:
                 audio_query["tempoDynamicsScale"] = self.tempo_dynamics_scale
             if "volumeScale" in audio_query:
                 audio_query["volumeScale"] = self.volume_scale
+            if "pauseLengthScale" in audio_query:
+                audio_query["pauseLengthScale"] = self.pause_length_scale  # 、 pauses inside a sentence
             if is_segmented:
                 audio_query["prePhonemeLength"] = self.pre_phoneme_length
                 audio_query["postPhonemeLength"] = self.post_phoneme_length
@@ -510,7 +566,9 @@ class AivisSpeechBackend(TTSBackend):
         )
 
         sentences = split_japanese_sentences(text)
-        use_segmented = self.enable_sentence_pauses and len(sentences) > 1
+        use_segmented = self.enable_sentence_pauses and (len(sentences) > 1 or bool(self.finish))
+        hints = dict(self.prosody or {})
+        speed_mult = float(hints.get("speed_mult", 1.0) or 1.0)
 
         duration_sec: float | None = None
         extra: dict[str, Any] = {
@@ -520,10 +578,13 @@ class AivisSpeechBackend(TTSBackend):
             "speed_scale": self.speed_scale,
             "intonation_scale": self.intonation_scale,
             "tempo_dynamics_scale": self.tempo_dynamics_scale,
+            "pause_length_scale": self.pause_length_scale,
+            "speed_mult": speed_mult,
+            "story_beat": hints.get("beat", ""),
         }
 
         if not use_segmented:
-            wav_bytes = self._synthesize_segment(text, active_speaker_id, is_segmented=False)
+            wav_bytes = self._synthesize_segment(text, active_speaker_id, is_segmented=False, speed_mult=speed_mult)
             output_path.write_bytes(wav_bytes)
             if output_path.stat().st_size == 0:
                 raise TTSBackendError("AivisSpeech returned an empty WAV payload.")
@@ -533,21 +594,27 @@ class AivisSpeechBackend(TTSBackend):
             extra["segmented"] = False
         else:
             segments: list[tuple[str, bytes, int, str]] = []
-            for idx, sentence in enumerate(sentences):
-                kind = classify_sentence_kind(sentence, is_last=(idx == len(sentences) - 1))
-                pause_ms = (
-                    self.question_pause_ms
-                    if kind in {"question", "concluding"}
-                    else self.sentence_pause_ms
-                )
+            plan = plan_sentence_pauses(
+                sentences,
+                beat=str(hints.get("beat") or ""),
+                rules={
+                    "sentence_pause_ms": self.sentence_pause_ms,
+                    "question_pause_ms": self.question_pause_ms,
+                    **self.prosody_rules,
+                },
+            )
+            for sentence, (pause_ms, kind) in zip(sentences, plan):
                 wav_bytes = self._synthesize_segment(
                     sentence,
                     active_speaker_id,
                     is_segmented=True,
+                    speed_mult=speed_mult,
                 )
                 segments.append((sentence, wav_bytes, pause_ms, kind))
 
-            duration_sec, segment_timings = _concat_wav_segments(segments, output_path)
+            duration_sec, segment_timings = _concat_wav_segments(segments, output_path, self.finish)
+            if self.finish:
+                extra["finished"] = True
             extra["segmented"] = True
             extra["segment_count"] = len(sentences)
             extra["segment_timings"] = segment_timings
@@ -578,6 +645,9 @@ class AivisSpeechBackend(TTSBackend):
 
     def close(self) -> None:
         """Terminate any AivisSpeech Engine process started by this backend instance."""
+        if self._managed_process is not None and self.keep_engine_running:
+            # Leave the engine up for parallel / later runs (it is a shared local server).
+            self._managed_process = None
         if self._managed_process is not None:
             proc = self._managed_process
             self._managed_process = None

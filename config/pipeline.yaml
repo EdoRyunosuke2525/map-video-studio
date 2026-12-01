@@ -196,6 +196,34 @@ tts:
     - edge_tts
     - tone_stub
   scene_padding_sec: 0.55
+  # Silence after a scene by story_beat: questions and reveals need a moment to land.
+  beat_padding_sec: {cold_open: 0.7, twist: 0.8, aha_reveal: 0.95, viewer_question: 1.1, rehook: 0.7, conclusion: 0.9}
+  # A fallback mid-video used to switch narrators (AivisSpeech → Gemini → Edge in one video).
+  # When that happens, every scene is re-voiced with the final backend so the video keeps ONE voice.
+  single_voice_per_video: true
+  # TTS-only normalisation (tts/text_normalize.py): -2m → マイナス2m, 東京〜横浜 → 東京から横浜,
+  # ——/…/（） → short pauses, vs → 対. Subtitles keep the original text.
+  text_normalization: true
+  # Sentence pause plan (tts/text_utils.plan_sentence_pauses) for AivisSpeech.
+  prosody:
+    sentence_pause_ms: 400
+    question_pause_ms: 640
+    concluding_pause_ms: 540
+    short_sentence_chars: 12
+    short_sentence_pause_ms: 480
+    punchline_hold_ms: 760          # aha_reveal / twist: hold before the final sentence (溜め)
+    beat_pause_scale: {aha_reveal: 1.12, twist: 1.1, viewer_question: 1.15, conclusion: 1.12}
+    beat_speed: {aha_reveal: 0.97, conclusion: 0.97, viewer_question: 0.98}
+  # Narration finishing (tts/audio_post.py): click-free segment edges, one gain per scene to a
+  # common speech level, soft limiter below the ceiling, silence trimmed only beyond the margins.
+  finish:
+    enabled: true
+    target_rms_dbfs: -16.5      # previous raw level ≈ -14.7 with clipped peaks
+    peak_ceiling_dbfs: -1.5
+    max_gain_db: 9.0
+    fade_ms: 8.0
+    keep_lead_ms: 60.0
+    keep_tail_ms: 220.0
   intro_lead_in_sec: 1.0
   chapter_card_duration_sec: 2.8
   end_credits_sec: 4.5
@@ -222,16 +250,21 @@ tts:
     auto_install_model: true
     startup_timeout_sec: 180
     timeout_sec: 120
-    speed_scale: 0.96
+    # Tuned on real narration with tts/audio_metrics.py (6 scenes, A/B): 0.96 ran at ~336 chars/min
+    # with clipped peaks; calm documentary narration sits around 300 chars/min.
+    speed_scale: 0.86
     pitch_scale: 0.0
-    intonation_scale: 1.0
-    tempo_dynamics_scale: 1.0
-    volume_scale: 1.0
+    intonation_scale: 1.08       # a touch more contour than 1.0 (less 棒読み) without theatrics
+    tempo_dynamics_scale: 1.08   # natural tempo variation inside a sentence (緩急)
+    volume_scale: 0.92           # headroom before the finishing limiter (tts.finish)
     pre_phoneme_length: 0.06
     post_phoneme_length: 0.06
+    pause_length_scale: 1.15     # 「、」 pauses inside a sentence (AivisSpeech pauseLengthScale)
     enable_sentence_pauses: true
-    sentence_pause_ms: 340
-    question_pause_ms: 520
+    sentence_pause_ms: 400       # base breath; tts.prosody refines it per sentence / story_beat
+    question_pause_ms: 640
+    keep_engine_running: true    # never kill a shared engine on close (parallel runs used to lose it)
+    engine_retries: 2            # reconnect / restart the engine before ever switching voices
     enable_cache: true
     # How readings are applied for AivisSpeech:
     #   substitute -> replace surface with kana before /audio_query (most reliable, default)
@@ -437,7 +470,7 @@ assets:
           - "gentle pizzicato pluck sequence"
     mix:
       bgm_volume: 0.22
-      bgm_ducked_volume: 0.125
+      bgm_ducked_volume: 0.105   # narration is now finished to -16.5 dBFS RMS (was ~-14.7 raw); keeps the voice/BGM ratio
       bgm_fade_in_sec: 1.2
       bgm_fade_out_sec: 2.5
       se_volume: 0.58
