@@ -91,6 +91,76 @@ schemas:
   short_metadata: schemas/short_metadata.schema.json
   publish_ledger: schemas/publish_ledger.schema.json
 
+# Video genres (動画ジャンル) for automatic theme selection: `pipeline.py theme|all --genre <slug>`
+# (aliases incl. Japanese work: --genre なぜ / 〇選 / vs / 飛び地 ...). Without --genre the theme
+# stage picks freely and balances genres against the recent run history. Each genre constrains
+# the LLM candidates to its `format_types` x `hook_angles` (checked in theme_stage.py) and
+# `title_regex` (optional). Order = display order in --list-genres.
+theme_genres:
+  why_paradox:
+    label: "「なぜ〜？」逆説・単一都市深掘り系"
+    aliases: [why, naze, paradox, deep_dive, なぜ, なぜ系, 深掘り, 逆説]
+    format_types: [single_deep_dive]
+    hook_angles: [extreme_site_big_city, counterintuitive_stat, hidden_terrain_trap]
+    title_regex: "なぜ|のに|？|\\?"
+    places: [1, 3]
+    brief: "1つの都市・地点の『不利な立地なのに大きい／常識と逆の数字』を、標高図・統計・新旧空中写真で1本の謎として解く。"
+    structure: "冒頭で地名＋数字の逆説→もっともらしい誤解→地形と一次資料で段階的に崩す→重ねた地図で答え。"
+  ranking_list:
+    label: "「〜〇選」複数都市比較・ランキング系"
+    aliases: [list, ranking, top, senn, sen, 選, 〇選, ○選, ランキング, まとめ]
+    format_types: [multi_city_list]
+    hook_angles: [counterintuitive_stat, extreme_site_big_city, infrastructure_fork, vanished_place, hidden_terrain_trap]
+    title_regex: "[0-9０-９]+選"
+    places: [5, 7]
+    brief: "同じ『物差し』（数値の定義）で5〜7都市・地点を並べ、最後に共通する地理の法則を回収する。"
+    structure: "物差しの定義→各都市1章（違いを1つ言語化、インパクト最大は後半）→共通法則の回収。"
+  versus:
+    label: "「A vs B」2都市・2地域対比系"
+    aliases: [vs, versus, compare, 対比, 比較, 対決, ライバル]
+    format_types: [versus_compare]
+    hook_angles: [fallen_number_one, infrastructure_fork, counterintuitive_stat, extreme_site_big_city]
+    title_regex: "vs|VS|ＶＳ|と|より|差|は.+は"
+    places: [2, 2]
+    brief: "条件の似た2都市・2地域の明暗（人口・県庁・鉄道・港）を、同じ地図・同じ統計で並べて分岐点を特定する。"
+    structure: "2者の意外な差→同条件の確認→分岐点の候補を1つずつ検証→決定的な差を地図で重ねる。"
+  border_mystery:
+    label: "境界・飛び地・県境ミステリー系"
+    aliases: [border, boundary, enclave, 境界, 県境, 飛び地, 市境, 境界線]
+    format_types: [boundary_mystery]
+    hook_angles: [unnatural_border, vanished_place]
+    title_regex: ""
+    places: [1, 3]
+    brief: "不自然な県境・市境・飛び地を、旧河道・古地図・境界データで『線が引かれた瞬間』まで遡る。"
+    structure: "奇妙な線の提示→地形では説明できない点→古地図・旧河道で線の由来→今の暮らしへの影響。"
+  rise_and_fall:
+    label: "歴史的逆転・衰退・かつての日本一系"
+    aliases: [rise_fall, decline, reversal, 逆転, 衰退, 転落, 日本一, かつて]
+    format_types: [single_deep_dive, versus_compare]
+    hook_angles: [fallen_number_one, vanished_place]
+    title_regex: ""
+    places: [1, 2]
+    brief: "かつて県内一・日本一だった街が抜かれた／消えた理由を、人口推移・交通網・産業の変化で追う。"
+    structure: "かつての栄光の数字→今との落差→転機の候補（災害・鉄道・港・政策）を検証→決定打を地図で示す。"
+  infrastructure_fork:
+    label: "交通・インフラ分岐（鉄道・新幹線・港・道路）系"
+    aliases: [infra, infrastructure, transport, rail, 交通, インフラ, 鉄道, 新幹線, 港]
+    format_types: [single_deep_dive, versus_compare, multi_city_list]
+    hook_angles: [infrastructure_fork]
+    title_regex: ""
+    places: [1, 7]
+    brief: "鉄道・新幹線・港・道路がなぜそこを通った／通らなかったのかを、地形断面と計画史料で解く。"
+    structure: "不自然な線形・空白地帯の提示→建設費・地形・誘致の仮説を順に検証→断面図や旧図で決着。"
+  hidden_terrain:
+    label: "足元の地形・消えた川や湖系"
+    aliases: [terrain, hidden, vanished, 地形, 旧河道, 暗渠, 消えた, 埋立, 干拓]
+    format_types: [single_deep_dive, multi_city_list]
+    hook_angles: [hidden_terrain_trap, vanished_place]
+    title_regex: ""
+    places: [1, 7]
+    brief: "住宅街の下の旧河道・谷埋め盛土・消えた湖や干拓地を、新旧空中写真と色別標高図で浮かび上がらせる。"
+    structure: "今の何気ない街並み→違和感（道の曲がり・標高差）→古地図・空中写真で消えた地形→暮らしへの影響。"
+
 planning:
   target_duration_minutes: 12
   min_duration_minutes: 8

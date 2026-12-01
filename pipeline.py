@@ -84,6 +84,25 @@ def build_parser() -> argparse.ArgumentParser:
         help="Explicit video theme. If omitted, `agy` selects a non-duplicate theme from past runs.",
     )
     parser.add_argument(
+        "--genre",
+        "--format",
+        dest="genre",
+        type=str,
+        default=None,
+        help=(
+            "theme/all: video genre for automatic theme selection (all 5 candidates must fit it). "
+            "Slugs: why_paradox (なぜ〜？), ranking_list (〇選), versus (A vs B), border_mystery (境界・飛び地), "
+            "rise_and_fall (逆転・衰退), infrastructure_fork (交通・インフラ), hidden_terrain (足元の地形). "
+            "Japanese aliases work (e.g. --genre 〇選). Default: auto, balanced against past runs. "
+            "See --list-genres."
+        ),
+    )
+    parser.add_argument(
+        "--list-genres",
+        action="store_true",
+        help="Print the video genre catalog (config/pipeline.yaml → theme_genres) and exit.",
+    )
+    parser.add_argument(
         "--run-id",
         type=str,
         default=None,
@@ -357,7 +376,9 @@ def _prepare_run_for_theme_and_plan(
             f".tmp_theme_{datetime.now(JST).strftime('%Y%m%d_%H%M%S')}_{os.getpid()}_{uuid.uuid4().hex[:6]}"
         )
         try:
-            selection = run_theme_stage(cfg, args.theme, tmp_logs, agy_runner=llm_runner)
+            selection = run_theme_stage(
+                cfg, args.theme, tmp_logs, agy_runner=llm_runner, genre=getattr(args, "genre_obj", None)
+            )
             selected = selection["selected_theme"]
             with file_lock(cfg.runs_dir / ".theme_select.lock", timeout_sec=THEME_CLAIM_LOCK_TIMEOUT_SEC):
                 conflict = None if args.theme else find_theme_conflict(cfg.runs_dir, selected, known_run_ids)
@@ -380,6 +401,7 @@ def _prepare_run_for_theme_and_plan(
                             "target_place": selected.get("target_place", ""),
                             "format_type": selected.get("format_type", ""),
                             "hook_angle": selected.get("hook_angle", ""),
+                            "genre": selected.get("genre", ""),
                             "region": selected.get("region", ""),
                             "last_completed_stage": "theme",
                             "pid": os.getpid(),
@@ -460,6 +482,19 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     cfg = load_config(args.config)
     stage = args.stage
+    if args.list_genres:
+        from src.theme_genres import format_genre_list
+
+        print(format_genre_list(cfg), flush=True)
+        return 0
+    try:
+        from src.theme_genres import resolve_genre
+
+        args.genre_obj = resolve_genre(cfg, args.genre)
+    except ValueError as exc:
+        parser.error(str(exc))
+    if args.genre_obj is not None and stage not in {"theme", "all"}:
+        print(f"[theme] note: --genre only affects 'theme' / 'all' (ignored for '{stage}').", flush=True)
     if args.duration_minutes is not None or args.length_preset:
         try:
             resolve_target_minutes(cfg.planning, args.duration_minutes, args.length_preset)

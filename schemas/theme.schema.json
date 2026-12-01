@@ -28,7 +28,12 @@
         "enum": ["elevation", "hydrology", "boundary", "aerial_old_new", "old_map", "statistics", "transport"]
       }
     },
-    "score": { "type": "integer", "minimum": 1, "maximum": 5 }
+    "score": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "genre": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$",
+      "description": "Video genre slug (config/pipeline.yaml theme_genres). Inferred by Python from format_type x hook_angle; the LLM may omit it."
+    }
   },
   "properties": {
     "candidates": {
@@ -50,6 +55,7 @@
           "thumbnail_hook": { "type": "string", "maxLength": 24 },
           "format_type": { "$ref": "#/$defs/format_type" },
           "hook_angle": { "$ref": "#/$defs/hook_angle" },
+          "genre": { "$ref": "#/$defs/genre" },
           "reveal_layers": { "$ref": "#/$defs/reveal_layers" },
           "featured_places": {
             "type": "array",
@@ -94,6 +100,7 @@
         "key_question": { "type": "string" },
         "format_type": { "$ref": "#/$defs/format_type" },
         "hook_angle": { "$ref": "#/$defs/hook_angle" },
+        "genre": { "$ref": "#/$defs/genre" },
         "reveal_layers": { "$ref": "#/$defs/reveal_layers" },
         "thumbnail_hook": { "type": "string", "maxLength": 24 },
         "featured_places": {

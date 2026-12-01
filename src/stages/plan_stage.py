@@ -90,7 +90,7 @@ def validate_plan_quality(plan_data: dict[str, Any], profile: DurationProfile | 
     return errors
 
 
-def theme_brief_for_plan(run_paths: RunPaths) -> str:
+def theme_brief_for_plan(run_paths: RunPaths, cfg: PipelineConfig | None = None) -> str:
     """Compact theme-selection memo (angle, reveal layers, question) for the plan prompt."""
     sel_file = run_paths.logs_dir / "theme_selection.json"
     if not sel_file.exists():
@@ -101,7 +101,23 @@ def theme_brief_for_plan(run_paths: RunPaths) -> str:
         return "（なし）"
     keys = ("core_paradox", "key_question", "format_type", "hook_angle", "reveal_layers", "featured_places", "thumbnail_hook")
     brief = {k: sel[k] for k in keys if sel.get(k)}
+    if sel.get("genre") and cfg is not None:
+        from src.theme_genres import load_genres
+
+        genre = load_genres(cfg).get(str(sel["genre"]))
+        if genre is not None:
+            brief.update(genre.as_brief())
     return compact_json(brief) if brief else "（なし）"
+
+
+def selected_format_type(run_paths: RunPaths) -> str:
+    """format_type chosen by the theme stage (genre-aware), or '' when unknown."""
+    sel_file = run_paths.logs_dir / "theme_selection.json"
+    try:
+        sel = json.loads(sel_file.read_text(encoding="utf-8")).get("selected_theme") or {}
+    except (OSError, json.JSONDecodeError):
+        return ""
+    return str(sel.get("format_type") or "")
 
 
 def build_plan_profile(
@@ -109,11 +125,12 @@ def build_plan_profile(
     theme_title: str,
     duration_minutes: float | None = None,
     length_preset: str | None = None,
+    format_type: str = "",
 ) -> DurationProfile:
     from src.stages.theme_stage import _detect_format_type
 
     target = resolve_target_minutes(cfg.planning, duration_minutes, length_preset)
-    fmt = _detect_format_type(theme_title)
+    fmt = format_type or _detect_format_type(theme_title)
     return compute_duration_profile(
         target,
         cfg.planning,
@@ -133,13 +150,15 @@ def run_plan_stage(
 ) -> dict[str, Any]:
     """Generate and validate 01_plan.json inside run_paths."""
     style_ref = load_stage_style_reference(cfg, "plan")
-    profile = build_plan_profile(cfg, theme_title, duration_minutes, length_preset)
+    profile = build_plan_profile(
+        cfg, theme_title, duration_minutes, length_preset, format_type=selected_format_type(run_paths)
+    )
 
     prompt_vars: dict[str, Any] = {
         "style_reference": style_ref,
         "theme_title": theme_title,
         "theme_slug": theme_slug,
-        "theme_brief": theme_brief_for_plan(run_paths),
+        "theme_brief": theme_brief_for_plan(run_paths, cfg),
         **profile.as_prompt_vars(),
     }
     prompt_text = render_prompt_template(cfg.resolve_path(cfg.prompts["plan"]), prompt_vars)

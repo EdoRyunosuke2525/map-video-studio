@@ -305,7 +305,7 @@ def format_past_runs_compact(entries: list[dict[str, Any]], recent: int = 6) -> 
         place = _clip(item.get("target_place") or "", 40)
         fmt = item.get("format_type") or ""
         angle = item.get("hook_angle") or ""
-        tags = "/".join(x for x in (fmt, angle) if x)
+        tags = "/".join(x for x in (item.get("genre") or "", fmt, angle) if x)
         lines.append(f"- {title}（{place}{'；' + tags if tags else ''}）")
     recent_items = [e for e in entries if e.get("title")][-recent:]
     fmt_hist = Counter(str(e.get("format_type") or "unknown") for e in recent_items)
@@ -315,6 +315,9 @@ def format_past_runs_compact(entries: list[dict[str, Any]], recent: int = 6) -> 
     ]
     if angle_hist:
         summary.append("直近の切り口内訳: " + ", ".join(f"{k}×{v}" for k, v in angle_hist.most_common()))
+    genre_hist = Counter(str(e.get("genre")) for e in recent_items if e.get("genre"))
+    if genre_hist:
+        summary.append("直近のジャンル内訳: " + ", ".join(f"{k}×{v}" for k, v in genre_hist.most_common()))
     regions = [str(e.get("region") or "") for e in recent_items if e.get("region")]
     if regions:
         summary.append("直近の地域: " + "、".join(dict.fromkeys(_clip(r, 16) for r in regions)))

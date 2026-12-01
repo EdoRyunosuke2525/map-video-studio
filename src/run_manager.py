@@ -227,7 +227,7 @@ def list_past_runs(runs_dir: Path, exclude_run_id: str | None = None) -> list[di
             record["title"] = meta.get("theme_title", "")
             record["theme_slug"] = meta.get("theme_slug", "")
             record["target_place"] = meta.get("target_place", "")
-        for key in ("format_type", "hook_angle", "region"):
+        for key in ("format_type", "hook_angle", "genre", "region"):
             if not record.get(key) and meta.get(key):
                 record[key] = meta.get(key)
         entries.append(record)

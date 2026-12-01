@@ -682,7 +682,7 @@ def test_theme_selection_reselects_when_parallel_run_claims_theme(tmp_path: Path
         {"title": "函館の坂", "theme_slug": "hakodate", "target_place": "函館市"},
     ])
 
-    def fake_theme_stage(_cfg, _theme, logs_dir, agy_runner=None):
+    def fake_theme_stage(_cfg, _theme, logs_dir, agy_runner=None, genre=None):
         logs_dir.mkdir(parents=True, exist_ok=True)
         selected = next(picks)
         if selected["theme_slug"] == "asahikawa":
