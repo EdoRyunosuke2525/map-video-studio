@@ -442,8 +442,12 @@ def _find_local_n03_geojson(
         if cand.is_file() and cand.stat().st_size > 0:
             return cand
     if pref_code:
-        for hit in sorted(n03_dir.glob(f"*{pref_code}*.json")) + sorted(n03_dir.glob(f"*{pref_code}*.geojson")):
-            if hit.is_file() and hit.stat().st_size > 0:
+        # Match the code as its own token: a bare `*10*` glob also hits `N03-21_02_210101.json`
+        # (the 2021-01-01 date suffix contains "10"), silently loading the wrong prefecture.
+        token_re = re.compile(rf"(?:^|[^0-9]){re.escape(pref_code)}(?:[^0-9]|$)")
+        for hit in sorted(n03_dir.glob("*.json")) + sorted(n03_dir.glob("*.geojson")):
+            stem = re.sub(r"^N03-?\d{2}", "N03", hit.stem).replace("210101", "")
+            if token_re.search(stem) and hit.is_file() and hit.stat().st_size > 0:
                 return hit
     return None
 

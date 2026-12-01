@@ -14,6 +14,7 @@ from src.assets.description_builder import (
     extract_chapters,
     summarize_credits,
 )
+from src.assets.title_optimizer import PATTERN_LABELS, select_titles
 from src.config import PipelineConfig
 from src.run_manager import RunPaths
 from src.schema_validator import assert_valid_json
@@ -72,82 +73,12 @@ def generate_title_candidates(
     plan_data: dict[str, Any] | None,
     script_data: dict[str, Any],
     thumbnail_spec: dict[str, Any] | None = None,
+    *,
+    max_candidates: int = 4,
 ) -> tuple[str, list[str]]:
-    """Build primary CTR-optimized YouTube title and 3 title variations."""
-    theme = (plan_data or {}).get("theme", {}) if isinstance(plan_data, dict) else {}
-    base_title = str(theme.get("title") or script_data.get("video_title") or "なぜこの街は発展したのか").strip()
-    target_place = str(theme.get("target_place") or script_data.get("target_place") or "").strip()
-    format_type = str(theme.get("format_type") or script_data.get("format_type") or "").strip()
-    featured_places = [
-        str(p).strip()
-        for p in (theme.get("featured_places") or script_data.get("featured_places") or [])
-        if str(p).strip()
-    ]
-    is_listicle = format_type == "multi_city_list" or bool(re.search(r"[0-9０-９]+選", base_title))
-    region_parts = _extract_clean_region_tags(str(theme.get("region") or ""))
-    clean_region = region_parts[0] if region_parts else ""
-    short_place = re.sub(r"[市町村区県都]$", "", target_place) if target_place else ""
-
-    hook = str((thumbnail_spec or {}).get("top_hook") or "").strip()
-    impact = str((thumbnail_spec or {}).get("bottom_impact") or "").strip()
-    num_match = re.search(r"[0-9０-９.,]+(?:万人|億人|千人|人|km²|km|m|%|倍|年)", base_title + " " + impact)
-    stat_str = num_match.group(0) if num_match else ""
-
-    candidates: list[str] = [_clamp_title(base_title)]
-
-    # Variant 2: Thumb hook combo + place (or listicle framing)
-    if hook and impact:
-        q_suffix = "？" if (thumbnail_spec or {}).get("question_mark_accent") and not impact.endswith(("？", "?")) else ""
-        combo = f"{hook}{impact}{q_suffix}"
-        if is_listicle:
-            places_hint = "・".join(featured_places[:3])
-            combo = f"{combo}（{places_hint}ほか）【地理解説】" if places_hint else f"{combo}【日本の都市比較】"
-        elif target_place and target_place not in combo and (short_place and short_place not in combo):
-            combo = f"{combo}｜{target_place}の歴史と地形"
-        else:
-            combo = f"{combo}【地理・歴史解説】"
-        candidates.append(_clamp_title(combo))
-
-    # Variant 3: Listicle / Paradox framing
-    if is_listicle:
-        list_n = re.search(r"([0-9０-９]+選)", base_title)
-        n_tag = list_n.group(1) if list_n else (f"{len(featured_places)}選" if featured_places else "まとめ")
-        places_preview = "・".join(featured_places[:3])
-        if places_preview:
-            candidates.append(_clamp_title(f"【日本地理{n_tag}】{places_preview}…地図で見える共通の理由"))
-        candidates.append(_clamp_title(f"{base_title}｜地形と歴史データで徹底比較"))
-    elif target_place:
-        place_tag = f"{clean_region}・{target_place}" if clean_region and clean_region not in target_place else target_place
-        if stat_str:
-            alt = f"なぜ{place_tag}に{stat_str}？地図と一次資料で辿る都市形成の理由"
-        else:
-            alt = f"なぜ{place_tag}は選ばれたのか？地形と歴史資料から紐解く街の成り立ち"
-        candidates.append(_clamp_title(alt))
-
-    # Variant 4: Analytical documentary phrasing
-    if not is_listicle and short_place:
-        candidates.append(_clamp_title(f"【地理解説】{target_place or short_place}の謎を地形図と統計で徹底検証"))
-
-    dedup: list[str] = []
-    seen: set[str] = set()
-    for c in candidates:
-        if len(c) >= 5 and c not in seen:
-            seen.add(c)
-            dedup.append(c)
-
-    fallbacks = [
-        _clamp_title(f"{base_title}【地図解説】"),
-        _clamp_title(f"【地形と歴史】{target_place or '日本の都市'}が発展した本当の理由"),
-        _clamp_title("なぜそこに街ができたのか？地理・歴史ドキュメンタリー"),
-    ]
-    for fb in fallbacks:
-        if len(dedup) >= 3:
-            break
-        if fb not in seen:
-            seen.add(fb)
-            dedup.append(fb)
-
-    return dedup[0], dedup[:3]
+    """Recommended CTR-optimized YouTube title and 3-5 candidates (see src/assets/title_optimizer.py)."""
+    title, candidates, _ = select_titles(plan_data, script_data, thumbnail_spec, max_candidates=max_candidates)
+    return title, candidates
 
 
 def _is_valid_core_tag(token: str) -> bool:
@@ -306,7 +237,10 @@ def build_youtube_metadata(
 
     voice_log = run_paths.logs_dir / "voice_log.json"
     chapters = extract_chapters(script_data, timings_data)
-    title, title_candidates = generate_title_candidates(plan_data, script_data, thumbnail_spec)
+    title_count = max(3, min(5, int(yt_cfg.get("title_candidate_count", 4) or 4)))
+    title, title_candidates, title_rows = select_titles(
+        plan_data, script_data, thumbnail_spec, max_candidates=title_count
+    )
     tags = generate_youtube_tags(
         plan_data,
         script_data,
@@ -370,6 +304,19 @@ def build_youtube_metadata(
             }
             for i, v in enumerate(variant_list)
         ]
+    if title_rows:
+        payload["title_analysis"] = [
+            {
+                "title": r["title"],
+                "pattern": r["pattern"],
+                "score": r["score"],
+                "mobile_head": r["head"],
+                "source": r.get("source", "rule"),
+                "notes": "、".join(r.get("notes") or [])[:200],
+                **({"rationale": r["rationale"]} if r.get("rationale") else {}),
+            }
+            for r in title_rows[:5]
+        ]
     if pinned_comment:
         payload["pinned_comment"] = pinned_comment
     return payload
@@ -387,8 +334,18 @@ def format_youtube_post_text(metadata: dict[str, Any]) -> str:
         "",
         "【タイトル候補（A/Bテスト・検討用）】",
     ]
+    analysis = {row.get("title"): row for row in metadata.get("title_analysis", []) or []}
     for idx, cand in enumerate(metadata.get("title_candidates", []), start=1):
-        lines.append(f"{idx}. {cand}")
+        row = analysis.get(cand)
+        if row:
+            label = PATTERN_LABELS.get(str(row.get("pattern")), str(row.get("pattern")))
+            lines.append(f"{idx}. {cand}  [{label} / スコア {row.get('score')}]")
+            lines.append(f"   スマホ一覧の見え方: 「{row.get('mobile_head', '')}…」")
+            reason = row.get("rationale") or row.get("notes")
+            if reason:
+                lines.append(f"   狙い: {reason}")
+        else:
+            lines.append(f"{idx}. {cand}")
 
     lines.extend(
         [

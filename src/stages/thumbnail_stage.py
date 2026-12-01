@@ -36,7 +36,9 @@ from src.assets.vector_fetcher import geocode_japan_place, resolve_region_polygo
 from src.assets.youtube_metadata import write_youtube_metadata_outputs
 from src.config import PipelineConfig, resolve_browser_executable, resolve_ffmpeg_executables
 from src.llm_runner import BaseLLMRunner, LLMExecutionError, create_llm_runner
+from src.llm_context import compact_json, summarize_plan_for_thumbnail, summarize_scenes_for_thumbnail
 from src.prompt_loader import render_prompt_template
+from src.assets.admin_boundaries import build_boundary_overlay, decide_boundary_overlay
 from src.run_manager import RunPaths, save_run_meta
 from src.schema_validator import validate_json
 from src.stages.render_stage import _resolve_remotion_cli, stage_assets_for_remotion
@@ -313,14 +315,7 @@ def build_fallback_thumbnail_spec(
 
 
 def _summarize_scenes_for_prompt(script_data: dict[str, Any]) -> str:
-    rows: list[str] = []
-    for sc in script_data.get("scenes", []):
-        vspec = sc.get("visual_spec", {})
-        rows.append(
-            f"- {sc.get('scene_id')} [{sc.get('visual_type')}, map_style={vspec.get('map_style')}]: "
-            f"headline={vspec.get('headline', '')} / callout={vspec.get('callout_value', '')} / region={vspec.get('highlight_region_name', '')}"
-        )
-    return "\n".join(rows[:36])
+    return summarize_scenes_for_thumbnail(script_data)
 
 
 VARIANT_CONCEPTS: tuple[str, ...] = ("map_focus", "illustration_compare", "hook_banner")
@@ -436,6 +431,20 @@ def validate_thumbnail_variants(payload: dict[str, Any], max_total_chars: int = 
     """Per-variant copy checks plus diversity (distinct concepts/styles, no duplicated copy)."""
     errors: list[str] = []
     variants = [v for v in (payload.get("variants") or []) if isinstance(v, dict)]
+    from src.stages.script_stage import find_forbidden_channel_phrases
+
+    for i, opt in enumerate(payload.get("title_options") or []):
+        title = str((opt or {}).get("title") or "")
+        for hit in find_forbidden_channel_phrases(title):
+            errors.append(f"title_options[{i}] contains forbidden channel phrase '{hit}'.")
+        flat_title = title.replace("？", "").replace("?", "").replace(" ", "")
+        for v in variants:
+            copy_txt = f"{v.get('top_hook', '')}{v.get('bottom_impact', '')}".replace("？", "").replace("?", "")
+            if len(copy_txt) >= 8 and copy_txt in flat_title:
+                errors.append(
+                    f"title_options[{i}] copies thumbnail text '{copy_txt}' verbatim; complement it with numbers/place names instead."
+                )
+                break
     for i, v in enumerate(variants):
         errors.extend(f"variants[{i}]: {e}" for e in validate_thumbnail_spec(v, max_total_chars=max_total_chars))
     concepts = [str(v.get("concept") or "") for v in variants]
@@ -462,7 +471,15 @@ def normalize_thumbnail_payload(payload: dict[str, Any]) -> dict[str, Any]:
         single.setdefault("variant_id", "v1")
         variants, rec = [single], 0
     primary = copy.deepcopy(variants[rec])
-    return {**primary, "variants": variants, "recommended_index": rec}
+    out = {**primary, "variants": variants, "recommended_index": rec}
+    titles = payload.get("youtube_titles")
+    if not titles and payload.get("title_options"):
+        opts = [o for o in payload["title_options"] if isinstance(o, dict) and o.get("title")]
+        tri = payload.get("recommended_title_index")
+        titles = {"options": opts[:5], **({"recommended_index": int(tri)} if isinstance(tri, int) and 0 <= tri < len(opts) else {})}
+    if titles and titles.get("options"):
+        out["youtube_titles"] = titles
+    return out
 
 
 def _postprocess_variant(
@@ -511,6 +528,7 @@ def _postprocess_variant(
     if concept not in CONCEPT_STYLE:
         style = str(spec.get("visual_style") or "")
         spec["concept"] = {v: k for k, v in CONCEPT_STYLE.items()}.get(style, "map_focus")
+    spec["boundary_overlay"] = decide_boundary_overlay(spec, plan_data=plan_data, script_data=script_data)
     return spec
 
 
@@ -538,7 +556,16 @@ def generate_thumbnail_spec(
     if run_paths.thumbnail_spec_file.exists() and not force:
         existing = json.loads(run_paths.thumbnail_spec_file.read_text(encoding="utf-8"))
         if not validate_json(existing, schema_path):
-            return normalize_thumbnail_payload(existing)
+            stored = normalize_thumbnail_payload(existing)
+            if any("boundary_overlay" not in v for v in stored.get("variants") or []):
+                # Specs written before boundary overlays existed: decide per variant (no LLM call).
+                plan_prev = json.loads(run_paths.plan_file.read_text(encoding="utf-8")) if run_paths.plan_file.exists() else None
+                script_prev = json.loads(run_paths.script_file.read_text(encoding="utf-8"))
+                for v in stored["variants"]:
+                    if "boundary_overlay" not in v:
+                        v["boundary_overlay"] = decide_boundary_overlay(v, plan_data=plan_prev, script_data=script_prev)
+                stored = normalize_thumbnail_payload(stored)
+            return stored
 
     plan_data = json.loads(run_paths.plan_file.read_text(encoding="utf-8")) if run_paths.plan_file.exists() else None
     script_data = json.loads(run_paths.script_file.read_text(encoding="utf-8"))
@@ -554,7 +581,8 @@ def generate_thumbnail_spec(
         prompt_text = render_prompt_template(
             prompt_path,
             {
-                "plan_json": json.dumps(plan_data or {}, ensure_ascii=False, indent=2),
+                # Digest instead of the full pretty-printed plan (~60-70% fewer prompt chars).
+                "plan_json": compact_json(summarize_plan_for_thumbnail(plan_data)),
                 "scenes_summary": _summarize_scenes_for_prompt(script_data),
                 "variant_count": variant_count,
             },
@@ -580,7 +608,11 @@ def generate_thumbnail_spec(
         if isinstance(v, dict)
     ]
     stored = normalize_thumbnail_payload(
-        {"variants": variants, "recommended_index": int(payload.get("recommended_index") or 0)}
+        {
+            "variants": variants,
+            "recommended_index": int(payload.get("recommended_index") or 0),
+            **{k: payload[k] for k in ("title_options", "recommended_title_index") if k in payload},
+        }
     )
     run_paths.thumbnail_spec_file.write_text(json.dumps(stored, ensure_ascii=False, indent=2), encoding="utf-8")
     return stored
@@ -1146,6 +1178,49 @@ def build_thumbnail_props(
         else:
             framing_notes.append(f"pin '{pname}' outside frame; omitted")
 
+    # ---- 4b. Administrative boundary lines (drawn between backdrop and red highlight) -------
+    boundary_overlay: dict[str, Any] | None = None
+    boundary_spec = thumbnail_spec.get("boundary_overlay")
+    if uses_bright_map and isinstance(boundary_spec, dict) and boundary_spec.get("mode", "auto") != "off":
+        blocked: list[tuple[float, float, float, float]] = [(0.0, 0.0, 1920.0, 330.0)]  # headline band
+        for poly in target_region_polys + secondary_region_polys:
+            if poly:
+                xs = [pt[0] for pt in poly]
+                ys = [pt[1] for pt in poly]
+                blocked.append((min(xs) - 30, min(ys) - 30, max(xs) + 30, max(ys) + 30))
+        for nb in projected_neighbors:
+            blocked.append((nb["x"] - 130, nb["y"] - 60, nb["x"] + 130, nb["y"] + 60))
+        for it in projected_compare_items:
+            blocked.append((it["x"] - 170, it["y"] - 220, it["x"] + 170, it["y"] + 80))
+        for pin in projected_pins:
+            blocked.append((pin["x"] - 110, pin["y"] - 60, pin["x"] + 110, pin["y"] + 60))
+        if target_centroid:
+            # callout box under the focus marker
+            blocked.append((target_centroid["x"] - 230, target_centroid["y"], target_centroid["x"] + 230, target_centroid["y"] + 260))
+        try:
+            boundary_overlay = build_boundary_overlay(
+                boundary_spec,
+                view_lat=view_lat,
+                view_lon=view_lon,
+                view_zoom=view_zoom,
+                n03_dir=n03_dir,
+                n03_url_template=n03_url_tpl,
+                enable_network=enable_network,
+                timeout_sec=timeout_sec,
+                blocked_boxes=blocked,
+            )
+        except Exception as exc:  # noqa: BLE001 - decorative layer; never fail the thumbnail
+            framing_notes.append(f"boundary overlay skipped: {type(exc).__name__}: {exc}")
+            boundary_overlay = None
+        if boundary_overlay:
+            framing_notes.append(
+                f"boundary overlay: {len(boundary_overlay['lines'])} line(s), "
+                f"{len(boundary_overlay['labels'])} label(s) via {boundary_overlay['source']}"
+            )
+            credit = boundary_overlay.get("credit") or ""
+            if credit and credit.split(":")[0] not in backdrop_credit and "国土数値情報" not in backdrop_credit:
+                backdrop_credit = f"{backdrop_credit} / {credit}" if backdrop_credit else credit
+
     eff_spec = copy.deepcopy(thumbnail_spec)
     eff_spec["illustration_elements"] = ill_spec
     if motif == "compare_buildings":
@@ -1168,6 +1243,7 @@ def build_thumbnail_props(
         "projectedCompareItems": projected_compare_items,
         "projectedNeighborCities": projected_neighbors,
         "projectedPins": projected_pins,
+        **({"boundaryOverlay": boundary_overlay} if boundary_overlay else {}),
         "videoTitle": script_data.get("video_title", ""),
         "targetPlace": target_place,
         "assetBase": "run_assets",

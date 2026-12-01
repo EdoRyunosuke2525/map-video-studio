@@ -173,6 +173,54 @@
               }
             },
             "additionalProperties": false
+          },
+          "boundary_overlay": {
+            "type": "object",
+            "description": "Administrative boundary lines drawn on the thumbnail map (between backdrop and red highlight).",
+            "properties": {
+              "mode": {
+                "type": "string",
+                "enum": [
+                  "auto",
+                  "on",
+                  "off"
+                ]
+              },
+              "level": {
+                "type": "string",
+                "enum": [
+                  "prefecture",
+                  "municipality",
+                  "both"
+                ]
+              },
+              "emphasize": {
+                "type": "array",
+                "maxItems": 6,
+                "items": {
+                  "type": "string"
+                }
+              },
+              "line_style": {
+                "type": "string",
+                "enum": [
+                  "white_casing_dark_dash",
+                  "white_casing_dark_solid",
+                  "white_casing_red_dash"
+                ]
+              },
+              "show_labels": {
+                "type": "boolean"
+              },
+              "label_names": {
+                "type": "array",
+                "maxItems": 6,
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": false
           }
         },
         "required": [
@@ -194,6 +242,46 @@
       "type": "integer",
       "minimum": 0,
       "maximum": 2
+    },
+    "title_options": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 8,
+            "maxLength": 70
+          },
+          "pattern": {
+            "type": "string",
+            "enum": [
+              "question",
+              "number_gap",
+              "contrast",
+              "list",
+              "reveal"
+            ]
+          },
+          "rationale": {
+            "type": "string",
+            "maxLength": 160
+          }
+        },
+        "required": [
+          "title",
+          "pattern"
+        ],
+        "additionalProperties": false
+      },
+      "description": "YouTube video title candidates (different angles; complement, never copy, the thumbnail text)."
+    },
+    "recommended_title_index": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 4
     }
   },
   "required": [

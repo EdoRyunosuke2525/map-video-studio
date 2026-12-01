@@ -17,6 +17,7 @@ import {
   TagPlacementSide,
   TransitBadge,
 } from "./ThumbnailIllustrations";
+import { BoundaryLabelsLayer, BoundaryLinesLayer } from "./ThumbnailBoundaryLayer";
 
 /**
  * Split bottom headline cleanly around an optional emphasis substring for dual-color SVG tspans.
@@ -285,6 +286,7 @@ const BannerHeadlineOverlay: React.FC<{
     projectedCompareItems,
     projectedNeighborCities,
     projectedPins,
+    boundaryOverlay,
     targetPlace,
     assetBase,
   } = props;
@@ -681,6 +683,9 @@ const BannerHeadlineOverlay: React.FC<{
           }}
         />
       ) : null}
+
+      {/* Administrative boundary lines: above the map, BELOW the red fill, arrows and text */}
+      {usesBrightMap ? <BoundaryLinesLayer overlay={boundaryOverlay} width={1280} height={720} /> : null}
 
       {/* Land-clipped Municipality Highlight Overlays (secondary cobalt behind primary crimson) */}
       {secondaryRegionOverlayPath ? (
@@ -1361,6 +1366,9 @@ const BannerHeadlineOverlay: React.FC<{
           </>
         ) : null}
       </svg>
+
+      {/* Prefecture / municipality name labels: above red fill & arrows, below the headline */}
+      {usesBrightMap ? <BoundaryLabelsLayer overlay={boundaryOverlay} width={1280} height={720} /> : null}
 
       {/* Top-right contour channel emblem */}
       <div
