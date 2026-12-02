@@ -14,7 +14,35 @@ interface DocumentArchiveViewProps {
   durationFrames: number;
   /** Narration-synced key points shown in the bibliographic side card. */
   keyPoints?: KeyPointCue[];
+  /** Seed (scene id) that picks the Ken Burns direction so consecutive photos differ. */
+  motionSeed?: string;
 }
+
+const KEN_BURNS_PATHS: Array<{ from: [number, number]; to: [number, number] }> = [
+  { from: [-2.2, 1.2], to: [2.2, -1.0] },
+  { from: [2.2, -1.0], to: [-2.0, 1.2] },
+  { from: [0, 1.6], to: [0, -1.6] },
+  { from: [-1.6, -1.2], to: [1.8, 1.0] },
+];
+
+/**
+ * Field photos (object-fit: cover) get a slow, visible Ken Burns (zoom 1.06 → 1.15 plus a
+ * small pan, direction picked per scene); documents and text-bearing plates stay contained
+ * with a gentle zoom so nothing is cropped.
+ */
+export const kenBurnsTransform = (progress: number, seed: string, contain: boolean): string => {
+  const t = Math.min(1, Math.max(0, progress));
+  const eased = t * t * (3 - 2 * t);
+  if (contain) return `scale(${1 + 0.04 * eased})`;
+  let hash = 0;
+  for (const ch of seed || "") hash = (hash * 31 + ch.charCodeAt(0)) >>> 0;
+  const path = KEN_BURNS_PATHS[hash % KEN_BURNS_PATHS.length];
+  const zoomIn = hash % 2 === 0;
+  const scale = zoomIn ? 1.06 + 0.09 * eased : 1.15 - 0.09 * eased;
+  const x = path.from[0] + (path.to[0] - path.from[0]) * eased;
+  const y = path.from[1] + (path.to[1] - path.from[1]) * eased;
+  return `scale(${scale.toFixed(4)}) translate(${x.toFixed(3)}%, ${y.toFixed(3)}%)`;
+};
 
 const KeyPointList: React.FC<{ cues: KeyPointCue[]; frame: number }> = ({ cues, frame }) => {
   const activeIdx = cues.reduce((acc, cue, idx) => (frame >= cue.revealFrame ? idx : acc), -1);
@@ -90,10 +118,11 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
   assetBase,
   durationFrames,
   keyPoints,
+  motionSeed = "",
 }) => {
   const frame = useCurrentFrame();
   const safeDur = Math.max(durationFrames, 1);
-  const scale = interpolate(frame, [0, safeDur], [1.0, 1.05], { extrapolateRight: "clamp" });
+  const motionProgress = interpolate(frame, [0, safeDur], [0, 1], { extrapolateRight: "clamp" });
   const opacity = interpolate(frame, [0, 10], [0, 1], { extrapolateRight: "clamp" });
 
   if (!credit || !credit.local_path) return null;
@@ -103,6 +132,11 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
   const docYear = documentMeta?.year || credit.year || "";
   const docTypeLabel = DOC_TYPE_LABELS[documentMeta?.document_type ?? "none"] ?? "一次資料";
   const showImageBadge = Boolean(credit.is_ai_generated || credit.media_kind === "illustration");
+  const containImage =
+    isDocumentMode ||
+    credit.status === "fallback_generated" ||
+    credit.media_kind === "illustration" ||
+    /\.svg$/i.test(credit.local_path || "");
 
   return (
     <div
@@ -139,8 +173,8 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
           style={{
             width: "100%",
             height: "100%",
-            objectFit: isDocumentMode ? "contain" : "cover",
-            transform: `scale(${scale})`,
+            objectFit: containImage ? "contain" : "cover",
+            transform: kenBurnsTransform(motionProgress, motionSeed, containImage),
           }}
         />
 

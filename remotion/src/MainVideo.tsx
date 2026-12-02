@@ -666,6 +666,7 @@ export const SceneView: React.FC<SceneViewProps> = ({
                 keyPoints={
                   visualOnly ? undefined : buildKeyPointCues(scene.highlight_tokens, timing.subtitle_chunks, cardFrames)
                 }
+                motionSeed={scene.scene_id}
               />
             ) : null}
 
