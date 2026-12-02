@@ -6,12 +6,12 @@ import { ThumbnailComposition } from "./components/ThumbnailComposition";
 import { DEFAULT_DOCUMENTARY_PROPS, DEFAULT_SHORT_PROPS, DEFAULT_THUMBNAIL_PROPS } from "./defaultProps";
 import { MainVideo } from "./MainVideo";
 import { SHORT_H, SHORT_W, ShortCover, ShortVideo } from "./ShortVideo";
-import { DocumentaryProps, ShortVideoProps } from "./types";
+import { DocumentaryProps, EndCardAudio, EndCardConfig, ShortVideoProps } from "./types";
 
 /** Stand-alone preview of the channel end card (`npx remotion still EndCardPreview --frame=120`). */
-const EndCardPreview: React.FC = () => {
+const EndCardPreview: React.FC<{ endCard?: Partial<EndCardConfig>; audio?: EndCardAudio }> = ({ endCard, audio }) => {
   useEnsureFontsLoaded();
-  return <EndCard />;
+  return <EndCard config={endCard} audio={audio} />;
 };
 
 export const RemotionRoot: React.FC = () => {
@@ -57,7 +57,12 @@ export const RemotionRoot: React.FC = () => {
       />
       <Composition
         id="EndCardPreview"
-        component={EndCardPreview}
+        component={EndCardPreview as unknown as React.FC<Record<string, unknown>>}
+        defaultProps={{} as Record<string, unknown>}
+        calculateMetadata={({ props }) => {
+          const sec = Number((props as { durationSec?: number }).durationSec ?? 10);
+          return { durationInFrames: Math.max(30, Math.round(sec * 30)) };
+        }}
         durationInFrames={300}
         fps={30}
         width={1920}

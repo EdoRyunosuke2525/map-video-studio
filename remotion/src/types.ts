@@ -412,6 +412,20 @@ export interface SceneTiming {
   subtitle_chunks: SubtitleChunk[];
 }
 
+/** Sound of the stand-alone end card render (paths relative to remotion/public). */
+export interface EndCardAudio {
+  narrationSrc?: string;
+  narrationStartFrame?: number;
+  narrationVolume?: number;
+  bgmSrc?: string;
+  bgmVolume?: number;
+  tapSeSrc?: string;
+  seVolume?: number;
+  /** Frames at which the like / subscribe buttons are "tapped" (SE + button state change). */
+  likeTapFrame: number;
+  subscribeTapFrame: number;
+}
+
 /** Texts of the channel end card (`video.end_card` in config/pipeline.yaml → `endCard` prop). */
 export interface EndCardConfig {
   channelName: string;

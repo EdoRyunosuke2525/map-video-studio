@@ -1,7 +1,7 @@
 import React from "react";
-import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Audio, interpolate, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { TOCHI_THEME } from "../theme";
-import { EndCardConfig } from "../types";
+import { EndCardAudio, EndCardConfig } from "../types";
 
 /**
  * Channel end card (last ~10 s of the long-form video).
@@ -205,8 +205,38 @@ const ActionPill: React.FC<{
   );
 };
 
-export const EndCard: React.FC<{ config?: Partial<EndCardConfig> }> = ({ config }) => {
+/** Narration / BGM / tap SE of the end card (standalone render; staticFile paths under remotion/public). */
+const EndCardSound: React.FC<{ audio: EndCardAudio }> = ({ audio }) => {
+  const { durationInFrames } = useVideoConfig();
+  const bgmVol = (f: number): number =>
+    (audio.bgmVolume ?? 0.16) *
+    interpolate(f, [0, 20, durationInFrames - 45, durationInFrames], [0, 1, 1, 0], {
+      extrapolateLeft: "clamp",
+      extrapolateRight: "clamp",
+    });
+  return (
+    <>
+      {audio.bgmSrc ? <Audio src={staticFile(audio.bgmSrc)} volume={bgmVol} loop /> : null}
+      {audio.narrationSrc ? (
+        <Sequence from={audio.narrationStartFrame ?? 12}>
+          <Audio src={staticFile(audio.narrationSrc)} volume={audio.narrationVolume ?? 1} />
+        </Sequence>
+      ) : null}
+      {audio.tapSeSrc
+        ? [audio.likeTapFrame, audio.subscribeTapFrame].map((f, i) => (
+            <Sequence key={i} from={f}>
+              <Audio src={staticFile(audio.tapSeSrc as string)} volume={audio.seVolume ?? 0.5} />
+            </Sequence>
+          ))
+        : null}
+    </>
+  );
+};
+
+export const EndCard: React.FC<{ config?: Partial<EndCardConfig>; audio?: EndCardAudio }> = ({ config, audio }) => {
   const cfg: EndCardConfig = { ...DEFAULT_END_CARD, ...(config ?? {}) };
+  const likeTap = audio?.likeTapFrame ?? 78;
+  const subTap = audio?.subscribeTapFrame ?? 96;
   const frame = useCurrentFrame();
   const fade = interpolate(frame, [0, 12], [0, 1], { extrapolateRight: "clamp" });
   const head = useEnter(0);
@@ -219,6 +249,7 @@ export const EndCard: React.FC<{ config?: Partial<EndCardConfig> }> = ({ config 
         background: `radial-gradient(120% 90% at 50% 38%, ${TOCHI_THEME.oceanGlow} 0%, ${TOCHI_THEME.bgSlate} 45%, ${TOCHI_THEME.bgDeep} 100%)`,
       }}
     >
+      {audio ? <EndCardSound audio={audio} /> : null}
       <div
         style={{
           position: "absolute",
@@ -259,8 +290,8 @@ export const EndCard: React.FC<{ config?: Partial<EndCardConfig> }> = ({ config 
           gap: 84,
         }}
       >
-        <ActionPill kind="like" label={cfg.likeLabel} hint={cfg.likeHint} delay={26} tapFrame={78} />
-        <ActionPill kind="subscribe" label={cfg.subscribeLabel} hint={cfg.subscribeHint} delay={34} tapFrame={96} />
+        <ActionPill kind="like" label={cfg.likeLabel} hint={cfg.likeHint} delay={26} tapFrame={likeTap} />
+        <ActionPill kind="subscribe" label={cfg.subscribeLabel} hint={cfg.subscribeHint} delay={34} tapFrame={subTap} />
       </div>
 
       <div
