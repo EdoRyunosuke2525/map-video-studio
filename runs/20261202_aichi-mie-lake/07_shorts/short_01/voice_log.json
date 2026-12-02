@@ -1,0 +1,66 @@
+[
+  {
+    "segment": 1,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 4.25,
+    "applied_readings": []
+  },
+  {
+    "segment": 2,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 4.613,
+    "applied_readings": [
+      {
+        "surface": "渥美半島",
+        "reading": "あつみはんとう",
+        "source": "script",
+        "count": 1
+      },
+      {
+        "surface": "志摩半島",
+        "reading": "しまはんとう",
+        "source": "script",
+        "count": 1
+      }
+    ],
+    "tts_text": "地図で見れば、あつみはんとうとしまはんとうは、海をひとまたぎの距離です。"
+  },
+  {
+    "segment": 3,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 7.542,
+    "applied_readings": []
+  },
+  {
+    "segment": 4,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 6.339,
+    "applied_readings": [
+      {
+        "surface": "鳥羽",
+        "reading": "とば",
+        "source": "script",
+        "count": 1
+      },
+      {
+        "surface": "四日市",
+        "reading": "よっかいち",
+        "source": "dictionary",
+        "count": 1
+      }
+    ],
+    "tts_text": "船を使わずとばへ行くと、豊橋、名古屋、よっかいちと湾を回って、200キロを超える大回りです。"
+  },
+  {
+    "segment": 5,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 6.381,
+    "applied_readings": []
+  },
+  {
+    "segment": 6,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 8.464,
+    "applied_readings": []
+  }
+]

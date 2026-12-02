@@ -1,0 +1,4554 @@
+{
+  "video_title": "伊良湖と鳥羽は約19kmなのに橋がない？ 伊勢湾口に残る未完の構想",
+  "theme_slug": "aichi-mie-lake",
+  "target_place": "伊良湖岬（愛知県田原市）〜鳥羽（三重県鳥羽市）",
+  "format_type": "single_deep_dive",
+  "featured_places": [
+    "愛知県田原市（伊良湖岬）",
+    "三重県鳥羽市（鳥羽港・神島）",
+    "伊勢湾口（伊良湖水道）",
+    "伊勢湾奥（名古屋港・桑名）",
+    "東京湾（アクアライン）"
+  ],
+  "map_center": {
+    "lat": 34.75,
+    "lon": 136.95,
+    "zoom": 9
+  },
+  "reading_overrides": [
+    {
+      "surface": "伊良湖岬",
+      "reading": "いらごみさき",
+      "kind": "place"
+    },
+    {
+      "surface": "伊良湖水道",
+      "reading": "いらごすいどう",
+      "kind": "place"
+    },
+    {
+      "surface": "伊良湖",
+      "reading": "いらご",
+      "kind": "place"
+    },
+    {
+      "surface": "鳥羽",
+      "reading": "とば",
+      "kind": "place"
+    },
+    {
+      "surface": "神島",
+      "reading": "かみしま",
+      "kind": "place"
+    },
+    {
+      "surface": "田原市",
+      "reading": "たはらし",
+      "kind": "place"
+    },
+    {
+      "surface": "渥美半島",
+      "reading": "あつみはんとう",
+      "kind": "place"
+    },
+    {
+      "surface": "志摩半島",
+      "reading": "しまはんとう",
+      "kind": "place"
+    },
+    {
+      "surface": "宮宿",
+      "reading": "みやじゅく",
+      "kind": "place"
+    },
+    {
+      "surface": "桑名宿",
+      "reading": "くわなじゅく",
+      "kind": "place"
+    },
+    {
+      "surface": "七里の渡し",
+      "reading": "しちりのわたし",
+      "kind": "facility"
+    },
+    {
+      "surface": "熱田",
+      "reading": "あつた",
+      "kind": "place"
+    },
+    {
+      "surface": "揖斐川",
+      "reading": "いびがわ",
+      "kind": "place"
+    },
+    {
+      "surface": "長良川",
+      "reading": "ながらがわ",
+      "kind": "place"
+    },
+    {
+      "surface": "笈の小文",
+      "reading": "おいのこぶみ",
+      "kind": "document"
+    },
+    {
+      "surface": "見付て",
+      "reading": "みつけて",
+      "kind": "other"
+    },
+    {
+      "surface": "潮騒",
+      "reading": "しおさい",
+      "kind": "document"
+    },
+    {
+      "surface": "木更津",
+      "reading": "きさらづ",
+      "kind": "place"
+    },
+    {
+      "surface": "海ほたる",
+      "reading": "うみほたる",
+      "kind": "facility"
+    },
+    {
+      "surface": "観音崎",
+      "reading": "かんのんざき",
+      "kind": "place"
+    },
+    {
+      "surface": "富津",
+      "reading": "ふっつ",
+      "kind": "place"
+    },
+    {
+      "surface": "紀淡海峡",
+      "reading": "きたんかいきょう",
+      "kind": "place"
+    },
+    {
+      "surface": "豊予海峡",
+      "reading": "ほうよかいきょう",
+      "kind": "place"
+    },
+    {
+      "surface": "青函トンネル",
+      "reading": "せいかんトンネル",
+      "kind": "facility"
+    },
+    {
+      "surface": "桁下",
+      "reading": "けたした",
+      "kind": "term"
+    },
+    {
+      "surface": "中央支間",
+      "reading": "ちゅうおうしかん",
+      "kind": "term"
+    },
+    {
+      "surface": "旅籠",
+      "reading": "はたご",
+      "kind": "term"
+    },
+    {
+      "surface": "四全総",
+      "reading": "よんぜんそう",
+      "kind": "document"
+    },
+    {
+      "surface": "伊勢湾口",
+      "reading": "いせわんこう",
+      "kind": "place"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "s01",
+      "chapter_no": 0,
+      "chapter_title": "海に消える国道",
+      "chapter_subtitle": "約19kmの海峡",
+      "story_beat": "cold_open",
+      "narration": "伊良湖岬から鳥羽まで、航路でわずか約19キロ。明石海峡大橋の、約5本分の長さです。それなのに、豊橋から続く国道42号は、ここで橋ではなく、船に乗り換えます。名古屋を回れば、陸路は200キロを超える大回りです。なぜこの海にだけ、橋がないのでしょうか。",
+      "highlight_tokens": [
+        "約19キロ",
+        "約5本分",
+        "国道42号",
+        "船"
+      ],
+      "visual_type": "earth_3d",
+      "visual_spec": {
+        "headline": "橋のない約19km",
+        "callout_value": "約19km",
+        "callout_label": "伊良湖〜鳥羽 航路",
+        "map_style": "earth_3d",
+        "map_view": {
+          "lat": 34.54,
+          "lon": 136.93,
+          "zoom": 10,
+          "pitch": 55,
+          "bearing_start": -20,
+          "bearing_end": 15,
+          "camera_motion": "fly_in"
+        },
+        "markers": [
+          {
+            "name": "伊良湖港",
+            "lat": 34.5845,
+            "lon": 137.0175,
+            "kind": "port"
+          },
+          {
+            "name": "鳥羽港",
+            "lat": 34.4805,
+            "lon": 136.8475,
+            "kind": "port"
+          }
+        ],
+        "routes": [
+          {
+            "label": "伊勢湾フェリー",
+            "kind": "sea",
+            "mode_label": "フェリー",
+            "curved": true,
+            "waypoints": [
+              {
+                "lat": 34.5845,
+                "lon": 137.0175
+              },
+              {
+                "lat": 34.53,
+                "lon": 136.93
+              },
+              {
+                "lat": 34.4805,
+                "lon": 136.8475
+              }
+            ]
+          }
+        ],
+        "source_citation": "出典: 伊勢湾フェリー 航路案内／国土地理院 地理院地図",
+        "source_ids": [
+          0,
+          1
+        ],
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "伊勢湾フェリー 航路・会社沿革",
+            "publisher_or_institution": "伊勢湾フェリー株式会社",
+            "year": "現行",
+            "category": "other",
+            "url": "https://www.isewan-ferry.co.jp/"
+          },
+          {
+            "title": "地理院地図（距離計測・陰影起伏図・標高）",
+            "publisher_or_institution": "国土地理院",
+            "year": "現行",
+            "category": "modern_map",
+            "url": "https://maps.gsi.go.jp/"
+          }
+        ],
+        "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+      },
+      "show_chapter_card": false,
+      "subtitle_lines": [
+        "伊良湖岬から鳥羽まで、航路でわずか約19キロ。",
+        "明石海峡大橋の、約5本分の長さです。",
+        "それなのに、豊橋から続く国道42号は、",
+        "ここで橋ではなく、船に乗り換えます。",
+        "名古屋を回れば、陸路は200キロを超える大回りです。",
+        "なぜこの海にだけ、橋がないのでしょうか。"
+      ]
+    },
+    {
+      "scene_id": "s02",
+      "chapter_no": 0,
+      "chapter_title": "海に消える国道",
+      "story_beat": "misconception",
+      "narration": "地図で見ると、渥美半島と志摩半島は、海をひとまたぎする距離です。日本の技術なら、架けられるはず。橋がないのは、技術が足りないか、地元の事情で止まっているから。そう思いますよね。でも、数字を並べると、それでは説明がつかないんです。",
+      "highlight_tokens": [
+        "渥美半島",
+        "志摩半島",
+        "技術"
+      ],
+      "visual_type": "map_route",
+      "visual_spec": {
+        "headline": "ひとまたぎの距離？",
+        "callout_value": "約20km",
+        "callout_label": "湾口の幅（概算）",
+        "map_style": "pale",
+        "map_view": {
+          "lat": 34.6,
+          "lon": 137,
+          "zoom": 9,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "zoom_in"
+        },
+        "markers": [
+          {
+            "name": "伊良湖岬",
+            "lat": 34.5778,
+            "lon": 137.0106,
+            "kind": "city"
+          },
+          {
+            "name": "鳥羽市",
+            "lat": 34.4813,
+            "lon": 136.8434,
+            "kind": "city"
+          }
+        ],
+        "map_overlay": {
+          "highlight_regions": [
+            {
+              "name": "愛知県田原市",
+              "prefecture": "愛知県",
+              "admin_level": "municipality",
+              "style": "coral_contour",
+              "label": "田原市",
+              "show_label": true
+            },
+            {
+              "name": "三重県鳥羽市",
+              "prefecture": "三重県",
+              "admin_level": "municipality",
+              "style": "blue_contour",
+              "label": "鳥羽市",
+              "show_label": true
+            }
+          ]
+        },
+        "source_citation": "出典: 国土地理院 地理院地図",
+        "source_ids": [
+          1
+        ],
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "地理院地図（距離計測・陰影起伏図・標高）",
+            "publisher_or_institution": "国土地理院",
+            "year": "現行",
+            "category": "modern_map",
+            "url": "https://maps.gsi.go.jp/"
+          }
+        ],
+        "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）／行政界: 国土数値情報"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "約19kmの海峡",
+      "subtitle_lines": [
+        "地図で見ると、渥美半島と志摩半島は、",
+        "海をひとまたぎする距離です。",
+        "日本の技術なら、架けられるはず。",
+        "橋がないのは、技術が足りないか、",
+        "地元の事情で止まっているから。",
+        "そう思いますよね。",
+        "でも、数字を並べると、それでは説明がつかないんです。"
+      ]
+    },
+    {
+      "scene_id": "s03",
+      "chapter_no": 0,
+      "chapter_title": "海に消える国道",
+      "story_beat": "clue",
+      "narration": "この回では、海を渡る道を、3つの物差しで測ります。渡る距離、船のために空ける高さ、そして両岸の人口です。なぜ江戸の旅人は、もっと長い海を渡ったのか。なぜ橋の構想は、40年近く眠っているのか。答えの鍵は、湾の奥にあります。",
+      "highlight_tokens": [
+        "3つの物差し",
+        "距離",
+        "高さ",
+        "人口",
+        "湾の奥"
+      ],
+      "visual_type": "illustration_diagram",
+      "visual_spec": {
+        "headline": "3つの物差し",
+        "media_kind": "illustration",
+        "illustration_style": "editorial_diagram",
+        "illustration_prompt": "Clean editorial cross-section of a wide sea strait between two low hilly peninsulas, a large cargo ship passing in the middle channel, small coastal towns at both tips, calm blue sea, muted colors, no text, no numbers",
+        "diagram_callouts": [
+          {
+            "label": "① 距離",
+            "detail": "航路 約19km",
+            "highlight": true
+          },
+          {
+            "label": "② 航路の高さ",
+            "detail": "大型船の通り道",
+            "highlight": false
+          },
+          {
+            "label": "③ 両岸の人口",
+            "detail": "2020年国勢調査",
+            "highlight": false
+          }
+        ],
+        "image_query": "Irago Channel strait Tahara Aichi",
+        "image_caption": "伊良湖水道を渡る3つの物差し（イメージ）",
+        "map_style": "blank",
+        "map_view": {
+          "lat": 34.55,
+          "lon": 136.95,
+          "zoom": 10,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "source_citation": "出典: 本州四国連絡高速道路／総務省統計局 令和2年国勢調査",
+        "source_ids": [
+          2,
+          3
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "markers": [],
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "令和2年国勢調査 人口等基本集計",
+            "publisher_or_institution": "総務省統計局",
+            "year": "2020",
+            "category": "statistics",
+            "url": "https://www.stat.go.jp/data/kokusei/2020/"
+          },
+          {
+            "title": "明石海峡大橋・本州四国連絡橋の諸元と事業費",
+            "publisher_or_institution": "本州四国連絡高速道路株式会社",
+            "year": "1998",
+            "category": "primary_document",
+            "url": "https://www.jb-honshi.co.jp/"
+          }
+        ],
+        "map_credit": "イラスト: AI生成（イメージ）"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "約19kmの海峡",
+      "subtitle_lines": [
+        "この回では、海を渡る道を、3つの物差しで測ります。",
+        "渡る距離、船のために空ける高さ、",
+        "そして両岸の人口です。",
+        "なぜ江戸の旅人は、もっと長い海を渡ったのか。",
+        "なぜ橋の構想は、40年近く眠っているのか。",
+        "答えの鍵は、湾の奥にあります。"
+      ]
+    },
+    {
+      "scene_id": "s04",
+      "chapter_no": 1,
+      "chapter_title": "約19kmは「近い」のか",
+      "chapter_subtitle": "明石海峡大橋の約5本分という物差し",
+      "story_beat": "yardstick",
+      "narration": "伊良湖岬のフェリー乗り場から、鳥羽港まで。伊勢湾フェリーは、車ごと乗せて、約55分で湾口を渡ります。運航が始まったのは1964年。国道42号の案内は、そのまま、この船の航路へとつながっています。",
+      "highlight_tokens": [
+        "約55分",
+        "1964年",
+        "国道42号"
+      ],
+      "visual_type": "map_route",
+      "visual_spec": {
+        "headline": "国道が船になる",
+        "callout_value": "約55分",
+        "callout_label": "車ごと乗船",
+        "map_style": "std",
+        "map_view": {
+          "lat": 34.535,
+          "lon": 136.935,
+          "zoom": 11,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "pan"
+        },
+        "markers": [
+          {
+            "name": "伊良湖港",
+            "lat": 34.5845,
+            "lon": 137.0175,
+            "kind": "port"
+          },
+          {
+            "name": "神島",
+            "lat": 34.5456,
+            "lon": 136.9842,
+            "kind": "city"
+          },
+          {
+            "name": "鳥羽港",
+            "lat": 34.4805,
+            "lon": 136.8475,
+            "kind": "port"
+          }
+        ],
+        "routes": [
+          {
+            "label": "伊勢湾フェリー航路",
+            "kind": "sea",
+            "mode_label": "国道42号 海上区間",
+            "curved": true,
+            "waypoints": [
+              {
+                "lat": 34.5845,
+                "lon": 137.0175
+              },
+              {
+                "lat": 34.53,
+                "lon": 136.93
+              },
+              {
+                "lat": 34.4805,
+                "lon": 136.8475
+              }
+            ]
+          }
+        ],
+        "source_citation": "出典: 伊勢湾フェリー 航路・会社沿革",
+        "source_ids": [
+          0
+        ],
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "伊勢湾フェリー 航路・会社沿革",
+            "publisher_or_institution": "伊勢湾フェリー株式会社",
+            "year": "現行",
+            "category": "other",
+            "url": "https://www.isewan-ferry.co.jp/"
+          }
+        ],
+        "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+      },
+      "show_chapter_card": true,
+      "subtitle_lines": [
+        "伊良湖岬のフェリー乗り場から、鳥羽港まで。",
+        "伊勢湾フェリーは、車ごと乗せて、",
+        "約55分で湾口を渡ります。",
+        "運航が始まったのは1964年。",
+        "国道42号の案内は、そのまま、",
+        "この船の航路へとつながっています。"
+      ]
+    },
+    {
+      "scene_id": "s05",
+      "chapter_no": 1,
+      "chapter_title": "約19kmは「近い」のか",
+      "story_beat": "scale_compare",
+      "narration": "約19キロを、身近な物差しに当ててみます。明石海峡大橋の全長は3,911メートル。割り算をすると、約4.9本分です。東京駅から横浜駅までの、約3分の2。川崎と木更津を結ぶアクアラインの15.1キロと比べても、少し長いだけです。",
+      "highlight_tokens": [
+        "3,911メートル",
+        "約4.9本分",
+        "約3分の2",
+        "15.1キロ"
+      ],
+      "visual_type": "mesh_chart",
+      "visual_spec": {
+        "headline": "約19kmを測る",
+        "chart_data": {
+          "chart_type": "horizontal_bar",
+          "title": "海を渡る距離の比較",
+          "unit": "km",
+          "subtitle": "伊良湖〜鳥羽は明石海峡大橋の約4.9倍",
+          "x_axis_label": "距離（km）",
+          "items": [
+            {
+              "label": "明石海峡大橋",
+              "value": 3.9,
+              "highlight": false
+            },
+            {
+              "label": "アクアライン",
+              "value": 15.1,
+              "highlight": false
+            },
+            {
+              "label": "伊良湖〜鳥羽",
+              "value": 19,
+              "highlight": true
+            },
+            {
+              "label": "東京駅〜横浜駅",
+              "value": 28.8,
+              "highlight": false,
+              "note": "JR営業キロ"
+            }
+          ],
+          "footnote": "伊良湖〜鳥羽は航路距離（概数）"
+        },
+        "map_style": "blank",
+        "map_view": {
+          "lat": 34.55,
+          "lon": 136.95,
+          "zoom": 9,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "source_citation": "出典: 本州四国連絡高速道路／NEXCO東日本／伊勢湾フェリー",
+        "source_ids": [
+          0,
+          3,
+          4
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "markers": [],
+        "routes": [],
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "伊勢湾フェリー 航路・会社沿革",
+            "publisher_or_institution": "伊勢湾フェリー株式会社",
+            "year": "現行",
+            "category": "other",
+            "url": "https://www.isewan-ferry.co.jp/"
+          },
+          {
+            "title": "明石海峡大橋・本州四国連絡橋の諸元と事業費",
+            "publisher_or_institution": "本州四国連絡高速道路株式会社",
+            "year": "1998",
+            "category": "primary_document",
+            "url": "https://www.jb-honshi.co.jp/"
+          },
+          {
+            "title": "東京湾アクアライン 概要",
+            "publisher_or_institution": "東日本高速道路株式会社（NEXCO東日本）",
+            "year": "1997",
+            "category": "primary_document",
+            "url": "https://www.e-nexco.co.jp/"
+          }
+        ],
+        "map_credit": ""
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "明石海峡大橋の約5本分という物差し",
+      "subtitle_lines": [
+        "約19キロを、身近な物差しに当ててみます。",
+        "明石海峡大橋の全長は3,911メートル。",
+        "割り算をすると、約4.9本分です。",
+        "東京駅から横浜駅までの、約3分の2。",
+        "川崎と木更津を結ぶアクアラインの",
+        "15.1キロと比べても、少し長いだけです。"
+      ]
+    },
+    {
+      "scene_id": "s06",
+      "chapter_no": 1,
+      "chapter_title": "約19kmは「近い」のか",
+      "story_beat": "episode",
+      "narration": "国道42号は、静岡県の浜松から、和歌山市までを結ぶ国道です。その途中、伊良湖岬で道は海に入り、対岸の鳥羽で、再び陸に上がります。地図の上では、海の上にも、国の道が引かれているんです。",
+      "highlight_tokens": [
+        "国道42号",
+        "浜松",
+        "和歌山市",
+        "海の上"
+      ],
+      "visual_type": "photo_archive",
+      "visual_spec": {
+        "headline": "海を走る国道",
+        "media_kind": "photo",
+        "image_query": "Irago port ferry terminal Tahara Aichi",
+        "image_caption": "伊良湖港のフェリー乗り場（愛知県田原市）",
+        "map_style": "aerial",
+        "map_view": {
+          "lat": 34.5845,
+          "lon": 137.0175,
+          "zoom": 13,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "source_citation": "出典: 伊勢湾フェリー／国土地理院",
+        "source_ids": [
+          0,
+          1
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "markers": [],
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "伊勢湾フェリー 航路・会社沿革",
+            "publisher_or_institution": "伊勢湾フェリー株式会社",
+            "year": "現行",
+            "category": "other",
+            "url": "https://www.isewan-ferry.co.jp/"
+          },
+          {
+            "title": "地理院地図（距離計測・陰影起伏図・標高）",
+            "publisher_or_institution": "国土地理院",
+            "year": "現行",
+            "category": "modern_map",
+            "url": "https://maps.gsi.go.jp/"
+          }
+        ],
+        "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "明石海峡大橋の約5本分という物差し",
+      "subtitle_lines": [
+        "国道42号は、静岡県の浜松から、",
+        "和歌山市までを結ぶ国道です。",
+        "その途中、伊良湖岬で道は海に入り、",
+        "対岸の鳥羽で、再び陸に上がります。",
+        "地図の上では、海の上にも、",
+        "国の道が引かれているんです。"
+      ]
+    },
+    {
+      "scene_id": "s07",
+      "chapter_no": 1,
+      "chapter_title": "約19kmは「近い」のか",
+      "story_beat": "evidence",
+      "narration": "では、船を使わずに鳥羽へ向かうと、どうなるでしょうか。豊橋、名古屋、四日市、伊勢と、湾をぐるりと回る道になります。地理院地図でなぞると、200キロを超える大回りです。海の上なら、19キロで済むのにです。",
+      "highlight_tokens": [
+        "豊橋",
+        "名古屋",
+        "200キロ",
+        "19キロ"
+      ],
+      "visual_type": "map_route",
+      "visual_spec": {
+        "headline": "湾をぐるり大回り",
+        "callout_value": "200km超",
+        "callout_label": "陸路の迂回",
+        "map_style": "pale",
+        "map_view": {
+          "lat": 34.85,
+          "lon": 136.95,
+          "zoom": 8,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "zoom_out"
+        },
+        "markers": [
+          {
+            "name": "伊良湖岬",
+            "lat": 34.5778,
+            "lon": 137.0106,
+            "kind": "city"
+          },
+          {
+            "name": "豊橋",
+            "lat": 34.7631,
+            "lon": 137.3916,
+            "kind": "city"
+          },
+          {
+            "name": "名古屋",
+            "lat": 35.1709,
+            "lon": 136.8815,
+            "kind": "city"
+          },
+          {
+            "name": "四日市",
+            "lat": 34.9652,
+            "lon": 136.6245,
+            "kind": "city"
+          },
+          {
+            "name": "鳥羽",
+            "lat": 34.4813,
+            "lon": 136.8434,
+            "kind": "city"
+          }
+        ],
+        "routes": [
+          {
+            "label": "陸路の迂回",
+            "kind": "road",
+            "mode_label": "陸路",
+            "waypoints": [
+              {
+                "lat": 34.5778,
+                "lon": 137.0106
+              },
+              {
+                "lat": 34.668,
+                "lon": 137.265
+              },
+              {
+                "lat": 34.7631,
+                "lon": 137.3916
+              },
+              {
+                "lat": 35.1709,
+                "lon": 136.8815
+              },
+              {
+                "lat": 34.9652,
+                "lon": 136.6245
+              },
+              {
+                "lat": 34.4875,
+                "lon": 136.7093
+              },
+              {
+                "lat": 34.4813,
+                "lon": 136.8434
+              }
+            ]
+          },
+          {
+            "label": "フェリー",
+            "kind": "sea",
+            "mode_label": "約19km",
+            "curved": true,
+            "waypoints": [
+              {
+                "lat": 34.5845,
+                "lon": 137.0175
+              },
+              {
+                "lat": 34.4805,
+                "lon": 136.8475
+              }
+            ]
+          }
+        ],
+        "source_citation": "出典: 国土地理院 地理院地図（距離計測）",
+        "source_ids": [
+          1
+        ],
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "地理院地図（距離計測・陰影起伏図・標高）",
+            "publisher_or_institution": "国土地理院",
+            "year": "現行",
+            "category": "modern_map",
+            "url": "https://maps.gsi.go.jp/"
+          }
+        ],
+        "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "明石海峡大橋の約5本分という物差し",
+      "subtitle_lines": [
+        "では、船を使わずに鳥羽へ向かうと、",
+        "どうなるでしょうか。",
+        "豊橋、名古屋、四日市、伊勢と、",
+        "湾をぐるりと回る道になります。",
+        "地理院地図でなぞると、200キロを超える大回りです。",
+        "海の上なら、19キロで済むのにです。"
+      ]
+    },
+    {
+      "scene_id": "s08",
+      "chapter_no": 1,
+      "chapter_title": "約19kmは「近い」のか",
+      "story_beat": "clue",
+      "narration": "距離だけ見れば、橋を架ける理由は十分にありそうです。でも、橋にとって本当に厄介なのは、長さだけではありません。この海を、毎日、何が通っているのか。伊良湖岬と神島のあいだに、最初の手がかりがあります。",
+      "highlight_tokens": [
+        "長さだけではない",
+        "神島"
+      ],
+      "visual_type": "map_aerial",
+      "visual_spec": {
+        "headline": "海を通るもの",
+        "callout_value": "約4km",
+        "callout_label": "伊良湖岬〜神島",
+        "map_style": "aerial",
+        "map_view": {
+          "lat": 34.565,
+          "lon": 137,
+          "zoom": 12,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "zoom_in"
+        },
+        "markers": [
+          {
+            "name": "伊良湖岬",
+            "lat": 34.5778,
+            "lon": 137.0106,
+            "kind": "city"
+          },
+          {
+            "name": "神島",
+            "lat": 34.5456,
+            "lon": 136.9842,
+            "kind": "city"
+          }
+        ],
+        "source_citation": "出典: 国土地理院 空中写真",
+        "source_ids": [
+          1
+        ],
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "地理院地図（距離計測・陰影起伏図・標高）",
+            "publisher_or_institution": "国土地理院",
+            "year": "現行",
+            "category": "modern_map",
+            "url": "https://maps.gsi.go.jp/"
+          }
+        ],
+        "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "明石海峡大橋の約5本分という物差し",
+      "subtitle_lines": [
+        "距離だけ見れば、橋を架ける理由は十分にありそうです。",
+        "でも、橋にとって本当に厄介なのは、",
+        "長さだけではありません。",
+        "この海を、毎日、何が通っているのか。",
+        "伊良湖岬と神島のあいだに、最初の手がかりがあります。"
+      ]
+    },
+    {
+      "scene_id": "s09",
+      "chapter_no": 2,
+      "chapter_title": "同じ大型船の海峡なのに",
+      "chapter_subtitle": "明石海峡には橋があり、伊良湖水道にはない",
+      "story_beat": "evidence",
+      "narration": "伊良湖岬と神島のあいだ、伊良湖水道。名古屋港や四日市港へ向かう大型船は、この狭い入口を通って湾に入ります。名古屋港は、貨物の取扱量で、20年以上日本一を続ける港です。その玄関口が、ここなんです。",
+      "highlight_tokens": [
+        "伊良湖水道",
+        "名古屋港",
+        "20年以上日本一"
+      ],
+      "visual_type": "map_vector_compare",
+      "visual_spec": {
+        "headline": "湾の玄関口",
+        "map_style": "satellite_dark",
+        "map_view": {
+          "lat": 34.8,
+          "lon": 136.85,
+          "zoom": 9,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "pan"
+        },
+        "markers": [
+          {
+            "name": "伊良湖水道",
+            "lat": 34.565,
+            "lon": 137,
+            "kind": "port"
+          },
+          {
+            "name": "名古屋港",
+            "lat": 35.05,
+            "lon": 136.85,
+            "kind": "port"
+          },
+          {
+            "name": "四日市港",
+            "lat": 34.96,
+            "lon": 136.65,
+            "kind": "port"
+          }
+        ],
+        "routes": [
+          {
+            "label": "名古屋港へ",
+            "kind": "vector_arrow",
+            "mode_label": "大型船",
+            "curved": true,
+            "waypoints": [
+              {
+                "lat": 34.56,
+                "lon": 137
+              },
+              {
+                "lat": 34.8,
+                "lon": 136.9
+              },
+              {
+                "lat": 35.05,
+                "lon": 136.85
+              }
+            ]
+          },
+          {
+            "label": "四日市港へ",
+            "kind": "vector_arrow",
+            "mode_label": "大型船",
+            "curved": true,
+            "waypoints": [
+              {
+                "lat": 34.56,
+                "lon": 137
+              },
+              {
+                "lat": 34.75,
+                "lon": 136.78
+              },
+              {
+                "lat": 34.96,
+                "lon": 136.65
+              }
+            ]
+          }
+        ],
+        "map_overlay": {
+          "banner_text": "大型船はすべて湾口を通る",
+          "highlight_regions": [
+            {
+              "name": "愛知県",
+              "admin_level": "prefecture",
+              "style": "coral_contour",
+              "label": "愛知県",
+              "show_label": true
+            },
+            {
+              "name": "三重県",
+              "admin_level": "prefecture",
+              "style": "coral_contour",
+              "label": "三重県",
+              "show_label": true
+            }
+          ]
+        },
+        "source_citation": "出典: 国土地理院／名古屋港管理組合 港湾統計",
+        "source_ids": [
+          1
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "地理院地図（距離計測・陰影起伏図・標高）",
+            "publisher_or_institution": "国土地理院",
+            "year": "現行",
+            "category": "modern_map",
+            "url": "https://maps.gsi.go.jp/"
+          }
+        ],
+        "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+      },
+      "show_chapter_card": true,
+      "subtitle_lines": [
+        "伊良湖岬と神島のあいだ、伊良湖水道。",
+        "名古屋港や四日市港へ向かう大型船は、",
+        "この狭い入口を通って湾に入ります。",
+        "名古屋港は、貨物の取扱量で、",
+        "20年以上日本一を続ける港です。",
+        "その玄関口が、ここなんです。"
+      ]
+    },
+    {
+      "scene_id": "s10",
+      "chapter_no": 2,
+      "chapter_title": "同じ大型船の海峡なのに",
+      "story_beat": "evidence",
+      "narration": "1972年に制定された海上交通安全法は、船が混み合う海に、特別な航路を定めました。全国で11の航路。そのなかに、伊良湖水道航路があります。東京湾の浦賀水道や、明石海峡と、同じ扱いの海なんです。",
+      "highlight_tokens": [
+        "1972年",
+        "海上交通安全法",
+        "11の航路",
+        "伊良湖水道航路"
+      ],
+      "visual_type": "literature_quote",
+      "visual_spec": {
+        "headline": "法律が定める航路",
+        "literature_card": {
+          "source_title": "海上交通安全法",
+          "author_or_institution": "e-Gov法令検索（デジタル庁）",
+          "publication_year": "1972",
+          "source_category": "primary_document",
+          "excerpt_quote": "この法律において「航路」とは、別表に掲げる海域における船舶の通路として政令で定めるものをいう。",
+          "highlight_phrases": [
+            "航路",
+            "別表に掲げる海域"
+          ],
+          "key_points": [
+            "別表の11航路に伊良湖水道航路",
+            "浦賀水道・明石海峡と同列"
+          ],
+          "commentary_focus": "伊良湖水道は特定航路",
+          "citation_text": "海上交通安全法（昭和47年法律第115号）第2条・別表",
+          "source_url": "https://elaws.e-gov.go.jp/",
+          "page_or_section": "第2条第1項・別表"
+        },
+        "map_style": "blank",
+        "map_view": {
+          "lat": 34.565,
+          "lon": 137,
+          "zoom": 10,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "source_citation": "出典: 海上交通安全法（e-Gov法令検索）",
+        "source_ids": [
+          5
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "markers": [],
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "海上交通安全法",
+            "publisher_or_institution": "e-Gov法令検索（デジタル庁）",
+            "year": "1972",
+            "category": "primary_document",
+            "url": "https://laws.e-gov.go.jp/"
+          }
+        ],
+        "map_credit": ""
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "明石海峡には橋があり、伊良湖水道にはない",
+      "subtitle_lines": [
+        "1972年に制定された海上交通安全法は、",
+        "船が混み合う海に、特別な航路を定めました。",
+        "全国で11の航路。",
+        "そのなかに、伊良湖水道航路があります。",
+        "東京湾の浦賀水道や、明石海峡と、",
+        "同じ扱いの海なんです。"
+      ]
+    },
+    {
+      "scene_id": "s11",
+      "chapter_no": 2,
+      "chapter_title": "同じ大型船の海峡なのに",
+      "story_beat": "clue",
+      "narration": "伊良湖岬から鳥羽まで、断面を切ってみます。岬の丘を下りると、すぐに海。途中で、標高170メートルほどの神島が、飛び石のように顔を出します。愛知と三重の県境は、伊良湖岬と神島のあいだ、約4キロの海の上を通っています。",
+      "highlight_tokens": [
+        "断面",
+        "神島",
+        "170メートル",
+        "県境"
+      ],
+      "visual_type": "terrain_profile",
+      "visual_spec": {
+        "headline": "湾口を断面で見る",
+        "map_style": "relief",
+        "map_view": {
+          "lat": 34.535,
+          "lon": 136.93,
+          "zoom": 11,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "markers": [
+          {
+            "name": "伊良湖岬",
+            "lat": 34.59,
+            "lon": 137.03,
+            "kind": "city"
+          },
+          {
+            "name": "神島",
+            "lat": 34.546,
+            "lon": 136.9845,
+            "kind": "peak"
+          },
+          {
+            "name": "鳥羽",
+            "lat": 34.48,
+            "lon": 136.83,
+            "kind": "city"
+          }
+        ],
+        "routes": [
+          {
+            "label": "断面測線",
+            "kind": "road",
+            "mode_label": "断面",
+            "waypoints": [
+              {
+                "lat": 34.59,
+                "lon": 137.03
+              },
+              {
+                "lat": 34.546,
+                "lon": 136.9845
+              },
+              {
+                "lat": 34.48,
+                "lon": 136.83
+              }
+            ]
+          }
+        ],
+        "source_citation": "出典: 国土地理院 標高タイル",
+        "source_ids": [
+          1
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "地理院地図（距離計測・陰影起伏図・標高）",
+            "publisher_or_institution": "国土地理院",
+            "year": "現行",
+            "category": "modern_map",
+            "url": "https://maps.gsi.go.jp/"
+          }
+        ],
+        "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "明石海峡には橋があり、伊良湖水道にはない",
+      "subtitle_lines": [
+        "伊良湖岬から鳥羽まで、断面を切ってみます。",
+        "岬の丘を下りると、すぐに海。",
+        "途中で、標高170メートルほどの神島が、",
+        "飛び石のように顔を出します。",
+        "愛知と三重の県境は、伊良湖岬と神島のあいだ、",
+        "約4キロの海の上を通っています。"
+      ]
+    },
+    {
+      "scene_id": "s12",
+      "chapter_no": 2,
+      "chapter_title": "同じ大型船の海峡なのに",
+      "story_beat": "episode",
+      "narration": "その神島を、1953年に一人の作家が訪れます。三島由紀夫です。翌1954年に発表された小説、潮騒は、この島が舞台でした。島の灯台と、海とともに生きる人々の暮らし。湾口は、本土から離れた、孤島の海でもあったんです。",
+      "highlight_tokens": [
+        "1953年",
+        "三島由紀夫",
+        "潮騒",
+        "神島"
+      ],
+      "visual_type": "photo_archive",
+      "visual_spec": {
+        "headline": "潮騒の島",
+        "media_kind": "photo",
+        "image_query": "Kamishima Lighthouse Kamishima island Toba Mie",
+        "image_caption": "神島灯台（三重県鳥羽市神島）",
+        "map_style": "pale",
+        "map_view": {
+          "lat": 34.5456,
+          "lon": 136.9842,
+          "zoom": 13,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "source_citation": "出典: 三島由紀夫『潮騒』（1954年）／Wikimedia Commons",
+        "source_ids": [
+          1
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "markers": [],
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "地理院地図（距離計測・陰影起伏図・標高）",
+            "publisher_or_institution": "国土地理院",
+            "year": "現行",
+            "category": "modern_map",
+            "url": "https://maps.gsi.go.jp/"
+          }
+        ],
+        "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "明石海峡には橋があり、伊良湖水道にはない",
+      "subtitle_lines": [
+        "その神島を、1953年に一人の作家が訪れます。",
+        "三島由紀夫です。",
+        "翌1954年に発表された小説、潮騒は、",
+        "この島が舞台でした。",
+        "島の灯台と、海とともに生きる人々の暮らし。",
+        "湾口は、本土から離れた、孤島の海でもあったんです。"
+      ]
+    },
+    {
+      "scene_id": "s13",
+      "chapter_no": 2,
+      "chapter_title": "同じ大型船の海峡なのに",
+      "story_beat": "rehook",
+      "narration": "ただ、ここで矛盾が出てきます。明石海峡も、大型船が行き交う特定航路です。それでも1998年、桁下約65メートルの高い橋が架かりました。海の条件だけなら、高い橋を架ければ済む話です。では、人はそもそも、伊勢湾をどこで渡ってきたのか。意外な場所に答えがあります。",
+      "highlight_tokens": [
+        "矛盾",
+        "1998年",
+        "桁下約65メートル",
+        "どこで渡ってきたのか"
+      ],
+      "visual_type": "comparison_split",
+      "visual_spec": {
+        "headline": "同じ航路、違う結果",
+        "image_query": "Akashi Kaikyo Bridge Kobe Hyogo",
+        "image_caption": "明石海峡大橋（兵庫県神戸市）",
+        "secondary_image_query": "Kamishima island Irago Channel Toba Mie",
+        "secondary_image_caption": "伊良湖水道と神島（三重県鳥羽市）",
+        "map_style": "std",
+        "map_view": {
+          "lat": 34.6,
+          "lon": 136,
+          "zoom": 7,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "source_citation": "出典: 本州四国連絡高速道路／海上交通安全法",
+        "source_ids": [
+          3,
+          5
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "markers": [],
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "明石海峡大橋・本州四国連絡橋の諸元と事業費",
+            "publisher_or_institution": "本州四国連絡高速道路株式会社",
+            "year": "1998",
+            "category": "primary_document",
+            "url": "https://www.jb-honshi.co.jp/"
+          },
+          {
+            "title": "海上交通安全法",
+            "publisher_or_institution": "e-Gov法令検索（デジタル庁）",
+            "year": "1972",
+            "category": "primary_document",
+            "url": "https://laws.e-gov.go.jp/"
+          }
+        ],
+        "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "明石海峡には橋があり、伊良湖水道にはない",
+      "subtitle_lines": [
+        "ただ、ここで矛盾が出てきます。",
+        "明石海峡も、大型船が行き交う特定航路です。",
+        "それでも1998年、",
+        "桁下約65メートルの高い橋が架かりました。",
+        "海の条件だけなら、高い橋を架ければ済む話です。",
+        "では、人はそもそも、伊勢湾をどこで渡ってきたのか。",
+        "意外な場所に答えがあります。"
+      ]
+    },
+    {
+      "scene_id": "s14",
+      "chapter_no": 3,
+      "chapter_title": "江戸の旅人が渡った海",
+      "chapter_subtitle": "短い湾口ではなく、長い湾奥を選んだ理由",
+      "story_beat": "episode",
+      "narration": "江戸の東海道で、ただ一か所の海の道。それが、宮宿から桑名宿へ渡る、七里の渡しです。宮宿は、今の名古屋市熱田区。東海道で最も旅籠の多い宿場でした。旅人はここから船に乗り、伊勢湾の奥を、桑名まで渡りました。",
+      "highlight_tokens": [
+        "東海道",
+        "七里の渡し",
+        "宮宿",
+        "桑名宿"
+      ],
+      "visual_type": "document_archive",
+      "visual_spec": {
+        "headline": "東海道唯一の海路",
+        "media_kind": "archive",
+        "image_query": "Hiroshige Kuwana Shichiri ferry ukiyo-e Kuwana Mie",
+        "image_caption": "歌川広重『東海道五拾三次之内 桑名 七里渡口』",
+        "document_meta": {
+          "title": "東海道五拾三次之内 桑名 七里渡口",
+          "publisher": "保永堂（歌川広重）",
+          "year": "1833〜1834",
+          "document_type": "none"
+        },
+        "map_style": "blank",
+        "map_view": {
+          "lat": 35.09,
+          "lon": 136.8,
+          "zoom": 11,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "source_citation": "出典: 国立国会図書館デジタルコレクション 東海道関連資料",
+        "source_ids": [
+          7
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "markers": [],
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "『笈の小文』ほか近世紀行文・東海道関連資料",
+            "publisher_or_institution": "国立国会図書館デジタルコレクション",
+            "year": "江戸時代",
+            "category": "archival_photo",
+            "url": "https://dl.ndl.go.jp/"
+          }
+        ],
+        "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+      },
+      "show_chapter_card": true,
+      "subtitle_lines": [
+        "江戸の東海道で、ただ一か所の海の道。",
+        "それが、宮宿から桑名宿へ渡る、七里の渡しです。",
+        "宮宿は、今の名古屋市熱田区。",
+        "東海道で最も旅籠の多い宿場でした。",
+        "旅人はここから船に乗り、伊勢湾の奥を、",
+        "桑名まで渡りました。"
+      ]
+    },
+    {
+      "scene_id": "s15",
+      "chapter_no": 3,
+      "chapter_title": "江戸の旅人が渡った海",
+      "story_beat": "clue",
+      "narration": "なぜ、陸を歩かなかったのか。地図に川を重ねると、理由が見えてきます。宮と桑名のあいだには、木曽川、長良川、揖斐川が、並んで海に注ぎます。広い河口の低地を何本も越えるかわりに、海を渡る道が、公式の道になったんです。",
+      "highlight_tokens": [
+        "木曽川",
+        "長良川",
+        "揖斐川",
+        "河口の低地"
+      ],
+      "visual_type": "map_hydrology",
+      "visual_spec": {
+        "headline": "三つの大河の河口",
+        "map_style": "shaded_relief_hydro",
+        "map_view": {
+          "lat": 35.1,
+          "lon": 136.78,
+          "zoom": 11,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "zoom_in"
+        },
+        "markers": [
+          {
+            "name": "宮宿",
+            "lat": 35.1226,
+            "lon": 136.9063,
+            "kind": "port"
+          },
+          {
+            "name": "桑名宿",
+            "lat": 35.067,
+            "lon": 136.6994,
+            "kind": "port"
+          }
+        ],
+        "routes": [
+          {
+            "label": "木曽川",
+            "kind": "river",
+            "mode_label": "河川",
+            "osm_query_name": "木曽川",
+            "snap_to_geo": true,
+            "waypoints": [
+              {
+                "lat": 35.32,
+                "lon": 136.9
+              },
+              {
+                "lat": 35.03,
+                "lon": 136.74
+              }
+            ]
+          },
+          {
+            "label": "長良川",
+            "kind": "river",
+            "mode_label": "河川",
+            "osm_query_name": "長良川",
+            "snap_to_geo": true,
+            "waypoints": [
+              {
+                "lat": 35.25,
+                "lon": 136.7
+              },
+              {
+                "lat": 35.05,
+                "lon": 136.69
+              }
+            ]
+          },
+          {
+            "label": "揖斐川",
+            "kind": "river",
+            "mode_label": "河川",
+            "osm_query_name": "揖斐川",
+            "snap_to_geo": true,
+            "waypoints": [
+              {
+                "lat": 35.25,
+                "lon": 136.62
+              },
+              {
+                "lat": 35.04,
+                "lon": 136.7
+              }
+            ]
+          },
+          {
+            "label": "七里の渡し",
+            "kind": "sea",
+            "mode_label": "海路",
+            "highlight_band": true,
+            "curved": true,
+            "waypoints": [
+              {
+                "lat": 35.1226,
+                "lon": 136.9063
+              },
+              {
+                "lat": 35.06,
+                "lon": 136.82
+              },
+              {
+                "lat": 35.067,
+                "lon": 136.6994
+              }
+            ]
+          }
+        ],
+        "map_overlay": {
+          "eyebrow": "江戸の東海道",
+          "info_cards": [
+            {
+              "title": "七里の渡し",
+              "stat_value": "約27.5km",
+              "subtext": "宮宿〜桑名宿",
+              "accent_color": "orange",
+              "lat": 35.07,
+              "lon": 136.82
+            }
+          ]
+        },
+        "source_citation": "出典: 国土地理院 陰影起伏図／東海道宿駅資料",
+        "source_ids": [
+          1,
+          7
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "地理院地図（距離計測・陰影起伏図・標高）",
+            "publisher_or_institution": "国土地理院",
+            "year": "現行",
+            "category": "modern_map",
+            "url": "https://maps.gsi.go.jp/"
+          },
+          {
+            "title": "『笈の小文』ほか近世紀行文・東海道関連資料",
+            "publisher_or_institution": "国立国会図書館デジタルコレクション",
+            "year": "江戸時代",
+            "category": "archival_photo",
+            "url": "https://dl.ndl.go.jp/"
+          }
+        ],
+        "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "短い湾口ではなく、長い湾奥を選んだ理由",
+      "subtitle_lines": [
+        "なぜ、陸を歩かなかったのか。",
+        "地図に川を重ねると、理由が見えてきます。",
+        "宮と桑名のあいだには、木曽川、長良川、",
+        "揖斐川が、並んで海に注ぎます。",
+        "広い河口の低地を何本も越えるかわりに、",
+        "海を渡る道が、公式の道になったんです。"
+      ]
+    },
+    {
+      "scene_id": "s16",
+      "chapter_no": 3,
+      "chapter_title": "江戸の旅人が渡った海",
+      "story_beat": "scale_compare",
+      "narration": "七里は、約27.5キロ。伊良湖から鳥羽の約19キロより、8キロ以上も長い海です。短い湾口ではなく、長い湾奥。江戸の公式の道は、わざわざ遠い方の海を渡っていました。その両端には、大きな宿場町が待っていました。",
+      "highlight_tokens": [
+        "約27.5キロ",
+        "8キロ以上",
+        "長い湾奥"
+      ],
+      "visual_type": "mesh_chart",
+      "visual_spec": {
+        "headline": "遠い方を渡った",
+        "chart_data": {
+          "chart_type": "bar",
+          "title": "海路の距離",
+          "unit": "km",
+          "y_axis_label": "距離（km）",
+          "items": [
+            {
+              "label": "伊良湖〜鳥羽",
+              "value": 19,
+              "highlight": false
+            },
+            {
+              "label": "七里の渡し",
+              "value": 27.5,
+              "highlight": true
+            }
+          ],
+          "annotations": [
+            {
+              "label": "差",
+              "text": "約8.5km長い",
+              "color": "yellow"
+            }
+          ],
+          "footnote": "七里＝約27.5kmで換算"
+        },
+        "map_style": "blank",
+        "map_view": {
+          "lat": 34.85,
+          "lon": 136.85,
+          "zoom": 9,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "source_citation": "出典: 東海道宿駅資料／伊勢湾フェリー",
+        "source_ids": [
+          0,
+          7
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "markers": [],
+        "routes": [],
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "伊勢湾フェリー 航路・会社沿革",
+            "publisher_or_institution": "伊勢湾フェリー株式会社",
+            "year": "現行",
+            "category": "other",
+            "url": "https://www.isewan-ferry.co.jp/"
+          },
+          {
+            "title": "『笈の小文』ほか近世紀行文・東海道関連資料",
+            "publisher_or_institution": "国立国会図書館デジタルコレクション",
+            "year": "江戸時代",
+            "category": "archival_photo",
+            "url": "https://dl.ndl.go.jp/"
+          }
+        ],
+        "map_credit": ""
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "短い湾口ではなく、長い湾奥を選んだ理由",
+      "subtitle_lines": [
+        "七里は、約27.5キロ。",
+        "伊良湖から鳥羽の約19キロより、",
+        "8キロ以上も長い海です。",
+        "短い湾口ではなく、長い湾奥。",
+        "江戸の公式の道は、",
+        "わざわざ遠い方の海を渡っていました。",
+        "その両端には、大きな宿場町が待っていました。"
+      ]
+    },
+    {
+      "scene_id": "s17",
+      "chapter_no": 3,
+      "chapter_title": "江戸の旅人が渡った海",
+      "story_beat": "episode",
+      "narration": "一方、湾口の伊良湖は、旅の目的地でした。1687年、松尾芭蕉は、渥美半島に住む門人を訪ねる旅の途中、伊良湖崎で一句を詠みます。鷹一つ、見付てうれし、いらご崎。歌に詠まれる、遠い岬の景色だったんです。",
+      "highlight_tokens": [
+        "1687年",
+        "松尾芭蕉",
+        "いらご崎"
+      ],
+      "visual_type": "literature_quote",
+      "visual_spec": {
+        "headline": "芭蕉が詠んだ岬",
+        "literature_card": {
+          "source_title": "笈の小文",
+          "author_or_institution": "松尾芭蕉（国立国会図書館デジタルコレクション）",
+          "publication_year": "1687",
+          "source_category": "primary_document",
+          "excerpt_quote": "鷹一つ見付てうれしいらご崎",
+          "highlight_phrases": [
+            "いらご崎"
+          ],
+          "key_points": [
+            "貞享4年（1687年）の旅",
+            "伊良湖は歌枕の岬"
+          ],
+          "commentary_focus": "湾口は旅の目的地",
+          "citation_text": "松尾芭蕉『笈の小文』",
+          "source_url": "https://dl.ndl.go.jp/",
+          "page_or_section": "伊良古崎の条"
+        },
+        "map_style": "pale",
+        "map_view": {
+          "lat": 34.5778,
+          "lon": 137.0106,
+          "zoom": 12,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "source_citation": "出典: 『笈の小文』（国立国会図書館デジタルコレクション）",
+        "source_ids": [
+          7
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "markers": [],
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "『笈の小文』ほか近世紀行文・東海道関連資料",
+            "publisher_or_institution": "国立国会図書館デジタルコレクション",
+            "year": "江戸時代",
+            "category": "archival_photo",
+            "url": "https://dl.ndl.go.jp/"
+          }
+        ],
+        "map_credit": ""
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "短い湾口ではなく、長い湾奥を選んだ理由",
+      "subtitle_lines": [
+        "一方、湾口の伊良湖は、旅の目的地でした。",
+        "1687年、松尾芭蕉は、",
+        "渥美半島に住む門人を訪ねる旅の途中、",
+        "伊良湖崎で一句を詠みます。",
+        "鷹一つ、見付てうれし、いらご崎。",
+        "歌に詠まれる、遠い岬の景色だったんです。"
+      ]
+    },
+    {
+      "scene_id": "s18",
+      "chapter_no": 3,
+      "chapter_title": "江戸の旅人が渡った海",
+      "story_beat": "clue",
+      "narration": "人は、距離の短い場所ではなく、人と宿場のある側で、海を渡ってきました。では、半島の先端どうしを結ぶ船は、いつ生まれたのか。そして、国の計画に、湾口の橋が描かれるのはいつなのか。年表を並べると、意外な食い違いが見えてきます。",
+      "highlight_tokens": [
+        "人と宿場のある側",
+        "半島の先端",
+        "年表"
+      ],
+      "visual_type": "earth_3d",
+      "visual_spec": {
+        "headline": "湾奥と湾口",
+        "map_style": "earth_3d",
+        "map_view": {
+          "lat": 34.85,
+          "lon": 136.85,
+          "zoom": 9,
+          "pitch": 50,
+          "bearing_start": 20,
+          "bearing_end": -15,
+          "camera_motion": "orbit"
+        },
+        "markers": [
+          {
+            "name": "宮宿",
+            "lat": 35.1226,
+            "lon": 136.9063,
+            "kind": "port"
+          },
+          {
+            "name": "桑名宿",
+            "lat": 35.067,
+            "lon": 136.6994,
+            "kind": "port"
+          },
+          {
+            "name": "伊良湖岬",
+            "lat": 34.5778,
+            "lon": 137.0106,
+            "kind": "city"
+          },
+          {
+            "name": "鳥羽",
+            "lat": 34.4813,
+            "lon": 136.8434,
+            "kind": "city"
+          }
+        ],
+        "source_citation": "出典: 国土地理院 標高タイル",
+        "source_ids": [
+          1
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "地理院地図（距離計測・陰影起伏図・標高）",
+            "publisher_or_institution": "国土地理院",
+            "year": "現行",
+            "category": "modern_map",
+            "url": "https://maps.gsi.go.jp/"
+          }
+        ],
+        "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "短い湾口ではなく、長い湾奥を選んだ理由",
+      "subtitle_lines": [
+        "人は、距離の短い場所ではなく、",
+        "人と宿場のある側で、海を渡ってきました。",
+        "では、半島の先端どうしを結ぶ船は、いつ生まれたのか。",
+        "そして、国の計画に、",
+        "湾口の橋が描かれるのはいつなのか。",
+        "年表を並べると、意外な食い違いが見えてきます。"
+      ]
+    },
+    {
+      "scene_id": "s19",
+      "chapter_no": 4,
+      "chapter_title": "構想の年表",
+      "chapter_subtitle": "1964年のフェリー、1987年の構想、2005年の湾岸道",
+      "story_beat": "evidence",
+      "narration": "年表に並べてみます。1964年、伊勢湾フェリーが運航を開始。それから23年後の1987年、国の第四次全国総合開発計画、いわゆる四全総が、海峡を横断する道路の構想を掲げます。伊勢湾口も、その一つに数えられました。",
+      "highlight_tokens": [
+        "1964年",
+        "23年後",
+        "1987年",
+        "四全総"
+      ],
+      "visual_type": "timeline",
+      "visual_spec": {
+        "headline": "船と構想の年表",
+        "timeline_events": [
+          {
+            "year": "1964",
+            "title": "伊勢湾フェリー就航",
+            "detail": "伊良湖〜鳥羽",
+            "highlight": false
+          },
+          {
+            "year": "1972",
+            "title": "海上交通安全法",
+            "detail": "伊良湖水道航路",
+            "highlight": false
+          },
+          {
+            "year": "1987",
+            "title": "四全総で構想",
+            "detail": "伊勢湾口道路など",
+            "highlight": true
+          },
+          {
+            "year": "1997",
+            "title": "アクアライン開通",
+            "detail": "川崎〜木更津",
+            "highlight": false
+          },
+          {
+            "year": "1998",
+            "title": "明石海峡大橋",
+            "detail": "神戸〜淡路島",
+            "highlight": false
+          },
+          {
+            "year": "2005",
+            "title": "伊勢湾岸道全通",
+            "detail": "湾奥を結ぶ",
+            "highlight": true
+          }
+        ],
+        "map_style": "blank",
+        "map_view": {
+          "lat": 34.8,
+          "lon": 136.9,
+          "zoom": 9,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "source_citation": "出典: 伊勢湾フェリー沿革／国土交通省／NEXCO東日本／本四高速",
+        "source_ids": [
+          0,
+          3,
+          4,
+          6
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "markers": [],
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "伊勢湾フェリー 航路・会社沿革",
+            "publisher_or_institution": "伊勢湾フェリー株式会社",
+            "year": "現行",
+            "category": "other",
+            "url": "https://www.isewan-ferry.co.jp/"
+          },
+          {
+            "title": "明石海峡大橋・本州四国連絡橋の諸元と事業費",
+            "publisher_or_institution": "本州四国連絡高速道路株式会社",
+            "year": "1998",
+            "category": "primary_document",
+            "url": "https://www.jb-honshi.co.jp/"
+          },
+          {
+            "title": "東京湾アクアライン 概要",
+            "publisher_or_institution": "東日本高速道路株式会社（NEXCO東日本）",
+            "year": "1997",
+            "category": "primary_document",
+            "url": "https://www.e-nexco.co.jp/"
+          },
+          {
+            "title": "海峡横断プロジェクト・国土形成計画関連資料",
+            "publisher_or_institution": "国土交通省 国土政策局／中部地方整備局",
+            "year": "1987〜",
+            "category": "primary_document",
+            "url": "https://www.mlit.go.jp/kokudoseisaku/"
+          }
+        ],
+        "map_credit": ""
+      },
+      "show_chapter_card": true,
+      "subtitle_lines": [
+        "年表に並べてみます。",
+        "1964年、伊勢湾フェリーが運航を開始。",
+        "それから23年後の1987年、",
+        "国の第四次全国総合開発計画、",
+        "いわゆる四全総が、",
+        "海峡を横断する道路の構想を掲げます。",
+        "伊勢湾口も、その一つに数えられました。"
+      ]
+    },
+    {
+      "scene_id": "s20",
+      "chapter_no": 4,
+      "chapter_title": "構想の年表",
+      "story_beat": "evidence",
+      "narration": "四全総は、東京湾口や紀淡海峡などと並べて、伊勢湾口を越える長大な道路を、長期的な構想として示しました。半島どうしを海で結べば、国土の骨格が変わる。そういう発想です。ただ、構想は計画の一行であって、着工の約束ではありませんでした。",
+      "highlight_tokens": [
+        "四全総",
+        "東京湾口",
+        "紀淡海峡",
+        "長期的な構想"
+      ],
+      "visual_type": "document_archive",
+      "visual_spec": {
+        "headline": "国の計画の一行",
+        "media_kind": "archive",
+        "image_query": "Fourth Comprehensive National Development Plan Japan 1987",
+        "image_caption": "第四次全国総合開発計画（国土庁、1987年）",
+        "document_meta": {
+          "title": "第四次全国総合開発計画",
+          "publisher": "国土庁",
+          "year": "1987",
+          "document_type": "official_record"
+        },
+        "map_style": "pale",
+        "map_view": {
+          "lat": 34.8,
+          "lon": 136.9,
+          "zoom": 8,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "source_citation": "出典: 国土交通省 国土政策局 全国総合開発計画関連資料",
+        "source_ids": [
+          6
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "markers": [],
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "海峡横断プロジェクト・国土形成計画関連資料",
+            "publisher_or_institution": "国土交通省 国土政策局／中部地方整備局",
+            "year": "1987〜",
+            "category": "primary_document",
+            "url": "https://www.mlit.go.jp/kokudoseisaku/"
+          }
+        ],
+        "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "1964年のフェリー、1987年の構想、2005年の湾岸道",
+      "subtitle_lines": [
+        "四全総は、東京湾口や紀淡海峡などと並べて、",
+        "伊勢湾口を越える長大な道路を、",
+        "長期的な構想として示しました。",
+        "半島どうしを海で結べば、国土の骨格が変わる。",
+        "そういう発想です。",
+        "ただ、構想は計画の一行であって、",
+        "着工の約束ではありませんでした。"
+      ]
+    },
+    {
+      "scene_id": "s21",
+      "chapter_no": 4,
+      "chapter_title": "構想の年表",
+      "story_beat": "episode",
+      "narration": "一方、湾の奥では、別の道が着々と延びていました。伊勢湾岸自動車道です。名古屋港の海の上を、三つの斜張橋でまたぐこの道は、2005年に全線がつながりました。昔の空中写真と重ねると、海だった場所に、橋と埋立地が並んでいます。",
+      "highlight_tokens": [
+        "伊勢湾岸自動車道",
+        "三つの斜張橋",
+        "2005年"
+      ],
+      "visual_type": "map_historical_compare",
+      "visual_spec": {
+        "headline": "湾奥に架かった橋",
+        "map_style": "historical_aerial",
+        "map_view": {
+          "lat": 35.045,
+          "lon": 136.857,
+          "zoom": 13,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "markers": [
+          {
+            "name": "名港中央大橋",
+            "lat": 35.045,
+            "lon": 136.857,
+            "kind": "port"
+          }
+        ],
+        "source_citation": "出典: 国土地理院 旧版空中写真・現在の空中写真／中日本高速道路",
+        "source_ids": [
+          1
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "地理院地図（距離計測・陰影起伏図・標高）",
+            "publisher_or_institution": "国土地理院",
+            "year": "現行",
+            "category": "modern_map",
+            "url": "https://maps.gsi.go.jp/"
+          }
+        ],
+        "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "1964年のフェリー、1987年の構想、2005年の湾岸道",
+      "subtitle_lines": [
+        "一方、湾の奥では、別の道が着々と延びていました。",
+        "伊勢湾岸自動車道です。",
+        "名古屋港の海の上を、",
+        "三つの斜張橋でまたぐこの道は、",
+        "2005年に全線がつながりました。",
+        "昔の空中写真と重ねると、海だった場所に、",
+        "橋と埋立地が並んでいます。"
+      ]
+    },
+    {
+      "scene_id": "s22",
+      "chapter_no": 4,
+      "chapter_title": "構想の年表",
+      "story_beat": "evidence",
+      "narration": "同じ時代、本州と四国を結ぶ3つのルートも、1988年から1999年にかけて、次々に開通しています。瀬戸内では、海を越える道が三本。伊勢湾では、湾口が構想のまま、湾奥の道が先に完成しました。架かった海と架からなかった海が、はっきり分かれていきます。",
+      "highlight_tokens": [
+        "3つのルート",
+        "1988年",
+        "1999年",
+        "湾奥の道"
+      ],
+      "visual_type": "map_route",
+      "visual_spec": {
+        "headline": "架かった三本の道",
+        "callout_value": "3ルート",
+        "callout_label": "本州四国連絡橋",
+        "map_style": "std",
+        "map_view": {
+          "lat": 34.3,
+          "lon": 133.9,
+          "zoom": 8,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "pan"
+        },
+        "routes": [
+          {
+            "label": "神戸–鳴門 1998",
+            "kind": "road",
+            "mode_label": "本四ルート",
+            "waypoints": [
+              {
+                "lat": 34.6283,
+                "lon": 135.0336
+              },
+              {
+                "lat": 34.4,
+                "lon": 134.85
+              },
+              {
+                "lat": 34.2378,
+                "lon": 134.6522
+              }
+            ]
+          },
+          {
+            "label": "児島–坂出 1988",
+            "kind": "road",
+            "mode_label": "本四ルート",
+            "waypoints": [
+              {
+                "lat": 34.46,
+                "lon": 133.81
+              },
+              {
+                "lat": 34.33,
+                "lon": 133.83
+              }
+            ]
+          },
+          {
+            "label": "尾道–今治 1999",
+            "kind": "road",
+            "mode_label": "本四ルート",
+            "waypoints": [
+              {
+                "lat": 34.4,
+                "lon": 133.2
+              },
+              {
+                "lat": 34.25,
+                "lon": 133.1
+              },
+              {
+                "lat": 34.07,
+                "lon": 133
+              }
+            ]
+          }
+        ],
+        "source_citation": "出典: 本州四国連絡高速道路株式会社",
+        "source_ids": [
+          3
+        ],
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "markers": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "明石海峡大橋・本州四国連絡橋の諸元と事業費",
+            "publisher_or_institution": "本州四国連絡高速道路株式会社",
+            "year": "1998",
+            "category": "primary_document",
+            "url": "https://www.jb-honshi.co.jp/"
+          }
+        ],
+        "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "1964年のフェリー、1987年の構想、2005年の湾岸道",
+      "subtitle_lines": [
+        "同じ時代、本州と四国を結ぶ3つのルートも、",
+        "1988年から1999年にかけて、",
+        "次々に開通しています。",
+        "瀬戸内では、海を越える道が三本。",
+        "伊勢湾では、湾口が構想のまま、",
+        "湾奥の道が先に完成しました。",
+        "架かった海と架からなかった海が、",
+        "はっきり分かれていきます。"
+      ]
+    },
+    {
+      "scene_id": "s23",
+      "chapter_no": 4,
+      "chapter_title": "構想の年表",
+      "story_beat": "rehook",
+      "narration": "ここで一度、立ち止まって考えてみてください。構想は、1987年から国の計画にありました。それなのに、実際に橋ができたのは、まったく別の場所です。この差を生んだ数字は、何でしょうか。両岸の人口を並べると、約22倍という差が出てきます。",
+      "highlight_tokens": [
+        "立ち止まって",
+        "1987年",
+        "別の場所",
+        "約22倍"
+      ],
+      "visual_type": "earth_3d",
+      "visual_spec": {
+        "headline": "なぜ別の場所に？",
+        "callout_value": "約22倍",
+        "callout_label": "両岸人口の差",
+        "map_style": "earth_3d",
+        "map_view": {
+          "lat": 35,
+          "lon": 138.2,
+          "zoom": 7,
+          "pitch": 48,
+          "bearing_start": -10,
+          "bearing_end": 25,
+          "camera_motion": "zoom_out"
+        },
+        "markers": [
+          {
+            "name": "伊勢湾口",
+            "lat": 34.55,
+            "lon": 136.95,
+            "kind": "port"
+          },
+          {
+            "name": "東京湾",
+            "lat": 35.45,
+            "lon": 139.85,
+            "kind": "port"
+          }
+        ],
+        "source_citation": "出典: 総務省統計局 令和2年国勢調査",
+        "source_ids": [
+          2
+        ],
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "令和2年国勢調査 人口等基本集計",
+            "publisher_or_institution": "総務省統計局",
+            "year": "2020",
+            "category": "statistics",
+            "url": "https://www.stat.go.jp/data/kokusei/2020/"
+          }
+        ],
+        "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "1964年のフェリー、1987年の構想、2005年の湾岸道",
+      "subtitle_lines": [
+        "ここで一度、立ち止まって考えてみてください。",
+        "構想は、1987年から国の計画にありました。",
+        "それなのに、実際に橋ができたのは、",
+        "まったく別の場所です。",
+        "この差を生んだ数字は、何でしょうか。",
+        "両岸の人口を並べると、約22倍という差が出てきます。"
+      ]
+    },
+    {
+      "scene_id": "s24",
+      "chapter_no": 5,
+      "chapter_title": "橋が架かった海と、架からなかった海",
+      "chapter_subtitle": "3つの物差しを1枚の地図に重ねる",
+      "story_beat": "episode",
+      "narration": "1997年、川崎と木更津を結ぶ東京湾アクアラインが開通しました。延長15.1キロ。川崎側はトンネルで海の下へ潜り、海ほたるで海上に出て、橋で木更津へ渡ります。東京湾でも、道が通ったのは、湾の入口ではなく、湾の中ほどでした。",
+      "highlight_tokens": [
+        "1997年",
+        "アクアライン",
+        "15.1キロ",
+        "海ほたる"
+      ],
+      "visual_type": "photo_archive",
+      "visual_spec": {
+        "headline": "東京湾を渡った道",
+        "media_kind": "photo",
+        "image_query": "Umihotaru parking area Tokyo Bay Aqua-Line Kisarazu Chiba",
+        "image_caption": "海ほたるパーキングエリア（千葉県木更津市）",
+        "map_style": "aerial",
+        "map_view": {
+          "lat": 35.4636,
+          "lon": 139.8754,
+          "zoom": 12,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "source_citation": "出典: NEXCO東日本 東京湾アクアライン概要",
+        "source_ids": [
+          4
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "markers": [],
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "東京湾アクアライン 概要",
+            "publisher_or_institution": "東日本高速道路株式会社（NEXCO東日本）",
+            "year": "1997",
+            "category": "primary_document",
+            "url": "https://www.e-nexco.co.jp/"
+          }
+        ],
+        "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+      },
+      "show_chapter_card": true,
+      "subtitle_lines": [
+        "1997年、",
+        "川崎と木更津を結ぶ東京湾アクアラインが開通しました。",
+        "延長15.1キロ。",
+        "川崎側はトンネルで海の下へ潜り、",
+        "海ほたるで海上に出て、橋で木更津へ渡ります。",
+        "東京湾でも、道が通ったのは、",
+        "湾の入口ではなく、湾の中ほどでした。"
+      ]
+    },
+    {
+      "scene_id": "s25",
+      "chapter_no": 5,
+      "chapter_title": "橋が架かった海と、架からなかった海",
+      "story_beat": "evidence",
+      "narration": "両岸の人口を、2020年の国勢調査で並べます。川崎市は約154万人、木更津市は約13.6万人。一方、伊良湖側の田原市は約5.9万人、鳥羽市は約1.8万人です。夜の地図にすると、両岸の光の量の違いは、一目で分かります。",
+      "highlight_tokens": [
+        "2020年",
+        "約154万人",
+        "約5.9万人",
+        "約1.8万人"
+      ],
+      "visual_type": "map_night_lights",
+      "visual_spec": {
+        "headline": "両岸の明かり",
+        "map_style": "night_lights",
+        "map_view": {
+          "lat": 35,
+          "lon": 138.4,
+          "zoom": 7,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "night_lights": {
+          "eyebrow": "2020年国勢調査",
+          "use_viirs_backdrop": true,
+          "dim_non_highlighted": true,
+          "highlight_prefectures": [
+            "愛知県",
+            "三重県",
+            "神奈川県",
+            "千葉県"
+          ],
+          "featured_cities": [
+            {
+              "name": "川崎市",
+              "lat": 35.5308,
+              "lon": 139.703,
+              "population_label": "約154万人",
+              "highlight": true,
+              "reveal_order": 1
+            },
+            {
+              "name": "木更津市",
+              "lat": 35.3757,
+              "lon": 139.9168,
+              "population_label": "約13.6万人",
+              "highlight": true,
+              "reveal_order": 2
+            },
+            {
+              "name": "田原市",
+              "lat": 34.668,
+              "lon": 137.265,
+              "population_label": "約5.9万人",
+              "highlight": true,
+              "reveal_order": 3
+            },
+            {
+              "name": "鳥羽市",
+              "lat": 34.4813,
+              "lon": 136.8434,
+              "population_label": "約1.8万人",
+              "highlight": true,
+              "reveal_order": 4
+            }
+          ],
+          "comparison_stats": [
+            {
+              "label": "アクアライン両岸",
+              "value": "約167万人",
+              "accent_color": "gold",
+              "highlight": true
+            },
+            {
+              "label": "伊良湖・鳥羽両岸",
+              "value": "約7.7万人",
+              "accent_color": "cyan"
+            }
+          ],
+          "imagery_disclaimer": "人口・統計データに基づくイメージ表現"
+        },
+        "source_citation": "出典: 総務省統計局 令和2年国勢調査",
+        "source_ids": [
+          2
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "markers": [],
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "令和2年国勢調査 人口等基本集計",
+            "publisher_or_institution": "総務省統計局",
+            "year": "2020",
+            "category": "statistics",
+            "url": "https://www.stat.go.jp/data/kokusei/2020/"
+          }
+        ],
+        "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "3つの物差しを1枚の地図に重ねる",
+      "subtitle_lines": [
+        "両岸の人口を、2020年の国勢調査で並べます。",
+        "川崎市は約154万人、木更津市は約13.6万人。",
+        "一方、伊良湖側の田原市は約5.9万人、",
+        "鳥羽市は約1.8万人です。",
+        "夜の地図にすると、両岸の光の量の違いは、",
+        "一目で分かります。"
+      ]
+    },
+    {
+      "scene_id": "s26",
+      "chapter_no": 5,
+      "chapter_title": "橋が架かった海と、架からなかった海",
+      "story_beat": "scale_compare",
+      "narration": "合計すると、アクアラインの両岸は約167万人。伊良湖と鳥羽の両岸は、約7.7万人です。差は約22倍。仮に湾口に橋を架けても、両端で待っているのは、半島の先端の町どうしです。湾の奥にある名古屋市は、一つの市だけで約233万人です。",
+      "highlight_tokens": [
+        "約167万人",
+        "約7.7万人",
+        "約22倍",
+        "約233万人"
+      ],
+      "visual_type": "mesh_chart",
+      "visual_spec": {
+        "headline": "両岸人口 約22倍",
+        "chart_data": {
+          "chart_type": "bar",
+          "title": "海を渡る道の両岸人口",
+          "unit": "万人",
+          "y_axis_label": "人口（万人）",
+          "items": [
+            {
+              "label": "アクアライン両岸",
+              "value": 167.4,
+              "highlight": false
+            },
+            {
+              "label": "伊良湖・鳥羽両岸",
+              "value": 7.7,
+              "highlight": true
+            },
+            {
+              "label": "名古屋市",
+              "value": 233.2,
+              "highlight": false
+            }
+          ],
+          "annotations": [
+            {
+              "label": "比",
+              "text": "約22分の1",
+              "color": "red"
+            }
+          ],
+          "footnote": "2020年国勢調査。両岸＝川崎市＋木更津市／田原市＋鳥羽市"
+        },
+        "map_style": "blank",
+        "map_view": {
+          "lat": 35,
+          "lon": 138,
+          "zoom": 7,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "source_citation": "出典: 総務省統計局 令和2年国勢調査",
+        "source_ids": [
+          2
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "markers": [],
+        "routes": [],
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "令和2年国勢調査 人口等基本集計",
+            "publisher_or_institution": "総務省統計局",
+            "year": "2020",
+            "category": "statistics",
+            "url": "https://www.stat.go.jp/data/kokusei/2020/"
+          }
+        ],
+        "map_credit": ""
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "3つの物差しを1枚の地図に重ねる",
+      "subtitle_lines": [
+        "合計すると、アクアラインの両岸は約167万人。",
+        "伊良湖と鳥羽の両岸は、約7.7万人です。",
+        "差は約22倍。",
+        "仮に湾口に橋を架けても、",
+        "両端で待っているのは、",
+        "半島の先端の町どうしです。",
+        "湾の奥にある名古屋市は、",
+        "一つの市だけで約233万人です。"
+      ]
+    },
+    {
+      "scene_id": "s27",
+      "chapter_no": 5,
+      "chapter_title": "橋が架かった海と、架からなかった海",
+      "story_beat": "aha_reveal",
+      "narration": "では、3本の線を1枚の地図に重ねてみます。江戸の七里の渡し。2005年の伊勢湾岸道。そして、湾口の構想ルート。重ねてみると——。人と道は、いつの時代も、湾の奥を回っています。湾口の線だけが、人の少ない半島の先端どうしを結んでいるんです。",
+      "highlight_tokens": [
+        "重ねてみると",
+        "湾の奥",
+        "半島の先端"
+      ],
+      "visual_type": "map_vector_compare",
+      "visual_spec": {
+        "headline": "道はいつも湾奥へ",
+        "map_style": "satellite_dark",
+        "map_view": {
+          "lat": 34.82,
+          "lon": 136.85,
+          "zoom": 9,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "zoom_out"
+        },
+        "markers": [
+          {
+            "name": "宮宿",
+            "lat": 35.1226,
+            "lon": 136.9063,
+            "kind": "port"
+          },
+          {
+            "name": "桑名宿",
+            "lat": 35.067,
+            "lon": 136.6994,
+            "kind": "port"
+          },
+          {
+            "name": "伊良湖岬",
+            "lat": 34.5778,
+            "lon": 137.0106,
+            "kind": "city"
+          },
+          {
+            "name": "鳥羽",
+            "lat": 34.4813,
+            "lon": 136.8434,
+            "kind": "city"
+          }
+        ],
+        "routes": [
+          {
+            "label": "七里の渡し（江戸）",
+            "kind": "vector_arrow",
+            "mode_label": "海路",
+            "curved": true,
+            "waypoints": [
+              {
+                "lat": 35.1226,
+                "lon": 136.9063
+              },
+              {
+                "lat": 35.06,
+                "lon": 136.82
+              },
+              {
+                "lat": 35.067,
+                "lon": 136.6994
+              }
+            ]
+          },
+          {
+            "label": "伊勢湾岸道（2005）",
+            "kind": "road",
+            "mode_label": "高速道路",
+            "waypoints": [
+              {
+                "lat": 35.0647,
+                "lon": 137.1556
+              },
+              {
+                "lat": 35.0614,
+                "lon": 136.915
+              },
+              {
+                "lat": 35.045,
+                "lon": 136.857
+              },
+              {
+                "lat": 35.056,
+                "lon": 136.788
+              },
+              {
+                "lat": 35.005,
+                "lon": 136.6
+              }
+            ]
+          },
+          {
+            "label": "湾口の構想（1987〜）",
+            "kind": "vector_arrow",
+            "mode_label": "構想",
+            "curved": true,
+            "waypoints": [
+              {
+                "lat": 34.5778,
+                "lon": 137.0106
+              },
+              {
+                "lat": 34.5456,
+                "lon": 136.9842
+              },
+              {
+                "lat": 34.4813,
+                "lon": 136.8434
+              }
+            ]
+          }
+        ],
+        "map_overlay": {
+          "banner_text": "江戸の海路・現代の道・構想を重ねる",
+          "highlight_regions": [
+            {
+              "name": "愛知県",
+              "admin_level": "prefecture",
+              "style": "coral_contour",
+              "label": "愛知県",
+              "show_label": true
+            },
+            {
+              "name": "三重県",
+              "admin_level": "prefecture",
+              "style": "coral_contour",
+              "label": "三重県",
+              "show_label": true
+            }
+          ]
+        },
+        "source_citation": "出典: 国土地理院／東海道宿駅資料／国土交通省 海峡横断プロジェクト資料",
+        "source_ids": [
+          1,
+          6,
+          7
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "地理院地図（距離計測・陰影起伏図・標高）",
+            "publisher_or_institution": "国土地理院",
+            "year": "現行",
+            "category": "modern_map",
+            "url": "https://maps.gsi.go.jp/"
+          },
+          {
+            "title": "海峡横断プロジェクト・国土形成計画関連資料",
+            "publisher_or_institution": "国土交通省 国土政策局／中部地方整備局",
+            "year": "1987〜",
+            "category": "primary_document",
+            "url": "https://www.mlit.go.jp/kokudoseisaku/"
+          },
+          {
+            "title": "『笈の小文』ほか近世紀行文・東海道関連資料",
+            "publisher_or_institution": "国立国会図書館デジタルコレクション",
+            "year": "江戸時代",
+            "category": "archival_photo",
+            "url": "https://dl.ndl.go.jp/"
+          }
+        ],
+        "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "3つの物差しを1枚の地図に重ねる",
+      "subtitle_lines": [
+        "では、3本の線を1枚の地図に重ねてみます。",
+        "江戸の七里の渡し。",
+        "2005年の伊勢湾岸道。",
+        "そして、湾口の構想ルート。",
+        "重ねてみると——。",
+        "人と道は、いつの時代も、湾の奥を回っています。",
+        "湾口の線だけが、",
+        "人の少ない半島の先端どうしを結んでいるんです。"
+      ]
+    },
+    {
+      "scene_id": "s28",
+      "chapter_no": 5,
+      "chapter_title": "橋が架かった海と、架からなかった海",
+      "story_beat": "payoff",
+      "narration": "東京湾でも、同じ形が見えます。道が通ったのは、川崎と木更津のあいだ。湾口の観音崎と富津のあいだは、構想のままです。第3章で見た七里の渡しは、湾奥を渡る道の、いわば最初の一本でした。人のいる側を結ぶ形は、江戸から変わっていないんです。",
+      "highlight_tokens": [
+        "東京湾",
+        "観音崎",
+        "富津",
+        "七里の渡し"
+      ],
+      "visual_type": "map_aerial",
+      "visual_spec": {
+        "headline": "東京湾も同じ形",
+        "map_style": "aerial",
+        "map_view": {
+          "lat": 35.4,
+          "lon": 139.82,
+          "zoom": 10,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "pan"
+        },
+        "markers": [
+          {
+            "name": "川崎",
+            "lat": 35.5228,
+            "lon": 139.7836,
+            "kind": "city"
+          },
+          {
+            "name": "木更津",
+            "lat": 35.418,
+            "lon": 139.915,
+            "kind": "city"
+          },
+          {
+            "name": "観音崎",
+            "lat": 35.2567,
+            "lon": 139.7447,
+            "kind": "city"
+          },
+          {
+            "name": "富津岬",
+            "lat": 35.3125,
+            "lon": 139.784,
+            "kind": "city"
+          }
+        ],
+        "routes": [
+          {
+            "label": "アクアライン（1997）",
+            "kind": "road",
+            "mode_label": "開通",
+            "waypoints": [
+              {
+                "lat": 35.5228,
+                "lon": 139.7836
+              },
+              {
+                "lat": 35.4636,
+                "lon": 139.8754
+              },
+              {
+                "lat": 35.418,
+                "lon": 139.915
+              }
+            ]
+          },
+          {
+            "label": "湾口（構想）",
+            "kind": "vector_arrow",
+            "mode_label": "構想",
+            "curved": false,
+            "waypoints": [
+              {
+                "lat": 35.2567,
+                "lon": 139.7447
+              },
+              {
+                "lat": 35.3125,
+                "lon": 139.784
+              }
+            ]
+          }
+        ],
+        "source_citation": "出典: NEXCO東日本／国土交通省 海峡横断プロジェクト資料",
+        "source_ids": [
+          4,
+          6
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "東京湾アクアライン 概要",
+            "publisher_or_institution": "東日本高速道路株式会社（NEXCO東日本）",
+            "year": "1997",
+            "category": "primary_document",
+            "url": "https://www.e-nexco.co.jp/"
+          },
+          {
+            "title": "海峡横断プロジェクト・国土形成計画関連資料",
+            "publisher_or_institution": "国土交通省 国土政策局／中部地方整備局",
+            "year": "1987〜",
+            "category": "primary_document",
+            "url": "https://www.mlit.go.jp/kokudoseisaku/"
+          }
+        ],
+        "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "3つの物差しを1枚の地図に重ねる",
+      "subtitle_lines": [
+        "東京湾でも、同じ形が見えます。",
+        "道が通ったのは、川崎と木更津のあいだ。",
+        "湾口の観音崎と富津のあいだは、構想のままです。",
+        "第3章で見た七里の渡しは、湾奥を渡る道の、",
+        "いわば最初の一本でした。",
+        "人のいる側を結ぶ形は、江戸から変わっていないんです。"
+      ]
+    },
+    {
+      "scene_id": "s29",
+      "chapter_no": 6,
+      "chapter_title": "技術と費用で説明できるか",
+      "chapter_subtitle": "別解を一度立てて、数字で確かめる",
+      "story_beat": "counter_argument",
+      "narration": "ここで、別の答えも一度立てておきます。約19キロの海峡は、技術的に無理なのではないか。ところが、1988年に開業した青函トンネルは、全長53.85キロ。そのうち海の下だけで約23.3キロあります。湾口より長い海を、すでに掘り抜いているんです。",
+      "highlight_tokens": [
+        "別の答え",
+        "1988年",
+        "53.85キロ",
+        "約23.3キロ"
+      ],
+      "visual_type": "comparison_split",
+      "visual_spec": {
+        "headline": "技術の壁はあるか",
+        "image_query": "Seikan Tunnel Memorial Hall Sotogahama Aomori",
+        "image_caption": "青函トンネル記念館（青森県外ヶ浜町）",
+        "secondary_image_query": "Akashi Kaikyo Bridge tower Awaji Hyogo",
+        "secondary_image_caption": "明石海峡大橋の主塔（兵庫県淡路市側）",
+        "map_style": "pale",
+        "map_view": {
+          "lat": 38,
+          "lon": 137.5,
+          "zoom": 5,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "source_citation": "出典: 鉄道・運輸機構／本州四国連絡高速道路",
+        "source_ids": [
+          3
+        ],
+        "source_refs": [
+          {
+            "title": "青函トンネルの概要",
+            "publisher_or_institution": "独立行政法人 鉄道建設・運輸施設整備支援機構",
+            "year": "1988",
+            "category": "primary_document",
+            "url": "https://www.jrtt.go.jp/"
+          },
+          {
+            "title": "明石海峡大橋・本州四国連絡橋の諸元と事業費",
+            "publisher_or_institution": "本州四国連絡高速道路株式会社",
+            "year": "1998",
+            "category": "primary_document",
+            "url": "https://www.jb-honshi.co.jp/"
+          }
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "markers": [],
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+      },
+      "show_chapter_card": true,
+      "subtitle_lines": [
+        "ここで、別の答えも一度立てておきます。",
+        "約19キロの海峡は、技術的に無理なのではないか。",
+        "ところが、1988年に開業した青函トンネルは、",
+        "全長53.85キロ。",
+        "そのうち海の下だけで約23.3キロあります。",
+        "湾口より長い海を、すでに掘り抜いているんです。"
+      ]
+    },
+    {
+      "scene_id": "s30",
+      "chapter_no": 6,
+      "chapter_title": "技術と費用で説明できるか",
+      "story_beat": "evidence",
+      "narration": "橋の技術でも同じです。明石海峡大橋の中央支間は1,991メートル。1998年の開通から、2022年にトルコの1915チャナッカレ橋が2,023メートルで抜くまで、世界一の吊り橋でした。技術の壁は、日本では、とうに越えているんです。",
+      "highlight_tokens": [
+        "1,991メートル",
+        "世界一",
+        "2,023メートル"
+      ],
+      "visual_type": "mesh_chart",
+      "visual_spec": {
+        "headline": "吊り橋の中央支間",
+        "chart_data": {
+          "chart_type": "horizontal_bar",
+          "title": "吊り橋の中央支間",
+          "unit": "m",
+          "x_axis_label": "中央支間（m）",
+          "items": [
+            {
+              "label": "1915チャナッカレ橋（2022）",
+              "value": 2023,
+              "highlight": false
+            },
+            {
+              "label": "明石海峡大橋（1998）",
+              "value": 1991,
+              "highlight": true
+            }
+          ],
+          "footnote": "各橋の公表値"
+        },
+        "map_style": "blank",
+        "map_view": {
+          "lat": 34.6167,
+          "lon": 135.0214,
+          "zoom": 10,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "source_citation": "出典: 本州四国連絡高速道路／1915チャナッカレ橋 公表値",
+        "source_ids": [
+          3
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "markers": [],
+        "routes": [],
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "明石海峡大橋・本州四国連絡橋の諸元と事業費",
+            "publisher_or_institution": "本州四国連絡高速道路株式会社",
+            "year": "1998",
+            "category": "primary_document",
+            "url": "https://www.jb-honshi.co.jp/"
+          }
+        ],
+        "map_credit": ""
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "別解を一度立てて、数字で確かめる",
+      "subtitle_lines": [
+        "橋の技術でも同じです。",
+        "明石海峡大橋の中央支間は1,991メートル。",
+        "1998年の開通から、",
+        "2022年にトルコの1915チャナッカレ橋が2,",
+        "023メートルで抜くまで、",
+        "世界一の吊り橋でした。",
+        "技術の壁は、日本では、とうに越えているんです。"
+      ]
+    },
+    {
+      "scene_id": "s31",
+      "chapter_no": 6,
+      "chapter_title": "技術と費用で説明できるか",
+      "story_beat": "scale_compare",
+      "narration": "残るのは、費用です。明石海峡大橋の総事業費は約5,000億円。アクアラインは約1.44兆円でした。明石の単価を単純に19キロへ延ばすと、約2.4兆円。あくまで粗い目安ですが、アクアラインの約1.7倍にあたります。",
+      "highlight_tokens": [
+        "約5,000億円",
+        "約1.44兆円",
+        "約2.4兆円",
+        "約1.7倍"
+      ],
+      "visual_type": "mesh_chart",
+      "visual_spec": {
+        "headline": "費用の目安",
+        "chart_data": {
+          "chart_type": "bar",
+          "title": "海上道路の事業費",
+          "unit": "億円",
+          "y_axis_label": "事業費（億円）",
+          "items": [
+            {
+              "label": "明石海峡大橋",
+              "value": 5000,
+              "highlight": false
+            },
+            {
+              "label": "アクアライン",
+              "value": 14400,
+              "highlight": false
+            },
+            {
+              "label": "19km換算（参考）",
+              "value": 24000,
+              "highlight": true,
+              "dashed": true,
+              "note": "単純比例の試算"
+            }
+          ],
+          "footnote": "参考値は明石の約1,280億円/km×19kmの粗い試算で、実際の事業費ではない"
+        },
+        "map_style": "std",
+        "map_view": {
+          "lat": 34.8,
+          "lon": 136.9,
+          "zoom": 8,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "source_citation": "出典: 本州四国連絡高速道路／NEXCO東日本（参考値は筆者計算）",
+        "source_ids": [
+          3,
+          4
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "markers": [],
+        "routes": [],
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "明石海峡大橋・本州四国連絡橋の諸元と事業費",
+            "publisher_or_institution": "本州四国連絡高速道路株式会社",
+            "year": "1998",
+            "category": "primary_document",
+            "url": "https://www.jb-honshi.co.jp/"
+          },
+          {
+            "title": "東京湾アクアライン 概要",
+            "publisher_or_institution": "東日本高速道路株式会社（NEXCO東日本）",
+            "year": "1997",
+            "category": "primary_document",
+            "url": "https://www.e-nexco.co.jp/"
+          }
+        ],
+        "map_credit": ""
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "別解を一度立てて、数字で確かめる",
+      "subtitle_lines": [
+        "残るのは、費用です。",
+        "明石海峡大橋の総事業費は約5,000億円。",
+        "アクアラインは約1.44兆円でした。",
+        "明石の単価を単純に19キロへ延ばすと、約2.4兆円。",
+        "あくまで粗い目安ですが、",
+        "アクアラインの約1.7倍にあたります。"
+      ]
+    },
+    {
+      "scene_id": "s32",
+      "chapter_no": 6,
+      "chapter_title": "技術と費用で説明できるか",
+      "story_beat": "payoff",
+      "narration": "第1章で見た、明石海峡大橋の約4.9本分という長さ。それは、そのまま費用の大きさでもありました。そして、その費用を支える両岸の人は、アクアラインの約22分の1。距離の数字は、ここで、需要の数字とつながるんです。",
+      "highlight_tokens": [
+        "約4.9本分",
+        "費用",
+        "約22分の1",
+        "需要"
+      ],
+      "visual_type": "illustration_diagram",
+      "visual_spec": {
+        "headline": "距離は費用と需要へ",
+        "media_kind": "illustration",
+        "illustration_style": "editorial_diagram",
+        "illustration_prompt": "Editorial illustration of a balance scale: on one pan a very long sea bridge model, on the other pan a small cluster of seaside houses on a peninsula tip, muted blue and orange palette, clean flat style, no text, no numbers",
+        "diagram_callouts": [
+          {
+            "label": "距離",
+            "detail": "明石の約4.9本分",
+            "highlight": false
+          },
+          {
+            "label": "費用（参考）",
+            "detail": "約2.4兆円",
+            "highlight": false
+          },
+          {
+            "label": "両岸の人口",
+            "detail": "約22分の1",
+            "highlight": true
+          }
+        ],
+        "image_query": "Irago Toba ferry route Ise Bay",
+        "image_caption": "距離・費用・需要の関係（イメージ）",
+        "map_style": "pale",
+        "map_view": {
+          "lat": 34.55,
+          "lon": 136.95,
+          "zoom": 10,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "source_citation": "出典: 本州四国連絡高速道路／総務省統計局 令和2年国勢調査",
+        "source_ids": [
+          2,
+          3
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "markers": [],
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "令和2年国勢調査 人口等基本集計",
+            "publisher_or_institution": "総務省統計局",
+            "year": "2020",
+            "category": "statistics",
+            "url": "https://www.stat.go.jp/data/kokusei/2020/"
+          },
+          {
+            "title": "明石海峡大橋・本州四国連絡橋の諸元と事業費",
+            "publisher_or_institution": "本州四国連絡高速道路株式会社",
+            "year": "1998",
+            "category": "primary_document",
+            "url": "https://www.jb-honshi.co.jp/"
+          }
+        ],
+        "map_credit": "イラスト: AI生成（イメージ）"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "別解を一度立てて、数字で確かめる",
+      "subtitle_lines": [
+        "第1章で見た、明石海峡大橋の約4.9本分という長さ。",
+        "それは、そのまま費用の大きさでもありました。",
+        "そして、その費用を支える両岸の人は、",
+        "アクアラインの約22分の1。",
+        "距離の数字は、ここで、需要の数字とつながるんです。"
+      ]
+    },
+    {
+      "scene_id": "s33",
+      "chapter_no": 6,
+      "chapter_title": "技術と費用で説明できるか",
+      "story_beat": "clue",
+      "narration": "技術の壁は崩れ、残ったのは、費用に見合う利用が見込めるかという数字でした。では、橋の代わりに、この海を今も渡り続けているものは何か。答えは、渥美半島の最先端、太平洋と伊勢湾が出会う、伊良湖岬の岸辺で待っています。",
+      "highlight_tokens": [
+        "費用に見合う利用",
+        "伊良湖岬"
+      ],
+      "visual_type": "map_coastline_glow",
+      "visual_spec": {
+        "headline": "半島の最先端",
+        "map_style": "hillshade",
+        "map_view": {
+          "lat": 34.582,
+          "lon": 137.025,
+          "zoom": 13,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "zoom_in"
+        },
+        "markers": [
+          {
+            "name": "伊良湖岬灯台",
+            "lat": 34.5778,
+            "lon": 137.0106,
+            "kind": "port"
+          },
+          {
+            "name": "伊良湖港",
+            "lat": 34.5845,
+            "lon": 137.0175,
+            "kind": "port"
+          }
+        ],
+        "routes": [
+          {
+            "label": "伊良湖岬の海岸線",
+            "kind": "coastline",
+            "mode_label": "海岸線",
+            "waypoints": [
+              {
+                "lat": 34.5905,
+                "lon": 137.015
+              },
+              {
+                "lat": 34.5778,
+                "lon": 137.0106
+              },
+              {
+                "lat": 34.579,
+                "lon": 137.023
+              },
+              {
+                "lat": 34.582,
+                "lon": 137.041
+              }
+            ]
+          }
+        ],
+        "map_overlay": {
+          "show_coastline_highlight": true
+        },
+        "source_citation": "出典: 国土地理院 海岸線データ・陰影起伏図",
+        "source_ids": [
+          1
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "地理院地図（距離計測・陰影起伏図・標高）",
+            "publisher_or_institution": "国土地理院",
+            "year": "現行",
+            "category": "modern_map",
+            "url": "https://maps.gsi.go.jp/"
+          }
+        ],
+        "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "別解を一度立てて、数字で確かめる",
+      "subtitle_lines": [
+        "技術の壁は崩れ、残ったのは、",
+        "費用に見合う利用が見込めるかという数字でした。",
+        "では、橋の代わりに、",
+        "この海を今も渡り続けているものは何か。",
+        "答えは、渥美半島の最先端、",
+        "太平洋と伊勢湾が出会う、",
+        "伊良湖岬の岸辺で待っています。"
+      ]
+    },
+    {
+      "scene_id": "s34",
+      "chapter_no": 7,
+      "chapter_title": "「海の国道」が語る答え",
+      "chapter_subtitle": "今も船に乗る、そのわけ",
+      "story_beat": "episode",
+      "narration": "1964年に運航を始めた伊勢湾フェリーは、今も車を乗せて、約55分で湾口を渡ります。甲板からは、神島と、伊良湖水道を行き交う大型船が見えます。橋を架けるなら、あの船の上に、高い桁を通さなければなりません。",
+      "highlight_tokens": [
+        "1964年",
+        "約55分",
+        "大型船",
+        "高い桁"
+      ],
+      "visual_type": "photo_archive",
+      "visual_spec": {
+        "headline": "今も渡る船",
+        "media_kind": "photo",
+        "image_query": "Isewan Ferry ship Toba port Toba Mie",
+        "image_caption": "伊勢湾フェリー（三重県鳥羽市・鳥羽港）",
+        "map_style": "aerial",
+        "map_view": {
+          "lat": 34.4805,
+          "lon": 136.8475,
+          "zoom": 13,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "source_citation": "出典: 伊勢湾フェリー 航路・会社沿革",
+        "source_ids": [
+          0
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "markers": [],
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "伊勢湾フェリー 航路・会社沿革",
+            "publisher_or_institution": "伊勢湾フェリー株式会社",
+            "year": "現行",
+            "category": "other",
+            "url": "https://www.isewan-ferry.co.jp/"
+          }
+        ],
+        "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+      },
+      "show_chapter_card": true,
+      "subtitle_lines": [
+        "1964年に運航を始めた伊勢湾フェリーは、",
+        "今も車を乗せて、約55分で湾口を渡ります。",
+        "甲板からは、神島と、",
+        "伊良湖水道を行き交う大型船が見えます。",
+        "橋を架けるなら、あの船の上に、",
+        "高い桁を通さなければなりません。"
+      ]
+    },
+    {
+      "scene_id": "s35",
+      "chapter_no": 7,
+      "chapter_title": "「海の国道」が語る答え",
+      "story_beat": "payoff",
+      "narration": "冒頭で見た、海に消える国道42号。その正体は、道路の一部として、海の上を船でつなぐ区間でした。船に乗り換える国道は、構想が止まった跡というより、両岸に暮らす人の数に見合った、この海の渡り方なんです。",
+      "highlight_tokens": [
+        "国道42号",
+        "海の上",
+        "人の数に見合った"
+      ],
+      "visual_type": "map_route",
+      "visual_spec": {
+        "headline": "海の上の国道",
+        "callout_value": "国道42号",
+        "callout_label": "海上区間",
+        "map_style": "std",
+        "map_view": {
+          "lat": 34.6,
+          "lon": 137.1,
+          "zoom": 9,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "pan"
+        },
+        "markers": [
+          {
+            "name": "豊橋",
+            "lat": 34.7631,
+            "lon": 137.3916,
+            "kind": "city"
+          },
+          {
+            "name": "伊良湖港",
+            "lat": 34.5845,
+            "lon": 137.0175,
+            "kind": "port"
+          },
+          {
+            "name": "鳥羽港",
+            "lat": 34.4805,
+            "lon": 136.8475,
+            "kind": "port"
+          }
+        ],
+        "routes": [
+          {
+            "label": "国道42号（陸上）",
+            "kind": "road",
+            "mode_label": "国道",
+            "waypoints": [
+              {
+                "lat": 34.7631,
+                "lon": 137.3916
+              },
+              {
+                "lat": 34.668,
+                "lon": 137.265
+              },
+              {
+                "lat": 34.62,
+                "lon": 137.1
+              },
+              {
+                "lat": 34.5845,
+                "lon": 137.0175
+              }
+            ]
+          },
+          {
+            "label": "国道42号（海上区間）",
+            "kind": "sea",
+            "mode_label": "フェリー",
+            "curved": true,
+            "waypoints": [
+              {
+                "lat": 34.5845,
+                "lon": 137.0175
+              },
+              {
+                "lat": 34.53,
+                "lon": 136.93
+              },
+              {
+                "lat": 34.4805,
+                "lon": 136.8475
+              }
+            ]
+          }
+        ],
+        "source_citation": "出典: 国土交通省 道路局／伊勢湾フェリー",
+        "source_ids": [
+          0,
+          1
+        ],
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "伊勢湾フェリー 航路・会社沿革",
+            "publisher_or_institution": "伊勢湾フェリー株式会社",
+            "year": "現行",
+            "category": "other",
+            "url": "https://www.isewan-ferry.co.jp/"
+          },
+          {
+            "title": "地理院地図（距離計測・陰影起伏図・標高）",
+            "publisher_or_institution": "国土地理院",
+            "year": "現行",
+            "category": "modern_map",
+            "url": "https://maps.gsi.go.jp/"
+          }
+        ],
+        "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "今も船に乗る、そのわけ",
+      "subtitle_lines": [
+        "冒頭で見た、海に消える国道42号。",
+        "その正体は、道路の一部として、",
+        "海の上を船でつなぐ区間でした。",
+        "船に乗り換える国道は、",
+        "構想が止まった跡というより、",
+        "両岸に暮らす人の数に見合った、",
+        "この海の渡り方なんです。"
+      ]
+    },
+    {
+      "scene_id": "s36",
+      "chapter_no": 7,
+      "chapter_title": "「海の国道」が語る答え",
+      "story_beat": "evidence",
+      "narration": "3つの物差しを、最後に1枚に重ねます。距離は、明石海峡大橋の約4.9本分。航路には、大型船のための高さと幅が要る。両岸の人口は、アクアラインの約22分の1。そして、名古屋を回る陸の道が、先に完成していました。",
+      "highlight_tokens": [
+        "約4.9本分",
+        "高さと幅",
+        "約22分の1",
+        "陸の道"
+      ],
+      "visual_type": "earth_3d",
+      "visual_spec": {
+        "headline": "3つの物差しの答え",
+        "map_style": "earth_3d",
+        "map_view": {
+          "lat": 34.8,
+          "lon": 136.9,
+          "zoom": 9,
+          "pitch": 52,
+          "bearing_start": 25,
+          "bearing_end": -10,
+          "camera_motion": "orbit"
+        },
+        "markers": [
+          {
+            "name": "伊良湖岬",
+            "lat": 34.5778,
+            "lon": 137.0106,
+            "kind": "city"
+          },
+          {
+            "name": "鳥羽",
+            "lat": 34.4813,
+            "lon": 136.8434,
+            "kind": "city"
+          },
+          {
+            "name": "名古屋",
+            "lat": 35.1709,
+            "lon": 136.8815,
+            "kind": "city"
+          }
+        ],
+        "source_citation": "出典: 本四高速／総務省統計局 令和2年国勢調査／海上交通安全法",
+        "source_ids": [
+          2,
+          3,
+          5
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "令和2年国勢調査 人口等基本集計",
+            "publisher_or_institution": "総務省統計局",
+            "year": "2020",
+            "category": "statistics",
+            "url": "https://www.stat.go.jp/data/kokusei/2020/"
+          },
+          {
+            "title": "明石海峡大橋・本州四国連絡橋の諸元と事業費",
+            "publisher_or_institution": "本州四国連絡高速道路株式会社",
+            "year": "1998",
+            "category": "primary_document",
+            "url": "https://www.jb-honshi.co.jp/"
+          },
+          {
+            "title": "海上交通安全法",
+            "publisher_or_institution": "e-Gov法令検索（デジタル庁）",
+            "year": "1972",
+            "category": "primary_document",
+            "url": "https://laws.e-gov.go.jp/"
+          }
+        ],
+        "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "今も船に乗る、そのわけ",
+      "subtitle_lines": [
+        "3つの物差しを、最後に1枚に重ねます。",
+        "距離は、明石海峡大橋の約4.9本分。",
+        "航路には、大型船のための高さと幅が要る。",
+        "両岸の人口は、アクアラインの約22分の1。",
+        "そして、名古屋を回る陸の道が、先に完成していました。"
+      ]
+    },
+    {
+      "scene_id": "s37",
+      "chapter_no": 99,
+      "chapter_title": "まとめ",
+      "chapter_subtitle": "湾口は半島の先端どうしを結ぶ道",
+      "story_beat": "viewer_question",
+      "narration": "あなたの街にも、橋を架ければ近いのに、あえて船に乗って渡る場所はありますか。そこに橋がないのは、距離、航路、人口の、どの数字のせいだと思いますか。ぜひ、コメントで教えてください。",
+      "highlight_tokens": [
+        "船に乗って渡る場所",
+        "距離",
+        "航路",
+        "人口"
+      ],
+      "visual_type": "photo_archive",
+      "visual_spec": {
+        "headline": "あなたの街の海は？",
+        "media_kind": "photo",
+        "image_query": "Cape Irago lighthouse Tahara Aichi",
+        "image_caption": "伊良湖岬灯台（愛知県田原市）",
+        "map_style": "pale",
+        "map_view": {
+          "lat": 34.5778,
+          "lon": 137.0106,
+          "zoom": 13,
+          "pitch": 0,
+          "bearing_start": 0,
+          "bearing_end": 0,
+          "camera_motion": "static"
+        },
+        "source_citation": "出典: Wikimedia Commons",
+        "source_ids": [
+          1
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "markers": [],
+        "routes": [],
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "地理院地図（距離計測・陰影起伏図・標高）",
+            "publisher_or_institution": "国土地理院",
+            "year": "現行",
+            "category": "modern_map",
+            "url": "https://maps.gsi.go.jp/"
+          }
+        ],
+        "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+      },
+      "show_chapter_card": true,
+      "subtitle_lines": [
+        "あなたの街にも、橋を架ければ近いのに、",
+        "あえて船に乗って渡る場所はありますか。",
+        "そこに橋がないのは、距離、航路、人口の、",
+        "どの数字のせいだと思いますか。",
+        "ぜひ、コメントで教えてください。"
+      ]
+    },
+    {
+      "scene_id": "s38",
+      "chapter_no": 99,
+      "chapter_title": "まとめ",
+      "story_beat": "conclusion",
+      "narration": "伊良湖と鳥羽のあいだに橋がないのは、技術が足りないからではありません。江戸の七里の渡しも、今の伊勢湾岸道も、人と宿場と大都市のある、湾の奥を回ってきました。湾口は、半島の先端どうしを結ぶ道だったんです。今日もその海を、一隻のフェリーが渡っています。地図と数字を重ねてみると、見慣れた海の景色も、少し違って見えてくるかもしれません。",
+      "highlight_tokens": [
+        "技術ではない",
+        "湾の奥",
+        "半島の先端",
+        "フェリー"
+      ],
+      "visual_type": "earth_3d",
+      "visual_spec": {
+        "headline": "湾口に橋がない理由",
+        "map_style": "earth_3d",
+        "map_view": {
+          "lat": 34.7,
+          "lon": 136.9,
+          "zoom": 9,
+          "pitch": 45,
+          "bearing_start": -15,
+          "bearing_end": 20,
+          "camera_motion": "zoom_out"
+        },
+        "markers": [
+          {
+            "name": "伊良湖岬",
+            "lat": 34.5778,
+            "lon": 137.0106,
+            "kind": "city"
+          },
+          {
+            "name": "鳥羽",
+            "lat": 34.4813,
+            "lon": 136.8434,
+            "kind": "city"
+          }
+        ],
+        "routes": [
+          {
+            "label": "伊勢湾フェリー",
+            "kind": "sea",
+            "mode_label": "フェリー",
+            "curved": true,
+            "waypoints": [
+              {
+                "lat": 34.5845,
+                "lon": 137.0175
+              },
+              {
+                "lat": 34.53,
+                "lon": 136.93
+              },
+              {
+                "lat": 34.4805,
+                "lon": 136.8475
+              }
+            ]
+          }
+        ],
+        "source_citation": "出典: 伊勢湾フェリー／国土地理院／総務省統計局",
+        "source_ids": [
+          0,
+          1,
+          2
+        ],
+        "callout_value": "",
+        "callout_label": "",
+        "highlight_region_name": "",
+        "image_query": "",
+        "image_caption": "",
+        "secondary_image_query": "",
+        "secondary_image_caption": "",
+        "document_meta": {
+          "title": "",
+          "publisher": "",
+          "year": "",
+          "document_type": "none"
+        },
+        "chart_data": {
+          "chart_type": "none",
+          "title": "",
+          "unit": "",
+          "items": []
+        },
+        "timeline_events": [],
+        "counter": {
+          "enabled": false,
+          "start_value": 0,
+          "end_value": 0,
+          "prefix": "",
+          "suffix": "",
+          "decimals": 0
+        },
+        "source_refs": [
+          {
+            "title": "伊勢湾フェリー 航路・会社沿革",
+            "publisher_or_institution": "伊勢湾フェリー株式会社",
+            "year": "現行",
+            "category": "other",
+            "url": "https://www.isewan-ferry.co.jp/"
+          },
+          {
+            "title": "地理院地図（距離計測・陰影起伏図・標高）",
+            "publisher_or_institution": "国土地理院",
+            "year": "現行",
+            "category": "modern_map",
+            "url": "https://maps.gsi.go.jp/"
+          },
+          {
+            "title": "令和2年国勢調査 人口等基本集計",
+            "publisher_or_institution": "総務省統計局",
+            "year": "2020",
+            "category": "statistics",
+            "url": "https://www.stat.go.jp/data/kokusei/2020/"
+          }
+        ],
+        "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+      },
+      "show_chapter_card": false,
+      "chapter_subtitle": "湾口は半島の先端どうしを結ぶ道",
+      "subtitle_lines": [
+        "伊良湖と鳥羽のあいだに橋がないのは、",
+        "技術が足りないからではありません。",
+        "江戸の七里の渡しも、今の伊勢湾岸道も、",
+        "人と宿場と大都市のある、",
+        "湾の奥を回ってきました。",
+        "湾口は、半島の先端どうしを結ぶ道だったんです。",
+        "今日もその海を、一隻のフェリーが渡っています。",
+        "地図と数字を重ねてみると、",
+        "見慣れた海の景色も、",
+        "少し違って見えてくるかもしれません。"
+      ]
+    }
+  ]
+}

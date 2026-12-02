@@ -1,0 +1,187 @@
+{
+  "variant_id": "v1",
+  "concept": "map_focus",
+  "top_hook": "橋がない伊良湖",
+  "bottom_impact": "航路わずか19km",
+  "emphasis_word": "19km",
+  "badge_text": "未完の構想",
+  "question_mark_accent": true,
+  "selected_scene_id": "s02",
+  "visual_style": "illustrated_map",
+  "color_scheme": "yellow_red",
+  "text_layout": "outlined",
+  "map_callout": "伊良湖〜鳥羽",
+  "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "田原市",
+    "pointer_arrow": true,
+    "neighbor_labels": [
+      "鳥羽市",
+      "伊勢湾"
+    ]
+  },
+  "boundary_overlay": {
+    "mode": "on",
+    "level": "prefecture",
+    "emphasize": [
+      "愛知県",
+      "三重県"
+    ],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+  },
+  "ctr_estimate": 8,
+  "ctr_reason": "場所の謎と19kmの近さが一目で伝わる",
+  "rationale": "伊勢湾口という場所の特殊さと県境の海を赤塗りで見せる王道案。",
+  "variants": [
+    {
+      "variant_id": "v1",
+      "concept": "map_focus",
+      "top_hook": "橋がない伊良湖",
+      "bottom_impact": "航路わずか19km",
+      "emphasis_word": "19km",
+      "badge_text": "未完の構想",
+      "question_mark_accent": true,
+      "selected_scene_id": "s02",
+      "visual_style": "illustrated_map",
+      "color_scheme": "yellow_red",
+      "text_layout": "outlined",
+      "map_callout": "伊良湖〜鳥羽",
+      "illustration_elements": {
+        "motif": "region_highlight",
+        "highlight_region_name": "田原市",
+        "pointer_arrow": true,
+        "neighbor_labels": [
+          "鳥羽市",
+          "伊勢湾"
+        ]
+      },
+      "boundary_overlay": {
+        "mode": "on",
+        "level": "prefecture",
+        "emphasize": [
+          "愛知県",
+          "三重県"
+        ],
+        "line_style": "white_casing_dark_dash",
+        "show_labels": true
+      },
+      "ctr_estimate": 8,
+      "ctr_reason": "場所の謎と19kmの近さが一目で伝わる",
+      "rationale": "伊勢湾口という場所の特殊さと県境の海を赤塗りで見せる王道案。"
+    },
+    {
+      "variant_id": "v2",
+      "concept": "illustration_compare",
+      "top_hook": "橋が架かった海は",
+      "bottom_impact": "人口差は約22倍",
+      "emphasis_word": "約22倍",
+      "badge_text": "橋の有無",
+      "question_mark_accent": false,
+      "selected_scene_id": "s26",
+      "visual_style": "illustrated_compare",
+      "color_scheme": "gold_white",
+      "text_layout": "outlined",
+      "map_callout": "伊良湖と東京湾",
+      "illustration_elements": {
+        "motif": "compare_buildings",
+        "pointer_arrow": false,
+        "compare_items": [
+          {
+            "label": "木更津市",
+            "tag_text": "橋あり",
+            "icon": "skyscraper",
+            "scale": "large",
+            "position": "left",
+            "highlight": false
+          },
+          {
+            "label": "田原市",
+            "tag_text": "橋なし",
+            "icon": "port",
+            "scale": "small",
+            "position": "right",
+            "highlight": true
+          },
+          {
+            "label": "鳥羽市",
+            "tag_text": "7.7万人",
+            "icon": "house",
+            "scale": "small",
+            "position": "right",
+            "highlight": false
+          }
+        ]
+      },
+      "boundary_overlay": {
+        "mode": "off",
+        "level": "prefecture",
+        "emphasize": [],
+        "line_style": "white_casing_dark_dash",
+        "show_labels": true
+      },
+      "ctr_estimate": 7,
+      "ctr_reason": "東京湾との人口差が構造の違いを示す",
+      "rationale": "橋の有無を人口という数字で対比し、構造の差を見せる案。"
+    },
+    {
+      "variant_id": "v3",
+      "concept": "hook_banner",
+      "top_hook": "なぜ橋がない？",
+      "bottom_impact": "たった19kmなのに",
+      "emphasis_word": "19km",
+      "badge_text": "国道42号",
+      "question_mark_accent": true,
+      "selected_scene_id": "s01",
+      "visual_style": "banner_impact",
+      "color_scheme": "yellow_red",
+      "text_layout": "banner",
+      "map_callout": "国道が船に",
+      "illustration_elements": {
+        "motif": "bullseye_pins",
+        "highlight_region_name": "鳥羽市",
+        "pointer_arrow": false,
+        "neighbor_labels": [
+          "伊良湖岬",
+          "鳥羽市"
+        ]
+      },
+      "boundary_overlay": {
+        "mode": "off",
+        "level": "prefecture",
+        "emphasize": [],
+        "line_style": "white_casing_dark_dash",
+        "show_labels": true
+      },
+      "ctr_estimate": 7,
+      "ctr_reason": "問いと数字のぶつけで意外性が強い",
+      "rationale": "近いのに橋がないという逆説を問いと数字で強く打ち出す案。"
+    }
+  ],
+  "recommended_index": 0,
+  "youtube_titles": {
+    "options": [
+      {
+        "title": "国道42号が船になる伊良湖〜鳥羽 約19kmに橋が架からない理由",
+        "pattern": "question",
+        "rationale": "国道が途切れる事実を前半に置き、サムネにない国道の謎を足す。"
+      },
+      {
+        "title": "明石海峡大橋の約5本分しかない伊勢湾口 なぜ構想止まりなのか",
+        "pattern": "number_gap",
+        "rationale": "明石海峡大橋との比較という別の数字で距離の近さを印象づける。"
+      },
+      {
+        "title": "アクアラインは架かり伊勢湾口は架からない 分かれ目は距離ではなかった",
+        "pattern": "contrast",
+        "rationale": "東京湾との対比で答えが距離以外にあることを予告する。"
+      },
+      {
+        "title": "江戸の七里の渡しから続く湾奥迂回 伊良湖〜鳥羽に橋がない本当の構造",
+        "pattern": "reveal",
+        "rationale": "江戸の海路という歴史の意外性で種明かしを予告する。"
+      }
+    ],
+    "recommended_index": 0
+  }
+}
