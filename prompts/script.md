@@ -86,6 +86,7 @@
    - **`photo_archive`（現地・建築・風景写真プレート、最低 2〜3 シーン）**:
      - **`media_kind: "photo"`**、重複しない具体的 `image_query` と `image_caption` を設定する。
    - **`comparison_split`（2要素並列比較）**: `image_query`（左）と `secondary_image_query`（右）を設定。
+   - **`image_query` の書き方（Wikimedia Commons 検索・自動関連度判定に使われる）**: 英語(ローマ字)で「固有名詞の被写体 → 種類 → 市区町村 → 都道府県」の順に 3〜6 語（例: `Arakawa river levee Edogawa Tokyo`, `Kakioka Magnetic Observatory Ishioka Ibaraki`）。被写体と別の都道府県名・海外の地名は入れない。`image_caption` は被写体の漢字名を含む日本語にする（日本語タイトルの写真の照合に使う）。抽象語（diagram, concept, image）だけのクエリは書かない。
    - **`mesh_chart`（統計グラフ・地図＋横棒比較）**: `"bar"`, `"horizontal_bar"`, `"line"`, `"map_bar"`, `"mesh"` を使い分け、`unit`, `y_axis_label`, `x_axis_label`, `subtitle`, `footnote`, `annotations` を設定する。
    - **`timeline`（横軸タイムライン年表）**: `timeline_events` は **4〜6 件**、`title` は 12 文字以内、`detail` は 14 文字以内。
 
