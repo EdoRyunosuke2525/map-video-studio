@@ -37,6 +37,12 @@ def test_foreign_hit_is_rejected_unless_query_names_the_country():
     assert loco["reject"].startswith("foreign")
     ok = score_candidate("Korea railway DC AC dead section", title="Korea Railway DC-AC Deadsection sign.JPG")
     assert not ok["reject"]
+    byline = score_candidate(
+        "Inokashira Park pond Kichijoji",
+        title="Inokashira Park @ Kichijoji (9434339262).jpg",
+        description="Photo by Guilhem Vellut from Annecy, France",
+    )
+    assert not byline["reject"]
 
 
 def test_japanese_titled_file_matches_through_the_caption():

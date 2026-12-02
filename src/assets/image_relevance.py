@@ -199,7 +199,9 @@ def score_candidate(
     if q_places and c_places and not (q_places & c_places):
         reject = f"place_conflict:{'/'.join(sorted(c_places))}"
     q_foreign = foreign_in(query_norm)
-    c_foreign = foreign_in(text) - q_foreign
+    # Title + categories only: Flickr-import descriptions often carry the photographer's
+    # home town ("Guilhem Vellut from Annecy, France") for perfectly Japanese photos.
+    c_foreign = foreign_in(candidate_text(title, "", categories, object_name)) - q_foreign
     if not reject and c_foreign and not q_foreign:
         reject = f"foreign:{'/'.join(sorted(c_foreign))}"
 
