@@ -5,6 +5,7 @@ from __future__ import annotations
 from unittest.mock import patch
 
 from src.assets import image_fetcher
+from src.assets.ndl_fetcher import is_rights_allowed, score_ndl_title, search_keywords
 from src.assets.image_relevance import caption_keywords, is_acceptable, places_in, query_tokens, score_candidate
 
 ARAKAWA_Q = "Arakawa river embankment Edogawa Koto Tokyo"
@@ -126,3 +127,15 @@ def test_search_skips_wrong_place_first_hit_and_logs_rejections():
     assert hit and "Edogawa" in hit["title"]
     assert hit["relevance_score"] > 0.34
     assert any(r["reason"].startswith("place_conflict") for r in rejected)
+
+
+def test_ndl_title_scoring_and_rights():
+    ref = "玉川上水の流路を描いた古図 玉川上水の流路を描いた古図"
+    route_map = score_ndl_title("玉川上水神田上水線路図", ref, "JapaneseClassicalBook")
+    book = score_ndl_title("玉川上水の建設者安松金右衛門", ref, "Book")
+    unrelated = score_ndl_title("百貨店法反対声明書", "東急・五島慶太", "Book")
+    assert route_map > book >= 0.4 and unrelated == 0.0
+    assert search_keywords("城西南地区開発趣意書", "東急・五島慶太（図解イメージ）") == ["城西南地区開発趣意書", "東急", "五島慶太"]
+    assert is_rights_allowed("pdm", ["pdm", "cc0"])
+    assert not is_rights_allowed(None, ["pdm"]) and not is_rights_allowed("undet", ["pdm"])
+    assert not is_rights_allowed("ccbync", ["pdm", "ccbync"])

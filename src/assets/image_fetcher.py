@@ -433,14 +433,16 @@ def fetch_scene_image(
                     ndl_query = (document_meta or {}).get("title") or query
                     candidate = search_ndl_digital(
                         query=ndl_query,
-                        opensearch_url=str(ndl_cfg.get("opensearch_url", "https://ndlsearch.ndl.go.jp/api/opensearch")),
+                        caption=caption,
+                        search_url=str(ndl_cfg.get("search_url", "https://dl.ndl.go.jp/api/item/search")),
                         iiif_manifest_template=str(
-                            ndl_cfg.get("iiif_manifest_template", "https://www.dl.ndl.go.jp/api/iiif/{pid}/manifest.json")
+                            ndl_cfg.get("iiif_manifest_template", "https://dl.ndl.go.jp/api/iiif/{pid}/manifest.json")
                         ),
-                        allowed_license_markers=list(ndl_cfg.get("allowed_license_markers", [])),
+                        allowed_rights_codes=list(ndl_cfg.get("allowed_rights_codes", []) or []) or None,
                         user_agent=user_agent,
                         timeout_sec=timeout_sec,
                         used_urls=used_urls,
+                        min_score=float(ndl_cfg.get("min_score", 0.4)),
                     )
                 elif source == "wikimedia":
                     candidate = search_wikimedia_commons(

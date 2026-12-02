@@ -336,13 +336,15 @@ assets:
       - CC BY-SA
       - CC-BY-SA
   ndl:
-    opensearch_url: https://ndlsearch.ndl.go.jp/api/opensearch
-    iiif_manifest_template: https://www.dl.ndl.go.jp/api/iiif/{pid}/manifest.json
-    allowed_license_markers:
-      - iiif_license
-      - publicdomain
-      - creativecommons.org/publicdomain
-      - 保護期間満了
+    # Digital Collections item search, filtered to internet-public items; only rights
+    # codes below (pdm = 保護期間満了) are used. See src/assets/ndl_fetcher.py.
+    search_url: https://dl.ndl.go.jp/api/item/search
+    iiif_manifest_template: https://dl.ndl.go.jp/api/iiif/{pid}/manifest.json
+    allowed_rights_codes:
+      - pdm
+      - cc0
+    # Share of the scene's kanji bigrams that must appear in the item title.
+    min_score: 0.4
   pexels:
     api_key_env: PEXELS_API_KEY
   unsplash:

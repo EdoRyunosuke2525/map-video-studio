@@ -764,38 +764,57 @@ def test_assets_stage_offline_sources_description_and_mocked_fetchers(tmp_path: 
     assert rec["year"] == "2020"
     assert rec["license"] == "CC BY-SA 4.0"
 
-    # Mocked NDL OpenSearch + IIIF manifest
-    xml_feed = b"""<?xml version="1.0" encoding="UTF-8"?>
-    <rss><channel><item>
-      <title>Asahikawa Old Map</title>
-      <link>https://dl.ndl.go.jp/pid/1234567</link>
-      <author>Hokkaido Cho</author>
-      <pubDate>1910</pubDate>
-    </item></channel></rss>"""
+    # Mocked NDL Digital Collections item search + IIIF manifest
+    def ndl_item(pid, title, rule="internet", rights="pdm", material="Map"):
+        return {
+            "content": {
+                "itemId": pid,
+                "permission": {"rule": rule},
+                "rights": {"code": rights},
+                "meta": {"0001Dtct": [title], "0078Dk": [material], "0059Dk": ["1910"], "0010Dtct": ["北海道庁"]},
+            }
+        }
+
+    search_payload = {
+        "searchHits": [
+            ndl_item("111", "旭川市街図", rule="ndl_only"),  # in-library only
+            ndl_item("222", "旭川市街図", rights=None),  # online by permission, not public domain
+            ndl_item("333", "札幌区全図"),  # off-topic title
+            ndl_item("1234567", "旭川市街全図"),
+        ]
+    }
     iiif_manifest = {
-        "label": "Asahikawa Old Map",
-        "license": "http://dl.ndl.go.jp/ja/iiif_license.html",
+        "label": "旭川市街全図",
         "sequences": [
             {
                 "canvases": [
-                    {"images": [{"resource": {"service": {"@id": "https://www.dl.ndl.go.jp/api/iiif/1234567/R0000001"}}}]},
-                    {"images": [{"resource": {"service": {"@id": "https://www.dl.ndl.go.jp/api/iiif/1234567/R0000002"}}}]},
-                    {"images": [{"resource": {"service": {"@id": "https://www.dl.ndl.go.jp/api/iiif/1234567/R0000003"}}}]},
+                    {"images": [{"resource": {"service": {"@id": "https://dl.ndl.go.jp/api/iiif/1234567/R0000001"}}}]},
+                    {"images": [{"resource": {"service": {"@id": "https://dl.ndl.go.jp/api/iiif/1234567/R0000002"}}}]},
                 ]
             }
         ],
     }
+    manifest_requests: list[str] = []
+
+    def fake_ndl_post(url, **kwargs):
+        assert kwargs["json"]["permission_facet"] == ["internet"]
+        return DummyResp(json_data=search_payload)
 
     def fake_ndl_get(url, **kwargs):
-        if "opensearch" in url:
-            return DummyResp(content=xml_feed)
+        manifest_requests.append(url)
         return DummyResp(json_data=iiif_manifest)
 
-    with patch("src.assets.ndl_fetcher.requests.get", side_effect=fake_ndl_get):
-        ndl_hit = search_ndl_digital("旭川")
+    with patch("src.assets.ndl_fetcher._MIN_INTERVAL_SEC", 0.0), patch(
+        "src.assets.ndl_fetcher.requests.post", side_effect=fake_ndl_post
+    ), patch("src.assets.ndl_fetcher.requests.get", side_effect=fake_ndl_get):
+        ndl_hit = search_ndl_digital("旭川市街図", caption="旭川の市街地図")
     assert ndl_hit is not None
     assert ndl_hit["source_platform"] == "国立国会図書館デジタルコレクション"
-    assert "R0000002" in ndl_hit["download_url"]
+    assert ndl_hit["page_url"].endswith("/1234567") and manifest_requests == [
+        "https://dl.ndl.go.jp/api/iiif/1234567/manifest.json"
+    ]
+    assert "R0000001" in ndl_hit["download_url"]  # single sheet map → first canvas
+    assert ndl_hit["year"] == "1910" and ndl_hit["author"] == "北海道庁"
 
 
 def test_literature_quote_schema_quality_sources_and_description() -> None:
