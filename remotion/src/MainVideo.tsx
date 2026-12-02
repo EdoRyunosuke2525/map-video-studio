@@ -20,6 +20,7 @@ import { CoastlineGlowMap } from "./components/CoastlineGlowMap";
 import { DocumentArchiveView } from "./components/DocumentArchiveView";
 import { Earth3DView } from "./components/Earth3DView";
 import { ElevationLayer } from "./components/ElevationLayer";
+import { EndCard } from "./components/EndCard";
 import { HistoricalMapCompare } from "./components/HistoricalMapCompare";
 import { HydrologicalMap } from "./components/HydrologicalMap";
 import { IllustrationDiagramView } from "./components/IllustrationDiagramView";
@@ -42,6 +43,7 @@ import {
   DocumentaryProps,
   ImageCredit,
   ProjectedSceneGeo,
+  EndCardConfig,
   SceneTiming,
   ScriptScene,
   SourcesData,
@@ -63,6 +65,8 @@ export interface SceneViewProps {
    * subtitles, end credits or item badge — the Short supplies its own audio and captions.
    */
   visualOnly?: boolean;
+  /** Texts for the channel end card shown in the trailing `timing.end_card_frames` of the last scene. */
+  endCard?: Partial<EndCardConfig>;
 }
 
 const SPLIT_PANEL_GAP = 20;
@@ -420,6 +424,7 @@ export const SceneView: React.FC<SceneViewProps> = ({
   narrationVolume,
   assetBase,
   visualOnly = false,
+  endCard,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -430,7 +435,12 @@ export const SceneView: React.FC<SceneViewProps> = ({
   const contentFrames = Math.max(1, timing.duration_frames - cardFrames);
   const narrationFrames = Math.max(1, timing.duration_frames - narrationOffset);
   const audioEndThreshold = narrationOffset + Math.ceil(timing.audio_duration_sec * fps) + 18;
-  const showEndCredits = !visualOnly && isLastScene && frame >= audioEndThreshold && timing.duration_frames - frame <= 145;
+  // Timeline tail of the last scene: [narration] → [source credits] → [channel end card].
+  const endCardFrames = !visualOnly && isLastScene ? Math.max(0, timing.end_card_frames ?? 0) : 0;
+  const framesLeft = timing.duration_frames - frame;
+  const showEndCard = endCardFrames > 0 && framesLeft <= endCardFrames;
+  const showEndCredits =
+    !visualOnly && isLastScene && !showEndCard && frame >= audioEndThreshold && framesLeft - endCardFrames <= 145;
 
   const isMapBar =
     scene.visual_type === "mesh_chart" && vspec.chart_data?.chart_type === "map_bar";
@@ -523,6 +533,10 @@ export const SceneView: React.FC<SceneViewProps> = ({
           itemTotal={scene.item_total}
           itemLabel={scene.item_label}
         />
+      ) : showEndCard ? (
+        <Sequence from={timing.duration_frames - endCardFrames} durationInFrames={endCardFrames}>
+          <EndCard config={endCard} />
+        </Sequence>
       ) : showEndCredits ? (
         <EndCreditsOverlay sources={sources} />
       ) : (
@@ -696,7 +710,7 @@ export const SceneView: React.FC<SceneViewProps> = ({
         </Sequence>
       )}
 
-      {!visualOnly && !inChapterCard && !showEndCredits && scene.item_index && scene.item_total ? (
+      {!visualOnly && !inChapterCard && !showEndCredits && !showEndCard && scene.item_index && scene.item_total ? (
         <div
           style={{
             position: "absolute",
@@ -718,7 +732,7 @@ export const SceneView: React.FC<SceneViewProps> = ({
         </div>
       ) : null}
 
-      {!visualOnly && !inChapterCard && !showEndCredits ? (
+      {!visualOnly && !inChapterCard && !showEndCredits && !showEndCard ? (
         <TelopSubtitle
           chunks={timing.subtitle_chunks}
           sourceCitation={leftSourceCitation}
@@ -738,6 +752,7 @@ export const MainVideo: React.FC<DocumentaryProps> = ({
   audioMix,
   assetBase,
   showChapterProgress = true,
+  endCard,
 }) => {
   useEnsureFontsLoaded();
   const chapterSpans = React.useMemo(() => buildChapterSpans(timings.scenes), [timings.scenes]);
@@ -785,6 +800,7 @@ export const MainVideo: React.FC<DocumentaryProps> = ({
               isLastScene={idx === timings.scenes.length - 1}
               narrationVolume={narrationVolume}
               assetBase={assetBase}
+              endCard={endCard}
             />
           </Sequence>
         );

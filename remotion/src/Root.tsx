@@ -1,10 +1,18 @@
 import React from "react";
 import { Composition, Still } from "remotion";
+import { EndCard } from "./components/EndCard";
+import { useEnsureFontsLoaded } from "./fonts";
 import { ThumbnailComposition } from "./components/ThumbnailComposition";
 import { DEFAULT_DOCUMENTARY_PROPS, DEFAULT_SHORT_PROPS, DEFAULT_THUMBNAIL_PROPS } from "./defaultProps";
 import { MainVideo } from "./MainVideo";
 import { SHORT_H, SHORT_W, ShortCover, ShortVideo } from "./ShortVideo";
 import { DocumentaryProps, ShortVideoProps } from "./types";
+
+/** Stand-alone preview of the channel end card (`npx remotion still EndCardPreview --frame=120`). */
+const EndCardPreview: React.FC = () => {
+  useEnsureFontsLoaded();
+  return <EndCard />;
+};
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -46,6 +54,14 @@ export const RemotionRoot: React.FC = () => {
             height: tl?.height ?? SHORT_H,
           };
         }}
+      />
+      <Composition
+        id="EndCardPreview"
+        component={EndCardPreview}
+        durationInFrames={300}
+        fps={30}
+        width={1920}
+        height={1080}
       />
       <Still
         id="ShortCover"

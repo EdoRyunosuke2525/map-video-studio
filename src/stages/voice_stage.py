@@ -285,6 +285,8 @@ def run_voice_stage(
     intro_lead_in_frames = max(0, round(intro_lead_in_sec * fps))
     chapter_card_sec = float(tts_cfg.get("chapter_card_duration_sec", 2.8))
     end_credits_sec = float(tts_cfg.get("end_credits_sec", 0.0))
+    end_card_cfg = dict(cfg.video.get("end_card") or {})
+    end_card_sec = max(0.0, float(end_card_cfg.get("duration_sec", 0.0))) if end_card_cfg.get("enabled") else 0.0
 
     voice_logs: list[dict[str, Any]] = []
     timed_scenes: list[dict[str, Any]] = []
@@ -321,7 +323,11 @@ def run_voice_stage(
                 padding_frames = max(0, round(float(beat_padding.get(beat, padding_sec)) * fps))
                 is_last_scene = idx == len(scenes_list) - 1
                 extra_credits_frames = round(end_credits_sec * fps) if (is_last_scene and end_credits_sec > 0) else 0
-                duration_frames = narration_offset_frames + audio_frames + padding_frames + extra_credits_frames
+                # Channel end card (subscribe / like + YouTube end-screen slots) closes the last scene.
+                end_card_frames = round(end_card_sec * fps) if (is_last_scene and end_card_sec > 0) else 0
+                duration_frames = (
+                    narration_offset_frames + audio_frames + padding_frames + extra_credits_frames + end_card_frames
+                )
                 scene_duration_sec = round(duration_frames / float(fps), 3)
                 trailing_hold_frames = min(padding_frames, round(0.2 * fps))
 
@@ -347,6 +353,7 @@ def run_voice_stage(
                         "show_chapter_card": show_card,
                         "chapter_card_frames": card_frames,
                         "narration_offset_frames": narration_offset_frames,
+                        **({"end_card_frames": end_card_frames} if end_card_frames else {}),
                         "audio_file": rel_audio,
                         "audio_duration_sec": round(measured_sec, 3),
                         "scene_duration_sec": scene_duration_sec,

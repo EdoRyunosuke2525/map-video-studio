@@ -577,6 +577,19 @@ video:
   composition_id: TochiDocumentary
   # Thin segmented chapter-progress bar along the top edge of the long-form video.
   show_chapter_progress: true
+  # Channel end card appended after the source credits of the last scene: subscribe / like call to
+  # action plus frames for YouTube end-screen elements (add them in YouTube Studio, see docs).
+  end_card:
+    enabled: true
+    duration_sec: 10.0       # YouTube end screens run 5-20 s
+    headline: "ご視聴ありがとうございました"
+    tagline: "地図と歴史を重ねると、街の姿が見えてくる。"
+    subscribe_label: "チャンネル登録"
+    like_label: "高評価"
+    subscribe_hint: "新作を見逃さない"
+    like_hint: "次の動画の励みになります"
+    left_slot_label: "次に見る"
+    right_slot_label: "あわせて見る"
   browser_executable: ""
   ffmpeg_executable: ""
 

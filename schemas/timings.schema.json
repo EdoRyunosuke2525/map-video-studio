@@ -27,6 +27,7 @@
           "start_frame": { "type": "integer", "minimum": 0 },
           "duration_frames": { "type": "integer", "minimum": 1 },
           "narration_offset_frames": { "type": "integer", "minimum": 0 },
+          "end_card_frames": { "type": "integer", "minimum": 0 },
           "subtitle_chunks": {
             "type": "array",
             "items": {

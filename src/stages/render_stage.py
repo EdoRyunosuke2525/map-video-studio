@@ -83,6 +83,27 @@ def _resolve_remotion_cli(remotion_dir: Path) -> list[str]:
     return [npx_exe, "remotion"]
 
 
+def end_card_props(cfg: PipelineConfig) -> dict[str, str]:
+    """Camel-case text props for remotion/src/components/EndCard.tsx from `video.end_card`."""
+    ec = dict(cfg.video.get("end_card") or {})
+    keys = {
+        "headline": "headline",
+        "tagline": "tagline",
+        "subscribe_label": "subscribeLabel",
+        "like_label": "likeLabel",
+        "subscribe_hint": "subscribeHint",
+        "like_hint": "likeHint",
+        "left_slot_label": "leftSlotLabel",
+        "right_slot_label": "rightSlotLabel",
+    }
+    out = {camel: str(ec[snake]) for snake, camel in keys.items() if ec.get(snake)}
+    yt_cfg = cfg.raw.get("youtube", {}) if isinstance(cfg.raw, dict) else {}
+    channel = str(yt_cfg.get("channel_name") or "").strip()
+    if channel:
+        out["channelName"] = channel
+    return out
+
+
 def run_render_stage(
     cfg: PipelineConfig,
     run_paths: RunPaths,
@@ -147,6 +168,8 @@ def run_render_stage(
         "assetBase": "run_assets",
         # Thin per-chapter progress bar along the top edge (video.show_chapter_progress).
         "showChapterProgress": bool(cfg.video.get("show_chapter_progress", True)),
+        # Channel end card texts (video.end_card); the card shows only if timings carry end_card_frames.
+        "endCard": end_card_props(cfg),
     }
     props_file = run_paths.logs_dir / "remotion_props.json"
     props_file.write_text(json.dumps(props_payload, ensure_ascii=False), encoding="utf-8")

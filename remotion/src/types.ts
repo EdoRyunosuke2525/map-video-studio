@@ -407,7 +407,22 @@ export interface SceneTiming {
   start_frame: number;
   duration_frames: number;
   narration_offset_frames?: number;
+  /** Trailing frames of the last scene reserved for the channel end card (0/absent = none). */
+  end_card_frames?: number;
   subtitle_chunks: SubtitleChunk[];
+}
+
+/** Texts of the channel end card (`video.end_card` in config/pipeline.yaml → `endCard` prop). */
+export interface EndCardConfig {
+  channelName: string;
+  headline: string;
+  tagline: string;
+  subscribeLabel: string;
+  likeLabel: string;
+  subscribeHint: string;
+  likeHint: string;
+  leftSlotLabel: string;
+  rightSlotLabel: string;
 }
 
 export interface TimingsData {
@@ -706,6 +721,8 @@ export interface DocumentaryProps {
   assetBase: string;
   /** Thin segmented chapter-progress bar along the top edge (default: true). */
   showChapterProgress?: boolean;
+  /** Channel end card texts; the card itself appears only when the last scene has `end_card_frames`. */
+  endCard?: Partial<EndCardConfig>;
 }
 
 export type ThumbnailVisualStyle =

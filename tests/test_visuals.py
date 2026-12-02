@@ -170,3 +170,34 @@ def test_textfit_keeps_numbers_with_counters_and_avoids_orphans(tmp_path: Path) 
     assert hook["lines"] == ["川のない湿地に", "4県の線"]
     # A 1–2 glyph last line ("… / は、") is avoided by shrinking slightly.
     assert len(caption["lines"]) == 1 and caption["fontSize"] >= 54
+
+
+def test_end_card_wired_through_config_timings_and_remotion(tmp_path: Path) -> None:
+    """The channel end card is appended to the LAST scene only and reaches Remotion props."""
+    import yaml
+
+    from src.config import load_config
+    from src.run_manager import create_run
+    from src.stages.render_stage import end_card_props
+    from src.stages.voice_stage import run_voice_stage
+
+    cfg = load_config()
+    ec = yaml.safe_load((ROOT / "config" / "pipeline.yaml").read_text(encoding="utf-8"))["video"]["end_card"]
+    assert ec["enabled"] is True and 5 <= ec["duration_sec"] <= 20  # YouTube end screens: 5-20 s
+    props = end_card_props(cfg)
+    assert props["subscribeLabel"] == ec["subscribe_label"] and props["likeLabel"] == ec["like_label"]
+    assert props["channelName"]
+
+    run_paths = create_run(tmp_path, "test-endcard", date_str="20261203")
+    run_paths.script_file.write_text(json.dumps(_sample_script_dict(), ensure_ascii=False), encoding="utf-8")
+    timings = run_voice_stage(cfg, run_paths, tts_backend_override="tone_stub")
+    fps = timings["fps"]
+    *others, last = timings["scenes"]
+    assert last["end_card_frames"] == round(ec["duration_sec"] * fps)
+    assert all("end_card_frames" not in s for s in others)
+    assert last["duration_frames"] > last["end_card_frames"]
+
+    ts = TYPES_TS.read_text(encoding="utf-8")
+    assert "end_card_frames?: number" in ts and "endCard?: Partial<EndCardConfig>" in ts
+    main = (ROOT / "remotion" / "src" / "MainVideo.tsx").read_text(encoding="utf-8")
+    assert "<EndCard config={endCard} />" in main
