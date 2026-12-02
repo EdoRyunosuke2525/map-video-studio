@@ -622,6 +622,10 @@ export interface ImageCredit {
   is_ai_generated?: boolean;
   generation_model?: string;
   generation_prompt?: string;
+  /** Relevance of the picked Commons hit to its query (src/assets/image_relevance.py). */
+  relevance_score?: number;
+  /** Search hits rejected as off-topic, wrong place or foreign. */
+  rejected_candidates?: number;
 }
 
 export interface AudioCredit {

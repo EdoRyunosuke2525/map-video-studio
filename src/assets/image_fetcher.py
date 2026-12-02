@@ -5,6 +5,7 @@ from __future__ import annotations
 import html
 import os
 import re
+import time
 from datetime import datetime, timedelta, timezone
 from functools import lru_cache
 from io import BytesIO
@@ -15,6 +16,7 @@ from urllib.parse import urlparse
 import requests
 from PIL import Image, ImageDraw, ImageFont
 
+from src.assets.image_relevance import is_acceptable, score_candidate
 from src.assets.ndl_fetcher import search_ndl_digital
 from src.assets.text_layout import estimate_text_em, fit_text
 
@@ -105,6 +107,27 @@ def _verify_image_bytes(content: bytes) -> bool:
         return False
 
 
+_COMMONS_MIN_INTERVAL_SEC = 1.0
+_commons_last_call = [0.0]
+
+
+def _commons_api_get(api_url: str, params: dict[str, Any], headers: dict[str, str], timeout_sec: int) -> dict[str, Any]:
+    """GET the Commons API politely: ≥1 s between calls, honouring 429 + Retry-After."""
+    resp = None
+    for attempt in range(4):
+        wait = _COMMONS_MIN_INTERVAL_SEC - (time.monotonic() - _commons_last_call[0])
+        if wait > 0:
+            time.sleep(wait)
+        resp = requests.get(api_url, params=params, headers=headers, timeout=timeout_sec)
+        _commons_last_call[0] = time.monotonic()
+        if getattr(resp, "status_code", 200) != 429:
+            break
+        retry_after = str(getattr(resp, "headers", {}).get("Retry-After", "") or "")
+        time.sleep(min(30.0, float(retry_after)) if retry_after.isdigit() else 3.0 * (attempt + 1) ** 2)
+    resp.raise_for_status()
+    return resp.json()
+
+
 def search_wikimedia_commons(
     query: str,
     api_url: str,
@@ -113,9 +136,21 @@ def search_wikimedia_commons(
     timeout_sec: int = 20,
     caption: str = "",
     used_urls: set[str] | None = None,
+    min_score: float = 0.34,
+    early_accept_score: float = 0.8,
+    rejected: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any] | None:
-    """Query Wikimedia Commons for a commercial-use compatible image."""
+    """Query Wikimedia Commons for a commercial-use compatible, *relevant* image.
+
+    Every hit of every query variant is scored against the full query and caption
+    (`src/assets/image_relevance.py`); the best acceptable hit wins. Wrong-place /
+    foreign hits and hits covering too little of the query are never returned —
+    the caller then tries the next source or renders a reference plate. Rejected hits
+    are appended to ``rejected`` (title + reason) for the assets log.
+    """
     headers = {"User-Agent": user_agent}
+    best: dict[str, Any] | None = None
+    seen_titles: set[str] = set()
     for sub_query in _build_query_variants(query, caption=caption):
         params = {
             "action": "query",
@@ -123,19 +158,20 @@ def search_wikimedia_commons(
             "generator": "search",
             "gsrsearch": sub_query,
             "gsrnamespace": 6,
-            "gsrlimit": 10,
+            "gsrlimit": 15,
             "prop": "imageinfo",
             "iiprop": "url|extmetadata|mime|size",
             "iiurlwidth": 1600,
         }
-        resp = requests.get(api_url, params=params, headers=headers, timeout=timeout_sec)
-        resp.raise_for_status()
-        payload = resp.json()
+        payload = _commons_api_get(api_url, params, headers, timeout_sec)
         pages = payload.get("query", {}).get("pages", {})
         if not pages:
             continue
 
         for page in sorted(pages.values(), key=lambda p: p.get("index", 999)):
+            if page.get("title", "") in seen_titles:
+                continue
+            seen_titles.add(page.get("title", ""))
             infos = page.get("imageinfo") or []
             if not infos:
                 continue
@@ -159,7 +195,23 @@ def search_wikimedia_commons(
             date_orig = _strip_html(extmeta.get("DateTimeOriginal", {}).get("value", ""))
             year = _extract_year(date_orig) or _extract_year(page.get("title", ""))
             title = page.get("title", "").replace("File:", "")
-            return {
+            scored = score_candidate(
+                query,
+                title=title,
+                description=_strip_html(extmeta.get("ImageDescription", {}).get("value", "")),
+                categories=_strip_html(extmeta.get("Categories", {}).get("value", "")),
+                object_name=_strip_html(extmeta.get("ObjectName", {}).get("value", "")),
+                caption=caption,
+                width=width,
+                height=int(info.get("height") or 0),
+            )
+            if not is_acceptable(scored, min_score):
+                if rejected is not None:
+                    rejected.append(
+                        {"title": title, "score": scored["score"], "reason": scored["reject"] or "low_relevance"}
+                    )
+                continue
+            hit = {
                 "source_platform": "Wikimedia Commons",
                 "title": title,
                 "page_url": page_url,
@@ -169,8 +221,13 @@ def search_wikimedia_commons(
                 "license": license_short,
                 "mime": mime,
                 "attribution_text": f"資料・写真: {artist} / Wikimedia Commons ({license_short})",
+                "relevance_score": scored["score"],
             }
-    return None
+            if best is None or hit["relevance_score"] > best["relevance_score"]:
+                best = hit
+        if best is not None and best["relevance_score"] >= early_accept_score:
+            break
+    return best
 
 
 def search_pexels(
@@ -361,6 +418,10 @@ def fetch_scene_image(
     )
 
     candidate: dict[str, Any] | None = None
+    rejected: list[dict[str, Any]] = []
+    relevance_cfg = assets_config.get("image_relevance", {}) or {}
+    min_score = float(relevance_cfg.get("min_score", 0.34))
+    early_accept = float(relevance_cfg.get("early_accept_score", 0.8))
     if enable_network:
         wiki_cfg = assets_config.get("wikimedia", {})
         ndl_cfg = assets_config.get("ndl", {})
@@ -395,6 +456,9 @@ def fetch_scene_image(
                         timeout_sec=timeout_sec,
                         caption=caption,
                         used_urls=used_urls,
+                        min_score=min_score,
+                        early_accept_score=early_accept,
+                        rejected=rejected,
                     )
                 elif source == "pexels":
                     key = os.environ.get(assets_config.get("pexels", {}).get("api_key_env", "PEXELS_API_KEY"), "")
@@ -442,6 +506,12 @@ def fetch_scene_image(
                         "status": "downloaded",
                         "media_kind": media_kind,
                         "is_ai_generated": False,
+                        **(
+                            {"relevance_score": float(candidate["relevance_score"])}
+                            if "relevance_score" in candidate
+                            else {}
+                        ),
+                        "rejected_candidates": len(rejected),
                     }
             except Exception:  # noqa: BLE001
                 candidate = None
@@ -461,4 +531,5 @@ def fetch_scene_image(
         "query": query,
         "local_path": f"04_assets/images/{fallback_path.name}",
         **meta,
+        "rejected_candidates": len(rejected),
     }
