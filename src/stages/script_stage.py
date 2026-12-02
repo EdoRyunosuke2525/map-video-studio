@@ -93,6 +93,28 @@ def strip_unverified_disclaimers(scenes: list[dict[str, Any]], allowance: int = 
     return removed
 
 
+_THANKS_RE = re.compile(r"ご視聴(?:いただき)?[、,]?\s*(?:本当に)?ありがとうございま(?:した|す)")
+
+
+def ensure_closing_cta(scene: dict[str, Any], closing_cta: str) -> bool:
+    """End the last scene with the thanks + like / subscribe request (`planning.closing_cta`).
+
+    Left untouched when the narration already asks for both 高評価 and チャンネル登録. A bare
+    thanks sentence the model wrote is replaced (not doubled). Returns True when changed.
+    """
+    from src.script_compaction import derive_subtitle_lines
+
+    narration = str(scene.get("narration") or "").strip()
+    if "高評価" in narration and "チャンネル登録" in narration:
+        return False
+    sentences = [s for s in _SENTENCE_SPLIT_RE.split(narration) if s.strip()]
+    sentences = [s for s in sentences if not _THANKS_RE.search(s)]
+    new_text = "".join(sentences).strip() + closing_cta.strip()
+    scene["narration"] = new_text
+    scene["subtitle_lines"] = derive_subtitle_lines(new_text)
+    return True
+
+
 def is_kana_reading(text: str) -> bool:
     """True when `text` consists only of hiragana/katakana (plus ー・ and spaces)."""
     return bool(_KANA_READING_RE.match((text or "").strip()))
@@ -306,6 +328,7 @@ def autofix_script(
     script_data: dict[str, Any],
     plan: dict[str, Any] | None = None,
     unverified_allowance: int = 1,
+    closing_cta: str = "",
 ) -> dict[str, Any]:
     """Deterministically repair slips that would otherwise trigger a full (Opus) regeneration.
 
@@ -323,6 +346,8 @@ def autofix_script(
     removed = strip_unverified_disclaimers(scenes_all, unverified_allowance)
     if removed:
         print(f"[script] autofix: removed {len(removed)} 'not verified' boilerplate sentence(s)", flush=True)
+    if closing_cta.strip() and scenes_all:
+        ensure_closing_cta(scenes_all[-1], closing_cta)
     fill_script_defaults(data, plan)
     overrides = data.get("reading_overrides")
     if overrides is None:
@@ -463,6 +488,7 @@ def run_script_stage(
     # primary_sources reach the model once, as a numbered catalog without URLs / notes; scenes
     # cite them by index (`source_ids`) and autofix expands the full refs from the plan.
     plan_for_prompt = {k: v for k, v in plan_obj.items() if k != "primary_sources"}
+    closing_cta = str(cfg.planning.get("closing_cta") or "")
     prompt_text = render_prompt_template(
         cfg.resolve_path(cfg.prompts["script"]),
         {
@@ -470,6 +496,7 @@ def run_script_stage(
             # Minified: the plan is ~30% smaller without indentation; content is unchanged.
             "plan_json": compact_json(plan_for_prompt),
             "source_catalog": format_source_catalog(plan_obj),
+            "closing_cta": closing_cta,
             **profile.as_prompt_vars(),
         },
     )
@@ -490,7 +517,7 @@ def run_script_stage(
         logs_dir=run_paths.logs_dir,
         extra_validator=validator,
         timeout_override=scale_timeout(runner.base_timeout(), profile, "script"),
-        autofix=lambda data: autofix_script(data, plan_obj, allowance),
+        autofix=lambda data: autofix_script(data, plan_obj, allowance, closing_cta),
     )
     run_paths.script_file.write_text(
         json.dumps(script_data, ensure_ascii=False, indent=2),

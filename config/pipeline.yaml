@@ -186,6 +186,10 @@ planning:
   # "…は、この動画では確かめられていません" style sentences: autofix removes them (always for
   # "この動画では…" meta disclaimers); at most this many contested-point sentences remain.
   max_unverified_sentences: 1
+  # Closing line of every video: thanks + like / subscribe request, spoken at the END of the last
+  # scene's narration (prompts/script.md asks for it; autofix_script appends it when the model
+  # forgot). Empty string disables both.
+  closing_cta: "ご視聴ありがとうございました。この動画が役に立ったら、高評価とチャンネル登録をお願いします。"
   default_language: ja
 
 tts:
@@ -580,7 +584,7 @@ video:
   # Channel end card appended after the source credits of the last scene: subscribe / like call to
   # action plus frames for YouTube end-screen elements (add them in YouTube Studio, see docs).
   end_card:
-    enabled: true
+    enabled: false           # off: new videos close with the spoken thanks + like / subscribe request (planning.closing_cta)
     duration_sec: 10.0       # YouTube end screens run 5-20 s
     headline: "ご視聴ありがとうございました"
     tagline: "地図と歴史を重ねると、街の姿が見えてくる。"

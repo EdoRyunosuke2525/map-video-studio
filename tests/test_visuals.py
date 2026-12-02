@@ -183,13 +183,18 @@ def test_end_card_wired_through_config_timings_and_remotion(tmp_path: Path) -> N
 
     cfg = load_config()
     ec = yaml.safe_load((ROOT / "config" / "pipeline.yaml").read_text(encoding="utf-8"))["video"]["end_card"]
-    assert ec["enabled"] is True and 5 <= ec["duration_sec"] <= 20  # YouTube end screens: 5-20 s
+    assert ec["enabled"] is False  # new videos end with the spoken closing_cta instead
+    assert 5 <= ec["duration_sec"] <= 20  # YouTube end screens: 5-20 s
     props = end_card_props(cfg)
     assert props["subscribeLabel"] == ec["subscribe_label"] and props["likeLabel"] == ec["like_label"]
     assert props["channelName"]
 
     run_paths = create_run(tmp_path, "test-endcard", date_str="20261203")
     run_paths.script_file.write_text(json.dumps(_sample_script_dict(), ensure_ascii=False), encoding="utf-8")
+    off = run_voice_stage(cfg, run_paths, tts_backend_override="tone_stub")
+    assert all("end_card_frames" not in s for s in off["scenes"])  # disabled by default
+
+    cfg.video["end_card"]["enabled"] = True
     timings = run_voice_stage(cfg, run_paths, tts_backend_override="tone_stub")
     fps = timings["fps"]
     *others, last = timings["scenes"]

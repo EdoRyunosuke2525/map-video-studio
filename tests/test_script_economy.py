@@ -254,3 +254,24 @@ def test_script_prompt_sends_catalog_not_full_sources(tmp_path):
     assert "{{source_catalog}}" not in prompt
     fixed = seen["autofix"]({"scenes": [{"scene_id": "a", "chapter_no": 1, "narration": "x。", "visual_type": "map_standard", "visual_spec": {"source_ids": [0]}}]})
     assert fixed["scenes"][0]["visual_spec"]["source_refs"][0]["url"] == "https://maps.gsi.go.jp/"
+
+
+def test_closing_cta_is_ensured_on_last_scene_only() -> None:
+    from src.config import load_config
+    from src.stages.script_stage import autofix_script, ensure_closing_cta
+
+    cta = load_config().planning["closing_cta"]
+    assert "高評価" in cta and "チャンネル登録" in cta and "ご視聴" in cta
+
+    base = {"narration": "こうして地形と歴史が重なり、今の街の姿が形づくられました。ご視聴ありがとうございました。", "subtitle_lines": []}
+    sc = dict(base)
+    assert ensure_closing_cta(sc, cta) is True
+    assert sc["narration"].endswith(cta) and sc["narration"].count("ご視聴") == 1  # thanks replaced, not doubled
+    assert sc["subtitle_lines"]
+    assert ensure_closing_cta(sc, cta) is False  # idempotent
+
+    data = {"scenes": [{"narration": "冒頭です。"}, dict(base)]}
+    autofix_script(data, None, closing_cta=cta)
+    assert "高評価" not in data["scenes"][0]["narration"]
+    assert data["scenes"][1]["narration"].endswith(cta)
+    assert "closing_cta" in (Path(__file__).resolve().parents[1] / "prompts" / "script.md").read_text(encoding="utf-8")
