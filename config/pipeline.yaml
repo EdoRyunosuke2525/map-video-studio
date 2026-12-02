@@ -593,7 +593,14 @@ video:
     # Stand-alone render (scripts/render_end_card.py): read as ONE take so the intonation flows
     # from the thanks into the request (separate short takes sounded flat). The like / subscribe
     # buttons are tapped (with a pop SE) when 「高評価」 / 「チャンネル登録」 are spoken.
-    narration: "ご視聴、ありがとうございました。この動画が役に立ったら、高評価と、チャンネル登録を、お願いします。"
+    narration: "ご視聴いただき、ありがとうございました。この動画が役に立ったら、高評価と、チャンネル登録を、お願いします。"
+    # A greeting read with the calm documentary settings (speed 0.86 / intonation 1.08) sounded flat,
+    # so the card overrides tts.aivisspeech with a warmer delivery. `--voice <name>` picks another.
+    voice: warm
+    voice_presets:
+      warm:   {speed_scale: 0.95, intonation_scale: 1.35, tempo_dynamics_scale: 1.2,  pause_length_scale: 1.0, sentence_pause_ms: 300, pitch_scale: 0.02}
+      bright: {speed_scale: 1.0,  intonation_scale: 1.5,  tempo_dynamics_scale: 1.25, pause_length_scale: 0.9, sentence_pause_ms: 260, pitch_scale: 0.04}
+      calm:   {speed_scale: 0.9,  intonation_scale: 1.25, tempo_dynamics_scale: 1.15, pause_length_scale: 1.0, sentence_pause_ms: 320, pitch_scale: 0.0}
   browser_executable: ""
   ffmpeg_executable: ""
 

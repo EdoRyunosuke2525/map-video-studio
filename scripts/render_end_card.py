@@ -9,6 +9,7 @@ uses the same voice as the videos. Texts come from `video.end_card`.
 from __future__ import annotations
 
 import argparse
+import copy
 import json
 import math
 import shutil
@@ -31,6 +32,8 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--out-dir", default="exports/end_card")
     ap.add_argument("--tts-backend", default=None)
+    ap.add_argument("--voice", default=None, help="video.end_card.voice_presets name (default: video.end_card.voice)")
+    ap.add_argument("--name", default="end_card", help="output file stem")
     args = ap.parse_args()
 
     cfg = load_config()
@@ -44,7 +47,12 @@ def main() -> int:
 
     duration_sec = float(ec.get("duration_sec", 10.0))
     text = str(ec.get("narration") or "")
-    synth = NarrationSynthesizer(cfg, None, tts_backend_override=args.tts_backend)
+    voice = args.voice or ec.get("voice")
+    tts_cfg = copy.deepcopy(cfg.tts)
+    if voice:
+        tts_cfg.setdefault("aivisspeech", {}).update(dict((ec.get("voice_presets") or {})[voice]))
+        tts_cfg["aivisspeech"]["enable_cache"] = False
+    synth = NarrationSynthesizer(cfg, None, tts_backend_override=args.tts_backend, tts_cfg=tts_cfg)
     try:
         res, tts_text, _readings, backend = synth.synthesize(text, out_dir / "_narration", label="end_card")
         voice_sec = measure_audio_duration(res.audio_path, ffprobe_executable=synth.ffprobe_exe)
@@ -93,7 +101,7 @@ def main() -> int:
         json.dumps({"endCard": end_card_props(cfg), "audio": audio, "durationSec": duration_sec}, ensure_ascii=False),
         encoding="utf-8",
     )
-    target = out_dir / "end_card.mp4"
+    target = out_dir / f"{args.name}.mp4"
     cmd = [*_resolve_remotion_cli(remotion_dir), "render", "src/index.ts", "EndCardPreview", str(target),
            f"--props={props_file}", "--crf=20"]
     browser = resolve_browser_executable(cfg)
