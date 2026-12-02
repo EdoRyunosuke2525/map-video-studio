@@ -2,6 +2,8 @@ import React from "react";
 import { Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { DocumentMeta, ImageCredit } from "../types";
 import { FONT_SIZES, SAFE_AREA, TOCHI_THEME } from "../theme";
+import { KeyPointCue } from "../utils/keyPoints";
+import { fitTextToBox } from "../utils/textFit";
 
 interface DocumentArchiveViewProps {
   credit?: ImageCredit;
@@ -10,7 +12,65 @@ interface DocumentArchiveViewProps {
   isDocumentMode: boolean;
   assetBase: string;
   durationFrames: number;
+  /** Narration-synced key points shown in the bibliographic side card. */
+  keyPoints?: KeyPointCue[];
 }
+
+const KeyPointList: React.FC<{ cues: KeyPointCue[]; frame: number }> = ({ cues, frame }) => {
+  const activeIdx = cues.reduce((acc, cue, idx) => (frame >= cue.revealFrame ? idx : acc), -1);
+  return (
+    <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+      <div
+        style={{
+          fontSize: FONT_SIZES.minCaption,
+          fontWeight: TOCHI_THEME.weightBold,
+          color: TOCHI_THEME.accentCyan,
+          letterSpacing: "0.06em",
+        }}
+      >
+        この資料のポイント
+      </div>
+      {cues.map((cue, idx) => {
+        const t = interpolate(frame, [cue.revealFrame, cue.revealFrame + 10], [0, 1], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        });
+        const active = idx === activeIdx;
+        const fit = fitTextToBox(cue.text, { maxWidthPx: 400, maxLines: 2, maxFontPx: 30, minFontPx: 20 });
+        return (
+          <div
+            key={`${cue.text}-${idx}`}
+            style={{
+              opacity: t,
+              transform: `translateX(${(1 - t) * 24}px)`,
+              display: "flex",
+              alignItems: "center",
+              gap: 12,
+              padding: "10px 14px",
+              borderRadius: 8,
+              backgroundColor: active ? "rgba(229, 179, 36, 0.14)" : "rgba(255, 255, 255, 0.04)",
+              borderLeft: `5px solid ${active ? TOCHI_THEME.accentYellow : TOCHI_THEME.surfaceBorder}`,
+            }}
+          >
+            <div
+              style={{
+                fontSize: fit.fontSize,
+                lineHeight: 1.25,
+                fontFamily: TOCHI_THEME.displayFontFamily,
+                fontWeight: TOCHI_THEME.weightBlack,
+                color: active ? TOCHI_THEME.accentYellow : TOCHI_THEME.textWhite,
+              }}
+            >
+              {fit.lines.map((line, li) => (
+                <div key={li}>{line}</div>
+              ))}
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+};
 
 const DOC_TYPE_LABELS: Record<string, string> = {
   old_map: "古地図・旧版地形図",
@@ -29,6 +89,7 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
   isDocumentMode,
   assetBase,
   durationFrames,
+  keyPoints,
 }) => {
   const frame = useCurrentFrame();
   const safeDur = Math.max(durationFrames, 1);
@@ -199,6 +260,12 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
               </div>
             </div>
           </div>
+
+          {keyPoints && keyPoints.length ? (
+            <div style={{ flex: 1, minHeight: 0, overflow: "hidden", display: "flex", alignItems: "center", padding: "18px 0" }}>
+              <KeyPointList cues={keyPoints} frame={frame} />
+            </div>
+          ) : null}
 
           <div
             style={{

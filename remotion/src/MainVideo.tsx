@@ -36,6 +36,7 @@ import { VectorCompareMap } from "./components/VectorCompareMap";
 import { useEnsureFontsLoaded } from "./fonts";
 import { resolveBeatBadge } from "./utils/storyBeats";
 import { fitTextToBox } from "./utils/textFit";
+import { buildKeyPointCues } from "./utils/keyPoints";
 import { FONT_SIZES, SAFE_AREA, TOCHI_THEME } from "./theme";
 import {
   DocumentaryProps,
@@ -662,6 +663,9 @@ export const SceneView: React.FC<SceneViewProps> = ({
                 isDocumentMode={scene.visual_type === "document_archive"}
                 assetBase={assetBase}
                 durationFrames={contentFrames}
+                keyPoints={
+                  visualOnly ? undefined : buildKeyPointCues(scene.highlight_tokens, timing.subtitle_chunks, cardFrames)
+                }
               />
             ) : null}
 

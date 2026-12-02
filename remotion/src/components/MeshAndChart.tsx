@@ -2,6 +2,7 @@ import React from "react";
 import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { ChartAnnotation, ChartData } from "../types";
 import { SAFE_AREA, TOCHI_THEME } from "../theme";
+import { fitTextToBox } from "../utils/textFit";
 import {
   estimateTextWidth,
   solveBarAnnotations,
@@ -13,6 +14,24 @@ interface MeshAndChartProps {
   chartData: ChartData;
   sourceCitation: string;
   highlightRegionName?: string;
+}
+
+/**
+ * Bar thickness / type size for horizontal bar charts by item count: a 3-item
+ * comparison used to leave ~70% of the plate empty with 42px bars.
+ */
+export function horizontalBarMetrics(count: number) {
+  if (count <= 3) return { barPx: 88, fontPx: 40, valuePx: 52, gap: 44, labelWidth: 380, valueWidth: 300 };
+  if (count === 4) return { barPx: 72, fontPx: 36, valuePx: 44, gap: 34, labelWidth: 360, valueWidth: 280 };
+  if (count <= 6) return { barPx: 56, fontPx: 30, valuePx: 36, gap: 22, labelWidth: 320, valueWidth: 250 };
+  return { barPx: 42, fontPx: 26, valuePx: 28, gap: 14, labelWidth: 280, valueWidth: 220 };
+}
+
+/** Count-up text that lands exactly on the source value (keeps its decimals). */
+export function formatCountUp(value: number, progress: number): string {
+  const decimals = Math.min(2, (String(value).split(".")[1] || "").length);
+  const shown = progress >= 1 ? value : value * Math.max(0, progress);
+  return shown.toLocaleString("ja-JP", { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
 }
 
 function niceAxisMax(rawMax: number): number {
@@ -63,6 +82,8 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
   const entrance = spring({ frame, fps, config: { damping: 18, stiffness: 100 } });
   const rawMax = Math.max(...chartData.items.map((item) => item.value), 1);
   const axisMax = niceAxisMax(rawMax * 1.1);
+  const hBarItems = chartData.items.slice(0, 8);
+  const hBar = horizontalBarMetrics(hBarItems.length);
   const unit = chartData.unit || "";
   const annotations = chartData.annotations ?? [];
 
@@ -827,32 +848,54 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
       </div>
 
       {chartData.chart_type === "horizontal_bar" ? (
-        <div style={{ flex: 1, display: "flex", flexDirection: "column", justifyContent: "center", gap: 16 }}>
-          {chartData.items.slice(0, 8).map((item, idx) => {
-            const reveal = interpolate(frame, [idx * 4, idx * 4 + 18], [0, 1], {
+        <div
+          style={{
+            flex: 1,
+            display: "flex",
+            flexDirection: "column",
+            justifyContent: "center",
+            gap: hBar.gap,
+            padding: "0 12px",
+          }}
+        >
+          {hBarItems.map((item, idx) => {
+            const start = 6 + idx * 7;
+            const reveal = interpolate(frame, [start, start + 26], [0, 1], {
               extrapolateLeft: "clamp",
               extrapolateRight: "clamp",
+              easing: (t) => 1 - Math.pow(1 - t, 3),
             });
-            const pct = Math.max(3, (item.value / axisMax) * 100 * reveal);
+            const pct = Math.max(2, (item.value / axisMax) * 100 * reveal);
+            const color = item.highlight ? TOCHI_THEME.highlightRed : TOCHI_THEME.accentBlue;
+            const labelFit = fitTextToBox(item.label, {
+              maxWidthPx: hBar.labelWidth,
+              maxLines: 2,
+              maxFontPx: hBar.fontPx,
+              minFontPx: 20,
+            });
+            const shownValue = formatCountUp(item.value, reveal);
             return (
-              <div key={`${item.label}-${idx}`} style={{ display: "flex", alignItems: "center", gap: 20 }}>
+              <div key={`${item.label}-${idx}`} style={{ display: "flex", alignItems: "center", gap: 22 }}>
                 <div
                   style={{
-                    width: 280,
+                    width: hBar.labelWidth,
                     textAlign: "right",
-                    fontSize: 26,
+                    fontSize: labelFit.fontSize,
+                    lineHeight: 1.18,
                     fontWeight: TOCHI_THEME.weightBold,
                     color: item.highlight ? TOCHI_THEME.highlightRed : TOCHI_THEME.inkPrimary,
                   }}
                 >
-                  {item.label}
+                  {labelFit.lines.map((line, li) => (
+                    <div key={li}>{line}</div>
+                  ))}
                 </div>
                 <div
                   style={{
                     flex: 1,
-                    height: 42,
+                    height: hBar.barPx,
                     backgroundColor: "#E4E1D8",
-                    borderRadius: 6,
+                    borderRadius: 8,
                     overflow: "hidden",
                     position: "relative",
                     display: "flex",
@@ -863,20 +906,24 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
                     style={{
                       width: `${pct}%`,
                       height: "100%",
-                      backgroundColor: item.highlight ? TOCHI_THEME.highlightRed : TOCHI_THEME.accentBlue,
-                      borderRadius: 6,
+                      backgroundColor: color,
+                      borderRadius: 8,
+                      boxShadow: item.highlight ? "0 0 0 3px rgba(200, 62, 55, 0.22)" : undefined,
                     }}
                   />
                 </div>
                 <div
                   style={{
-                    width: 220,
-                    fontSize: 26,
+                    width: hBar.valueWidth,
+                    fontSize: hBar.valuePx,
                     fontWeight: TOCHI_THEME.weightBlack,
                     color: item.highlight ? TOCHI_THEME.highlightRed : TOCHI_THEME.inkPrimary,
+                    fontVariantNumeric: "tabular-nums",
+                    whiteSpace: "nowrap",
                   }}
                 >
-                  {item.value.toLocaleString()} {unit}
+                  {shownValue}
+                  <span style={{ fontSize: Math.round(hBar.valuePx * 0.62), marginLeft: 6 }}>{unit}</span>
                 </div>
               </div>
             );
