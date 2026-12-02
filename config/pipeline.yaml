@@ -590,10 +590,10 @@ video:
     like_hint: "次の動画の励みになります"
     left_slot_label: "次に見る"
     right_slot_label: "あわせて見る"
-    # Stand-alone render (scripts/render_end_card.py): spoken in two parts; the like / subscribe
-    # buttons are tapped (with a pop SE) while the second part is being read.
-    narration_thanks: "ご視聴ありがとうございました。"
-    narration_cta: "この動画が役に立ったら、高評価と、チャンネル登録をお願いします。"
+    # Stand-alone render (scripts/render_end_card.py): read as ONE take so the intonation flows
+    # from the thanks into the request (separate short takes sounded flat). The like / subscribe
+    # buttons are tapped (with a pop SE) when 「高評価」 / 「チャンネル登録」 are spoken.
+    narration: "ご視聴、ありがとうございました。この動画が役に立ったら、高評価と、チャンネル登録を、お願いします。"
   browser_executable: ""
   ffmpeg_executable: ""
 

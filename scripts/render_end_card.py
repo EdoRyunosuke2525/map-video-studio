@@ -19,7 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from src.config import load_config, resolve_browser_executable, resolve_ffmpeg_executables  # noqa: E402
+from src.config import load_config, resolve_browser_executable  # noqa: E402
 from src.stages.render_stage import _resolve_remotion_cli, end_card_props  # noqa: E402
 from src.stages.voice_stage import NarrationSynthesizer  # noqa: E402
 from tts.audio_probe import measure_audio_duration  # noqa: E402
@@ -43,40 +43,32 @@ def main() -> int:
     pub.mkdir(parents=True)
 
     duration_sec = float(ec.get("duration_sec", 10.0))
-    parts = [str(ec.get("narration_thanks") or ""), str(ec.get("narration_cta") or "")]
+    text = str(ec.get("narration") or "")
     synth = NarrationSynthesizer(cfg, None, tts_backend_override=args.tts_backend)
     try:
-        durations: list[float] = []
-        files: list[Path] = []
-        for i, text in enumerate(p for p in parts if p):
-            res, *_ = synth.synthesize(text, out_dir / f"_part{i}", label=f"end_card_{i}")
-            durations.append(measure_audio_duration(res.audio_path, ffprobe_executable=synth.ffprobe_exe))
-            files.append(Path(res.audio_path))
+        res, tts_text, _readings, backend = synth.synthesize(text, out_dir / "_narration", label="end_card")
+        voice_sec = measure_audio_duration(res.audio_path, ffprobe_executable=synth.ffprobe_exe)
     finally:
         synth.close()
-
-    # Join parts (0.35 s gap) into one narration file.
-    ffmpeg, _ = resolve_ffmpeg_executables(cfg)
+    print(f"[end-card] voice backend: {backend.name}, {voice_sec:.1f}s")
     narration = pub / "narration.wav"
-    inputs: list[str] = []
-    for f in files:
-        inputs += ["-i", str(f)]
-    filt = "".join(f"[{i}:a]" for i in range(len(files)))
-    gap = 0.35
-    parts_f = ";".join(f"[{i}:a]apad=pad_dur={gap if i < len(files) - 1 else 0}[a{i}]" for i in range(len(files)))
-    filt = parts_f + ";" + "".join(f"[a{i}]" for i in range(len(files))) + f"concat=n={len(files)}:v=0:a=1[out]"
-    subprocess.run([ffmpeg, "-y", *inputs, "-filter_complex", filt, "-map", "[out]", str(narration)], check=True, capture_output=True)
-    for f in files:
-        f.unlink(missing_ok=True)
+    shutil.move(str(res.audio_path), narration)
+
+    def spoken_at(word: str) -> float:
+        """Seconds at which `word` has been spoken (segment timings + position inside the sentence)."""
+        for seg in res.extra.get("segment_timings") or []:
+            t = str(seg.get("text") or "")
+            i = t.find(word)
+            if i >= 0:
+                return float(seg["start_sec"]) + (float(seg["end_sec"]) - float(seg["start_sec"])) * (i + len(word)) / max(1, len(t))
+        i = tts_text.find(word)
+        return voice_sec * (i + len(word)) / max(1, len(tts_text)) if i >= 0 else voice_sec * 0.7
 
     start = 12  # frames
-    thanks = durations[0] + gap if len(durations) > 1 else 0.0
-    cta = durations[-1]
-    total_voice = thanks + cta
-    like_tap = start + round((thanks + cta * 0.42) * FPS)
-    sub_tap = start + round((thanks + cta * 0.78) * FPS)
-    need_sec = (start / FPS) + total_voice + 1.2
-    duration_sec = max(duration_sec, math.ceil(need_sec))
+    like_tap = start + round(spoken_at("高評価") * FPS)
+    sub_tap = start + round(spoken_at("チャンネル登録") * FPS)
+    duration_sec = max(duration_sec, math.ceil(start / FPS + voice_sec + 1.2))
+    total_voice = voice_sec
 
     audio: dict = {
         "narrationSrc": "run_assets/end_card/narration.wav",
