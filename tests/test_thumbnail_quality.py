@@ -128,7 +128,9 @@ def test_diversify_gives_three_different_art_directions():
 
 
 def test_rule_score_rewards_numbers_gaps_and_genre():
-    good, _ = rule_score(_variant("map_focus", "なぜ駅が1つもない？", "14万人の街5選", emph="14万人"), genre="ranking_list", places=["沖縄市"])
+    good, _ = rule_score(
+        _variant("map_focus", "なぜ駅が1つもない？", "14万人も駅ゼロ", emph="14万人", badge="5選"), genre="ranking_list", places=["沖縄市"]
+    )
     weak, notes = rule_score(_variant("map_focus", "とても不思議な街の話について", "全国の街を紹介します", badge="5選"), genre="ranking_list")
     assert good > weak + 12
     assert "no number in the copy" in notes and "〇選 count missing" not in notes  # badge carries the count

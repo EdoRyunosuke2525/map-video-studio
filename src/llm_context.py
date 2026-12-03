@@ -291,6 +291,10 @@ def summarize_scenes_for_thumbnail(script: Mapping[str, Any], limit: int = 36) -
             bits.append(f"値={_clip(vspec.get('callout_value'), 16)}")
         if vspec.get("highlight_region_name"):
             bits.append(f"region={_clip(vspec.get('highlight_region_name'), 16)}")
+        if not rows:
+            # Cold open narration: the thumbnail's gap number should be the one spoken here
+            # (prompts/thumbnail.md 「サムネの約束は冒頭15秒で回収される数字にする」).
+            bits.append(f"冒頭の語り={_clip(sc.get('narration'), 150)}")
         rows.append("- " + " | ".join(bits))
     return "\n".join(rows)
 

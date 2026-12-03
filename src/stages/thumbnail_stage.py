@@ -1758,6 +1758,7 @@ def run_thumbnail_stage(
     plan_data = json.loads(run_paths.plan_file.read_text(encoding="utf-8")) if run_paths.plan_file.exists() else {}
     theme = (plan_data or {}).get("theme") or {}
     places = [str(theme.get("target_place") or "")] + [str(x) for x in theme.get("featured_places") or []]
+    opening_text = _opening_narration(run_paths)
     scores: dict[int, dict[str, Any]] = {}
     for idx in rendered:
         scores[idx] = score_variant(
@@ -1767,6 +1768,7 @@ def run_thumbnail_stage(
             genre=_run_genre(run_paths),
             places=places,
             video_title=str(theme.get("title") or ""),
+            opening_text=opening_text,
         )
         variants[idx]["ctr"] = scores[idx]
     best_idx = pick_best(scores, llm_recommended=llm_rec)
@@ -1831,7 +1833,22 @@ def _run_genre(run_paths: RunPaths) -> str:
         g = (data.get("selected_theme") or {}).get("genre") or data.get("genre")
         if g:
             return str(g)
-    return ""
+    # Older runs (and --theme runs) have no genre: fall back to the plan's format_type.
+    try:
+        from src.assets.title_optimizer import infer_genre
+
+        return infer_genre(json.loads(run_paths.plan_file.read_text(encoding="utf-8")))
+    except (OSError, json.JSONDecodeError):
+        return ""
+
+
+def _opening_narration(run_paths: RunPaths, scenes: int = 2) -> str:
+    """Narration of the first scenes (≈ first 30 s) — where the thumbnail's number must be paid off."""
+    try:
+        script = json.loads(run_paths.script_file.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return ""
+    return "".join(str(s.get("narration") or "") for s in (script.get("scenes") or [])[:scenes] if isinstance(s, dict))
 
 
 THUMB_SELECTION_MARKER = "■ サムネイル（CTRスコアで自動選定"

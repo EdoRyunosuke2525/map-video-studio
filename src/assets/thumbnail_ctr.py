@@ -33,20 +33,88 @@ def _flat(text: str) -> str:
 
 def _place_tokens(places: list[str]) -> set[str]:
     """「沖縄県沖縄市」 → {沖縄県沖縄市, 沖縄市, 沖縄}; 「長野・松本」 → {長野, 松本}."""
-    out: set[str] = set()
-    for raw in places:
-        for part in re.split(r"[・、,／/（）()\s]|と", str(raw or "")):
-            part = part.strip()
-            if not part:
-                continue
-            muni = re.sub(r"^.{2,3}?[都道府県](?=.)", "", part)
-            for tok in (part, muni, re.sub(r"[都道府県市町村区郡]$", "", muni), re.sub(r"[都道府県]$", "", part)):
-                if len(tok) >= 2:
-                    out.add(tok)
-    return out
+    from src.assets.title_optimizer import place_tokens
+
+    return place_tokens(places)
 
 
-def rule_score(spec: dict[str, Any], *, genre: str = "", places: list[str] | None = None, video_title: str = "") -> tuple[float, list[str]]:
+# The measured hit thumbnail (CTR 9.5 %, A/B 11.8 %) had four parts — see docs/hit_analysis.md:
+#   badge  「人口逆転」  = a *concept* label naming the kind of surprise (not a place / number)
+#   top    「なぜ高松より松山が」 = both sides of the comparison + なぜ
+#   impact 「9.4万人も多い謎」   = the gap number with an intensifier (も / しか / 倍 / 差)
+#   accent  big red 「？」
+GAP_INTENSIFIER_RE = re.compile(r"(も|しか|だけ|倍|差|vs|VS|対|超|逆転|ゼロ|0|未満|以上|以下|足らず|わずか)")
+CONCEPT_BADGE_RE = re.compile(
+    r"(逆転|謎|明暗|差|消え|ゼロ|0|日本一|唯一|境|飛び地|格差|選|vs|VS|沈|孤立|幻|未完|分断|一極|最大|最小|最古|誤解)"
+)
+QUESTION_GENRES = {"", "why_paradox", "versus", "border_mystery", "rise_and_fall", "infrastructure_fork", "hidden_terrain"}
+
+
+def hit_formula(spec: dict[str, Any], *, genre: str = "", places: list[str] | None = None) -> tuple[float, list[str], dict[str, bool]]:
+    """Penalties for each missing part of the measured hit formula (badge / sides / gap / ？)."""
+    top = str(spec.get("top_hook") or "")
+    bottom = str(spec.get("bottom_impact") or "")
+    badge = str(spec.get("badge_text") or "").strip()
+    emph = str(spec.get("emphasis_word") or "")
+    copy_text = top + bottom
+    tokens = _place_tokens(places or [])
+    parts: dict[str, bool] = {}
+    notes: list[str] = []
+    penalty = 0.0
+
+    badge_is_place = bool(badge) and (badge in tokens or any(badge == t + s for t in tokens for s in ("市", "町", "村", "県")))
+    badge_is_number = bool(badge) and bool(re.fullmatch(r"[0-9０-９.,]+\s*\S{0,3}", badge)) and bool(
+        emph and (emph in badge or badge in emph)
+    )
+    parts["concept_badge"] = bool(badge) and not badge_is_place and not badge_is_number and bool(CONCEPT_BADGE_RE.search(badge))
+    if not parts["concept_badge"]:
+        penalty += 4
+        notes.append("badge is not a concept label (e.g. 人口逆転 / 県境の謎) — it repeats a place/number or is empty")
+
+    has_number = bool(re.search(r"[0-9０-９]", bottom)) or bool(re.search(r"[一二三四五六七八九十百千万億]+(?:人|倍|km|m|選|年|駅)", bottom))
+    parts["gap_number"] = has_number and bool(GAP_INTENSIFIER_RE.search(bottom))
+    if not parts["gap_number"]:
+        penalty += 4
+        notes.append("impact line lacks a gap number with an intensifier (も / しか / 倍 / 差 / vs)")
+
+    parts["question"] = bool(spec.get("question_mark_accent")) or bool(re.search(r"なぜ|？|\?", copy_text))
+    if not parts["question"] and genre in QUESTION_GENRES:
+        penalty += 3
+        notes.append("no question cue (なぜ / ？ accent)")
+
+    if genre == "versus":
+        named = {t for t in tokens if t in top}
+        # count distinct places, not prefix variants of the same one (松山 / 松山市)
+        distinct = {t for t in named if not any(t != o and t in o for o in named)}
+        parts["both_sides"] = len(distinct) >= 2
+        if not parts["both_sides"]:
+            penalty += 4
+            notes.append("versus copy names only one side (なぜ〔A〕より〔B〕が)")
+    return penalty, notes, parts
+
+
+def promise_kept(spec: dict[str, Any], opening_text: str) -> bool | None:
+    """Is the thumbnail's gap number spoken in the opening (cold open) narration?
+
+    The hit said 「約9万4千人も上回ります」 at ~0:15, paying off the thumbnail's 「9.4万人」
+    before the first-minute drop. ``None`` when there is no number to check.
+    """
+    from src.assets.title_optimizer import parse_jp_quantities, shares_quantity
+
+    emph = str(spec.get("emphasis_word") or "") or str(spec.get("bottom_impact") or "")
+    if not opening_text or not [q for q in parse_jp_quantities(emph) if q >= 10]:
+        return None
+    return shares_quantity(emph, opening_text)
+
+
+def rule_score(
+    spec: dict[str, Any],
+    *,
+    genre: str = "",
+    places: list[str] | None = None,
+    video_title: str = "",
+    opening_text: str = "",
+) -> tuple[float, list[str]]:
     top = str(spec.get("top_hook") or "")
     bottom = str(spec.get("bottom_impact") or "")
     copy_text = top + bottom
@@ -89,6 +157,12 @@ def rule_score(spec: dict[str, Any], *, genre: str = "", places: list[str] | Non
     if video_title and len(_flat(copy_text)) >= 8 and _flat(copy_text) in _flat(video_title):
         score -= 10
         notes.append("thumbnail copy duplicates the title")
+    hit_penalty, hit_notes, _parts = hit_formula(spec, genre=genre, places=places)
+    score -= hit_penalty
+    notes.extend(hit_notes)
+    if promise_kept(spec, opening_text) is False:
+        score -= 5
+        notes.append("thumbnail number is not spoken in the cold open (pay the promise off in the first 15 s)")
     return max(0.0, score), notes
 
 
@@ -135,8 +209,9 @@ def score_variant(
     genre: str = "",
     places: list[str] | None = None,
     video_title: str = "",
+    opening_text: str = "",
 ) -> dict[str, Any]:
-    r_rules, n_rules = rule_score(spec, genre=genre, places=places, video_title=video_title)
+    r_rules, n_rules = rule_score(spec, genre=genre, places=places, video_title=video_title, opening_text=opening_text)
     r_render, n_render = render_score(props or {}, image_path) if props is not None else (0.0, ["not rendered"])
     llm_raw = spec.get("ctr_estimate")
     parts = {"rules": r_rules, "render": r_render}
@@ -165,4 +240,4 @@ def pick_best(scores: dict[int, dict[str, Any]], llm_recommended: int | None = N
     return tied[0]
 
 
-__all__ = ["pick_best", "render_score", "rule_score", "score_variant"]
+__all__ = ["hit_formula", "pick_best", "promise_kept", "render_score", "rule_score", "score_variant"]
