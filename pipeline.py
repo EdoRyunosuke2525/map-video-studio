@@ -506,10 +506,14 @@ def _auto_archive(cfg, run_paths: RunPaths) -> None:
     """
     if not bool((cfg.raw.get("archive") or {}).get("auto", True)):
         return
+    # Only runs of this checkout's runs/ (a run opened by path elsewhere, e.g. in tests, is not ours).
+    if run_paths.root.resolve().parent != cfg.runs_dir.resolve():
+        return
     try:
-        from src.run_archive import archive_root, archive_run
+        from src.run_archive import archive_run
+        from src.theme_registry import default_archive_dir
 
-        record = archive_run(run_paths.root, archive_root(cfg.repo_root))
+        record = archive_run(run_paths.root, default_archive_dir(cfg.runs_dir))
         print(f"[archive] {run_paths.run_id}: {record.get('archived_files', 0)} files → archive/runs/", flush=True)
     except Exception as exc:  # noqa: BLE001 - archiving must never break a finished render
         print(f"[archive] warning: {run_paths.run_id} not archived: {exc}", flush=True)

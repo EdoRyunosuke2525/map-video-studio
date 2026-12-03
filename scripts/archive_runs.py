@@ -32,8 +32,8 @@ REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO))
 
 from src.config import load_config  # noqa: E402
+from src.theme_registry import default_archive_dir  # noqa: E402
 from src.run_archive import (  # noqa: E402
-    archive_root,
     archive_run,
     load_index,
     mark_pruned,
@@ -76,7 +76,7 @@ def _run_dirs(runs_dir: Path, run_ids: list[str] | None) -> list[Path]:
 
 
 def cmd_status(cfg, args) -> int:
-    archive = archive_root(cfg.repo_root)
+    archive = default_archive_dir(cfg.runs_dir)
     index = {r["run_id"]: r for r in load_index(archive)["runs"]}
     total = 0
     print(f"{'run_id':48} {'size':>11} {'media':>11}  archived uploaded pruned")
@@ -100,7 +100,7 @@ def cmd_status(cfg, args) -> int:
 
 
 def cmd_archive(cfg, args) -> int:
-    archive = archive_root(cfg.repo_root)
+    archive = default_archive_dir(cfg.runs_dir)
     for run in _run_dirs(cfg.runs_dir, args.run_id if not args.all else None):
         try:
             rec = archive_run(run, archive)
@@ -112,7 +112,7 @@ def cmd_archive(cfg, args) -> int:
 
 
 def cmd_prune(cfg, args) -> int:
-    archive = archive_root(cfg.repo_root)
+    archive = default_archive_dir(cfg.runs_dir)
     min_age = args.min_age_hours
     if min_age is None:
         min_age = float((cfg.raw.get("archive") or {}).get("prune_min_age_hours", 6))
@@ -140,7 +140,7 @@ def cmd_prune(cfg, args) -> int:
 
 
 def cmd_restore(cfg, args) -> int:
-    archive = archive_root(cfg.repo_root)
+    archive = default_archive_dir(cfg.runs_dir)
     for rid in args.run_id or []:
         dest = restore_run(archive, cfg.runs_dir, rid, overwrite=args.overwrite)
         print(
