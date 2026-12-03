@@ -10,6 +10,7 @@ from typing import Any
 from src.assets.earth_renderer import (
     build_earth_3d_texture,
     extract_elevation_profile,
+    fit_earth_3d_view,
     generate_google_earth_kml,
     resolve_earth_3d_zoom,
 )
@@ -113,6 +114,50 @@ def _resolve_scene_view(scene: dict[str, Any], fallback_center: dict[str, Any]) 
         "bearing_end": 18.0 if scene.get("visual_type") == "earth_3d" else 0.0,
         "camera_motion": "fly_in" if scene.get("visual_type") == "earth_3d" else "zoom_in",
     }
+
+
+def earth_3d_subject_points(vspec: dict[str, Any]) -> list[tuple[float, float]]:
+    """(lat, lon) of everything an earth_3d scene names: markers, highlight regions, route ends.
+
+    Regions without coordinates are looked up by municipality name (lookup_city); prefecture-
+    level regions without coordinates are skipped (their outline is large enough to show).
+    """
+    pts: list[tuple[float, float]] = []
+    for mk in vspec.get("markers") or []:
+        try:
+            pts.append((float(mk["lat"]), float(mk["lon"])))
+        except (KeyError, TypeError, ValueError):
+            continue
+    overlay = vspec.get("map_overlay") if isinstance(vspec.get("map_overlay"), dict) else {}
+    for reg in overlay.get("highlight_regions") or []:
+        if not isinstance(reg, dict):
+            continue
+        if reg.get("lat") is not None and reg.get("lon") is not None:
+            pts.append((float(reg["lat"]), float(reg["lon"])))
+            continue
+        name = str(reg.get("name") or "").strip()
+        if not name:
+            continue
+        parsed = parse_japanese_admin_name(name, prefecture_hint=str(reg.get("prefecture") or ""))
+        muni = parsed.get("municipality") or ""
+        hit = lookup_city(muni) if muni else None
+        if hit is not None:
+            pts.append((float(hit["lat"]), float(hit["lon"])))
+    for rt in vspec.get("routes") or []:
+        wps = [wp for wp in (rt.get("waypoints") or rt.get("points") or []) if isinstance(wp, dict)]
+        for wp in (wps[:1] + wps[-1:]) if wps else []:
+            try:
+                pts.append((float(wp["lat"]), float(wp["lon"])))
+            except (KeyError, TypeError, ValueError):
+                continue
+    seen: set[tuple[float, float]] = set()
+    out: list[tuple[float, float]] = []
+    for lat, lon in pts:
+        key = (round(lat, 4), round(lon, 4))
+        if key not in seen:
+            seen.add(key)
+            out.append((lat, lon))
+    return out
 
 
 def _project_smooth_land_for_view(
@@ -449,6 +494,15 @@ def build_map_data(
         vtype = scene.get("visual_type", "map_elevation")
         map_style = _resolve_scene_map_style(scene, default_layer)
         map_view = _resolve_scene_view(scene, center)
+        earth_min_zoom = 10
+        if vtype == "earth_3d":
+            # The LLM often centres a two-city 3D shot on their midpoint (Osaka + Yokohama ->
+            # Aichi); the z10 texture then shows neither. Refit so every subject stays on screen.
+            fit = fit_earth_3d_view(earth_3d_subject_points(vspec), map_view, gsi_config)
+            if fit["refit"]:
+                map_view = {**map_view, "lat": fit["lat"], "lon": fit["lon"], "zoom": fit["zoom"]}
+                verification_totals["warnings"].extend(f"{scene_id}: {n}" for n in fit["notes"])
+            earth_min_zoom = int(fit["min_zoom"])
         v_lat = map_view["lat"]
         v_lon = map_view["lon"]
         v_zoom = map_view["zoom"]
@@ -519,7 +573,7 @@ def build_map_data(
                 used_viirs=viirs_path is not None,
             )
         elif vtype == "earth_3d":
-            eff_z = resolve_earth_3d_zoom(v_zoom, gsi_config)
+            eff_z = resolve_earth_3d_zoom(v_zoom, gsi_config, min_zoom=earth_min_zoom)
         elif vtype == "map_historical_compare":
             raw_cmp_z = min(max(v_zoom, 11), 15)
             after_rel, after_eff_z = _fetch_layer_mosaic_once("seamlessphoto", v_lat, v_lon, raw_cmp_z, min_cov=0.1)
@@ -950,6 +1004,7 @@ def build_map_data(
                 enable_network_fetch=enable_network_fetch,
                 timeout_sec=timeout_sec,
                 size=earth_texture_size,
+                min_zoom=earth_min_zoom,
             )
             if ok_tex:
                 earth_texture_path = f"04_assets/maps/{tex_name}"

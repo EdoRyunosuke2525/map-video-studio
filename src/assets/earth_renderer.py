@@ -125,11 +125,161 @@ def extract_elevation_profile(
     }
 
 
-def resolve_earth_3d_zoom(zoom: int, gsi_config: dict[str, Any]) -> int:
-    """Resolve the exact clamped tile zoom shared by Earth3D texture generation and vector projection."""
+EARTH_3D_DETAIL_MIN_ZOOM = 10
+EARTH_3D_MAX_ZOOM = 15
+
+
+def earth_3d_wide_min_zoom(gsi_config: dict[str, Any]) -> int:
+    """Lowest zoom an auto-fitted earth_3d scene may use (GSI seamlessphoto serves z2+)."""
+    return max(2, min(EARTH_3D_DETAIL_MIN_ZOOM, int(gsi_config.get("earth_3d_min_zoom", 6))))
+
+
+def resolve_earth_3d_zoom(zoom: int, gsi_config: dict[str, Any], *, min_zoom: int = EARTH_3D_DETAIL_MIN_ZOOM) -> int:
+    """Resolve the exact clamped tile zoom shared by Earth3D texture generation and vector projection.
+
+    Close-ups keep the z10 detail floor; `fit_earth_3d_view` passes a lower `min_zoom` when the
+    scene's subjects (e.g. Osaka and Yokohama, 360 km apart) cannot share a z10 frame.
+    """
     photo_spec = get_layer_spec(gsi_config, "seamlessphoto")
-    base_zoom = min(max(int(zoom), 10), 15)
-    return clamp_zoom_for_layer(base_zoom, photo_spec)
+    floor = max(int(min_zoom), earth_3d_wide_min_zoom(gsi_config))
+    base_zoom = min(max(int(zoom), floor), EARTH_3D_MAX_ZOOM)
+    if base_zoom >= int(photo_spec.get("min_zoom", 8)):
+        return clamp_zoom_for_layer(base_zoom, photo_spec)
+    return min(base_zoom, int(photo_spec.get("max_zoom", 17)))
+
+
+# Screen box where earth_3d subjects must stay visible (mirrors EARTH_3D_BOUNDS in Earth3DView.tsx).
+EARTH_3D_VISIBLE_BOX = (84.0, 152.0, 1836.0, 838.0)
+
+
+def earth_3d_camera_states(view: dict[str, Any], samples: int = 9) -> list[dict[str, float]]:
+    """Sample the camera path of `computeEarth3DCamera` (remotion/src/utils/earthProjection.ts).
+
+    Easing only changes *when* a state is reached, not which states occur, so sampling the
+    linear parameter path covers every frame of the scene. Keep both in sync.
+    """
+    motion = str(view.get("camera_motion") or "fly_in")
+    pitch = min(64.0, max(22.0, float(view.get("pitch", 50.0) or 50.0)))
+    b0 = float(view.get("bearing_start", -18.0))
+    b1 = float(view.get("bearing_end", 18.0))
+
+    def lerp(a: float, b: float, t: float) -> float:
+        return a + (b - a) * t
+
+    n = max(2, samples)
+    out: list[dict[str, float]] = []
+    for i in range(n):
+        t = i / (n - 1)
+        if motion == "fly_in":
+            st = {"tilt": lerp(18, pitch, t), "scale": lerp(1.02, 1.38, t), "pan_x": 0.0, "pan_y": lerp(10, 90, t), "bearing": lerp(b0, b1, t)}
+        elif motion == "zoom_out":
+            st = {"tilt": lerp(pitch, 18, t), "scale": lerp(1.36, 1.02, t), "pan_x": 0.0, "pan_y": lerp(90, 12, t), "bearing": lerp(b0, b1, t)}
+        elif motion == "orbit":
+            st = {"tilt": pitch, "scale": lerp(1.22, 1.28, t), "pan_x": 0.0, "pan_y": 72.0, "bearing": lerp(b0, b1, t)}
+        elif motion == "pan":
+            st = {"tilt": pitch, "scale": lerp(1.22, 1.26, t), "pan_x": lerp(36, -36, t), "pan_y": lerp(56, 68, t), "bearing": lerp(b0, b1, t)}
+        elif motion == "static":
+            st = {"tilt": pitch, "scale": 1.24, "pan_x": 0.0, "pan_y": 60.0, "bearing": b0}
+        else:
+            st = {"tilt": lerp(pitch - 6, pitch, t), "scale": lerp(1.14, 1.3, t), "pan_x": 0.0, "pan_y": lerp(46, 68, t), "bearing": lerp(b0, b1, t)}
+        out.append(st)
+    return out
+
+
+def earth_3d_points_visible(
+    points: list[tuple[float, float]],
+    *,
+    center_lat: float,
+    center_lon: float,
+    zoom: int,
+    view: dict[str, Any],
+    texture_size: int = 2560,
+    box: tuple[float, float, float, float] = EARTH_3D_VISIBLE_BOX,
+    margin_px: float = 40.0,
+) -> bool:
+    """True when every (lat, lon) stays inside `box` for the whole camera move."""
+    from src.assets.japan_geo import project_to_canvas
+
+    x0, y0, x1, y1 = box
+    eff_scale_k = 2400.0 / float(texture_size)
+    canvas = [project_to_canvas(lat, lon, center_lat, center_lon, zoom, 1920, 1080) for lat, lon in points]
+    for st in earth_3d_camera_states(view):
+        for cx, cy in canvas:
+            sp = project_earth_3d_point_to_screen(
+                cx,
+                cy,
+                tilt_deg=st["tilt"],
+                bearing_deg=st["bearing"],
+                scale=st["scale"] * eff_scale_k,
+                pan_y=st["pan_y"],
+                pan_x=st["pan_x"],
+            )
+            if not sp["visible"]:
+                return False
+            if not (x0 + margin_px <= sp["x"] <= x1 - margin_px and y0 + margin_px <= sp["y"] <= y1 - margin_px):
+                return False
+    return True
+
+
+def fit_earth_3d_view(
+    points: list[tuple[float, float]],
+    view: dict[str, Any],
+    gsi_config: dict[str, Any],
+    *,
+    texture_size: int = 2560,
+) -> dict[str, Any]:
+    """Keep every subject of an earth_3d scene on screen for the whole camera move.
+
+    Returns {"lat", "lon", "zoom", "min_zoom", "refit", "notes"}. When the requested centre and
+    z10+ detail zoom already show every subject the view is unchanged; otherwise the centre moves
+    to the subjects' bounding-box centre and the zoom steps down (to `gsi.earth_3d_min_zoom`).
+    Two cities 360 km apart therefore share one shot instead of the empty midpoint between them.
+    """
+    lat0, lon0 = float(view["lat"]), float(view["lon"])
+    start_z = resolve_earth_3d_zoom(int(view.get("zoom", 10)), gsi_config)
+    result: dict[str, Any] = {
+        "lat": lat0,
+        "lon": lon0,
+        "zoom": start_z,
+        "min_zoom": EARTH_3D_DETAIL_MIN_ZOOM,
+        "refit": False,
+        "notes": [],
+    }
+    pts = [(float(a), float(b)) for a, b in points]
+    if not pts or earth_3d_points_visible(
+        pts, center_lat=lat0, center_lon=lon0, zoom=start_z, view=view, texture_size=texture_size
+    ):
+        return result
+
+    from src.assets.japan_geo import world_pixel_to_latlon
+
+    def _bbox_center(z: int) -> tuple[float, float]:
+        xs, ys = zip(*(latlon_to_world_pixel(lat, lon, z) for lat, lon in pts))
+        return world_pixel_to_latlon((min(xs) + max(xs)) / 2.0, (min(ys) + max(ys)) / 2.0, z)
+
+    floor = earth_3d_wide_min_zoom(gsi_config)
+    chosen: tuple[float, float, int] | None = None
+    for z in range(start_z, floor - 1, -1):
+        c_lat, c_lon = _bbox_center(z)
+        if earth_3d_points_visible(pts, center_lat=c_lat, center_lon=c_lon, zoom=z, view=view, texture_size=texture_size):
+            chosen = (c_lat, c_lon, z)
+            break
+    if chosen is None:
+        c_lat, c_lon = _bbox_center(floor)
+        chosen = (c_lat, c_lon, floor)
+        result["notes"].append(f"subjects span wider than an earth_3d frame even at zoom {floor}")
+    result.update(
+        lat=round(chosen[0], 5),
+        lon=round(chosen[1], 5),
+        zoom=chosen[2],
+        min_zoom=min(chosen[2], EARTH_3D_DETAIL_MIN_ZOOM),
+        refit=True,
+    )
+    result["notes"].append(
+        f"earth_3d refit: ({lat0:.3f},{lon0:.3f}) z{start_z} -> ({chosen[0]:.3f},{chosen[1]:.3f}) z{chosen[2]}"
+        f" to keep {len(pts)} subject(s) on screen"
+    )
+    return result
 
 
 def project_earth_3d_point_to_screen(
@@ -196,6 +346,7 @@ def build_earth_3d_texture(
     enable_network_fetch: bool = True,
     timeout_sec: int = 20,
     size: int = 2560,
+    min_zoom: int = EARTH_3D_DETAIL_MIN_ZOOM,
 ) -> tuple[bool, list[str]]:
     """Build a 2560x2560 aerial + subtle hillshade texture for Remotion 3D Earth camera rigs."""
     if not enable_network_fetch:
@@ -206,7 +357,7 @@ def build_earth_3d_texture(
     )
     photo_spec = get_layer_spec(gsi_config, "seamlessphoto")
     hill_spec = get_layer_spec(gsi_config, "hillshademap")
-    eff_zoom = resolve_earth_3d_zoom(zoom, gsi_config)
+    eff_zoom = resolve_earth_3d_zoom(zoom, gsi_config, min_zoom=min_zoom)
 
     photo_tmp = output_path.with_name(f".tmp_{output_path.stem}_photo.png")
     hill_tmp = output_path.with_name(f".tmp_{output_path.stem}_hill.png")
@@ -230,20 +381,24 @@ def build_earth_3d_texture(
         return False, []
 
     used_layers.append("seamlessphoto")
-    ok_hill, _ = fetch_gsi_tile_mosaic(
-        center_lat=center_lat,
-        center_lon=center_lon,
-        zoom=clamp_zoom_for_layer(eff_zoom, hill_spec),
-        layer="hillshademap",
-        tile_url_template=tile_url_template,
-        output_path=hill_tmp,
-        width=size,
-        height=size,
-        timeout_sec=timeout_sec,
-        ext=str(hill_spec.get("ext", "png")),
-        tile_cache_dir=tile_cache_dir,
-        min_coverage_ratio=0.05,
-    )
+    hill_zoom = clamp_zoom_for_layer(eff_zoom, hill_spec)
+    ok_hill = False
+    # A hillshade mosaic at another zoom covers a different area; blending it would misregister.
+    if hill_zoom == eff_zoom:
+        ok_hill, _ = fetch_gsi_tile_mosaic(
+            center_lat=center_lat,
+            center_lon=center_lon,
+            zoom=hill_zoom,
+            layer="hillshademap",
+            tile_url_template=tile_url_template,
+            output_path=hill_tmp,
+            width=size,
+            height=size,
+            timeout_sec=timeout_sec,
+            ext=str(hill_spec.get("ext", "png")),
+            tile_cache_dir=tile_cache_dir,
+            min_coverage_ratio=0.05,
+        )
 
     try:
         base_img = Image.open(photo_tmp).convert("RGBA")

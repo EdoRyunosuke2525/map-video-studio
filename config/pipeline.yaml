@@ -520,6 +520,9 @@ assets:
     municipality_geojson_url_template: "https://raw.githubusercontent.com/smartnews-smri/japan-topography/main/data/municipality/geojson/s0010/N03-21_{pref_code}_210101.json"
     default_layer: relief
     default_zoom: 9
+    # earth_3d scenes keep z10+ detail, but when their subjects cannot share a z10 frame
+    # (two cities 360 km apart) fit_earth_3d_view zooms out down to this level (seamlessphoto z2+).
+    earth_3d_min_zoom: 6
     layers:
       relief:
         ext: png
