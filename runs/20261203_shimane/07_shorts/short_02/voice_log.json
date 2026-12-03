@@ -1,0 +1,46 @@
+[
+  {
+    "segment": 1,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 3.294,
+    "applied_readings": []
+  },
+  {
+    "segment": 2,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 7.681,
+    "applied_readings": [
+      {
+        "surface": "休山",
+        "reading": "きゅうざん",
+        "source": "script",
+        "count": 1
+      }
+    ],
+    "tts_text": "鉄の最後の火は1921年、銀のきゅうざんは1923年。ここで人口が減るはずです。"
+  },
+  {
+    "segment": 3,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 6.7,
+    "applied_readings": []
+  },
+  {
+    "segment": 4,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 8.054,
+    "applied_readings": []
+  },
+  {
+    "segment": 5,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 9.023,
+    "applied_readings": []
+  },
+  {
+    "segment": 6,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 7.971,
+    "applied_readings": []
+  }
+]

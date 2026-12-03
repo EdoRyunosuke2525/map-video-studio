@@ -1,0 +1,80 @@
+[
+  {
+    "segment": 1,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 4.8,
+    "applied_readings": []
+  },
+  {
+    "segment": 2,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 9.13,
+    "applied_readings": [
+      {
+        "surface": "出雲",
+        "reading": "いずも",
+        "source": "dictionary",
+        "count": 1
+      },
+      {
+        "surface": "斐川町",
+        "reading": "ひかわちょう",
+        "source": "script",
+        "count": 1
+      }
+    ],
+    "tts_text": "1984年、いずも市ひかわちょう。農道の工事に先立つ調査で、谷の斜面から4列に並んだ銅剣が現れました。"
+  },
+  {
+    "segment": 3,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 7.158,
+    "applied_readings": []
+  },
+  {
+    "segment": 4,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 6.579,
+    "applied_readings": [
+      {
+        "surface": "銅鐸",
+        "reading": "どうたく",
+        "source": "script",
+        "count": 1
+      },
+      {
+        "surface": "銅矛",
+        "reading": "どうほこ",
+        "source": "script",
+        "count": 1
+      }
+    ],
+    "tts_text": "翌1985年には、約7メートル離れた地点で、どうたく6個とどうほこ16本。"
+  },
+  {
+    "segment": 5,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 8.932,
+    "applied_readings": [
+      {
+        "surface": "加茂岩倉",
+        "reading": "かもいわくら",
+        "source": "script",
+        "count": 1
+      },
+      {
+        "surface": "銅鐸",
+        "reading": "どうたく",
+        "source": "script",
+        "count": 1
+      }
+    ],
+    "tts_text": "さらに1996年、約3キロ離れたかもいわくらで、どうたく39個。1か所の出土として全国最多です。"
+  },
+  {
+    "segment": 6,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 6.171,
+    "applied_readings": []
+  }
+]
