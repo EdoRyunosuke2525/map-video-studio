@@ -162,10 +162,14 @@ def cmd_caches(cfg, args) -> int:
         if args.dry_run:
             print(f"[caches] would clear {CACHE_DIRS[name]} ({_mb(size)})")
             continue
+        locked: list[str] = []
         if path.exists():
-            shutil.rmtree(path)
+            # Best effort: a running engine keeps its log open (runs/.tts_cache/aivisspeech_engine.log).
+            shutil.rmtree(path, onexc=lambda _fn, p, _exc: locked.append(Path(p).name))
             path.mkdir(parents=True, exist_ok=True)
-        print(f"[caches] cleared {CACHE_DIRS[name]} ({_mb(size)})")
+        freed = size - _size(path)
+        note = f"; kept {len(locked)} file(s) in use: {', '.join(locked[:3])}" if locked else ""
+        print(f"[caches] cleared {CACHE_DIRS[name]} ({_mb(freed)}{note})")
     return 0
 
 
