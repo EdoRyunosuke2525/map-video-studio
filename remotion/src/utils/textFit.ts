@@ -44,6 +44,38 @@ const TOKEN_RE = new RegExp(
 /** Split into wrap units; latin/digit runs such as `1,765`, `10km` or `4県` stay unbroken. */
 export const tokenizeForWrap = (text: string): string[] => (text || "").match(TOKEN_RE) ?? [];
 
+const isKanji = (ch: string): boolean => /[㐀-鿿豈-﫿々〆ヶ]/u.test(ch);
+const isKatakana = (ch: string): boolean => /[゠-ヿｦ-ﾟ]/u.test(ch) && ch !== "・";
+const isHiragana = (ch: string): boolean => /[ぁ-ゟ]/u.test(ch);
+const isAlnum = (ch: string): boolean => /[A-Za-z0-9０-９.,%％]/u.test(ch);
+
+/**
+ * True when a line may break between `a` and `b` without splitting a word.
+ *
+ * Measured on the Shorts covers: 「九州最大の街 / は？」「密度は大阪 / が1.4倍」「地元反対は俗 / 説！」 —
+ * a particle or okurigana opening a line, or a kanji compound cut in two, reads as broken.
+ * Good breaks are after a particle / punctuation (hiragana → kanji, katakana, digit).
+ */
+export const isGoodBreak = (a: string, b: string): boolean => {
+  if (!a || !b) return true;
+  if (NO_LINE_START.has(b)) return false;
+  if (isHiragana(b)) return false; // particle or okurigana attaches to the previous word
+  if (isKanji(a) && isKanji(b)) return false;
+  if (isKatakana(a) && isKatakana(b)) return false;
+  if (isAlnum(a) && (isAlnum(b) || COUNTER_CHARS.includes(b))) return false;
+  if (/[「『（(【〔]/u.test(a)) return false; // never end a line on an opening bracket
+  return true;
+};
+
+/** Latest good break inside `line` (char index), keeping at least `minKeep` chars on the line. */
+const lastGoodBreak = (line: string, minKeep: number): number => {
+  const chars = Array.from(line);
+  for (let j = chars.length - 1; j >= Math.max(1, minKeep); j -= 1) {
+    if (isGoodBreak(chars[j - 1], chars[j])) return j;
+  }
+  return -1;
+};
+
 /** Wrap text into lines whose estimated width ≤ maxEm, honouring basic kinsoku rules. */
 export const wrapTextByEm = (text: string, maxEm: number): string[] => {
   const tokens = tokenizeForWrap((text || "").replace(/\s+/g, " ").trim());
@@ -52,7 +84,21 @@ export const wrapTextByEm = (text: string, maxEm: number): string[] => {
   for (const tok of tokens) {
     const candidate = cur + tok;
     if (cur && estimateTextWidthEm(candidate) > maxEm) {
-      if (NO_LINE_START.has(Array.from(tok)[0])) {
+      const curChars = Array.from(cur);
+      const tokHead = Array.from(tok)[0];
+      if (tok !== " " && !isGoodBreak(curChars[curChars.length - 1], tokHead)) {
+        // Move the break back to the end of the previous phrase (「九州最大の / 街は？」).
+        const j = lastGoodBreak(cur, Math.ceil(curChars.length * 0.4));
+        if (j > 0) {
+          const rest = curChars.slice(j).join("") + tok;
+          if (estimateTextWidthEm(rest) <= maxEm) {
+            lines.push(curChars.slice(0, j).join("").trimEnd());
+            cur = rest;
+            continue;
+          }
+        }
+      }
+      if (NO_LINE_START.has(tokHead)) {
         // Hang the forbidden-start char on the current line instead of starting a new one.
         lines.push(candidate.trimEnd());
         cur = "";

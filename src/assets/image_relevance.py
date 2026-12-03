@@ -7,7 +7,8 @@ first hit therefore put wrong-place photos into videos. This module scores every
 against the **full** query (and the Japanese caption) and rejects hits that
 
 * cover too little of the query (``min_score``),
-* name a Japanese prefecture / major city while the query names a different one, or
+* name a Japanese prefecture / major city while the query names a different one,
+* name, in the title, a different municipality of the same prefecture (``city_conflict``), or
 * name a foreign country the query does not mention (the channel is about Japan).
 
 Pure functions only, so the rules are unit-testable without network access.
@@ -49,7 +50,17 @@ CITY_PREFECTURE = {
     "kobe": "hyogo", "himeji": "hyogo", "kurashiki": "okayama", "fukuyama": "hiroshima",
     "shimonoseki": "yamaguchi", "takamatsu": "kagawa", "matsuyama": "ehime", "kitakyushu": "fukuoka",
     "hakata": "fukuoka", "naha": "okinawa",
+    # Measured wrong hits: 「Shinsyu, Suwa」 for a Yamaguchi scene, 「Shimonoseki City Hall」 for
+    # 「Yamaguchi city hall」 (same prefecture — caught by the city check below).
+    "suwa": "nagano", "shinshu": "nagano", "shinsyu": "nagano", "otaru": "hokkaido", "kushiro": "hokkaido",
+    "obihiro": "hokkaido", "tomakomai": "hokkaido", "hachinohe": "aomori", "hirosaki": "aomori",
+    "hitachi": "ibaraki", "numazu": "shizuoka", "kure": "hiroshima", "onomichi": "hiroshima",
+    "kokura": "fukuoka", "moji": "fukuoka", "kurume": "fukuoka", "sasebo": "nagasaki",
+    "tomigusuku": "okinawa", "okazaki": "aichi", "ichinomiya": "aichi", "tsu": "mie", "nishinomiya": "hyogo",
+    "amagasaki": "hyogo", "akashi": "hyogo", "uji": "kyoto", "nishinomiya shi": "hyogo",
 }
+# Romaji that are also everyday words / parts of other names: city-level checks skip them.
+AMBIGUOUS_CITY_TOKENS = {"tsu", "kure", "moji", "uji", "hitachi"}
 # Some prefecture names are also common words / river or ward names elsewhere.
 AMBIGUOUS_PLACE_TOKENS = {"mie", "saga", "nara", "toyota", "chiba", "kochi"}
 
@@ -62,7 +73,17 @@ FOREIGN_TOKENS = {
     "beijing", "shanghai", "seoul", "busan", "taipei", "mumbai", "delhi", "paris", "london",
     "berlin", "manila", "bangkok",
 }
-FOREIGN_PHRASES = ("united states", "united kingdom", "hong kong", "new zealand", "south africa")
+FOREIGN_TOKENS |= {
+    # Measured: 「Parsons Blvd; Rush Hour E train to 179th St」 (New York) passed as a Tokyo commuter train.
+    "manhattan", "brooklyn", "queens", "bronx", "nyc", "chicago", "boston", "seattle", "california",
+    "texas", "florida", "hawaii", "america", "american", "european", "scotland", "ireland", "portugal",
+    "greece", "czech", "hungary", "ukraine", "israel", "iran", "pakistan", "bangladesh", "nepal",
+    "cambodia", "myanmar", "blvd",
+}
+FOREIGN_PHRASES = (
+    "united states", "united kingdom", "hong kong", "new zealand", "south africa", "new york",
+    "los angeles", "san francisco", "washington dc", "sri lanka",
+)
 
 # Kinds of subject. A hit whose *title* names a kind the query does not ask for
 # ("Seibu Tamagawa-Josui sta" for an aqueduct map) is usually a different subject.
@@ -138,6 +159,27 @@ def places_in(text: str) -> set[str]:
     return found
 
 
+def cities_in(text: str) -> set[str]:
+    """Municipalities named in normalised text: major-city romaji or 「<prefecture> city / shi」."""
+    found: set[str] = set()
+    for city in CITY_PREFECTURE:
+        if city in AMBIGUOUS_PLACE_TOKENS or city in AMBIGUOUS_CITY_TOKENS or " " in city:
+            continue
+        if re.search(rf"(?<![a-z]){city}(?: (?:city|shi))?(?![a-z])", text):
+            found.add(city)
+    for pref in PREFECTURES:
+        if re.search(rf"(?<![a-z]){pref}(?: |-)?(?:city|shi)(?![a-z])", text):
+            found.add(pref)
+    return found
+
+
+_YEAR_RE = re.compile(r"(?<!\d)(1[6-9]\d{2}|20\d{2})(?!\d)")
+
+
+def years_in(text: str) -> set[int]:
+    return {int(y) for y in _YEAR_RE.findall(text or "")}
+
+
 def foreign_in(text: str) -> set[str]:
     found = {w for w in FOREIGN_TOKENS if re.search(rf"(?<![a-z]){w}(?![a-z])", text)}
     found.update(p for p in FOREIGN_PHRASES if p in text)
@@ -198,6 +240,15 @@ def score_candidate(
     c_places = places_in(text)
     if q_places and c_places and not (q_places & c_places):
         reject = f"place_conflict:{'/'.join(sorted(c_places))}"
+    # Same prefecture, other municipality: 「Yamaguchi city hall」 → 「Shimonoseki City Hall」.
+    q_cities = cities_in(query_norm)
+    t_cities = cities_in(normalize_text(" ".join([title or "", object_name or ""])))
+    if not reject and q_cities and t_cities and not (q_cities & t_cities):
+        reject = f"city_conflict:{'/'.join(sorted(t_cities))}"
+    # A dated subject (「Kanpo 1959」) must not come back as a document from another era (2017).
+    q_years, t_years = years_in(query), years_in(title)
+    if q_years and t_years and min(abs(a - b) for a in q_years for b in t_years) > 10:
+        score -= 0.3
     q_foreign = foreign_in(query_norm)
     # Title + categories only: Flickr-import descriptions often carry the photographer's
     # home town ("Guilhem Vellut from Annecy, France") for perfectly Japanese photos.

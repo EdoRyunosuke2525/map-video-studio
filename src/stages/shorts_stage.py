@@ -137,9 +137,47 @@ def split_caption_lines(text: str, max_len: int = 16) -> list[str]:
     return out or [clean[:max_len]]
 
 
-def autofix_shorts(payload: dict[str, Any]) -> dict[str, Any]:
-    """Content-neutral repairs so trivial slips never cost a re-generation."""
+SHORT_COPY_FIELDS = ("title", "hook_text", "cover_top", "cover_bottom", "cover_emphasis", "description_lead", "cta_text")
+
+
+def reconcile_short_facts(short: dict[str, Any], narration: str) -> list[str]:
+    """Make reversal years in the Short's copy / narration match the main video's narration."""
+    from src.fact_consistency import reconcile_event_years
+
+    notes: list[str] = []
+    for key in SHORT_COPY_FIELDS:
+        if isinstance(short.get(key), str):
+            short[key], n = reconcile_event_years(short[key], narration)
+            notes += n
+    for seg in [s for s in short.get("segments") or [] if isinstance(s, dict)]:
+        for key in ("narration", "on_screen_text"):
+            if isinstance(seg.get(key), str):
+                seg[key], n = reconcile_event_years(seg[key], narration)
+                notes += n
+        if isinstance(seg.get("caption_lines"), list):
+            fixed = []
+            for line in seg["caption_lines"]:
+                line, n = reconcile_event_years(str(line), narration)
+                fixed.append(line)
+                notes += n
+            seg["caption_lines"] = fixed
+    return list(dict.fromkeys(notes))
+
+
+def autofix_shorts(payload: dict[str, Any], script_data: dict[str, Any] | None = None) -> dict[str, Any]:
+    """Content-neutral repairs so trivial slips never cost a re-generation.
+
+    With ``script_data``, reversal years in the Shorts copy follow the main narration
+    (:mod:`src.fact_consistency`).
+    """
+    from src.fact_consistency import script_narration
+
+    narration = script_narration(script_data) if script_data else ""
     for idx, short in enumerate([s for s in payload.get("shorts") or [] if isinstance(s, dict)]):
+        if narration:
+            fact_notes = reconcile_short_facts(short, narration)
+            for note in fact_notes:
+                print(f"[shorts] short_{idx + 1:02d}: {note}", flush=True)
         short["short_id"] = f"short_{idx + 1:02d}"
         title = " ".join(str(short.get("title") or "").split())
         if title and "#shorts" not in title.lower():
@@ -396,7 +434,7 @@ def generate_shorts_spec(
                 schema_path=schema_path,
                 logs_dir=run_paths.logs_dir,
                 extra_validator=lambda d: validate_shorts(d, script_data, count=n, settings=settings),
-                autofix=autofix_shorts,
+                autofix=lambda d: autofix_shorts(d, script_data),
             )
             source = f"llm_{runner.name}"
         except (LLMExecutionError, FileNotFoundError) as exc:
@@ -404,7 +442,7 @@ def generate_shorts_spec(
             payload = None
     if payload is None:
         payload = build_fallback_shorts(plan_data, script_data, map_data, count=n, settings=settings)
-    payload = autofix_shorts(payload)
+    payload = autofix_shorts(payload, script_data)
     payload["shorts"] = payload["shorts"][:n]
     payload["generated_at"] = datetime.now(JST).isoformat()
     payload["source"] = source
@@ -703,6 +741,58 @@ def write_short_metadata(cfg: PipelineConfig, run_paths: RunPaths, short: dict[s
 # --------------------------------------------------------------------------------------------
 
 
+COVER_MIN_LUMA_STD = 22.0  # below: a blank / pale map (measured: blank GSI backdrops 8–15)
+
+
+def _image_richness(path: Path) -> float | None:
+    """Luminance std + ½ mean saturation of a 64×64 thumbnail; None when unreadable."""
+    try:
+        from PIL import Image, ImageStat
+
+        with Image.open(path) as img:
+            small = img.convert("RGB").resize((64, 64))
+            luma = ImageStat.Stat(small.convert("L")).stddev[0]
+            sat = ImageStat.Stat(small.convert("HSV").split()[1]).mean[0]
+    except Exception:  # noqa: BLE001 - any unreadable image is simply not a candidate
+        return None
+    return float(luma) + 0.5 * float(sat)
+
+
+def choose_cover_backdrop(
+    run_root: Path, short: dict[str, Any], map_data: dict[str, Any], credits: dict[str, Any]
+) -> tuple[str, str] | None:
+    """(scene_id, run-relative path) of the richest image among the Short's scenes.
+
+    ``sceneBackdrop`` in ShortVideo.tsx prefers the map backdrop over the scene's photo, so a photo
+    scene's cover showed a blank pale map (KF short_02 s02, OY short_02 s09). Field photos and
+    detailed maps compete on visual richness; blank / pale images are never chosen.
+    """
+    scenes = map_data.get("scenes") if isinstance(map_data.get("scenes"), dict) else {}
+    best: tuple[float, str, str] | None = None
+    for order, sid in enumerate(short.get("source_scene_ids") or []):
+        cands: list[tuple[str, float]] = []
+        for c in credits.get("images") or []:
+            if (
+                isinstance(c, dict)
+                and c.get("scene_id") == sid
+                and c.get("role") == "primary"
+                and c.get("media_kind") == "photo"
+                and str(c.get("local_path") or "").lower().endswith((".jpg", ".jpeg", ".png", ".webp"))
+            ):
+                cands.append((str(c["local_path"]), 12.0))  # a real place photo reads best on a cover
+        geo = scenes.get(sid) or {}
+        if geo.get("backdrop_path"):
+            cands.append((str(geo["backdrop_path"]), 0.0))
+        for rel, bonus in cands:
+            richness = _image_richness(run_root / rel)
+            if richness is None or richness < COVER_MIN_LUMA_STD:
+                continue
+            score = richness + bonus - 2.0 * order  # earlier scenes match the hook better
+            if best is None or score > best[0]:
+                best = (score, sid, rel)
+    return (best[1], best[2]) if best else None
+
+
 def build_short_props(
     cfg: PipelineConfig,
     run_paths: RunPaths,
@@ -722,7 +812,9 @@ def build_short_props(
         None,
     )
     yt_cfg = cfg.raw.get("youtube", {}) if isinstance(cfg.raw, dict) else {}
+    cover = choose_cover_backdrop(run_paths.root, short, map_data, credits)
     return {
+        **({"coverSceneId": cover[0], "coverBackdrop": cover[1]} if cover else {}),
         "short": short,
         "timeline": timeline,
         "script": script_data,

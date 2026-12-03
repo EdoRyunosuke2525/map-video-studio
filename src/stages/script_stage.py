@@ -463,6 +463,40 @@ def mark_spoken_questions(scenes: list[dict[str, Any]]) -> int:
     return changed
 
 
+def measure_opening(timings: dict[str, Any], planning: dict[str, Any]) -> dict[str, Any]:
+    """Rendered opening length from ``05_timings.json`` vs ``planning.opening`` (seconds).
+
+    The script-side check counts characters; this one measures what viewers get (lead-ins,
+    padding and the real speech rate included). Returns ``{cold_open_sec, intro_sec,
+    intro_scenes, chapter1_start_sec, warnings}``.
+    """
+    cfg = planning.get("opening") if isinstance(planning.get("opening"), dict) else {}
+    scenes = [s for s in (timings.get("scenes") or []) if isinstance(s, dict)]
+    intro = [s for s in scenes if s.get("chapter_no") == 0]
+    if not scenes or not intro:
+        return {}
+    cold = float(scenes[0].get("scene_duration_sec") or 0.0)
+    intro_sec = sum(float(s.get("scene_duration_sec") or 0.0) for s in intro)
+    total = float(timings.get("total_duration_sec") or 0.0)
+    intro_budget = max(30.0, min(float(cfg.get("intro_max_sec", 50)), total * 0.09 if total else 50.0))
+    cold_budget = float(cfg.get("cold_open_max_sec", 16))
+    warnings: list[str] = []
+    if cold > cold_budget * 1.1:
+        warnings.append(f"Rendered cold open is {cold:.1f} s (budget {cold_budget:g} s).")
+    if intro_sec > intro_budget * 1.1:
+        warnings.append(
+            f"Rendered intro is {intro_sec:.1f} s in {len(intro)} scenes (budget {intro_budget:g} s); "
+            "chapter 1 starts late."
+        )
+    return {
+        "cold_open_sec": round(cold, 1),
+        "intro_sec": round(intro_sec, 1),
+        "intro_scenes": len(intro),
+        "chapter1_start_sec": round(intro_sec + float(timings.get("intro_lead_in_sec") or 0.0), 1),
+        "warnings": warnings,
+    }
+
+
 def validate_opening_pace(script_data: dict[str, Any], prof: DurationProfile) -> list[str]:
     """Chapter-0 pacing against the opening budget (soft by default; see planning.opening).
 

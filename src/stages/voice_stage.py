@@ -415,9 +415,15 @@ def run_voice_stage(
         json.dumps(voice_logs, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
+    from src.stages.script_stage import measure_opening
+
+    opening = measure_opening(timings, cfg.planning if isinstance(cfg.planning, dict) else {})
+    for warning in opening.get("warnings") or []:
+        print(f"[voice] opening: {warning}", flush=True)
     save_run_meta(
         run_paths,
         {
+            **({"opening_timing": opening} if opening else {}),
             "last_completed_stage": "voice",
             "audio_backend": used_backend_name,
             "total_duration_sec": timings["total_duration_sec"],

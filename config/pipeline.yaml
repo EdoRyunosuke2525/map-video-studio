@@ -5,6 +5,13 @@ project:
   runs_dir: runs
   timezone: Asia/Tokyo
 
+# Run archive (src/run_archive.py, scripts/archive_runs.py): every finished run's plan / script /
+# specs / metadata (redacted: no YouTube ids) are copied to archive/runs/<run_id>/ (git-tracked) and
+# indexed in archive/theme_index.json, so themes stay de-duplicated after media is deleted.
+archive:
+  auto: true            # archive after render / upload (never fails the pipeline)
+  prune_min_age_hours: 6  # prune skips runs modified more recently (may still be in use)
+
 # LLM CLI used for theme / plan / script / thumbnail stages.
 # `agy` (default) or `claude` (Claude Code CLI). Override per run with `--llm-backend claude`.
 llm:
@@ -198,6 +205,7 @@ planning:
     intro_max_sec: 50           # chapter 0 total (also ≤ 9 % of the runtime, ≥ 30 s)
     intro_scene_max_sec: 20     # a new visual at least every 20 s in the intro
     intro_scenes: [3, 4]
+    scene_overhead_sec: 1.7     # non-speech time per scene (lead-in + padding), subtracted from the budgets
     open_loop_min_ratio: 0.6    # body chapters ending on a spoken question (hit: 4/5)
     # true = pacing problems regenerate the script (expensive Opus retry); false = run_meta warnings.
     enforce_gate: false

@@ -595,6 +595,7 @@ def generate_scene_illustration(
                         "is_ai_generated": False,
                         "generation_model": "",
                         "generation_prompt": "",
+                        **({"relevance_score": float(hit["relevance_score"])} if "relevance_score" in hit else {}),
                     }
             except Exception:  # noqa: BLE001
                 continue

@@ -360,15 +360,22 @@ def select_titles(
     for opt in build_deterministic_titles(plan_data, script_data):
         pool.append({**opt, "source": "rule"})
 
+    from src.fact_consistency import reconcile_event_years, script_narration, unresolved
+
+    narration = script_narration(script_data)
     rows: list[dict[str, Any]] = []
     seen: set[str] = set()
     for opt in pool:
-        title = _clean(opt["title"])[:100]
+        title, fact_notes = reconcile_event_years(_clean(opt["title"])[:100], narration)
         key = re.sub(r"\s+", "", title)
         if len(title) < 5 or key in seen:
             continue
         seen.add(key)
         row = score_title(title, place_names=place_tokens, thumbnail_specs=thumb_variants, genre=genre)
+        if fact_notes:
+            row["notes"] = [*row["notes"], *fact_notes]
+            if unresolved(fact_notes):
+                row["score"] = round(row["score"] - 30, 1)  # a wrong fact in the title is never worth the CTR
         if opt.get("source") == "llm":
             row["score"] = round(row["score"] + 4 + (4 if opt.get("llm_recommended") else 0), 1)
         row["pattern"] = opt.get("pattern") or row["pattern"]

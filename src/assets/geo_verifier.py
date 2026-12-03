@@ -208,6 +208,49 @@ def classify_land_water(
     return "unknown"
 
 
+# A reference point far from the LLM coordinate is almost always a homonym (GSI AddressSearch is an
+# address search: 「小郡駅」→ 福岡県小郡市 110 km away, 「馬関」→ 高知県 220 km away), not a fix.
+# Measured on 27 runs: genuine LLM drift is < 6 km; 15 runs had wrong snaps of 12–365 km.
+MAX_SNAP_KM_DETAIL = 6.0  # eff_z >= 11 (city close-ups)
+MAX_SNAP_KM_WIDE = 20.0  # wider views
+MAX_SNAP_KM_CITY_DB = 30.0  # exact municipality record (japan_cities_db) is trusted further
+
+
+def snap_rejection(
+    lat: float,
+    lon: float,
+    ref_lat: float,
+    ref_lon: float,
+    ref_src: str,
+    *,
+    view_lat: float,
+    view_lon: float,
+    eff_z: int,
+    gsi_config: dict[str, Any] | None = None,
+    width: int = 1920,
+    height: int = 1080,
+) -> str | None:
+    """Why snapping (lat, lon) → ref would be wrong; None when the snap is a plausible correction."""
+    cfg = gsi_config or {}
+    drift = haversine_km(lat, lon, ref_lat, ref_lon)
+    if ref_src == "japan_cities_db":
+        cap = float(cfg.get("max_snap_km_city_db", MAX_SNAP_KM_CITY_DB))
+    elif eff_z >= 11:
+        cap = float(cfg.get("max_snap_km_detail", MAX_SNAP_KM_DETAIL))
+    else:
+        cap = float(cfg.get("max_snap_km_wide", MAX_SNAP_KM_WIDE))
+    if drift > cap:
+        return f"reference {drift:.1f} km away (> {cap:g} km cap; likely a homonym)"
+
+    def on_screen(a: float, b: float) -> bool:
+        x, y = project_to_canvas(a, b, view_lat, view_lon, eff_z, width, height)
+        return -40.0 <= x <= width + 40.0 and -40.0 <= y <= height + 40.0
+
+    if on_screen(lat, lon) and not on_screen(ref_lat, ref_lon):
+        return "reference is off screen while the scripted point is on screen"
+    return None
+
+
 def verify_scene_markers(
     markers: list[dict[str, Any]],
     *,
@@ -266,9 +309,21 @@ def verify_scene_markers(
             dist_from_view = haversine_km(ref_lat, ref_lon, view_lat, view_lon)
             drift_km = haversine_km(lat, lon, ref_lat, ref_lon)
             if dist_from_view <= sanity_radius_km and drift_km > snap_threshold_km:
-                lat, lon = round(ref_lat, 5), round(ref_lon, 5)
-                coord_status = f"snapped_{ref_src}"
-                snapped_count += 1
+                rejected = snap_rejection(
+                    lat, lon, ref_lat, ref_lon, ref_src,
+                    view_lat=view_lat, view_lon=view_lon, eff_z=eff_z, gsi_config=gsi_config,
+                    width=width, height=height,
+                )
+                if rejected:
+                    warnings.append(
+                        {"scene_id": scene_id, "marker": name, "issue": "snap_rejected", "reason": rejected,
+                         "ref_lat": ref_lat, "ref_lon": ref_lon}
+                    )
+                    ref = None  # never reuse a homonym below (land/water fallback)
+                else:
+                    lat, lon = round(ref_lat, 5), round(ref_lon, 5)
+                    coord_status = f"snapped_{ref_src}"
+                    snapped_count += 1
 
         surface = classify_land_water(
             lat,
@@ -282,7 +337,11 @@ def verify_scene_markers(
             # If land-bound marker sits on water and has not already snapped, try snapping to ref
             if ref is not None and not coord_status.startswith("snapped_"):
                 ref_lat, ref_lon, ref_src = ref
-                if haversine_km(ref_lat, ref_lon, view_lat, view_lon) <= sanity_radius_km:
+                if haversine_km(ref_lat, ref_lon, view_lat, view_lon) <= sanity_radius_km and not snap_rejection(
+                    lat, lon, ref_lat, ref_lon, ref_src,
+                    view_lat=view_lat, view_lon=view_lon, eff_z=eff_z, gsi_config=gsi_config,
+                    width=width, height=height,
+                ):
                     ref_surface = classify_land_water(
                         ref_lat,
                         ref_lon,

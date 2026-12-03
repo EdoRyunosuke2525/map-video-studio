@@ -220,10 +220,13 @@ def opening_budget(planning: dict[str, Any], target_minutes: float, cpm: float) 
     intro_sec = max(30.0, min(_f("intro_max_sec", 50.0), target_minutes * 60.0 * 0.09))
     scenes = cfg.get("intro_scenes") if isinstance(cfg.get("intro_scenes"), (list, tuple)) else (3, 4)
     lo, hi = (int(scenes[0]), int(scenes[-1])) if scenes else (3, 4)
+    # Every scene also plays a narration lead-in + tail padding that is not speech (measured
+    # 1.7 s/scene on 20261203_*): without it the 50 s intro budget rendered as 54–59 s.
+    overhead = max(0.0, _f("scene_overhead_sec", 0.0))
     return {
-        "cold_open_max_chars": int(round(_f("cold_open_max_sec", 16.0) * per_sec)),
-        "intro_max_chars": int(round(intro_sec * per_sec)),
-        "intro_scene_max_chars": int(round(_f("intro_scene_max_sec", 20.0) * per_sec)),
+        "cold_open_max_chars": int(round(max(5.0, _f("cold_open_max_sec", 16.0) - overhead) * per_sec)),
+        "intro_max_chars": int(round(max(20.0, intro_sec - overhead * max(lo, hi)) * per_sec)),
+        "intro_scene_max_chars": int(round(max(8.0, _f("intro_scene_max_sec", 20.0) - overhead) * per_sec)),
         "intro_scenes_min": max(2, min(lo, hi)),
         "intro_scenes_max": max(lo, hi),
     }

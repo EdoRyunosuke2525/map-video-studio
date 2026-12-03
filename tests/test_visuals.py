@@ -168,8 +168,22 @@ def test_textfit_keeps_numbers_with_counters_and_avoids_orphans(tmp_path: Path) 
         assert unit in tokens
     # The Shorts hook used to break as "…湿地に4 / 県の線".
     assert hook["lines"] == ["川のない湿地に", "4県の線"]
-    # A 1–2 glyph last line ("… / は、") is avoided by shrinking slightly.
-    assert len(caption["lines"]) == 1 and caption["fontSize"] >= 54
+    # A 1–2 glyph last line ("… / は、") is avoided: the break moves to the phrase boundary.
+    assert caption["lines"] == ["4つの県の境が", "集まるのは、"] and caption["fontSize"] >= 54
+
+
+def test_textfit_breaks_at_phrase_boundaries_not_inside_words(tmp_path: Path) -> None:
+    # Measured on the Shorts covers: a particle opening a line or a split kanji compound.
+    out = _run_textfit_node(
+        tmp_path,
+        "const o = {maxWidthPx: 900, maxLines: 2, maxFontPx: 150, minFontPx: 80};"
+        "console.log(JSON.stringify(['密度は大阪が1.4倍','通勤圏は山口が5.3万人逆転','なぜ鉄道が県庁を外した？','地元反対は俗説！']"
+        ".map((t) => tf.fitTextToBox(t, o).lines)));",
+    )
+    for lines in out:
+        for prev, line in zip(lines, lines[1:]):
+            assert not re.match(r"[ぁ-ゖ、。？！]", line), lines
+            assert not (re.match(r"[一-龥]", line) and re.search(r"[一-龥]$", prev)), lines
 
 
 def test_end_card_wired_through_config_timings_and_remotion(tmp_path: Path) -> None:

@@ -17,6 +17,7 @@ import {
   TagPlacementSide,
   TransitBadge,
 } from "./ThumbnailIllustrations";
+import { rankCardsByValue } from "../utils/jpNumber";
 import { BoundaryLabelsLayer, BoundaryLinesLayer } from "./ThumbnailBoundaryLayer";
 import { SplitCompareBackdrops, SplitCompareOverlay } from "./ThumbnailSplitCompare";
 
@@ -384,6 +385,12 @@ const InfographicPanel: React.FC<{
   // Distant compare pairs: two city-zoom panels replace the shared map (thumbnail_stage split_mode).
   const isSplit = (splitPanels?.length ?? 0) === 2;
   useEnsureFontsLoaded();
+  // Map pins and stat cards share one ranking: by number (largest = 1), not LLM list order.
+  const compareRankByLabel = new Map(
+    rankCardsByValue((projectedCompareItems ?? []).slice(0, 3).map((it) => ({ label: it.label, value: it.tag_text || "" }))).map(
+      (c) => [c.label, c.rank] as const,
+    ),
+  );
 
   const style = spec.visual_style;
   // A 「5選」 badge next to 「14万人の街5選」 says the same thing twice: drop the badge then.
@@ -1164,10 +1171,10 @@ const InfographicPanel: React.FC<{
                 key={`info-pin-${idx}`}
                 x={it.x}
                 y={it.y}
-                rank={idx + 1}
+                rank={compareRankByLabel.get(it.label) || idx + 1}
                 name={it.label}
                 labelSide={it.in_inset ? "below" : "above"}
-                emphasize={idx === 0}
+                emphasize={(compareRankByLabel.get(it.label) || idx + 1) === 1}
               />
             ))
           : null}
@@ -1614,7 +1621,7 @@ const InfographicPanel: React.FC<{
         <InfographicPanel
           cards={
             (projectedCompareItems ?? []).length > 0
-              ? (projectedCompareItems ?? []).slice(0, 3).map((it, i) => ({ rank: i + 1, label: it.label, value: it.tag_text || "" }))
+              ? rankCardsByValue((projectedCompareItems ?? []).slice(0, 3).map((it) => ({ label: it.label, value: it.tag_text || "" })))
               : (projectedPins ?? []).slice(0, 5).map((p) => ({ rank: p.rank, label: p.name, value: "" }))
           }
           fallbackValue={spec.emphasis_word || spec.map_callout || ""}
