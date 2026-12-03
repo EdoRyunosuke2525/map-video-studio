@@ -190,6 +190,17 @@ planning:
   # scene's narration (prompts/script.md asks for it; autofix_script appends it when the model
   # forgot). Empty string disables both.
   closing_cta: "ご視聴ありがとうございました。この動画が役に立ったら、高評価とチャンネル登録をお願いします。"
+  # Opening budget (src/duration_profile.py opening_budget → {{cold_open_max_chars}} etc.).
+  # Measured on 20261128_matsuyama-vs-takamatsu-shikoku: retention dropped in 0:00–1:00 and then
+  # stayed flat at ~40 %; its intro ran 84 s in 3 scenes (all 24 runs: 58–88 s). See docs/hit_analysis.md.
+  opening:
+    cold_open_max_sec: 16       # scene 1: gap number + paradox, first cut by ~0:16
+    intro_max_sec: 50           # chapter 0 total (also ≤ 9 % of the runtime, ≥ 30 s)
+    intro_scene_max_sec: 20     # a new visual at least every 20 s in the intro
+    intro_scenes: [3, 4]
+    open_loop_min_ratio: 0.6    # body chapters ending on a spoken question (hit: 4/5)
+    # true = pacing problems regenerate the script (expensive Opus retry); false = run_meta warnings.
+    enforce_gate: false
   default_language: ja
 
 tts:

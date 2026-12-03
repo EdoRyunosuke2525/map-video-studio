@@ -139,6 +139,23 @@ def build_plan_profile(
     )
 
 
+_BRIDGE_QUESTION_RE = re.compile(r"(でしょうか|ますか|のか|だろうか)[。.]?$")
+
+
+def autofix_plan(plan_data: dict[str, Any]) -> dict[str, Any]:
+    """Make every chapter's ``bridge_question`` end with 「？」 (the script reads it verbatim at the
+    chapter end; the hit's 「？」 chapter endings were visible in the burned-in subtitles)."""
+    if not isinstance(plan_data, dict):
+        return plan_data
+    for ch in plan_data.get("chapters") or []:
+        if not isinstance(ch, dict):
+            continue
+        bq = str(ch.get("bridge_question") or "").strip()
+        if bq and not re.search(r"[？?]\s*$", bq) and _BRIDGE_QUESTION_RE.search(bq):
+            ch["bridge_question"] = re.sub(r"[。.]?$", "？", bq, count=1)
+    return plan_data
+
+
 def run_plan_stage(
     cfg: PipelineConfig,
     run_paths: RunPaths,
@@ -172,6 +189,7 @@ def run_plan_stage(
         logs_dir=run_paths.logs_dir,
         extra_validator=(lambda data: validate_plan_quality(data, profile)) if enforce else None,
         timeout_override=scale_timeout(runner.base_timeout(), profile, "plan"),
+        autofix=autofix_plan,
     )
     run_paths.plan_file.write_text(json.dumps(plan, ensure_ascii=False, indent=2), encoding="utf-8")
     save_run_meta(

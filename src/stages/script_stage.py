@@ -315,6 +315,10 @@ def validate_script_quality(
 
         # Story-driven retention beats (see prompts/script.md 「物語ドライブ」).
         errors.extend(validate_story_beats(scenes, prof))
+        opening_cfg = planning.get("opening") if isinstance(planning.get("opening"), dict) else {}
+        if bool(opening_cfg.get("enforce_gate", False)):
+            # Opt-in: a failed gate regenerates the whole (Opus) script, so pacing is a warning by default.
+            errors.extend(validate_opening_pace(script_data, prof))
         if "reading_overrides" not in script_data:
             errors.append(
                 "Missing top-level 'reading_overrides'. List difficult place/person/facility/document names "
@@ -348,6 +352,8 @@ def autofix_script(
         print(f"[script] autofix: removed {len(removed)} 'not verified' boilerplate sentence(s)", flush=True)
     if closing_cta.strip() and scenes_all:
         ensure_closing_cta(scenes_all[-1], closing_cta)
+    # Before subtitle lines are derived, so the telop shows the 「？」 of every spoken question.
+    mark_spoken_questions(scenes_all)
     fill_script_defaults(data, plan)
     overrides = data.get("reading_overrides")
     if overrides is None:
@@ -408,6 +414,127 @@ def validate_list_variety(script_data: dict[str, Any]) -> list[str]:
         return [
             "〇選 city chapters open with the same template "
             f"({', '.join(sorted(repeated))}…); vary the entry per city (a number / a person / an old map / today's street)."
+        ]
+    return []
+
+
+_SPOKEN_QUESTION_RE = re.compile(r"(でしょうか|ますか|でしょう|のか)。")
+_QUESTION_TAIL_RE = re.compile(r"(？|\?|でしょうか|ますか|だろうか|のか)[。」』]?$")
+_ROSTER_RE = re.compile(r"(1つ目は|一つ目は|ひとつ目は|2つ目は|二つ目は|ふたつ目は|第一に|まず1つ目)")
+
+
+def mark_spoken_questions(scenes: list[dict[str, Any]]) -> int:
+    """「〜でしょうか。」 → 「〜でしょうか？」 in narration (and already-written subtitle lines).
+
+    The measured hit was the only run whose chapter ends showed a 「？」 in the burned-in
+    subtitles (71 % of its watch time had captions off): the open question is *seen*, not only
+    heard. Orthographic only — words, facts and sentence count are unchanged. 「のか。」 is
+    converted only when it ends the sentence after a question word (なぜ/どう/何/どこ/いつ/誰).
+    """
+    changed = 0
+
+    def _fix(text: str) -> str:
+        nonlocal changed
+        out: list[str] = []
+        for sent in _SENTENCE_SPLIT_RE.split(text):
+            m = _SPOKEN_QUESTION_RE.search(sent)
+            if m and m.end() == len(sent.rstrip()):
+                if m.group(1) == "でしょう":  # 「〜でしょう。」 is a conjecture, not a question
+                    out.append(sent)
+                    continue
+                if m.group(1) == "のか" and not re.search(r"(なぜ|どう|何|なに|どこ|いつ|誰|どれ|どちら)", sent):
+                    out.append(sent)
+                    continue
+                stripped = sent.rstrip()
+                sent = stripped[:-1] + "？" + sent[len(stripped):]
+                changed += 1
+            out.append(sent)
+        return "".join(out)
+
+    for sc in scenes:
+        if not isinstance(sc, dict):
+            continue
+        sc["narration"] = _fix(str(sc.get("narration") or ""))
+        lines = sc.get("subtitle_lines")
+        if isinstance(lines, list) and lines:
+            before = changed
+            sc["subtitle_lines"] = [_fix(str(line)) for line in lines]
+            changed = before  # count each sentence once (narration)
+    return changed
+
+
+def validate_opening_pace(script_data: dict[str, Any], prof: DurationProfile) -> list[str]:
+    """Chapter-0 pacing against the opening budget (soft by default; see planning.opening).
+
+    Measured on the hit (12:11, CTR 9.5 %): retention fell in 0:00–1:00, then stayed flat at
+    ~40 % to the end. Its intro ran 84 s in 3 scenes (one cut in the first minute), defined
+    3 statistical yardsticks at ~0:45 and then listed the 3 answers as a roster.
+    """
+    scenes = [s for s in (script_data.get("scenes") or []) if isinstance(s, dict)]
+    intro = [s for s in scenes if s.get("chapter_no") == 0]
+    if not scenes or not intro:
+        return []
+    warnings: list[str] = []
+    per_sec = prof.chars_per_minute / 60.0
+    first = str(scenes[0].get("narration") or "")
+    if len(first) > prof.cold_open_max_chars * 1.25:
+        warnings.append(
+            f"Cold open {scenes[0].get('scene_id')} is {len(first)} chars (≈{len(first) / per_sec:.0f} s); "
+            f"keep it ≤ {prof.cold_open_max_chars} chars so the first cut lands by ~0:16."
+        )
+    if not re.search(r"[0-9０-９]|[一二三四五六七八九十百千万]+(?:人|倍|年|km|m|メートル|キロ)", first):
+        warnings.append("Cold open has no number: state the gap number the thumbnail shows within 15 s.")
+    total = sum(len(str(s.get("narration") or "")) for s in intro)
+    if total > prof.intro_max_chars * 1.2:
+        warnings.append(
+            f"Intro (chapter 0) is {total} chars ≈ {total / per_sec:.0f} s; budget {prof.intro_max_chars} chars "
+            f"(≈{prof.intro_max_chars / per_sec:.0f} s) — chapter 1 should start before ~1:00."
+        )
+    if not (prof.intro_scenes_min <= len(intro) <= prof.intro_scenes_max):
+        warnings.append(
+            f"Intro has {len(intro)} scenes; use {prof.intro_scenes_min}–{prof.intro_scenes_max} short scenes "
+            "(a visual change every ≤ 20 s)."
+        )
+    long_scenes = [
+        str(s.get("scene_id")) for s in intro if len(str(s.get("narration") or "")) > prof.intro_scene_max_chars * 1.3
+    ]
+    if long_scenes:
+        warnings.append(
+            f"Intro scene(s) {', '.join(long_scenes)} exceed {prof.intro_scene_max_chars} chars (≈20 s per visual)."
+        )
+    vtypes = [str(s.get("visual_type") or "") for s in intro]
+    if len(set(vtypes)) < len(vtypes):
+        warnings.append("Intro scenes repeat a visual_type; give each intro scene a different visual.")
+    if any(_ROSTER_RE.search(str(s.get("narration") or "")) for s in intro):
+        warnings.append(
+            "Intro lists the clues as an answer roster (「1つ目は…2つ目は…」); ask them as questions and keep the answers for the chapters."
+        )
+    return warnings
+
+
+def validate_open_loops(script_data: dict[str, Any], min_ratio: float = 0.6) -> list[str]:
+    """Body chapters should end on an open question (the hit: 4/5, the other 23 runs: median ~45 %).
+
+    The last body chapter hands over to the conclusion and is not counted.
+    """
+    scenes = [s for s in (script_data.get("scenes") or []) if isinstance(s, dict)]
+    ends: list[tuple[Any, bool]] = []
+    for i, sc in enumerate(scenes[:-1]):
+        ch = sc.get("chapter_no")
+        if ch in (0, 99, None) or scenes[i + 1].get("chapter_no") == ch:
+            continue
+        if scenes[i + 1].get("chapter_no") == 99:
+            continue
+        sents = [s.strip() for s in _SENTENCE_SPLIT_RE.split(str(sc.get("narration") or "")) if s.strip()]
+        ends.append((ch, any(_QUESTION_TAIL_RE.search(s) for s in sents[-2:])))
+    if len(ends) < 2:
+        return []
+    open_count = sum(1 for _, ok in ends if ok)
+    if open_count / len(ends) < min_ratio:
+        closed = [str(ch) for ch, ok in ends if not ok]
+        return [
+            f"Only {open_count}/{len(ends)} body chapters end on an open question (chapters {', '.join(closed)} close flat); "
+            "end each with the plan's bridge_question as a spoken question."
         ]
     return []
 
@@ -525,7 +652,11 @@ def run_script_stage(
     )
     total_chars = sum(len((s.get("narration") or "").strip()) for s in script_data["scenes"])
     # Soft checks: logged (and visible in run_meta) instead of forcing a full Opus regeneration.
-    warnings = validate_list_variety(script_data)
+    warnings = [
+        *validate_list_variety(script_data),
+        *validate_opening_pace(script_data, profile),
+        *validate_open_loops(script_data, float((cfg.planning.get("opening") or {}).get("open_loop_min_ratio", 0.6))),
+    ]
     for w in warnings:
         print(f"[script] warning: {w}", flush=True)
     save_run_meta(

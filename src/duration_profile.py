@@ -37,6 +37,14 @@ class DurationProfile:
     min_distinct_visual_types: int
     min_distinct_map_styles: int
     llm_timeout_multiplier: float
+    # Opening budget (planning.opening). The measured hit lost most viewers in 0:00–1:00 with a
+    # 84 s, 3-scene intro (one cut at 0:30); every run had 58–88 s intros because the per-scene
+    # minimum also applied to chapter 0. The intro is now budgeted on its own.
+    cold_open_max_chars: int = 80
+    intro_max_chars: int = 250
+    intro_scene_max_chars: int = 100
+    intro_scenes_min: int = 3
+    intro_scenes_max: int = 4
 
     def as_prompt_vars(self) -> dict[str, Any]:
         data = asdict(self)
@@ -165,6 +173,7 @@ def compute_duration_profile(
         min_visual_types, min_map_styles = 3, 2
 
     llm_mult = max(1.0, min(3.0, target / 12.0)) if tier == "long" else 1.0
+    opening = opening_budget(planning, target, cpm)
 
     return DurationProfile(
         target_minutes=target,
@@ -189,7 +198,35 @@ def compute_duration_profile(
         min_distinct_visual_types=min_visual_types,
         min_distinct_map_styles=min_map_styles,
         llm_timeout_multiplier=round(llm_mult, 2),
+        **opening,
     )
+
+
+def opening_budget(planning: dict[str, Any], target_minutes: float, cpm: float) -> dict[str, int]:
+    """Chapter-0 budget in narration characters from `planning.opening` (seconds × chars/min).
+
+    The intro is capped at ``intro_max_sec`` but never more than ~9 % of the runtime (short
+    videos get a proportionally shorter intro), and never below 30 s.
+    """
+    cfg = planning.get("opening") if isinstance(planning.get("opening"), dict) else {}
+
+    def _f(key: str, default: float) -> float:
+        try:
+            return float(cfg.get(key, default))
+        except (TypeError, ValueError):
+            return default
+
+    per_sec = cpm / 60.0
+    intro_sec = max(30.0, min(_f("intro_max_sec", 50.0), target_minutes * 60.0 * 0.09))
+    scenes = cfg.get("intro_scenes") if isinstance(cfg.get("intro_scenes"), (list, tuple)) else (3, 4)
+    lo, hi = (int(scenes[0]), int(scenes[-1])) if scenes else (3, 4)
+    return {
+        "cold_open_max_chars": int(round(_f("cold_open_max_sec", 16.0) * per_sec)),
+        "intro_max_chars": int(round(intro_sec * per_sec)),
+        "intro_scene_max_chars": int(round(_f("intro_scene_max_sec", 20.0) * per_sec)),
+        "intro_scenes_min": max(2, min(lo, hi)),
+        "intro_scenes_max": max(lo, hi),
+    }
 
 
 def long_form_guidance(profile: DurationProfile) -> str:
