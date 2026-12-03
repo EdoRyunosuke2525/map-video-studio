@@ -1,0 +1,193 @@
+{
+ "variant_id": "v2",
+ "concept": "illustration_compare",
+ "visual_style": "illustrated_compare",
+ "color_scheme": "gold_white",
+ "text_layout": "outlined",
+ "top_hook": "山手線の3.5倍の湖",
+ "bottom_impact": "海面下4mの村",
+ "emphasis_word": "4m",
+ "badge_text": "消えた湖",
+ "question_mark_accent": false,
+ "selected_scene_id": "s32",
+ "map_callout": "大潟村",
+ "illustration_elements": {
+  "motif": "compare_buildings",
+  "highlight_region_name": "大潟村",
+  "pointer_arrow": false,
+  "compare_items": [
+   {
+    "label": "八郎潟",
+    "tag_text": "約220km²",
+    "scale": "large",
+    "icon": "house",
+    "position": "left",
+    "highlight": true
+   },
+   {
+    "label": "山手線内側",
+    "tag_text": "約63km²",
+    "scale": "small",
+    "icon": "train",
+    "position": "right",
+    "highlight": false
+   }
+  ]
+ },
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "ctr_estimate": 8,
+ "ctr_reason": "山手線との面積差が数字で直感的に伝わる",
+ "rationale": "数字カードで水面の規模差と海面下の土地を並べ、構造の差で止まらせる。",
+ "variants": [
+  {
+   "variant_id": "v1",
+   "concept": "map_focus",
+   "visual_style": "illustrated_map",
+   "color_scheme": "yellow_red",
+   "text_layout": "outlined",
+   "top_hook": "消えた湖はどこ？",
+   "bottom_impact": "日本2位の湖が村に",
+   "emphasis_word": "2位",
+   "badge_text": "5選",
+   "question_mark_accent": true,
+   "selected_scene_id": "s03",
+   "map_callout": "八郎潟 大潟村",
+   "illustration_elements": {
+    "motif": "bullseye_pins",
+    "highlight_region_name": "大潟村",
+    "pointer_arrow": true,
+    "neighbor_labels": [
+     "宇治市",
+     "近江八幡市",
+     "新発田市"
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 7,
+   "ctr_reason": "番号ピンで場所を問い、日本2位の落差を提示",
+   "rationale": "5か所の消えた水面を番号ピンで見せ、どこ？という場所の謎で引く王道案。"
+  },
+  {
+   "variant_id": "v2",
+   "concept": "illustration_compare",
+   "visual_style": "illustrated_compare",
+   "color_scheme": "gold_white",
+   "text_layout": "outlined",
+   "top_hook": "山手線の3.5倍の湖",
+   "bottom_impact": "海面下4mの村",
+   "emphasis_word": "4m",
+   "badge_text": "消えた湖",
+   "question_mark_accent": false,
+   "selected_scene_id": "s32",
+   "map_callout": "大潟村",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "大潟村",
+    "pointer_arrow": false,
+    "compare_items": [
+     {
+      "label": "八郎潟",
+      "tag_text": "約220km²",
+      "scale": "large",
+      "icon": "house",
+      "position": "left",
+      "highlight": true
+     },
+     {
+      "label": "山手線内側",
+      "tag_text": "約63km²",
+      "scale": "small",
+      "icon": "train",
+      "position": "right",
+      "highlight": false
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 8,
+   "ctr_reason": "山手線との面積差が数字で直感的に伝わる",
+   "rationale": "数字カードで水面の規模差と海面下の土地を並べ、構造の差で止まらせる。"
+  },
+  {
+   "variant_id": "v3",
+   "concept": "hook_banner",
+   "visual_style": "banner_impact",
+   "color_scheme": "cyan_yellow",
+   "text_layout": "banner",
+   "top_hook": "この村、70年前は",
+   "bottom_impact": "琵琶湖に次ぐ湖の底",
+   "emphasis_word": "琵琶湖",
+   "badge_text": "",
+   "question_mark_accent": false,
+   "selected_scene_id": "s01",
+   "map_callout": "大潟村 約-4m",
+   "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "大潟村",
+    "pointer_arrow": true,
+    "neighbor_labels": [
+     "男鹿市"
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 7,
+   "ctr_reason": "村が湖底だったという意外性を白赤帯で強調",
+   "rationale": "現在の村が昔は湖底という意外性を、暗い地図上の2段バナーでぶつける。"
+  }
+ ],
+ "recommended_index": 1,
+ "youtube_titles": {
+  "options": [
+   {
+    "title": "八郎潟ほか消えた湖5選 江戸の町人から国へ、水を抜いた担い手の変遷",
+    "pattern": "list",
+    "rationale": "冒頭に地名と5選を置き、担い手の変遷という新情報で補う。"
+   },
+   {
+    "title": "巨椋池・児島湾・八郎潟 消えた湖は誰が水を抜いたのか",
+    "pattern": "question",
+    "rationale": "3つの地名と問いを冒頭に置き、通説を覆す人の工事を示唆する。"
+   },
+   {
+    "title": "海面より4m低い大潟村 地図から消えた湖5選の共通点",
+    "pattern": "number_gap",
+    "rationale": "標高の落差を冒頭に置き、5選の共通点で全体像を予告する。"
+   },
+   {
+    "title": "紫雲寺潟から八郎潟へ 町人・藩・国が消した5つの水面",
+    "pattern": "reveal",
+    "rationale": "担い手が町人→藩→国と移る構造を種明かし形式で見せる。"
+   },
+   {
+    "title": "自然に埋まった湖は一つもない？八郎潟ほか5つの干拓史",
+    "pattern": "contrast",
+    "rationale": "自然消滅という通説と着工年が残る人の工事を対比させる。"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

@@ -1,0 +1,4368 @@
+{
+ "video_title": "1920年、小樽は札幌より多かった｜100年で19倍と横ばいに分かれた北海道の転機",
+ "theme_slug": "theme-ac8d8b",
+ "target_place": "北海道小樽市・札幌市",
+ "format_type": "single_deep_dive",
+ "featured_places": [
+  "北海道小樽市",
+  "北海道札幌市",
+  "北海道函館市"
+ ],
+ "map_center": {
+  "lat": 43.13,
+  "lon": 141.17,
+  "zoom": 9
+ },
+ "reading_overrides": [
+  {
+   "surface": "小樽",
+   "reading": "おたる",
+   "kind": "place"
+  },
+  {
+   "surface": "手宮",
+   "reading": "てみや",
+   "kind": "place"
+  },
+  {
+   "surface": "色内",
+   "reading": "いろない",
+   "kind": "place"
+  },
+  {
+   "surface": "石狩平野",
+   "reading": "いしかりへいや",
+   "kind": "place"
+  },
+  {
+   "surface": "空知",
+   "reading": "そらち",
+   "kind": "place"
+  },
+  {
+   "surface": "岩見沢",
+   "reading": "いわみざわ",
+   "kind": "place"
+  },
+  {
+   "surface": "室蘭",
+   "reading": "むろらん",
+   "kind": "place"
+  },
+  {
+   "surface": "根室",
+   "reading": "ねむろ",
+   "kind": "place"
+  },
+  {
+   "surface": "樺太",
+   "reading": "からふと",
+   "kind": "place"
+  },
+  {
+   "surface": "南樺太",
+   "reading": "みなみからふと",
+   "kind": "place"
+  },
+  {
+   "surface": "白石村",
+   "reading": "しろいしむら",
+   "kind": "place"
+  },
+  {
+   "surface": "琴似町",
+   "reading": "ことにちょう",
+   "kind": "place"
+  },
+  {
+   "surface": "豊平町",
+   "reading": "とよひらちょう",
+   "kind": "place"
+  },
+  {
+   "surface": "手稲町",
+   "reading": "ていねちょう",
+   "kind": "place"
+  },
+  {
+   "surface": "豊平川",
+   "reading": "とよひらがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "創成川",
+   "reading": "そうせいがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "大通",
+   "reading": "おおどおり",
+   "kind": "place"
+  },
+  {
+   "surface": "大友堀",
+   "reading": "おおともぼり",
+   "kind": "facility"
+  },
+  {
+   "surface": "大友亀太郎",
+   "reading": "おおともかめたろう",
+   "kind": "person"
+  },
+  {
+   "surface": "島義勇",
+   "reading": "しまよしたけ",
+   "kind": "person"
+  },
+  {
+   "surface": "廣井勇",
+   "reading": "ひろいいさみ",
+   "kind": "person"
+  },
+  {
+   "surface": "辰野金吾",
+   "reading": "たつのきんご",
+   "kind": "person"
+  },
+  {
+   "surface": "開拓判官",
+   "reading": "かいたくはんがん",
+   "kind": "term"
+  },
+  {
+   "surface": "開拓使",
+   "reading": "かいたくし",
+   "kind": "term"
+  },
+  {
+   "surface": "本府",
+   "reading": "ほんぷ",
+   "kind": "term"
+  },
+  {
+   "surface": "演武場",
+   "reading": "えんぶじょう",
+   "kind": "facility"
+  },
+  {
+   "surface": "北海道拓殖銀行",
+   "reading": "ほっかいどうたくしょくぎんこう",
+   "kind": "facility"
+  },
+  {
+   "surface": "北海道拓殖銀行法",
+   "reading": "ほっかいどうたくしょくぎんこうほう",
+   "kind": "document"
+  },
+  {
+   "surface": "箱館奉行",
+   "reading": "はこだてぶぎょう",
+   "kind": "term"
+  },
+  {
+   "surface": "扇状地",
+   "reading": "せんじょうち",
+   "kind": "term"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "chapter_subtitle": "34kmの間に何があったのか",
+   "story_beat": "cold_open",
+   "narration": "1920年、北海道の小樽は、札幌より人口の多い街でした。小樽が10万8千人、札幌が10万3千人です。それから100年。2020年の札幌は197万人、小樽は11万1千人です。小樽はほぼ同じ数字のまま、札幌だけが19倍になりました。二つの街のあいだは、わずか34km。そこで、何が起きたのでしょうか。",
+   "highlight_tokens": [
+    "1920年",
+    "10万8千人",
+    "197万人",
+    "19倍",
+    "34km"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "小樽と札幌、100年の差",
+    "callout_value": "19倍",
+    "callout_label": "札幌の100年の伸び",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 43.12,
+     "lon": 141.17,
+     "zoom": 9,
+     "pitch": 55,
+     "bearing_start": -20,
+     "bearing_end": 15,
+     "camera_motion": "fly_in"
+    },
+    "markers": [
+     {
+      "name": "小樽",
+      "lat": 43.1977,
+      "lon": 140.9937,
+      "kind": "city"
+     },
+     {
+      "name": "札幌",
+      "lat": 43.0687,
+      "lon": 141.3508,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国勢調査（総務省統計局）1920・2020年／地理院地図",
+    "source_ids": [
+     0,
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査 時系列データ（市区町村別人口）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "地理院地図／色別標高図・陰影起伏図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "1920年、北海道の小樽は、",
+    "札幌より人口の多い街でした。",
+    "小樽が10万8千人、札幌が10万3千人です。",
+    "それから100年。",
+    "2020年の札幌は197万人、",
+    "小樽は11万1千人です。",
+    "小樽はほぼ同じ数字のまま、",
+    "札幌だけが19倍になりました。",
+    "二つの街のあいだは、わずか34km。",
+    "そこで、何が起きたのでしょうか。"
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "misconception",
+   "narration": "普通は、こう考えますよね。かつての北海道の中心は小樽で、その小樽が衰えたから、札幌が代わりに大きくなった。ところが、小樽の人口が最も多かったのは1964年、約20万7千人です。その翌年、札幌はすでに約79万人。小樽が衰える前から、札幌は先に走り出していました。",
+   "highlight_tokens": [
+    "1964年",
+    "約20万7千人",
+    "約79万人"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "入れ替わりではない",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 43.13,
+     "lon": 141.17,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "小樽運河 倉庫群",
+    "image_caption": "小樽運河と石造倉庫",
+    "secondary_image_query": "札幌 市街地 大通公園 俯瞰",
+    "secondary_image_caption": "札幌の中心市街地",
+    "source_citation": "小樽市統計／国勢調査（総務省統計局）1965年",
+    "source_ids": [
+     0,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査 時系列データ（市区町村別人口）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "小樽市史・小樽市総合博物館（運河館）関連資料",
+      "publisher_or_institution": "小樽市／小樽市総合博物館",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://otarumuseum.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "34kmの間に何があったのか",
+   "subtitle_lines": [
+    "普通は、こう考えますよね。",
+    "かつての北海道の中心は小樽で、",
+    "その小樽が衰えたから、",
+    "札幌が代わりに大きくなった。",
+    "ところが、小樽の人口が最も多かったのは1964年、",
+    "約20万7千人です。",
+    "その翌年、札幌はすでに約79万人。",
+    "小樽が衰える前から、札幌は先に走り出していました。"
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "clue",
+   "narration": "鍵は、この34kmの線路の両端にある、土地の違いです。手がかりは3つ。なぜ北海道の本府は、港のある小樽ではなく、海のない原野に置かれたのか。小樽は、国勢調査のどの年に追い抜かれたのか。そして、小樽の港が傾く前から札幌が伸びたのは、地図のどこに理由があるのか。",
+   "highlight_tokens": [
+    "34km",
+    "本府",
+    "国勢調査",
+    "地図"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "3つの手がかり",
+    "callout_value": "約34km",
+    "callout_label": "札幌〜小樽の線路",
+    "map_style": "std",
+    "map_view": {
+     "lat": 43.13,
+     "lon": 141.17,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "markers": [
+     {
+      "name": "小樽駅",
+      "lat": 43.1977,
+      "lon": 140.9937,
+      "kind": "station"
+     },
+     {
+      "name": "札幌駅",
+      "lat": 43.0687,
+      "lon": 141.3508,
+      "kind": "station"
+     }
+    ],
+    "routes": [
+     {
+      "label": "函館本線",
+      "kind": "rail",
+      "mode_label": "鉄道",
+      "osm_query_name": "函館本線",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 43.1977,
+        "lon": 140.9937
+       },
+       {
+        "lat": 43.165,
+        "lon": 141.044
+       },
+       {
+        "lat": 43.139,
+        "lon": 141.204
+       },
+       {
+        "lat": 43.121,
+        "lon": 141.244
+       },
+       {
+        "lat": 43.082,
+        "lon": 141.307
+       },
+       {
+        "lat": 43.0687,
+        "lon": 141.3508
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土数値情報（鉄道）／地理院地図",
+    "source_ids": [
+     3,
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報（鉄道・行政区域）",
+      "publisher_or_institution": "国土交通省",
+      "year": "近年",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     },
+     {
+      "title": "地理院地図／色別標高図・陰影起伏図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "34kmの間に何があったのか",
+   "subtitle_lines": [
+    "鍵は、この34kmの線路の両端にある、",
+    "土地の違いです。",
+    "手がかりは3つ。",
+    "なぜ北海道の本府は、港のある小樽ではなく、",
+    "海のない原野に置かれたのか。",
+    "小樽は、国勢調査のどの年に追い抜かれたのか。",
+    "そして、小樽の港が傾く前から札幌が伸びたのは、",
+    "地図のどこに理由があるのか。"
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "chapter_title": "同じ10万人だった二つの街",
+   "chapter_subtitle": "1920年、小樽は札幌より人が多かった",
+   "story_beat": "yardstick",
+   "narration": "この動画では、「中心」を4つの物差しに分けます。人口、行政の本拠、金融の本拠、そして港の機能です。まずは人口。1920年、第1回国勢調査での道内の順位は、函館、小樽、札幌の順でした。札幌は3番手です。数字はどれも、当時の市域で数えたものです。",
+   "highlight_tokens": [
+    "4つの物差し",
+    "1920年",
+    "函館",
+    "小樽",
+    "札幌は3番手"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "1920年、札幌は3番手",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 43,
+     "lon": 141,
+     "zoom": 7,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "1920年の人口（当時の市域）",
+     "subtitle": "第1回国勢調査",
+     "unit": "人",
+     "x_axis_label": "人口",
+     "items": [
+      {
+       "label": "函館",
+       "value": 144749,
+       "highlight": false,
+       "note": "約14.5万"
+      },
+      {
+       "label": "小樽",
+       "value": 108113,
+       "highlight": true,
+       "note": "約10.8万"
+      },
+      {
+       "label": "札幌",
+       "value": 102580,
+       "highlight": true,
+       "note": "約10.3万"
+      }
+     ],
+     "footnote": "国勢調査1920年。当時の市域"
+    },
+    "source_citation": "国勢調査（総務省統計局）1920年",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査 時系列データ（市区町村別人口）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "この動画では、「中心」を4つの物差しに分けます。",
+    "人口、行政の本拠、金融の本拠、そして港の機能です。",
+    "まずは人口。",
+    "1920年、第1回国勢調査での道内の順位は、",
+    "函館、小樽、札幌の順でした。",
+    "札幌は3番手です。",
+    "数字はどれも、当時の市域で数えたものです。"
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "chapter_title": "同じ10万人だった二つの街",
+   "story_beat": "evidence",
+   "narration": "いちばん分かりやすい答えは、地形です。小樽駅から札幌駅まで、線路に沿って断面を切ってみます。小樽の市街地は、海から少し入るとすぐ山の斜面にぶつかります。一方の札幌側は、標高20m前後の平らな土地が、ずっと続いています。平地の広さの差は、確かにあります。",
+   "highlight_tokens": [
+    "断面",
+    "山の斜面",
+    "標高20m前後"
+   ],
+   "visual_type": "terrain_profile",
+   "visual_spec": {
+    "headline": "小樽→札幌の標高断面",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 43.13,
+     "lon": 141.17,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "routes": [
+     {
+      "label": "小樽駅→札幌駅",
+      "kind": "road",
+      "mode_label": "断面測線",
+      "waypoints": [
+       {
+        "lat": 43.1977,
+        "lon": 140.9937
+       },
+       {
+        "lat": 43.165,
+        "lon": 141.044
+       },
+       {
+        "lat": 43.139,
+        "lon": 141.204
+       },
+       {
+        "lat": 43.082,
+        "lon": 141.307
+       },
+       {
+        "lat": 43.0687,
+        "lon": 141.3508
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "小樽駅",
+      "lat": 43.1977,
+      "lon": 140.9937,
+      "kind": "station"
+     },
+     {
+      "name": "札幌駅",
+      "lat": 43.0687,
+      "lon": 141.3508,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "地理院地図・標高タイル（国土地理院）",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／色別標高図・陰影起伏図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1920年、小樽は札幌より人が多かった",
+   "subtitle_lines": [
+    "いちばん分かりやすい答えは、地形です。",
+    "小樽駅から札幌駅まで、",
+    "線路に沿って断面を切ってみます。",
+    "小樽の市街地は、",
+    "海から少し入るとすぐ山の斜面にぶつかります。",
+    "一方の札幌側は、標高20m前後の平らな土地が、",
+    "ずっと続いています。",
+    "平地の広さの差は、確かにあります。"
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "chapter_title": "同じ10万人だった二つの街",
+   "story_beat": "scale_compare",
+   "narration": "市の面積で比べると、札幌は約1121平方キロ、小樽は約243平方キロ。山手線の内側に置き換えると、札幌は約18個分、小樽は約4個分です。ただし、海と山に挟まれた小樽の地形は、1920年も今と同じでした。条件が同じなのに、当時は小樽の方が人が多かったのです。",
+   "highlight_tokens": [
+    "約1121平方キロ",
+    "約243平方キロ",
+    "約18個分",
+    "約4個分"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "面積は4.6倍の差",
+    "callout_value": "4.6倍",
+    "callout_label": "札幌÷小樽の面積",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 43.08,
+     "lon": 141.17,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "北海道札幌市",
+       "prefecture": "北海道",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "札幌市 約1121km²",
+       "show_label": true
+      },
+      {
+       "name": "北海道小樽市",
+       "prefecture": "北海道",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "label": "小樽市 約243km²",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "全国都道府県市区町村別面積調（国土地理院）",
+    "source_ids": [
+     1,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／色別標高図・陰影起伏図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国土数値情報（鉄道・行政区域）",
+      "publisher_or_institution": "国土交通省",
+      "year": "近年",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1920年、小樽は札幌より人が多かった",
+   "subtitle_lines": [
+    "市の面積で比べると、",
+    "札幌は約1121平方キロ、",
+    "小樽は約243平方キロ。",
+    "山手線の内側に置き換えると、",
+    "札幌は約18個分、小樽は約4個分です。",
+    "ただし、海と山に挟まれた小樽の地形は、",
+    "1920年も今と同じでした。",
+    "条件が同じなのに、",
+    "当時は小樽の方が人が多かったのです。"
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "chapter_title": "同じ10万人だった二つの街",
+   "story_beat": "twist",
+   "narration": "ここで、引っかかる点があります。平地が少ないから伸びなかった、という説明なら、そもそも1920年に小樽が札幌を上回っていた理由がつきません。同じ山、同じ海のまま、小樽は一度、札幌より大きな街になっていたんです。地形は、答えの半分にしかなりません。",
+   "highlight_tokens": [
+    "1920年",
+    "答えの半分"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "山と海に挟まれた街",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 43.1977,
+     "lon": 140.9937,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "天狗山から見た小樽市街 港",
+    "image_caption": "天狗山から見た小樽の市街地と港",
+    "source_citation": "写真：Wikimedia Commons（ライセンスはクレジット参照）",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "小樽市史・小樽市総合博物館（運河館）関連資料",
+      "publisher_or_institution": "小樽市／小樽市総合博物館",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://otarumuseum.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1920年、小樽は札幌より人が多かった",
+   "subtitle_lines": [
+    "ここで、引っかかる点があります。",
+    "平地が少ないから伸びなかった、",
+    "という説明なら、そもそも1920年に小樽が札幌を",
+    "上回っていた理由がつきません。",
+    "同じ山、同じ海のまま、小樽は一度、",
+    "札幌より大きな街になっていたんです。",
+    "地形は、答えの半分にしかなりません。"
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "chapter_title": "同じ10万人だった二つの街",
+   "story_beat": "scale_compare",
+   "narration": "札幌と小樽を結ぶ函館本線は、約34km。東京駅から横浜駅までの約29kmより、少し長いくらいです。この近さで、一方は横ばい、一方は19倍。しかも札幌側には、もともと港がありません。では、なぜ海のない原野に、北海道の本府が置かれたのでしょうか。",
+   "highlight_tokens": [
+    "約34km",
+    "約29km",
+    "19倍",
+    "本府"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "東京〜横浜より少し長い",
+    "callout_value": "約34km",
+    "callout_label": "東京〜横浜は約29km",
+    "map_style": "std",
+    "map_view": {
+     "lat": 43.13,
+     "lon": 141.17,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "routes": [
+     {
+      "label": "函館本線 約34km",
+      "kind": "rail",
+      "mode_label": "鉄道",
+      "osm_query_name": "函館本線",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 43.1977,
+        "lon": 140.9937
+       },
+       {
+        "lat": 43.165,
+        "lon": 141.044
+       },
+       {
+        "lat": 43.139,
+        "lon": 141.204
+       },
+       {
+        "lat": 43.121,
+        "lon": 141.244
+       },
+       {
+        "lat": 43.082,
+        "lon": 141.307
+       },
+       {
+        "lat": 43.0687,
+        "lon": 141.3508
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "小樽駅",
+      "lat": 43.1977,
+      "lon": 140.9937,
+      "kind": "station"
+     },
+     {
+      "name": "札幌駅",
+      "lat": 43.0687,
+      "lon": 141.3508,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土数値情報（鉄道）／地理院地図",
+    "source_ids": [
+     3,
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報（鉄道・行政区域）",
+      "publisher_or_institution": "国土交通省",
+      "year": "近年",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     },
+     {
+      "title": "地理院地図／色別標高図・陰影起伏図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1920年、小樽は札幌より人が多かった",
+   "subtitle_lines": [
+    "札幌と小樽を結ぶ函館本線は、約34km。",
+    "東京駅から横浜駅までの約29kmより、",
+    "少し長いくらいです。",
+    "この近さで、一方は横ばい、一方は19倍。",
+    "しかも札幌側には、もともと港がありません。",
+    "では、なぜ海のない原野に、",
+    "北海道の本府が置かれたのでしょうか。"
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "chapter_title": "港から34km離れた原野が選ばれた日",
+   "chapter_subtitle": "札幌は、小樽が栄える前から首都だった",
+   "story_beat": "episode",
+   "narration": "話は、開拓使ができる前にさかのぼります。1866年頃、箱館奉行の命を受けた大友亀太郎が、石狩平野で開墾を始めました。このとき掘られた用水路が、大友堀です。のちの創成川で、今も札幌の住所の東と西を分ける基準線になっています。",
+   "highlight_tokens": [
+    "1866年頃",
+    "大友亀太郎",
+    "大友堀",
+    "創成川"
+   ],
+   "visual_type": "map_hydrology",
+   "visual_spec": {
+    "headline": "大友堀から創成川へ",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "lat": 43.07,
+     "lon": 141.36,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "routes": [
+     {
+      "label": "豊平川",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "豊平川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 42.995,
+        "lon": 141.356
+       },
+       {
+        "lat": 43.03,
+        "lon": 141.37
+       },
+       {
+        "lat": 43.056,
+        "lon": 141.373
+       },
+       {
+        "lat": 43.08,
+        "lon": 141.39
+       },
+       {
+        "lat": 43.11,
+        "lon": 141.425
+       }
+      ]
+     },
+     {
+      "label": "創成川（大友堀）",
+      "kind": "diversion",
+      "mode_label": "人工水路",
+      "osm_query_name": "創成川",
+      "highlight_band": true,
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 43.048,
+        "lon": 141.3555
+       },
+       {
+        "lat": 43.062,
+        "lon": 141.356
+       },
+       {
+        "lat": 43.088,
+        "lon": 141.357
+       },
+       {
+        "lat": 43.12,
+        "lon": 141.36
+       }
+      ]
+     }
+    ],
+    "map_overlay": {
+     "eyebrow": "1866年頃〜",
+     "info_cards": [
+      {
+       "title": "創成川",
+       "stat_value": "東西の基準線",
+       "subtext": "原型は大友堀",
+       "lat": 43.07,
+       "lon": 141.3565,
+       "accent_color": "orange"
+      }
+     ]
+    },
+    "source_citation": "札幌市「札幌の歴史」・新札幌市史／地理院地図",
+    "source_ids": [
+     4,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "新札幌市史・札幌市の歴史関連資料",
+      "publisher_or_institution": "札幌市",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     },
+     {
+      "title": "地理院地図／色別標高図・陰影起伏図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "話は、開拓使ができる前にさかのぼります。",
+    "1866年頃、箱館奉行の命を受けた大友亀太郎が、",
+    "石狩平野で開墾を始めました。",
+    "このとき掘られた用水路が、大友堀です。",
+    "のちの創成川で、",
+    "今も札幌の住所の東と西を分ける基準線になっています。"
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "chapter_title": "港から34km離れた原野が選ばれた日",
+   "story_beat": "evidence",
+   "narration": "1869年、明治政府は開拓使を置きます。開拓判官の島義勇は、この原野に本府を築く計画に着手しました。1871年には、開拓使の本庁が札幌に置かれます。明治初めの市街図に描かれているのは、港ではありません。平野のまん中に、碁盤の目で区画された役所の街です。",
+   "highlight_tokens": [
+    "1869年",
+    "島義勇",
+    "1871年",
+    "碁盤の目"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "原野に引かれた碁盤の目",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 43.06,
+     "lon": 141.35,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "archive",
+    "image_query": "札幌 市街図 明治 開拓使 古地図",
+    "image_caption": "明治初期の札幌市街図",
+    "document_meta": {
+     "title": "明治初期 札幌市街図",
+     "publisher": "開拓使",
+     "year": "1870年代",
+     "document_type": "old_map"
+    },
+    "source_citation": "開拓使関係資料（北海道大学附属図書館 北方資料）／国立国会図書館",
+    "source_ids": [
+     6,
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "開拓使・北海道庁関係の公文書と北方資料",
+      "publisher_or_institution": "国立公文書館／北海道大学附属図書館",
+      "year": "1869〜1888",
+      "category": "primary_document",
+      "url": "https://www.digital.archives.go.jp/"
+     },
+     {
+      "title": "国立国会図書館デジタルコレクション（開拓使事業報告ほか）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "明治期〜",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "札幌は、小樽が栄える前から首都だった",
+   "subtitle_lines": [
+    "1869年、明治政府は開拓使を置きます。",
+    "開拓判官の島義勇は、",
+    "この原野に本府を築く計画に着手しました。",
+    "1871年には、開拓使の本庁が札幌に置かれます。",
+    "明治初めの市街図に描かれているのは、",
+    "港ではありません。",
+    "平野のまん中に、碁盤の目で区画された役所の街です。"
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "chapter_title": "港から34km離れた原野が選ばれた日",
+   "story_beat": "evidence",
+   "narration": "札幌の市街は、大通を境に、北を官庁の土地、南を民間の土地に分けて設計されました。大通は、火事の延焼を防ぐ空き地も兼ね、幅はおよそ105m。つまり札幌は、人が集まって自然にできた街ではありません。役所の街として、先に線が引かれた街なんです。",
+   "highlight_tokens": [
+    "大通",
+    "北を官庁",
+    "南を民間",
+    "105m"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "先に線が引かれた街",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 43.06,
+     "lon": 141.35,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "literature_card": {
+     "source_title": "新札幌市史",
+     "author_or_institution": "札幌市教育委員会",
+     "publication_year": "1991",
+     "source_category": "local_history",
+     "excerpt_quote": "大通を境に北側を官地、南側を民地とし、幅およそ105mの大通は火災の延焼を防ぐ空地を兼ねた。",
+     "highlight_phrases": [
+      "北側を官地",
+      "南側を民地",
+      "105m"
+     ],
+     "key_points": [
+      "官民を分ける市街設計",
+      "大通は延焼防止の空地"
+     ],
+     "commentary_focus": "札幌は計画された役所の街",
+     "citation_text": "札幌市教育委員会『新札幌市史』通史編（要旨）",
+     "page_or_section": "開拓使の市街設計（要旨）",
+     "display_style": "paper_excerpt"
+    },
+    "source_citation": "新札幌市史（札幌市）",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "新札幌市史・札幌市の歴史関連資料",
+      "publisher_or_institution": "札幌市",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "札幌は、小樽が栄える前から首都だった",
+   "subtitle_lines": [
+    "札幌の市街は、大通を境に、北を官庁の土地、",
+    "南を民間の土地に分けて設計されました。",
+    "大通は、火事の延焼を防ぐ空き地も兼ね、",
+    "幅はおよそ105m。",
+    "つまり札幌は、",
+    "人が集まって自然にできた街ではありません。",
+    "役所の街として、先に線が引かれた街なんです。"
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "chapter_title": "港から34km離れた原野が選ばれた日",
+   "story_beat": "episode",
+   "narration": "1876年には、札幌農学校が開校します。のちの北海道大学です。時計台として知られる演武場は、1878年に建てられた、この学校の建物でした。人口がまだ少ない原野の街に、役所と、人を育てる学校が先にそろっていきます。この農学校の卒業生が、のちに小樽の港を築くことになります。",
+   "highlight_tokens": [
+    "1876年",
+    "札幌農学校",
+    "1878年",
+    "小樽の港"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "原野に置かれた学校",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 43.0626,
+     "lon": 141.3536,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "札幌市時計台 旧札幌農学校演武場",
+    "image_caption": "旧札幌農学校演武場（札幌市時計台）",
+    "source_citation": "写真：Wikimedia Commons／北海道大学",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "新札幌市史・札幌市の歴史関連資料",
+      "publisher_or_institution": "札幌市",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "札幌は、小樽が栄える前から首都だった",
+   "subtitle_lines": [
+    "1876年には、札幌農学校が開校します。",
+    "のちの北海道大学です。",
+    "時計台として知られる演武場は、",
+    "1878年に建てられた、",
+    "この学校の建物でした。",
+    "人口がまだ少ない原野の街に、役所と、",
+    "人を育てる学校が先にそろっていきます。",
+    "この農学校の卒業生が、",
+    "のちに小樽の港を築くことになります。"
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 2,
+   "chapter_title": "港から34km離れた原野が選ばれた日",
+   "story_beat": "rehook",
+   "narration": "ここで、話がひっくり返ります。札幌は、小樽が栄える前から、北海道の首都でした。それなのに1920年、人口では小樽の方が多かった。役所も大学もない港町が、首都を上回っていたんです。では、その小樽の人口は、いったい何が作ったのでしょうか。",
+   "highlight_tokens": [
+    "首都",
+    "1920年",
+    "港町が首都を上回る"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "首都を上回った港町",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 43.14,
+     "lon": 141.12,
+     "zoom": 10,
+     "pitch": 50,
+     "bearing_start": 30,
+     "bearing_end": -10,
+     "camera_motion": "orbit"
+    },
+    "markers": [
+     {
+      "name": "小樽",
+      "lat": 43.1977,
+      "lon": 140.9937,
+      "kind": "city"
+     },
+     {
+      "name": "札幌",
+      "lat": 43.0687,
+      "lon": 141.3508,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "地理院地図／国勢調査1920年",
+    "source_ids": [
+     1,
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／色別標高図・陰影起伏図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国勢調査 時系列データ（市区町村別人口）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "札幌は、小樽が栄える前から首都だった",
+   "subtitle_lines": [
+    "ここで、話がひっくり返ります。",
+    "札幌は、小樽が栄える前から、北海道の首都でした。",
+    "それなのに1920年、人口では小樽の方が多かった。",
+    "役所も大学もない港町が、首都を上回っていたんです。",
+    "では、その小樽の人口は、",
+    "いったい何が作ったのでしょうか。"
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "chapter_title": "北のウォール街と呼ばれた小樽",
+   "chapter_subtitle": "札幌より人が多かった時代の小樽",
+   "story_beat": "evidence",
+   "narration": "引き金は、1本の鉄道でした。1880年11月、手宮から札幌までの鉄道が開業します。北海道で最初の鉄道です。1904年には函館と小樽が線路で結ばれ、本州から来た人と物は、小樽を通って札幌や内陸へ向かうようになりました。小樽は、北海道の玄関口になっていきます。",
+   "highlight_tokens": [
+    "1880年11月",
+    "手宮",
+    "1904年",
+    "玄関口"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "小樽が玄関口になるまで",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 43.2,
+     "lon": 141,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "timeline_events": [
+     {
+      "year": "1880",
+      "title": "手宮〜札幌に鉄道",
+      "detail": "北海道初の鉄道",
+      "highlight": true
+     },
+     {
+      "year": "1897",
+      "title": "北防波堤着工",
+      "detail": "廣井勇が担う",
+      "highlight": false
+     },
+     {
+      "year": "1904",
+      "title": "函館〜小樽全通",
+      "detail": "本州と直結",
+      "highlight": true
+     },
+     {
+      "year": "1905",
+      "title": "南樺太が日本領",
+      "detail": "樺太航路の拠点",
+      "highlight": false
+     },
+     {
+      "year": "1912",
+      "title": "日銀小樽支店",
+      "detail": "金融街の象徴",
+      "highlight": false
+     },
+     {
+      "year": "1923",
+      "title": "小樽運河完成",
+      "detail": "荷役の拠点",
+      "highlight": false
+     }
+    ],
+    "source_citation": "小樽市総合博物館／小樽市史",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "小樽市史・小樽市総合博物館（運河館）関連資料",
+      "publisher_or_institution": "小樽市／小樽市総合博物館",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://otarumuseum.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "引き金は、1本の鉄道でした。",
+    "1880年11月、",
+    "手宮から札幌までの鉄道が開業します。",
+    "北海道で最初の鉄道です。",
+    "1904年には函館と小樽が線路で結ばれ、",
+    "本州から来た人と物は、",
+    "小樽を通って札幌や内陸へ向かうようになりました。",
+    "小樽は、北海道の玄関口になっていきます。"
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "chapter_title": "北のウォール街と呼ばれた小樽",
+   "story_beat": "payoff",
+   "narration": "先ほどの札幌農学校。その2期生の廣井勇が、小樽の港を守る仕事を任されます。1897年、北防波堤の工事が始まり、1908年に完成しました。全長はおよそ1.3km。冬の荒波を受け止める壁です。札幌で育った技術者が、小樽の港を築いたことになります。",
+   "highlight_tokens": [
+    "廣井勇",
+    "1897年",
+    "1908年",
+    "1.3km"
+   ],
+   "visual_type": "map_coastline_glow",
+   "visual_spec": {
+    "headline": "港を守った防波堤",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 43.199,
+     "lon": 141.008,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "map_overlay": {
+     "show_coastline_highlight": true
+    },
+    "routes": [
+     {
+      "label": "小樽港の海岸線",
+      "kind": "coastline",
+      "mode_label": "海岸線",
+      "waypoints": [
+       {
+        "lat": 43.2135,
+        "lon": 141.0065
+       },
+       {
+        "lat": 43.202,
+        "lon": 141.002
+       },
+       {
+        "lat": 43.196,
+        "lon": 141.0045
+       },
+       {
+        "lat": 43.188,
+        "lon": 141.012
+       },
+       {
+        "lat": 43.18,
+        "lon": 141.023
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "北防波堤",
+      "lat": 43.215,
+      "lon": 141.014,
+      "kind": "port"
+     },
+     {
+      "name": "小樽運河",
+      "lat": 43.1985,
+      "lon": 141.0025,
+      "kind": "port"
+     }
+    ],
+    "source_citation": "小樽市／土木学会資料／地理院地図（空中写真）",
+    "source_ids": [
+     5,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "小樽市史・小樽市総合博物館（運河館）関連資料",
+      "publisher_or_institution": "小樽市／小樽市総合博物館",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://otarumuseum.jp/"
+     },
+     {
+      "title": "地理院地図／色別標高図・陰影起伏図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "札幌より人が多かった時代の小樽",
+   "subtitle_lines": [
+    "先ほどの札幌農学校。",
+    "その2期生の廣井勇が、",
+    "小樽の港を守る仕事を任されます。",
+    "1897年、北防波堤の工事が始まり、",
+    "1908年に完成しました。",
+    "全長はおよそ1.3km。",
+    "冬の荒波を受け止める壁です。",
+    "札幌で育った技術者が、",
+    "小樽の港を築いたことになります。"
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "chapter_title": "北のウォール街と呼ばれた小樽",
+   "story_beat": "episode",
+   "narration": "1912年、小樽の色内に、日本銀行小樽支店が完成します。設計には、東京駅で知られる辰野金吾らが関わりました。周りには銀行や商社の支店が次々に並び、この一帯は、北のウォール街とも呼ばれるようになります。港と鉄道に、金融が加わりました。",
+   "highlight_tokens": [
+    "1912年",
+    "色内",
+    "辰野金吾",
+    "北のウォール街"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "北のウォール街",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 43.194,
+     "lon": 140.9995,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "旧日本銀行小樽支店 金融資料館 外観",
+    "image_caption": "旧日本銀行小樽支店（1912年竣工）",
+    "source_citation": "写真：Wikimedia Commons／小樽市",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "小樽市史・小樽市総合博物館（運河館）関連資料",
+      "publisher_or_institution": "小樽市／小樽市総合博物館",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://otarumuseum.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "札幌より人が多かった時代の小樽",
+   "subtitle_lines": [
+    "1912年、小樽の色内に、",
+    "日本銀行小樽支店が完成します。",
+    "設計には、東京駅で知られる辰野金吾らが関わりました。",
+    "周りには銀行や商社の支店が次々に並び、",
+    "この一帯は、",
+    "北のウォール街とも呼ばれるようになります。",
+    "港と鉄道に、金融が加わりました。"
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "chapter_title": "北のウォール街と呼ばれた小樽",
+   "story_beat": "evidence",
+   "narration": "1905年、ポーツマス条約で南樺太が日本領になると、小樽は樺太への航路の拠点にもなりました。本州から鉄道で小樽へ。小樽から船で樺太へ。人と物が通り抜ける街として、小樽の人口は膨らんでいきます。港と鉄道と金融が、この街でそろいました。",
+   "highlight_tokens": [
+    "1905年",
+    "ポーツマス条約",
+    "南樺太",
+    "通り抜ける街"
+   ],
+   "visual_type": "map_vector_compare",
+   "visual_spec": {
+    "headline": "樺太への通り道",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 44.3,
+     "lon": 141.8,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "map_overlay": {
+     "banner_text": "本州→小樽→樺太",
+     "highlight_regions": [
+      {
+       "name": "北海道小樽市",
+       "prefecture": "北海道",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "小樽",
+       "show_label": true
+      }
+     ]
+    },
+    "routes": [
+     {
+      "label": "函館〜小樽（鉄道）",
+      "kind": "vector_arrow",
+      "mode_label": "鉄道",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 41.7737,
+        "lon": 140.7266
+       },
+       {
+        "lat": 43.1977,
+        "lon": 140.9937
+       }
+      ]
+     },
+     {
+      "label": "小樽〜大泊（航路）",
+      "kind": "vector_arrow",
+      "mode_label": "航路",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 43.205,
+        "lon": 141.01
+       },
+       {
+        "lat": 46.635,
+        "lon": 142.775
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "函館",
+      "lat": 41.7737,
+      "lon": 140.7266,
+      "kind": "port"
+     },
+     {
+      "name": "小樽",
+      "lat": 43.1977,
+      "lon": 140.9937,
+      "kind": "port"
+     }
+    ],
+    "source_citation": "アジア歴史資料センター（樺太関係資料）／小樽市史",
+    "source_ids": [
+     7,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "アジア歴史資料センター（樺太関係・ポーツマス条約後の行政資料）",
+      "publisher_or_institution": "国立公文書館アジア歴史資料センター",
+      "year": "1905〜1945",
+      "category": "primary_document",
+      "url": "https://www.jacar.archives.go.jp/"
+     },
+     {
+      "title": "小樽市史・小樽市総合博物館（運河館）関連資料",
+      "publisher_or_institution": "小樽市／小樽市総合博物館",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://otarumuseum.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "札幌より人が多かった時代の小樽",
+   "subtitle_lines": [
+    "1905年、ポーツマス条約で南樺太が日本領になると、",
+    "小樽は樺太への航路の拠点にもなりました。",
+    "本州から鉄道で小樽へ。",
+    "小樽から船で樺太へ。",
+    "人と物が通り抜ける街として、",
+    "小樽の人口は膨らんでいきます。",
+    "港と鉄道と金融が、この街でそろいました。"
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 3,
+   "chapter_title": "北のウォール街と呼ばれた小樽",
+   "story_beat": "episode",
+   "narration": "1923年には、小樽運河が完成します。沖に停めた船から、はしけで荷を運び、運河沿いの石造倉庫へ。今の観光地の風景は、この荷役の仕組みの跡です。そんな小樽が傾いた理由として、よく語られる説があります。樺太を失い、港が衰えたから、という説です。",
+   "highlight_tokens": [
+    "1923年",
+    "小樽運河",
+    "はしけ",
+    "樺太を失い"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "運河は荷役の跡",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 43.1985,
+     "lon": 141.0025,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "小樽運河 石造倉庫 歴史",
+    "image_caption": "小樽運河沿いの石造倉庫群",
+    "source_citation": "写真：Wikimedia Commons／小樽市総合博物館 運河館",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "小樽市史・小樽市総合博物館（運河館）関連資料",
+      "publisher_or_institution": "小樽市／小樽市総合博物館",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://otarumuseum.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "札幌より人が多かった時代の小樽",
+   "subtitle_lines": [
+    "1923年には、小樽運河が完成します。",
+    "沖に停めた船から、はしけで荷を運び、",
+    "運河沿いの石造倉庫へ。",
+    "今の観光地の風景は、この荷役の仕組みの跡です。",
+    "そんな小樽が傾いた理由として、",
+    "よく語られる説があります。",
+    "樺太を失い、港が衰えたから、という説です。"
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "chapter_title": "「樺太を失ったから」説を検証する",
+   "chapter_subtitle": "小樽の衰退と札幌の躍進は、連動していたのか",
+   "story_beat": "counter_argument",
+   "narration": "この説が正しいなら、順番はこうなるはずです。まず港が傾き、小樽の人口が減る。そのあとで、札幌が小樽を追い抜く。樺太への航路が途絶えたのは、1945年8月、ソ連軍の侵攻のときです。追い抜きがそれより後なら、この説は成り立ちます。",
+   "highlight_tokens": [
+    "順番",
+    "1945年8月",
+    "追い抜き"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "説が成り立つ順番",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 43.2,
+     "lon": 141,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "illustration",
+    "illustration_style": "editorial_diagram",
+    "illustration_prompt": "Editorial diagram in muted colors: a small harbor town squeezed between dark hills and a cold northern sea on the left, a steamship turning away from the harbor, and a broad flat plain with a growing grid city on the right, connected by a single railway line, clean flat shapes, no text, no numbers",
+    "image_query": "港の衰退と都市の成長の関係 図解",
+    "image_caption": "「港の衰退→追い抜き」の想定（イメージ）",
+    "diagram_callouts": [
+     {
+      "label": "①港が傾く",
+      "detail": "1945年に樺太航路途絶",
+      "highlight": false
+     },
+     {
+      "label": "②小樽が減る",
+      "detail": "人口が頭打ちに",
+      "highlight": false
+     },
+     {
+      "label": "③札幌が抜く",
+      "detail": "説ならこの順番",
+      "highlight": true
+     }
+    ],
+    "source_citation": "アジア歴史資料センター（樺太関係資料）",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "アジア歴史資料センター（樺太関係・ポーツマス条約後の行政資料）",
+      "publisher_or_institution": "国立公文書館アジア歴史資料センター",
+      "year": "1905〜1945",
+      "category": "primary_document",
+      "url": "https://www.jacar.archives.go.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "この説が正しいなら、順番はこうなるはずです。",
+    "まず港が傾き、小樽の人口が減る。",
+    "そのあとで、札幌が小樽を追い抜く。",
+    "樺太への航路が途絶えたのは、1945年8月、",
+    "ソ連軍の侵攻のときです。",
+    "追い抜きがそれより後なら、この説は成り立ちます。"
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "chapter_title": "「樺太を失ったから」説を検証する",
+   "story_beat": "evidence",
+   "narration": "国勢調査の年次で並べてみます。1920年は、小樽が上。ところが1930年の国勢調査では、札幌がすでに小樽を上回っています。樺太航路が途絶える、15年以上も前です。順番が、合いません。港が衰えたから抜かれた、という説では、この追い抜きを説明できないんです。",
+   "highlight_tokens": [
+    "1920年",
+    "1930年",
+    "15年以上も前",
+    "順番が合いません"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "追い抜きは1945年より前",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 43.13,
+     "lon": 141.17,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "小樽と札幌の人口",
+     "subtitle": "国勢調査・当時の市域",
+     "unit": "人",
+     "y_axis_label": "人口",
+     "x_axis_label": "調査年",
+     "items": [
+      {
+       "label": "1920 小樽",
+       "value": 108113,
+       "highlight": false
+      },
+      {
+       "label": "1920 札幌",
+       "value": 102580,
+       "highlight": false
+      },
+      {
+       "label": "1930 小樽",
+       "value": 144887,
+       "highlight": false
+      },
+      {
+       "label": "1930 札幌",
+       "value": 168576,
+       "highlight": true
+      }
+     ],
+     "annotations": [
+      {
+       "label": "1945",
+       "text": "樺太航路が途絶",
+       "color": "red"
+      }
+     ],
+     "footnote": "国勢調査（総務省統計局）。当時の市域"
+    },
+    "source_citation": "国勢調査（総務省統計局 e-Stat）1920・1930年",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査 時系列データ（市区町村別人口）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "小樽の衰退と札幌の躍進は、連動していたのか",
+   "subtitle_lines": [
+    "国勢調査の年次で並べてみます。",
+    "1920年は、小樽が上。",
+    "ところが1930年の国勢調査では、",
+    "札幌がすでに小樽を上回っています。",
+    "樺太航路が途絶える、15年以上も前です。",
+    "順番が、合いません。",
+    "港が衰えたから抜かれた、という説では、",
+    "この追い抜きを説明できないんです。"
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "chapter_title": "「樺太を失ったから」説を検証する",
+   "story_beat": "evidence",
+   "narration": "港の側にも、もう一つの事実があります。1892年、室蘭と岩見沢を結ぶ鉄道が開通しました。空知の炭鉱で掘った石炭は、小樽だけでなく、室蘭からも積み出せるようになります。小樽は、唯一の出口ではなくなっていく。それでも1920年まで、小樽の人口は伸び続けました。",
+   "highlight_tokens": [
+    "1892年",
+    "室蘭",
+    "岩見沢",
+    "唯一の出口ではなくなる"
+   ],
+   "visual_type": "map_vector_compare",
+   "visual_spec": {
+    "headline": "石炭の出口は2つに",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 42.8,
+     "lon": 141.35,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "map_overlay": {
+     "banner_text": "空知の石炭、出口は小樽と室蘭",
+     "highlight_regions": [
+      {
+       "name": "北海道小樽市",
+       "prefecture": "北海道",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "小樽",
+       "show_label": true
+      },
+      {
+       "name": "北海道室蘭市",
+       "prefecture": "北海道",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "label": "室蘭",
+       "show_label": true
+      }
+     ]
+    },
+    "routes": [
+     {
+      "label": "岩見沢→札幌→小樽",
+      "kind": "vector_arrow",
+      "mode_label": "鉄道",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 43.1961,
+        "lon": 141.7597
+       },
+       {
+        "lat": 43.0687,
+        "lon": 141.3508
+       },
+       {
+        "lat": 43.1977,
+        "lon": 140.9937
+       }
+      ]
+     },
+     {
+      "label": "岩見沢→室蘭（1892年）",
+      "kind": "vector_arrow",
+      "mode_label": "鉄道",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 43.1961,
+        "lon": 141.7597
+       },
+       {
+        "lat": 42.317,
+        "lon": 140.974
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "岩見沢",
+      "lat": 43.1961,
+      "lon": 141.7597,
+      "kind": "station"
+     },
+     {
+      "name": "小樽",
+      "lat": 43.1977,
+      "lon": 140.9937,
+      "kind": "port"
+     },
+     {
+      "name": "室蘭",
+      "lat": 42.317,
+      "lon": 140.974,
+      "kind": "port"
+     }
+    ],
+    "source_citation": "鉄道史資料／国土数値情報（鉄道）",
+    "source_ids": [
+     3,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報（鉄道・行政区域）",
+      "publisher_or_institution": "国土交通省",
+      "year": "近年",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     },
+     {
+      "title": "小樽市史・小樽市総合博物館（運河館）関連資料",
+      "publisher_or_institution": "小樽市／小樽市総合博物館",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://otarumuseum.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "小樽の衰退と札幌の躍進は、連動していたのか",
+   "subtitle_lines": [
+    "港の側にも、もう一つの事実があります。",
+    "1892年、室蘭と岩見沢を結ぶ鉄道が開通しました。",
+    "空知の炭鉱で掘った石炭は、小樽だけでなく、",
+    "室蘭からも積み出せるようになります。",
+    "小樽は、唯一の出口ではなくなっていく。",
+    "それでも1920年まで、小樽の人口は伸び続けました。"
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "chapter_title": "「樺太を失ったから」説を検証する",
+   "story_beat": "twist",
+   "narration": "さらに、樺太を失ったあとも、小樽の人口は減っていません。小樽市の統計で人口が最も多かったのは、1964年の約20万7千人。戦後しばらく、小樽はむしろ増え続けていたんです。小樽が抜かれたのは、衰えたからではありませんでした。",
+   "highlight_tokens": [
+    "1964年",
+    "約20万7千人",
+    "増え続けていた"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "小樽のピークは戦後",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 43.1977,
+     "lon": 140.9937,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "line",
+     "title": "小樽市の人口",
+     "unit": "人",
+     "y_axis_label": "人口",
+     "x_axis_label": "年",
+     "items": [
+      {
+       "label": "1920",
+       "value": 108113,
+       "highlight": false
+      },
+      {
+       "label": "1930",
+       "value": 144887,
+       "highlight": false
+      },
+      {
+       "label": "1964",
+       "value": 207093,
+       "highlight": true,
+       "note": "最多"
+      },
+      {
+       "label": "2020",
+       "value": 111299,
+       "highlight": false
+      }
+     ],
+     "annotations": [
+      {
+       "label": "1945",
+       "text": "樺太航路途絶",
+       "color": "red"
+      }
+     ],
+     "footnote": "1964年は小樽市統計、他は国勢調査"
+    },
+    "source_citation": "小樽市統計資料／国勢調査（総務省統計局）",
+    "source_ids": [
+     5,
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "小樽市史・小樽市総合博物館（運河館）関連資料",
+      "publisher_or_institution": "小樽市／小樽市総合博物館",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://otarumuseum.jp/"
+     },
+     {
+      "title": "国勢調査 時系列データ（市区町村別人口）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "小樽の衰退と札幌の躍進は、連動していたのか",
+   "subtitle_lines": [
+    "さらに、樺太を失ったあとも、",
+    "小樽の人口は減っていません。",
+    "小樽市の統計で人口が最も多かったのは、",
+    "1964年の約20万7千人。",
+    "戦後しばらく、小樽はむしろ増え続けていたんです。",
+    "小樽が抜かれたのは、衰えたからではありませんでした。"
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 4,
+   "chapter_title": "「樺太を失ったから」説を検証する",
+   "story_beat": "clue",
+   "narration": "では、問いを置き直します。小樽が落ちたのではなく、札幌が上へ伸びていった。だとすれば、札幌は何を手にしていたのでしょうか。手がかりは、札幌に集まった二つの建物にあります。一つは、赤れんがの庁舎。もう一つは、銀行の本店です。",
+   "highlight_tokens": [
+    "札幌が上へ伸びた",
+    "赤れんがの庁舎",
+    "銀行の本店"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "札幌に集まった二つ",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 43.0637,
+     "lon": 141.3478,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "北海道庁旧本庁舎 赤れんが庁舎",
+    "image_caption": "北海道庁旧本庁舎",
+    "secondary_image_query": "北海道拓殖銀行 本店 札幌 歴史写真",
+    "secondary_image_caption": "北海道拓殖銀行本店（札幌）",
+    "source_citation": "写真：Wikimedia Commons／北海道",
+    "source_ids": [
+     6,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "開拓使・北海道庁関係の公文書と北方資料",
+      "publisher_or_institution": "国立公文書館／北海道大学附属図書館",
+      "year": "1869〜1888",
+      "category": "primary_document",
+      "url": "https://www.digital.archives.go.jp/"
+     },
+     {
+      "title": "新札幌市史・札幌市の歴史関連資料",
+      "publisher_or_institution": "札幌市",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "小樽の衰退と札幌の躍進は、連動していたのか",
+   "subtitle_lines": [
+    "では、問いを置き直します。",
+    "小樽が落ちたのではなく、札幌が上へ伸びていった。",
+    "だとすれば、札幌は何を手にしていたのでしょうか。",
+    "手がかりは、札幌に集まった二つの建物にあります。",
+    "一つは、赤れんがの庁舎。",
+    "もう一つは、銀行の本店です。"
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "chapter_title": "道庁と銀行が選んだ場所",
+   "chapter_subtitle": "決める街と、通り過ぎる街",
+   "story_beat": "episode",
+   "narration": "1882年、開拓使は廃止され、北海道は札幌・函館・根室の3つの県に分けられます。わずか4年後の1886年、3県は廃止され、北海道庁が札幌に置かれました。1888年には、赤れんがの本庁舎が完成します。行政の本拠は、一度ばらけたあと、再び札幌へ戻ったんです。",
+   "highlight_tokens": [
+    "1882年",
+    "3つの県",
+    "1886年",
+    "北海道庁",
+    "1888年"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "行政は再び札幌へ",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 43.0637,
+     "lon": 141.3478,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "archive",
+    "image_query": "北海道庁 設置 明治19年 公文書",
+    "image_caption": "北海道庁設置に関する公文書",
+    "document_meta": {
+     "title": "北海道庁設置に関する公文書",
+     "publisher": "国立公文書館",
+     "year": "1886",
+     "document_type": "official_record"
+    },
+    "source_citation": "国立公文書館／北海道庁関係資料",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "開拓使・北海道庁関係の公文書と北方資料",
+      "publisher_or_institution": "国立公文書館／北海道大学附属図書館",
+      "year": "1869〜1888",
+      "category": "primary_document",
+      "url": "https://www.digital.archives.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1882年、開拓使は廃止され、",
+    "北海道は札幌・函館・根室の3つの県に分けられます。",
+    "わずか4年後の1886年、3県は廃止され、",
+    "北海道庁が札幌に置かれました。",
+    "1888年には、赤れんがの本庁舎が完成します。",
+    "行政の本拠は、一度ばらけたあと、",
+    "再び札幌へ戻ったんです。"
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "chapter_title": "道庁と銀行が選んだ場所",
+   "story_beat": "evidence",
+   "narration": "金融の本拠は、どうでしょうか。1899年、北海道拓殖銀行法が公布され、翌1900年に北海道拓殖銀行が設立されます。目的は、北海道の開拓に資金を出すこと。その本店が置かれたのは、札幌でした。道庁と、道内の大手銀行の本店が、同じ街にそろったことになります。",
+   "highlight_tokens": [
+    "1899年",
+    "北海道拓殖銀行法",
+    "1900年",
+    "本店",
+    "札幌"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "銀行の本店も札幌に",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 43.0637,
+     "lon": 141.3478,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "literature_card": {
+     "source_title": "北海道拓殖銀行法",
+     "author_or_institution": "帝国議会（官報掲載）",
+     "publication_year": "1899",
+     "source_category": "primary_document",
+     "excerpt_quote": "北海道拓殖銀行は、北海道の拓殖事業に資本を供給することを目的とする。",
+     "highlight_phrases": [
+      "拓殖事業",
+      "資本を供給"
+     ],
+     "key_points": [
+      "1900年設立",
+      "本店は札幌"
+     ],
+     "commentary_focus": "開拓の資金も札幌から",
+     "citation_text": "北海道拓殖銀行法（1899年）第1条の現代語要旨／国立国会図書館デジタルコレクション",
+     "page_or_section": "第1条（現代語要旨）",
+     "display_style": "quote_card"
+    },
+    "source_citation": "北海道拓殖銀行法（1899年）／新札幌市史",
+    "source_ids": [
+     8,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション（開拓使事業報告ほか）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "明治期〜",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "新札幌市史・札幌市の歴史関連資料",
+      "publisher_or_institution": "札幌市",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "決める街と、通り過ぎる街",
+   "subtitle_lines": [
+    "金融の本拠は、どうでしょうか。",
+    "1899年、北海道拓殖銀行法が公布され、",
+    "翌1900年に北海道拓殖銀行が設立されます。",
+    "目的は、北海道の開拓に資金を出すこと。",
+    "その本店が置かれたのは、札幌でした。",
+    "道庁と、道内の大手銀行の本店が、",
+    "同じ街にそろったことになります。"
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 5,
+   "chapter_title": "道庁と銀行が選んだ場所",
+   "story_beat": "evidence",
+   "narration": "小樽にあったのは、日本銀行の支店と、銀行や商社の支店でした。札幌にあったのは、道庁と、銀行の本店です。物を動かす街と、決める街。北海道の人口に占める札幌の割合は、1920年の約4%から、2020年には約38%へ。今では道民のおよそ5人に2人が、札幌に住んでいます。",
+   "highlight_tokens": [
+    "支店",
+    "本店",
+    "決める街",
+    "約4%",
+    "約38%",
+    "5人に2人"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "道民の5人に2人が札幌",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 43.5,
+     "lon": 142.5,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "北海道の人口に占める札幌市の割合",
+     "unit": "%",
+     "y_axis_label": "割合",
+     "x_axis_label": "調査年",
+     "items": [
+      {
+       "label": "1920",
+       "value": 4.3,
+       "highlight": false
+      },
+      {
+       "label": "2020",
+       "value": 37.8,
+       "highlight": true
+      }
+     ],
+     "footnote": "国勢調査。当時の市域"
+    },
+    "source_citation": "国勢調査（総務省統計局）1920・2020年",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査 時系列データ（市区町村別人口）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "決める街と、通り過ぎる街",
+   "subtitle_lines": [
+    "小樽にあったのは、日本銀行の支店と、",
+    "銀行や商社の支店でした。",
+    "札幌にあったのは、道庁と、銀行の本店です。",
+    "物を動かす街と、決める街。",
+    "北海道の人口に占める札幌の割合は、",
+    "1920年の約4%から、",
+    "2020年には約38%へ。",
+    "今では道民のおよそ5人に2人が、札幌に住んでいます。"
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 5,
+   "chapter_title": "道庁と銀行が選んだ場所",
+   "story_beat": "rehook",
+   "narration": "ここで一度、立ち止まって考えてみてください。役所と銀行の本店だけで、人口は197万人まで増えるでしょうか。1965年の札幌は約79万人。そこから2020年までに、さらに120万人近く増えています。この人たちは、いったいどこに住んだのでしょうか。",
+   "highlight_tokens": [
+    "197万人",
+    "約79万人",
+    "120万人近く",
+    "どこに住んだ"
+   ],
+   "visual_type": "map_aerial",
+   "visual_spec": {
+    "headline": "120万人はどこへ？",
+    "callout_value": "約118万人",
+    "callout_label": "1965→2020の増加",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 43.06,
+     "lon": 141.35,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "札幌駅",
+      "lat": 43.0687,
+      "lon": 141.3508,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国勢調査1965・2020年／地理院地図（空中写真）",
+    "source_ids": [
+     0,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査 時系列データ（市区町村別人口）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "空中写真閲覧（米軍撮影 1947〜48年ほか）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜現在",
+      "category": "aerial_photo",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "決める街と、通り過ぎる街",
+   "subtitle_lines": [
+    "ここで一度、立ち止まって考えてみてください。",
+    "役所と銀行の本店だけで、",
+    "人口は197万人まで増えるでしょうか。",
+    "1965年の札幌は約79万人。",
+    "そこから2020年までに、",
+    "さらに120万人近く増えています。",
+    "この人たちは、いったいどこに住んだのでしょうか。"
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 6,
+   "chapter_title": "地図を重ねると見えてくる漏斗",
+   "chapter_subtitle": "小樽は入口、札幌は受け皿",
+   "story_beat": "evidence",
+   "narration": "米軍が1947年から48年にかけて撮った空中写真と、今の地図を重ねます。戦後まもない札幌の市街地は、駅と大通のまわりに固まっていました。今は北へ、東へ、南へと、扇状地と平野いっぱいに広がっています。田畑だった場所が、そのまま住宅地に置き換わりました。",
+   "highlight_tokens": [
+    "1947年",
+    "空中写真",
+    "扇状地",
+    "住宅地"
+   ],
+   "visual_type": "map_historical_compare",
+   "visual_spec": {
+    "headline": "平野を埋めた札幌",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "lat": 43.0687,
+     "lon": 141.3508,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "markers": [
+     {
+      "name": "札幌駅",
+      "lat": 43.0687,
+      "lon": 141.3508,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 空中写真（米軍撮影 1947〜48年）／地理院タイル",
+    "source_ids": [
+     2,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "空中写真閲覧（米軍撮影 1947〜48年ほか）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜現在",
+      "category": "aerial_photo",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     },
+     {
+      "title": "地理院地図／色別標高図・陰影起伏図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "米軍が1947年から48年にかけて撮った空中写真と、",
+    "今の地図を重ねます。",
+    "戦後まもない札幌の市街地は、",
+    "駅と大通のまわりに固まっていました。",
+    "今は北へ、東へ、南へと、",
+    "扇状地と平野いっぱいに広がっています。",
+    "田畑だった場所が、そのまま住宅地に置き換わりました。"
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 6,
+   "chapter_title": "地図を重ねると見えてくる漏斗",
+   "story_beat": "evidence",
+   "narration": "同じ縮尺で、小樽も重ねてみます。市街地は、海と山のあいだの細い帯から、ほとんどはみ出していません。広がった先は、山の斜面と谷筋です。人口が20万人に届いたとき、小樽にはその先を受け止める平らな土地が、ほとんど残っていませんでした。",
+   "highlight_tokens": [
+    "細い帯",
+    "山の斜面",
+    "谷筋",
+    "20万人"
+   ],
+   "visual_type": "map_historical_compare",
+   "visual_spec": {
+    "headline": "帯からはみ出せない小樽",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "lat": 43.1977,
+     "lon": 140.9937,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "markers": [
+     {
+      "name": "小樽駅",
+      "lat": 43.1977,
+      "lon": 140.9937,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 空中写真（米軍撮影 1947〜48年）／地理院タイル",
+    "source_ids": [
+     2,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "空中写真閲覧（米軍撮影 1947〜48年ほか）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜現在",
+      "category": "aerial_photo",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     },
+     {
+      "title": "地理院地図／色別標高図・陰影起伏図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "小樽は入口、札幌は受け皿",
+   "subtitle_lines": [
+    "同じ縮尺で、小樽も重ねてみます。",
+    "市街地は、海と山のあいだの細い帯から、",
+    "ほとんどはみ出していません。",
+    "広がった先は、山の斜面と谷筋です。",
+    "人口が20万人に届いたとき、",
+    "小樽にはその先を受け止める平らな土地が、",
+    "ほとんど残っていませんでした。"
+   ]
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 6,
+   "chapter_title": "地図を重ねると見えてくる漏斗",
+   "story_beat": "aha_reveal",
+   "narration": "冒頭で見た、あの34kmの線路。これを、地形の上でもう一度なぞります。重ねてみると——。小樽は、海と山に挟まれた漏斗の細い口。札幌は、その先に広がる受け皿です。物は小樽を通り抜け、人は札幌にとどまりました。",
+   "highlight_tokens": [
+    "34km",
+    "漏斗の細い口",
+    "受け皿"
+   ],
+   "visual_type": "map_vector_compare",
+   "visual_spec": {
+    "headline": "小樽は入口、札幌は受け皿",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 43.13,
+     "lon": 141.17,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "map_overlay": {
+     "banner_text": "漏斗の口と受け皿",
+     "highlight_regions": [
+      {
+       "name": "北海道小樽市",
+       "prefecture": "北海道",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "label": "入口：小樽",
+       "show_label": true
+      },
+      {
+       "name": "北海道札幌市",
+       "prefecture": "北海道",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "受け皿：札幌",
+       "show_label": true
+      }
+     ]
+    },
+    "routes": [
+     {
+      "label": "小樽港→札幌",
+      "kind": "vector_arrow",
+      "mode_label": "鉄道",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 43.1985,
+        "lon": 141.0025
+       },
+       {
+        "lat": 43.139,
+        "lon": 141.204
+       },
+       {
+        "lat": 43.0687,
+        "lon": 141.3508
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "小樽港",
+      "lat": 43.1985,
+      "lon": 141.0025,
+      "kind": "port"
+     },
+     {
+      "name": "札幌駅",
+      "lat": 43.0687,
+      "lon": 141.3508,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "地理院地図・標高タイル／国土数値情報（鉄道）",
+    "source_ids": [
+     1,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／色別標高図・陰影起伏図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国土数値情報（鉄道・行政区域）",
+      "publisher_or_institution": "国土交通省",
+      "year": "近年",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "小樽は入口、札幌は受け皿",
+   "subtitle_lines": [
+    "冒頭で見た、あの34kmの線路。",
+    "これを、地形の上でもう一度なぞります。",
+    "重ねてみると——。",
+    "小樽は、海と山に挟まれた漏斗の細い口。",
+    "札幌は、その先に広がる受け皿です。",
+    "物は小樽を通り抜け、人は札幌にとどまりました。"
+   ]
+  },
+  {
+   "scene_id": "s31",
+   "chapter_no": 6,
+   "chapter_title": "地図を重ねると見えてくる漏斗",
+   "story_beat": "episode",
+   "narration": "1970年の国勢調査で、札幌は初めて100万人を超えました。101万123人です。1971年12月には地下鉄南北線が開業し、翌1972年2月には冬季オリンピック。同じ年の4月、札幌は政令指定都市になります。街が平野へ広がる時期に、交通と行政の投資が重なりました。",
+   "highlight_tokens": [
+    "1970年",
+    "101万123人",
+    "1971年12月",
+    "1972年",
+    "政令指定都市"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "100万都市への5年",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 43.06,
+     "lon": 141.35,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "timeline_events": [
+     {
+      "year": "1965",
+      "title": "人口 約79万人",
+      "detail": "小樽の約4倍",
+      "highlight": false
+     },
+     {
+      "year": "1970",
+      "title": "100万人突破",
+      "detail": "101万123人",
+      "highlight": true
+     },
+     {
+      "year": "1971",
+      "title": "地下鉄南北線",
+      "detail": "12月に開業",
+      "highlight": false
+     },
+     {
+      "year": "1972",
+      "title": "冬季五輪",
+      "detail": "2月に開催",
+      "highlight": false
+     },
+     {
+      "year": "1972",
+      "title": "政令指定都市",
+      "detail": "4月に移行",
+      "highlight": true
+     }
+    ],
+    "source_citation": "国勢調査（総務省統計局）／札幌市",
+    "source_ids": [
+     0,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査 時系列データ（市区町村別人口）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "新札幌市史・札幌市の歴史関連資料",
+      "publisher_or_institution": "札幌市",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "小樽は入口、札幌は受け皿",
+   "subtitle_lines": [
+    "1970年の国勢調査で、",
+    "札幌は初めて100万人を超えました。",
+    "101万123人です。",
+    "1971年12月には地下鉄南北線が開業し、",
+    "翌1972年2月には冬季オリンピック。",
+    "同じ年の4月、札幌は政令指定都市になります。",
+    "街が平野へ広がる時期に、",
+    "交通と行政の投資が重なりました。"
+   ]
+  },
+  {
+   "scene_id": "s32",
+   "chapter_no": 6,
+   "chapter_title": "地図を重ねると見えてくる漏斗",
+   "story_beat": "twist",
+   "narration": "ただし、札幌の19倍という数字には、注意すべき中身があります。合併です。札幌は1950年から1967年にかけて、白石村、琴似町、豊平町、手稲町など、周りの町村を次々に編入しました。100年前の札幌と今の札幌は、同じ広さではないんです。",
+   "highlight_tokens": [
+    "19倍",
+    "合併",
+    "1950年",
+    "1967年",
+    "同じ広さではない"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "19倍には合併が含まれる",
+    "callout_value": "1950〜67",
+    "callout_label": "周辺町村を編入",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 43.06,
+     "lon": 141.3,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "北海道札幌市",
+       "prefecture": "北海道",
+       "admin_level": "municipality",
+       "style": "dashed_outline",
+       "label": "今の札幌市",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "新札幌市史／国土数値情報（行政区域）",
+    "source_ids": [
+     4,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "新札幌市史・札幌市の歴史関連資料",
+      "publisher_or_institution": "札幌市",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     },
+     {
+      "title": "国土数値情報（鉄道・行政区域）",
+      "publisher_or_institution": "国土交通省",
+      "year": "近年",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "小樽は入口、札幌は受け皿",
+   "subtitle_lines": [
+    "ただし、札幌の19倍という数字には、",
+    "注意すべき中身があります。",
+    "合併です。",
+    "札幌は1950年から1967年にかけて、",
+    "白石村、琴似町、豊平町、手稲町など、",
+    "周りの町村を次々に編入しました。",
+    "100年前の札幌と今の札幌は、",
+    "同じ広さではないんです。"
+   ]
+  },
+  {
+   "scene_id": "s33",
+   "chapter_no": 7,
+   "chapter_title": "19倍を測り直す",
+   "chapter_subtitle": "合併を除いても、なお残る差",
+   "story_beat": "counter_argument",
+   "narration": "そこで、合併が終わったあとの1970年から、2020年までで比べ直します。この50年、札幌の市域はほとんど変わっていません。札幌は101万人から197万人へ、約2倍。同じ期間に、小樽は約19万人から11万人へ減りました。合併を除いても、差ははっきり残ります。",
+   "highlight_tokens": [
+    "1970年",
+    "約2倍",
+    "約19万人",
+    "11万人",
+    "差は残る"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "同じ市域でも約2倍",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 43.13,
+     "lon": 141.17,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "1970年と2020年の人口",
+     "subtitle": "札幌は1967年以降、合併なし",
+     "unit": "人",
+     "x_axis_label": "人口",
+     "items": [
+      {
+       "label": "札幌 1970",
+       "value": 1010123,
+       "highlight": false
+      },
+      {
+       "label": "札幌 2020",
+       "value": 1973395,
+       "highlight": true
+      },
+      {
+       "label": "小樽 1970",
+       "value": 191856,
+       "highlight": false,
+       "note": "約19万"
+      },
+      {
+       "label": "小樽 2020",
+       "value": 111299,
+       "highlight": true
+      }
+     ],
+     "footnote": "国勢調査（総務省統計局）"
+    },
+    "source_citation": "国勢調査（総務省統計局）1970・2020年",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査 時系列データ（市区町村別人口）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "そこで、合併が終わったあとの1970年から、",
+    "2020年までで比べ直します。",
+    "この50年、札幌の市域はほとんど変わっていません。",
+    "札幌は101万人から197万人へ、約2倍。",
+    "同じ期間に、",
+    "小樽は約19万人から11万人へ減りました。",
+    "合併を除いても、差ははっきり残ります。"
+   ]
+  },
+  {
+   "scene_id": "s34",
+   "chapter_no": 7,
+   "chapter_title": "19倍を測り直す",
+   "story_beat": "scale_compare",
+   "narration": "東京ドームの観客、約5万5千人で数えてみます。札幌の197万人は、ドーム約36杯分。小樽の11万人は、約2杯分です。夜の北海道を見ると、光は札幌のまわりに大きく固まり、小樽はその西の端で、海沿いに細く光っています。",
+   "highlight_tokens": [
+    "東京ドーム",
+    "約36杯分",
+    "約2杯分",
+    "海沿いに細く"
+   ],
+   "visual_type": "map_night_lights",
+   "visual_spec": {
+    "headline": "光は札幌に固まる",
+    "map_style": "night_lights",
+    "map_view": {
+     "lat": 43,
+     "lon": 141.6,
+     "zoom": 7,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "night_lights": {
+     "eyebrow": "2020年 国勢調査",
+     "use_viirs_backdrop": true,
+     "dim_non_highlighted": true,
+     "highlight_prefectures": [
+      "北海道"
+     ],
+     "featured_cities": [
+      {
+       "name": "札幌",
+       "lat": 43.0687,
+       "lon": 141.3508,
+       "population_label": "197万人",
+       "highlight": true,
+       "reveal_order": 1,
+       "side": "right"
+      },
+      {
+       "name": "小樽",
+       "lat": 43.1977,
+       "lon": 140.9937,
+       "population_label": "11万人",
+       "highlight": true,
+       "reveal_order": 2,
+       "side": "left"
+      },
+      {
+       "name": "函館",
+       "lat": 41.7737,
+       "lon": 140.7266,
+       "population_label": "25万人",
+       "highlight": false,
+       "reveal_order": 3,
+       "side": "left"
+      }
+     ],
+     "comparison_stats": [
+      {
+       "label": "札幌",
+       "value": "ドーム約36杯",
+       "accent_color": "gold",
+       "highlight": true
+      },
+      {
+       "label": "小樽",
+       "value": "ドーム約2杯",
+       "accent_color": "cyan",
+       "highlight": false
+      }
+     ],
+     "definition_note": "東京ドーム1杯＝約5.5万人で換算",
+     "imagery_disclaimer": "人口・統計データに基づくイメージ表現"
+    },
+    "source_citation": "国勢調査（総務省統計局）2020年／NASA Black Marble",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査 時系列データ（市区町村別人口）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "合併を除いても、なお残る差",
+   "subtitle_lines": [
+    "東京ドームの観客、約5万5千人で数えてみます。",
+    "札幌の197万人は、ドーム約36杯分。",
+    "小樽の11万人は、約2杯分です。",
+    "夜の北海道を見ると、",
+    "光は札幌のまわりに大きく固まり、",
+    "小樽はその西の端で、",
+    "海沿いに細く光っています。"
+   ]
+  },
+  {
+   "scene_id": "s35",
+   "chapter_no": 7,
+   "chapter_title": "19倍を測り直す",
+   "story_beat": "episode",
+   "narration": "同じことは、函館にも起きています。1920年、道内で人口が最も多かったのは函館で、約14万5千人でした。1980年には約34万5千人まで増えましたが、2020年は約25万1千人です。港と鉄道で先に栄えた街が、決める場所と平野を持つ札幌に、追い越されていきました。",
+   "highlight_tokens": [
+    "函館",
+    "約14万5千人",
+    "約34万5千人",
+    "約25万1千人"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "函館も同じ道をたどった",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 41.7737,
+     "lon": 140.7266,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "函館市の人口",
+     "unit": "人",
+     "y_axis_label": "人口",
+     "x_axis_label": "調査年",
+     "items": [
+      {
+       "label": "1920",
+       "value": 144749,
+       "highlight": false,
+       "note": "道内首位"
+      },
+      {
+       "label": "1980",
+       "value": 345165,
+       "highlight": true,
+       "note": "ピーク"
+      },
+      {
+       "label": "2020",
+       "value": 251084,
+       "highlight": false
+      }
+     ],
+     "footnote": "国勢調査。各年の市域"
+    },
+    "source_citation": "国勢調査（総務省統計局）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査 時系列データ（市区町村別人口）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "合併を除いても、なお残る差",
+   "subtitle_lines": [
+    "同じことは、函館にも起きています。",
+    "1920年、道内で人口が最も多かったのは函館で、",
+    "約14万5千人でした。",
+    "1980年には約34万5千人まで増えましたが、",
+    "2020年は約25万1千人です。",
+    "港と鉄道で先に栄えた街が、",
+    "決める場所と平野を持つ札幌に、",
+    "追い越されていきました。"
+   ]
+  },
+  {
+   "scene_id": "s36",
+   "chapter_no": 7,
+   "chapter_title": "19倍を測り直す",
+   "story_beat": "payoff",
+   "narration": "冒頭で見た、1920年の約10万人。小樽と札幌は、ほぼ同じ場所から出発しました。差を開いたのは、土地の余裕と、決める場所がどちらにあったかです。港の小樽は物が通る入口として、平野の札幌は人を受け止める器として、それぞれの役割を担っていきました。",
+   "highlight_tokens": [
+    "約10万人",
+    "土地の余裕",
+    "決める場所",
+    "入口",
+    "器"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "入口の街と器の街",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 43.13,
+     "lon": 141.17,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "illustration",
+    "illustration_style": "cross_section",
+    "illustration_prompt": "Cross-section landscape illustration: on the left a narrow coastal strip with a harbor, piers and warehouses pressed between the sea and steep forested hills, a railway leaving it; on the right a wide flat alluvial fan plain with a large spreading grid city and government buildings, like the wide end of a funnel, soft documentary colors, no text, no numbers",
+    "image_query": "港町と平野の都市 断面 図解",
+    "image_caption": "入口の港町と受け皿の平野（イメージ）",
+    "diagram_callouts": [
+     {
+      "label": "小樽",
+      "detail": "物が通る入口",
+      "highlight": false
+     },
+     {
+      "label": "札幌",
+      "detail": "人を受け止める器",
+      "highlight": true
+     },
+     {
+      "label": "決める場所",
+      "detail": "道庁と銀行本店",
+      "highlight": false
+     }
+    ],
+    "source_citation": "国勢調査／地理院地図をもとに作成",
+    "source_ids": [
+     0,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査 時系列データ（市区町村別人口）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "地理院地図／色別標高図・陰影起伏図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "合併を除いても、なお残る差",
+   "subtitle_lines": [
+    "冒頭で見た、1920年の約10万人。",
+    "小樽と札幌は、ほぼ同じ場所から出発しました。",
+    "差を開いたのは、土地の余裕と、",
+    "決める場所がどちらにあったかです。",
+    "港の小樽は物が通る入口として、",
+    "平野の札幌は人を受け止める器として、",
+    "それぞれの役割を担っていきました。"
+   ]
+  },
+  {
+   "scene_id": "s37",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "chapter_subtitle": "今も残る、二つの役割の跡",
+   "story_beat": "viewer_question",
+   "narration": "小樽運河の石造倉庫と、旧日本銀行小樽支店。札幌の大通公園と、赤れんが庁舎。どちらの街にも、自分が担った役割の跡が、今も建物と道に残っています。あなたの街にも、かつては隣の街より栄えていたのに、いつの間にか立場が逆転した場所はありますか。きっかけは港や駅、それとも役所だったと思いますか。",
+   "highlight_tokens": [
+    "小樽運河",
+    "大通公園",
+    "立場が逆転"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "あなたの街では？",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 43.13,
+     "lon": 141.17,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "小樽運河 夕景 倉庫",
+    "image_caption": "小樽運河の倉庫群",
+    "secondary_image_query": "札幌 大通公園 テレビ塔",
+    "secondary_image_caption": "札幌・大通公園",
+    "source_citation": "写真：Wikimedia Commons",
+    "source_ids": [
+     5,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "小樽市史・小樽市総合博物館（運河館）関連資料",
+      "publisher_or_institution": "小樽市／小樽市総合博物館",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://otarumuseum.jp/"
+     },
+     {
+      "title": "新札幌市史・札幌市の歴史関連資料",
+      "publisher_or_institution": "札幌市",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "小樽運河の石造倉庫と、旧日本銀行小樽支店。",
+    "札幌の大通公園と、赤れんが庁舎。",
+    "どちらの街にも、自分が担った役割の跡が、",
+    "今も建物と道に残っています。",
+    "あなたの街にも、かつては隣の街より栄えていたのに、",
+    "いつの間にか立場が逆転した場所はありますか。",
+    "きっかけは港や駅、それとも役所だったと思いますか。"
+   ]
+  },
+  {
+   "scene_id": "s38",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "story_beat": "conclusion",
+   "narration": "北海道の中心は、一つではありませんでした。行政は札幌が先に押さえ、港と金融は小樽が担い、人口の先頭には函館がいました。そして、人を受け止められる平野と、決める場所を持つ街が、最後まで伸び続けました。地図と歴史を重ねてみると、身近な街の姿もまた違って見えてくるかもしれません。",
+   "highlight_tokens": [
+    "中心は一つではない",
+    "平野",
+    "決める場所"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "中心は一つではなかった",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 43.1,
+     "lon": 141.2,
+     "zoom": 8,
+     "pitch": 50,
+     "bearing_start": 20,
+     "bearing_end": -15,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "小樽",
+      "lat": 43.1977,
+      "lon": 140.9937,
+      "kind": "city"
+     },
+     {
+      "name": "札幌",
+      "lat": 43.0687,
+      "lon": 141.3508,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "地理院地図／国勢調査（総務省統計局）",
+    "source_ids": [
+     1,
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／色別標高図・陰影起伏図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国勢調査 時系列データ（市区町村別人口）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "今も残る、二つの役割の跡",
+   "subtitle_lines": [
+    "北海道の中心は、一つではありませんでした。",
+    "行政は札幌が先に押さえ、",
+    "港と金融は小樽が担い、",
+    "人口の先頭には函館がいました。",
+    "そして、人を受け止められる平野と、",
+    "決める場所を持つ街が、",
+    "最後まで伸び続けました。",
+    "地図と歴史を重ねてみると、",
+    "身近な街の姿もまた違って見えてくるかもしれません。"
+   ]
+  }
+ ]
+}

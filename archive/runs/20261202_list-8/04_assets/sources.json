@@ -1,0 +1,818 @@
+{
+ "generated_at": "2026-12-02T12:55:07.756723+09:00",
+ "video_title": "なぜ文豪は絶景の秘境8選へ？ 越後湯沢・尾道ほか地図で解く共通法則",
+ "target_place": "日本全国の文豪ゆかりの景勝地8選",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(36.2, 137.8), zoom=5"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "global",
+    "s05",
+    "s23",
+    "s27",
+    "s32"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z5_36_20000_137_80000.png",
+   "notes": "zoom=5, center=(36.2, 137.8)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s04",
+    "s08",
+    "s17",
+    "s21",
+    "s26",
+    "s31",
+    "s35",
+    "s42"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s09",
+    "s10",
+    "s15",
+    "s16",
+    "s19",
+    "s29",
+    "s31",
+    "s37",
+    "s42"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "aerial_photo",
+   "title": "NASA VIIRS Black Marble（夜間光衛星タイル）",
+   "publisher_or_institution": "NASA EOSDIS GIBS",
+   "year": "",
+   "url": "https://earthdata.nasa.gov/gibs",
+   "license": "Public Domain (NASA EOSDIS GIBS)",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/maps/gsi_viirs_black_marble_z5_36_20000_137_80000.png",
+   "notes": "VIIRS Black Marble mosaic"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/maps/nightlights_s02.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s02",
+    "s39",
+    "s40"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Night-light prefecture boundaries"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s03",
+    "s06",
+    "s10",
+    "s11",
+    "s14",
+    "s16",
+    "s19",
+    "s20",
+    "s25",
+    "s30",
+    "s33",
+    "s36",
+    "s38"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z5_36_20000_137_80000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s03",
+    "s04",
+    "s22"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 広島県尾道市"
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "OpenStreetMap Nominatim 行政区域ポリゴン",
+   "publisher_or_institution": "OpenStreetMap contributors",
+   "year": "",
+   "url": "https://www.openstreetmap.org/copyright",
+   "license": "ODbL (© OpenStreetMap contributors)",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s03"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 岩手県花巻市"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土地理院 最適化ベクトルタイル（海岸線 / experimental_bvmap coastline）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/vt.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s04"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Coastline: 尾道水道の海岸線"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s05",
+    "s10",
+    "s16",
+    "s19",
+    "s29",
+    "s37"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 千光寺山〜尾道水道断面"
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s05",
+    "s23",
+    "s37"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s07",
+    "s13",
+    "s18",
+    "s24",
+    "s28",
+    "s34",
+    "s41"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z14_34_40900_133_19910.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_34_40600_133_19700.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z6_35_46380_133_06360.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s22",
+    "s39"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z5_35_80000_136_50000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（国土画像情報（1974〜1978年） / gazo1）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s35"
+   ],
+   "local_path": "04_assets/maps/gsi_gazo1_z13_36_23500_137_62500.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "modern_map",
+   "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s08",
+    "s09",
+    "s10",
+    "s16",
+    "s18",
+    "s19",
+    "s22",
+    "s23",
+    "s26",
+    "s27",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s35",
+    "s37",
+    "s39",
+    "s40",
+    "s42"
+   ],
+   "local_path": "",
+   "notes": "8か所の標高値・等高線・地形断面・陰影起伏および1960〜70年代空中写真との新旧比較に用いる基幹地図データ（尾道水道、宍道湖、北上川、十和田湖、御坂峠、阿蘇カルデラ、上高地、越後湯沢）。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "primary_document",
+   "title": "国指定文化財等データベース（イーハトーブの風景地／十和田湖及び奥入瀬渓流／旧御坂隧道）",
+   "publisher_or_institution": "文化庁",
+   "year": "2006",
+   "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00005705",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s02",
+    "s03",
+    "s13",
+    "s14",
+    "s15",
+    "s17",
+    "s19",
+    "s21",
+    "s23",
+    "s24",
+    "s26",
+    "s30",
+    "s32",
+    "s35",
+    "s39",
+    "s40",
+    "s41",
+    "s42"
+   ],
+   "local_path": "",
+   "notes": "「イーハトーブの風景地（イギリス海岸含む、2006年追加指定）」「十和田湖及び奥入瀬渓流（1952年特別名勝及び天然記念物指定）」「上高地（1952年指定）」「旧御坂隧道（1997年登録有形文化財登録）」の指定根拠・諸元を参照。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "statistics",
+   "title": "過去の気象データ検索（平年値：1991〜2020年）",
+   "publisher_or_institution": "気象庁",
+   "year": "2021",
+   "url": "https://www.data.jma.go.jp/stats/etrn/index.php",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s11",
+    "s33",
+    "s36"
+   ],
+   "local_path": "",
+   "notes": "1991〜2020年平年値における湯沢（年間降雪の深さ合計1,054cm・最深積雪208cm・2月202cm）、藤原（同1,152cm・最深207cm）、前橋（平年最深積雪ほぼ0cm）および松江の気象特性を比較する統計資料。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "primary_document",
+   "title": "国立国会図書館デジタルコレクション（『太陽』大町桂月「奥羽一周記」ほか近代文学・紀行資料）",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "1908",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s06",
+    "s09",
+    "s11",
+    "s12",
+    "s20",
+    "s21",
+    "s25",
+    "s28",
+    "s34",
+    "s38",
+    "s40"
+   ],
+   "local_path": "",
+   "notes": "大町桂月『奥羽一周記』（『太陽』第14巻第13号、1908年10月）および『行雲流水』（1909年、十和田湖収録）、夏目漱石・志賀直哉・小泉八雲らの著作権保護期間満了版刊行書誌の一次参照。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "primary_document",
+   "title": "北上川・イギリス海岸とダム放流調整に関する広報・河川資料",
+   "publisher_or_institution": "国土交通省 東北地方整備局 岩手河川国道事務所",
+   "year": "2024",
+   "url": "https://www.thr.mlit.go.jp/iwate/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s13",
+    "s14",
+    "s16",
+    "s17",
+    "s18",
+    "s41"
+   ],
+   "local_path": "",
+   "notes": "北上川水系の田瀬ダム（1954年竣工）・四十四田ダム（1968年竣工）による水位安定の背景と、9月21日の賢治祭等に合わせたダム放流調整によるイギリス海岸再現の取り組みに関する公的記録。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "academic_paper",
+   "title": "土木学会選奨土木遺産（JR上越線清水トンネル関連施設群）及び土木学会新潟会資料",
+   "publisher_or_institution": "公益社団法人土木学会",
+   "year": "2017",
+   "url": "https://committees.jsce.or.jp/heritage/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s37",
+    "s38",
+    "s39",
+    "s40"
+   ],
+   "local_path": "",
+   "notes": "2017年度土木学会選奨土木遺産「JR上越線清水トンネル関連施設群」（1931年竣工、全長9,702m、上野〜新潟間の距離約98km・所要約4時間短縮）の諸元と技術史。"
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "local_history",
+   "title": "阿蘇カルデラの地形・火山と夏目漱石「二百十日」関連資料",
+   "publisher_or_institution": "阿蘇市／阿蘇ジオパーク推進協議会",
+   "year": "2024",
+   "url": "https://www.aso-geopark.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s27",
+    "s28",
+    "s29",
+    "s30"
+   ],
+   "local_path": "",
+   "notes": "阿蘇カルデラ（東西約18km・南北約25km・周囲約128km・面積約380㎢、カルデラ内居住人口約5万人）と1899年夏目漱石の阿蘇登山・1906年『二百十日』・1928年豊肥本線立野スイッチバックの地域資料。"
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "local_history",
+   "title": "尾道市公式ホームページ（尾道水道・千光寺山・志賀直哉旧居と文学公園）",
+   "publisher_or_institution": "尾道市",
+   "year": "2024",
+   "url": "https://www.city.onomichi.hiroshima.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s12",
+    "s41"
+   ],
+   "local_path": "",
+   "notes": "尾道水道（長さ約6km・幅約200〜500m）と千光寺山（標高144.2m）、1891年山陽鉄道尾道駅開業、1912年志賀直哉の東土堂町滞在と『暗夜行路』草稿執筆に関する市公式情報。"
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "primary_document",
+   "title": "尾道水道・山陽鉄道開通関連記録",
+   "publisher_or_institution": "尾道市公式情報・鉄道史資料",
+   "year": "1891",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "primary_document",
+   "title": "知られぬ日本の面影（Glimpses of Unfamiliar Japan）",
+   "publisher_or_institution": "小泉八雲（ラフカディオ・ハーン）",
+   "year": "1894年",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "",
+   "notes": "松江滞在記録 / 鉄道到達18年前に記録された水都の原風景",
+   "citation_text": "小泉八雲『知られぬ日本の面影』（1894年刊）／小泉八雲記念館・鉄道史資料"
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "primary_document",
+   "title": "イーハトーブの風景地（イギリス海岸）文化財記録",
+   "publisher_or_institution": "文化庁国指定文化財等データベース",
+   "year": "2006",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "primary_document",
+   "title": "太陽 大町桂月 奥羽一周記",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "1908",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "primary_document",
+   "title": "富嶽百景（初出：雑誌『文体』）",
+   "publisher_or_institution": "太宰治",
+   "year": "1939年",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s25"
+   ],
+   "local_path": "",
+   "notes": "初出誌・年譜 / トンネル口の茶屋が支えた再起と創作",
+   "citation_text": "太宰治『富嶽百景』（1939年『文体』）／日本近代文学館・天下茶屋資料"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "primary_document",
+   "title": "雪国（1935年連載開始）",
+   "publisher_or_institution": "川端康成",
+   "year": "1935年",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "冒頭一節・執筆年譜 / トンネルによる季節の瞬間切り替え",
+   "citation_text": "川端康成『雪国』（1935年）／日本近代文学館・湯沢町資料"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "Yoshiwa bouhatei 0033.jpg",
+   "publisher_or_institution": "Miyuki hirai (Wikimedia Commons)",
+   "year": "2023",
+   "url": "https://commons.wikimedia.org/wiki/File:Yoshiwa_bouhatei_0033.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "04_assets/images/s06.jpg",
+   "notes": "資料・写真: Miyuki hirai / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "ai_illustration",
+   "title": "Morioka and Mount Iwate and River Kitakami in May 2019.jpg",
+   "publisher_or_institution": "Yuichi Shiraishi (Wikimedia Commons)",
+   "year": "2019",
+   "url": "https://commons.wikimedia.org/wiki/File:Morioka_and_Mount_Iwate_and_River_Kitakami_in_May_2019.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "04_assets/images/s14_illustration.png",
+   "notes": "イラスト: Yuichi Shiraishi / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "archival_photo",
+   "title": "Lake Tase Dam.jpg",
+   "publisher_or_institution": "Iwatebud (Wikimedia Commons)",
+   "year": "2010",
+   "url": "https://commons.wikimedia.org/wiki/File:Lake_Tase_Dam.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "04_assets/images/s18.jpg",
+   "notes": "資料・写真: Iwatebud / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "archival_photo",
+   "title": "Oirase Mountain Stream at Lake Towada - Nenokuchi, Aomori - DSC01037.jpg",
+   "publisher_or_institution": "Daderot (Wikimedia Commons)",
+   "year": "2017",
+   "url": "https://commons.wikimedia.org/wiki/File:Oirase_Mountain_Stream_at_Lake_Towada_-_Nenokuchi,_Aomori_-_DSC01037.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "04_assets/images/s18_secondary.jpg",
+   "notes": "資料・写真: Daderot / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "archival_photo",
+   "title": "Manhole cover - Lake Towada, Aomori - DSC01032.jpg",
+   "publisher_or_institution": "Daderot (Wikimedia Commons)",
+   "year": "2017",
+   "url": "https://commons.wikimedia.org/wiki/File:Manhole_cover_-_Lake_Towada,_Aomori_-_DSC01032.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "04_assets/images/s20.jpg",
+   "notes": "資料・写真: Daderot / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "archival_photo",
+   "title": "Mount-Aso-Naka-dake.jpg",
+   "publisher_or_institution": "Igorberger (Wikimedia Commons)",
+   "year": "2009",
+   "url": "https://commons.wikimedia.org/wiki/File:Mount-Aso-Naka-dake.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s28"
+   ],
+   "local_path": "04_assets/images/s28.jpg",
+   "notes": "資料・写真: Igorberger / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "ai_illustration",
+   "title": "Yakedake01s2010.jpg",
+   "publisher_or_institution": "663highland (Wikimedia Commons)",
+   "year": "2005",
+   "url": "https://commons.wikimedia.org/wiki/File:Yakedake01s2010.jpg",
+   "license": "CC BY 2.5",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s33"
+   ],
+   "local_path": "04_assets/images/s33_illustration.png",
+   "notes": "イラスト: 663highland / Wikimedia Commons (CC BY 2.5)"
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "archival_photo",
+   "title": "Kamikochi Taisho-ike05n3200.jpg",
+   "publisher_or_institution": "663highland (Wikimedia Commons)",
+   "year": "2009",
+   "url": "https://commons.wikimedia.org/wiki/File:Kamikochi_Taisho-ike05n3200.jpg",
+   "license": "CC BY 2.5",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s34"
+   ],
+   "local_path": "04_assets/images/s34.jpg",
+   "notes": "資料・写真: 663highland / Wikimedia Commons (CC BY 2.5)"
+  },
+  {
+   "source_id": "SRC-041",
+   "category": "archival_photo",
+   "title": "志賀直哉旧居 中庭.JPG",
+   "publisher_or_institution": "Sho Horiuchi (Wikimedia Commons)",
+   "year": "2011",
+   "url": "https://commons.wikimedia.org/wiki/File:%E5%BF%97%E8%B3%80%E7%9B%B4%E5%93%89%E6%97%A7%E5%B1%85_%E4%B8%AD%E5%BA%AD.JPG",
+   "license": "CC0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s41"
+   ],
+   "local_path": "04_assets/images/s41.jpg",
+   "notes": "資料・写真: Sho Horiuchi / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-042",
+   "category": "archival_photo",
+   "title": "Echigo-Yuzawa Station on 30 December 2017.JPG",
+   "publisher_or_institution": "Abasaa (Wikimedia Commons)",
+   "year": "2017",
+   "url": "https://commons.wikimedia.org/wiki/File:Echigo-Yuzawa_Station_on_30_December_2017.JPG",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s41"
+   ],
+   "local_path": "04_assets/images/s41_secondary.jpg",
+   "notes": "資料・写真: Abasaa / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-043",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

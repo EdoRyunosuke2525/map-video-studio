@@ -1,0 +1,4288 @@
+{
+ "featured_places": [
+  "沖縄県沖縄市",
+  "沖縄県うるま市",
+  "沖縄県宜野湾市",
+  "茨城県神栖市",
+  "神奈川県綾瀬市"
+ ],
+ "format_type": "multi_city_list",
+ "map_center": {
+  "lat": 31.5,
+  "lon": 134,
+  "zoom": 5
+ },
+ "reading_overrides": [
+  {
+   "kind": "place",
+   "reading": "あやせし",
+   "surface": "綾瀬市"
+  },
+  {
+   "kind": "place",
+   "reading": "あやせ",
+   "surface": "綾瀬"
+  },
+  {
+   "kind": "place",
+   "reading": "おきなわし",
+   "surface": "沖縄市"
+  },
+  {
+   "kind": "place",
+   "reading": "うらそえし",
+   "surface": "浦添市"
+  },
+  {
+   "kind": "place",
+   "reading": "ぎのわんし",
+   "surface": "宜野湾市"
+  },
+  {
+   "kind": "place",
+   "reading": "ぎのわんむら",
+   "surface": "宜野湾村"
+  },
+  {
+   "kind": "place",
+   "reading": "かみすし",
+   "surface": "神栖市"
+  },
+  {
+   "kind": "place",
+   "reading": "かみすむら",
+   "surface": "神栖村"
+  },
+  {
+   "kind": "place",
+   "reading": "かみすまち",
+   "surface": "神栖町"
+  },
+  {
+   "kind": "facility",
+   "reading": "かみすえき",
+   "surface": "神栖駅"
+  },
+  {
+   "kind": "place",
+   "reading": "かでなせん",
+   "surface": "嘉手納線"
+  },
+  {
+   "kind": "facility",
+   "reading": "かでなひこうじょう",
+   "surface": "嘉手納飛行場"
+  },
+  {
+   "kind": "place",
+   "reading": "かでな",
+   "surface": "嘉手納"
+  },
+  {
+   "kind": "place",
+   "reading": "こはぐら",
+   "surface": "古波蔵"
+  },
+  {
+   "kind": "place",
+   "reading": "おおじゃな",
+   "surface": "大謝名"
+  },
+  {
+   "kind": "place",
+   "reading": "ましき",
+   "surface": "真志喜"
+  },
+  {
+   "kind": "facility",
+   "reading": "ふてんまひこうじょう",
+   "surface": "普天間飛行場"
+  },
+  {
+   "kind": "facility",
+   "reading": "きゃんぷずけらん",
+   "surface": "キャンプ瑞慶覧"
+  },
+  {
+   "kind": "place",
+   "reading": "ぐしかわし",
+   "surface": "具志川市"
+  },
+  {
+   "kind": "place",
+   "reading": "かつれんちょう",
+   "surface": "勝連町"
+  },
+  {
+   "kind": "place",
+   "reading": "かつれんはんとう",
+   "surface": "勝連半島"
+  },
+  {
+   "kind": "place",
+   "reading": "よなしろちょう",
+   "surface": "与那城町"
+  },
+  {
+   "kind": "place",
+   "reading": "よなばるせん",
+   "surface": "与那原線"
+  },
+  {
+   "kind": "place",
+   "reading": "いとまんせん",
+   "surface": "糸満線"
+  },
+  {
+   "kind": "place",
+   "reading": "なご",
+   "surface": "名護"
+  },
+  {
+   "kind": "place",
+   "reading": "へんざじま",
+   "surface": "平安座島"
+  },
+  {
+   "kind": "place",
+   "reading": "みやぎじま",
+   "surface": "宮城島"
+  },
+  {
+   "kind": "facility",
+   "reading": "かいちゅうどうろ",
+   "surface": "海中道路"
+  },
+  {
+   "kind": "place",
+   "reading": "ごえくそん",
+   "surface": "越来村"
+  },
+  {
+   "kind": "place",
+   "reading": "みさとそん",
+   "surface": "美里村"
+  },
+  {
+   "kind": "place",
+   "reading": "かしまなだ",
+   "surface": "鹿島灘"
+  },
+  {
+   "kind": "facility",
+   "reading": "かしまこう",
+   "surface": "鹿島港"
+  },
+  {
+   "kind": "facility",
+   "reading": "かしまこうみなみ",
+   "surface": "鹿島港南"
+  },
+  {
+   "kind": "facility",
+   "reading": "かしまじんぐう",
+   "surface": "鹿島神宮"
+  },
+  {
+   "kind": "facility",
+   "reading": "かしまりんかいてつどう",
+   "surface": "鹿島臨海鉄道"
+  },
+  {
+   "kind": "facility",
+   "reading": "かしまりんこうせん",
+   "surface": "鹿島臨港線"
+  },
+  {
+   "kind": "place",
+   "reading": "はさきまち",
+   "surface": "波崎町"
+  },
+  {
+   "kind": "place",
+   "reading": "かものみや",
+   "surface": "鴨宮"
+  },
+  {
+   "kind": "facility",
+   "reading": "さがみおおつかえき",
+   "surface": "相模大塚駅"
+  },
+  {
+   "kind": "facility",
+   "reading": "あつぎきち",
+   "surface": "厚木基地"
+  },
+  {
+   "kind": "term",
+   "reading": "けいべんてつどう",
+   "surface": "軽便鉄道"
+  },
+  {
+   "kind": "term",
+   "reading": "ほりこみこう",
+   "surface": "掘込港"
+  },
+  {
+   "kind": "term",
+   "reading": "ほりこみしき",
+   "surface": "掘込式"
+  },
+  {
+   "kind": "term",
+   "reading": "こくせいちょうさ",
+   "surface": "国勢調査"
+  },
+  {
+   "kind": "term",
+   "reading": "しせいしこう",
+   "surface": "市制施行"
+  }
+ ],
+ "scenes": [
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "人口8万人超なのに旅客駅がない5つの街",
+   "chapter_title": "導入：駅ゼロ都市のミステリー",
+   "highlight_tokens": [
+    "約8万4000人",
+    "綾瀬市",
+    "東海道新幹線",
+    "駅がゼロ",
+    "5つ"
+   ],
+   "narration": "東京都心から電車で約1時間の神奈川県綾瀬市。ここには約8万4000人が暮らし、東海道新幹線まで市内を通過しているのに、市民が乗れる駅が1つもありません。実は日本全国を見渡すと、人口8万から14万人規模の「駅ゼロ都市」が5つも存在します。なぜ、これほど大きな街に駅がないのでしょうか。",
+   "scene_id": "s01_cold_open",
+   "story_beat": "cold_open",
+   "visual_spec": {
+    "callout_label": "神奈川県綾瀬市の駅数",
+    "callout_value": "旅客駅0駅",
+    "headline": "新幹線が通るのに駅ゼロの街",
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 35,
+     "bearing_start": -15,
+     "camera_motion": "fly_in",
+     "lat": 35.4375,
+     "lon": 139.4265,
+     "pitch": 54,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 35.4375,
+      "lon": 139.4265,
+      "name": "綾瀬市"
+     }
+    ],
+    "source_citation": "総務省統計局「令和2年国勢調査」・国土地理院",
+    "source_ids": [
+     0,
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "visual_type": "earth_3d",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "東京都心から電車で約1時間の神奈川県綾瀬市。",
+    "ここには約8万4000人が暮らし、",
+    "東海道新幹線まで市内を通過しているのに、",
+    "市民が乗れる駅が1つもありません。",
+    "実は日本全国を見渡すと、",
+    "人口8万から14万人規模の",
+    "「駅ゼロ都市」が5つも存在します。",
+    "なぜ、これほど大きな街に駅がないのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 0,
+   "chapter_title": "導入：駅ゼロ都市のミステリー",
+   "highlight_tokens": [
+    "2020年国勢調査",
+    "8万人以上",
+    "旅客駅がゼロ",
+    "3つの手がかり"
+   ],
+   "narration": "この回では、2020年国勢調査で人口8万人以上、かつ一般旅客が乗降できる鉄道駅がゼロの市を物差しにします。戦前に走っていた線路が消えた街。駅名はあるのに乗れない街。そして、5都市を地図に重ねて浮かび上がる共通の空白地帯とは何か。3つの手がかりをたどります。",
+   "scene_id": "s02_yardstick",
+   "story_beat": "yardstick",
+   "visual_spec": {
+    "headline": "人口8万人超・駅ゼロの5都市",
+    "map_overlay": {
+     "choropleth_data": {
+      "focus_prefectures": [
+       "沖縄県",
+       "茨城県",
+       "神奈川県"
+      ],
+      "items": [
+       {
+        "highlight": true,
+        "note": "3市（沖縄・うるま・宜野湾）",
+        "prefecture": "沖縄県",
+        "rank": 1,
+        "value": 3
+       },
+       {
+        "highlight": true,
+        "note": "1市（神栖市）",
+        "prefecture": "茨城県",
+        "rank": 2,
+        "value": 1
+       },
+       {
+        "highlight": true,
+        "note": "1市（綾瀬市）",
+        "prefecture": "神奈川県",
+        "rank": 2,
+        "value": 1
+       }
+      ],
+      "scope": "japan",
+      "scope_label": "全国（対象3県）",
+      "show_context_prefectures": true,
+      "show_okinawa_inset": true,
+      "unit": "市",
+      "value_label": "対象都市数"
+     }
+    },
+    "map_style": "choropleth_grid",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33,
+     "lon": 136,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査」",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     }
+    ],
+    "map_credit": "地図: 国土数値情報 行政区域データをもとに作成"
+   },
+   "visual_type": "map_choropleth",
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口8万人超なのに旅客駅がない5つの街",
+   "subtitle_lines": [
+    "この回では、2020年国勢調査で人口8万人以上、",
+    "かつ一般旅客が乗降できる鉄道駅が",
+    "ゼロの市を物差しにします。",
+    "戦前に走っていた線路が消えた街。",
+    "駅名はあるのに乗れない街。",
+    "そして、5都市を地図に重ねて浮かび上が",
+    "る共通の空白地帯とは何か。",
+    "3つの手がかりをたどります。"
+   ]
+  },
+  {
+   "chapter_no": 0,
+   "chapter_title": "導入：駅ゼロ都市のミステリー",
+   "highlight_tokens": [
+    "人口14万2394人",
+    "沖縄市",
+    "綾瀬市",
+    "神栖市"
+   ],
+   "narration": "駅がない街と聞くと、山奥の過疎地や小さな離島を思い浮かべますよね。でも、地図と人口データを重ねるとそれでは説明がつきません。沖縄第2の都市である人口14万2394人の沖縄市をはじめ、首都圏の綾瀬市や茨城県の神栖市まで並ぶのです。まずは、戦前は線路があった街から見ていきましょう。",
+   "scene_id": "s03_misconception",
+   "story_beat": "misconception",
+   "visual_spec": {
+    "headline": "過疎地ではない「駅ゼロ都市」",
+    "map_style": "night_lights",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 31.5,
+     "lon": 134,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "night_lights": {
+     "comparison_stats": [
+      {
+       "accent_color": "amber",
+       "highlight": true,
+       "label": "最大の駅ゼロ都市",
+       "value": "14.2万人"
+      },
+      {
+       "accent_color": "cyan",
+       "highlight": false,
+       "label": "対象都市の合計人口",
+       "value": "54.4万人"
+      }
+     ],
+     "definition_note": "2020年国勢調査・人口8万人以上で旅客駅0駅の市",
+     "dim_non_highlighted": true,
+     "eyebrow": "都市分布比較",
+     "featured_cities": [
+      {
+       "highlight": true,
+       "lat": 26.3344,
+       "lon": 127.8056,
+       "name": "沖縄市",
+       "population_label": "14.2万人",
+       "reveal_order": 1
+      },
+      {
+       "highlight": true,
+       "lat": 26.3792,
+       "lon": 127.8573,
+       "name": "うるま市",
+       "population_label": "12.3万人",
+       "reveal_order": 2
+      },
+      {
+       "highlight": true,
+       "lat": 26.2738,
+       "lon": 127.7565,
+       "name": "宜野湾市",
+       "population_label": "10.0万人",
+       "reveal_order": 3
+      },
+      {
+       "highlight": true,
+       "lat": 35.8902,
+       "lon": 140.6645,
+       "name": "神栖市",
+       "population_label": "9.5万人",
+       "reveal_order": 4
+      },
+      {
+       "highlight": true,
+       "lat": 35.4375,
+       "lon": 139.4265,
+       "name": "綾瀬市",
+       "population_label": "8.4万人",
+       "reveal_order": 5
+      }
+     ],
+     "highlight_prefectures": [
+      "沖縄県",
+      "茨城県",
+      "神奈川県"
+     ],
+     "highlight_region_label": "8万人超の駅ゼロ都市",
+     "use_viirs_backdrop": true
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査」・人口データに基づくイメージ表現",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "visual_type": "map_night_lights",
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口8万人超なのに旅客駅がない5つの街",
+   "subtitle_lines": [
+    "駅がない街と聞くと、",
+    "山奥の過疎地や小さな離島を思い浮かべますよね。",
+    "でも、",
+    "地図と人口データを重ねるとそれでは説明がつきません。",
+    "沖縄第2の都市で",
+    "ある人口14万2394人の沖縄市をはじめ、",
+    "首都圏の綾瀬市や茨城県の神栖市まで並ぶのです。",
+    "まずは、戦前は線路があった街から見ていきましょう。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "戦前は線路があったのに消えた10万都市",
+   "chapter_title": "第1選 沖縄県宜野湾市：基地に挟まれた旧・軽便鉄道の街",
+   "highlight_tokens": [
+    "宜野湾市",
+    "10万125人",
+    "西海岸"
+   ],
+   "item_index": 1,
+   "item_label": "第1選 / 宜野湾市",
+   "item_total": 5,
+   "narration": "第1選は沖縄県宜野湾市です。2020年の人口は10万125人。10万人を超える大都市ですが、市内に旅客鉄道の駅は1つもありません。地形図を見ると、東シナ海に面した西海岸側にはなだらかな平地が広がっています。では、なぜ平地があるのに駅が存在しないのでしょうか。",
+   "scene_id": "s04_ginowan_overview",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "callout_label": "2020年国勢調査人口",
+    "callout_value": "100,125人",
+    "headline": "平地が広がる10万都市・宜野湾市",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "宜野湾市",
+       "lat": 26.2738,
+       "lon": 127.7565,
+       "name": "沖縄県宜野湾市",
+       "prefecture": "沖縄県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 26.2738,
+     "lon": 127.7565,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 26.2738,
+      "lon": 127.7565,
+      "name": "宜野湾市"
+     }
+    ],
+    "source_citation": "総務省統計局「令和2年国勢調査」・国土地理院",
+    "source_ids": [
+     0,
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_elevation",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "第1選は沖縄県宜野湾市です。",
+    "2020年の人口は10万125人。",
+    "10万人を超える大都市ですが、",
+    "市内に旅客鉄道の駅は1つもありません。",
+    "地形図を見ると、東シナ海に面した西海岸側には",
+    "なだらかな平地が広がっています。",
+    "では、なぜ平地があるのに駅が存在しないのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "第1選 沖縄県宜野湾市：基地に挟まれた旧・軽便鉄道の街",
+   "highlight_tokens": [
+    "1922年3月28日",
+    "嘉手納線",
+    "大謝名",
+    "真志喜"
+   ],
+   "narration": "実は戦前、この街には鉄道が走っていました。1922年3月28日、沖縄県営鉄道の嘉手納線が開業したのです。那覇側の古波蔵から嘉手納まで約22.4キロを結び、現在の宜野湾市西海岸にある大謝名や真志喜、大山を蒸気機関車が走っていました。駅がないのは、線路が引けなかったからではありません。",
+   "scene_id": "s05_ginowan_kadena_line",
+   "story_beat": "episode",
+   "visual_spec": {
+    "document_meta": {
+     "document_type": "old_map",
+     "publisher": "鉄道省（国立国会図書館デジタルコレクション）",
+     "title": "沖縄県営鉄道嘉手納線・路線図資料",
+     "year": "1922-1940"
+    },
+    "headline": "戦前は走っていた軽便鉄道・嘉手納線",
+    "image_query": "沖縄県営鉄道 軽便鉄道 戦前 地図 古写真",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 26.2738,
+     "lon": 127.7565,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "media_kind": "archive",
+    "source_citation": "鉄道省「鉄道統計資料」",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "鉄道省鉄道統計資料",
+      "publisher_or_institution": "鉄道省（国立国会図書館デジタルコレクション）",
+      "year": "1922-1940",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "visual_type": "document_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "戦前は線路があったのに消えた10万都市",
+   "subtitle_lines": [
+    "実は戦前、この街には鉄道が走っていました。",
+    "1922年3月28日、",
+    "沖縄県営鉄道の嘉手納線が開業したのです。",
+    "那覇側の古波蔵から嘉手納まで約22.4キロを結び、",
+    "現在の宜野湾市西海岸にある大謝名や真志喜、",
+    "大山を蒸気機関車が走っていました。",
+    "駅がないのは、線路が引けなかったからではありません。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "第1選 沖縄県宜野湾市：基地に挟まれた旧・軽便鉄道の街",
+   "highlight_tokens": [
+    "軌間762ミリ",
+    "1945年3月",
+    "沖縄戦"
+   ],
+   "narration": "当時の鉄道省の統計資料を確かめると、嘉手納線は線路の幅が762ミリの軽便鉄道として、中部と那覇を結ぶ生活路線でした。ところが1945年3月に運行を停止。沖縄戦で線路も車両も破壊され、戦後も二度と復旧することはありませんでした。なぜ再建されなかったのか、答えは空から見ると一目でわかります。",
+   "scene_id": "s06_ginowan_stats_quote",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "戦火で途絶えた沖縄の鉄道路線",
+    "literature_card": {
+     "author_or_institution": "鉄道省",
+     "citation_text": "鉄道省「鉄道統計資料」各年度版（国立国会図書館デジタルコレクション）",
+     "commentary_focus": "戦前は沖縄県営鉄道が生活の足だった",
+     "display_style": "paper_excerpt",
+     "excerpt_quote": "沖縄県営鉄道嘉手納線は古波蔵より嘉手納に至る約22.4キロ、軌間762ミリの軽便鉄道として大正11年3月28日に開業し、中部地域の旅客・貨物輸送を担った。",
+     "highlight_phrases": [
+      "約22.4キロ",
+      "大正11年3月28日"
+     ],
+     "key_points": [
+      "宜野湾村の大謝名・真志喜・大山を通過",
+      "1945年3月に運行停止し戦後復旧せず"
+     ],
+     "publication_year": "1922-1940",
+     "source_category": "primary_document",
+     "source_title": "鉄道統計資料"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 26.2738,
+     "lon": 127.7565,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "source_citation": "鉄道省「鉄道統計資料」",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "鉄道省鉄道統計資料",
+      "publisher_or_institution": "鉄道省（国立国会図書館デジタルコレクション）",
+      "year": "1922-1940",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "show_chapter_card": false,
+   "chapter_subtitle": "戦前は線路があったのに消えた10万都市",
+   "subtitle_lines": [
+    "当時の鉄道省の統計資料を確かめると、",
+    "嘉手納線は線路の幅が762ミリの軽便鉄道として、",
+    "中部と那覇を結ぶ生活路線でした。",
+    "ところが1945年3月に運行を停止。",
+    "沖縄戦で線路も車両も破壊され、",
+    "戦後も二度と復旧することはありませんでした。",
+    "なぜ再建されなかったのか、",
+    "答えは空から見ると一目でわかります。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "第1選 沖縄県宜野湾市：基地に挟まれた旧・軽便鉄道の街",
+   "highlight_tokens": [
+    "普天間飛行場",
+    "約475.9ヘクタール",
+    "東京ドーム約100個分",
+    "約29.4％"
+   ],
+   "narration": "空中写真を見ると、街のど真ん中に巨大な空白が広がっています。普天間飛行場です。その面積は約475.9ヘクタール。東京ドームおよそ100個分にあたり、市域の約4分の1を占めます。さらにキャンプ瑞慶覧などを含めると、市総面積の約29.4％が米軍施設となっているのです。",
+   "scene_id": "s07_ginowan_futenma",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "callout_label": "市域に占める米軍施設割合",
+    "callout_value": "約29.4％",
+    "headline": "街の中央を貫く普天間飛行場",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 26.2738,
+     "lon": 127.7565,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "factory",
+      "lat": 26.2738,
+      "lon": 127.7565,
+      "name": "普天間飛行場"
+     },
+     {
+      "kind": "city",
+      "lat": 26.288,
+      "lon": 127.772,
+      "name": "キャンプ瑞慶覧方面"
+     }
+    ],
+    "source_citation": "沖縄県「沖縄の米軍基地」・国土地理院空中写真",
+    "source_ids": [
+     1,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "沖縄の米軍基地",
+      "publisher_or_institution": "沖縄県知事公室基地対策課",
+      "year": "2023",
+      "category": "statistics",
+      "url": "https://www.pref.okinawa.jp/site/chijiko/kichitai/index.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "visual_type": "map_aerial",
+   "show_chapter_card": false,
+   "chapter_subtitle": "戦前は線路があったのに消えた10万都市",
+   "subtitle_lines": [
+    "空中写真を見ると、",
+    "街のど真ん中に巨大な空白が広がっています。",
+    "普天間飛行場です。",
+    "その面積は約475.9ヘクタール。",
+    "東京ドームおよそ100個分にあたり、",
+    "市域の約4分の1を占めます。",
+    "さらにキャンプ瑞慶覧などを含めると、",
+    "市総面積の約29.4％が米軍施設となっているのです。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "第1選 沖縄県宜野湾市：基地に挟まれた旧・軽便鉄道の街",
+   "highlight_tokens": [
+    "国道58号",
+    "国道330号",
+    "自動車とバス"
+   ],
+   "narration": "戦後、米軍統治下で道路網の整備が優先され、宜野湾市は西海岸の国道58号と内陸側の国道330号が南北を貫く街へと変わりました。基地を迂回しながら自動車とバスで移動する都市構造が固定化された結果、戦前の線路跡に再び駅が戻ることはなかったのです。",
+   "scene_id": "s08_ginowan_roads",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "基地を挟む2本の幹線国道",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 26.2738,
+     "lon": 127.7565,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "routes": [
+     {
+      "kind": "road",
+      "label": "国道58号（西海岸）",
+      "mode_label": "幹線道路",
+      "waypoints": [
+       {
+        "lat": 26.25,
+        "lon": 127.734
+       },
+       {
+        "lat": 26.275,
+        "lon": 127.743
+       },
+       {
+        "lat": 26.3,
+        "lon": 127.757
+       }
+      ]
+     },
+     {
+      "kind": "road",
+      "label": "国道330号（内陸側）",
+      "mode_label": "幹線道路",
+      "waypoints": [
+       {
+        "lat": 26.245,
+        "lon": 127.768
+       },
+       {
+        "lat": 26.27,
+        "lon": 127.775
+       },
+       {
+        "lat": 26.298,
+        "lon": 127.786
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院「地理院地図」",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "visual_type": "map_route",
+   "show_chapter_card": false,
+   "chapter_subtitle": "戦前は線路があったのに消えた10万都市",
+   "subtitle_lines": [
+    "戦後、米軍統治下で道路網の整備が優先され、",
+    "宜野湾市は西海岸の国道58号と内陸側の",
+    "国道330号が南北を貫く街へと変わりました。",
+    "基地を迂回しながら自動車とバスで",
+    "移動する都市構造が固定化された結果、",
+    "戦前の線路跡に再び駅が戻ることはなかったのです。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "第1選 沖縄県宜野湾市：基地に挟まれた旧・軽便鉄道の街",
+   "highlight_tokens": [
+    "東海岸側",
+    "2つの市と2つの町",
+    "12万都市"
+   ],
+   "narration": "戦前の鉄道が消えた西海岸に対し、沖縄本島の東海岸側にはそもそも線路が一度も引かれませんでした。それでも今、そこには12万人以上が暮らす大きな街があります。次の街は、2つの市と2つの町が合併して生まれた12万都市です。",
+   "scene_id": "s09_ginowan_bridge",
+   "story_beat": "twist",
+   "visual_spec": {
+    "headline": "線路が一度も通らぬ東海岸へ",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 26.33,
+     "lon": 127.82,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 26.2738,
+      "lon": 127.7565,
+      "name": "宜野湾市"
+     },
+     {
+      "kind": "city",
+      "lat": 26.3792,
+      "lon": 127.8573,
+      "name": "うるま市"
+     }
+    ],
+    "source_citation": "国土地理院「地理院地図」",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）"
+   },
+   "visual_type": "map_standard",
+   "show_chapter_card": false,
+   "chapter_subtitle": "戦前は線路があったのに消えた10万都市",
+   "subtitle_lines": [
+    "戦前の鉄道が消えた西海岸に対し、",
+    "沖縄本島の東海岸側にはそもそも",
+    "線路が一度も引かれませんでした。",
+    "それでも今、",
+    "そこには12万人以上が暮らす大きな街があります。",
+    "次の街は、",
+    "2つの市と2つの町が合併して生まれた12万都市です。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "2市2町の合併で生まれた東海岸の12万都市",
+   "chapter_title": "第2選 沖縄県うるま市：線路が一度も通らなかった車社会都市",
+   "highlight_tokens": [
+    "うるま市",
+    "12万2663人",
+    "2005年4月1日",
+    "2市2町"
+   ],
+   "item_index": 2,
+   "item_label": "第2選 / うるま市",
+   "item_total": 5,
+   "narration": "第2選は沖縄県うるま市です。2020年の人口は12万2663人。市内に旅客鉄道の駅はありません。この街は2005年4月1日、具志川市、石川市、勝連町、与那城町の2市2町が合併して誕生しました。発足時の人口は約11万3000人。なぜ戦前から一度も鉄道が通らず、これほど大きくなったのでしょうか。",
+   "scene_id": "s10_uruma_overview",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "callout_label": "2020年国勢調査人口",
+    "callout_value": "122,663人",
+    "headline": "2市2町の合併で生まれたうるま市",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "うるま市",
+       "lat": 26.3792,
+       "lon": 127.8573,
+       "name": "沖縄県うるま市",
+       "prefecture": "沖縄県",
+       "show_label": true,
+       "style": "blue_contour"
+      }
+     ]
+    },
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 26.3792,
+     "lon": 127.8573,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 26.3792,
+      "lon": 127.8573,
+      "name": "うるま市役所周辺"
+     }
+    ],
+    "source_citation": "総務省統計局「令和2年国勢調査」・国土地理院",
+    "source_ids": [
+     0,
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_standard",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "第2選は沖縄県うるま市です。",
+    "2020年の人口は12万2663人。",
+    "市内に旅客鉄道の駅はありません。",
+    "この街は2005年4月1日、具志川市、",
+    "石川市、勝連町、",
+    "与那城町の2市2町が合併して誕生しました。",
+    "発足時の人口は約11万3000人。",
+    "なぜ戦前から一度も鉄道が通らず、",
+    "これほど大きくなったのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "第2選 沖縄県うるま市：線路が一度も通らなかった車社会都市",
+   "highlight_tokens": [
+    "与那原線",
+    "糸満線",
+    "0本"
+   ],
+   "narration": "戦前の沖縄県営鉄道は、那覇から東の与那原線、南の糸満線、そして北の嘉手納線と、中南部西海岸と南部が中心でした。東海岸から勝連半島にかけての現在のうるま市域には、戦前の鉄道路線が1本も敷設されなかったのです。実は戦後、この東海岸へ線路を引く構想が一度だけ持ち上がります。",
+   "scene_id": "s11_uruma_prewar_network",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "戦前の鉄道網から外れた東海岸",
+    "map_overlay": {
+     "banner_text": "戦前の沖縄県営鉄道は中南部西海岸・南部中心",
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "うるま市域",
+       "lat": 26.3792,
+       "lon": 127.8573,
+       "name": "沖縄県うるま市",
+       "prefecture": "沖縄県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 26.28,
+     "lon": 127.79,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "routes": [
+     {
+      "curved": false,
+      "kind": "vector_arrow",
+      "label": "嘉手納線（戦前）",
+      "mode_label": "旧路線網",
+      "waypoints": [
+       {
+        "lat": 26.2038,
+        "lon": 127.6845
+       },
+       {
+        "lat": 26.3555,
+        "lon": 127.7535
+       }
+      ]
+     },
+     {
+      "curved": false,
+      "kind": "vector_arrow",
+      "label": "与那原線（戦前）",
+      "mode_label": "旧路線網",
+      "waypoints": [
+       {
+        "lat": 26.2038,
+        "lon": 127.6845
+       },
+       {
+        "lat": 26.2005,
+        "lon": 127.7535
+       }
+      ]
+     }
+    ],
+    "source_citation": "鉄道省「鉄道統計資料」・国土地理院",
+    "source_ids": [
+     1,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "鉄道省鉄道統計資料",
+      "publisher_or_institution": "鉄道省（国立国会図書館デジタルコレクション）",
+      "year": "1922-1940",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "visual_type": "map_vector_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "2市2町の合併で生まれた東海岸の12万都市",
+   "subtitle_lines": [
+    "戦前の沖縄県営鉄道は、那覇から東の与那原線、",
+    "南の糸満線、そして北の嘉手納線と、",
+    "中南部西海岸と南部が中心でした。",
+    "東海岸から勝連半島にかけての現在のうるま市域には、",
+    "戦前の鉄道路線が1本も敷設されなかったのです。",
+    "実は戦後、",
+    "この東海岸へ線路を引く構想が一度だけ持ち上がります。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "第2選 沖縄県うるま市：線路が一度も通らなかった車社会都市",
+   "highlight_tokens": [
+    "1947年頃",
+    "名護方面",
+    "道路網整備",
+    "2005年"
+   ],
+   "narration": "1947年頃、与那原線を東海岸沿いに延伸して石川や名護方面へつなぐ鉄道復興計画が検討されました。しかし米軍統治下で自動車向けの道路網整備へ方針が転換され、線路は実現しませんでした。その後は道路の整備とともに住宅地が広がり、2005年の合併で12万都市となったのです。",
+   "scene_id": "s12_uruma_timeline",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "鉄道計画から道路都市への歩み",
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 26.3792,
+     "lon": 127.8573,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "沖縄県史・総務省統計資料",
+    "source_ids": [
+     0
+    ],
+    "timeline_events": [
+     {
+      "detail": "鉄道復興計画を検討",
+      "highlight": false,
+      "title": "東海岸延伸構想",
+      "year": "1947年頃"
+     },
+     {
+      "detail": "自動車中心の道路網整備へ",
+      "highlight": true,
+      "title": "道路優先へ転換",
+      "year": "1950年代"
+     },
+     {
+      "detail": "海中道路など架橋が進展",
+      "highlight": false,
+      "title": "離島との陸路直結",
+      "year": "1972年以降"
+     },
+     {
+      "detail": "2市2町で新設合併",
+      "highlight": true,
+      "title": "うるま市誕生",
+      "year": "2005年"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "timeline",
+   "show_chapter_card": false,
+   "chapter_subtitle": "2市2町の合併で生まれた東海岸の12万都市",
+   "subtitle_lines": [
+    "1947年頃、",
+    "与那原線を東海岸沿いに延伸して石川や名護方面へ",
+    "つなぐ鉄道復興計画が検討されました。",
+    "しかし米軍統治下で自動車向けの",
+    "道路網整備へ方針が転換され、",
+    "線路は実現しませんでした。",
+    "その後は道路の整備とともに住宅地が広がり、",
+    "2005年の合併で12万都市となったのです。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "第2選 沖縄県うるま市：線路が一度も通らなかった車社会都市",
+   "highlight_tokens": [
+    "勝連半島",
+    "平安座島",
+    "海中道路"
+   ],
+   "narration": "この街の特徴が最もよく表れているのが海岸線です。勝連半島から沖合の平安座島や宮城島といった離島部まで、本島と島々を結んだのは鉄道ではなく、海の上を走る「海中道路」をはじめとする道路インフラでした。つまり、海をまたぐ生活圏ごと車社会として設計された街なのです。",
+   "scene_id": "s13_uruma_coastline",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "海を渡る道路網が結ぶ島嶼部",
+    "map_overlay": {
+     "show_coastline_highlight": true
+    },
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 26.332,
+     "lon": 127.92,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 26.329,
+      "lon": 127.882,
+      "name": "勝連半島"
+     },
+     {
+      "kind": "city",
+      "lat": 26.334,
+      "lon": 127.951,
+      "name": "平安座島"
+     },
+     {
+      "kind": "city",
+      "lat": 26.364,
+      "lon": 127.981,
+      "name": "宮城島"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "coastline",
+      "label": "勝連半島〜海中道路周辺海岸線",
+      "mode_label": "海岸線",
+      "waypoints": [
+       {
+        "lat": 26.318,
+        "lon": 127.875
+       },
+       {
+        "lat": 26.329,
+        "lon": 127.898
+       },
+       {
+        "lat": 26.3282,
+        "lon": 127.926
+       },
+       {
+        "lat": 26.334,
+        "lon": 127.951
+       },
+       {
+        "lat": 26.352,
+        "lon": 127.968
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院「地理院地図」・国土地理院海岸線データ",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "visual_type": "map_coastline_glow",
+   "show_chapter_card": false,
+   "chapter_subtitle": "2市2町の合併で生まれた東海岸の12万都市",
+   "subtitle_lines": [
+    "この街の特徴が最もよく表れているのが海岸線です。",
+    "勝連半島から沖合の",
+    "平安座島や宮城島といった離島部まで、",
+    "本島と島々を結んだのは鉄道ではなく、",
+    "海の上を走る「海中道路」をは",
+    "じめとする道路インフラでした。",
+    "つまり、海をまたぐ生活圏ごと車社会と",
+    "して設計された街なのです。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "第2選 沖縄県うるま市：線路が一度も通らなかった車社会都市",
+   "highlight_tokens": [
+    "旧具志川市",
+    "約6.4万人",
+    "約8.6万人"
+   ],
+   "narration": "ここで「4つの自治体が合併したから数字が大きいだけでは」という見方も浮かびます。ところが合併直前の人口を確かめると、旧具志川市だけで約6.4万人、旧石川市と合わせれば約8.6万人に達していました。合併前から東海岸一帯に、すでに鉄道なしの大きな都市圏が育っていたのです。",
+   "scene_id": "s14_uruma_counter_argument",
+   "story_beat": "counter_argument",
+   "visual_spec": {
+    "chart_data": {
+     "chart_type": "bar",
+     "footnote": "2005年合併時の旧自治体人口内訳（合計約11.3万人）",
+     "items": [
+      {
+       "highlight": true,
+       "label": "旧・具志川市",
+       "value": 6.4
+      },
+      {
+       "highlight": true,
+       "label": "旧・石川市",
+       "value": 2.2
+      },
+      {
+       "highlight": false,
+       "label": "旧・勝連町",
+       "value": 1.4
+      },
+      {
+       "highlight": false,
+       "label": "旧・与那城町",
+       "value": 1.3
+      }
+     ],
+     "subtitle": "合併前からすでに中核都市規模の人口集積が存在",
+     "title": "うるま市・合併時旧4市町の人口内訳",
+     "unit": "万人",
+     "x_axis_label": "旧自治体名",
+     "y_axis_label": "人口（万人）"
+    },
+    "headline": "合併前から大きかった東海岸の人口",
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 26.3792,
+     "lon": 127.8573,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "総務省統計局・うるま市合併関連統計資料",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "2市2町の合併で生まれた東海岸の12万都市",
+   "subtitle_lines": [
+    "ここで「4つの自治体が合併し",
+    "たから数字が大きいだけでは」と",
+    "いう見方も浮かびます。",
+    "ところが合併直前の人口を確かめると、",
+    "旧具志川市だけで約6.4万人、",
+    "旧石川市と合わせれば約8.6万人に達していました。",
+    "合併前から東海岸一帯に、",
+    "すでに鉄道なしの大きな都市圏が育っていたのです。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "第2選 沖縄県うるま市：線路が一度も通らなかった車社会都市",
+   "highlight_tokens": [
+    "人口14万人超",
+    "日本最大",
+    "カタカナの市"
+   ],
+   "narration": "ここまでは沖縄本島中部に並ぶ2都市でした。ところが3番目は人口14万人を超え、日本で最も大きな「駅ゼロ都市」です。しかもその街は、戦後ある「カタカナの市」から生まれました。なぜ鉄道のないまま沖縄第2の都市にまで膨らんだのでしょうか。",
+   "scene_id": "s15_uruma_rehook",
+   "story_beat": "rehook",
+   "visual_spec": {
+    "headline": "14万人超・日本最大の駅ゼロ都市へ",
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 26.35,
+     "lon": 127.82,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 26.3792,
+      "lon": 127.8573,
+      "name": "うるま市"
+     },
+     {
+      "kind": "city",
+      "lat": 26.3344,
+      "lon": 127.8056,
+      "name": "沖縄市"
+     }
+    ],
+    "source_citation": "国土地理院「地理院地図」",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "visual_type": "map_elevation",
+   "show_chapter_card": false,
+   "chapter_subtitle": "2市2町の合併で生まれた東海岸の12万都市",
+   "subtitle_lines": [
+    "ここまでは沖縄本島中部に並ぶ2都市でした。",
+    "ところが3番目は人口14万人を超え、",
+    "日本で最も大きな「駅ゼロ都市」です。",
+    "しかもその街は、",
+    "戦後ある「カタカナの市」から生まれました。",
+    "なぜ鉄道のないまま沖縄第2の",
+    "都市にまで膨らんだのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "日本最大の「駅ゼロ都市」14万人の正体",
+   "chapter_title": "第3選 沖縄県沖縄市：基地の門前町「コザ」が生んだ巨大都市",
+   "highlight_tokens": [
+    "沖縄市",
+    "14万2394人",
+    "東京ドーム約2.6杯分"
+   ],
+   "item_index": 3,
+   "item_label": "第3選 / 沖縄市",
+   "item_total": 5,
+   "narration": "第3選は沖縄県沖縄市です。2020年国勢調査の人口は14万2394人。那覇市に次ぐ沖縄県第2位の都市でありながら、旅客鉄道の駅はゼロ。東京ドームの収容人数およそ5万5000人で換算すると、実に約2.6杯分の人々が、鉄道路線のない市に暮らしていることになります。",
+   "scene_id": "s16_okinawa_city_scale",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "callout_label": "日本最大の駅ゼロ都市",
+    "callout_value": "142,394人",
+    "headline": "人口14.2万人・日本最大の駅ゼロ都市",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "沖縄市",
+       "lat": 26.3344,
+       "lon": 127.8056,
+       "name": "沖縄県沖縄市",
+       "prefecture": "沖縄県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ]
+    },
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 26.3344,
+     "lon": 127.8056,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 26.3344,
+      "lon": 127.8056,
+      "name": "沖縄市中心部"
+     }
+    ],
+    "source_citation": "総務省統計局「令和2年国勢調査」・国土地理院",
+    "source_ids": [
+     0,
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_elevation",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "第3選は沖縄県沖縄市です。",
+    "2020年国勢調査の人口は14万2394人。",
+    "那覇市に次ぐ沖縄県第2位の都市でありながら、",
+    "旅客鉄道の駅はゼロ。",
+    "東京ドームの",
+    "収容人数およそ5万5000人で換算すると、",
+    "実に約2.6杯分の人々が、",
+    "鉄道路線のない市に暮らしていることになります。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "第3選 沖縄県沖縄市：基地の門前町「コザ」が生んだ巨大都市",
+   "highlight_tokens": [
+    "越来村",
+    "1956年",
+    "コザ市",
+    "1974年4月1日"
+   ],
+   "narration": "この街が膨らんだ転機は1945年の沖縄戦後に訪れます。嘉手納飛行場などへの基地接収が進むと、周辺の越来村は基地の門前町として急成長し、1956年には日本唯一のカタカナ市名「コザ市」が誕生。そして1974年4月1日、美里村と合併して人口約9.6万から9.7万人の沖縄市が生まれたのです。",
+   "scene_id": "s17_koza_episode",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "基地の門前町「コザ」からの急成長",
+    "image_caption": "沖縄市中心部（旧コザ市）の街並みイメージ",
+    "image_query": "沖縄市 コザ 商店街 ゲート通り 風景",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 26.3344,
+     "lon": 127.8056,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "media_kind": "photo",
+    "source_citation": "総務省統計資料・沖縄市史関連記録",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "日本最大の「駅ゼロ都市」14万人の正体",
+   "subtitle_lines": [
+    "この街が膨らんだ転機は",
+    "1945年の沖縄戦後に訪れます。",
+    "嘉手納飛行場などへの基地接収が進むと、",
+    "周辺の越来村は基地の門前町として急成長し、",
+    "1956年には日本唯一の",
+    "カタカナ市名「コザ市」が誕生。",
+    "そして1974年4月1日、",
+    "美里村と合併して人口約9.6万から",
+    "9.7万人の沖縄市が生まれたのです。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "第3選 沖縄県沖縄市：基地の門前町「コザ」が生んだ巨大都市",
+   "highlight_tokens": [
+    "約1690ヘクタール",
+    "約34.0％",
+    "嘉手納飛行場"
+   ],
+   "narration": "地図で市の広がりを見ると、ある巨大な空間が目を引きます。市総面積約4972ヘクタールのうち、約1690ヘクタール、実に約34.0％を嘉手納飛行場や嘉手納弾薬庫地区などの米軍基地が占めているのです。市の3分の1以上を基地が占めるため、街はその外縁に沿って密集して発達しました。",
+   "scene_id": "s18_okinawa_city_base",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "callout_label": "市域に占める米軍基地割合",
+    "callout_value": "約34.0％",
+    "headline": "市域の約34％を占める米軍基地",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 26.35,
+     "lon": 127.79,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "factory",
+      "lat": 26.3516,
+      "lon": 127.7695,
+      "name": "嘉手納飛行場"
+     },
+     {
+      "kind": "city",
+      "lat": 26.3344,
+      "lon": 127.8056,
+      "name": "コザ十字路付近"
+     }
+    ],
+    "source_citation": "沖縄県「沖縄の米軍基地」・国土地理院空中写真",
+    "source_ids": [
+     1,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "沖縄の米軍基地",
+      "publisher_or_institution": "沖縄県知事公室基地対策課",
+      "year": "2023",
+      "category": "statistics",
+      "url": "https://www.pref.okinawa.jp/site/chijiko/kichitai/index.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "visual_type": "map_aerial",
+   "show_chapter_card": false,
+   "chapter_subtitle": "日本最大の「駅ゼロ都市」14万人の正体",
+   "subtitle_lines": [
+    "地図で市の広がりを見ると、",
+    "ある巨大な空間が目を引きます。",
+    "市総面積約4972ヘクタールのうち、",
+    "約1690ヘクタール、実に約34.0％を",
+    "嘉手納飛行場や嘉手納弾薬庫地区などの",
+    "米軍基地が占めているのです。",
+    "市の3分の1以上を基地が占めるため、",
+    "街はその外縁に沿って密集して発達しました。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "第3選 沖縄県沖縄市：基地の門前町「コザ」が生んだ巨大都市",
+   "highlight_tokens": [
+    "2003年8月",
+    "2019年10月",
+    "浦添市"
+   ],
+   "narration": "戦後の沖縄では2003年8月に沖縄都市モノレールが那覇空港から首里間で開業し、2019年10月には浦添市のてだこ浦西駅まで延伸されました。それでも沖縄市までは距離があり、路線は届いていません。現在もコザ十字路を中心に、多くの路線バスと自家用車が市民の足を担っています。",
+   "scene_id": "s19_okinawa_monorail",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "沖縄市に届かぬモノレール網",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 26.27,
+     "lon": 127.74,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 26.2419,
+      "lon": 127.7418,
+      "name": "てだこ浦西駅"
+     },
+     {
+      "kind": "city",
+      "lat": 26.3344,
+      "lon": 127.8056,
+      "name": "沖縄市"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "rail",
+      "label": "沖縄都市モノレール（ゆいレール）",
+      "mode_label": "モノレール",
+      "waypoints": [
+       {
+        "lat": 26.2064,
+        "lon": 127.6522
+       },
+       {
+        "lat": 26.2195,
+        "lon": 127.7195
+       },
+       {
+        "lat": 26.2419,
+        "lon": 127.7418
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院「地理院地図」・沖縄都市モノレール公表資料",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "visual_type": "map_route",
+   "show_chapter_card": false,
+   "chapter_subtitle": "日本最大の「駅ゼロ都市」14万人の正体",
+   "subtitle_lines": [
+    "戦後の沖縄では2003年8月に",
+    "沖縄都市モノレールが那覇空港から首里間で開業し、",
+    "2019年10月には浦添市の",
+    "てだこ浦西駅まで延伸されました。",
+    "それでも沖縄市までは距離があり、",
+    "路線は届いていません。",
+    "現在もコザ十字路を中心に、",
+    "多くの路線バスと自家用車が市民の足を担っています。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "第3選 沖縄県沖縄市：基地の門前町「コザ」が生んだ巨大都市",
+   "highlight_tokens": [
+    "丘陵地帯",
+    "バス網と幹線道路"
+   ],
+   "narration": "沖縄本島中部の標高断面を見ると、西海岸の平地から内陸のゆるやかな丘陵を越えて東海岸へ抜ける地形がわかります。この丘陵の縁に沿って基地と市街地が隣り合い、戦後の人口急増をそのままバス網と幹線道路が受け止めてきました。だからこそ沖縄市は、駅ゼロのまま14万都市に成長したのです。",
+   "scene_id": "s20_okinawa_terrain_profile",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "本島中部の高低差と市街地分布",
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 26.335,
+     "lon": 127.79,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "routes": [
+     {
+      "kind": "road",
+      "label": "本島中部横断測線",
+      "mode_label": "断面測線",
+      "waypoints": [
+       {
+        "lat": 26.35,
+        "lon": 127.74
+       },
+       {
+        "lat": 26.3344,
+        "lon": 127.8056
+       },
+       {
+        "lat": 26.32,
+        "lon": 127.85
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院「地理院地図・標高データ」",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "visual_type": "terrain_profile",
+   "show_chapter_card": false,
+   "chapter_subtitle": "日本最大の「駅ゼロ都市」14万人の正体",
+   "subtitle_lines": [
+    "沖縄本島中部の標高断面を見ると、",
+    "西海岸の平地から内陸のゆるやかな丘陵を",
+    "越えて東海岸へ抜ける地形がわかります。",
+    "この丘陵の縁に沿って基地と市街地が隣り合い、",
+    "戦後の人口急増をそのままバス網と",
+    "幹線道路が受け止めてきました。",
+    "だからこそ沖縄市は、",
+    "駅ゼロのまま14万都市に成長したのです。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "第3選 沖縄県沖縄市：基地の門前町「コザ」が生んだ巨大都市",
+   "highlight_tokens": [
+    "本州",
+    "駅の看板",
+    "一般の人"
+   ],
+   "narration": "ここまで沖縄の3都市を見てきました。「海を隔てた離島だから特別なのでは」と思った方もいるはずです。ところが本州にも、線路と「駅」の看板が市内にあるのに、一般の人が一切乗れない10万人クラスの街があります。いったいどういうことでしょうか。",
+   "scene_id": "s21_okinawa_to_honshu_rehook",
+   "story_beat": "rehook",
+   "visual_spec": {
+    "headline": "本州にもある「乗れない駅」の街",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 35.8902,
+     "lon": 140.6645,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 35.8902,
+      "lon": 140.6645,
+      "name": "神栖市"
+     }
+    ],
+    "source_citation": "国土地理院「地理院地図」",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）"
+   },
+   "visual_type": "map_standard",
+   "show_chapter_card": false,
+   "chapter_subtitle": "日本最大の「駅ゼロ都市」14万人の正体",
+   "subtitle_lines": [
+    "ここまで沖縄の3都市を見てきました。",
+    "「海を隔てた離島だから特別なのでは」と",
+    "思った方もいるはずです。",
+    "ところが本州にも、",
+    "線路と「駅」の看板が市内にあるのに、",
+    "一般の人が一切乗れない10万人クラスの街があります。",
+    "いったいどういうことでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "「神栖駅」はあるのに人が乗れない9.5万都市",
+   "chapter_title": "第4選 茨城県神栖市：砂丘を掘った工業港と5年だけの幻の旅客列車",
+   "highlight_tokens": [
+    "神栖市",
+    "9万5454人",
+    "神栖駅",
+    "貨物専用駅"
+   ],
+   "item_index": 4,
+   "item_label": "第4選 / 神栖市",
+   "item_total": 5,
+   "narration": "第4選は茨城県神栖市です。2020年国勢調査の人口は9万5454人。離島を除いた本州で最大級の駅ゼロ都市です。ところが地図を開くと、市内には「神栖駅」と書かれた場所がはっきり存在します。実はこれ、鹿島臨海鉄道の貨物専用駅。線路も駅舎もあるのに、一般の人は切符を買って乗れないのです。",
+   "scene_id": "s22_kamisu_overview",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "callout_label": "2020年国勢調査人口",
+    "callout_value": "95,454人",
+    "headline": "「神栖駅」があるのに乗れない街",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "神栖市",
+       "lat": 35.8902,
+       "lon": 140.6645,
+       "name": "茨城県神栖市",
+       "prefecture": "茨城県",
+       "show_label": true,
+       "style": "green_fill"
+      }
+     ]
+    },
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 35.9,
+     "lon": 140.66,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 35.9158,
+      "lon": 140.6485,
+      "name": "神栖駅（貨物専用）"
+     }
+    ],
+    "source_citation": "総務省統計局「令和2年国勢調査」・国土地理院",
+    "source_ids": [
+     0,
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_standard",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "第4選は茨城県神栖市です。",
+    "2020年国勢調査の人口は9万5454人。",
+    "離島を除いた本州で最大級の駅ゼロ都市です。",
+    "ところが地図を開くと、市内には「神栖駅」と",
+    "書かれた場所がはっきり存在します。",
+    "実はこれ、鹿島臨海鉄道の貨物専用駅。",
+    "線路も駅舎もあるのに、",
+    "一般の人は切符を買って乗れないのです。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "第4選 茨城県神栖市：砂丘を掘った工業港と5年だけの幻の旅客列車",
+   "highlight_tokens": [
+    "1969年10月",
+    "掘込港",
+    "鹿島港"
+   ],
+   "narration": "なぜ貨物だけの鉄道になったのか。答えは太平洋に面した海岸線にあります。かつてこの辺りは鹿島灘沿いの長い砂丘地帯でした。そこを内陸へ向けてY字型に大きく掘り込み、1969年10月に開港したのが人工の掘込港「鹿島港」です。街の主役は最初から港と工場の貨物輸送でした。",
+   "scene_id": "s23_kamisu_kashima_port",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "砂丘を掘り込んで造られた鹿島港",
+    "map_overlay": {
+     "show_coastline_highlight": true
+    },
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 35.915,
+     "lon": 140.695,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 35.9265,
+      "lon": 140.688,
+      "name": "鹿島港"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "coastline",
+      "label": "鹿島灘・鹿島港周辺の海岸線",
+      "mode_label": "海岸線",
+      "waypoints": [
+       {
+        "lat": 35.965,
+        "lon": 140.678
+       },
+       {
+        "lat": 35.938,
+        "lon": 140.692
+       },
+       {
+        "lat": 35.915,
+        "lon": 140.708
+       },
+       {
+        "lat": 35.885,
+        "lon": 140.725
+       },
+       {
+        "lat": 35.855,
+        "lon": 140.742
+       }
+      ]
+     }
+    ],
+    "source_citation": "神栖市「神栖市のあゆみ」・国土地理院海岸線データ",
+    "source_ids": [
+     1,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "神栖市のあゆみ・統計データ",
+      "publisher_or_institution": "神栖市",
+      "year": "2023",
+      "category": "local_history",
+      "url": "https://www.city.kamisu.ibaraki.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "visual_type": "map_coastline_glow",
+   "show_chapter_card": false,
+   "chapter_subtitle": "「神栖駅」はあるのに人が乗れない9.5万都市",
+   "subtitle_lines": [
+    "なぜ貨物だけの鉄道になったのか。",
+    "答えは太平洋に面した海岸線にあります。",
+    "かつてこの辺りは鹿島灘沿いの長い砂丘地帯でした。",
+    "そこを内陸へ向けてY字型に大きく掘り込み、",
+    "1969年10月に開港したの",
+    "が人工の掘込港「鹿島港」です。",
+    "街の主役は最初から港と工場の貨物輸送でした。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "第4選 茨城県神栖市：砂丘を掘った工業港と5年だけの幻の旅客列車",
+   "highlight_tokens": [
+    "約2.1万人",
+    "9万5454人",
+    "約4.5倍",
+    "2005年"
+   ],
+   "narration": "鹿島港と臨海工業地帯の誕生によって、街の人口は激変します。1970年1月に町となった神栖村の人口は当時約2.1万人。それが2005年の波崎町との合併を経て、2020年には9万5454人へと、50年間で約4.5倍に急増しました。しかし増えた人々の移動を支えたのは、やはり車と高速バスでした。",
+   "scene_id": "s24_kamisu_population_chart",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "chart_data": {
+     "chart_type": "line",
+     "footnote": "1970年（約2.1万人）から2020年（95,454人、2005年に波崎町と合併）へ急増",
+     "items": [
+      {
+       "highlight": false,
+       "label": "1970年",
+       "value": 2.1
+      },
+      {
+       "highlight": false,
+       "label": "1980年",
+       "value": 3.5
+      },
+      {
+       "highlight": false,
+       "label": "1995年",
+       "value": 4.6
+      },
+      {
+       "highlight": true,
+       "label": "2005年合併",
+       "value": 9.2
+      },
+      {
+       "highlight": true,
+       "label": "2020年",
+       "value": 9.5
+      }
+     ],
+     "subtitle": "鹿島港開港後に人口が約4.5倍へ急成長",
+     "title": "神栖市域の人口推移（1970〜2020年）",
+     "unit": "万人",
+     "x_axis_label": "年",
+     "y_axis_label": "人口（万人）"
+    },
+    "headline": "50年間で人口約4.5倍の急成長",
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.8902,
+     "lon": 140.6645,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "総務省統計局「国勢調査」・神栖市統計資料",
+    "source_ids": [
+     0,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "神栖市のあゆみ・統計データ",
+      "publisher_or_institution": "神栖市",
+      "year": "2023",
+      "category": "local_history",
+      "url": "https://www.city.kamisu.ibaraki.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "「神栖駅」はあるのに人が乗れない9.5万都市",
+   "subtitle_lines": [
+    "鹿島港と臨海工業地帯の誕生によって、",
+    "街の人口は激変します。",
+    "1970年1月に町となった神栖村の",
+    "人口は当時約2.1万人。",
+    "それが2005年の波崎町との合併を経て、",
+    "2020年には9万5454人へと、",
+    "50年間で約4.5倍に急増しました。",
+    "しかし増えた人々の移動を支えたのは、",
+    "やはり車と高速バスでした。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "第4選 茨城県神栖市：砂丘を掘った工業港と5年だけの幻の旅客列車",
+   "highlight_tokens": [
+    "1960年代",
+    "巨大港湾",
+    "工場地帯"
+   ],
+   "narration": "1960年代の空中写真と現在を重ねて比べると、一面の砂丘と松林だった海岸が、巨大なY字型の掘込港と広大な工場地帯、そして一直線の幹線道路に塗り替えられた姿がはっきりと見えます。住宅地と工業地帯が広い平地に分散し、自動車で移動するのが自然なかたちになったのです。",
+   "scene_id": "s25_kamisu_historical_compare",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "砂丘から巨大工業港への変貌",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.915,
+     "lon": 140.68,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 35.9265,
+      "lon": 140.688,
+      "name": "鹿島港中心部"
+     }
+    ],
+    "source_citation": "国土地理院「空中写真（1960年代・現在）」",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "visual_type": "map_historical_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "「神栖駅」はあるのに人が乗れない9.5万都市",
+   "subtitle_lines": [
+    "1960年代の空中写真と現在を重ねて比べると、",
+    "一面の砂丘と松林だった海岸が、",
+    "巨大なY字型の掘込港と広大な工場地帯、",
+    "そして一直線の幹線道路に",
+    "塗り替えられた姿がはっきりと見えます。",
+    "住宅地と工業地帯が広い平地に分散し、",
+    "自動車で移動するのが自然なかたちになったのです。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "第4選 茨城県神栖市：砂丘を掘った工業港と5年だけの幻の旅客列車",
+   "highlight_tokens": [
+    "1978年7月",
+    "1983年11月",
+    "成田空港",
+    "1日3往復"
+   ],
+   "narration": "それでも神栖には、たった5年間だけ幻の旅客列車が走った歴史があります。1978年7月から1983年11月まで、成田空港へのジェット燃料暫定輸送を受け入れた地元への見返りとして、鹿島臨港線の鹿島神宮から鹿島港南間で1日3往復の旅客営業が行われたのです。",
+   "scene_id": "s26_kamisu_passenger_episode",
+   "story_beat": "episode",
+   "visual_spec": {
+    "document_meta": {
+     "document_type": "official_record",
+     "publisher": "神栖市・鹿島臨海鉄道関連記録",
+     "title": "鹿島臨港線 暫定旅客営業の記録（1978〜1983年）",
+     "year": "1978-1983"
+    },
+    "headline": "5年間だけ走った幻の旅客列車",
+    "image_query": "鹿島臨海鉄道 鹿島臨港線 気動車 貨物列車",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.9158,
+     "lon": 140.6485,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "media_kind": "archive",
+    "source_citation": "神栖市「神栖市のあゆみ」・鹿島臨海鉄道資料",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "神栖市のあゆみ・統計データ",
+      "publisher_or_institution": "神栖市",
+      "year": "2023",
+      "category": "local_history",
+      "url": "https://www.city.kamisu.ibaraki.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "visual_type": "document_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "「神栖駅」はあるのに人が乗れない9.5万都市",
+   "subtitle_lines": [
+    "それでも神栖には、",
+    "たった5年間だけ幻の旅客列車が走った歴史があります。",
+    "1978年7月から1983年11月まで、",
+    "成田空港へのジェット燃料暫定輸送を",
+    "受け入れた地元への見返りとして、",
+    "鹿島臨港線の鹿島神宮から鹿島港南間で",
+    "1日3往復の旅客営業が行われたのです。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "第4選 茨城県神栖市：砂丘を掘った工業港と5年だけの幻の旅客列車",
+   "highlight_tokens": [
+    "工場地帯中心",
+    "専用パイプライン",
+    "貨物専用線"
+   ],
+   "narration": "しかし記録が示す通り、路線が通っていたのは住宅街ではなく工場地帯の中心でした。乗客は伸び悩み、空港への専用パイプラインが完成すると、旅客営業はわずか5年で幕を閉じます。以後、鹿島臨港線は再び貨物専用線へ戻り、神栖は本州屈指の駅ゼロ都市となりました。",
+   "scene_id": "s27_kamisu_quote",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "パイプライン完成で終わった旅客営業",
+    "literature_card": {
+     "author_or_institution": "神栖市",
+     "citation_text": "神栖市「神栖市のあゆみ・統計データ」",
+     "commentary_focus": "工場中心のルートでは旅客が定着しなかった",
+     "display_style": "highlight_strip",
+     "excerpt_quote": "1978年7月から1983年11月まで鹿島臨港線で1日3往復の旅客営業を実施したが、工業地帯中心のため利用が伸び悩み、燃料輸送終了とともに廃止された。",
+     "highlight_phrases": [
+      "1日3往復の旅客営業",
+      "工業地帯中心"
+     ],
+     "key_points": [
+      "成田空港燃料輸送の見返りとして開始",
+      "1983年11月に廃止され貨物専用へ復帰"
+     ],
+     "publication_year": "2023",
+     "source_category": "local_history",
+     "source_title": "神栖市のあゆみ・統計データ"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.9158,
+     "lon": 140.6485,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "source_citation": "神栖市「神栖市のあゆみ・統計データ」",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "神栖市のあゆみ・統計データ",
+      "publisher_or_institution": "神栖市",
+      "year": "2023",
+      "category": "local_history",
+      "url": "https://www.city.kamisu.ibaraki.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "show_chapter_card": false,
+   "chapter_subtitle": "「神栖駅」はあるのに人が乗れない9.5万都市",
+   "subtitle_lines": [
+    "しかし記録が示す通り、",
+    "路線が通っていたのは住宅街では",
+    "なく工場地帯の中心でした。",
+    "乗客は伸び悩み、",
+    "空港への専用パイプラインが完成すると、",
+    "旅客営業はわずか5年で幕を閉じます。",
+    "以後、鹿島臨港線は再び貨物専用線へ戻り、",
+    "神栖は本州屈指の駅ゼロ都市となりました。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "第4選 茨城県神栖市：砂丘を掘った工業港と5年だけの幻の旅客列車",
+   "highlight_tokens": [
+    "立ち止まって考えてみて",
+    "新幹線",
+    "首都圏"
+   ],
+   "narration": "ここで一度、立ち止まって考えてみてください。沖縄は離島、神栖は臨海工業地帯という事情がありました。では、東京都心から電車で約1時間の首都圏にあって、東海道新幹線まで市内を通過しているのに駅が1つもない街があるとしたら、そこには何が隠れているのでしょうか。",
+   "scene_id": "s28_kamisu_rehook",
+   "story_beat": "rehook",
+   "visual_spec": {
+    "headline": "なぜ首都圏の新幹線通過市が駅ゼロ？",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 35.65,
+     "lon": 140.05,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 35.8902,
+      "lon": 140.6645,
+      "name": "神栖市"
+     },
+     {
+      "kind": "city",
+      "lat": 35.4375,
+      "lon": 139.4265,
+      "name": "綾瀬市"
+     }
+    ],
+    "source_citation": "国土地理院「地理院地図」",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）"
+   },
+   "visual_type": "map_standard",
+   "show_chapter_card": false,
+   "chapter_subtitle": "「神栖駅」はあるのに人が乗れない9.5万都市",
+   "subtitle_lines": [
+    "ここで一度、立ち止まって考えてみてください。",
+    "沖縄は離島、",
+    "神栖は臨海工業地帯という事情がありました。",
+    "では、東京都心から電車で約1時間の首都圏にあって、",
+    "東海道新幹線まで市内を通過しているの",
+    "に駅が1つもない街があるとしたら、",
+    "そこには何が隠れているのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "新幹線が通過するのに駅ゼロの首都圏8万都市",
+   "chapter_title": "第5選 神奈川県綾瀬市：厚木基地とモデル線が交差した「鉄道空白地帯」",
+   "highlight_tokens": [
+    "綾瀬市",
+    "8万3913人",
+    "首都圏",
+    "東海道新幹線"
+   ],
+   "item_index": 5,
+   "item_label": "第5選 / 綾瀬市",
+   "item_total": 5,
+   "narration": "最後の第5選は、冒頭でも触れた神奈川県綾瀬市です。2020年の人口は8万3913人。一都三県の首都圏で、しかも内陸部にありながら、市民が乗れる駅が1つもありません。市内南部には東海道新幹線の高架が通っていますが、列車は猛スピードで通過するだけです。",
+   "scene_id": "s29_ayase_overview",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "callout_label": "2020年国勢調査人口",
+    "callout_value": "83,913人",
+    "headline": "首都圏内陸で駅ゼロの綾瀬市",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "綾瀬市",
+       "lat": 35.4375,
+       "lon": 139.4265,
+       "name": "神奈川県綾瀬市",
+       "prefecture": "神奈川県",
+       "show_label": true,
+       "style": "purple_contour"
+      }
+     ]
+    },
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 35.4375,
+     "lon": 139.4265,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 35.4375,
+      "lon": 139.4265,
+      "name": "綾瀬市中心部"
+     }
+    ],
+    "source_citation": "総務省統計局「令和2年国勢調査」・国土地理院",
+    "source_ids": [
+     0,
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_aerial",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "最後の第5選は、冒頭でも触れた神奈川県綾瀬市です。",
+    "2020年の人口は8万3913人。",
+    "一都三県の首都圏で、",
+    "しかも内陸部にありながら、",
+    "市民が乗れる駅が1つもありません。",
+    "市内南部には東海道新幹線の高架が通っていますが、",
+    "列車は猛スピードで通過するだけです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "第5選 神奈川県綾瀬市：厚木基地とモデル線が交差した「鉄道空白地帯」",
+   "highlight_tokens": [
+    "1962年",
+    "モデル線",
+    "鴨宮",
+    "相模大塚駅"
+   ],
+   "narration": "実は綾瀬は、日本の新幹線史とも深い関わりがあります。1962年、国鉄は東海道新幹線の先行試験区間「モデル線」を小田原市鴨宮から綾瀬付近までの約32キロで建設しました。さらに相鉄線の相模大塚駅から基地へ延びる軍用専用線もありましたが、市民向けの駅だけは置かれませんでした。",
+   "scene_id": "s30_ayase_model_line",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "新幹線モデル線と軍用線が通った街",
+    "image_caption": "綾瀬市南部を走る東海道新幹線の高架イメージ",
+    "image_query": "東海道新幹線 高架 神奈川県 綾瀬市 風景",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.4375,
+     "lon": 139.4265,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "media_kind": "photo",
+    "source_citation": "綾瀬市統計・基地関係資料・国土地理院地図",
+    "source_ids": [
+     1,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "綾瀬市統計・基地関係資料",
+      "publisher_or_institution": "綾瀬市",
+      "year": "2023",
+      "category": "local_history",
+      "url": "https://www.city.ayase.kanagawa.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新幹線が通過するのに駅ゼロの首都圏8万都市",
+   "subtitle_lines": [
+    "実は綾瀬は、日本の新幹線史とも深い関わりがあります。",
+    "1962年、",
+    "国鉄は東海道新幹線の先行試験区間「モデル線」を",
+    "小田原市鴨宮から綾瀬付近まで",
+    "の約32キロで建設しました。",
+    "さらに相鉄線の相模大塚駅から基地へ",
+    "延びる軍用専用線もありましたが、",
+    "市民向けの駅だけは置かれませんでした。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "第5選 神奈川県綾瀬市：厚木基地とモデル線が交差した「鉄道空白地帯」",
+   "highlight_tokens": [
+    "厚木基地",
+    "約394ヘクタール",
+    "約18％弱",
+    "約5分の1"
+   ],
+   "narration": "なぜ周辺の私鉄は綾瀬の中心へ乗り入れなかったのか。航空写真を見ると理由が浮かびます。厚木基地の総面積約506ヘクタールのうち、約394ヘクタールが綾瀬市域に含まれているのです。これは市の総面積約22.14平方キロメートルの約18％弱、およそ5分の1という広さです。",
+   "scene_id": "s31_ayase_atsugi_base",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "callout_label": "市域に占める厚木基地割合",
+    "callout_value": "約18％弱",
+    "headline": "市域の約5分の1を占める厚木基地",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 35.448,
+     "lon": 139.44,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "factory",
+      "lat": 35.4545,
+      "lon": 139.45,
+      "name": "厚木基地"
+     },
+     {
+      "kind": "station",
+      "lat": 35.4682,
+      "lon": 139.4425,
+      "name": "相模大塚駅"
+     },
+     {
+      "kind": "station",
+      "lat": 35.4565,
+      "lon": 139.4135,
+      "name": "かしわ台駅"
+     }
+    ],
+    "source_citation": "綾瀬市「統計・基地関係資料」・国土地理院",
+    "source_ids": [
+     1,
+     5
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "綾瀬市統計・基地関係資料",
+      "publisher_or_institution": "綾瀬市",
+      "year": "2023",
+      "category": "local_history",
+      "url": "https://www.city.ayase.kanagawa.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "visual_type": "map_standard",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新幹線が通過するのに駅ゼロの首都圏8万都市",
+   "subtitle_lines": [
+    "なぜ周辺の私鉄は綾瀬の中心へ乗り入れなかったのか。",
+    "航空写真を見ると理由が浮かびます。",
+    "厚木基地の総面積約506ヘクタールのうち、",
+    "約394ヘクタールが綾瀬市域に含まれているのです。",
+    "これは市の総面積約22.14平方キロメートルの",
+    "約18％弱、およそ5分の1という広さです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "第5選 神奈川県綾瀬市：厚木基地とモデル線が交差した「鉄道空白地帯」",
+   "highlight_tokens": [
+    "沖縄市",
+    "宜野湾市",
+    "厚木基地",
+    "同じ構造"
+   ],
+   "narration": "思い出してください。第1章の宜野湾市や第3章の沖縄市で見た、市の面積の2割から3割を米軍基地が占める地図を。広大な基地が街のど真ん中を規定し、鉄道が避けるように周辺を通り、残った土地が車とバスの街になる。沖縄と同じ地図上の構造が、本州の首都圏にも現れていたのです。",
+   "scene_id": "s32_ayase_payoff",
+   "story_beat": "payoff",
+   "visual_spec": {
+    "headline": "沖縄と共通する「基地に囲まれた地図」",
+    "map_overlay": {
+     "banner_text": "周辺の私鉄駅と東名高速が市域の外縁を取り囲む",
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "綾瀬市",
+       "lat": 35.4375,
+       "lon": 139.4265,
+       "name": "神奈川県綾瀬市",
+       "prefecture": "神奈川県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.445,
+     "lon": 139.43,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "相鉄・小田急の周辺駅へバス連絡",
+      "mode_label": "市外駅アクセス",
+      "waypoints": [
+       {
+        "lat": 35.4375,
+        "lon": 139.4265
+       },
+       {
+        "lat": 35.4565,
+        "lon": 139.4135
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "東名高速道路方面への車移動",
+      "mode_label": "高速道路網",
+      "waypoints": [
+       {
+        "lat": 35.4375,
+        "lon": 139.4265
+       },
+       {
+        "lat": 35.431,
+        "lon": 139.418
+       }
+      ]
+     }
+    ],
+    "source_citation": "綾瀬市統計資料・国土地理院",
+    "source_ids": [
+     1,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "綾瀬市統計・基地関係資料",
+      "publisher_or_institution": "綾瀬市",
+      "year": "2023",
+      "category": "local_history",
+      "url": "https://www.city.ayase.kanagawa.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "visual_type": "map_vector_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新幹線が通過するのに駅ゼロの首都圏8万都市",
+   "subtitle_lines": [
+    "思い出してください。",
+    "第1章の宜野湾市や第3章の沖縄市で見た、",
+    "市の面積の2割から3割を米軍基地が占める地図を。",
+    "広大な基地が街のど真ん中を規定し、",
+    "鉄道が避けるように周辺を通り、",
+    "残った土地が車とバスの街になる。",
+    "沖縄と同じ地図上の構造が、",
+    "本州の首都圏にも現れていたのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "第5選 神奈川県綾瀬市：厚木基地とモデル線が交差した「鉄道空白地帯」",
+   "highlight_tokens": [
+    "1978年11月1日",
+    "市制施行",
+    "東名高速道路",
+    "市外駅利用型"
+   ],
+   "narration": "1978年11月1日に市制施行した綾瀬市では、東名高速道路の開通を背景に工業団地や住宅地が自動車前提で広がりました。普段の通勤や通学では、市外にある相鉄線のかしわ台駅や相模大塚駅、小田急線の各駅へ路線バスや車で向かう「市外駅利用型」として8万人都市が成立しています。",
+   "scene_id": "s33_ayase_commuter_diagram",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "diagram_callouts": [
+     {
+      "detail": "厚木基地が市域の約18％弱を占める",
+      "highlight": true,
+      "label": "広大な基地空間"
+     },
+     {
+      "detail": "東名高速沿線で工業と住宅が集積",
+      "highlight": false,
+      "label": "車・バス前提の発展"
+     },
+     {
+      "detail": "相鉄・小田急の市外駅へ路線バス連絡",
+      "highlight": false,
+      "label": "市外駅利用型"
+     }
+    ],
+    "headline": "市外駅と高速道路が支える都市構造",
+    "illustration_prompt": "Clean editorial diagram on warm off-white background showing a Japanese suburban city grid with a large restricted airfield zone in the center-east, an expressway running across the south, and bus feeder routes radiating outward to surrounding railway stations outside the city boundary, minimalist architectural map style, no text or numbers",
+    "illustration_style": "mechanism_map",
+    "image_caption": "綾瀬市の周辺駅・高速道路依存構造のイメージ図解",
+    "image_query": "都市計画 交通網 図解 バス 高速道路",
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.4375,
+     "lon": 139.4265,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "media_kind": "illustration",
+    "source_citation": "綾瀬市統計・基地関係資料",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "綾瀬市統計・基地関係資料",
+      "publisher_or_institution": "綾瀬市",
+      "year": "2023",
+      "category": "local_history",
+      "url": "https://www.city.ayase.kanagawa.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "visual_type": "illustration_diagram",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新幹線が通過するのに駅ゼロの首都圏8万都市",
+   "subtitle_lines": [
+    "1978年11月1日に市制施行した綾瀬市では、",
+    "東名高速道路の開通を背景に",
+    "工業団地や住宅地が自動車前提で広がりました。",
+    "普段の通勤や通学では、",
+    "市外にある相鉄線のかしわ台駅や相模大塚駅、",
+    "小田急線の各駅へ路線バスや車で",
+    "向かう「市外駅利用型」と",
+    "して8万人都市が成立しています。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "第5選 神奈川県綾瀬市：厚木基地とモデル線が交差した「鉄道空白地帯」",
+   "highlight_tokens": [
+    "5つの街",
+    "重ねてみると",
+    "鉄道以外の巨大インフラ"
+   ],
+   "narration": "ここで5つの街を1枚の地図に重ねてみると——。まったく別の地方にあるはずの5都市は、すべて戦後や高度経済成長期に、米軍基地、掘込式工業港、高速道路網といった「鉄道以外の巨大インフラ」が先に街の形を決め、車社会として急成長した街だったのです。",
+   "scene_id": "s34_aha_reveal_all_five",
+   "story_beat": "aha_reveal",
+   "visual_spec": {
+    "headline": "5都市を結ぶ「鉄道以外の巨大インフラ」",
+    "map_overlay": {
+     "choropleth_data": {
+      "focus_prefectures": [
+       "沖縄県",
+       "茨城県",
+       "神奈川県"
+      ],
+      "items": [
+       {
+        "highlight": true,
+        "note": "米軍基地＋道路網（3市）",
+        "prefecture": "沖縄県",
+        "rank": 1,
+        "value": 365182
+       },
+       {
+        "highlight": true,
+        "note": "掘込工業港＋臨海道路（神栖市）",
+        "prefecture": "茨城県",
+        "rank": 2,
+        "value": 95454
+       },
+       {
+        "highlight": true,
+        "note": "厚木基地＋東名高速（綾瀬市）",
+        "prefecture": "神奈川県",
+        "rank": 3,
+        "value": 83913
+       }
+      ],
+      "scope": "japan",
+      "scope_label": "5都市の共通法則",
+      "show_context_prefectures": true,
+      "show_okinawa_inset": true,
+      "unit": "人",
+      "value_label": "駅ゼロ都市人口合計"
+     }
+    },
+    "map_style": "choropleth_grid",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 32.5,
+     "lon": 135,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査」・各自治体資料",
+    "source_ids": [
+     0,
+     3,
+     4,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "沖縄の米軍基地",
+      "publisher_or_institution": "沖縄県知事公室基地対策課",
+      "year": "2023",
+      "category": "statistics",
+      "url": "https://www.pref.okinawa.jp/site/chijiko/kichitai/index.html"
+     },
+     {
+      "title": "神栖市のあゆみ・統計データ",
+      "publisher_or_institution": "神栖市",
+      "year": "2023",
+      "category": "local_history",
+      "url": "https://www.city.kamisu.ibaraki.jp/"
+     },
+     {
+      "title": "綾瀬市統計・基地関係資料",
+      "publisher_or_institution": "綾瀬市",
+      "year": "2023",
+      "category": "local_history",
+      "url": "https://www.city.ayase.kanagawa.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土数値情報 行政区域データをもとに作成"
+   },
+   "visual_type": "map_choropleth",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新幹線が通過するのに駅ゼロの首都圏8万都市",
+   "subtitle_lines": [
+    "ここで5つの街を1枚の地図に重ねてみると——。",
+    "まったく別の地方にあるはずの5都市は、",
+    "すべて戦後や高度経済成長期に、米軍基地、",
+    "掘込式工業港、",
+    "高速道路網といった「鉄道以外の巨大インフラ」が",
+    "先に街の形を決め、",
+    "車社会として急成長した街だったのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "第5選 神奈川県綾瀬市：厚木基地とモデル線が交差した「鉄道空白地帯」",
+   "highlight_tokens": [
+    "14万2394人",
+    "12万2663人",
+    "10万125人",
+    "9万5454人",
+    "8万3913人"
+   ],
+   "narration": "5都市の人口を並べると、沖縄市が14万2394人、うるま市が12万2663人、宜野湾市が10万125人、神栖市が9万5454人、綾瀬市が8万3913人。駅がなくても8万から14万人規模の街が成立するのは、車とバス網を軸にした現代都市のかたちそのものです。",
+   "scene_id": "s35_five_cities_comparison",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "footnote": "2020年（令和2年）国勢調査確定人口・旅客鉄道駅0駅の市（8万人以上）",
+     "items": [
+      {
+       "highlight": true,
+       "label": "沖縄県沖縄市",
+       "note": "米軍基地約34％",
+       "value": 142394
+      },
+      {
+       "highlight": false,
+       "label": "沖縄県うるま市",
+       "note": "2市2町合併・海中道路",
+       "value": 122663
+      },
+      {
+       "highlight": false,
+       "label": "沖縄県宜野湾市",
+       "note": "旧嘉手納線・基地約29.4％",
+       "value": 100125
+      },
+      {
+       "highlight": true,
+       "label": "茨城県神栖市",
+       "note": "鹿島港・貨物駅のみ",
+       "value": 95454
+      },
+      {
+       "highlight": true,
+       "label": "神奈川県綾瀬市",
+       "note": "厚木基地・新幹線通過",
+       "value": 83913
+      }
+     ],
+     "subtitle": "沖縄の3市と本州の2市に共通する巨大インフラ依存",
+     "title": "人口8万人超・旅客駅ゼロ都市 5選比較",
+     "unit": "人",
+     "x_axis_label": "人口（人）",
+     "y_axis_label": "自治体名"
+    },
+    "headline": "駅ゼロ都市5選・人口と成立要因",
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 31.5,
+     "lon": 134,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査」",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新幹線が通過するのに駅ゼロの首都圏8万都市",
+   "subtitle_lines": [
+    "5都市の人口を並べると、",
+    "沖縄市が14万2394人、",
+    "うるま市が12万2663人、",
+    "宜野湾市が10万125人、",
+    "神栖市が9万5454人、",
+    "綾瀬市が8万3913人。",
+    "駅がなくても8万から14万人規模の街が成立するのは、",
+    "車とバス網を軸にした現代都市のかたちそのものです。"
+   ]
+  },
+  {
+   "chapter_no": 99,
+   "chapter_subtitle": "鉄道以外のインフラが描いた街のかたち",
+   "chapter_title": "まとめ：地図に刻まれた鉄道との距離感",
+   "highlight_tokens": [
+    "神栖駅",
+    "東海道新幹線",
+    "コメント欄"
+   ],
+   "narration": "今も神栖市の貨物専用「神栖駅」や、綾瀬市南部を抜ける新幹線の高架には、街と鉄道の距離感が刻まれています。あなたの身近にも「線路はあるのに駅がない」「バスや車なしでは移動できない」と感じる街はありますか。最寄り駅までの距離や移動の工夫を、ぜひコメント欄で教えてください。",
+   "scene_id": "s36_viewer_question",
+   "story_beat": "viewer_question",
+   "visual_spec": {
+    "headline": "身近な街の「鉄道との距離感」",
+    "image_caption": "貨物専用線や幹線道路が街を形づくる現代の風景イメージ",
+    "image_query": "日本の地方都市 幹線道路 路線バス 風景",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 31.5,
+     "lon": 134,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "media_kind": "photo",
+    "source_citation": "各自治体資料・現地交通網構成イメージ",
+    "source_ids": [
+     4,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "神栖市のあゆみ・統計データ",
+      "publisher_or_institution": "神栖市",
+      "year": "2023",
+      "category": "local_history",
+      "url": "https://www.city.kamisu.ibaraki.jp/"
+     },
+     {
+      "title": "綾瀬市統計・基地関係資料",
+      "publisher_or_institution": "綾瀬市",
+      "year": "2023",
+      "category": "local_history",
+      "url": "https://www.city.ayase.kanagawa.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "今も神栖市の貨物専用「神栖駅」や、",
+    "綾瀬市南部を抜ける新幹線の高架には、",
+    "街と鉄道の距離感が刻まれています。",
+    "あなたの身近にも「線路はあるのに駅がない」「バ",
+    "スや車なしでは移動できない」と",
+    "感じる街はありますか。",
+    "最寄り駅までの距離や移動の工夫を、",
+    "ぜひコメント欄で教えてください。"
+   ]
+  },
+  {
+   "chapter_no": 99,
+   "chapter_title": "まとめ：地図に刻まれた鉄道との距離感",
+   "highlight_tokens": [
+    "基地・港湾・高速道路",
+    "現代都市"
+   ],
+   "narration": "人口8万人以上の「駅ゼロ都市」5つは、鉄道が引けなかった寂れた街ではなく、基地や港湾、高速道路といった巨大インフラが先に都市の形を決めた現代都市でした。地図と歴史を重ねてみると、身近な街の姿もまた違って見えてくるかもしれません。",
+   "scene_id": "s37_conclusion",
+   "story_beat": "conclusion",
+   "visual_spec": {
+    "headline": "インフラが形づくった5つの現代都市",
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 20,
+     "bearing_start": -20,
+     "camera_motion": "zoom_out",
+     "lat": 31.5,
+     "lon": 134,
+     "pitch": 48,
+     "zoom": 5
+    },
+    "source_citation": "総務省統計局・国土地理院・各自治体資料",
+    "source_ids": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "地理院地図（電子国土Web）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "鉄道省鉄道統計資料",
+      "publisher_or_institution": "鉄道省（国立国会図書館デジタルコレクション）",
+      "year": "1922-1940",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "沖縄の米軍基地",
+      "publisher_or_institution": "沖縄県知事公室基地対策課",
+      "year": "2023",
+      "category": "statistics",
+      "url": "https://www.pref.okinawa.jp/site/chijiko/kichitai/index.html"
+     },
+     {
+      "title": "神栖市のあゆみ・統計データ",
+      "publisher_or_institution": "神栖市",
+      "year": "2023",
+      "category": "local_history",
+      "url": "https://www.city.kamisu.ibaraki.jp/"
+     },
+     {
+      "title": "綾瀬市統計・基地関係資料",
+      "publisher_or_institution": "綾瀬市",
+      "year": "2023",
+      "category": "local_history",
+      "url": "https://www.city.ayase.kanagawa.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "visual_type": "earth_3d",
+   "show_chapter_card": false,
+   "chapter_subtitle": "鉄道以外のインフラが描いた街のかたち",
+   "subtitle_lines": [
+    "人口8万人以上の「駅ゼロ都市」5つは、",
+    "鉄道が引けなかった寂れた街ではなく、",
+    "基地や港湾、高速道路といった巨大インフラが先に",
+    "都市の形を決めた現代都市でした。",
+    "地図と歴史を重ねてみると、",
+    "身近な街の姿もまた違って見えてくるかもしれません。"
+   ]
+  }
+ ],
+ "target_place": "日本の旅客鉄道駅が存在しない人口8万人以上の5都市（沖縄市・うるま市・宜野湾市・神栖市・綾瀬市）",
+ "theme_slug": "zero-station-big-cities-5",
+ "video_title": "なぜ人口8万人超で鉄道駅ゼロ？ 地図で見える「鉄道のない街」5選"
+}

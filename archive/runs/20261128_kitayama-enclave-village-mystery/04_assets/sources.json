@@ -1,0 +1,747 @@
+{
+ "generated_at": "2026-12-01T13:21:24.396718+09:00",
+ "video_title": "なぜ三重と奈良に囲まれて和歌山県？ 地図と川筋で解く日本唯一の飛び地村・北山村の謎",
+ "target_place": "和歌山県東牟婁郡北山村",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(33.9306, 135.9617), zoom=11"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global",
+    "s04",
+    "s17"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z11_33_93060_135_96170.png",
+   "notes": "zoom=11, center=(33.9306, 135.9617)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s06",
+    "s14",
+    "s17",
+    "s23",
+    "s26"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 和歌山県東牟婁郡北山村"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s07",
+    "s12",
+    "s18",
+    "s19",
+    "s20",
+    "s24",
+    "s26"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s05",
+    "s06",
+    "s16",
+    "s26"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02",
+    "s06",
+    "s08",
+    "s09",
+    "s11",
+    "s13",
+    "s15",
+    "s22",
+    "s25"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z10_33_91000_135_96000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03",
+    "s23"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z9_33_86000_135_98000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 熊野川本流"
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s10",
+    "s21"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z10_33_84000_135_95000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z9_33_87000_136_00000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（国土画像情報（1974〜1978年） / gazo1）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "04_assets/maps/gsi_gazo1_z13_33_94920_135_99900.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "modern_map",
+   "title": "地理院地図（標準地図・色別標高図・陰影起伏図・空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "1960年代〜現在",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "北山村の県境、北山川〜熊野川の流路、色別標高図・陰影起伏図、および1960〜70年代空中写真と現代空中写真の比較に利用。"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "statistics",
+   "title": "国勢調査（政府統計の総合窓口 e-Stat）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "1970年〜2020年",
+   "url": "https://www.e-stat.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "",
+   "notes": "北山村の1970年（1,135人）、1980年（790人）、2020年（404人）の確定人口推移および周辺市町村との比較データに利用。"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "local_history",
+   "title": "北山村史 上巻・下巻",
+   "publisher_or_institution": "北山村役場（北山村史編纂委員会）",
+   "year": "1987年",
+   "url": "https://www.vill.kitayama.wakayama.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s09",
+    "s10",
+    "s11",
+    "s13",
+    "s16",
+    "s17",
+    "s26"
+   ],
+   "local_path": "",
+   "notes": "文献解説カード（literature_quote）用。紀州藩・牟婁郡時代の林業と北山川筏流しの実態、旧5村（大沼・下尾井・小松・竹原・七色）の合併による1889年の北山村発足の記述を参照。; 林業・筏流しと新宮経済圏の項 / 川筋が作った新宮との一体経済圏",
+   "citation_text": "北山村史編纂委員会『北山村史 上巻・下巻』（1987年）をもとに要約構成"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "local_history",
+   "title": "和歌山県史 近現代1",
+   "publisher_or_institution": "和歌山県（和歌山県史編さん委員会）",
+   "year": "1989年",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s13",
+    "s14",
+    "s15"
+   ],
+   "local_path": "",
+   "notes": "文献解説カード（literature_quote）用。1871年（明治4年）の廃藩置県・第1次府県統合における旧紀州藩領の和歌山県・度会県分割の経緯と、北山村飛び地化の直接公文書に関する史料状況の検証に利用。; 廃藩置県・府県統合の経緯 / 語り継がれる希望と公文書未確認の事実",
+   "citation_text": "和歌山県史編さん委員会『和歌山県史 近現代1』（1989年）・北山村公式資料の整理"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "primary_document",
+   "title": "一般国道169号 奥瀞道路 事業概要資料",
+   "publisher_or_institution": "国土交通省 近畿地方整備局 紀南河川国道事務所",
+   "year": "1996年〜現在",
+   "url": "https://www.kkr.mlit.go.jp/kinan/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s19",
+    "s21"
+   ],
+   "local_path": "",
+   "notes": "1975年の国道169号指定から長く続いた自動車通行不能区間（分断国道）の解消、1996年の奥瀞道路開通およびその後の改良事業の年次検証に利用。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "primary_document",
+   "title": "北山村公式ホームページ（村の概要・歴史・観光筏下り・じゃばら）",
+   "publisher_or_institution": "和歌山県北山村役場",
+   "year": "2024年〜2026年",
+   "url": "https://www.vill.kitayama.wakayama.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "面積48.20km²・森林率約97%、観光筏下り（1979年復活）、特産柑橘じゃばら・株式会社じゃばらいず北山の取り組み、飛び地の歴史紹介の一次確認に利用。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "modern_map",
+   "title": "地理院地図（空中写真・陰影起伏図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "現在",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s26"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "statistics",
+   "title": "令和2年国勢調査（e-Stat）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2020年",
+   "url": "https://www.e-stat.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s25"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "modern_map",
+   "title": "地理院地図（淡色地図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "現在",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "modern_map",
+   "title": "地理院地図",
+   "publisher_or_institution": "国土地理院",
+   "year": "現在",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "local_history",
+   "title": "和歌山県史 近現代1",
+   "publisher_or_institution": "和歌山県",
+   "year": "1989年",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "primary_document",
+   "title": "北山村公式ホームページ（村の概要）",
+   "publisher_or_institution": "和歌山県北山村役場",
+   "year": "2024年〜2026年",
+   "url": "https://www.vill.kitayama.wakayama.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s04"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "modern_map",
+   "title": "地理院地図（色別標高図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "現在",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s04"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "modern_map",
+   "title": "地理院地図（標高タイル・陰影起伏図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "現在",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "modern_map",
+   "title": "地理院地図（陰影起伏図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "現在",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "archival_photo",
+   "title": "瀞峡（北山川）風景写真",
+   "publisher_or_institution": "Wikimedia Commons",
+   "year": "現代",
+   "url": "https://commons.wikimedia.org/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "modern_map",
+   "title": "地理院地図（標高データ）",
+   "publisher_or_institution": "国土地理院",
+   "year": "現在",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "historical_map",
+   "title": "紀伊国・牟婁郡の古地図・林業史料",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション／和歌山県関連資料",
+   "year": "江戸時代",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "primary_document",
+   "title": "北山村公式ホームページ（歴史・筏流し）",
+   "publisher_or_institution": "和歌山県北山村役場",
+   "year": "2024年〜2026年",
+   "url": "https://www.vill.kitayama.wakayama.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s10"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "archival_photo",
+   "title": "熊野川・新宮市周辺風景",
+   "publisher_or_institution": "Wikimedia Commons",
+   "year": "現代",
+   "url": "https://commons.wikimedia.org/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "modern_map",
+   "title": "地理院地図（白地図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "現在",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "primary_document",
+   "title": "北山村公式ホームページ（飛び地の歴史）",
+   "publisher_or_institution": "和歌山県北山村役場",
+   "year": "2024年〜2026年",
+   "url": "https://www.vill.kitayama.wakayama.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "aerial_photo",
+   "title": "地理院地図（1960〜70年代・最新空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "1960年代〜現在",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "primary_document",
+   "title": "北山村公式ホームページ（観光筏下り）",
+   "publisher_or_institution": "和歌山県北山村役場",
+   "year": "2024年〜2026年",
+   "url": "https://www.vill.kitayama.wakayama.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "primary_document",
+   "title": "北山村基本データ・市町村合併経緯",
+   "publisher_or_institution": "和歌山県北山村役場",
+   "year": "2004年〜現代",
+   "url": "https://www.vill.kitayama.wakayama.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s23"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "primary_document",
+   "title": "北山村公式ホームページ（じゃばら・特産品）",
+   "publisher_or_institution": "和歌山県北山村役場",
+   "year": "2024年〜2026年",
+   "url": "https://www.vill.kitayama.wakayama.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "statistics",
+   "title": "国勢調査（e-Stat）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "1970年〜2020年",
+   "url": "https://www.e-stat.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s26"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "archival_photo",
+   "title": "北山川 どろ峡.JPG",
+   "publisher_or_institution": "かわむっちゃん (Wikimedia Commons)",
+   "year": "2011",
+   "url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E5%B1%B1%E5%B7%9D_%E3%81%A9%E3%82%8D%E5%B3%A1.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "04_assets/images/s07.jpg",
+   "notes": "資料・写真: かわむっちゃん / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-041",
+   "category": "ai_illustration",
+   "title": "Tuscan Landscape 7.JPG",
+   "publisher_or_institution": "Martin Falbisoner (Wikimedia Commons)",
+   "year": "2013",
+   "url": "https://commons.wikimedia.org/wiki/File:Tuscan_Landscape_7.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "04_assets/images/s08_illustration.png",
+   "notes": "イラスト: Martin Falbisoner / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-042",
+   "category": "archival_photo",
+   "title": "3 bridges at the mouth of Kumano river.jpg",
+   "publisher_or_institution": "r-lab (Wikimedia Commons)",
+   "year": "2016",
+   "url": "https://commons.wikimedia.org/wiki/File:3_bridges_at_the_mouth_of_Kumano_river.jpg",
+   "license": "CC BY 2.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "04_assets/images/s12.jpg",
+   "notes": "資料・写真: r-lab / Wikimedia Commons (CC BY 2.0)"
+  },
+  {
+   "source_id": "SRC-043",
+   "category": "ai_illustration",
+   "title": "Divergence of Yamakunigawa river and Nakatsugawa river.jpg",
+   "publisher_or_institution": "Twilight2640 at Japanese Wikipedia (Wikimedia Commons)",
+   "year": "2008",
+   "url": "https://commons.wikimedia.org/wiki/File:Divergence_of_Yamakunigawa_river_and_Nakatsugawa_river.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "04_assets/images/s16_illustration.png",
+   "notes": "イラスト: Twilight2640 at Japanese Wikipedia / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-044",
+   "category": "archival_photo",
+   "title": "Raft river descent of Kitayama River F.jpg",
+   "publisher_or_institution": "さかおり (Wikimedia Commons)",
+   "year": "2019",
+   "url": "https://commons.wikimedia.org/wiki/File:Raft_river_descent_of_Kitayama_River_F.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "04_assets/images/s20.jpg",
+   "notes": "資料・写真: さかおり / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-045",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

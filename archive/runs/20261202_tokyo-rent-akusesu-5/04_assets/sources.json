@@ -1,0 +1,805 @@
+{
+ "generated_at": "2026-12-02T08:27:26.437101+09:00",
+ "video_title": "つくばまで58kmで45分？ 家賃と都心アクセスを地形で解く路線5選",
+ "target_place": "東京都心45分圏を走る鉄道5路線（中央線・井の頭線・田園都市線・東西線・つくばエクスプレス）",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(35.75, 139.75), zoom=9"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "global",
+    "s05",
+    "s09",
+    "s21",
+    "s23",
+    "s37"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z9_35_75000_139_75000.png",
+   "notes": "zoom=9, center=(35.75, 139.75)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s15",
+    "s17",
+    "s27",
+    "s39"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s04",
+    "s07",
+    "s11",
+    "s12",
+    "s15",
+    "s27",
+    "s31",
+    "s39"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s02",
+    "s06",
+    "s07",
+    "s08",
+    "s10",
+    "s11",
+    "s13",
+    "s16",
+    "s19",
+    "s22",
+    "s25",
+    "s32",
+    "s34",
+    "s36",
+    "s38"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z9_35_75000_139_75000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s03",
+    "s18",
+    "s28"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z9_35_75000_139_75000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s03",
+    "s04",
+    "s05",
+    "s07",
+    "s11",
+    "s12",
+    "s18",
+    "s23",
+    "s28",
+    "s31",
+    "s37"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: JR中央線"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s05",
+    "s12",
+    "s37"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s14",
+    "s20",
+    "s24",
+    "s26",
+    "s29",
+    "s33",
+    "s35"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z11_35_69000_139_65000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_35_57760_139_55900.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s18",
+    "s25"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 横浜市青葉区"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s30"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z9_35_78000_139_75000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s30"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 東京都"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "modern_map",
+   "title": "地理院地図（標高API・色別標高図・陰影起伏図・空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "現行",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s03",
+    "s04",
+    "s05",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s15",
+    "s17",
+    "s21",
+    "s23",
+    "s27",
+    "s30",
+    "s31",
+    "s37",
+    "s38",
+    "s39"
+   ],
+   "local_path": "",
+   "notes": "駅ごとの標高、新宿〜立川の断面図（勾配約2‰の確認）、東西線沿線の低地の範囲を確認する。標高APIは cyberjapandata2.gsi.go.jp で提供"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "aerial_photo",
+   "title": "地図・空中写真閲覧サービス（旧版空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "1940年代〜",
+   "url": "https://mapps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "",
+   "notes": "田園都市線沿線やTX沿線の開発前後の空中写真を重ね、宅地化の変化を新旧比較で見せる"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "住宅・土地統計調査（令和5年）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2023",
+   "url": "https://www.stat.go.jp/data/jyutaku/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "市区町村別の民営借家の1か月・1畳あたり家賃を確認する。調査基準日は2023年10月1日。駅単位ではなく自治体単位であることを明記する"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "statistics",
+   "title": "都市鉄道の混雑率調査結果",
+   "publisher_or_institution": "国土交通省 鉄道局",
+   "year": "毎年度",
+   "url": "https://www.mlit.go.jp/tetudo/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s24",
+    "s30"
+   ],
+   "local_path": "",
+   "notes": "東西線 木場→門前仲町199％（2019年度）など、5路線の最混雑区間の混雑率を年度ごとに照合する。個別ページのURLは取得時に確定する"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "statistics",
+   "title": "国土数値情報 鉄道データ・行政区域データ",
+   "publisher_or_institution": "国土交通省",
+   "year": "現行",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s02",
+    "s03",
+    "s04",
+    "s07",
+    "s11",
+    "s14",
+    "s18",
+    "s23",
+    "s25",
+    "s28",
+    "s30",
+    "s39"
+   ],
+   "local_path": "",
+   "notes": "路線・駅の位置、市区町村境界を地図に重ねる際の基礎データ"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "statistics",
+   "title": "国勢調査（2005年・2020年）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2005・2020",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s35"
+   ],
+   "local_path": "",
+   "notes": "流山市など沿線市区の人口推移（2005年と2020年）。現市域に揃えて比べる"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "primary_document",
+   "title": "国立国会図書館デジタルコレクション",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "各年",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s06",
+    "s13",
+    "s22"
+   ],
+   "local_path": "",
+   "notes": "甲武鉄道、帝都電鉄、玉川上水に関する明治〜昭和の鉄道史・工事誌の記述を literature_quote で引用する候補。公開範囲のものに限る"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "local_history",
+   "title": "多摩田園都市・社史資料／路線沿革",
+   "publisher_or_institution": "東急株式会社",
+   "year": "現行",
+   "url": "https://www.tokyu.co.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s02",
+    "s15",
+    "s16",
+    "s18",
+    "s19",
+    "s20"
+   ],
+   "local_path": "",
+   "notes": "1953年『城西南地区開発趣意書』、1966年・1984年の延伸、開発面積約5,000haの記述を確認する"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "local_history",
+   "title": "首都圏新都市鉄道 沿革・技術資料",
+   "publisher_or_institution": "首都圏新都市鉄道株式会社",
+   "year": "現行",
+   "url": "https://www.mir.co.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s27",
+    "s28",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s36"
+   ],
+   "local_path": "",
+   "notes": "2005年8月24日開業、58.3km・最速45分、守谷〜つくばの交流20kV方式を確認する"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "primary_document",
+   "title": "大都市地域における宅地開発及び鉄道整備の一体的推進に関する特別措置法",
+   "publisher_or_institution": "e-Gov法令検索（デジタル庁）",
+   "year": "1989",
+   "url": "https://laws.e-gov.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s29"
+   ],
+   "local_path": "",
+   "notes": "宅鉄法の条文で、宅地開発と鉄道整備を一体で進める枠組みの内容を確認する; 第1条（目的） / 線路と街を同じ計画で",
+   "citation_text": "宅鉄法 第1条（目的）より抜粋"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "local_history",
+   "title": "江東5区大規模水害広域避難計画",
+   "publisher_or_institution": "江東5区（江東区・墨田区・江戸川区・葛飾区・足立区）",
+   "year": "2018",
+   "url": "https://www.city.koto.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s25",
+    "s26"
+   ],
+   "local_path": "",
+   "notes": "想定される広域避難対象人口（約250万人）と海抜ゼロメートル地帯の範囲を照合する。URLは区のサイト上で計画書を特定して確定する"
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "local_history",
+   "title": "玉川上水の歴史",
+   "publisher_or_institution": "東京都水道局",
+   "year": "現行",
+   "url": "https://www.waterworks.metro.tokyo.lg.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "historical_map",
+   "title": "玉川上水の流路を描いた古図",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "江戸時代",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "local_history",
+   "title": "神田川流域",
+   "publisher_or_institution": "東京都建設局",
+   "year": "現行",
+   "url": "https://www.kensetsu.metro.tokyo.lg.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s10"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "primary_document",
+   "title": "城西南地区開発趣意書",
+   "publisher_or_institution": "東急株式会社",
+   "year": "1953",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "primary_document",
+   "title": "カスリーン台風の概要",
+   "publisher_or_institution": "国土交通省 関東地方整備局",
+   "year": "1947",
+   "url": "https://www.ktr.mlit.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "primary_document",
+   "title": "カスリーン台風による浸水",
+   "publisher_or_institution": "国土交通省 関東地方整備局",
+   "year": "1947",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "primary_document",
+   "title": "地磁気観測所の沿革",
+   "publisher_or_institution": "気象庁 地磁気観測所",
+   "year": "1913",
+   "url": "https://www.kakioka-jma.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s32",
+    "s33"
+   ],
+   "local_path": "",
+   "notes": "沿革（要旨） / 電車を避けた観測所",
+   "citation_text": "気象庁 地磁気観測所 沿革（要旨）"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "primary_document",
+   "title": "柿岡の地磁気観測所",
+   "publisher_or_institution": "気象庁 地磁気観測所",
+   "year": "1913年移転",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s32"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "江戸水道の石枡.jpg",
+   "publisher_or_institution": "Unknown (Wikimedia Commons)",
+   "year": "",
+   "url": "https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E6%88%B8%E6%B0%B4%E9%81%93%E3%81%AE%E7%9F%B3%E6%9E%A1.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "04_assets/images/s06.jpg",
+   "notes": "資料・写真: Unknown / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "archival_photo",
+   "title": "Tamagawa aqueduct at iwasaki bridge.jpg",
+   "publisher_or_institution": "おむこさん志望 (Wikimedia Commons)",
+   "year": "2007",
+   "url": "https://commons.wikimedia.org/wiki/File:Tamagawa_aqueduct_at_iwasaki_bridge.jpg",
+   "license": "CC BY 3.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "04_assets/images/s08.jpg",
+   "notes": "資料・写真: おむこさん志望 / Wikimedia Commons (CC BY 3.0)"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "archival_photo",
+   "title": "Inokashira Park @ Kichijoji (9434339262).jpg",
+   "publisher_or_institution": "Guilhem Vellut from Annecy, France (Wikimedia Commons)",
+   "year": "2013",
+   "url": "https://commons.wikimedia.org/wiki/File:Inokashira_Park_@_Kichijoji_(9434339262).jpg",
+   "license": "CC BY 2.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s10"
+   ],
+   "local_path": "04_assets/images/s10.jpg",
+   "notes": "資料・写真: Guilhem Vellut from Annecy, France / Wikimedia Commons (CC BY 2.0)"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "archival_photo",
+   "title": "五島慶太未来創造館.jpg",
+   "publisher_or_institution": "Villeneuve1982 (Wikimedia Commons)",
+   "year": "2020",
+   "url": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E5%B3%B6%E6%85%B6%E5%A4%AA%E6%9C%AA%E6%9D%A5%E5%89%B5%E9%80%A0%E9%A4%A8.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "04_assets/images/s16.jpg",
+   "notes": "資料・写真: Villeneuve1982 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "ai_illustration",
+   "title": "Planned railway expansion plan.jpg",
+   "publisher_or_institution": "UMWD (Wikimedia Commons)",
+   "year": "2009",
+   "url": "https://commons.wikimedia.org/wiki/File:Planned_railway_expansion_plan.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "04_assets/images/s20_illustration.png",
+   "notes": "イラスト: UMWD / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "archival_photo",
+   "title": "1947 Typhoon Kathleen damage at Koiwa 01.jpg",
+   "publisher_or_institution": "Unknown authorUnknown author (Wikimedia Commons)",
+   "year": "1947",
+   "url": "https://commons.wikimedia.org/wiki/File:1947_Typhoon_Kathleen_damage_at_Koiwa_01.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "04_assets/images/s22.jpg",
+   "notes": "資料・写真: Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "archival_photo",
+   "title": "The Arakawa river and the Kofu city area.JPG",
+   "publisher_or_institution": "Sakaori (talk) (Wikimedia Commons)",
+   "year": "2013",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Arakawa_river_and_the_Kofu_city_area.JPG",
+   "license": "CC BY 3.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s26"
+   ],
+   "local_path": "04_assets/images/s26.jpg",
+   "notes": "資料・写真: Sakaori (talk) / Wikimedia Commons (CC BY 3.0)"
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "archival_photo",
+   "title": "Kakioka Magnetic Observatory.JPG",
+   "publisher_or_institution": "Nyao148 (Wikimedia Commons)",
+   "year": "2020",
+   "url": "https://commons.wikimedia.org/wiki/File:Kakioka_Magnetic_Observatory.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s32"
+   ],
+   "local_path": "04_assets/images/s32.jpg",
+   "notes": "資料・写真: Nyao148 / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-041",
+   "category": "ai_illustration",
+   "title": "BL based WCAM-2P loco - 21867.jpg",
+   "publisher_or_institution": "Smeet Chowdhury (Wikimedia Commons)",
+   "year": "1899",
+   "url": "https://commons.wikimedia.org/wiki/File:BL_based_WCAM-2P_loco_-_21867.jpg",
+   "license": "CC BY 2.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s34"
+   ],
+   "local_path": "04_assets/images/s34_illustration.png",
+   "notes": "イラスト: Smeet Chowdhury / Wikimedia Commons (CC BY 2.0)"
+  },
+  {
+   "source_id": "SRC-042",
+   "category": "archival_photo",
+   "title": "TX Nagareyama-ōtakanomori Station Platform 1,2.jpg",
+   "publisher_or_institution": "にっしーーー (Wikimedia Commons)",
+   "year": "2022",
+   "url": "https://commons.wikimedia.org/wiki/File:TX_Nagareyama-%C5%8Dtakanomori_Station_Platform_1,2.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s36"
+   ],
+   "local_path": "04_assets/images/s36.jpg",
+   "notes": "資料・写真: にっしーーー / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-043",
+   "category": "archival_photo",
+   "title": "2007-08-06 a station of JR East with commuter trains in Tokyo Metropolitan Area.jpg",
+   "publisher_or_institution": "Tamaki Sono (Wikimedia Commons)",
+   "year": "2007",
+   "url": "https://commons.wikimedia.org/wiki/File:2007-08-06_a_station_of_JR_East_with_commuter_trains_in_Tokyo_Metropolitan_Area.jpg",
+   "license": "CC BY 2.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s38"
+   ],
+   "local_path": "04_assets/images/s38.jpg",
+   "notes": "資料・写真: Tamaki Sono / Wikimedia Commons (CC BY 2.0)"
+  },
+  {
+   "source_id": "SRC-044",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "mode": "auto_agy",
+ "candidates": [
+  {
+   "core_paradox": "人口8万〜14万人規模の都市でありながら、市内に旅客鉄道の駅が1つも存在せず、バスと自動車網だけで都市機能が回っている。",
+   "featured_places": [
+    "沖縄県沖縄市",
+    "沖縄県うるま市",
+    "沖縄県宜野湾市",
+    "茨城県神栖市",
+    "神奈川県綾瀬市"
+   ],
+   "format_type": "multi_city_list",
+   "genre": "ranking_list",
+   "hook_angle": "counterintuitive_stat",
+   "hypothesis_hook": "「人口が少ないから鉄道が通らなかった」のではなく、戦後の道路優先政策・貨物専用線化・新幹線の通過といった歴史的・地理的分岐点が駅を消した。",
+   "key_question": "なぜ人口8万人以上の大都市なのに鉄道駅が1つもないのか、地図と戦後インフラ史を重ねて共通法則を解き明かします。",
+   "novelty_reason": "gap=5: 人口14万の沖縄市など「駅ゼロの8万人超都市」という数字の落差が強烈。map_reveal=5: 鉄道路線図を重ねると周辺を線路が囲む「鉄道空白地帯」が一目で浮かび上がる。verifiability=5: 国勢調査・国土数値情報・自治体史で完全に検証可能。freshness=5: 沖縄・茨城・神奈川を横断し、過去作の孤立新幹線駅や低地・川筋と重複しない。",
+   "primary_sources_hint": "総務省国勢調査（人口）、国土交通省国土数値情報（鉄道駅データ）、国土地理院新旧空中写真、沖縄県史・神栖市史・綾瀬市史",
+   "region": "全国（沖縄県・関東地方）",
+   "reveal_layers": [
+    "transport",
+    "statistics",
+    "aerial_old_new"
+   ],
+   "scores": {
+    "freshness": 5,
+    "gap": 5,
+    "map_reveal": 5,
+    "myth_bust": 5,
+    "relatability": 4,
+    "verifiability": 5
+   },
+   "target_place": "沖縄県沖縄市・うるま市・宜野湾市、茨城県神栖市、神奈川県綾瀬市",
+   "theme_slug": "zero-station-big-cities-5",
+   "thumbnail_hook": "駅ゼロの14万都市",
+   "title": "なぜ人口8万人超で鉄道駅ゼロ？ 地図で見える「鉄道のない街」5選"
+  },
+  {
+   "core_paradox": "旧城下町や宿場町から数キロ離れた場所にJRの主要駅が置かれており、地形図と鉄道敷設史を重ねると「住民の反対」ではなく地形・勾配・河川の制約が主因だったことが見える。",
+   "featured_places": [
+    "愛知県岡崎市",
+    "滋賀県大津市",
+    "三重県亀山市",
+    "静岡県御殿場市",
+    "滋賀県米原市"
+   ],
+   "format_type": "multi_city_list",
+   "genre": "ranking_list",
+   "hook_angle": "infrastructure_fork",
+   "hypothesis_hook": "「地元の反対で駅が遠くなった」という俗説を、標高図と旧版地形図の線路勾配・河川横断コストという一次資料で検証する。",
+   "key_question": "なぜ主要駅が旧市街地から外れた場所に造られたのか、標高図と旧版地形図を重ねて鉄道ルートの決定要因を解き明かします。",
+   "novelty_reason": "myth_bust=5: 広く信じられる「鉄道忌避伝説」を地形と工学的制約から覆せる。map_reveal=5: 標高図と旧市街・鉄道ルートを重ねると迂回の理由が視覚的に一発で理解できる。verifiability=5: 国土地理院標高タイル・迅速測図・日本国有鉄道百年史等で検証可能。",
+   "primary_sources_hint": "国土地理院標高タイル・旧版地形図、国土数値情報（鉄道）、日本国有鉄道百年史・各市史",
+   "region": "中部地方・近畿地方",
+   "reveal_layers": [
+    "old_map",
+    "elevation",
+    "transport"
+   ],
+   "scores": {
+    "freshness": 4,
+    "gap": 4,
+    "map_reveal": 5,
+    "myth_bust": 5,
+    "relatability": 4,
+    "verifiability": 5
+   },
+   "target_place": "愛知県岡崎市、滋賀県大津市、三重県亀山市、静岡県御殿場市、滋賀県米原市",
+   "theme_slug": "railway-bypass-truth-5",
+   "thumbnail_hook": "駅が遠い本当の理由",
+   "title": "なぜ駅が街を外れた？ 「鉄道忌避伝説」の真実を地図で解く5選"
+  },
+  {
+   "core_paradox": "明治期の旧版地形図には広大な湖や内海として描かれていた面積10㎢以上の水域が、20世紀の干拓事業によって丸ごと陸地化し、今は農地や市街地になっている。",
+   "featured_places": [
+    "秋田県大潟村（八郎潟）",
+    "京都府京都市伏見区・宇治市（巨椋池）",
+    "岡山県岡山市南区（児島湾）",
+    "長崎県諫早市（諫早湾）",
+    "千葉県旭市・匝瑳市（椿海）"
+   ],
+   "format_type": "multi_city_list",
+   "genre": "ranking_list",
+   "hook_angle": "vanished_place",
+   "hypothesis_hook": "単なる農地拡大ではなく、浅瀬の海抜・土砂堆積・戦後の食料増産政策と治水が重なった場所で、湖が「予定通り」消されていった。",
+   "key_question": "なぜ日本有数の巨大な湖や内海が地図から消えたのか、旧版地形図と標高図を重ねて干拓の条件とその後を解き明かします。",
+   "novelty_reason": "gap=5: 「巨大な湖が丸ごと陸地に変わった」視覚的インパクトが大きい。map_reveal=5: 旧版地形図の水面と現在の空中写真・標高図の対比が極めて鮮明。freshness=5: 東北・関東・関西・中国・九州に散り、過去テーマと重複しない。",
+   "primary_sources_hint": "国土地理院旧版地形図・標高タイル・新旧空中写真、農林水産省干拓事業史、各自治体史",
+   "region": "全国（東北・関東・近畿・中国・九州）",
+   "reveal_layers": [
+    "old_map",
+    "aerial_old_new",
+    "elevation"
+   ],
+   "scores": {
+    "freshness": 5,
+    "gap": 5,
+    "map_reveal": 5,
+    "myth_bust": 4,
+    "relatability": 4,
+    "verifiability": 5
+   },
+   "target_place": "秋田県大潟村、京都府京都市伏見区、岡山県岡山市南区、長崎県諫早市、千葉県旭市",
+   "theme_slug": "vanished-lakes-reclaimed-5",
+   "thumbnail_hook": "地図から消えた巨大湖",
+   "title": "なぜ地図から巨大湖が消えた？ 干拓で生まれた日本の街5選"
+  },
+  {
+   "core_paradox": "気象庁の活火山から半径15km圏内という極めてリスクの高い立地に、10万人〜70万人規模の都市が発達している。",
+   "featured_places": [
+    "鹿児島県鹿児島市",
+    "熊本県熊本市",
+    "北海道函館市",
+    "静岡県富士市",
+    "大分県別府市"
+   ],
+   "format_type": "multi_city_list",
+   "genre": "ranking_list",
+   "hook_angle": "extreme_site_big_city",
+   "hypothesis_hook": "火山の直下は危険である一方、豊富な湧水・港湾地形・温泉・広大な扇状地という都市形成に不可欠な資源を同時にもたらしていた。",
+   "key_question": "なぜ活火山のすぐ隣に数十万人もの大都市が築かれたのか、標高図と水系図を重ねて火山地形がもたらした都市の条件を解き明かします。",
+   "novelty_reason": "gap=5: 活火山至近に59万人・73万人という数字の対比が強い。verifiability=5: 気象庁活火山データ・国勢調査・地理院標高図で確実に裏付け可能。freshness=3: 直近にextreme_site_big_cityが2本あるため控えめ。",
+   "primary_sources_hint": "気象庁日本活火山総覧、総務省国勢調査、国土地理院色別標高図・水系データ、各市史",
+   "region": "全国（九州・北海道・中部）",
+   "reveal_layers": [
+    "elevation",
+    "hydrology",
+    "statistics"
+   ],
+   "scores": {
+    "freshness": 3,
+    "gap": 5,
+    "map_reveal": 4,
+    "myth_bust": 4,
+    "relatability": 4,
+    "verifiability": 5
+   },
+   "target_place": "鹿児島市、熊本市、函館市、富士市、別府市",
+   "theme_slug": "volcano-shadow-cities-5",
+   "thumbnail_hook": "火山の隣に59万人",
+   "title": "なぜ活火山のすぐ隣に59万人？ 火山と生きる日本の都市5選"
+  },
+  {
+   "core_paradox": "ひとつの街の中心部を比高15m〜70mの急な崖（河岸段丘）が貫き、崖の上と下で街の役割や路線、水害リスクが真っ二つに分かれている。",
+   "featured_places": [
+    "群馬県沼田市",
+    "長野県飯田市",
+    "宮城県仙台市",
+    "東京都世田谷区・狛江市",
+    "埼玉県秩父市"
+   ],
+   "format_type": "multi_city_list",
+   "genre": "ranking_list",
+   "hook_angle": "hidden_terrain_trap",
+   "hypothesis_hook": "街の境界は行政が決めたのではなく、かつての河川が削った段丘崖が「浸水しない城・住宅地」と「水運・農業の低地」を自然に分けていた。",
+   "key_question": "なぜ同じ街の中に数十メートルの段差があり暮らしが分かれるのか、色別標高図と旧版地形図を重ねて段丘都市の構造を解き明かします。",
+   "novelty_reason": "map_reveal=5: 色別標高図を出した瞬間に街を走るくっきりした段丘崖が浮かび上がる。verifiability=5: 国土地理院標高タイル・治水地形分類図・自治体史で裏付け可能。freshness=4: 低地や暗渠とは異なる「段丘の崖」という新視点。",
+   "primary_sources_hint": "国土地理院色別標高図・治水地形分類図・旧版地形図、各自治体史",
+   "region": "関東・中部・東北地方",
+   "reveal_layers": [
+    "elevation",
+    "old_map",
+    "hydrology"
+   ],
+   "scores": {
+    "freshness": 4,
+    "gap": 4,
+    "map_reveal": 5,
+    "myth_bust": 4,
+    "relatability": 4,
+    "verifiability": 5
+   },
+   "target_place": "群馬県沼田市、長野県飯田市、宮城県仙台市、東京都世田谷区、埼玉県秩父市",
+   "theme_slug": "river-terrace-cities-5",
+   "thumbnail_hook": "街を分ける70mの崖",
+   "title": "なぜ同じ街なのに段差70m？ 地形が街を分ける「段丘都市」5選"
+  }
+ ],
+ "selected_index": 0,
+ "selected_theme": {
+  "title": "なぜ人口8万人超で鉄道駅ゼロ？ 地図で見える「鉄道のない街」5選",
+  "theme_slug": "zero-station-big-cities-5",
+  "region": "全国（沖縄県・関東地方）",
+  "target_place": "沖縄県沖縄市・うるま市・宜野湾市、茨城県神栖市、神奈川県綾瀬市",
+  "core_paradox": "人口8万〜14万人規模の都市でありながら、市内に旅客鉄道の駅が1つも存在せず、バスと自動車網だけで都市機能が回っている。",
+  "key_question": "なぜ人口8万人以上の大都市なのに鉄道駅が1つもないのか、地図と戦後インフラ史を重ねて共通法則を解き明かします。",
+  "format_type": "multi_city_list",
+  "hook_angle": "counterintuitive_stat",
+  "genre": "ranking_list",
+  "reveal_layers": [
+   "transport",
+   "statistics",
+   "aerial_old_new"
+  ],
+  "featured_places": [
+   "沖縄県沖縄市",
+   "沖縄県うるま市",
+   "沖縄県宜野湾市",
+   "茨城県神栖市",
+   "神奈川県綾瀬市"
+  ],
+  "thumbnail_hook": "駅ゼロの14万都市"
+ },
+ "ranking": [
+  {
+   "index": 0,
+   "title": "なぜ人口8万人超で鉄道駅ゼロ？ 地図で見える「鉄道のない街」5選",
+   "score": 32.6
+  },
+  {
+   "index": 2,
+   "title": "なぜ地図から巨大湖が消えた？ 干拓で生まれた日本の街5選",
+   "score": 31.6
+  },
+  {
+   "index": 1,
+   "title": "なぜ駅が街を外れた？ 「鉄道忌避伝説」の真実を地図で解く5選",
+   "score": 30.2
+  },
+  {
+   "index": 4,
+   "title": "なぜ同じ街なのに段差70m？ 地形が街を分ける「段丘都市」5選",
+   "score": 29.2
+  },
+  {
+   "index": 3,
+   "title": "なぜ活火山のすぐ隣に59万人？ 火山と生きる日本の都市5選",
+   "score": 27.55
+  }
+ ],
+ "genre": "ranking_list"
+}

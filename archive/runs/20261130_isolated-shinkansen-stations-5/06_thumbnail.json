@@ -1,0 +1,256 @@
+{
+ "variant_id": "v2",
+ "concept": "illustration_compare",
+ "top_hook": "同じ孤立駅でも",
+ "bottom_impact": "269人vs36万人",
+ "emphasis_word": "36万人",
+ "badge_text": "明暗",
+ "question_mark_accent": false,
+ "selected_scene_id": "s19",
+ "visual_style": "illustrated_compare",
+ "color_scheme": "cyan_yellow",
+ "text_layout": "outlined",
+ "map_callout": "新横浜駅",
+ "illustration_elements": {
+  "motif": "compare_buildings",
+  "highlight_region_name": "横浜市",
+  "pointer_arrow": false,
+  "neighbor_labels": [],
+  "compare_items": [
+   {
+    "label": "安中榛名駅",
+    "tag_text": "269人",
+    "icon": "house",
+    "scale": "small",
+    "position": "left",
+    "highlight": false,
+    "lat": 36.34,
+    "lon": 138.78
+   },
+   {
+    "label": "新横浜駅",
+    "tag_text": "36万人超",
+    "icon": "skyscraper",
+    "scale": "large",
+    "position": "right",
+    "highlight": true,
+    "lat": 35.5075,
+    "lon": 139.6176
+   }
+  ]
+ },
+ "ctr_estimate": 8,
+ "ctr_reason": "269人対36万人の数字ギャップが一目で伝わる",
+ "rationale": "テーマの核心は同条件の駅の明暗という2者の差なので、数字カード対比が最も刺さる。",
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "ctr": {
+  "score": 92.2,
+  "breakdown": {
+   "rules": 90.0,
+   "render": 100.0,
+   "llm": 77.8
+  },
+  "notes": [
+   "no place name in the copy",
+   "269人対36万人の数字ギャップが一目で伝わる"
+  ]
+ },
+ "variants": [
+  {
+   "variant_id": "v1",
+   "concept": "map_focus",
+   "top_hook": "この駅、どこ？",
+   "bottom_impact": "孤立新幹線駅5選",
+   "emphasis_word": "5選",
+   "badge_text": "",
+   "question_mark_accent": true,
+   "selected_scene_id": "s02",
+   "visual_style": "illustrated_map",
+   "color_scheme": "yellow_red",
+   "text_layout": "outlined",
+   "map_callout": "岐阜羽島駅",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "illustration_elements": {
+    "motif": "bullseye_pins",
+    "highlight_region_name": "羽島市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "岐阜羽島駅",
+     "新尾道駅",
+     "東広島駅"
+    ]
+   },
+   "ctr_estimate": 6,
+   "ctr_reason": "どこ？型。5駅の番号ピンで場所の謎を提示",
+   "rationale": "5駅が全国に散らばる〇選なので番号ピンの広域地図で場所の特殊さを見せる王道案。",
+   "ctr": {
+    "score": 90.6,
+    "breakdown": {
+     "rules": 94.0,
+     "render": 100.0,
+     "llm": 55.6
+    },
+    "notes": [
+     "no place name in the copy",
+     "どこ？型。5駅の番号ピンで場所の謎を提示"
+    ]
+   }
+  },
+  {
+   "variant_id": "v2",
+   "concept": "illustration_compare",
+   "top_hook": "同じ孤立駅でも",
+   "bottom_impact": "269人vs36万人",
+   "emphasis_word": "36万人",
+   "badge_text": "明暗",
+   "question_mark_accent": false,
+   "selected_scene_id": "s19",
+   "visual_style": "illustrated_compare",
+   "color_scheme": "cyan_yellow",
+   "text_layout": "outlined",
+   "map_callout": "新横浜駅",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "横浜市",
+    "pointer_arrow": false,
+    "neighbor_labels": [],
+    "compare_items": [
+     {
+      "label": "安中榛名駅",
+      "tag_text": "269人",
+      "icon": "house",
+      "scale": "small",
+      "position": "left",
+      "highlight": false,
+      "lat": 36.34,
+      "lon": 138.78
+     },
+     {
+      "label": "新横浜駅",
+      "tag_text": "36万人超",
+      "icon": "skyscraper",
+      "scale": "large",
+      "position": "right",
+      "highlight": true,
+      "lat": 35.5075,
+      "lon": 139.6176
+     }
+    ]
+   },
+   "ctr_estimate": 8,
+   "ctr_reason": "269人対36万人の数字ギャップが一目で伝わる",
+   "rationale": "テーマの核心は同条件の駅の明暗という2者の差なので、数字カード対比が最も刺さる。",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr": {
+    "score": 92.2,
+    "breakdown": {
+     "rules": 90.0,
+     "render": 100.0,
+     "llm": 77.8
+    },
+    "notes": [
+     "no place name in the copy",
+     "269人対36万人の数字ギャップが一目で伝わる"
+    ]
+   }
+  },
+  {
+   "variant_id": "v3",
+   "concept": "hook_banner",
+   "top_hook": "なぜ田んぼの中に駅？",
+   "bottom_impact": "乗客1日269人",
+   "emphasis_word": "269人",
+   "badge_text": "孤立駅",
+   "question_mark_accent": true,
+   "selected_scene_id": "s18",
+   "visual_style": "banner_impact",
+   "color_scheme": "gold_white",
+   "text_layout": "banner",
+   "map_callout": "安中榛名駅",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "安中市",
+    "pointer_arrow": true,
+    "neighbor_labels": [
+     "安中榛名駅"
+    ]
+   },
+   "ctr_estimate": 7,
+   "ctr_reason": "問いと極小の数字を白帯と赤帯でぶつける",
+   "rationale": "新幹線駅なのに乗客が極端に少ないという意外性を、問いと数字の2段バナーで突く案。",
+   "ctr": {
+    "score": 92.3,
+    "breakdown": {
+     "rules": 94.0,
+     "render": 100.0,
+     "llm": 66.7
+    },
+    "notes": [
+     "no place name in the copy",
+     "問いと極小の数字を白帯と赤帯でぶつける"
+    ]
+   }
+  }
+ ],
+ "recommended_index": 1,
+ "youtube_titles": {
+  "options": [
+   {
+    "title": "岐阜羽島は市街地から12km｜孤立新幹線駅5選の明暗",
+    "pattern": "list",
+    "rationale": "地名と距離を冒頭に置き、条件の落差と〇選を示す。"
+   },
+   {
+    "title": "安中榛名は600区画、新横浜は5路線｜孤立駅の分かれ道",
+    "pattern": "number_gap",
+    "rationale": "サムネに無い別の数字で明暗の要因を予告する。"
+   },
+   {
+    "title": "新尾道駅はなぜ約62億円の地元負担で造られたのか",
+    "pattern": "question",
+    "rationale": "請願駅という意外な事実を問いにして引きを作る。"
+   },
+   {
+    "title": "東広島駅は西条の南4.9km、新幹線駅が街から離れた構造",
+    "pattern": "reveal",
+    "rationale": "距離の具体値と構造の種明かしを予告する。"
+   }
+  ],
+  "recommended_index": 0
+ },
+ "ctr_selection": {
+  "method": "rules45+render40+llm15",
+  "selected_index": 1,
+  "scores": [
+   90.6,
+   92.2,
+   92.3
+  ],
+  "reason": "variant 2 (illustration_compare) scored 92.2 (rules 90.0, render 100.0, llm 77.8)"
+ }
+}

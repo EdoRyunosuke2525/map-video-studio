@@ -1,0 +1,797 @@
+{
+ "generated_at": "2026-12-02T09:49:49.602262+09:00",
+ "video_title": "なぜ市街地から離れた場所に駅を？ 地図で明暗が分かれた日本の「孤立新幹線駅」5選",
+ "target_place": "日本の孤立新幹線駅5選（岐阜羽島・新尾道・東広島・安中榛名・新横浜）",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(35.4, 136.5), zoom=6"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "global",
+    "s05",
+    "s16"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z6_35_40000_136_50000.png",
+   "notes": "zoom=6, center=(35.4, 136.5)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s07",
+    "s12",
+    "s20",
+    "s26"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s08",
+    "s21",
+    "s26"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s02",
+    "s03",
+    "s06",
+    "s09",
+    "s11",
+    "s13",
+    "s15",
+    "s17",
+    "s21",
+    "s23",
+    "s25"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z6_35_20000_136_20000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s04",
+    "s10",
+    "s19",
+    "s22"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z11_35_36000_136_72000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s04",
+    "s05",
+    "s10",
+    "s21",
+    "s22"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 東海道新幹線ルート"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s04",
+    "s08",
+    "s12",
+    "s14",
+    "s16"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 岐阜県羽島市"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s07",
+    "s20"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_35_31560_136_68560.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z10_34_41000_132_65000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z12_36_36420_138_84890.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "aerial_photo",
+   "title": "NASA VIIRS Black Marble（夜間光衛星タイル）",
+   "publisher_or_institution": "NASA EOSDIS GIBS",
+   "year": "",
+   "url": "https://earthdata.nasa.gov/gibs",
+   "license": "Public Domain (NASA EOSDIS GIBS)",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "04_assets/maps/gsi_viirs_black_marble_z6_35_40000_136_40000.png",
+   "notes": "VIIRS Black Marble mosaic"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "04_assets/maps/nightlights_s24.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Night-light prefecture boundaries"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "modern_map",
+   "title": "地理院地図（電子国土Web）・年代別空中写真・色別標高図",
+   "publisher_or_institution": "国土地理院",
+   "year": "2024",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "各駅の既存市街地・在来線主要駅からの直線距離、色別標高図、1960〜70年代の旧版空中写真（新横浜駅周辺の鶴見川沿い水田や岐阜羽島駅周辺）と最新空中写真の比較に使用。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "statistics",
+   "title": "各駅の乗車人員（2024年度）・新幹線駅別乗車人員",
+   "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+   "year": "2025",
+   "url": "https://www.jreast.co.jp/passenger/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "安中榛名駅の2024年度1日平均乗車人員269人（定期126人・定期外143人）および過去年度推移の一次データ。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "statistics",
+   "title": "統計でみる東広島・東広島市都市交通計画",
+   "publisher_or_institution": "東広島市",
+   "year": "2024",
+   "url": "https://www.city.higashihiroshima.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "",
+   "notes": "第7章 運輸・通信のJR西日本各駅別乗車人員推移および都市交通計画指標。西条駅（8,422〜9,756人/日）と東広島駅（1,124〜1,295人/日）の対比引用に使用。; 第7章 運輸・通信 / 同じ市内でも駅の利用規模に約7〜8倍差",
+   "citation_text": "東広島市「統計でみる東広島」・東広島市都市交通計画（JR各駅別乗車人員）"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "local_history",
+   "title": "新横浜駅北部地区・南部地区のまちづくり（土地区画整理事業）",
+   "publisher_or_institution": "横浜市都市整備局",
+   "year": "2026",
+   "url": "https://www.city.yokohama.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "1964年開業を契機とした新横浜駅北部地区土地区画整理事業（1975年換地処分完了）と、南部地区土地区画整理事業の2003年事業計画廃止の一次行政資料。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "primary_document",
+   "title": "全国新幹線鉄道整備法および幹線鉄道ネットワーク整備概要",
+   "publisher_or_institution": "国土交通省（旧運輸省）・日本国有鉄道関連資料",
+   "year": "2024",
+   "url": "https://www.mlit.go.jp/tetudo/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "東海道新幹線および山陽・北陸新幹線のルート選定方針、線形制約、請願駅の制度的背景の参照資料。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "statistics",
+   "title": "各駅の乗車人員（2024年度）",
+   "publisher_or_institution": "東日本旅客鉄道株式会社",
+   "year": "2025",
+   "url": "https://www.jreast.co.jp/passenger/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s18"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "modern_map",
+   "title": "地理院地図（電子国土Web）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2024",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s02",
+    "s04",
+    "s26"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "primary_document",
+   "title": "全国新幹線鉄道整備法および幹線鉄道ネットワーク整備概要",
+   "publisher_or_institution": "国土交通省",
+   "year": "2024",
+   "url": "https://www.mlit.go.jp/tetudo/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s03"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "modern_map",
+   "title": "地理院地図 色別標高図",
+   "publisher_or_institution": "国土地理院",
+   "year": "2024",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s05",
+    "s16"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "archival_photo",
+   "title": "Tokaido Shinkansen historical archive",
+   "publisher_or_institution": "Wikimedia Commons",
+   "year": "1964",
+   "url": "https://commons.wikimedia.org/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "primary_document",
+   "title": "東海道新幹線路線選定経緯資料",
+   "publisher_or_institution": "日本国有鉄道・国土交通省関連資料",
+   "year": "1964",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "aerial_photo",
+   "title": "年代別空中写真（岐阜羽島駅周辺）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2024",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "modern_map",
+   "title": "地理院地図 陰影起伏図",
+   "publisher_or_institution": "国土地理院",
+   "year": "2024",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "archival_photo",
+   "title": "Shin-Onomichi Station",
+   "publisher_or_institution": "Wikimedia Commons",
+   "year": "2024",
+   "url": "https://commons.wikimedia.org/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "statistics",
+   "title": "山陽新幹線駅間距離・停車種別データ",
+   "publisher_or_institution": "JR西日本",
+   "year": "2024",
+   "url": "https://www.westjr.co.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s10"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "statistics",
+   "title": "広島県統計年鑑・駅別乗車人員",
+   "publisher_or_institution": "広島県・JR西日本",
+   "year": "2024",
+   "url": "https://www.pref.hiroshima.lg.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "modern_map",
+   "title": "地理院地図 空中写真",
+   "publisher_or_institution": "国土地理院",
+   "year": "2024",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "local_history",
+   "title": "東広島市都市交通計画",
+   "publisher_or_institution": "東広島市",
+   "year": "2024",
+   "url": "https://www.city.higashihiroshima.lg.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "archival_photo",
+   "title": "Higashihiroshima Station",
+   "publisher_or_institution": "Wikimedia Commons",
+   "year": "2024",
+   "url": "https://commons.wikimedia.org/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "archival_photo",
+   "title": "Annaka-Haruna Station",
+   "publisher_or_institution": "Wikimedia Commons",
+   "year": "2024",
+   "url": "https://commons.wikimedia.org/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "archival_photo",
+   "title": "Annaka-Haruna and Shin-Yokohama comparison",
+   "publisher_or_institution": "Wikimedia Commons",
+   "year": "2024",
+   "url": "https://commons.wikimedia.org/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "aerial_photo",
+   "title": "年代別空中写真（新横浜駅周辺）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2024",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "local_history",
+   "title": "新横浜駅北部地区・南部地区のまちづくり",
+   "publisher_or_institution": "横浜市都市整備局",
+   "year": "2026",
+   "url": "https://www.city.yokohama.lg.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s21",
+    "s23"
+   ],
+   "local_path": "",
+   "notes": "土地区画整理事業概要 / 区画整理の有無が駅南北の景観を分けた",
+   "citation_text": "横浜市都市整備局「新横浜駅北部地区・南部地区のまちづくり（土地区画整理事業）」"
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "local_history",
+   "title": "新横浜駅周辺の交通結節機能",
+   "publisher_or_institution": "横浜市都市整備局",
+   "year": "2026",
+   "url": "https://www.city.yokohama.lg.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "statistics",
+   "title": "各駅乗車人員・乗降人員統計",
+   "publisher_or_institution": "東日本旅客鉄道株式会社・横浜市",
+   "year": "2025",
+   "url": "https://www.jreast.co.jp/passenger/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-041",
+   "category": "primary_document",
+   "title": "新幹線整備と沿線都市開発の歩み",
+   "publisher_or_institution": "国土交通省",
+   "year": "2024",
+   "url": "https://www.mlit.go.jp/tetudo/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s25"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-042",
+   "category": "ai_illustration",
+   "title": "Kyoto Station Shinkansen East Entrance.jpg",
+   "publisher_or_institution": "Mr.ちゅらさん (Wikimedia Commons)",
+   "year": "2025",
+   "url": "https://commons.wikimedia.org/wiki/File:Kyoto_Station_Shinkansen_East_Entrance.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s03"
+   ],
+   "local_path": "04_assets/images/s03_illustration.png",
+   "notes": "イラスト: Mr.ちゅらさん / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-043",
+   "category": "archival_photo",
+   "title": "Line scan photo of Shinkansen N700A Series Set G13 in 2017, car 16.png",
+   "publisher_or_institution": "Dllu (Wikimedia Commons)",
+   "year": "2017",
+   "url": "https://commons.wikimedia.org/wiki/File:Line_scan_photo_of_Shinkansen_N700A_Series_Set_G13_in_2017,_car_16.png",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "04_assets/images/s06.png",
+   "notes": "資料・写真: Dllu / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-044",
+   "category": "archival_photo",
+   "title": "JR Shin-Onomichi Station - panoramio.jpg",
+   "publisher_or_institution": "Nagono (Wikimedia Commons)",
+   "year": "2008",
+   "url": "https://commons.wikimedia.org/wiki/File:JR_Shin-Onomichi_Station_-_panoramio.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "04_assets/images/s09.jpg",
+   "notes": "資料・写真: Nagono / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-045",
+   "category": "archival_photo",
+   "title": "東広島市消防局東分署.jpg",
+   "publisher_or_institution": "OS6 (Wikimedia Commons)",
+   "year": "2009",
+   "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E5%BA%83%E5%B3%B6%E5%B8%82%E6%B6%88%E9%98%B2%E5%B1%80%E6%9D%B1%E5%88%86%E7%BD%B2.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "04_assets/images/s15.jpg",
+   "notes": "資料・写真: OS6 / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-046",
+   "category": "archival_photo",
+   "title": "Annaka Haruna Station March2017.jpg",
+   "publisher_or_institution": "Doricono (Wikimedia Commons)",
+   "year": "2017",
+   "url": "https://commons.wikimedia.org/wiki/File:Annaka_Haruna_Station_March2017.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "04_assets/images/s17.jpg",
+   "notes": "資料・写真: Doricono / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-047",
+   "category": "archival_photo",
+   "title": "Annaka-Haruna Station bullet train platforms night 2023 Dec 29 various.jpeg",
+   "publisher_or_institution": "Nesnad (Wikimedia Commons)",
+   "year": "2023",
+   "url": "https://commons.wikimedia.org/wiki/File:Annaka-Haruna_Station_bullet_train_platforms_night_2023_Dec_29_various.jpeg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "04_assets/images/s19.jpeg",
+   "notes": "資料・写真: Nesnad / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-048",
+   "category": "archival_photo",
+   "title": "Buildings around Shin-Yokohama station 13.jpg",
+   "publisher_or_institution": "Syced (Wikimedia Commons)",
+   "year": "2024",
+   "url": "https://commons.wikimedia.org/wiki/File:Buildings_around_Shin-Yokohama_station_13.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "04_assets/images/s19_secondary.jpg",
+   "notes": "資料・写真: Syced / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-049",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

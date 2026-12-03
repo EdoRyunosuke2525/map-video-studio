@@ -1,0 +1,116 @@
+{
+ "variant_id": "v3",
+ "concept": "hook_banner",
+ "rationale": "「雪6.7m」と「26万人」の数字のギャップを白帯と赤帯の2段バナーでぶつけ、一覧画面で最も強く引く案。",
+ "top_hook": "雪6.7mの街になぜ",
+ "bottom_impact": "人口26万人",
+ "emphasis_word": "26万人",
+ "badge_text": "青森市",
+ "question_mark_accent": true,
+ "selected_scene_id": "s01",
+ "visual_style": "banner_impact",
+ "color_scheme": "yellow_red",
+ "map_callout": "青森市",
+ "text_layout": "banner",
+ "illustration_elements": {
+  "motif": "region_highlight",
+  "highlight_region_name": "青森市",
+  "pointer_arrow": false,
+  "neighbor_labels": [
+   "弘前市"
+  ]
+ },
+ "variants": [
+  {
+   "variant_id": "v1",
+   "concept": "map_focus",
+   "rationale": "青森市を赤塗りし、弘前・八戸との位置関係を地図で示して「どこの豪雪都市か」を0.5秒で伝える案。",
+   "top_hook": "札幌より雪が多い",
+   "bottom_impact": "なのに26万人",
+   "emphasis_word": "26万人",
+   "badge_text": "豪雪都市",
+   "question_mark_accent": true,
+   "selected_scene_id": "s11",
+   "visual_style": "illustrated_map",
+   "color_scheme": "yellow_red",
+   "map_callout": "青森市",
+   "text_layout": "outlined",
+   "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "青森市",
+    "pointer_arrow": true,
+    "neighbor_labels": [
+     "弘前市",
+     "八戸市"
+    ]
+   }
+  },
+  {
+   "variant_id": "v2",
+   "concept": "illustration_compare",
+   "rationale": "同じ津軽の弘前市と青森市の人口差を建物の大小で見せ、城下町ではなく港町が大きくなった意外性を伝える案。",
+   "top_hook": "城下町ではない",
+   "bottom_impact": "港が生んだ1.6倍",
+   "emphasis_word": "1.6倍",
+   "badge_text": "弘前vs青森",
+   "question_mark_accent": false,
+   "selected_scene_id": "s22",
+   "visual_style": "illustrated_compare",
+   "color_scheme": "yellow_red",
+   "map_callout": "約34km",
+   "text_layout": "outlined",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "青森市",
+    "pointer_arrow": false,
+    "neighbor_labels": [],
+    "compare_items": [
+     {
+      "label": "弘前市",
+      "tag_text": "16.8万人",
+      "scale": "small",
+      "icon": "house",
+      "position": "left",
+      "highlight": false,
+      "lat": 40.6031,
+      "lon": 140.4639
+     },
+     {
+      "label": "青森市",
+      "tag_text": "27.5万人",
+      "scale": "large",
+      "icon": "port",
+      "position": "right",
+      "highlight": true,
+      "lat": 40.8222,
+      "lon": 140.7474
+     }
+    ]
+   }
+  },
+  {
+   "variant_id": "v3",
+   "concept": "hook_banner",
+   "rationale": "「雪6.7m」と「26万人」の数字のギャップを白帯と赤帯の2段バナーでぶつけ、一覧画面で最も強く引く案。",
+   "top_hook": "雪6.7mの街になぜ",
+   "bottom_impact": "人口26万人",
+   "emphasis_word": "26万人",
+   "badge_text": "青森市",
+   "question_mark_accent": true,
+   "selected_scene_id": "s01",
+   "visual_style": "banner_impact",
+   "color_scheme": "yellow_red",
+   "map_callout": "青森市",
+   "text_layout": "banner",
+   "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "青森市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "弘前市"
+    ]
+   }
+  }
+ ],
+ "recommended_index": 2
+}

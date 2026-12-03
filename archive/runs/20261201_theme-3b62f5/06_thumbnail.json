@@ -1,0 +1,196 @@
+{
+ "badge_text": "平地は同等",
+ "bottom_impact": "なぜ3倍以上の差",
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "color_scheme": "yellow_red",
+ "concept": "illustration_compare",
+ "emphasis_word": "3倍以上",
+ "illustration_elements": {
+  "compare_items": [
+   {
+    "highlight": true,
+    "icon": "skyscraper",
+    "label": "仙台市",
+    "lat": 38.2682,
+    "lon": 140.8694,
+    "position": "right",
+    "scale": "large",
+    "tag_text": "109万人"
+   },
+   {
+    "highlight": false,
+    "icon": "building",
+    "label": "郡山市",
+    "lat": 37.4005,
+    "lon": 140.3597,
+    "position": "left",
+    "scale": "small",
+    "tag_text": "32万人台"
+   }
+  ],
+  "highlight_region_name": "仙台市・郡山市",
+  "motif": "compare_buildings",
+  "neighbor_labels": [],
+  "pointer_arrow": false
+ },
+ "map_callout": "可住地はほぼ同じ",
+ "question_mark_accent": true,
+ "rationale": "可住地面積がほぼ同じ仙台市と郡山市の建物サイズ・人口タグを並置し、3倍以上の集積差という企画最大の逆説を直感的に伝える。",
+ "selected_scene_id": "s13",
+ "text_layout": "outlined",
+ "top_hook": "郡山と平地はほぼ同じ",
+ "variant_id": "v2",
+ "visual_style": "illustrated_compare",
+ "variants": [
+  {
+   "badge_text": "東北唯一",
+   "bottom_impact": "仙台だけ109万人",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "map_focus",
+   "emphasis_word": "109万人",
+   "illustration_elements": {
+    "highlight_region_name": "仙台市",
+    "motif": "region_highlight",
+    "neighbor_labels": [
+     "石巻市",
+     "山形市"
+    ],
+    "pointer_arrow": true
+   },
+   "map_callout": "仙台 109万人",
+   "question_mark_accent": true,
+   "rationale": "天然の良港がない仙台湾岸の仙台市をズーム10の地形図上で赤塗りし、地理的条件に反する109万都市集中を0.5秒で示す。",
+   "selected_scene_id": "s04",
+   "text_layout": "outlined",
+   "top_hook": "天然の良港もないのに",
+   "variant_id": "v1",
+   "visual_style": "illustrated_map"
+  },
+  {
+   "badge_text": "平地は同等",
+   "bottom_impact": "なぜ3倍以上の差",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "illustration_compare",
+   "emphasis_word": "3倍以上",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "skyscraper",
+      "label": "仙台市",
+      "lat": 38.2682,
+      "lon": 140.8694,
+      "position": "right",
+      "scale": "large",
+      "tag_text": "109万人"
+     },
+     {
+      "highlight": false,
+      "icon": "building",
+      "label": "郡山市",
+      "lat": 37.4005,
+      "lon": 140.3597,
+      "position": "left",
+      "scale": "small",
+      "tag_text": "32万人台"
+     }
+    ],
+    "highlight_region_name": "仙台市・郡山市",
+    "motif": "compare_buildings",
+    "neighbor_labels": [],
+    "pointer_arrow": false
+   },
+   "map_callout": "可住地はほぼ同じ",
+   "question_mark_accent": true,
+   "rationale": "可住地面積がほぼ同じ仙台市と郡山市の建物サイズ・人口タグを並置し、3倍以上の集積差という企画最大の逆説を直感的に伝える。",
+   "selected_scene_id": "s13",
+   "text_layout": "outlined",
+   "top_hook": "郡山と平地はほぼ同じ",
+   "variant_id": "v2",
+   "visual_style": "illustrated_compare"
+  },
+  {
+   "badge_text": "東北4都市",
+   "bottom_impact": "なぜ仙台は100万超",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "hook_banner",
+   "emphasis_word": "100万超",
+   "illustration_elements": {
+    "highlight_region_name": "仙台市",
+    "motif": "bullseye_pins",
+    "neighbor_labels": [
+     "盛岡市",
+     "郡山市",
+     "秋田市"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "東北4都市比較",
+   "question_mark_accent": true,
+   "rationale": "白赤2段の強いバナーで東北他3市との人口ギャップを突きつけ、東北全域図上の4都市番号ピンで比較対象を一目で示す。",
+   "selected_scene_id": "s03",
+   "text_layout": "banner",
+   "top_hook": "他3市は約30万人",
+   "variant_id": "v3",
+   "visual_style": "banner_impact"
+  }
+ ],
+ "recommended_index": 1,
+ "youtube_titles": {
+  "options": [
+   {
+    "pattern": "number_gap",
+    "rationale": "冒頭28文字に仙台109万vs郡山32万と可住地面積の同等を並べ、数字の落差で惹きつける。",
+    "title": "仙台109万人vs郡山32万人―可住地面積ほぼ同じで生まれた3倍差と130年の軌跡"
+   },
+   {
+    "pattern": "question",
+    "rationale": "サムネの郡山対比を補完しつつ、主要4都市名・可住地の逆説・130年の選択という全体の謎を網羅する。",
+    "title": "同じ広さの可住地なのに仙台市はなぜ109万人？ 盛岡・郡山・秋田と分かれた130年の選択"
+   },
+   {
+    "pattern": "contrast",
+    "rationale": "東北4都市の対比構図と「良港を持たない」という逆説を冒頭28文字に凝縮した対比型。",
+    "title": "盛岡・郡山・秋田vs仙台―良港を持たぬ街が東北一の109万都市へ育った構造"
+   },
+   {
+    "pattern": "reveal",
+    "rationale": "351.8km・50m道路・人工港という具体物と第5章の地図重ね合わせによる種明かしを予告する。",
+    "title": "東京から351.8kmの仙台に古地図と人工港・50m道路を重ねると見える109万都市の設計図"
+   },
+   {
+    "pattern": "question",
+    "rationale": "定番の「伊達62万石・仙台平野」通説への疑問から入り、都市間競争の分岐点を提示する。",
+    "title": "伊達62万石や平地の広さだけではない？ 仙台市109万人と東北3都市の分岐点をたどる"
+   }
+  ],
+  "recommended_index": 1
+ }
+}

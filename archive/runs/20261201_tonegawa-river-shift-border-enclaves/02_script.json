@@ -1,0 +1,3140 @@
+{
+ "video_title": "なぜ川の向こうも同じ県？ 利根川を渡らずに県境を越える街 埼玉・茨城・千葉の境界ミステリー",
+ "theme_slug": "tonegawa-river-shift-border-enclaves",
+ "target_place": "利根川沿いで都県境が現在の河道から外れている地区（埼玉県加須市北川辺、茨城県五霞町、茨城県取手市小堀）",
+ "format_type": "boundary_mystery",
+ "featured_places": [
+  "埼玉県加須市（北川辺地区）",
+  "千葉県野田市（関宿周辺）",
+  "茨城県境町・五霞町",
+  "茨城県取手市・千葉県我孫子市（検証候補）",
+  "利根川・江戸川・旧河道"
+ ],
+ "reading_overrides": [
+  {
+   "surface": "北川辺",
+   "reading": "きたかわべ",
+   "kind": "place"
+  },
+  {
+   "surface": "加須市",
+   "reading": "かぞし",
+   "kind": "place"
+  },
+  {
+   "surface": "加須",
+   "reading": "かぞ",
+   "kind": "place"
+  },
+  {
+   "surface": "五霞町",
+   "reading": "ごかまち",
+   "kind": "place"
+  },
+  {
+   "surface": "五霞",
+   "reading": "ごか",
+   "kind": "place"
+  },
+  {
+   "surface": "小堀",
+   "reading": "おおほり",
+   "kind": "place"
+  },
+  {
+   "surface": "取手",
+   "reading": "とりで",
+   "kind": "place"
+  },
+  {
+   "surface": "我孫子",
+   "reading": "あびこ",
+   "kind": "place"
+  },
+  {
+   "surface": "関宿",
+   "reading": "せきやど",
+   "kind": "place"
+  },
+  {
+   "surface": "会の川",
+   "reading": "あいのかわ",
+   "kind": "place"
+  },
+  {
+   "surface": "羽生領",
+   "reading": "はにゅうりょう",
+   "kind": "place"
+  },
+  {
+   "surface": "赤堀川",
+   "reading": "あかほりがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "新川通",
+   "reading": "しんかわどおり",
+   "kind": "place"
+  },
+  {
+   "surface": "常陸川",
+   "reading": "ひたちがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "渡良瀬川",
+   "reading": "わたらせがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "古利根沼",
+   "reading": "ふるとねぬま",
+   "kind": "place"
+  },
+  {
+   "surface": "伊奈氏",
+   "reading": "いなし",
+   "kind": "person"
+  },
+  {
+   "surface": "利根川東遷",
+   "reading": "とねがわとうせん",
+   "kind": "term"
+  },
+  {
+   "surface": "迅速測図",
+   "reading": "じんそくそくず",
+   "kind": "document"
+  },
+  {
+   "surface": "下総国",
+   "reading": "しもうさのくに",
+   "kind": "place"
+  },
+  {
+   "surface": "武蔵国",
+   "reading": "むさしのくに",
+   "kind": "place"
+  },
+  {
+   "surface": "葛飾郡",
+   "reading": "かつしかぐん",
+   "kind": "place"
+  },
+  {
+   "surface": "文禄",
+   "reading": "ぶんろく",
+   "kind": "term"
+  },
+  {
+   "surface": "元和",
+   "reading": "げんな",
+   "kind": "term"
+  },
+  {
+   "surface": "承応",
+   "reading": "じょうおう",
+   "kind": "term"
+  },
+  {
+   "surface": "中津川市",
+   "reading": "なかつがわし",
+   "kind": "place"
+  },
+  {
+   "surface": "銚子",
+   "reading": "ちょうし",
+   "kind": "place"
+  }
+ ],
+ "map_center": {
+  "lat": 36.02,
+  "lon": 139.85,
+  "zoom": 9
+ },
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "show_chapter_card": false,
+   "chapter_subtitle": "川を渡らずに越える県境",
+   "story_beat": "cold_open",
+   "narration": "利根川の北側なのに、埼玉県。南側なのに、茨城県。日本一広い流域をもつこの川の岸辺には、川を渡らずに県境を越える街があります。県境は、川の真ん中を通るはずです。なぜ、こんな場所が生まれたのでしょうか。",
+   "subtitle_lines": [
+    "利根川の北側なのに、埼玉県。",
+    "南側なのに、茨城県。",
+    "日本一広い流域をもつ川の岸辺に",
+    "川を渡らずに県境を越える街があります。",
+    "県境は、川の真ん中を通るはず。",
+    "なぜ、こんな場所が生まれたのか。"
+   ],
+   "highlight_tokens": [
+    "埼玉県",
+    "茨城県",
+    "県境"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "川の向こうも同じ県",
+    "callout_value": "3県",
+    "callout_label": "利根川中流の県境",
+    "highlight_region_name": "利根川中流域",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 36.08,
+     "lon": 139.82,
+     "zoom": 10,
+     "pitch": 55,
+     "bearing_start": -20,
+     "bearing_end": 20,
+     "camera_motion": "fly_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "地理院タイル（空中写真・陰影起伏図）",
+    "source_refs": [
+     {
+      "title": "地理院タイル",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル",
+    "markers": [
+     {
+      "name": "加須市北川辺",
+      "lat": 36.218,
+      "lon": 139.66,
+      "kind": "city"
+     },
+     {
+      "name": "五霞町",
+      "lat": 36.1155,
+      "lon": 139.7451,
+      "kind": "city"
+     },
+     {
+      "name": "取手市小堀",
+      "lat": 35.883,
+      "lon": 140.079,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "show_coastline_highlight": false
+    }
+   }
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "show_chapter_card": false,
+   "chapter_subtitle": "通説を疑う",
+   "story_beat": "misconception",
+   "narration": "利根川は、埼玉と群馬、茨城と千葉を分ける境の川です。江戸時代に川を付け替えたから、県境もずれた。普通はそう考えますよね。でも、付け替えの年と県境が決まった年を並べると、それだけでは説明がつかないんです。",
+   "subtitle_lines": [
+    "利根川は、県と県を分ける境の川。",
+    "江戸時代に川を付け替えたから、",
+    "県境もずれた。",
+    "普通はそう考えますよね。",
+    "でも、年を並べると",
+    "それだけでは説明がつかないんです。"
+   ],
+   "highlight_tokens": [
+    "江戸時代",
+    "付け替え",
+    "説明がつかない"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "付け替えのせい？",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "利根川",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 35.9,
+     "lon": 140.07,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Tone River Toride Ibaraki river bank",
+    "image_caption": "取手付近の利根川",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "写真: Wikimedia Commons",
+    "source_refs": [
+     {
+      "title": "Wikimedia Commons",
+      "publisher_or_institution": "Wikimedia Foundation",
+      "year": "取得時",
+      "category": "archival_photo",
+      "url": "https://commons.wikimedia.org/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "show_chapter_card": false,
+   "chapter_subtitle": "3つの手がかり",
+   "story_beat": "clue",
+   "narration": "この動画では、地図と一次資料から、3つの手がかりをたどります。なぜ利根川は、東京湾ではなく銚子へ向かう川になったのか。なぜ県境は、今の川ではなく昔の線の側に残ったのか。そして、なぜ取り残された街は、今も県が変わらないのか。",
+   "subtitle_lines": [
+    "地図と一次資料から、",
+    "3つの手がかりをたどります。",
+    "なぜ利根川は銚子へ向かうのか。",
+    "なぜ県境は昔の線の側に残ったのか。",
+    "なぜ取り残された街は",
+    "今も県が変わらないのか。"
+   ],
+   "highlight_tokens": [
+    "3つの手がかり",
+    "銚子",
+    "東京湾"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "銚子へ向かう大河",
+    "callout_value": "約322km",
+    "callout_label": "利根川の長さ",
+    "highlight_region_name": "利根川",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 35.98,
+     "lon": 140.1,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土交通省 関東地方整備局 利根川上流河川事務所",
+    "source_refs": [
+     {
+      "title": "利根川の歴史・概要",
+      "publisher_or_institution": "国土交通省 関東地方整備局 利根川上流河川事務所",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://www.ktr.mlit.go.jp/tonejo/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 色別標高図",
+    "markers": [
+     {
+      "name": "銚子",
+      "lat": 35.744,
+      "lon": 140.845,
+      "kind": "port"
+     },
+     {
+      "name": "関宿",
+      "lat": 36.104,
+      "lon": 139.785,
+      "kind": "castle"
+     }
+    ],
+    "routes": [
+     {
+      "label": "利根川",
+      "kind": "river",
+      "mode_label": "現在の流れ",
+      "osm_query_name": "利根川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.2,
+        "lon": 139.4
+       },
+       {
+        "lat": 36.17,
+        "lon": 139.62
+       },
+       {
+        "lat": 36.13,
+        "lon": 139.7
+       },
+       {
+        "lat": 36.1,
+        "lon": 139.79
+       },
+       {
+        "lat": 35.98,
+        "lon": 139.95
+       },
+       {
+        "lat": 35.9,
+        "lon": 140.07
+       },
+       {
+        "lat": 35.85,
+        "lon": 140.25
+       },
+       {
+        "lat": 35.8,
+        "lon": 140.5
+       },
+       {
+        "lat": 35.744,
+        "lon": 140.845
+       }
+      ]
+     },
+     {
+      "label": "江戸川",
+      "kind": "river",
+      "mode_label": "東京湾へ",
+      "osm_query_name": "江戸川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.1,
+        "lon": 139.78
+       },
+       {
+        "lat": 35.9,
+        "lon": 139.85
+       },
+       {
+        "lat": 35.75,
+        "lon": 139.88
+       },
+       {
+        "lat": 35.66,
+        "lon": 139.88
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "show_coastline_highlight": false
+    }
+   }
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "chapter_title": "県境は川の真ん中にある？",
+   "show_chapter_card": true,
+   "chapter_subtitle": "都県境と河川中心線を重ねる",
+   "story_beat": "scale_compare",
+   "narration": "利根川の長さは、約322キロ。東海道新幹線の東京から名古屋までの線路の長さ、約342キロの94%ほどです。流域面積は約1万6840平方キロで、日本最大。東京都の約7.7倍にあたります。これだけの大河なら、県の境に使われるのは自然なことです。",
+   "subtitle_lines": [
+    "利根川の長さは、約322キロ。",
+    "東京〜名古屋の新幹線の",
+    "線路の長さの約94%です。",
+    "流域面積は約1万6840平方キロ。",
+    "東京都の約7.7倍で日本最大。",
+    "県の境に使われるのは自然です。"
+   ],
+   "highlight_tokens": [
+    "約322キロ",
+    "94%",
+    "1万6840平方キロ",
+    "7.7倍"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "日本最大の流域",
+    "callout_value": "約7.7倍",
+    "callout_label": "東京都の面積比",
+    "highlight_region_name": "利根川流域",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 36.3,
+     "lon": 139.6,
+     "zoom": 7,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土交通省 利根川水系河川整備基本方針ほか",
+    "source_refs": [
+     {
+      "title": "利根川水系 河川整備基本方針",
+      "publisher_or_institution": "国土交通省",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://www.ktr.mlit.go.jp/tonejo/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図",
+    "markers": [
+     {
+      "name": "銚子",
+      "lat": 35.744,
+      "lon": 140.845,
+      "kind": "port"
+     }
+    ],
+    "routes": [
+     {
+      "label": "利根川",
+      "kind": "river",
+      "mode_label": "幹川 約322km",
+      "osm_query_name": "利根川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.2,
+        "lon": 139.4
+       },
+       {
+        "lat": 36.13,
+        "lon": 139.7
+       },
+       {
+        "lat": 35.9,
+        "lon": 140.07
+       },
+       {
+        "lat": 35.744,
+        "lon": 140.845
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": true,
+     "start_value": 0,
+     "end_value": 16840,
+     "prefix": "",
+     "suffix": "km²",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "show_coastline_highlight": false
+    }
+   }
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "chapter_title": "県境は川の真ん中にある？",
+   "show_chapter_card": false,
+   "chapter_subtitle": "100mの物差し",
+   "story_beat": "yardstick",
+   "narration": "そこで、物差しを置きます。国土数値情報の県境の線と、川の中心線を重ねます。二つが100m以上離れている区間を、この動画では『川の真ん中にない県境』と呼びます。100mは独自の目安で、データの精度や河川敷の幅によって、結果は変わりえます。",
+   "subtitle_lines": [
+    "そこで、物差しを置きます。",
+    "県境の線と、川の中心線を重ねる。",
+    "100m以上離れた区間を",
+    "『川の真ん中にない県境』と呼びます。",
+    "100mは、この動画独自の目安です。"
+   ],
+   "highlight_tokens": [
+    "100m以上",
+    "川の真ん中にない県境"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "物差しは100m",
+    "callout_value": "100m",
+    "callout_label": "本動画の閾値",
+    "highlight_region_name": "利根川中流",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 36.12,
+     "lon": 139.73,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土数値情報 行政区域（N03）・河川（W05）",
+    "source_refs": [
+     {
+      "title": "国土数値情報 行政区域データ（N03）",
+      "publisher_or_institution": "国土交通省 国土政策局",
+      "year": "最新版",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     },
+     {
+      "title": "国土数値情報 河川データ（W05）",
+      "publisher_or_institution": "国土交通省 国土政策局",
+      "year": "最新版",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-W05.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 淡色地図／国土数値情報",
+    "markers": [],
+    "routes": [
+     {
+      "label": "利根川中心線",
+      "kind": "river",
+      "mode_label": "W05",
+      "osm_query_name": "利根川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.17,
+        "lon": 139.62
+       },
+       {
+        "lat": 36.13,
+        "lon": 139.7
+       },
+       {
+        "lat": 36.1,
+        "lon": 139.79
+       }
+      ]
+     },
+     {
+      "label": "県境",
+      "kind": "border",
+      "mode_label": "N03",
+      "waypoints": [
+       {
+        "lat": 36.2,
+        "lon": 139.62
+       },
+       {
+        "lat": 36.15,
+        "lon": 139.7
+       },
+       {
+        "lat": 36.1,
+        "lon": 139.79
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "show_coastline_highlight": false
+    }
+   }
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "chapter_title": "県境は川の真ん中にある？",
+   "show_chapter_card": false,
+   "chapter_subtitle": "ずれの目立つ3か所",
+   "story_beat": "evidence",
+   "narration": "地理院地図で県境と川を見比べると、ずれの目立つ場所が見つかります。利根川の北にある、埼玉県加須市の北川辺。川の南にある、茨城県五霞町。そして、川の南岸で千葉県我孫子市と接する、茨城県取手市の小堀です。",
+   "subtitle_lines": [
+    "県境と川を見比べると、",
+    "ずれの目立つ場所が見つかります。",
+    "川の北にある、加須市北川辺。",
+    "川の南にある、茨城県五霞町。",
+    "南岸で我孫子と接する、取手市小堀。"
+   ],
+   "highlight_tokens": [
+    "北川辺",
+    "五霞町",
+    "小堀"
+   ],
+   "visual_type": "map_vector_compare",
+   "visual_spec": {
+    "headline": "ずれの目立つ3か所",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "加須市・五霞町・取手市",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 36.03,
+     "lon": 139.86,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "地理院地図／国土数値情報 N03",
+    "source_refs": [
+     {
+      "title": "地理院地図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院／国土数値情報",
+    "markers": [
+     {
+      "name": "北川辺",
+      "lat": 36.218,
+      "lon": 139.66,
+      "kind": "city"
+     },
+     {
+      "name": "五霞",
+      "lat": 36.1155,
+      "lon": 139.7451,
+      "kind": "city"
+     },
+     {
+      "name": "小堀",
+      "lat": 35.883,
+      "lon": 140.079,
+      "kind": "city"
+     }
+    ],
+    "routes": [
+     {
+      "label": "利根川",
+      "kind": "river",
+      "mode_label": "現在の流れ",
+      "osm_query_name": "利根川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.17,
+        "lon": 139.62
+       },
+       {
+        "lat": 36.13,
+        "lon": 139.7
+       },
+       {
+        "lat": 36.1,
+        "lon": 139.79
+       },
+       {
+        "lat": 35.98,
+        "lon": 139.95
+       },
+       {
+        "lat": 35.9,
+        "lon": 140.07
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "banner_text": "川の真ん中にない県境",
+     "show_coastline_highlight": false,
+     "highlight_regions": [
+      {
+       "name": "加須市",
+       "prefecture": "埼玉県",
+       "admin_level": "municipality",
+       "label": "加須市",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "name": "五霞町",
+       "prefecture": "茨城県",
+       "admin_level": "municipality",
+       "label": "五霞町",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "name": "取手市",
+       "prefecture": "茨城県",
+       "admin_level": "municipality",
+       "label": "取手市",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "chapter_title": "県境は川の真ん中にある？",
+   "show_chapter_card": false,
+   "chapter_subtitle": "県境は自動では動かない",
+   "story_beat": "evidence",
+   "narration": "では、川が動けば、県境も動くのでしょうか。地方自治法の第6条は、都道府県の境界の変更は、法律で定めると書いています。川の流れが変わっても、県境は自動では動きません。それなら、川を動かしたのは、いつ、誰だったのでしょうか。",
+   "subtitle_lines": [
+    "川が動けば、県境も動くのか。",
+    "地方自治法の第6条は、",
+    "境界の変更は法律で定める、と書きます。",
+    "川が変わっても、県境は動かない。",
+    "では、川を動かしたのは誰なのか。"
+   ],
+   "highlight_tokens": [
+    "地方自治法",
+    "第6条",
+    "法律"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "県境は法律で決まる",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 36.1,
+     "lon": 139.8,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "地方自治法",
+     "publisher": "e-Gov 法令検索",
+     "year": "1947",
+     "document_type": "official_record"
+    },
+    "source_citation": "地方自治法 第6条第1項（e-Gov 法令検索）",
+    "source_refs": [
+     {
+      "title": "地方自治法",
+      "publisher_or_institution": "e-Gov 法令検索（デジタル庁）",
+      "year": "1947年制定・現行",
+      "category": "primary_document",
+      "url": "https://laws.e-gov.go.jp/law/322AC0000000067"
+     }
+    ],
+    "map_credit": "出典: e-Gov 法令検索",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "literature_card": {
+     "source_title": "地方自治法",
+     "author_or_institution": "e-Gov 法令検索（デジタル庁）",
+     "publication_year": "1947",
+     "accessed_year": "2026",
+     "source_category": "primary_document",
+     "excerpt_quote": "都道府県の廃置分合又は境界変更をしようとするときは、法律でこれを定める。",
+     "highlight_phrases": [
+      "境界変更",
+      "法律でこれを定める"
+     ],
+     "key_points": [
+      "川の流路変化では動かない",
+      "市町村界とは手続きが別"
+     ],
+     "commentary_focus": "県境は自動では動かない",
+     "citation_text": "地方自治法 第6条第1項",
+     "source_url": "https://laws.e-gov.go.jp/law/322AC0000000067",
+     "page_or_section": "第6条第1項",
+     "display_style": "paper_excerpt"
+    }
+   }
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 2,
+   "chapter_title": "江戸が川を動かした",
+   "show_chapter_card": true,
+   "chapter_subtitle": "利根川東遷事業の約60年",
+   "story_beat": "episode",
+   "narration": "1594年、文禄3年。羽生領の会の川が締め切られます。利根川東遷の始まりとされる工事です。指揮したのは、関東の治水を担った伊奈氏とされます。1621年、元和7年には、新川通と赤堀川の開削が始まりました。流れを、少しずつ東へ導いていく工事です。",
+   "subtitle_lines": [
+    "1594年、文禄3年。",
+    "羽生領の会の川が締め切られます。",
+    "利根川東遷の始まりとされる工事です。",
+    "担ったのは伊奈氏とされます。",
+    "1621年、新川通と赤堀川の開削へ。",
+    "流れを、少しずつ東へ導きます。"
+   ],
+   "highlight_tokens": [
+    "1594年",
+    "会の川",
+    "伊奈氏",
+    "1621年",
+    "赤堀川"
+   ],
+   "visual_type": "map_hydrology",
+   "visual_spec": {
+    "headline": "川を東へ導く",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "利根川中流",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "lat": 36.15,
+     "lon": 139.65,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土交通省 利根川上流河川事務所 解説／市町村史",
+    "source_refs": [
+     {
+      "title": "利根川の歴史（東遷事業）解説",
+      "publisher_or_institution": "国土交通省 関東地方整備局 利根川上流河川事務所",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://www.ktr.mlit.go.jp/tonejo/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図",
+    "markers": [
+     {
+      "name": "会の川締切",
+      "lat": 36.205,
+      "lon": 139.536,
+      "kind": "city"
+     },
+     {
+      "name": "栗橋",
+      "lat": 36.1336,
+      "lon": 139.6997,
+      "kind": "station"
+     }
+    ],
+    "routes": [
+     {
+      "label": "利根川",
+      "kind": "river",
+      "mode_label": "現在",
+      "osm_query_name": "利根川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.2,
+        "lon": 139.45
+       },
+       {
+        "lat": 36.17,
+        "lon": 139.62
+       },
+       {
+        "lat": 36.13,
+        "lon": 139.7
+       },
+       {
+        "lat": 36.1,
+        "lon": 139.79
+       }
+      ]
+     },
+     {
+      "label": "新川通",
+      "kind": "diversion",
+      "mode_label": "1621年開削",
+      "highlight_band": true,
+      "waypoints": [
+       {
+        "lat": 36.17,
+        "lon": 139.63
+       },
+       {
+        "lat": 36.14,
+        "lon": 139.69
+       }
+      ]
+     },
+     {
+      "label": "赤堀川",
+      "kind": "diversion",
+      "mode_label": "1621年着手",
+      "highlight_band": true,
+      "waypoints": [
+       {
+        "lat": 36.125,
+        "lon": 139.72
+       },
+       {
+        "lat": 36.11,
+        "lon": 139.78
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "eyebrow": "利根川東遷",
+     "show_coastline_highlight": false,
+     "info_cards": [
+      {
+       "title": "会の川締切",
+       "stat_value": "1594年",
+       "accent_color": "yellow",
+       "lat": 36.205,
+       "lon": 139.536,
+       "side": "left"
+      },
+      {
+       "title": "赤堀川開削",
+       "stat_value": "1621年",
+       "accent_color": "orange",
+       "lat": 36.12,
+       "lon": 139.75,
+       "side": "right"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "chapter_title": "江戸が川を動かした",
+   "show_chapter_card": false,
+   "chapter_subtitle": "約60年の工事",
+   "story_beat": "evidence",
+   "narration": "1629年には、荒川も西へ移されます。そして1654年、承応3年。赤堀川の通水で、利根川の水は常陸川を通り、銚子へ向かう骨格ができました。会の川の締切から、約60年。一方、東京湾へ向かう流れは江戸川として残り、その長さは約59.5キロ、山手線の約1.7周分にあたります。",
+   "subtitle_lines": [
+    "1629年、荒川も西へ移されます。",
+    "1654年、承応3年。赤堀川が通水。",
+    "水は常陸川を通り、銚子へ。",
+    "会の川の締切から、約60年。",
+    "江戸川は約59.5キロ、",
+    "山手線の約1.7周分です。"
+   ],
+   "highlight_tokens": [
+    "1654年",
+    "約60年",
+    "約59.5キロ",
+    "1.7周"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "東遷の約60年",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 36.1,
+     "lon": 139.8,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土交通省 関東地方整備局 各河川事務所の解説",
+    "source_refs": [
+     {
+      "title": "利根川の歴史（東遷事業）解説",
+      "publisher_or_institution": "国土交通省 関東地方整備局 利根川上流河川事務所",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://www.ktr.mlit.go.jp/tonejo/"
+     },
+     {
+      "title": "江戸川の概要",
+      "publisher_or_institution": "国土交通省 関東地方整備局 江戸川河川事務所",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://www.ktr.mlit.go.jp/edogawa/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [
+     {
+      "year": "1594",
+      "title": "会の川締切",
+      "detail": "東遷の起点とされる",
+      "highlight": false
+     },
+     {
+      "year": "1621",
+      "title": "赤堀川開削着手",
+      "detail": "新川通も開削",
+      "highlight": false
+     },
+     {
+      "year": "1629",
+      "title": "荒川西遷",
+      "detail": "荒川を西へ移す",
+      "highlight": false
+     },
+     {
+      "year": "1654",
+      "title": "赤堀川通水",
+      "detail": "銚子へ向かう骨格",
+      "highlight": true
+     }
+    ],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "chapter_title": "江戸が川を動かした",
+   "show_chapter_card": false,
+   "chapter_subtitle": "目的は一つではない",
+   "story_beat": "counter_argument",
+   "narration": "なぜ、ここまでして川を動かしたのでしょうか。洪水から江戸を守るため。舟で物を運ぶ道をつくるため。新しい田を開くため。いくつもの説があり、一つに断定できる記録は、この動画では確かめられていません。ここは、見方が分かれるところです。",
+   "subtitle_lines": [
+    "なぜ、ここまでして川を動かしたのか。",
+    "洪水対策、舟運、新田開発。",
+    "いくつもの説があります。",
+    "一つに断定できる記録は、",
+    "この動画では確かめられていません。",
+    "見方が分かれるところです。"
+   ],
+   "highlight_tokens": [
+    "洪水",
+    "舟運",
+    "新田",
+    "見方が分かれる"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "東遷の目的は諸説",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 36,
+     "lon": 139.9,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "illustration",
+    "illustration_style": "mechanism_map",
+    "illustration_prompt": "Editorial diagram of the Kanto plain in the Edo period, a large river being diverted eastward from Edo Bay toward the Pacific, small cargo boats on the river, levees protecting a castle town, new rice paddies on reclaimed land, muted book-paper palette, no text, no numbers",
+    "diagram_callouts": [
+     {
+      "label": "洪水対策",
+      "detail": "江戸を守る説",
+      "highlight": true
+     },
+     {
+      "label": "舟運",
+      "detail": "物資の水路説",
+      "highlight": false
+     },
+     {
+      "label": "新田開発",
+      "detail": "耕地拡大説",
+      "highlight": false
+     }
+    ],
+    "image_query": "Edo period river diversion Kanto plain illustration",
+    "image_caption": "東遷の目的をめぐる諸説（イメージ）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土交通省 河川事務所解説／自治体史",
+    "source_refs": [
+     {
+      "title": "利根川の歴史（東遷事業）解説",
+      "publisher_or_institution": "国土交通省 関東地方整備局 利根川上流河川事務所",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://www.ktr.mlit.go.jp/tonejo/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "chapter_title": "江戸が川を動かした",
+   "show_chapter_card": false,
+   "chapter_subtitle": "約220年の空白",
+   "story_beat": "rehook",
+   "narration": "ここで一度、立ち止まって考えてみてください。川を動かしたのは江戸時代。でも、県境が決まったのは明治です。その間、約220年。江戸の付け替えが原因なら、県境は明治の時点の川に揃っていてもよかったはずです。県境は、何をなぞって引かれたのでしょうか。",
+   "subtitle_lines": [
+    "ここで一度、考えてみてください。",
+    "川を動かしたのは江戸時代。",
+    "県境が決まったのは明治。",
+    "その間、約220年。",
+    "県境は明治の川に揃ってよかったはず。",
+    "では、何をなぞって引かれたのか。"
+   ],
+   "highlight_tokens": [
+    "江戸時代",
+    "明治",
+    "約220年"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "約220年の空白",
+    "callout_value": "約220年",
+    "callout_label": "東遷から県境まで",
+    "highlight_region_name": "利根川中流",
+    "map_style": "std",
+    "map_view": {
+     "lat": 36.13,
+     "lon": 139.72,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "河川事務所解説・各県史からの算術（本動画）",
+    "source_refs": [
+     {
+      "title": "地理院地図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 標準地図",
+    "markers": [
+     {
+      "name": "北川辺",
+      "lat": 36.218,
+      "lon": 139.66,
+      "kind": "city"
+     },
+     {
+      "name": "五霞",
+      "lat": 36.1155,
+      "lon": 139.7451,
+      "kind": "city"
+     }
+    ],
+    "routes": [
+     {
+      "label": "県境",
+      "kind": "border",
+      "mode_label": "現在の県境",
+      "waypoints": [
+       {
+        "lat": 36.2,
+        "lon": 139.62
+       },
+       {
+        "lat": 36.15,
+        "lon": 139.7
+       },
+       {
+        "lat": 36.1,
+        "lon": 139.79
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": true,
+     "start_value": 1654,
+     "end_value": 1875,
+     "prefix": "",
+     "suffix": "年",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "show_coastline_highlight": false
+    }
+   }
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 3,
+   "chapter_title": "県境が決まったとき、川はどこにあった？",
+   "show_chapter_card": true,
+   "chapter_subtitle": "1870年代の県境と1900年の改修",
+   "story_beat": "episode",
+   "narration": "1871年、廃藩置県。関東の県は統合を重ね、千葉県は1873年に生まれます。1875年には、下総国のうち利根川より北の地域が茨城県へ移されました。千葉と茨城の境は、このとき、おおむね当時の利根川に揃えられます。埼玉県が今の形になるのは、1876年です。",
+   "subtitle_lines": [
+    "1871年、廃藩置県。",
+    "千葉県は1873年に生まれます。",
+    "1875年、利根川より北の下総が",
+    "茨城県へ移されました。",
+    "千葉と茨城の境は、当時の川へ。",
+    "埼玉県の今の形は、1876年です。"
+   ],
+   "highlight_tokens": [
+    "1871年",
+    "1873年",
+    "1875年",
+    "1876年"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "県境が決まった順番",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 36.1,
+     "lon": 139.8,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "各県史／国立公文書館デジタルアーカイブ",
+    "source_refs": [
+     {
+      "title": "国立公文書館 デジタルアーカイブ",
+      "publisher_or_institution": "国立公文書館",
+      "year": "明治期",
+      "category": "primary_document",
+      "url": "https://www.digital.archives.go.jp/"
+     },
+     {
+      "title": "千葉県史・茨城県史・埼玉県史",
+      "publisher_or_institution": "各県",
+      "year": "各刊行年",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [
+     {
+      "year": "1871",
+      "title": "廃藩置県",
+      "detail": "県の統合が始まる",
+      "highlight": false
+     },
+     {
+      "year": "1873",
+      "title": "千葉県誕生",
+      "detail": "印旛・木更津を統合",
+      "highlight": false
+     },
+     {
+      "year": "1875",
+      "title": "下総北部が茨城へ",
+      "detail": "境を当時の利根川に",
+      "highlight": true
+     },
+     {
+      "year": "1876",
+      "title": "埼玉県の現形",
+      "detail": "熊谷県の一部を編入",
+      "highlight": false
+     },
+     {
+      "year": "1900",
+      "title": "利根川改修着手",
+      "detail": "内務省の近代改修",
+      "highlight": false
+     }
+    ],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 3,
+   "chapter_title": "県境が決まったとき、川はどこにあった？",
+   "show_chapter_card": false,
+   "chapter_subtitle": "北川辺は古い国の線",
+   "story_beat": "twist",
+   "narration": "ところが、北川辺はこの揃え方から外れています。北川辺は、もとは武蔵国の埼玉郡に属した村々とされます。江戸時代に掘られた新川通は、この武蔵の土地の南を横切りました。明治の県境は、新しい川ではなく、古い国の境を引き継いだのです。",
+   "subtitle_lines": [
+    "ところが、北川辺は外れています。",
+    "もとは武蔵国の村々とされます。",
+    "江戸時代の新川通は、",
+    "武蔵の土地の南を横切りました。",
+    "県境は新しい川ではなく、",
+    "古い国の境を引き継いだのです。"
+   ],
+   "highlight_tokens": [
+    "北川辺",
+    "武蔵国",
+    "新川通",
+    "古い国の境"
+   ],
+   "visual_type": "map_hydrology",
+   "visual_spec": {
+    "headline": "川が国を横切った",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "埼玉県加須市北川辺",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "lat": 36.18,
+     "lon": 139.66,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "加須市・旧北川辺町史／国土数値情報 N03",
+    "source_refs": [
+     {
+      "title": "北川辺町史ほか市町村史",
+      "publisher_or_institution": "旧北川辺町／加須市",
+      "year": "各刊行年",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "国土数値情報 行政区域データ（N03）",
+      "publisher_or_institution": "国土交通省 国土政策局",
+      "year": "最新版",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図／国土数値情報",
+    "markers": [
+     {
+      "name": "北川辺",
+      "lat": 36.218,
+      "lon": 139.66,
+      "kind": "city"
+     },
+     {
+      "name": "栗橋",
+      "lat": 36.1336,
+      "lon": 139.6997,
+      "kind": "station"
+     }
+    ],
+    "routes": [
+     {
+      "label": "利根川",
+      "kind": "river",
+      "mode_label": "現在の流れ",
+      "osm_query_name": "利根川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.19,
+        "lon": 139.58
+       },
+       {
+        "lat": 36.17,
+        "lon": 139.63
+       },
+       {
+        "lat": 36.14,
+        "lon": 139.69
+       }
+      ]
+     },
+     {
+      "label": "渡良瀬川",
+      "kind": "tributary",
+      "mode_label": "北側の川",
+      "osm_query_name": "渡良瀬川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.24,
+        "lon": 139.66
+       },
+       {
+        "lat": 36.2,
+        "lon": 139.7
+       },
+       {
+        "lat": 36.16,
+        "lon": 139.7
+       }
+      ]
+     },
+     {
+      "label": "新川通",
+      "kind": "diversion",
+      "mode_label": "江戸期の開削区間",
+      "highlight_band": true,
+      "waypoints": [
+       {
+        "lat": 36.17,
+        "lon": 139.63
+       },
+       {
+        "lat": 36.14,
+        "lon": 139.69
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "eyebrow": "埼玉県加須市",
+     "show_coastline_highlight": false,
+     "highlight_regions": [
+      {
+       "name": "加須市",
+       "prefecture": "埼玉県",
+       "admin_level": "municipality",
+       "label": "加須市",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ],
+     "info_cards": [
+      {
+       "title": "新川通",
+       "stat_value": "1621年",
+       "subtext": "武蔵の地を横切る",
+       "accent_color": "orange",
+       "lat": 36.155,
+       "lon": 139.66,
+       "side": "right"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "chapter_title": "県境が決まったとき、川はどこにあった？",
+   "show_chapter_card": false,
+   "chapter_subtitle": "川に挟まれた埼玉県",
+   "story_beat": "episode",
+   "narration": "北川辺は、利根川と渡良瀬川に挟まれた土地です。県庁のある浦和の方角へ向かうには、利根川を渡らなければなりません。2010年3月23日、旧北川辺町は旧加須市などと合併し、新しい加須市になりました。市の形は変わっても、川との位置関係は変わりません。",
+   "subtitle_lines": [
+    "北川辺は、利根川と渡良瀬川に",
+    "挟まれた土地です。",
+    "県庁の方角へは、利根川を渡ります。",
+    "2010年3月23日、",
+    "旧北川辺町は加須市の一部に。",
+    "川との位置関係は変わりません。"
+   ],
+   "highlight_tokens": [
+    "北川辺",
+    "渡良瀬川",
+    "2010年3月23日",
+    "加須市"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "川に挟まれた埼玉県",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "埼玉県加須市北川辺",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 36.218,
+     "lon": 139.66,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Kitakawabe Kazo Saitama Tone River bridge",
+    "image_caption": "加須市北川辺と利根川",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "加須市公式サイト 沿革／写真: Wikimedia Commons",
+    "source_refs": [
+     {
+      "title": "加須市 市の沿革",
+      "publisher_or_institution": "加須市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.kazo.lg.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "chapter_title": "県境が決まったとき、川はどこにあった？",
+   "show_chapter_card": false,
+   "chapter_subtitle": "川の南の茨城県",
+   "story_beat": "evidence",
+   "narration": "川の南にある茨城県五霞町も、川と県境が食い違う場所です。五霞は、もとは下総国葛飾郡の村々でした。ただ、1875年の再編で、なぜ川の南の五霞が茨城県に入ったのか。その経緯を直接示す記録は、この動画では確かめられていません。",
+   "subtitle_lines": [
+    "川の南にある、茨城県五霞町。",
+    "ここも川と県境が食い違います。",
+    "もとは下総国葛飾郡の村々。",
+    "なぜ川の南が茨城県に入ったのか。",
+    "経緯を直接示す記録は、",
+    "この動画では確かめられていません。"
+   ],
+   "highlight_tokens": [
+    "五霞町",
+    "下総国",
+    "1875年"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "川の南の茨城県",
+    "callout_value": "1875年",
+    "callout_label": "茨城県へ編入",
+    "highlight_region_name": "茨城県五霞町",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 36.11,
+     "lon": 139.75,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "五霞町史ほか／国土数値情報 N03",
+    "source_refs": [
+     {
+      "title": "五霞町史ほか市町村史",
+      "publisher_or_institution": "五霞町",
+      "year": "各刊行年",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "国土数値情報 行政区域データ（N03）",
+      "publisher_or_institution": "国土交通省 国土政策局",
+      "year": "最新版",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 淡色地図／国土数値情報",
+    "markers": [
+     {
+      "name": "五霞町役場",
+      "lat": 36.1155,
+      "lon": 139.7451,
+      "kind": "city"
+     },
+     {
+      "name": "関宿",
+      "lat": 36.104,
+      "lon": 139.785,
+      "kind": "castle"
+     },
+     {
+      "name": "境町",
+      "lat": 36.1087,
+      "lon": 139.796,
+      "kind": "city"
+     }
+    ],
+    "routes": [
+     {
+      "label": "利根川",
+      "kind": "river",
+      "mode_label": "現在の流れ",
+      "osm_query_name": "利根川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.13,
+        "lon": 139.7
+       },
+       {
+        "lat": 36.125,
+        "lon": 139.74
+       },
+       {
+        "lat": 36.11,
+        "lon": 139.78
+       }
+      ]
+     },
+     {
+      "label": "江戸川",
+      "kind": "river",
+      "mode_label": "関宿で分岐",
+      "osm_query_name": "江戸川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.1,
+        "lon": 139.78
+       },
+       {
+        "lat": 36.05,
+        "lon": 139.8
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "show_coastline_highlight": false,
+     "highlight_regions": [
+      {
+       "name": "五霞町",
+       "prefecture": "茨城県",
+       "admin_level": "municipality",
+       "label": "五霞町",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "name": "野田市",
+       "prefecture": "千葉県",
+       "admin_level": "municipality",
+       "label": "野田市",
+       "show_label": true,
+       "style": "dashed_outline"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "chapter_title": "県境が決まったとき、川はどこにあった？",
+   "show_chapter_card": false,
+   "chapter_subtitle": "明治の近代改修",
+   "story_beat": "evidence",
+   "narration": "では、明治に川へ揃えた県境は、そのあと安泰だったのでしょうか。1896年に河川法が定められ、1900年、明治33年に、内務省による利根川の改修が始まります。大きく曲がる流れを切り離し、まっすぐな新しい川を掘る。洪水を早く海へ流すための工事です。",
+   "subtitle_lines": [
+    "川へ揃えた県境は、安泰だったのか。",
+    "1896年、河川法が定められます。",
+    "1900年、明治33年。",
+    "内務省が利根川の改修に着手。",
+    "曲がる流れを切り、まっすぐな川へ。"
+   ],
+   "highlight_tokens": [
+    "1896年",
+    "河川法",
+    "1900年",
+    "改修"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "曲がる川をまっすぐに",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.9,
+     "lon": 140.07,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "illustration",
+    "illustration_style": "cross_section",
+    "illustration_prompt": "Top-down editorial diagram of a meandering river being cut off by a new straight channel with levees, the old loop becoming an oxbow lake, a small village sitting inside the old loop, muted paper palette, no text, no numbers",
+    "diagram_callouts": [
+     {
+      "label": "蛇行部",
+      "detail": "昔の大きな弧",
+      "highlight": false
+     },
+     {
+      "label": "新河道",
+      "detail": "まっすぐ掘削",
+      "highlight": true
+     },
+     {
+      "label": "旧河道",
+      "detail": "沼として残る",
+      "highlight": false
+     }
+    ],
+    "image_query": "river meander cutoff channel straightening diagram",
+    "image_caption": "蛇行の切り離しの仕組み（イメージ）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土交通省 利根川下流河川事務所 解説",
+    "source_refs": [
+     {
+      "title": "利根川の改修の歴史",
+      "publisher_or_institution": "国土交通省 関東地方整備局 利根川下流河川事務所",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://www.ktr.mlit.go.jp/tonege/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "chapter_title": "県境が決まったとき、川はどこにあった？",
+   "show_chapter_card": false,
+   "chapter_subtitle": "221年と25年",
+   "story_beat": "scale_compare",
+   "narration": "年数を並べると、時間の順番がはっきりします。赤堀川の通水から県境が揃うまで、約221年。県境が揃ってから改修の着手まで、わずか約25年です。川へ揃えたばかりの県境の上で、今度は川のほうが動き始めます。その跡は、取手に残っていました。",
+   "subtitle_lines": [
+    "年数を並べると、順番が見えます。",
+    "通水から県境が揃うまで、約221年。",
+    "県境から改修着手まで、約25年。",
+    "揃えたばかりの県境の上で、",
+    "今度は川が動き始めます。",
+    "その跡は、取手に残っていました。"
+   ],
+   "highlight_tokens": [
+    "約221年",
+    "約25年",
+    "取手"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "221年と25年",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 36,
+     "lon": 139.9,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "河川事務所解説・各県史・河川法からの算術（本動画）",
+    "source_refs": [
+     {
+      "title": "利根川の歴史解説",
+      "publisher_or_institution": "国土交通省 関東地方整備局",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://www.ktr.mlit.go.jp/tonejo/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "出来事の間隔",
+     "subtitle": "東遷・県境・近代改修",
+     "unit": "年",
+     "x_axis_label": "年数",
+     "y_axis_label": "区間",
+     "footnote": "県境は1875年として算出（本動画の算術）",
+     "annotations": [
+      {
+       "label": "1875年",
+       "text": "千葉・茨城の境を川へ",
+       "color": "yellow"
+      }
+     ],
+     "items": [
+      {
+       "label": "通水→県境",
+       "value": 221,
+       "highlight": false,
+       "note": "1654〜1875年"
+      },
+      {
+       "label": "県境→改修",
+       "value": 25,
+       "highlight": true,
+       "note": "1875〜1900年"
+      }
+     ]
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 4,
+   "chapter_title": "地図を重ねた瞬間に見えるもの",
+   "show_chapter_card": true,
+   "chapter_subtitle": "迅速測図・空中写真・県境の3層",
+   "story_beat": "rehook",
+   "narration": "ところが、ここで話はもう一段ややこしくなります。明治13年から19年に陸軍が作った、関東平野の迅速測図。縮尺2万分の1の、改修前の地図です。そこに描かれた利根川は、取手と我孫子の間で、今とはまったく違う大きな弧を描いていました。",
+   "subtitle_lines": [
+    "ここで話は、もう一段ややこしく。",
+    "明治13〜19年の迅速測図。",
+    "縮尺2万分の1、改修前の地図です。",
+    "取手と我孫子の間の利根川は、",
+    "今とは違う大きな弧を描いていました。"
+   ],
+   "highlight_tokens": [
+    "迅速測図",
+    "2万分の1",
+    "取手",
+    "我孫子"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "改修前の利根川",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "取手・我孫子",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.885,
+     "lon": 140.07,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "archive",
+    "image_query": "迅速測図 取手 我孫子 利根川 明治",
+    "image_caption": "関東平野 迅速測図（取手・我孫子付近）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "関東平野 迅速測図",
+     "publisher": "陸軍参謀本部（農研機構 歴史的農業環境閲覧システム）",
+     "year": "1880-1886",
+     "document_type": "old_map"
+    },
+    "source_citation": "関東平野迅速測図（農研機構 歴史的農業環境閲覧システム）",
+    "source_refs": [
+     {
+      "title": "関東平野 迅速測図",
+      "publisher_or_institution": "農研機構 歴史的農業環境閲覧システム",
+      "year": "1880-1886",
+      "category": "historical_map",
+      "url": "https://habs.rad.naro.affrc.go.jp/"
+     },
+     {
+      "title": "今昔マップ on the web",
+      "publisher_or_institution": "埼玉大学 谷謙二",
+      "year": "現行",
+      "category": "historical_map",
+      "url": "https://ktgis.net/kjmapw/"
+     }
+    ],
+    "map_credit": "地図: 迅速測図（農研機構）",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "chapter_title": "地図を重ねた瞬間に見えるもの",
+   "show_chapter_card": false,
+   "chapter_subtitle": "取手から我孫子への断面",
+   "story_beat": "evidence",
+   "narration": "取手の市街から南へ、利根川を横切る断面を取ります。台地の縁を下りると、堤防に挟まれた広い河川敷。その先に小堀の低い土地が続き、さらに南は我孫子の台地です。地形の上では、小堀は川の南側の低地に属しています。",
+   "subtitle_lines": [
+    "取手から南へ、断面を取ります。",
+    "台地を下りると、広い河川敷。",
+    "その先に、小堀の低い土地。",
+    "さらに南は、我孫子の台地です。",
+    "地形の上では、小堀は川の南側です。"
+   ],
+   "highlight_tokens": [
+    "取手",
+    "小堀",
+    "我孫子",
+    "低地"
+   ],
+   "visual_type": "terrain_profile",
+   "visual_spec": {
+    "headline": "小堀は川の南の低地",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "取手市小堀",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 35.885,
+     "lon": 140.07,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 標高タイル（DEM）",
+    "source_refs": [
+     {
+      "title": "地理院タイル 標高タイル",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/demtile.html"
+     }
+    ],
+    "map_credit": "地図・標高: 国土地理院",
+    "markers": [
+     {
+      "name": "取手駅",
+      "lat": 35.8957,
+      "lon": 140.0631,
+      "kind": "station"
+     },
+     {
+      "name": "小堀",
+      "lat": 35.883,
+      "lon": 140.079,
+      "kind": "city"
+     }
+    ],
+    "routes": [
+     {
+      "label": "断面測線",
+      "kind": "road",
+      "mode_label": "取手→我孫子",
+      "waypoints": [
+       {
+        "lat": 35.905,
+        "lon": 140.07
+       },
+       {
+        "lat": 35.883,
+        "lon": 140.075
+       },
+       {
+        "lat": 35.865,
+        "lon": 140.07
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "chapter_title": "地図を重ねた瞬間に見えるもの",
+   "show_chapter_card": false,
+   "chapter_subtitle": "県境は昔の川をなぞる",
+   "story_beat": "aha_reveal",
+   "narration": "重ねてみると——。県境は、迅速測図に描かれた昔の川の流れをなぞっています。そして今の利根川は、その線の北側をまっすぐ通っています。改修で掘られた新しい川が、小堀を南岸へ切り離したのです。昔の流れの一部は、古利根沼として今も残っています。",
+   "subtitle_lines": [
+    "重ねてみると——。",
+    "県境は、昔の川の流れをなぞる。",
+    "今の利根川は、その北をまっすぐ。",
+    "新しい川が、小堀を南岸へ切り離した。",
+    "昔の流れは、古利根沼として残ります。"
+   ],
+   "highlight_tokens": [
+    "県境",
+    "昔の川",
+    "小堀",
+    "古利根沼"
+   ],
+   "visual_type": "map_historical_compare",
+   "visual_spec": {
+    "headline": "県境は昔の川の跡",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "取手市小堀",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "lat": 35.88,
+     "lon": 140.072,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 旧版空中写真・シームレス空中写真／迅速測図／国土数値情報 N03",
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "aerial_photo",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     },
+     {
+      "title": "関東平野 迅速測図",
+      "publisher_or_institution": "農研機構 歴史的農業環境閲覧システム",
+      "year": "1880-1886",
+      "category": "historical_map",
+      "url": "https://habs.rad.naro.affrc.go.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院",
+    "markers": [
+     {
+      "name": "小堀",
+      "lat": 35.883,
+      "lon": 140.079,
+      "kind": "city"
+     },
+     {
+      "name": "古利根沼",
+      "lat": 35.8755,
+      "lon": 140.07,
+      "kind": "city"
+     }
+    ],
+    "routes": [
+     {
+      "label": "県境（昔の川筋）",
+      "kind": "border",
+      "mode_label": "N03",
+      "waypoints": [
+       {
+        "lat": 35.888,
+        "lon": 140.055
+       },
+       {
+        "lat": 35.874,
+        "lon": 140.065
+       },
+       {
+        "lat": 35.876,
+        "lon": 140.085
+       },
+       {
+        "lat": 35.888,
+        "lon": 140.095
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "chapter_title": "地図を重ねた瞬間に見えるもの",
+   "show_chapter_card": false,
+   "chapter_subtitle": "川向こうの取手市",
+   "story_beat": "payoff",
+   "narration": "冒頭で見た、川を渡らずに県境を越える街。その一つが、この小堀です。取手市の中心とは利根川で隔てられ、陸続きなのは千葉県の我孫子市。取手市は今も、小堀と対岸を結ぶ渡し船を運航しています。川が動いた跡が、暮らしの足に残っているのです。",
+   "subtitle_lines": [
+    "冒頭で見た、県境を越える街。",
+    "その一つが、この小堀です。",
+    "取手の中心とは、利根川で隔てられ、",
+    "陸続きなのは千葉県の我孫子市。",
+    "取手市は今も、渡し船を運航しています。"
+   ],
+   "highlight_tokens": [
+    "小堀",
+    "我孫子市",
+    "渡し船"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "川向こうの取手市",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "取手市小堀",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 35.883,
+     "lon": 140.079,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "小堀の渡し 取手 利根川",
+    "image_caption": "取手市が運航する小堀の渡し",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "取手市公式サイト／写真: Wikimedia Commons",
+    "source_refs": [
+     {
+      "title": "小堀の渡し",
+      "publisher_or_institution": "取手市",
+      "year": "現行",
+      "category": "other",
+      "url": "https://www.city.toride.ibaraki.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "chapter_title": "地図を重ねた瞬間に見えるもの",
+   "show_chapter_card": false,
+   "chapter_subtitle": "ずれには二つの型",
+   "story_beat": "payoff",
+   "narration": "これで、ずれには二つの型があると分かります。北川辺は、江戸の付け替えが古い国の境を横切った型。小堀は、明治に川へ揃えた県境を、その後の改修が置き去りにした型です。冒頭の通説は、半分だけ当たっていたことになります。",
+   "subtitle_lines": [
+    "ずれには、二つの型があります。",
+    "北川辺は、江戸の川が",
+    "古い国の境を横切った型。",
+    "小堀は、明治の県境を",
+    "改修が置き去りにした型。",
+    "通説は、半分だけ当たっていました。"
+   ],
+   "highlight_tokens": [
+    "二つの型",
+    "北川辺",
+    "小堀",
+    "半分だけ"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "江戸型と明治型",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 36,
+     "lon": 139.9,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "Kitakawabe Kazo Watarase Tone river aerial",
+    "image_caption": "江戸型：加須市北川辺",
+    "secondary_image_query": "Furutone numa Abiko Toride oxbow lake",
+    "secondary_image_caption": "明治型：取手市小堀と古利根沼",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "写真: Wikimedia Commons／国土地理院",
+    "source_refs": [
+     {
+      "title": "Wikimedia Commons",
+      "publisher_or_institution": "Wikimedia Foundation",
+      "year": "取得時",
+      "category": "archival_photo",
+      "url": "https://commons.wikimedia.org/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 5,
+   "chapter_title": "動かせない県境と、暮らし",
+   "show_chapter_card": true,
+   "chapter_subtitle": "言える側／言えない側の整理",
+   "story_beat": "counter_argument",
+   "narration": "では、県境は本当に動かせないのでしょうか。実は地方自治法には、もう一つの道があります。県境をまたいで市町村の境界が変わると、県境も一緒に変わるという規定です。2005年には、長野県の山口村が岐阜県中津川市に編入され、県境が動きました。",
+   "subtitle_lines": [
+    "県境は、本当に動かせないのか。",
+    "地方自治法には、もう一つの道。",
+    "市町村の境界が県をまたいで変わると、",
+    "県境も一緒に変わります。",
+    "2005年、山口村は中津川市へ。"
+   ],
+   "highlight_tokens": [
+    "地方自治法",
+    "2005年",
+    "山口村",
+    "中津川市"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "県境が動く道",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.5,
+     "lon": 137.5,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "地方自治法",
+     "publisher": "e-Gov 法令検索",
+     "year": "1947",
+     "document_type": "official_record"
+    },
+    "source_citation": "地方自治法 第6条第2項・第7条（e-Gov 法令検索）",
+    "source_refs": [
+     {
+      "title": "地方自治法",
+      "publisher_or_institution": "e-Gov 法令検索（デジタル庁）",
+      "year": "1947年制定・現行",
+      "category": "primary_document",
+      "url": "https://laws.e-gov.go.jp/law/322AC0000000067"
+     }
+    ],
+    "map_credit": "出典: e-Gov 法令検索",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "literature_card": {
+     "source_title": "地方自治法",
+     "author_or_institution": "e-Gov 法令検索（デジタル庁）",
+     "publication_year": "1947",
+     "accessed_year": "2026",
+     "source_category": "primary_document",
+     "excerpt_quote": "都道府県の境界にわたつて市町村の設置又は境界の変更があつたときは、都道府県の境界も、また、自ら変更する。",
+     "highlight_phrases": [
+      "都道府県の境界も",
+      "自ら変更する"
+     ],
+     "key_points": [
+      "市町村の越県編入で県境が動く",
+      "2005年 山口村→中津川市"
+     ],
+     "commentary_focus": "県境が動くもう一つの道",
+     "citation_text": "地方自治法 第6条第2項",
+     "source_url": "https://laws.e-gov.go.jp/law/322AC0000000067",
+     "page_or_section": "第6条第2項",
+     "display_style": "highlight_strip"
+    }
+   }
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "chapter_title": "動かせない県境と、暮らし",
+   "show_chapter_card": false,
+   "chapter_subtitle": "越県合併のハードル",
+   "story_beat": "counter_argument",
+   "narration": "ただし、この道には、関係する市町村の議会、両方の県の議会、そして国の手続きが要ります。山口村でも、県をまたぐ合併には長い議論がありました。小堀や北川辺で、県境を変える動きがどこまであったのか。それを示す記録は、この動画では確かめられていません。",
+   "subtitle_lines": [
+    "ただし、市町村と両県の議会、",
+    "そして国の手続きが要ります。",
+    "山口村でも、長い議論がありました。",
+    "小堀や北川辺で動きがあったのか。",
+    "示す記録は、確かめられていません。"
+   ],
+   "highlight_tokens": [
+    "両方の県の議会",
+    "山口村",
+    "確かめられていません"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "県境が動いた木曽谷",
+    "callout_value": "2005年",
+    "callout_label": "山口村の越県編入",
+    "highlight_region_name": "岐阜県中津川市",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 35.53,
+     "lon": 137.55,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "総務省 市町村合併資料／地理院タイル",
+    "source_refs": [
+     {
+      "title": "市町村合併資料集",
+      "publisher_or_institution": "総務省",
+      "year": "2005",
+      "category": "primary_document",
+      "url": "https://www.soumu.go.jp/gapei/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 色別標高図",
+    "markers": [
+     {
+      "name": "中津川市役所",
+      "lat": 35.4876,
+      "lon": 137.5006,
+      "kind": "city"
+     },
+     {
+      "name": "馬籠宿（旧山口村域）",
+      "lat": 35.5277,
+      "lon": 137.566,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "show_coastline_highlight": false,
+     "highlight_regions": [
+      {
+       "name": "中津川市",
+       "prefecture": "岐阜県",
+       "admin_level": "municipality",
+       "label": "中津川市",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "chapter_title": "動かせない県境と、暮らし",
+   "show_chapter_card": false,
+   "chapter_subtitle": "暮らしの区割り",
+   "story_beat": "evidence",
+   "narration": "取り残された街では、住所や学校、ごみの収集、避難所が、県と市の区割りに従って決まります。ただ、実際の運用は地区ごとに違い、自治体に確かめた範囲でしか言えません。取り残された面積と人口も、集計の単位が県境と合わないため、今回は数字を示しません。",
+   "subtitle_lines": [
+    "住所や学校、ごみ、避難所は、",
+    "県と市の区割りで決まります。",
+    "運用は地区ごとに違い、",
+    "確かめた範囲でしか言えません。",
+    "面積と人口も、今回は示しません。"
+   ],
+   "highlight_tokens": [
+    "区割り",
+    "避難所",
+    "面積と人口"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "線が決める暮らし",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 35.883,
+     "lon": 140.079,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "prefecture border sign Ibaraki Chiba Tone River bridge",
+    "image_caption": "利根川沿いの県境標識",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国勢調査 小地域集計（e-Stat）／写真: Wikimedia Commons",
+    "source_refs": [
+     {
+      "title": "国勢調査 小地域集計",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 99,
+   "chapter_title": "川は動き、線は残る",
+   "show_chapter_card": true,
+   "chapter_subtitle": "あなたの街の境界",
+   "story_beat": "viewer_question",
+   "narration": "あなたの街にも、川の跡や古い流れで区切られた不思議な境界はありますか？ 橋を渡っても市や県が変わらない場所を、コメントで教えてください。ほかの大河でも、同じ物差しで調べてみたいと思います。",
+   "subtitle_lines": [
+    "あなたの街にも、川の跡で",
+    "区切られた境界はありますか？",
+    "橋を渡っても市や県が変わらない場所を、",
+    "コメントで教えてください。"
+   ],
+   "highlight_tokens": [
+    "川の跡",
+    "境界",
+    "コメント"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "あなたの街の境界は",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "関東平野",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 36,
+     "lon": 139.9,
+     "zoom": 9,
+     "pitch": 50,
+     "bearing_start": 30,
+     "bearing_end": -10,
+     "camera_motion": "orbit"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "地理院タイル（空中写真・陰影起伏図）",
+    "source_refs": [
+     {
+      "title": "地理院タイル",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "show_coastline_highlight": false
+    }
+   }
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 99,
+   "chapter_title": "川は動き、線は残る",
+   "show_chapter_card": false,
+   "chapter_subtitle": "今も残る時間の差",
+   "story_beat": "conclusion",
+   "narration": "川は、人の手で数十年のうちに動きます。でも、一度決めた県境は、手続きを経なければ動きません。奇妙な県境は、ある時点の川や国の境を前提にした取り決めが、残ったものでした。古利根沼の水面や県境の標識は、その時間の差を今も映しています。地図と歴史を重ねてみると、身近な街の姿もまた違って見えてくるかもしれません。",
+   "subtitle_lines": [
+    "川は、数十年のうちに動きます。",
+    "県境は、手続きなしには動きません。",
+    "奇妙な県境は、ある時点の",
+    "取り決めが残ったものでした。",
+    "古利根沼や標識が、時間の差を映します。",
+    "身近な街も、違って見えてくるはずです。"
+   ],
+   "highlight_tokens": [
+    "川は動く",
+    "県境は残る",
+    "古利根沼"
+   ],
+   "visual_type": "map_aerial",
+   "visual_spec": {
+    "headline": "川は動き、線は残る",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "古利根沼",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 35.878,
+     "lon": 140.072,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 シームレス空中写真",
+    "source_refs": [
+     {
+      "title": "地理院タイル 全国最新写真（シームレス）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院",
+    "markers": [
+     {
+      "name": "古利根沼",
+      "lat": 35.8755,
+      "lon": 140.07,
+      "kind": "city"
+     },
+     {
+      "name": "小堀",
+      "lat": 35.883,
+      "lon": 140.079,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "show_coastline_highlight": false
+    }
+   }
+  }
+ ]
+}

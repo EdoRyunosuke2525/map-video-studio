@@ -1,0 +1,219 @@
+{
+ "badge_text": "人口逆転",
+ "bottom_impact": "4.7万人も多い謎",
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "color_scheme": "yellow_red",
+ "concept": "map_focus",
+ "ctr_estimate": 9,
+ "ctr_reason": "赤塗り地図と建物差で4.7万人逆転が0.5秒で伝わる",
+ "emphasis_word": "4.7万人",
+ "illustration_elements": {
+  "compare_items": [
+   {
+    "highlight": true,
+    "icon": "skyscraper",
+    "label": "下関市",
+    "lat": 33.9578,
+    "lon": 130.9415,
+    "position": "left",
+    "scale": "large",
+    "tag_text": "23.8万人"
+   },
+   {
+    "highlight": false,
+    "icon": "building",
+    "label": "山口市",
+    "lat": 34.1785,
+    "lon": 131.4737,
+    "position": "right",
+    "scale": "small",
+    "tag_text": "19万人・県都"
+   }
+  ],
+  "highlight_region_name": "下関市",
+  "motif": "compare_buildings",
+  "neighbor_labels": [],
+  "pointer_arrow": false
+ },
+ "map_callout": "関門海峡・下関",
+ "question_mark_accent": true,
+ "rationale": "明るい色別標高図上の実座標に規模差のある建物イラストと人口タグを置き、海峡の下関と内陸盆地の山口の対比を0.5秒で伝える。",
+ "selected_scene_id": "sc03",
+ "text_layout": "outlined",
+ "top_hook": "なぜ山口より下関が",
+ "variant_id": "v1",
+ "visual_style": "illustrated_map",
+ "variants": [
+  {
+   "badge_text": "人口逆転",
+   "bottom_impact": "4.7万人も多い謎",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "map_focus",
+   "ctr_estimate": 9,
+   "ctr_reason": "赤塗り地図と建物差で4.7万人逆転が0.5秒で伝わる",
+   "emphasis_word": "4.7万人",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "skyscraper",
+      "label": "下関市",
+      "lat": 33.9578,
+      "lon": 130.9415,
+      "position": "left",
+      "scale": "large",
+      "tag_text": "23.8万人"
+     },
+     {
+      "highlight": false,
+      "icon": "building",
+      "label": "山口市",
+      "lat": 34.1785,
+      "lon": 131.4737,
+      "position": "right",
+      "scale": "small",
+      "tag_text": "19万人・県都"
+     }
+    ],
+    "highlight_region_name": "下関市",
+    "motif": "compare_buildings",
+    "neighbor_labels": [],
+    "pointer_arrow": false
+   },
+   "map_callout": "関門海峡・下関",
+   "question_mark_accent": true,
+   "rationale": "明るい色別標高図上の実座標に規模差のある建物イラストと人口タグを置き、海峡の下関と内陸盆地の山口の対比を0.5秒で伝える。",
+   "selected_scene_id": "sc03",
+   "text_layout": "outlined",
+   "top_hook": "なぜ山口より下関が",
+   "variant_id": "v1",
+   "visual_style": "illustrated_map"
+  },
+  {
+   "badge_text": "都市格差",
+   "bottom_impact": "差4.7万人の構造",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "cyan_yellow",
+   "concept": "illustration_compare",
+   "ctr_estimate": 8,
+   "ctr_reason": "左の順位カードと右の地図ピンで23.8万対19万が明快",
+   "emphasis_word": "4.7万人",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "port",
+      "label": "下関市",
+      "lat": 33.9578,
+      "lon": 130.9415,
+      "position": "left",
+      "scale": "large",
+      "tag_text": "23.8万人"
+     },
+     {
+      "highlight": false,
+      "icon": "building",
+      "label": "山口市",
+      "lat": 34.1785,
+      "lon": 131.4737,
+      "position": "right",
+      "scale": "small",
+      "tag_text": "19万人・県都"
+     }
+    ],
+    "highlight_region_name": "下関市",
+    "motif": "compare_buildings",
+    "neighbor_labels": [],
+    "pointer_arrow": false
+   },
+   "map_callout": "下関市・山口市",
+   "question_mark_accent": true,
+   "rationale": "左側の人口対比インフォグラフィックカードと右側の位置ピンを組み合わせ、2都市の規模構造の差を直感的に見せる。",
+   "selected_scene_id": "sc05",
+   "text_layout": "outlined",
+   "top_hook": "下関vs県都・山口",
+   "variant_id": "v2",
+   "visual_style": "illustrated_compare"
+  },
+  {
+   "badge_text": "都市明暗",
+   "bottom_impact": "4.7万人もの差",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "gold_white",
+   "concept": "hook_banner",
+   "ctr_estimate": 8,
+   "ctr_reason": "白赤バナーで県都と港町の4.7万人差を強烈に訴求",
+   "emphasis_word": "4.7万人",
+   "illustration_elements": {
+    "highlight_region_name": "下関市",
+    "motif": "bullseye_pins",
+    "neighbor_labels": [],
+    "pointer_arrow": false
+   },
+   "map_callout": "山口市・下関市",
+   "question_mark_accent": true,
+   "rationale": "高コントラストの白帯＋赤帯バナーと二重丸ピンにより、スマホの小さな一覧画面でも県都をしのぐ4.7万人差の逆説を際立たせる。",
+   "selected_scene_id": "sc04",
+   "text_layout": "banner",
+   "top_hook": "県都山口をしのぐ下関",
+   "variant_id": "v3",
+   "visual_style": "banner_impact"
+  }
+ ],
+ "recommended_index": 0,
+ "youtube_titles": {
+  "options": [
+   {
+    "pattern": "question",
+    "rationale": "実測CTR9.5%の「常識の肩書き＋逆転」構文を冒頭28字に置き、サムネが出さない両市の実数（23.8万人・19万人）で補完する。",
+    "title": "なぜ県都・山口より下関の方が人口が多い？ 23.8万人と19万人を分けた海峡と線路"
+   },
+   {
+    "pattern": "contrast",
+    "rationale": "23.8万人の下関と県都・山口の対比から、通勤圏30.8万人で順位が逆転するダブル逆転の引きを作る。",
+    "title": "下関23.8万と県都・山口の明暗 なぜ通勤圏30.8万人で逆転する？"
+   },
+   {
+    "pattern": "number_gap",
+    "rationale": "19万人対23.8万人の人口差と新山口駅までの12.7kmという具体数値で地理的違和感を際立たせる。",
+    "title": "19万人の県都・山口より23.8万人の下関が大きい 12.7km離れた駅と海峡の地理"
+   },
+   {
+    "pattern": "reveal",
+    "rationale": "幕末の1863年山口移鎮と山陽本線という歴史・鉄道の分岐点を種明かし予告として提示する。",
+    "title": "県都・山口と下関が分かれた1863年の転機 23.8万人と19万人を決めた鉄道と海峡"
+   },
+   {
+    "pattern": "question",
+    "rationale": "山口市が面積1.4倍という意外性と鉄道忌避伝説の検証という企画の謎解き要素を前面に出す。",
+    "title": "なぜ1.4倍広い県都・山口より下関の方が大きい？ 鉄道忌避伝説と山陽線が避けた地形"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

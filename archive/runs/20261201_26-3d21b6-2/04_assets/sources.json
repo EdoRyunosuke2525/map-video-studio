@@ -1,0 +1,945 @@
+{
+ "generated_at": "2026-12-01T12:32:41.156667+09:00",
+ "video_title": "なぜ札幌より雪が多い県庁所在地に26万人？ 地図と港湾史で解く青森市の立地",
+ "target_place": "青森県青森市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(40.8244, 140.74), zoom=10"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global",
+    "s11",
+    "s15"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z10_40_82440_140_74000.png",
+   "notes": "zoom=10, center=(40.8244, 140.74)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s03",
+    "s08",
+    "s11",
+    "s26"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 青森市"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s20",
+    "s21",
+    "s26"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s07",
+    "s26"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02",
+    "s03",
+    "s06",
+    "s09",
+    "s13",
+    "s16",
+    "s18",
+    "s25"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z15_40_82970_140_73390.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s04",
+    "s05",
+    "s12",
+    "s17",
+    "s19",
+    "s23",
+    "s24"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z8_40_82440_140_74000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s08",
+    "s14"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z10_40_71800_140_60000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s10"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z6_38_60000_140_40000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s10",
+    "s11",
+    "s22"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 青森県"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z14_40_82650_140_73800.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "aerial_photo",
+   "title": "NASA VIIRS Black Marble（夜間光衛星タイル）",
+   "publisher_or_institution": "NASA EOSDIS GIBS",
+   "year": "",
+   "url": "https://earthdata.nasa.gov/gibs",
+   "license": "Public Domain (NASA EOSDIS GIBS)",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "04_assets/maps/gsi_viirs_black_marble_z8_40_70000_140_90000.png",
+   "notes": "VIIRS Black Marble mosaic"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "04_assets/maps/nightlights_s22.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "statistics",
+   "title": "過去の気象データ検索・平年値（青森・札幌・秋田・富山）",
+   "publisher_or_institution": "気象庁",
+   "year": "1981〜2010年／1991〜2020年",
+   "url": "https://www.data.jma.go.jp/stats/etrn/index.php",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "降雪の深さの合計、最深積雪、日最深積雪の記録（青森：1945年2月21日、279cm）を確認。平年値の統計期間は台本で統一する。"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "令和2年国勢調査／令和7年国勢調査",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2020／2025",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "青森市・弘前市・八戸市・秋田市・富山市の人口。時系列は現市域でそろえる。2025年の速報値でタイトルの『26万人』を確認する。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "statistics",
+   "title": "国土数値情報 平年値メッシュ（G02）",
+   "publisher_or_institution": "国土交通省",
+   "year": "1981〜2010",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "最深積雪などの1kmメッシュ値。国勢調査の1kmメッシュ人口と重ね、第5章の作図に使う。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "modern_map",
+   "title": "地理院地図（標準・色別標高図・陰影起伏図）／空中写真閲覧",
+   "publisher_or_institution": "国土地理院",
+   "year": "現在",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "弘前〜青森の距離計測、青森湾岸の標高と市街地の形、米軍撮影の戦後空中写真と現在の航空写真の比較に使う。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "local_history",
+   "title": "新青森市史（通史編・資料編）",
+   "publisher_or_institution": "青森市",
+   "year": "2000年代",
+   "url": "https://www.city.aomori.aomori.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "善知鳥村と港の整備、町割りの年、県庁設置、市制施行、青森空襲の記述を確認する。該当頁は図書館等で要確認。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "local_history",
+   "title": "青森県史",
+   "publisher_or_institution": "青森県",
+   "year": "—",
+   "url": "https://www.pref.aomori.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s10",
+    "s12",
+    "s13"
+   ],
+   "local_path": "",
+   "notes": "廃藩置県後の県庁所在地の決定、野田豁通の関与の記述を確認する。直接の理由が書かれていない場合は、その旨を台本に反映する。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "primary_document",
+   "title": "アジア歴史資料センター 公文書（廃藩置県・県庁設置関連）",
+   "publisher_or_institution": "国立公文書館アジア歴史資料センター",
+   "year": "1871年前後",
+   "url": "https://www.jacar.archives.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "1871年の県庁所在地決定に関する公文書の有無を検索。見つからない場合は『確かめられていません』と明記する。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "historical_map",
+   "title": "国立国会図書館デジタルコレクション（古地図・鉄道史・青函連絡船関連）",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "—",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "江戸期の青森町絵図、1891年の日本鉄道全通、1908年の青函連絡船就航の記述を確認。公開範囲・著作権保護期間満了のものだけ使用する。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "primary_document",
+   "title": "豪雪地帯対策特別措置法・豪雪地帯の指定状況",
+   "publisher_or_institution": "国土交通省",
+   "year": "1962〜",
+   "url": "https://www.mlit.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "青森市の指定区分（豪雪地帯／特別豪雪地帯）を確認する。URLは省のトップのため、実際の資料ページは台本作成時に特定する。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "statistics",
+   "title": "過去の気象データ検索・平年値",
+   "publisher_or_institution": "気象庁",
+   "year": "1991-2020",
+   "url": "https://www.data.jma.go.jp/stats/etrn/index.php",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s04",
+    "s05"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "archival_photo",
+   "title": "Wikimedia Commons",
+   "publisher_or_institution": "Wikimedia Foundation",
+   "year": "2026",
+   "url": "https://commons.wikimedia.org/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02",
+    "s16",
+    "s17",
+    "s24",
+    "s25"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "modern_map",
+   "title": "地理院地図",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03",
+    "s08",
+    "s26"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "primary_document",
+   "title": "豪雪地帯対策特別措置法",
+   "publisher_or_institution": "デジタル庁 e-Gov法令検索",
+   "year": "1962",
+   "url": "https://laws.e-gov.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "primary_document",
+   "title": "豪雪地帯・特別豪雪地帯の指定状況",
+   "publisher_or_institution": "国土交通省",
+   "year": "2026",
+   "url": "https://www.mlit.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "statistics",
+   "title": "過去の気象データ検索",
+   "publisher_or_institution": "気象庁",
+   "year": "1945",
+   "url": "https://www.data.jma.go.jp/stats/etrn/index.php",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "primary_document",
+   "title": "豪雪地帯対策特別措置法",
+   "publisher_or_institution": "e-Gov法令検索",
+   "year": "1962",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "primary_document",
+   "title": "豪雪地帯対策特別措置法 第1条",
+   "publisher_or_institution": "日本国（法令）",
+   "year": "1962",
+   "url": "https://laws.e-gov.go.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "",
+   "notes": "第1条（目的） / 雪は国が認める不利条件",
+   "citation_text": "豪雪地帯対策特別措置法 第1条（e-Gov法令検索）"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "modern_map",
+   "title": "地理院タイル（標高タイル・陰影起伏図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "local_history",
+   "title": "弘前城の歴史",
+   "publisher_or_institution": "弘前市",
+   "year": "2026",
+   "url": "https://www.city.hirosaki.aomori.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "local_history",
+   "title": "新青森市史",
+   "publisher_or_institution": "青森市",
+   "year": "2000年代",
+   "url": "https://www.city.aomori.aomori.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s09",
+    "s10",
+    "s12",
+    "s19",
+    "s26"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "historical_map",
+   "title": "国立国会図書館デジタルコレクション",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "2026",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "historical_map",
+   "title": "青森町絵図（江戸期）",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "江戸時代",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "modern_map",
+   "title": "地理院タイル（色別標高図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "primary_document",
+   "title": "アジア歴史資料センター",
+   "publisher_or_institution": "国立公文書館アジア歴史資料センター",
+   "year": "1871",
+   "url": "https://www.jacar.archives.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "primary_document",
+   "title": "国立国会図書館デジタルコレクション（鉄道史）",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "1891",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "primary_document",
+   "title": "国立国会図書館デジタルコレクション（青函連絡船）",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "1908",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-041",
+   "category": "other",
+   "title": "青函トンネル",
+   "publisher_or_institution": "鉄道建設・運輸施設整備支援機構",
+   "year": "1988",
+   "url": "https://www.jrtt.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-042",
+   "category": "statistics",
+   "title": "国勢調査 時系列データ",
+   "publisher_or_institution": "総務省統計局",
+   "year": "1990-2020",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-043",
+   "category": "aerial_photo",
+   "title": "地図・空中写真閲覧サービス",
+   "publisher_or_institution": "国土地理院",
+   "year": "1945-1948",
+   "url": "https://mapps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-044",
+   "category": "primary_document",
+   "title": "青森空襲後の市街地",
+   "publisher_or_institution": "米軍撮影／国土地理院 ほか",
+   "year": "1945",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-045",
+   "category": "aerial_photo",
+   "title": "地理院タイル（空中写真 1961〜1969年／全国最新写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "1961-2026",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-046",
+   "category": "statistics",
+   "title": "国土数値情報 平年値メッシュ",
+   "publisher_or_institution": "国土交通省",
+   "year": "2026",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s21"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-047",
+   "category": "aerial_photo",
+   "title": "地理院タイル（全国最新写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s21"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-048",
+   "category": "statistics",
+   "title": "令和2年国勢調査",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2020",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s22",
+    "s23",
+    "s26"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-049",
+   "category": "archival_photo",
+   "title": "Aomori Hakkodamaru.jpg",
+   "publisher_or_institution": "MaedaAkihiko (Wikimedia Commons)",
+   "year": "2023",
+   "url": "https://commons.wikimedia.org/wiki/File:Aomori_Hakkodamaru.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/images/s02.jpg",
+   "notes": "資料・写真: MaedaAkihiko / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-050",
+   "category": "ai_illustration",
+   "title": "Sydney (AU), Opera House -- 2019 -- 3054.jpg",
+   "publisher_or_institution": "Dietmar Rabich (Wikimedia Commons)",
+   "year": "2019",
+   "url": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Opera_House_--_2019_--_3054.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "04_assets/images/s05_illustration.png",
+   "notes": "イラスト: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-051",
+   "category": "archival_photo",
+   "title": "Aomori Prefectural Government Office North Building 20200621b.jpg",
+   "publisher_or_institution": "掬茶 (Wikimedia Commons)",
+   "year": "2020",
+   "url": "https://commons.wikimedia.org/wiki/File:Aomori_Prefectural_Government_Office_North_Building_20200621b.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "04_assets/images/s13.jpg",
+   "notes": "資料・写真: 掬茶 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-052",
+   "category": "archival_photo",
+   "title": "MS HAKKODA MARU Original color 1967.jpg",
+   "publisher_or_institution": "Akoihsin (Wikimedia Commons)",
+   "year": "1967",
+   "url": "https://commons.wikimedia.org/wiki/File:MS_HAKKODA_MARU_Original_color_1967.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "04_assets/images/s16.jpg",
+   "notes": "資料・写真: Akoihsin / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-053",
+   "category": "archival_photo",
+   "title": "MS HIYAMA MARU 2.jpg",
+   "publisher_or_institution": "Akoihsin (Wikimedia Commons)",
+   "year": "1980",
+   "url": "https://commons.wikimedia.org/wiki/File:MS_HIYAMA_MARU_2.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "04_assets/images/s17.jpg",
+   "notes": "資料・写真: Akoihsin / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-054",
+   "category": "archival_photo",
+   "title": "Seikan tonneru aomori.JPG",
+   "publisher_or_institution": "ja:User:Alljal (Wikimedia Commons)",
+   "year": "2002",
+   "url": "https://commons.wikimedia.org/wiki/File:Seikan_tonneru_aomori.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "04_assets/images/s17_secondary.jpg",
+   "notes": "資料・写真: ja:User:Alljal / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-055",
+   "category": "archival_photo",
+   "title": "Aomori after the 1945 air raid.jpg",
+   "publisher_or_institution": "Unknown authorUnknown author (Wikimedia Commons)",
+   "year": "1945",
+   "url": "https://commons.wikimedia.org/wiki/File:Aomori_after_the_1945_air_raid.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "04_assets/images/s19.jpg",
+   "notes": "資料・写真: Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-056",
+   "category": "archival_photo",
+   "title": "Hirosaki Castle Keep Tower 20170329-1.jpg",
+   "publisher_or_institution": "Suicasmo (Wikimedia Commons)",
+   "year": "2017",
+   "url": "https://commons.wikimedia.org/wiki/File:Hirosaki_Castle_Keep_Tower_20170329-1.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "04_assets/images/s24.jpg",
+   "notes": "資料・写真: Suicasmo / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-057",
+   "category": "archival_photo",
+   "title": "Aomori Bay Asamushi Onsen Japan02bs5.jpg",
+   "publisher_or_institution": "663highland (Wikimedia Commons)",
+   "year": "2012",
+   "url": "https://commons.wikimedia.org/wiki/File:Aomori_Bay_Asamushi_Onsen_Japan02bs5.jpg",
+   "license": "CC BY 2.5",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "04_assets/images/s24_secondary.jpg",
+   "notes": "資料・写真: 663highland / Wikimedia Commons (CC BY 2.5)"
+  },
+  {
+   "source_id": "SRC-058",
+   "category": "archival_photo",
+   "title": "Shinmachi Street in Aomori City 20200621b.jpg",
+   "publisher_or_institution": "掬茶 (Wikimedia Commons)",
+   "year": "2020",
+   "url": "https://commons.wikimedia.org/wiki/File:Shinmachi_Street_in_Aomori_City_20200621b.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s25"
+   ],
+   "local_path": "04_assets/images/s25.jpg",
+   "notes": "資料・写真: 掬茶 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-059",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

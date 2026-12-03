@@ -1,0 +1,237 @@
+{
+ "badge_text": "8選",
+ "bottom_impact": "8か所すべて境目",
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "color_scheme": "yellow_red",
+ "concept": "map_focus",
+ "ctr_estimate": 8,
+ "ctr_reason": "8選バッジと全国ピン＋小窓で地理企画と0.5秒で伝わる",
+ "emphasis_word": "境目",
+ "illustration_elements": {
+  "highlight_region_name": "広島県尾道市",
+  "motif": "bullseye_pins",
+  "neighbor_labels": [
+   "尾道市",
+   "松江市",
+   "阿蘇市"
+  ],
+  "pointer_arrow": false
+ },
+ "map_callout": "文豪の景勝地8選",
+ "question_mark_accent": true,
+ "rationale": "全国に散らばる文豪ゆかりの8か所を番号ピン＋小窓で一望させ、「どこに集まっているのか」を0.5秒で伝える。",
+ "selected_scene_id": "s03",
+ "text_layout": "outlined",
+ "top_hook": "なぜ尾道や阿蘇へ？",
+ "variant_id": "v1",
+ "visual_style": "illustrated_map",
+ "ctr": {
+  "score": 96.7,
+  "breakdown": {
+   "rules": 100.0,
+   "render": 100.0,
+   "llm": 77.8
+  },
+  "notes": [
+   "8選バッジと全国ピン＋小窓で地理企画と0.5秒で伝わる"
+  ]
+ },
+ "variants": [
+  {
+   "badge_text": "8選",
+   "bottom_impact": "8か所すべて境目",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "map_focus",
+   "ctr_estimate": 8,
+   "ctr_reason": "8選バッジと全国ピン＋小窓で地理企画と0.5秒で伝わる",
+   "emphasis_word": "境目",
+   "illustration_elements": {
+    "highlight_region_name": "広島県尾道市",
+    "motif": "bullseye_pins",
+    "neighbor_labels": [
+     "尾道市",
+     "松江市",
+     "阿蘇市"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "文豪の景勝地8選",
+   "question_mark_accent": true,
+   "rationale": "全国に散らばる文豪ゆかりの8か所を番号ピン＋小窓で一望させ、「どこに集まっているのか」を0.5秒で伝える。",
+   "selected_scene_id": "s03",
+   "text_layout": "outlined",
+   "top_hook": "なぜ尾道や阿蘇へ？",
+   "variant_id": "v1",
+   "visual_style": "illustrated_map",
+   "ctr": {
+    "score": 96.7,
+    "breakdown": {
+     "rules": 100.0,
+     "render": 100.0,
+     "llm": 77.8
+    },
+    "notes": [
+     "8選バッジと全国ピン＋小窓で地理企画と0.5秒で伝わる"
+    ]
+   }
+  },
+  {
+   "badge_text": "8選",
+   "bottom_impact": "9702m対396m",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "cyan_yellow",
+   "concept": "illustration_compare",
+   "ctr_estimate": 7,
+   "ctr_reason": "9702m対396mの隧道差が強烈だが2地点のみに絞られる",
+   "emphasis_word": "9702m",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "train",
+      "label": "湯沢町",
+      "lat": 36.9325,
+      "lon": 138.8097,
+      "position": "left",
+      "scale": "large",
+      "tag_text": "9,702m"
+     },
+     {
+      "highlight": false,
+      "icon": "train",
+      "label": "富士河口湖町",
+      "lat": 35.4981,
+      "lon": 138.7547,
+      "position": "right",
+      "scale": "small",
+      "tag_text": "396m"
+     }
+    ],
+    "highlight_region_name": "新潟県湯沢町",
+    "motif": "compare_buildings",
+    "neighbor_labels": [],
+    "pointer_arrow": false
+   },
+   "map_callout": "清水・御坂隧道",
+   "question_mark_accent": false,
+   "rationale": "左の数値カードと右の中部山岳地図で「清水トンネル9,702m vs 御坂隧道396m」の規模差を直感的に対比させる。",
+   "selected_scene_id": "s23",
+   "text_layout": "outlined",
+   "top_hook": "湯沢と河口湖の隧道",
+   "variant_id": "v2",
+   "visual_style": "illustrated_compare",
+   "ctr": {
+    "score": 95.0,
+    "breakdown": {
+     "rules": 100.0,
+     "render": 100.0,
+     "llm": 66.7
+    },
+    "notes": [
+     "9702m対396mの隧道差が強烈だが2地点のみに絞られる"
+    ]
+   }
+  },
+  {
+   "badge_text": "",
+   "bottom_impact": "実は鉄道・噴火の8選",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "gold_white",
+   "concept": "hook_banner",
+   "ctr_estimate": 7,
+   "ctr_reason": "白赤2段バナーの視認性は高いが地図上の要素がやや控えめ",
+   "emphasis_word": "8選",
+   "illustration_elements": {
+    "highlight_region_name": "広島県尾道市",
+    "motif": "bullseye_pins",
+    "neighbor_labels": [],
+    "pointer_arrow": false
+   },
+   "map_callout": "文豪と激変地形",
+   "question_mark_accent": false,
+   "rationale": "「太古からの秘境ではなかった」という意外性を白帯＋赤帯の2段バナーで強調し、暗めの地図上で文字の引きを最大化する。",
+   "selected_scene_id": "s22",
+   "text_layout": "banner",
+   "top_hook": "花巻も松江も秘境？",
+   "variant_id": "v3",
+   "visual_style": "banner_impact",
+   "ctr": {
+    "score": 95.0,
+    "breakdown": {
+     "rules": 100.0,
+     "render": 100.0,
+     "llm": 66.7
+    },
+    "notes": [
+     "白赤2段バナーの視認性は高いが地図上の要素がやや控えめ"
+    ]
+   }
+  }
+ ],
+ "recommended_index": 0,
+ "youtube_titles": {
+  "options": [
+   {
+    "pattern": "list",
+    "rationale": "冒頭28字に「積雪1,054cm」「なのに」「なぜ」「松本」「8選」「共通」を凝縮し、サムネに無い豪雪と地域名を補完する王道リスト型。",
+    "title": "積雪1,054cmなのになぜ？ 松本など景勝地8選に共通する地形と鉄道"
+   },
+   {
+    "pattern": "question",
+    "rationale": "「なぜ文豪は秘境へ？」の問いに「380㎢の阿蘇」「内陸60km花巻」という異質な数値の落差を続けて知的好奇心を引く疑問型。",
+    "title": "なぜ文豪は秘境へ？ 380㎢の阿蘇や内陸60km花巻など8選を結ぶ共通法則"
+   },
+   {
+    "pattern": "number_gap",
+    "rationale": "冒頭10字に「60kmに海岸」の違和感を置き、標高1,500mの谷と合わせて数値ギャップで興味を惹く構成。",
+    "title": "海から60kmに海岸？ 花巻・松本1,500mなど8選の意外な共通法則"
+   },
+   {
+    "pattern": "contrast",
+    "rationale": "「秘境なのに開通直後」という逆説から入り、十和田や松本の明暗を分けた噴火と鉄道の対比を示す型。",
+    "title": "秘境なのに開通直後？ 十和田・松本8選の明暗を分けた噴火と鉄道の差"
+   },
+   {
+    "pattern": "reveal",
+    "rationale": "「阿蘇380㎢も上高地も」と具体地名から入り、標高図による種明かしを予告するドキュメンタリー型。",
+    "title": "阿蘇380㎢も上高地も 標高図で解く8選の意外な共通点と近代交通の謎"
+   }
+  ],
+  "recommended_index": 0
+ },
+ "ctr_selection": {
+  "method": "rules45+render40+llm15",
+  "selected_index": 0,
+  "scores": [
+   96.7,
+   95.0,
+   95.0
+  ],
+  "reason": "variant 1 (map_focus) scored 96.7 (rules 100.0, render 100.0, llm 77.8)"
+ }
+}

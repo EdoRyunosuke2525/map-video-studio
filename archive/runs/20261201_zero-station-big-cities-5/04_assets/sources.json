@@ -1,0 +1,602 @@
+{
+ "generated_at": "2026-12-01T20:59:00.576913+09:00",
+ "video_title": "なぜ人口8万人超で鉄道駅ゼロ？ 地図で見える「鉄道のない街」5選",
+ "target_place": "日本の旅客鉄道駅が存在しない人口8万人以上の5都市（沖縄市・うるま市・宜野湾市・神栖市・綾瀬市）",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01_cold_open",
+    "s02_yardstick",
+    "s03_misconception",
+    "s04_ginowan_overview",
+    "s05_ginowan_kadena_line",
+    "s06_ginowan_stats_quote",
+    "s07_ginowan_futenma",
+    "s08_ginowan_roads",
+    "s09_ginowan_bridge",
+    "s10_uruma_overview",
+    "s11_uruma_prewar_network",
+    "s12_uruma_timeline",
+    "s13_uruma_coastline",
+    "s14_uruma_counter_argument",
+    "s15_uruma_rehook",
+    "s16_okinawa_city_scale",
+    "s17_koza_episode",
+    "s18_okinawa_city_base",
+    "s19_okinawa_monorail",
+    "s20_okinawa_terrain_profile",
+    "s21_okinawa_to_honshu_rehook",
+    "s22_kamisu_overview",
+    "s23_kamisu_kashima_port",
+    "s24_kamisu_population_chart",
+    "s25_kamisu_historical_compare",
+    "s26_kamisu_passenger_episode",
+    "s27_kamisu_quote",
+    "s28_kamisu_rehook",
+    "s29_ayase_overview",
+    "s30_ayase_model_line",
+    "s31_ayase_atsugi_base",
+    "s32_ayase_payoff",
+    "s33_ayase_commuter_diagram",
+    "s34_aha_reveal_all_five",
+    "s35_five_cities_comparison",
+    "s36_viewer_question",
+    "s37_conclusion"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(31.5, 134.0), zoom=5"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global",
+    "s04_ginowan_overview",
+    "s16_okinawa_city_scale"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z5_31_50000_134_00000.png",
+   "notes": "zoom=5, center=(31.5, 134.0)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01_cold_open",
+    "s07_ginowan_futenma",
+    "s13_uruma_coastline",
+    "s18_okinawa_city_base",
+    "s23_kamisu_kashima_port",
+    "s25_kamisu_historical_compare",
+    "s29_ayase_overview",
+    "s37_conclusion"
+   ],
+   "local_path": "04_assets/maps/earth_s01_cold_open.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01_cold_open",
+    "s15_uruma_rehook",
+    "s20_okinawa_terrain_profile"
+   ],
+   "local_path": "04_assets/maps/earth_s01_cold_open.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02_yardstick",
+    "s03_misconception",
+    "s34_aha_reveal_all_five"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Choropleth (japan: 全国（対象3県）)"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "aerial_photo",
+   "title": "NASA VIIRS Black Marble（夜間光衛星タイル）",
+   "publisher_or_institution": "NASA EOSDIS GIBS",
+   "year": "",
+   "url": "https://earthdata.nasa.gov/gibs",
+   "license": "Public Domain (NASA EOSDIS GIBS)",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03_misconception"
+   ],
+   "local_path": "04_assets/maps/gsi_viirs_black_marble_z5_31_50000_134_00000.png",
+   "notes": "VIIRS Black Marble mosaic"
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03_misconception"
+   ],
+   "local_path": "04_assets/maps/nightlights_s03_misconception.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s04_ginowan_overview",
+    "s10_uruma_overview",
+    "s11_uruma_prewar_network",
+    "s16_okinawa_city_scale",
+    "s22_kamisu_overview",
+    "s29_ayase_overview",
+    "s32_ayase_payoff"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 沖縄県宜野湾市"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s05_ginowan_kadena_line",
+    "s09_ginowan_bridge",
+    "s17_koza_episode",
+    "s21_okinawa_to_honshu_rehook",
+    "s26_kamisu_passenger_episode",
+    "s28_kamisu_rehook",
+    "s30_ayase_model_line",
+    "s36_viewer_question"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z12_26_27380_127_75650.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06_ginowan_stats_quote",
+    "s12_uruma_timeline",
+    "s14_uruma_counter_argument",
+    "s24_kamisu_population_chart",
+    "s27_kamisu_quote",
+    "s33_ayase_commuter_diagram",
+    "s35_five_cities_comparison"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z12_26_27380_127_75650.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s08_ginowan_roads",
+    "s10_uruma_overview",
+    "s19_okinawa_monorail",
+    "s22_kamisu_overview",
+    "s31_ayase_atsugi_base"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z12_26_27380_127_75650.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s11_uruma_prewar_network",
+    "s32_ayase_payoff"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z10_26_28000_127_79000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "modern_map",
+   "title": "国土地理院 最適化ベクトルタイル（海岸線 / experimental_bvmap coastline）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/vt.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s13_uruma_coastline",
+    "s23_kamisu_kashima_port"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Coastline: 勝連半島〜海中道路周辺海岸線"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s19_okinawa_monorail"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 沖縄都市モノレール（ゆいレール）"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s20_okinawa_terrain_profile"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s25_kamisu_historical_compare"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z12_35_91500_140_68000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "statistics",
+   "title": "令和2年国勢調査 人口等基本集計結果",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2021",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01_cold_open",
+    "s02_yardstick",
+    "s03_misconception",
+    "s04_ginowan_overview",
+    "s10_uruma_overview",
+    "s12_uruma_timeline",
+    "s14_uruma_counter_argument",
+    "s16_okinawa_city_scale",
+    "s17_koza_episode",
+    "s22_kamisu_overview",
+    "s24_kamisu_population_chart",
+    "s29_ayase_overview",
+    "s34_aha_reveal_all_five",
+    "s35_five_cities_comparison",
+    "s37_conclusion"
+   ],
+   "local_path": "",
+   "notes": "沖縄市(142,394人)・うるま市(122,663人)・宜野湾市(100,125人)・神栖市(95,454人)・綾瀬市(83,913人)の確定人口の根拠として引用。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "modern_map",
+   "title": "地理院地図（電子国土Web）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01_cold_open",
+    "s04_ginowan_overview",
+    "s07_ginowan_futenma",
+    "s08_ginowan_roads",
+    "s09_ginowan_bridge",
+    "s10_uruma_overview",
+    "s11_uruma_prewar_network",
+    "s13_uruma_coastline",
+    "s15_uruma_rehook",
+    "s16_okinawa_city_scale",
+    "s18_okinawa_city_base",
+    "s19_okinawa_monorail",
+    "s20_okinawa_terrain_profile",
+    "s21_okinawa_to_honshu_rehook",
+    "s22_kamisu_overview",
+    "s23_kamisu_kashima_port",
+    "s25_kamisu_historical_compare",
+    "s28_kamisu_rehook",
+    "s29_ayase_overview",
+    "s30_ayase_model_line",
+    "s31_ayase_atsugi_base",
+    "s32_ayase_payoff",
+    "s37_conclusion"
+   ],
+   "local_path": "",
+   "notes": "5都市の地形・海岸線・港湾形状（鹿島港の掘込港）・幹線道路網の比較地図レイヤーに使用。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "primary_document",
+   "title": "鉄道省鉄道統計資料",
+   "publisher_or_institution": "鉄道省（国立国会図書館デジタルコレクション）",
+   "year": "1922-1940",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s05_ginowan_kadena_line",
+    "s06_ginowan_stats_quote",
+    "s11_uruma_prewar_network",
+    "s37_conclusion"
+   ],
+   "local_path": "",
+   "notes": "沖縄県営鉄道嘉手納線（1922年開業、古波蔵〜嘉手納間）の路線延長・軌間・輸送実績の一次資料。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "statistics",
+   "title": "沖縄の米軍基地",
+   "publisher_or_institution": "沖縄県知事公室基地対策課",
+   "year": "2023",
+   "url": "https://www.pref.okinawa.jp/site/chijiko/kichitai/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07_ginowan_futenma",
+    "s18_okinawa_city_base",
+    "s34_aha_reveal_all_five",
+    "s37_conclusion"
+   ],
+   "local_path": "",
+   "notes": "沖縄市（市域の約34.0％・約1,690ha）および宜野湾市（普天間飛行場約475.9ha・市域の約24〜25％、米軍施設全体で約29.4％）の基地面積割合の根拠。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "local_history",
+   "title": "神栖市のあゆみ・統計データ",
+   "publisher_or_institution": "神栖市",
+   "year": "2023",
+   "url": "https://www.city.kamisu.ibaraki.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s23_kamisu_kashima_port",
+    "s24_kamisu_population_chart",
+    "s26_kamisu_passenger_episode",
+    "s27_kamisu_quote",
+    "s34_aha_reveal_all_five",
+    "s36_viewer_question",
+    "s37_conclusion"
+   ],
+   "local_path": "",
+   "notes": "1969年鹿島港開港、1970年町制施行（人口約2.1万人）、2005年波崎町との合併に関する自治体公式記録。; 工場中心のルートでは旅客が定着しなかった",
+   "citation_text": "神栖市「神栖市のあゆみ・統計データ」"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "local_history",
+   "title": "綾瀬市統計・基地関係資料",
+   "publisher_or_institution": "綾瀬市",
+   "year": "2023",
+   "url": "https://www.city.ayase.kanagawa.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s30_ayase_model_line",
+    "s31_ayase_atsugi_base",
+    "s32_ayase_payoff",
+    "s33_ayase_commuter_diagram",
+    "s34_aha_reveal_all_five",
+    "s36_viewer_question",
+    "s37_conclusion"
+   ],
+   "local_path": "",
+   "notes": "1978年市制施行、厚木海軍飛行場（綾瀬市域分約394ha・市域の約18％弱）および市内交通史に関する公式資料。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "historical_map",
+   "title": "沖縄県営鉄道嘉手納線・路線図資料",
+   "publisher_or_institution": "鉄道省（国立国会図書館デジタルコレクション）",
+   "year": "1922-1940",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s05_ginowan_kadena_line"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "primary_document",
+   "title": "鉄道統計資料",
+   "publisher_or_institution": "鉄道省",
+   "year": "1922-1940",
+   "url": "",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06_ginowan_stats_quote"
+   ],
+   "local_path": "",
+   "notes": "戦前は沖縄県営鉄道が生活の足だった",
+   "citation_text": "鉄道省「鉄道統計資料」各年度版（国立国会図書館デジタルコレクション）"
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "primary_document",
+   "title": "鹿島臨港線 暫定旅客営業の記録（1978〜1983年）",
+   "publisher_or_institution": "神栖市・鹿島臨海鉄道関連記録",
+   "year": "1978-1983",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s26_kamisu_passenger_episode"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "archival_photo",
+   "title": "Naha Station of Okinawa Prefectural Railways.JPG",
+   "publisher_or_institution": "Unknown authorUnknown author (Wikimedia Commons)",
+   "year": "1945",
+   "url": "https://commons.wikimedia.org/wiki/File:Naha_Station_of_Okinawa_Prefectural_Railways.JPG",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s05_ginowan_kadena_line"
+   ],
+   "local_path": "04_assets/images/s05_ginowan_kadena_line.jpg",
+   "notes": "資料・写真: Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "archival_photo",
+   "title": "Koza High School.JPG",
+   "publisher_or_institution": "Abasaa (Wikimedia Commons)",
+   "year": "2012",
+   "url": "https://commons.wikimedia.org/wiki/File:Koza_High_School.JPG",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s17_koza_episode"
+   ],
+   "local_path": "04_assets/images/s17_koza_episode.jpg",
+   "notes": "資料・写真: Abasaa / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "archival_photo",
+   "title": "Kashirin KRD5.JPG",
+   "publisher_or_institution": "Alt_winmaerik (Wikimedia Commons)",
+   "year": "2008",
+   "url": "https://commons.wikimedia.org/wiki/File:Kashirin_KRD5.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s26_kamisu_passenger_episode"
+   ],
+   "local_path": "04_assets/images/s26_kamisu_passenger_episode.jpg",
+   "notes": "資料・写真: Alt_winmaerik / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "archival_photo",
+   "title": "東海道新幹線用地境界標 09.jpg",
+   "publisher_or_institution": "Dr.yellow (Wikimedia Commons)",
+   "year": "2018",
+   "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%B5%B7%E9%81%93%E6%96%B0%E5%B9%B9%E7%B7%9A%E7%94%A8%E5%9C%B0%E5%A2%83%E7%95%8C%E6%A8%99_09.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s30_ayase_model_line"
+   ],
+   "local_path": "04_assets/images/s30_ayase_model_line.jpg",
+   "notes": "資料・写真: Dr.yellow / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "ai_illustration",
+   "title": "綾瀬市の周辺駅・高速道路依存構造のイメージ図解",
+   "publisher_or_institution": "map-video-studio（模式図生成）",
+   "year": "",
+   "url": "",
+   "license": "Generated local schematic illustration",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s33_ayase_commuter_diagram"
+   ],
+   "local_path": "04_assets/images/s33_ayase_commuter_diagram_diagram.svg",
+   "notes": "模式図: ローカル図解生成 / 要約: Clean editorial diagram on warm off-white background showing a Japanese suburban city grid with a large restricted airfield zone in the cent"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

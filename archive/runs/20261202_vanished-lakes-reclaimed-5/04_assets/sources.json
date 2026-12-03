@@ -1,0 +1,769 @@
+{
+ "generated_at": "2026-12-02T11:54:48.736864+09:00",
+ "video_title": "日本2位の湖が村に？八郎潟ほか、干拓で消えた湖5選",
+ "target_place": "八郎潟（秋田県大潟村）ほか、干拓で姿を変えた5つの水面",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(36.5, 137.0), zoom=5"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "global",
+    "s09",
+    "s32"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z5_36_50000_137_00000.png",
+   "notes": "zoom=5, center=(36.5, 137.0)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s04",
+    "s32"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 秋田県大潟村"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s04",
+    "s14",
+    "s20",
+    "s23",
+    "s26",
+    "s29",
+    "s39"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s05",
+    "s18",
+    "s21",
+    "s23",
+    "s25",
+    "s34",
+    "s39"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s02",
+    "s06",
+    "s08",
+    "s11",
+    "s13",
+    "s16",
+    "s19",
+    "s22",
+    "s27",
+    "s31",
+    "s35",
+    "s37"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z5_36_50000_137_00000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s03",
+    "s05",
+    "s07",
+    "s12",
+    "s15",
+    "s17",
+    "s18",
+    "s24",
+    "s28",
+    "s33",
+    "s36",
+    "s38"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z5_36_60000_137_20000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s05",
+    "s18"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 落堀川"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s10",
+    "s40"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z11_34_56500_133_93000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s20",
+    "s29"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_34_91200_135_74500.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s21",
+    "s34"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s30"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z5_36_80000_137_00000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s30"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 秋田県"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "modern_map",
+   "title": "地理院地図・標高タイル・陰影起伏図",
+   "publisher_or_institution": "国土地理院",
+   "year": "現在",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s03",
+    "s04",
+    "s05",
+    "s07",
+    "s09",
+    "s10",
+    "s14",
+    "s18",
+    "s20",
+    "s21",
+    "s23",
+    "s25",
+    "s26",
+    "s28",
+    "s29",
+    "s32",
+    "s34",
+    "s39",
+    "s40"
+   ],
+   "local_path": "",
+   "notes": "5か所の旧水面と現在の標高を重ねる。トップページのみ記載、該当レイヤーは台本段階で特定。"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "aerial_photo",
+   "title": "地図・空中写真閲覧サービス（旧版空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "1940年代〜",
+   "url": "https://mapps.gsi.go.jp/maplibSearch.do",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s04",
+    "s14",
+    "s20",
+    "s29"
+   ],
+   "local_path": "",
+   "notes": "干拓前後の空中写真。巨椋池・八郎潟・大中の湖の新旧比較に使う。"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "国土数値情報（土地利用・河川・湖沼）",
+   "publisher_or_institution": "国土交通省",
+   "year": "現在",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s03",
+    "s05",
+    "s40"
+   ],
+   "local_path": "",
+   "notes": "旧水面と現在の土地利用を同縮尺で重ねる。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "historical_map",
+   "title": "国立国会図書館デジタルコレクション（古地図・絵図・自治体史）",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "江戸〜昭和",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s08",
+    "s11",
+    "s17",
+    "s36"
+   ],
+   "local_path": "",
+   "notes": "公開・保護期間満了のものだけを使用。各湖の古地図・干拓関連史料を検索で特定。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "primary_document",
+   "title": "淀川河川事務所 巨椋池・淀川の治水資料",
+   "publisher_or_institution": "国土交通省 近畿地方整備局",
+   "year": "現在",
+   "url": "https://www.kkr.mlit.go.jp/yodogawa/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s02",
+    "s15",
+    "s17",
+    "s18",
+    "s19",
+    "s22",
+    "s25",
+    "s30",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "太閤堤、淀川改良工事、巨椋池干拓、1953年水害の記述箇所を特定する。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "local_history",
+   "title": "八郎潟干拓事業・大潟村の歴史",
+   "publisher_or_institution": "農林水産省 東北農政局／大潟村",
+   "year": "現在",
+   "url": "https://www.vill.ogata.akita.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s15",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "工期・入植年・面積の公式値を確認する。; 干拓の計画（要旨） / 全部は埋めない設計",
+   "citation_text": "東北農政局・大潟村「八郎潟干拓」関連資料（要旨）"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "local_history",
+   "title": "児島湾干拓・児島湖に関する資料",
+   "publisher_or_institution": "岡山県",
+   "year": "現在",
+   "url": "https://www.pref.okayama.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s15",
+    "s16",
+    "s30"
+   ],
+   "local_path": "",
+   "notes": "締切堤防の完成年、湖面積、指定湖沼の経緯を確認する。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "local_history",
+   "title": "琵琶湖の内湖・ラムサール条約湿地に関する資料",
+   "publisher_or_institution": "滋賀県／環境省",
+   "year": "現在",
+   "url": "https://www.pref.shiga.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s15",
+    "s24",
+    "s26",
+    "s27",
+    "s30"
+   ],
+   "local_path": "",
+   "notes": "大中の湖の干拓期間、西の湖の面積、内湖数の推移を確認する。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "local_history",
+   "title": "新発田市史・旧紫雲寺町史",
+   "publisher_or_institution": "新発田市",
+   "year": "現在",
+   "url": "https://www.city.shibata.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s02",
+    "s05",
+    "s06",
+    "s08",
+    "s30",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "紫雲寺潟干拓の年代・請負人・排水路の記述を確認する。; 近世・新田開発（要旨） / 担い手は藩ではなく町人",
+   "citation_text": "新発田市『新発田市史』ほか（要旨）"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "statistics",
+   "title": "湖沼水質保全特別措置法 指定湖沼",
+   "publisher_or_institution": "環境省",
+   "year": "現在",
+   "url": "https://www.env.go.jp/water/lake/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "",
+   "notes": "児島湖の指定年を確認する。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "historical_map",
+   "title": "越後国絵図",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "江戸時代",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "historical_map",
+   "title": "備前国絵図",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "江戸時代",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "historical_map",
+   "title": "巨椋池周辺の地形図",
+   "publisher_or_institution": "陸地測量部",
+   "year": "明治期",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "primary_document",
+   "title": "巨椋池・淀川の治水資料",
+   "publisher_or_institution": "国土交通省 近畿地方整備局 淀川河川事務所",
+   "year": "現行",
+   "url": "",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "",
+   "notes": "巨椋池の干拓（要旨） / 消した手段は堤防とポンプ",
+   "citation_text": "淀川河川事務所「巨椋池」関連資料（要旨）"
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "primary_document",
+   "title": "八郎潟干拓の計画図",
+   "publisher_or_institution": "農林省",
+   "year": "1950年代",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s36"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "archival_photo",
+   "title": "Sceanry of the lagoon Fukushimagata 20160504b.jpg",
+   "publisher_or_institution": "掬茶 (Wikimedia Commons)",
+   "year": "2016",
+   "url": "https://commons.wikimedia.org/wiki/File:Sceanry_of_the_lagoon_Fukushimagata_20160504b.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "04_assets/images/s07_secondary.jpg",
+   "notes": "資料・写真: 掬茶 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "archival_photo",
+   "title": "Echigo Takada Nagaoka Map in Tenpo era.jpg",
+   "publisher_or_institution": "Edo bakufu (Wikimedia Commons)",
+   "year": "1838",
+   "url": "https://commons.wikimedia.org/wiki/File:Echigo_Takada_Nagaoka_Map_in_Tenpo_era.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "04_assets/images/s08.jpg",
+   "notes": "資料・写真: Edo bakufu / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "archival_photo",
+   "title": "Ukita Tadaie.jpg",
+   "publisher_or_institution": "Unknown authorUnknown author (Wikimedia Commons)",
+   "year": "2013",
+   "url": "https://commons.wikimedia.org/wiki/File:Ukita_Tadaie.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "04_assets/images/s11.jpg",
+   "notes": "資料・写真: Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "archival_photo",
+   "title": "藤田伝三郎実伝記 : 絵入",
+   "publisher_or_institution": "平野伝吉 編 (国立国会図書館デジタルコレクション)",
+   "year": "1879",
+   "url": "https://dl.ndl.go.jp/pid/781955",
+   "license": "国立国会図書館デジタルコレクション（保護期間満了・インターネット公開）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "04_assets/images/s12.jpg",
+   "notes": "資料: 藤田伝三郎実伝記 : 絵入（国立国会図書館デジタルコレクション）"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "Kojima Lake 2.JPG",
+   "publisher_or_institution": "by Reggaeman (Wikimedia Commons)",
+   "year": "2006",
+   "url": "https://commons.wikimedia.org/wiki/File:Kojima_Lake_2.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "04_assets/images/s16.jpg",
+   "notes": "資料・写真: by Reggaeman / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "ai_illustration",
+   "title": "Mukaijima New Town Kyoto JPN.jpg",
+   "publisher_or_institution": "ignis (Wikimedia Commons)",
+   "year": "2006",
+   "url": "https://commons.wikimedia.org/wiki/File:Mukaijima_New_Town_Kyoto_JPN.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "04_assets/images/s22_illustration.png",
+   "notes": "イラスト: ignis / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "archival_photo",
+   "title": "Shiga Nishinoko Lake 2013-10B.JPG",
+   "publisher_or_institution": "At by At (Wikimedia Commons)",
+   "year": "2013",
+   "url": "https://commons.wikimedia.org/wiki/File:Shiga_Nishinoko_Lake_2013-10B.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "04_assets/images/s24.jpg",
+   "notes": "資料・写真: At by At / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "archival_photo",
+   "title": "Shiga Dainakanoko Minami Remains 2013-10.JPG",
+   "publisher_or_institution": "At by At (Wikimedia Commons)",
+   "year": "2013",
+   "url": "https://commons.wikimedia.org/wiki/File:Shiga_Dainakanoko_Minami_Remains_2013-10.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s27"
+   ],
+   "local_path": "04_assets/images/s27.jpg",
+   "notes": "資料・写真: At by At / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "archival_photo",
+   "title": "Late afternoon in Ogata Village 20210509a.jpg",
+   "publisher_or_institution": "掬茶 (Wikimedia Commons)",
+   "year": "2021",
+   "url": "https://commons.wikimedia.org/wiki/File:Late_afternoon_in_Ogata_Village_20210509a.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s31"
+   ],
+   "local_path": "04_assets/images/s31.jpg",
+   "notes": "資料・写真: 掬茶 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "archival_photo",
+   "title": "Hachirogatapolder.jpg",
+   "publisher_or_institution": "P.Ph. Jansen (Wikimedia Commons)",
+   "year": "1954",
+   "url": "https://commons.wikimedia.org/wiki/File:Hachirogatapolder.jpg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s36"
+   ],
+   "local_path": "04_assets/images/s36.jpg",
+   "notes": "資料・写真: P.Ph. Jansen / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "archival_photo",
+   "title": "Nanohana rôdo.jpg",
+   "publisher_or_institution": "らんで (Wikimedia Commons)",
+   "year": "2021",
+   "url": "https://commons.wikimedia.org/wiki/File:Nanohana_r%C3%B4do.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s37"
+   ],
+   "local_path": "04_assets/images/s37.jpg",
+   "notes": "資料・写真: らんで / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "ai_illustration",
+   "title": "干拓地の排水の仕組み（イメージ）",
+   "publisher_or_institution": "map-video-studio（模式図生成）",
+   "year": "",
+   "url": "",
+   "license": "Generated local schematic illustration",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s38"
+   ],
+   "local_path": "04_assets/images/s38_diagram.svg",
+   "notes": "模式図: ローカル図解生成 / 要約: Editorial diagram of a drained lake bed: ring levee enclosing flat rectangular rice paddies set lower than the surrounding water, straight d"
+  },
+  {
+   "source_id": "SRC-041",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

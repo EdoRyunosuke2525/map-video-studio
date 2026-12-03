@@ -1,0 +1,862 @@
+{
+ "generated_at": "2026-12-01T13:19:21.237321+09:00",
+ "video_title": "なぜ四国の玄関口・高松より松山の方が人口が多い？ 51万人と42万人を分けた地形と交通の差",
+ "target_place": "愛媛県松山市・香川県高松市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(34.0912, 133.4025), zoom=8"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global",
+    "s04"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z8_34_09120_133_40250.png",
+   "notes": "zoom=8, center=(34.0912, 133.4025)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s03",
+    "s04",
+    "s10",
+    "s13",
+    "s14",
+    "s18",
+    "s25"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 愛媛県松山市"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s10",
+    "s15",
+    "s19",
+    "s20",
+    "s25"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s05",
+    "s07",
+    "s25"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "aerial_photo",
+   "title": "NASA VIIRS Black Marble（夜間光衛星タイル）",
+   "publisher_or_institution": "NASA EOSDIS GIBS",
+   "year": "",
+   "url": "https://earthdata.nasa.gov/gibs",
+   "license": "Public Domain (NASA EOSDIS GIBS)",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/maps/gsi_viirs_black_marble_z8_34_12000_133_42000.png",
+   "notes": "VIIRS Black Marble mosaic"
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/maps/nightlights_s02.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02",
+    "s07",
+    "s10",
+    "s14",
+    "s22"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Night-light prefecture boundaries"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03",
+    "s14",
+    "s18"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z8_34_18000_133_48000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06",
+    "s07",
+    "s08",
+    "s11",
+    "s16",
+    "s17",
+    "s21",
+    "s23",
+    "s26"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z8_34_09120_133_40250.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07",
+    "s13"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 吉野川"
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s09",
+    "s13",
+    "s24"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z13_33_84560_132_76570.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z8_34_09120_133_40250.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_33_83920_132_76570.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "令和2年（2020年）国勢調査 人口等基本集計・従業地・通学地集計",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2021年公表（2020年調査）",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "松山市（511,192人・面積429.35km2・DID人口427,540人）と高松市（417,496人・面積375.54km2・DID人口217,410人）、昼夜間人口比率の基準値。文献・統計解説カードで2020年確定値と1920年第1回調査の対比に使用。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "modern_map",
+   "title": "地理院地図（色別標高図・陰影起伏図・DEM標高タイル・空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "随時更新",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "松山平野（重信川・石手川扇状地）と讃岐平野（讃岐山脈北麓・ため池群）の地形断面、色別標高図、1960〜70年代と現代の空中写真比較の一次根拠。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "academic_paper",
+   "title": "都市雇用圏（Urban Employment Area: UEA）データセット",
+   "publisher_or_institution": "東京大学空間情報科学研究センター（金本良嗣・徳岡一幸ら）",
+   "year": "2020年基準",
+   "url": "https://www.csis.u-tokyo.ac.jp/UEA/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "2020年国勢調査ベースの都市雇用圏（10%通勤圏）人口：高松都市圏801,130人 vs 松山都市圏630,338人の定義と算出根拠。第5章の逆転検証で引用。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "statistics",
+   "title": "経済センサス-活動調査",
+   "publisher_or_institution": "総務省統計局・経済産業省",
+   "year": "2021年調査",
+   "url": "https://www.stat.go.jp/data/e-census/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s17",
+    "s24"
+   ],
+   "local_path": "",
+   "notes": "高松市の卸売業年間販売額（四国1位）および両市の事業所集積・産業構造比較の一次根拠。支店経済・管理中枢機能の検証に引用。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "statistics",
+   "title": "空港管理状況調書",
+   "publisher_or_institution": "国土交通省航空局",
+   "year": "各年版",
+   "url": "https://www.mlit.go.jp/koku/15_bf_000185.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "",
+   "notes": "松山空港（近年約300万人前後）と高松空港（近年約200万人前後）の年間乗降客数推移。第4章の瀬戸大橋開業後の交通構造比較で使用。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "statistics",
+   "title": "気象庁 過去の気象データ検索（高松・松山）／香川県 ため池・香川用水資料",
+   "publisher_or_institution": "気象庁・香川県",
+   "year": "平年値（1991〜2020年）・各年版",
+   "url": "https://www.data.jma.go.jp/stats/etrn/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "",
+   "notes": "瀬戸内海式気候の降水量データ（高松・松山の平年値比較）および香川県のため池数（約1万2,200箇所）・香川用水（1975年通水）の水資源統計。第1章の地形・気候制約の根拠として引用。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "local_history",
+   "title": "松山市史・高松市史・愛媛県史（交通・合併・城下町編）",
+   "publisher_or_institution": "松山市・高松市・愛媛県・香川県",
+   "year": "各年版",
+   "url": "https://www.city.matsuyama.ehime.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "",
+   "notes": "伊予鉄道（1888年開業）・高浜港延伸（1906年）・国鉄松山駅開業（1927年）・宇高連絡船就航（1910年）・瀬戸大橋開業（1988年）および平成の大合併（2005〜2006年）の年次・経緯記録。第2〜4章の文献解説シートで引用。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "statistics",
+   "title": "令和2年（2020年）国勢調査 人口等基本集計",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2021年公表（2020年調査）",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s06",
+    "s08",
+    "s22",
+    "s25"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "modern_map",
+   "title": "地理院地図（衛星・空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "随時更新",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "modern_map",
+   "title": "地理院地図（色別標高図・DEM標高タイル）",
+   "publisher_or_institution": "国土地理院",
+   "year": "随時更新",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s04"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "modern_map",
+   "title": "地理院地図（陰影起伏図・DEM標高タイル）",
+   "publisher_or_institution": "国土地理院",
+   "year": "随時更新",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "local_history",
+   "title": "松山市史・高松市史（城下町編）",
+   "publisher_or_institution": "松山市・高松市",
+   "year": "各年版",
+   "url": "https://www.city.matsuyama.ehime.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "primary_document",
+   "title": "松山城天守（現存十二天守）",
+   "publisher_or_institution": "自治体史・文化財資料",
+   "year": "江戸時代",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "local_history",
+   "title": "高松市史（近世・港湾編）",
+   "publisher_or_institution": "高松市",
+   "year": "各年版",
+   "url": "https://www.city.takamatsu.kagawa.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s10"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "historical_map",
+   "title": "松山市史・高松市史（近世城下町図）",
+   "publisher_or_institution": "松山市・高松市",
+   "year": "各年版",
+   "url": "https://www.city.matsuyama.ehime.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "historical_map",
+   "title": "讃岐・伊予城下町絵図および古地図資料",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション・自治体史",
+   "year": "近世〜明治期",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "statistics",
+   "title": "大正9年（1920年）第1回国勢調査報告",
+   "publisher_or_institution": "内閣統計局（現・総務省統計局）",
+   "year": "1920年調査",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "local_history",
+   "title": "愛媛県史・松山市史（近代交通編）",
+   "publisher_or_institution": "愛媛県・松山市",
+   "year": "各年版",
+   "url": "https://www.city.matsuyama.ehime.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "local_history",
+   "title": "日本国有鉄道百年史・高松市史",
+   "publisher_or_institution": "高松市・旧日本国有鉄道",
+   "year": "各年版",
+   "url": "https://www.city.takamatsu.kagawa.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "local_history",
+   "title": "松山市史（近代交通・予讃線開通）",
+   "publisher_or_institution": "松山市",
+   "year": "各年版",
+   "url": "https://www.city.matsuyama.ehime.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "primary_document",
+   "title": "松山市内の路面電車と中心市街地",
+   "publisher_or_institution": "松山市・交通資料",
+   "year": "現代",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "primary_document",
+   "title": "国の四国出先機関と支店経済の集積記録",
+   "publisher_or_institution": "国土交通省・高松市統計資料",
+   "year": "戦前〜高度経済成長期",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "primary_document",
+   "title": "高松市の広域中枢管理機能と交通結節性",
+   "publisher_or_institution": "国土交通省・高松市統計資料",
+   "year": "戦前〜現代",
+   "url": "https://www.stat.go.jp/data/e-census/index.html",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "",
+   "notes": "広域中枢管理機能の集積 / 玄関口立地が行政・支店機能を集中",
+   "citation_text": "国土交通省・高松市統計資料（国の四国ブロック機関配置および事業所集積）"
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "primary_document",
+   "title": "瀬戸大橋開業・宇高連絡船廃止記録",
+   "publisher_or_institution": "国土交通省・本州四国連絡橋公団",
+   "year": "1988年",
+   "url": "https://www.mlit.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "aerial_photo",
+   "title": "地理院地図（1960〜70年代空中写真・最新空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "1960〜70年代・現在",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-041",
+   "category": "statistics",
+   "title": "令和2年（2020年）国勢調査・平成17年国勢調査",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2005年・2020年調査",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s21"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-042",
+   "category": "academic_paper",
+   "title": "都市雇用圏（Urban Employment Area: UEA）データセット",
+   "publisher_or_institution": "東京大学空間情報科学研究センター",
+   "year": "2020年基準",
+   "url": "https://www.csis.u-tokyo.ac.jp/UEA/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s23"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-043",
+   "category": "primary_document",
+   "title": "令和2年国勢調査 従業地集計・経済センサス",
+   "publisher_or_institution": "総務省統計局・経済産業省",
+   "year": "2020年・2021年",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-044",
+   "category": "statistics",
+   "title": "令和2年国勢調査・経済センサス比較データ",
+   "publisher_or_institution": "総務省統計局・経済産業省",
+   "year": "2020〜2021年",
+   "url": "https://www.stat.go.jp/data/e-census/index.html",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "",
+   "notes": "従業地・通学地集計および産業構造比較 / 指標により異なる2都市の主役機能",
+   "citation_text": "総務省統計局「令和2年国勢調査」・経済センサス-活動調査（2021年）"
+  },
+  {
+   "source_id": "SRC-045",
+   "category": "statistics",
+   "title": "令和2年（2020年）国勢調査 人口等基本集計・従業地集計",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2021年公表（2020年調査）",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s26"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-046",
+   "category": "ai_illustration",
+   "title": "松山平野と讃岐平野の都市構造模式図（イメージ）",
+   "publisher_or_institution": "map-video-studio（模式図生成）",
+   "year": "",
+   "url": "",
+   "license": "Generated local schematic illustration",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "04_assets/images/s08_diagram.svg",
+   "notes": "模式図: ローカル図解生成 / 要約: Clean editorial Japanese geography textbook isometric diagram on warm off-white paper comparing two coastal plain urban structures side by s"
+  },
+  {
+   "source_id": "SRC-047",
+   "category": "archival_photo",
+   "title": "Matsuyama castle(Iyo)12.JPG",
+   "publisher_or_institution": "Jyo81 (ja:User) (Wikimedia Commons)",
+   "year": "2008",
+   "url": "https://commons.wikimedia.org/wiki/File:Matsuyama_castle(Iyo)12.JPG",
+   "license": "CC BY 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "04_assets/images/s09.jpg",
+   "notes": "資料・写真: Jyo81 (ja:User) / Wikimedia Commons (CC BY 3.0)"
+  },
+  {
+   "source_id": "SRC-048",
+   "category": "archival_photo",
+   "title": "Takamatsu castle09s3872.jpg",
+   "publisher_or_institution": "663highland (Wikimedia Commons)",
+   "year": "2007",
+   "url": "https://commons.wikimedia.org/wiki/File:Takamatsu_castle09s3872.jpg",
+   "license": "CC BY 2.5",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "04_assets/images/s11.jpg",
+   "notes": "資料・写真: 663highland / Wikimedia Commons (CC BY 2.5)"
+  },
+  {
+   "source_id": "SRC-049",
+   "category": "archival_photo",
+   "title": "Iyo Railway Ōtemachi Station.JPG",
+   "publisher_or_institution": "がっさん (Wikimedia Commons)",
+   "year": "2014",
+   "url": "https://commons.wikimedia.org/wiki/File:Iyo_Railway_%C5%8Ctemachi_Station.JPG",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "04_assets/images/s15.jpg",
+   "notes": "資料・写真: がっさん / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-050",
+   "category": "archival_photo",
+   "title": "Matsuyama Airport (MYJ) 2.jpg",
+   "publisher_or_institution": "Jyo81 (ja:User) (Wikimedia Commons)",
+   "year": "2008",
+   "url": "https://commons.wikimedia.org/wiki/File:Matsuyama_Airport_(MYJ)_2.jpg",
+   "license": "CC BY 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "04_assets/images/s20.jpg",
+   "notes": "資料・写真: Jyo81 (ja:User) / Wikimedia Commons (CC BY 3.0)"
+  },
+  {
+   "source_id": "SRC-051",
+   "category": "archival_photo",
+   "title": "Japan Airlines JA301J 737-846 HND 17-09-2024.jpg",
+   "publisher_or_institution": "BWard 1997 (Wikimedia Commons)",
+   "year": "2024",
+   "url": "https://commons.wikimedia.org/wiki/File:Japan_Airlines_JA301J_737-846_HND_17-09-2024.jpg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "04_assets/images/s20_secondary.jpg",
+   "notes": "資料・写真: BWard 1997 / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-052",
+   "category": "ai_illustration",
+   "title": "Japan ChuShikoku topographic map.webp",
+   "publisher_or_institution": "Soren Bradley (Wikimedia Commons)",
+   "year": "2025",
+   "url": "https://commons.wikimedia.org/wiki/File:Japan_ChuShikoku_topographic_map.webp",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s26"
+   ],
+   "local_path": "04_assets/images/s26_illustration.png",
+   "notes": "イラスト: Soren Bradley / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-053",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

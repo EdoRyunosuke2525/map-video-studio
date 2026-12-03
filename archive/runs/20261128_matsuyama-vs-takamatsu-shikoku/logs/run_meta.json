@@ -1,0 +1,36 @@
+{
+ "theme_title": "なぜ四国の玄関口・高松より松山の方が人口が多い？ 51万人と42万人を分けた地形と交通の差",
+ "theme_slug": "matsuyama-vs-takamatsu-shikoku",
+ "target_place": "愛媛県松山市・香川県高松市",
+ "last_completed_stage": "assets",
+ "updated_at": "2026-12-01T13:07:29.591729+09:00",
+ "format_type": "versus_compare",
+ "featured_places": [
+  "愛媛県松山市",
+  "香川県高松市"
+ ],
+ "scene_count": 26,
+ "narration_chars": 3589,
+ "audio_backend": "aivisspeech->gemini_tts->edge_tts",
+ "total_duration_sec": 730.433,
+ "image_count": 7,
+ "audio_count": 13,
+ "sources_count": 53,
+ "shorts": [
+  {
+   "short_id": "short_01",
+   "title": "高松より松山が9.4万人多い理由 四国の玄関口の逆転 #Shorts",
+   "duration_sec": 42.933,
+   "out_dir": "<repo>\\runs\\20261128_matsuyama-vs-takamatsu-shikoku\\out\\shorts\\short_01",
+   "rendered": false
+  },
+  {
+   "short_id": "short_02",
+   "title": "松山のDID人口は高松の約2倍 なのに圏域は逆転 #Shorts",
+   "duration_sec": 47.833,
+   "out_dir": "<repo>\\runs\\20261128_matsuyama-vs-takamatsu-shikoku\\out\\shorts\\short_02",
+   "rendered": false
+  }
+ ],
+ "shorts_source": "llm_claude"
+}

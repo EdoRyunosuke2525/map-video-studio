@@ -1,0 +1,5048 @@
+{
+ "featured_places": [
+  "長野県長野市",
+  "長野県松本市"
+ ],
+ "format_type": "versus_compare",
+ "map_center": {
+  "lat": 36.44,
+  "lon": 138.08,
+  "zoom": 9
+ },
+ "reading_overrides": [
+  {
+   "kind": "place",
+   "reading": "ぜんこうじだいら",
+   "surface": "善光寺平"
+  },
+  {
+   "kind": "place",
+   "reading": "ぜんこうじはっちょう",
+   "surface": "善光寺八町"
+  },
+  {
+   "kind": "place",
+   "reading": "ぜんこうじりょう",
+   "surface": "善光寺領"
+  },
+  {
+   "kind": "facility",
+   "reading": "ぜんこうじ",
+   "surface": "善光寺"
+  },
+  {
+   "kind": "term",
+   "reading": "おもてだか",
+   "surface": "表高"
+  },
+  {
+   "kind": "term",
+   "reading": "ろくまんごく",
+   "surface": "6万石"
+  },
+  {
+   "kind": "term",
+   "reading": "せんごく",
+   "surface": "1,000石"
+  },
+  {
+   "kind": "person",
+   "reading": "とだけ",
+   "surface": "戸田家"
+  },
+  {
+   "kind": "term",
+   "reading": "なかのそうどう",
+   "surface": "中野騒動"
+  },
+  {
+   "kind": "term",
+   "reading": "ごんちじ",
+   "surface": "権知事"
+  },
+  {
+   "kind": "person",
+   "reading": "たちきかねよし",
+   "surface": "立木兼善"
+  },
+  {
+   "kind": "place",
+   "reading": "ほっこくかいどう",
+   "surface": "北国街道"
+  },
+  {
+   "kind": "place",
+   "reading": "ながのむら",
+   "surface": "長野村"
+  },
+  {
+   "kind": "term",
+   "reading": "じょうしん",
+   "surface": "上申"
+  },
+  {
+   "kind": "facility",
+   "reading": "ちくまけんちょう",
+   "surface": "筑摩県庁"
+  },
+  {
+   "kind": "place",
+   "reading": "ちくまけん",
+   "surface": "筑摩県"
+  },
+  {
+   "kind": "term",
+   "reading": "はいはんちけん",
+   "surface": "廃藩置県"
+  },
+  {
+   "kind": "facility",
+   "reading": "にのまるごてん",
+   "surface": "二の丸御殿"
+  },
+  {
+   "kind": "document",
+   "reading": "だじょうかんふこく",
+   "surface": "太政官布告"
+  },
+  {
+   "kind": "place",
+   "reading": "しなののくに",
+   "surface": "信濃国"
+  },
+  {
+   "kind": "place",
+   "reading": "ひだのくに",
+   "surface": "飛騨国"
+  },
+  {
+   "kind": "place",
+   "reading": "ひだ",
+   "surface": "飛騨"
+  },
+  {
+   "kind": "place",
+   "reading": "にしながの",
+   "surface": "西長野"
+  },
+  {
+   "kind": "term",
+   "reading": "ちょうそんせい",
+   "surface": "町村制"
+  },
+  {
+   "kind": "place",
+   "reading": "まつもとまち",
+   "surface": "松本町"
+  },
+  {
+   "kind": "term",
+   "reading": "しせい",
+   "surface": "市制"
+  },
+  {
+   "kind": "document",
+   "reading": "けんちょういてんのけんぎしょ",
+   "surface": "県庁移転ノ建議書"
+  },
+  {
+   "kind": "term",
+   "reading": "まつもとそうじょうじけん",
+   "surface": "松本騒擾事件"
+  },
+  {
+   "kind": "facility",
+   "reading": "ぐんちょうたく",
+   "surface": "郡長宅"
+  },
+  {
+   "kind": "place",
+   "reading": "なおえつ",
+   "surface": "直江津"
+  },
+  {
+   "kind": "place",
+   "reading": "うすいとうげ",
+   "surface": "碓氷峠"
+  },
+  {
+   "kind": "place",
+   "reading": "ほくしん",
+   "surface": "北信"
+  },
+  {
+   "kind": "place",
+   "reading": "ちゅうなんしん",
+   "surface": "中南信"
+  },
+  {
+   "kind": "facility",
+   "reading": "しののいせん",
+   "surface": "篠ノ井線"
+  },
+  {
+   "kind": "place",
+   "reading": "しののいし",
+   "surface": "篠ノ井市"
+  },
+  {
+   "kind": "place",
+   "reading": "しおじり",
+   "surface": "塩尻"
+  },
+  {
+   "kind": "place",
+   "reading": "ちゅうきょうけん",
+   "surface": "中京圏"
+  },
+  {
+   "kind": "place",
+   "reading": "すわ",
+   "surface": "諏訪"
+  },
+  {
+   "kind": "place",
+   "reading": "おかや",
+   "surface": "岡谷"
+  },
+  {
+   "kind": "facility",
+   "reading": "ほへいだいごじゅうれんたい",
+   "surface": "歩兵第50連隊"
+  },
+  {
+   "kind": "term",
+   "reading": "てんえい",
+   "surface": "転営"
+  },
+  {
+   "kind": "term",
+   "reading": "かんりつ",
+   "surface": "官立"
+  },
+  {
+   "kind": "term",
+   "reading": "ちゅうやかんじんこうひりつ",
+   "surface": "昼夜間人口比率"
+  },
+  {
+   "kind": "place",
+   "reading": "よしだまち",
+   "surface": "吉田町"
+  },
+  {
+   "kind": "place",
+   "reading": "せりたむら",
+   "surface": "芹田村"
+  },
+  {
+   "kind": "place",
+   "reading": "こまきむら",
+   "surface": "古牧村"
+  },
+  {
+   "kind": "place",
+   "reading": "みわむら",
+   "surface": "三輪村"
+  },
+  {
+   "kind": "term",
+   "reading": "きゅうまつもとはんしぞく",
+   "surface": "旧松本藩士族"
+  },
+  {
+   "kind": "person",
+   "reading": "あさいきよし",
+   "surface": "浅井洌"
+  },
+  {
+   "kind": "document",
+   "reading": "しなののくに",
+   "surface": "信濃の国"
+  },
+  {
+   "kind": "place",
+   "reading": "まつしろまち",
+   "surface": "松代町"
+  },
+  {
+   "kind": "place",
+   "reading": "かわなかじままち",
+   "surface": "川中島町"
+  },
+  {
+   "kind": "place",
+   "reading": "まつもとしあさひ",
+   "surface": "松本市旭"
+  },
+  {
+   "kind": "place",
+   "reading": "みなみみのわむら",
+   "surface": "南箕輪村"
+  },
+  {
+   "kind": "term",
+   "reading": "しょうけん",
+   "surface": "商圏"
+  },
+  {
+   "kind": "facility",
+   "reading": "こうしょくジャンクション",
+   "surface": "更埴ジャンクション"
+  },
+  {
+   "kind": "facility",
+   "reading": "おかやジャンクション",
+   "surface": "岡谷ジャンクション"
+  },
+  {
+   "kind": "place",
+   "reading": "おもてさんどう",
+   "surface": "表参道"
+  },
+  {
+   "kind": "term",
+   "reading": "にきょく",
+   "surface": "二極"
+  },
+  {
+   "kind": "term",
+   "reading": "いっきょく",
+   "surface": "一極"
+  },
+  {
+   "kind": "term",
+   "reading": "きしん",
+   "surface": "寄進"
+  },
+  {
+   "kind": "term",
+   "reading": "ようしょう",
+   "surface": "要衝"
+  },
+  {
+   "kind": "term",
+   "reading": "そうほこうぞう",
+   "surface": "相補構造"
+  },
+  {
+   "kind": "other",
+   "reading": "ジェイアール",
+   "surface": "JR"
+  }
+ ],
+ "scenes": [
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "わずか50kmに並んだ「県庁の都」と「商都・学都」の謎",
+   "chapter_title": "導入",
+   "highlight_tokens": [
+    "50キロ",
+    "長野市",
+    "松本市",
+    "1920年",
+    "日銀支店"
+   ],
+   "narration": "わずか50キロしか離れていないのに、県の役割を真っ二つに分けた2つの街があります。長野県北端の県庁所在地、長野市と、中央部の松本市です。しかも1920年の第1回国勢調査では、松本の方が長野より人口が多かったのです。それなのに、なぜ県庁は北端に置かれ、日銀支店や大学本部は松本に集まったのでしょうか。",
+   "scene_id": "s01",
+   "story_beat": "cold_open",
+   "visual_spec": {
+    "callout_label": "長野市役所と松本市役所の距離",
+    "callout_value": "約50km",
+    "headline": "50kmで分かれた2つの都",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "長野市 37.3万人",
+       "name": "長野県長野市",
+       "prefecture": "長野県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "松本市 24.1万人",
+       "name": "長野県松本市",
+       "prefecture": "長野県",
+       "show_label": true,
+       "style": "blue_contour"
+      }
+     ]
+    },
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 18,
+     "bearing_start": -24,
+     "camera_motion": "fly_in",
+     "lat": 36.44,
+     "lon": 138.08,
+     "pitch": 54,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.6486,
+      "lon": 138.1942,
+      "name": "長野市"
+     },
+     {
+      "kind": "city",
+      "lat": 36.238,
+      "lon": 137.972,
+      "name": "松本市"
+     }
+    ],
+    "source_citation": "総務省統計局「令和2年国勢調査」・「大正9年国勢調査」／国土地理院",
+    "source_ids": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・統計でみる市区町村のすがた）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "大正9年国勢調査報告（第1回国勢調査）",
+      "publisher_or_institution": "総務省統計局（旧内閣統計局）",
+      "year": "1920",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/"
+     },
+     {
+      "title": "地理院地図・基盤地図情報（標高タイル・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "日本銀行松本支店「沿革・歴史」",
+      "publisher_or_institution": "日本銀行松本支店",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.boj.or.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成／行政界: 国土数値情報"
+   },
+   "visual_type": "earth_3d",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "わずか50キロしか離れていないのに、",
+    "県の役割を真っ二つに分けた2つの街があります。",
+    "長野県北端の県庁所在地、長野市と、",
+    "中央部の松本市です。",
+    "しかも1920年の第1回国勢調査では、",
+    "松本の方が長野より人口が多かったのです。",
+    "それなのに、なぜ県庁は北端に置かれ、",
+    "日銀支店や大学本部は松本に集まったのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "highlight_tokens": [
+    "約50キロ",
+    "山手線1周",
+    "1.4倍",
+    "物差し",
+    "二極構造"
+   ],
+   "narration": "2つの市役所を結ぶ直線距離は、わずか約50キロです。これはJR山手線1周のおよそ1.4倍、東京駅から横浜駅の約1.8倍にすぎません。この回では、人口統計と市役所間の標高差、鉄道や国家機関の配置を物差しにします。数字と地図で、信州の二極構造を解き明かします。",
+   "scene_id": "s02",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "callout_label": "山手線1周との距離比較",
+    "callout_value": "1.4倍",
+    "headline": "山手線1.4周分の隣り合わせ",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.44,
+     "lon": 138.08,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.6486,
+      "lon": 138.1942,
+      "name": "長野市役所"
+     },
+     {
+      "kind": "city",
+      "lat": 36.238,
+      "lon": 137.972,
+      "name": "松本市役所"
+     }
+    ],
+    "routes": [
+     {
+      "curved": false,
+      "kind": "vector_arrow",
+      "label": "直線距離 約50km",
+      "mode_label": "約50km",
+      "waypoints": [
+       {
+        "lat": 36.6486,
+        "lon": 138.1942
+       },
+       {
+        "lat": 36.238,
+        "lon": 137.972
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院 地理院地図／総務省統計局",
+    "source_ids": [
+     0,
+     2,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・統計でみる市区町村のすがた）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "地理院地図・基盤地図情報（標高タイル・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "日本銀行松本支店「沿革・歴史」",
+      "publisher_or_institution": "日本銀行松本支店",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.boj.or.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工"
+   },
+   "visual_type": "map_route",
+   "show_chapter_card": false,
+   "chapter_subtitle": "わずか50kmに並んだ「県庁の都」と「商都・学都」の謎",
+   "subtitle_lines": [
+    "2つの市役所を結ぶ直線距離は、わずか約50キロです。",
+    "これはJR山手線1周のおよそ1.4倍、",
+    "東京駅から横浜駅の約1.8倍にすぎません。",
+    "この回では、人口統計と市役所間の標高差、",
+    "鉄道や国家機関の配置を物差しにします。",
+    "数字と地図で、信州の二極構造を解き明かします。"
+   ]
+  },
+  {
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "highlight_tokens": [
+    "3つ",
+    "県庁",
+    "14年",
+    "日銀支店"
+   ],
+   "narration": "江戸時代から長野が信州一の都会だから、県庁も人口も1位になったと思われがちです。でも、地図と古い統計を見ると、それでは説明がつきません。鍵となる転換点は3つあります。なぜ県庁が北へ一本化され、鉄道が14年ずれ、日銀支店が松本に置かれたのでしょうか。",
+   "scene_id": "s03",
+   "story_beat": "clue",
+   "visual_spec": {
+    "chart_data": {
+     "chart_type": "bar",
+     "items": [
+      {
+       "highlight": false,
+       "label": "長野 2020年",
+       "note": "1920年は37,308人",
+       "value": 372760
+      },
+      {
+       "highlight": true,
+       "label": "松本 2020年",
+       "note": "1920年は49,999人",
+       "value": 241145
+      }
+     ],
+     "title": "1920年と2020年の人口比較",
+     "unit": "人"
+    },
+    "headline": "常識とは逆だった過去の数字",
+    "image_caption": "長野市（2020年：372,760人）",
+    "image_query": "Nagano Prefectural Office building Nagano city",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.44,
+     "lon": 138.08,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "secondary_image_caption": "松本市（2020年：241,145人）",
+    "secondary_image_query": "Matsumoto Castle and city Matsumoto Nagano",
+    "source_citation": "総務省統計局「令和2年国勢調査」「大正9年国勢調査」",
+    "source_ids": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・統計でみる市区町村のすがた）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "大正9年国勢調査報告（第1回国勢調査）",
+      "publisher_or_institution": "総務省統計局（旧内閣統計局）",
+      "year": "1920",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/"
+     },
+     {
+      "title": "長野県公式情報「長野県の誕生・県政のあゆみ」",
+      "publisher_or_institution": "長野県",
+      "year": "2023",
+      "category": "primary_document",
+      "url": "https://www.pref.nagano.lg.jp/"
+     },
+     {
+      "title": "日本銀行松本支店「沿革・歴史」",
+      "publisher_or_institution": "日本銀行松本支店",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.boj.or.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "comparison_split",
+   "show_chapter_card": false,
+   "chapter_subtitle": "わずか50kmに並んだ「県庁の都」と「商都・学都」の謎",
+   "subtitle_lines": [
+    "江戸時代から長野が信州一の都会だから、",
+    "県庁も人口も1位になったと思われがちです。",
+    "でも、地図と古い統計を見ると、",
+    "それでは説明がつきません。",
+    "鍵となる転換点は3つあります。",
+    "なぜ県庁が北へ一本化され、鉄道が14年ずれ、",
+    "日銀支店が松本に置かれたのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "「広い盆地だから県庁」の通説を標高・昼夜間比率・江戸の石高で検証する",
+   "chapter_title": "標高362m vs 592mの罠",
+   "highlight_tokens": [
+    "362.5メートル",
+    "592.21メートル",
+    "約230メートル",
+    "善光寺平"
+   ],
+   "narration": "まず注目したいのは地形の差です。国土地理院の標高データを見ると、長野市役所は約362.5メートルです。一方の松本市役所は592.21メートルあります。標高差は約230メートル。東京都庁第一本庁舎ほぼ1棟分も長野の方が低く、広い善光寺平に広がります。",
+   "scene_id": "s04",
+   "story_beat": "misconception",
+   "visual_spec": {
+    "headline": "2つの盆地の標高差230m",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.44,
+     "lon": 138.08,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.6486,
+      "lon": 138.1942,
+      "name": "長野市役所 362.5m"
+     },
+     {
+      "kind": "city",
+      "lat": 36.238,
+      "lon": 137.972,
+      "name": "松本市役所 592.21m"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "road",
+      "label": "長野〜松本 標高測線（約50km）",
+      "mode_label": "断面測線",
+      "waypoints": [
+       {
+        "lat": 36.6486,
+        "lon": 138.1942
+       },
+       {
+        "lat": 36.495,
+        "lon": 138.12
+       },
+       {
+        "lat": 36.38,
+        "lon": 138.04
+       },
+       {
+        "lat": 36.238,
+        "lon": 137.972
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院 標高データ／松本市例規集",
+    "source_ids": [
+     2,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図・基盤地図情報（標高タイル・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "visual_type": "terrain_profile",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "まず注目したいのは地形の差です。",
+    "国土地理院の標高データを見ると、",
+    "長野市役所は約362.5メートルです。",
+    "一方の松本市役所は592.21メートルあります。",
+    "標高差は約230メートル。",
+    "東京都庁第一本庁舎ほぼ1棟分も長野の方が低く、",
+    "広い善光寺平に広がります。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "標高362m vs 592mの罠",
+   "highlight_tokens": [
+    "2020年国勢調査",
+    "102.9パーセント",
+    "105.8パーセント"
+   ],
+   "narration": "広い低地にあるから長野が当然の中心だったように見えますよね。ところが2020年国勢調査の数字を並べると、意外なねじれが浮かびます。総人口は長野約37.3万人に対し松本約24.1万人です。しかし昼夜間人口比率は、長野の102.9パーセントを松本が105.8パーセントで上回ります。",
+   "scene_id": "s05",
+   "story_beat": "twist",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "yellow",
+       "label": "注目",
+       "text": "周辺からの流入強度では松本が上"
+      }
+     ],
+     "chart_type": "bar",
+     "items": [
+      {
+       "highlight": false,
+       "label": "長野市（DID比率 73.0%）",
+       "note": "人口 372,760人",
+       "value": 102.9
+      },
+      {
+       "highlight": true,
+       "label": "松本市（DID面積 32.57km²）",
+       "note": "人口 241,145人",
+       "value": 105.8
+      }
+     ],
+     "subtitle": "人口は長野が1位だが、昼夜間人口比率は松本が上回る",
+     "title": "2020年国勢調査 昼夜間人口比率の比較",
+     "unit": "%",
+     "y_axis_label": "昼夜間人口比率（%）"
+    },
+    "headline": "昼夜間人口比率は松本が上",
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.44,
+     "lon": 138.08,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査」",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・統計でみる市区町村のすがた）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "「広い盆地だから県庁」の通説を標高・昼夜間比率・江戸の石高で検証する",
+   "subtitle_lines": [
+    "広い低地にあるから長野が当然の",
+    "中心だったように見えますよね。",
+    "ところが2020年国勢調査の数字を並べると、",
+    "意外なねじれが浮かびます。",
+    "総人口は長野約37.3万人に",
+    "対し松本約24.1万人です。",
+    "しかし昼夜間人口比率は、",
+    "長野の102.9パーセントを松本が",
+    "105.8パーセントで上回ります。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "標高362m vs 592mの罠",
+   "highlight_tokens": [
+    "6万石",
+    "1,000石",
+    "4,500人",
+    "約1万人"
+   ],
+   "narration": "さらに時計を江戸時代へ戻すと、立場は今とまったく逆でした。松本は戸田家表高6万石を誇る信州屈指の城下町でした。対する善光寺領は、1601年に寄進された1,000石です。善光寺八町の人口は約4,500人、周辺を含めても約1万人規模の門前町にとどまっていました。",
+   "scene_id": "s06",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "document_meta": {
+     "document_type": "official_record",
+     "publisher": "長野市誌・松本市史（ADEAC）",
+     "title": "松本藩・善光寺領 江戸期規模記録",
+     "year": "江戸時代"
+    },
+    "headline": "6万石の城下と千石の門前町",
+    "image_caption": "城下町・松本（6万石）と門前町・善光寺領（1,000石）",
+    "image_query": "Matsumoto Castle historic Edo period map illustration",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.2387,
+     "lon": 137.9689,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "media_kind": "archive",
+    "source_citation": "長野市誌・松本市史（ADEACデジタルアーカイブ）",
+    "source_ids": [
+     5,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "visual_type": "document_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "「広い盆地だから県庁」の通説を標高・昼夜間比率・江戸の石高で検証する",
+   "subtitle_lines": [
+    "さらに時計を江戸時代へ戻すと、",
+    "立場は今とまったく逆でした。",
+    "松本は戸田家表高6万石を誇る信州屈指の城下町でした。",
+    "対する善光寺領は、1601年に寄進された1,",
+    "000石です。",
+    "善光寺八町の人口は約4,500人、",
+    "周辺を含めても約1万人規模の",
+    "門前町にとどまっていました。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "標高362m vs 592mの罠",
+   "highlight_tokens": [
+    "1871年2月",
+    "中野騒動",
+    "立木兼善",
+    "長野村"
+   ],
+   "narration": "なぜその門前町に県庁が来たのでしょうか。転機は1871年2月の中野騒動でした。年貢や増税をめぐり約2,000人の農民が蜂起し、中野県庁が焼き討ちされたのです。新任の権知事・立木兼善は中野での再建を見送りました。そして北国街道で賑わう長野村への移庁を上申し、長野県が誕生したのです。",
+   "scene_id": "s07",
+   "story_beat": "episode",
+   "visual_spec": {
+    "diagram_callouts": [
+     {
+      "detail": "農民約2,000人が蜂起し庁舎焼失",
+      "highlight": true,
+      "label": "1871年2月 中野騒動"
+     },
+     {
+      "detail": "北国街道・長野村への移庁を上申",
+      "highlight": false,
+      "label": "新任知事・立木兼善"
+     },
+     {
+      "detail": "西方寺などを仮庁舎として出発",
+      "highlight": false,
+      "label": "1871年6月 長野県誕生"
+     }
+    ],
+    "headline": "1871年 中野騒動と移庁劇",
+    "illustration_prompt": "Historical Meiji period Japanese documentary illustration showing 1871 Nakano prefectural office burning and administrative relocation along Hokkoku Kaido road toward Zenkoji temple town in Nagano basin, muted editorial ink and watercolor style, no text or letters",
+    "illustration_style": "historical_scene",
+    "image_caption": "1871年・中野県庁焼失と長野村への移転",
+    "image_query": "1871 Meiji period Nagano Zenkoji temple town old street",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.7,
+     "lon": 138.28,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "media_kind": "illustration",
+    "source_citation": "長野県行政沿革資料・長野市誌",
+    "source_ids": [
+     3,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "長野県公式情報「長野県の誕生・県政のあゆみ」",
+      "publisher_or_institution": "長野県",
+      "year": "2023",
+      "category": "primary_document",
+      "url": "https://www.pref.nagano.lg.jp/"
+     },
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "visual_type": "illustration_diagram",
+   "show_chapter_card": false,
+   "chapter_subtitle": "「広い盆地だから県庁」の通説を標高・昼夜間比率・江戸の石高で検証する",
+   "subtitle_lines": [
+    "なぜその門前町に県庁が来たのでしょうか。",
+    "転機は1871年2月の中野騒動でした。",
+    "年貢や増税をめぐり約2,",
+    "000人の農民が蜂起し、",
+    "中野県庁が焼き討ちされたのです。",
+    "新任の権知事・立木兼善は中野での再建を見送りました。",
+    "そして北国街道で賑わう長野村への移庁を上申し、",
+    "長野県が誕生したのです。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "標高362m vs 592mの罠",
+   "highlight_tokens": [
+    "1871年",
+    "筑摩県",
+    "5年後"
+   ],
+   "narration": "つまり長野村への移庁は、信州全体の中心として選ばれたわけではありませんでした。同じ1871年、信州の南半分と飛騨は別の「筑摩県」となり、県庁は人口最大の松本に置かれます。ではなぜわずか5年後、松本の県庁だけが地図から消えてしまったのでしょうか。",
+   "scene_id": "s08",
+   "story_beat": "clue",
+   "visual_spec": {
+    "callout_label": "北の長野県と中南信の筑摩県",
+    "callout_value": "2県並立",
+    "headline": "1871年は2つの県が並立",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "北信：長野県",
+       "name": "長野県長野市",
+       "prefecture": "長野県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "中南信：筑摩県",
+       "name": "長野県松本市",
+       "prefecture": "長野県",
+       "show_label": true,
+       "style": "blue_contour"
+      }
+     ]
+    },
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 36.44,
+     "lon": 138.08,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.6513,
+      "lon": 138.181,
+      "name": "長野（長野県庁）"
+     },
+     {
+      "kind": "castle",
+      "lat": 36.2387,
+      "lon": 137.9689,
+      "name": "松本（筑摩県庁）"
+     }
+    ],
+    "source_citation": "長野県公式「長野県の誕生」・松本市史",
+    "source_ids": [
+     3,
+     5,
+     6
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "長野県公式情報「長野県の誕生・県政のあゆみ」",
+      "publisher_or_institution": "長野県",
+      "year": "2023",
+      "category": "primary_document",
+      "url": "https://www.pref.nagano.lg.jp/"
+     },
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_elevation",
+   "show_chapter_card": false,
+   "chapter_subtitle": "「広い盆地だから県庁」の通説を標高・昼夜間比率・江戸の石高で検証する",
+   "subtitle_lines": [
+    "つまり長野村への移庁は、信州全体の中心として",
+    "選ばれたわけではありませんでした。",
+    "同じ1871年、",
+    "信州の南半分と飛騨は別の「筑摩県」となり、",
+    "県庁は人口最大の松本に置かれます。",
+    "ではなぜわずか5年後、",
+    "松本の県庁だけが地図から消えてしまったのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "たった一夜の火災から2か月で決まった「北端の県庁」と南北対立の始まり",
+   "chapter_title": "1876年6月19日・筑摩県庁全焼",
+   "highlight_tokens": [
+    "二の丸御殿",
+    "1876年6月19日",
+    "全焼"
+   ],
+   "narration": "1871年の廃藩置県で並立した2つの県。中南信と飛騨を管轄する筑摩県の庁舎は、松本城の二の丸御殿に置かれていました。ところが5年後の1876年6月19日未明、この筑摩県庁が火災で全焼してしまいます。このたった一夜の出来事が、信州の県庁配置を一変させました。",
+   "scene_id": "s09",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "二の丸御殿の県庁が全焼",
+    "image_caption": "松本城二の丸（旧・筑摩県庁所在地）",
+    "image_query": "Matsumoto Castle Ninomaru Palace site Nagano Japan",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.2387,
+     "lon": 137.9689,
+     "pitch": 0,
+     "zoom": 15
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 36.2387,
+      "lon": 137.9689,
+      "name": "松本城二の丸跡"
+     }
+    ],
+    "media_kind": "photo",
+    "source_citation": "松本市史・長野県行政資料",
+    "source_ids": [
+     3,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "長野県公式情報「長野県の誕生・県政のあゆみ」",
+      "publisher_or_institution": "長野県",
+      "year": "2023",
+      "category": "primary_document",
+      "url": "https://www.pref.nagano.lg.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1871年の廃藩置県で並立した2つの県。",
+    "中南信と飛騨を管轄する筑摩県の庁舎は、",
+    "松本城の二の丸御殿に置かれていました。",
+    "ところが5年後の1876年6月19日未明、",
+    "この筑摩県庁が火災で全焼してしまいます。",
+    "このたった一夜の出来事が、",
+    "信州の県庁配置を一変させました。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "1876年6月19日・筑摩県庁全焼",
+   "highlight_tokens": [
+    "2か月後",
+    "1876年8月21日",
+    "筑摩県を廃止",
+    "長野県に統合"
+   ],
+   "narration": "長野県の公式沿革と太政官布告が示す動きは極めて迅速でした。6月19日の庁舎全焼から、わずか2か月後の1876年8月21日。明治政府は全国的な府県統合の中で筑摩県を廃止します。飛騨国は岐阜県へ移され、信濃国全域が長野県に統合されたのです。",
+   "scene_id": "s10",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "焼失から2か月で廃県・統合",
+    "literature_card": {
+     "author_or_institution": "長野県",
+     "citation_text": "長野県「長野県の誕生・県政のあゆみ」・太政官布告（1876年）",
+     "commentary_focus": "1876年8月の府県統合と県庁一本化",
+     "display_style": "paper_excerpt",
+     "excerpt_quote": "明治4年の廃藩置県後、長野県と筑摩県が並立。明治9年（1876年）6月の筑摩県庁焼失を経て、同年8月21日に筑摩県は廃止され信濃国が長野県へ統合された。",
+     "highlight_phrases": [
+      "筑摩県庁焼失",
+      "8月21日",
+      "長野県へ統合"
+     ],
+     "key_points": [
+      "火災から約2か月での決定",
+      "飛騨国は岐阜県へ編入"
+     ],
+     "page_or_section": "県政のあゆみ",
+     "publication_year": "2023",
+     "source_category": "primary_document",
+     "source_title": "長野県公式情報「長野県の誕生・県政のあゆみ」",
+     "source_url": "https://www.pref.nagano.lg.jp/"
+    },
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.44,
+     "lon": 138.08,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "source_citation": "太政官布告・長野県公式「長野県の誕生・県政のあゆみ」",
+    "source_ids": [
+     3,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "長野県公式情報「長野県の誕生・県政のあゆみ」",
+      "publisher_or_institution": "長野県",
+      "year": "2023",
+      "category": "primary_document",
+      "url": "https://www.pref.nagano.lg.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "show_chapter_card": false,
+   "chapter_subtitle": "たった一夜の火災から2か月で決まった「北端の県庁」と南北対立の始まり",
+   "subtitle_lines": [
+    "長野県の公式沿革と太政官布告が",
+    "示す動きは極めて迅速でした。",
+    "6月19日の庁舎全焼から、",
+    "わずか2か月後の1876年8月21日。",
+    "明治政府は全国的な府県統合の中で筑摩県を廃止します。",
+    "飛騨国は岐阜県へ移され、",
+    "信濃国全域が長野県に統合されたのです。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "1876年6月19日・筑摩県庁全焼",
+   "highlight_tokens": [
+    "1872年",
+    "西長野",
+    "受け皿"
+   ],
+   "narration": "なぜ統合後の県庁が、人口の多い松本ではなく長野に固定されたのでしょうか。大きな鍵は庁舎の整備状況にありました。長野側では1872年に、現在の西長野へ本格的な県庁舎の用地を決めて整えていたのです。庁舎を失った松本と、受け皿が整っていた長野で明暗が分かれました。",
+   "scene_id": "s11",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "callout_label": "西長野に県庁舎用地を決定",
+    "callout_value": "1872年",
+    "headline": "西長野に整っていた受け皿",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.6513,
+     "lon": 138.181,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.6513,
+      "lon": 138.181,
+      "name": "長野県庁（西長野）"
+     },
+     {
+      "kind": "castle",
+      "lat": 36.6617,
+      "lon": 138.1879,
+      "name": "善光寺"
+     }
+    ],
+    "source_citation": "長野市誌（ADEACデジタルアーカイブ）",
+    "source_ids": [
+     3,
+     5
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "長野県公式情報「長野県の誕生・県政のあゆみ」",
+      "publisher_or_institution": "長野県",
+      "year": "2023",
+      "category": "primary_document",
+      "url": "https://www.pref.nagano.lg.jp/"
+     },
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "visual_type": "map_aerial",
+   "show_chapter_card": false,
+   "chapter_subtitle": "たった一夜の火災から2か月で決まった「北端の県庁」と南北対立の始まり",
+   "subtitle_lines": [
+    "なぜ統合後の県庁が、",
+    "人口の多い松本ではなく長野に固定されたのでしょうか。",
+    "大きな鍵は庁舎の整備状況にありました。",
+    "長野側では1872年に、",
+    "現在の西長野へ本格的な県庁舎の",
+    "用地を決めて整えていたのです。",
+    "庁舎を失った松本と、",
+    "受け皿が整っていた長野で明暗が分かれました。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "1876年6月19日・筑摩県庁全焼",
+   "highlight_tokens": [
+    "1889年4月",
+    "松本町",
+    "約2万9,319人"
+   ],
+   "narration": "年表で追うと、そのタイミングの重なりがよく分かります。1876年に県庁は北端の長野へ一本化されました。しかし、街の規模そのものが逆転したわけではありません。1889年4月の町村制施行時点でも、松本町の人口は約2万9,319人に達し、信州最大の町の座を保っていました。",
+   "scene_id": "s12",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "県庁決定後も松本が最大都市",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.44,
+     "lon": 138.08,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "source_citation": "長野県公式沿革・松本市史・町村制施行統計",
+    "source_ids": [
+     3,
+     5,
+     6
+    ],
+    "timeline_events": [
+     {
+      "detail": "北と中南信の2県並立",
+      "highlight": false,
+      "title": "長野・筑摩が発足",
+      "year": "1871年6月"
+     },
+     {
+      "detail": "長野側の受け皿が確定",
+      "highlight": false,
+      "title": "西長野の庁舎整備",
+      "year": "1872年"
+     },
+     {
+      "detail": "松本城二の丸御殿焼失",
+      "highlight": true,
+      "title": "筑摩県庁が全焼",
+      "year": "1876年6月"
+     },
+     {
+      "detail": "県庁は長野へ一本化",
+      "highlight": true,
+      "title": "筑摩県廃止・合県",
+      "year": "1876年8月"
+     },
+     {
+      "detail": "松本町 約29,319人",
+      "highlight": false,
+      "title": "町村制施行の人口",
+      "year": "1889年4月"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "長野県公式情報「長野県の誕生・県政のあゆみ」",
+      "publisher_or_institution": "長野県",
+      "year": "2023",
+      "category": "primary_document",
+      "url": "https://www.pref.nagano.lg.jp/"
+     },
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "timeline",
+   "show_chapter_card": false,
+   "chapter_subtitle": "たった一夜の火災から2か月で決まった「北端の県庁」と南北対立の始まり",
+   "subtitle_lines": [
+    "年表で追うと、",
+    "そのタイミングの重なりがよく分かります。",
+    "1876年に県庁は北端の長野へ一本化されました。",
+    "しかし、",
+    "街の規模そのものが逆転したわけではありません。",
+    "1889年4月の町村制施行時点でも、",
+    "松本町の人口は約2万9,319人に達し、",
+    "信州最大の町の座を保っていました。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "1876年6月19日・筑摩県庁全焼",
+   "highlight_tokens": [
+    "10年",
+    "14年",
+    "1914年",
+    "東京のある巨大機関"
+   ],
+   "narration": "ところが、ここで話はもう一段ねじれます。人口で信州一だった松本は、県庁を失ったあと激しい移庁運動に揺れました。その結果、市制施行では長野より10年、鉄道開通でも14年の後れを取ります。しかしその遅れこそが、1914年に東京のある巨大機関を松本へ呼び込むのです。",
+   "scene_id": "s13",
+   "story_beat": "rehook",
+   "visual_spec": {
+    "callout_label": "松本が遅れた制度と鉄道",
+    "callout_value": "10〜14年",
+    "headline": "人口最大なのに消えた優位？",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 36.44,
+     "lon": 138.08,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.6486,
+      "lon": 138.1942,
+      "name": "長野市"
+     },
+     {
+      "kind": "city",
+      "lat": 36.238,
+      "lon": 137.972,
+      "name": "松本市"
+     }
+    ],
+    "source_citation": "長野市誌・松本市史・日本銀行松本支店「沿革・歴史」",
+    "source_ids": [
+     4,
+     5,
+     6
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "日本銀行松本支店「沿革・歴史」",
+      "publisher_or_institution": "日本銀行松本支店",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.boj.or.jp/"
+     },
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "visual_type": "map_standard",
+   "show_chapter_card": false,
+   "chapter_subtitle": "たった一夜の火災から2か月で決まった「北端の県庁」と南北対立の始まり",
+   "subtitle_lines": [
+    "ところが、ここで話はもう一段ねじれます。",
+    "人口で信州一だった松本は、",
+    "県庁を失ったあと激しい移庁運動に揺れました。",
+    "その結果、市制施行では長野より10年、",
+    "鉄道開通でも14年の後れを取ります。",
+    "しかしその遅れこそが、",
+    "1914年に東京のある巨大機関を",
+    "松本へ呼び込むのです。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "市制は10年遅れ、鉄道は14年遅れ——それでも松本が経済の要になった理由",
+   "chapter_title": "14年遅れた線路が逆転を生んだ",
+   "highlight_tokens": [
+    "1890年12月",
+    "県庁移転ノ建議書",
+    "松本騒擾事件"
+   ],
+   "narration": "県庁を長野に固定された中南信の反発は、1890年代に臨界点に達します。1890年12月の長野県会へ中南信議員が「県庁移転ノ建議書」を提出。すると12月5日、移庁賛成派議員が暴徒に襲われ負傷します。翌1891年には松本でも郡長宅などが襲われる松本騒擾事件へ発展しました。",
+   "scene_id": "s14",
+   "story_beat": "episode",
+   "visual_spec": {
+    "document_meta": {
+     "document_type": "official_record",
+     "publisher": "長野県議会史・松本市史（ADEAC）",
+     "title": "県庁移転ノ建議書・明治23年県会記録",
+     "year": "1890〜1891年"
+    },
+    "headline": "議員襲撃に発展した移庁運動",
+    "image_caption": "1890年県会移庁建議と1891年松本騒擾事件",
+    "image_query": "Nagano Prefectural Assembly Meiji era historical document",
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.6513,
+     "lon": 138.181,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "media_kind": "archive",
+    "source_citation": "長野県議会史・松本市史（ADEACデジタルアーカイブ）",
+    "source_ids": [
+     5,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "visual_type": "document_archive",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "県庁を長野に固定された中南信の反発は、",
+    "1890年代に臨界点に達します。",
+    "1890年12月の長野県会へ",
+    "中南信議員が「県庁移転ノ建議書」を提出。",
+    "すると12月5日、",
+    "移庁賛成派議員が暴徒に襲われ負傷します。",
+    "翌1891年には松本でも郡長宅などが",
+    "襲われる松本騒擾事件へ発展しました。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "14年遅れた線路が逆転を生んだ",
+   "highlight_tokens": [
+    "1888年5月1日",
+    "直江津",
+    "長野駅",
+    "碓氷峠"
+   ],
+   "narration": "この対立の裏で、先に近代交通を手にしたのは長野でした。1888年5月1日、日本海側の直江津と長野を結ぶ鉄道が開通し、長野駅が開業します。さらに1893年には碓氷峠を越えて東京と直結しました。長野は県庁と東京直通ルートを併せ持つ、北信の行政拠点へと固まったのです。",
+   "scene_id": "s15",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "callout_label": "直江津線が開通し長野駅開業",
+    "callout_value": "1888年",
+    "headline": "1888年 長野に初の鉄道",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 36.7,
+     "lon": 138.45,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 37.1704,
+      "lon": 138.2423,
+      "name": "直江津駅"
+     },
+     {
+      "kind": "station",
+      "lat": 36.6431,
+      "lon": 138.1887,
+      "name": "長野駅"
+     },
+     {
+      "kind": "station",
+      "lat": 36.3426,
+      "lon": 138.6352,
+      "name": "軽井沢駅"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "rail",
+      "label": "直江津〜長野〜碓氷峠（1888〜1893年）",
+      "mode_label": "信越本線",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 37.1704,
+        "lon": 138.2423
+       },
+       {
+        "lat": 36.6431,
+        "lon": 138.1887
+       },
+       {
+        "lat": 36.4018,
+        "lon": 138.2489
+       },
+       {
+        "lat": 36.3426,
+        "lon": 138.6352
+       },
+       {
+        "lat": 36.3358,
+        "lon": 138.7357
+       }
+      ]
+     }
+    ],
+    "source_citation": "長野市誌・鉄道開通記録",
+    "source_ids": [
+     5
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "visual_type": "map_route",
+   "show_chapter_card": false,
+   "chapter_subtitle": "市制は10年遅れ、鉄道は14年遅れ——それでも松本が経済の要になった理由",
+   "subtitle_lines": [
+    "この対立の裏で、",
+    "先に近代交通を手にしたのは長野でした。",
+    "1888年5月1日、",
+    "日本海側の直江津と長野を結ぶ鉄道が開通し、",
+    "長野駅が開業します。",
+    "さらに1893年には碓氷峠を",
+    "越えて東京と直結しました。",
+    "長野は県庁と東京直通ルートを併せ持つ、",
+    "北信の行政拠点へと固まったのです。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "14年遅れた線路が逆転を生んだ",
+   "highlight_tokens": [
+    "1897年4月1日",
+    "2万9,285人",
+    "1907年5月1日",
+    "3万1,866人"
+   ],
+   "narration": "鉄道の開通を受けた長野は1897年4月1日、当時の人口約2万9,285人で長野県初の市制を施行します。一方の松本市が市制を施行したのは、10年遅れの1907年5月1日でした。ところが当時の人口を比べると、松本は3万1,866人と、10年前の長野を上回っていたのです。",
+   "scene_id": "s16",
+   "story_beat": "clue",
+   "visual_spec": {
+    "chart_data": {
+     "chart_type": "bar",
+     "items": [
+      {
+       "highlight": false,
+       "label": "長野市 1897年",
+       "note": "県内初の市制",
+       "value": 29285
+      },
+      {
+       "highlight": true,
+       "label": "松本市 1907年",
+       "note": "10年遅れだが人口上",
+       "value": 31866
+      }
+     ],
+     "title": "市制施行年と当時人口の比較",
+     "unit": "人"
+    },
+    "headline": "市制施行は長野が10年先行",
+    "image_caption": "長野市制（1897年4月）",
+    "image_query": "Nagano Station Meiji Taisho era old photo",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.44,
+     "lon": 138.08,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "secondary_image_caption": "松本市制（1907年5月）",
+    "secondary_image_query": "Matsumoto Station Nagano historic railway photo",
+    "source_citation": "長野市公式沿革・松本市公式沿革",
+    "source_ids": [
+     5,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "comparison_split",
+   "show_chapter_card": false,
+   "chapter_subtitle": "市制は10年遅れ、鉄道は14年遅れ——それでも松本が経済の要になった理由",
+   "subtitle_lines": [
+    "鉄道の開通を受けた長野は1897年4月1日、",
+    "当時の人口約2万9,",
+    "285人で長野県初の市制を施行します。",
+    "一方の松本市が市制を施行したのは、",
+    "10年遅れの1907年5月1日でした。",
+    "ところが当時の人口を比べると、松本は3万1,",
+    "866人と、10年前の長野を上回っていたのです。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "14年遅れた線路が逆転を生んだ",
+   "highlight_tokens": [
+    "1902年6月15日",
+    "篠ノ井線",
+    "1911年",
+    "中央本線",
+    "十字路"
+   ],
+   "narration": "松本に鉄道が開通したのは、長野より14年後の1902年6月15日。篠ノ井線の松本駅開業でした。同年12月に塩尻へ達し、1911年には中央本線が東京から名古屋まで全通します。こうして塩尻と松本は、北信と東京・中京圏を同時に結ぶ鉄道の十字路へと躍り出たのです。",
+   "scene_id": "s17",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "松本が東京・中京の十字路に",
+    "map_overlay": {
+     "banner_text": "1902年 篠ノ井線 → 1911年 中央本線全通",
+     "highlight_regions": [
+      {
+       "admin_level": "prefecture",
+       "label": "長野県",
+       "name": "長野県",
+       "show_label": false,
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 35.85,
+     "lon": 138.1,
+     "pitch": 0,
+     "zoom": 7
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 36.2308,
+      "lon": 137.9643,
+      "name": "松本"
+     },
+     {
+      "kind": "station",
+      "lat": 36.114,
+      "lon": 137.9481,
+      "name": "塩尻"
+     },
+     {
+      "kind": "city",
+      "lat": 35.6895,
+      "lon": 139.6917,
+      "name": "東京"
+     },
+     {
+      "kind": "city",
+      "lat": 35.1815,
+      "lon": 136.9066,
+      "name": "名古屋"
+     },
+     {
+      "kind": "station",
+      "lat": 36.6431,
+      "lon": 138.1887,
+      "name": "長野"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "東京方面（中央本線）",
+      "mode_label": "中央東線",
+      "waypoints": [
+       {
+        "lat": 35.6895,
+        "lon": 139.6917
+       },
+       {
+        "lat": 36.114,
+        "lon": 137.9481
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "名古屋方面（中央本線）",
+      "mode_label": "中央西線",
+      "waypoints": [
+       {
+        "lat": 35.1815,
+        "lon": 136.9066
+       },
+       {
+        "lat": 36.114,
+        "lon": 137.9481
+       }
+      ]
+     },
+     {
+      "kind": "rail",
+      "label": "篠ノ井線（長野方面）",
+      "mode_label": "1902年開通",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.114,
+        "lon": 137.9481
+       },
+       {
+        "lat": 36.2308,
+        "lon": 137.9643
+       },
+       {
+        "lat": 36.5772,
+        "lon": 138.138
+       },
+       {
+        "lat": 36.6431,
+        "lon": 138.1887
+       }
+      ]
+     }
+    ],
+    "source_citation": "JR・松本市史鉄道沿革・中央本線開通史",
+    "source_ids": [
+     5,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "visual_type": "map_vector_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "市制は10年遅れ、鉄道は14年遅れ——それでも松本が経済の要になった理由",
+   "subtitle_lines": [
+    "松本に鉄道が開通したのは、",
+    "長野より14年後の1902年6月15日。",
+    "篠ノ井線の松本駅開業でした。",
+    "同年12月に塩尻へ達し、",
+    "1911年には中央本線が",
+    "東京から名古屋まで全通します。",
+    "こうして塩尻と松本は、",
+    "北信と東京・中京圏を同時に",
+    "結ぶ鉄道の十字路へと躍り出たのです。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "14年遅れた線路が逆転を生んだ",
+   "highlight_tokens": [
+    "14年遅れ",
+    "生糸輸出",
+    "諏訪・岡谷"
+   ],
+   "narration": "つまり鉄道の14年遅れは、松本にとって単なる停滞ではありませんでした。北の長野が県庁と信越本線で東京と日本海を結ぶ行政の街になったのに対し、松本は別の役割を担います。日本の生糸輸出を支えた諏訪・岡谷と、東京・名古屋をつなぐ経済の要衝へと姿を変え始めたのです。",
+   "scene_id": "s18",
+   "story_beat": "twist",
+   "visual_spec": {
+    "diagram_callouts": [
+     {
+      "detail": "直江津・碓氷峠で東京と直結",
+      "highlight": false,
+      "label": "長野（1888年開業）"
+     },
+     {
+      "detail": "塩尻経由で東京・名古屋へ接続",
+      "highlight": true,
+      "label": "松本（1902年開業）"
+     },
+     {
+      "detail": "諏訪・岡谷の生糸地帯に隣接",
+      "highlight": true,
+      "label": "後背地の違い"
+     }
+    ],
+    "headline": "路線網が分けた2つの都市機能",
+    "illustration_prompt": "Clean documentary mechanism diagram contrasting Nagano basin in the north connected to the Japan Sea and Tokyo via Karuizawa as an administrative seat versus Matsumoto basin in the center connected to Suwa Okaya silk region, Tokyo and Nagoya crossroads, clean geometric editorial infographic style, no text or labels",
+    "illustration_style": "mechanism_map",
+    "image_caption": "北の行政軸（長野）と中央の産業交通軸（松本）",
+    "image_query": "Japan railway network Nagano Matsumoto Suwa map",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.23,
+     "lon": 138,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "media_kind": "illustration",
+    "source_citation": "日本銀行松本支店・長野市誌・松本市史",
+    "source_ids": [
+     4,
+     5,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "日本銀行松本支店「沿革・歴史」",
+      "publisher_or_institution": "日本銀行松本支店",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.boj.or.jp/"
+     },
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "visual_type": "illustration_diagram",
+   "show_chapter_card": false,
+   "chapter_subtitle": "市制は10年遅れ、鉄道は14年遅れ——それでも松本が経済の要になった理由",
+   "subtitle_lines": [
+    "つまり鉄道の14年遅れは、",
+    "松本にとって単なる停滞ではありませんでした。",
+    "北の長野が県庁と信越本線で東京と",
+    "日本海を結ぶ行政の街になったのに対し、",
+    "松本は別の役割を担います。",
+    "日本の生糸輸出を支えた諏訪・岡谷と、",
+    "東京・名古屋をつなぐ経済の",
+    "要衝へと姿を変え始めたのです。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "別解「長野一極集中説」を棄却する——日銀支店・第50連隊・旧制高校の集中",
+   "chapter_title": "県庁は長野、金と頭脳は松本へ",
+   "highlight_tokens": [
+    "一極集中",
+    "1914年7月1日",
+    "日本銀行",
+    "全国10番目"
+   ],
+   "narration": "県庁でも市制でも鉄道でも先行した長野に、県内機能がすべて集まっていったようにも見えますよね。しかし、もし本当に長野への一極集中が起きていたなら説明できない事実があります。1914年7月1日、日本銀行が全国10番目の支店を、長野ではなく松本に開設したのです。",
+   "scene_id": "s19",
+   "story_beat": "counter_argument",
+   "visual_spec": {
+    "headline": "県庁を失った松本は2番手か？",
+    "image_caption": "日本銀行松本支店（現・松本市丸の内）",
+    "image_query": "Bank of Japan Matsumoto Branch building Nagano",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.2363,
+     "lon": 137.969,
+     "pitch": 0,
+     "zoom": 15
+    },
+    "markers": [
+     {
+      "kind": "factory",
+      "lat": 36.2363,
+      "lon": 137.969,
+      "name": "日本銀行松本支店"
+     }
+    ],
+    "media_kind": "photo",
+    "source_citation": "日本銀行松本支店「沿革・歴史」",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "日本銀行松本支店「沿革・歴史」",
+      "publisher_or_institution": "日本銀行松本支店",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.boj.or.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "県庁でも市制でも鉄道でも先行した長野に、",
+    "県内機能がすべて集まっていったようにも見えますよね。",
+    "しかし、もし本当に長野への一極集中が",
+    "起きていたなら説明できない事実があります。",
+    "1914年7月1日、",
+    "日本銀行が全国10番目の支店を、",
+    "長野ではなく松本に開設したのです。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "県庁は長野、金と頭脳は松本へ",
+   "highlight_tokens": [
+    "全国32支店",
+    "生糸の産地",
+    "山梨県",
+    "1945年7月"
+   ],
+   "narration": "日本銀行の全国32支店の中でも、県庁所在地以外に置かれた支店は少数例にとどまります。日銀松本支店は当時の日本最大の輸出品だった生糸の産地、諏訪や岡谷、そして山梨県まで管轄しました。1945年7月に長野駐在員事務所ができるまで、北信の銀行も現金調達に松本へ通ったのです。",
+   "scene_id": "s20",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "全国10番目・非県庁所在地の支店",
+    "literature_card": {
+     "author_or_institution": "日本銀行松本支店",
+     "citation_text": "日本銀行松本支店「沿革・歴史」",
+     "commentary_focus": "生糸金融の要として松本を選んだ日銀",
+     "display_style": "quote_card",
+     "excerpt_quote": "大正3年（1914年）7月1日、全国10番目の支店として松本市本町3丁目に開設。製糸業が盛んな諏訪・岡谷地域や山梨県も管轄に含め、地域の金融供給を担った。",
+     "highlight_phrases": [
+      "全国10番目の支店",
+      "諏訪・岡谷",
+      "山梨県も管轄"
+     ],
+     "key_points": [
+      "県庁所在地以外では全国でも少数例",
+      "1945年まで北信も松本から現金調達"
+     ],
+     "page_or_section": "沿革・地域経済史",
+     "publication_year": "2024",
+     "source_category": "primary_document",
+     "source_title": "日本銀行松本支店「沿革・歴史」",
+     "source_url": "https://www.boj.or.jp/"
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.1,
+     "lon": 138.1,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "source_citation": "日本銀行松本支店「沿革・歴史」・長野事務所沿革",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "日本銀行松本支店「沿革・歴史」",
+      "publisher_or_institution": "日本銀行松本支店",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.boj.or.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "show_chapter_card": false,
+   "chapter_subtitle": "別解「長野一極集中説」を棄却する——日銀支店・第50連隊・旧制高校の集中",
+   "subtitle_lines": [
+    "日本銀行の全国32支店の中でも、",
+    "県庁所在地以外に置かれた支店は少数例にとどまります。",
+    "日銀松本支店は当時の日本最大の",
+    "輸出品だった生糸の産地、諏訪や岡谷、",
+    "そして山梨県まで管轄しました。",
+    "1945年7月に長野駐在員事務所ができるまで、",
+    "北信の銀行も現金調達に松本へ通ったのです。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "県庁は長野、金と頭脳は松本へ",
+   "highlight_tokens": [
+    "1908年",
+    "歩兵第50連隊",
+    "1919年",
+    "旧制松本高等学校"
+   ],
+   "narration": "松本に置かれた国家機関は日銀だけではありません。1908年には帝国陸軍歩兵第50連隊が松本へ転営し、軍都としての拠点が築かれました。さらに1919年には、地名を冠した官立の旧制高校として全国初の旧制松本高等学校が設立されます。こうして経済・軍事・教育の中枢が松本へ集中したのです。",
+   "scene_id": "s21",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "松本へ集まった軍と知の中枢",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.238,
+     "lon": 137.972,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "source_citation": "松本市史・信州大学沿革資料・日本銀行松本支店",
+    "source_ids": [
+     4,
+     6
+    ],
+    "timeline_events": [
+     {
+      "detail": "篠ノ井線で鉄道接続",
+      "highlight": false,
+      "title": "松本駅が開業",
+      "year": "1902年6月"
+     },
+     {
+      "detail": "軍都としての拠点化",
+      "highlight": true,
+      "title": "歩兵第50連隊転営",
+      "year": "1908年"
+     },
+     {
+      "detail": "東京〜名古屋が接続",
+      "highlight": false,
+      "title": "中央本線が全通",
+      "year": "1911年"
+     },
+     {
+      "detail": "全国10番目の支店",
+      "highlight": true,
+      "title": "日銀松本支店開設",
+      "year": "1914年7月"
+     },
+     {
+      "detail": "地名を冠した全国初",
+      "highlight": true,
+      "title": "旧制松本高校設立",
+      "year": "1919年"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "日本銀行松本支店「沿革・歴史」",
+      "publisher_or_institution": "日本銀行松本支店",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.boj.or.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "timeline",
+   "show_chapter_card": false,
+   "chapter_subtitle": "別解「長野一極集中説」を棄却する——日銀支店・第50連隊・旧制高校の集中",
+   "subtitle_lines": [
+    "松本に置かれた国家機関は日銀だけではありません。",
+    "1908年には帝国陸軍歩兵第50連隊が松本へ転営し、",
+    "軍都としての拠点が築かれました。",
+    "さらに1919年には、",
+    "地名を冠した官立の旧制高校として",
+    "全国初の旧制松本高等学校が設立されます。",
+    "こうして経済・軍事・教育の",
+    "中枢が松本へ集中したのです。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "県庁は長野、金と頭脳は松本へ",
+   "highlight_tokens": [
+    "1920年",
+    "3万7,308人",
+    "4万9,999人",
+    "約1.34倍"
+   ],
+   "narration": "冒頭でお見せした数字の謎が、ここでつながります。1920年の第1回国勢調査における当時市域の人口は、長野市3万7,308人に対し、松本市は4万9,999人。実に約1.34倍も松本が多く、「県庁は長野、経済と人口のトップは松本」という分担が成立していました。",
+   "scene_id": "s22",
+   "story_beat": "payoff",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "cyan",
+       "label": "人口差",
+       "text": "松本が12,691人上回る"
+      }
+     ],
+     "chart_type": "bar",
+     "items": [
+      {
+       "highlight": false,
+       "label": "長野市（面積9.05km²）",
+       "note": "県庁所在地",
+       "value": 37308
+      },
+      {
+       "highlight": true,
+       "label": "松本市（約1.34倍）",
+       "note": "日銀支店・連隊・旧制高校",
+       "value": 49999
+      }
+     ],
+     "subtitle": "当時の市域における確定人口",
+     "title": "1920年（大正9年）第1回国勢調査 人口",
+     "unit": "人",
+     "y_axis_label": "人口（人）"
+    },
+    "headline": "1920年国勢調査は松本が1.34倍",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.44,
+     "lon": 138.08,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "source_citation": "総務省統計局「大正9年国勢調査報告」",
+    "source_ids": [
+     1,
+     4,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "大正9年国勢調査報告（第1回国勢調査）",
+      "publisher_or_institution": "総務省統計局（旧内閣統計局）",
+      "year": "1920",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/"
+     },
+     {
+      "title": "日本銀行松本支店「沿革・歴史」",
+      "publisher_or_institution": "日本銀行松本支店",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.boj.or.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "別解「長野一極集中説」を棄却する——日銀支店・第50連隊・旧制高校の集中",
+   "subtitle_lines": [
+    "冒頭でお見せした数字の謎が、ここでつながります。",
+    "1920年の第1回国勢調査における当時市域の人口は、",
+    "長野市3万7,308人に対し、",
+    "松本市は4万9,999人。",
+    "実に約1.34倍も松本が多く、「県庁は長野、",
+    "経済と人口のトップは松本」と",
+    "いう分担が成立していました。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "県庁は長野、金と頭脳は松本へ",
+   "highlight_tokens": [
+    "2020年",
+    "9.05平方キロメートル",
+    "抜き去った"
+   ],
+   "narration": "しかし、今の地図を思い出してください。2020年の国勢調査では長野市約37.3万人、松本市約24.1万人と完全に逆転しています。1920年当時、わずか9.05平方キロメートルしかなかった長野市は、いつ、どのような方法で松本を抜き去ったのでしょうか。",
+   "scene_id": "s23",
+   "story_beat": "clue",
+   "visual_spec": {
+    "callout_label": "1920年旧長野市の面積",
+    "callout_value": "9.05km²",
+    "headline": "なぜ今は長野が13万人上なのか",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "現在の長野市（834.81km²）",
+       "name": "長野県長野市",
+       "prefecture": "長野県",
+       "show_label": true,
+       "style": "dashed_outline"
+      }
+     ]
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.6486,
+     "lon": 138.1942,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.6486,
+      "lon": 138.1942,
+      "name": "旧長野市中心部"
+     }
+    ],
+    "source_citation": "総務省統計局「令和2年国勢調査」「大正9年国勢調査」／長野市誌",
+    "source_ids": [
+     0,
+     1,
+     5
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・統計でみる市区町村のすがた）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "大正9年国勢調査報告（第1回国勢調査）",
+      "publisher_or_institution": "総務省統計局（旧内閣統計局）",
+      "year": "1920",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/"
+     },
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_standard",
+   "show_chapter_card": false,
+   "chapter_subtitle": "別解「長野一極集中説」を棄却する——日銀支店・第50連隊・旧制高校の集中",
+   "subtitle_lines": [
+    "しかし、今の地図を思い出してください。",
+    "2020年の国勢調査では長野市約37.3万人、",
+    "松本市約24.1万人と完全に逆転しています。",
+    "1920年当時、",
+    "わずか9.05平方キロメートルしかなかった長野市は、",
+    "いつ、どのような方法で松本を抜き去ったのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "新旧の境界を重ねて見えるアハ体験——1923年と1966年に消えた「松本の優位」",
+   "chapter_title": "境界線を動かした合併の地図",
+   "highlight_tokens": [
+    "1923年",
+    "4町村を編入",
+    "1925年"
+   ],
+   "narration": "逆転の第1幕は、第1回国勢調査からわずか3年後に訪れます。1923年、長野市は隣接する吉田町、芹田村、古牧村、三輪村の4町村を編入しました。これによって市街地の受け皿が一気に広がり、1925年の国勢調査で長野市はついに松本市の人口を上回ったのです。",
+   "scene_id": "s24",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "callout_label": "国勢調査で長野が松本を上回る",
+    "callout_value": "1925年",
+    "headline": "1923年 4町村編入で初の逆転",
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 36.655,
+     "lon": 138.205,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.6486,
+      "lon": 138.1942,
+      "name": "旧長野市中心"
+     },
+     {
+      "kind": "city",
+      "lat": 36.666,
+      "lon": 138.221,
+      "name": "吉田（北東）"
+     },
+     {
+      "kind": "city",
+      "lat": 36.642,
+      "lon": 138.21,
+      "name": "芹田・古牧・三輪"
+     }
+    ],
+    "source_citation": "長野市誌・総務省統計局 国勢調査推移統計",
+    "source_ids": [
+     1,
+     5
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "大正9年国勢調査報告（第1回国勢調査）",
+      "publisher_or_institution": "総務省統計局（旧内閣統計局）",
+      "year": "1920",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/"
+     },
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "visual_type": "map_elevation",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "逆転の第1幕は、",
+    "第1回国勢調査からわずか3年後に訪れます。",
+    "1923年、長野市は隣接する吉田町、芹田村、",
+    "古牧村、三輪村の4町村を編入しました。",
+    "これによって市街地の受け皿が一気に広がり、",
+    "1925年の国勢調査で長野市は",
+    "ついに松本市の人口を上回ったのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "境界線を動かした合併の地図",
+   "highlight_tokens": [
+    "1948年",
+    "分県案",
+    "浅井洌",
+    "『信濃の国』"
+   ],
+   "narration": "とはいえ、南北の対抗心が消えたわけではありません。戦後の1948年にも県議会で分県案をめぐり南北が対立し、議場が紛糾しました。そのとき傍聴席から、旧松本藩士族出身の浅井洌が作詞した『信濃の国』の合唱が起きたと記録されています。この曲が、ひとつの県として留まる象徴になったのです。",
+   "scene_id": "s25",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "1948年 分県議会と『信濃の国』",
+    "literature_card": {
+     "author_or_institution": "長野県",
+     "citation_text": "長野県議会史・長野県公式資料（1948年記録）",
+     "commentary_focus": "分県を踏みとどまらせた信州の一体感",
+     "display_style": "highlight_strip",
+     "excerpt_quote": "1948年（昭和23年）の長野県議会で分県案をめぐり南北が対立して議場が紛糾した際、傍聴席から唱歌『信濃の国』（浅井洌作詞・北村季晴作曲）の合唱が起きたと記録されている。",
+     "highlight_phrases": [
+      "分県案",
+      "南北が対立",
+      "『信濃の国』の合唱"
+     ],
+     "key_points": [
+      "戦後も続いた南北の分県論争",
+      "松本出身の浅井洌が作詞"
+     ],
+     "page_or_section": "戦後分県論議",
+     "publication_year": "2023",
+     "source_category": "official_record",
+     "source_title": "長野県議会史・長野県公式資料",
+     "source_url": "https://www.pref.nagano.lg.jp/"
+    },
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.44,
+     "lon": 138.08,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "source_citation": "長野県議会史・長野県公式資料",
+    "source_ids": [
+     3,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "長野県公式情報「長野県の誕生・県政のあゆみ」",
+      "publisher_or_institution": "長野県",
+      "year": "2023",
+      "category": "primary_document",
+      "url": "https://www.pref.nagano.lg.jp/"
+     },
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新旧の境界を重ねて見えるアハ体験——1923年と1966年に消えた「松本の優位」",
+   "subtitle_lines": [
+    "とはいえ、南北の対抗心が消えたわけではありません。",
+    "戦後の1948年にも県議会で",
+    "分県案をめぐり南北が対立し、",
+    "議場が紛糾しました。",
+    "そのとき傍聴席から、",
+    "旧松本藩士族出身の浅井洌が作詞した『信濃の国』の",
+    "合唱が起きたと記録されています。",
+    "この曲が、ひとつの県として留まる象徴になったのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "境界線を動かした合併の地図",
+   "highlight_tokens": [
+    "1966年10月16日",
+    "2市3町3村",
+    "約17.3万人",
+    "約26.9万人"
+   ],
+   "narration": "1960年代の空中写真に今の境界線と鉄道路線を重ねてみると——逆転の決め手が一目で浮かび上がります。1966年10月16日、旧長野市は篠ノ井市や松代町、川中島町など計2市3町3村で新設合併しました。これにより総人口は約17.3万人から一気に約26.9万人へ跳躍したのです。",
+   "scene_id": "s26",
+   "story_beat": "aha_reveal",
+   "visual_spec": {
+    "headline": "1966年 8市町村の大合併",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "合併後の長野市",
+       "name": "長野県長野市",
+       "prefecture": "長野県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ]
+    },
+    "map_style": "historical_aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 36.6,
+     "lon": 138.17,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.6486,
+      "lon": 138.1942,
+      "name": "旧長野市"
+     },
+     {
+      "kind": "station",
+      "lat": 36.5772,
+      "lon": 138.138,
+      "name": "篠ノ井"
+     },
+     {
+      "kind": "castle",
+      "lat": 36.5649,
+      "lon": 138.1961,
+      "name": "松代"
+     },
+     {
+      "kind": "city",
+      "lat": 36.5973,
+      "lon": 138.151,
+      "name": "川中島"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "rail",
+      "label": "1902年開通 篠ノ井線",
+      "mode_label": "南北結節",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.5446,
+        "lon": 138.1394
+       },
+       {
+        "lat": 36.5772,
+        "lon": 138.138
+       },
+       {
+        "lat": 36.6431,
+        "lon": 138.1887
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院（旧版空中写真）／長野市合併史・国勢調査",
+    "source_ids": [
+     0,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・統計でみる市区町村のすがた）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_historical_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新旧の境界を重ねて見えるアハ体験——1923年と1966年に消えた「松本の優位」",
+   "subtitle_lines": [
+    "1960年代の空中写真に今の境界線と鉄道路線を",
+    "重ねてみると——逆転の決め手が",
+    "一目で浮かび上がります。",
+    "1966年10月16日、",
+    "旧長野市は篠ノ井市や松代町、",
+    "川中島町など計2市3町3村で新設合併しました。",
+    "これにより総人口は約17.3万人から",
+    "一気に約26.9万人へ跳躍したのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "境界線を動かした合併の地図",
+   "highlight_tokens": [
+    "13万1,615人",
+    "ドーム球場およそ2.4杯分",
+    "境界線の再編"
+   ],
+   "narration": "第3章で見た通り、市制当時の人口は松本の方が上でした。しかし1923年の編入と1966年の大合併で、長野市は善光寺平一帯の人口を統合したのです。2020年の人口差は13万1,615人。収容5.5万人のドーム球場およそ2.4杯分の差が、境界線の再編から生まれました。",
+   "scene_id": "s27",
+   "story_beat": "payoff",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "yellow",
+       "label": "1966年大合併",
+       "text": "約9.6万人増で差を決定づける"
+      }
+     ],
+     "chart_type": "line",
+     "items": [
+      {
+       "highlight": false,
+       "label": "1920年 長野",
+       "note": "松本は5.00万人",
+       "value": 3.73
+      },
+      {
+       "highlight": false,
+       "label": "1966合併前",
+       "note": "篠ノ井等合流直前",
+       "value": 17.28
+      },
+      {
+       "highlight": true,
+       "label": "1970年 長野",
+       "note": "松本は約19.7万人",
+       "value": 27.5
+      },
+      {
+       "highlight": true,
+       "label": "1990年 長野",
+       "note": "松本は約22.4万人",
+       "value": 36.3
+      },
+      {
+       "highlight": true,
+       "label": "2020年 長野",
+       "note": "松本24.11万人",
+       "value": 37.28
+      }
+     ],
+     "subtitle": "国勢調査（各調査時点の市域）",
+     "title": "長野市の人口推移（1920〜2020年）",
+     "unit": "万人",
+     "x_axis_label": "国勢調査年",
+     "y_axis_label": "人口（万人）"
+    },
+    "headline": "100年間の人口推移が示す分岐点",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.44,
+     "lon": 138.08,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "source_citation": "総務省統計局「国勢調査」各年報・長野市合併史",
+    "source_ids": [
+     0,
+     1,
+     5,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・統計でみる市区町村のすがた）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "大正9年国勢調査報告（第1回国勢調査）",
+      "publisher_or_institution": "総務省統計局（旧内閣統計局）",
+      "year": "1920",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/"
+     },
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新旧の境界を重ねて見えるアハ体験——1923年と1966年に消えた「松本の優位」",
+   "subtitle_lines": [
+    "第3章で見た通り、",
+    "市制当時の人口は松本の方が上でした。",
+    "しかし1923年の編入と1966年の大合併で、",
+    "長野市は善光寺平一帯の人口を統合したのです。",
+    "2020年の人口差は13万1,615人。",
+    "収容5.5万人のドーム球場およそ2.4杯分の差が、",
+    "境界線の再編から生まれました。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "境界線を動かした合併の地図",
+   "highlight_tokens": [
+    "1.55倍",
+    "1万9,286人",
+    "1万5,292人",
+    "1.26倍差"
+   ],
+   "narration": "ここで一度、立ち止まって考えてみてください。人口で長野が1.55倍もの差をつけた現代でも、駅の1日乗客数は長野1万9,286人に対し松本1万5,292人で、1.26倍差に縮まります。この数字のからくりこそが、信州ならではの二極システムを解く鍵になります。",
+   "scene_id": "s28",
+   "story_beat": "rehook",
+   "visual_spec": {
+    "headline": "人口1.55倍差でも崩れぬ2極",
+    "map_style": "night_lights",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.35,
+     "lon": 138.08,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "night_lights": {
+     "comparison_stats": [
+      {
+       "accent_color": "amber",
+       "highlight": true,
+       "label": "人口比（長野 / 松本）",
+       "side": "left",
+       "subtext": "差 131,615人",
+       "value": "1.55倍"
+      },
+      {
+       "accent_color": "cyan",
+       "highlight": true,
+       "label": "駅乗車人員の比",
+       "side": "right",
+       "subtext": "長野19,286 vs 松本15,292",
+       "value": "1.26倍"
+      }
+     ],
+     "definition_note": "長野市 372,760人 / 松本市 241,145人（令和2年国勢調査）",
+     "dim_non_highlighted": true,
+     "eyebrow": "2020年 国勢調査 都市集積",
+     "featured_cities": [
+      {
+       "highlight": true,
+       "lat": 36.6486,
+       "lon": 138.1942,
+       "name": "長野市",
+       "note": "県庁・北陸新幹線",
+       "population_label": "37.3万人",
+       "reveal_order": 0,
+       "side": "right"
+      },
+      {
+       "highlight": true,
+       "lat": 36.238,
+       "lon": 137.972,
+       "name": "松本市",
+       "note": "日銀・信大本部",
+       "population_label": "24.1万人",
+       "reveal_order": 1,
+       "side": "left"
+      },
+      {
+       "highlight": false,
+       "lat": 36.4018,
+       "lon": 138.2489,
+       "name": "上田市",
+       "note": "繊維・東信",
+       "population_label": "15.4万人",
+       "reveal_order": 2,
+       "side": "right"
+      },
+      {
+       "highlight": false,
+       "lat": 35.5147,
+       "lon": 137.8219,
+       "name": "飯田市",
+       "note": "南信中心",
+       "population_label": "9.8万人",
+       "reveal_order": 3,
+       "side": "left"
+      }
+     ],
+     "highlight_prefectures": [
+      "長野県"
+     ],
+     "highlight_region_label": "長野県 2大都市圏",
+     "use_viirs_backdrop": true
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査」／JR東日本 2023年度",
+    "source_ids": [
+     0,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・統計でみる市区町村のすがた）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "各駅の乗車人員 2023年度ベスト100",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "visual_type": "map_night_lights",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新旧の境界を重ねて見えるアハ体験——1923年と1966年に消えた「松本の優位」",
+   "subtitle_lines": [
+    "ここで一度、立ち止まって考えてみてください。",
+    "人口で長野が1.55倍もの差をつけた現代でも、",
+    "駅の1日乗客数は長野1万9,",
+    "286人に対し松本1万5,292人で、",
+    "1.26倍差に縮まります。",
+    "この数字のからくりこそが、",
+    "信州ならではの二極システムを解く鍵になります。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_subtitle": "人口1.55倍差でも駅乗客は1.26倍差——「二極均衡システム」を他指標で測る",
+   "chapter_title": "信州ならではの二極均衡システム",
+   "highlight_tokens": [
+    "1949年",
+    "信州大学",
+    "松本市旭",
+    "分散"
+   ],
+   "narration": "戦後の制度設計でも、2つの街の役割は巧みに分けられました。1949年に新制の信州大学が発足した際、旧制松本高校などを母体に、大学本部と人文学部や理学部、医学部が松本市旭に置かれたのです。一方、教育と工学は長野、繊維は上田、農学は南箕輪村へ分散されました。",
+   "scene_id": "s29",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "1949年 信州大学の分散配置",
+    "map_overlay": {
+     "banner_text": "信州大学 4地区分散キャンパス（1949年〜）",
+     "highlight_regions": [
+      {
+       "admin_level": "prefecture",
+       "label": "長野県全域に分散",
+       "name": "長野県",
+       "show_label": false,
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.25,
+     "lon": 138.08,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.2498,
+      "lon": 137.9781,
+      "name": "松本（本部・人文・理・医）"
+     },
+     {
+      "kind": "city",
+      "lat": 36.64,
+      "lon": 138.188,
+      "name": "長野（教育・工）"
+     },
+     {
+      "kind": "factory",
+      "lat": 36.391,
+      "lon": 138.262,
+      "name": "上田（繊維）"
+     },
+     {
+      "kind": "city",
+      "lat": 35.8648,
+      "lon": 137.9317,
+      "name": "南箕輪（農）"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "長野キャンパス",
+      "mode_label": "教育・工学部",
+      "waypoints": [
+       {
+        "lat": 36.2498,
+        "lon": 137.9781
+       },
+       {
+        "lat": 36.64,
+        "lon": 138.188
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "上田キャンパス",
+      "mode_label": "繊維学部",
+      "waypoints": [
+       {
+        "lat": 36.2498,
+        "lon": 137.9781
+       },
+       {
+        "lat": 36.391,
+        "lon": 138.262
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "伊那キャンパス",
+      "mode_label": "農学部",
+      "waypoints": [
+       {
+        "lat": 36.2498,
+        "lon": 137.9781
+       },
+       {
+        "lat": 35.8648,
+        "lon": 137.9317
+       }
+      ]
+     }
+    ],
+    "source_citation": "信州大学公式概要・松本市史",
+    "source_ids": [
+     5,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "visual_type": "map_vector_compare",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "戦後の制度設計でも、",
+    "2つの街の役割は巧みに分けられました。",
+    "1949年に新制の信州大学が発足した際、",
+    "旧制松本高校などを母体に、",
+    "大学本部と人文学部や理学部、",
+    "医学部が松本市旭に置かれたのです。",
+    "一方、教育と工学は長野、繊維は上田、",
+    "農学は南箕輪村へ分散されました。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_title": "信州ならではの二極均衡システム",
+   "highlight_tokens": [
+    "長野事務所",
+    "支店",
+    "松本市丸の内",
+    "住み分け"
+   ],
+   "narration": "日本銀行の体制も、1914年の構図を現代まで引き継いでいます。県庁のある長野市は「長野事務所」にとどまる一方、「支店」は今も松本市丸の内に置かれたままです。県庁と出先機関は長野、日銀支店と大学本部は松本という住み分けが、現在まで息づいています。",
+   "scene_id": "s30",
+   "story_beat": "payoff",
+   "visual_spec": {
+    "headline": "今も続く日銀の逆転配置",
+    "image_caption": "長野＝日銀事務所・県庁",
+    "image_query": "Nagano City office district West Nagano",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.44,
+     "lon": 138.08,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "secondary_image_caption": "松本＝日銀松本支店・信大本部",
+    "secondary_image_query": "Bank of Japan Matsumoto Branch Marunouchi",
+    "source_citation": "日本銀行松本支店・長野事務所概要／信州大学公式概要",
+    "source_ids": [
+     4,
+     5,
+     6
+    ],
+    "timeline_events": [
+     {
+      "detail": "県庁・日銀事務所・教育工",
+      "highlight": false,
+      "title": "行政・県都軸",
+      "year": "長野市"
+     },
+     {
+      "detail": "日銀支店・信大本部・病院",
+      "highlight": true,
+      "title": "金融・学都軸",
+      "year": "松本市"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "日本銀行松本支店「沿革・歴史」",
+      "publisher_or_institution": "日本銀行松本支店",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.boj.or.jp/"
+     },
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "comparison_split",
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口1.55倍差でも駅乗客は1.26倍差——「二極均衡システム」を他指標で測る",
+   "subtitle_lines": [
+    "日本銀行の体制も、",
+    "1914年の構図を現代まで引き継いでいます。",
+    "県庁のある長野市は「長野事務所」にとどまる一方、",
+    "「支店」は今も松本市丸の内に置かれたままです。",
+    "県庁と出先機関は長野、",
+    "日銀支店と大学本部は松本という住み分けが、",
+    "現在まで息づいています。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_title": "信州ならではの二極均衡システム",
+   "highlight_tokens": [
+    "約1.6兆円",
+    "約1兆円",
+    "約1万7,800件",
+    "約1万2,450件"
+   ],
+   "narration": "経済統計を見ても、一方がもう一方を飲み込んだわけではありません。年間商品販売額は長野市が約1.6兆円、松本市が約1兆円規模で、県内の1位と2位を占めます。民営事業所数も長野約1万7,800件、松本約1万2,450件と、2つの都市がそれぞれの商圏を支えているのです。",
+   "scene_id": "s31",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "cyan",
+       "label": "合計30.4%",
+       "text": "2市で県内事業所の約3割を占める"
+      }
+     ],
+     "chart_type": "horizontal_bar",
+     "items": [
+      {
+       "highlight": false,
+       "label": "長野市（県内約17.9%）",
+       "note": "年間商品販売額 約1.6兆円",
+       "value": 17800
+      },
+      {
+       "highlight": true,
+       "label": "松本市（県内約12.5%）",
+       "note": "年間商品販売額 約1兆円",
+       "value": 12450
+      }
+     ],
+     "subtitle": "経済センサス／商業統計に基づく県内1・2位",
+     "title": "民営事業所数と商業規模の比較",
+     "unit": "件",
+     "x_axis_label": "民営事業所数（件）"
+    },
+    "headline": "商業・事業所でも両市が双璧",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.44,
+     "lon": 138.08,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "source_citation": "総務省・経済産業省「経済センサス」／商業統計",
+    "source_ids": [
+     0,
+     5,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・統計でみる市区町村のすがた）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口1.55倍差でも駅乗客は1.26倍差——「二極均衡システム」を他指標で測る",
+   "subtitle_lines": [
+    "経済統計を見ても、",
+    "一方がもう一方を飲み込んだわけではありません。",
+    "年間商品販売額は長野市が約1.6兆円、",
+    "松本市が約1兆円規模で、",
+    "県内の1位と2位を占めます。",
+    "民営事業所数も長野約1万7,800件、",
+    "松本約1万2,450件と、",
+    "2つの都市がそれぞれの商圏を支えているのです。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_title": "信州ならではの二極均衡システム",
+   "highlight_tokens": [
+    "1万9,286人",
+    "7,412人",
+    "1万5,292人",
+    "約79パーセント"
+   ],
+   "narration": "その均衡がもっとも表れるのが鉄道の乗客数です。JR東日本の2023年度1日平均乗車人員は、長野駅が1万9,286人、うち新幹線が7,412人でした。対する松本駅は1万5,292人で、長野駅の約79パーセントに達し、人口差以上に高い利用水準を保っています。",
+   "scene_id": "s32",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "callout_label": "長野駅に対する松本駅の乗客比",
+    "callout_value": "79%",
+    "headline": "駅乗客は1.26倍差に縮まる",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 36.35,
+     "lon": 138.15,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 36.6431,
+      "lon": 138.1887,
+      "name": "長野駅 19,286人"
+     },
+     {
+      "kind": "station",
+      "lat": 36.2308,
+      "lon": 137.9643,
+      "name": "松本駅 15,292人"
+     },
+     {
+      "kind": "station",
+      "lat": 36.114,
+      "lon": 137.9481,
+      "name": "塩尻駅"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "rail",
+      "label": "北陸新幹線（高崎〜長野）",
+      "mode_label": "新幹線軸",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.3219,
+        "lon": 139.0033
+       },
+       {
+        "lat": 36.3426,
+        "lon": 138.6352
+       },
+       {
+        "lat": 36.6431,
+        "lon": 138.1887
+       }
+      ]
+     },
+     {
+      "kind": "rail",
+      "label": "中央本線・篠ノ井線（塩尻〜松本〜長野）",
+      "mode_label": "特急・在来軸",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.0568,
+        "lon": 138.0445
+       },
+       {
+        "lat": 36.114,
+        "lon": 137.9481
+       },
+       {
+        "lat": 36.2308,
+        "lon": 137.9643
+       },
+       {
+        "lat": 36.6431,
+        "lon": 138.1887
+       }
+      ]
+     }
+    ],
+    "source_citation": "JR東日本「各駅の乗車人員（2023年度ベスト100）」",
+    "source_ids": [
+     7
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "各駅の乗車人員 2023年度ベスト100",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "visual_type": "map_route",
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口1.55倍差でも駅乗客は1.26倍差——「二極均衡システム」を他指標で測る",
+   "subtitle_lines": [
+    "その均衡がもっとも表れるのが鉄道の乗客数です。",
+    "JR東日本の2023年度1日平均乗車人員は、",
+    "長野駅が1万9,286人、うち新幹線が7,",
+    "412人でした。",
+    "対する松本駅は1万5,292人で、",
+    "長野駅の約79パーセントに達し、",
+    "人口差以上に高い利用水準を保っています。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_title": "信州ならではの二極均衡システム",
+   "highlight_tokens": [
+    "日本海・新幹線軸",
+    "中京・東京軸",
+    "二極均衡"
+   ],
+   "narration": "他県で県庁都市と経済都市が分かれる場合、多くは港湾や重工業などの特定産業で片方が突出します。しかし信州では、北の日本海・新幹線軸にある長野と、中央の中京・東京軸にある松本が、それぞれの盆地を背負います。異なる交通軸を束ねることで、独自の二極均衡を保ってきたのです。",
+   "scene_id": "s33",
+   "story_beat": "counter_argument",
+   "visual_spec": {
+    "diagram_callouts": [
+     {
+      "detail": "県庁・北陸新幹線・日本海軸",
+      "highlight": false,
+      "label": "北：長野盆地"
+     },
+     {
+      "detail": "日銀・信大本部・中央線中京軸",
+      "highlight": true,
+      "label": "中央：松本盆地"
+     },
+     {
+      "detail": "中信周辺からの強い通勤・通学圏",
+      "highlight": true,
+      "label": "105.8%の求心力"
+     }
+    ],
+    "headline": "日本海軸と中京軸の2極均衡",
+    "illustration_prompt": "Editorial geography diagram contrasting two complementary urban hubs in Nagano prefecture basins: northern administrative Shinkansen hub versus central commercial financial university hub connected across mountains, clean Japanese book-style vector infographic, no text or labels",
+    "illustration_style": "editorial_diagram",
+    "image_caption": "他県の分担型と異なる「独立2盆地の均衡」",
+    "image_query": "Nagano basin and Matsumoto basin geography diagram",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.44,
+     "lon": 138.08,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "media_kind": "illustration",
+    "source_citation": "総務省統計局／日本銀行松本支店／JR東日本",
+    "source_ids": [
+     0,
+     4,
+     5,
+     6,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・統計でみる市区町村のすがた）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "日本銀行松本支店「沿革・歴史」",
+      "publisher_or_institution": "日本銀行松本支店",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.boj.or.jp/"
+     },
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     },
+     {
+      "title": "各駅の乗車人員 2023年度ベスト100",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "visual_type": "illustration_diagram",
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口1.55倍差でも駅乗客は1.26倍差——「二極均衡システム」を他指標で測る",
+   "subtitle_lines": [
+    "他県で県庁都市と経済都市が分かれる場合、",
+    "多くは港湾や重工業などの特定産業で片方が突出します。",
+    "しかし信州では、北の日本海・新幹線軸にある長野と、",
+    "中央の中京・東京軸にある松本が、",
+    "それぞれの盆地を背負います。",
+    "異なる交通軸を束ねることで、",
+    "独自の二極均衡を保ってきたのです。"
+   ]
+  },
+  {
+   "chapter_no": 7,
+   "chapter_subtitle": "門前町×新幹線・県庁の長野と、城下町×日銀・学都の松本が今の風景に残した痕跡",
+   "chapter_title": "県都の長野、三ガク都の松本",
+   "highlight_tokens": [
+    "834.81平方キロメートル",
+    "978.47平方キロメートル",
+    "1.56倍",
+    "東京ドーム約690個分"
+   ],
+   "narration": "2020年国勢調査で市域の面積を比べると、別の逆転も見えてきます。長野市が834.81平方キロメートルで東京23区の約1.33倍なのに対し、松本市は県内最大の978.47平方キロメートル。東京23区の約1.56倍にあたり、人口集中地区の面積だけでも東京ドーム約690個分に広がります。",
+   "scene_id": "s34",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "callout_label": "東京23区の約1.56倍の市域",
+    "callout_value": "978.5km²",
+    "headline": "市域面積では松本が県内最大",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "松本市 978.47km²",
+       "name": "長野県松本市",
+       "prefecture": "長野県",
+       "show_label": true,
+       "style": "blue_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "長野市 834.81km²",
+       "name": "長野県長野市",
+       "prefecture": "長野県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 36.38,
+     "lon": 138.05,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.238,
+      "lon": 137.972,
+      "name": "松本市 978.47km²"
+     },
+     {
+      "kind": "city",
+      "lat": 36.6486,
+      "lon": 138.1942,
+      "name": "長野市 834.81km²"
+     }
+    ],
+    "source_citation": "総務省統計局「令和2年国勢調査」／松本市・長野市統計",
+    "source_ids": [
+     0,
+     6
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・統計でみる市区町村のすがた）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_elevation",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "2020年国勢調査で市域の面積を比べると、",
+    "別の逆転も見えてきます。",
+    "長野市が834.81平方キロメートルで",
+    "東京23区の約1.33倍なのに対し、",
+    "松本市は県内最大の978.47平方キロメートル。",
+    "東京23区の約1.56倍にあたり、",
+    "人口集中地区の面積だけでも",
+    "東京ドーム約690個分に広がります。"
+   ]
+  },
+  {
+   "chapter_no": 7,
+   "chapter_title": "県都の長野、三ガク都の松本",
+   "highlight_tokens": [
+    "西長野の県庁街",
+    "善光寺の表参道",
+    "松本城二の丸",
+    "旧制松本高校本館"
+   ],
+   "narration": "この歴史の積み重ねは、今の街並みにそのまま残っています。長野駅を出れば、北陸新幹線の高架の先に、1872年決定から続く西長野の県庁街と善光寺の表参道が延びます。一方の松本駅周辺では、筑摩県庁跡の松本城二の丸や日銀松本支店、旧制松本高校本館が徒歩圏に並ぶのです。",
+   "scene_id": "s35",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "歴史の記憶が重なる2つの駅前",
+    "image_caption": "旧制松本高校本館（現・あがたの森文化会館）",
+    "image_query": "Agata no Mori Bunka Kaikan former Matsumoto High School building",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.2323,
+     "lon": 137.9813,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 36.2323,
+      "lon": 137.9813,
+      "name": "旧制松本高校本館"
+     },
+     {
+      "kind": "castle",
+      "lat": 36.2387,
+      "lon": 137.9689,
+      "name": "松本城二の丸"
+     }
+    ],
+    "media_kind": "photo",
+    "source_citation": "松本市公式・文化庁・長野市誌・JR東日本",
+    "source_ids": [
+     5,
+     6,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     },
+     {
+      "title": "各駅の乗車人員 2023年度ベスト100",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "門前町×新幹線・県庁の長野と、城下町×日銀・学都の松本が今の風景に残した痕跡",
+   "subtitle_lines": [
+    "この歴史の積み重ねは、",
+    "今の街並みにそのまま残っています。",
+    "長野駅を出れば、北陸新幹線の高架の先に、",
+    "1872年決定から続く西長野の",
+    "県庁街と善光寺の表参道が延びます。",
+    "一方の松本駅周辺では、",
+    "筑摩県庁跡の松本城二の丸や日銀松本支店、",
+    "旧制松本高校本館が徒歩圏に並ぶのです。"
+   ]
+  },
+  {
+   "chapter_no": 7,
+   "chapter_title": "県都の長野、三ガク都の松本",
+   "highlight_tokens": [
+    "1993年3月",
+    "75.8キロ",
+    "長野自動車道",
+    "1997年",
+    "北陸新幹線"
+   ],
+   "narration": "かつて1890年に議員襲撃まで起きた約50キロ圏の2大都市。しかし1993年3月に岡谷ジャンクションから更埴ジャンクションまで75.8キロの長野自動車道が全通しました。さらに1997年に北陸新幹線が開業し、両市は約1時間圏で補い合う関係へと変わったのです。",
+   "scene_id": "s36",
+   "story_beat": "episode",
+   "visual_spec": {
+    "callout_label": "1993年全通の長野自動車道",
+    "callout_value": "75.8km",
+    "headline": "50km圏を結ぶ高速道と鉄道",
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": -25,
+     "bearing_start": 15,
+     "camera_motion": "orbit",
+     "lat": 36.38,
+     "lon": 138.07,
+     "pitch": 50,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.6486,
+      "lon": 138.1942,
+      "name": "長野市"
+     },
+     {
+      "kind": "station",
+      "lat": 36.5446,
+      "lon": 138.1394,
+      "name": "更埴JCT"
+     },
+     {
+      "kind": "city",
+      "lat": 36.238,
+      "lon": 137.972,
+      "name": "松本市"
+     },
+     {
+      "kind": "station",
+      "lat": 36.0528,
+      "lon": 138.0273,
+      "name": "岡谷JCT"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "road",
+      "label": "長野自動車道（75.8km）",
+      "mode_label": "1993年全通",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.0528,
+        "lon": 138.0273
+       },
+       {
+        "lat": 36.23,
+        "lon": 137.95
+       },
+       {
+        "lat": 36.5446,
+        "lon": 138.1394
+       }
+      ]
+     }
+    ],
+    "source_citation": "NEXCO東日本・JR東日本沿革・国土地理院",
+    "source_ids": [
+     2,
+     5,
+     6
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図・基盤地図情報（標高タイル・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "visual_type": "earth_3d",
+   "show_chapter_card": false,
+   "chapter_subtitle": "門前町×新幹線・県庁の長野と、城下町×日銀・学都の松本が今の風景に残した痕跡",
+   "subtitle_lines": [
+    "かつて1890年に議員襲撃まで",
+    "起きた約50キロ圏の2大都市。",
+    "しかし1993年3月に岡谷ジャンクションから",
+    "更埴ジャンクションまで75.8キロの",
+    "長野自動車道が全通しました。",
+    "さらに1997年に北陸新幹線が開業し、",
+    "両市は約1時間圏で補い合う関係へと変わったのです。"
+   ]
+  },
+  {
+   "chapter_no": 99,
+   "chapter_subtitle": "地図と歴史が示す二極の答え",
+   "chapter_title": "まとめ",
+   "highlight_tokens": [
+    "県庁のある街",
+    "中心の街",
+    "コメント欄"
+   ],
+   "narration": "あなたの住む県やよく行く地域にも、「県庁のある街」と「商業や大学・交通の中心の街」が別の都市に分かれている場所はありますか？実際に歩いて感じた街の雰囲気の違いがあれば、ぜひコメント欄で教えてください。",
+   "scene_id": "s37",
+   "story_beat": "viewer_question",
+   "visual_spec": {
+    "callout_label": "あなたの地域の街の分担を募集",
+    "callout_value": "コメントへ",
+    "headline": "あなたの街の「役割分担」は？",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.44,
+     "lon": 138.08,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.6486,
+      "lon": 138.1942,
+      "name": "長野市"
+     },
+     {
+      "kind": "city",
+      "lat": 36.238,
+      "lon": 137.972,
+      "name": "松本市"
+     }
+    ],
+    "source_citation": "総務省統計局「令和2年国勢調査」／長野県公式情報",
+    "source_ids": [
+     0,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・統計でみる市区町村のすがた）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "長野県公式情報「長野県の誕生・県政のあゆみ」",
+      "publisher_or_institution": "長野県",
+      "year": "2023",
+      "category": "primary_document",
+      "url": "https://www.pref.nagano.lg.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "visual_type": "map_standard",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "あなたの住む県やよく行く地域にも、",
+    "「県庁のある街」と「商業や大学・交通の中心の街」が",
+    "別の都市に分かれている場所はありますか？",
+    "実際に歩いて感じた街の雰囲気の違いがあれば、",
+    "ぜひコメント欄で教えてください。"
+   ]
+  },
+  {
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "highlight_tokens": [
+    "1876年",
+    "長野",
+    "松本",
+    "相補構造"
+   ],
+   "narration": "1876年の火災を機に北端へ定まった県庁と大合併の長野。そして中央本線や日銀支店、信州大学本部によって商都・学都を築いた松本。2つの街の分業は勝敗ではなく、南北2つの盆地が生んだ相補構造でした。こうして地形と歴史が重なり合い、現在の街の姿が形づくられました。",
+   "scene_id": "s38",
+   "story_beat": "conclusion",
+   "visual_spec": {
+    "callout_label": "県都・長野と商学都・松本",
+    "callout_value": "相補構造",
+    "headline": "2つの盆地が支えた信州の均衡",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "県都・長野",
+       "name": "長野県長野市",
+       "prefecture": "長野県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "商学都・松本",
+       "name": "長野県松本市",
+       "prefecture": "長野県",
+       "show_label": true,
+       "style": "blue_contour"
+      }
+     ]
+    },
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": -22,
+     "bearing_start": 20,
+     "camera_motion": "zoom_out",
+     "lat": 36.44,
+     "lon": 138.08,
+     "pitch": 48,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.6486,
+      "lon": 138.1942,
+      "name": "長野市（県都）"
+     },
+     {
+      "kind": "city",
+      "lat": 36.238,
+      "lon": 137.972,
+      "name": "松本市（商都・学都）"
+     }
+    ],
+    "source_citation": "国土地理院／総務省統計局／長野県／日本銀行松本支店／JR東日本",
+    "source_ids": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・統計でみる市区町村のすがた）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "大正9年国勢調査報告（第1回国勢調査）",
+      "publisher_or_institution": "総務省統計局（旧内閣統計局）",
+      "year": "1920",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/"
+     },
+     {
+      "title": "地理院地図・基盤地図情報（標高タイル・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "長野県公式情報「長野県の誕生・県政のあゆみ」",
+      "publisher_or_institution": "長野県",
+      "year": "2023",
+      "category": "primary_document",
+      "url": "https://www.pref.nagano.lg.jp/"
+     },
+     {
+      "title": "日本銀行松本支店「沿革・歴史」",
+      "publisher_or_institution": "日本銀行松本支店",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.boj.or.jp/"
+     },
+     {
+      "title": "長野市誌・長野市公式沿革",
+      "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+      "year": "2000",
+      "category": "local_history",
+      "url": "https://www.city.nagano.nagano.jp/"
+     },
+     {
+      "title": "松本市史・松本市公式沿革",
+      "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+      "year": "1997",
+      "category": "local_history",
+      "url": "https://www.city.matsumoto.nagano.jp/"
+     },
+     {
+      "title": "各駅の乗車人員 2023年度ベスト100",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成／行政界: 国土数値情報"
+   },
+   "visual_type": "earth_3d",
+   "show_chapter_card": false,
+   "chapter_subtitle": "地図と歴史が示す二極の答え",
+   "subtitle_lines": [
+    "1876年の火災を機に北端へ",
+    "定まった県庁と大合併の長野。",
+    "そして中央本線や日銀支店、",
+    "信州大学本部によって商都・学都を築いた松本。",
+    "2つの街の分業は勝敗ではなく、",
+    "南北2つの盆地が生んだ相補構造でした。",
+    "こうして地形と歴史が重なり合い、",
+    "現在の街の姿が形づくられました。"
+   ]
+  }
+ ],
+ "target_place": "長野市・松本市",
+ "theme_slug": "vs-02d036",
+ "video_title": "長野vs松本｜なぜ50kmで県庁と商都に分かれた？二極の正体"
+}

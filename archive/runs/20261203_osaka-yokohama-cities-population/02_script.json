@@ -1,0 +1,4363 @@
+{
+ "video_title": "横浜377万人、大阪275万人。日本第2の都市はなぜ抜かれた？ 市域と鉄道が分けた100万人",
+ "theme_slug": "osaka-yokohama-cities-population",
+ "target_place": "神奈川県横浜市",
+ "format_type": "versus_compare",
+ "featured_places": [
+  "大阪府大阪市",
+  "神奈川県横浜市"
+ ],
+ "map_center": {
+  "lat": 35,
+  "lon": 137.6,
+  "zoom": 6
+ },
+ "reading_overrides": [
+  {
+   "surface": "大大阪",
+   "reading": "だいおおさか",
+   "kind": "term"
+  },
+  {
+   "surface": "昼間人口",
+   "reading": "ちゅうかんじんこう",
+   "kind": "term"
+  },
+  {
+   "surface": "常住人口",
+   "reading": "じょうじゅうじんこう",
+   "kind": "term"
+  },
+  {
+   "surface": "上町台地",
+   "reading": "うえまちだいち",
+   "kind": "place"
+  },
+  {
+   "surface": "下末吉台地",
+   "reading": "しもすえよしだいち",
+   "kind": "place"
+  },
+  {
+   "surface": "多摩丘陵",
+   "reading": "たまきゅうりょう",
+   "kind": "place"
+  },
+  {
+   "surface": "谷戸",
+   "reading": "やと",
+   "kind": "term"
+  },
+  {
+   "surface": "砂州",
+   "reading": "さす",
+   "kind": "term"
+  },
+  {
+   "surface": "神奈川宿",
+   "reading": "かながわじゅく",
+   "kind": "place"
+  },
+  {
+   "surface": "東成郡",
+   "reading": "ひがしなりぐん",
+   "kind": "place"
+  },
+  {
+   "surface": "西成郡",
+   "reading": "にしなりぐん",
+   "kind": "place"
+  },
+  {
+   "surface": "保土ケ谷",
+   "reading": "ほどがや",
+   "kind": "place"
+  },
+  {
+   "surface": "磯子",
+   "reading": "いそご",
+   "kind": "place"
+  },
+  {
+   "surface": "關一",
+   "reading": "せきはじめ",
+   "kind": "person"
+  },
+  {
+   "surface": "飛鳥田一雄",
+   "reading": "あすかたいちお",
+   "kind": "person"
+  },
+  {
+   "surface": "御堂筋",
+   "reading": "みどうすじ",
+   "kind": "place"
+  },
+  {
+   "surface": "心斎橋",
+   "reading": "しんさいばし",
+   "kind": "place"
+  },
+  {
+   "surface": "難波",
+   "reading": "なんば",
+   "kind": "place"
+  },
+  {
+   "surface": "溝の口",
+   "reading": "みぞのくち",
+   "kind": "place"
+  },
+  {
+   "surface": "長津田",
+   "reading": "ながつた",
+   "kind": "place"
+  },
+  {
+   "surface": "伊勢佐木長者町",
+   "reading": "いせざきちょうじゃまち",
+   "kind": "place"
+  },
+  {
+   "surface": "上大岡",
+   "reading": "かみおおおか",
+   "kind": "place"
+  },
+  {
+   "surface": "港北ニュータウン",
+   "reading": "こうほくニュータウン",
+   "kind": "place"
+  },
+  {
+   "surface": "金沢地先",
+   "reading": "かなざわちさき",
+   "kind": "place"
+  },
+  {
+   "surface": "宅地開発要綱",
+   "reading": "たくちかいはつようこう",
+   "kind": "document"
+  },
+  {
+   "surface": "東大阪",
+   "reading": "ひがしおおさか",
+   "kind": "place"
+  },
+  {
+   "surface": "豊中",
+   "reading": "とよなか",
+   "kind": "place"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "cold_open",
+   "narration": "日本第2の都市、大阪。ところが人口は、横浜市の377万人に対して、大阪市は275万人。100万人以上も少ないんです。なぜでしょうか？",
+   "highlight_tokens": [
+    "日本第2の都市",
+    "377万人",
+    "275万人",
+    "100万人"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "第2の都市より多い横浜",
+    "callout_value": "約102万人",
+    "callout_label": "人口差（2020年）",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 35,
+     "lon": 137.6,
+     "zoom": 7,
+     "pitch": 52,
+     "bearing_start": -20,
+     "bearing_end": 15,
+     "camera_motion": "fly_in"
+    },
+    "markers": [
+     {
+      "name": "大阪市",
+      "lat": 34.6937,
+      "lon": 135.5023,
+      "kind": "city"
+     },
+     {
+      "name": "横浜市",
+      "lat": 35.4658,
+      "lon": 139.6223,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "総務省統計局「令和2年国勢調査」",
+    "source_ids": [
+     0,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "",
+   "subtitle_lines": [
+    "日本第2の都市、大阪。",
+    "ところが人口は、横浜市の377万人に対して、",
+    "大阪市は275万人。",
+    "100万人以上も少ないんです。",
+    "なぜでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "misconception",
+   "narration": "大阪の方が大都会のはず。横浜は、市が広いだけ。そう思いますよね。でも、広さだけでは、この差は説明がつかないんです。",
+   "highlight_tokens": [
+    "大都会",
+    "広いだけ",
+    "説明がつかない"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "大都会はどちら？",
+    "media_kind": "photo",
+    "image_query": "Umeda skyline Kita-ku Osaka",
+    "image_caption": "大阪・梅田のビル群",
+    "secondary_image_query": "Minato Mirai 21 skyline Nishi-ku Yokohama Kanagawa",
+    "secondary_image_caption": "横浜・みなとみらい21",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35,
+     "lon": 137.6,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "写真: Wikimedia Commons",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "",
+   "subtitle_lines": [
+    "大阪の方が大都会のはず。",
+    "横浜は、市が広いだけ。",
+    "そう思いますよね。",
+    "でも、広さだけでは、この差は説明がつかないんです。"
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "yardstick",
+   "narration": "1920年、最初の国勢調査では、大阪市は横浜市の約3倍でした。しかも、数え方を一つ変えると、大小はもう一度ひっくり返ります。",
+   "highlight_tokens": [
+    "1920年",
+    "約3倍",
+    "数え方",
+    "ひっくり返ります"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "100年前は約3倍の差",
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "1920年の人口",
+     "subtitle": "第1回国勢調査",
+     "unit": "人",
+     "y_axis_label": "人口",
+     "items": [
+      {
+       "label": "大阪市",
+       "value": 1252983,
+       "highlight": true
+      },
+      {
+       "label": "横浜市",
+       "value": 422938,
+       "highlight": false
+      }
+     ],
+     "footnote": "出典: 総務省統計局 国勢調査（1920年）"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35,
+     "lon": 137.6,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局「国勢調査」1920年",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "",
+   "subtitle_lines": [
+    "1920年、最初の国勢調査では、",
+    "大阪市は横浜市の約3倍でした。",
+    "しかも、数え方を一つ変えると、",
+    "大小はもう一度ひっくり返ります。"
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "clue",
+   "narration": "市の広さは、差をどこまで説明できるのか？ 横浜にだけ人が増え続けたのは、なぜか？ そして、昼の人口で数えると？",
+   "highlight_tokens": [
+    "市の広さ",
+    "横浜にだけ",
+    "昼の人口"
+   ],
+   "visual_type": "map_night_lights",
+   "visual_spec": {
+    "headline": "3つの手がかり",
+    "map_style": "night_lights",
+    "map_view": {
+     "lat": 35,
+     "lon": 137.6,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "night_lights": {
+     "eyebrow": "2020年 常住人口",
+     "highlight_prefectures": [
+      "大阪府",
+      "神奈川県"
+     ],
+     "highlight_region_label": "大阪府・神奈川県",
+     "dim_non_highlighted": true,
+     "use_viirs_backdrop": true,
+     "featured_cities": [
+      {
+       "name": "横浜市",
+       "lat": 35.4658,
+       "lon": 139.6223,
+       "population_label": "377.7万人",
+       "highlight": true,
+       "reveal_order": 1,
+       "side": "right"
+      },
+      {
+       "name": "大阪市",
+       "lat": 34.6937,
+       "lon": 135.5023,
+       "population_label": "275.2万人",
+       "highlight": true,
+       "reveal_order": 2,
+       "side": "left"
+      }
+     ],
+     "definition_note": "2020年国勢調査の常住人口",
+     "imagery_disclaimer": "人口・統計データに基づくイメージ表現"
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査」",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "",
+   "subtitle_lines": [
+    "市の広さは、差をどこまで説明できるのか？",
+    "横浜にだけ人が増え続けたのは、なぜか？",
+    "そして、昼の人口で数えると？"
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "chapter_title": "『第2の都市』は何の物差しだったのか",
+   "chapter_subtitle": "1925年に東京を抜いた大阪が、横浜に抜かれるまで",
+   "story_beat": "episode",
+   "narration": "1925年、大正14年の国勢調査です。大阪市の人口は、約211万人に達しました。同じ年の東京市は、約200万人。大阪は、日本で最も人口の多い市になったんです。大大阪と呼ばれたのは、この時代です。第2どころか、人口では日本一でした。",
+   "highlight_tokens": [
+    "1925年",
+    "約211万人",
+    "約200万人",
+    "大大阪",
+    "日本一"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "1925年の大大阪",
+    "media_kind": "archive",
+    "image_query": "Osaka city map 1925 Taisho",
+    "image_caption": "市域拡張後の大阪市街図（大正期）",
+    "document_meta": {
+     "title": "大阪市街全図（市域拡張後）",
+     "publisher": "国立国会図書館デジタルコレクション",
+     "year": "1925",
+     "document_type": "old_map"
+    },
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.6937,
+     "lon": 135.5023,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局「国勢調査」1925年／国立国会図書館デジタルコレクション",
+    "source_ids": [
+     0,
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "国立国会図書館デジタルコレクション（大阪市・横浜市の旧統計書、古地図、市政関係資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1889〜1970",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1925年、大正14年の国勢調査です。",
+    "大阪市の人口は、約211万人に達しました。",
+    "同じ年の東京市は、約200万人。",
+    "大阪は、日本で最も人口の多い市になったんです。",
+    "大大阪と呼ばれたのは、この時代です。",
+    "第2どころか、人口では日本一でした。"
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "chapter_title": "『第2の都市』は何の物差しだったのか",
+   "story_beat": "evidence",
+   "narration": "ところが、その後の国勢調査を並べると、大阪市の線は思わぬ形を描きます。戦争で一度大きく落ち込み、戦後に持ち直したあと、1965年の約316万人で頭打ち。そこから、線は下り始めます。同じころ、横浜市は、角度を上げて伸びていました。下る線と、上る線。どこかで交わるはずです。",
+   "highlight_tokens": [
+    "1965年",
+    "約316万人",
+    "頭打ち",
+    "下る線と、上る線"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "大阪市の人口の推移",
+    "chart_data": {
+     "chart_type": "line",
+     "title": "大阪市の人口",
+     "subtitle": "国勢調査 1920〜2020年",
+     "unit": "人",
+     "x_axis_label": "調査年",
+     "y_axis_label": "人口",
+     "items": [
+      {
+       "label": "1920",
+       "value": 1252983,
+       "highlight": false
+      },
+      {
+       "label": "1925",
+       "value": 2114804,
+       "highlight": false
+      },
+      {
+       "label": "1940",
+       "value": 3252340,
+       "highlight": false
+      },
+      {
+       "label": "1950",
+       "value": 1956136,
+       "highlight": false
+      },
+      {
+       "label": "1965",
+       "value": 3156222,
+       "highlight": true,
+       "note": "戦後の頂点"
+      },
+      {
+       "label": "1980",
+       "value": 2648180,
+       "highlight": false
+      },
+      {
+       "label": "2000",
+       "value": 2598774,
+       "highlight": false
+      },
+      {
+       "label": "2020",
+       "value": 2752412,
+       "highlight": false
+      }
+     ],
+     "annotations": [
+      {
+       "label": "1965年",
+       "text": "戦後の頂点 約316万人",
+       "color": "yellow"
+      }
+     ],
+     "footnote": "各年の市域による人口。出典: 総務省統計局 国勢調査"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.6937,
+     "lon": 135.5023,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局「国勢調査」時系列データ",
+    "source_ids": [
+     0,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "大阪市統計書／新修大阪市史",
+      "publisher_or_institution": "大阪市／大阪市立中央図書館",
+      "year": "1889〜現在",
+      "category": "local_history",
+      "url": "https://www.oml.city.osaka.lg.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1925年に東京を抜いた大阪が、横浜に抜かれるまで",
+   "subtitle_lines": [
+    "ところが、その後の国勢調査を並べると、",
+    "大阪市の線は思わぬ形を描きます。",
+    "戦争で一度大きく落ち込み、",
+    "戦後に持ち直したあと、",
+    "1965年の約316万人で頭打ち。",
+    "そこから、線は下り始めます。",
+    "同じころ、横浜市は、角度を上げて伸びていました。",
+    "下る線と、上る線。",
+    "どこかで交わるはずです。"
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "chapter_title": "『第2の都市』は何の物差しだったのか",
+   "story_beat": "twist",
+   "narration": "交わるのは、1975年から1980年の間です。1975年は、大阪約278万人、横浜約262万人。5年後の1980年は、横浜約277万人、大阪約265万人。たった5年で、順位が入れ替わりました。国勢調査の上では、それから40年以上、横浜が上にいます。",
+   "highlight_tokens": [
+    "1975年",
+    "1980年",
+    "たった5年",
+    "40年以上"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "5年で順位が逆転",
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "1975年と1980年の人口",
+     "subtitle": "国勢調査",
+     "unit": "人",
+     "y_axis_label": "人口",
+     "items": [
+      {
+       "label": "1975 大阪市",
+       "value": 2778987,
+       "highlight": false
+      },
+      {
+       "label": "1975 横浜市",
+       "value": 2621771,
+       "highlight": false
+      },
+      {
+       "label": "1980 大阪市",
+       "value": 2648180,
+       "highlight": false
+      },
+      {
+       "label": "1980 横浜市",
+       "value": 2773674,
+       "highlight": true
+      }
+     ],
+     "annotations": [
+      {
+       "label": "1980年",
+       "text": "横浜市が上に",
+       "color": "red"
+      }
+     ],
+     "footnote": "出典: 総務省統計局 国勢調査"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35,
+     "lon": 137.6,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局「国勢調査」1975年・1980年",
+    "source_ids": [
+     0,
+     6,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "横浜市統計ポータルサイト",
+      "publisher_or_institution": "横浜市",
+      "year": "1889〜現在",
+      "category": "statistics",
+      "url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/"
+     },
+     {
+      "title": "大阪市統計書／新修大阪市史",
+      "publisher_or_institution": "大阪市／大阪市立中央図書館",
+      "year": "1889〜現在",
+      "category": "local_history",
+      "url": "https://www.oml.city.osaka.lg.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1925年に東京を抜いた大阪が、横浜に抜かれるまで",
+   "subtitle_lines": [
+    "交わるのは、1975年から1980年の間です。",
+    "1975年は、大阪約278万人、横浜約262万人。",
+    "5年後の1980年は、横浜約277万人、",
+    "大阪約265万人。",
+    "たった5年で、順位が入れ替わりました。",
+    "国勢調査の上では、それから40年以上、",
+    "横浜が上にいます。"
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "chapter_title": "『第2の都市』は何の物差しだったのか",
+   "story_beat": "scale_compare",
+   "narration": "そして2020年。横浜市は約377万7千人、大阪市は約275万2千人。差は約102万5千人です。東京ドームの観客を約5万5千人とすると、およそ19杯分。では、この100万人の差は、横浜が大阪より広いから、というだけなのでしょうか？",
+   "highlight_tokens": [
+    "2020年",
+    "約102万5千人",
+    "東京ドーム",
+    "19杯分"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "差は東京ドーム19杯分",
+    "callout_value": "102.5万人",
+    "callout_label": "横浜−大阪の差",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35,
+     "lon": 137.6,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "大阪市",
+      "lat": 34.6937,
+      "lon": 135.5023,
+      "kind": "city"
+     },
+     {
+      "name": "横浜市",
+      "lat": 35.4658,
+      "lon": 139.6223,
+      "kind": "city"
+     }
+    ],
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "大阪市",
+       "prefecture": "大阪府",
+       "admin_level": "municipality",
+       "style": "amber_glow",
+       "label": "大阪市 275.2万人",
+       "show_label": true
+      },
+      {
+       "name": "横浜市",
+       "prefecture": "神奈川県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "横浜市 377.7万人",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査」／国土交通省 国土数値情報（行政区域）",
+    "source_ids": [
+     0,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "国土数値情報（行政区域・鉄道）",
+      "publisher_or_institution": "国土交通省",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1925年に東京を抜いた大阪が、横浜に抜かれるまで",
+   "subtitle_lines": [
+    "そして2020年。",
+    "横浜市は約377万7千人、大阪市は約275万2千人。",
+    "差は約102万5千人です。",
+    "東京ドームの観客を約5万5千人とすると、",
+    "およそ19杯分。",
+    "では、この100万人の差は、",
+    "横浜が大阪より広いから、",
+    "というだけなのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "chapter_title": "面積2倍という通説",
+   "chapter_subtitle": "横浜が広いから多いのか、色別標高図で確かめる",
+   "story_beat": "misconception",
+   "narration": "よく聞く説明があります。横浜市は、面積が大阪市の約2倍。だから人口も多い、というものです。確かめてみます。大阪市は約225平方キロ。横浜市は約438平方キロ。たしかに、約1.9倍の広さがあります。ここまでは、通説のとおりです。",
+   "highlight_tokens": [
+    "約2倍",
+    "約225平方キロ",
+    "約438平方キロ",
+    "約1.9倍"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "面積は約1.9倍",
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "市の面積",
+     "subtitle": "2020年",
+     "unit": "km²",
+     "y_axis_label": "面積",
+     "items": [
+      {
+       "label": "大阪市",
+       "value": 225.21,
+       "highlight": false
+      },
+      {
+       "label": "横浜市",
+       "value": 437.56,
+       "highlight": true
+      },
+      {
+       "label": "山手線の内側",
+       "value": 63,
+       "highlight": false,
+       "dashed": true,
+       "note": "参考"
+      }
+     ],
+     "footnote": "出典: 国土地理院 全国都道府県市区町村別面積調"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35,
+     "lon": 137.6,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "国土地理院「全国都道府県市区町村別面積調」2020年",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "よく聞く説明があります。",
+    "横浜市は、面積が大阪市の約2倍。",
+    "だから人口も多い、というものです。",
+    "確かめてみます。",
+    "大阪市は約225平方キロ。",
+    "横浜市は約438平方キロ。",
+    "たしかに、約1.9倍の広さがあります。",
+    "ここまでは、通説のとおりです。"
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "chapter_title": "面積2倍という通説",
+   "story_beat": "scale_compare",
+   "narration": "身近な物差しに置き換えます。山手線の内側は、約63平方キロ。大阪市は、そのおよそ3.6個分です。標高で色分けすると、大阪市のほとんどは、標高数メートルの低地。盛り上がるのは、市の中央を南北に延びる上町台地だけです。平らな土地に、市街がすき間なく続いています。",
+   "highlight_tokens": [
+    "約63平方キロ",
+    "3.6個分",
+    "低地",
+    "上町台地"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "大阪市はほぼ平野",
+    "callout_value": "約3.6個分",
+    "callout_label": "山手線内側との比",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 34.68,
+     "lon": 135.5,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "markers": [
+     {
+      "name": "上町台地（大阪城）",
+      "lat": 34.6873,
+      "lon": 135.5259,
+      "kind": "castle"
+     },
+     {
+      "name": "大阪港",
+      "lat": 34.654,
+      "lon": 135.431,
+      "kind": "port"
+     }
+    ],
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "大阪市",
+       "prefecture": "大阪府",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "大阪市 約225km²",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "国土地理院 地理院地図（色別標高図）／面積調",
+    "source_ids": [
+     1,
+     2,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     },
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国土数値情報（行政区域・鉄道）",
+      "publisher_or_institution": "国土交通省",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "横浜が広いから多いのか、色別標高図で確かめる",
+   "subtitle_lines": [
+    "身近な物差しに置き換えます。",
+    "山手線の内側は、約63平方キロ。",
+    "大阪市は、そのおよそ3.6個分です。",
+    "標高で色分けすると、大阪市のほとんどは、",
+    "標高数メートルの低地。",
+    "盛り上がるのは、",
+    "市の中央を南北に延びる上町台地だけです。",
+    "平らな土地に、市街がすき間なく続いています。"
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "chapter_title": "面積2倍という通説",
+   "story_beat": "evidence",
+   "narration": "横浜市は、山手線の内側の約7個分。ただし、中身が違います。港から北西の丘陵へ断面を切ると、線はのこぎりの歯のように上下します。下末吉台地と多摩丘陵に、谷戸と呼ばれる細い谷が、いくつも刻まれているからです。広い市域の多くは、もともと坂と谷の土地でした。",
+   "highlight_tokens": [
+    "約7個分",
+    "下末吉台地",
+    "多摩丘陵",
+    "谷戸"
+   ],
+   "visual_type": "terrain_profile",
+   "visual_spec": {
+    "headline": "横浜は坂と谷の市",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 35.5,
+     "lon": 139.58,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "routes": [
+     {
+      "label": "断面線（港→北西の丘陵）",
+      "kind": "road",
+      "mode_label": "断面",
+      "waypoints": [
+       {
+        "lat": 35.4517,
+        "lon": 139.6476
+       },
+       {
+        "lat": 35.507,
+        "lon": 139.6176
+       },
+       {
+        "lat": 35.543,
+        "lon": 139.517
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "大さん橋",
+      "lat": 35.4517,
+      "lon": 139.6476,
+      "kind": "port"
+     },
+     {
+      "name": "新横浜",
+      "lat": 35.507,
+      "lon": 139.6176,
+      "kind": "station"
+     },
+     {
+      "name": "青葉台",
+      "lat": 35.543,
+      "lon": 139.517,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 地理院地図（陰影起伏図・標高タイル）",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "横浜が広いから多いのか、色別標高図で確かめる",
+   "subtitle_lines": [
+    "横浜市は、山手線の内側の約7個分。",
+    "ただし、中身が違います。",
+    "港から北西の丘陵へ断面を切ると、",
+    "線はのこぎりの歯のように上下します。",
+    "下末吉台地と多摩丘陵に、",
+    "谷戸と呼ばれる細い谷が、",
+    "いくつも刻まれているからです。",
+    "広い市域の多くは、もともと坂と谷の土地でした。"
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "chapter_title": "面積2倍という通説",
+   "story_beat": "twist",
+   "narration": "では、人口を面積で割ってみます。1平方キロあたり、大阪市は約1万2千2百人。横浜市は約8千6百人。人口密度では、大阪が約1.4倍、上なんです。冒頭で予告した逆転の1つ目が、ここで起きました。面積は約1.9倍なのに、人口は約1.4倍にとどまる。広さだけでは、説明が合いません。",
+   "highlight_tokens": [
+    "人口密度",
+    "約1万2千2百人",
+    "約8千6百人",
+    "約1.4倍",
+    "逆転"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "密度では大阪が上",
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "人口密度",
+     "subtitle": "2020年人口÷面積",
+     "unit": "人/km²",
+     "y_axis_label": "1km²あたりの人口",
+     "items": [
+      {
+       "label": "大阪市",
+       "value": 12222,
+       "highlight": true
+      },
+      {
+       "label": "横浜市",
+       "value": 8633,
+       "highlight": false
+      }
+     ],
+     "annotations": [
+      {
+       "label": "大阪市",
+       "text": "横浜市の約1.4倍",
+       "color": "yellow"
+      }
+     ],
+     "footnote": "国勢調査人口と面積調から算出"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35,
+     "lon": 137.6,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査」・国土地理院「面積調」から算出",
+    "source_ids": [
+     0,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "横浜が広いから多いのか、色別標高図で確かめる",
+   "subtitle_lines": [
+    "では、人口を面積で割ってみます。",
+    "1平方キロあたり、大阪市は約1万2千2百人。",
+    "横浜市は約8千6百人。",
+    "人口密度では、大阪が約1.4倍、上なんです。",
+    "冒頭で予告した逆転の1つ目が、ここで起きました。",
+    "面積は約1.9倍なのに、人口は約1.4倍にとどまる。",
+    "広さだけでは、説明が合いません。"
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 2,
+   "chapter_title": "面積2倍という通説",
+   "story_beat": "rehook",
+   "narration": "ところが、ここで新しい謎が生まれます。密度では負けている横浜が、なぜ100万人も多いのか？100年前には、大阪の3分の1しかなかった港町です。その100万人は、いつ、どこからやって来たのでしょうか？",
+   "highlight_tokens": [
+    "新しい謎",
+    "100万人",
+    "3分の1"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "100万人はどこから",
+    "callout_value": "約100万人",
+    "callout_label": "横浜が多い分",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 35.5,
+     "lon": 139.58,
+     "zoom": 10,
+     "pitch": 55,
+     "bearing_start": 10,
+     "bearing_end": 45,
+     "camera_motion": "orbit"
+    },
+    "markers": [
+     {
+      "name": "横浜駅",
+      "lat": 35.4658,
+      "lon": 139.6223,
+      "kind": "station"
+     }
+    ],
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "横浜市",
+       "prefecture": "神奈川県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "横浜市",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "国土地理院 地理院地図（標高タイル）／令和2年国勢調査",
+    "source_ids": [
+     0,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "横浜が広いから多いのか、色別標高図で確かめる",
+   "subtitle_lines": [
+    "ところが、ここで新しい謎が生まれます。",
+    "密度では負けている横浜が、なぜ100万人も多いのか？",
+    "100年前には、大阪の3分の1しかなかった港町です。",
+    "その100万人は、いつ、",
+    "どこからやって来たのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "chapter_title": "起点：1920年に3分の1だった港町",
+   "chapter_subtitle": "1859年の開港と、1889年に同じ日に生まれた2つの市",
+   "story_beat": "episode",
+   "narration": "1859年、安政6年。幕府は、東海道の神奈川宿ではなく、入り江を隔てた対岸の横浜村に、開港場を設けました。当時の横浜村は、海に突き出た砂州の上の、小さな村です。のちに377万人が暮らす市は、この一点から始まりました。",
+   "highlight_tokens": [
+    "1859年",
+    "神奈川宿",
+    "横浜村",
+    "砂州"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "1859年 横浜村の開港",
+    "media_kind": "archive",
+    "image_query": "Yokohama port opening map 1859 Kanagawa",
+    "image_caption": "開港期の横浜を描いた絵図",
+    "document_meta": {
+     "title": "開港期の横浜村周辺の絵図",
+     "publisher": "国立国会図書館デジタルコレクション",
+     "year": "1859年頃",
+     "document_type": "old_map"
+    },
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.4517,
+     "lon": 139.6476,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "横浜開港資料館／国立国会図書館デジタルコレクション",
+    "source_ids": [
+     5,
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "横浜開港資料館 所蔵資料・展示解説",
+      "publisher_or_institution": "横浜開港資料館",
+      "year": "1859〜1930",
+      "category": "local_history",
+      "url": "https://www.kaikou.city.yokohama.lg.jp/"
+     },
+     {
+      "title": "国立国会図書館デジタルコレクション（大阪市・横浜市の旧統計書、古地図、市政関係資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1889〜1970",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1859年、安政6年。",
+    "幕府は、東海道の神奈川宿ではなく、",
+    "入り江を隔てた対岸の横浜村に、",
+    "開港場を設けました。",
+    "当時の横浜村は、海に突き出た砂州の上の、",
+    "小さな村です。",
+    "のちに377万人が暮らす市は、",
+    "この一点から始まりました。"
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "chapter_title": "起点：1920年に3分の1だった港町",
+   "story_beat": "evidence",
+   "narration": "それから30年。1889年4月1日、市制が施行されました。この日、大阪と横浜は、同じ日に市になります。片や、江戸時代から天下の台所と呼ばれた商都。片や、開港から30年の港町。1920年の最初の国勢調査で、横浜は約42万人、大阪は約125万人。3倍の差からの出発でした。",
+   "highlight_tokens": [
+    "1889年4月1日",
+    "同じ日",
+    "天下の台所",
+    "約42万人",
+    "約125万人"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "同じ日に生まれた2市",
+    "literature_card": {
+     "source_title": "市制（明治21年法律第1号）",
+     "author_or_institution": "内閣官報局（国立国会図書館所蔵）",
+     "publication_year": "1888",
+     "source_category": "primary_document",
+     "excerpt_quote": "第一條 此法律ハ市街地ニシテ郡ノ區域ニ屬セス別ニ一市ヲ成スノ地ニ施行スルモノトス",
+     "highlight_phrases": [
+      "市街地",
+      "一市ヲ成ス"
+     ],
+     "key_points": [
+      "1889年4月1日 施行",
+      "大阪・横浜とも同日に市制"
+     ],
+     "commentary_focus": "同じ日に生まれた2つの市",
+     "citation_text": "市制（明治21年法律第1号）第1条",
+     "display_style": "paper_excerpt",
+     "page_or_section": "第1条",
+     "source_url": "https://dl.ndl.go.jp/"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35,
+     "lon": 137.6,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "市制（明治21年法律第1号）／総務省統計局「国勢調査」1920年",
+    "source_ids": [
+     8,
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション（大阪市・横浜市の旧統計書、古地図、市政関係資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1889〜1970",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1859年の開港と、1889年に同じ日に生まれた2つの市",
+   "subtitle_lines": [
+    "それから30年。",
+    "1889年4月1日、市制が施行されました。",
+    "この日、大阪と横浜は、同じ日に市になります。",
+    "片や、江戸時代から天下の台所と呼ばれた商都。",
+    "片や、開港から30年の港町。",
+    "1920年の最初の国勢調査で、",
+    "横浜は約42万人、大阪は約125万人。",
+    "3倍の差からの出発でした。"
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "chapter_title": "起点：1920年に3分の1だった港町",
+   "story_beat": "episode",
+   "narration": "1923年9月1日、関東大震災。横浜は、揺れと、そのあとの火災で、市街の大半を失いました。港の岸壁も崩れています。開港から60年あまりで積み上げた街が、わずかな間に焼けたんです。ところが横浜は、この壊滅のあと、市の形そのものを変えていきます。",
+   "highlight_tokens": [
+    "1923年9月1日",
+    "関東大震災",
+    "市街の大半"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "1923年 震災の横浜",
+    "media_kind": "photo",
+    "image_query": "Great Kanto earthquake damage Yokohama 1923 Kanagawa",
+    "image_caption": "関東大震災後の横浜市街（1923年）",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.4437,
+     "lon": 139.638,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "写真: Wikimedia Commons（パブリックドメイン）／横浜開港資料館",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "横浜開港資料館 所蔵資料・展示解説",
+      "publisher_or_institution": "横浜開港資料館",
+      "year": "1859〜1930",
+      "category": "local_history",
+      "url": "https://www.kaikou.city.yokohama.lg.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1859年の開港と、1889年に同じ日に生まれた2つの市",
+   "subtitle_lines": [
+    "1923年9月1日、関東大震災。",
+    "横浜は、揺れと、そのあとの火災で、",
+    "市街の大半を失いました。",
+    "港の岸壁も崩れています。",
+    "開港から60年あまりで積み上げた街が、",
+    "わずかな間に焼けたんです。",
+    "ところが横浜は、この壊滅のあと、",
+    "市の形そのものを変えていきます。"
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "chapter_title": "起点：1920年に3分の1だった港町",
+   "story_beat": "evidence",
+   "narration": "1927年、横浜市は周りの町や村を編入し、区制を敷きます。鶴見、神奈川、中、保土ケ谷、磯子の5区です。港の街から、丘陵まで含む市へ。枠を大きく広げての再出発でした。一方、出発点で3倍近く大きかった大阪は、いつ、追われる側に回ったのでしょうか？",
+   "highlight_tokens": [
+    "1927年",
+    "区制",
+    "5区",
+    "再出発"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "1927年 5区で再出発",
+    "callout_value": "5区",
+    "callout_label": "1927年の区制",
+    "map_style": "std",
+    "map_view": {
+     "lat": 35.46,
+     "lon": 139.62,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "鶴見",
+      "lat": 35.5085,
+      "lon": 139.6826,
+      "kind": "city"
+     },
+     {
+      "name": "神奈川",
+      "lat": 35.4769,
+      "lon": 139.6295,
+      "kind": "city"
+     },
+     {
+      "name": "中",
+      "lat": 35.444,
+      "lon": 139.6383,
+      "kind": "city"
+     },
+     {
+      "name": "保土ケ谷",
+      "lat": 35.4428,
+      "lon": 139.596,
+      "kind": "city"
+     },
+     {
+      "name": "磯子",
+      "lat": 35.4027,
+      "lon": 139.6178,
+      "kind": "city"
+     }
+    ],
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "横浜市",
+       "prefecture": "神奈川県",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "label": "現在の横浜市",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "横浜市統計ポータル（市の沿革）／国土数値情報（行政区域）",
+    "source_ids": [
+     6,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "横浜市統計ポータルサイト",
+      "publisher_or_institution": "横浜市",
+      "year": "1889〜現在",
+      "category": "statistics",
+      "url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/"
+     },
+     {
+      "title": "国土数値情報（行政区域・鉄道）",
+      "publisher_or_institution": "国土交通省",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1859年の開港と、1889年に同じ日に生まれた2つの市",
+   "subtitle_lines": [
+    "1927年、横浜市は周りの町や村を編入し、",
+    "区制を敷きます。",
+    "鶴見、神奈川、中、保土ケ谷、磯子の5区です。",
+    "港の街から、丘陵まで含む市へ。",
+    "枠を大きく広げての再出発でした。",
+    "一方、出発点で3倍近く大きかった大阪は、",
+    "いつ、追われる側に回ったのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 4,
+   "chapter_title": "大阪の分岐点：市の外へあふれた人口",
+   "chapter_subtitle": "1925年の大拡張、1965年のピーク、そして減少",
+   "story_beat": "evidence",
+   "narration": "大阪の分かれ目は、横浜より2年早い1925年です。東成郡と西成郡の44の町村を編入し、市の面積は約181平方キロへ。大大阪の211万人は、この拡張で生まれた数字でもありました。ところが、その後の広がりは、編入と埋め立てを合わせても、約44平方キロにとどまります。",
+   "highlight_tokens": [
+    "1925年",
+    "44の町村",
+    "約181平方キロ",
+    "約44平方キロ"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "1925年の大拡張",
+    "callout_value": "約181km²",
+    "callout_label": "1925年の市域",
+    "map_style": "std",
+    "map_view": {
+     "lat": 34.68,
+     "lon": 135.5,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "大阪城",
+      "lat": 34.6873,
+      "lon": 135.5259,
+      "kind": "castle"
+     },
+     {
+      "name": "梅田",
+      "lat": 34.7025,
+      "lon": 135.4959,
+      "kind": "station"
+     },
+     {
+      "name": "大阪港",
+      "lat": 34.654,
+      "lon": 135.431,
+      "kind": "port"
+     }
+    ],
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "大阪市",
+       "prefecture": "大阪府",
+       "admin_level": "municipality",
+       "style": "amber_glow",
+       "label": "現在の大阪市 約225km²",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "大阪市統計書／新修大阪市史／国土数値情報（行政区域）",
+    "source_ids": [
+     7,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "大阪市統計書／新修大阪市史",
+      "publisher_or_institution": "大阪市／大阪市立中央図書館",
+      "year": "1889〜現在",
+      "category": "local_history",
+      "url": "https://www.oml.city.osaka.lg.jp/"
+     },
+     {
+      "title": "国土数値情報（行政区域・鉄道）",
+      "publisher_or_institution": "国土交通省",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "大阪の分かれ目は、横浜より2年早い1925年です。",
+    "東成郡と西成郡の44の町村を編入し、",
+    "市の面積は約181平方キロへ。",
+    "大大阪の211万人は、",
+    "この拡張で生まれた数字でもありました。",
+    "ところが、その後の広がりは、",
+    "編入と埋め立てを合わせても、",
+    "約44平方キロにとどまります。"
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "chapter_title": "大阪の分岐点：市の外へあふれた人口",
+   "story_beat": "episode",
+   "narration": "このころの市長が、關一です。1933年、梅田と心斎橋を結ぶ地下鉄が開業します。1937年には、幅約44メートルの御堂筋が完成しました。広げた市域の中で、都心の骨格を、先に太く整える街づくりでした。今も御堂筋のイチョウ並木は、その幅のまま、梅田から難波へ続いています。",
+   "highlight_tokens": [
+    "關一",
+    "1933年",
+    "1937年",
+    "幅約44メートル",
+    "御堂筋"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "關一と御堂筋",
+    "media_kind": "photo",
+    "image_query": "Midosuji avenue ginkgo trees Chuo-ku Osaka",
+    "image_caption": "御堂筋のイチョウ並木",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.6825,
+     "lon": 135.4995,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "新修大阪市史／大阪メトロ沿革／写真: Wikimedia Commons",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "大阪市統計書／新修大阪市史",
+      "publisher_or_institution": "大阪市／大阪市立中央図書館",
+      "year": "1889〜現在",
+      "category": "local_history",
+      "url": "https://www.oml.city.osaka.lg.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1925年の大拡張、1965年のピーク、そして減少",
+   "subtitle_lines": [
+    "このころの市長が、關一です。",
+    "1933年、梅田と心斎橋を結ぶ地下鉄が開業します。",
+    "1937年には、",
+    "幅約44メートルの御堂筋が完成しました。",
+    "広げた市域の中で、都心の骨格を、",
+    "先に太く整える街づくりでした。",
+    "今も御堂筋のイチョウ並木は、その幅のまま、",
+    "梅田から難波へ続いています。"
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "chapter_title": "大阪の分岐点：市の外へあふれた人口",
+   "story_beat": "evidence",
+   "narration": "そして1965年、大阪市の人口は、戦後の頂点の約316万人に達します。そこから20年で、約52万人が減りました。ところが同じ20年、大阪府全体は、約666万人から約867万人へ。200万人も増えています。市が人を減らした時期に、市の外側では、人が増えていたんです。",
+   "highlight_tokens": [
+    "1965年",
+    "約52万人",
+    "約666万人",
+    "約867万人",
+    "市の外側"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "市は減り、府は増えた",
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "大阪市と大阪府の人口",
+     "subtitle": "1965年→1985年",
+     "unit": "人",
+     "y_axis_label": "人口",
+     "items": [
+      {
+       "label": "大阪市 1965",
+       "value": 3156222,
+       "highlight": false
+      },
+      {
+       "label": "大阪市 1985",
+       "value": 2636249,
+       "highlight": false
+      },
+      {
+       "label": "大阪府 1965",
+       "value": 6657189,
+       "highlight": false
+      },
+      {
+       "label": "大阪府 1985",
+       "value": 8668095,
+       "highlight": true
+      }
+     ],
+     "annotations": [
+      {
+       "label": "大阪市",
+       "text": "20年で約52万人減",
+       "color": "red"
+      },
+      {
+       "label": "大阪府",
+       "text": "20年で約200万人増",
+       "color": "cyan"
+      }
+     ],
+     "footnote": "出典: 総務省統計局 国勢調査"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.69,
+     "lon": 135.5,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局「国勢調査」1965年・1985年",
+    "source_ids": [
+     0,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "大阪市統計書／新修大阪市史",
+      "publisher_or_institution": "大阪市／大阪市立中央図書館",
+      "year": "1889〜現在",
+      "category": "local_history",
+      "url": "https://www.oml.city.osaka.lg.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1925年の大拡張、1965年のピーク、そして減少",
+   "subtitle_lines": [
+    "そして1965年、大阪市の人口は、",
+    "戦後の頂点の約316万人に達します。",
+    "そこから20年で、約52万人が減りました。",
+    "ところが同じ20年、大阪府全体は、",
+    "約666万人から約867万人へ。",
+    "200万人も増えています。",
+    "市が人を減らした時期に、市の外側では、",
+    "人が増えていたんです。"
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "chapter_title": "大阪の分岐点：市の外へあふれた人口",
+   "story_beat": "payoff",
+   "narration": "2020年の数字でも確かめます。大阪府から大阪市を除くと、約609万人。神奈川県から横浜市を除くと、約546万人。市の外側の人口は、大阪の側が約63万人厚いんです。1925年に引いた大大阪の線。その外側に、大阪の人口は広がっていました。",
+   "highlight_tokens": [
+    "約609万人",
+    "約546万人",
+    "約63万人",
+    "大大阪の線"
+   ],
+   "visual_type": "map_choropleth",
+   "visual_spec": {
+    "headline": "市の外側は大阪が厚い",
+    "map_style": "choropleth_grid",
+    "map_view": {
+     "lat": 35,
+     "lon": 137.6,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "map_overlay": {
+     "choropleth_data": {
+      "scope": "prefectures",
+      "scope_label": "府県人口−中心市",
+      "focus_prefectures": [
+       "大阪府",
+       "神奈川県"
+      ],
+      "show_context_prefectures": true,
+      "show_okinawa_inset": false,
+      "unit": "人",
+      "value_label": "市の外側の人口",
+      "items": [
+       {
+        "prefecture": "大阪府",
+        "value": 6085273,
+        "highlight": true,
+        "rank": 1,
+        "note": "大阪府−大阪市",
+        "side": "left"
+       },
+       {
+        "prefecture": "神奈川県",
+        "value": 5459846,
+        "highlight": false,
+        "rank": 2,
+        "note": "神奈川県−横浜市",
+        "side": "right"
+       }
+      ]
+     }
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査」から算出",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "地図: 国土数値情報 行政区域データをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1925年の大拡張、1965年のピーク、そして減少",
+   "subtitle_lines": [
+    "2020年の数字でも確かめます。",
+    "大阪府から大阪市を除くと、約609万人。",
+    "神奈川県から横浜市を除くと、約546万人。",
+    "市の外側の人口は、大阪の側が約63万人厚いんです。",
+    "1925年に引いた大大阪の線。",
+    "その外側に、大阪の人口は広がっていました。"
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "chapter_title": "大阪の分岐点：市の外へあふれた人口",
+   "story_beat": "evidence",
+   "narration": "夜の光で見ると、明るい帯は大阪市の境界で途切れず、堺や東大阪、豊中の方へ、切れ目なく続きます。大阪の人口は、減ったというより、市の線をまたいで広がったように見えます。では、同じ1960年代、横浜では何が、市の中へ人を呼び込んでいたのでしょうか？",
+   "highlight_tokens": [
+    "堺",
+    "東大阪",
+    "豊中",
+    "市の線をまたいで"
+   ],
+   "visual_type": "map_night_lights",
+   "visual_spec": {
+    "headline": "光は市境を越える",
+    "map_style": "night_lights",
+    "map_view": {
+     "lat": 34.7,
+     "lon": 135.5,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "night_lights": {
+     "eyebrow": "大阪市と周辺の市",
+     "highlight_prefectures": [
+      "大阪府"
+     ],
+     "highlight_region_label": "大阪府",
+     "dim_non_highlighted": true,
+     "use_viirs_backdrop": true,
+     "featured_cities": [
+      {
+       "name": "大阪市",
+       "lat": 34.6937,
+       "lon": 135.5023,
+       "population_label": "約275万人",
+       "highlight": true,
+       "reveal_order": 1
+      },
+      {
+       "name": "堺市",
+       "lat": 34.5733,
+       "lon": 135.4831,
+       "population_label": "約83万人",
+       "highlight": false,
+       "reveal_order": 2,
+       "side": "left"
+      },
+      {
+       "name": "東大阪市",
+       "lat": 34.6794,
+       "lon": 135.6008,
+       "population_label": "約49万人",
+       "highlight": false,
+       "reveal_order": 3,
+       "side": "right"
+      },
+      {
+       "name": "豊中市",
+       "lat": 34.7812,
+       "lon": 135.4697,
+       "population_label": "約40万人",
+       "highlight": false,
+       "reveal_order": 4,
+       "side": "left"
+      }
+     ],
+     "definition_note": "2020年国勢調査の常住人口",
+     "imagery_disclaimer": "人口・統計データに基づくイメージ表現"
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査」／夜間光: NASA Black Marble",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1925年の大拡張、1965年のピーク、そして減少",
+   "subtitle_lines": [
+    "夜の光で見ると、明るい帯は大阪市の境界で途切れず、",
+    "堺や東大阪、豊中の方へ、切れ目なく続きます。",
+    "大阪の人口は、減ったというより、",
+    "市の線をまたいで広がったように見えます。",
+    "では、同じ1960年代、横浜では何が、",
+    "市の中へ人を呼び込んでいたのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 5,
+   "chapter_title": "横浜の分岐点：東京の受け皿になった丘陵",
+   "chapter_subtitle": "新幹線・六大事業・田園都市線が重なった時代",
+   "story_beat": "episode",
+   "narration": "1964年10月1日、東海道新幹線が開業します。横浜の停車駅は、中心の横浜駅ではありませんでした。北の郊外に新しく設けられた、新横浜駅です。開業したころの駅の周りは、まだ市街になる前の土地でした。今そこには、ビルが立ち並んでいます。",
+   "highlight_tokens": [
+    "1964年10月1日",
+    "東海道新幹線",
+    "新横浜駅"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "1964年 新横浜駅",
+    "media_kind": "photo",
+    "image_query": "Shin-Yokohama Station Kohoku-ku Yokohama Kanagawa",
+    "image_caption": "新横浜駅と駅前のビル群",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.507,
+     "lon": 139.6176,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "JR東海 東海道新幹線の歴史／写真: Wikimedia Commons",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "横浜市統計ポータルサイト",
+      "publisher_or_institution": "横浜市",
+      "year": "1889〜現在",
+      "category": "statistics",
+      "url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1964年10月1日、東海道新幹線が開業します。",
+    "横浜の停車駅は、中心の横浜駅ではありませんでした。",
+    "北の郊外に新しく設けられた、新横浜駅です。",
+    "開業したころの駅の周りは、",
+    "まだ市街になる前の土地でした。",
+    "今そこには、ビルが立ち並んでいます。"
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "chapter_title": "横浜の分岐点：東京の受け皿になった丘陵",
+   "story_beat": "episode",
+   "narration": "翌1965年、飛鳥田一雄市長が、六大事業を打ち出します。都心部の強化、港北ニュータウン、金沢地先の埋め立て、高速道路、高速鉄道、そしてベイブリッジ。1968年には宅地開発要綱を定め、開発する側に、学校や公園などの負担を求めました。急増する住宅開発を、受け止めるための仕組みです。",
+   "highlight_tokens": [
+    "1965年",
+    "飛鳥田一雄",
+    "六大事業",
+    "1968年",
+    "宅地開発要綱"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "重なった8年間",
+    "timeline_events": [
+     {
+      "year": "1964",
+      "title": "新横浜駅開業",
+      "detail": "東海道新幹線の停車駅",
+      "highlight": false
+     },
+     {
+      "year": "1965",
+      "title": "六大事業",
+      "detail": "飛鳥田市長が発表",
+      "highlight": true
+     },
+     {
+      "year": "1966",
+      "title": "田園都市線",
+      "detail": "溝の口〜長津田開業",
+      "highlight": false
+     },
+     {
+      "year": "1968",
+      "title": "宅地開発要綱",
+      "detail": "開発者に施設の負担",
+      "highlight": true
+     },
+     {
+      "year": "1972",
+      "title": "市営地下鉄",
+      "detail": "伊勢佐木長者町〜上大岡",
+      "highlight": false
+     }
+    ],
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.47,
+     "lon": 139.62,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "横浜市史／横浜市交通局・東急 沿革",
+    "source_ids": [
+     6,
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "横浜市統計ポータルサイト",
+      "publisher_or_institution": "横浜市",
+      "year": "1889〜現在",
+      "category": "statistics",
+      "url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/"
+     },
+     {
+      "title": "国立国会図書館デジタルコレクション（大阪市・横浜市の旧統計書、古地図、市政関係資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1889〜1970",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "新幹線・六大事業・田園都市線が重なった時代",
+   "subtitle_lines": [
+    "翌1965年、飛鳥田一雄市長が、",
+    "六大事業を打ち出します。",
+    "都心部の強化、港北ニュータウン、",
+    "金沢地先の埋め立て、高速道路、高速鉄道、",
+    "そしてベイブリッジ。",
+    "1968年には宅地開発要綱を定め、",
+    "開発する側に、学校や公園などの負担を求めました。",
+    "急増する住宅開発を、受け止めるための仕組みです。"
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "chapter_title": "横浜の分岐点：東京の受け皿になった丘陵",
+   "story_beat": "evidence",
+   "narration": "通勤の鉄道も、同じ時期に伸びます。1966年、東急田園都市線の溝の口から長津田が開業。丘陵の真ん中を、東京へ向かう線が貫きました。1972年には、市営地下鉄が伊勢佐木長者町から上大岡まで走り始めます。新幹線から地下鉄まで、わずか8年の出来事です。",
+   "highlight_tokens": [
+    "1966年",
+    "田園都市線",
+    "1972年",
+    "市営地下鉄",
+    "8年"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "丘陵を貫く通勤線",
+    "callout_value": "8年",
+    "callout_label": "1964〜1972年",
+    "map_style": "std",
+    "map_view": {
+     "lat": 35.5,
+     "lon": 139.57,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "東急田園都市線（1966年）",
+      "kind": "rail",
+      "mode_label": "鉄道",
+      "osm_query_name": "東急田園都市線",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.5999,
+        "lon": 139.6108
+       },
+       {
+        "lat": 35.5793,
+        "lon": 139.5732
+       },
+       {
+        "lat": 35.5776,
+        "lon": 139.559
+       },
+       {
+        "lat": 35.543,
+        "lon": 139.517
+       },
+       {
+        "lat": 35.5318,
+        "lon": 139.4945
+       }
+      ]
+     },
+     {
+      "label": "市営地下鉄1号線（1972年）",
+      "kind": "rail",
+      "mode_label": "地下鉄",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.4423,
+        "lon": 139.6304
+       },
+       {
+        "lat": 35.4334,
+        "lon": 139.62
+       },
+       {
+        "lat": 35.4093,
+        "lon": 139.5967
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "溝の口",
+      "lat": 35.5999,
+      "lon": 139.6108,
+      "kind": "station"
+     },
+     {
+      "name": "長津田",
+      "lat": 35.5318,
+      "lon": 139.4945,
+      "kind": "station"
+     },
+     {
+      "name": "新横浜",
+      "lat": 35.507,
+      "lon": 139.6176,
+      "kind": "station"
+     },
+     {
+      "name": "伊勢佐木長者町",
+      "lat": 35.4423,
+      "lon": 139.6304,
+      "kind": "station"
+     },
+     {
+      "name": "上大岡",
+      "lat": 35.4093,
+      "lon": 139.5967,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土数値情報（鉄道）／東急・横浜市交通局 沿革",
+    "source_ids": [
+     4,
+     6
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報（行政区域・鉄道）",
+      "publisher_or_institution": "国土交通省",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     },
+     {
+      "title": "横浜市統計ポータルサイト",
+      "publisher_or_institution": "横浜市",
+      "year": "1889〜現在",
+      "category": "statistics",
+      "url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "新幹線・六大事業・田園都市線が重なった時代",
+   "subtitle_lines": [
+    "通勤の鉄道も、同じ時期に伸びます。",
+    "1966年、東急田園都市線の溝の口から長津田が開業。",
+    "丘陵の真ん中を、東京へ向かう線が貫きました。",
+    "1972年には、市営地下鉄が伊勢佐木長者町から",
+    "上大岡まで走り始めます。",
+    "新幹線から地下鉄まで、わずか8年の出来事です。"
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 5,
+   "chapter_title": "横浜の分岐点：東京の受け皿になった丘陵",
+   "story_beat": "rehook",
+   "narration": "横浜市の人口は、1965年の約179万人から、1985年には約299万人へ。20年で約120万人増えました。今の福岡市の人口の、およそ4分の3が、20年で加わった計算です。ここで一度、立ち止まって考えてみてください。この120万人は、横浜のどこに住んだのでしょうか？",
+   "highlight_tokens": [
+    "約179万人",
+    "約299万人",
+    "約120万人",
+    "福岡市",
+    "4分の3"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "20年で120万人増",
+    "chart_data": {
+     "chart_type": "line",
+     "title": "横浜市の人口",
+     "subtitle": "国勢調査 1920〜2020年",
+     "unit": "人",
+     "x_axis_label": "調査年",
+     "y_axis_label": "人口",
+     "items": [
+      {
+       "label": "1920",
+       "value": 422938,
+       "highlight": false
+      },
+      {
+       "label": "1940",
+       "value": 968091,
+       "highlight": false
+      },
+      {
+       "label": "1950",
+       "value": 951189,
+       "highlight": false
+      },
+      {
+       "label": "1960",
+       "value": 1375710,
+       "highlight": false
+      },
+      {
+       "label": "1965",
+       "value": 1788915,
+       "highlight": true
+      },
+      {
+       "label": "1975",
+       "value": 2621771,
+       "highlight": false
+      },
+      {
+       "label": "1985",
+       "value": 2992926,
+       "highlight": true
+      },
+      {
+       "label": "2000",
+       "value": 3426651,
+       "highlight": false
+      },
+      {
+       "label": "2020",
+       "value": 3777491,
+       "highlight": false
+      }
+     ],
+     "annotations": [
+      {
+       "label": "1965→1985",
+       "text": "約120万人増",
+       "color": "yellow"
+      }
+     ],
+     "footnote": "出典: 総務省統計局 国勢調査"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.47,
+     "lon": 139.62,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局「国勢調査」時系列データ／横浜市統計ポータル",
+    "source_ids": [
+     0,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "横浜市統計ポータルサイト",
+      "publisher_or_institution": "横浜市",
+      "year": "1889〜現在",
+      "category": "statistics",
+      "url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "新幹線・六大事業・田園都市線が重なった時代",
+   "subtitle_lines": [
+    "横浜市の人口は、1965年の約179万人から、",
+    "1985年には約299万人へ。",
+    "20年で約120万人増えました。",
+    "今の福岡市の人口の、およそ4分の3が、",
+    "20年で加わった計算です。",
+    "ここで一度、立ち止まって考えてみてください。",
+    "この120万人は、横浜のどこに住んだのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 5,
+   "chapter_title": "横浜の分岐点：東京の受け皿になった丘陵",
+   "story_beat": "aha_reveal",
+   "narration": "1960年代の空中写真と、今の地図を重ねてみると——。田園都市線の駅の周り、畑と林、谷戸の田んぼだった丘が、住宅地に置き換わっています。答えは、港の古い市街ではありません。北部と西部の丘陵、それも鉄道の沿線でした。",
+   "highlight_tokens": [
+    "重ねてみると",
+    "住宅地",
+    "丘陵",
+    "鉄道の沿線"
+   ],
+   "visual_type": "map_historical_compare",
+   "visual_spec": {
+    "headline": "丘が住宅地に変わった",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "lat": 35.5776,
+     "lon": 139.559,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "markers": [
+     {
+      "name": "たまプラーザ駅",
+      "lat": 35.5776,
+      "lon": 139.559,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 地図・空中写真閲覧サービス（1960年代）／地理院地図",
+    "source_ids": [
+     3,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1960年代〜70年代",
+      "category": "aerial_photo",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     },
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "新幹線・六大事業・田園都市線が重なった時代",
+   "subtitle_lines": [
+    "1960年代の空中写真と、",
+    "今の地図を重ねてみると——。",
+    "田園都市線の駅の周り、畑と林、",
+    "谷戸の田んぼだった丘が、",
+    "住宅地に置き換わっています。",
+    "答えは、港の古い市街ではありません。",
+    "北部と西部の丘陵、それも鉄道の沿線でした。"
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 5,
+   "chapter_title": "横浜の分岐点：東京の受け皿になった丘陵",
+   "story_beat": "payoff",
+   "narration": "第2章で見た、谷戸の刻まれた広い市域を思い出してください。広さそのものが、人を呼んだのではありません。丘陵に鉄道が通り、宅地が開かれたとき、その広さが、東京へ通う人の受け皿に変わったんです。では、大阪が市の人口を失ったのは、規制のせいだったのでしょうか？",
+   "highlight_tokens": [
+    "谷戸",
+    "広さそのもの",
+    "受け皿",
+    "規制"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "広さが受け皿に",
+    "callout_value": "約120万人",
+    "callout_label": "1965〜85年の増加",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 35.54,
+     "lon": 139.56,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "routes": [
+     {
+      "label": "東急田園都市線",
+      "kind": "rail",
+      "mode_label": "鉄道",
+      "osm_query_name": "東急田園都市線",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.5999,
+        "lon": 139.6108
+       },
+       {
+        "lat": 35.5776,
+        "lon": 139.559
+       },
+       {
+        "lat": 35.5318,
+        "lon": 139.4945
+       }
+      ]
+     }
+    ],
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "横浜市",
+       "prefecture": "神奈川県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "横浜市",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "国土地理院 地理院地図（陰影起伏図）／国土数値情報（鉄道）",
+    "source_ids": [
+     2,
+     4,
+     0
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国土数値情報（行政区域・鉄道）",
+      "publisher_or_institution": "国土交通省",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     },
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "新幹線・六大事業・田園都市線が重なった時代",
+   "subtitle_lines": [
+    "第2章で見た、",
+    "谷戸の刻まれた広い市域を思い出してください。",
+    "広さそのものが、人を呼んだのではありません。",
+    "丘陵に鉄道が通り、宅地が開かれたとき、",
+    "その広さが、東京へ通う人の受け皿に変わったんです。",
+    "では、大阪が市の人口を失ったのは、",
+    "規制のせいだったのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 6,
+   "chapter_title": "別解の検討：規制と災害のせいではないのか",
+   "chapter_subtitle": "工場等制限法・他の政令市で確かめる",
+   "story_beat": "counter_argument",
+   "narration": "ここで、別の説明を一度立ててみます。大阪の人口が減ったのは、法律の規制のせいではないか。1964年、近畿圏の既成都市区域で、大きな工場や大学の新増設を制限する法律が施行されました。工場や学校を、市の中心に増やしにくくする制度です。",
+   "highlight_tokens": [
+    "別の説明",
+    "1964年",
+    "工場",
+    "大学",
+    "制限"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "規制のせいなのか",
+    "literature_card": {
+     "source_title": "工場等の制限に関する法律（近畿圏・首都圏）",
+     "author_or_institution": "e-Gov 法令検索（デジタル庁）",
+     "publication_year": "1959・1964",
+     "source_category": "official_record",
+     "excerpt_quote": "近畿圏の既成都市区域における工場等の制限に関する法律／首都圏の既成市街地における工業等の制限に関する法律",
+     "highlight_phrases": [
+      "既成都市区域",
+      "既成市街地"
+     ],
+     "key_points": [
+      "首都圏 1959年施行",
+      "近畿圏 1964年施行",
+      "いずれも2002年廃止"
+     ],
+     "commentary_focus": "規制は両方の地域に",
+     "citation_text": "e-Gov 法令検索（廃止法令）",
+     "display_style": "highlight_strip",
+     "source_url": "https://elaws.e-gov.go.jp/"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35,
+     "lon": 137.6,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "e-Gov 法令検索「工場等の制限に関する法律」",
+    "source_ids": [
+     9
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "首都圏・近畿圏の既成市街地等における工場等の制限に関する法律（e-Gov 法令検索）",
+      "publisher_or_institution": "デジタル庁（e-Gov）",
+      "year": "1959〜2002",
+      "category": "primary_document",
+      "url": "https://laws.e-gov.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "ここで、別の説明を一度立ててみます。",
+    "大阪の人口が減ったのは、法律の規制のせいではないか。",
+    "1964年、近畿圏の既成都市区域で、",
+    "大きな工場や大学の新増設を",
+    "制限する法律が施行されました。",
+    "工場や学校を、市の中心に増やしにくくする制度です。"
+   ]
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 6,
+   "chapter_title": "別解の検討：規制と災害のせいではないのか",
+   "story_beat": "evidence",
+   "narration": "ところが、法令をたどると、首都圏には5年早い1959年に、同じ趣旨の法律ができていました。横浜の既成市街地も、制限の対象です。2つの法律は、どちらも2002年に廃止されるまで続きます。同じ種類の規制の下で、横浜は増え、大阪市は減りました。規制だけでは、この違いは説明できません。",
+   "highlight_tokens": [
+    "1959年",
+    "既成市街地",
+    "2002年",
+    "規制だけでは"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "首都圏は5年早かった",
+    "media_kind": "archive",
+    "image_query": "Kanpo Japanese government gazette 1959",
+    "image_caption": "官報（1959年）",
+    "document_meta": {
+     "title": "首都圏の既成市街地における工業等の制限に関する法律",
+     "publisher": "官報（大蔵省印刷局）",
+     "year": "1959",
+     "document_type": "official_record"
+    },
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.47,
+     "lon": 139.62,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "e-Gov 法令検索／国立国会図書館デジタルコレクション（官報）",
+    "source_ids": [
+     9,
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "首都圏・近畿圏の既成市街地等における工場等の制限に関する法律（e-Gov 法令検索）",
+      "publisher_or_institution": "デジタル庁（e-Gov）",
+      "year": "1959〜2002",
+      "category": "primary_document",
+      "url": "https://laws.e-gov.go.jp/"
+     },
+     {
+      "title": "国立国会図書館デジタルコレクション（大阪市・横浜市の旧統計書、古地図、市政関係資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1889〜1970",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "工場等制限法・他の政令市で確かめる",
+   "subtitle_lines": [
+    "ところが、法令をたどると、",
+    "首都圏には5年早い1959年に、",
+    "同じ趣旨の法律ができていました。",
+    "横浜の既成市街地も、制限の対象です。",
+    "2つの法律は、",
+    "どちらも2002年に廃止されるまで続きます。",
+    "同じ種類の規制の下で、横浜は増え、",
+    "大阪市は減りました。",
+    "規制だけでは、この違いは説明できません。"
+   ]
+  },
+  {
+   "scene_id": "s31",
+   "chapter_no": 6,
+   "chapter_title": "別解の検討：規制と災害のせいではないのか",
+   "story_beat": "scale_compare",
+   "narration": "他の大都市と並べると、どうでしょう。2020年、横浜377万、大阪275万、名古屋233万、札幌197万。横浜は抜けて大きい市です。一方、同じ神奈川の川崎市は、約143平方キロに約154万人。1平方キロあたり約1万8百人と、横浜より密に住んでいます。県が同じでも、市の線の引き方で、数字の顔は変わるんです。",
+   "highlight_tokens": [
+    "名古屋",
+    "札幌",
+    "川崎市",
+    "約1万8百人"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "政令市の人口比べ",
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "政令指定都市の人口",
+     "subtitle": "2020年国勢調査",
+     "unit": "人",
+     "items": [
+      {
+       "label": "横浜市",
+       "value": 3777491,
+       "highlight": true
+      },
+      {
+       "label": "大阪市",
+       "value": 2752412,
+       "highlight": false
+      },
+      {
+       "label": "名古屋市",
+       "value": 2332176,
+       "highlight": false
+      },
+      {
+       "label": "札幌市",
+       "value": 1973395,
+       "highlight": false
+      },
+      {
+       "label": "川崎市",
+       "value": 1538262,
+       "highlight": false,
+       "note": "密度 約10,800人/km²"
+      }
+     ],
+     "footnote": "出典: 令和2年国勢調査・国土地理院 面積調"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35,
+     "lon": 137.6,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査」／国土地理院「面積調」",
+    "source_ids": [
+     0,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "工場等制限法・他の政令市で確かめる",
+   "subtitle_lines": [
+    "他の大都市と並べると、どうでしょう。",
+    "2020年、横浜377万、大阪275万、",
+    "名古屋233万、札幌197万。",
+    "横浜は抜けて大きい市です。",
+    "一方、同じ神奈川の川崎市は、",
+    "約143平方キロに約154万人。",
+    "1平方キロあたり約1万8百人と、",
+    "横浜より密に住んでいます。",
+    "県が同じでも、市の線の引き方で、",
+    "数字の顔は変わるんです。"
+   ]
+  },
+  {
+   "scene_id": "s32",
+   "chapter_no": 6,
+   "chapter_title": "別解の検討：規制と災害のせいではないのか",
+   "story_beat": "rehook",
+   "narration": "ここまで見ると、市の人口では、横浜の圧勝に見えます。でも、冒頭の予告を思い出してください。数え方を一つ変えると、大小はもう一度ひっくり返る。夜に数えた人口が、街の大きさのすべてだと、本当に言い切れるでしょうか？",
+   "highlight_tokens": [
+    "横浜の圧勝",
+    "数え方",
+    "本当に言い切れる"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "本当に横浜が上か",
+    "callout_value": "2つ目の逆転",
+    "callout_label": "数え方を替える",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 34.69,
+     "lon": 135.5,
+     "zoom": 10,
+     "pitch": 52,
+     "bearing_start": -30,
+     "bearing_end": 10,
+     "camera_motion": "orbit"
+    },
+    "markers": [
+     {
+      "name": "梅田",
+      "lat": 34.7025,
+      "lon": 135.4959,
+      "kind": "station"
+     }
+    ],
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "大阪市",
+       "prefecture": "大阪府",
+       "admin_level": "municipality",
+       "style": "amber_glow",
+       "label": "大阪市",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "国土地理院 地理院地図（標高タイル）",
+    "source_ids": [
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "工場等制限法・他の政令市で確かめる",
+   "subtitle_lines": [
+    "ここまで見ると、市の人口では、横浜の圧勝に見えます。",
+    "でも、冒頭の予告を思い出してください。",
+    "数え方を一つ変えると、大小はもう一度ひっくり返る。",
+    "夜に数えた人口が、街の大きさのすべてだと、",
+    "本当に言い切れるでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s33",
+   "chapter_no": 7,
+   "chapter_title": "決着：夜の人口と昼の人口",
+   "chapter_subtitle": "物差しを替えると、順位はもう一度裏返る",
+   "story_beat": "yardstick",
+   "narration": "国勢調査には、もう一つの数え方があります。夜に眠る場所で数えるのが、常住人口。昼に働き、学ぶ場所で数え直すのが、昼間人口です。住む街と通う街が分かれていると、この2つは大きくずれます。朝、市境を越える人の流れが、そのまま数字に出るんです。",
+   "highlight_tokens": [
+    "常住人口",
+    "昼間人口",
+    "市境を越える"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "夜の人口と昼の人口",
+    "media_kind": "illustration",
+    "illustration_style": "editorial_diagram",
+    "illustration_prompt": "Isometric editorial illustration of a dense city center with office towers and many commuter trains arriving in the morning from surrounding suburbs, next to a hilly suburban residential area with trains leaving toward another city, soft morning light, clean muted colors, no text, no numbers, no letters",
+    "diagram_callouts": [
+     {
+      "label": "常住人口",
+      "detail": "夜に眠る場所で数える",
+      "highlight": false
+     },
+     {
+      "label": "昼間人口",
+      "detail": "働く・学ぶ場所で数える",
+      "highlight": true
+     },
+     {
+      "label": "通勤・通学",
+      "detail": "市境を越える流れ",
+      "highlight": false
+     }
+    ],
+    "image_query": "commuter train rush hour Osaka Station Kita-ku Osaka",
+    "image_caption": "通勤・通学で市境を越える人の流れ（イメージ）",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.69,
+     "lon": 135.5,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局「国勢調査 従業地・通学地集計」",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "国勢調査には、もう一つの数え方があります。",
+    "夜に眠る場所で数えるのが、常住人口。",
+    "昼に働き、学ぶ場所で数え直すのが、昼間人口です。",
+    "住む街と通う街が分かれていると、",
+    "この2つは大きくずれます。",
+    "朝、市境を越える人の流れが、",
+    "そのまま数字に出るんです。"
+   ]
+  },
+  {
+   "scene_id": "s34",
+   "chapter_no": 7,
+   "chapter_title": "決着：夜の人口と昼の人口",
+   "story_beat": "payoff",
+   "narration": "大阪市には、毎朝、周りの市から大勢の人が通ってきます。昼間人口は、夜の人口を大きく上回ります。横浜市は逆です。東京都区部などへ働きに出る人が多く、昼の方が人が少なくなります。昼の人口で並べると、順位は裏返り、大阪市が上に立ちます。",
+   "highlight_tokens": [
+    "毎朝",
+    "昼間人口",
+    "東京都区部",
+    "順位は裏返り"
+   ],
+   "visual_type": "map_vector_compare",
+   "visual_spec": {
+    "headline": "朝、大阪へ集まる人",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 34.7,
+     "lon": 135.5,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "routes": [
+     {
+      "label": "堺から",
+      "kind": "vector_arrow",
+      "mode_label": "通勤・通学",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 34.5733,
+        "lon": 135.4831
+       },
+       {
+        "lat": 34.66,
+        "lon": 135.5
+       }
+      ]
+     },
+     {
+      "label": "東大阪から",
+      "kind": "vector_arrow",
+      "mode_label": "通勤・通学",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 34.6794,
+        "lon": 135.6008
+       },
+       {
+        "lat": 34.69,
+        "lon": 135.53
+       }
+      ]
+     },
+     {
+      "label": "豊中から",
+      "kind": "vector_arrow",
+      "mode_label": "通勤・通学",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 34.7812,
+        "lon": 135.4697
+       },
+       {
+        "lat": 34.715,
+        "lon": 135.495
+       }
+      ]
+     },
+     {
+      "label": "尼崎から",
+      "kind": "vector_arrow",
+      "mode_label": "通勤・通学",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 34.7334,
+        "lon": 135.4062
+       },
+       {
+        "lat": 34.7,
+        "lon": 135.47
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "梅田",
+      "lat": 34.7025,
+      "lon": 135.4959,
+      "kind": "station"
+     },
+     {
+      "name": "難波",
+      "lat": 34.6655,
+      "lon": 135.5013,
+      "kind": "station"
+     }
+    ],
+    "map_overlay": {
+     "banner_text": "朝、大阪市へ向かう流れ",
+     "highlight_regions": [
+      {
+       "name": "大阪市",
+       "prefecture": "大阪府",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "大阪市",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査 従業地・通学地集計」",
+    "source_ids": [
+     0,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "国土数値情報（行政区域・鉄道）",
+      "publisher_or_institution": "国土交通省",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "物差しを替えると、順位はもう一度裏返る",
+   "subtitle_lines": [
+    "大阪市には、毎朝、",
+    "周りの市から大勢の人が通ってきます。",
+    "昼間人口は、夜の人口を大きく上回ります。",
+    "横浜市は逆です。",
+    "東京都区部などへ働きに出る人が多く、",
+    "昼の方が人が少なくなります。",
+    "昼の人口で並べると、順位は裏返り、",
+    "大阪市が上に立ちます。"
+   ]
+  },
+  {
+   "scene_id": "s35",
+   "chapter_no": 7,
+   "chapter_title": "決着：夜の人口と昼の人口",
+   "story_beat": "payoff",
+   "narration": "物差しを並べ直します。夜の人口では、横浜。1平方キロあたりの密度では、大阪。市の外側まで含めた広がりも、大阪の側が厚い。そして昼の人口では、大阪です。順位を分けていたのは、街の力そのものより、どこに線を引き、いつ数えるかでした。",
+   "highlight_tokens": [
+    "夜の人口",
+    "密度",
+    "昼の人口",
+    "どこに線を引き"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "物差しで変わる順位",
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "大阪市÷横浜市",
+     "subtitle": "1を超えると大阪が上（2020年）",
+     "unit": "倍",
+     "y_axis_label": "大阪÷横浜",
+     "items": [
+      {
+       "label": "夜の人口",
+       "value": 0.73,
+       "highlight": false
+      },
+      {
+       "label": "人口密度",
+       "value": 1.42,
+       "highlight": true
+      },
+      {
+       "label": "市の外側の人口",
+       "value": 1.11,
+       "highlight": true
+      }
+     ],
+     "annotations": [
+      {
+       "label": "基準線",
+       "text": "1.0 = 同じ",
+       "color": "cyan"
+      }
+     ],
+     "footnote": "昼間人口は令和2年 従業地・通学地集計で大阪市が上。国勢調査・面積調から算出"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35,
+     "lon": 137.6,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査」・国土地理院「面積調」から算出",
+    "source_ids": [
+     0,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "物差しを替えると、順位はもう一度裏返る",
+   "subtitle_lines": [
+    "物差しを並べ直します。",
+    "夜の人口では、横浜。",
+    "1平方キロあたりの密度では、大阪。",
+    "市の外側まで含めた広がりも、大阪の側が厚い。",
+    "そして昼の人口では、大阪です。",
+    "順位を分けていたのは、街の力そのものより、",
+    "どこに線を引き、いつ数えるかでした。"
+   ]
+  },
+  {
+   "scene_id": "s36",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "chapter_subtitle": "第2の都市は、物差しで姿を変える",
+   "story_beat": "viewer_question",
+   "narration": "朝の御堂筋や、梅田の駅に集まる人の流れは、大阪の昼の大きさそのものです。あなたが毎日通う街と、眠る街では、どちらの方が人が多いでしょうか？ 通勤や通学で出入りする街の風景を、コメントで教えてください。",
+   "highlight_tokens": [
+    "御堂筋",
+    "梅田",
+    "通う街",
+    "眠る街"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "通う街と眠る街",
+    "media_kind": "photo",
+    "image_query": "Osaka Station City building Umeda Kita-ku Osaka",
+    "image_caption": "大阪駅（梅田）",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.7025,
+     "lon": 135.4959,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "写真: Wikimedia Commons",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "朝の御堂筋や、梅田の駅に集まる人の流れは、",
+    "大阪の昼の大きさそのものです。",
+    "あなたが毎日通う街と、眠る街では、",
+    "どちらの方が人が多いでしょうか？",
+    "通勤や通学で出入りする街の風景を、",
+    "コメントで教えてください。"
+   ]
+  },
+  {
+   "scene_id": "s37",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "story_beat": "conclusion",
+   "narration": "夜の人口で横浜が上回ったのは、広い丘陵に鉄道と宅地が重なり、東京の受け皿になったからでした。新横浜のビル群や、田園都市線の沿線の住宅地は、その跡です。日本第2の都市とは、測る物差しで姿を変える肩書きでした。地図と数字を重ねてみると、見慣れた街の姿も、違って見えてくるかもしれません。ご視聴ありがとうございました。この動画が役に立ったら、高評価とチャンネル登録をお願いします。",
+   "highlight_tokens": [
+    "丘陵",
+    "鉄道と宅地",
+    "新横浜",
+    "田園都市線",
+    "物差し"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "物差しで変わる肩書き",
+    "callout_value": "第2の都市",
+    "callout_label": "物差しで変わる",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 35,
+     "lon": 137.6,
+     "zoom": 7,
+     "pitch": 48,
+     "bearing_start": 20,
+     "bearing_end": -15,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "大阪市",
+      "lat": 34.6937,
+      "lon": 135.5023,
+      "kind": "city"
+     },
+     {
+      "name": "横浜市",
+      "lat": 35.4658,
+      "lon": 139.6223,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "総務省統計局「国勢調査」／国土地理院 地理院地図",
+    "source_ids": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "地図・空中写真閲覧サービス（旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1960年代〜70年代",
+      "category": "aerial_photo",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     },
+     {
+      "title": "国土数値情報（行政区域・鉄道）",
+      "publisher_or_institution": "国土交通省",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "第2の都市は、物差しで姿を変える",
+   "subtitle_lines": [
+    "夜の人口で横浜が上回ったのは、",
+    "広い丘陵に鉄道と宅地が重なり、",
+    "東京の受け皿になったからでした。",
+    "新横浜のビル群や、田園都市線の沿線の住宅地は、",
+    "その跡です。",
+    "日本第2の都市とは、",
+    "測る物差しで姿を変える肩書きでした。",
+    "地図と数字を重ねてみると、見慣れた街の姿も、",
+    "違って見えてくるかもしれません。",
+    "ご視聴ありがとうございました。",
+    "この動画が役に立ったら、",
+    "高評価とチャンネル登録をお願いします。"
+   ]
+  }
+ ]
+}

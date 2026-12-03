@@ -1,0 +1,119 @@
+{
+ "variant_id": "v1",
+ "concept": "map_focus",
+ "rationale": "テーマの核心は4県が川でなく遊水地に集まる場所の特殊さなので、板倉町を赤塗りし周辺県の市を添えて場所を一瞬で伝える。",
+ "top_hook": "川を渡らず県境？",
+ "bottom_impact": "4県が湿地に集合",
+ "emphasis_word": "4県",
+ "badge_text": "県境の謎",
+ "question_mark_accent": true,
+ "selected_scene_id": "s14",
+ "visual_style": "illustrated_map",
+ "color_scheme": "yellow_red",
+ "map_callout": "渡良瀬遊水地",
+ "text_layout": "outlined",
+ "illustration_elements": {
+  "motif": "region_highlight",
+  "highlight_region_name": "板倉町",
+  "pointer_arrow": true,
+  "neighbor_labels": [
+   "古河市",
+   "栃木市",
+   "加須市"
+  ]
+ },
+ "variants": [
+  {
+   "variant_id": "v1",
+   "concept": "map_focus",
+   "rationale": "テーマの核心は4県が川でなく遊水地に集まる場所の特殊さなので、板倉町を赤塗りし周辺県の市を添えて場所を一瞬で伝える。",
+   "top_hook": "川を渡らず県境？",
+   "bottom_impact": "4県が湿地に集合",
+   "emphasis_word": "4県",
+   "badge_text": "県境の謎",
+   "question_mark_accent": true,
+   "selected_scene_id": "s14",
+   "visual_style": "illustrated_map",
+   "color_scheme": "yellow_red",
+   "map_callout": "渡良瀬遊水地",
+   "text_layout": "outlined",
+   "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "板倉町",
+    "pointer_arrow": true,
+    "neighbor_labels": [
+     "古河市",
+     "栃木市",
+     "加須市"
+    ]
+   }
+  },
+  {
+   "variant_id": "v2",
+   "concept": "illustration_compare",
+   "rationale": "遊水地の約33km²を山手線内側の約63km²と並べ、規模の対比で人工湿地の巨大さを数字ギャップとして見せる。",
+   "top_hook": "山手線の半分の湿地",
+   "bottom_impact": "4県が接する",
+   "emphasis_word": "4県",
+   "badge_text": "約33km²",
+   "question_mark_accent": false,
+   "selected_scene_id": "s13",
+   "visual_style": "illustrated_compare",
+   "color_scheme": "gold_white",
+   "map_callout": "渡良瀬遊水地",
+   "text_layout": "outlined",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "渡良瀬遊水地",
+    "pointer_arrow": false,
+    "compare_items": [
+     {
+      "label": "渡良瀬遊水地",
+      "tag_text": "約33km²",
+      "scale": "medium",
+      "icon": "house",
+      "position": "left",
+      "highlight": true,
+      "lat": 36.23,
+      "lon": 139.68
+     },
+     {
+      "label": "東京駅",
+      "tag_text": "約63km²",
+      "scale": "large",
+      "icon": "skyscraper",
+      "position": "right",
+      "highlight": false,
+      "lat": 35.681,
+      "lon": 139.767
+     }
+    ]
+   }
+  },
+  {
+   "variant_id": "v3",
+   "concept": "hook_banner",
+   "rationale": "白帯の問いと赤帯の「4県」を直接ぶつけ、一覧画面で最も強い逆説フックを作る。",
+   "top_hook": "なぜ川でない場所に",
+   "bottom_impact": "4県の境が集合",
+   "emphasis_word": "4県",
+   "badge_text": "境界の謎",
+   "question_mark_accent": true,
+   "selected_scene_id": "s01",
+   "visual_style": "banner_impact",
+   "color_scheme": "yellow_red",
+   "map_callout": "渡良瀬遊水地",
+   "text_layout": "banner",
+   "illustration_elements": {
+    "motif": "bullseye_pins",
+    "highlight_region_name": "板倉町",
+    "pointer_arrow": true,
+    "neighbor_labels": [
+     "古河市",
+     "栃木市"
+    ]
+   }
+  }
+ ],
+ "recommended_index": 0
+}

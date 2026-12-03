@@ -1,0 +1,192 @@
+{
+ "variant_id": "v2",
+ "concept": "illustration_compare",
+ "top_hook": "川を動かした街",
+ "bottom_impact": "海面下に79万人",
+ "emphasis_word": "79万人",
+ "badge_text": "79万人",
+ "question_mark_accent": false,
+ "selected_scene_id": "s20",
+ "visual_style": "illustrated_compare",
+ "color_scheme": "yellow_red",
+ "text_layout": "outlined",
+ "map_callout": "大河津分水",
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "illustration_elements": {
+  "motif": "compare_buildings",
+  "highlight_region_name": "新潟市",
+  "pointer_arrow": false,
+  "neighbor_labels": [
+   "長岡市"
+  ],
+  "compare_items": [
+   {
+    "label": "新潟市",
+    "tag_text": "79万人",
+    "scale": "large",
+    "icon": "skyscraper",
+    "position": "left",
+    "highlight": true,
+    "lat": 37.9162,
+    "lon": 139.0364
+   },
+   {
+    "label": "大河津分水",
+    "tag_text": "35km上流",
+    "scale": "small",
+    "icon": "port",
+    "position": "right",
+    "highlight": false,
+    "lat": 37.587,
+    "lon": 138.888
+   }
+  ]
+ },
+ "rationale": "低地の大都市と、はるか上流で洪水を逃がす分水の落差を建物サイズ差で見せる比較案。",
+ "variants": [
+  {
+   "variant_id": "v1",
+   "concept": "map_focus",
+   "top_hook": "新潟市79万人の足元",
+   "bottom_impact": "海面より低い",
+   "emphasis_word": "低い",
+   "badge_text": "海面下の街",
+   "question_mark_accent": false,
+   "selected_scene_id": "s16",
+   "visual_style": "illustrated_map",
+   "color_scheme": "yellow_red",
+   "text_layout": "outlined",
+   "map_callout": "新潟市 河口の街",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "新潟市",
+    "pointer_arrow": true,
+    "neighbor_labels": [
+     "長岡市"
+    ]
+   },
+   "rationale": "新潟市の河口という場所の特殊さを赤塗りと矢印で0.5秒で伝える地図案。"
+  },
+  {
+   "variant_id": "v2",
+   "concept": "illustration_compare",
+   "top_hook": "川を動かした街",
+   "bottom_impact": "海面下に79万人",
+   "emphasis_word": "79万人",
+   "badge_text": "79万人",
+   "question_mark_accent": false,
+   "selected_scene_id": "s20",
+   "visual_style": "illustrated_compare",
+   "color_scheme": "yellow_red",
+   "text_layout": "outlined",
+   "map_callout": "大河津分水",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "新潟市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "長岡市"
+    ],
+    "compare_items": [
+     {
+      "label": "新潟市",
+      "tag_text": "79万人",
+      "scale": "large",
+      "icon": "skyscraper",
+      "position": "left",
+      "highlight": true,
+      "lat": 37.9162,
+      "lon": 139.0364
+     },
+     {
+      "label": "大河津分水",
+      "tag_text": "35km上流",
+      "scale": "small",
+      "icon": "port",
+      "position": "right",
+      "highlight": false,
+      "lat": 37.587,
+      "lon": 138.888
+     }
+    ]
+   },
+   "rationale": "低地の大都市と、はるか上流で洪水を逃がす分水の落差を建物サイズ差で見せる比較案。"
+  },
+  {
+   "variant_id": "v3",
+   "concept": "hook_banner",
+   "top_hook": "なぜ浸からない？",
+   "bottom_impact": "洪水は約35km手前",
+   "emphasis_word": "35km",
+   "badge_text": "消えた洪水",
+   "question_mark_accent": true,
+   "selected_scene_id": "s15",
+   "visual_style": "banner_impact",
+   "color_scheme": "yellow_red",
+   "text_layout": "banner",
+   "map_callout": "新潟市",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "新潟市",
+    "pointer_arrow": true,
+    "neighbor_labels": [
+     "長岡市"
+    ]
+   },
+   "rationale": "問いと約35kmという数字を2段バナーでぶつけ、一覧画面での引きを最大化する案。"
+  }
+ ],
+ "recommended_index": 1,
+ "youtube_titles": {
+  "options": [
+   {
+    "title": "新潟市は標高0m以下の低地を含むのに、なぜ洪水で中心部が沈まないのか",
+    "pattern": "question",
+    "rationale": "低地と洪水という矛盾を冒頭に置き、地名と数字で疑問を作る。"
+   },
+   {
+    "title": "信濃川の水を市街地の上流で日本海へ逃がす｜新潟市79万人の治水の仕組み",
+    "pattern": "number_gap",
+    "rationale": "79万人という規模と上流放流の仕組みを対比して具体的に補完する。"
+   },
+   {
+    "title": "潟と湿田が市街地になった場所｜新潟市の標高0m以下を旧版地図で重ねる",
+    "pattern": "reveal",
+    "rationale": "地図を重ねる検証という種明かしを予告して視聴動機を作る。"
+   },
+   {
+    "title": "東京・大阪・新潟の放水路を比べて見える、河口の大都市の守り方",
+    "pattern": "contrast",
+    "rationale": "三都市の比較という切り口で、サムネイルと別角度から興味を引く。"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

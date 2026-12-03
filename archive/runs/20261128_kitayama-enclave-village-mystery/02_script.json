@@ -1,0 +1,3051 @@
+{
+ "featured_places": [
+  "和歌山県東牟婁郡北山村",
+  "和歌山県新宮市",
+  "三重県熊野市",
+  "奈良県下北山村",
+  "奈良県十津川村"
+ ],
+ "format_type": "boundary_mystery",
+ "map_center": {
+  "lat": 33.9306,
+  "lon": 135.9617,
+  "zoom": 11
+ },
+ "scenes": [
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "周囲360度を他県に囲まれた日本唯一の飛び地村",
+   "chapter_title": "導入",
+   "highlight_tokens": [
+    "48.20平方キロメートル",
+    "404人",
+    "0735",
+    "北山村",
+    "飛び地"
+   ],
+   "narration": "面積48.20平方キロメートル、人口はわずか404人。周囲360度を三重県と奈良県に囲まれ、和歌山県本土とは1メートルも接していません。それでも市外局番は新宮と同じ0735、郵便番号も和歌山県側です。なぜ日本にここだけ、自治体まるごと飛び地の村が残ったのでしょうか。",
+   "scene_id": "s01",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "面積48.20km²、人口は404人。",
+    "周囲360度を三重と奈良に囲まれ、",
+    "和歌山県本土とは1mも接していません。",
+    "それでも市外局番は新宮と同じ0735。",
+    "なぜ日本唯一の飛び地村が残ったのか。"
+   ],
+   "visual_spec": {
+    "callout_label": "和歌山県本土との陸上接点",
+    "callout_value": "0 m",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": true,
+     "end_value": 404,
+     "prefix": "人口 ",
+     "start_value": 0,
+     "suffix": "人"
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "日本唯一の自治体まるごと飛び地",
+    "highlight_region_name": "和歌山県東牟婁郡北山村",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 空中写真・陰影起伏図",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "北山村（和歌山県）",
+       "lat": 33.9306,
+       "lon": 135.9617,
+       "name": "和歌山県東牟婁郡北山村",
+       "prefecture": "和歌山県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 18,
+     "bearing_start": -20,
+     "camera_motion": "fly_in",
+     "lat": 33.9306,
+     "lon": 135.9617,
+     "pitch": 54,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 33.9306,
+      "lon": 135.9617,
+      "name": "北山村"
+     },
+     {
+      "kind": "city",
+      "lat": 33.7267,
+      "lon": 135.9936,
+      "name": "新宮市"
+     },
+     {
+      "kind": "city",
+      "lat": 33.8886,
+      "lon": 136.0989,
+      "name": "熊野市"
+     }
+    ],
+    "media_kind": "auto",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 地理院地図／総務省統計局 2020年国勢調査／北山村公式概要",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図（空中写真・陰影起伏図）",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "現在"
+     },
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "令和2年国勢調査（e-Stat）",
+      "url": "https://www.e-stat.go.jp/",
+      "year": "2020年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "earth_3d"
+  },
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "物差しの定義と直感的な誤解の検証",
+   "chapter_title": "導入",
+   "highlight_tokens": [
+    "自治体まるごと飛び地",
+    "物差し",
+    "線引きミス",
+    "北山川",
+    "新宮市"
+   ],
+   "narration": "この動画では、全域が所属県と陸上で1メートルも接しない「自治体まるごと飛び地」を物差しにします。明治時代のうっかりした線引きミス、と思いますよね。でも、地図に川の流れを重ねると見え方が一変します。北山川は熊野川を経て、和歌山県新宮市へ直結しているのです。",
+   "scene_id": "s02",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "全域が所属県と接しない「飛び地」が物差し。",
+    "明治の線引きミス、と思いますよね。",
+    "でも川の流れを重ねると見え方が一変します。",
+    "北山川は下流の新宮市へ直結しているのです。"
+   ],
+   "visual_spec": {
+    "callout_label": "自治体まるごと飛び地",
+    "callout_value": "全国1村",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "線引きミスではない「川筋」の絆",
+    "highlight_region_name": "和歌山県東牟婁郡北山村",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 淡色地図・国土数値情報",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "和歌山県 北山村",
+       "lat": 33.9306,
+       "lon": 135.9617,
+       "name": "和歌山県東牟婁郡北山村",
+       "prefecture": "和歌山県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "三重県 熊野市",
+       "lat": 33.8886,
+       "lon": 136.0989,
+       "name": "三重県熊野市",
+       "prefecture": "三重県",
+       "show_label": true,
+       "style": "blue_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "奈良県 下北山村",
+       "lat": 34.0358,
+       "lon": 135.9553,
+       "name": "奈良県下北山村",
+       "prefecture": "奈良県",
+       "show_label": true,
+       "style": "green_fill"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "奈良県 十津川村",
+       "lat": 33.9986,
+       "lon": 135.7883,
+       "name": "奈良県十津川村",
+       "prefecture": "奈良県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ]
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 33.91,
+     "lon": 135.96,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 33.9306,
+      "lon": 135.9617,
+      "name": "北山村"
+     },
+     {
+      "kind": "city",
+      "lat": 33.7267,
+      "lon": 135.9936,
+      "name": "新宮市"
+     }
+    ],
+    "media_kind": "auto",
+    "routes": [
+     {
+      "kind": "river",
+      "label": "北山川〜熊野川",
+      "mode_label": "水運流路",
+      "osm_query_name": "北山川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 34.0358,
+        "lon": 135.9553
+       },
+       {
+        "lat": 33.9492,
+        "lon": 135.999
+       },
+       {
+        "lat": 33.9306,
+        "lon": 135.9617
+       },
+       {
+        "lat": 33.9022,
+        "lon": 135.8906
+       },
+       {
+        "lat": 33.835,
+        "lon": 135.875
+       },
+       {
+        "lat": 33.7267,
+        "lon": 135.9936
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 地理院地図／国土数値情報（行政区域）",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図（淡色地図）",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "現在"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_standard"
+  },
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "地形・歴史・現代統計の3つの手がかり",
+   "chapter_title": "導入",
+   "highlight_tokens": [
+    "三つの手がかり",
+    "森林率97%",
+    "明治4年",
+    "平成の大合併"
+   ],
+   "narration": "この謎を解く手がかりは、三つあります。第一に、森林率97%の山に閉ざされつつ川で新宮へ開かれた地形。第二に、明治4年の県境分割と川沿い5村の帰属。第三に、ダムと道路ができた後の平成の決断です。地図と一次資料を重ねながら、順に確かめていきましょう。",
+   "scene_id": "s03",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "謎を解く手がかりは、三つあります。",
+    "①森林率97%の山と川で開かれた地形。",
+    "②明治4年の県境分割と5村の帰属。",
+    "③ダム・道路整備後の平成の決断です。",
+    "地図と一次資料から順に確かめます。"
+   ],
+   "visual_spec": {
+    "callout_label": "検証する3軸",
+    "callout_value": "地形・歴史・現代",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "飛び地の謎を解く3つの手がかり",
+    "highlight_region_name": "和歌山県東牟婁郡北山村",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 衛星・空中写真ベース",
+    "map_overlay": {
+     "banner_text": "陸の近さ（三重・奈良） vs 川の一本道（和歌山・新宮）",
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "北山村",
+       "lat": 33.9306,
+       "lon": 135.9617,
+       "name": "和歌山県東牟婁郡北山村",
+       "prefecture": "和歌山県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 33.86,
+     "lon": 135.98,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 33.9306,
+      "lon": 135.9617,
+      "name": "北山村"
+     },
+     {
+      "kind": "city",
+      "lat": 33.8886,
+      "lon": 136.0989,
+      "name": "三重県熊野市"
+     },
+     {
+      "kind": "city",
+      "lat": 33.7267,
+      "lon": 135.9936,
+      "name": "和歌山県新宮市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.0358,
+      "lon": 135.9553,
+      "name": "奈良県下北山村"
+     }
+    ],
+    "media_kind": "auto",
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "川筋の水運（新宮へ）",
+      "mode_label": "歴史的物流",
+      "waypoints": [
+       {
+        "lat": 33.9306,
+        "lon": 135.9617
+       },
+       {
+        "lat": 33.86,
+        "lon": 135.88
+       },
+       {
+        "lat": 33.7267,
+        "lon": 135.9936
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "山越えの陸路（熊野市へ）",
+      "mode_label": "直線距離は近い",
+      "waypoints": [
+       {
+        "lat": 33.9306,
+        "lon": 135.9617
+       },
+       {
+        "lat": 33.8886,
+        "lon": 136.0989
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 地理院地図／北山村公式資料／『和歌山県史 近現代1』",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "現在"
+     },
+     {
+      "category": "local_history",
+      "publisher_or_institution": "和歌山県",
+      "title": "和歌山県史 近現代1",
+      "url": "https://dl.ndl.go.jp/",
+      "year": "1989年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_vector_compare"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "北山村の地形断面と「陸の距離」対「川の距離」",
+   "chapter_title": "山に閉ざされ、川に開かれた谷",
+   "highlight_tokens": [
+    "48.20平方キロメートル",
+    "約97%",
+    "河岸段丘",
+    "三重県熊野市",
+    "下北山村"
+   ],
+   "narration": "まず色別標高図で、北山村の地形を確かめます。村の面積は48.20平方キロメートルで、その約97%が急峻な山林です。北は奈良県下北山村、西は十津川村、南東は三重県熊野市に囲まれています。人が住める平地は、中央を流れる北山川沿いのわずかな段丘に限られます。",
+   "scene_id": "s04",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "色別標高図で北山村の地形を確かめます。",
+    "面積48.20km²のうち約97%が山林です。",
+    "北と西は奈良県、南東は三重県に囲まれます。",
+    "平地は北山川沿いのわずかな段丘のみです。"
+   ],
+   "visual_spec": {
+    "callout_label": "村域の森林率",
+    "callout_value": "約97%",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": true,
+     "end_value": 97,
+     "prefix": "森林率 約",
+     "start_value": 0,
+     "suffix": "%"
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "面積の97%を占める急峻な山林",
+    "highlight_region_name": "和歌山県東牟婁郡北山村",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 色別標高図",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "北山村（森林率約97%）",
+       "lat": 33.9306,
+       "lon": 135.9617,
+       "name": "和歌山県東牟婁郡北山村",
+       "prefecture": "和歌山県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 33.9306,
+     "lon": 135.9617,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 33.9306,
+      "lon": 135.9617,
+      "name": "北山村役場（大沼）"
+     },
+     {
+      "kind": "city",
+      "lat": 33.8886,
+      "lon": 136.0989,
+      "name": "三重県熊野市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.0358,
+      "lon": 135.9553,
+      "name": "奈良県下北山村"
+     }
+    ],
+    "media_kind": "auto",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "北山村公式概要／国土地理院 全国都道府県市区町村別面積調・色別標高図",
+    "source_refs": [
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "和歌山県北山村役場",
+      "title": "北山村公式ホームページ（村の概要）",
+      "url": "https://www.vill.kitayama.wakayama.jp/",
+      "year": "2024年〜2026年"
+     },
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図（色別標高図）",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "現在"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_elevation"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "北山村の地形断面と「陸の距離」対「川の距離」",
+   "chapter_title": "山に閉ざされ、川に開かれた谷",
+   "highlight_tokens": [
+    "標高断面図",
+    "V字谷",
+    "130〜390m",
+    "急峻な尾根"
+   ],
+   "narration": "村を南北に横切る実標高の断面図を見てみましょう。周囲には標高600メートルから1000メートル近い急峻な尾根が立ちはだかります。その底を、北山川が標高130メートルから390メートル帯の深いV字谷として刻んでいます。陸路で隣県へ越える壁の険しさが際立ちます。",
+   "scene_id": "s05",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "村を横切る実標高の断面図を見てみます。",
+    "周囲には600〜1000m級の急峻な尾根。",
+    "その底を北山川が深いV字谷で刻みます。",
+    "陸路で隣県へ越える壁の険しさが際立ちます。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "急峻な尾根と北山川の深いV字谷",
+    "highlight_region_name": "和歌山県東牟婁郡北山村",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図・標高: 国土地理院 陰影起伏図・DEMタイル",
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.9306,
+     "lon": 135.9617,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 33.9306,
+      "lon": 135.9617,
+      "name": "大沼（谷底）"
+     },
+     {
+      "kind": "mountain",
+      "lat": 33.97,
+      "lon": 135.94,
+      "name": "北側尾根"
+     },
+     {
+      "kind": "mountain",
+      "lat": 33.89,
+      "lon": 135.98,
+      "name": "南東側尾根"
+     }
+    ],
+    "media_kind": "auto",
+    "routes": [
+     {
+      "kind": "border",
+      "label": "南北標高断面測線",
+      "mode_label": "標高断面",
+      "waypoints": [
+       {
+        "lat": 33.975,
+        "lon": 135.935
+       },
+       {
+        "lat": 33.9306,
+        "lon": 135.9617
+       },
+       {
+        "lat": 33.885,
+        "lon": 135.985
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 標高タイル（DEM）・地理院地図",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図（標高タイル・陰影起伏図）",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "現在"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "terrain_profile"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "北山村の地形断面と「陸の距離」対「川の距離」",
+   "chapter_title": "山に閉ざされ、川に開かれた谷",
+   "highlight_tokens": [
+    "大台ヶ原",
+    "多雨地帯",
+    "北山川",
+    "熊野川",
+    "新宮市"
+   ],
+   "narration": "次に、水系の広がりを陰影図で追ってみます。日本屈指の多雨地帯である大台ヶ原を源流とする北山川は、北山村を貫いて南西へ下ります。やがて瀞峡を抜け、本流の熊野川と合流して、そのまま和歌山県新宮市の海へと注ぎます。水の流れだけは、一本道で和歌山へ開かれていました。",
+   "scene_id": "s06",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "水系の広がりを陰影図で追ってみます。",
+    "多雨な大台ヶ原を源流とする北山川。",
+    "村を貫き、瀞峡を抜けて熊野川へ合流します。",
+    "水は一本道で和歌山県新宮市へ注ぎます。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "新宮へ直結する北山川・熊野川水系",
+    "highlight_region_name": "北山川流域",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 陰影起伏図・国土数値情報（河川）",
+    "map_overlay": {
+     "eyebrow": "HYDROLOGY / 紀伊半島南部水系",
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "北山村",
+       "lat": 33.9306,
+       "lon": 135.9617,
+       "name": "和歌山県東牟婁郡北山村",
+       "prefecture": "和歌山県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ],
+     "info_cards": [
+      {
+       "accent_color": "cyan",
+       "lat": 34.1833,
+       "lon": 136.1089,
+       "side": "right",
+       "stat_value": "日本屈指の多雨",
+       "subtext": "良質な熊野杉を育む源流",
+       "title": "大台ヶ原源流"
+      },
+      {
+       "accent_color": "orange",
+       "lat": 33.7267,
+       "lon": 135.9936,
+       "side": "right",
+       "stat_value": "熊野川河口",
+       "subtext": "北山川と一本で結ばれる拠点",
+       "title": "和歌山県新宮市"
+      }
+     ]
+    },
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 33.93,
+     "lon": 135.98,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "mountain",
+      "lat": 34.1833,
+      "lon": 136.1089,
+      "name": "大台ヶ原"
+     },
+     {
+      "kind": "city",
+      "lat": 33.9306,
+      "lon": 135.9617,
+      "name": "北山村"
+     },
+     {
+      "kind": "port",
+      "lat": 33.7267,
+      "lon": 135.9936,
+      "name": "新宮（熊野川河口）"
+     }
+    ],
+    "media_kind": "auto",
+    "routes": [
+     {
+      "kind": "river",
+      "label": "北山川",
+      "mode_label": "源流〜合流",
+      "osm_query_name": "北山川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 34.1833,
+        "lon": 136.1089
+       },
+       {
+        "lat": 34.0358,
+        "lon": 135.9553
+       },
+       {
+        "lat": 33.9492,
+        "lon": 135.999
+       },
+       {
+        "lat": 33.9306,
+        "lon": 135.9617
+       },
+       {
+        "lat": 33.9022,
+        "lon": 135.8906
+       },
+       {
+        "lat": 33.835,
+        "lon": 135.875
+       }
+      ]
+     },
+     {
+      "kind": "river",
+      "label": "熊野川本流",
+      "mode_label": "河口・新宮へ",
+      "osm_query_name": "熊野川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 33.835,
+        "lon": 135.875
+       },
+       {
+        "lat": 33.78,
+        "lon": 135.91
+       },
+       {
+        "lat": 33.7267,
+        "lon": 135.9936
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 地理院地図／気象庁／和歌山県林業資料",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図（陰影起伏図）",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "現在"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_hydrology"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "北山村の地形断面と「陸の距離」対「川の距離」",
+   "chapter_title": "山に閉ざされ、川に開かれた谷",
+   "highlight_tokens": [
+    "瀞峡",
+    "断崖絶壁",
+    "熊野杉",
+    "湿潤な気候"
+   ],
+   "narration": "こちらが北山川の下流部に広がる瀞峡の風景です。切り立った断崖絶壁が両岸に迫り、近代以前には道路を切り開くことすら容易ではありませんでした。一方で、豊かな雨量と急峻な斜面は、節が少なくまっすぐ育つ良質な熊野杉を生み出す理想的な条件でもありました。",
+   "scene_id": "s07",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "北山川下流に広がる瀞峡の風景です。",
+    "両岸に迫る断崖絶壁が陸路を阻みました。",
+    "一方で豊かな雨量と急峻な斜面は、",
+    "良質な熊野杉を育む理想的な条件でした。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "陸路を阻んだ瀞峡と熊野杉の恵み",
+    "highlight_region_name": "瀞峡",
+    "image_caption": "北山川沿いに切り立つ瀞峡の渓谷地形",
+    "image_query": "瀞峡 北山川 渓谷 和歌山 奈良 三重",
+    "map_credit": "写真: Wikimedia Commons",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.9022,
+     "lon": 135.8906,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 33.9022,
+      "lon": 135.8906,
+      "name": "瀞峡"
+     }
+    ],
+    "media_kind": "photo",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "気象庁・和歌山県林業資料／Wikimedia Commons",
+    "source_refs": [
+     {
+      "category": "archival_photo",
+      "publisher_or_institution": "Wikimedia Commons",
+      "title": "瀞峡（北山川）風景写真",
+      "url": "https://commons.wikimedia.org/",
+      "year": "現代"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "photo_archive"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "北山村の地形断面と「陸の距離」対「川の距離」",
+   "chapter_title": "山に閉ざされ、川に開かれた谷",
+   "highlight_tokens": [
+    "陸の距離",
+    "川の距離",
+    "逆転現象"
+   ],
+   "narration": "地図上の直線距離では、三重県熊野市や奈良県下北山村の方がずっと近く見えます。しかし道路のない時代、険しい峠を越える「陸の距離」より、流れに乗って下る「川の距離」の方がはるかに近かったのです。では、この谷から人々はどう暮らしを支えていたのでしょうか。",
+   "scene_id": "s08",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "直線距離では三重や奈良が近く見えます。",
+    "しかし峠を越える「陸の距離」よりも、",
+    "流れに乗る「川の距離」がはるかに近い。",
+    "かつての人々はどう暮らしを支えたのか。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [
+     {
+      "detail": "急峻な尾根が隣県への往来を遮断",
+      "highlight": false,
+      "label": "閉ざされた陸路"
+     },
+     {
+      "detail": "下流の新宮へ直結する谷底の流路",
+      "highlight": true,
+      "label": "開かれた川筋"
+     }
+    ],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "「陸の距離」と「川の距離」の逆転",
+    "highlight_region_name": "北山川流域",
+    "illustration_prompt": "Clean editorial cross-section diagram of a deep forested Japanese mountain valley with steep ridges blocking overland travel on both sides, while a clear winding river flows smoothly down the valley floor toward a coastal town in the distance. Warm off-white paper background, muted slate mountain ridges, deep cedar green forests, steel blue river. No text, no numbers, no labels.",
+    "illustration_style": "cross_section",
+    "image_caption": "険しい山嶺に隔てられた陸路と、下流へ開かれた川筋の対比イメージ",
+    "image_query": "渓谷 河川 水運 断面図解",
+    "map_credit": "図解: 地形構造イメージ",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.9306,
+     "lon": 135.9617,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [],
+    "media_kind": "illustration",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 地理院地図／北山村公式概要",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図（標高データ）",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "現在"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "illustration_diagram"
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "旧紀州藩・牟婁郡と新宮を結んだ木材経済圏",
+   "chapter_title": "道なき時代の高速道路「北山川の筏流し」",
+   "highlight_tokens": [
+    "紀州藩",
+    "牟婁郡",
+    "木の国",
+    "伏見城",
+    "江戸城"
+   ],
+   "narration": "江戸時代、北山村の一帯は紀州徳川家が治める広大な牟婁郡に属していました。「木の国」紀州を代表する杉や桧の産地であり、伏見城や江戸城の用材供給にも関わる重要な林業地帯だったのです。この時点では、現在の三重県熊野市側も同じ紀州藩領でした。",
+   "scene_id": "s09",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "江戸時代、北山村は紀州藩・牟婁郡でした。",
+    "「木の国」紀州を代表する杉・桧の産地。",
+    "伏見城や江戸城の用材にも関わりました。",
+    "当時は熊野市側も同じ紀州藩領だったのです。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "old_map",
+     "publisher": "国立国会図書館デジタルコレクション／和歌山県関連資料",
+     "title": "紀伊国・牟婁郡の古地図・林業史料",
+     "year": "江戸時代"
+    },
+    "headline": "紀州藩・牟婁郡の銘木産地",
+    "highlight_region_name": "紀伊国牟婁郡",
+    "image_caption": "紀伊国（紀州藩）および牟婁郡周辺の歴史資料・古地図",
+    "image_query": "紀伊国 古地図 牟婁郡 紀州藩 国立国会図書館",
+    "map_credit": "資料: 国立国会図書館デジタルコレクション／『北山村史』",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.9,
+     "lon": 135.95,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [],
+    "media_kind": "archive",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "『北山村史』／和歌山県歴史資料",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "北山村役場（北山村史編纂委員会）",
+      "title": "北山村史 上巻・下巻",
+      "url": "https://www.vill.kitayama.wakayama.jp/",
+      "year": "1987年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "document_archive"
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "旧紀州藩・牟婁郡と新宮を結んだ木材経済圏",
+   "chapter_title": "道なき時代の高速道路「北山川の筏流し」",
+   "highlight_tokens": [
+    "筏流し",
+    "約600年",
+    "旧5村",
+    "大沼",
+    "新宮"
+   ],
+   "narration": "道路網のない時代、切り出した巨木を運ぶ手段は川しかありませんでした。丸太を筏に組んで北山川から熊野川へ下し、河口の集積地・新宮へ運ぶ「筏流し」が約600年も続いたのです。現在の北山村の母体となった大沼や小松など5つの村も、すべて川筋に沿って並びました。",
+   "scene_id": "s10",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "道路のない時代、巨木を運ぶ手段は川だけ。",
+    "丸太を筏に組んで新宮へ運ぶ「筏流し」。",
+    "その歴史は約600年にも及びました。",
+    "母体となった旧5村も川筋に沿って並びます。"
+   ],
+   "visual_spec": {
+    "callout_label": "北山川の筏流しの歴史",
+    "callout_value": "約600年",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": true,
+     "end_value": 600,
+     "prefix": "約",
+     "start_value": 0,
+     "suffix": "年間"
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "川沿い5村から新宮への筏流し",
+    "highlight_region_name": "北山川〜熊野川",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 標準地図",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 33.84,
+     "lon": 135.95,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 33.9492,
+      "lon": 135.999,
+      "name": "七色"
+     },
+     {
+      "kind": "city",
+      "lat": 33.9306,
+      "lon": 135.9617,
+      "name": "大沼"
+     },
+     {
+      "kind": "city",
+      "lat": 33.913,
+      "lon": 135.9185,
+      "name": "小松"
+     },
+     {
+      "kind": "port",
+      "lat": 33.7267,
+      "lon": 135.9936,
+      "name": "新宮（木材集積地）"
+     }
+    ],
+    "media_kind": "auto",
+    "routes": [
+     {
+      "kind": "river",
+      "label": "木材筏流しルート",
+      "mode_label": "約600年の水運",
+      "osm_query_name": "北山川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 33.9492,
+        "lon": 135.999
+       },
+       {
+        "lat": 33.9345,
+        "lon": 135.9845
+       },
+       {
+        "lat": 33.9306,
+        "lon": 135.9617
+       },
+       {
+        "lat": 33.9278,
+        "lon": 135.948
+       },
+       {
+        "lat": 33.913,
+        "lon": 135.9185
+       },
+       {
+        "lat": 33.9022,
+        "lon": 135.8906
+       },
+       {
+        "lat": 33.835,
+        "lon": 135.875
+       },
+       {
+        "lat": 33.7267,
+        "lon": 135.9936
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "『北山村史』／北山村公式資料・林業遺産認定資料",
+    "source_refs": [
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "和歌山県北山村役場",
+      "title": "北山村公式ホームページ（歴史・筏流し）",
+      "url": "https://www.vill.kitayama.wakayama.jp/",
+      "year": "2024年〜2026年"
+     },
+     {
+      "category": "local_history",
+      "publisher_or_institution": "北山村役場（北山村史編纂委員会）",
+      "title": "北山村史 上巻・下巻",
+      "url": "https://www.vill.kitayama.wakayama.jp/",
+      "year": "1987年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_route"
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "旧紀州藩・牟婁郡と新宮を結んだ木材経済圏",
+   "chapter_title": "道なき時代の高速道路「北山川の筏流し」",
+   "highlight_tokens": [
+    "北山村史",
+    "筏師",
+    "木材問屋",
+    "共存共栄"
+   ],
+   "narration": "『北山村史』には、川に根ざした暮らしの実態が記録されています。最盛期には村の働き手の多くが、急流を操る「筏師」として従事しました。下流の新宮へ丸太を届け、木材問屋から収入や生活物資を持ち帰る。北山村と新宮は、切っても切れない共存共栄の経済圏だったのです。",
+   "scene_id": "s11",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "『北山村史』が伝える川沿いの暮らし。",
+    "最盛期は働き手の多くが「筏師」でした。",
+    "新宮の木材問屋から収入と物資を得る。",
+    "北山村と新宮は共存共栄の経済圏でした。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "『北山村史』にみる筏師と新宮の絆",
+    "highlight_region_name": "和歌山県東牟婁郡北山村",
+    "image_caption": "",
+    "image_query": "",
+    "literature_card": {
+     "author_or_institution": "北山村役場（北山村史編纂委員会）",
+     "citation_text": "北山村史編纂委員会『北山村史 上巻・下巻』（1987年）をもとに要約構成",
+     "commentary_focus": "川筋が作った新宮との一体経済圏",
+     "display_style": "paper_excerpt",
+     "excerpt_quote": "北山川流域の旧5村は山林に囲まれ、切り出した木材を筏に組んで下流の新宮へ運ぶ筏師の営みが暮らしを支えた。新宮の木材問屋から生活物資と収入を得る結びつきは、陸路を超えた生活圏を形づくっていた。",
+     "highlight_phrases": [
+      "筏師の営み",
+      "新宮の木材問屋",
+      "陸路を超えた生活圏"
+     ],
+     "key_points": [
+      "旧5村（大沼・下尾井・小松・竹原・七色）は川筋沿いに展開",
+      "丸太の搬出と生活物資の調達で新宮と直結"
+     ],
+     "page_or_section": "林業・筏流しと新宮経済圏の項",
+     "publication_year": "1987年",
+     "source_category": "local_history",
+     "source_title": "北山村史 上巻・下巻",
+     "source_url": "https://www.vill.kitayama.wakayama.jp/"
+    },
+    "map_credit": "出典: 北山村史編纂委員会『北山村史』",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.9306,
+     "lon": 135.9617,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [],
+    "media_kind": "auto",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "北山村史編纂委員会『北山村史 上巻・下巻』（1987年）",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "北山村役場（北山村史編纂委員会）",
+      "title": "北山村史 上巻・下巻",
+      "url": "https://www.vill.kitayama.wakayama.jp/",
+      "year": "1987年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "literature_quote"
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "旧紀州藩・牟婁郡と新宮を結んだ木材経済圏",
+   "chapter_title": "道なき時代の高速道路「北山川の筏流し」",
+   "highlight_tokens": [
+    "熊野川河口",
+    "新宮",
+    "明治4年",
+    "5つの村"
+   ],
+   "narration": "新宮の河口に集められた木材は、そこから船で江戸や大坂へと運ばれました。山奥の北山村にとって、生活の視線は常に川の下流、新宮を向いていたのです。では、江戸の藩領が解体された明治4年、周囲が三重や奈良へ分かれる中で、なぜこの5村だけが和歌山に残ったのでしょうか。",
+   "scene_id": "s12",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "新宮に集まった木材は江戸や大坂へ。",
+    "村の視線は常に下流の新宮を向いていました。",
+    "では藩領が解体された明治4年、",
+    "なぜこの5村だけが和歌山に残ったのか。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "木材集積地・新宮と熊野川河口",
+    "highlight_region_name": "和歌山県新宮市",
+    "image_caption": "熊野川河口に開けた木材集積の拠点・和歌山県新宮市",
+    "image_query": "熊野川 河口 新宮市 和歌山県 風景",
+    "map_credit": "写真: Wikimedia Commons",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.7267,
+     "lon": 135.9936,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 33.7267,
+      "lon": 135.9936,
+      "name": "新宮（熊野川河口）"
+     }
+    ],
+    "media_kind": "photo",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "『北山村史』／和歌山県歴史物語資料／Wikimedia Commons",
+    "source_refs": [
+     {
+      "category": "archival_photo",
+      "publisher_or_institution": "Wikimedia Commons",
+      "title": "熊野川・新宮市周辺風景",
+      "url": "https://commons.wikimedia.org/",
+      "year": "現代"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "photo_archive"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "廃藩置県・第1次府県統合から1889年の北山村発足まで",
+   "chapter_title": "明治4年の県境分割と「飛び地」誕生の謎",
+   "highlight_tokens": [
+    "1871年",
+    "廃藩置県",
+    "第1次府県統合",
+    "度会県",
+    "1889年"
+   ],
+   "narration": "時系列で県境誕生の歩みを整理します。1871年7月の廃藩置県に続き、同年11月の第1次府県統合で、旧紀州藩の牟婁郡は和歌山県と度会県へと分割されました。のちに度会県は三重県へ統合されます。そして1889年4月、川沿いの5村が合併して現在の北山村が発足しました。",
+   "scene_id": "s13",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "県境誕生の歩みを時系列で整理します。",
+    "1871年11月、牟婁郡が2県に分割。",
+    "和歌山県と、のちの三重県になる度会県です。",
+    "1889年4月、5村合併で北山村が発足します。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "廃藩置県から北山村発足までの年表",
+    "highlight_region_name": "和歌山県東牟婁郡北山村",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "出典: 『和歌山県史 近現代1』／『北山村史』",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.9306,
+     "lon": 135.9617,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [],
+    "media_kind": "auto",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "『和歌山県史 近現代1』／『北山村史』／和歌山県市町村変遷記録",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "和歌山県（和歌山県史編さん委員会）",
+      "title": "和歌山県史 近現代1",
+      "url": "https://dl.ndl.go.jp/",
+      "year": "1989年"
+     },
+     {
+      "category": "local_history",
+      "publisher_or_institution": "北山村役場（北山村史編纂委員会）",
+      "title": "北山村史 上巻・下巻",
+      "url": "https://www.vill.kitayama.wakayama.jp/",
+      "year": "1987年"
+     }
+    ],
+    "timeline_events": [
+     {
+      "detail": "旧紀州藩が和歌山県へ移行",
+      "highlight": false,
+      "title": "廃藩置県",
+      "year": "1871年7月"
+     },
+     {
+      "detail": "牟婁郡を和歌山・度会へ分割",
+      "highlight": true,
+      "title": "第1次府県統合",
+      "year": "1871年11月"
+     },
+     {
+      "detail": "度会県が三重県と合併",
+      "highlight": false,
+      "title": "三重県へ統合",
+      "year": "1876年4月"
+     },
+     {
+      "detail": "川沿い旧5村が合併し発足",
+      "highlight": true,
+      "title": "北山村誕生",
+      "year": "1889年4月"
+     }
+    ]
+   },
+   "visual_type": "timeline"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "廃藩置県・第1次府県統合から1889年の北山村発足まで",
+   "chapter_title": "明治4年の県境分割と「飛び地」誕生の謎",
+   "highlight_tokens": [
+    "牟婁郡",
+    "度会県",
+    "熊野川",
+    "北山川沿い5村"
+   ],
+   "narration": "白地図で、1871年の分割ラインを確認しましょう。旧紀州藩領の東側、現在の熊野市や尾鷲市などは度会県へ移されました。おおむね熊野川を境に東西へ分けられたのです。ところが、その東側に位置する北山川沿いの5村だけは和歌山県に残され、飛び地の原型が生まれました。",
+   "scene_id": "s14",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "白地図で1871年の分割線を確認します。",
+    "旧紀州藩の東側は度会県へ移されました。",
+    "おおむね熊野川を境に東西へ分けられます。",
+    "しかし北山川沿い5村だけ和歌山に残りました。"
+   ],
+   "visual_spec": {
+    "callout_label": "第1次府県統合",
+    "callout_value": "1871年11月",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "旧牟婁郡の分割と飛び地の原型",
+    "highlight_region_name": "和歌山県・三重県・奈良県境",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 白地図・国土数値情報",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "和歌山県 北山村",
+       "lat": 33.9306,
+       "lon": 135.9617,
+       "name": "和歌山県東牟婁郡北山村",
+       "prefecture": "和歌山県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "和歌山県 新宮市",
+       "lat": 33.7267,
+       "lon": 135.9936,
+       "name": "和歌山県新宮市",
+       "prefecture": "和歌山県",
+       "show_label": true,
+       "style": "amber_glow"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "旧度会県（三重県熊野市）",
+       "lat": 33.8886,
+       "lon": 136.0989,
+       "name": "三重県熊野市",
+       "prefecture": "三重県",
+       "show_label": true,
+       "style": "blue_contour"
+      }
+     ]
+    },
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 33.87,
+     "lon": 136,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 33.9306,
+      "lon": 135.9617,
+      "name": "北山村（旧5村）"
+     },
+     {
+      "kind": "city",
+      "lat": 33.7267,
+      "lon": 135.9936,
+      "name": "新宮市"
+     },
+     {
+      "kind": "city",
+      "lat": 33.8886,
+      "lon": 136.0989,
+      "name": "熊野市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.0708,
+      "lon": 136.1911,
+      "name": "尾鷲市"
+     }
+    ],
+    "media_kind": "auto",
+    "routes": [
+     {
+      "kind": "border",
+      "label": "熊野川沿いの県境線",
+      "mode_label": "1871年分割ライン",
+      "waypoints": [
+       {
+        "lat": 33.9022,
+        "lon": 135.8906
+       },
+       {
+        "lat": 33.835,
+        "lon": 135.875
+       },
+       {
+        "lat": 33.78,
+        "lon": 135.91
+       },
+       {
+        "lat": 33.7267,
+        "lon": 135.9936
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "『和歌山県史 近現代1』／国土地理院 白地図",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "和歌山県（和歌山県史編さん委員会）",
+      "title": "和歌山県史 近現代1",
+      "url": "https://dl.ndl.go.jp/",
+      "year": "1989年"
+     },
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図（白地図）",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "現在"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_standard"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "廃藩置県・第1次府県統合から1889年の北山村発足まで",
+   "chapter_title": "明治4年の県境分割と「飛び地」誕生の謎",
+   "highlight_tokens": [
+    "伝承",
+    "和歌山県史",
+    "公文書",
+    "確かめられていません"
+   ],
+   "narration": "地元では、生活の糧である新宮が和歌山県に入るなら、私たちもぜひ和歌山県に入りたいと村民が強く望んだ、と語り継がれています。ただし、ここで大切な検証があります。『和歌山県史』でも指摘される通り、飛び地として残した理由を直接記した当時の公文書や上申書は、現存が確かめられていません。",
+   "scene_id": "s15",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "地元では「新宮と同じ和歌山を望んだ」と伝承。",
+    "ただし、ここで大切な検証があります。",
+    "飛び地にした理由を直接記した当時の公文書や、",
+    "上申書は現存が確かめられていません。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "伝承の重みと、一次資料の限界",
+    "highlight_region_name": "和歌山県東牟婁郡北山村",
+    "image_caption": "",
+    "image_query": "",
+    "literature_card": {
+     "author_or_institution": "和歌山県（和歌山県史編さん委員会）",
+     "citation_text": "和歌山県史編さん委員会『和歌山県史 近現代1』（1989年）・北山村公式資料の整理",
+     "commentary_focus": "語り継がれる希望と公文書未確認の事実",
+     "display_style": "highlight_strip",
+     "excerpt_quote": "明治4年の第1次府県統合で旧紀州藩・牟婁郡は和歌山県と度会県に分割された。北山村が飛び地として和歌山県に残った背景には新宮との結びつきが語られるが、決定経緯を直接記す当時の公文書・上申書は確認が困難である。",
+     "highlight_phrases": [
+      "新宮との結びつき",
+      "決定経緯を直接記す当時の公文書",
+      "確認が困難"
+     ],
+     "key_points": [
+      "地元伝承：新宮と同じ和歌山県への帰属を強く希望",
+      "史料上の限界：明治政府の直接の理由書は未確認"
+     ],
+     "page_or_section": "廃藩置県・府県統合の経緯",
+     "publication_year": "1989年",
+     "source_category": "local_history",
+     "source_title": "和歌山県史 近現代1",
+     "source_url": "https://dl.ndl.go.jp/"
+    },
+    "map_credit": "出典: 『和歌山県史 近現代1』／北山村公式ホームページ",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.9306,
+     "lon": 135.9617,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [],
+    "media_kind": "auto",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "『和歌山県史 近現代1』（1989年）／北山村公式ホームページ",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "和歌山県（和歌山県史編さん委員会）",
+      "title": "和歌山県史 近現代1",
+      "url": "https://dl.ndl.go.jp/",
+      "year": "1989年"
+     },
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "和歌山県北山村役場",
+      "title": "北山村公式ホームページ（飛び地の歴史）",
+      "url": "https://www.vill.kitayama.wakayama.jp/",
+      "year": "2024年〜2026年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "literature_quote"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "廃藩置県・第1次府県統合から1889年の北山村発足まで",
+   "chapter_title": "明治4年の県境分割と「飛び地」誕生の謎",
+   "highlight_tokens": [
+    "立ち止まって考えてみてください",
+    "行政の線引き",
+    "生活圏"
+   ],
+   "narration": "ここで一度、立ち止まって考えてみてください。公文書は残っていなくても、もし当時、新宮と切り離されて度会県に編入されていたらどうなったでしょうか。木材の流通も、生活物資の取引も、すべて別の県をまたぐことになります。川筋の経済圏が行政区分に優先された構造が浮かび上がります。",
+   "scene_id": "s16",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "ここで一度、立ち止まって考えてみてください。",
+    "もし新宮と切り離されていたらどうなるか。",
+    "木材も生活物資も別県をまたぐことになります。",
+    "川筋の経済圏が優先された構造が見えます。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [
+     {
+      "detail": "山稜で区切られた他県との境界",
+      "highlight": false,
+      "label": "陸の行政境界"
+     },
+     {
+      "detail": "木材と物資が往復する一本の水路",
+      "highlight": true,
+      "label": "川筋の生活圏"
+     }
+    ],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "行政境界より強かった川筋経済圏",
+    "highlight_region_name": "北山川流域",
+    "illustration_prompt": "Clean editorial mechanism map illustration on warm off-white paper showing how an administrative border dashed line separates mountainous land areas, while a bold continuous steel-blue river links an upstream enclave village directly to a downstream port town with warm timber trade flow arrows. Minimalist book-plate style, no text, no numbers, no letters.",
+    "illustration_style": "mechanism_map",
+    "image_caption": "山脈による行政区分の境界と、河川で結ばれた経済圏の重なりイメージ",
+    "image_query": "県境 河川 経済圏 構造図解",
+    "map_credit": "図解: 経済圏と行政境界の概念図",
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.88,
+     "lon": 135.95,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [],
+    "media_kind": "illustration",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "『北山村史』／『和歌山県史 近現代1』",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "北山村役場（北山村史編纂委員会）",
+      "title": "北山村史 上巻・下巻",
+      "url": "https://www.vill.kitayama.wakayama.jp/",
+      "year": "1987年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "illustration_diagram"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "廃藩置県・第1次府県統合から1889年の北山村発足まで",
+   "chapter_title": "明治4年の県境分割と「飛び地」誕生の謎",
+   "highlight_tokens": [
+    "1889年",
+    "大沼",
+    "下尾井",
+    "小松",
+    "竹原",
+    "七色"
+   ],
+   "narration": "そして1889年の町村制施行で、大沼、下尾井、小松、竹原、七色の5つの村が合併し、和歌山県東牟婁郡北山村が誕生しました。川筋の結びつきが、そのまま現代まで続く村の輪郭になったのです。しかし戦後、その生命線だった「川」そのものが大きく作り替えられる転換点が訪れます。",
+   "scene_id": "s17",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "1889年、川沿いの5つの村が合併。",
+    "和歌山県東牟婁郡北山村が誕生しました。",
+    "川筋の結びつきが村の輪郭になったのです。",
+    "しかし戦後、その川が大きく作り替えられます。"
+   ],
+   "visual_spec": {
+    "callout_label": "1889年 合併旧村数",
+    "callout_value": "5 村",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "川沿い5村の合併で生まれた北山村",
+    "highlight_region_name": "和歌山県東牟婁郡北山村",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 色別標高図",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "北山村（旧5村合併）",
+       "lat": 33.9306,
+       "lon": 135.9617,
+       "name": "和歌山県東牟婁郡北山村",
+       "prefecture": "和歌山県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 33.9306,
+     "lon": 135.9617,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 33.9492,
+      "lon": 135.999,
+      "name": "七色"
+     },
+     {
+      "kind": "city",
+      "lat": 33.9345,
+      "lon": 135.9845,
+      "name": "竹原"
+     },
+     {
+      "kind": "city",
+      "lat": 33.9306,
+      "lon": 135.9617,
+      "name": "大沼"
+     },
+     {
+      "kind": "city",
+      "lat": 33.9278,
+      "lon": 135.948,
+      "name": "下尾井"
+     },
+     {
+      "kind": "city",
+      "lat": 33.913,
+      "lon": 135.9185,
+      "name": "小松"
+     }
+    ],
+    "media_kind": "auto",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "『北山村史』／和歌山県市町村変遷記録／国土地理院",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "北山村役場（北山村史編纂委員会）",
+      "title": "北山村史 上巻・下巻",
+      "url": "https://www.vill.kitayama.wakayama.jp/",
+      "year": "1987年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_elevation"
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "1965年電源開発と新旧空中写真に見る交通の大転換",
+   "chapter_title": "ダムが止めた筏と、30年越しの「分断国道」",
+   "highlight_tokens": [
+    "1965年",
+    "七色ダム",
+    "小森ダム",
+    "1963年頃",
+    "筏流し終了"
+   ],
+   "narration": "高度成長期の空中写真と現在を並べて見てみましょう。吉野熊野総合開発事業の一環として電源開発が進み、1965年に七色ダムと下流の小森ダムが完成しました。流路がダムで分断され、トラック輸送へ切り替わったことで、約600年続いた商業用の筏流しは1963年頃に幕を閉じます。",
+   "scene_id": "s18",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "高度成長期と現在の空中写真を比べます。",
+    "1965年、七色ダムと小森ダムが完成。",
+    "流路の分断とトラック輸送への移行により、",
+    "商業用の筏流しは1963年頃に終わりました。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "ダム完成で一変した北山川",
+    "highlight_region_name": "七色ダム・北山村大沼周辺",
+    "image_caption": "1960〜70年代空中写真と現在空中写真の比較（七色ダム・北山川流域）",
+    "image_query": "七色ダム 北山川 空中写真",
+    "map_credit": "写真: 国土地理院 空中写真（1960〜70年代 vs 現在）",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.9492,
+     "lon": 135.999,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "factory",
+      "lat": 33.9492,
+      "lon": 135.999,
+      "name": "七色ダム"
+     },
+     {
+      "kind": "city",
+      "lat": 33.9306,
+      "lon": 135.9617,
+      "name": "大沼"
+     }
+    ],
+    "media_kind": "auto",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 空中写真／国土交通省資料・電源開発関連記録／北山村公式資料",
+    "source_refs": [
+     {
+      "category": "aerial_photo",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図（1960〜70年代・最新空中写真）",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "1960年代〜現在"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_historical_compare"
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "1965年電源開発と新旧空中写真に見る交通の大転換",
+   "chapter_title": "ダムが止めた筏と、30年越しの「分断国道」",
+   "highlight_tokens": [
+    "1975年",
+    "国道169号",
+    "分断国道",
+    "1996年",
+    "奥瀞道路"
+   ],
+   "narration": "川の時代が終わった後、陸路の整備は難航を極めました。1975年に国道169号のルートが北山村を通るよう変更されます。ところが急峻な渓谷に阻まれ、小松から下流方面は長く車が通れない「分断国道」となりました。新宮方面へ車道が貫通したのは、1996年の奥瀞道路開通まで待たねばなりませんでした。",
+   "scene_id": "s19",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "川の時代が終わった後、陸路整備は難航。",
+    "1975年に国道169号が北山村ルートへ変更。",
+    "しかし急峻な渓谷で長く「分断国道」に。",
+    "1996年の奥瀞道路でようやく車道が貫通。"
+   ],
+   "visual_spec": {
+    "callout_label": "奥瀞道路による車道貫通",
+    "callout_value": "1996年",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "30年越しで繋がった国道169号",
+    "highlight_region_name": "国道169号・奥瀞区間",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 空中写真",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 33.91,
+     "lon": 135.93,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 33.9306,
+      "lon": 135.9617,
+      "name": "北山村（大沼）"
+     },
+     {
+      "kind": "city",
+      "lat": 33.913,
+      "lon": 135.9185,
+      "name": "小松"
+     },
+     {
+      "kind": "city",
+      "lat": 33.9022,
+      "lon": 135.8906,
+      "name": "奥瀞区間"
+     },
+     {
+      "kind": "city",
+      "lat": 33.7267,
+      "lon": 135.9936,
+      "name": "新宮方面"
+     }
+    ],
+    "media_kind": "auto",
+    "routes": [
+     {
+      "kind": "road",
+      "label": "国道169号（奥瀞道路）",
+      "mode_label": "1996年貫通",
+      "osm_query_name": "国道169号",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 33.9492,
+        "lon": 135.999
+       },
+       {
+        "lat": 33.9306,
+        "lon": 135.9617
+       },
+       {
+        "lat": 33.913,
+        "lon": 135.9185
+       },
+       {
+        "lat": 33.9022,
+        "lon": 135.8906
+       },
+       {
+        "lat": 33.835,
+        "lon": 135.875
+       },
+       {
+        "lat": 33.7267,
+        "lon": 135.9936
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土交通省 近畿地方整備局 紀南河川国道事務所 一般国道169号 奥瀞道路 事業概要資料",
+    "source_refs": [
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "国土交通省 近畿地方整備局 紀南河川国道事務所",
+      "title": "一般国道169号 奥瀞道路 事業概要資料",
+      "url": "https://www.kkr.mlit.go.jp/kinan/",
+      "year": "1996年〜現在"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_route"
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "1965年電源開発と新旧空中写真に見る交通の大転換",
+   "chapter_title": "ダムが止めた筏と、30年越しの「分断国道」",
+   "highlight_tokens": [
+    "1979年",
+    "観光筏下り",
+    "日本唯一",
+    "林業遺産"
+   ],
+   "narration": "一方で、村は失われた川の伝統をそのまま終わらせませんでした。1979年、丸太を人力で組んで急流を下る「北山川観光筏下り」として復活させたのです。ダムの放流水を活かした日本唯一の体験は、県の無形民俗文化財や国の林業遺産にも位置づけられ、村の象徴となりました。",
+   "scene_id": "s20",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "村は川の伝統をそのまま終わらせませんでした。",
+    "1979年、「観光筏下り」として復活させます。",
+    "ダムの放流を活かした日本唯一の体験。",
+    "県無形民俗文化財・国林業遺産になりました。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "1979年復活の観光筏下り",
+    "highlight_region_name": "和歌山県東牟婁郡北山村",
+    "image_caption": "伝統技術を継承する北山川の観光筏下り",
+    "image_query": "北山川 観光筏下り 和歌山県北山村 筏",
+    "map_credit": "写真: Wikimedia Commons",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.9175,
+     "lon": 135.9283,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 33.9175,
+      "lon": 135.9283,
+      "name": "小森ダム下流（筏下り区間）"
+     }
+    ],
+    "media_kind": "photo",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "北山村公式資料／和歌山県観光連盟資料／林業遺産認定資料",
+    "source_refs": [
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "和歌山県北山村役場",
+      "title": "北山村公式ホームページ（観光筏下り）",
+      "url": "https://www.vill.kitayama.wakayama.jp/",
+      "year": "2024年〜2026年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "photo_archive"
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "1965年電源開発と新旧空中写真に見る交通の大転換",
+   "chapter_title": "ダムが止めた筏と、30年越しの「分断国道」",
+   "highlight_tokens": [
+    "川の時代",
+    "陸の時代",
+    "平成の大合併",
+    "飛び地を解消"
+   ],
+   "narration": "ダムが筏を止め、やがて道路が三重県熊野市や奈良県、新宮市と繋がったことで、北山村は「川の時代」から「陸の時代」へと完全に移行しました。もはや水運に頼る必要がなくなった現代。それでも北山村は、なぜ「平成の大合併」で飛び地を解消しなかったのでしょうか。",
+   "scene_id": "s21",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "ダムと道路で「陸の時代」へ移行しました。",
+    "もはや水運に頼る必要はなくなった現代。",
+    "それでもなぜ「平成の大合併」で、",
+    "飛び地を解消しなかったのでしょうか。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "「川の時代」から「陸の時代」へ",
+    "highlight_region_name": "和歌山県東牟婁郡北山村",
+    "image_caption": "水運の拠点だった北山川とダム湖の景観",
+    "image_query": "七色ダム 北山川 ダム湖 和歌山 三重",
+    "map_credit": "写真: Wikimedia Commons",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.9306,
+     "lon": 135.9617,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [],
+    "media_kind": "photo",
+    "routes": [],
+    "secondary_image_caption": "山間を貫き新宮・熊野方面を結ぶ国道169号の道路網",
+    "secondary_image_query": "国道169号 奥瀞道路 和歌山 奈良 三重 道路",
+    "source_citation": "国土交通省 紀南河川国道事務所／北山村公式資料",
+    "source_refs": [
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "国土交通省 近畿地方整備局 紀南河川国道事務所",
+      "title": "一般国道169号 奥瀞道路 事業概要資料",
+      "url": "https://www.kkr.mlit.go.jp/kinan/",
+      "year": "1996年〜現在"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "comparison_split"
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "2020年国勢調査・合併離脱・じゃばら経済から読む両論",
+   "chapter_title": "人口404人の単独存続と、飛び地の現在地",
+   "highlight_tokens": [
+    "国勢調査",
+    "1,135人",
+    "790人",
+    "404人",
+    "過疎・高齢化"
+   ],
+   "narration": "総務省国勢調査の確定値で、北山村の人口推移を確かめます。電源開発後、1970年には1,135人だった人口が、1980年には790人、2020年には404人まで減少しました。小規模な山間自治体ならではの過疎と高齢化、そして災害時の孤立リスクが重い課題となっています。",
+   "scene_id": "s22",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "国勢調査の確定値で人口推移を見ます。",
+    "1970年の1,135人から1980年は790人。",
+    "2020年には404人まで減少しました。",
+    "過疎・高齢化と災害時の孤立が重い課題です。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "yellow",
+       "label": "1970年",
+       "text": "1,135人"
+      },
+      {
+       "color": "cyan",
+       "label": "2004年",
+       "text": "合併離脱"
+      },
+      {
+       "color": "red",
+       "label": "2020年",
+       "text": "404人"
+      }
+     ],
+     "chart_type": "line",
+     "footnote": "出典: 総務省統計局 国勢調査（1970〜2020年確定値、e-Stat）",
+     "items": [
+      {
+       "highlight": false,
+       "label": "1970年",
+       "note": "電源開発後",
+       "value": 1135
+      },
+      {
+       "highlight": false,
+       "label": "1980年",
+       "note": "観光筏復活後",
+       "value": 790
+      },
+      {
+       "highlight": false,
+       "label": "2000年",
+       "note": "奥瀞道路後",
+       "value": 579
+      },
+      {
+       "highlight": true,
+       "label": "2020年",
+       "note": "令和2年調査",
+       "value": 404
+      }
+     ],
+     "subtitle": "1970年〜2020年 確定値の推移",
+     "title": "北山村の人口推移（国勢調査）",
+     "unit": "人",
+     "x_axis_label": "調査年",
+     "y_axis_label": "人口（人）"
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "1,135人から404人へ減少",
+    "highlight_region_name": "和歌山県東牟婁郡北山村",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "出典: 総務省統計局 国勢調査（e-Stat）",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.9306,
+     "lon": 135.9617,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [],
+    "media_kind": "auto",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局 国勢調査（1970年・1980年・2000年・2020年確定値、e-Stat）",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "国勢調査（政府統計の総合窓口 e-Stat）",
+      "url": "https://www.e-stat.go.jp/",
+      "year": "1970年〜2020年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "mesh_chart"
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "2020年国勢調査・合併離脱・じゃばら経済から読む両論",
+   "chapter_title": "人口404人の単独存続と、飛び地の現在地",
+   "highlight_tokens": [
+    "2004年",
+    "合併協議会を離脱",
+    "単独村政",
+    "0735",
+    "647-1603"
+   ],
+   "narration": "平成の大合併では当初、新宮市などとの協議会に参加し、一部では三重県側との合併案も議論されました。しかし行政サービス低下への懸念や自立志向から、2004年に協議会を離脱し単独村政を選択します。今も生活は熊野市や新宮市にまたがりつつ、市外局番0735や郵便番号647-1603が和歌山との繋がりを刻んでいます。",
+   "scene_id": "s23",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "平成の大合併では新宮市等との協議に参加。",
+    "しかし2004年に協議会を離脱し単独存続を選択。",
+    "日常移動は熊野市や新宮市にまたがる一方、",
+    "市外局番0735など和歌山との繋がりが残ります。"
+   ],
+   "visual_spec": {
+    "callout_label": "単独村政の決断",
+    "callout_value": "2004年離脱",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "2004年合併離脱と二重構造",
+    "highlight_region_name": "和歌山県東牟婁郡北山村",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 衛星・空中写真ベース",
+    "map_overlay": {
+     "banner_text": "日常の移動（熊野市 0597） vs 行政・通信（新宮市・北山村 0735）",
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "北山村（0735 / 647-1603）",
+       "lat": 33.9306,
+       "lon": 135.9617,
+       "name": "和歌山県東牟婁郡北山村",
+       "prefecture": "和歌山県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 33.85,
+     "lon": 136,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 33.9306,
+      "lon": 135.9617,
+      "name": "北山村（0735）"
+     },
+     {
+      "kind": "city",
+      "lat": 33.8886,
+      "lon": 136.0989,
+      "name": "三重県熊野市（0597）"
+     },
+     {
+      "kind": "city",
+      "lat": 33.7267,
+      "lon": 135.9936,
+      "name": "和歌山県新宮市（0735）"
+     }
+    ],
+    "media_kind": "auto",
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "行政・通信・新宮方面",
+      "mode_label": "市外局番0735",
+      "waypoints": [
+       {
+        "lat": 33.9306,
+        "lon": 135.9617
+       },
+       {
+        "lat": 33.7267,
+        "lon": 135.9936
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "隣接生活圏・熊野市方面",
+      "mode_label": "市外局番0597",
+      "waypoints": [
+       {
+        "lat": 33.9306,
+        "lon": 135.9617
+       },
+       {
+        "lat": 33.8886,
+        "lon": 136.0989
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "和歌山県市町村合併関連記録／総務省電気通信番号／日本郵便",
+    "source_refs": [
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "和歌山県北山村役場",
+      "title": "北山村基本データ・市町村合併経緯",
+      "url": "https://www.vill.kitayama.wakayama.jp/",
+      "year": "2004年〜現代"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_vector_compare"
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "2020年国勢調査・合併離脱・じゃばら経済から読む両論",
+   "chapter_title": "人口404人の単独存続と、飛び地の現在地",
+   "highlight_tokens": [
+    "じゃばら",
+    "100%村出資",
+    "じゃばらいず北山",
+    "約4.5億円"
+   ],
+   "narration": "その単独存続を支える切り札が、村原産の柑橘「じゃばら」です。村は100%出資の株式会社じゃばらいず北山を立ち上げ、全国ブランドへと育て上げました。今や年商約4.5億円規模の事業やふるさと納税を生み出し、人口400人規模の村が自立するための財政基盤となっています。",
+   "scene_id": "s24",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "単独存続を支える切り札が柑橘「じゃばら」。",
+    "100%村出資の会社で全国ブランド化しました。",
+    "年商は約4.5億円規模へと成長。",
+    "小さな村の自立を支える財政基盤です。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "年商約4.5億円のじゃばら経済",
+    "highlight_region_name": "和歌山県東牟婁郡北山村",
+    "image_caption": "北山村原産の特産柑橘「じゃばら」の果実と産地風景",
+    "image_query": "じゃばら 柑橘 和歌山県北山村 果実",
+    "map_credit": "写真: Wikimedia Commons",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.9306,
+     "lon": 135.9617,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 33.9306,
+      "lon": 135.9617,
+      "name": "北山村"
+     }
+    ],
+    "media_kind": "photo",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "北山村公式資料／和歌山県特産品紹介資料",
+    "source_refs": [
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "和歌山県北山村役場",
+      "title": "北山村公式ホームページ（じゃばら・特産品）",
+      "url": "https://www.vill.kitayama.wakayama.jp/",
+      "year": "2024年〜2026年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "photo_archive"
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "2020年国勢調査・合併離脱・じゃばら経済から読む両論",
+   "chapter_title": "人口404人の単独存続と、飛び地の現在地",
+   "highlight_tokens": [
+    "見方が分かれるところ",
+    "機動的なブランド展開",
+    "広域負担",
+    "災害時の遮断リスク"
+   ],
+   "narration": "では、飛び地のまま単独村政を保つことは正解なのか。ここから先は、見方が分かれるところです。独自ブランドの機動的な展開や歴史の継承を評価する声がある一方、災害時の交通遮断リスクや医療・インフラ維持の広域負担を懸念する指摘も残ります。規模の小ささゆえの強みと課題が隣り合わせなのです。",
+   "scene_id": "s25",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "飛び地の単独村政は正解なのか。",
+    "ここから先は、見方が分かれるところです。",
+    "独自ブランドの機動力と歴史継承の強み。",
+    "一方で災害遮断やインフラ維持の課題も。",
+    "小規模ゆえの強みと課題が隣り合わせです。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "footnote": "出典: 総務省統計局 2020年国勢調査（e-Stat）。周辺自治体との人口規模比較",
+     "items": [
+      {
+       "highlight": true,
+       "label": "和歌山県北山村",
+       "note": "単独存続・飛び地",
+       "value": 404
+      },
+      {
+       "highlight": false,
+       "label": "奈良県下北山村",
+       "note": "北側隣接",
+       "value": 753
+      },
+      {
+       "highlight": false,
+       "label": "奈良県十津川村",
+       "note": "西側隣接",
+       "value": 3061
+      },
+      {
+       "highlight": false,
+       "label": "三重県熊野市",
+       "note": "南東側隣接",
+       "value": 15965
+      },
+      {
+       "highlight": false,
+       "label": "和歌山県新宮市",
+       "note": "下流の経済拠点",
+       "value": 27171
+      }
+     ],
+     "subtitle": "2020年国勢調査 人口規模の比較",
+     "title": "北山村と周辺4自治体の人口比較",
+     "unit": "人",
+     "x_axis_label": "人口（人）",
+     "y_axis_label": "自治体"
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "周辺比較と単独存続の両論",
+    "highlight_region_name": "紀伊半島南部",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "出典: 総務省統計局 2020年国勢調査（e-Stat）",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.9,
+     "lon": 135.95,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [],
+    "media_kind": "auto",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局 2020年国勢調査（e-Stat）／北山村公式資料",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "令和2年国勢調査（e-Stat）",
+      "url": "https://www.e-stat.go.jp/",
+      "year": "2020年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "mesh_chart"
+  },
+  {
+   "chapter_no": 99,
+   "chapter_subtitle": "山の尾根ではなく、川の流れが描いた県境",
+   "chapter_title": "まとめ",
+   "highlight_tokens": [
+    "山の尾根",
+    "川の流れ",
+    "経済圏",
+    "歴史的アイデンティティ"
+   ],
+   "narration": "北山村の飛び地は偶然の線引きではありません。道路のない時代に「山の尾根」ではなく「川の流れ」が経済圏と暮らしを決めていた名残であり、ダムと道路の時代を迎えた今も、歴史的アイデンティティと独自資源で自立を選び続ける姿そのものです。地図と歴史を重ねてみると、身近な街の境界も違って見えてくるかもしれません。",
+   "scene_id": "s26",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "北山村の飛び地は偶然ではありません。",
+    "山の尾根ではなく川の流れが決めた経済圏。",
+    "その名残と独自資源で今も自立を選びます。",
+    "地図と歴史を重ねてみると、",
+    "身近な街の境界も違って見えるかもしれません。"
+   ],
+   "visual_spec": {
+    "callout_label": "飛び地を生んだ主軸",
+    "callout_value": "川筋の経済圏",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "川の流れが刻んだ飛び地村",
+    "highlight_region_name": "和歌山県東牟婁郡北山村",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 空中写真・陰影起伏図",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "和歌山県 北山村",
+       "lat": 33.9306,
+       "lon": 135.9617,
+       "name": "和歌山県東牟婁郡北山村",
+       "prefecture": "和歌山県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": -22,
+     "bearing_start": 16,
+     "camera_motion": "orbit",
+     "lat": 33.87,
+     "lon": 135.96,
+     "pitch": 48,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 33.9306,
+      "lon": 135.9617,
+      "name": "北山村"
+     },
+     {
+      "kind": "port",
+      "lat": 33.7267,
+      "lon": 135.9936,
+      "name": "新宮市"
+     }
+    ],
+    "media_kind": "auto",
+    "routes": [
+     {
+      "kind": "river",
+      "label": "北山川〜熊野川",
+      "mode_label": "歴史的流路",
+      "osm_query_name": "北山川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 33.9492,
+        "lon": 135.999
+       },
+       {
+        "lat": 33.9306,
+        "lon": 135.9617
+       },
+       {
+        "lat": 33.9022,
+        "lon": 135.8906
+       },
+       {
+        "lat": 33.835,
+        "lon": 135.875
+       },
+       {
+        "lat": 33.7267,
+        "lon": 135.9936
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 地理院地図／総務省統計局 国勢調査／『北山村史』／『和歌山県史 近現代1』",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図（空中写真・陰影起伏図）",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "現在"
+     },
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "国勢調査（e-Stat）",
+      "url": "https://www.e-stat.go.jp/",
+      "year": "1970年〜2020年"
+     },
+     {
+      "category": "local_history",
+      "publisher_or_institution": "北山村役場（北山村史編纂委員会）",
+      "title": "北山村史 上巻・下巻",
+      "url": "https://www.vill.kitayama.wakayama.jp/",
+      "year": "1987年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "earth_3d"
+  }
+ ],
+ "target_place": "和歌山県東牟婁郡北山村",
+ "theme_slug": "kitayama-enclave-village-mystery",
+ "video_title": "なぜ三重と奈良に囲まれて和歌山県？ 地図と川筋で解く日本唯一の飛び地村・北山村の謎"
+}

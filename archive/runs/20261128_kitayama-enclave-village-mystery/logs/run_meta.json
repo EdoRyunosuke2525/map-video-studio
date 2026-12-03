@@ -1,0 +1,54 @@
+{
+ "theme_title": "なぜ三重と奈良に囲まれて和歌山県？ 地図と川筋で解く日本唯一の飛び地村・北山村の謎",
+ "theme_slug": "kitayama-enclave-village-mystery",
+ "target_place": "和歌山県東牟婁郡北山村",
+ "last_completed_stage": "assets",
+ "updated_at": "2026-12-02T08:40:41.256997+09:00",
+ "format_type": "boundary_mystery",
+ "featured_places": [
+  "和歌山県東牟婁郡北山村",
+  "和歌山県新宮市",
+  "三重県熊野市",
+  "奈良県下北山村",
+  "奈良県十津川村"
+ ],
+ "scene_count": 26,
+ "narration_chars": 3412,
+ "audio_backend": "aivisspeech",
+ "total_duration_sec": 639.8,
+ "image_count": 10,
+ "audio_count": 13,
+ "sources_count": 45,
+ "thumbnail_spec_file": "<repo>\\runs\\20261128_kitayama-enclave-village-mystery\\06_thumbnail.json",
+ "thumbnail_file": "<repo>\\runs\\20261128_kitayama-enclave-village-mystery\\out\\thumbnail.png",
+ "thumbnail_size_bytes": 1417811,
+ "youtube_metadata_file": "<repo>\\runs\\20261128_kitayama-enclave-village-mystery\\out\\youtube_metadata.json",
+ "shorts": [
+  {
+   "short_id": "short_01",
+   "title": "北山村は周囲360度が他県なのに和歌山県？日本唯一の飛び地 #Shorts",
+   "duration_sec": 41.1,
+   "out_dir": "<repo>\\runs\\20261128_kitayama-enclave-village-mystery\\out\\shorts\\short_01",
+   "rendered": false
+  },
+  {
+   "short_id": "short_02",
+   "title": "北山川の筏流し約600年、なぜ止まった？ダムと国道の転換 #Shorts",
+   "duration_sec": 50.733,
+   "out_dir": "<repo>\\runs\\20261128_kitayama-enclave-village-mystery\\out\\shorts\\short_02",
+   "rendered": false
+  }
+ ],
+ "shorts_source": "llm_claude",
+ "thumbnail_variants": [
+  "<repo>\\runs\\20261128_kitayama-enclave-village-mystery\\out\\thumbnail_1.png",
+  "<repo>\\runs\\20261128_kitayama-enclave-village-mystery\\out\\thumbnail_2.png",
+  "<repo>\\runs\\20261128_kitayama-enclave-village-mystery\\out\\thumbnail_3.png"
+ ],
+ "thumbnail_recommended_index": 1,
+ "thumbnail_ctr_scores": {
+  "1": 85.8,
+  "2": 90.5,
+  "3": 90.5
+ }
+}

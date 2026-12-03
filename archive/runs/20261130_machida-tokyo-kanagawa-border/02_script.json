@@ -1,0 +1,2818 @@
+{
+ "featured_places": [
+  "東京都町田市",
+  "神奈川県相模原市",
+  "神奈川県大和市",
+  "神奈川県横浜市",
+  "神奈川県川崎市",
+  "東京都八王子市",
+  "東京都多摩市"
+ ],
+ "format_type": "boundary_mystery",
+ "map_center": {
+  "lat": 35.5467,
+  "lon": 139.4469,
+  "zoom": 11
+ },
+ "scenes": [
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "地図に突き出た東京の南端と、消えない境界の謎",
+   "chapter_title": "導入：なぜ町田は神奈川に突き出ているのか",
+   "highlight_tokens": [
+    "43万人",
+    "町田市",
+    "6つの自治体",
+    "4つが神奈川県"
+   ],
+   "narration": "人口およそ43万人、東京のベッドタウンとして知られる町田市。しかし地図を広げると、隣接する6つの自治体のうち、八王子市と多摩市を除く4つが神奈川県です。なぜ町田だけが神奈川に突き出た形をしているのでしょうか。",
+   "scene_id": "s01",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "人口約43万人、東京のベッドタウン町田市。",
+    "しかし地図を見ると、隣接6市のうち4市が神奈川県です。",
+    "なぜ町田だけが、神奈川に突き出ているのでしょうか。"
+   ],
+   "visual_spec": {
+    "callout_label": "隣接6市のうち神奈川",
+    "callout_value": "4市が隣接",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": true,
+     "end_value": 431079,
+     "prefix": "人口 ",
+     "start_value": 0,
+     "suffix": "人"
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "神奈川に突き出た東京の町田市",
+    "highlight_region_name": "東京都町田市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "国土地理院 空中写真・標高データ / 行政区域: 国土数値情報",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "町田市",
+       "lat": 35.5467,
+       "lon": 139.4469,
+       "name": "東京都町田市",
+       "prefecture": "東京都",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 25,
+     "bearing_start": -15,
+     "camera_motion": "fly_in",
+     "lat": 35.5467,
+     "lon": 139.4469,
+     "pitch": 52,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 35.5422,
+      "lon": 139.4454,
+      "name": "町田駅周辺"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省「令和2年国勢調査」・国土地理院「全国都道府県市区町村別面積調」",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "令和2年国勢調査 人口等基本集計結果",
+      "url": "https://www.e-stat.go.jp/",
+      "year": "2020"
+     },
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "全国都道府県市区町村別面積調",
+      "url": "https://www.gsi.go.jp/",
+      "year": "2024"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "earth_3d"
+  },
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "地図に突き出た東京の南端と、消えない境界の謎",
+   "chapter_title": "導入：なぜ町田は神奈川に突き出ているのか",
+   "highlight_tokens": [
+    "区割りミス",
+    "武蔵国",
+    "境川",
+    "三多摩移管"
+   ],
+   "narration": "戦後の市町村合併で神奈川から移された、あるいは区割りミスだろうと語られがちです。しかし町田はもともと武蔵国に属し、1594年の検地で境川が国境とされました。今回は隣接6市の境界配置と、川筋のズレを物差しに検証します。",
+   "scene_id": "s02",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "戦後の合併や区割りミスと思われがちです。",
+    "しかし町田はもともと武蔵国に属していました。",
+    "今回は隣接6市の境界と川筋のズレを物差しにします。"
+   ],
+   "visual_spec": {
+    "callout_label": "総面積（令和2年時点）",
+    "callout_value": "71.55km²",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "隣接6市と境界の「物差し」",
+    "highlight_region_name": "東京都町田市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "国土地理院 淡色地図 / 行政区域: 国土数値情報",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "町田市（東京）",
+       "lat": 35.5467,
+       "lon": 139.4469,
+       "name": "東京都町田市",
+       "prefecture": "東京都",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "相模原市",
+       "lat": 35.5714,
+       "lon": 139.3733,
+       "name": "神奈川県相模原市",
+       "prefecture": "神奈川県",
+       "show_label": true,
+       "style": "blue_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "八王子市",
+       "lat": 35.6556,
+       "lon": 139.3389,
+       "name": "東京都八王子市",
+       "prefecture": "東京都",
+       "show_label": true,
+       "style": "green_fill"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 35.565,
+     "lon": 139.43,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 35.5814,
+      "lon": 139.3708,
+      "name": "相模原"
+     },
+     {
+      "kind": "city",
+      "lat": 35.4694,
+      "lon": 139.4614,
+      "name": "大和"
+     },
+     {
+      "kind": "city",
+      "lat": 35.6556,
+      "lon": 139.3389,
+      "name": "八王子"
+     },
+     {
+      "kind": "city",
+      "lat": 35.625,
+      "lon": 139.4244,
+      "name": "多摩"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 地理院地図・『町田市史』",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図（電子国土Web）",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "2024"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_standard"
+  },
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "地図に突き出た東京の南端と、消えない境界の謎",
+   "chapter_title": "導入：なぜ町田は神奈川に突き出ているのか",
+   "highlight_tokens": [
+    "三つの手がかり",
+    "1594年",
+    "1893年",
+    "団地開発と直線化"
+   ],
+   "narration": "手がかりは三つあります。一つ目は1594年の検地で国境とされた境川。二つ目は1893年の三多摩移管をめぐる二つの背景。三つ目は横浜と新宿を結ぶ二本の鉄路と、戦後の団地開発、そして川の直線化が生んだ飛び地です。",
+   "scene_id": "s03",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "手がかりは三つあります。",
+    "①1594年検地の境川、②1893年の三多摩移管。",
+    "③二本の鉄路と団地開発、川の直線化です。"
+   ],
+   "visual_spec": {
+    "callout_label": "検証する歴史の軸",
+    "callout_value": "3つの鍵",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "町田の境界を解く3つの手がかり",
+    "highlight_region_name": "東京都町田市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "国土地理院 色別標高図・地理院タイル",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "町田市",
+       "lat": 35.5467,
+       "lon": 139.4469,
+       "name": "東京都町田市",
+       "prefecture": "東京都",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 35.56,
+     "lon": 139.42,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 35.5422,
+      "lon": 139.4454,
+      "name": "町田駅"
+     },
+     {
+      "kind": "station",
+      "lat": 35.6067,
+      "lon": 139.3314,
+      "name": "相原駅"
+     },
+     {
+      "kind": "station",
+      "lat": 35.5825,
+      "lon": 139.4819,
+      "name": "鶴川駅"
+     }
+    ],
+    "routes": [
+     {
+      "curved": false,
+      "highlight_band": true,
+      "kind": "river",
+      "label": "境川（都県境）",
+      "mode_label": "河川境界",
+      "osm_query_name": "境川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.61,
+        "lon": 139.31
+       },
+       {
+        "lat": 35.5886,
+        "lon": 139.3653
+       },
+       {
+        "lat": 35.54,
+        "lon": 139.44
+       },
+       {
+        "lat": 35.515,
+        "lon": 139.468
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "『町田市史』・国立公文書館デジタルアーカイブ・国土地理院",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "東京都町田市",
+      "title": "町田市史（上巻・下巻・近代編）",
+      "url": "https://www.city.machida.tokyo.jp/",
+      "year": "1974-1976"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_elevation"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "多摩丘陵と相模原台地を分かつ川と、消えない境界のズレ",
+   "chapter_title": "地形と境界の実態——なぜ町田は神奈川に突き出ているのか",
+   "highlight_tokens": [
+    "多摩丘陵",
+    "相模原台地",
+    "南西の境界"
+   ],
+   "narration": "まずは地形から見ていきます。町田市の北から中央には多摩丘陵が広がり、南西側の相模原台地との間を、境川が細長く刻んでいます。つまり町田の輪郭は、丘陵と台地の地形境界にそのまま乗っているのです。",
+   "scene_id": "s04",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "町田市の北から中央には多摩丘陵が広がります。",
+    "南西の相模原台地との間を境川が刻んでいます。",
+    "町田の輪郭は、この地形境界に乗っています。"
+   ],
+   "visual_spec": {
+    "callout_label": "西端から南東への下り傾斜",
+    "callout_value": "高低差約300m",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "多摩丘陵と相模原台地の境目",
+    "highlight_region_name": "東京都町田市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "国土地理院 陰影起伏図・数値標高モデル（DEM）",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "町田市",
+       "lat": 35.555,
+       "lon": 139.42,
+       "name": "東京都町田市",
+       "prefecture": "東京都",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 35.565,
+     "lon": 139.39,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "peak",
+      "lat": 35.6161,
+      "lon": 139.2614,
+      "name": "草戸山(364m)"
+     },
+     {
+      "kind": "city",
+      "lat": 35.5422,
+      "lon": 139.4454,
+      "name": "町田中心部"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 数値標高モデル（DEM）・町田市地理情報",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図 陰影起伏図・DEMデータ",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "2024"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_elevation"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "多摩丘陵と相模原台地を分かつ川と、消えない境界のズレ",
+   "chapter_title": "地形と境界の実態——なぜ町田は神奈川に突き出ているのか",
+   "highlight_tokens": [
+    "草戸山",
+    "標高約364m",
+    "平均標高は約80m"
+   ],
+   "narration": "市域西端の草戸山は標高およそ364メートル。そこから東や南東へ向かって標高を下げ、平均標高は約80メートル前後になります。高低差の大きい丘陵地を縫うように、川筋と集落が形成されてきました。",
+   "scene_id": "s05",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "市域西端の草戸山は標高約364メートルです。",
+    "東や南東へ下り、平均標高は約80メートル前後。",
+    "起伏ある丘陵を縫って集落が形成されました。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "草戸山〜町田中心部の標高断面",
+     "unit": "m"
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "西高東低の丘陵がつくる標高差",
+    "highlight_region_name": "東京都町田市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "国土地理院 標高タイル（DEM10B）",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.575,
+     "lon": 139.365,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "peak",
+      "lat": 35.6161,
+      "lon": 139.2614,
+      "name": "草戸山"
+     },
+     {
+      "kind": "city",
+      "lat": 35.5422,
+      "lon": 139.4454,
+      "name": "原町田付近"
+     }
+    ],
+    "routes": [
+     {
+      "curved": false,
+      "highlight_band": true,
+      "kind": "road",
+      "label": "標高断面測線",
+      "mode_label": "測線",
+      "waypoints": [
+       {
+        "lat": 35.6161,
+        "lon": 139.2614
+       },
+       {
+        "lat": 35.5886,
+        "lon": 139.3653
+       },
+       {
+        "lat": 35.5422,
+        "lon": 139.4454
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 数値標高モデル（DEM）・町田市統計書",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "基盤地図情報 数値標高モデル",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "2024"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "terrain_profile"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "多摩丘陵と相模原台地を分かつ川と、消えない境界のズレ",
+   "chapter_title": "地形と境界の実態——なぜ町田は神奈川に突き出ているのか",
+   "highlight_tokens": [
+    "鶴見川水系",
+    "境川水系",
+    "延長約52.1km",
+    "分水界"
+   ],
+   "narration": "さらに注目したいのが二つの水系です。市域の中央を東へ流れて東京湾に注ぐ鶴見川水系と、南西の都県境を流れて相模湾に注ぐ延長約52.1キロの境川水系。町田市内にはこの二つの分水界が近接しているのです。",
+   "scene_id": "s06",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "市中央を東へ流れ東京湾へ注ぐ鶴見川水系。",
+    "南西の境界を流れ相模湾へ注ぐ境川水系。",
+    "市内で二つの水系の分水界が近接しています。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "市内を分ける鶴見川と境川の分水界",
+    "highlight_region_name": "東京都町田市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "国土地理院 陰影起伏図 / OpenStreetMap 河川データ",
+    "map_overlay": {
+     "eyebrow": "HYDROLOGY DIAGRAM",
+     "info_cards": [
+      {
+       "accent_color": "cyan",
+       "lat": 35.54,
+       "lon": 139.44,
+       "side": "left",
+       "stat_value": "延長 約52.1km",
+       "subtext": "流域面積 約211km²（相模湾へ）",
+       "title": "境川水系"
+      },
+      {
+       "accent_color": "orange",
+       "lat": 35.5825,
+       "lon": 139.4819,
+       "side": "right",
+       "stat_value": "東京湾へ東流",
+       "subtext": "町田北・中央部を集水",
+       "title": "鶴見川水系"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 35.565,
+     "lon": 139.425,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 35.595,
+      "lon": 139.41,
+      "name": "分水界周辺"
+     }
+    ],
+    "routes": [
+     {
+      "curved": false,
+      "highlight_band": true,
+      "kind": "river",
+      "label": "境川",
+      "mode_label": "都県境河川",
+      "osm_query_name": "境川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.61,
+        "lon": 139.31
+       },
+       {
+        "lat": 35.5886,
+        "lon": 139.3653
+       },
+       {
+        "lat": 35.54,
+        "lon": 139.44
+       },
+       {
+        "lat": 35.515,
+        "lon": 139.468
+       }
+      ]
+     },
+     {
+      "curved": false,
+      "highlight_band": false,
+      "kind": "tributary",
+      "label": "鶴見川",
+      "mode_label": "東京湾水系",
+      "osm_query_name": "鶴見川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.595,
+        "lon": 139.41
+       },
+       {
+        "lat": 35.5825,
+        "lon": 139.4819
+       },
+       {
+        "lat": 35.56,
+        "lon": 139.53
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "神奈川県「境川水系河川整備計画」・町田市河川資料",
+    "source_refs": [
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "神奈川県",
+      "title": "境川水系河川整備計画",
+      "url": "https://www.pref.kanagawa.jp/",
+      "year": "2020"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_hydrology"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "多摩丘陵と相模原台地を分かつ川と、消えない境界のズレ",
+   "chapter_title": "地形と境界の実態——なぜ町田は神奈川に突き出ているのか",
+   "highlight_tokens": [
+    "河川の直線化",
+    "旧川筋",
+    "飛び地状の境界",
+    "400年以上"
+   ],
+   "narration": "しかも境川はかつて大きく蛇行していました。後の河川改修で川筋が直線化されても、都県境は昔の川筋に残ったため、川を渡らずに東京と神奈川が入れ替わる飛び地状の境界が点在しました。そもそも、なぜこの川が境界になったのか。時間を400年以上さかのぼります。",
+   "scene_id": "s07",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "かつて境川は大きく蛇行していました。",
+    "改修で川が直線化されても、境界は旧川筋に残ります。",
+    "なぜこの川が境界になったのか、400年前へ戻ります。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [
+     {
+      "detail": "蛇行していた旧川筋が境界のまま残る",
+      "highlight": true,
+      "label": "旧流路＝都県境"
+     },
+     {
+      "detail": "洪水対策で真っ直ぐ付け替えられた川",
+      "highlight": false,
+      "label": "直線化された新流路"
+     },
+     {
+      "detail": "川を渡らず住所が入れ替わる飛び地状地域",
+      "highlight": true,
+      "label": "対岸に取り残された飛び地"
+     }
+    ],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "川の直線化が生む境界のズレ",
+    "highlight_region_name": "境川流域",
+    "illustration_prompt": "A clean flat editorial cross-sectional diagram on warm off-white paper showing a meandering historical river channel in dashed muted brown line overlapping with a newly straightened blue river canal, creating small pocket enclaves along the banks between two administrative territories shaded in soft slate and terracotta, minimalist architectural map style, no text, no numbers, no letters",
+    "illustration_style": "editorial_diagram",
+    "image_caption": "蛇行した旧川筋と直線化された新流路のズレ（イメージ図解）",
+    "image_query": "river straightening meander old channel enclave diagram",
+    "map_credit": "イラスト: AI生成（国土地理院地図・境界変更資料を参考に構成）",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.5886,
+     "lon": 139.3653,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [],
+    "media_kind": "illustration",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 地理院地図・相模原市境界変更資料",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図（境川周辺の行政界）",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "2024"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "illustration_diagram"
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "1594年の検地で固定された国境と、対岸に分かれた同じ地名",
+   "chapter_title": "古地図と街道が示す起点——高座川から「境川」へ",
+   "highlight_tokens": [
+    "高座川",
+    "1594年",
+    "文禄3年",
+    "武蔵国と相模国の国境"
+   ],
+   "narration": "江戸初期まで、この川は高座川や田倉川と呼ばれていました。ところが1594年、文禄3年の検地によって武蔵国多摩郡と相模国高座郡の国境が川筋に確定します。ここから川の名前そのものが「境川」と呼ばれるようになったのです。",
+   "scene_id": "s08",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "江戸初期まで、川は高座川と呼ばれていました。",
+    "1594年、文禄3年の検地で国境が川筋に確定。",
+    "ここから「境川」と呼ばれるようになりました。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "old_map",
+     "publisher": "国立国会図書館デジタルコレクション／歴史地図資料",
+     "title": "武蔵国・相模国境界古地図（新編武蔵風土記稿関連資料）",
+     "year": "江戸期"
+    },
+    "headline": "1594年検地で確定した国境「境川」",
+    "highlight_region_name": "武蔵国・相模国境界",
+    "image_caption": "武蔵国と相模国の境界付近を描いた江戸期の絵図・古地図資料",
+    "image_query": "武蔵国 相模国 古地図 江戸時代 絵図",
+    "map_credit": "国立国会図書館デジタルコレクション（パブリックドメイン）等",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.57,
+     "lon": 139.4,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [],
+    "media_kind": "archive",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "『町田市史』・『皇国地誌』・町田市立図書館地域資料",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "東京都町田市",
+      "title": "町田市史 上巻",
+      "url": "https://www.city.machida.tokyo.jp/",
+      "year": "1974"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "document_archive"
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "1594年の検地で固定された国境と、対岸に分かれた同じ地名",
+   "chapter_title": "古地図と街道が示す起点——高座川から「境川」へ",
+   "highlight_tokens": [
+    "対岸同士",
+    "相原",
+    "小山",
+    "矢部・鶴間"
+   ],
+   "narration": "ただし、文禄3年より前に尾根筋が国境だったとする見解には、当時の測量を示す一次史料が残っていません。確かなのは、川で村が東西に分けられた結果、町田側と相模原側の対岸に「相原」「小山」「矢部」「鶴間」など同じ地名が向かい合って残った事実です。",
+   "scene_id": "s09",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "川で村々が東西に分けられた結果、",
+    "町田側と相模原側の対岸同士に、",
+    "相原・小山・矢部・鶴間など同じ地名が残りました。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "対岸に向かい合う同じ地名の謎",
+    "highlight_region_name": "境川両岸",
+    "image_caption": "",
+    "image_query": "",
+    "literature_card": {
+     "accessed_year": "2026",
+     "author_or_institution": "町田市史編纂委員会",
+     "citation_text": "町田市史編纂委員会『町田市史』・『皇国地誌』地域資料",
+     "commentary_focus": "川が村を分断し対岸に同名地名が定着",
+     "display_style": "paper_excerpt",
+     "excerpt_quote": "文禄三年の検地において、高座川を以て武蔵国多摩郡と相模国高座郡の境界と定められ、爾後これを境川と称するに至り、両岸に相原・小山等の同名村落が並立した。",
+     "highlight_phrases": [
+      "文禄三年の検地",
+      "境川と称する",
+      "両岸に相原・小山等の同名村落"
+     ],
+     "key_points": [
+      "1594年の検地以前の国境位置は近世地誌の伝承を含み一次測量史料は未確認",
+      "現在も相原・小山・矢部・鶴間の地名が都県境を挟んで対岸に並存する"
+     ],
+     "page_or_section": "近世編・村落沿革",
+     "publication_year": "1974",
+     "source_category": "local_history",
+     "source_title": "町田市史（近世の境川と村落境界に関する記述要旨）",
+     "source_url": "https://www.city.machida.tokyo.jp/"
+    },
+    "map_credit": "文献資料: 町田市史編纂委員会『町田市史』",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.595,
+     "lon": 139.35,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "『町田市史』・町田市・相模原市地名資料",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "東京都町田市",
+      "title": "町田市史 上巻",
+      "url": "https://www.city.machida.tokyo.jp/",
+      "year": "1974"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "literature_quote"
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "1594年の検地で固定された国境と、対岸に分かれた同じ地名",
+   "chapter_title": "古地図と街道が示す起点——高座川から「境川」へ",
+   "highlight_tokens": [
+    "相原",
+    "小山",
+    "鶴間"
+   ],
+   "narration": "地図で位置を確かめてみましょう。北西の相原から小山、南東の鶴間まで、境川を挟んで東京都町田市と神奈川県相模原市・大和市側に同じ地名がペアで並んでいます。生活圏そのものが川の両岸にまたがっていた証です。",
+   "scene_id": "s10",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "北西の相原から小山、南東の鶴間まで、",
+    "境川を挟んで両岸に同じ地名が並びます。",
+    "生活圏そのものが川の両岸にまたがっていました。"
+   ],
+   "visual_spec": {
+    "callout_label": "両岸に並存する主要地名",
+    "callout_value": "4組の対岸地名",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "境川を挟んで向かい合う同名集落",
+    "highlight_region_name": "境川沿い",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "国土地理院 標準地図 / 行政区域: 国土数値情報",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "町田市（東京）",
+       "lat": 35.56,
+       "lon": 139.42,
+       "name": "東京都町田市",
+       "prefecture": "東京都",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "相模原市（神奈川）",
+       "lat": 35.56,
+       "lon": 139.37,
+       "name": "神奈川県相模原市",
+       "prefecture": "神奈川県",
+       "show_label": true,
+       "style": "blue_contour"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 35.565,
+     "lon": 139.395,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 35.6067,
+      "lon": 139.3314,
+      "name": "相原（東京・神奈川）"
+     },
+     {
+      "kind": "city",
+      "lat": 35.5886,
+      "lon": 139.3653,
+      "name": "小山（東京・神奈川）"
+     },
+     {
+      "kind": "city",
+      "lat": 35.571,
+      "lon": 139.388,
+      "name": "矢部（東京・神奈川）"
+     },
+     {
+      "kind": "city",
+      "lat": 35.505,
+      "lon": 139.468,
+      "name": "鶴間（東京・神奈川）"
+     }
+    ],
+    "routes": [
+     {
+      "curved": false,
+      "highlight_band": true,
+      "kind": "river",
+      "label": "境川",
+      "mode_label": "旧国境川筋",
+      "osm_query_name": "境川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.61,
+        "lon": 139.31
+       },
+       {
+        "lat": 35.5886,
+        "lon": 139.3653
+       },
+       {
+        "lat": 35.54,
+        "lon": 139.44
+       },
+       {
+        "lat": 35.505,
+        "lon": 139.468
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 地理院地図・町田市・相模原市地名資料",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図（標準地図）",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "2024"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_standard"
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "1594年の検地で固定された国境と、対岸に分かれた同じ地名",
+   "chapter_title": "古地図と街道が示す起点——高座川から「境川」へ",
+   "highlight_tokens": [
+    "1859年",
+    "浜街道",
+    "原町田宿",
+    "横浜との結びつき"
+   ],
+   "narration": "1859年の横浜開港後は、八王子から横浜港へ生糸を運ぶ「浜街道」、いわゆる絹の道の中継地として原町田宿が栄えました。江戸の終わりまで、町田は東京よりも横浜や八王子と深く結びついていたのです。ではなぜ、明治になって東京府へ移ったのでしょうか。",
+   "scene_id": "s11",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "1859年の横浜開港後、絹の道の中継地として、",
+    "原町田宿が商業の要衝として栄えました。",
+    "ではなぜ、明治になり東京府へ移ったのでしょうか。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "historic_photo",
+     "publisher": "Wikimedia Commons / 地域資料",
+     "title": "原町田・絹の道（浜街道）周辺の町並み・歴史風景",
+     "year": "近代〜現代"
+    },
+    "headline": "絹の道で横浜と結ばれた原町田宿",
+    "highlight_region_name": "原町田周辺",
+    "image_caption": "原町田の商業・街道の記憶を伝える町田市街の風景（Wikimedia Commons）",
+    "image_query": "Machida Tokyo street view Haramachida",
+    "map_credit": "写真: Wikimedia Commons（商用利用可能ライセンス）",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.5435,
+     "lon": 139.447,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "markers": [],
+    "media_kind": "photo",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "『町田市史』・町田市立自由民権資料館資料",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "町田市",
+      "title": "町田市史・自由民権資料館展示資料",
+      "url": "https://www.city.machida.tokyo.jp/",
+      "year": "1976"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "photo_archive"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "明治26年の三多摩移管と、横浜・新宿へ伸びた二本の鉄路",
+   "chapter_title": "近代の転換点——東京編入の理由と交差する鉄道網",
+   "highlight_tokens": [
+    "1893年",
+    "明治26年法律第12号",
+    "三多摩地域",
+    "東京府へ移管"
+   ],
+   "narration": "町田の所属を決定づけたのが、1893年、明治26年3月に公布され、4月1日に施行された「東京府及神奈川県境域変更ニ関スル法律」です。これにより西・北・南の三多摩地域が神奈川県から東京府へ移管されました。",
+   "scene_id": "s12",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1893年4月1日施行の明治26年法律第12号。",
+    "この法律により、西・北・南の三多摩地域が、",
+    "神奈川県から東京府へと移管されました。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "official_record",
+     "publisher": "国立公文書館デジタルアーカイブ",
+     "title": "東京府及神奈川県境域変更ニ関スル件法律・御署名原本・明治二十六年・法律第十二号",
+     "year": "1893"
+    },
+    "headline": "1893年4月1日 三多摩東京府移管",
+    "highlight_region_name": "三多摩地域",
+    "image_caption": "明治26年法律第12号「東京府及神奈川県境域変更ニ関スル件」関連公文書イメージ",
+    "image_query": "明治時代 官報 法律 公文書 国立公文書館",
+    "map_credit": "国立公文書館デジタルアーカイブ（御署名原本・明治二十六年・法律第十二号）",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.65,
+     "lon": 139.38,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [],
+    "media_kind": "archive",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国立公文書館デジタルアーカイブ「公文類聚・第十七編・明治二十六年」御署名原本",
+    "source_refs": [
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "国立公文書館デジタルアーカイブ",
+      "title": "東京府及神奈川県境域変更ニ関スル件法律・御署名原本・明治二十六年・法律第十二号（請求番号：御01331100）",
+      "url": "https://www.digital.archives.go.jp/",
+      "year": "1893"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "document_archive"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "明治26年の三多摩移管と、横浜・新宿へ伸びた二本の鉄路",
+   "chapter_title": "近代の転換点——東京編入の理由と交差する鉄道網",
+   "highlight_tokens": [
+    "コレラ対策",
+    "玉川上水",
+    "自由民権運動",
+    "石阪昌孝"
+   ],
+   "narration": "法律の公式な理由に掲げられたのは、東京市のコレラ対策と玉川上水の水源衛生管理を一元化することでした。一方で、町田の石阪昌孝らが主導した自由民権運動の勢力を、神奈川県政から切り離す政治的意図も指摘されています。",
+   "scene_id": "s13",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "公式理由はコレラ対策と玉川上水の水源管理。",
+    "一方で、石阪昌孝らが主導した自由民権運動を、",
+    "神奈川県政から切り離す政治的意図も指摘されます。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "公式理由「水道衛生」と政治的背景",
+    "highlight_region_name": "三多摩地域",
+    "image_caption": "",
+    "image_query": "",
+    "literature_card": {
+     "accessed_year": "2026",
+     "author_or_institution": "国立公文書館／町田市史編纂委員会",
+     "citation_text": "国立公文書館「公文類聚・第十七編・明治二十六年」・『町田市史』",
+     "commentary_focus": "衛生行政の一元化と自由党勢力への政治的背景",
+     "display_style": "highlight_strip",
+     "excerpt_quote": "東京市水道水源保護及衛生行政上、多摩郡ヲ東京府ノ管轄ニ帰セシムルノ必要アリト認ム。一方、当時多摩地域では自由党系の民権運動が活発であり、移管をめぐり激しい賛否の議論が起きた。",
+     "highlight_phrases": [
+      "水道水源保護及衛生行政上",
+      "自由党系の民権運動"
+     ],
+     "key_points": [
+      "公式文書上の理由は玉川上水の水源保護とコレラ等の防疫体制一元化",
+      "政治的動機がどこまで決定打かは一次公文書に明記がなく研究上も両論がある"
+     ],
+     "page_or_section": "明治26年法律第12号関連記録・近代編",
+     "publication_year": "1893",
+     "source_category": "official_record",
+     "source_title": "公文類聚・第十七編（明治26年）および『町田市史』記述要旨",
+     "source_url": "https://www.digital.archives.go.jp/"
+    },
+    "map_credit": "資料: 国立公文書館デジタルアーカイブ・『町田市史』",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.65,
+     "lon": 139.38,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国立公文書館デジタルアーカイブ・『町田市史』・町田市立自由民権資料館資料",
+    "source_refs": [
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "国立公文書館デジタルアーカイブ",
+      "title": "公文類聚・第十七編・明治二十六年",
+      "url": "https://www.digital.archives.go.jp/",
+      "year": "1893"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "literature_quote"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "明治26年の三多摩移管と、横浜・新宿へ伸びた二本の鉄路",
+   "chapter_title": "近代の転換点——東京編入の理由と交差する鉄道網",
+   "highlight_tokens": [
+    "立ち止まって考えてみてください",
+    "玉川上水",
+    "境川流域"
+   ],
+   "narration": "ここで一度、立ち止まって考えてみてください。東京の水源である玉川上水を守るためなら、なぜ多摩川水系とは別の、境川流域の町田まで東京に含まれたのでしょうか。答えは、当時の郡の枠組みにありました。南多摩郡ごと移管されたため、南端の町田も東京になったのです。",
+   "scene_id": "s14",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "ここで一度、立ち止まって考えてみてください。",
+    "なぜ水源と離れた町田まで東京になったのか。",
+    "南多摩郡ごと一括移管されたためでした。"
+   ],
+   "visual_spec": {
+    "callout_label": "移管された行政単位",
+    "callout_value": "三多摩一括",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "南多摩郡ごとの移管が残した南端の枠",
+    "highlight_region_name": "東京都南多摩郡（旧）",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "国土地理院 淡色地図 / 行政区域: 国土数値情報",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "町田市（旧南多摩郡南端）",
+       "lat": 35.5467,
+       "lon": 139.4469,
+       "name": "東京都町田市",
+       "prefecture": "東京都",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "八王子市（旧南多摩郡）",
+       "lat": 35.6556,
+       "lon": 139.3389,
+       "name": "東京都八王子市",
+       "prefecture": "東京都",
+       "show_label": true,
+       "style": "green_fill"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "多摩市（旧南多摩郡）",
+       "lat": 35.625,
+       "lon": 139.4244,
+       "name": "東京都多摩市",
+       "prefecture": "東京都",
+       "show_label": true,
+       "style": "green_fill"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 35.61,
+     "lon": 139.39,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 35.69,
+      "lon": 139.42,
+      "name": "多摩川・玉川上水方面"
+     },
+     {
+      "kind": "city",
+      "lat": 35.5422,
+      "lon": 139.4454,
+      "name": "町田（境川流域）"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "『町田市史』・東京市史稿・国立公文書館資料",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "東京都町田市",
+      "title": "町田市史 近代編",
+      "url": "https://www.city.machida.tokyo.jp/",
+      "year": "1976"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_standard"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "明治26年の三多摩移管と、横浜・新宿へ伸びた二本の鉄路",
+   "chapter_title": "近代の転換点——東京編入の理由と交差する鉄道網",
+   "highlight_tokens": [
+    "1908年",
+    "横浜鉄道",
+    "1927年",
+    "小田原急行鉄道"
+   ],
+   "narration": "東京へ編入された後も、鉄道のつながりは二方向に伸びました。1908年に横浜鉄道、現在のJR横浜線が開通し、原町田駅が開業して横浜港との生糸輸送を強化。続いて1927年に小田急線が開通し、新原町田駅、現在の町田駅から新宿へ直結したのです。",
+   "scene_id": "s15",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "1908年、横浜鉄道（現JR横浜線）が開通。",
+    "続いて1927年に小田急線が開通し、",
+    "横浜と新宿の双方へ直結する交差点が誕生します。"
+   ],
+   "visual_spec": {
+    "callout_label": "二大都市を結ぶ鉄道網",
+    "callout_value": "1908・1927年",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "横浜と新宿へ伸びた二本の鉄路",
+    "highlight_region_name": "東京都町田市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "国土地理院 衛星画像・鉄道データ",
+    "map_overlay": {
+     "banner_text": "1908年 横浜鉄道（横浜直結） × 1927年 小田急線（新宿直結）",
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "町田市",
+       "lat": 35.5467,
+       "lon": 139.4469,
+       "name": "東京都町田市",
+       "prefecture": "東京都",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 35.57,
+     "lon": 139.55,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 35.5422,
+      "lon": 139.4454,
+      "name": "町田駅"
+     },
+     {
+      "kind": "port",
+      "lat": 35.4519,
+      "lon": 139.65,
+      "name": "横浜港（1908年直結）"
+     },
+     {
+      "kind": "station",
+      "lat": 35.6896,
+      "lon": 139.7006,
+      "name": "新宿（1927年直結）"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "highlight_band": true,
+      "kind": "vector_arrow",
+      "label": "横浜鉄道（1908年）",
+      "mode_label": "横浜方面",
+      "waypoints": [
+       {
+        "lat": 35.5422,
+        "lon": 139.4454
+       },
+       {
+        "lat": 35.4519,
+        "lon": 139.65
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "highlight_band": true,
+      "kind": "vector_arrow",
+      "label": "小田急線（1927年）",
+      "mode_label": "新宿方面",
+      "waypoints": [
+       {
+        "lat": 35.5422,
+        "lon": 139.4454
+       },
+       {
+        "lat": 35.6896,
+        "lon": 139.7006
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "『町田市史』・鉄道省文書・小田急電鉄社史資料",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "東京都町田市",
+      "title": "町田市史 近代編・交通史",
+      "url": "https://www.city.machida.tokyo.jp/",
+      "year": "1976"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_vector_compare"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "明治26年の三多摩移管と、横浜・新宿へ伸びた二本の鉄路",
+   "chapter_title": "近代の転換点——東京編入の理由と交差する鉄道網",
+   "highlight_tokens": [
+    "約6万1000人",
+    "43万人都市",
+    "境川の境界線"
+   ],
+   "narration": "こうして町田は、行政上は東京、交通は横浜と新宿の両方に繋がる要衝となりました。しかし戦後しばらくは、まだ人口6万人ほどの町でした。そこから43万人都市へ急膨張する裏で、境川の境界線に何が起きたのでしょうか。",
+   "scene_id": "s16",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "町田は行政上東京、鉄路は横浜と新宿へ繋がりました。",
+    "しかし戦後しばらくは人口約6万人の町でした。",
+    "急膨張の裏で、境川の境界線に何が起きたのでしょう。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "国境確定から近代都市化への年表",
+    "highlight_region_name": "東京都町田市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "年表作成: 『町田市史』・国立公文書館資料に基づく",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.5467,
+     "lon": 139.4469,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "『町田市史』・国立公文書館・町田市公式沿革",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "東京都町田市",
+      "title": "町田市行政沿革資料",
+      "url": "https://www.city.machida.tokyo.jp/",
+      "year": "2020"
+     }
+    ],
+    "timeline_events": [
+     {
+      "detail": "高座川を国境に確定",
+      "highlight": true,
+      "title": "境川の国境固定",
+      "year": "1594年"
+     },
+     {
+      "detail": "横浜開港で生糸中継地に",
+      "highlight": false,
+      "title": "原町田宿の繁栄",
+      "year": "1859年"
+     },
+     {
+      "detail": "神奈川県から東京府へ編入",
+      "highlight": true,
+      "title": "三多摩移管の施行",
+      "year": "1893年"
+     },
+     {
+      "detail": "横浜鉄道（現JR横浜線）開通",
+      "highlight": false,
+      "title": "原町田駅の開業",
+      "year": "1908年"
+     },
+     {
+      "detail": "小田急線開通で新宿直結",
+      "highlight": true,
+      "title": "新原町田駅開業",
+      "year": "1927年"
+     },
+     {
+      "detail": "1町3村合併で町田市発足",
+      "highlight": true,
+      "title": "町田市制を施行",
+      "year": "1958年"
+     }
+    ]
+   },
+   "visual_type": "timeline"
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "6万人から43万人への膨張と、川の直線化が生んだ飛び地",
+   "chapter_title": "戦後の大変貌——マンモス団地と新旧空中写真が映す境界ズレ",
+   "highlight_tokens": [
+    "1958年2月1日",
+    "1町3村が合併",
+    "東京都9番目の市",
+    "約6万1000人"
+   ],
+   "narration": "転機は1958年、昭和33年2月1日です。町田町・鶴川村・忠生村・堺村の1町3村が合併し、東京都で9番目の市として町田市が誕生しました。当時の人口は約6万1000人。ここから多摩丘陵の風景が一変します。",
+   "scene_id": "s17",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1958年2月1日、1町3村が合併し町田市が誕生。",
+    "東京都で9番目の市、当時の人口は約6万1000人。",
+    "ここから多摩丘陵の風景が一変していきます。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "architecture",
+     "publisher": "Wikimedia Commons",
+     "title": "町田駅周辺の市街地と商業集積",
+     "year": "現代"
+    },
+    "headline": "1958年 市制施行と多摩丘陵の変貌",
+    "highlight_region_name": "東京都町田市",
+    "image_caption": "東京都南部の商業・交通拠点へと発展した町田駅周辺（Wikimedia Commons）",
+    "image_query": "Machida Station Tokyo urban view",
+    "map_credit": "写真: Wikimedia Commons（商用利用可能ライセンス）",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.5422,
+     "lon": 139.4454,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "markers": [],
+    "media_kind": "photo",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "町田市公式市史・昭和33年自治庁告示",
+    "source_refs": [
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "町田市",
+      "title": "町田市公式市史・合併記録",
+      "url": "https://www.city.machida.tokyo.jp/",
+      "year": "1958"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "photo_archive"
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "6万人から43万人への膨張と、川の直線化が生んだ飛び地",
+   "chapter_title": "戦後の大変貌——マンモス団地と新旧空中写真が映す境界ズレ",
+   "highlight_tokens": [
+    "1966年",
+    "鶴川団地",
+    "町田山崎団地",
+    "総戸数約3920戸"
+   ],
+   "narration": "高度経済成長期に入ると、日本住宅公団による大規模団地開発が相次ぎます。1966年の鶴川団地に続き、1968年から69年にかけて町田山崎団地が建設されました。総戸数およそ3920戸、最盛期には1万5000人を超える巨大団地でした。",
+   "scene_id": "s18",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "高度成長期、多摩丘陵で大型団地開発が相次ぎます。",
+    "1968〜69年建設の山崎団地は総戸数約3920戸。",
+    "最盛期には1万5000人を超える人が暮らしました。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "architecture",
+     "publisher": "Wikimedia Commons",
+     "title": "町田山崎団地（公団住宅団地）の街並み",
+     "year": "現代"
+    },
+    "headline": "多摩丘陵を埋めた巨大団地群",
+    "highlight_region_name": "町田山崎団地",
+    "image_caption": "1960年代末に開発された町田山崎団地（Wikimedia Commons）",
+    "image_query": "Machida Yamazaki Danchi apartment complex",
+    "map_credit": "写真: Wikimedia Commons（商用利用可能ライセンス）",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.5681,
+     "lon": 139.4231,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "markers": [],
+    "media_kind": "photo",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "UR都市機構資料・『町田市史』・町田市統計資料",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "町田市・UR都市機構",
+      "title": "町田山崎団地整備・人口統計資料",
+      "url": "https://www.city.machida.tokyo.jp/",
+      "year": "1970"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "photo_archive"
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "6万人から43万人への膨張と、川の直線化が生んだ飛び地",
+   "chapter_title": "戦後の大変貌——マンモス団地と新旧空中写真が映す境界ズレ",
+   "highlight_tokens": [
+    "1960年代の空中写真",
+    "現在の航空写真",
+    "境川の直線化",
+    "無数の飛び地"
+   ],
+   "narration": "1960年代の空中写真と現在の写真を重ねると、劇的な変化が見えます。宅地化に伴う水害を防ぐため、境川が直線化されました。しかし都県境は昔の蛇行した川筋に残されたため、川の両岸に無数の飛び地が生まれたのです。",
+   "scene_id": "s19",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "1960年代の空中写真と現在を比較します。",
+    "宅地化に伴う水害対策で境川が直線化されました。",
+    "しかし都県境は旧川筋に残り、飛び地が生まれます。"
+   ],
+   "visual_spec": {
+    "callout_label": "空中写真比較区間",
+    "callout_value": "1960年代 vs 現在",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "1960年代と現在が映す川の直線化",
+    "highlight_region_name": "境川改修区間",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "国土地理院 空中写真（1960年代・最新シームレス空中写真）",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "historical_aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.5886,
+     "lon": 139.3653,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 35.5886,
+      "lon": 139.3653,
+      "name": "小山町・境川改修区間"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 新旧空中写真（1960年代vs現代）・神奈川県河川資料",
+    "source_refs": [
+     {
+      "category": "aerial_photo",
+      "publisher_or_institution": "国土地理院",
+      "title": "地図・空中写真閲覧サービス（1960年代・現代）",
+      "url": "https://mapps.gsi.go.jp/",
+      "year": "2024"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_historical_compare"
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "6万人から43万人への膨張と、川の直線化が生んだ飛び地",
+   "chapter_title": "戦後の大変貌——マンモス団地と新旧空中写真が映す境界ズレ",
+   "highlight_tokens": [
+    "住民の生活",
+    "ごみ収集や学校区",
+    "境界調整"
+   ],
+   "narration": "この境界ズレは、住民の生活に具体的な不便をもたらしました。道路の反対側だけゴミ収集や学区が違い、緊急通報の管轄が複雑になる場所もあったのです。そこで現代になり、市境の整理が動き出します。",
+   "scene_id": "s20",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "境界のズレは住民の生活に不便を生みました。",
+    "道路や川の片側だけ行政管轄が違う場所もあったのです。",
+    "そこで現代になり、市境の整理が動き出します。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [
+     {
+      "detail": "川を渡らず隣の市へ入る飛地状の街区",
+      "highlight": true,
+      "label": "行政管轄の錯綜"
+     },
+     {
+      "detail": "ゴミ収集・学区・緊急通報の境界ズレ",
+      "highlight": false,
+      "label": "生活インフラの不便"
+     },
+     {
+      "detail": "1995年以降の段階的な境界変更事業",
+      "highlight": true,
+      "label": "新川筋への境界整理"
+     }
+    ],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "飛び地が生んだ生活不便と境界整理",
+    "highlight_region_name": "町田市・相模原市境",
+    "illustration_prompt": "A clean flat editorial mechanism diagram on warm off-white paper illustrating two adjacent municipal blocks separated by a straight blue river, where tiny enclave pockets on the opposite bank are being realigned with dashed arrows to match the new river centerline, muted slate blue and terracotta tones, clean vector book illustration, no text, no numbers, no letters",
+    "illustration_style": "mechanism_map",
+    "image_caption": "生活不便の解消に向けた境界変更の仕組み（イメージ図解）",
+    "image_query": "municipal boundary realignment river centerline diagram",
+    "map_credit": "イラスト: AI生成（相模原市・町田市境界変更資料を参考に構成）",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.5886,
+     "lon": 139.3653,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [],
+    "media_kind": "illustration",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "相模原市公式発表・町田市行政境界変更資料",
+    "source_refs": [
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "相模原市・町田市",
+      "title": "町田市・相模原市間の境界変更に関する資料",
+      "url": "https://www.city.sagamihara.kanagawa.jp/",
+      "year": "2020"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "illustration_diagram"
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "43万人都市の統計と、2020年の境界変更でも残る歴史の線",
+   "chapter_title": "現代データと両論検証——「町田はなぜ東京か」の最終確認",
+   "highlight_tokens": [
+    "国勢調査",
+    "20万2499人",
+    "29万5405人",
+    "43万1079人"
+   ],
+   "narration": "総務省の国勢調査で、都市の膨張を数字で確認します。1960年に約7万6000人だった町田市の人口は、1970年に20万2499人、1980年に29万5405人へと急増し、2020年には43万1079人に達しました。一方で山崎団地は約5500人規模となり、市内で高齢化の差も広がっています。",
+   "scene_id": "s21",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "国勢調査で町田市の人口推移を見ていきます。",
+    "1970年20.2万人から2020年には43.1万人へ急増。",
+    "一方、初期の団地では少子高齢化も進んでいます。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "yellow",
+       "label": "1970年",
+       "text": "20万人突破（団地入居）"
+      },
+      {
+       "color": "red",
+       "label": "2020年",
+       "text": "43.1万人へ到達"
+      }
+     ],
+     "chart_type": "line",
+     "footnote": "出典: 総務省統計局「国勢調査」（1960年は概数、1970年以降は確定人口）",
+     "items": [
+      {
+       "highlight": false,
+       "label": "1960年",
+       "note": "約7.6万人",
+       "value": 76000
+      },
+      {
+       "highlight": true,
+       "label": "1970年",
+       "note": "202,499人",
+       "value": 202499
+      },
+      {
+       "highlight": true,
+       "label": "1980年",
+       "note": "295,405人",
+       "value": 295405
+      },
+      {
+       "highlight": false,
+       "label": "2000年",
+       "note": "約37.7万人",
+       "value": 377495
+      },
+      {
+       "highlight": true,
+       "label": "2020年",
+       "note": "431,079人",
+       "value": 431079
+      }
+     ],
+     "subtitle": "町田市の総人口推移（1960年〜2020年）",
+     "title": "6万人から43万人都市への急成長",
+     "unit": "人",
+     "x_axis_label": "調査年",
+     "y_axis_label": "人口（人）"
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "国勢調査に見る町田市の人口急増",
+    "highlight_region_name": "東京都町田市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "データ出典: 総務省統計局「国勢調査」・町田市住民基本台帳統計",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.5467,
+     "lon": 139.4469,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局「令和2年国勢調査」・町田市住民基本台帳統計",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "国勢調査 時系列データ・令和2年国勢調査",
+      "url": "https://www.e-stat.go.jp/",
+      "year": "2020"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "mesh_chart"
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "43万人都市の統計と、2020年の境界変更でも残る歴史の線",
+   "chapter_title": "現代データと両論検証——「町田はなぜ東京か」の最終確認",
+   "highlight_tokens": [
+    "1995年",
+    "2020年12月1日",
+    "延長約1.3〜1.4km",
+    "約1230平方メートル増加"
+   ],
+   "narration": "飛び地解消に向け、町田市と相模原市は1995年に基本方針を定め、段階的に境界変更を進めています。2020年12月1日には相原町・小山町周辺、延長約1.3から1.4キロで境界が変更され、町田市の面積が約1230平方メートル増えました。ただし全区間が一括解消されたわけではありません。",
+   "scene_id": "s22",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "1995年の方針に基づき、段階的に境界を変更。",
+    "2020年12月にも延長約1.3〜1.4kmで変更を実施。",
+    "ただし地権者合意などから、全区間の解消は途上です。"
+   ],
+   "visual_spec": {
+    "callout_label": "2020年12月 面積増減",
+    "callout_value": "+1,230m²",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "2020年12月 境川沿いの境界変更",
+    "highlight_region_name": "相原町・小山町周辺",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "国土地理院 最新空中写真 / 相模原市・町田市境界変更資料",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "町田市側（相原・小山）",
+       "lat": 35.595,
+       "lon": 139.355,
+       "name": "東京都町田市",
+       "prefecture": "東京都",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 35.595,
+     "lon": 139.35,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 35.6067,
+      "lon": 139.3314,
+      "name": "相原町周辺"
+     },
+     {
+      "kind": "city",
+      "lat": 35.5886,
+      "lon": 139.3653,
+      "name": "小山町周辺"
+     }
+    ],
+    "routes": [
+     {
+      "curved": false,
+      "highlight_band": true,
+      "kind": "border",
+      "label": "2020年境界変更区間（約1.3〜1.4km）",
+      "mode_label": "調整区間",
+      "waypoints": [
+       {
+        "lat": 35.603,
+        "lon": 139.338
+       },
+       {
+        "lat": 35.595,
+        "lon": 139.352
+       },
+       {
+        "lat": 35.5886,
+        "lon": 139.3653
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "相模原市公式発表・町田市行政境界変更資料",
+    "source_refs": [
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "相模原市",
+      "title": "町田市との境界変更（令和2年12月1日施行）発表資料",
+      "url": "https://www.city.sagamihara.kanagawa.jp/",
+      "year": "2020"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_aerial"
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "43万人都市の統計と、2020年の境界変更でも残る歴史の線",
+   "chapter_title": "現代データと両論検証——「町田はなぜ東京か」の最終確認",
+   "highlight_tokens": [
+    "水源衛生説",
+    "政治抑止説",
+    "一次史料だけでは断定できない"
+   ],
+   "narration": "最後に、ここから先は歴史の見方が分かれるところです。1893年の三多摩移管について、公式記録にある「玉川上水の水源衛生管理」を主因と見る立場と、自由民権運動への「政治的抑止」を重視する立場があり、一次史料だけで単一要因に断定することはできません。",
+   "scene_id": "s23",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "三多摩移管の主因をめぐっては見方が分かれます。",
+    "公文書上の「水源衛生説」と、民権運動への「政治抑止説」。",
+    "一次史料だけで単一要因に断定はできません。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "三多摩移管をめぐる二つの歴史解釈",
+    "highlight_region_name": "三多摩地域",
+    "image_caption": "玉川上水（公式理由：水源・衛生管理）",
+    "image_query": "玉川上水 東京 水道 歴史 風景",
+    "map_credit": "写真: Wikimedia Commons（商用利用可能ライセンス）",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.65,
+     "lon": 139.38,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "町田市立自由民権資料館周辺（政治的背景：自由党勢力）",
+    "secondary_image_query": "町田市 自由民権資料館 歴史建築",
+    "source_citation": "国立公文書館所蔵公文書・『町田市史』・多摩地域近代史研究",
+    "source_refs": [
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "国立公文書館デジタルアーカイブ",
+      "title": "公文類聚・第十七編・明治二十六年",
+      "url": "https://www.digital.archives.go.jp/",
+      "year": "1893"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "comparison_split"
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "43万人都市の統計と、2020年の境界変更でも残る歴史の線",
+   "chapter_title": "現代データと両論検証——「町田はなぜ東京か」の最終確認",
+   "highlight_tokens": [
+    "約43万人の大都市",
+    "神奈川との境界線"
+   ],
+   "narration": "つまり、1893年の移管は複数の背景が重なった歴史的決定であり、その枠組みが現在まで引き継がれてきました。町田の街並みは東京のベッドタウンとして大きく成長しながらも、足元の境界線は江戸・明治の記憶を色濃く残し続けているのです。",
+   "scene_id": "s24",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "1893年の移管は複数の背景が重なった決定でした。",
+    "その行政枠が現在まで引き継がれています。",
+    "町田の境界線は、江戸と明治の記憶を残しています。"
+   ],
+   "visual_spec": {
+    "callout_label": "隣接神奈川4市との境界",
+    "callout_value": "歴史の境界線",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "現代都市の下に眠る江戸・明治の境界線",
+    "highlight_region_name": "東京都町田市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "国土地理院 淡色地図 / 行政区域: 国土数値情報",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "町田市（東京都）",
+       "lat": 35.5467,
+       "lon": 139.4469,
+       "name": "東京都町田市",
+       "prefecture": "東京都",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "相模原市",
+       "lat": 35.5714,
+       "lon": 139.3733,
+       "name": "神奈川県相模原市",
+       "prefecture": "神奈川県",
+       "show_label": true,
+       "style": "blue_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "大和市",
+       "lat": 35.4694,
+       "lon": 139.4614,
+       "name": "神奈川県大和市",
+       "prefecture": "神奈川県",
+       "show_label": true,
+       "style": "blue_contour"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 35.54,
+     "lon": 139.45,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 35.5422,
+      "lon": 139.4454,
+      "name": "町田中心部"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 地理院地図・『町田市史』",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図（電子国土Web）",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "2024"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_standard"
+  },
+  {
+   "chapter_no": 99,
+   "chapter_subtitle": "1594年の国境、1893年の移管、そして現代の河川改修が重なった街",
+   "chapter_title": "まとめ：町田が神奈川に突き出ている本当の理由",
+   "highlight_tokens": [
+    "1594年",
+    "1893年",
+    "鉄道と団地開発",
+    "川の直線化"
+   ],
+   "narration": "町田市が神奈川に突き出ているのは、1594年に国境とされた境川のラインが、1893年の三多摩移管でそのまま都県境になり、さらに横浜と新宿を結ぶ鉄道と戦後の団地開発、川の直線化工事がその境界の上に現代の都市と飛び地を重ね合わせた結果です。",
+   "scene_id": "s25",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1594年に国境とされた境川のラインが、",
+    "1893年の三多摩移管でそのまま都県境となり、",
+    "鉄道・団地・河川改修が現代の町田をつくりました。"
+   ],
+   "visual_spec": {
+    "callout_label": "都県境の形成期間",
+    "callout_value": "400年超の歴史",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "町田の境界をつくった四層の歴史",
+    "highlight_region_name": "東京都町田市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "国土地理院 空中写真・標高データ / 行政区域: 国土数値情報",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "東京都町田市",
+       "lat": 35.5467,
+       "lon": 139.4469,
+       "name": "東京都町田市",
+       "prefecture": "東京都",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 35,
+     "bearing_start": -20,
+     "camera_motion": "orbit",
+     "lat": 35.55,
+     "lon": 139.43,
+     "pitch": 48,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 35.5422,
+      "lon": 139.4454,
+      "name": "町田駅周辺"
+     },
+     {
+      "kind": "station",
+      "lat": 35.6067,
+      "lon": 139.3314,
+      "name": "相原駅周辺"
+     }
+    ],
+    "routes": [
+     {
+      "curved": false,
+      "highlight_band": true,
+      "kind": "river",
+      "label": "境川（都県境）",
+      "mode_label": "歴史境界",
+      "osm_query_name": "境川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.61,
+        "lon": 139.31
+       },
+       {
+        "lat": 35.5886,
+        "lon": 139.3653
+       },
+       {
+        "lat": 35.54,
+        "lon": 139.44
+       },
+       {
+        "lat": 35.515,
+        "lon": 139.468
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "『町田市史』・国立公文書館・総務省「国勢調査」・国土地理院",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "東京都町田市",
+      "title": "町田市史（上巻・下巻・近代編）",
+      "url": "https://www.city.machida.tokyo.jp/",
+      "year": "1974-1976"
+     },
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "国立公文書館デジタルアーカイブ",
+      "title": "公文類聚・第十七編・明治二十六年",
+      "url": "https://www.digital.archives.go.jp/",
+      "year": "1893"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "earth_3d"
+  },
+  {
+   "chapter_no": 99,
+   "chapter_subtitle": "1594年の国境、1893年の移管、そして現代の河川改修が重なった街",
+   "chapter_title": "まとめ：町田が神奈川に突き出ている本当の理由",
+   "highlight_tokens": [
+    "身近な街の地図",
+    "地形と歴史"
+   ],
+   "narration": "地図の境界線をよく見ると、川の跡や古い街道が、思わぬ形で現代の住所を分けている場所が日本各地に残っています。身近な街の地図や地形を眺めると、どんな歴史が見えてくるでしょうか。こうして地形と歴史が重なり合い、現在の街の姿が形づくられました。",
+   "scene_id": "s26",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "川の跡や街道が現代の住所を分ける場所は各地にあります。",
+    "身近な街の地図を眺めると、どんな歴史が見えるでしょうか。",
+    "地形と歴史が重なり合い、現在の街が形づくられました。"
+   ],
+   "visual_spec": {
+    "callout_label": "境界線に刻まれた記憶",
+    "callout_value": "地形×歴史",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "地図と地形が映し出す街の成り立ち",
+    "highlight_region_name": "関東南部",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "国土地理院 空中写真・標高データ / 行政区域: 国土数値情報",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "町田市",
+       "lat": 35.5467,
+       "lon": 139.4469,
+       "name": "東京都町田市",
+       "prefecture": "東京都",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 15,
+     "bearing_start": -10,
+     "camera_motion": "zoom_out",
+     "lat": 35.56,
+     "lon": 139.44,
+     "pitch": 45,
+     "zoom": 10
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院・総務省統計局・『町田市史』・相模原市発表資料",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図（電子国土Web）",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "2024"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "earth_3d"
+  }
+ ],
+ "target_place": "東京都町田市",
+ "theme_slug": "machida-tokyo-kanagawa-border",
+ "video_title": "なぜ東京の町田市だけ神奈川に突き出ている？ 古地図と川筋で解く境界ミステリー"
+}

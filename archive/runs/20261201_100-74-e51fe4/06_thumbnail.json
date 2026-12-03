@@ -1,0 +1,177 @@
+{
+ "badge_text": "人口74万",
+ "bottom_impact": "100%が地下水",
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "color_scheme": "yellow_red",
+ "concept": "map_focus",
+ "emphasis_word": "100%",
+ "illustration_elements": {
+  "highlight_region_name": "熊本市",
+  "motif": "transit_arrow",
+  "neighbor_labels": [
+   "菊陽町",
+   "大津町",
+   "阿蘇市"
+  ],
+  "pointer_arrow": true,
+  "route_badge": "400年水路"
+ },
+ "map_callout": "熊本市 74万人",
+ "question_mark_accent": true,
+ "rationale": "阿蘇市・大津町・菊陽町から熊本市へ至る水路と赤い自治体ハイライトで、「なぜこの場所だけ100%地下水なのか」を0.5秒で伝える本命案。",
+ "selected_scene_id": "s13",
+ "text_layout": "outlined",
+ "top_hook": "なぜ熊本市の水は",
+ "variant_id": "v1",
+ "visual_style": "illustrated_map",
+ "variants": [
+  {
+   "badge_text": "人口74万",
+   "bottom_impact": "100%が地下水",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "map_focus",
+   "emphasis_word": "100%",
+   "illustration_elements": {
+    "highlight_region_name": "熊本市",
+    "motif": "transit_arrow",
+    "neighbor_labels": [
+     "菊陽町",
+     "大津町",
+     "阿蘇市"
+    ],
+    "pointer_arrow": true,
+    "route_badge": "400年水路"
+   },
+   "map_callout": "熊本市 74万人",
+   "question_mark_accent": true,
+   "rationale": "阿蘇市・大津町・菊陽町から熊本市へ至る水路と赤い自治体ハイライトで、「なぜこの場所だけ100%地下水なのか」を0.5秒で伝える本命案。",
+   "selected_scene_id": "s13",
+   "text_layout": "outlined",
+   "top_hook": "なぜ熊本市の水は",
+   "variant_id": "v1",
+   "visual_style": "illustrated_map"
+  },
+  {
+   "badge_text": "火山都市",
+   "bottom_impact": "地下水に6割の差",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "illustration_compare",
+   "emphasis_word": "6割",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "skyscraper",
+      "label": "熊本市",
+      "lat": 32.8031,
+      "lon": 130.7079,
+      "position": "right",
+      "scale": "large",
+      "tag_text": "地下100%"
+     },
+     {
+      "highlight": false,
+      "icon": "building",
+      "label": "鹿児島市",
+      "lat": 31.5966,
+      "lon": 130.5571,
+      "position": "left",
+      "scale": "small",
+      "tag_text": "地下4割"
+     }
+    ],
+    "highlight_region_name": "熊本市",
+    "motif": "compare_buildings",
+    "neighbor_labels": [],
+    "pointer_arrow": false
+   },
+   "map_callout": "熊本・鹿児島対比",
+   "question_mark_accent": true,
+   "rationale": "同じ火山・多雨地域の熊本市（地下100%）と鹿児島市（地下4割）の建物サイズ差とタグで、6割のギャップを視覚的に対比する案。",
+   "selected_scene_id": "s28",
+   "text_layout": "outlined",
+   "top_hook": "熊本と鹿児島なぜ",
+   "variant_id": "v2",
+   "visual_style": "illustrated_compare"
+  },
+  {
+   "badge_text": "50万超唯一",
+   "bottom_impact": "鍵は400年前の水路",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "hook_banner",
+   "emphasis_word": "400年前",
+   "illustration_elements": {
+    "highlight_region_name": "熊本市",
+    "motif": "bullseye_pins",
+    "neighbor_labels": [],
+    "pointer_arrow": false
+   },
+   "map_callout": "熊本・400年水路",
+   "question_mark_accent": false,
+   "rationale": "白帯＋赤帯の2段バナーに「川もダムも使わないのに400年前の水路が鍵」という逆説と数字をぶつけ、一覧画面で目を引くフック案。",
+   "selected_scene_id": "s35",
+   "text_layout": "banner",
+   "top_hook": "川もダムも使わぬ熊本",
+   "variant_id": "v3",
+   "visual_style": "banner_impact"
+  }
+ ],
+ "recommended_index": 0,
+ "youtube_titles": {
+  "options": [
+   {
+    "pattern": "number_gap",
+    "rationale": "冒頭28文字に「74万」「熊本市」「なのに」「なぜ」「100％」を凝縮し、大都市と天然地下水の落差で即座に引き込む数字ギャップ型。",
+    "title": "人口74万の熊本市なのになぜ水道水100％が天然地下水？ 阿蘇と400年前の水路"
+   },
+   {
+    "pattern": "question",
+    "rationale": "「50万人超で唯一」「川やダムに頼らない」という例外性を前面に出し、江戸時代の水路との繋がりを問う疑問型。",
+    "title": "熊本市はなぜ50万人超で唯一？ 川やダムに頼らない水道と400年前の水路"
+   },
+   {
+    "pattern": "contrast",
+    "rationale": "同じ火山・多雨の鹿児島市（4割）との数値差を冒頭に置き、自然条件以外の決定的な違いへの興味を喚起する対比型。",
+    "title": "鹿児島は4割なのに熊本は100％？ 同じ火山と多雨で水道水源が分かれた背景"
+   },
+   {
+    "pattern": "reveal",
+    "rationale": "江津湖の湧水量半減（80万→35万m³）という具体的危機から、新旧地図の重ね合わせで謎が解ける展開を予告する種明かし型。",
+    "title": "熊本・江津湖の湧水が80万→35万m³に半減！ 地図を重ねて見えた「ざる田」と水路の仕組み"
+   },
+   {
+    "pattern": "question",
+    "rationale": "「川の水を使わない」という直感的な違和感に、阿蘇カルデラと1608年の歴史的起点を添えた王道疑問型。",
+    "title": "なぜ熊本74万人の水道は川の水を使わない？ 阿蘇カルデラと1608年の水路網"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "mode": "auto_claude",
+ "candidates": [
+  {
+   "title": "なぜ活火山の足元に数十万人？ 噴火口から20km圏に広がる日本の都市5選",
+   "theme_slug": "volcano-foot-cities-5",
+   "region": "九州・中部・関東（全国）",
+   "target_place": "活火山の火口から20km圏内に人口10万人以上が暮らす都市（鹿児島市・霧島市・富士市・小田原市・福島市）",
+   "core_paradox": "噴火の危険が最も高い山の足元に、なぜ日本は大きな都市を育ててきたのか",
+   "hypothesis_hook": "火山は危険なだけでなく、平地・湧水・温泉・交通路を与える立地でもあった。人口が集まる条件を火山が先に用意していたのではないか",
+   "primary_sources_hint": "気象庁 活火山リスト・国勢調査・国土地理院 色別標高図・火山ハザードマップ・各市史",
+   "novelty_reason": "過去に火山直下の都市比較はなく、extreme_site_big_city を『火口から20km・人口10万人以上』という数値の物差しで並べられる。地域も九州から関東まで散る",
+   "format_type": "multi_city_list",
+   "hook_angle": "extreme_site_big_city",
+   "genre": "ranking_list",
+   "reveal_layers": [
+    "elevation",
+    "hydrology",
+    "statistics"
+   ],
+   "featured_places": [
+    "鹿児島市",
+    "霧島市",
+    "富士市",
+    "小田原市",
+    "福島市"
+   ],
+   "key_question": "噴火の危険が高い火山のすぐ近くに、なぜ10万人規模の都市が成り立っているのか",
+   "thumbnail_hook": "火山の足元に10万人",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 3,
+    "map_reveal": 4,
+    "relatability": 3,
+    "verifiability": 4,
+    "freshness": 4
+   }
+  },
+  {
+   "title": "なぜ県庁所在地なのに新幹線が来ない？ 駅のない県庁所在地5選",
+   "theme_slug": "no-shinkansen-capitals-5",
+   "region": "近畿・中国・九州（全国）",
+   "target_place": "新幹線駅がない県庁所在地（津市・奈良市・和歌山市・松江市・宮崎市）",
+   "core_paradox": "県の中心なのに、新幹線のネットワークから外れた県庁所在地がある",
+   "hypothesis_hook": "路線は人口順ではなく、建設当時の幹線ルートと地形で決まった。ルート図を重ねると外れた理由が見える",
+   "primary_sources_hint": "国土数値情報 鉄道・全国新幹線鉄道整備法の基本計画路線・国勢調査・国鉄史",
+   "novelty_reason": "孤立新幹線駅の回とは逆の『駅がない側』を扱い、県庁所在地という共通の物差しで比較できる",
+   "format_type": "multi_city_list",
+   "hook_angle": "infrastructure_fork",
+   "genre": "ranking_list",
+   "reveal_layers": [
+    "transport",
+    "statistics",
+    "elevation"
+   ],
+   "featured_places": [
+    "津市",
+    "奈良市",
+    "和歌山市",
+    "松江市",
+    "宮崎市"
+   ],
+   "key_question": "県庁所在地でありながら、なぜこの5都市には新幹線が来ていないのか",
+   "thumbnail_hook": "新幹線が来ない県庁",
+   "scores": {
+    "gap": 3,
+    "myth_bust": 3,
+    "map_reveal": 4,
+    "relatability": 4,
+    "verifiability": 5,
+    "freshness": 2
+   }
+  },
+  {
+   "title": "なぜ駅は街から遠い？ 鉄道忌避伝説を地図と史料で確かめた5選",
+   "theme_slug": "railway-avoidance-legend-5",
+   "region": "全国（東北・関東・東海）",
+   "target_place": "駅が旧市街から離れた5都市（岡山…ではなく岡崎市・弘前市・小田原市・川越市・府中市）",
+   "core_paradox": "『鉄道を嫌がったから駅が遠い』という定説は、地図と史料を重ねると本当に成り立つのか",
+   "hypothesis_hook": "駅の位置は住民の反対ではなく、勾配・河川・用地・路線計画で決まった例が多いのではないか",
+   "primary_sources_hint": "旧版地形図・迅速測図・市史・鉄道敷設史料・国土地理院 色別標高図",
+   "novelty_reason": "都市と駅の距離という数値の物差しで5都市を並べ、定説を史料で崩す。過去の孤立新幹線駅の回は新設駅の話で、こちらは明治の駅位置の話なので切り口が異なる",
+   "format_type": "multi_city_list",
+   "hook_angle": "counterintuitive_stat",
+   "genre": "ranking_list",
+   "reveal_layers": [
+    "old_map",
+    "elevation",
+    "transport",
+    "aerial_old_new"
+   ],
+   "featured_places": [
+    "岡崎市",
+    "弘前市",
+    "小田原市",
+    "川越市",
+    "府中市"
+   ],
+   "key_question": "街の中心から遠い駅は、本当に住民が鉄道を拒んだ結果なのか",
+   "thumbnail_hook": "鉄道忌避は嘘？",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 5,
+    "map_reveal": 4,
+    "relatability": 4,
+    "verifiability": 3,
+    "freshness": 3
+   }
+  },
+  {
+   "title": "なぜ川の下を電車が通る？ 住宅街の下をくぐる天井川トンネル5選",
+   "theme_slug": "ceiling-river-tunnels-5",
+   "region": "近畿（滋賀・兵庫）",
+   "target_place": "天井川の下をくぐる鉄道・道路トンネル（草津川・葉山川・芦屋川・住吉川・石屋川）",
+   "core_paradox": "川が線路や道路より高い位置を流れ、人は川の下をくぐって暮らしている",
+   "hypothesis_hook": "山の花崗岩地帯から土砂が流れ込み、堤防をかさ上げし続けた結果、川床が周囲の街より高くなった",
+   "primary_sources_hint": "国土地理院 色別標高図・旧版地形図・国土数値情報 河川・自治体史・河川整備資料",
+   "novelty_reason": "神戸の消えた川とは逆の『持ち上がった川』で、断面の標高図一枚で謎が解ける。物差しは川床と街の標高差",
+   "format_type": "multi_city_list",
+   "hook_angle": "hidden_terrain_trap",
+   "genre": "ranking_list",
+   "reveal_layers": [
+    "elevation",
+    "hydrology",
+    "old_map"
+   ],
+   "featured_places": [
+    "草津市",
+    "栗東市",
+    "芦屋市",
+    "神戸市東灘区",
+    "神戸市灘区"
+   ],
+   "key_question": "なぜこれらの川は、周囲の街より高い場所を流れるようになったのか",
+   "thumbnail_hook": "川の下を電車が走る",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 4,
+    "map_reveal": 5,
+    "relatability": 3,
+    "verifiability": 4,
+    "freshness": 3
+   }
+  },
+  {
+   "title": "なぜ湖が地図から消えた？ 干拓で姿を変えた日本の湖5選",
+   "theme_slug": "vanished-lakes-reclaimed-5",
+   "region": "全国（東北・北陸・近畿・中国）",
+   "target_place": "干拓・埋立で消えた、または大きく縮んだ湖沼（巨椋池・八郎潟・紫雲寺潟・大中の湖・児島湾）",
+   "core_paradox": "かつて地図の真ん中にあった大きな湖が、いまは田んぼや住宅地になっている",
+   "hypothesis_hook": "旧版地形図と現在の空中写真を重ねると、湖岸線が現在の水路・道路・集落の形としてそのまま残っている",
+   "primary_sources_hint": "迅速測図・旧版地形図・国土地理院 空中写真（新旧）・色別標高図・自治体史・干拓事業史",
+   "novelty_reason": "消えた湖は過去に扱っておらず、地域も広く散る。新旧の重ね合わせで一枚の絵になり、面積の減少という数値で比較できる",
+   "format_type": "multi_city_list",
+   "hook_angle": "vanished_place",
+   "genre": "ranking_list",
+   "reveal_layers": [
+    "old_map",
+    "aerial_old_new",
+    "elevation",
+    "hydrology"
+   ],
+   "featured_places": [
+    "巨椋池（京都府宇治市・久御山町）",
+    "八郎潟（秋田県大潟村）",
+    "紫雲寺潟（新潟県新発田市）",
+    "大中の湖（滋賀県近江八幡市）",
+    "児島湾（岡山県）"
+   ],
+   "key_question": "かつての大きな湖は、いつ、なぜ地図から消え、いまどこにその形が残っているのか",
+   "thumbnail_hook": "消えた湖5選",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 3,
+    "map_reveal": 5,
+    "relatability": 3,
+    "verifiability": 5,
+    "freshness": 5
+   }
+  }
+ ],
+ "selected_index": 4,
+ "selected_theme": {
+  "title": "なぜ湖が地図から消えた？ 干拓で姿を変えた日本の湖5選",
+  "theme_slug": "vanished-lakes-reclaimed-5",
+  "region": "全国（東北・北陸・近畿・中国）",
+  "target_place": "干拓・埋立で消えた、または大きく縮んだ湖沼（巨椋池・八郎潟・紫雲寺潟・大中の湖・児島湾）",
+  "core_paradox": "かつて地図の真ん中にあった大きな湖が、いまは田んぼや住宅地になっている",
+  "key_question": "かつての大きな湖は、いつ、なぜ地図から消え、いまどこにその形が残っているのか",
+  "format_type": "multi_city_list",
+  "hook_angle": "vanished_place",
+  "genre": "ranking_list",
+  "reveal_layers": [
+   "old_map",
+   "aerial_old_new",
+   "elevation",
+   "hydrology"
+  ],
+  "featured_places": [
+   "巨椋池（京都府宇治市・久御山町）",
+   "八郎潟（秋田県大潟村）",
+   "紫雲寺潟（新潟県新発田市）",
+   "大中の湖（滋賀県近江八幡市）",
+   "児島湾（岡山県）"
+  ],
+  "thumbnail_hook": "消えた湖5選"
+ },
+ "ranking": [
+  {
+   "index": 4,
+   "title": "なぜ湖が地図から消えた？ 干拓で姿を変えた日本の湖5選",
+   "score": 25.3
+  },
+  {
+   "index": 3,
+   "title": "なぜ川の下を電車が通る？ 住宅街の下をくぐる天井川トンネル5選",
+   "score": 23.3
+  },
+  {
+   "index": 0,
+   "title": "なぜ活火山の足元に数十万人？ 噴火口から20km圏に広がる日本の都市5選",
+   "score": 22.0
+  },
+  {
+   "index": 2,
+   "title": "なぜ駅は街から遠い？ 鉄道忌避伝説を地図と史料で確かめた5選",
+   "score": 21.4
+  },
+  {
+   "index": 1,
+   "title": "なぜ県庁所在地なのに新幹線が来ない？ 駅のない県庁所在地5選",
+   "score": 20.5
+  }
+ ],
+ "genre": "ranking_list"
+}

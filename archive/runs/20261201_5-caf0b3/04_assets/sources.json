@@ -1,0 +1,760 @@
+{
+ "generated_at": "2026-12-01T22:59:52.210727+09:00",
+ "video_title": "江戸に城も宿場もなかった札幌が197万都市に？大都市5選｜呉・旭川・相模原・八幡｜軍港・鉄道・工場が生んだ新興都市",
+ "target_place": "札幌市・呉市・旭川市・相模原市・北九州市（旧八幡村＝八幡製鐵所周辺）",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(36.5, 138.0), zoom=5"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global",
+    "s04",
+    "s20",
+    "s36"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z5_36_50000_138_00000.png",
+   "notes": "zoom=5, center=(36.5, 138.0)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s06",
+    "s11",
+    "s19",
+    "s23",
+    "s25",
+    "s32",
+    "s39"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s05",
+    "s11",
+    "s12",
+    "s14",
+    "s25",
+    "s39"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02",
+    "s07",
+    "s09",
+    "s13",
+    "s15",
+    "s18",
+    "s21",
+    "s28",
+    "s30",
+    "s33",
+    "s38"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z5_36_50000_138_00000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03",
+    "s08",
+    "s10",
+    "s14",
+    "s17",
+    "s24",
+    "s29",
+    "s31",
+    "s34",
+    "s37"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z5_37_50000_136_50000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s04",
+    "s12",
+    "s19",
+    "s32"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 広島県呉市"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s05",
+    "s20"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 最適化ベクトルタイル（海岸線 / experimental_bvmap coastline）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/vt.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Coastline: 呉港の海岸線"
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s14",
+    "s22",
+    "s27",
+    "s35"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Hydrology tributaries"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s16",
+    "s22",
+    "s27",
+    "s35"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z9_43_67000_142_13000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s23"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_35_58000_139_38500.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s26"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z5_32_30000_123_00000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s26"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 福岡県"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "statistics",
+   "title": "令和2年国勢調査",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2020",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s10",
+    "s12",
+    "s19",
+    "s39"
+   ],
+   "local_path": "",
+   "notes": "5市の人口（札幌1,973,395／北九州939,029／相模原725,493／旭川329,306／呉214,592）と面積。台本掲載前に原表で再確認する。"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "政府統計の総合窓口（e-Stat）国勢調査 長期時系列",
+   "publisher_or_institution": "総務省統計局",
+   "year": "1920-2020",
+   "url": "https://www.e-stat.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s30"
+   ],
+   "local_path": "",
+   "notes": "1920年以降の市別人口推移。呉・旭川・相模原の人口の伸びの開始年と、旧八幡市と旧小倉市の1960年前後の比較に使用。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "modern_map",
+   "title": "地理院地図／地図・空中写真閲覧サービス",
+   "publisher_or_institution": "国土地理院",
+   "year": "現行",
+   "url": "https://mapps.gsi.go.jp/maplibSearch.do",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s11",
+    "s12",
+    "s14",
+    "s19",
+    "s20",
+    "s21",
+    "s23",
+    "s24",
+    "s25",
+    "s32",
+    "s35",
+    "s36",
+    "s39"
+   ],
+   "local_path": "",
+   "notes": "旧版地形図、戦後の空中写真、色別標高図、治水地形分類図（相模原台地・札幌扇状地）の重ね合わせに使用。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "historical_map",
+   "title": "今昔マップ on the web",
+   "publisher_or_institution": "埼玉大学教育学部 谷謙二",
+   "year": "現行",
+   "url": "https://ktgis.net/kjmapw/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s21",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "明治期の迅速測図（関東）・旧版地形図と現在の地図を同縮尺で並べる。クレジット表記方針を確認して使用。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "statistics",
+   "title": "歴代全国ランキング（観測史上の極値）",
+   "publisher_or_institution": "気象庁",
+   "year": "現行",
+   "url": "https://www.data.jma.go.jp/stats/data/stat/record/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "",
+   "notes": "旭川 最低気温マイナス41.0℃（1902年1月25日）の確認。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "primary_document",
+   "title": "アジア歴史資料センター（JACAR）",
+   "publisher_or_institution": "国立公文書館",
+   "year": "現行",
+   "url": "https://www.jacar.archives.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07",
+    "s17",
+    "s23",
+    "s31",
+    "s37"
+   ],
+   "local_path": "",
+   "notes": "呉鎮守府・官営製鐵所・陸軍士官学校移転・第七師団に関する公文書の検索。画面引用箇所と請求番号は脚本段階で確定。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "primary_document",
+   "title": "国立公文書館デジタルアーカイブ",
+   "publisher_or_institution": "国立公文書館",
+   "year": "現行",
+   "url": "https://www.digital.archives.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "",
+   "notes": "開拓使関係、屯田兵例則、官営製鐵所関係公文書の原本確認。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "primary_document",
+   "title": "国立国会図書館デジタルコレクション",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "現行",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s33"
+   ],
+   "local_path": "",
+   "notes": "各市史・統計書（インターネット公開分のみ）。旭川市史・札幌市史・北九州市史などの該当頁を引用対象とする。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "other",
+   "title": "明治日本の産業革命遺産 製鉄・製鋼、造船、石炭産業",
+   "publisher_or_institution": "「明治日本の産業革命遺産」世界遺産協議会",
+   "year": "2015",
+   "url": "https://www.sangyoisan.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s26",
+    "s28",
+    "s29"
+   ],
+   "local_path": "",
+   "notes": "官営八幡製鐵所の構成資産、操業開始（1901年）の記述の確認。; 官営八幡製鐵所 構成資産の解説（要旨） / 決定から操業まで4年",
+   "citation_text": "「明治日本の産業革命遺産」世界遺産協議会 公式サイト"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "local_history",
+   "title": "大和ミュージアム（呉市海事歴史科学館）",
+   "publisher_or_institution": "呉市",
+   "year": "現行",
+   "url": "https://yamato-museum.com/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s08",
+    "s09"
+   ],
+   "local_path": "",
+   "notes": "戦艦大和の起工・進水・竣工の日付と諸元、呉海軍工廠の沿革。"
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "local_history",
+   "title": "札幌市・旭川市・呉市・相模原市・北九州市 公式サイト（市史・沿革）",
+   "publisher_or_institution": "各市",
+   "year": "現行",
+   "url": "https://www.city.sapporo.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07",
+    "s08",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s22",
+    "s23",
+    "s24",
+    "s27",
+    "s28",
+    "s29",
+    "s31",
+    "s33",
+    "s34",
+    "s35",
+    "s37",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "各市の沿革・市制施行年・住所表示の基準線（札幌）。旭川・呉・相模原・北九州も各市サイトの沿革ページで年次を確認。"
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "statistics",
+   "title": "国土数値情報",
+   "publisher_or_institution": "国土交通省",
+   "year": "現行",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s14",
+    "s16",
+    "s22",
+    "s27"
+   ],
+   "local_path": "",
+   "notes": "行政区域・鉄道・河川データ。5市の現市域と旧鉄道線の重ね合わせに使用。"
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "primary_document",
+   "title": "呉鎮守府関係 海軍公文書",
+   "publisher_or_institution": "アジア歴史資料センター",
+   "year": "1889",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "statistics",
+   "title": "歴代全国ランキング（観測史上1〜10位の値）",
+   "publisher_or_institution": "気象庁",
+   "year": "現行",
+   "url": "https://www.data.jma.go.jp/stats/etrn/view/rankall.php",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "",
+   "notes": "最低気温の順位表（要旨） / 記録の時点で村も駅もあった",
+   "citation_text": "気象庁「歴代全国ランキング」最低気温"
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "historical_map",
+   "title": "第一軍管地方二万分一迅速測図",
+   "publisher_or_institution": "陸軍参謀本部",
+   "year": "1880年代",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s21"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "historical_map",
+   "title": "明治初期 札幌市街図",
+   "publisher_or_institution": "開拓使",
+   "year": "1870年代",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s33"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "local_history",
+   "title": "札幌のまちの成り立ち（市史・沿革）",
+   "publisher_or_institution": "札幌市",
+   "year": "現行",
+   "url": "https://www.city.sapporo.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026",
+   "scene_ids": [
+    "s34"
+   ],
+   "local_path": "",
+   "notes": "まちの成り立ち（要旨） / 線が先、住所は後",
+   "citation_text": "札幌市 公式サイト「市史・沿革」"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "archival_photo",
+   "title": "JMSDF Headquarters Kure District Building.jpg",
+   "publisher_or_institution": "https://www.mod.go.jp/msdf/ 海上自衛隊 (Wikimedia Commons)",
+   "year": "",
+   "url": "https://commons.wikimedia.org/wiki/File:JMSDF_Headquarters_Kure_District_Building.jpg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "04_assets/images/s07.jpg",
+   "notes": "資料・写真: https://www.mod.go.jp/msdf/ 海上自衛隊 / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "Model battle-ship yamato.jpg",
+   "publisher_or_institution": "nattou (Wikimedia Commons)",
+   "year": "2009",
+   "url": "https://commons.wikimedia.org/wiki/File:Model_battle-ship_yamato.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "04_assets/images/s09.jpg",
+   "notes": "資料・写真: nattou / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "ai_illustration",
+   "title": "Emperor Meiji in Hokkaido by Takamura Shinpu (Meiji Memorial Picture Gallery).jpg",
+   "publisher_or_institution": "Takamura Shinpu 高村真夫 (1876-1955) (Wikimedia Commons)",
+   "year": "1928",
+   "url": "https://commons.wikimedia.org/wiki/File:Emperor_Meiji_in_Hokkaido_by_Takamura_Shinpu_(Meiji_Memorial_Picture_Gallery).jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "04_assets/images/s15_illustration.png",
+   "notes": "イラスト: Takamura Shinpu 高村真夫 (1876-1955) / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "archival_photo",
+   "title": "Hokuchin Museum.jpg",
+   "publisher_or_institution": "下記参照 (Wikimedia Commons)",
+   "year": "2018",
+   "url": "https://commons.wikimedia.org/wiki/File:Hokuchin_Museum.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "04_assets/images/s18.jpg",
+   "notes": "資料・写真: 下記参照 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "archival_photo",
+   "title": "Higashida First Blast Furnace.JPG",
+   "publisher_or_institution": "Kugel~commonswiki (Wikimedia Commons)",
+   "year": "2010",
+   "url": "https://commons.wikimedia.org/wiki/File:Higashida_First_Blast_Furnace.JPG",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s29"
+   ],
+   "local_path": "04_assets/images/s29.jpg",
+   "notes": "資料・写真: Kugel~commonswiki / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "archival_photo",
+   "title": "140721 Yawata Steel Works from RRH Kitakyushu Japan01s3.jpg",
+   "publisher_or_institution": "663highland (Wikimedia Commons)",
+   "year": "2014",
+   "url": "https://commons.wikimedia.org/wiki/File:140721_Yawata_Steel_Works_from_RRH_Kitakyushu_Japan01s3.jpg",
+   "license": "CC BY 2.5",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s30"
+   ],
+   "local_path": "04_assets/images/s30.jpg",
+   "notes": "資料・写真: 663highland / Wikimedia Commons (CC BY 2.5)"
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "archival_photo",
+   "title": "Kokura castle from the Japanese garden.jpg",
+   "publisher_or_institution": "No machine-readable author provided. Historian~commonswiki assumed (based on copyright claims). (Wikimedia Commons)",
+   "year": "2002",
+   "url": "https://commons.wikimedia.org/wiki/File:Kokura_castle_from_the_Japanese_garden.jpg",
+   "license": "CC BY 2.5",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s30"
+   ],
+   "local_path": "04_assets/images/s30_secondary.jpg",
+   "notes": "資料・写真: No machine-readable author provided. Historian~commonswiki assumed (based on copyright claims). / Wikimedia Commons (CC BY 2.5)"
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "archival_photo",
+   "title": "Hokkaido University - Library.jpg",
+   "publisher_or_institution": "663highland (Wikimedia Commons)",
+   "year": "2013",
+   "url": "https://commons.wikimedia.org/wiki/File:Hokkaido_University_-_Library.jpg",
+   "license": "CC BY 2.5",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s33"
+   ],
+   "local_path": "04_assets/images/s33.jpg",
+   "notes": "資料・写真: 663highland / Wikimedia Commons (CC BY 2.5)"
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "archival_photo",
+   "title": "Odori Park in Sapporo 1936.jpg",
+   "publisher_or_institution": "Unknown authorUnknown author (Wikimedia Commons)",
+   "year": "1936",
+   "url": "https://commons.wikimedia.org/wiki/File:Odori_Park_in_Sapporo_1936.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s38"
+   ],
+   "local_path": "04_assets/images/s38.jpg",
+   "notes": "資料・写真: Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-041",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

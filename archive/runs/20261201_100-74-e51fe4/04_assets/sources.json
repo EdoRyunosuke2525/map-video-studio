@@ -1,0 +1,744 @@
+{
+ "generated_at": "2026-12-01T23:01:33.979012+09:00",
+ "video_title": "なぜ熊本市は74万人の水道水を100％地下水で賄える？ 阿蘇カルデラと400年前の水路の謎",
+ "target_place": "熊本県熊本市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(32.835, 130.82), zoom=10"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global",
+    "s03",
+    "s12",
+    "s19",
+    "s29",
+    "s37"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z10_32_83500_130_82000.png",
+   "notes": "zoom=10, center=(32.835, 130.82)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s07",
+    "s10",
+    "s14",
+    "s17",
+    "s22",
+    "s24",
+    "s25",
+    "s28",
+    "s31",
+    "s36",
+    "s38"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s04",
+    "s05",
+    "s13",
+    "s23",
+    "s30",
+    "s35",
+    "s38"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "aerial_photo",
+   "title": "NASA VIIRS Black Marble（夜間光衛星タイル）",
+   "publisher_or_institution": "NASA EOSDIS GIBS",
+   "year": "",
+   "url": "https://earthdata.nasa.gov/gibs",
+   "license": "Public Domain (NASA EOSDIS GIBS)",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/maps/gsi_viirs_black_marble_z6_34_80000_135_20000.png",
+   "notes": "VIIRS Black Marble mosaic"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/maps/nightlights_s02.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02",
+    "s26"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Night-light prefecture boundaries"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s04",
+    "s06",
+    "s11",
+    "s13",
+    "s15",
+    "s18",
+    "s20",
+    "s23",
+    "s27",
+    "s33",
+    "s35"
+   ],
+   "local_path": "04_assets/maps/gsi_shaded_relief_hydro_z10_32_86000_130_92000.png",
+   "notes": "Shaded relief hydrology composite"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s04",
+    "s23",
+    "s35"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 白川"
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s08",
+    "s26"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z10_32_83000_130_82000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s08",
+    "s23",
+    "s32"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 熊本県熊本市"
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s09",
+    "s16",
+    "s21",
+    "s32",
+    "s34"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z12_32_86500_130_82500.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s22",
+    "s24"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_32_85800_130_80200.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "statistics",
+   "title": "熊本市上下水道事業年報（統計早見表・沿革）および公式水道施設解説",
+   "publisher_or_institution": "熊本市上下水道局",
+   "year": "2024",
+   "url": "https://www.kumamoto-waterworks.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s07",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s28",
+    "s30",
+    "s36",
+    "s37"
+   ],
+   "local_path": "",
+   "notes": "令和4年度末時点の給水人口712,066人、年間配水量79,030千m³、1日平均配水量221,834m³（令和6年版統計）、水源地39か所・取水箇所102か所、大正13年（1924年）11月27日八景水谷通水、昭和23年（1948年）2月健軍水源地通水（全市配水量の約25％供給）の一次資料。"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "令和2年国勢調査 人口等基本集計結果（熊本県熊本市）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2021",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02"
+   ],
+   "local_path": "",
+   "notes": "2020年（令和2年）国勢調査による熊本市の総人口738,865人の確定人口統計。タイトルの「74万都市」および給水人口との対比根拠として引用。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "primary_document",
+   "title": "全国地下水資料台帳・日本の水資源の現況（熊本地域地下水データ）",
+   "publisher_or_institution": "国土交通省 水管理・国土保全局",
+   "year": "2023",
+   "url": "https://www.mlit.go.jp/mizukokudo/mizsei/mizukokudo_mizsei_tk2_000017.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s04",
+    "s06",
+    "s13",
+    "s30"
+   ],
+   "local_path": "",
+   "notes": "熊本地域の全帯水層賦存量約871億m³（琵琶湖の約3.2倍）、第1・第2帯水層約100億m³、年間取水量約1.7億m³との比較データ、全国地下水資料台帳の水文地質データ。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "academic_paper",
+   "title": "5万分の1地質図幅・阿蘇火山および熊本地域の地質・火砕流堆積物資料",
+   "publisher_or_institution": "産業技術総合研究所 地質調査総合センター",
+   "year": "2023",
+   "url": "https://www.gsj.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03",
+    "s06",
+    "s08",
+    "s23"
+   ],
+   "local_path": "",
+   "notes": "約27万年前〜約9万年前の阿蘇1〜4火砕流噴火（特に約9万年前の阿蘇4火砕流堆積物）と多孔質な砥川溶岩の分布、帯水層断面構造の根拠。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "aerial_photo",
+   "title": "地理院地図（陰影起伏図・色別標高図・年代別空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2024",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03",
+    "s04",
+    "s05",
+    "s08",
+    "s09",
+    "s14",
+    "s19",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s37",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "阿蘇カルデラ（東西約18km×南北約25km）と立野火口瀬の陰影起伏図・色別標高図、および1960年代〜2000年代の白川中流域・熊本市街地の新旧空中写真比較（非涵養域拡大の視覚証拠）。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "statistics",
+   "title": "水道統計および主要比較都市（鹿児島市・静岡市・浜松市）水道事業公表データ",
+   "publisher_or_institution": "厚生労働省（および鹿児島市・静岡市・浜松市各水道局）",
+   "year": "2024",
+   "url": "https://www.city.kagoshima.lg.jp/suido/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29"
+   ],
+   "local_path": "",
+   "notes": "生活用水における地下水依存率の全国平均（約2割）と各政令指定都市・中核市の水源比較（熊本市100％、鹿児島市：表流水約6割・地下水約4割、静岡市旧市域：地下水約75％・伏流水約25％、浜松市：県営遠州水道能力比約44％を含む複合水源）。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "primary_document",
+   "title": "第二期熊本地域地下水総合保全管理計画および地下水保全条例関連資料",
+   "publisher_or_institution": "熊本県・熊本市ほか熊本地域11市町村",
+   "year": "2026",
+   "url": "https://www.pref.kumamoto.jp/soshiki/50/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s12",
+    "s21",
+    "s24",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "1976年熊本市地下水保全都市宣言、1977年熊本市地下水保全条例、2008年の旧計画から2026年3月策定の「第二期熊本地域地下水総合保全管理計画」（目標採取上限1億6,700万m³、目標涵養量4,820万m³）、および半導体工場集積に伴う原則10割涵養方針の根拠。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "statistics",
+   "title": "江津湖湧水量観測記録・白川中流域水田湛水事業実績報告",
+   "publisher_or_institution": "公益財団法人くまもと地下水財団",
+   "year": "2024",
+   "url": "https://kumamotogwf.or.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s12",
+    "s19",
+    "s20",
+    "s22",
+    "s23",
+    "s32",
+    "s33",
+    "s36"
+   ],
+   "local_path": "",
+   "notes": "江津湖の湧水量推移（1960年頃約80万m³/日→1992年約50万m³/日→2004年頃約35万m³/日→2024年日平均約56.48万m³）と、白川中流域のざる田（減水深約110mm/日、年間涵養約9,000万m³）および水田湛水事業実績（延べ約500〜800ha、年間約1,500万〜3,000万m³超）。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "local_history",
+   "title": "世界かんがい施設遺産「馬場楠井手（鼻ぐり井手）」調査記録",
+   "publisher_or_institution": "菊陽町・農林水産省",
+   "year": "2016",
+   "url": "https://www.town.kikuyo.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s09",
+    "s10",
+    "s11",
+    "s35"
+   ],
+   "local_path": "",
+   "notes": "慶長13年（1608年）加藤清正築造の馬場楠井手（鼻ぐり井手：延長約12〜13km、遺構区間約390m、当初約80基・現存24基）と瀬田上・下井手の水利構造・歴史記録。; 遺産登録概要 / 火山灰の詰まりを防ぐ岩盤水路の実寸記録",
+   "citation_text": "菊陽町・農林水産省「世界かんがい施設遺産調査記録」（2016）"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "primary_document",
+   "title": "熊本市上下水道事業年報（沿革）",
+   "publisher_or_institution": "熊本市上下水道局",
+   "year": "1924",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "primary_document",
+   "title": "熊本市上下水道事業年報および公式水道施設解説",
+   "publisher_or_institution": "熊本市上下水道局",
+   "year": "2024",
+   "url": "https://www.kumamoto-waterworks.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "",
+   "notes": "統計早見表・施設概要 / 自然ろ過を前提とした市公式の配水システム",
+   "citation_text": "熊本市上下水道局「熊本市上下水道事業年報」（2024）"
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "primary_document",
+   "title": "熊本市地下水保全都市宣言・保全条例資料",
+   "publisher_or_institution": "熊本市",
+   "year": "1977",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s21"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "primary_document",
+   "title": "第二期熊本地域地下水総合保全管理計画（令和8〜12年度）",
+   "publisher_or_institution": "熊本県・熊本市ほか熊本地域11市町村",
+   "year": "2026",
+   "url": "https://www.pref.kumamoto.jp/soshiki/50/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s34"
+   ],
+   "local_path": "",
+   "notes": "計画目標・涵養指針 / 開発と100％地下水を両立させる自治体ルール",
+   "citation_text": "熊本県・熊本市ほか「第二期熊本地域地下水総合保全管理計画」（2026年3月）"
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "ai_illustration",
+   "title": "Kumamoto Earthquake, Japan (ASTER).jpg",
+   "publisher_or_institution": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team (Wikimedia Commons)",
+   "year": "2016",
+   "url": "https://commons.wikimedia.org/wiki/File:Kumamoto_Earthquake,_Japan_(ASTER).jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "04_assets/images/s06_illustration.png",
+   "notes": "イラスト: NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "archival_photo",
+   "title": "Kumamoto Suizenji-jojuen01n4272.jpg",
+   "publisher_or_institution": "663highland (Wikimedia Commons)",
+   "year": "2009",
+   "url": "https://commons.wikimedia.org/wiki/File:Kumamoto_Suizenji-jojuen01n4272.jpg",
+   "license": "CC BY 2.5",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "04_assets/images/s07.jpg",
+   "notes": "資料・写真: 663highland / Wikimedia Commons (CC BY 2.5)"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "archival_photo",
+   "title": "Hanaguri Ide(Baba Kusunoide canal) Kikuyo Kumamoto 2.jpg",
+   "publisher_or_institution": "Mizushimasea (Wikimedia Commons)",
+   "year": "2022",
+   "url": "https://commons.wikimedia.org/wiki/File:Hanaguri_Ide(Baba_Kusunoide_canal)_Kikuyo_Kumamoto_2.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s10"
+   ],
+   "local_path": "04_assets/images/s10.jpg",
+   "notes": "資料・写真: Mizushimasea / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "ai_illustration",
+   "title": "Auriferous volcanic breccia (Little Annie Mine, Summitville Mining District, San Juan Mountains, Colorado, USA) 4 (16422301144).jpg",
+   "publisher_or_institution": "James St. John (Wikimedia Commons)",
+   "year": "2012",
+   "url": "https://commons.wikimedia.org/wiki/File:Auriferous_volcanic_breccia_(Little_Annie_Mine,_Summitville_Mining_District,_San_Juan_Mountains,_Colorado,_USA)_4_(16422301144).jpg",
+   "license": "CC BY 2.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "04_assets/images/s12_illustration.png",
+   "notes": "イラスト: James St. John / Wikimedia Commons (CC BY 2.0)"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "archival_photo",
+   "title": "Kumaden Hakenomiya Station4.JPG",
+   "publisher_or_institution": "hyolee2 (Wikimedia Commons)",
+   "year": "2014",
+   "url": "https://commons.wikimedia.org/wiki/File:Kumaden_Hakenomiya_Station4.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "04_assets/images/s16.jpg",
+   "notes": "資料・写真: hyolee2 / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "Kengun-jinja (Higashi-ku, Kumamoto) VLux5 hdsr ko01.jpg",
+   "publisher_or_institution": "Hyppolyte de Saint-Rambert (Wikimedia Commons)",
+   "year": "2026",
+   "url": "https://commons.wikimedia.org/wiki/File:Kengun-jinja_(Higashi-ku,_Kumamoto)_VLux5_hdsr_ko01.jpg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "04_assets/images/s17.jpg",
+   "notes": "資料・写真: Hyppolyte de Saint-Rambert / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "archival_photo",
+   "title": "Kumamoto City Museum.jpg",
+   "publisher_or_institution": "Motoki-jj (Wikimedia Commons)",
+   "year": "2011",
+   "url": "https://commons.wikimedia.org/wiki/File:Kumamoto_City_Museum.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s21"
+   ],
+   "local_path": "04_assets/images/s21.jpg",
+   "notes": "資料・写真: Motoki-jj / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "archival_photo",
+   "title": "Shirakawa (Kumamoto) VLux5 hdsr 15.jpg",
+   "publisher_or_institution": "Hyppolyte de Saint-Rambert (Wikimedia Commons)",
+   "year": "2026",
+   "url": "https://commons.wikimedia.org/wiki/File:Shirakawa_(Kumamoto)_VLux5_hdsr_15.jpg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s28"
+   ],
+   "local_path": "04_assets/images/s28.jpg",
+   "notes": "資料・写真: Hyppolyte de Saint-Rambert / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "archival_photo",
+   "title": "Koutsuki River - Cherry trees are in full bloom.jpg",
+   "publisher_or_institution": "Krypton (Wikimedia Commons)",
+   "year": "2012",
+   "url": "https://commons.wikimedia.org/wiki/File:Koutsuki_River_-_Cherry_trees_are_in_full_bloom.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s28"
+   ],
+   "local_path": "04_assets/images/s28_secondary.jpg",
+   "notes": "資料・写真: Krypton / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "archival_photo",
+   "title": "Hanaguri Ide Park Kikuyo Kumamoto.jpg",
+   "publisher_or_institution": "Mizushimasea (Wikimedia Commons)",
+   "year": "2022",
+   "url": "https://commons.wikimedia.org/wiki/File:Hanaguri_Ide_Park_Kikuyo_Kumamoto.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s31"
+   ],
+   "local_path": "04_assets/images/s31.jpg",
+   "notes": "資料・写真: Mizushimasea / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "ai_illustration",
+   "title": "Sandhill crane in a flooded field in Butte County-1850.jpg",
+   "publisher_or_institution": "Frank Schulenburg (Wikimedia Commons)",
+   "year": "2023",
+   "url": "https://commons.wikimedia.org/wiki/File:Sandhill_crane_in_a_flooded_field_in_Butte_County-1850.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s33"
+   ],
+   "local_path": "04_assets/images/s33_illustration.png",
+   "notes": "イラスト: Frank Schulenburg / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "archival_photo",
+   "title": "Ezuko-20130405oz.jpg",
+   "publisher_or_institution": "Kuzeo (Wikimedia Commons)",
+   "year": "2013",
+   "url": "https://commons.wikimedia.org/wiki/File:Ezuko-20130405oz.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s36"
+   ],
+   "local_path": "04_assets/images/s36.jpg",
+   "notes": "資料・写真: Kuzeo / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

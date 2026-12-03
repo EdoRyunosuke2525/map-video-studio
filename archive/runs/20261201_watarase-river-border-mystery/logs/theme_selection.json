@@ -1,0 +1,101 @@
+{
+ "mode": "auto_claude",
+ "candidates": [
+  {
+   "title": "なぜ川を渡らずに県境を越える？ 古地図と川筋で解く渡良瀬川流域・邑楽郡の境界ミステリー",
+   "theme_slug": "watarase-river-border-mystery",
+   "region": "関東（群馬・栃木・埼玉）",
+   "target_place": "群馬県邑楽郡・栃木県足利市・埼玉県加須市周辺",
+   "core_paradox": "利根川・渡良瀬川を渡らずに県境を越える場所があり、川と県境が一致しない",
+   "hypothesis_hook": "県境は川筋に沿うはずという通説を、江戸期の河川付け替えと旧河道の地図で崩す",
+   "primary_sources_hint": "国土地理院 色別標高図・旧版地形図・明治期迅速測図、国土数値情報（行政区域）、国立公文書館、自治体史",
+   "novelty_reason": "過去の境界回は町田と北山村のみ。関東平野の川筋と県境のズレは新旧地図の重ね合わせでアハ体験が作れ、地元の人が自分ごと化しやすい。",
+   "format_type": "boundary_mystery",
+   "featured_places": [
+    "邑楽郡板倉町",
+    "足利市",
+    "加須市"
+   ]
+  },
+  {
+   "title": "なぜ港もないのに人口は倍増？ 新幹線が通らなかったのに伸びた日本の都市5選",
+   "theme_slug": "no-shinkansen-growing-cities-5",
+   "region": "全国",
+   "target_place": "新幹線のない成長都市5選",
+   "core_paradox": "新幹線がない都市は衰退するという通説に反し、人口が増えている都市がある",
+   "hypothesis_hook": "鉄道ではなく高速道路・空港・工場立地が成長を決めた共通法則を国勢調査で検証する",
+   "primary_sources_hint": "国勢調査、国土数値情報（鉄道・IC）、自治体史、地理院地図",
+   "novelty_reason": "新幹線駅の回は過去にあるが、通らなかった側の逆転は未着手。ただし都市の選定基準の定義が難しい。",
+   "format_type": "multi_city_list",
+   "featured_places": [
+    "宇都宮市",
+    "つくば市",
+    "浜松市",
+    "長久手市",
+    "熊本市"
+   ]
+  },
+  {
+   "title": "なぜ庄内平野の酒田は伸びず鶴岡は城下町のまま？ 港と川で分かれた山形2市の差",
+   "theme_slug": "sakata-vs-tsuruoka-shonai",
+   "region": "東北（山形県）",
+   "target_place": "山形県酒田市・鶴岡市",
+   "core_paradox": "北前船で栄えた酒田が、城下町の鶴岡より人口で追い抜かれなかった時期と逆転の差",
+   "hypothesis_hook": "港の繁栄だけでは説明できず、最上川河口の土砂と鉄道敷設が分岐点だったのかを検証する",
+   "primary_sources_hint": "国勢調査、旧版地形図、国立国会図書館デジタルコレクション、市史",
+   "novelty_reason": "東北日本海側の比較は未着手。ただし人口因果の一次資料が弱く検証可能性はやや低い。",
+   "format_type": "versus_compare",
+   "featured_places": [
+    "酒田市",
+    "鶴岡市"
+   ]
+  },
+  {
+   "title": "なぜ砂漠でもないのに砂の町に10万人？ 地図で解く鳥取砂丘と鳥取市の立地",
+   "theme_slug": "tottori-dune-city",
+   "region": "中国（鳥取県）",
+   "target_place": "鳥取市",
+   "core_paradox": "日本海側の砂丘と千代川の暴れ川の間に県庁都市が成立した",
+   "hypothesis_hook": "砂丘は障害ではなく城下町の防波堤だったという見方を地形図で確かめる",
+   "primary_sources_hint": "地理院標高タイル、旧版地形図、市史",
+   "novelty_reason": "人口規模が小さく冒頭の数字インパクトが弱い。",
+   "format_type": "single_deep_dive",
+   "featured_places": [
+    "鳥取市"
+   ]
+  },
+  {
+   "title": "なぜ東京から1時間なのに最大の空白地帯？ 人口が増えない首都圏の盲点5選",
+   "theme_slug": "tokyo-metro-blank-zones-5",
+   "region": "関東",
+   "target_place": "首都圏の人口空白地帯5選",
+   "core_paradox": "都心から近いのに人口が減る街が首都圏にある",
+   "hypothesis_hook": "鉄道の路線網と地形（台地・低地）で、伸びた街と止まった街が分かれたことを重ねて検証する",
+   "primary_sources_hint": "国勢調査メッシュ、国土数値情報、地理院標高図",
+   "novelty_reason": "自分ごと化は強いが、対象選定が曖昧で他テーマと重複しやすい。",
+   "format_type": "multi_city_list",
+   "featured_places": [
+    "銚子市",
+    "館山市",
+    "秩父市",
+    "大月市",
+    "常総市"
+   ]
+  }
+ ],
+ "selected_index": 0,
+ "selected_theme": {
+  "title": "なぜ川を渡らずに県境を越える？ 古地図と川筋で解く渡良瀬川流域・邑楽郡の境界ミステリー",
+  "theme_slug": "watarase-river-border-mystery",
+  "region": "関東（群馬・栃木・埼玉）",
+  "target_place": "群馬県邑楽郡・栃木県足利市・埼玉県加須市周辺",
+  "core_paradox": "利根川・渡良瀬川を渡らずに県境を越える場所があり、川と県境が一致しない",
+  "key_question": "県境は川が決めたはずなのに、なぜ川筋とずれた境界が残ったのか。江戸期の河川付け替えと旧河道を地図で重ねると何が見えてくるのか。",
+  "format_type": "boundary_mystery",
+  "featured_places": [
+   "邑楽郡板倉町",
+   "足利市",
+   "加須市"
+  ]
+ }
+}

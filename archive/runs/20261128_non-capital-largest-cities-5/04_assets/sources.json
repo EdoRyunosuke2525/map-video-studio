@@ -1,0 +1,788 @@
+{
+ "generated_at": "2026-12-01T12:29:08.069479+09:00",
+ "video_title": "全国でたった5県！ 県庁所在地じゃないのに県内最大都市5選 地図で見える逆転の法則",
+ "target_place": "全国5県の非県庁所在地・県内最大都市（高崎市・四日市市・浜松市・下関市・いわき市）",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_01",
+    "scene_02",
+    "scene_03",
+    "scene_04",
+    "scene_05",
+    "scene_06",
+    "scene_07",
+    "scene_08",
+    "scene_09",
+    "scene_10",
+    "scene_11",
+    "scene_12",
+    "scene_13",
+    "scene_14",
+    "scene_15",
+    "scene_16",
+    "scene_17",
+    "scene_18",
+    "scene_19",
+    "scene_20",
+    "scene_21",
+    "scene_22",
+    "scene_23",
+    "scene_24",
+    "scene_25",
+    "scene_26"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(36.2048, 137.9), zoom=6"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global",
+    "scene_04",
+    "scene_21"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z6_36_20480_137_90000.png",
+   "notes": "zoom=6, center=(36.2048, 137.9)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_01",
+    "scene_02",
+    "scene_03",
+    "scene_08",
+    "scene_26"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 群馬県"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_01",
+    "scene_09",
+    "scene_10",
+    "scene_16",
+    "scene_23",
+    "scene_26"
+   ],
+   "local_path": "04_assets/maps/earth_scene_01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_01",
+    "scene_13",
+    "scene_17",
+    "scene_26"
+   ],
+   "local_path": "04_assets/maps/earth_scene_01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "aerial_photo",
+   "title": "NASA VIIRS Black Marble（夜間光衛星タイル）",
+   "publisher_or_institution": "NASA EOSDIS GIBS",
+   "year": "",
+   "url": "https://earthdata.nasa.gov/gibs",
+   "license": "Public Domain (NASA EOSDIS GIBS)",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_03"
+   ],
+   "local_path": "04_assets/maps/gsi_viirs_black_marble_z6_36_00000_137_80000.png",
+   "notes": "VIIRS Black Marble mosaic"
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_03"
+   ],
+   "local_path": "04_assets/maps/nightlights_scene_03.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_04",
+    "scene_08",
+    "scene_12",
+    "scene_21"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 群馬県高崎市"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_05",
+    "scene_11",
+    "scene_13",
+    "scene_15",
+    "scene_18",
+    "scene_22"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z11_36_38950_139_06340.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_06",
+    "scene_19",
+    "scene_25"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z9_36_33000_139_02000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_06",
+    "scene_13"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 高崎線・上越新幹線（東京方面）"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_07",
+    "scene_14",
+    "scene_20",
+    "scene_24"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z10_36_32190_139_00330.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_08",
+    "scene_12"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z9_34_84000_136_58000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_10"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_34_94800_136_64200.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_17"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "令和2年国勢調査 人口等基本集計（全国・都道府県・市区町村別人口）",
+   "publisher_or_institution": "総務省統計局（e-Stat）",
+   "year": "2021年公表（2020年調査）",
+   "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521&tstat=000001136464",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_01",
+    "scene_02",
+    "scene_03",
+    "scene_25",
+    "scene_26"
+   ],
+   "local_path": "",
+   "notes": "全5県（福島・群馬・静岡・三重・山口）および47都道府県の市区町村別人口確定値。本編の共通『物差し』および比較棒グラフ・マップ可視化の基準データ。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "modern_map",
+   "title": "地理院地図・標高タイル・年代別空中写真（ort_old10 / seamlessphoto）",
+   "publisher_or_institution": "国土地理院",
+   "year": "継続更新",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "色別標高図・陰影起伏図・標準地図・1960〜70年代空中写真と現代空中写真の比較に使用。奥羽山脈・阿武隈高地、関門海峡、天竜川平野、伊勢湾臨海部などの地形可視化の一次資料。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "local_history",
+   "title": "群馬県史 通史編7 近代現代1",
+   "publisher_or_institution": "群馬県史編さん委員会",
+   "year": "1991年",
+   "url": "https://www.pref.gunma.jp/site/monjokan/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_05"
+   ],
+   "local_path": "",
+   "notes": "第1章の文献解説用。1871年〜1881年の群馬県庁移転の経緯、県令・楫取素彦と前橋生糸商人の誘致運動、高崎側の反対運動に関する記述。; 通史編7 近代現代1 / 生糸商人の誘致と県庁移転の経緯",
+   "citation_text": "群馬県史編さん委員会『群馬県史 通史編7 近代現代1』（1991年）"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "local_history",
+   "title": "四日市市史 通史編 近代・現代（および四日市港管理組合『四日市港のあゆみ』）",
+   "publisher_or_institution": "四日市市",
+   "year": "2000年〜2001年",
+   "url": "https://www.yokkaichi-port.or.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "第2章の文献解説用。1899年の四日市港開港場指定、稲葉三右衛門の港湾修築、1955年〜1959年の旧海軍燃料廠跡地への石油化学コンビナート建設の一次経緯。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "local_history",
+   "title": "浜松市史 近代編・現代編（および浜松市『合併の経緯』）",
+   "publisher_or_institution": "浜松市",
+   "year": "2016年（現代編）",
+   "url": "https://www.city.hamamatsu.shizuoka.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "第3章の文献解説用。遠州綿織物から楽器・二輪車産業への発展過程、および2005年7月の12市町村合併による人口約80万人都市形成の記録。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "local_history",
+   "title": "山口県史 通史編 幕末維新",
+   "publisher_or_institution": "山口県",
+   "year": "2015年",
+   "url": "https://www.pref.yamaguchi.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_18"
+   ],
+   "local_path": "",
+   "notes": "第4章の文献解説用。1863年（文久3年）の長州藩・山口移鎮の経緯（海防上の危機と内陸盆地の選定）、および廃藩置県後の山口県庁定着の史料。; 通史編 幕末維新 / 海防危機による藩庁の内陸移転",
+   "citation_text": "山口県『山口県史 通史編 幕末維新』（2015年）"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "primary_document",
+   "title": "関門海峡鉄道連絡・関門鉄道トンネル開通関係公文書",
+   "publisher_or_institution": "国立公文書館（アジア歴史資料センター）",
+   "year": "1901年〜1942年",
+   "url": "https://www.archives.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_19"
+   ],
+   "local_path": "",
+   "notes": "第4章の文献解説用。1901年の山陽鉄道全通、1905年の関釜連絡船就航、1942年の関門鉄道トンネル開通に関する公文書および鉄道省・港湾史料。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "local_history",
+   "title": "いわき市史 第4巻 近代・現代",
+   "publisher_or_institution": "いわき市教育委員会・いわき市史編さん委員会",
+   "year": "1994年",
+   "url": "https://www.city.iwaki.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_23"
+   ],
+   "local_path": "",
+   "notes": "第5章の文献解説用。1876年の3県統合、常磐炭田のエネルギー転換、1964年の新産業都市（常磐・郡山地区）指定、1966年10月の5市4町5村大合併によるいわき市誕生の記録。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "statistics",
+   "title": "令和2年国勢調査 人口等基本集計",
+   "publisher_or_institution": "総務省統計局（e-Stat）",
+   "year": "2021年公表（2020年調査）",
+   "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521&tstat=000001136464",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_04",
+    "scene_07",
+    "scene_08",
+    "scene_11",
+    "scene_12",
+    "scene_17",
+    "scene_21"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "modern_map",
+   "title": "地理院地図 色別標高図",
+   "publisher_or_institution": "国土地理院",
+   "year": "継続更新",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_04"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "local_history",
+   "title": "高崎市史 通史編4 近代現代",
+   "publisher_or_institution": "高崎市",
+   "year": "2004年",
+   "url": "https://www.city.takasaki.gunma.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_06"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "local_history",
+   "title": "四日市市史 通史編 近代・現代／四日市港のあゆみ",
+   "publisher_or_institution": "四日市市・四日市港管理組合",
+   "year": "2000年〜2001年",
+   "url": "https://www.yokkaichi-port.or.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_09"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "primary_document",
+   "title": "四日市港 潮吹き防波堤と港湾修築",
+   "publisher_or_institution": "四日市港管理組合・四日市市史",
+   "year": "1899年開港",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_09"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "aerial_photo",
+   "title": "地理院地図 年代別空中写真（ort_old10 / seamlessphoto）",
+   "publisher_or_institution": "国土地理院",
+   "year": "継続更新",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_10"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "local_history",
+   "title": "四日市市史 通史編 現代",
+   "publisher_or_institution": "四日市市",
+   "year": "2001年",
+   "url": "https://www.yokkaichi-port.or.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_10"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "local_history",
+   "title": "浜松市史 近代編・現代編",
+   "publisher_or_institution": "浜松市",
+   "year": "2016年（現代編）",
+   "url": "https://www.city.hamamatsu.shizuoka.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_13",
+    "scene_14"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "modern_map",
+   "title": "地理院地図 陰影起伏図",
+   "publisher_or_institution": "国土地理院",
+   "year": "継続更新",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_13"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "local_history",
+   "title": "浜松市 合併の経緯",
+   "publisher_or_institution": "浜松市",
+   "year": "2005年〜2007年",
+   "url": "https://www.city.hamamatsu.shizuoka.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_15"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "local_history",
+   "title": "浜松市史 現代編",
+   "publisher_or_institution": "浜松市",
+   "year": "2016年",
+   "url": "https://www.city.hamamatsu.shizuoka.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_16"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "primary_document",
+   "title": "浜松駅前・アクトシティ浜松周辺景観",
+   "publisher_or_institution": "浜松市",
+   "year": "現代",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_16"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "modern_map",
+   "title": "地理院地図 標高タイル・陰影起伏図",
+   "publisher_or_institution": "国土地理院",
+   "year": "継続更新",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_17"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "primary_document",
+   "title": "関門海峡鉄道連絡・関門鉄道トンネル関係史料",
+   "publisher_or_institution": "国立公文書館・下関市史",
+   "year": "1901年〜1942年",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_19"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "statistics",
+   "title": "国勢調査報告（大正9年・昭和15年・令和2年）",
+   "publisher_or_institution": "総務省統計局（e-Stat）",
+   "year": "1920年〜2020年",
+   "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521&tstat=000001136464",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_20"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "local_history",
+   "title": "福島県史 近代編",
+   "publisher_or_institution": "福島県",
+   "year": "1964年〜1972年",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_22"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "primary_document",
+   "title": "小名浜港と臨海工業地帯の整備",
+   "publisher_or_institution": "いわき市教育委員会・いわき市史編さん委員会",
+   "year": "1964年〜",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_23"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-041",
+   "category": "local_history",
+   "title": "いわき市のあゆみ・いわき市史 第4巻 近代・現代",
+   "publisher_or_institution": "いわき市",
+   "year": "1994年",
+   "url": "https://www.city.iwaki.lg.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_24"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-042",
+   "category": "modern_map",
+   "title": "地理院地図・標高タイル・年代別空中写真",
+   "publisher_or_institution": "国土地理院",
+   "year": "継続更新",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_26"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-043",
+   "category": "ai_illustration",
+   "title": "Kawai Musical Instruments Manufacturing (headquarters 1).jpg",
+   "publisher_or_institution": "Lombroso (Wikimedia Commons)",
+   "year": "2006",
+   "url": "https://commons.wikimedia.org/wiki/File:Kawai_Musical_Instruments_Manufacturing_(headquarters_1).jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_14"
+   ],
+   "local_path": "04_assets/images/scene_14_illustration.png",
+   "notes": "イラスト: Lombroso / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-044",
+   "category": "archival_photo",
+   "title": "Hamamatsu Station 3.jpg",
+   "publisher_or_institution": "EXECUTOR (Wikimedia Commons)",
+   "year": "2012",
+   "url": "https://commons.wikimedia.org/wiki/File:Hamamatsu_Station_3.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_16"
+   ],
+   "local_path": "04_assets/images/scene_16.jpg",
+   "notes": "資料・写真: EXECUTOR / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-045",
+   "category": "archival_photo",
+   "title": "Boring of Kammon railway tunnel Shimonoseki side.jpg",
+   "publisher_or_institution": "Ministry of Railways, Japan / 鉄道省 (Wikimedia Commons)",
+   "year": "1939",
+   "url": "https://commons.wikimedia.org/wiki/File:Boring_of_Kammon_railway_tunnel_Shimonoseki_side.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_19"
+   ],
+   "local_path": "04_assets/images/scene_19.jpg",
+   "notes": "資料・写真: Ministry of Railways, Japan / 鉄道省 / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-046",
+   "category": "archival_photo",
+   "title": "RCIB-CNC2025-051.jpg",
+   "publisher_or_institution": "鉄道動向様（友人であり許諾済み） (Wikimedia Commons)",
+   "year": "2024",
+   "url": "https://commons.wikimedia.org/wiki/File:RCIB-CNC2025-051.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_23"
+   ],
+   "local_path": "04_assets/images/scene_23.jpg",
+   "notes": "資料・写真: 鉄道動向様（友人であり許諾済み） / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-047",
+   "category": "ai_illustration",
+   "title": "5市4町5村の統合による広域都市いわき市形成の構造（イメージ）",
+   "publisher_or_institution": "map-video-studio（模式図生成）",
+   "year": "",
+   "url": "",
+   "license": "Generated local schematic illustration",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "scene_24"
+   ],
+   "local_path": "04_assets/images/scene_24_diagram.svg",
+   "notes": "模式図: ローカル図解生成 / 要約: Clean editorial mechanism diagram on warm cream paper without any text or numbers, showing multiple separate coastal and inland town cluster"
+  },
+  {
+   "source_id": "SRC-048",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

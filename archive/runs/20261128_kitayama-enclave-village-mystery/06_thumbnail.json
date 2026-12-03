@@ -1,0 +1,258 @@
+{
+ "variant_id": "v2",
+ "concept": "illustration_compare",
+ "top_hook": "和歌山本土と接する距離",
+ "bottom_impact": "0メートル",
+ "emphasis_word": "0メートル",
+ "badge_text": "全国1村",
+ "question_mark_accent": false,
+ "selected_scene_id": "s08",
+ "visual_style": "illustrated_compare",
+ "color_scheme": "cyan_yellow",
+ "text_layout": "outlined",
+ "map_callout": "北山村",
+ "illustration_elements": {
+  "motif": "compare_buildings",
+  "highlight_region_name": "和歌山県東牟婁郡北山村",
+  "pointer_arrow": false,
+  "compare_items": [
+   {
+    "label": "北山村",
+    "tag_text": "人口404人",
+    "icon": "house",
+    "scale": "small",
+    "position": "left",
+    "highlight": true
+   },
+   {
+    "label": "新宮市",
+    "tag_text": "川で直結",
+    "icon": "port",
+    "scale": "large",
+    "position": "right",
+    "highlight": false
+   }
+  ]
+ },
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "ctr_estimate": 7,
+ "ctr_reason": "0mと人口の数字カードで構造差が伝わる",
+ "rationale": "陸の距離0mと川での直結という2者の差を数字カードで見せる構造訴求案。",
+ "ctr": {
+  "score": 90.5,
+  "breakdown": {
+   "rules": 90.0,
+   "render": 100.0,
+   "llm": 66.7
+  },
+  "notes": [
+   "no place name in the copy",
+   "0mと人口の数字カードで構造差が伝わる"
+  ]
+ },
+ "variants": [
+  {
+   "variant_id": "v1",
+   "concept": "map_focus",
+   "top_hook": "周囲は三重と奈良",
+   "bottom_impact": "なぜ和歌山の村",
+   "emphasis_word": "和歌山",
+   "badge_text": "日本唯一",
+   "question_mark_accent": true,
+   "selected_scene_id": "s02",
+   "visual_style": "illustrated_map",
+   "color_scheme": "yellow_red",
+   "text_layout": "outlined",
+   "map_callout": "北山村",
+   "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "和歌山県東牟婁郡北山村",
+    "pointer_arrow": true,
+    "neighbor_labels": [
+     "三重県",
+     "奈良県",
+     "新宮市"
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "on",
+    "level": "prefecture",
+    "emphasize": [
+     "和歌山県",
+     "三重県",
+     "奈良県"
+    ],
+    "line_style": "white_casing_red_dash",
+    "show_labels": true,
+    "label_names": [
+     "和歌山県",
+     "三重県",
+     "奈良県"
+    ]
+   },
+   "ctr_estimate": 8,
+   "ctr_reason": "県境の囲まれ方が一目で謎になる",
+   "rationale": "核心は場所の特殊さで、境界線と赤塗りで「どこ？なぜ？」を最短で見せられるため。",
+   "ctr": {
+    "score": 85.8,
+    "breakdown": {
+     "rules": 82.0,
+     "render": 93.0,
+     "llm": 77.8
+    },
+    "notes": [
+     "no number in the copy",
+     "no place name in the copy",
+     "1 subject(s) not drawn",
+     "県境の囲まれ方が一目で謎になる"
+    ]
+   }
+  },
+  {
+   "variant_id": "v2",
+   "concept": "illustration_compare",
+   "top_hook": "和歌山本土と接する距離",
+   "bottom_impact": "0メートル",
+   "emphasis_word": "0メートル",
+   "badge_text": "全国1村",
+   "question_mark_accent": false,
+   "selected_scene_id": "s08",
+   "visual_style": "illustrated_compare",
+   "color_scheme": "cyan_yellow",
+   "text_layout": "outlined",
+   "map_callout": "北山村",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "和歌山県東牟婁郡北山村",
+    "pointer_arrow": false,
+    "compare_items": [
+     {
+      "label": "北山村",
+      "tag_text": "人口404人",
+      "icon": "house",
+      "scale": "small",
+      "position": "left",
+      "highlight": true
+     },
+     {
+      "label": "新宮市",
+      "tag_text": "川で直結",
+      "icon": "port",
+      "scale": "large",
+      "position": "right",
+      "highlight": false
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 7,
+   "ctr_reason": "0mと人口の数字カードで構造差が伝わる",
+   "rationale": "陸の距離0mと川での直結という2者の差を数字カードで見せる構造訴求案。",
+   "ctr": {
+    "score": 90.5,
+    "breakdown": {
+     "rules": 90.0,
+     "render": 100.0,
+     "llm": 66.7
+    },
+    "notes": [
+     "no place name in the copy",
+     "0mと人口の数字カードで構造差が伝わる"
+    ]
+   }
+  },
+  {
+   "variant_id": "v3",
+   "concept": "hook_banner",
+   "top_hook": "他県に囲まれた孤島",
+   "bottom_impact": "人口404人",
+   "emphasis_word": "404人",
+   "badge_text": "飛び地村",
+   "question_mark_accent": true,
+   "selected_scene_id": "s23",
+   "visual_style": "banner_impact",
+   "color_scheme": "gold_white",
+   "text_layout": "banner",
+   "map_callout": "和歌山県北山村",
+   "illustration_elements": {
+    "motif": "bullseye_pins",
+    "highlight_region_name": "和歌山県東牟婁郡北山村",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "奈良県",
+     "三重県"
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 7,
+   "ctr_reason": "孤島と小人口の意外性を大胆文字で",
+   "rationale": "小さな人口と他県に囲まれた状況の落差を、暗い地図上の2段バナーで突きつける案。",
+   "ctr": {
+    "score": 90.5,
+    "breakdown": {
+     "rules": 90.0,
+     "render": 100.0,
+     "llm": 66.7
+    },
+    "notes": [
+     "no place name in the copy",
+     "孤島と小人口の意外性を大胆文字で"
+    ]
+   }
+  }
+ ],
+ "recommended_index": 1,
+ "youtube_titles": {
+  "options": [
+   {
+    "title": "人口404人の北山村はなぜ和歌山県？筏流しが結んだ新宮との約600年",
+    "pattern": "question",
+    "rationale": "数字と地名を冒頭に置き、川筋という答えの輪郭を後半で示す。"
+   },
+   {
+    "title": "三重・奈良に囲まれ県境0m 北山村が和歌山県に残った理由",
+    "pattern": "number_gap",
+    "rationale": "接する距離0mという数字の落差を前半に置く。"
+   },
+   {
+    "title": "北山村の飛び地は線引きミスではない 1871年の分割と筏流し",
+    "pattern": "reveal",
+    "rationale": "誤解を覆す種明かしと年号で歴史の意外性を示す。"
+   },
+   {
+    "title": "陸路では遠い和歌山、川なら新宮へ直結 北山村の飛び地の謎",
+    "pattern": "contrast",
+    "rationale": "陸と川の距離の逆転という対比で興味を引く。"
+   }
+  ],
+  "recommended_index": 0
+ },
+ "ctr_selection": {
+  "method": "rules45+render40+llm15",
+  "selected_index": 1,
+  "scores": [
+   85.8,
+   90.5,
+   90.5
+  ],
+  "reason": "variant 2 (illustration_compare) scored 90.5 (rules 90.0, render 100.0, llm 66.7)"
+ }
+}

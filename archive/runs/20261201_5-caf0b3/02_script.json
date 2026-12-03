@@ -1,0 +1,4527 @@
+{
+ "video_title": "江戸に城も宿場もなかった札幌が197万都市に？大都市5選｜呉・旭川・相模原・八幡｜軍港・鉄道・工場が生んだ新興都市",
+ "theme_slug": "5-caf0b3",
+ "target_place": "札幌市・呉市・旭川市・相模原市・北九州市（旧八幡村＝八幡製鐵所周辺）",
+ "format_type": "multi_city_list",
+ "featured_places": [
+  "広島県呉市",
+  "北海道旭川市",
+  "神奈川県相模原市",
+  "福岡県北九州市（旧八幡村）",
+  "北海道札幌市"
+ ],
+ "map_center": {
+  "lat": 36.5,
+  "lon": 138,
+  "zoom": 5
+ },
+ "reading_overrides": [
+  {
+   "surface": "呉",
+   "reading": "くれ",
+   "kind": "place"
+  },
+  {
+   "surface": "灰ヶ峰",
+   "reading": "はいがみね",
+   "kind": "place"
+  },
+  {
+   "surface": "江田島",
+   "reading": "えたじま",
+   "kind": "place"
+  },
+  {
+   "surface": "倉橋島",
+   "reading": "くらはしじま",
+   "kind": "place"
+  },
+  {
+   "surface": "鎮守府",
+   "reading": "ちんじゅふ",
+   "kind": "term"
+  },
+  {
+   "surface": "海軍工廠",
+   "reading": "かいぐんこうしょう",
+   "kind": "term"
+  },
+  {
+   "surface": "永山",
+   "reading": "ながやま",
+   "kind": "place"
+  },
+  {
+   "surface": "東旭川",
+   "reading": "ひがしあさひかわ",
+   "kind": "place"
+  },
+  {
+   "surface": "上川盆地",
+   "reading": "かみかわぼんち",
+   "kind": "place"
+  },
+  {
+   "surface": "上川線",
+   "reading": "かみかわせん",
+   "kind": "facility"
+  },
+  {
+   "surface": "忠別川",
+   "reading": "ちゅうべつがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "美瑛川",
+   "reading": "びえいがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "屯田兵",
+   "reading": "とんでんへい",
+   "kind": "term"
+  },
+  {
+   "surface": "第七師団",
+   "reading": "だいしちしだん",
+   "kind": "other"
+  },
+  {
+   "surface": "相模原",
+   "reading": "さがみはら",
+   "kind": "place"
+  },
+  {
+   "surface": "淵野辺",
+   "reading": "ふちのべ",
+   "kind": "place"
+  },
+  {
+   "surface": "市ヶ谷",
+   "reading": "いちがや",
+   "kind": "place"
+  },
+  {
+   "surface": "座間",
+   "reading": "ざま",
+   "kind": "place"
+  },
+  {
+   "surface": "造兵廠",
+   "reading": "ぞうへいしょう",
+   "kind": "facility"
+  },
+  {
+   "surface": "補給廠",
+   "reading": "ほきゅうしょう",
+   "kind": "facility"
+  },
+  {
+   "surface": "河岸段丘",
+   "reading": "かがんだんきゅう",
+   "kind": "term"
+  },
+  {
+   "surface": "迅速測図",
+   "reading": "じんそくそくず",
+   "kind": "document"
+  },
+  {
+   "surface": "八幡",
+   "reading": "やはた",
+   "kind": "place"
+  },
+  {
+   "surface": "製鐵所",
+   "reading": "せいてつしょ",
+   "kind": "facility"
+  },
+  {
+   "surface": "東田第一高炉",
+   "reading": "ひがしだだいいちこうろ",
+   "kind": "facility"
+  },
+  {
+   "surface": "大冶",
+   "reading": "だいや",
+   "kind": "place"
+  },
+  {
+   "surface": "和田維四郎",
+   "reading": "わだつなしろう",
+   "kind": "person"
+  },
+  {
+   "surface": "筑豊",
+   "reading": "ちくほう",
+   "kind": "place"
+  },
+  {
+   "surface": "直方",
+   "reading": "のおがた",
+   "kind": "place"
+  },
+  {
+   "surface": "洞海湾",
+   "reading": "どうかいわん",
+   "kind": "place"
+  },
+  {
+   "surface": "小倉",
+   "reading": "こくら",
+   "kind": "place"
+  },
+  {
+   "surface": "大友亀太郎",
+   "reading": "おおともかめたろう",
+   "kind": "person"
+  },
+  {
+   "surface": "御手作場",
+   "reading": "おてさくば",
+   "kind": "term"
+  },
+  {
+   "surface": "大友堀",
+   "reading": "おおともぼり",
+   "kind": "place"
+  },
+  {
+   "surface": "創成川",
+   "reading": "そうせいがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "島義勇",
+   "reading": "しまよしたけ",
+   "kind": "person"
+  },
+  {
+   "surface": "岩村通俊",
+   "reading": "いわむらみちとし",
+   "kind": "person"
+  },
+  {
+   "surface": "開拓使",
+   "reading": "かいたくし",
+   "kind": "other"
+  },
+  {
+   "surface": "判官",
+   "reading": "はんがん",
+   "kind": "term"
+  },
+  {
+   "surface": "本府",
+   "reading": "ほんふ",
+   "kind": "term"
+  },
+  {
+   "surface": "火防線",
+   "reading": "ひぼうせん",
+   "kind": "term"
+  },
+  {
+   "surface": "58間",
+   "reading": "ごじゅうはっけん",
+   "kind": "term"
+  },
+  {
+   "surface": "大通",
+   "reading": "おおどおり",
+   "kind": "place"
+  },
+  {
+   "surface": "手宮",
+   "reading": "てみや",
+   "kind": "place"
+  },
+  {
+   "surface": "豊平川",
+   "reading": "とよひらがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "南1条西3丁目",
+   "reading": "みなみいちじょうにしさんちょうめ",
+   "kind": "place"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "chapter_subtitle": "城も宿場もなかった場所が、なぜ大都市に",
+   "story_beat": "cold_open",
+   "narration": "江戸時代の札幌には、城も宿場もありませんでした。それが2020年の国勢調査では、約197万人。東京23区で最大の世田谷区の、約2倍です。呉も、旭川も、相模原も、八幡も、江戸時代には城下町でも宿場町でもありませんでした。なぜ、そんな場所が大都市になったのでしょうか。",
+   "highlight_tokens": [
+    "札幌",
+    "約197万人",
+    "約2倍"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "城も宿場もない街",
+    "callout_value": "約197万",
+    "callout_label": "札幌市の人口2020",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 43.0621,
+     "lon": 141.3544,
+     "zoom": 10,
+     "pitch": 55,
+     "bearing_start": -20,
+     "bearing_end": 20,
+     "camera_motion": "fly_in"
+    },
+    "markers": [
+     {
+      "name": "札幌",
+      "lat": 43.0621,
+      "lon": 141.3544,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "総務省統計局 令和2年国勢調査",
+    "source_ids": [
+     0,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/"
+     },
+     {
+      "title": "地理院地図／地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "江戸時代の札幌には、城も宿場もありませんでした。",
+    "それが2020年の国勢調査では、約197万人。",
+    "東京23区で最大の世田谷区の、約2倍です。",
+    "呉も、旭川も、相模原も、八幡も、",
+    "江戸時代には城下町でも宿場町でもありませんでした。",
+    "なぜ、そんな場所が大都市になったのでしょうか。"
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "misconception",
+   "narration": "大きな街は、江戸時代の城下町や港町が、そのまま育ったもの。あるいは、平野や資源に恵まれた土地に、自然と人が集まったもの。普通はそう考えますよね。でも、地図を見るとそれでは説明がつかないんです。呉は山が海に迫る入り江で、旭川は観測史上で最も寒い盆地です。",
+   "highlight_tokens": [
+    "城下町",
+    "説明がつかない",
+    "最も寒い盆地"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "5つの街の人口",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 36.5,
+     "lon": 138,
+     "zoom": 5,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "2020年の人口（現市域）",
+     "unit": "人",
+     "subtitle": "城下町・宿場町でなかった5都市",
+     "footnote": "北九州市は旧5市の合算。世田谷区は比較用",
+     "items": [
+      {
+       "label": "札幌市",
+       "value": 1973395,
+       "highlight": true
+      },
+      {
+       "label": "北九州市",
+       "value": 939029,
+       "highlight": false
+      },
+      {
+       "label": "世田谷区（比較）",
+       "value": 943664,
+       "highlight": false,
+       "dashed": true
+      },
+      {
+       "label": "相模原市",
+       "value": 725493,
+       "highlight": false
+      },
+      {
+       "label": "旭川市",
+       "value": 329306,
+       "highlight": false
+      },
+      {
+       "label": "呉市",
+       "value": 214592,
+       "highlight": false
+      }
+     ]
+    },
+    "source_citation": "総務省統計局 令和2年国勢調査",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "城も宿場もなかった場所が、なぜ大都市に",
+   "subtitle_lines": [
+    "大きな街は、江戸時代の城下町や港町が、",
+    "そのまま育ったもの。",
+    "あるいは、平野や資源に恵まれた土地に、",
+    "自然と人が集まったもの。",
+    "普通はそう考えますよね。",
+    "でも、地図を見るとそれでは説明がつかないんです。",
+    "呉は山が海に迫る入り江で、",
+    "旭川は観測史上で最も寒い盆地です。"
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "clue",
+   "narration": "この回の物差しは3つです。江戸時代に城下町も宿場町もなかったこと。国が立地を決めた年が、資料で特定できること。2020年の人口が20万人以上であること。手がかりも3つ。その土地に何が足りなかったのか。決定の年と、街ができた年はどれほど離れているのか。そして、鉄道が来ても町にならなかった台地は、なぜ変わったのか。",
+   "highlight_tokens": [
+    "物差し",
+    "20万人以上",
+    "決定の年"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "物差しと3つの謎",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 37.5,
+     "lon": 136.5,
+     "zoom": 5,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "札幌",
+      "lat": 43.0621,
+      "lon": 141.3544,
+      "kind": "city"
+     },
+     {
+      "name": "旭川",
+      "lat": 43.7706,
+      "lon": 142.365,
+      "kind": "city"
+     },
+     {
+      "name": "相模原",
+      "lat": 35.5714,
+      "lon": 139.3734,
+      "kind": "city"
+     },
+     {
+      "name": "呉",
+      "lat": 34.2491,
+      "lon": 132.5658,
+      "kind": "city"
+     },
+     {
+      "name": "八幡",
+      "lat": 33.868,
+      "lon": 130.811,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土地理院 地理院地図／総務省統計局 令和2年国勢調査",
+    "source_ids": [
+     2,
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     },
+     {
+      "title": "令和2年国勢調査",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "城も宿場もなかった場所が、なぜ大都市に",
+   "subtitle_lines": [
+    "この回の物差しは3つです。",
+    "江戸時代に城下町も宿場町もなかったこと。",
+    "国が立地を決めた年が、資料で特定できること。",
+    "2020年の人口が20万人以上であること。",
+    "手がかりも3つ。",
+    "その土地に何が足りなかったのか。",
+    "決定の年と、街ができた年はどれほど離れているのか。",
+    "そして、鉄道が来ても町にならなかった台地は、",
+    "なぜ変わったのか。"
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "chapter_title": "第1の街 呉市｜山が海に迫る入り江に、海軍が置かれた日",
+   "chapter_subtitle": "平地がほとんどない湾が、戦艦大和を造る町になるまで",
+   "item_index": 1,
+   "item_total": 5,
+   "item_label": "第1選 / 呉市",
+   "story_beat": "clue",
+   "narration": "第1の街は、広島県の呉市です。地図を見ると、山が海のすぐ際まで迫り、平らな土地はわずかしかありません。それでも人口は約21万5千人。戦艦大和を造った街です。なぜ国は、この狭い入り江に、海軍の拠点を置いたのでしょうか。",
+   "highlight_tokens": [
+    "呉市",
+    "約21万5千人",
+    "狭い入り江"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "山が迫る入り江",
+    "callout_value": "約21.5万",
+    "callout_label": "呉市の人口2020",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 34.25,
+     "lon": 132.57,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "広島県呉市",
+       "prefecture": "広島県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "呉市",
+       "show_label": true
+      }
+     ]
+    },
+    "markers": [
+     {
+      "name": "呉駅",
+      "lat": 34.2467,
+      "lon": 132.5654,
+      "kind": "station"
+     },
+     {
+      "name": "灰ヶ峰",
+      "lat": 34.2786,
+      "lon": 132.5967,
+      "kind": "peak"
+     }
+    ],
+    "source_citation": "国土地理院 色別標高図／総務省統計局 令和2年国勢調査",
+    "source_ids": [
+     2,
+     0
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     },
+     {
+      "title": "令和2年国勢調査",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "第1の街は、広島県の呉市です。",
+    "地図を見ると、山が海のすぐ際まで迫り、",
+    "平らな土地はわずかしかありません。",
+    "それでも人口は約21万5千人。",
+    "戦艦大和を造った街です。",
+    "なぜ国は、この狭い入り江に、",
+    "海軍の拠点を置いたのでしょうか。"
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "chapter_title": "第1の街 呉市｜山が海に迫る入り江に、海軍が置かれた日",
+   "story_beat": "evidence",
+   "narration": "灰ヶ峰の頂上から、呉の港まで、標高の断面を切ってみます。標高737メートルの山頂から、わずか5キロほどで海面まで下ります。市街地は、その裾の細い谷と、海沿いの埋め立て地に張り付いています。平地の広さで選ばれた場所ではないことが、この断面から見えてきます。",
+   "highlight_tokens": [
+    "737メートル",
+    "5キロ",
+    "平地の広さ"
+   ],
+   "visual_type": "terrain_profile",
+   "visual_spec": {
+    "headline": "山頂から海まで5km",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 34.26,
+     "lon": 132.576,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "routes": [
+     {
+      "label": "灰ヶ峰〜呉港 断面",
+      "kind": "road",
+      "mode_label": "断面測線",
+      "waypoints": [
+       {
+        "lat": 34.2786,
+        "lon": 132.5967
+       },
+       {
+        "lat": 34.2467,
+        "lon": 132.5654
+       },
+       {
+        "lat": 34.2414,
+        "lon": 132.5553
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "灰ヶ峰",
+      "lat": 34.2786,
+      "lon": 132.5967,
+      "kind": "peak"
+     },
+     {
+      "name": "呉港",
+      "lat": 34.2414,
+      "lon": 132.5553,
+      "kind": "port"
+     }
+    ],
+    "source_citation": "国土地理院 標高タイル・陰影起伏図",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "平地がほとんどない湾が、戦艦大和を造る町になるまで",
+   "subtitle_lines": [
+    "灰ヶ峰の頂上から、呉の港まで、",
+    "標高の断面を切ってみます。",
+    "標高737メートルの山頂から、",
+    "わずか5キロほどで海面まで下ります。",
+    "市街地は、その裾の細い谷と、",
+    "海沿いの埋め立て地に張り付いています。",
+    "平地の広さで選ばれた場所ではないことが、",
+    "この断面から見えてきます。"
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "chapter_title": "第1の街 呉市｜山が海に迫る入り江に、海軍が置かれた日",
+   "story_beat": "evidence",
+   "narration": "では、海の側から見るとどうでしょう。呉の港は、江田島や倉橋島に囲まれた湾の奥にあります。外の海からは、まっすぐ見通せない位置です。陸から見れば狭い土地でも、海から見れば、島々に守られた入り江でした。この岸辺が、のちに軍港の岸壁と造船所で埋まっていきます。",
+   "highlight_tokens": [
+    "江田島",
+    "倉橋島",
+    "島々に守られた入り江"
+   ],
+   "visual_type": "map_coastline_glow",
+   "visual_spec": {
+    "headline": "島に囲まれた湾の奥",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 34.24,
+     "lon": 132.545,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "map_overlay": {
+     "show_coastline_highlight": true
+    },
+    "routes": [
+     {
+      "label": "呉港の海岸線",
+      "kind": "coastline",
+      "mode_label": "海岸線",
+      "waypoints": [
+       {
+        "lat": 34.2585,
+        "lon": 132.544
+       },
+       {
+        "lat": 34.249,
+        "lon": 132.55
+       },
+       {
+        "lat": 34.2414,
+        "lon": 132.5545
+       },
+       {
+        "lat": 34.233,
+        "lon": 132.55
+       },
+       {
+        "lat": 34.22,
+        "lon": 132.54
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "呉港",
+      "lat": 34.2414,
+      "lon": 132.5553,
+      "kind": "port"
+     },
+     {
+      "name": "江田島",
+      "lat": 34.228,
+      "lon": 132.47,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土地理院 空中写真・海岸線データ",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "平地がほとんどない湾が、戦艦大和を造る町になるまで",
+   "subtitle_lines": [
+    "では、海の側から見るとどうでしょう。",
+    "呉の港は、江田島や倉橋島に囲まれた湾の奥にあります。",
+    "外の海からは、まっすぐ見通せない位置です。",
+    "陸から見れば狭い土地でも、海から見れば、",
+    "島々に守られた入り江でした。",
+    "この岸辺が、",
+    "のちに軍港の岸壁と造船所で埋まっていきます。"
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "chapter_title": "第1の街 呉市｜山が海に迫る入り江に、海軍が置かれた日",
+   "story_beat": "episode",
+   "narration": "1889年7月1日、呉鎮守府が開庁します。鎮守府は、海軍の区域ごとに置かれ、艦船と港を束ねた拠点です。アジア歴史資料センターには、この時代の海軍の公文書が数多く残されています。都市の始まりを、日付まで特定できる。それが、呉を物差しの1番目に置いた理由です。",
+   "highlight_tokens": [
+    "1889年7月1日",
+    "呉鎮守府",
+    "日付まで特定"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "1889年 鎮守府開庁",
+    "media_kind": "archive",
+    "image_query": "Kure Naval District headquarters Meiji era",
+    "image_caption": "呉鎮守府（明治期）",
+    "document_meta": {
+     "title": "呉鎮守府関係 海軍公文書",
+     "publisher": "アジア歴史資料センター",
+     "year": "1889",
+     "document_type": "official_record"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.243,
+     "lon": 132.56,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "アジア歴史資料センター／呉市 市史・沿革",
+    "source_ids": [
+     5,
+     10
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "アジア歴史資料センター（JACAR）",
+      "publisher_or_institution": "国立公文書館",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://www.jacar.archives.go.jp/"
+     },
+     {
+      "title": "札幌市・旭川市・呉市・相模原市・北九州市 公式サイト（市史・沿革）",
+      "publisher_or_institution": "各市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "平地がほとんどない湾が、戦艦大和を造る町になるまで",
+   "subtitle_lines": [
+    "1889年7月1日、呉鎮守府が開庁します。",
+    "鎮守府は、海軍の区域ごとに置かれ、",
+    "艦船と港を束ねた拠点です。",
+    "アジア歴史資料センターには、",
+    "この時代の海軍の公文書が数多く残されています。",
+    "都市の始まりを、日付まで特定できる。",
+    "それが、呉を物差しの1番目に置いた理由です。"
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "chapter_title": "第1の街 呉市｜山が海に迫る入り江に、海軍が置かれた日",
+   "story_beat": "evidence",
+   "narration": "開庁から13年後の1902年、呉は市になります。翌1903年には呉海軍工廠が発足し、船と兵器づくりの中心になりました。そして1937年11月、戦艦大和が起工されます。拠点を置くと決めた国の判断の上に、市制も、工廠も、巨大な船も、順番に積み重なっていきました。",
+   "highlight_tokens": [
+    "13年後",
+    "1902年",
+    "1903年",
+    "1937年11月"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "開庁から市制まで13年",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.243,
+     "lon": 132.56,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "timeline_events": [
+     {
+      "year": "1889",
+      "title": "鎮守府開庁",
+      "detail": "7月1日",
+      "highlight": true
+     },
+     {
+      "year": "1902",
+      "title": "呉市制施行",
+      "detail": "開庁から13年",
+      "highlight": true
+     },
+     {
+      "year": "1903",
+      "title": "海軍工廠発足",
+      "detail": "造船・造兵の中核",
+      "highlight": false
+     },
+     {
+      "year": "1937",
+      "title": "大和起工",
+      "detail": "11月",
+      "highlight": false
+     },
+     {
+      "year": "1941",
+      "title": "大和竣工",
+      "detail": "12月16日",
+      "highlight": false
+     }
+    ],
+    "source_citation": "呉市 市史・沿革／大和ミュージアム",
+    "source_ids": [
+     10,
+     9
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "札幌市・旭川市・呉市・相模原市・北九州市 公式サイト（市史・沿革）",
+      "publisher_or_institution": "各市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     },
+     {
+      "title": "大和ミュージアム（呉市海事歴史科学館）",
+      "publisher_or_institution": "呉市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://yamato-museum.com/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "平地がほとんどない湾が、戦艦大和を造る町になるまで",
+   "subtitle_lines": [
+    "開庁から13年後の1902年、呉は市になります。",
+    "翌1903年には呉海軍工廠が発足し、",
+    "船と兵器づくりの中心になりました。",
+    "そして1937年11月、戦艦大和が起工されます。",
+    "拠点を置くと決めた国の判断の上に、市制も、",
+    "工廠も、巨大な船も、",
+    "順番に積み重なっていきました。"
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 1,
+   "chapter_title": "第1の街 呉市｜山が海に迫る入り江に、海軍が置かれた日",
+   "story_beat": "scale_compare",
+   "narration": "大和ミュージアムには、10分の1の大和の模型が置かれています。実物の全長は263メートル。東京タワーを横に倒した長さの、約8割です。起工から1941年12月16日の竣工まで、約4年。鎮守府の開庁から52年後、山に囲まれた入り江で、これほどの船が造られていました。",
+   "highlight_tokens": [
+    "263メートル",
+    "東京タワー",
+    "約8割",
+    "52年後"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "全長263mの戦艦",
+    "media_kind": "photo",
+    "image_query": "Yamato Museum Kure 1/10 scale battleship Yamato model",
+    "image_caption": "大和ミュージアムの10分の1模型",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.2414,
+     "lon": 132.5553,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "大和ミュージアム（呉市海事歴史科学館）",
+    "source_ids": [
+     9
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "大和ミュージアム（呉市海事歴史科学館）",
+      "publisher_or_institution": "呉市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://yamato-museum.com/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "平地がほとんどない湾が、戦艦大和を造る町になるまで",
+   "subtitle_lines": [
+    "大和ミュージアムには、",
+    "10分の1の大和の模型が置かれています。",
+    "実物の全長は263メートル。",
+    "東京タワーを横に倒した長さの、約8割です。",
+    "起工から1941年12月16日の竣工まで、約4年。",
+    "鎮守府の開庁から52年後、",
+    "山に囲まれた入り江で、",
+    "これほどの船が造られていました。"
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 1,
+   "chapter_title": "第1の街 呉市｜山が海に迫る入り江に、海軍が置かれた日",
+   "story_beat": "counter_argument",
+   "narration": "では、鎮守府が置かれれば、どこでも大きな街になるのでしょうか。同じく鎮守府が置かれた街と比べます。2020年の人口は、佐世保市が約24万人、舞鶴市が約8万人です。同じ出発点でも、今の規模は3倍も違います。国の決定は街の起点にはなっても、大きさまで同じにはしませんでした。",
+   "highlight_tokens": [
+    "佐世保市",
+    "舞鶴市",
+    "3倍"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "鎮守府の街を比べる",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.5,
+     "lon": 132.5,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "鎮守府が置かれた街の人口",
+     "unit": "人",
+     "y_axis_label": "人口（2020年）",
+     "x_axis_label": "市",
+     "footnote": "令和2年国勢調査",
+     "items": [
+      {
+       "label": "佐世保市",
+       "value": 243223,
+       "highlight": false
+      },
+      {
+       "label": "呉市",
+       "value": 214592,
+       "highlight": true
+      },
+      {
+       "label": "舞鶴市",
+       "value": 80336,
+       "highlight": false
+      }
+     ],
+     "annotations": [
+      {
+       "label": "舞鶴市",
+       "text": "約3分の1",
+       "color": "cyan"
+      }
+     ]
+    },
+    "source_citation": "総務省統計局 令和2年国勢調査",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "平地がほとんどない湾が、戦艦大和を造る町になるまで",
+   "subtitle_lines": [
+    "では、鎮守府が置かれれば、",
+    "どこでも大きな街になるのでしょうか。",
+    "同じく鎮守府が置かれた街と比べます。",
+    "2020年の人口は、佐世保市が約24万人、",
+    "舞鶴市が約8万人です。",
+    "同じ出発点でも、今の規模は3倍も違います。",
+    "国の決定は街の起点にはなっても、",
+    "大きさまで同じにはしませんでした。"
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 1,
+   "chapter_title": "第1の街 呉市｜山が海に迫る入り江に、海軍が置かれた日",
+   "story_beat": "rehook",
+   "narration": "呉は、島々に守られた海の街でした。では、海から遠く離れた内陸の盆地ではどうでしょう。次の街は、日本の観測史上で最も低い気温、マイナス41度を記録した場所です。その寒さの極みに、屯田兵と鉄道と師団は、どんな順番でやってきたのでしょうか。",
+   "highlight_tokens": [
+    "内陸の盆地",
+    "マイナス41度",
+    "どんな順番"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "次は、内陸の盆地へ",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 34.25,
+     "lon": 132.56,
+     "zoom": 9,
+     "pitch": 50,
+     "bearing_start": 20,
+     "bearing_end": -15,
+     "camera_motion": "zoom_out"
+    },
+    "source_citation": "国土地理院 地理院地図",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "平地がほとんどない湾が、戦艦大和を造る町になるまで",
+   "subtitle_lines": [
+    "呉は、島々に守られた海の街でした。",
+    "では、海から遠く離れた内陸の盆地ではどうでしょう。",
+    "次の街は、日本の観測史上で最も低い気温、",
+    "マイナス41度を記録した場所です。",
+    "その寒さの極みに、屯田兵と鉄道と師団は、",
+    "どんな順番でやってきたのでしょうか。"
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "chapter_title": "第2の街 旭川市｜観測史上マイナス41度の盆地に師団が来た",
+   "chapter_subtitle": "屯田兵・鉄道・師団。順番を並べると見えてくること",
+   "item_index": 2,
+   "item_total": 5,
+   "item_label": "第2選 / 旭川市",
+   "story_beat": "clue",
+   "narration": "第2の街は、北海道の旭川市です。上川盆地は、まわりを山に囲まれた内陸の平地です。冬は冷えた空気が盆地の底にたまり、気温が大きく下がります。寒い盆地だから、開拓が遅れた。そんな説明が浮かびます。でも、それだけなら、33万人の街になった理由は説明できません。",
+   "highlight_tokens": [
+    "旭川市",
+    "上川盆地",
+    "33万人"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "山に囲まれた上川盆地",
+    "callout_value": "約32.9万",
+    "callout_label": "旭川市の人口2020",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 43.77,
+     "lon": 142.37,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "北海道旭川市",
+       "prefecture": "北海道",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "旭川市",
+       "show_label": true
+      }
+     ]
+    },
+    "markers": [
+     {
+      "name": "旭川駅",
+      "lat": 43.7628,
+      "lon": 142.3583,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 陰影起伏図／総務省統計局 令和2年国勢調査",
+    "source_ids": [
+     2,
+     0
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     },
+     {
+      "title": "令和2年国勢調査",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "第2の街は、北海道の旭川市です。",
+    "上川盆地は、まわりを山に囲まれた内陸の平地です。",
+    "冬は冷えた空気が盆地の底にたまり、",
+    "気温が大きく下がります。",
+    "寒い盆地だから、開拓が遅れた。",
+    "そんな説明が浮かびます。",
+    "でも、それだけなら、",
+    "33万人の街になった理由は説明できません。"
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 2,
+   "chapter_title": "第2の街 旭川市｜観測史上マイナス41度の盆地に師団が来た",
+   "story_beat": "scale_compare",
+   "narration": "気象庁の歴代全国ランキングを開きます。最低気温の1位は、旭川のマイナス41.0度。1902年1月25日の記録です。家庭用の冷凍庫が、だいたいマイナス18度。それより、さらに23度も低い寒さです。そしてこの記録の時点で、旭川にはすでに屯田兵の村も、鉄道の駅もありました。",
+   "highlight_tokens": [
+    "マイナス41.0度",
+    "1902年1月25日",
+    "23度"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "観測史上1位の寒さ",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 43.7706,
+     "lon": 142.365,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "literature_card": {
+     "source_title": "歴代全国ランキング（観測史上1〜10位の値）",
+     "author_or_institution": "気象庁",
+     "publication_year": "現行",
+     "accessed_year": "2026",
+     "source_category": "statistics",
+     "display_style": "highlight_strip",
+     "excerpt_quote": "最低気温 観測史上1位　北海道 旭川　−41.0℃　1902年1月25日（全国の気象台・観測所の記録による順位）",
+     "highlight_phrases": [
+      "−41.0℃",
+      "1902年1月25日"
+     ],
+     "key_points": [
+      "日本の観測史上最低",
+      "冷凍庫より約23度低い"
+     ],
+     "commentary_focus": "記録の時点で村も駅もあった",
+     "citation_text": "気象庁「歴代全国ランキング」最低気温",
+     "source_url": "https://www.data.jma.go.jp/stats/etrn/view/rankall.php",
+     "page_or_section": "最低気温の順位表（要旨）"
+    },
+    "source_citation": "気象庁 歴代全国ランキング",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "歴代全国ランキング（観測史上の極値）",
+      "publisher_or_institution": "気象庁",
+      "year": "現行",
+      "category": "statistics",
+      "url": "https://www.data.jma.go.jp/stats/data/stat/record/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "屯田兵・鉄道・師団。順番を並べると見えてくること",
+   "subtitle_lines": [
+    "気象庁の歴代全国ランキングを開きます。",
+    "最低気温の1位は、旭川のマイナス41.0度。",
+    "1902年1月25日の記録です。",
+    "家庭用の冷凍庫が、だいたいマイナス18度。",
+    "それより、さらに23度も低い寒さです。",
+    "そしてこの記録の時点で、",
+    "旭川にはすでに屯田兵の村も、",
+    "鉄道の駅もありました。"
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 2,
+   "chapter_title": "第2の街 旭川市｜観測史上マイナス41度の盆地に師団が来た",
+   "story_beat": "evidence",
+   "narration": "盆地の中を見ると、石狩川に、忠別川や美瑛川が合流しています。旭川駅は、その合流点のすぐ近くにあります。川の水と、川沿いの平らな土地。寒さは厳しくても、水と平地はそろっていました。この盆地に足りなかったのは、人を住まわせる仕組みの方です。そこへやってきたのが、屯田兵でした。",
+   "highlight_tokens": [
+    "石狩川",
+    "合流点",
+    "屯田兵"
+   ],
+   "visual_type": "map_hydrology",
+   "visual_spec": {
+    "headline": "3本の川が集まる盆地",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "lat": 43.77,
+     "lon": 142.37,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "map_overlay": {
+     "eyebrow": "上川盆地の水系",
+     "info_cards": [
+      {
+       "title": "旭川駅",
+       "stat_value": "1898年開業",
+       "subtext": "合流点の近く",
+       "lat": 43.7628,
+       "lon": 142.3583,
+       "accent_color": "orange"
+      }
+     ]
+    },
+    "routes": [
+     {
+      "label": "石狩川",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "石狩川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 43.82,
+        "lon": 142.5
+       },
+       {
+        "lat": 43.795,
+        "lon": 142.41
+       },
+       {
+        "lat": 43.78,
+        "lon": 142.36
+       },
+       {
+        "lat": 43.77,
+        "lon": 142.3
+       }
+      ]
+     },
+     {
+      "label": "忠別川",
+      "kind": "tributary",
+      "mode_label": "支流",
+      "osm_query_name": "忠別川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 43.73,
+        "lon": 142.48
+       },
+       {
+        "lat": 43.75,
+        "lon": 142.42
+       },
+       {
+        "lat": 43.765,
+        "lon": 142.37
+       }
+      ]
+     },
+     {
+      "label": "美瑛川",
+      "kind": "tributary",
+      "mode_label": "支流",
+      "osm_query_name": "美瑛川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 43.68,
+        "lon": 142.4
+       },
+       {
+        "lat": 43.73,
+        "lon": 142.36
+       },
+       {
+        "lat": 43.76,
+        "lon": 142.33
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院 陰影起伏図／国土数値情報 河川",
+    "source_ids": [
+     2,
+     11
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     },
+     {
+      "title": "国土数値情報",
+      "publisher_or_institution": "国土交通省",
+      "year": "現行",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "屯田兵・鉄道・師団。順番を並べると見えてくること",
+   "subtitle_lines": [
+    "盆地の中を見ると、石狩川に、",
+    "忠別川や美瑛川が合流しています。",
+    "旭川駅は、その合流点のすぐ近くにあります。",
+    "川の水と、川沿いの平らな土地。",
+    "寒さは厳しくても、水と平地はそろっていました。",
+    "この盆地に足りなかったのは、",
+    "人を住まわせる仕組みの方です。",
+    "そこへやってきたのが、屯田兵でした。"
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 2,
+   "chapter_title": "第2の街 旭川市｜観測史上マイナス41度の盆地に師団が来た",
+   "story_beat": "episode",
+   "narration": "1890年代のはじめ、永山と東旭川に、屯田兵が入植します。屯田兵は、ふだんは土地を切り開き、有事には兵士となる人々で、家族ごと移り住みました。1戸に与えられた土地は約1万5千坪、およそ5ヘクタール。東京ドームの建物の面積とほぼ同じ広さを、家族の手で切り開いていったのです。",
+   "highlight_tokens": [
+    "永山",
+    "東旭川",
+    "約1万5千坪",
+    "東京ドーム"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "屯田兵の1戸＝約5ha",
+    "media_kind": "illustration",
+    "illustration_style": "historical_scene",
+    "illustration_prompt": "Meiji-era Hokkaido settler-soldier village in a snowy inland basin, rows of identical small wooden houses along straight roads, families clearing forest and stumps by hand, distant mountains, muted documentary tone, no text, no numbers",
+    "diagram_callouts": [
+     {
+      "label": "給与地",
+      "detail": "約1万5千坪",
+      "highlight": true
+     },
+     {
+      "label": "広さの目安",
+      "detail": "東京ドーム約1個",
+      "highlight": false
+     }
+    ],
+    "image_query": "tondenhei village Hokkaido Meiji",
+    "image_caption": "屯田兵村のイメージ",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 43.8086,
+     "lon": 142.442,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "旭川市 市史・沿革／国立公文書館 屯田兵関係資料",
+    "source_ids": [
+     10,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "札幌市・旭川市・呉市・相模原市・北九州市 公式サイト（市史・沿革）",
+      "publisher_or_institution": "各市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     },
+     {
+      "title": "国立公文書館デジタルアーカイブ",
+      "publisher_or_institution": "国立公文書館",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://www.digital.archives.go.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "屯田兵・鉄道・師団。順番を並べると見えてくること",
+   "subtitle_lines": [
+    "1890年代のはじめ、永山と東旭川に、",
+    "屯田兵が入植します。",
+    "屯田兵は、ふだんは土地を切り開き、",
+    "有事には兵士となる人々で、",
+    "家族ごと移り住みました。",
+    "1戸に与えられた土地は約1万5千坪、",
+    "およそ5ヘクタール。",
+    "東京ドームの建物の面積とほぼ同じ広さを、",
+    "家族の手で切り開いていったのです。"
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 2,
+   "chapter_title": "第2の街 旭川市｜観測史上マイナス41度の盆地に師団が来た",
+   "story_beat": "evidence",
+   "narration": "次に来たのは鉄道です。1898年、北海道官設鉄道の上川線が延び、旭川駅が開業しました。滝川の側から、石狩川に沿って、盆地の中へ入っていく線です。屯田兵の村ができ、鉄道がつながった。ただ、ここまででは、旭川はまだ師団の街ではありません。",
+   "highlight_tokens": [
+    "1898年",
+    "上川線",
+    "旭川駅"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "1898年 鉄道が届く",
+    "callout_value": "1898年",
+    "callout_label": "旭川駅開業",
+    "map_style": "std",
+    "map_view": {
+     "lat": 43.67,
+     "lon": 142.13,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "上川線（1898年）",
+      "kind": "rail",
+      "mode_label": "鉄道",
+      "waypoints": [
+       {
+        "lat": 43.56,
+        "lon": 141.91
+       },
+       {
+        "lat": 43.723,
+        "lon": 142.05
+       },
+       {
+        "lat": 43.735,
+        "lon": 142.22
+       },
+       {
+        "lat": 43.7628,
+        "lon": 142.3583
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "滝川",
+      "lat": 43.56,
+      "lon": 141.91,
+      "kind": "city"
+     },
+     {
+      "name": "旭川駅",
+      "lat": 43.7628,
+      "lon": 142.3583,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "旭川市 市史・沿革／国土数値情報 鉄道",
+    "source_ids": [
+     10,
+     11
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "札幌市・旭川市・呉市・相模原市・北九州市 公式サイト（市史・沿革）",
+      "publisher_or_institution": "各市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     },
+     {
+      "title": "国土数値情報",
+      "publisher_or_institution": "国土交通省",
+      "year": "現行",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "屯田兵・鉄道・師団。順番を並べると見えてくること",
+   "subtitle_lines": [
+    "次に来たのは鉄道です。",
+    "1898年、北海道官設鉄道の上川線が延び、",
+    "旭川駅が開業しました。",
+    "滝川の側から、石狩川に沿って、",
+    "盆地の中へ入っていく線です。",
+    "屯田兵の村ができ、鉄道がつながった。",
+    "ただ、ここまででは、",
+    "旭川はまだ師団の街ではありません。"
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 2,
+   "chapter_title": "第2の街 旭川市｜観測史上マイナス41度の盆地に師団が来た",
+   "story_beat": "twist",
+   "narration": "年を並べると、順番がはっきりします。屯田兵の入植が1890年代のはじめ。鉄道が1898年。札幌で編成された第七師団が旭川へ移るのは、1900年前後です。市になるのは1922年。寒さで遅れた街ではありません。村、鉄道、軍が、わずか10年ほどの間に、次々と置かれた街でした。",
+   "highlight_tokens": [
+    "1898年",
+    "第七師団",
+    "1922年",
+    "10年ほど"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "村・鉄道・師団の順",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 43.7706,
+     "lon": 142.365,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "timeline_events": [
+     {
+      "year": "1890年代初",
+      "title": "屯田兵入植",
+      "detail": "永山・東旭川",
+      "highlight": true
+     },
+     {
+      "year": "1896",
+      "title": "第七師団編成",
+      "detail": "札幌で編成",
+      "highlight": false
+     },
+     {
+      "year": "1898",
+      "title": "旭川駅開業",
+      "detail": "上川線",
+      "highlight": true
+     },
+     {
+      "year": "1900頃",
+      "title": "師団が旭川へ",
+      "detail": "札幌から移る",
+      "highlight": true
+     },
+     {
+      "year": "1922",
+      "title": "旭川市制施行",
+      "detail": "区から市へ",
+      "highlight": false
+     }
+    ],
+    "source_citation": "旭川市 市史・沿革／アジア歴史資料センター",
+    "source_ids": [
+     10,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "札幌市・旭川市・呉市・相模原市・北九州市 公式サイト（市史・沿革）",
+      "publisher_or_institution": "各市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     },
+     {
+      "title": "アジア歴史資料センター（JACAR）",
+      "publisher_or_institution": "国立公文書館",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://www.jacar.archives.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "屯田兵・鉄道・師団。順番を並べると見えてくること",
+   "subtitle_lines": [
+    "年を並べると、順番がはっきりします。",
+    "屯田兵の入植が1890年代のはじめ。",
+    "鉄道が1898年。",
+    "札幌で編成された第七師団が旭川へ移るのは、",
+    "1900年前後です。",
+    "市になるのは1922年。",
+    "寒さで遅れた街ではありません。",
+    "村、鉄道、軍が、わずか10年ほどの間に、",
+    "次々と置かれた街でした。"
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 2,
+   "chapter_title": "第2の街 旭川市｜観測史上マイナス41度の盆地に師団が来た",
+   "story_beat": "rehook",
+   "narration": "第七師団の跡には、いま陸上自衛隊の旭川駐屯地があります。旭川では、鉄道が軍より先に来ました。では、逆の場所はあるのでしょうか。鉄道が通っても、30年近く大きな町にならなかった台地。それが国の決定をきっかけに、70万人を超える街へ変わった場所です。",
+   "highlight_tokens": [
+    "旭川駐屯地",
+    "30年近く",
+    "70万人"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "師団の跡に駐屯地",
+    "media_kind": "photo",
+    "image_query": "Hokuchin Memorial Museum Asahikawa JGSDF camp",
+    "image_caption": "陸上自衛隊旭川駐屯地周辺",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 43.801,
+     "lon": 142.353,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "旭川市 市史・沿革",
+    "source_ids": [
+     10
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "札幌市・旭川市・呉市・相模原市・北九州市 公式サイト（市史・沿革）",
+      "publisher_or_institution": "各市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "屯田兵・鉄道・師団。順番を並べると見えてくること",
+   "subtitle_lines": [
+    "第七師団の跡には、",
+    "いま陸上自衛隊の旭川駐屯地があります。",
+    "旭川では、鉄道が軍より先に来ました。",
+    "では、逆の場所はあるのでしょうか。",
+    "鉄道が通っても、",
+    "30年近く大きな町にならなかった台地。",
+    "それが国の決定をきっかけに、",
+    "70万人を超える街へ変わった場所です。"
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 3,
+   "chapter_title": "第3の街 相模原市｜鉄道が来ても町にならなかった台地",
+   "chapter_subtitle": "1908年の横浜線と1937年の士官学校。29年の空白",
+   "item_index": 3,
+   "item_total": 5,
+   "item_label": "第3選 / 相模原市",
+   "story_beat": "clue",
+   "narration": "第3の街は、神奈川県の相模原市です。東京駅から西へ、およそ40キロ。人口は約72万5千人の政令指定都市です。空から見ると、広い台地の上に、住宅地と大きな施設の敷地が、まっすぐな区画で並んでいます。この台地は、近代に入っても、広い畑と林が占めていました。",
+   "highlight_tokens": [
+    "相模原市",
+    "約72万5千人",
+    "台地"
+   ],
+   "visual_type": "map_aerial",
+   "visual_spec": {
+    "headline": "台地に並ぶ直線の区画",
+    "callout_value": "約72.5万",
+    "callout_label": "相模原市の人口2020",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 35.575,
+     "lon": 139.38,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "神奈川県相模原市",
+       "prefecture": "神奈川県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "相模原市",
+       "show_label": true
+      }
+     ]
+    },
+    "markers": [
+     {
+      "name": "相模原駅",
+      "lat": 35.5806,
+      "lon": 139.372,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 空中写真／総務省統計局 令和2年国勢調査",
+    "source_ids": [
+     2,
+     0
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     },
+     {
+      "title": "令和2年国勢調査",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "第3の街は、神奈川県の相模原市です。",
+    "東京駅から西へ、およそ40キロ。",
+    "人口は約72万5千人の政令指定都市です。",
+    "空から見ると、広い台地の上に、",
+    "住宅地と大きな施設の敷地が、",
+    "まっすぐな区画で並んでいます。",
+    "この台地は、近代に入っても、",
+    "広い畑と林が占めていました。"
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 3,
+   "chapter_title": "第3の街 相模原市｜鉄道が来ても町にならなかった台地",
+   "story_beat": "evidence",
+   "narration": "相模川から東へ、断面を切ってみます。川沿いの低い土地から、段を登るように地面が高くなり、その上に平らな台地が広がります。これが河岸段丘です。台地の上は、川の水面よりずっと高い場所にあります。昔の集落は、段丘の下の川沿いや、湧き水の出る崖の下に集まっていました。",
+   "highlight_tokens": [
+    "相模川",
+    "河岸段丘",
+    "湧き水"
+   ],
+   "visual_type": "terrain_profile",
+   "visual_spec": {
+    "headline": "段を登ると平らな台地",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 35.565,
+     "lon": 139.365,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "routes": [
+     {
+      "label": "相模川〜相模原台地 断面",
+      "kind": "road",
+      "mode_label": "断面測線",
+      "waypoints": [
+       {
+        "lat": 35.556,
+        "lon": 139.315
+       },
+       {
+        "lat": 35.565,
+        "lon": 139.365
+       },
+       {
+        "lat": 35.575,
+        "lon": 139.42
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "相模川",
+      "lat": 35.556,
+      "lon": 139.315,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土地理院 標高タイル・色別標高図",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1908年の横浜線と1937年の士官学校。29年の空白",
+   "subtitle_lines": [
+    "相模川から東へ、断面を切ってみます。",
+    "川沿いの低い土地から、",
+    "段を登るように地面が高くなり、",
+    "その上に平らな台地が広がります。",
+    "これが河岸段丘です。",
+    "台地の上は、川の水面よりずっと高い場所にあります。",
+    "昔の集落は、段丘の下の川沿いや、",
+    "湧き水の出る崖の下に集まっていました。"
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 3,
+   "chapter_title": "第3の街 相模原市｜鉄道が来ても町にならなかった台地",
+   "story_beat": "evidence",
+   "narration": "明治の前期に陸軍が作った迅速測図を、今昔マップで開きます。集落の記号は、相模川沿いと、台地の縁に連なっています。台地の真ん中は、畑と林の記号が大きな面積を占めています。住めない土地ではなく、水が遠い土地でした。この広い空きが、のちの物語の舞台になります。",
+   "highlight_tokens": [
+    "迅速測図",
+    "台地の縁",
+    "水が遠い"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "明治の地図の空き地",
+    "media_kind": "archive",
+    "image_query": "Jinsoku sokuzu Meiji map Sagamihara plateau",
+    "image_caption": "迅速測図（明治前期）に見る相模原台地",
+    "document_meta": {
+     "title": "第一軍管地方二万分一迅速測図",
+     "publisher": "陸軍参謀本部",
+     "year": "1880年代",
+     "document_type": "old_map"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.57,
+     "lon": 139.38,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "map_credit": "今昔マップ on the web（迅速測図）",
+    "source_citation": "今昔マップ on the web／国土地理院",
+    "source_ids": [
+     3,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "今昔マップ on the web",
+      "publisher_or_institution": "埼玉大学教育学部 谷謙二",
+      "year": "現行",
+      "category": "historical_map",
+      "url": "https://ktgis.net/kjmapw/"
+     },
+     {
+      "title": "地理院地図／地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     }
+    ]
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1908年の横浜線と1937年の士官学校。29年の空白",
+   "subtitle_lines": [
+    "明治の前期に陸軍が作った迅速測図を、",
+    "今昔マップで開きます。",
+    "集落の記号は、相模川沿いと、",
+    "台地の縁に連なっています。",
+    "台地の真ん中は、",
+    "畑と林の記号が大きな面積を占めています。",
+    "住めない土地ではなく、水が遠い土地でした。",
+    "この広い空きが、のちの物語の舞台になります。"
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 3,
+   "chapter_title": "第3の街 相模原市｜鉄道が来ても町にならなかった台地",
+   "story_beat": "evidence",
+   "narration": "1908年、横浜鉄道、いまの横浜線が台地を横切り、橋本駅や淵野辺駅が開業します。八王子から横浜の港へ、生糸を運ぶための鉄道でした。ところが、駅ができても、台地の上にすぐ大きな街が生まれたわけではありません。次の大きな変化まで、29年の時間が流れます。",
+   "highlight_tokens": [
+    "1908年",
+    "横浜線",
+    "29年"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "1908年 横浜線開通",
+    "callout_value": "29年",
+    "callout_label": "次の変化までの年数",
+    "map_style": "std",
+    "map_view": {
+     "lat": 35.59,
+     "lon": 139.39,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "横浜線（1908年）",
+      "kind": "rail",
+      "mode_label": "鉄道",
+      "waypoints": [
+       {
+        "lat": 35.6556,
+        "lon": 139.3388
+       },
+       {
+        "lat": 35.5948,
+        "lon": 139.3449
+       },
+       {
+        "lat": 35.5806,
+        "lon": 139.372
+       },
+       {
+        "lat": 35.5689,
+        "lon": 139.395
+       },
+       {
+        "lat": 35.542,
+        "lon": 139.446
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "橋本駅",
+      "lat": 35.5948,
+      "lon": 139.3449,
+      "kind": "station"
+     },
+     {
+      "name": "淵野辺駅",
+      "lat": 35.5689,
+      "lon": 139.395,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "相模原市 市史・沿革／国土数値情報 鉄道",
+    "source_ids": [
+     10,
+     11
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "札幌市・旭川市・呉市・相模原市・北九州市 公式サイト（市史・沿革）",
+      "publisher_or_institution": "各市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     },
+     {
+      "title": "国土数値情報",
+      "publisher_or_institution": "国土交通省",
+      "year": "現行",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1908年の横浜線と1937年の士官学校。29年の空白",
+   "subtitle_lines": [
+    "1908年、横浜鉄道、",
+    "いまの横浜線が台地を横切り、",
+    "橋本駅や淵野辺駅が開業します。",
+    "八王子から横浜の港へ、生糸を運ぶための鉄道でした。",
+    "ところが、駅ができても、",
+    "台地の上にすぐ大きな街が生まれたわけではありません。",
+    "次の大きな変化まで、29年の時間が流れます。"
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 3,
+   "chapter_title": "第3の街 相模原市｜鉄道が来ても町にならなかった台地",
+   "story_beat": "episode",
+   "narration": "空き地が動いたのは1937年です。陸軍士官学校が、東京の市ヶ谷から座間の台地へ移ります。翌1938年には、相模陸軍造兵廠が置かれました。昔の空中写真と今を重ねると、造兵廠の跡地、いまの相模総合補給廠の四角い敷地が、台地の上にくっきりと切り取られています。",
+   "highlight_tokens": [
+    "1937年",
+    "陸軍士官学校",
+    "1938年",
+    "相模総合補給廠"
+   ],
+   "visual_type": "map_historical_compare",
+   "visual_spec": {
+    "headline": "台地に切られた四角",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "lat": 35.58,
+     "lon": 139.385,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "markers": [
+     {
+      "name": "相模総合補給廠",
+      "lat": 35.58,
+      "lon": 139.385,
+      "kind": "factory"
+     }
+    ],
+    "source_citation": "国土地理院 地図・空中写真閲覧サービス／相模原市 市史・沿革",
+    "source_ids": [
+     2,
+     10,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     },
+     {
+      "title": "札幌市・旭川市・呉市・相模原市・北九州市 公式サイト（市史・沿革）",
+      "publisher_or_institution": "各市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     },
+     {
+      "title": "アジア歴史資料センター（JACAR）",
+      "publisher_or_institution": "国立公文書館",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://www.jacar.archives.go.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1908年の横浜線と1937年の士官学校。29年の空白",
+   "subtitle_lines": [
+    "空き地が動いたのは1937年です。",
+    "陸軍士官学校が、",
+    "東京の市ヶ谷から座間の台地へ移ります。",
+    "翌1938年には、相模陸軍造兵廠が置かれました。",
+    "昔の空中写真と今を重ねると、造兵廠の跡地、",
+    "いまの相模総合補給廠の四角い敷地が、",
+    "台地の上にくっきりと切り取られています。"
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 3,
+   "chapter_title": "第3の街 相模原市｜鉄道が来ても町にならなかった台地",
+   "story_beat": "scale_compare",
+   "narration": "1941年、周りの町村が合併して相模原町が生まれ、1954年に市になります。2010年には政令指定都市になりました。いまの市の面積は約329平方キロ。山手線の内側の、約5.2倍です。鉄道から29年後の国の決定が、ここまで広がる街の核になりました。",
+   "highlight_tokens": [
+    "1941年",
+    "1954年",
+    "約329平方キロ",
+    "約5.2倍"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "山手線の内側の5.2倍",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.5714,
+     "lon": 139.3734,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "面積の比較",
+     "unit": "km²",
+     "y_axis_label": "面積",
+     "footnote": "国土地理院 全国都道府県市区町村別面積調",
+     "items": [
+      {
+       "label": "相模原市",
+       "value": 329,
+       "highlight": true
+      },
+      {
+       "label": "山手線の内側",
+       "value": 63,
+       "highlight": false
+      }
+     ],
+     "annotations": [
+      {
+       "label": "相模原市",
+       "text": "約5.2倍",
+       "color": "yellow"
+      }
+     ]
+    },
+    "source_citation": "国土地理院 面積調／相模原市 市史・沿革",
+    "source_ids": [
+     2,
+     10
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     },
+     {
+      "title": "札幌市・旭川市・呉市・相模原市・北九州市 公式サイト（市史・沿革）",
+      "publisher_or_institution": "各市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1908年の横浜線と1937年の士官学校。29年の空白",
+   "subtitle_lines": [
+    "1941年、周りの町村が合併して相模原町が生まれ、",
+    "1954年に市になります。",
+    "2010年には政令指定都市になりました。",
+    "いまの市の面積は約329平方キロ。",
+    "山手線の内側の、約5.2倍です。",
+    "鉄道から29年後の国の決定が、",
+    "ここまで広がる街の核になりました。"
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 3,
+   "chapter_title": "第3の街 相模原市｜鉄道が来ても町にならなかった台地",
+   "story_beat": "rehook",
+   "narration": "ここで一度、立ち止まって考えてみてください。呉は海軍、旭川は屯田兵と師団、相模原は陸軍の学校と工場。どれも、国が置くと決めた年がはっきりしています。では、軍ではなく工場でも、街は生まれるのでしょうか。しかもその工場の街が、隣の城下町を、人口で追い抜いたとしたら。",
+   "highlight_tokens": [
+    "立ち止まって",
+    "工場",
+    "城下町を追い抜いた"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "工場でも街は生まれる？",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 35.5714,
+     "lon": 139.3734,
+     "zoom": 10,
+     "pitch": 48,
+     "bearing_start": -30,
+     "bearing_end": 10,
+     "camera_motion": "orbit"
+    },
+    "source_citation": "国土地理院 地理院地図",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1908年の横浜線と1937年の士官学校。29年の空白",
+   "subtitle_lines": [
+    "ここで一度、立ち止まって考えてみてください。",
+    "呉は海軍、旭川は屯田兵と師団、",
+    "相模原は陸軍の学校と工場。",
+    "どれも、国が置くと決めた年がはっきりしています。",
+    "では、軍ではなく工場でも、街は生まれるのでしょうか。",
+    "しかもその工場の街が、隣の城下町を、",
+    "人口で追い抜いたとしたら。"
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 4,
+   "chapter_title": "第4の街 北九州市八幡｜鉄鉱石のない海辺に製鉄所が建った",
+   "chapter_subtitle": "城下町・小倉を追い抜いた官営工場の街",
+   "item_index": 4,
+   "item_total": 5,
+   "item_label": "第4選 / 北九州市八幡",
+   "story_beat": "clue",
+   "narration": "第4の街は、福岡県北九州市の八幡です。1901年、ここで官営の製鐵所が操業を始めます。ところが、鉄の原料になる鉄鉱石は、地元の山ではなく、中国の大冶から船で運ばれました。原料の産地でもない海辺に、なぜ国の製鉄所が建ったのでしょうか。",
+   "highlight_tokens": [
+    "八幡",
+    "1901年",
+    "大冶"
+   ],
+   "visual_type": "map_vector_compare",
+   "visual_spec": {
+    "headline": "鉄鉱石は海の向こうから",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 32.3,
+     "lon": 123,
+     "zoom": 5,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "map_overlay": {
+     "banner_text": "原料の産地ではない海辺に製鉄所",
+     "highlight_regions": [
+      {
+       "name": "福岡県",
+       "admin_level": "prefecture",
+       "style": "coral_contour",
+       "label": "福岡県",
+       "show_label": true
+      }
+     ]
+    },
+    "routes": [
+     {
+      "label": "鉄鉱石",
+      "kind": "vector_arrow",
+      "mode_label": "海上輸送",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 30.1,
+        "lon": 114.96
+       },
+       {
+        "lat": 31.5,
+        "lon": 122.5
+       },
+       {
+        "lat": 33.868,
+        "lon": 130.811
+       }
+      ]
+     },
+     {
+      "label": "石炭",
+      "kind": "vector_arrow",
+      "mode_label": "鉄道",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 33.7432,
+        "lon": 130.73
+       },
+       {
+        "lat": 33.868,
+        "lon": 130.811
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "八幡",
+      "lat": 33.868,
+      "lon": 130.811,
+      "kind": "factory"
+     }
+    ],
+    "source_citation": "明治日本の産業革命遺産 世界遺産協議会",
+    "source_ids": [
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "明治日本の産業革命遺産 製鉄・製鋼、造船、石炭産業",
+      "publisher_or_institution": "「明治日本の産業革命遺産」世界遺産協議会",
+      "year": "2015",
+      "category": "other",
+      "url": "https://www.sangyoisan.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "第4の街は、福岡県北九州市の八幡です。",
+    "1901年、ここで官営の製鐵所が操業を始めます。",
+    "ところが、鉄の原料になる鉄鉱石は、",
+    "地元の山ではなく、中国の大冶から船で運ばれました。",
+    "原料の産地でもない海辺に、",
+    "なぜ国の製鉄所が建ったのでしょうか。"
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 4,
+   "chapter_title": "第4の街 北九州市八幡｜鉄鉱石のない海辺に製鉄所が建った",
+   "story_beat": "counter_argument",
+   "narration": "製鉄所は、原料の産地に建つもの。そう考えると、八幡は不思議です。でも、もう一つの原料に目を向けると話が変わります。1891年、筑豊興業鉄道が直方から若松まで開通し、筑豊炭田の石炭が、洞海湾の港へ運ばれるようになりました。石炭の出口と、船が入る湾。その両方が、八幡のすぐ隣にありました。",
+   "highlight_tokens": [
+    "1891年",
+    "筑豊炭田",
+    "洞海湾"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "石炭の出口と湾",
+    "callout_value": "1891年",
+    "callout_label": "若松〜直方開通",
+    "map_style": "std",
+    "map_view": {
+     "lat": 33.83,
+     "lon": 130.76,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "筑豊興業鉄道（1891年）",
+      "kind": "rail",
+      "mode_label": "鉄道",
+      "waypoints": [
+       {
+        "lat": 33.7432,
+        "lon": 130.73
+       },
+       {
+        "lat": 33.817,
+        "lon": 130.711
+       },
+       {
+        "lat": 33.8657,
+        "lon": 130.7106
+       },
+       {
+        "lat": 33.9071,
+        "lon": 130.8106
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "直方",
+      "lat": 33.7432,
+      "lon": 130.73,
+      "kind": "station"
+     },
+     {
+      "name": "若松",
+      "lat": 33.9071,
+      "lon": 130.8106,
+      "kind": "port"
+     },
+     {
+      "name": "八幡製鐵所",
+      "lat": 33.868,
+      "lon": 130.811,
+      "kind": "factory"
+     }
+    ],
+    "source_citation": "北九州市 市史・沿革／国土数値情報 鉄道",
+    "source_ids": [
+     10,
+     11
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "札幌市・旭川市・呉市・相模原市・北九州市 公式サイト（市史・沿革）",
+      "publisher_or_institution": "各市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     },
+     {
+      "title": "国土数値情報",
+      "publisher_or_institution": "国土交通省",
+      "year": "現行",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "城下町・小倉を追い抜いた官営工場の街",
+   "subtitle_lines": [
+    "製鉄所は、原料の産地に建つもの。",
+    "そう考えると、八幡は不思議です。",
+    "でも、もう一つの原料に目を向けると話が変わります。",
+    "1891年、筑豊興業鉄道が直方から若松まで開通し、",
+    "筑豊炭田の石炭が、",
+    "洞海湾の港へ運ばれるようになりました。",
+    "石炭の出口と、船が入る湾。",
+    "その両方が、八幡のすぐ隣にありました。"
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 4,
+   "chapter_title": "第4の街 北九州市八幡｜鉄鉱石のない海辺に製鉄所が建った",
+   "story_beat": "episode",
+   "narration": "1897年、製鐵所の建設地に、八幡村が決まります。初代の長官は、鉱物学者でもあった和田維四郎です。世界遺産『明治日本の産業革命遺産』の解説は、八幡の製鐵所が、日本の近代製鉄の土台になったことを伝えています。建設地の決定から操業まで、わずか4年でした。",
+   "highlight_tokens": [
+    "1897年",
+    "和田維四郎",
+    "わずか4年"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "決定から操業まで4年",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 33.8783,
+     "lon": 130.8122,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "literature_card": {
+     "source_title": "明治日本の産業革命遺産 製鉄・製鋼、造船、石炭産業",
+     "author_or_institution": "「明治日本の産業革命遺産」世界遺産協議会",
+     "publication_year": "2015",
+     "accessed_year": "2026",
+     "source_category": "official_record",
+     "display_style": "highlight_strip",
+     "excerpt_quote": "官営八幡製鐵所は1901年に操業を開始し、日本の近代製鉄の基盤となった。構成資産は旧本事務所、修繕工場、旧鍛冶工場など。",
+     "highlight_phrases": [
+      "1901年に操業",
+      "近代製鉄の基盤"
+     ],
+     "key_points": [
+      "1897年 建設地に八幡村",
+      "2015年 世界文化遺産"
+     ],
+     "commentary_focus": "決定から操業まで4年",
+     "citation_text": "「明治日本の産業革命遺産」世界遺産協議会 公式サイト",
+     "source_url": "https://www.japansitesofindustrialrevolution.jp/",
+     "page_or_section": "官営八幡製鐵所 構成資産の解説（要旨）"
+    },
+    "source_citation": "明治日本の産業革命遺産 世界遺産協議会／北九州市",
+    "source_ids": [
+     8,
+     10
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "明治日本の産業革命遺産 製鉄・製鋼、造船、石炭産業",
+      "publisher_or_institution": "「明治日本の産業革命遺産」世界遺産協議会",
+      "year": "2015",
+      "category": "other",
+      "url": "https://www.sangyoisan.jp/"
+     },
+     {
+      "title": "札幌市・旭川市・呉市・相模原市・北九州市 公式サイト（市史・沿革）",
+      "publisher_or_institution": "各市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "城下町・小倉を追い抜いた官営工場の街",
+   "subtitle_lines": [
+    "1897年、製鐵所の建設地に、八幡村が決まります。",
+    "初代の長官は、鉱物学者でもあった和田維四郎です。",
+    "世界遺産『明治日本の産業革命遺産』の解説は、",
+    "八幡の製鐵所が、",
+    "日本の近代製鉄の土台になったことを伝えています。",
+    "建設地の決定から操業まで、わずか4年でした。"
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 4,
+   "chapter_title": "第4の街 北九州市八幡｜鉄鉱石のない海辺に製鉄所が建った",
+   "story_beat": "evidence",
+   "narration": "これが、1901年に最初の火が入った、東田第一高炉の跡です。高炉は、鉄鉱石と石炭から鉄を取り出す炉です。この炉を中心に、工場と社宅と商店が広がっていきました。1917年、八幡は町から市になります。村が建設地に決まってから、20年後のことでした。",
+   "highlight_tokens": [
+    "東田第一高炉",
+    "1917年",
+    "20年後"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "東田第一高炉の跡",
+    "media_kind": "photo",
+    "image_query": "Higashida No.1 Blast Furnace Yahata Kitakyushu",
+    "image_caption": "東田第一高炉跡（北九州市八幡東区）",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 33.8695,
+     "lon": 130.8126,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "北九州市 市史・沿革／明治日本の産業革命遺産",
+    "source_ids": [
+     10,
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "札幌市・旭川市・呉市・相模原市・北九州市 公式サイト（市史・沿革）",
+      "publisher_or_institution": "各市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     },
+     {
+      "title": "明治日本の産業革命遺産 製鉄・製鋼、造船、石炭産業",
+      "publisher_or_institution": "「明治日本の産業革命遺産」世界遺産協議会",
+      "year": "2015",
+      "category": "other",
+      "url": "https://www.sangyoisan.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "城下町・小倉を追い抜いた官営工場の街",
+   "subtitle_lines": [
+    "これが、1901年に最初の火が入った、",
+    "東田第一高炉の跡です。",
+    "高炉は、鉄鉱石と石炭から鉄を取り出す炉です。",
+    "この炉を中心に、",
+    "工場と社宅と商店が広がっていきました。",
+    "1917年、八幡は町から市になります。",
+    "村が建設地に決まってから、20年後のことでした。"
+   ]
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 4,
+   "chapter_title": "第4の街 北九州市八幡｜鉄鉱石のない海辺に製鉄所が建った",
+   "story_beat": "twist",
+   "narration": "では、城下町を追い抜いたというのは本当でしょうか。比べる相手は、江戸時代に小倉藩の城下町だった小倉です。1960年の国勢調査で、八幡市の人口は約33万人。小倉市を上回り、のちに合併する5つの市の中で、最も多い数字でした。城も宿場もなかった村が、半世紀あまりで城下町を追い越していたのです。",
+   "highlight_tokens": [
+    "小倉",
+    "1960年",
+    "約33万人",
+    "追い越していた"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "製鉄所の街と城下町",
+    "media_kind": "photo",
+    "image_query": "Yawata Steel Works former head office Kitakyushu",
+    "image_caption": "八幡：官営八幡製鐵所 旧本事務所",
+    "secondary_image_query": "Kokura Castle Kitakyushu",
+    "secondary_image_caption": "小倉：小倉城",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 33.88,
+     "lon": 130.84,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局 国勢調査（1960年）／e-Stat",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "政府統計の総合窓口（e-Stat）国勢調査 長期時系列",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920-2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "城下町・小倉を追い抜いた官営工場の街",
+   "subtitle_lines": [
+    "では、城下町を追い抜いたというのは本当でしょうか。",
+    "比べる相手は、",
+    "江戸時代に小倉藩の城下町だった小倉です。",
+    "1960年の国勢調査で、八幡市の人口は約33万人。",
+    "小倉市を上回り、のちに合併する5つの市の中で、",
+    "最も多い数字でした。",
+    "城も宿場もなかった村が、",
+    "半世紀あまりで城下町を追い越していたのです。"
+   ]
+  },
+  {
+   "scene_id": "s31",
+   "chapter_no": 4,
+   "chapter_title": "第4の街 北九州市八幡｜鉄鉱石のない海辺に製鉄所が建った",
+   "story_beat": "aha_reveal",
+   "narration": "ここまでの4つの街を、国が置くと決めた年と、市になった年で重ねてみましょう。呉は鎮守府の開庁から13年。旭川は鉄道の開業から24年。相模原は士官学校の移転から17年。八幡は建設地の決定から20年。重ねてみると——どの街も、先に国の決定があり、市はその後から追いかけていました。",
+   "highlight_tokens": [
+    "重ねてみると",
+    "国の決定",
+    "後から追いかけて"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "決定が先、市は後",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 36.5,
+     "lon": 136,
+     "zoom": 5,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "国の決定から市制施行までの年数",
+     "unit": "年",
+     "subtitle": "起点＝鎮守府開庁・鉄道開業・士官学校移転・建設地決定",
+     "footnote": "各市の市史・沿革より算出",
+     "items": [
+      {
+       "label": "呉（1889→1902）",
+       "value": 13,
+       "highlight": false
+      },
+      {
+       "label": "相模原（1937→1954）",
+       "value": 17,
+       "highlight": false
+      },
+      {
+       "label": "八幡（1897→1917）",
+       "value": 20,
+       "highlight": true
+      },
+      {
+       "label": "旭川（1898→1922）",
+       "value": 24,
+       "highlight": false
+      }
+     ],
+     "annotations": [
+      {
+       "label": "共通点",
+       "text": "すべて決定が先",
+       "color": "yellow"
+      }
+     ]
+    },
+    "source_citation": "各市 市史・沿革／アジア歴史資料センター",
+    "source_ids": [
+     10,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "札幌市・旭川市・呉市・相模原市・北九州市 公式サイト（市史・沿革）",
+      "publisher_or_institution": "各市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     },
+     {
+      "title": "アジア歴史資料センター（JACAR）",
+      "publisher_or_institution": "国立公文書館",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://www.jacar.archives.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "城下町・小倉を追い抜いた官営工場の街",
+   "subtitle_lines": [
+    "ここまでの4つの街を、国が置くと決めた年と、",
+    "市になった年で重ねてみましょう。",
+    "呉は鎮守府の開庁から13年。",
+    "旭川は鉄道の開業から24年。",
+    "相模原は士官学校の移転から17年。",
+    "八幡は建設地の決定から20年。",
+    "重ねてみると——どの街も、",
+    "先に国の決定があり、",
+    "市はその後から追いかけていました。"
+   ]
+  },
+  {
+   "scene_id": "s32",
+   "chapter_no": 5,
+   "chapter_title": "第5の街 札幌市｜設計図が先に引かれた街",
+   "chapter_subtitle": "1869年。誰が最初の一本を引いたのか",
+   "item_index": 5,
+   "item_total": 5,
+   "item_label": "第5選 / 札幌市",
+   "story_beat": "clue",
+   "narration": "最後の第5の街は、北海道の札幌市です。空から見ると、道が南北と東西に、碁盤の目のように走っています。面積は約1121平方キロで、東京23区の約1.8倍。この街では、鉄道が来る前に、設計図が先に引かれていました。その最初の一本は、誰が引いたのでしょうか。",
+   "highlight_tokens": [
+    "札幌市",
+    "碁盤の目",
+    "約1.8倍",
+    "設計図"
+   ],
+   "visual_type": "map_aerial",
+   "visual_spec": {
+    "headline": "碁盤の目の街",
+    "callout_value": "約1.8倍",
+    "callout_label": "東京23区との面積比",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 43.062,
+     "lon": 141.35,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "札幌市中央区",
+       "prefecture": "北海道",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "札幌市中央区",
+       "show_label": true
+      }
+     ]
+    },
+    "markers": [
+     {
+      "name": "札幌駅",
+      "lat": 43.0687,
+      "lon": 141.3508,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 空中写真・面積調",
+    "source_ids": [
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "最後の第5の街は、北海道の札幌市です。",
+    "空から見ると、道が南北と東西に、",
+    "碁盤の目のように走っています。",
+    "面積は約1121平方キロで、東京23区の約1.8倍。",
+    "この街では、鉄道が来る前に、",
+    "設計図が先に引かれていました。",
+    "その最初の一本は、誰が引いたのでしょうか。"
+   ]
+  },
+  {
+   "scene_id": "s33",
+   "chapter_no": 5,
+   "chapter_title": "第5の街 札幌市｜設計図が先に引かれた街",
+   "story_beat": "episode",
+   "narration": "始まりは1866年です。幕府の命を受けた大友亀太郎が、この地に御手作場という開墾地を開き、用水路を掘りました。のちの創成川につながる、大友堀です。そして1869年、開拓使の判官、島義勇が札幌に入り、本府の建設に着手します。役所と街を、どこに、どう並べるか。その配置が描かれました。",
+   "highlight_tokens": [
+    "1866年",
+    "大友亀太郎",
+    "1869年",
+    "島義勇"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "1869年 本府建設へ",
+    "media_kind": "archive",
+    "image_query": "Sapporo map Meiji early Kaitakushi",
+    "image_caption": "明治初期の札幌市街図",
+    "document_meta": {
+     "title": "明治初期 札幌市街図",
+     "publisher": "開拓使",
+     "year": "1870年代",
+     "document_type": "old_map"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 43.062,
+     "lon": 141.354,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "札幌市 市史・沿革／国立国会図書館デジタルコレクション",
+    "source_ids": [
+     10,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "札幌市・旭川市・呉市・相模原市・北九州市 公式サイト（市史・沿革）",
+      "publisher_or_institution": "各市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     },
+     {
+      "title": "国立国会図書館デジタルコレクション",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1869年。誰が最初の一本を引いたのか",
+   "subtitle_lines": [
+    "始まりは1866年です。",
+    "幕府の命を受けた大友亀太郎が、",
+    "この地に御手作場という開墾地を開き、",
+    "用水路を掘りました。",
+    "のちの創成川につながる、大友堀です。",
+    "そして1869年、開拓使の判官、",
+    "島義勇が札幌に入り、本府の建設に着手します。",
+    "役所と街を、どこに、どう並べるか。",
+    "その配置が描かれました。"
+   ]
+  },
+  {
+   "scene_id": "s34",
+   "chapter_no": 5,
+   "chapter_title": "第5の街 札幌市｜設計図が先に引かれた街",
+   "story_beat": "evidence",
+   "narration": "1871年、建設は岩村通俊のもとで本格化します。札幌市の資料によると、大通は火事の広がりを防ぐ火防線として設けられ、幅は約105メートル、58間です。この大通が北と南を、創成川が東と西を分ける基準線になりました。南1条西3丁目という住所は、150年前の線から数えた番地なのです。",
+   "highlight_tokens": [
+    "1871年",
+    "火防線",
+    "約105メートル",
+    "基準線"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "住所の基準は150年前",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 43.0597,
+     "lon": 141.35,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "literature_card": {
+     "source_title": "札幌のまちの成り立ち（市史・沿革）",
+     "author_or_institution": "札幌市",
+     "publication_year": "現行",
+     "accessed_year": "2026",
+     "source_category": "local_history",
+     "display_style": "paper_excerpt",
+     "excerpt_quote": "大通は火防線として設けられた幅約105m（58間）の空間で、大通が南北、創成川が東西を分ける住所表示の基準線となっている。",
+     "highlight_phrases": [
+      "火防線",
+      "約105m",
+      "基準線"
+     ],
+     "key_points": [
+      "1871年 岩村通俊のもとで建設",
+      "南北＝大通／東西＝創成川"
+     ],
+     "commentary_focus": "線が先、住所は後",
+     "citation_text": "札幌市 公式サイト「市史・沿革」",
+     "source_url": "https://www.city.sapporo.jp/",
+     "page_or_section": "まちの成り立ち（要旨）"
+    },
+    "source_citation": "札幌市 市史・沿革",
+    "source_ids": [
+     10
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "札幌市・旭川市・呉市・相模原市・北九州市 公式サイト（市史・沿革）",
+      "publisher_or_institution": "各市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1869年。誰が最初の一本を引いたのか",
+   "subtitle_lines": [
+    "1871年、建設は岩村通俊のもとで本格化します。",
+    "札幌市の資料によると、",
+    "大通は火事の広がりを防ぐ火防線として設けられ、",
+    "幅は約105メートル、58間です。",
+    "この大通が北と南を、",
+    "創成川が東と西を分ける基準線になりました。",
+    "南1条西3丁目という住所は、",
+    "150年前の線から数えた番地なのです。"
+   ]
+  },
+  {
+   "scene_id": "s35",
+   "chapter_no": 5,
+   "chapter_title": "第5の街 札幌市｜設計図が先に引かれた街",
+   "story_beat": "payoff",
+   "narration": "ここで、相模原を思い出してください。鉄道が通ってから、台地が大きく動き出すまで29年かかりました。札幌は逆です。手宮から札幌への鉄道が開通したのは1880年。本府の建設着手から、11年後のことです。街の線が先にあり、鉄道は後からやってきました。",
+   "highlight_tokens": [
+    "29年",
+    "1880年",
+    "11年後",
+    "街の線が先"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "線が先、鉄道は後",
+    "callout_value": "11年",
+    "callout_label": "本府着手→鉄道開通",
+    "map_style": "std",
+    "map_view": {
+     "lat": 43.062,
+     "lon": 141.35,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "routes": [
+     {
+      "label": "大通（南北の基準）",
+      "kind": "road",
+      "mode_label": "基準線",
+      "waypoints": [
+       {
+        "lat": 43.0597,
+        "lon": 141.3565
+       },
+       {
+        "lat": 43.0597,
+        "lon": 141.339
+       }
+      ]
+     },
+     {
+      "label": "創成川（東西の基準）",
+      "kind": "river",
+      "mode_label": "基準線",
+      "osm_query_name": "創成川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 43.075,
+        "lon": 141.3562
+       },
+       {
+        "lat": 43.0597,
+        "lon": 141.3563
+       },
+       {
+        "lat": 43.048,
+        "lon": 141.3565
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "札幌駅",
+      "lat": 43.0687,
+      "lon": 141.3508,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "札幌市 市史・沿革／国土地理院 地理院地図",
+    "source_ids": [
+     10,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "札幌市・旭川市・呉市・相模原市・北九州市 公式サイト（市史・沿革）",
+      "publisher_or_institution": "各市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     },
+     {
+      "title": "地理院地図／地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1869年。誰が最初の一本を引いたのか",
+   "subtitle_lines": [
+    "ここで、相模原を思い出してください。",
+    "鉄道が通ってから、",
+    "台地が大きく動き出すまで29年かかりました。",
+    "札幌は逆です。",
+    "手宮から札幌への鉄道が開通したのは1880年。",
+    "本府の建設着手から、11年後のことです。",
+    "街の線が先にあり、鉄道は後からやってきました。"
+   ]
+  },
+  {
+   "scene_id": "s36",
+   "chapter_no": 5,
+   "chapter_title": "第5の街 札幌市｜設計図が先に引かれた街",
+   "story_beat": "payoff",
+   "narration": "地形も比べておきます。第1の街の呉は、山が海に迫る入り江でした。札幌の中心部は、豊平川がつくった、平らな扇状地の上にあります。まっすぐな線を一気に引ける土地です。平地の少ない呉と、平らな札幌。正反対の地形でも、どちらも大きな街になりました。地形は街の形を左右しても、街が生まれるかどうかまでは決めていませんでした。",
+   "highlight_tokens": [
+    "呉",
+    "扇状地",
+    "正反対の地形"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "平らな扇状地の上",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 43.05,
+     "lon": 141.36,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "大通公園",
+      "lat": 43.0597,
+      "lon": 141.348,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土地理院 色別標高図",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1869年。誰が最初の一本を引いたのか",
+   "subtitle_lines": [
+    "地形も比べておきます。",
+    "第1の街の呉は、山が海に迫る入り江でした。",
+    "札幌の中心部は、豊平川がつくった、",
+    "平らな扇状地の上にあります。",
+    "まっすぐな線を一気に引ける土地です。",
+    "平地の少ない呉と、平らな札幌。",
+    "正反対の地形でも、どちらも大きな街になりました。",
+    "地形は街の形を左右しても、",
+    "街が生まれるかどうかまでは決めていませんでした。"
+   ]
+  },
+  {
+   "scene_id": "s37",
+   "chapter_no": 5,
+   "chapter_title": "第5の街 札幌市｜設計図が先に引かれた街",
+   "story_beat": "payoff",
+   "narration": "冒頭の物差しを思い出してください。国が立地を決めた年が、資料で特定できること。5つの年を並べます。札幌は1869年。呉は1889年。八幡は1897年。旭川は鉄道が届いた1898年。相模原は1937年。都市の誕生日は、地形の恵みではなく、国が置くと決めた年として、記録に残っていました。",
+   "highlight_tokens": [
+    "1869年",
+    "1889年",
+    "1897年",
+    "1898年",
+    "1937年"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "5つの街の誕生日",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 37.5,
+     "lon": 136.5,
+     "zoom": 5,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "timeline_events": [
+     {
+      "year": "1869",
+      "title": "札幌 本府着手",
+      "detail": "開拓使・島義勇",
+      "highlight": true
+     },
+     {
+      "year": "1889",
+      "title": "呉 鎮守府開庁",
+      "detail": "7月1日",
+      "highlight": false
+     },
+     {
+      "year": "1897",
+      "title": "八幡 建設地決定",
+      "detail": "官営製鐵所",
+      "highlight": false
+     },
+     {
+      "year": "1898",
+      "title": "旭川 駅開業",
+      "detail": "上川線",
+      "highlight": false
+     },
+     {
+      "year": "1937",
+      "title": "相模原 士官学校",
+      "detail": "市ヶ谷から移転",
+      "highlight": false
+     }
+    ],
+    "source_citation": "各市 市史・沿革／アジア歴史資料センター",
+    "source_ids": [
+     10,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "札幌市・旭川市・呉市・相模原市・北九州市 公式サイト（市史・沿革）",
+      "publisher_or_institution": "各市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     },
+     {
+      "title": "アジア歴史資料センター（JACAR）",
+      "publisher_or_institution": "国立公文書館",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://www.jacar.archives.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1869年。誰が最初の一本を引いたのか",
+   "subtitle_lines": [
+    "冒頭の物差しを思い出してください。",
+    "国が立地を決めた年が、資料で特定できること。",
+    "5つの年を並べます。",
+    "札幌は1869年。",
+    "呉は1889年。",
+    "八幡は1897年。",
+    "旭川は鉄道が届いた1898年。",
+    "相模原は1937年。",
+    "都市の誕生日は、地形の恵みではなく、",
+    "国が置くと決めた年として、",
+    "記録に残っていました。"
+   ]
+  },
+  {
+   "scene_id": "s38",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "chapter_subtitle": "決定の年は、いまも足元に",
+   "story_beat": "viewer_question",
+   "narration": "5つの街では、その年に引かれた線が、いまも歩いて確かめられます。札幌の大通、呉の造船所の岸壁、旭川の駐屯地、相模原の補給廠の塀、八幡の高炉の跡。あなたの街の駅前で、一番まっすぐすぎる道は、いつ誰が引いた線でしょうか。古い地図と重ねて、コメントで教えてください。",
+   "highlight_tokens": [
+    "大通",
+    "まっすぐすぎる道",
+    "古い地図"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "いつ誰が引いた線？",
+    "media_kind": "photo",
+    "image_query": "Odori Park Sapporo aerial view straight avenue",
+    "image_caption": "札幌・大通公園",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 43.0597,
+     "lon": 141.348,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "札幌市 市史・沿革／今昔マップ on the web",
+    "source_ids": [
+     10,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "札幌市・旭川市・呉市・相模原市・北九州市 公式サイト（市史・沿革）",
+      "publisher_or_institution": "各市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.sapporo.jp/"
+     },
+     {
+      "title": "今昔マップ on the web",
+      "publisher_or_institution": "埼玉大学教育学部 谷謙二",
+      "year": "現行",
+      "category": "historical_map",
+      "url": "https://ktgis.net/kjmapw/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "5つの街では、その年に引かれた線が、",
+    "いまも歩いて確かめられます。",
+    "札幌の大通、呉の造船所の岸壁、旭川の駐屯地、",
+    "相模原の補給廠の塀、八幡の高炉の跡。",
+    "あなたの街の駅前で、一番まっすぐすぎる道は、",
+    "いつ誰が引いた線でしょうか。",
+    "古い地図と重ねて、コメントで教えてください。"
+   ]
+  },
+  {
+   "scene_id": "s39",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "story_beat": "conclusion",
+   "narration": "江戸時代に城下町も宿場もなかった場所が、大きな街になった理由。それは地形の恵みより先に、国がここに置くと決めた年があったからでした。そして街の形は、住所や駅や敷地の境界として、いまも足元に残っています。地図と歴史を重ねてみると、身近な街の姿もまた違って見えてくるかもしれません。",
+   "highlight_tokens": [
+    "国がここに置くと決めた年",
+    "足元に残っています"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "決定の年が街を生んだ",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 37,
+     "lon": 137.5,
+     "zoom": 6,
+     "pitch": 45,
+     "bearing_start": 25,
+     "bearing_end": -10,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "札幌",
+      "lat": 43.0621,
+      "lon": 141.3544,
+      "kind": "city"
+     },
+     {
+      "name": "旭川",
+      "lat": 43.7706,
+      "lon": 142.365,
+      "kind": "city"
+     },
+     {
+      "name": "相模原",
+      "lat": 35.5714,
+      "lon": 139.3734,
+      "kind": "city"
+     },
+     {
+      "name": "呉",
+      "lat": 34.2491,
+      "lon": 132.5658,
+      "kind": "city"
+     },
+     {
+      "name": "八幡",
+      "lat": 33.868,
+      "lon": 130.811,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土地理院 地理院地図／総務省統計局 令和2年国勢調査",
+    "source_ids": [
+     2,
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     },
+     {
+      "title": "令和2年国勢調査",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "決定の年は、いまも足元に",
+   "subtitle_lines": [
+    "江戸時代に城下町も宿場もなかった場所が、",
+    "大きな街になった理由。",
+    "それは地形の恵みより先に、",
+    "国がここに置くと決めた年があったからでした。",
+    "そして街の形は、住所や駅や敷地の境界として、",
+    "いまも足元に残っています。",
+    "地図と歴史を重ねてみると、",
+    "身近な街の姿もまた違って見えてくるかもしれません。"
+   ]
+  }
+ ]
+}

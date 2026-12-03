@@ -1,0 +1,122 @@
+{
+ "variant_id": "v1",
+ "concept": "map_focus",
+ "rationale": "利根川を渡っても埼玉県という場所の特殊さを、加須市の赤塗りと黄矢印で0.5秒で伝える逆説フック。",
+ "top_hook": "利根川を渡っても",
+ "bottom_impact": "まだ埼玉県のまま",
+ "emphasis_word": "埼玉県",
+ "badge_text": "県境の謎",
+ "question_mark_accent": false,
+ "selected_scene_id": "s13",
+ "visual_style": "illustrated_map",
+ "color_scheme": "yellow_red",
+ "map_callout": "加須市北川辺",
+ "text_layout": "outlined",
+ "illustration_elements": {
+  "motif": "region_highlight",
+  "highlight_region_name": "加須市",
+  "pointer_arrow": true,
+  "neighbor_labels": [
+   "五霞町",
+   "野田市",
+   "取手市"
+  ]
+ },
+ "variants": [
+  {
+   "variant_id": "v1",
+   "concept": "map_focus",
+   "rationale": "利根川を渡っても埼玉県という場所の特殊さを、加須市の赤塗りと黄矢印で0.5秒で伝える逆説フック。",
+   "top_hook": "利根川を渡っても",
+   "bottom_impact": "まだ埼玉県のまま",
+   "emphasis_word": "埼玉県",
+   "badge_text": "県境の謎",
+   "question_mark_accent": false,
+   "selected_scene_id": "s13",
+   "visual_style": "illustrated_map",
+   "color_scheme": "yellow_red",
+   "map_callout": "加須市北川辺",
+   "text_layout": "outlined",
+   "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "加須市",
+    "pointer_arrow": true,
+    "neighbor_labels": [
+     "五霞町",
+     "野田市",
+     "取手市"
+    ]
+   }
+  },
+  {
+   "variant_id": "v2",
+   "concept": "illustration_compare",
+   "rationale": "東遷完成から県境確定までの221年と、確定から改修までの25年という時間差を、大小の建物イラストと数字タグで対比させる。",
+   "top_hook": "川が動いた時間差",
+   "bottom_impact": "221年と25年",
+   "emphasis_word": "221年",
+   "badge_text": "221年",
+   "question_mark_accent": false,
+   "selected_scene_id": "s11",
+   "visual_style": "illustrated_compare",
+   "color_scheme": "gold_white",
+   "map_callout": "利根川中流",
+   "text_layout": "outlined",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "加須市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "野田市"
+    ],
+    "compare_items": [
+     {
+      "label": "野田市",
+      "tag_text": "221年",
+      "scale": "large",
+      "icon": "building",
+      "position": "left",
+      "highlight": true,
+      "lat": 36.02,
+      "lon": 139.75
+     },
+     {
+      "label": "加須市",
+      "tag_text": "25年",
+      "scale": "small",
+      "icon": "house",
+      "position": "right",
+      "highlight": false,
+      "lat": 36.13,
+      "lon": 139.6
+     }
+    ]
+   }
+  },
+  {
+   "variant_id": "v3",
+   "concept": "hook_banner",
+   "rationale": "県境は川の真ん中という常識への問いと、100mという独自の物差しの数字を白赤2段バナーでぶつけ、一覧での衝撃を最大化する。",
+   "top_hook": "県境は川の真ん中？",
+   "bottom_impact": "100mずれ",
+   "emphasis_word": "100m",
+   "badge_text": "100m",
+   "question_mark_accent": true,
+   "selected_scene_id": "s05",
+   "visual_style": "banner_impact",
+   "color_scheme": "yellow_red",
+   "map_callout": "利根川中流",
+   "text_layout": "banner",
+   "illustration_elements": {
+    "motif": "bullseye_pins",
+    "highlight_region_name": "加須市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "五霞町",
+     "取手市"
+    ]
+   }
+  }
+ ],
+ "recommended_index": 0
+}

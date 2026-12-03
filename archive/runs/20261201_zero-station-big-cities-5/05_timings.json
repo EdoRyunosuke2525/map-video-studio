@@ -1,0 +1,3476 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech",
+ "total_duration_sec": 904.467,
+ "total_frames": 27134,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "s01_cold_open",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/s01_cold_open.wav",
+   "audio_duration_sec": 24.345,
+   "scene_duration_sec": 25.9,
+   "start_frame": 0,
+   "duration_frames": 777,
+   "subtitle_chunks": [
+    {
+     "text": "東京都心から電車で約1時間の神奈川県綾瀬市。",
+     "start_frame": 30,
+     "end_frame": 162,
+     "highlight_tokens": [
+      "約8万4000人",
+      "綾瀬市",
+      "東海道新幹線",
+      "駅がゼロ",
+      "5つ"
+     ]
+    },
+    {
+     "text": "ここには約8万4000人が暮らし、",
+     "start_frame": 162,
+     "end_frame": 247,
+     "highlight_tokens": [
+      "約8万4000人",
+      "綾瀬市",
+      "東海道新幹線",
+      "駅がゼロ",
+      "5つ"
+     ]
+    },
+    {
+     "text": "東海道新幹線まで市内を通過しているのに、",
+     "start_frame": 247,
+     "end_frame": 340,
+     "highlight_tokens": [
+      "約8万4000人",
+      "綾瀬市",
+      "東海道新幹線",
+      "駅がゼロ",
+      "5つ"
+     ]
+    },
+    {
+     "text": "市民が乗れる駅が1つもありません。",
+     "start_frame": 340,
+     "end_frame": 427,
+     "highlight_tokens": [
+      "約8万4000人",
+      "綾瀬市",
+      "東海道新幹線",
+      "駅がゼロ",
+      "5つ"
+     ]
+    },
+    {
+     "text": "実は日本全国を見渡すと、",
+     "start_frame": 427,
+     "end_frame": 493,
+     "highlight_tokens": [
+      "約8万4000人",
+      "綾瀬市",
+      "東海道新幹線",
+      "駅がゼロ",
+      "5つ"
+     ]
+    },
+    {
+     "text": "人口8万から14万人規模の",
+     "start_frame": 493,
+     "end_frame": 572,
+     "highlight_tokens": [
+      "約8万4000人",
+      "綾瀬市",
+      "東海道新幹線",
+      "駅がゼロ",
+      "5つ"
+     ]
+    },
+    {
+     "text": "「駅ゼロ都市」が5つも存在します。",
+     "start_frame": 572,
+     "end_frame": 661,
+     "highlight_tokens": [
+      "約8万4000人",
+      "綾瀬市",
+      "東海道新幹線",
+      "駅がゼロ",
+      "5つ"
+     ]
+    },
+    {
+     "text": "なぜ、これほど大きな街に駅がないのでしょうか。",
+     "start_frame": 661,
+     "end_frame": 767,
+     "highlight_tokens": [
+      "約8万4000人",
+      "綾瀬市",
+      "東海道新幹線",
+      "駅がゼロ",
+      "5つ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s02_yardstick",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s02_yardstick.wav",
+   "audio_duration_sec": 23.452,
+   "scene_duration_sec": 24.0,
+   "start_frame": 777,
+   "duration_frames": 720,
+   "subtitle_chunks": [
+    {
+     "text": "この回では、2020年国勢調査で人口8万人以上、",
+     "start_frame": 0,
+     "end_frame": 141,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "8万人以上",
+      "旅客駅がゼロ",
+      "3つの手がかり"
+     ]
+    },
+    {
+     "text": "かつ一般旅客が乗降できる鉄道駅が",
+     "start_frame": 141,
+     "end_frame": 223,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "8万人以上",
+      "旅客駅がゼロ",
+      "3つの手がかり"
+     ]
+    },
+    {
+     "text": "ゼロの市を物差しにします。",
+     "start_frame": 223,
+     "end_frame": 293,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "8万人以上",
+      "旅客駅がゼロ",
+      "3つの手がかり"
+     ]
+    },
+    {
+     "text": "戦前に走っていた線路が消えた街。",
+     "start_frame": 293,
+     "end_frame": 387,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "8万人以上",
+      "旅客駅がゼロ",
+      "3つの手がかり"
+     ]
+    },
+    {
+     "text": "駅名はあるのに乗れない街。",
+     "start_frame": 387,
+     "end_frame": 464,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "8万人以上",
+      "旅客駅がゼロ",
+      "3つの手がかり"
+     ]
+    },
+    {
+     "text": "そして、5都市を地図に重ねて浮かび上が",
+     "start_frame": 464,
+     "end_frame": 555,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "8万人以上",
+      "旅客駅がゼロ",
+      "3つの手がかり"
+     ]
+    },
+    {
+     "text": "る共通の空白地帯とは何か。",
+     "start_frame": 555,
+     "end_frame": 637,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "8万人以上",
+      "旅客駅がゼロ",
+      "3つの手がかり"
+     ]
+    },
+    {
+     "text": "3つの手がかりをたどります。",
+     "start_frame": 637,
+     "end_frame": 710,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "8万人以上",
+      "旅客駅がゼロ",
+      "3つの手がかり"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s03_misconception",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s03_misconception.wav",
+   "audio_duration_sec": 23.405,
+   "scene_duration_sec": 23.967,
+   "start_frame": 1497,
+   "duration_frames": 719,
+   "subtitle_chunks": [
+    {
+     "text": "駅がない街と聞くと、",
+     "start_frame": 0,
+     "end_frame": 50,
+     "highlight_tokens": [
+      "人口14万2394人",
+      "沖縄市",
+      "綾瀬市",
+      "神栖市"
+     ]
+    },
+    {
+     "text": "山奥の過疎地や小さな離島を思い浮かべますよね。",
+     "start_frame": 50,
+     "end_frame": 165,
+     "highlight_tokens": [
+      "人口14万2394人",
+      "沖縄市",
+      "綾瀬市",
+      "神栖市"
+     ]
+    },
+    {
+     "text": "でも、",
+     "start_frame": 165,
+     "end_frame": 186,
+     "highlight_tokens": [
+      "人口14万2394人",
+      "沖縄市",
+      "綾瀬市",
+      "神栖市"
+     ]
+    },
+    {
+     "text": "地図と人口データを重ねるとそれでは説明がつきません。",
+     "start_frame": 186,
+     "end_frame": 306,
+     "highlight_tokens": [
+      "人口14万2394人",
+      "沖縄市",
+      "綾瀬市",
+      "神栖市"
+     ]
+    },
+    {
+     "text": "沖縄第2の都市で",
+     "start_frame": 306,
+     "end_frame": 350,
+     "highlight_tokens": [
+      "人口14万2394人",
+      "沖縄市",
+      "綾瀬市",
+      "神栖市"
+     ]
+    },
+    {
+     "text": "ある人口14万2394人の沖縄市をはじめ、",
+     "start_frame": 350,
+     "end_frame": 464,
+     "highlight_tokens": [
+      "人口14万2394人",
+      "沖縄市",
+      "綾瀬市",
+      "神栖市"
+     ]
+    },
+    {
+     "text": "首都圏の綾瀬市や茨城県の神栖市まで並ぶのです。",
+     "start_frame": 464,
+     "end_frame": 595,
+     "highlight_tokens": [
+      "人口14万2394人",
+      "沖縄市",
+      "綾瀬市",
+      "神栖市"
+     ]
+    },
+    {
+     "text": "まずは、戦前は線路があった街から見ていきましょう。",
+     "start_frame": 595,
+     "end_frame": 709,
+     "highlight_tokens": [
+      "人口14万2394人",
+      "沖縄市",
+      "綾瀬市",
+      "神栖市"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s04_ginowan_overview",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s04_ginowan_overview.wav",
+   "audio_duration_sec": 23.184,
+   "scene_duration_sec": 26.533,
+   "start_frame": 2216,
+   "duration_frames": 796,
+   "subtitle_chunks": [
+    {
+     "text": "第1選は沖縄県宜野湾市です。",
+     "start_frame": 84,
+     "end_frame": 175,
+     "highlight_tokens": [
+      "宜野湾市",
+      "10万125人",
+      "西海岸"
+     ]
+    },
+    {
+     "text": "2020年の人口は10万125人。",
+     "start_frame": 175,
+     "end_frame": 295,
+     "highlight_tokens": [
+      "宜野湾市",
+      "10万125人",
+      "西海岸"
+     ]
+    },
+    {
+     "text": "10万人を超える大都市ですが、",
+     "start_frame": 295,
+     "end_frame": 364,
+     "highlight_tokens": [
+      "宜野湾市",
+      "10万125人",
+      "西海岸"
+     ]
+    },
+    {
+     "text": "市内に旅客鉄道の駅は1つもありません。",
+     "start_frame": 364,
+     "end_frame": 468,
+     "highlight_tokens": [
+      "宜野湾市",
+      "10万125人",
+      "西海岸"
+     ]
+    },
+    {
+     "text": "地形図を見ると、東シナ海に面した西海岸側には",
+     "start_frame": 468,
+     "end_frame": 582,
+     "highlight_tokens": [
+      "宜野湾市",
+      "10万125人",
+      "西海岸"
+     ]
+    },
+    {
+     "text": "なだらかな平地が広がっています。",
+     "start_frame": 582,
+     "end_frame": 663,
+     "highlight_tokens": [
+      "宜野湾市",
+      "10万125人",
+      "西海岸"
+     ]
+    },
+    {
+     "text": "では、なぜ平地があるのに駅が存在しないのでしょうか。",
+     "start_frame": 663,
+     "end_frame": 786,
+     "highlight_tokens": [
+      "宜野湾市",
+      "10万125人",
+      "西海岸"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s05_ginowan_kadena_line",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s05_ginowan_kadena_line.wav",
+   "audio_duration_sec": 25.75,
+   "scene_duration_sec": 26.3,
+   "start_frame": 3012,
+   "duration_frames": 789,
+   "subtitle_chunks": [
+    {
+     "text": "実は戦前、この街には鉄道が走っていました。",
+     "start_frame": 0,
+     "end_frame": 125,
+     "highlight_tokens": [
+      "1922年3月28日",
+      "嘉手納線",
+      "大謝名",
+      "真志喜"
+     ]
+    },
+    {
+     "text": "1922年3月28日、",
+     "start_frame": 125,
+     "end_frame": 208,
+     "highlight_tokens": [
+      "1922年3月28日",
+      "嘉手納線",
+      "大謝名",
+      "真志喜"
+     ]
+    },
+    {
+     "text": "沖縄県営鉄道の嘉手納線が開業したのです。",
+     "start_frame": 208,
+     "end_frame": 341,
+     "highlight_tokens": [
+      "1922年3月28日",
+      "嘉手納線",
+      "大謝名",
+      "真志喜"
+     ]
+    },
+    {
+     "text": "那覇側の古波蔵から嘉手納まで約22.4キロを結び、",
+     "start_frame": 341,
+     "end_frame": 463,
+     "highlight_tokens": [
+      "1922年3月28日",
+      "嘉手納線",
+      "大謝名",
+      "真志喜"
+     ]
+    },
+    {
+     "text": "現在の宜野湾市西海岸にある大謝名や真志喜、",
+     "start_frame": 463,
+     "end_frame": 570,
+     "highlight_tokens": [
+      "1922年3月28日",
+      "嘉手納線",
+      "大謝名",
+      "真志喜"
+     ]
+    },
+    {
+     "text": "大山を蒸気機関車が走っていました。",
+     "start_frame": 570,
+     "end_frame": 666,
+     "highlight_tokens": [
+      "1922年3月28日",
+      "嘉手納線",
+      "大謝名",
+      "真志喜"
+     ]
+    },
+    {
+     "text": "駅がないのは、線路が引けなかったからではありません。",
+     "start_frame": 666,
+     "end_frame": 779,
+     "highlight_tokens": [
+      "1922年3月28日",
+      "嘉手納線",
+      "大謝名",
+      "真志喜"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s06_ginowan_stats_quote",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s06_ginowan_stats_quote.wav",
+   "audio_duration_sec": 26.377,
+   "scene_duration_sec": 26.933,
+   "start_frame": 3801,
+   "duration_frames": 808,
+   "subtitle_chunks": [
+    {
+     "text": "当時の鉄道省の統計資料を確かめると、",
+     "start_frame": 0,
+     "end_frame": 94,
+     "highlight_tokens": [
+      "軌間762ミリ",
+      "1945年3月",
+      "沖縄戦"
+     ]
+    },
+    {
+     "text": "嘉手納線は線路の幅が762ミリの軽便鉄道として、",
+     "start_frame": 94,
+     "end_frame": 228,
+     "highlight_tokens": [
+      "軌間762ミリ",
+      "1945年3月",
+      "沖縄戦"
+     ]
+    },
+    {
+     "text": "中部と那覇を結ぶ生活路線でした。",
+     "start_frame": 228,
+     "end_frame": 322,
+     "highlight_tokens": [
+      "軌間762ミリ",
+      "1945年3月",
+      "沖縄戦"
+     ]
+    },
+    {
+     "text": "ところが1945年3月に運行を停止。",
+     "start_frame": 322,
+     "end_frame": 450,
+     "highlight_tokens": [
+      "軌間762ミリ",
+      "1945年3月",
+      "沖縄戦"
+     ]
+    },
+    {
+     "text": "沖縄戦で線路も車両も破壊され、",
+     "start_frame": 450,
+     "end_frame": 533,
+     "highlight_tokens": [
+      "軌間762ミリ",
+      "1945年3月",
+      "沖縄戦"
+     ]
+    },
+    {
+     "text": "戦後も二度と復旧することはありませんでした。",
+     "start_frame": 533,
+     "end_frame": 638,
+     "highlight_tokens": [
+      "軌間762ミリ",
+      "1945年3月",
+      "沖縄戦"
+     ]
+    },
+    {
+     "text": "なぜ再建されなかったのか、",
+     "start_frame": 638,
+     "end_frame": 696,
+     "highlight_tokens": [
+      "軌間762ミリ",
+      "1945年3月",
+      "沖縄戦"
+     ]
+    },
+    {
+     "text": "答えは空から見ると一目でわかります。",
+     "start_frame": 696,
+     "end_frame": 798,
+     "highlight_tokens": [
+      "軌間762ミリ",
+      "1945年3月",
+      "沖縄戦"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s07_ginowan_futenma",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s07_ginowan_futenma.wav",
+   "audio_duration_sec": 24.38,
+   "scene_duration_sec": 24.933,
+   "start_frame": 4609,
+   "duration_frames": 748,
+   "subtitle_chunks": [
+    {
+     "text": "空中写真を見ると、",
+     "start_frame": 0,
+     "end_frame": 54,
+     "highlight_tokens": [
+      "普天間飛行場",
+      "約475.9ヘクタール",
+      "東京ドーム約100個分",
+      "約29.4％"
+     ]
+    },
+    {
+     "text": "街のど真ん中に巨大な空白が広がっています。",
+     "start_frame": 54,
+     "end_frame": 168,
+     "highlight_tokens": [
+      "普天間飛行場",
+      "約475.9ヘクタール",
+      "東京ドーム約100個分",
+      "約29.4％"
+     ]
+    },
+    {
+     "text": "普天間飛行場です。",
+     "start_frame": 168,
+     "end_frame": 228,
+     "highlight_tokens": [
+      "普天間飛行場",
+      "約475.9ヘクタール",
+      "東京ドーム約100個分",
+      "約29.4％"
+     ]
+    },
+    {
+     "text": "その面積は約475.9ヘクタール。",
+     "start_frame": 228,
+     "end_frame": 355,
+     "highlight_tokens": [
+      "普天間飛行場",
+      "約475.9ヘクタール",
+      "東京ドーム約100個分",
+      "約29.4％"
+     ]
+    },
+    {
+     "text": "東京ドームおよそ100個分にあたり、",
+     "start_frame": 355,
+     "end_frame": 427,
+     "highlight_tokens": [
+      "普天間飛行場",
+      "約475.9ヘクタール",
+      "東京ドーム約100個分",
+      "約29.4％"
+     ]
+    },
+    {
+     "text": "市域の約4分の1を占めます。",
+     "start_frame": 427,
+     "end_frame": 510,
+     "highlight_tokens": [
+      "普天間飛行場",
+      "約475.9ヘクタール",
+      "東京ドーム約100個分",
+      "約29.4％"
+     ]
+    },
+    {
+     "text": "さらにキャンプ瑞慶覧などを含めると、",
+     "start_frame": 510,
+     "end_frame": 584,
+     "highlight_tokens": [
+      "普天間飛行場",
+      "約475.9ヘクタール",
+      "東京ドーム約100個分",
+      "約29.4％"
+     ]
+    },
+    {
+     "text": "市総面積の約29.4％が米軍施設となっているのです。",
+     "start_frame": 584,
+     "end_frame": 738,
+     "highlight_tokens": [
+      "普天間飛行場",
+      "約475.9ヘクタール",
+      "東京ドーム約100個分",
+      "約29.4％"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s08_ginowan_roads",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s08_ginowan_roads.wav",
+   "audio_duration_sec": 20.791,
+   "scene_duration_sec": 21.333,
+   "start_frame": 5357,
+   "duration_frames": 640,
+   "subtitle_chunks": [
+    {
+     "text": "戦後、米軍統治下で道路網の整備が優先され、",
+     "start_frame": 0,
+     "end_frame": 116,
+     "highlight_tokens": [
+      "国道58号",
+      "国道330号",
+      "自動車とバス"
+     ]
+    },
+    {
+     "text": "宜野湾市は西海岸の国道58号と内陸側の",
+     "start_frame": 116,
+     "end_frame": 233,
+     "highlight_tokens": [
+      "国道58号",
+      "国道330号",
+      "自動車とバス"
+     ]
+    },
+    {
+     "text": "国道330号が南北を貫く街へと変わりました。",
+     "start_frame": 233,
+     "end_frame": 361,
+     "highlight_tokens": [
+      "国道58号",
+      "国道330号",
+      "自動車とバス"
+     ]
+    },
+    {
+     "text": "基地を迂回しながら自動車とバスで",
+     "start_frame": 361,
+     "end_frame": 431,
+     "highlight_tokens": [
+      "国道58号",
+      "国道330号",
+      "自動車とバス"
+     ]
+    },
+    {
+     "text": "移動する都市構造が固定化された結果、",
+     "start_frame": 431,
+     "end_frame": 521,
+     "highlight_tokens": [
+      "国道58号",
+      "国道330号",
+      "自動車とバス"
+     ]
+    },
+    {
+     "text": "戦前の線路跡に再び駅が戻ることはなかったのです。",
+     "start_frame": 521,
+     "end_frame": 630,
+     "highlight_tokens": [
+      "国道58号",
+      "国道330号",
+      "自動車とバス"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s09_ginowan_bridge",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s09_ginowan_bridge.wav",
+   "audio_duration_sec": 19.294,
+   "scene_duration_sec": 19.833,
+   "start_frame": 5997,
+   "duration_frames": 595,
+   "subtitle_chunks": [
+    {
+     "text": "戦前の鉄道が消えた西海岸に対し、",
+     "start_frame": 0,
+     "end_frame": 91,
+     "highlight_tokens": [
+      "東海岸側",
+      "2つの市と2つの町",
+      "12万都市"
+     ]
+    },
+    {
+     "text": "沖縄本島の東海岸側にはそもそも",
+     "start_frame": 91,
+     "end_frame": 165,
+     "highlight_tokens": [
+      "東海岸側",
+      "2つの市と2つの町",
+      "12万都市"
+     ]
+    },
+    {
+     "text": "線路が一度も引かれませんでした。",
+     "start_frame": 165,
+     "end_frame": 254,
+     "highlight_tokens": [
+      "東海岸側",
+      "2つの市と2つの町",
+      "12万都市"
+     ]
+    },
+    {
+     "text": "それでも今、",
+     "start_frame": 254,
+     "end_frame": 289,
+     "highlight_tokens": [
+      "東海岸側",
+      "2つの市と2つの町",
+      "12万都市"
+     ]
+    },
+    {
+     "text": "そこには12万人以上が暮らす大きな街があります。",
+     "start_frame": 289,
+     "end_frame": 414,
+     "highlight_tokens": [
+      "東海岸側",
+      "2つの市と2つの町",
+      "12万都市"
+     ]
+    },
+    {
+     "text": "次の街は、",
+     "start_frame": 414,
+     "end_frame": 441,
+     "highlight_tokens": [
+      "東海岸側",
+      "2つの市と2つの町",
+      "12万都市"
+     ]
+    },
+    {
+     "text": "2つの市と2つの町が合併して生まれた12万都市です。",
+     "start_frame": 441,
+     "end_frame": 585,
+     "highlight_tokens": [
+      "東海岸側",
+      "2つの市と2つの町",
+      "12万都市"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s10_uruma_overview",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s10_uruma_overview.wav",
+   "audio_duration_sec": 28.874,
+   "scene_duration_sec": 32.233,
+   "start_frame": 6592,
+   "duration_frames": 967,
+   "subtitle_chunks": [
+    {
+     "text": "第2選は沖縄県うるま市です。",
+     "start_frame": 84,
+     "end_frame": 172,
+     "highlight_tokens": [
+      "うるま市",
+      "12万2663人",
+      "2005年4月1日",
+      "2市2町"
+     ]
+    },
+    {
+     "text": "2020年の人口は12万2663人。",
+     "start_frame": 172,
+     "end_frame": 316,
+     "highlight_tokens": [
+      "うるま市",
+      "12万2663人",
+      "2005年4月1日",
+      "2市2町"
+     ]
+    },
+    {
+     "text": "市内に旅客鉄道の駅はありません。",
+     "start_frame": 316,
+     "end_frame": 408,
+     "highlight_tokens": [
+      "うるま市",
+      "12万2663人",
+      "2005年4月1日",
+      "2市2町"
+     ]
+    },
+    {
+     "text": "この街は2005年4月1日、具志川市、",
+     "start_frame": 408,
+     "end_frame": 517,
+     "highlight_tokens": [
+      "うるま市",
+      "12万2663人",
+      "2005年4月1日",
+      "2市2町"
+     ]
+    },
+    {
+     "text": "石川市、勝連町、",
+     "start_frame": 517,
+     "end_frame": 566,
+     "highlight_tokens": [
+      "うるま市",
+      "12万2663人",
+      "2005年4月1日",
+      "2市2町"
+     ]
+    },
+    {
+     "text": "与那城町の2市2町が合併して誕生しました。",
+     "start_frame": 566,
+     "end_frame": 686,
+     "highlight_tokens": [
+      "うるま市",
+      "12万2663人",
+      "2005年4月1日",
+      "2市2町"
+     ]
+    },
+    {
+     "text": "発足時の人口は約11万3000人。",
+     "start_frame": 686,
+     "end_frame": 797,
+     "highlight_tokens": [
+      "うるま市",
+      "12万2663人",
+      "2005年4月1日",
+      "2市2町"
+     ]
+    },
+    {
+     "text": "なぜ戦前から一度も鉄道が通らず、",
+     "start_frame": 797,
+     "end_frame": 884,
+     "highlight_tokens": [
+      "うるま市",
+      "12万2663人",
+      "2005年4月1日",
+      "2市2町"
+     ]
+    },
+    {
+     "text": "これほど大きくなったのでしょうか。",
+     "start_frame": 884,
+     "end_frame": 957,
+     "highlight_tokens": [
+      "うるま市",
+      "12万2663人",
+      "2005年4月1日",
+      "2市2町"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s11_uruma_prewar_network",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s11_uruma_prewar_network.wav",
+   "audio_duration_sec": 24.356,
+   "scene_duration_sec": 24.9,
+   "start_frame": 7559,
+   "duration_frames": 747,
+   "subtitle_chunks": [
+    {
+     "text": "戦前の沖縄県営鉄道は、那覇から東の与那原線、",
+     "start_frame": 0,
+     "end_frame": 126,
+     "highlight_tokens": [
+      "与那原線",
+      "糸満線",
+      "0本"
+     ]
+    },
+    {
+     "text": "南の糸満線、そして北の嘉手納線と、",
+     "start_frame": 126,
+     "end_frame": 220,
+     "highlight_tokens": [
+      "与那原線",
+      "糸満線",
+      "0本"
+     ]
+    },
+    {
+     "text": "中南部西海岸と南部が中心でした。",
+     "start_frame": 220,
+     "end_frame": 320,
+     "highlight_tokens": [
+      "与那原線",
+      "糸満線",
+      "0本"
+     ]
+    },
+    {
+     "text": "東海岸から勝連半島にかけての現在のうるま市域には、",
+     "start_frame": 320,
+     "end_frame": 450,
+     "highlight_tokens": [
+      "与那原線",
+      "糸満線",
+      "0本"
+     ]
+    },
+    {
+     "text": "戦前の鉄道路線が1本も敷設されなかったのです。",
+     "start_frame": 450,
+     "end_frame": 572,
+     "highlight_tokens": [
+      "与那原線",
+      "糸満線",
+      "0本"
+     ]
+    },
+    {
+     "text": "実は戦後、",
+     "start_frame": 572,
+     "end_frame": 601,
+     "highlight_tokens": [
+      "与那原線",
+      "糸満線",
+      "0本"
+     ]
+    },
+    {
+     "text": "この東海岸へ線路を引く構想が一度だけ持ち上がります。",
+     "start_frame": 601,
+     "end_frame": 737,
+     "highlight_tokens": [
+      "与那原線",
+      "糸満線",
+      "0本"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s12_uruma_timeline",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s12_uruma_timeline.wav",
+   "audio_duration_sec": 23.59,
+   "scene_duration_sec": 24.133,
+   "start_frame": 8306,
+   "duration_frames": 724,
+   "subtitle_chunks": [
+    {
+     "text": "1947年頃、",
+     "start_frame": 0,
+     "end_frame": 50,
+     "highlight_tokens": [
+      "1947年頃",
+      "名護方面",
+      "道路網整備",
+      "2005年"
+     ]
+    },
+    {
+     "text": "与那原線を東海岸沿いに延伸して石川や名護方面へ",
+     "start_frame": 50,
+     "end_frame": 180,
+     "highlight_tokens": [
+      "1947年頃",
+      "名護方面",
+      "道路網整備",
+      "2005年"
+     ]
+    },
+    {
+     "text": "つなぐ鉄道復興計画が検討されました。",
+     "start_frame": 180,
+     "end_frame": 287,
+     "highlight_tokens": [
+      "1947年頃",
+      "名護方面",
+      "道路網整備",
+      "2005年"
+     ]
+    },
+    {
+     "text": "しかし米軍統治下で自動車向けの",
+     "start_frame": 287,
+     "end_frame": 360,
+     "highlight_tokens": [
+      "1947年頃",
+      "名護方面",
+      "道路網整備",
+      "2005年"
+     ]
+    },
+    {
+     "text": "道路網整備へ方針が転換され、",
+     "start_frame": 360,
+     "end_frame": 429,
+     "highlight_tokens": [
+      "1947年頃",
+      "名護方面",
+      "道路網整備",
+      "2005年"
+     ]
+    },
+    {
+     "text": "線路は実現しませんでした。",
+     "start_frame": 429,
+     "end_frame": 502,
+     "highlight_tokens": [
+      "1947年頃",
+      "名護方面",
+      "道路網整備",
+      "2005年"
+     ]
+    },
+    {
+     "text": "その後は道路の整備とともに住宅地が広がり、",
+     "start_frame": 502,
+     "end_frame": 604,
+     "highlight_tokens": [
+      "1947年頃",
+      "名護方面",
+      "道路網整備",
+      "2005年"
+     ]
+    },
+    {
+     "text": "2005年の合併で12万都市となったのです。",
+     "start_frame": 604,
+     "end_frame": 714,
+     "highlight_tokens": [
+      "1947年頃",
+      "名護方面",
+      "道路網整備",
+      "2005年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s13_uruma_coastline",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s13_uruma_coastline.wav",
+   "audio_duration_sec": 21.407,
+   "scene_duration_sec": 21.967,
+   "start_frame": 9030,
+   "duration_frames": 659,
+   "subtitle_chunks": [
+    {
+     "text": "この街の特徴が最もよく表れているのが海岸線です。",
+     "start_frame": 0,
+     "end_frame": 135,
+     "highlight_tokens": [
+      "勝連半島",
+      "平安座島",
+      "海中道路"
+     ]
+    },
+    {
+     "text": "勝連半島から沖合の",
+     "start_frame": 135,
+     "end_frame": 183,
+     "highlight_tokens": [
+      "勝連半島",
+      "平安座島",
+      "海中道路"
+     ]
+    },
+    {
+     "text": "平安座島や宮城島といった離島部まで、",
+     "start_frame": 183,
+     "end_frame": 267,
+     "highlight_tokens": [
+      "勝連半島",
+      "平安座島",
+      "海中道路"
+     ]
+    },
+    {
+     "text": "本島と島々を結んだのは鉄道ではなく、",
+     "start_frame": 267,
+     "end_frame": 358,
+     "highlight_tokens": [
+      "勝連半島",
+      "平安座島",
+      "海中道路"
+     ]
+    },
+    {
+     "text": "海の上を走る「海中道路」をは",
+     "start_frame": 358,
+     "end_frame": 416,
+     "highlight_tokens": [
+      "勝連半島",
+      "平安座島",
+      "海中道路"
+     ]
+    },
+    {
+     "text": "じめとする道路インフラでした。",
+     "start_frame": 416,
+     "end_frame": 489,
+     "highlight_tokens": [
+      "勝連半島",
+      "平安座島",
+      "海中道路"
+     ]
+    },
+    {
+     "text": "つまり、海をまたぐ生活圏ごと車社会と",
+     "start_frame": 489,
+     "end_frame": 579,
+     "highlight_tokens": [
+      "勝連半島",
+      "平安座島",
+      "海中道路"
+     ]
+    },
+    {
+     "text": "して設計された街なのです。",
+     "start_frame": 579,
+     "end_frame": 649,
+     "highlight_tokens": [
+      "勝連半島",
+      "平安座島",
+      "海中道路"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s14_uruma_counter_argument",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s14_uruma_counter_argument.wav",
+   "audio_duration_sec": 22.138,
+   "scene_duration_sec": 22.7,
+   "start_frame": 9689,
+   "duration_frames": 681,
+   "subtitle_chunks": [
+    {
+     "text": "ここで「4つの自治体が合併し",
+     "start_frame": 0,
+     "end_frame": 60,
+     "highlight_tokens": [
+      "旧具志川市",
+      "約6.4万人",
+      "約8.6万人"
+     ]
+    },
+    {
+     "text": "たから数字が大きいだけでは」と",
+     "start_frame": 60,
+     "end_frame": 113,
+     "highlight_tokens": [
+      "旧具志川市",
+      "約6.4万人",
+      "約8.6万人"
+     ]
+    },
+    {
+     "text": "いう見方も浮かびます。",
+     "start_frame": 113,
+     "end_frame": 175,
+     "highlight_tokens": [
+      "旧具志川市",
+      "約6.4万人",
+      "約8.6万人"
+     ]
+    },
+    {
+     "text": "ところが合併直前の人口を確かめると、",
+     "start_frame": 175,
+     "end_frame": 260,
+     "highlight_tokens": [
+      "旧具志川市",
+      "約6.4万人",
+      "約8.6万人"
+     ]
+    },
+    {
+     "text": "旧具志川市だけで約6.4万人、",
+     "start_frame": 260,
+     "end_frame": 353,
+     "highlight_tokens": [
+      "旧具志川市",
+      "約6.4万人",
+      "約8.6万人"
+     ]
+    },
+    {
+     "text": "旧石川市と合わせれば約8.6万人に達していました。",
+     "start_frame": 353,
+     "end_frame": 485,
+     "highlight_tokens": [
+      "旧具志川市",
+      "約6.4万人",
+      "約8.6万人"
+     ]
+    },
+    {
+     "text": "合併前から東海岸一帯に、",
+     "start_frame": 485,
+     "end_frame": 560,
+     "highlight_tokens": [
+      "旧具志川市",
+      "約6.4万人",
+      "約8.6万人"
+     ]
+    },
+    {
+     "text": "すでに鉄道なしの大きな都市圏が育っていたのです。",
+     "start_frame": 560,
+     "end_frame": 671,
+     "highlight_tokens": [
+      "旧具志川市",
+      "約6.4万人",
+      "約8.6万人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s15_uruma_rehook",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s15_uruma_rehook.wav",
+   "audio_duration_sec": 19.422,
+   "scene_duration_sec": 19.967,
+   "start_frame": 10370,
+   "duration_frames": 599,
+   "subtitle_chunks": [
+    {
+     "text": "ここまでは沖縄本島中部に並ぶ2都市でした。",
+     "start_frame": 0,
+     "end_frame": 115,
+     "highlight_tokens": [
+      "人口14万人超",
+      "日本最大",
+      "カタカナの市"
+     ]
+    },
+    {
+     "text": "ところが3番目は人口14万人を超え、",
+     "start_frame": 115,
+     "end_frame": 213,
+     "highlight_tokens": [
+      "人口14万人超",
+      "日本最大",
+      "カタカナの市"
+     ]
+    },
+    {
+     "text": "日本で最も大きな「駅ゼロ都市」です。",
+     "start_frame": 213,
+     "end_frame": 311,
+     "highlight_tokens": [
+      "人口14万人超",
+      "日本最大",
+      "カタカナの市"
+     ]
+    },
+    {
+     "text": "しかもその街は、",
+     "start_frame": 311,
+     "end_frame": 355,
+     "highlight_tokens": [
+      "人口14万人超",
+      "日本最大",
+      "カタカナの市"
+     ]
+    },
+    {
+     "text": "戦後ある「カタカナの市」から生まれました。",
+     "start_frame": 355,
+     "end_frame": 449,
+     "highlight_tokens": [
+      "人口14万人超",
+      "日本最大",
+      "カタカナの市"
+     ]
+    },
+    {
+     "text": "なぜ鉄道のないまま沖縄第2の",
+     "start_frame": 449,
+     "end_frame": 515,
+     "highlight_tokens": [
+      "人口14万人超",
+      "日本最大",
+      "カタカナの市"
+     ]
+    },
+    {
+     "text": "都市にまで膨らんだのでしょうか。",
+     "start_frame": 515,
+     "end_frame": 589,
+     "highlight_tokens": [
+      "人口14万人超",
+      "日本最大",
+      "カタカナの市"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s16_okinawa_city_scale",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s16_okinawa_city_scale.wav",
+   "audio_duration_sec": 24.043,
+   "scene_duration_sec": 27.4,
+   "start_frame": 10969,
+   "duration_frames": 822,
+   "subtitle_chunks": [
+    {
+     "text": "第3選は沖縄県沖縄市です。",
+     "start_frame": 84,
+     "end_frame": 176,
+     "highlight_tokens": [
+      "沖縄市",
+      "14万2394人",
+      "東京ドーム約2.6杯分"
+     ]
+    },
+    {
+     "text": "2020年国勢調査の人口は14万2394人。",
+     "start_frame": 176,
+     "end_frame": 338,
+     "highlight_tokens": [
+      "沖縄市",
+      "14万2394人",
+      "東京ドーム約2.6杯分"
+     ]
+    },
+    {
+     "text": "那覇市に次ぐ沖縄県第2位の都市でありながら、",
+     "start_frame": 338,
+     "end_frame": 438,
+     "highlight_tokens": [
+      "沖縄市",
+      "14万2394人",
+      "東京ドーム約2.6杯分"
+     ]
+    },
+    {
+     "text": "旅客鉄道の駅はゼロ。",
+     "start_frame": 438,
+     "end_frame": 508,
+     "highlight_tokens": [
+      "沖縄市",
+      "14万2394人",
+      "東京ドーム約2.6杯分"
+     ]
+    },
+    {
+     "text": "東京ドームの",
+     "start_frame": 508,
+     "end_frame": 533,
+     "highlight_tokens": [
+      "沖縄市",
+      "14万2394人",
+      "東京ドーム約2.6杯分"
+     ]
+    },
+    {
+     "text": "収容人数およそ5万5000人で換算すると、",
+     "start_frame": 533,
+     "end_frame": 643,
+     "highlight_tokens": [
+      "沖縄市",
+      "14万2394人",
+      "東京ドーム約2.6杯分"
+     ]
+    },
+    {
+     "text": "実に約2.6杯分の人々が、",
+     "start_frame": 643,
+     "end_frame": 715,
+     "highlight_tokens": [
+      "沖縄市",
+      "14万2394人",
+      "東京ドーム約2.6杯分"
+     ]
+    },
+    {
+     "text": "鉄道路線のない市に暮らしていることになります。",
+     "start_frame": 715,
+     "end_frame": 812,
+     "highlight_tokens": [
+      "沖縄市",
+      "14万2394人",
+      "東京ドーム約2.6杯分"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s17_koza_episode",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s17_koza_episode.wav",
+   "audio_duration_sec": 27.154,
+   "scene_duration_sec": 27.7,
+   "start_frame": 11791,
+   "duration_frames": 831,
+   "subtitle_chunks": [
+    {
+     "text": "この街が膨らんだ転機は",
+     "start_frame": 0,
+     "end_frame": 56,
+     "highlight_tokens": [
+      "越来村",
+      "1956年",
+      "コザ市",
+      "1974年4月1日"
+     ]
+    },
+    {
+     "text": "1945年の沖縄戦後に訪れます。",
+     "start_frame": 56,
+     "end_frame": 174,
+     "highlight_tokens": [
+      "越来村",
+      "1956年",
+      "コザ市",
+      "1974年4月1日"
+     ]
+    },
+    {
+     "text": "嘉手納飛行場などへの基地接収が進むと、",
+     "start_frame": 174,
+     "end_frame": 273,
+     "highlight_tokens": [
+      "越来村",
+      "1956年",
+      "コザ市",
+      "1974年4月1日"
+     ]
+    },
+    {
+     "text": "周辺の越来村は基地の門前町として急成長し、",
+     "start_frame": 273,
+     "end_frame": 384,
+     "highlight_tokens": [
+      "越来村",
+      "1956年",
+      "コザ市",
+      "1974年4月1日"
+     ]
+    },
+    {
+     "text": "1956年には日本唯一の",
+     "start_frame": 384,
+     "end_frame": 454,
+     "highlight_tokens": [
+      "越来村",
+      "1956年",
+      "コザ市",
+      "1974年4月1日"
+     ]
+    },
+    {
+     "text": "カタカナ市名「コザ市」が誕生。",
+     "start_frame": 454,
+     "end_frame": 530,
+     "highlight_tokens": [
+      "越来村",
+      "1956年",
+      "コザ市",
+      "1974年4月1日"
+     ]
+    },
+    {
+     "text": "そして1974年4月1日、",
+     "start_frame": 530,
+     "end_frame": 614,
+     "highlight_tokens": [
+      "越来村",
+      "1956年",
+      "コザ市",
+      "1974年4月1日"
+     ]
+    },
+    {
+     "text": "美里村と合併して人口約9.6万から",
+     "start_frame": 614,
+     "end_frame": 713,
+     "highlight_tokens": [
+      "越来村",
+      "1956年",
+      "コザ市",
+      "1974年4月1日"
+     ]
+    },
+    {
+     "text": "9.7万人の沖縄市が生まれたのです。",
+     "start_frame": 713,
+     "end_frame": 821,
+     "highlight_tokens": [
+      "越来村",
+      "1956年",
+      "コザ市",
+      "1974年4月1日"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s18_okinawa_city_base",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s18_okinawa_city_base.wav",
+   "audio_duration_sec": 24.507,
+   "scene_duration_sec": 25.067,
+   "start_frame": 12622,
+   "duration_frames": 752,
+   "subtitle_chunks": [
+    {
+     "text": "地図で市の広がりを見ると、",
+     "start_frame": 0,
+     "end_frame": 62,
+     "highlight_tokens": [
+      "約1690ヘクタール",
+      "約34.0％",
+      "嘉手納飛行場"
+     ]
+    },
+    {
+     "text": "ある巨大な空間が目を引きます。",
+     "start_frame": 62,
+     "end_frame": 146,
+     "highlight_tokens": [
+      "約1690ヘクタール",
+      "約34.0％",
+      "嘉手納飛行場"
+     ]
+    },
+    {
+     "text": "市総面積約4972ヘクタールのうち、",
+     "start_frame": 146,
+     "end_frame": 243,
+     "highlight_tokens": [
+      "約1690ヘクタール",
+      "約34.0％",
+      "嘉手納飛行場"
+     ]
+    },
+    {
+     "text": "約1690ヘクタール、実に約34.0％を",
+     "start_frame": 243,
+     "end_frame": 352,
+     "highlight_tokens": [
+      "約1690ヘクタール",
+      "約34.0％",
+      "嘉手納飛行場"
+     ]
+    },
+    {
+     "text": "嘉手納飛行場や嘉手納弾薬庫地区などの",
+     "start_frame": 352,
+     "end_frame": 461,
+     "highlight_tokens": [
+      "約1690ヘクタール",
+      "約34.0％",
+      "嘉手納飛行場"
+     ]
+    },
+    {
+     "text": "米軍基地が占めているのです。",
+     "start_frame": 461,
+     "end_frame": 545,
+     "highlight_tokens": [
+      "約1690ヘクタール",
+      "約34.0％",
+      "嘉手納飛行場"
+     ]
+    },
+    {
+     "text": "市の3分の1以上を基地が占めるため、",
+     "start_frame": 545,
+     "end_frame": 629,
+     "highlight_tokens": [
+      "約1690ヘクタール",
+      "約34.0％",
+      "嘉手納飛行場"
+     ]
+    },
+    {
+     "text": "街はその外縁に沿って密集して発達しました。",
+     "start_frame": 629,
+     "end_frame": 742,
+     "highlight_tokens": [
+      "約1690ヘクタール",
+      "約34.0％",
+      "嘉手納飛行場"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s19_okinawa_monorail",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s19_okinawa_monorail.wav",
+   "audio_duration_sec": 22.44,
+   "scene_duration_sec": 23.0,
+   "start_frame": 13374,
+   "duration_frames": 690,
+   "subtitle_chunks": [
+    {
+     "text": "戦後の沖縄では2003年8月に",
+     "start_frame": 0,
+     "end_frame": 81,
+     "highlight_tokens": [
+      "2003年8月",
+      "2019年10月",
+      "浦添市"
+     ]
+    },
+    {
+     "text": "沖縄都市モノレールが那覇空港から首里間で開業し、",
+     "start_frame": 81,
+     "end_frame": 194,
+     "highlight_tokens": [
+      "2003年8月",
+      "2019年10月",
+      "浦添市"
+     ]
+    },
+    {
+     "text": "2019年10月には浦添市の",
+     "start_frame": 194,
+     "end_frame": 272,
+     "highlight_tokens": [
+      "2003年8月",
+      "2019年10月",
+      "浦添市"
+     ]
+    },
+    {
+     "text": "てだこ浦西駅まで延伸されました。",
+     "start_frame": 272,
+     "end_frame": 353,
+     "highlight_tokens": [
+      "2003年8月",
+      "2019年10月",
+      "浦添市"
+     ]
+    },
+    {
+     "text": "それでも沖縄市までは距離があり、",
+     "start_frame": 353,
+     "end_frame": 426,
+     "highlight_tokens": [
+      "2003年8月",
+      "2019年10月",
+      "浦添市"
+     ]
+    },
+    {
+     "text": "路線は届いていません。",
+     "start_frame": 426,
+     "end_frame": 490,
+     "highlight_tokens": [
+      "2003年8月",
+      "2019年10月",
+      "浦添市"
+     ]
+    },
+    {
+     "text": "現在もコザ十字路を中心に、",
+     "start_frame": 490,
+     "end_frame": 559,
+     "highlight_tokens": [
+      "2003年8月",
+      "2019年10月",
+      "浦添市"
+     ]
+    },
+    {
+     "text": "多くの路線バスと自家用車が市民の足を担っています。",
+     "start_frame": 559,
+     "end_frame": 680,
+     "highlight_tokens": [
+      "2003年8月",
+      "2019年10月",
+      "浦添市"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s20_okinawa_terrain_profile",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s20_okinawa_terrain_profile.wav",
+   "audio_duration_sec": 23.137,
+   "scene_duration_sec": 23.7,
+   "start_frame": 14064,
+   "duration_frames": 711,
+   "subtitle_chunks": [
+    {
+     "text": "沖縄本島中部の標高断面を見ると、",
+     "start_frame": 0,
+     "end_frame": 94,
+     "highlight_tokens": [
+      "丘陵地帯",
+      "バス網と幹線道路"
+     ]
+    },
+    {
+     "text": "西海岸の平地から内陸のゆるやかな丘陵を",
+     "start_frame": 94,
+     "end_frame": 187,
+     "highlight_tokens": [
+      "丘陵地帯",
+      "バス網と幹線道路"
+     ]
+    },
+    {
+     "text": "越えて東海岸へ抜ける地形がわかります。",
+     "start_frame": 187,
+     "end_frame": 292,
+     "highlight_tokens": [
+      "丘陵地帯",
+      "バス網と幹線道路"
+     ]
+    },
+    {
+     "text": "この丘陵の縁に沿って基地と市街地が隣り合い、",
+     "start_frame": 292,
+     "end_frame": 392,
+     "highlight_tokens": [
+      "丘陵地帯",
+      "バス網と幹線道路"
+     ]
+    },
+    {
+     "text": "戦後の人口急増をそのままバス網と",
+     "start_frame": 392,
+     "end_frame": 462,
+     "highlight_tokens": [
+      "丘陵地帯",
+      "バス網と幹線道路"
+     ]
+    },
+    {
+     "text": "幹線道路が受け止めてきました。",
+     "start_frame": 462,
+     "end_frame": 542,
+     "highlight_tokens": [
+      "丘陵地帯",
+      "バス網と幹線道路"
+     ]
+    },
+    {
+     "text": "だからこそ沖縄市は、",
+     "start_frame": 542,
+     "end_frame": 596,
+     "highlight_tokens": [
+      "丘陵地帯",
+      "バス網と幹線道路"
+     ]
+    },
+    {
+     "text": "駅ゼロのまま14万都市に成長したのです。",
+     "start_frame": 596,
+     "end_frame": 701,
+     "highlight_tokens": [
+      "丘陵地帯",
+      "バス網と幹線道路"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s21_okinawa_to_honshu_rehook",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s21_okinawa_to_honshu_rehook.wav",
+   "audio_duration_sec": 18.819,
+   "scene_duration_sec": 19.367,
+   "start_frame": 14775,
+   "duration_frames": 581,
+   "subtitle_chunks": [
+    {
+     "text": "ここまで沖縄の3都市を見てきました。",
+     "start_frame": 0,
+     "end_frame": 95,
+     "highlight_tokens": [
+      "本州",
+      "駅の看板",
+      "一般の人"
+     ]
+    },
+    {
+     "text": "「海を隔てた離島だから特別なのでは」と",
+     "start_frame": 95,
+     "end_frame": 181,
+     "highlight_tokens": [
+      "本州",
+      "駅の看板",
+      "一般の人"
+     ]
+    },
+    {
+     "text": "思った方もいるはずです。",
+     "start_frame": 181,
+     "end_frame": 246,
+     "highlight_tokens": [
+      "本州",
+      "駅の看板",
+      "一般の人"
+     ]
+    },
+    {
+     "text": "ところが本州にも、",
+     "start_frame": 246,
+     "end_frame": 284,
+     "highlight_tokens": [
+      "本州",
+      "駅の看板",
+      "一般の人"
+     ]
+    },
+    {
+     "text": "線路と「駅」の看板が市内にあるのに、",
+     "start_frame": 284,
+     "end_frame": 362,
+     "highlight_tokens": [
+      "本州",
+      "駅の看板",
+      "一般の人"
+     ]
+    },
+    {
+     "text": "一般の人が一切乗れない10万人クラスの街があります。",
+     "start_frame": 362,
+     "end_frame": 501,
+     "highlight_tokens": [
+      "本州",
+      "駅の看板",
+      "一般の人"
+     ]
+    },
+    {
+     "text": "いったいどういうことでしょうか。",
+     "start_frame": 501,
+     "end_frame": 571,
+     "highlight_tokens": [
+      "本州",
+      "駅の看板",
+      "一般の人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s22_kamisu_overview",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s22_kamisu_overview.wav",
+   "audio_duration_sec": 27.423,
+   "scene_duration_sec": 30.767,
+   "start_frame": 15356,
+   "duration_frames": 923,
+   "subtitle_chunks": [
+    {
+     "text": "第4選は茨城県神栖市です。",
+     "start_frame": 84,
+     "end_frame": 177,
+     "highlight_tokens": [
+      "神栖市",
+      "9万5454人",
+      "神栖駅",
+      "貨物専用駅"
+     ]
+    },
+    {
+     "text": "2020年国勢調査の人口は9万5454人。",
+     "start_frame": 177,
+     "end_frame": 335,
+     "highlight_tokens": [
+      "神栖市",
+      "9万5454人",
+      "神栖駅",
+      "貨物専用駅"
+     ]
+    },
+    {
+     "text": "離島を除いた本州で最大級の駅ゼロ都市です。",
+     "start_frame": 335,
+     "end_frame": 462,
+     "highlight_tokens": [
+      "神栖市",
+      "9万5454人",
+      "神栖駅",
+      "貨物専用駅"
+     ]
+    },
+    {
+     "text": "ところが地図を開くと、市内には「神栖駅」と",
+     "start_frame": 462,
+     "end_frame": 558,
+     "highlight_tokens": [
+      "神栖市",
+      "9万5454人",
+      "神栖駅",
+      "貨物専用駅"
+     ]
+    },
+    {
+     "text": "書かれた場所がはっきり存在します。",
+     "start_frame": 558,
+     "end_frame": 650,
+     "highlight_tokens": [
+      "神栖市",
+      "9万5454人",
+      "神栖駅",
+      "貨物専用駅"
+     ]
+    },
+    {
+     "text": "実はこれ、鹿島臨海鉄道の貨物専用駅。",
+     "start_frame": 650,
+     "end_frame": 773,
+     "highlight_tokens": [
+      "神栖市",
+      "9万5454人",
+      "神栖駅",
+      "貨物専用駅"
+     ]
+    },
+    {
+     "text": "線路も駅舎もあるのに、",
+     "start_frame": 773,
+     "end_frame": 826,
+     "highlight_tokens": [
+      "神栖市",
+      "9万5454人",
+      "神栖駅",
+      "貨物専用駅"
+     ]
+    },
+    {
+     "text": "一般の人は切符を買って乗れないのです。",
+     "start_frame": 826,
+     "end_frame": 913,
+     "highlight_tokens": [
+      "神栖市",
+      "9万5454人",
+      "神栖駅",
+      "貨物専用駅"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s23_kamisu_kashima_port",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s23_kamisu_kashima_port.wav",
+   "audio_duration_sec": 25.077,
+   "scene_duration_sec": 25.633,
+   "start_frame": 16279,
+   "duration_frames": 769,
+   "subtitle_chunks": [
+    {
+     "text": "なぜ貨物だけの鉄道になったのか。",
+     "start_frame": 0,
+     "end_frame": 93,
+     "highlight_tokens": [
+      "1969年10月",
+      "掘込港",
+      "鹿島港"
+     ]
+    },
+    {
+     "text": "答えは太平洋に面した海岸線にあります。",
+     "start_frame": 93,
+     "end_frame": 203,
+     "highlight_tokens": [
+      "1969年10月",
+      "掘込港",
+      "鹿島港"
+     ]
+    },
+    {
+     "text": "かつてこの辺りは鹿島灘沿いの長い砂丘地帯でした。",
+     "start_frame": 203,
+     "end_frame": 335,
+     "highlight_tokens": [
+      "1969年10月",
+      "掘込港",
+      "鹿島港"
+     ]
+    },
+    {
+     "text": "そこを内陸へ向けてY字型に大きく掘り込み、",
+     "start_frame": 335,
+     "end_frame": 434,
+     "highlight_tokens": [
+      "1969年10月",
+      "掘込港",
+      "鹿島港"
+     ]
+    },
+    {
+     "text": "1969年10月に開港したの",
+     "start_frame": 434,
+     "end_frame": 532,
+     "highlight_tokens": [
+      "1969年10月",
+      "掘込港",
+      "鹿島港"
+     ]
+    },
+    {
+     "text": "が人工の掘込港「鹿島港」です。",
+     "start_frame": 532,
+     "end_frame": 625,
+     "highlight_tokens": [
+      "1969年10月",
+      "掘込港",
+      "鹿島港"
+     ]
+    },
+    {
+     "text": "街の主役は最初から港と工場の貨物輸送でした。",
+     "start_frame": 625,
+     "end_frame": 759,
+     "highlight_tokens": [
+      "1969年10月",
+      "掘込港",
+      "鹿島港"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s24_kamisu_population_chart",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s24_kamisu_population_chart.wav",
+   "audio_duration_sec": 28.258,
+   "scene_duration_sec": 28.8,
+   "start_frame": 17048,
+   "duration_frames": 864,
+   "subtitle_chunks": [
+    {
+     "text": "鹿島港と臨海工業地帯の誕生によって、",
+     "start_frame": 0,
+     "end_frame": 100,
+     "highlight_tokens": [
+      "約2.1万人",
+      "9万5454人",
+      "約4.5倍",
+      "2005年"
+     ]
+    },
+    {
+     "text": "街の人口は激変します。",
+     "start_frame": 100,
+     "end_frame": 177,
+     "highlight_tokens": [
+      "約2.1万人",
+      "9万5454人",
+      "約4.5倍",
+      "2005年"
+     ]
+    },
+    {
+     "text": "1970年1月に町となった神栖村の",
+     "start_frame": 177,
+     "end_frame": 280,
+     "highlight_tokens": [
+      "約2.1万人",
+      "9万5454人",
+      "約4.5倍",
+      "2005年"
+     ]
+    },
+    {
+     "text": "人口は当時約2.1万人。",
+     "start_frame": 280,
+     "end_frame": 377,
+     "highlight_tokens": [
+      "約2.1万人",
+      "9万5454人",
+      "約4.5倍",
+      "2005年"
+     ]
+    },
+    {
+     "text": "それが2005年の波崎町との合併を経て、",
+     "start_frame": 377,
+     "end_frame": 477,
+     "highlight_tokens": [
+      "約2.1万人",
+      "9万5454人",
+      "約4.5倍",
+      "2005年"
+     ]
+    },
+    {
+     "text": "2020年には9万5454人へと、",
+     "start_frame": 477,
+     "end_frame": 584,
+     "highlight_tokens": [
+      "約2.1万人",
+      "9万5454人",
+      "約4.5倍",
+      "2005年"
+     ]
+    },
+    {
+     "text": "50年間で約4.5倍に急増しました。",
+     "start_frame": 584,
+     "end_frame": 694,
+     "highlight_tokens": [
+      "約2.1万人",
+      "9万5454人",
+      "約4.5倍",
+      "2005年"
+     ]
+    },
+    {
+     "text": "しかし増えた人々の移動を支えたのは、",
+     "start_frame": 694,
+     "end_frame": 776,
+     "highlight_tokens": [
+      "約2.1万人",
+      "9万5454人",
+      "約4.5倍",
+      "2005年"
+     ]
+    },
+    {
+     "text": "やはり車と高速バスでした。",
+     "start_frame": 776,
+     "end_frame": 854,
+     "highlight_tokens": [
+      "約2.1万人",
+      "9万5454人",
+      "約4.5倍",
+      "2005年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s25_kamisu_historical_compare",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s25_kamisu_historical_compare.wav",
+   "audio_duration_sec": 22.8,
+   "scene_duration_sec": 23.333,
+   "start_frame": 17912,
+   "duration_frames": 700,
+   "subtitle_chunks": [
+    {
+     "text": "1960年代の空中写真と現在を重ねて比べると、",
+     "start_frame": 0,
+     "end_frame": 138,
+     "highlight_tokens": [
+      "1960年代",
+      "巨大港湾",
+      "工場地帯"
+     ]
+    },
+    {
+     "text": "一面の砂丘と松林だった海岸が、",
+     "start_frame": 138,
+     "end_frame": 211,
+     "highlight_tokens": [
+      "1960年代",
+      "巨大港湾",
+      "工場地帯"
+     ]
+    },
+    {
+     "text": "巨大なY字型の掘込港と広大な工場地帯、",
+     "start_frame": 211,
+     "end_frame": 330,
+     "highlight_tokens": [
+      "1960年代",
+      "巨大港湾",
+      "工場地帯"
+     ]
+    },
+    {
+     "text": "そして一直線の幹線道路に",
+     "start_frame": 330,
+     "end_frame": 388,
+     "highlight_tokens": [
+      "1960年代",
+      "巨大港湾",
+      "工場地帯"
+     ]
+    },
+    {
+     "text": "塗り替えられた姿がはっきりと見えます。",
+     "start_frame": 388,
+     "end_frame": 483,
+     "highlight_tokens": [
+      "1960年代",
+      "巨大港湾",
+      "工場地帯"
+     ]
+    },
+    {
+     "text": "住宅地と工業地帯が広い平地に分散し、",
+     "start_frame": 483,
+     "end_frame": 586,
+     "highlight_tokens": [
+      "1960年代",
+      "巨大港湾",
+      "工場地帯"
+     ]
+    },
+    {
+     "text": "自動車で移動するのが自然なかたちになったのです。",
+     "start_frame": 586,
+     "end_frame": 690,
+     "highlight_tokens": [
+      "1960年代",
+      "巨大港湾",
+      "工場地帯"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s26_kamisu_passenger_episode",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s26_kamisu_passenger_episode.wav",
+   "audio_duration_sec": 22.718,
+   "scene_duration_sec": 23.267,
+   "start_frame": 18612,
+   "duration_frames": 698,
+   "subtitle_chunks": [
+    {
+     "text": "それでも神栖には、",
+     "start_frame": 0,
+     "end_frame": 47,
+     "highlight_tokens": [
+      "1978年7月",
+      "1983年11月",
+      "成田空港",
+      "1日3往復"
+     ]
+    },
+    {
+     "text": "たった5年間だけ幻の旅客列車が走った歴史があります。",
+     "start_frame": 47,
+     "end_frame": 183,
+     "highlight_tokens": [
+      "1978年7月",
+      "1983年11月",
+      "成田空港",
+      "1日3往復"
+     ]
+    },
+    {
+     "text": "1978年7月から1983年11月まで、",
+     "start_frame": 183,
+     "end_frame": 309,
+     "highlight_tokens": [
+      "1978年7月",
+      "1983年11月",
+      "成田空港",
+      "1日3往復"
+     ]
+    },
+    {
+     "text": "成田空港へのジェット燃料暫定輸送を",
+     "start_frame": 309,
+     "end_frame": 394,
+     "highlight_tokens": [
+      "1978年7月",
+      "1983年11月",
+      "成田空港",
+      "1日3往復"
+     ]
+    },
+    {
+     "text": "受け入れた地元への見返りとして、",
+     "start_frame": 394,
+     "end_frame": 474,
+     "highlight_tokens": [
+      "1978年7月",
+      "1983年11月",
+      "成田空港",
+      "1日3往復"
+     ]
+    },
+    {
+     "text": "鹿島臨港線の鹿島神宮から鹿島港南間で",
+     "start_frame": 474,
+     "end_frame": 576,
+     "highlight_tokens": [
+      "1978年7月",
+      "1983年11月",
+      "成田空港",
+      "1日3往復"
+     ]
+    },
+    {
+     "text": "1日3往復の旅客営業が行われたのです。",
+     "start_frame": 576,
+     "end_frame": 688,
+     "highlight_tokens": [
+      "1978年7月",
+      "1983年11月",
+      "成田空港",
+      "1日3往復"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s27_kamisu_quote",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s27_kamisu_quote.wav",
+   "audio_duration_sec": 22.034,
+   "scene_duration_sec": 22.6,
+   "start_frame": 19310,
+   "duration_frames": 678,
+   "subtitle_chunks": [
+    {
+     "text": "しかし記録が示す通り、",
+     "start_frame": 0,
+     "end_frame": 61,
+     "highlight_tokens": [
+      "工場地帯中心",
+      "専用パイプライン",
+      "貨物専用線"
+     ]
+    },
+    {
+     "text": "路線が通っていたのは住宅街では",
+     "start_frame": 61,
+     "end_frame": 128,
+     "highlight_tokens": [
+      "工場地帯中心",
+      "専用パイプライン",
+      "貨物専用線"
+     ]
+    },
+    {
+     "text": "なく工場地帯の中心でした。",
+     "start_frame": 128,
+     "end_frame": 213,
+     "highlight_tokens": [
+      "工場地帯中心",
+      "専用パイプライン",
+      "貨物専用線"
+     ]
+    },
+    {
+     "text": "乗客は伸び悩み、",
+     "start_frame": 213,
+     "end_frame": 265,
+     "highlight_tokens": [
+      "工場地帯中心",
+      "専用パイプライン",
+      "貨物専用線"
+     ]
+    },
+    {
+     "text": "空港への専用パイプラインが完成すると、",
+     "start_frame": 265,
+     "end_frame": 352,
+     "highlight_tokens": [
+      "工場地帯中心",
+      "専用パイプライン",
+      "貨物専用線"
+     ]
+    },
+    {
+     "text": "旅客営業はわずか5年で幕を閉じます。",
+     "start_frame": 352,
+     "end_frame": 452,
+     "highlight_tokens": [
+      "工場地帯中心",
+      "専用パイプライン",
+      "貨物専用線"
+     ]
+    },
+    {
+     "text": "以後、鹿島臨港線は再び貨物専用線へ戻り、",
+     "start_frame": 452,
+     "end_frame": 568,
+     "highlight_tokens": [
+      "工場地帯中心",
+      "専用パイプライン",
+      "貨物専用線"
+     ]
+    },
+    {
+     "text": "神栖は本州屈指の駅ゼロ都市となりました。",
+     "start_frame": 568,
+     "end_frame": 668,
+     "highlight_tokens": [
+      "工場地帯中心",
+      "専用パイプライン",
+      "貨物専用線"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s28_kamisu_rehook",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s28_kamisu_rehook.wav",
+   "audio_duration_sec": 20.246,
+   "scene_duration_sec": 20.8,
+   "start_frame": 19988,
+   "duration_frames": 624,
+   "subtitle_chunks": [
+    {
+     "text": "ここで一度、立ち止まって考えてみてください。",
+     "start_frame": 0,
+     "end_frame": 102,
+     "highlight_tokens": [
+      "立ち止まって考えてみて",
+      "新幹線",
+      "首都圏"
+     ]
+    },
+    {
+     "text": "沖縄は離島、",
+     "start_frame": 102,
+     "end_frame": 145,
+     "highlight_tokens": [
+      "立ち止まって考えてみて",
+      "新幹線",
+      "首都圏"
+     ]
+    },
+    {
+     "text": "神栖は臨海工業地帯という事情がありました。",
+     "start_frame": 145,
+     "end_frame": 258,
+     "highlight_tokens": [
+      "立ち止まって考えてみて",
+      "新幹線",
+      "首都圏"
+     ]
+    },
+    {
+     "text": "では、東京都心から電車で約1時間の首都圏にあって、",
+     "start_frame": 258,
+     "end_frame": 379,
+     "highlight_tokens": [
+      "立ち止まって考えてみて",
+      "新幹線",
+      "首都圏"
+     ]
+    },
+    {
+     "text": "東海道新幹線まで市内を通過しているの",
+     "start_frame": 379,
+     "end_frame": 470,
+     "highlight_tokens": [
+      "立ち止まって考えてみて",
+      "新幹線",
+      "首都圏"
+     ]
+    },
+    {
+     "text": "に駅が1つもない街があるとしたら、",
+     "start_frame": 470,
+     "end_frame": 530,
+     "highlight_tokens": [
+      "立ち止まって考えてみて",
+      "新幹線",
+      "首都圏"
+     ]
+    },
+    {
+     "text": "そこには何が隠れているのでしょうか。",
+     "start_frame": 530,
+     "end_frame": 614,
+     "highlight_tokens": [
+      "立ち止まって考えてみて",
+      "新幹線",
+      "首都圏"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s29_ayase_overview",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s29_ayase_overview.wav",
+   "audio_duration_sec": 22.371,
+   "scene_duration_sec": 25.733,
+   "start_frame": 20612,
+   "duration_frames": 772,
+   "subtitle_chunks": [
+    {
+     "text": "最後の第5選は、冒頭でも触れた神奈川県綾瀬市です。",
+     "start_frame": 84,
+     "end_frame": 227,
+     "highlight_tokens": [
+      "綾瀬市",
+      "8万3913人",
+      "首都圏",
+      "東海道新幹線"
+     ]
+    },
+    {
+     "text": "2020年の人口は8万3913人。",
+     "start_frame": 227,
+     "end_frame": 362,
+     "highlight_tokens": [
+      "綾瀬市",
+      "8万3913人",
+      "首都圏",
+      "東海道新幹線"
+     ]
+    },
+    {
+     "text": "一都三県の首都圏で、",
+     "start_frame": 362,
+     "end_frame": 416,
+     "highlight_tokens": [
+      "綾瀬市",
+      "8万3913人",
+      "首都圏",
+      "東海道新幹線"
+     ]
+    },
+    {
+     "text": "しかも内陸部にありながら、",
+     "start_frame": 416,
+     "end_frame": 469,
+     "highlight_tokens": [
+      "綾瀬市",
+      "8万3913人",
+      "首都圏",
+      "東海道新幹線"
+     ]
+    },
+    {
+     "text": "市民が乗れる駅が1つもありません。",
+     "start_frame": 469,
+     "end_frame": 555,
+     "highlight_tokens": [
+      "綾瀬市",
+      "8万3913人",
+      "首都圏",
+      "東海道新幹線"
+     ]
+    },
+    {
+     "text": "市内南部には東海道新幹線の高架が通っていますが、",
+     "start_frame": 555,
+     "end_frame": 675,
+     "highlight_tokens": [
+      "綾瀬市",
+      "8万3913人",
+      "首都圏",
+      "東海道新幹線"
+     ]
+    },
+    {
+     "text": "列車は猛スピードで通過するだけです。",
+     "start_frame": 675,
+     "end_frame": 762,
+     "highlight_tokens": [
+      "綾瀬市",
+      "8万3913人",
+      "首都圏",
+      "東海道新幹線"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s30_ayase_model_line",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s30_ayase_model_line.wav",
+   "audio_duration_sec": 24.043,
+   "scene_duration_sec": 24.6,
+   "start_frame": 21384,
+   "duration_frames": 738,
+   "subtitle_chunks": [
+    {
+     "text": "実は綾瀬は、日本の新幹線史とも深い関わりがあります。",
+     "start_frame": 0,
+     "end_frame": 148,
+     "highlight_tokens": [
+      "1962年",
+      "モデル線",
+      "鴨宮",
+      "相模大塚駅"
+     ]
+    },
+    {
+     "text": "1962年、",
+     "start_frame": 148,
+     "end_frame": 192,
+     "highlight_tokens": [
+      "1962年",
+      "モデル線",
+      "鴨宮",
+      "相模大塚駅"
+     ]
+    },
+    {
+     "text": "国鉄は東海道新幹線の先行試験区間「モデル線」を",
+     "start_frame": 192,
+     "end_frame": 316,
+     "highlight_tokens": [
+      "1962年",
+      "モデル線",
+      "鴨宮",
+      "相模大塚駅"
+     ]
+    },
+    {
+     "text": "小田原市鴨宮から綾瀬付近まで",
+     "start_frame": 316,
+     "end_frame": 399,
+     "highlight_tokens": [
+      "1962年",
+      "モデル線",
+      "鴨宮",
+      "相模大塚駅"
+     ]
+    },
+    {
+     "text": "の約32キロで建設しました。",
+     "start_frame": 399,
+     "end_frame": 484,
+     "highlight_tokens": [
+      "1962年",
+      "モデル線",
+      "鴨宮",
+      "相模大塚駅"
+     ]
+    },
+    {
+     "text": "さらに相鉄線の相模大塚駅から基地へ",
+     "start_frame": 484,
+     "end_frame": 568,
+     "highlight_tokens": [
+      "1962年",
+      "モデル線",
+      "鴨宮",
+      "相模大塚駅"
+     ]
+    },
+    {
+     "text": "延びる軍用専用線もありましたが、",
+     "start_frame": 568,
+     "end_frame": 642,
+     "highlight_tokens": [
+      "1962年",
+      "モデル線",
+      "鴨宮",
+      "相模大塚駅"
+     ]
+    },
+    {
+     "text": "市民向けの駅だけは置かれませんでした。",
+     "start_frame": 642,
+     "end_frame": 728,
+     "highlight_tokens": [
+      "1962年",
+      "モデル線",
+      "鴨宮",
+      "相模大塚駅"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s31_ayase_atsugi_base",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s31_ayase_atsugi_base.wav",
+   "audio_duration_sec": 24.31,
+   "scene_duration_sec": 24.867,
+   "start_frame": 22122,
+   "duration_frames": 746,
+   "subtitle_chunks": [
+    {
+     "text": "なぜ周辺の私鉄は綾瀬の中心へ乗り入れなかったのか。",
+     "start_frame": 0,
+     "end_frame": 136,
+     "highlight_tokens": [
+      "厚木基地",
+      "約394ヘクタール",
+      "約18％弱",
+      "約5分の1"
+     ]
+    },
+    {
+     "text": "航空写真を見ると理由が浮かびます。",
+     "start_frame": 136,
+     "end_frame": 234,
+     "highlight_tokens": [
+      "厚木基地",
+      "約394ヘクタール",
+      "約18％弱",
+      "約5分の1"
+     ]
+    },
+    {
+     "text": "厚木基地の総面積約506ヘクタールのうち、",
+     "start_frame": 234,
+     "end_frame": 338,
+     "highlight_tokens": [
+      "厚木基地",
+      "約394ヘクタール",
+      "約18％弱",
+      "約5分の1"
+     ]
+    },
+    {
+     "text": "約394ヘクタールが綾瀬市域に含まれているのです。",
+     "start_frame": 338,
+     "end_frame": 479,
+     "highlight_tokens": [
+      "厚木基地",
+      "約394ヘクタール",
+      "約18％弱",
+      "約5分の1"
+     ]
+    },
+    {
+     "text": "これは市の総面積約22.14平方キロメートルの",
+     "start_frame": 479,
+     "end_frame": 607,
+     "highlight_tokens": [
+      "厚木基地",
+      "約394ヘクタール",
+      "約18％弱",
+      "約5分の1"
+     ]
+    },
+    {
+     "text": "約18％弱、およそ5分の1という広さです。",
+     "start_frame": 607,
+     "end_frame": 736,
+     "highlight_tokens": [
+      "厚木基地",
+      "約394ヘクタール",
+      "約18％弱",
+      "約5分の1"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s32_ayase_payoff",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s32_ayase_payoff.wav",
+   "audio_duration_sec": 23.521,
+   "scene_duration_sec": 24.067,
+   "start_frame": 22868,
+   "duration_frames": 722,
+   "subtitle_chunks": [
+    {
+     "text": "思い出してください。",
+     "start_frame": 0,
+     "end_frame": 56,
+     "highlight_tokens": [
+      "沖縄市",
+      "宜野湾市",
+      "厚木基地",
+      "同じ構造"
+     ]
+    },
+    {
+     "text": "第1章の宜野湾市や第3章の沖縄市で見た、",
+     "start_frame": 56,
+     "end_frame": 164,
+     "highlight_tokens": [
+      "沖縄市",
+      "宜野湾市",
+      "厚木基地",
+      "同じ構造"
+     ]
+    },
+    {
+     "text": "市の面積の2割から3割を米軍基地が占める地図を。",
+     "start_frame": 164,
+     "end_frame": 292,
+     "highlight_tokens": [
+      "沖縄市",
+      "宜野湾市",
+      "厚木基地",
+      "同じ構造"
+     ]
+    },
+    {
+     "text": "広大な基地が街のど真ん中を規定し、",
+     "start_frame": 292,
+     "end_frame": 378,
+     "highlight_tokens": [
+      "沖縄市",
+      "宜野湾市",
+      "厚木基地",
+      "同じ構造"
+     ]
+    },
+    {
+     "text": "鉄道が避けるように周辺を通り、",
+     "start_frame": 378,
+     "end_frame": 452,
+     "highlight_tokens": [
+      "沖縄市",
+      "宜野湾市",
+      "厚木基地",
+      "同じ構造"
+     ]
+    },
+    {
+     "text": "残った土地が車とバスの街になる。",
+     "start_frame": 452,
+     "end_frame": 545,
+     "highlight_tokens": [
+      "沖縄市",
+      "宜野湾市",
+      "厚木基地",
+      "同じ構造"
+     ]
+    },
+    {
+     "text": "沖縄と同じ地図上の構造が、",
+     "start_frame": 545,
+     "end_frame": 621,
+     "highlight_tokens": [
+      "沖縄市",
+      "宜野湾市",
+      "厚木基地",
+      "同じ構造"
+     ]
+    },
+    {
+     "text": "本州の首都圏にも現れていたのです。",
+     "start_frame": 621,
+     "end_frame": 712,
+     "highlight_tokens": [
+      "沖縄市",
+      "宜野湾市",
+      "厚木基地",
+      "同じ構造"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s33_ayase_commuter_diagram",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s33_ayase_commuter_diagram.wav",
+   "audio_duration_sec": 23.868,
+   "scene_duration_sec": 24.433,
+   "start_frame": 23590,
+   "duration_frames": 733,
+   "subtitle_chunks": [
+    {
+     "text": "1978年11月1日に市制施行した綾瀬市では、",
+     "start_frame": 0,
+     "end_frame": 135,
+     "highlight_tokens": [
+      "1978年11月1日",
+      "市制施行",
+      "東名高速道路",
+      "市外駅利用型"
+     ]
+    },
+    {
+     "text": "東名高速道路の開通を背景に",
+     "start_frame": 135,
+     "end_frame": 208,
+     "highlight_tokens": [
+      "1978年11月1日",
+      "市制施行",
+      "東名高速道路",
+      "市外駅利用型"
+     ]
+    },
+    {
+     "text": "工業団地や住宅地が自動車前提で広がりました。",
+     "start_frame": 208,
+     "end_frame": 338,
+     "highlight_tokens": [
+      "1978年11月1日",
+      "市制施行",
+      "東名高速道路",
+      "市外駅利用型"
+     ]
+    },
+    {
+     "text": "普段の通勤や通学では、",
+     "start_frame": 338,
+     "end_frame": 396,
+     "highlight_tokens": [
+      "1978年11月1日",
+      "市制施行",
+      "東名高速道路",
+      "市外駅利用型"
+     ]
+    },
+    {
+     "text": "市外にある相鉄線のかしわ台駅や相模大塚駅、",
+     "start_frame": 396,
+     "end_frame": 507,
+     "highlight_tokens": [
+      "1978年11月1日",
+      "市制施行",
+      "東名高速道路",
+      "市外駅利用型"
+     ]
+    },
+    {
+     "text": "小田急線の各駅へ路線バスや車で",
+     "start_frame": 507,
+     "end_frame": 579,
+     "highlight_tokens": [
+      "1978年11月1日",
+      "市制施行",
+      "東名高速道路",
+      "市外駅利用型"
+     ]
+    },
+    {
+     "text": "向かう「市外駅利用型」と",
+     "start_frame": 579,
+     "end_frame": 633,
+     "highlight_tokens": [
+      "1978年11月1日",
+      "市制施行",
+      "東名高速道路",
+      "市外駅利用型"
+     ]
+    },
+    {
+     "text": "して8万人都市が成立しています。",
+     "start_frame": 633,
+     "end_frame": 723,
+     "highlight_tokens": [
+      "1978年11月1日",
+      "市制施行",
+      "東名高速道路",
+      "市外駅利用型"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s34_aha_reveal_all_five",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s34_aha_reveal_all_five.wav",
+   "audio_duration_sec": 20.234,
+   "scene_duration_sec": 20.8,
+   "start_frame": 24323,
+   "duration_frames": 624,
+   "subtitle_chunks": [
+    {
+     "text": "ここで5つの街を1枚の地図に重ねてみると——。",
+     "start_frame": 0,
+     "end_frame": 123,
+     "highlight_tokens": [
+      "5つの街",
+      "重ねてみると",
+      "鉄道以外の巨大インフラ"
+     ]
+    },
+    {
+     "text": "まったく別の地方にあるはずの5都市は、",
+     "start_frame": 123,
+     "end_frame": 207,
+     "highlight_tokens": [
+      "5つの街",
+      "重ねてみると",
+      "鉄道以外の巨大インフラ"
+     ]
+    },
+    {
+     "text": "すべて戦後や高度経済成長期に、米軍基地、",
+     "start_frame": 207,
+     "end_frame": 316,
+     "highlight_tokens": [
+      "5つの街",
+      "重ねてみると",
+      "鉄道以外の巨大インフラ"
+     ]
+    },
+    {
+     "text": "掘込式工業港、",
+     "start_frame": 316,
+     "end_frame": 368,
+     "highlight_tokens": [
+      "5つの街",
+      "重ねてみると",
+      "鉄道以外の巨大インフラ"
+     ]
+    },
+    {
+     "text": "高速道路網といった「鉄道以外の巨大インフラ」が",
+     "start_frame": 368,
+     "end_frame": 470,
+     "highlight_tokens": [
+      "5つの街",
+      "重ねてみると",
+      "鉄道以外の巨大インフラ"
+     ]
+    },
+    {
+     "text": "先に街の形を決め、",
+     "start_frame": 470,
+     "end_frame": 512,
+     "highlight_tokens": [
+      "5つの街",
+      "重ねてみると",
+      "鉄道以外の巨大インフラ"
+     ]
+    },
+    {
+     "text": "車社会として急成長した街だったのです。",
+     "start_frame": 512,
+     "end_frame": 614,
+     "highlight_tokens": [
+      "5つの街",
+      "重ねてみると",
+      "鉄道以外の巨大インフラ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s35_five_cities_comparison",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s35_five_cities_comparison.wav",
+   "audio_duration_sec": 24.332,
+   "scene_duration_sec": 24.867,
+   "start_frame": 24947,
+   "duration_frames": 746,
+   "subtitle_chunks": [
+    {
+     "text": "5都市の人口を並べると、",
+     "start_frame": 0,
+     "end_frame": 61,
+     "highlight_tokens": [
+      "14万2394人",
+      "12万2663人",
+      "10万125人",
+      "9万5454人",
+      "8万3913人"
+     ]
+    },
+    {
+     "text": "沖縄市が14万2394人、",
+     "start_frame": 61,
+     "end_frame": 152,
+     "highlight_tokens": [
+      "14万2394人",
+      "12万2663人",
+      "10万125人",
+      "9万5454人",
+      "8万3913人"
+     ]
+    },
+    {
+     "text": "うるま市が12万2663人、",
+     "start_frame": 152,
+     "end_frame": 231,
+     "highlight_tokens": [
+      "14万2394人",
+      "12万2663人",
+      "10万125人",
+      "9万5454人",
+      "8万3913人"
+     ]
+    },
+    {
+     "text": "宜野湾市が10万125人、",
+     "start_frame": 231,
+     "end_frame": 309,
+     "highlight_tokens": [
+      "14万2394人",
+      "12万2663人",
+      "10万125人",
+      "9万5454人",
+      "8万3913人"
+     ]
+    },
+    {
+     "text": "神栖市が9万5454人、",
+     "start_frame": 309,
+     "end_frame": 392,
+     "highlight_tokens": [
+      "14万2394人",
+      "12万2663人",
+      "10万125人",
+      "9万5454人",
+      "8万3913人"
+     ]
+    },
+    {
+     "text": "綾瀬市が8万3913人。",
+     "start_frame": 392,
+     "end_frame": 489,
+     "highlight_tokens": [
+      "14万2394人",
+      "12万2663人",
+      "10万125人",
+      "9万5454人",
+      "8万3913人"
+     ]
+    },
+    {
+     "text": "駅がなくても8万から14万人規模の街が成立するのは、",
+     "start_frame": 489,
+     "end_frame": 618,
+     "highlight_tokens": [
+      "14万2394人",
+      "12万2663人",
+      "10万125人",
+      "9万5454人",
+      "8万3913人"
+     ]
+    },
+    {
+     "text": "車とバス網を軸にした現代都市のかたちそのものです。",
+     "start_frame": 618,
+     "end_frame": 736,
+     "highlight_tokens": [
+      "14万2394人",
+      "12万2663人",
+      "10万125人",
+      "9万5454人",
+      "8万3913人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s36_viewer_question",
+   "chapter_no": 99,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s36_viewer_question.wav",
+   "audio_duration_sec": 21.343,
+   "scene_duration_sec": 24.7,
+   "start_frame": 25693,
+   "duration_frames": 741,
+   "subtitle_chunks": [
+    {
+     "text": "今も神栖市の貨物専用「神栖駅」や、",
+     "start_frame": 84,
+     "end_frame": 177,
+     "highlight_tokens": [
+      "神栖駅",
+      "東海道新幹線",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "綾瀬市南部を抜ける新幹線の高架には、",
+     "start_frame": 177,
+     "end_frame": 263,
+     "highlight_tokens": [
+      "神栖駅",
+      "東海道新幹線",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "街と鉄道の距離感が刻まれています。",
+     "start_frame": 263,
+     "end_frame": 360,
+     "highlight_tokens": [
+      "神栖駅",
+      "東海道新幹線",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "あなたの身近にも「線路はあるのに駅がない」「バ",
+     "start_frame": 360,
+     "end_frame": 454,
+     "highlight_tokens": [
+      "神栖駅",
+      "東海道新幹線",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "スや車なしでは移動できない」と",
+     "start_frame": 454,
+     "end_frame": 509,
+     "highlight_tokens": [
+      "神栖駅",
+      "東海道新幹線",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "感じる街はありますか。",
+     "start_frame": 509,
+     "end_frame": 569,
+     "highlight_tokens": [
+      "神栖駅",
+      "東海道新幹線",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "最寄り駅までの距離や移動の工夫を、",
+     "start_frame": 580,
+     "end_frame": 658,
+     "highlight_tokens": [
+      "神栖駅",
+      "東海道新幹線",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "ぜひコメント欄で教えてください。",
+     "start_frame": 658,
+     "end_frame": 731,
+     "highlight_tokens": [
+      "神栖駅",
+      "東海道新幹線",
+      "コメント欄"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s37_conclusion",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s37_conclusion.wav",
+   "audio_duration_sec": 18.295,
+   "scene_duration_sec": 23.333,
+   "start_frame": 26434,
+   "duration_frames": 700,
+   "subtitle_chunks": [
+    {
+     "text": "人口8万人以上の「駅ゼロ都市」5つは、",
+     "start_frame": 0,
+     "end_frame": 98,
+     "highlight_tokens": [
+      "基地・港湾・高速道路",
+      "現代都市"
+     ]
+    },
+    {
+     "text": "鉄道が引けなかった寂れた街ではなく、",
+     "start_frame": 98,
+     "end_frame": 169,
+     "highlight_tokens": [
+      "基地・港湾・高速道路",
+      "現代都市"
+     ]
+    },
+    {
+     "text": "基地や港湾、高速道路といった巨大インフラが先に",
+     "start_frame": 169,
+     "end_frame": 278,
+     "highlight_tokens": [
+      "基地・港湾・高速道路",
+      "現代都市"
+     ]
+    },
+    {
+     "text": "都市の形を決めた現代都市でした。",
+     "start_frame": 278,
+     "end_frame": 373,
+     "highlight_tokens": [
+      "基地・港湾・高速道路",
+      "現代都市"
+     ]
+    },
+    {
+     "text": "地図と歴史を重ねてみると、",
+     "start_frame": 373,
+     "end_frame": 438,
+     "highlight_tokens": [
+      "基地・港湾・高速道路",
+      "現代都市"
+     ]
+    },
+    {
+     "text": "身近な街の姿もまた違って見えてくるかもしれません。",
+     "start_frame": 438,
+     "end_frame": 555,
+     "highlight_tokens": [
+      "基地・港湾・高速道路",
+      "現代都市"
+     ]
+    }
+   ]
+  }
+ ]
+}

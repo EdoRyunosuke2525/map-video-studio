@@ -1,0 +1,831 @@
+{
+ "generated_at": "2026-12-03T13:06:34.783064+09:00",
+ "video_title": "1975年は北九州が福岡より大きかった｜94万人vs161万人、45年で67万人差がついたのはなぜ？",
+ "target_place": "福岡県北九州市と福岡市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(33.74, 130.65), zoom=9"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "global",
+    "s08"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z9_33_74000_130_65000.png",
+   "notes": "zoom=9, center=(33.74, 130.65)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s01",
+    "s03",
+    "s06",
+    "s08",
+    "s19",
+    "s27",
+    "s34"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 北九州市"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s01",
+    "s10",
+    "s17",
+    "s23",
+    "s34",
+    "s36"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s01",
+    "s12",
+    "s16",
+    "s34",
+    "s36"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s02",
+    "s04",
+    "s05",
+    "s07",
+    "s09",
+    "s13",
+    "s15",
+    "s18",
+    "s21",
+    "s24",
+    "s26",
+    "s30",
+    "s32",
+    "s35"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z13_33_59110_130_39900.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s03",
+    "s11",
+    "s14",
+    "s16",
+    "s20",
+    "s22",
+    "s25",
+    "s27",
+    "s31",
+    "s33"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z9_33_74000_130_65000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s06",
+    "s29"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z9_33_74000_130_65000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 最適化ベクトルタイル（海岸線 / experimental_bvmap coastline）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/vt.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s10"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Coastline: 洞海湾の海岸線"
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 那珂川"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z7_34_25000_132_60000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s23"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z14_33_59020_130_42060.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s28"
+   ],
+   "local_path": "04_assets/maps/nightlights_s28.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s28"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Night-light prefecture boundaries"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "国勢調査(1975年・1980年・2015年・2020年 市区町村別人口)",
+   "publisher_or_institution": "総務省統計局",
+   "year": "1975-2020",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s18",
+    "s22",
+    "s26",
+    "s27",
+    "s28",
+    "s31",
+    "s34",
+    "s36"
+   ],
+   "local_path": "",
+   "notes": "北九州市・福岡市の各年人口(1975、1980、2015、2020)の確定値と調査時点の市域を確認する。過去分は e-Stat の時系列表で取得する。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "statistics",
+   "title": "全国都道府県市区町村別面積調",
+   "publisher_or_institution": "国土地理院",
+   "year": "2020",
+   "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s18",
+    "s27"
+   ],
+   "local_path": "",
+   "notes": "北九州市・福岡市の面積(約492km²・約343km²)と人口密度算出の根拠。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "modern_map",
+   "title": "地理院地図(標準地図・色別標高図・陰影起伏図・距離計測)",
+   "publisher_or_institution": "国土地理院",
+   "year": "現在",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s01",
+    "s03",
+    "s06",
+    "s08",
+    "s10",
+    "s12",
+    "s14",
+    "s16",
+    "s17",
+    "s23",
+    "s29",
+    "s34",
+    "s36"
+   ],
+   "local_path": "",
+   "notes": "2都市を同縮尺で重ね、北九州の核の東西距離と福岡の都心(天神〜博多)の距離を計測する。標高・地形の確認にも使う。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "statistics",
+   "title": "地域メッシュ統計(国勢調査 1975年・2020年)",
+   "publisher_or_institution": "総務省統計局",
+   "year": "1975-2020",
+   "url": "https://www.stat.go.jp/data/mesh/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s28"
+   ],
+   "local_path": "",
+   "notes": "第6章のメッシュ人口の重ね合わせ。1975年と2020年の人口分布を同縮尺で並べる。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "other",
+   "title": "明治日本の産業革命遺産 公式サイト(八幡製鐵所・東田第一高炉跡)",
+   "publisher_or_institution": "『明治日本の産業革命遺産』世界遺産協議会",
+   "year": "2015",
+   "url": "https://www.sangyosekaiisan.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "",
+   "notes": "八幡製鐵所の操業開始(1901年)と構成資産の説明。建設地決定の経緯は一次資料でも確認する。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "statistics",
+   "title": "経済センサス-活動調査 / 工業統計調査(製造品出荷額等)",
+   "publisher_or_institution": "総務省・経済産業省",
+   "year": "最新年",
+   "url": "https://www.stat.go.jp/data/e-census/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s04",
+    "s32",
+    "s33",
+    "s34"
+   ],
+   "local_path": "",
+   "notes": "北九州市と福岡市の製造品出荷額等を同じ調査年で比較する(第7章の別の物差し)。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "statistics",
+   "title": "住民基本台帳人口移動報告",
+   "publisher_or_institution": "総務省統計局",
+   "year": "最新年",
+   "url": "https://www.stat.go.jp/data/idou/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "北九州市と福岡市の間の転入・転出、九州・山口からの転入の流れを確認する(第7章)。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "modern_map",
+   "title": "国土数値情報(行政区域・鉄道・駅別乗降客数)",
+   "publisher_or_institution": "国土交通省",
+   "year": "現在",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s03",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s29",
+    "s30",
+    "s35"
+   ],
+   "local_path": "",
+   "notes": "2都市の区界・市域、鉄道網と駅の位置を地図に重ねる。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "primary_document",
+   "title": "国立国会図書館デジタルコレクション(福岡市史・北九州市史・製鉄所関連資料)",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "各年",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s09",
+    "s11",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s24",
+    "s25"
+   ],
+   "local_path": "",
+   "notes": "1889年の福岡市制施行、1963年の五市合併、八幡製鐵所の建設の記述を確認する。インターネット公開・保護期間満了の資料のみ使う。"
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "primary_document",
+   "title": "官営八幡製鐵所",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "明治後期",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "primary_document",
+   "title": "市制の沿革",
+   "publisher_or_institution": "北九州市",
+   "year": "1963",
+   "url": "https://www.city.kitakyushu.lg.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "primary_document",
+   "title": "北九州市 市制の沿革",
+   "publisher_or_institution": "北九州市",
+   "year": "1963",
+   "url": "https://www.city.kitakyushu.lg.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "",
+   "notes": "市の沿革 / 中心を1つに決めない合併",
+   "citation_text": "北九州市『市制の沿革』"
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "historical_map",
+   "title": "福岡博多の古地図",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "江戸〜明治期",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "primary_document",
+   "title": "会社概要・沿革",
+   "publisher_or_institution": "西日本旅客鉄道",
+   "year": "1975",
+   "url": "https://www.westjr.co.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s21"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "primary_document",
+   "title": "会社概要・沿革",
+   "publisher_or_institution": "西日本旅客鉄道(JR西日本)",
+   "year": "1975",
+   "url": "https://www.westjr.co.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s21"
+   ],
+   "local_path": "",
+   "notes": "沿革 / 終点が乗り換えの拠点に",
+   "citation_text": "JR西日本『会社概要・沿革』"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "primary_document",
+   "title": "八幡の工場地帯",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "1960年代",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "statistics",
+   "title": "経済センサス-活動調査 用語の解説",
+   "publisher_or_institution": "総務省・経済産業省",
+   "year": "最新年",
+   "url": "https://www.e-stat.go.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s33"
+   ],
+   "local_path": "",
+   "notes": "用語の解説 / 人口とは別のものを数える",
+   "citation_text": "総務省・経済産業省『経済センサス-活動調査』用語の解説"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "Tenjin 1-7 Redevelopment Construction (ex Tenjin IMS) Sep 2023.jpg",
+   "publisher_or_institution": "SuFlyer (Wikimedia Commons)",
+   "year": "2023",
+   "url": "https://commons.wikimedia.org/wiki/File:Tenjin_1-7_Redevelopment_Construction_(ex_Tenjin_IMS)_Sep_2023.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/images/s02.jpg",
+   "notes": "資料・写真: SuFlyer / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "archival_photo",
+   "title": "140721 Yawata Steel Works from RRH Kitakyushu Japan01s3.jpg",
+   "publisher_or_institution": "663highland (Wikimedia Commons)",
+   "year": "2014",
+   "url": "https://commons.wikimedia.org/wiki/File:140721_Yawata_Steel_Works_from_RRH_Kitakyushu_Japan01s3.jpg",
+   "license": "CC BY 2.5",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s04"
+   ],
+   "local_path": "04_assets/images/s04.jpg",
+   "notes": "資料・写真: 663highland / Wikimedia Commons (CC BY 2.5)"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "archival_photo",
+   "title": "Nakagawa River from Fukuhaku Deaibashi Bridge 5.jpg",
+   "publisher_or_institution": "そらみみ (Wikimedia Commons)",
+   "year": "2018",
+   "url": "https://commons.wikimedia.org/wiki/File:Nakagawa_River_from_Fukuhaku_Deaibashi_Bridge_5.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s04"
+   ],
+   "local_path": "04_assets/images/s04_secondary.jpg",
+   "notes": "資料・写真: そらみみ / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "archival_photo",
+   "title": "Path for former main building of Yawata Steel Works.jpg",
+   "publisher_or_institution": "そらみみ (Wikimedia Commons)",
+   "year": "2017",
+   "url": "https://commons.wikimedia.org/wiki/File:Path_for_former_main_building_of_Yawata_Steel_Works.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "04_assets/images/s09.jpg",
+   "notes": "資料・写真: そらみみ / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "archival_photo",
+   "title": "1 Chome Nishikaigan, Moji-ku, Kitakyūshū-shi, Fukuoka-ken 801-0841, Japan - panoramio.jpg",
+   "publisher_or_institution": "Fumihiko Ueno (Wikimedia Commons)",
+   "year": "2011",
+   "url": "https://commons.wikimedia.org/wiki/File:1_Chome_Nishikaigan,_Moji-ku,_Kitaky%C5%ABsh%C5%AB-shi,_Fukuoka-ken_801-0841,_Japan_-_panoramio.jpg",
+   "license": "CC BY 3.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "04_assets/images/s11.jpg",
+   "notes": "資料・写真: Fumihiko Ueno / Wikimedia Commons (CC BY 3.0)"
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "ai_illustration",
+   "title": "中心が5つの街と1つの街(イメージ)",
+   "publisher_or_institution": "map-video-studio（模式図生成）",
+   "year": "",
+   "url": "",
+   "license": "Generated local schematic illustration",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "04_assets/images/s14_diagram.svg",
+   "notes": "模式図: ローカル図解生成 / 要約: Top-down stylized diagram of a long narrow coastal strip squeezed between a bay and green mountains with five separate small town clusters s"
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "archival_photo",
+   "title": "福岡博多市街全圖",
+   "publisher_or_institution": "炭谷傳次郎 編 (国立国会図書館デジタルコレクション)",
+   "year": "1913",
+   "url": "https://dl.ndl.go.jp/pid/908357",
+   "license": "国立国会図書館デジタルコレクション（保護期間満了・インターネット公開）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "04_assets/images/s15.jpg",
+   "notes": "資料: 福岡博多市街全圖（国立国会図書館デジタルコレクション）"
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "archival_photo",
+   "title": "Hakata Exit Station Square and JR Hakata City Hakata-eki-chūōgai Hakata-ku Fukuoka 20230811.jpg",
+   "publisher_or_institution": "Hirho (Wikimedia Commons)",
+   "year": "2023",
+   "url": "https://commons.wikimedia.org/wiki/File:Hakata_Exit_Station_Square_and_JR_Hakata_City_Hakata-eki-ch%C5%AB%C5%8Dgai_Hakata-ku_Fukuoka_20230811.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "04_assets/images/s20.jpg",
+   "notes": "資料・写真: Hirho / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-041",
+   "category": "archival_photo",
+   "title": "View of former main building of Yawata Steel Works.jpg",
+   "publisher_or_institution": "そらみみ (Wikimedia Commons)",
+   "year": "2017",
+   "url": "https://commons.wikimedia.org/wiki/File:View_of_former_main_building_of_Yawata_Steel_Works.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "04_assets/images/s24.jpg",
+   "notes": "資料・写真: そらみみ / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-042",
+   "category": "ai_illustration",
+   "title": "Tobata Women's Association air pollution measurement study group.png",
+   "publisher_or_institution": "Unknown authorUnknown author (Wikimedia Commons)",
+   "year": "",
+   "url": "https://commons.wikimedia.org/wiki/File:Tobata_Women%27s_Association_air_pollution_measurement_study_group.png",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s25"
+   ],
+   "local_path": "04_assets/images/s25_illustration.png",
+   "notes": "イラスト: Unknown authorUnknown author / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-043",
+   "category": "archival_photo",
+   "title": "Kitakyushu oldAirport industrial complex.jpg",
+   "publisher_or_institution": "ブルーノ・プラス (Wikimedia Commons)",
+   "year": "2019",
+   "url": "https://commons.wikimedia.org/wiki/File:Kitakyushu_oldAirport_industrial_complex.jpg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s30"
+   ],
+   "local_path": "04_assets/images/s30.jpg",
+   "notes": "資料・写真: ブルーノ・プラス / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-044",
+   "category": "archival_photo",
+   "title": "Fukuoka Airport Domestic Passenger Terminal Bldg The moving walkways Hakata-ku Fukuoka 20250304 153228.jpg",
+   "publisher_or_institution": "Hirho (Wikimedia Commons)",
+   "year": "2025",
+   "url": "https://commons.wikimedia.org/wiki/File:Fukuoka_Airport_Domestic_Passenger_Terminal_Bldg_The_moving_walkways_Hakata-ku_Fukuoka_20250304_153228.jpg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s30"
+   ],
+   "local_path": "04_assets/images/s30_secondary.jpg",
+   "notes": "資料・写真: Hirho / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-045",
+   "category": "archival_photo",
+   "title": "Tobata 20220101 080518.jpg",
+   "publisher_or_institution": "Ka23 13 (Wikimedia Commons)",
+   "year": "2022",
+   "url": "https://commons.wikimedia.org/wiki/File:Tobata_20220101_080518.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s32"
+   ],
+   "local_path": "04_assets/images/s32.jpg",
+   "notes": "資料・写真: Ka23 13 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-046",
+   "category": "archival_photo",
+   "title": "Train of Sanyo Shinkansen for Hakata Station at Kokura Station.jpg",
+   "publisher_or_institution": "そらみみ (Wikimedia Commons)",
+   "year": "2018",
+   "url": "https://commons.wikimedia.org/wiki/File:Train_of_Sanyo_Shinkansen_for_Hakata_Station_at_Kokura_Station.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s35"
+   ],
+   "local_path": "04_assets/images/s35.jpg",
+   "notes": "資料・写真: そらみみ / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-047",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

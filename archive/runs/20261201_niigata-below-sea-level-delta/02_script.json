@@ -1,0 +1,4363 @@
+{
+ "video_title": "新潟市79万人はなぜ海面下の河口に？ 川を動かした300年の治水史",
+ "theme_slug": "niigata-below-sea-level-delta",
+ "target_place": "新潟市",
+ "format_type": "single_deep_dive",
+ "featured_places": [
+  "新潟市",
+  "信濃川河口",
+  "阿賀野川河口（松ヶ崎）",
+  "大河津分水",
+  "鳥屋野潟",
+  "亀田郷",
+  "万代橋"
+ ],
+ "map_center": {
+  "lat": 37.9161,
+  "lon": 139.0364,
+  "zoom": 10
+ },
+ "reading_overrides": [
+  {
+   "surface": "大河津分水路",
+   "reading": "おおこうづぶんすいろ",
+   "kind": "facility"
+  },
+  {
+   "surface": "大河津分水",
+   "reading": "おおこうづぶんすい",
+   "kind": "facility"
+  },
+  {
+   "surface": "信濃川",
+   "reading": "しなのがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "阿賀野川",
+   "reading": "あがのがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "松ヶ崎",
+   "reading": "まつがさき",
+   "kind": "place"
+  },
+  {
+   "surface": "鳥屋野潟",
+   "reading": "とやのがた",
+   "kind": "place"
+  },
+  {
+   "surface": "亀田郷",
+   "reading": "かめだごう",
+   "kind": "place"
+  },
+  {
+   "surface": "万代橋",
+   "reading": "ばんだいばし",
+   "kind": "facility"
+  },
+  {
+   "surface": "昭和大橋",
+   "reading": "しょうわおおはし",
+   "kind": "facility"
+  },
+  {
+   "surface": "日和山",
+   "reading": "ひよりやま",
+   "kind": "place"
+  },
+  {
+   "surface": "新発田藩",
+   "reading": "しばたはん",
+   "kind": "other"
+  },
+  {
+   "surface": "長岡藩",
+   "reading": "ながおかはん",
+   "kind": "other"
+  },
+  {
+   "surface": "河村瑞賢",
+   "reading": "かわむらずいけん",
+   "kind": "person"
+  },
+  {
+   "surface": "西廻り航路",
+   "reading": "にしまわりこうろ",
+   "kind": "term"
+  },
+  {
+   "surface": "青山士",
+   "reading": "あおやまあきら",
+   "kind": "person"
+  },
+  {
+   "surface": "横田切れ",
+   "reading": "よこたぎれ",
+   "kind": "term"
+  },
+  {
+   "surface": "自在堰",
+   "reading": "じざいぜき",
+   "kind": "facility"
+  },
+  {
+   "surface": "可動堰",
+   "reading": "かどうぜき",
+   "kind": "facility"
+  },
+  {
+   "surface": "通船川",
+   "reading": "つうせんがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "栗ノ木排水機場",
+   "reading": "くりのきはいすいきじょう",
+   "kind": "facility"
+  },
+  {
+   "surface": "排水機場",
+   "reading": "はいすいきじょう",
+   "kind": "term"
+  },
+  {
+   "surface": "腰切り田",
+   "reading": "こしきりだ",
+   "kind": "term"
+  },
+  {
+   "surface": "ドブ田",
+   "reading": "どぶた",
+   "kind": "term"
+  },
+  {
+   "surface": "湿田",
+   "reading": "しつでん",
+   "kind": "term"
+  },
+  {
+   "surface": "旧河道",
+   "reading": "きゅうかどう",
+   "kind": "term"
+  },
+  {
+   "surface": "関屋分水路",
+   "reading": "せきやぶんすいろ",
+   "kind": "facility"
+  },
+  {
+   "surface": "川岸町",
+   "reading": "かわぎしちょう",
+   "kind": "place"
+  },
+  {
+   "surface": "巻町",
+   "reading": "まきまち",
+   "kind": "place"
+  },
+  {
+   "surface": "燕市",
+   "reading": "つばめし",
+   "kind": "place"
+  },
+  {
+   "surface": "福島潟",
+   "reading": "ふくしまがた",
+   "kind": "place"
+  },
+  {
+   "surface": "砂州",
+   "reading": "さす",
+   "kind": "term"
+  },
+  {
+   "surface": "支川",
+   "reading": "しせん",
+   "kind": "term"
+  },
+  {
+   "surface": "分水点",
+   "reading": "ぶんすいてん",
+   "kind": "term"
+  },
+  {
+   "surface": "淀川",
+   "reading": "よどがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "新潟税関",
+   "reading": "にいがたぜいかん",
+   "kind": "facility"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "show_chapter_card": false,
+   "chapter_subtitle": "海面より低い河口の79万人",
+   "story_beat": "cold_open",
+   "narration": "信濃川に大洪水が来ても、その水の大部分は、新潟市に届く前に日本海へ逃がされます。海面より低い土地を含む河口に、約79万人。その街を支える川の一本は、約300年前、人の手をきっかけに向きを変えました。なぜ、こんな場所に、日本海側最大級の街が育ったのでしょうか。",
+   "subtitle_lines": [
+    "信濃川に大洪水が来ても、",
+    "その水の大部分は新潟市に届く前に",
+    "日本海へ逃がされます。",
+    "海面より低い土地を含む河口に、約79万人。",
+    "その街を支える川の一本は、約300年前、",
+    "人の手をきっかけに向きを変えました。",
+    "なぜ、こんな場所に",
+    "日本海側最大級の街が育ったのでしょうか。"
+   ],
+   "highlight_tokens": [
+    "約79万人",
+    "約300年前",
+    "海面より低い"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "海面下を含む河口に79万人",
+    "callout_value": "約79万人",
+    "callout_label": "新潟市の人口",
+    "highlight_region_name": "新潟市",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 37.9161,
+     "lon": 139.0364,
+     "zoom": 10,
+     "pitch": 55,
+     "bearing_start": -20,
+     "bearing_end": 15,
+     "camera_motion": "fly_in"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "新潟市",
+       "prefecture": "新潟県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "新潟市",
+       "show_label": true
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 空中写真・陰影起伏図／令和2年国勢調査",
+    "source_refs": [
+     {
+      "title": "地理院地図",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026参照",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "令和2年国勢調査 人口等基本集計",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院",
+    "markers": [
+     {
+      "name": "新潟市",
+      "lat": 37.9161,
+      "lon": 139.0364,
+      "kind": "city"
+     },
+     {
+      "name": "信濃川河口",
+      "lat": 37.95,
+      "lon": 139.058,
+      "kind": "port"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": true,
+     "start_value": 0,
+     "end_value": 789275,
+     "prefix": "",
+     "suffix": "人",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "show_chapter_card": false,
+   "chapter_subtitle": "海面より低い河口の79万人",
+   "story_beat": "misconception",
+   "narration": "海面より低い街に79万人。全員が海の下で暮らし、市内の堤防だけで洪水に耐えている。港町だから大きくなった。そう思いますよね。でも、地図を重ねると、それでは説明がつかないんです。古い街の中心は、むしろ砂丘の高まりの上にあります。",
+   "subtitle_lines": [
+    "海面より低い街に79万人。",
+    "全員が海の下で暮らし、",
+    "市内の堤防だけで洪水に耐えている。",
+    "港町だから大きくなった。",
+    "そう思いますよね。",
+    "でも、地図を重ねると、",
+    "それでは説明がつかないんです。",
+    "古い街の中心は、砂丘の高まりの上にあります。"
+   ],
+   "highlight_tokens": [
+    "79万人",
+    "砂丘"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "全員が海面下の街？",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "新潟市",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 37.9161,
+     "lon": 139.0364,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Niigata city skyline Shinano River Bandai Bridge",
+    "image_caption": "信濃川と新潟市の中心市街地",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "写真: Wikimedia Commons（ライセンスはクレジット参照）",
+    "source_refs": [
+     {
+      "title": "Wikimedia Commons",
+      "publisher_or_institution": "Wikimedia Foundation",
+      "year": "2026参照",
+      "category": "other",
+      "url": "https://commons.wikimedia.org/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "show_chapter_card": false,
+   "chapter_subtitle": "海面より低い河口の79万人",
+   "story_beat": "clue",
+   "narration": "この動画では、標高を物差しに、三つの手がかりを地図と一次資料からたどります。二つの大河が出会う河口に、なぜ港が栄えたのか。1730年と1922年に、川に何が起きたのか。そして、海面より低い土地は、いつ、どうやって生まれたのか。",
+   "subtitle_lines": [
+    "この動画では、標高を物差しに、",
+    "三つの手がかりをたどります。",
+    "二つの大河が出会う河口に、",
+    "なぜ港が栄えたのか。",
+    "1730年と1922年に、",
+    "川に何が起きたのか。",
+    "そして、海面より低い土地は",
+    "いつ、どうやって生まれたのか。"
+   ],
+   "highlight_tokens": [
+    "1730年",
+    "1922年",
+    "三つの手がかり"
+   ],
+   "visual_type": "map_hydrology",
+   "visual_spec": {
+    "headline": "三つの手がかり",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "越後平野",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "lat": 37.8,
+     "lon": 139,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "map_overlay": {
+     "eyebrow": "越後平野",
+     "info_cards": [
+      {
+       "title": "信濃川",
+       "stat_value": "367km",
+       "subtext": "日本最長",
+       "lat": 37.75,
+       "lon": 138.95,
+       "accent_color": "cyan",
+       "side": "left"
+      },
+      {
+       "title": "阿賀野川",
+       "stat_value": "210km",
+       "subtext": "流域約7,710km²",
+       "lat": 37.9,
+       "lon": 139.2,
+       "accent_color": "cyan",
+       "side": "right"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土交通省北陸地方整備局 信濃川河川事務所・阿賀野川河川事務所",
+    "source_refs": [
+     {
+      "title": "信濃川河川事務所",
+      "publisher_or_institution": "国土交通省北陸地方整備局",
+      "year": "2026参照",
+      "category": "primary_document",
+      "url": "https://www.hrr.mlit.go.jp/shinano/"
+     },
+     {
+      "title": "阿賀野川河川事務所",
+      "publisher_or_institution": "国土交通省北陸地方整備局",
+      "year": "2026参照",
+      "category": "primary_document",
+      "url": "https://www.hrr.mlit.go.jp/agano/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図／河川: OpenStreetMap",
+    "markers": [
+     {
+      "name": "新潟市",
+      "lat": 37.9161,
+      "lon": 139.0364,
+      "kind": "city"
+     },
+     {
+      "name": "大河津分水",
+      "lat": 37.64,
+      "lon": 138.859,
+      "kind": "factory"
+     }
+    ],
+    "routes": [
+     {
+      "label": "信濃川",
+      "kind": "river",
+      "mode_label": "本流",
+      "osm_query_name": "信濃川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 37.64,
+        "lon": 138.86
+       },
+       {
+        "lat": 37.76,
+        "lon": 138.93
+       },
+       {
+        "lat": 37.865,
+        "lon": 139.015
+       },
+       {
+        "lat": 37.918,
+        "lon": 139.0553
+       },
+       {
+        "lat": 37.95,
+        "lon": 139.058
+       }
+      ]
+     },
+     {
+      "label": "阿賀野川",
+      "kind": "river",
+      "mode_label": "本流",
+      "osm_query_name": "阿賀野川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 37.84,
+        "lon": 139.24
+       },
+       {
+        "lat": 37.9,
+        "lon": 139.17
+       },
+       {
+        "lat": 37.969,
+        "lon": 139.138
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "chapter_title": "海面下の街は本当にあるのか",
+   "show_chapter_card": true,
+   "chapter_subtitle": "実標高断面図で『79万人が海の下』という通説を確かめる",
+   "story_beat": "yardstick",
+   "narration": "物差しを決めておきます。国土地理院の標高データで、土地を4段階に塗り分けます。0m以下、0から1m、1から5m、そして5m以上です。基準は東京湾平均海面です。人口は、2020年国勢調査の今の市域と、合併前の旧市域、二つの範囲で比べます。",
+   "subtitle_lines": [
+    "物差しを決めておきます。",
+    "国土地理院の標高データで、",
+    "土地を4段階に塗り分けます。",
+    "0m以下、0から1m、",
+    "1から5m、そして5m以上です。",
+    "基準は東京湾平均海面です。",
+    "人口は、今の市域と合併前の旧市域、",
+    "二つの範囲で比べます。"
+   ],
+   "highlight_tokens": [
+    "0m以下",
+    "東京湾平均海面",
+    "4段階"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "物差しは標高4区分",
+    "callout_value": "T.P.0m",
+    "callout_label": "東京湾平均海面基準",
+    "highlight_region_name": "新潟市",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 37.89,
+     "lon": 139.06,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "新潟市",
+       "prefecture": "新潟県",
+       "admin_level": "municipality",
+       "style": "dashed_outline",
+       "label": "新潟市",
+       "show_label": true
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 基盤地図情報 数値標高モデル・色別標高図",
+    "source_refs": [
+     {
+      "title": "基盤地図情報 数値標高モデル",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026参照",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/kiban/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 色別標高図",
+    "markers": [
+     {
+      "name": "日和山",
+      "lat": 37.9285,
+      "lon": 139.045,
+      "kind": "peak"
+     },
+     {
+      "name": "鳥屋野潟",
+      "lat": 37.8905,
+      "lon": 139.0655,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "chapter_title": "海面下の街は本当にあるのか",
+   "show_chapter_card": false,
+   "chapter_subtitle": "実標高断面図で『79万人が海の下』という通説を確かめる",
+   "story_beat": "evidence",
+   "narration": "日和山から鳥屋野潟まで、市街地を南へ横切る断面を切ってみます。縦方向は大きく誇張しています。海沿いの日和山は、標高十数mの砂丘の高まりです。そこから内陸へ進むと、土地はゆっくり下がり、鳥屋野潟の周りで、海面とほぼ同じか、それより低くなります。",
+   "subtitle_lines": [
+    "日和山から鳥屋野潟まで、",
+    "市街地を横切る断面を切ってみます。",
+    "縦方向は大きく誇張しています。",
+    "日和山は、標高十数mの砂丘の高まり。",
+    "内陸へ進むと土地はゆっくり下がり、",
+    "鳥屋野潟の周りで、",
+    "海面とほぼ同じか、それより低くなります。"
+   ],
+   "highlight_tokens": [
+    "日和山",
+    "鳥屋野潟",
+    "十数m"
+   ],
+   "visual_type": "terrain_profile",
+   "visual_spec": {
+    "headline": "砂丘から潟へ下る断面",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "新潟市中央区",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 37.909,
+     "lon": 139.055,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 標高タイル（DEM）から作成・縦方向誇張",
+    "source_refs": [
+     {
+      "title": "標高タイル",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026参照",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図・標高: 国土地理院",
+    "markers": [
+     {
+      "name": "日和山",
+      "lat": 37.9285,
+      "lon": 139.045,
+      "kind": "peak"
+     },
+     {
+      "name": "新潟駅",
+      "lat": 37.9122,
+      "lon": 139.0614,
+      "kind": "station"
+     },
+     {
+      "name": "鳥屋野潟",
+      "lat": 37.8905,
+      "lon": 139.0655,
+      "kind": "city"
+     }
+    ],
+    "routes": [
+     {
+      "label": "断面測線",
+      "kind": "road",
+      "mode_label": "日和山→鳥屋野潟",
+      "waypoints": [
+       {
+        "lat": 37.9285,
+        "lon": 139.045
+       },
+       {
+        "lat": 37.9122,
+        "lon": 139.058
+       },
+       {
+        "lat": 37.8905,
+        "lon": 139.0655
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "chapter_title": "海面下の街は本当にあるのか",
+   "show_chapter_card": false,
+   "chapter_subtitle": "実標高断面図で『79万人が海の下』という通説を確かめる",
+   "story_beat": "scale_compare",
+   "narration": "79万人という数字の大きさも測っておきます。2020年の国勢調査で、789,275人。東京ドームを満員にしても、約14杯分です。面積は約726平方km。東京23区の約1.2倍、山手線の内側なら約11杯分の広さです。この広さが、あとで大事な意味を持ちます。",
+   "subtitle_lines": [
+    "79万人という数字の大きさも測ります。",
+    "2020年の国勢調査で、789,275人。",
+    "東京ドーム満員でも、約14杯分です。",
+    "面積は約726平方km。",
+    "東京23区の約1.2倍、",
+    "山手線の内側なら約11杯分です。",
+    "この広さが、あとで意味を持ちます。"
+   ],
+   "highlight_tokens": [
+    "789,275人",
+    "約14杯分",
+    "約726平方km",
+    "約1.2倍"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "23区より広い市域",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "新潟市",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 37.9161,
+     "lon": 139.0364,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 全国都道府県市区町村別面積調／令和2年国勢調査",
+    "source_refs": [
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     },
+     {
+      "title": "令和2年国勢調査",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     }
+    ],
+    "map_credit": "統計: 国土地理院・総務省統計局",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "面積の比較",
+     "subtitle": "新潟市域は2005年合併後の範囲",
+     "unit": "km²",
+     "x_axis_label": "面積（km²）",
+     "items": [
+      {
+       "label": "新潟市",
+       "value": 726,
+       "highlight": true,
+       "note": "約726km²"
+      },
+      {
+       "label": "東京23区",
+       "value": 628,
+       "highlight": false,
+       "note": "約628km²"
+      },
+      {
+       "label": "山手線の内側",
+       "value": 63,
+       "highlight": false,
+       "note": "約63km²（概算）"
+      }
+     ],
+     "footnote": "東京ドーム換算は収容約5.5万人として789,275÷55,000で計算",
+     "annotations": [
+      {
+       "label": "約1.2倍",
+       "text": "新潟市÷東京23区",
+       "color": "yellow"
+      }
+     ]
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "chapter_title": "海面下の街は本当にあるのか",
+   "show_chapter_card": false,
+   "chapter_subtitle": "実標高断面図で『79万人が海の下』という通説を確かめる",
+   "story_beat": "twist",
+   "narration": "では、海面より低い土地はどこにあるのか。色を塗ると、古い街の中心は砂丘の上に残り、低い土地は鳥屋野潟や、その東の亀田郷に広がります。区分ごとの正確な人口は、メッシュ人口との集計を待つ必要があります。それでも、全員が海面下という像は崩れます。では、最初の町は、なぜこの河口にできたのでしょうか。",
+   "subtitle_lines": [
+    "海面より低い土地はどこにあるのか。",
+    "古い街の中心は砂丘の上に残り、",
+    "低い土地は鳥屋野潟や、",
+    "その東の亀田郷に広がります。",
+    "区分ごとの正確な人口は、",
+    "メッシュ人口との集計を待つ必要があります。",
+    "それでも、全員が海面下という像は崩れます。",
+    "最初の町は、なぜこの河口にできたのか。"
+   ],
+   "highlight_tokens": [
+    "鳥屋野潟",
+    "亀田郷",
+    "砂丘"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "低地は潟と亀田郷に",
+    "callout_value": "一部",
+    "callout_label": "海面下は市域の一部",
+    "highlight_region_name": "新潟市",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 37.895,
+     "lon": 139.08,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "新潟市中央区",
+       "prefecture": "新潟県",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "label": "中央区",
+       "show_label": true
+      },
+      {
+       "name": "新潟市江南区",
+       "prefecture": "新潟県",
+       "admin_level": "municipality",
+       "style": "amber_glow",
+       "label": "江南区（亀田）",
+       "show_label": true
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 淡色地図・色別標高図",
+    "source_refs": [
+     {
+      "title": "地理院地図 淡色地図・色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026参照",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院",
+    "markers": [
+     {
+      "name": "日和山",
+      "lat": 37.9285,
+      "lon": 139.045,
+      "kind": "peak"
+     },
+     {
+      "name": "鳥屋野潟",
+      "lat": 37.8905,
+      "lon": 139.0655,
+      "kind": "city"
+     },
+     {
+      "name": "亀田",
+      "lat": 37.865,
+      "lon": 139.105,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 2,
+   "chapter_title": "港が先にあった",
+   "show_chapter_card": true,
+   "chapter_subtitle": "砂丘・潟・二つの大河がつくった河口の舞台",
+   "story_beat": "evidence",
+   "narration": "答えは海の側にあります。日本海の沿岸には、何列もの砂丘が並びます。その切れ目に、全長367kmの信濃川が流れ込みます。しかも当時は、阿賀野川も新潟の近くで信濃川に合流し、ほぼ同じ河口で海に出ていました。川は内陸の米や物資を運び、海は遠くの大都市へつながる。新潟は、その二つが出会う場所だったんです。",
+   "subtitle_lines": [
+    "答えは海の側にあります。",
+    "沿岸には、何列もの砂丘が並びます。",
+    "その切れ目に、全長367kmの信濃川。",
+    "当時は阿賀野川も新潟の近くで合流し、",
+    "ほぼ同じ河口で海に出ていました。",
+    "川は内陸の米や物資を運び、",
+    "海は遠くの大都市へつながる。",
+    "新潟は、その二つが出会う場所でした。"
+   ],
+   "highlight_tokens": [
+    "367km",
+    "砂丘",
+    "同じ河口"
+   ],
+   "visual_type": "map_coastline_glow",
+   "visual_spec": {
+    "headline": "砂丘の切れ目の河口港",
+    "callout_value": "367km",
+    "callout_label": "信濃川の全長",
+    "highlight_region_name": "新潟市",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 37.93,
+     "lon": 139.07,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "map_overlay": {
+     "show_coastline_highlight": true,
+     "highlight_regions": [
+      {
+       "name": "新潟市",
+       "prefecture": "新潟県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "新潟市",
+       "show_label": true
+      }
+     ]
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土交通省北陸地方整備局 信濃川河川事務所／国土地理院",
+    "source_refs": [
+     {
+      "title": "信濃川河川事務所",
+      "publisher_or_institution": "国土交通省北陸地方整備局",
+      "year": "2026参照",
+      "category": "primary_document",
+      "url": "https://www.hrr.mlit.go.jp/shinano/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院",
+    "markers": [
+     {
+      "name": "信濃川河口",
+      "lat": 37.95,
+      "lon": 139.058,
+      "kind": "port"
+     },
+     {
+      "name": "日和山",
+      "lat": 37.9285,
+      "lon": 139.045,
+      "kind": "peak"
+     }
+    ],
+    "routes": [
+     {
+      "label": "新潟の海岸線",
+      "kind": "coastline",
+      "mode_label": "砂丘海岸",
+      "waypoints": [
+       {
+        "lat": 37.905,
+        "lon": 138.99
+       },
+       {
+        "lat": 37.93,
+        "lon": 139.03
+       },
+       {
+        "lat": 37.95,
+        "lon": 139.058
+       },
+       {
+        "lat": 37.969,
+        "lon": 139.138
+       }
+      ]
+     },
+     {
+      "label": "信濃川",
+      "kind": "river",
+      "mode_label": "本流",
+      "osm_query_name": "信濃川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 37.887,
+        "lon": 139.025
+       },
+       {
+        "lat": 37.918,
+        "lon": 139.0553
+       },
+       {
+        "lat": 37.95,
+        "lon": 139.058
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "chapter_title": "港が先にあった",
+   "show_chapter_card": false,
+   "chapter_subtitle": "砂丘・潟・二つの大河がつくった河口の舞台",
+   "story_beat": "episode",
+   "narration": "1672年、河村瑞賢が西廻り航路を整えます。日本海の港が、大坂と船で直接つながりました。1843年には、幕府が新潟町を長岡藩から取り上げ、直轄の領地にします。港としての重みが増していたことを示す出来事です。そして1858年、新潟は条約で開港場に選ばれます。",
+   "subtitle_lines": [
+    "1672年、河村瑞賢が",
+    "西廻り航路を整えます。",
+    "日本海の港が、大坂と船でつながりました。",
+    "1843年、幕府は新潟町を",
+    "長岡藩から取り上げ、直轄にします。",
+    "港としての重みを示す出来事です。",
+    "そして1858年、",
+    "新潟は条約で開港場に選ばれます。"
+   ],
+   "highlight_tokens": [
+    "1672年",
+    "1843年",
+    "1858年",
+    "河村瑞賢"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "港の重みが増した年表",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "新潟湊",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 37.93,
+     "lon": 139.05,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "新潟市史（国立国会図書館デジタルコレクション）ほか",
+    "source_refs": [
+     {
+      "title": "新潟市史（通史編）",
+      "publisher_or_institution": "新潟市／国立国会図書館デジタルコレクション",
+      "year": "各種",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 新潟市史ほか",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [
+     {
+      "year": "1672",
+      "title": "西廻り航路",
+      "detail": "日本海と大坂が直結",
+      "highlight": false
+     },
+     {
+      "year": "1843",
+      "title": "新潟上知",
+      "detail": "長岡藩領から幕領へ",
+      "highlight": false
+     },
+     {
+      "year": "1858",
+      "title": "開港場に指定",
+      "detail": "日米修好通商条約",
+      "highlight": true
+     },
+     {
+      "year": "1869",
+      "title": "新潟開港",
+      "detail": "条約から約10年後",
+      "highlight": true
+     }
+    ],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "chapter_title": "港が先にあった",
+   "show_chapter_card": false,
+   "chapter_subtitle": "砂丘・潟・二つの大河がつくった河口の舞台",
+   "story_beat": "evidence",
+   "narration": "ところが、条約の条文を読むと、意外な一文があります。新潟は、ほかの港より遅い期限で開くとされ、さらに、開きにくい場合は近くに別の港を選ぶ、と書かれていました。実際の開港は、1869年1月1日。条約から10年以上も遅れたんです。",
+   "subtitle_lines": [
+    "条約の条文には、意外な一文があります。",
+    "新潟は、ほかの港より遅い期限で開き、",
+    "開きにくい場合は、",
+    "近くに別の港を選ぶ、とありました。",
+    "実際の開港は、1869年1月1日。",
+    "条約から10年以上も遅れたんです。"
+   ],
+   "highlight_tokens": [
+    "1869年1月1日",
+    "10年以上"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "条文が想定した遅れ",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "新潟湊",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 37.93,
+     "lon": 139.05,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "literature_card": {
+     "source_title": "日米修好通商条約",
+     "author_or_institution": "江戸幕府・アメリカ合衆国",
+     "publication_year": "1858",
+     "source_category": "primary_document",
+     "excerpt_quote": "新潟　午三月より凡二十个月の後より……若し新潟港を開き難き事あらは其代りとして同所前後に於て一港を別に撰ふへし",
+     "highlight_phrases": [
+      "新潟",
+      "開き難き事あらは"
+     ],
+     "key_points": [
+      "他港より遅い開港期限",
+      "代わりの港まで想定"
+     ],
+     "commentary_focus": "開港の遅れは想定内だった",
+     "citation_text": "日米修好通商条約 第三条（1858年）",
+     "source_url": "https://www.jacar.archives.go.jp/",
+     "page_or_section": "第三条",
+     "display_style": "paper_excerpt"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "日米修好通商条約",
+     "publisher": "江戸幕府",
+     "year": "1858",
+     "document_type": "official_record"
+    },
+    "source_citation": "日米修好通商条約 第三条（国立公文書館 アジア歴史資料センター）",
+    "source_refs": [
+     {
+      "title": "日米修好通商条約および新潟開港に関する外交文書",
+      "publisher_or_institution": "国立公文書館 アジア歴史資料センター",
+      "year": "1858",
+      "category": "primary_document",
+      "url": "https://www.jacar.archives.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立公文書館",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "chapter_title": "港が先にあった",
+   "show_chapter_card": false,
+   "chapter_subtitle": "砂丘・潟・二つの大河がつくった河口の舞台",
+   "story_beat": "evidence",
+   "narration": "遅れの背景には、河口の砂州による浅さがあったとされます。ただ、当時の水深や貿易額を、この動画では数字で確かめられていません。開港の年に建てられた旧新潟税関の庁舎は、今も信濃川のほとりに残ります。ところが、この河口の地図は、約300年前まで、今とまるで違っていました。",
+   "subtitle_lines": [
+    "遅れの背景には、",
+    "河口の砂州による浅さがあったとされます。",
+    "当時の水深や貿易額は、",
+    "この動画では確かめられていません。",
+    "開港の年に建った旧新潟税関の庁舎は、",
+    "今も信濃川のほとりに残ります。",
+    "ところが、この河口の地図は、",
+    "約300年前まで、まるで違っていました。"
+   ],
+   "highlight_tokens": [
+    "砂州",
+    "旧新潟税関",
+    "約300年前"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "開港の年の税関庁舎",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "新潟市中央区",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 37.9288,
+     "lon": 139.0585,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Former Niigata Customs House building",
+    "image_caption": "旧新潟税関庁舎（1869年建築）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "旧新潟税関庁舎",
+     "publisher": "",
+     "year": "1869",
+     "document_type": "architecture"
+    },
+    "source_citation": "文化遺産オンライン／写真: Wikimedia Commons",
+    "source_refs": [
+     {
+      "title": "文化遺産オンライン",
+      "publisher_or_institution": "文化庁",
+      "year": "2026参照",
+      "category": "other",
+      "url": "https://bunka.nii.ac.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons",
+    "markers": [
+     {
+      "name": "旧新潟税関",
+      "lat": 37.9288,
+      "lon": 139.0585,
+      "kind": "port"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 3,
+   "chapter_title": "川を一本、日本海へ逃がした",
+   "show_chapter_card": true,
+   "chapter_subtitle": "1730年・松ヶ崎堀割と阿賀野川の付け替え",
+   "story_beat": "evidence",
+   "narration": "江戸時代の中頃まで、阿賀野川は日本海へ直接出ていませんでした。新潟の近くで西へ向きを変え、信濃川と合流していたとされます。今の阿賀野川の河口は、松ヶ崎のあたり。信濃川の河口から、地図上で東へ8kmほど離れています。この大移動は、なぜ起きたのでしょうか。",
+   "subtitle_lines": [
+    "江戸時代の中頃まで、阿賀野川は",
+    "日本海へ直接出ていませんでした。",
+    "新潟の近くで西へ向きを変え、",
+    "信濃川と合流していたとされます。",
+    "今の河口は、松ヶ崎のあたり。",
+    "信濃川の河口から東へ8kmほどです。",
+    "この大移動は、なぜ起きたのか。"
+   ],
+   "highlight_tokens": [
+    "阿賀野川",
+    "松ヶ崎",
+    "8km"
+   ],
+   "visual_type": "map_vector_compare",
+   "visual_spec": {
+    "headline": "阿賀野川の河口が移った",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "新潟市東区・北区",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 37.95,
+     "lon": 139.1,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "map_overlay": {
+     "banner_text": "旧流路（推定）と現在の河口",
+     "highlight_regions": [
+      {
+       "name": "新潟市東区",
+       "prefecture": "新潟県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "東区",
+       "show_label": true
+      },
+      {
+       "name": "新潟市北区",
+       "prefecture": "新潟県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "北区",
+       "show_label": true
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "阿賀野川河川事務所の沿革資料／旧流路は概略図",
+    "source_refs": [
+     {
+      "title": "阿賀野川の沿革",
+      "publisher_or_institution": "国土交通省北陸地方整備局 阿賀野川河川事務所",
+      "year": "2026参照",
+      "category": "primary_document",
+      "url": "https://www.hrr.mlit.go.jp/agano/"
+     }
+    ],
+    "map_credit": "背景: 衛星画像／作図: 概略",
+    "markers": [
+     {
+      "name": "信濃川河口",
+      "lat": 37.95,
+      "lon": 139.058,
+      "kind": "port"
+     },
+     {
+      "name": "阿賀野川河口（松ヶ崎付近）",
+      "lat": 37.969,
+      "lon": 139.138,
+      "kind": "port"
+     }
+    ],
+    "routes": [
+     {
+      "label": "旧阿賀野川（推定）",
+      "kind": "river",
+      "mode_label": "1730年以前",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 37.955,
+        "lon": 139.14
+       },
+       {
+        "lat": 37.94,
+        "lon": 139.11
+       },
+       {
+        "lat": 37.933,
+        "lon": 139.08
+       },
+       {
+        "lat": 37.936,
+        "lon": 139.062
+       }
+      ]
+     },
+     {
+      "label": "現在の河口へ",
+      "kind": "vector_arrow",
+      "mode_label": "1731年以降",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 37.92,
+        "lon": 139.16
+       },
+       {
+        "lat": 37.95,
+        "lon": 139.15
+       },
+       {
+        "lat": 37.969,
+        "lon": 139.138
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 3,
+   "chapter_title": "川を一本、日本海へ逃がした",
+   "show_chapter_card": false,
+   "chapter_subtitle": "1730年・松ヶ崎堀割と阿賀野川の付け替え",
+   "story_beat": "episode",
+   "narration": "1730年、新発田藩が、松ヶ崎の砂丘を掘り割って水路を開きます。ところが翌1731年、雪どけの出水がこの掘割に押し寄せ、水路を一気に広げました。そのまま、阿賀野川の本流が日本海へ向かうようになったとされます。人が開けた小さな水路を、川の力が押し広げたんです。",
+   "subtitle_lines": [
+    "1730年、新発田藩が",
+    "松ヶ崎の砂丘に水路を開きます。",
+    "翌1731年、雪どけの出水が",
+    "この掘割を一気に広げました。",
+    "阿賀野川の本流は、",
+    "日本海へ向かうようになったとされます。",
+    "人が開けた小さな水路を、",
+    "川の力が押し広げたんです。"
+   ],
+   "highlight_tokens": [
+    "1730年",
+    "1731年",
+    "新発田藩"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "掘割を川が押し広げた",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "松ヶ崎",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 37.969,
+     "lon": 139.138,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "illustration",
+    "illustration_style": "historical_scene",
+    "illustration_prompt": "Edo-period Japanese coastal sand dunes, a narrow hand-dug channel cutting through the dune toward the Sea of Japan, a large muddy river in spring snowmelt flood surging into the channel and widening it dramatically, villagers with wooden tools watching from the dune top, muted earthy colors, documentary book illustration, no text, no numbers",
+    "diagram_callouts": [
+     {
+      "label": "1730年 掘割",
+      "detail": "砂丘に水路",
+      "highlight": false
+     },
+     {
+      "label": "1731年 出水",
+      "detail": "雪どけで拡大",
+      "highlight": true
+     },
+     {
+      "label": "本流が海へ",
+      "detail": "河口が移動",
+      "highlight": false
+     }
+    ],
+    "image_query": "松ヶ崎 掘割 阿賀野川 イメージ",
+    "image_caption": "松ヶ崎掘割の拡大（イメージ）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "阿賀野川河川事務所の沿革資料・新潟市史をもとに作図",
+    "source_refs": [
+     {
+      "title": "阿賀野川の沿革",
+      "publisher_or_institution": "国土交通省北陸地方整備局 阿賀野川河川事務所",
+      "year": "2026参照",
+      "category": "primary_document",
+      "url": "https://www.hrr.mlit.go.jp/agano/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "chapter_title": "川を一本、日本海へ逃がした",
+   "show_chapter_card": false,
+   "chapter_subtitle": "1730年・松ヶ崎堀割と阿賀野川の付け替え",
+   "story_beat": "counter_argument",
+   "narration": "では、目的は洪水対策だったのか。よく挙げられるのは、福島潟などの水を海へ落とす、排水と新田開発です。ただ、動機をはっきり書いた一次資料は、この動画では確かめられていません。一方、明治の地形図には、旧河道をなぞるとされる水路が描かれます。今の通船川のあたりです。",
+   "subtitle_lines": [
+    "目的は洪水対策だったのか。",
+    "よく挙げられるのは、福島潟などの水を",
+    "海へ落とす、排水と新田開発です。",
+    "動機を書いた一次資料は、",
+    "この動画では確かめられていません。",
+    "明治の地形図には、",
+    "旧河道をなぞるとされる水路。",
+    "今の通船川のあたりです。"
+   ],
+   "highlight_tokens": [
+    "福島潟",
+    "新田開発",
+    "通船川"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "旧河道を残す水路",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "新潟市東区",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 37.935,
+     "lon": 139.1,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "archive",
+    "image_query": "新潟 明治 地形図 陸地測量部 沼垂",
+    "image_caption": "明治期の地形図（新潟周辺）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "旧版地形図 新潟",
+     "publisher": "陸地測量部",
+     "year": "明治後期",
+     "document_type": "old_map"
+    },
+    "source_citation": "国土地理院 旧版地図／新発田市史・新潟市史",
+    "source_refs": [
+     {
+      "title": "旧版地図",
+      "publisher_or_institution": "国土地理院",
+      "year": "明治後期",
+      "category": "historical_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     },
+     {
+      "title": "新潟市史・新発田市史",
+      "publisher_or_institution": "国立国会図書館デジタルコレクション",
+      "year": "各種",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国土地理院 旧版地図",
+    "markers": [
+     {
+      "name": "通船川",
+      "lat": 37.93,
+      "lon": 139.1,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "chapter_title": "川を一本、日本海へ逃がした",
+   "show_chapter_card": false,
+   "chapter_subtitle": "1730年・松ヶ崎堀割と阿賀野川の付け替え",
+   "story_beat": "rehook",
+   "narration": "ここで、話はもう一段ややこしくなります。川の向きを変えても、洪水の本当の脅威は、別の方向から来ました。そして今、新潟市を守る最大の施設は、市内にありません。直線で約35km上流、山を切り割って造った人工の川です。始まりは、1896年の大水害でした。",
+   "subtitle_lines": [
+    "ここで、話はもう一段ややこしくなります。",
+    "洪水の本当の脅威は、",
+    "別の方向から来ました。",
+    "新潟市を守る最大の施設は、",
+    "市内にありません。",
+    "約35km上流、山を切り割った人工の川。",
+    "始まりは、1896年の大水害でした。"
+   ],
+   "highlight_tokens": [
+    "約35km",
+    "1896年",
+    "人工の川"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "守りの要は市外に",
+    "callout_value": "約35km",
+    "callout_label": "市中心からの直線距離",
+    "highlight_region_name": "大河津分水",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 37.645,
+     "lon": 138.83,
+     "zoom": 11,
+     "pitch": 52,
+     "bearing_start": 30,
+     "bearing_end": -10,
+     "camera_motion": "fly_in"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "燕市",
+       "prefecture": "新潟県",
+       "admin_level": "municipality",
+       "style": "amber_glow",
+       "label": "燕市",
+       "show_label": true
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 空中写真・陰影起伏図",
+    "source_refs": [
+     {
+      "title": "地理院地図",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026参照",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院",
+    "markers": [
+     {
+      "name": "大河津分水",
+      "lat": 37.64,
+      "lon": 138.859,
+      "kind": "factory"
+     },
+     {
+      "name": "分水路河口",
+      "lat": 37.6585,
+      "lon": 138.775,
+      "kind": "port"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 4,
+   "chapter_title": "洪水を、街の手前で日本海へ",
+   "show_chapter_card": true,
+   "chapter_subtitle": "横田切れ（1896）と大河津分水（1922）",
+   "story_beat": "episode",
+   "narration": "1896年7月、信濃川の堤防が、今の燕市の横田付近で切れます。横田切れです。水は越後平野の広い範囲に広がり、長いあいだ引きませんでした。下流の低地ほど、水は逃げ場を失います。洪水を、街に届く前に海へ分けるしかない。住民の請願と国の判断が、その方向へ動いていきます。",
+   "subtitle_lines": [
+    "1896年7月、信濃川の堤防が",
+    "燕市の横田付近で切れます。",
+    "横田切れです。",
+    "水は越後平野に広がり、",
+    "長いあいだ引きませんでした。",
+    "洪水を、街に届く前に海へ分ける。",
+    "住民の請願と国の判断が、",
+    "その方向へ動いていきます。"
+   ],
+   "highlight_tokens": [
+    "1896年7月",
+    "横田切れ",
+    "燕市"
+   ],
+   "visual_type": "map_hydrology",
+   "visual_spec": {
+    "headline": "上流で海へ分ける",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "越後平野",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "lat": 37.72,
+     "lon": 138.88,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "map_overlay": {
+     "eyebrow": "1896年 横田切れ",
+     "info_cards": [
+      {
+       "title": "横田切れ",
+       "stat_value": "1896年7月",
+       "subtext": "燕市横田付近で決壊",
+       "lat": 37.695,
+       "lon": 138.895,
+       "accent_color": "red",
+       "side": "right"
+      },
+      {
+       "title": "大河津分水",
+       "stat_value": "1922年通水",
+       "subtext": "洪水を日本海へ",
+       "lat": 37.64,
+       "lon": 138.859,
+       "accent_color": "orange",
+       "side": "left"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "信濃川河川事務所・新潟県の災害記録",
+    "source_refs": [
+     {
+      "title": "大河津分水路の沿革",
+      "publisher_or_institution": "国土交通省北陸地方整備局 信濃川河川事務所",
+      "year": "2026参照",
+      "category": "primary_document",
+      "url": "https://www.hrr.mlit.go.jp/shinano/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図",
+    "markers": [
+     {
+      "name": "横田",
+      "lat": 37.695,
+      "lon": 138.895,
+      "kind": "city"
+     },
+     {
+      "name": "大河津分水",
+      "lat": 37.64,
+      "lon": 138.859,
+      "kind": "factory"
+     }
+    ],
+    "routes": [
+     {
+      "label": "信濃川",
+      "kind": "river",
+      "mode_label": "本流",
+      "osm_query_name": "信濃川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 37.6,
+        "lon": 138.87
+       },
+       {
+        "lat": 37.64,
+        "lon": 138.86
+       },
+       {
+        "lat": 37.7,
+        "lon": 138.9
+       },
+       {
+        "lat": 37.8,
+        "lon": 138.96
+       },
+       {
+        "lat": 37.887,
+        "lon": 139.025
+       }
+      ]
+     },
+     {
+      "label": "大河津分水路",
+      "kind": "diversion",
+      "mode_label": "分水路",
+      "osm_query_name": "大河津分水路",
+      "highlight_band": true,
+      "waypoints": [
+       {
+        "lat": 37.64,
+        "lon": 138.859
+       },
+       {
+        "lat": 37.65,
+        "lon": 138.815
+       },
+       {
+        "lat": 37.6585,
+        "lon": 138.775
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 4,
+   "chapter_title": "洪水を、街の手前で日本海へ",
+   "show_chapter_card": false,
+   "chapter_subtitle": "横田切れ（1896）と大河津分水（1922）",
+   "story_beat": "evidence",
+   "narration": "年表に並べてみます。1909年に本格着工、1922年に通水。ところが1927年、水量を調節する自在堰が陥没します。補修を経て、1931年に可動堰が完成しました。さらに1972年には、新潟市内に関屋分水路もできます。洪水を海へ逃がす道は、二段構えになりました。",
+   "subtitle_lines": [
+    "1909年に本格着工、",
+    "1922年に通水。",
+    "ところが1927年、自在堰が陥没します。",
+    "補修を経て、1931年に可動堰が完成。",
+    "さらに1972年、",
+    "新潟市内に関屋分水路もできます。",
+    "逃がし道は、二段構えになりました。"
+   ],
+   "highlight_tokens": [
+    "1909年",
+    "1922年",
+    "1927年",
+    "1931年",
+    "1972年"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "分水の75年",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "大河津分水",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 37.64,
+     "lon": 138.859,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "信濃川河川事務所・信濃川下流河川事務所",
+    "source_refs": [
+     {
+      "title": "大河津分水路の沿革",
+      "publisher_or_institution": "国土交通省北陸地方整備局 信濃川河川事務所",
+      "year": "2026参照",
+      "category": "primary_document",
+      "url": "https://www.hrr.mlit.go.jp/shinano/"
+     },
+     {
+      "title": "関屋分水路",
+      "publisher_or_institution": "国土交通省北陸地方整備局 信濃川下流河川事務所",
+      "year": "2026参照",
+      "category": "primary_document",
+      "url": "https://www.hrr.mlit.go.jp/shinage/"
+     }
+    ],
+    "map_credit": "資料: 国土交通省北陸地方整備局",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [
+     {
+      "year": "1896",
+      "title": "横田切れ",
+      "detail": "信濃川が決壊",
+      "highlight": false
+     },
+     {
+      "year": "1909",
+      "title": "本格着工",
+      "detail": "大河津分水",
+      "highlight": false
+     },
+     {
+      "year": "1922",
+      "title": "通水",
+      "detail": "洪水を日本海へ",
+      "highlight": true
+     },
+     {
+      "year": "1927",
+      "title": "自在堰陥没",
+      "detail": "補修工事へ",
+      "highlight": false
+     },
+     {
+      "year": "1931",
+      "title": "可動堰完成",
+      "detail": "分水が安定",
+      "highlight": false
+     },
+     {
+      "year": "1972",
+      "title": "関屋分水路",
+      "detail": "市内の逃がし道",
+      "highlight": true
+     }
+    ],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 4,
+   "chapter_title": "洪水を、街の手前で日本海へ",
+   "show_chapter_card": false,
+   "chapter_subtitle": "横田切れ（1896）と大河津分水（1922）",
+   "story_beat": "evidence",
+   "narration": "大河津分水は、分水点から日本海まで、山地を掘り割って抜ける近道です。洪水の大部分は、ここから海へ落とされます。そして下流へ流す量は、堰で調節されます。新潟市が大洪水を正面から受けずに済む仕組みは、市内ではなく、この場所で働いているんです。",
+   "subtitle_lines": [
+    "大河津分水は、分水点から日本海へ",
+    "山地を掘り割って抜ける近道です。",
+    "洪水の大部分は、ここから海へ。",
+    "下流へ流す量は、堰で調節されます。",
+    "新潟市を守る仕組みは、",
+    "市内ではなく、この場所で働いています。"
+   ],
+   "highlight_tokens": [
+    "大河津分水",
+    "堰",
+    "大部分"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "洪水を分ける可動堰",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "大河津分水",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 37.64,
+     "lon": 138.859,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Okozu Bunsui movable weir Shinano River",
+    "image_caption": "大河津分水の可動堰（燕市・長岡市）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "信濃川河川事務所／写真: Wikimedia Commons",
+    "source_refs": [
+     {
+      "title": "大河津分水路 事業概要",
+      "publisher_or_institution": "国土交通省北陸地方整備局 信濃川河川事務所",
+      "year": "2026参照",
+      "category": "primary_document",
+      "url": "https://www.hrr.mlit.go.jp/shinano/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons",
+    "markers": [
+     {
+      "name": "大河津分水",
+      "lat": 37.64,
+      "lon": 138.859,
+      "kind": "factory"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "chapter_title": "洪水を、街の手前で日本海へ",
+   "show_chapter_card": false,
+   "chapter_subtitle": "横田切れ（1896）と大河津分水（1922）",
+   "story_beat": "episode",
+   "narration": "1927年の陥没のあと、補修工事を率いたのは、技師の青山士と伝えられています。パナマ運河の工事に加わった経歴で知られる人物です。竣工記念碑には、人類のため、国のため、という言葉が刻まれています。ただ、工事の判断のどこまでが青山個人のものか、碑文だけでは言えません。",
+   "subtitle_lines": [
+    "陥没のあと、補修工事を率いたのは、",
+    "技師の青山士と伝えられています。",
+    "パナマ運河の工事に加わった人物です。",
+    "竣工記念碑には、",
+    "人類のため、国のため、と刻まれます。",
+    "判断のどこまでが青山個人のものか、",
+    "碑文だけでは言えません。"
+   ],
+   "highlight_tokens": [
+    "青山士",
+    "パナマ運河",
+    "竣工記念碑"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "記念碑に刻まれた言葉",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "大河津分水",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 37.64,
+     "lon": 138.859,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "literature_card": {
+     "source_title": "信濃川補修工事竣工記念碑 碑文",
+     "author_or_institution": "内務省 信濃川補修事務所",
+     "publication_year": "1931",
+     "source_category": "primary_document",
+     "excerpt_quote": "萬象ニ天意ヲ覺ル者ハ幸ナリ　人類ノ爲メ國ノ爲メ",
+     "highlight_phrases": [
+      "人類ノ爲メ",
+      "國ノ爲メ"
+     ],
+     "key_points": [
+      "1931年の補修竣工",
+      "個人の判断範囲は不明"
+     ],
+     "commentary_focus": "碑文から言えること",
+     "citation_text": "大河津分水 補修工事竣工記念碑（1931年）",
+     "source_url": "https://www.hrr.mlit.go.jp/shinano/",
+     "page_or_section": "碑文",
+     "display_style": "quote_card"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "補修工事竣工記念碑",
+     "publisher": "内務省",
+     "year": "1931",
+     "document_type": "monument"
+    },
+    "source_citation": "大河津分水 補修工事竣工記念碑／信濃川河川事務所",
+    "source_refs": [
+     {
+      "title": "大河津分水の歴史",
+      "publisher_or_institution": "国土交通省北陸地方整備局 信濃川河川事務所",
+      "year": "2026参照",
+      "category": "primary_document",
+      "url": "https://www.hrr.mlit.go.jp/shinano/"
+     }
+    ],
+    "map_credit": "資料: 信濃川河川事務所",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "chapter_title": "洪水を、街の手前で日本海へ",
+   "show_chapter_card": false,
+   "chapter_subtitle": "横田切れ（1896）と大河津分水（1922）",
+   "story_beat": "scale_compare",
+   "narration": "距離を測ってみます。分水路の長さは約10km。山手線一周の、3分の1弱です。一方、分水点から新潟市の中心までは、直線で約35km。新潟市の洪水対策の要は、市境のはるか外にあるんです。では、79万人という数字は、この治水の成果と言えるのでしょうか。",
+   "subtitle_lines": [
+    "分水路の長さは約10km。",
+    "山手線一周の、3分の1弱です。",
+    "分水点から新潟市の中心までは、",
+    "直線で約35km。",
+    "洪水対策の要は、市境のはるか外に。",
+    "では79万人は、",
+    "治水の成果と言えるのでしょうか。"
+   ],
+   "highlight_tokens": [
+    "約10km",
+    "約35km",
+    "3分の1弱"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "要は市境の外",
+    "callout_value": "約35km",
+    "callout_label": "分水点→市中心",
+    "highlight_region_name": "新潟市",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 37.78,
+     "lon": 138.93,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "新潟市",
+       "prefecture": "新潟県",
+       "admin_level": "municipality",
+       "style": "dashed_outline",
+       "label": "新潟市",
+       "show_label": true
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "地理院地図で計測（直線距離・概算）／信濃川河川事務所",
+    "source_refs": [
+     {
+      "title": "地理院地図",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026参照",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 淡色地図",
+    "markers": [
+     {
+      "name": "大河津分水",
+      "lat": 37.64,
+      "lon": 138.859,
+      "kind": "factory"
+     },
+     {
+      "name": "新潟市役所",
+      "lat": 37.9161,
+      "lon": 139.0364,
+      "kind": "city"
+     }
+    ],
+    "routes": [
+     {
+      "label": "大河津分水路",
+      "kind": "diversion",
+      "mode_label": "約10km",
+      "highlight_band": true,
+      "waypoints": [
+       {
+        "lat": 37.64,
+        "lon": 138.859
+       },
+       {
+        "lat": 37.65,
+        "lon": 138.815
+       },
+       {
+        "lat": 37.6585,
+        "lon": 138.775
+       }
+      ]
+     },
+     {
+      "label": "直線距離",
+      "kind": "road",
+      "mode_label": "約35km",
+      "waypoints": [
+       {
+        "lat": 37.64,
+        "lon": 138.859
+       },
+       {
+        "lat": 37.9161,
+        "lon": 139.0364
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 5,
+   "chapter_title": "79万人は数字のマジックか",
+   "show_chapter_card": true,
+   "chapter_subtitle": "合併・港・米の三つの別解を、データで一つずつ確かめる",
+   "story_beat": "counter_argument",
+   "narration": "ここで疑ってみます。別解Aは、79万人は合併で増えただけ、という説です。2000年の国勢調査で、合併前の旧新潟市はおよそ50万人。今の市域では、2015年に810,157人、2020年に789,275人と、5年で約2.6%減りました。数字の中身は、市域の広さに大きく左右されます。",
+   "subtitle_lines": [
+    "別解Aは、79万人は",
+    "合併で増えただけ、という説です。",
+    "2000年、合併前の旧新潟市は",
+    "およそ50万人。",
+    "今の市域では、2015年に810,157人、",
+    "2020年に789,275人。",
+    "5年で約2.6%減りました。",
+    "数字の中身は、市域の広さ次第です。"
+   ],
+   "highlight_tokens": [
+    "およそ50万人",
+    "810,157人",
+    "789,275人",
+    "約2.6%"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "市域で変わる人口",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "新潟市",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 37.9161,
+     "lon": 139.0364,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国勢調査（平成12年・平成27年・令和2年）総務省統計局",
+    "source_refs": [
+     {
+      "title": "国勢調査",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2000・2015・2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     }
+    ],
+    "map_credit": "統計: 総務省統計局",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "新潟市の人口",
+     "subtitle": "2000年は合併前の旧市域",
+     "unit": "人",
+     "y_axis_label": "人口（人）",
+     "x_axis_label": "調査年",
+     "items": [
+      {
+       "label": "2000 旧市域",
+       "value": 500000,
+       "highlight": false,
+       "dashed": true,
+       "note": "約50万人（概数）"
+      },
+      {
+       "label": "2015 現市域",
+       "value": 810157,
+       "highlight": false
+      },
+      {
+       "label": "2020 現市域",
+       "value": 789275,
+       "highlight": true
+      }
+     ],
+     "footnote": "市域が異なるため2000年と2015年以降は直接比較できない",
+     "annotations": [
+      {
+       "label": "−約2.6%",
+       "text": "2015→2020（同一市域）",
+       "color": "red"
+      }
+     ]
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 5,
+   "chapter_title": "79万人は数字のマジックか",
+   "show_chapter_card": false,
+   "chapter_subtitle": "合併・港・米の三つの別解を、データで一つずつ確かめる",
+   "story_beat": "episode",
+   "narration": "2005年3月、新潟市は周辺の市町村と大きな合併をし、10月には巻町も加わりました。2007年4月、日本海側で初めての政令指定都市になります。冒頭で見た約726平方kmの広さは、この合併の結果です。79万人の中には、砂丘の街だけでなく、広い農村部も含まれているんです。",
+   "subtitle_lines": [
+    "2005年3月、新潟市は",
+    "周辺の市町村と大きな合併をし、",
+    "10月には巻町も加わりました。",
+    "2007年4月、日本海側初の政令市に。",
+    "冒頭の約726平方kmの広さは、",
+    "この合併の結果です。",
+    "79万人には、広い農村部も含まれます。"
+   ],
+   "highlight_tokens": [
+    "2005年",
+    "巻町",
+    "2007年4月",
+    "政令指定都市"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "合併で広がった市域",
+    "callout_value": "2005年",
+    "callout_label": "大合併の年",
+    "highlight_region_name": "新潟市",
+    "map_style": "std",
+    "map_view": {
+     "lat": 37.84,
+     "lon": 139.03,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "新潟市",
+       "prefecture": "新潟県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "現在の新潟市",
+       "show_label": true
+      },
+      {
+       "name": "新潟市西蒲区",
+       "prefecture": "新潟県",
+       "admin_level": "municipality",
+       "style": "green_fill",
+       "label": "西蒲区（旧巻町など）",
+       "show_label": true
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "新潟市公式サイト（市の沿革）／国土数値情報 行政区域",
+    "source_refs": [
+     {
+      "title": "新潟市の沿革",
+      "publisher_or_institution": "新潟市",
+      "year": "2026参照",
+      "category": "primary_document",
+      "url": "https://www.city.niigata.lg.jp/"
+     },
+     {
+      "title": "国土数値情報 行政区域データ",
+      "publisher_or_institution": "国土交通省",
+      "year": "2026参照",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 標準地図／行政区域: 国土数値情報",
+    "markers": [
+     {
+      "name": "新潟市役所",
+      "lat": 37.9161,
+      "lon": 139.0364,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 5,
+   "chapter_title": "79万人は数字のマジックか",
+   "show_chapter_card": false,
+   "chapter_subtitle": "合併・港・米の三つの別解を、データで一つずつ確かめる",
+   "story_beat": "counter_argument",
+   "narration": "では、別解Bの港と、別解Cの米はどうか。明治の初め、新潟県の人口は全国でも多い方だったとされ、米どころの力は大きかったはずです。ただ、港の貿易額や当時の人口順位は、この動画では数字で確かめきれていません。ここは、どちらとも言えない、保留の扱いにします。",
+   "subtitle_lines": [
+    "別解Bの港と、別解Cの米はどうか。",
+    "明治の初め、新潟県の人口は",
+    "全国でも多い方だったとされます。",
+    "ただ、港の貿易額や人口順位は、",
+    "この動画では確かめきれていません。",
+    "ここは、保留の扱いにします。"
+   ],
+   "highlight_tokens": [
+    "別解B",
+    "別解C",
+    "保留"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "港か、米か",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "越後平野",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 37.85,
+     "lon": 139,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "Niigata Port Shinano River mouth",
+    "image_caption": "別解B：港（信濃川河口の新潟港）",
+    "secondary_image_query": "Echigo Plain rice paddies Niigata",
+    "secondary_image_caption": "別解C：米（越後平野の水田）",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "新潟県統計書・新潟県史（確認範囲内）／写真: Wikimedia Commons",
+    "source_refs": [
+     {
+      "title": "新潟県史・新潟県統計書",
+      "publisher_or_institution": "国立国会図書館デジタルコレクション",
+      "year": "明治〜昭和",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "chapter_title": "79万人は数字のマジックか",
+   "show_chapter_card": false,
+   "chapter_subtitle": "合併・港・米の三つの別解を、データで一つずつ確かめる",
+   "story_beat": "rehook",
+   "narration": "別解を外しても、疑問は残ります。海面より低い土地は、生まれつき低かったのでしょうか。昔の地形図を開くと、今の住宅地のあたりに、広い水面や湿田の記号が描かれています。ここで一度、止めて考えてみてください。水面だった場所が、なぜ海より低い街になったのか。",
+   "subtitle_lines": [
+    "別解を外しても、疑問は残ります。",
+    "海面より低い土地は、",
+    "生まれつき低かったのでしょうか。",
+    "昔の地形図には、今の住宅地のあたりに",
+    "広い水面や湿田の記号があります。",
+    "ここで一度、止めて考えてみてください。",
+    "水面だった場所が、",
+    "なぜ海より低い街になったのか。"
+   ],
+   "highlight_tokens": [
+    "湿田",
+    "水面",
+    "止めて考えて"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "住宅地の場所に水面",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "鳥屋野潟",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 37.89,
+     "lon": 139.07,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "archive",
+    "image_query": "新潟 鳥屋野潟 旧版地形図 明治 大正",
+    "image_caption": "旧版地形図に描かれた鳥屋野潟周辺",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "旧版地形図 新潟南部",
+     "publisher": "陸地測量部",
+     "year": "明治後期〜大正",
+     "document_type": "old_map"
+    },
+    "source_citation": "国土地理院 旧版地図",
+    "source_refs": [
+     {
+      "title": "旧版地図",
+      "publisher_or_institution": "国土地理院",
+      "year": "明治後期〜大正",
+      "category": "historical_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     }
+    ],
+    "map_credit": "資料: 国土地理院 旧版地図",
+    "markers": [
+     {
+      "name": "鳥屋野潟",
+      "lat": 37.8905,
+      "lon": 139.0655,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 6,
+   "chapter_title": "地図を重ねた瞬間、潟が街になっていた",
+   "show_chapter_card": true,
+   "chapter_subtitle": "旧版地図・昔の空中写真・標高0m以下を重ねる",
+   "story_beat": "episode",
+   "narration": "手がかりは、鳥屋野潟の東、亀田郷にあります。ここでは戦後まで、腰や胸まで水に浸かって稲を育てる、深い湿田が広がっていました。地元では、腰切り田、ドブ田と呼ばれたといいます。戦後まもなく栗ノ木排水機場が動き出し、ポンプで水をくみ出す時代が始まります。",
+   "subtitle_lines": [
+    "手がかりは、鳥屋野潟の東、亀田郷。",
+    "戦後まで、腰や胸まで水に浸かって",
+    "稲を育てる湿田が広がっていました。",
+    "地元では、腰切り田、",
+    "ドブ田と呼ばれたといいます。",
+    "戦後まもなく栗ノ木排水機場が動き、",
+    "ポンプでくみ出す時代が始まります。"
+   ],
+   "highlight_tokens": [
+    "亀田郷",
+    "腰切り田",
+    "栗ノ木排水機場"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "胸まで浸かる田",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "亀田郷",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 37.865,
+     "lon": 139.105,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "archive",
+    "image_query": "亀田郷 湿田 腰切り田 昭和 写真",
+    "image_caption": "亀田郷の湿田（昭和期の記録写真）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "亀田郷の湿田",
+     "publisher": "亀田郷土地改良区ほか",
+     "year": "昭和期",
+     "document_type": "historic_photo"
+    },
+    "source_citation": "亀田郷土地改良区の沿革資料・新潟市の地域史",
+    "source_refs": [
+     {
+      "title": "亀田郷土地改良区の沿革",
+      "publisher_or_institution": "亀田郷土地改良区",
+      "year": "2026参照",
+      "category": "local_history",
+      "url": "https://www.kamedagou.or.jp/"
+     }
+    ],
+    "map_credit": "写真: 亀田郷土地改良区ほか（権利確認済みのもの）",
+    "markers": [
+     {
+      "name": "亀田",
+      "lat": 37.865,
+      "lon": 139.105,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 6,
+   "chapter_title": "地図を重ねた瞬間、潟が街になっていた",
+   "show_chapter_card": false,
+   "chapter_subtitle": "旧版地図・昔の空中写真・標高0m以下を重ねる",
+   "story_beat": "aha_reveal",
+   "narration": "では、重ねてみます。昔の空中写真に写る、潟と湿田。そこに、今の標高0m以下の範囲を重ねると——。その多くは、旧潟や湿田、旧河道の跡と重なって見えます。海面より低い土地は、生まれつきではありません。潟を乾かし、街にした結果として、低さが固定された土地だったんです。",
+   "subtitle_lines": [
+    "では、重ねてみます。",
+    "昔の空中写真に写る、潟と湿田。",
+    "今の標高0m以下の範囲を重ねると——",
+    "その多くは、旧潟や湿田、",
+    "旧河道の跡と重なって見えます。",
+    "海面より低い土地は、生まれつきではない。",
+    "潟を街にした結果、",
+    "低さが固定された土地だったんです。"
+   ],
+   "highlight_tokens": [
+    "標高0m以下",
+    "旧潟",
+    "低さが固定"
+   ],
+   "visual_type": "map_historical_compare",
+   "visual_spec": {
+    "headline": "潟の跡が海面下に",
+    "callout_value": "0m以下",
+    "callout_label": "旧潟と重なる範囲",
+    "highlight_region_name": "鳥屋野潟周辺",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "lat": 37.885,
+     "lon": 139.075,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 空中写真（過去・現在）・色別標高図／一致度はDEMで要検証",
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "過去〜現在",
+      "category": "aerial_photo",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     },
+     {
+      "title": "基盤地図情報 数値標高モデル",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026参照",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/kiban/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院",
+    "markers": [
+     {
+      "name": "鳥屋野潟",
+      "lat": 37.8905,
+      "lon": 139.0655,
+      "kind": "city"
+     },
+     {
+      "name": "新潟駅",
+      "lat": 37.9122,
+      "lon": 139.0614,
+      "kind": "station"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 6,
+   "chapter_title": "地図を重ねた瞬間、潟が街になっていた",
+   "show_chapter_card": false,
+   "chapter_subtitle": "旧版地図・昔の空中写真・標高0m以下を重ねる",
+   "story_beat": "payoff",
+   "narration": "冒頭の断面図で、鳥屋野潟の水面が周りより低かったのを覚えているでしょうか。その正体がこれです。潟と周りの低地の水は、自然には海へ流れません。排水機場がくみ上げ続けることで、水位が低く保たれています。ポンプが動くから、潟の周りに家が建てられるようになったんです。",
+   "subtitle_lines": [
+    "冒頭の断面図で、",
+    "鳥屋野潟の水面が低かったのを",
+    "覚えているでしょうか。",
+    "その正体がこれです。",
+    "低地の水は、自然には海へ流れません。",
+    "排水機場がくみ上げ続け、",
+    "水位が低く保たれています。",
+    "ポンプが動くから、家が建てられたんです。"
+   ],
+   "highlight_tokens": [
+    "鳥屋野潟",
+    "排水機場",
+    "くみ上げ"
+   ],
+   "visual_type": "map_hydrology",
+   "visual_spec": {
+    "headline": "ポンプが保つ低い水位",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "鳥屋野潟・亀田郷",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "lat": 37.9,
+     "lon": 139.08,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "map_overlay": {
+     "eyebrow": "排水で保たれる低地",
+     "info_cards": [
+      {
+       "title": "栗ノ木排水機場",
+       "stat_value": "戦後まもなく",
+       "subtext": "亀田郷の水をくみ出す",
+       "lat": 37.918,
+       "lon": 139.08,
+       "accent_color": "cyan",
+       "side": "right"
+      },
+      {
+       "title": "鳥屋野潟",
+       "stat_value": "水位を管理",
+       "subtext": "周りより低く保つ",
+       "lat": 37.8905,
+       "lon": 139.0655,
+       "accent_color": "yellow",
+       "side": "left"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "新潟市・亀田郷土地改良区の公表資料／国土地理院 陰影起伏図",
+    "source_refs": [
+     {
+      "title": "亀田郷土地改良区の沿革",
+      "publisher_or_institution": "亀田郷土地改良区",
+      "year": "2026参照",
+      "category": "local_history",
+      "url": "https://www.kamedagou.or.jp/"
+     },
+     {
+      "title": "地理院地図 陰影起伏図",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026参照",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図／河川: OpenStreetMap",
+    "markers": [
+     {
+      "name": "鳥屋野潟",
+      "lat": 37.8905,
+      "lon": 139.0655,
+      "kind": "city"
+     },
+     {
+      "name": "栗ノ木排水機場",
+      "lat": 37.918,
+      "lon": 139.08,
+      "kind": "factory"
+     }
+    ],
+    "routes": [
+     {
+      "label": "栗ノ木川",
+      "kind": "river",
+      "mode_label": "排水路",
+      "osm_query_name": "栗ノ木川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 37.89,
+        "lon": 139.075
+       },
+       {
+        "lat": 37.905,
+        "lon": 139.078
+       },
+       {
+        "lat": 37.918,
+        "lon": 139.08
+       }
+      ]
+     },
+     {
+      "label": "通船川",
+      "kind": "tributary",
+      "mode_label": "旧河道",
+      "osm_query_name": "通船川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 37.918,
+        "lon": 139.08
+       },
+       {
+        "lat": 37.93,
+        "lon": 139.1
+       },
+       {
+        "lat": 37.94,
+        "lon": 139.12
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 6,
+   "chapter_title": "地図を重ねた瞬間、潟が街になっていた",
+   "show_chapter_card": false,
+   "chapter_subtitle": "旧版地図・昔の空中写真・標高0m以下を重ねる",
+   "story_beat": "episode",
+   "narration": "その低さには、代償もありました。1964年6月16日、マグニチュード7.5の新潟地震です。信濃川沿いの川岸町では、液状化で県営アパートが大きく傾き、倒れました。水を含んだ柔らかい地盤の上に街を広げたことが、この日、目に見える形で表れたんです。",
+   "subtitle_lines": [
+    "その低さには、代償もありました。",
+    "1964年6月16日、",
+    "マグニチュード7.5の新潟地震です。",
+    "川岸町では、液状化で",
+    "県営アパートが大きく傾き、倒れました。",
+    "柔らかい地盤の上に街を広げたことが、",
+    "目に見える形で表れたんです。"
+   ],
+   "highlight_tokens": [
+    "1964年6月16日",
+    "マグニチュード7.5",
+    "液状化",
+    "川岸町"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "液状化で傾いた住棟",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "新潟市中央区川岸町",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 37.9095,
+     "lon": 139.033,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "archive",
+    "image_query": "1964 Niigata earthquake Kawagishi-cho apartment liquefaction",
+    "image_caption": "1964年新潟地震 川岸町の県営アパート",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "新潟地震 川岸町アパートの被害",
+     "publisher": "",
+     "year": "1964",
+     "document_type": "historic_photo"
+    },
+    "source_citation": "気象庁 地震関連資料・新潟県の被害記録／写真: Wikimedia Commons（PD）",
+    "source_refs": [
+     {
+      "title": "新潟地震（1964年）",
+      "publisher_or_institution": "気象庁",
+      "year": "1964",
+      "category": "primary_document",
+      "url": "https://www.data.jma.go.jp/eqev/data/higai/higai1961-.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons",
+    "markers": [
+     {
+      "name": "川岸町",
+      "lat": 37.9095,
+      "lon": 139.033,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 6,
+   "chapter_title": "地図を重ねた瞬間、潟が街になっていた",
+   "show_chapter_card": false,
+   "chapter_subtitle": "旧版地図・昔の空中写真・標高0m以下を重ねる",
+   "story_beat": "evidence",
+   "narration": "さらに、昭和30年代から40年代、新潟では地盤沈下が大きな問題になりました。天然ガスを含む地下水のくみ上げが、背景の一つとされます。ただし、沈下量や原因の割合は、場所と時期で異なり、一つに断定はできません。沈んだ土地は戻らず、排水機場の役割は、さらに重くなりました。",
+   "subtitle_lines": [
+    "昭和30年代から40年代、",
+    "新潟では地盤沈下が問題になりました。",
+    "天然ガスを含む地下水のくみ上げが、",
+    "背景の一つとされます。",
+    "沈下量や原因の割合は場所で異なり、",
+    "一つに断定はできません。",
+    "沈んだ土地は戻らず、",
+    "排水機場の役割はさらに重くなりました。"
+   ],
+   "highlight_tokens": [
+    "地盤沈下",
+    "天然ガス",
+    "昭和30年代"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "沈む地盤と排水",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "新潟平野",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 37.9,
+     "lon": 139.06,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "illustration",
+    "illustration_style": "cross_section",
+    "illustration_prompt": "Geological cross-section of a coastal delta plain: soft clay and sand layers, groundwater layer being pumped up by wells, ground surface sinking below sea level next to the sea, a levee and a drainage pumping station lifting water from a low canal into a river, muted book-illustration palette, no text, no numbers",
+    "diagram_callouts": [
+     {
+      "label": "地下水くみ上げ",
+      "detail": "背景の一つ",
+      "highlight": false
+     },
+     {
+      "label": "地盤沈下",
+      "detail": "場所で差",
+      "highlight": true
+     },
+     {
+      "label": "排水機場",
+      "detail": "役割が増す",
+      "highlight": false
+     }
+    ],
+    "image_query": "新潟 地盤沈下 断面 イメージ",
+    "image_caption": "地盤沈下と排水の仕組み（イメージ）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "新潟県の地盤沈下調査報告・J-STAGE掲載論文をもとに作図",
+    "source_refs": [
+     {
+      "title": "新潟の地盤沈下に関する学術論文",
+      "publisher_or_institution": "J-STAGE（科学技術振興機構）",
+      "year": "各種",
+      "category": "academic_paper",
+      "url": "https://www.jstage.jst.go.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 7,
+   "chapter_title": "東京・大阪は、どうやって同じ問題を解いたか",
+   "show_chapter_card": true,
+   "chapter_subtitle": "放水路で守る、三つの河口都市を同じ物差しで比べる",
+   "story_beat": "scale_compare",
+   "narration": "低地の大都市は、新潟だけではありません。国の資料では、三大湾のゼロメートル地帯に、合わせて約404万人が暮らします。東京湾岸が約176万人、大阪湾岸が約138万人、伊勢湾岸が約90万人。ただ、新潟と同じ定義の数字は見つからず、ここでは単純には比べられません。",
+   "subtitle_lines": [
+    "低地の大都市は、新潟だけではありません。",
+    "三大湾のゼロメートル地帯に、",
+    "合わせて約404万人。",
+    "東京湾岸が約176万人、",
+    "大阪湾岸が約138万人、",
+    "伊勢湾岸が約90万人。",
+    "新潟と同じ定義の数字は見つからず、",
+    "単純には比べられません。"
+   ],
+   "highlight_tokens": [
+    "約404万人",
+    "約176万人",
+    "約138万人",
+    "約90万人"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "三大湾の海抜ゼロm地帯",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "三大湾",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.5,
+     "lon": 137.5,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土交通省 水管理・国土保全局 海抜ゼロメートル地帯の資料",
+    "source_refs": [
+     {
+      "title": "海抜ゼロメートル地帯に関する資料",
+      "publisher_or_institution": "国土交通省 水管理・国土保全局",
+      "year": "各種",
+      "category": "statistics",
+      "url": "https://www.mlit.go.jp/river/"
+     }
+    ],
+    "map_credit": "統計: 国土交通省",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "ゼロメートル地帯の人口",
+     "subtitle": "国土交通省資料による",
+     "unit": "万人",
+     "x_axis_label": "人口（万人）",
+     "items": [
+      {
+       "label": "東京湾岸",
+       "value": 176,
+       "highlight": true,
+       "note": "約124km²"
+      },
+      {
+       "label": "大阪湾岸",
+       "value": 138,
+       "highlight": false,
+       "note": "約117km²"
+      },
+      {
+       "label": "伊勢湾岸",
+       "value": 90,
+       "highlight": false,
+       "note": "約336km²"
+      }
+     ],
+     "footnote": "調査年・定義は資料に準拠。新潟平野は同定義の値がなく掲載せず",
+     "annotations": [
+      {
+       "label": "合計約404万人",
+       "text": "三大湾の合計",
+       "color": "yellow"
+      }
+     ]
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s31",
+   "chapter_no": 7,
+   "chapter_title": "東京・大阪は、どうやって同じ問題を解いたか",
+   "show_chapter_card": false,
+   "chapter_subtitle": "放水路で守る、三つの河口都市を同じ物差しで比べる",
+   "story_beat": "evidence",
+   "narration": "では、東京や大阪はどう守ったのか。年表を並べると、驚くほど似ています。大阪の淀川改良工事は、1896年に着工し、1910年に完成。東京は1910年の大洪水の翌年、荒川放水路に着工し、1930年に完成します。新潟の大河津分水は、その間の1922年に通水しました。",
+   "subtitle_lines": [
+    "東京や大阪はどう守ったのか。",
+    "年表は、驚くほど似ています。",
+    "淀川改良工事は1896年着工、",
+    "1910年に完成。",
+    "東京は1910年の大洪水の翌年、",
+    "荒川放水路に着工し、1930年に完成。",
+    "大河津分水は、その間の1922年に通水。"
+   ],
+   "highlight_tokens": [
+    "1896年",
+    "1910年",
+    "1930年",
+    "1922年"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "三都市の放水路",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "東京・大阪・新潟",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 36,
+     "lon": 138,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "淀川河川事務所・荒川下流河川事務所・信濃川河川事務所",
+    "source_refs": [
+     {
+      "title": "淀川の歴史",
+      "publisher_or_institution": "国土交通省近畿地方整備局 淀川河川事務所",
+      "year": "2026参照",
+      "category": "primary_document",
+      "url": "https://www.kkr.mlit.go.jp/yodogawa/"
+     },
+     {
+      "title": "荒川放水路の歴史",
+      "publisher_or_institution": "国土交通省関東地方整備局 荒川下流河川事務所",
+      "year": "2026参照",
+      "category": "primary_document",
+      "url": "https://www.ktr.mlit.go.jp/arajo/"
+     }
+    ],
+    "map_credit": "資料: 国土交通省 各河川事務所",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [
+     {
+      "year": "1896",
+      "title": "淀川改良着工",
+      "detail": "大阪",
+      "highlight": false
+     },
+     {
+      "year": "1910",
+      "title": "新淀川完成",
+      "detail": "同年東京で大洪水",
+      "highlight": false
+     },
+     {
+      "year": "1911",
+      "title": "荒川放水路着工",
+      "detail": "東京",
+      "highlight": false
+     },
+     {
+      "year": "1922",
+      "title": "大河津分水通水",
+      "detail": "新潟",
+      "highlight": true
+     },
+     {
+      "year": "1930",
+      "title": "荒川放水路完成",
+      "detail": "東京",
+      "highlight": false
+     }
+    ],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s32",
+   "chapter_no": 7,
+   "chapter_title": "東京・大阪は、どうやって同じ問題を解いたか",
+   "show_chapter_card": false,
+   "chapter_subtitle": "放水路で守る、三つの河口都市を同じ物差しで比べる",
+   "story_beat": "twist",
+   "narration": "大水害のあと、放水路で河口の街を守る。この発想は、明治から昭和の初めに、各地でほぼ同時に形になりました。新潟は特別な例外ではなかったんです。では、なぜ新潟だけが、海面下の街と呼ばれやすいのか。その理由を示す資料は、この動画では見つけられていません。ここは、見方が分かれるところです。",
+   "subtitle_lines": [
+    "大水害のあと、放水路で街を守る。",
+    "この発想は、明治から昭和初めに",
+    "各地でほぼ同時に形になりました。",
+    "新潟は例外ではなかったんです。",
+    "なぜ新潟だけが海面下の街と呼ばれるのか。",
+    "理由を示す資料は見つけられていません。",
+    "ここは、見方が分かれるところです。"
+   ],
+   "highlight_tokens": [
+    "放水路",
+    "ほぼ同時",
+    "見方が分かれる"
+   ],
+   "visual_type": "map_night_lights",
+   "visual_spec": {
+    "headline": "河口に光る大都市",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "日本",
+    "map_style": "night_lights",
+    "map_view": {
+     "lat": 36.2,
+     "lon": 137.6,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "night_lights": {
+     "eyebrow": "河口の大都市",
+     "use_viirs_backdrop": true,
+     "dim_non_highlighted": true,
+     "highlight_prefectures": [
+      "新潟県",
+      "東京都",
+      "大阪府"
+     ],
+     "highlight_region_label": "放水路で守られた河口都市",
+     "definition_note": "人口は2020年国勢調査",
+     "featured_cities": [
+      {
+       "name": "東京23区",
+       "lat": 35.6812,
+       "lon": 139.7671,
+       "population_label": "約973万人",
+       "note": "荒川放水路",
+       "highlight": false,
+       "reveal_order": 1,
+       "side": "right"
+      },
+      {
+       "name": "大阪市",
+       "lat": 34.6937,
+       "lon": 135.5023,
+       "population_label": "約275万人",
+       "note": "新淀川",
+       "highlight": false,
+       "reveal_order": 2,
+       "side": "left"
+      },
+      {
+       "name": "新潟市",
+       "lat": 37.9161,
+       "lon": 139.0364,
+       "population_label": "約79万人",
+       "note": "大河津分水",
+       "highlight": true,
+       "reveal_order": 3,
+       "side": "left"
+      }
+     ],
+     "imagery_disclaimer": "人口・統計データに基づくイメージ表現"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "令和2年国勢調査／NASA Black Marble（取得時）",
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "Black Marble",
+      "publisher_or_institution": "NASA",
+      "year": "2026参照",
+      "category": "other",
+      "url": "https://blackmarble.gsfc.nasa.gov/"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（イメージ表現）",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s33",
+   "chapter_no": 7,
+   "chapter_title": "東京・大阪は、どうやって同じ問題を解いたか",
+   "show_chapter_card": false,
+   "chapter_subtitle": "放水路で守る、三つの河口都市を同じ物差しで比べる",
+   "story_beat": "evidence",
+   "narration": "新潟には、もう一つの逃がし道があります。1972年に完成した関屋分水路です。信濃川の下流で水を分け、市街地の中心を通る前に日本海へ落とします。上流の大河津分水と合わせて、二段構えの守り。では、この仕組みは、人口が減り始めた今も、守り続けられるのでしょうか。",
+   "subtitle_lines": [
+    "新潟には、もう一つの逃がし道があります。",
+    "1972年に完成した関屋分水路です。",
+    "信濃川の下流で水を分け、",
+    "市街地の中心を通る前に日本海へ。",
+    "大河津分水と合わせて、二段構え。",
+    "この仕組みは、人口が減る今も",
+    "守り続けられるのでしょうか。"
+   ],
+   "highlight_tokens": [
+    "1972年",
+    "関屋分水路",
+    "二段構え"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "市内の逃がし道",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "新潟市中央区",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 37.905,
+     "lon": 139.012,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Sekiya Bunsui channel Niigata",
+    "image_caption": "関屋分水路（新潟市）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "信濃川下流河川事務所／写真: Wikimedia Commons",
+    "source_refs": [
+     {
+      "title": "関屋分水路",
+      "publisher_or_institution": "国土交通省北陸地方整備局 信濃川下流河川事務所",
+      "year": "2026参照",
+      "category": "primary_document",
+      "url": "https://www.hrr.mlit.go.jp/shinage/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons",
+    "markers": [
+     {
+      "name": "関屋分水路河口",
+      "lat": 37.9185,
+      "lon": 139.001,
+      "kind": "port"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s34",
+   "chapter_no": 8,
+   "chapter_title": "守り続けられるのか",
+   "show_chapter_card": true,
+   "chapter_subtitle": "言える側・言えない側と、いまの街に残る痕跡",
+   "story_beat": "episode",
+   "narration": "1964年の新潟地震では、近くの昭和大橋が落ちた一方で、1929年完成の万代橋は落ちずに残ったとされます。万代橋は2004年、国の重要文化財に指定されました。橋の上から川を見ると、流れは穏やかです。その穏やかさは、上流の分水と、街中のポンプに支えられています。",
+   "subtitle_lines": [
+    "1964年の新潟地震で、",
+    "昭和大橋は落ちました。",
+    "1929年完成の万代橋は",
+    "落ちずに残ったとされます。",
+    "2004年、国の重要文化財に指定。",
+    "橋の上から見る川の穏やかさは、",
+    "上流の分水と、街中のポンプが支えています。"
+   ],
+   "highlight_tokens": [
+    "万代橋",
+    "1929年",
+    "2004年",
+    "昭和大橋"
+   ],
+   "visual_type": "map_aerial",
+   "visual_spec": {
+    "headline": "残った橋、落ちた橋",
+    "callout_value": "1929年",
+    "callout_label": "万代橋の完成",
+    "highlight_region_name": "新潟市中央区",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 37.916,
+     "lon": 139.051,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "文化庁 国指定文化財等データベース／新潟県の被害記録",
+    "source_refs": [
+     {
+      "title": "国指定文化財等データベース 萬代橋",
+      "publisher_or_institution": "文化庁",
+      "year": "2004",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院",
+    "markers": [
+     {
+      "name": "万代橋",
+      "lat": 37.9182,
+      "lon": 139.0553,
+      "kind": "city"
+     },
+     {
+      "name": "昭和大橋",
+      "lat": 37.9135,
+      "lon": 139.046,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s35",
+   "chapter_no": 8,
+   "chapter_title": "守り続けられるのか",
+   "show_chapter_card": false,
+   "chapter_subtitle": "言える側・言えない側と、いまの街に残る痕跡",
+   "story_beat": "counter_argument",
+   "narration": "言える側と、言えない側を分けます。言えるのは、分水と排水機場が、低地に人が住み続ける条件を整えてきたこと。言えないのは、それが79万人に増えた唯一の理由だということです。2011年7月の豪雨でも、信濃川水系の支川で氾濫や決壊が起きました。守りは完成ではなく、続ける作業です。",
+   "subtitle_lines": [
+    "言える側と、言えない側を分けます。",
+    "言えるのは、分水と排水機場が",
+    "住み続ける条件を整えてきたこと。",
+    "言えないのは、それが79万人の",
+    "唯一の理由だということです。",
+    "2011年7月の豪雨でも、",
+    "支川で氾濫や決壊が起きました。",
+    "守りは完成ではなく、続ける作業です。"
+   ],
+   "highlight_tokens": [
+    "言える側",
+    "言えない側",
+    "2011年7月"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "言える側／言えない側",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "新潟市",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 37.9161,
+     "lon": 139.0364,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "drainage pumping station Niigata",
+    "image_caption": "言える：排水と分水が住む条件を整えた",
+    "secondary_image_query": "Shinano River levee Echigo Plain",
+    "secondary_image_caption": "言えない：人口増の唯一の理由",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土交通省北陸地方整備局・気象庁／写真: Wikimedia Commons",
+    "source_refs": [
+     {
+      "title": "平成23年7月新潟・福島豪雨",
+      "publisher_or_institution": "気象庁",
+      "year": "2011",
+      "category": "statistics",
+      "url": "https://www.data.jma.go.jp/stats/etrn/index.php"
+     },
+     {
+      "title": "信濃川河川事務所",
+      "publisher_or_institution": "国土交通省北陸地方整備局",
+      "year": "2026参照",
+      "category": "primary_document",
+      "url": "https://www.hrr.mlit.go.jp/shinano/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s36",
+   "chapter_no": 8,
+   "chapter_title": "守り続けられるのか",
+   "show_chapter_card": false,
+   "chapter_subtitle": "言える側・言えない側と、いまの街に残る痕跡",
+   "story_beat": "viewer_question",
+   "narration": "地図を広げてみると、新潟の低地は、川と潟と人の作業が重なった模様に見えてきます。あなたの街にも、川の向きを変えた跡や、普段は意識しない排水ポンプの建物、通学路の途中の、ここだけ低い場所はありますか。コメント欄で教えてください。",
+   "subtitle_lines": [
+    "新潟の低地は、川と潟と人の作業が",
+    "重なった模様に見えてきます。",
+    "あなたの街にも、川の向きを変えた跡や、",
+    "普段は意識しない排水ポンプの建物、",
+    "ここだけ低い場所はありますか。",
+    "コメント欄で教えてください。"
+   ],
+   "highlight_tokens": [
+    "排水ポンプ",
+    "ここだけ低い場所"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "あなたの街の低い場所",
+    "callout_value": "T.P.0m",
+    "callout_label": "海面下の範囲",
+    "highlight_region_name": "新潟市",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 37.86,
+     "lon": 139.05,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "新潟市",
+       "prefecture": "新潟県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "新潟市",
+       "show_label": true
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 色別標高図",
+    "source_refs": [
+     {
+      "title": "地理院地図 色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026参照",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 色別標高図",
+    "markers": [
+     {
+      "name": "鳥屋野潟",
+      "lat": 37.8905,
+      "lon": 139.0655,
+      "kind": "city"
+     },
+     {
+      "name": "亀田",
+      "lat": 37.865,
+      "lon": 139.105,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s37",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "show_chapter_card": false,
+   "chapter_subtitle": "川を動かして築いた河口の街",
+   "story_beat": "conclusion",
+   "narration": "なぜ海面より低い河口に、79万人の街があるのか。答えは、砂丘の高みに生まれた港が、川の向きを変え、洪水を海へ逃がし、ポンプで潟を乾かしてきた積み重ねです。海面より低い土地は市域の一部で、その多くは、かつての潟や湿田の跡でした。ただ、それが人口の唯一の理由とは言い切れません。",
+   "subtitle_lines": [
+    "なぜ海面より低い河口に、79万人の街が？",
+    "砂丘に生まれた港が、川の向きを変え、",
+    "洪水を海へ逃がし、",
+    "ポンプで潟を乾かしてきた積み重ねです。",
+    "海面より低い土地は市域の一部で、",
+    "多くは、かつての潟や湿田の跡でした。",
+    "ただ、人口の唯一の理由とは言い切れません。"
+   ],
+   "highlight_tokens": [
+    "79万人",
+    "砂丘",
+    "積み重ね"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "川を動かした河口の街",
+    "callout_value": "約79万人",
+    "callout_label": "2020年国勢調査",
+    "highlight_region_name": "新潟市",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 37.88,
+     "lon": 139.03,
+     "zoom": 10,
+     "pitch": 48,
+     "bearing_start": 15,
+     "bearing_end": -20,
+     "camera_motion": "zoom_out"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "新潟市",
+       "prefecture": "新潟県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "新潟市",
+       "show_label": true
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 空中写真・陰影起伏図／令和2年国勢調査",
+    "source_refs": [
+     {
+      "title": "地理院地図",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026参照",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院",
+    "markers": [
+     {
+      "name": "新潟市",
+      "lat": 37.9161,
+      "lon": 139.0364,
+      "kind": "city"
+     },
+     {
+      "name": "大河津分水",
+      "lat": 37.64,
+      "lon": 138.859,
+      "kind": "factory"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s38",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "show_chapter_card": false,
+   "chapter_subtitle": "川を動かして築いた河口の街",
+   "story_beat": "conclusion",
+   "narration": "今、鳥屋野潟のほとりには、2001年に開場したスタジアムが建ち、周りに新しい街が広がっています。水面だった場所に人が暮らし、その足もとで排水機場が静かに動き続ける。地図と歴史を重ねてみると、身近な街の姿もまた、違って見えてくるかもしれません。",
+   "subtitle_lines": [
+    "今、鳥屋野潟のほとりには、",
+    "2001年に開場したスタジアムが建ち、",
+    "新しい街が広がっています。",
+    "水面だった場所に人が暮らし、",
+    "足もとで排水機場が動き続ける。",
+    "地図と歴史を重ねてみると、",
+    "身近な街も違って見えてくるかもしれません。"
+   ],
+   "highlight_tokens": [
+    "鳥屋野潟",
+    "2001年",
+    "排水機場"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "潟のほとりの新都心",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "鳥屋野潟",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 37.8846,
+     "lon": 139.0592,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Toyanogata lagoon Denka Big Swan Stadium Niigata",
+    "image_caption": "鳥屋野潟とデンカビッグスワンスタジアム",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "新潟市公式サイト／写真: Wikimedia Commons",
+    "source_refs": [
+     {
+      "title": "新潟市公式サイト",
+      "publisher_or_institution": "新潟市",
+      "year": "2026参照",
+      "category": "other",
+      "url": "https://www.city.niigata.lg.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons",
+    "markers": [
+     {
+      "name": "デンカビッグスワンスタジアム",
+      "lat": 37.8846,
+      "lon": 139.0592,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  }
+ ]
+}

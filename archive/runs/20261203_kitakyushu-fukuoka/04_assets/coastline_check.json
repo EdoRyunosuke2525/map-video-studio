@@ -1,0 +1,26 @@
+{
+ "scenes": [
+  {
+   "scope": {
+    "vertices": 67,
+    "outside_canvas_ratio": 0.0,
+    "overreach_ratio": 0.448
+   },
+   "alignment": {
+    "samples": 61,
+    "median_offset_px": 2,
+    "aligned_ratio": 0.541,
+    "mean_shift_px": 1.02,
+    "mean_side_contrast": 47.6
+   },
+   "warnings": [
+    "45% of the coastline runs beyond the described stretch"
+   ],
+   "ok": false,
+   "scene_id": "s10",
+   "label": "洞海湾の海岸線",
+   "geometry_source": "gsi_coastline",
+   "effective_zoom": 12
+  }
+ ]
+}

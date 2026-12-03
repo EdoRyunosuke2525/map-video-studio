@@ -1,0 +1,3042 @@
+{
+ "featured_places": [
+  "群馬県高崎市",
+  "三重県四日市市",
+  "静岡県浜松市",
+  "山口県下関市",
+  "福島県いわき市"
+ ],
+ "format_type": "multi_city_list",
+ "map_center": {
+  "lat": 36.2048,
+  "lon": 137.9,
+  "zoom": 6
+ },
+ "scenes": [
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "全国47都道府県でたった5県の例外",
+   "chapter_title": "導入：県庁所在地が1位ではない5県",
+   "highlight_tokens": [
+    "47都道府県",
+    "たった5県",
+    "約10万人差",
+    "県内3位"
+   ],
+   "narration": "日本の47都道府県のうち、県庁所在地が県内最大の都市ではない県は、2020年の国勢調査基準でたった5県しかありません。しかもその中には、県庁所在地が約10万人もの大差で敗れている県や、まさかの県内3位に沈んでいる県まで存在します。なぜこの5県だけで逆転が起きたのでしょうか。",
+   "scene_id": "scene_01",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "日本の47都道府県のうち、",
+    "県庁所在地が最大都市ではないのは、",
+    "2020年国勢調査基準でたった5県です。",
+    "約10万人差で敗れている県や、",
+    "県内3位に沈んでいる県まであります。",
+    "なぜこの5県だけで逆転が起きたのでしょうか。"
+   ],
+   "visual_spec": {
+    "callout_label": "2020年国勢調査基準",
+    "callout_value": "全国5県",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": true,
+     "end_value": 5,
+     "prefix": "全国",
+     "start_value": 47,
+     "suffix": "県"
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "県庁が最大都市でない5県",
+    "highlight_region_name": "日本全国",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 地理院タイル（シームレス空中写真・陰影起伏図）",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "prefecture",
+       "label": "群馬県",
+       "name": "群馬県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "label": "三重県",
+       "name": "三重県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "label": "静岡県",
+       "name": "静岡県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "label": "山口県",
+       "name": "山口県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "label": "福島県",
+       "name": "福島県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 16,
+     "bearing_start": -18,
+     "camera_motion": "fly_in",
+     "lat": 36.2048,
+     "lon": 137.9,
+     "pitch": 52,
+     "zoom": 6
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.3219,
+      "lon": 139.0033,
+      "name": "高崎市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.965,
+      "lon": 136.6244,
+      "name": "四日市市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.7108,
+      "lon": 137.7261,
+      "name": "浜松市"
+     },
+     {
+      "kind": "city",
+      "lat": 33.9578,
+      "lon": 130.9415,
+      "name": "下関市"
+     },
+     {
+      "kind": "city",
+      "lat": 37.0504,
+      "lon": 140.8877,
+      "name": "いわき市"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局「令和2年国勢調査 人口等基本集計」",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "title": "令和2年国勢調査 人口等基本集計（全国・都道府県・市区町村別人口）",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521&tstat=000001136464",
+      "year": "2021年公表（2020年調査）"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "earth_3d"
+  },
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "物差しの定義と通説の検証",
+   "chapter_title": "導入：物差しと3つの手がかり",
+   "highlight_tokens": [
+    "令和2年国勢調査",
+    "平成の大合併",
+    "四日市市",
+    "下関市"
+   ],
+   "narration": "この動画では、令和2年国勢調査の市区町村別人口を共通の物差しにします。該当するのは群馬、三重、静岡、山口、福島の5県です。平成の大合併でたまたま広がっただけと思われがちですが、実は合併に頼らず戦前から逆転している例もあり、そこには明確な地理と歴史の法則が隠れています。",
+   "scene_id": "scene_02",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "この動画では令和2年国勢調査の、",
+    "市区町村別人口を共通の物差しにします。",
+    "該当するのは群馬、三重、静岡、",
+    "山口、福島の5県です。",
+    "平成の大合併だけの偶然と思われがちですが、",
+    "実は明確な地理と歴史の法則があります。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "逆転が起きている5県の分布",
+    "highlight_region_name": "群馬・三重・静岡・山口・福島",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図データ: 国土数値情報（行政区域）・総務省統計局",
+    "map_overlay": {
+     "choropleth_data": {
+      "focus_prefectures": [
+       "群馬県",
+       "三重県",
+       "静岡県",
+       "山口県",
+       "福島県"
+      ],
+      "items": [
+       {
+        "highlight": true,
+        "note": "浜松市が静岡市を上回る",
+        "prefecture": "静岡県",
+        "rank": 1,
+        "side": "right",
+        "value": 97329
+       },
+       {
+        "highlight": true,
+        "note": "下関市が山口市を上回る",
+        "prefecture": "山口県",
+        "rank": 2,
+        "side": "left",
+        "value": 61085
+       },
+       {
+        "highlight": true,
+        "note": "いわき市が福島市を上回る",
+        "prefecture": "福島県",
+        "rank": 3,
+        "side": "right",
+        "value": 50238
+       },
+       {
+        "highlight": true,
+        "note": "高崎市が前橋市を上回る",
+        "prefecture": "群馬県",
+        "rank": 4,
+        "side": "left",
+        "value": 40824
+       },
+       {
+        "highlight": true,
+        "note": "四日市市が津市を上回る",
+        "prefecture": "三重県",
+        "rank": 5,
+        "side": "left",
+        "value": 30887
+       }
+      ],
+      "scope": "japan",
+      "scope_label": "2020年国勢調査・最大市と県庁所在市の人口差",
+      "show_context_prefectures": true,
+      "show_okinawa_inset": true,
+      "unit": "人",
+      "value_label": "人口差（1位−県庁市）"
+     },
+     "eyebrow": "物差し：令和2年国勢調査（確定値）",
+     "show_coastline_highlight": false
+    },
+    "map_style": "choropleth_grid",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.2,
+     "lon": 137.5,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局「令和2年国勢調査 人口等基本集計」",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "title": "令和2年国勢調査 人口等基本集計（全国・都道府県・市区町村別人口）",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521&tstat=000001136464",
+      "year": "2021年公表（2020年調査）"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_choropleth"
+  },
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "3つの手がかりと5都市の見取り図",
+   "chapter_title": "導入：3つの手がかり",
+   "highlight_tokens": [
+    "三つの手がかり",
+    "幕末・明治の県庁選び",
+    "鉄道・港湾・工業",
+    "群馬県高崎市"
+   ],
+   "narration": "手がかりは三つあります。一つ目は幕末から明治初期の防衛や政治による県庁選び。二つ目は近代の鉄道や港湾、工業が選んだ地形。三つ目は昭和・平成の広域合併です。これらを軸に5つの都市を地図と一次資料からたどります。まずは関東の双子都市、群馬県高崎市から見ていきましょう。",
+   "scene_id": "scene_03",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "手がかりは三つあります。",
+    "幕末・明治の防衛や政治による県庁選び、",
+    "近代の鉄道・港湾・工業が選んだ地形、",
+    "そして昭和・平成の広域合併です。",
+    "これらを軸に5都市を地図と資料でたどります。",
+    "まずは群馬県高崎市から見ていきましょう。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "都市の光が映す5県の逆転構造",
+    "highlight_region_name": "全国5県の最大都市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "人口・統計データに基づくイメージ表現（総務省統計局 令和2年国勢調査）",
+    "map_style": "night_lights",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36,
+     "lon": 137.8,
+     "pitch": 0,
+     "zoom": 6
+    },
+    "markers": [],
+    "night_lights": {
+     "comparison_stats": [
+      {
+       "accent_color": "gold",
+       "highlight": true,
+       "label": "最大人口差（静岡）",
+       "side": "right",
+       "subtext": "浜松市 vs 静岡市",
+       "value": "+9.7万人"
+      },
+      {
+       "accent_color": "coral",
+       "highlight": true,
+       "label": "県庁が県内3位（福島）",
+       "side": "right",
+       "subtext": "いわき・郡山・福島",
+       "value": "全国唯一"
+      }
+     ],
+     "definition_note": "令和2年国勢調査（確定値）の市区町村別人口に基づく分布イメージ",
+     "dim_non_highlighted": true,
+     "eyebrow": "3つの手がかり：県庁選び × 近代インフラ × 合併",
+     "featured_cities": [
+      {
+       "highlight": true,
+       "lat": 36.3219,
+       "lon": 139.0033,
+       "name": "高崎市",
+       "note": "鉄道ターミナル",
+       "population_label": "37.3万人",
+       "reveal_order": 1,
+       "side": "left"
+      },
+      {
+       "highlight": true,
+       "lat": 34.965,
+       "lon": 136.6244,
+       "name": "四日市市",
+       "note": "開港場・工業都市",
+       "population_label": "30.5万人",
+       "reveal_order": 2,
+       "side": "left"
+      },
+      {
+       "highlight": true,
+       "lat": 34.7108,
+       "lon": 137.7261,
+       "name": "浜松市",
+       "note": "製造業・政令市",
+       "population_label": "79.1万人",
+       "reveal_order": 3,
+       "side": "right"
+      },
+      {
+       "highlight": true,
+       "lat": 33.9578,
+       "lon": 130.9415,
+       "name": "下関市",
+       "note": "関門海峡の玄関口",
+       "population_label": "25.5万人",
+       "reveal_order": 4,
+       "side": "left"
+      },
+      {
+       "highlight": true,
+       "lat": 37.0504,
+       "lon": 140.8877,
+       "name": "いわき市",
+       "note": "14市町村大合併",
+       "population_label": "33.3万人",
+       "reveal_order": 5,
+       "side": "right"
+      }
+     ],
+     "highlight_prefectures": [
+      "群馬県",
+      "三重県",
+      "静岡県",
+      "山口県",
+      "福島県"
+     ],
+     "highlight_region_label": "非県庁所在地が最大都市の5県",
+     "imagery_disclaimer": "人口・統計データに基づくイメージ表現",
+     "use_viirs_backdrop": true
+    },
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局「令和2年国勢調査 人口等基本集計」",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "title": "令和2年国勢調査 人口等基本集計（全国・都道府県・市区町村別人口）",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521&tstat=000001136464",
+      "year": "2021年公表（2020年調査）"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_night_lights"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "明治の県庁争奪戦と鉄道ターミナルが分けた双子都市の明暗",
+   "chapter_title": "群馬県高崎市｜県庁を奪われても『交通の王』が逆転した理由",
+   "highlight_tokens": [
+    "高崎市",
+    "37万2973人",
+    "前橋市",
+    "約4万人差"
+   ],
+   "item_index": 1,
+   "item_label": "第1選 / 群馬県高崎市",
+   "item_total": 5,
+   "narration": "第1選は群馬県高崎市です。令和2年国勢調査で高崎市は37万2973人、県庁所在地の前橋市は33万2149人と、高崎市が約4万人上回っています。二つの市街地はわずか10キロほどしか離れていない双子都市ですが、地形図を見ると関東平野の北西端で交通が集まる高崎の立地が浮かび上がります。",
+   "scene_id": "scene_04",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "第1選は群馬県高崎市です。",
+    "高崎市は37万2973人、",
+    "県庁所在地の前橋市は33万2149人で、",
+    "高崎市が約4万人上回っています。",
+    "市街地はわずか10キロほどの双子都市ですが、",
+    "地形図には高崎の交通立地が表れています。"
+   ],
+   "visual_spec": {
+    "callout_label": "前橋市との人口差",
+    "callout_value": "+4.1万人",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": true,
+     "end_value": 372973,
+     "prefix": "高崎市 ",
+     "start_value": 332149,
+     "suffix": "人"
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "高崎と前橋の双子都市地形",
+    "highlight_region_name": "群馬県高崎市・前橋市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 色別標高図",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "高崎市（37.3万人）",
+       "name": "群馬県高崎市",
+       "prefecture": "群馬県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "前橋市（33.2万人）",
+       "name": "群馬県前橋市",
+       "prefecture": "群馬県",
+       "show_label": true,
+       "style": "blue_contour"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.36,
+     "lon": 139.04,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.3219,
+      "lon": 139.0033,
+      "name": "高崎市"
+     },
+     {
+      "kind": "city",
+      "lat": 36.3895,
+      "lon": 139.0634,
+      "name": "前橋市"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局「令和2年国勢調査」・国土地理院「色別標高図」",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "title": "令和2年国勢調査 人口等基本集計",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521&tstat=000001136464",
+      "year": "2021年公表（2020年調査）"
+     },
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図 色別標高図",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "継続更新"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_elevation"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "明治の県庁争奪戦と前橋への正式移転",
+   "chapter_title": "群馬県高崎市｜県庁を奪われても『交通の王』が逆転した理由",
+   "highlight_tokens": [
+    "1881年",
+    "生糸商人",
+    "前橋への県庁移転",
+    "群馬県史"
+   ],
+   "narration": "実は明治初期、群馬県庁は高崎と前橋の間を揺れ動いていました。群馬県史によると、1881年、明治14年に前橋の生糸商人らが庁舎建設費の負担を申し出るなど活発な誘致運動を展開し、前橋への県庁移転が正式決定されます。ただし政治的配慮など複合的な要因もあり、単一の理由とまでは断定できません。",
+   "scene_id": "scene_05",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "明治初期、群馬県庁は高崎と前橋の間を、",
+    "激しく揺れ動いていました。",
+    "1881年、前橋の生糸商人らによる、",
+    "庁舎建設費負担などの誘致運動も背景に、",
+    "前橋への県庁移転が正式に決まります。",
+    "ただし複合的要因があり単一理由とは断定できません。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "official_record",
+     "publisher": "群馬県史編さん委員会",
+     "title": "群馬県史 通史編7 近代現代1",
+     "year": "1991年"
+    },
+    "headline": "1881年 前橋への県庁移転決定",
+    "highlight_region_name": "群馬県前橋市・高崎市",
+    "image_caption": "",
+    "image_query": "",
+    "literature_card": {
+     "author_or_institution": "群馬県史編さん委員会",
+     "citation_text": "群馬県史編さん委員会『群馬県史 通史編7 近代現代1』（1991年）",
+     "commentary_focus": "生糸商人の誘致と県庁移転の経緯",
+     "display_style": "paper_excerpt",
+     "excerpt_quote": "明治初期に高崎と前橋の間で県庁が移動した末、1881年（明治14年）に前橋の生糸商人らによる庁舎建設費負担などの誘致運動も背景に、前橋への県庁移転が正式に決定された。",
+     "highlight_phrases": [
+      "1881年（明治14年）",
+      "前橋の生糸商人",
+      "庁舎建設費負担"
+     ],
+     "key_points": [
+      "高崎・前橋間で県庁位置が二転三転",
+      "前橋の生糸産業資本が誘致を後押し",
+      "政治的配慮を含む複合的決定"
+     ],
+     "page_or_section": "通史編7 近代現代1",
+     "publication_year": "1991年",
+     "source_category": "local_history",
+     "source_title": "群馬県史 通史編7 近代現代1",
+     "source_url": "https://www.pref.gunma.jp/site/monjokan/"
+    },
+    "map_credit": "出典: 群馬県史 通史編7 近代現代1",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.3895,
+     "lon": 139.0634,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "群馬県史編さん委員会「群馬県史 通史編7 近代現代1」（1991年）",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "群馬県史編さん委員会",
+      "title": "群馬県史 通史編7 近代現代1",
+      "url": "https://www.pref.gunma.jp/site/monjokan/",
+      "year": "1991年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "literature_quote"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "1884年高崎駅開業と鉄道結節点化",
+   "chapter_title": "群馬県高崎市｜県庁を奪われても『交通の王』が逆転した理由",
+   "highlight_tokens": [
+    "1884年",
+    "高崎駅開業",
+    "中山道",
+    "鉄道ターミナル"
+   ],
+   "narration": "ところが県庁移転からわずか3年後の1884年、日本鉄道の高崎駅が開業します。翌1885年には信越方面への路線も延び、江戸時代の中山道と三国街道の分岐点だった高崎は、そのまま北関東最大の鉄道ターミナルへと進化しました。こうして行政の前橋、交通の高崎という機能分化が定着したのです。",
+   "scene_id": "scene_06",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "県庁移転からわずか3年後の1884年、",
+    "日本鉄道の高崎駅が開業します。",
+    "翌年には信越方面へも路線が延び、",
+    "中山道時代からの交通要衝は、",
+    "北関東最大の鉄道ターミナルへ進化しました。",
+    "行政の前橋、交通の高崎という分化が定着します。"
+   ],
+   "visual_spec": {
+    "callout_label": "高崎駅開業年",
+    "callout_value": "1884年",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "鉄道が集まる交通の王・高崎",
+    "highlight_region_name": "群馬県高崎市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 標準地図",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 36.33,
+     "lon": 139.02,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 36.3224,
+      "lon": 139.0127,
+      "name": "高崎駅"
+     },
+     {
+      "kind": "station",
+      "lat": 36.3832,
+      "lon": 139.0731,
+      "name": "前橋駅"
+     }
+    ],
+    "routes": [
+     {
+      "curved": false,
+      "kind": "rail",
+      "label": "高崎線・上越新幹線（東京方面）",
+      "mode_label": "鉄道幹線",
+      "waypoints": [
+       {
+        "lat": 35.9063,
+        "lon": 139.624
+       },
+       {
+        "lat": 36.1473,
+        "lon": 139.3886
+       },
+       {
+        "lat": 36.3224,
+        "lon": 139.0127
+       }
+      ]
+     },
+     {
+      "curved": false,
+      "kind": "rail",
+      "label": "信越・北陸方面",
+      "mode_label": "分岐路線",
+      "waypoints": [
+       {
+        "lat": 36.3224,
+        "lon": 139.0127
+       },
+       {
+        "lat": 36.3267,
+        "lon": 138.8958
+       },
+       {
+        "lat": 36.3426,
+        "lon": 138.635
+       }
+      ]
+     },
+     {
+      "curved": false,
+      "kind": "rail",
+      "label": "上越方面",
+      "mode_label": "分岐路線",
+      "waypoints": [
+       {
+        "lat": 36.3224,
+        "lon": 139.0127
+       },
+       {
+        "lat": 36.491,
+        "lon": 139.008
+       },
+       {
+        "lat": 36.643,
+        "lon": 139.043
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "高崎市史 通史編4 近代現代・国土地理院「標準地図」",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "高崎市",
+      "title": "高崎市史 通史編4 近代現代",
+      "url": "https://www.city.takasaki.gunma.jp/",
+      "year": "2004年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_route"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "2006年の合併逆転と次の都市への引き",
+   "chapter_title": "群馬県高崎市｜県庁を奪われても『交通の王』が逆転した理由",
+   "highlight_tokens": [
+    "2006年10月",
+    "榛名町編入",
+    "37万人規模",
+    "伊勢湾"
+   ],
+   "narration": "実は平成の合併前まで人口は前橋市が上でした。しかし高崎市が2006年1月に4町村、10月に榛名町を編入して前橋市を逆転し、2009年の吉井町編入で37万人規模を確立します。続いて登場するのは、県庁所在地が10市町村もの大合併を仕掛けてもなお追い抜けなかった、伊勢湾の巨大な臨海工業都市です。",
+   "scene_id": "scene_07",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "合併前まで人口は前橋市が上でしたが、",
+    "高崎市は2006年1月に4町村、",
+    "10月に榛名町を編入して前橋市を逆転します。",
+    "2009年の吉井町編入で37万人規模を確立しました。",
+    "次は県庁所在地が10市町村合併しても、",
+    "追い抜けなかった伊勢湾の工業都市です。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "yellow",
+       "label": "高崎市（2020）",
+       "text": "2006年合併で逆転・約4.1万人差"
+      }
+     ],
+     "chart_type": "bar",
+     "footnote": "出典：総務省統計局「令和2年国勢調査 人口等基本集計」",
+     "items": [
+      {
+       "highlight": true,
+       "label": "高崎市（2020）",
+       "note": "群馬県内1位",
+       "value": 372973
+      },
+      {
+       "highlight": false,
+       "label": "前橋市（2020）",
+       "note": "県庁所在地・2位",
+       "value": 332149
+      }
+     ],
+     "subtitle": "令和2年国勢調査（確定値）による人口比較",
+     "title": "群馬県 高崎市 vs 前橋市の人口比較",
+     "unit": "人",
+     "x_axis_label": "自治体",
+     "y_axis_label": "人口（人）"
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "合併で決定づいた高崎の逆転",
+    "highlight_region_name": "群馬県高崎市・前橋市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "出典: 群馬県「市町村合併の経緯」・総務省統計局",
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.3219,
+     "lon": 139.0033,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局「令和2年国勢調査」・群馬県「市町村合併の経緯」",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "title": "令和2年国勢調査 人口等基本集計",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521&tstat=000001136464",
+      "year": "2021年公表（2020年調査）"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "mesh_chart"
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "城下町・津の10市町村合併をも跳ね返した『開港場とコンビナート』",
+   "chapter_title": "三重県四日市市｜名古屋より早かった貿易港が築いた工業都市の壁",
+   "highlight_tokens": [
+    "四日市市",
+    "30万5424人",
+    "津市",
+    "約3万人差"
+   ],
+   "item_index": 2,
+   "item_label": "第2選 / 三重県四日市市",
+   "item_total": 5,
+   "narration": "第2選は三重県四日市市です。令和2年国勢調査で四日市市は30万5424人、県庁所在地の津市は27万4537人と、四日市市が約3万人上回っています。伊勢湾の海岸線に沿った二つの街を比べると、江戸時代の城下町だった津に対し、四日市は海運と近代工業の玄関口として別の道を歩みました。",
+   "scene_id": "scene_08",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "第2選は三重県四日市市です。",
+    "四日市市は30万5424人、",
+    "県庁所在地の津市は27万4537人で、",
+    "四日市市が約3万人上回っています。",
+    "城下町だった津に対し、四日市は、",
+    "伊勢湾の海運と工業の玄関口として歩みました。"
+   ],
+   "visual_spec": {
+    "callout_label": "津市との人口差",
+    "callout_value": "+3.1万人",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": true,
+     "end_value": 305424,
+     "prefix": "四日市市 ",
+     "start_value": 274537,
+     "suffix": "人"
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "伊勢湾岸の港湾都市・四日市",
+    "highlight_region_name": "三重県四日市市・津市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 空中写真・国土数値情報",
+    "map_overlay": {
+     "eyebrow": "伊勢湾臨海部：貿易港と城下町の対比",
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "四日市市（30.5万人）",
+       "name": "三重県四日市市",
+       "prefecture": "三重県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "津市（27.5万人）",
+       "name": "三重県津市",
+       "prefecture": "三重県",
+       "show_label": true,
+       "style": "blue_contour"
+      }
+     ],
+     "show_coastline_highlight": true
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 34.84,
+     "lon": 136.58,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 34.9612,
+      "lon": 136.647,
+      "name": "四日市港"
+     },
+     {
+      "kind": "castle",
+      "lat": 34.7186,
+      "lon": 136.5057,
+      "name": "津市"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "coastline",
+      "label": "伊勢湾西岸ライン",
+      "mode_label": "沿岸海運ライン",
+      "waypoints": [
+       {
+        "lat": 35.06,
+        "lon": 136.71
+       },
+       {
+        "lat": 34.9612,
+        "lon": 136.647
+       },
+       {
+        "lat": 34.86,
+        "lon": 136.61
+       },
+       {
+        "lat": 34.7186,
+        "lon": 136.52
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局「令和2年国勢調査」・四日市港管理組合",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "title": "令和2年国勢調査 人口等基本集計",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521&tstat=000001136464",
+      "year": "2021年公表（2020年調査）"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_coastline_glow"
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "名古屋港より8年早かった国際貿易港",
+   "chapter_title": "三重県四日市市｜名古屋より早かった貿易港が築いた工業都市の壁",
+   "highlight_tokens": [
+    "稲葉三右衛門",
+    "1899年8月",
+    "開港場指定",
+    "名古屋港より早い"
+   ],
+   "narration": "大きな転機は明治時代に訪れます。地元実業家の稲葉三右衛門らが私財を投じて港湾を修築し、1899年8月、四日市港は国の開港場、つまり外国貿易港に指定されました。これは名古屋港が1907年に開港するよりも8年早く、中部圏に先駆けて羊毛や綿花の輸入拠点となったのです。",
+   "scene_id": "scene_09",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "大きな転機は明治時代に訪れます。",
+    "実業家・稲葉三右衛門らが港湾を修築し、",
+    "1899年8月、四日市港は国の開港場に指定されました。",
+    "名古屋港が1907年に開港するより8年早く、",
+    "中部圏に先駆けて国際貿易の拠点となったのです。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "historic_photo",
+     "publisher": "四日市港管理組合・四日市市史",
+     "title": "四日市港 潮吹き防波堤と港湾修築",
+     "year": "1899年開港"
+    },
+    "headline": "1899年 名古屋より早い開港場",
+    "highlight_region_name": "三重県四日市市",
+    "image_caption": "四日市港と歴史的防波堤（稲葉三右衛門の港湾修築に由来）",
+    "image_query": "四日市港 潮吹き防波堤 四日市市",
+    "map_credit": "出典: 四日市港管理組合「四日市港のあゆみ」・四日市市史",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.9612,
+     "lon": 136.647,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 34.9612,
+      "lon": 136.647,
+      "name": "四日市港"
+     }
+    ],
+    "media_kind": "photo",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "四日市港管理組合「四日市港のあゆみ」・四日市市史",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "四日市市・四日市港管理組合",
+      "title": "四日市市史 通史編 近代・現代／四日市港のあゆみ",
+      "url": "https://www.yokkaichi-port.or.jp/",
+      "year": "2000年〜2001年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "photo_archive"
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "旧海軍燃料廠跡地と日本初の石油化学コンビナート",
+   "chapter_title": "三重県四日市市｜名古屋より早かった貿易港が築いた工業都市の壁",
+   "highlight_tokens": [
+    "1955年",
+    "旧海軍燃料廠跡地",
+    "1959年",
+    "日本初の石油化学コンビナート"
+   ],
+   "narration": "決定打は戦後に起きます。1955年に旧海軍燃料廠の広大な跡地へ石油化学工場の誘致が決まり、1959年に日本初の石油化学コンビナートが稼働しました。新旧の空中写真を比べると、伊勢湾の埋立地と工場群が一気に広がった様子が分かります。労働者の急増により、四日市は津の人口を逆転しました。",
+   "scene_id": "scene_10",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "決定打は戦後の高度成長期に起きます。",
+    "1955年、旧海軍燃料廠の広大な跡地へ、",
+    "工場誘致が決まり、1959年に日本初の、",
+    "石油化学コンビナートが稼働しました。",
+    "新旧の空中写真には臨海工場群の拡大が映ります。",
+    "労働者の急増で四日市は津を逆転しました。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "新旧空中写真で見る臨海工業地帯",
+    "highlight_region_name": "三重県四日市市臨海部",
+    "image_caption": "1960年代と現在の四日市臨海部空中写真比較",
+    "image_query": "",
+    "map_credit": "空中写真: 国土地理院（1960〜70年代・現在）",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.948,
+     "lon": 136.642,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "factory",
+      "lat": 34.948,
+      "lon": 136.642,
+      "name": "四日市コンビナート"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "四日市市史 通史編 現代・国土地理院「年代別空中写真」",
+    "source_refs": [
+     {
+      "category": "aerial_photo",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図 年代別空中写真（ort_old10 / seamlessphoto）",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "継続更新"
+     },
+     {
+      "category": "local_history",
+      "publisher_or_institution": "四日市市",
+      "title": "四日市市史 通史編 現代",
+      "url": "https://www.yokkaichi-port.or.jp/",
+      "year": "2001年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_historical_compare"
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "10市町村大合併をも跳ね返した工業都市の壁",
+   "chapter_title": "三重県四日市市｜名古屋より早かった貿易港が築いた工業都市の壁",
+   "highlight_tokens": [
+    "2006年1月",
+    "10市町村大合併",
+    "約711平方キロ",
+    "政令指定都市同士"
+   ],
+   "narration": "2006年1月、県庁所在地の津市は周辺10市町村と大合併し、約711平方キロメートルという県内最大面積の市になりました。それでも四日市市の人口規模には届かず、合併だけでは覆せない産業集積の壁を示しています。次は全国で唯一、政令指定都市同士で県庁所在地が敗れている静岡県へ向かいます。",
+   "scene_id": "scene_11",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "2006年1月、津市は周辺10市町村と大合併し、",
+    "県内最大面積の約711平方キロになりました。",
+    "それでも四日市市の人口には届かず、",
+    "合併だけでは覆せない産業の壁を示しています。",
+    "次は全国で唯一、政令指定都市同士で、",
+    "県庁所在地が敗れている静岡県へ向かいます。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "四日市の工業力 vs 津の大合併",
+    "highlight_region_name": "三重県四日市市・津市",
+    "image_caption": "四日市市（30.5万人・面積約206km²）の臨海工業集積",
+    "image_query": "四日市コンビナート 工場景観 三重県",
+    "map_credit": "出典: 津市「津市の概要」・総務省統計局",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.84,
+     "lon": 136.58,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [],
+    "media_kind": "photo",
+    "routes": [],
+    "secondary_image_caption": "津市（27.5万人・10市町村合併で約711km²）の城下町と県庁街",
+    "secondary_image_query": "津城跡 お城公園 津市 三重県",
+    "source_citation": "津市「津市の概要」・総務省統計局「令和2年国勢調査」",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "title": "令和2年国勢調査 人口等基本集計",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521&tstat=000001136464",
+      "year": "2021年公表（2020年調査）"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "comparison_split"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "約9.7万人差！ 日本唯一の政令指定都市対決を制した『遠州の産業と大合併』",
+   "chapter_title": "静岡県浜松市｜なぜ静岡市ではなく浜松市が約80万人都市になったのか",
+   "highlight_tokens": [
+    "浜松市",
+    "79万718人",
+    "9万7329人差",
+    "政令指定都市同士"
+   ],
+   "item_index": 3,
+   "item_label": "第3選 / 静岡県浜松市",
+   "item_total": 5,
+   "narration": "第3選は静岡県浜松市です。令和2年国勢調査で浜松市は79万718人、県庁所在地の静岡市は69万3389人。その差は9万7329人に達し、5県の中で最大の人口差です。しかも両市とも政令指定都市であり、同一県内で県庁所在地を上回る政令市が存在する日本で唯一の構造です。",
+   "scene_id": "scene_12",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "第3選は静岡県浜松市です。",
+    "浜松市は79万718人、静岡市は69万3389人。",
+    "その差は9万7329人に達し、",
+    "5県の中で最大の人口差となっています。",
+    "しかも両市とも政令指定都市という、",
+    "日本で唯一の逆転構造を持っています。"
+   ],
+   "visual_spec": {
+    "callout_label": "静岡市との人口差",
+    "callout_value": "+9.7万人",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": true,
+     "end_value": 790718,
+     "prefix": "浜松市 ",
+     "start_value": 693389,
+     "suffix": "人"
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "日本唯一の政令市対決・約9.7万人差",
+    "highlight_region_name": "静岡県浜松市・静岡市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 空中写真・国土数値情報",
+    "map_overlay": {
+     "banner_text": "東西155kmの静岡県：駿河（静岡）と遠江（浜松）の二大拠点",
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "浜松市（79.1万人）",
+       "name": "静岡県浜松市",
+       "prefecture": "静岡県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "静岡市（69.3万人）",
+       "name": "静岡県静岡市",
+       "prefecture": "静岡県",
+       "show_label": true,
+       "style": "blue_contour"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 34.92,
+     "lon": 138.05,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 34.7108,
+      "lon": 137.7261,
+      "name": "浜松市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.9756,
+      "lon": 138.3828,
+      "name": "静岡市"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "東西約70kmの二大政令市軸",
+      "mode_label": "東海道軸",
+      "waypoints": [
+       {
+        "lat": 34.9756,
+        "lon": 138.3828
+       },
+       {
+        "lat": 34.81,
+        "lon": 138.05
+       },
+       {
+        "lat": 34.7108,
+        "lon": 137.7261
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局「令和2年国勢調査」・総務省「指定都市一覧」",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "title": "令和2年国勢調査 人口等基本集計",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521&tstat=000001136464",
+      "year": "2021年公表（2020年調査）"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_vector_compare"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "駿河・遠江の東西分断と天竜川平野",
+   "chapter_title": "静岡県浜松市｜なぜ静岡市ではなく浜松市が約80万人都市になったのか",
+   "highlight_tokens": [
+    "駿河と遠江",
+    "天竜川下流",
+    "遠州平野",
+    "大井川"
+   ],
+   "narration": "静岡県は東西およそ155キロにわたり、旧国の駿河、遠江、伊豆に分かれています。大井川などの大河と山地が東西を隔てる中、浜松は天竜川下流の広大な平野と温暖な気候を背後に抱えていました。この地形が、静岡市とは独立した巨大な経済圏を遠州に育て上げたのです。",
+   "scene_id": "scene_13",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "静岡県は東西およそ155キロにわたり、",
+    "駿河、遠江、伊豆の旧三国に分かれています。",
+    "大井川や山地が東西を隔てる中、浜松は、",
+    "天竜川下流の広大な平野を抱えていました。",
+    "この地形が静岡市とは独立した、",
+    "巨大な遠州経済圏を育て上げたのです。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "天竜川平野が育てた遠州経済圏",
+    "highlight_region_name": "静岡県天竜川流域・浜松市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データ",
+    "map_overlay": {
+     "eyebrow": "水系と地形：駿河と遠江を分ける大河と平野",
+     "info_cards": [
+      {
+       "accent_color": "cyan",
+       "lat": 34.72,
+       "lon": 137.81,
+       "side": "left",
+       "stat_value": "遠州平野",
+       "subtext": "綿花栽培と織物産業の基盤",
+       "title": "天竜川下流の広大な沖積平野"
+      },
+      {
+       "accent_color": "orange",
+       "lat": 34.84,
+       "lon": 138.18,
+       "side": "right",
+       "stat_value": "旧国境",
+       "subtext": "駿河（静岡）と遠江（浜松）を隔てる",
+       "title": "大井川と山地による東西分断"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 34.85,
+     "lon": 137.95,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 34.7108,
+      "lon": 137.7261,
+      "name": "浜松市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.9756,
+      "lon": 138.3828,
+      "name": "静岡市"
+     }
+    ],
+    "routes": [
+     {
+      "curved": false,
+      "kind": "river",
+      "label": "天竜川",
+      "mode_label": "一級河川",
+      "osm_query_name": "天竜川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.09,
+        "lon": 137.82
+       },
+       {
+        "lat": 34.86,
+        "lon": 137.81
+       },
+       {
+        "lat": 34.65,
+        "lon": 137.8
+       }
+      ]
+     },
+     {
+      "curved": false,
+      "kind": "river",
+      "label": "大井川",
+      "mode_label": "駿河・遠江の境界",
+      "osm_query_name": "大井川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.12,
+        "lon": 138.14
+       },
+       {
+        "lat": 34.84,
+        "lon": 138.17
+       },
+       {
+        "lat": 34.77,
+        "lon": 138.28
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "浜松市史 近代編・国土地理院「陰影起伏図」",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "浜松市",
+      "title": "浜松市史 近代編・現代編",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/",
+      "year": "2016年（現代編）"
+     },
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図 陰影起伏図",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "継続更新"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_hydrology"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "遠州織物から楽器・二輪への産業連鎖",
+   "chapter_title": "静岡県浜松市｜なぜ静岡市ではなく浜松市が約80万人都市になったのか",
+   "highlight_tokens": [
+    "遠州綿織物",
+    "楽器産業",
+    "二輪・自動車",
+    "産業の連鎖"
+   ],
+   "narration": "浜松の産業史はまさに技術の連鎖です。天竜川平野の綿作から遠州綿織物が発達し、織機をつくる機械技術と天竜材の木材加工技術が蓄積されました。その土壌からヤマハなどの楽器産業が生まれ、さらに戦後はスズキや本田技研へとつながる二輪・自動車産業が集積したのです。",
+   "scene_id": "scene_14",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "浜松の産業史は技術の連鎖でできています。",
+    "天竜川平野の綿作から遠州綿織物が発達し、",
+    "織機の機械技術と木材加工が蓄積されました。",
+    "その土壌からヤマハなどの楽器産業が生まれ、",
+    "戦後はスズキや本田技研へとつながる、",
+    "二輪・自動車産業が集積したのです。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [
+     {
+      "detail": "天竜川平野の綿作と織機製造",
+      "highlight": false,
+      "label": "① 遠州綿織物"
+     },
+     {
+      "detail": "木材加工と精密組立の応用",
+      "highlight": true,
+      "label": "② 楽器産業の勃興"
+     },
+     {
+      "detail": "機械加工技術が二輪・四輪へ",
+      "highlight": true,
+      "label": "③ 輸送機器の集積"
+     }
+    ],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "織物から楽器・二輪への技術連鎖",
+    "highlight_region_name": "静岡県浜松市",
+    "illustration_prompt": "Editorial flat-color cutaway diagram on warm cream paper showing three connected stages of Japanese industrial heritage without any text or numbers: left side traditional wooden textile loom with cotton yarn spools, center grand piano craftsmanship and precision wooden woodworking tools, right side sleek motorcycle engine gears and modern wheel assembly, clean ink linework, muted teal, terracotta, and warm ochre palette, museum book illustration style",
+    "illustration_style": "editorial_diagram",
+    "image_caption": "遠州綿織物から楽器・輸送機器へと連鎖した浜松の技術基盤（イメージ）",
+    "image_query": "浜松 楽器 織物 産業 構造図",
+    "map_credit": "イラスト: AI生成（イメージ）／出典: 浜松市史 近代編・現代編",
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.7108,
+     "lon": 137.7261,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [],
+    "media_kind": "illustration",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "浜松市史 近代編・現代編",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "浜松市",
+      "title": "浜松市史 近代編・現代編",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/",
+      "year": "2016年（現代編）"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "illustration_diagram"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "平成の政令市レースと視聴者への問いかけ",
+   "chapter_title": "静岡県浜松市｜なぜ静岡市ではなく浜松市が約80万人都市になったのか",
+   "highlight_tokens": [
+    "2003年4月",
+    "2005年7月",
+    "12市町村合併",
+    "立ち止まって考えてみてください"
+   ],
+   "narration": "2003年4月に静岡市が清水市と合併して約70万人となり先行しますが、2005年7月に浜松市が周辺12市町村と大合併して約80万人へ到達し、首位を奪還します。ここで一度、立ち止まって考えてみてください。ここまでの3県は交通や工業、合併が鍵でした。では、経済以外の理由で県庁が別の場所へ移った例はあるのでしょうか。",
+   "scene_id": "scene_15",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "2003年に静岡市が清水市と合併して先行するも、",
+    "2005年7月に浜松市が12市町村と大合併し、",
+    "約80万人規模となって首位を奪還します。",
+    "ここで一度、立ち止まって考えてみてください。",
+    "経済や合併以外の理由で県庁が別の場所へ、",
+    "押し込まれた事例はあるのでしょうか。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "静岡・浜松 政令市競争の年表",
+    "highlight_region_name": "静岡県浜松市・静岡市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "出典: 浜松市「合併の経緯」・総務省「指定都市一覧」",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.7108,
+     "lon": 137.7261,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "浜松市「合併の経緯」・総務省「指定都市一覧」",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "浜松市",
+      "title": "浜松市 合併の経緯",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/",
+      "year": "2005年〜2007年"
+     }
+    ],
+    "timeline_events": [
+     {
+      "detail": "織物・楽器・二輪が集積",
+      "highlight": false,
+      "title": "製造業の連鎖発展",
+      "year": "明治〜昭和"
+     },
+     {
+      "detail": "清水市と合併し約70万人",
+      "highlight": false,
+      "title": "新・静岡市が誕生",
+      "year": "2003年4月"
+     },
+     {
+      "detail": "全国14番目の政令市へ",
+      "highlight": false,
+      "title": "静岡市が政令市移行",
+      "year": "2005年4月"
+     },
+     {
+      "detail": "12市町村合併で約80万人",
+      "highlight": true,
+      "title": "浜松市が首位奪還",
+      "year": "2005年7月"
+     },
+     {
+      "detail": "全国唯一の政令市逆転構造",
+      "highlight": true,
+      "title": "浜松市が政令市移行",
+      "year": "2007年4月"
+     }
+    ]
+   },
+   "visual_type": "timeline"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "遠州の都心と次の劇的逆転事例へ",
+   "chapter_title": "静岡県浜松市｜なぜ静岡市ではなく浜松市が約80万人都市になったのか",
+   "highlight_tokens": [
+    "製造業の厚み",
+    "12市町村合併",
+    "幕末の外国艦隊",
+    "砲撃"
+   ],
+   "narration": "浜松駅前にそびえる高層タワーが象徴するように、遠州一帯のものづくり企業の厚みと、2005年の広域合併が重なったことで、静岡県内1位の座は揺るぎないものになりました。続いて登場するのは、なんと幕末の外国艦隊からの砲撃という軍事的危機が、県庁を内陸盆地へ押し込んだ劇的な逆転事例です。",
+   "scene_id": "scene_16",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "浜松駅前の高層タワーが象徴するように、",
+    "遠州の製造業の厚みと2005年の大合併が、",
+    "静岡県内1位の座を確かなものにしました。",
+    "続いては、経済や合併だけではありません。",
+    "幕末の外国艦隊からの砲撃という危機が、",
+    "県庁を内陸盆地へ押し込んだ事例です。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "architecture",
+     "publisher": "浜松市",
+     "title": "浜松駅前・アクトシティ浜松周辺景観",
+     "year": "現代"
+    },
+    "headline": "ものづくりと合併が支える浜松",
+    "highlight_region_name": "静岡県浜松市",
+    "image_caption": "浜松駅周辺とアクトシティ浜松（遠州経済圏の中心）",
+    "image_query": "アクトシティ浜松 浜松駅 静岡県",
+    "map_credit": "出典: 浜松市史 現代編・総務省統計局",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.7039,
+     "lon": 137.7347,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 34.7039,
+      "lon": 137.7347,
+      "name": "浜松駅"
+     }
+    ],
+    "media_kind": "photo",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "浜松市史 現代編・総務省統計局「令和2年国勢調査」",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "浜松市",
+      "title": "浜松市史 現代編",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/",
+      "year": "2016年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "photo_archive"
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "幕末の『艦砲射撃』が生んだ内陸県庁と、関門海峡が育てた西の玄関口",
+   "chapter_title": "山口県下関市｜なぜ県庁は山あいの山口にあり、最大の街は海峡にあるのか",
+   "highlight_tokens": [
+    "下関市",
+    "25万5051人",
+    "山口市",
+    "約6.1万人差"
+   ],
+   "item_index": 4,
+   "item_label": "第4選 / 山口県下関市",
+   "item_total": 5,
+   "narration": "第4選は山口県下関市です。令和2年国勢調査で下関市は25万5051人、県庁所在地の山口市は19万3966人と、下関市が約6万1000人上回っています。萩から山口、下関への標高断面図を見ると、県庁のある山口が周囲を山に囲まれた内陸盆地にすっぽり収まっていることが一目で分かります。",
+   "scene_id": "scene_17",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "第4選は山口県下関市です。",
+    "下関市は25万5051人、山口市は19万3966人で、",
+    "下関市が約6万1000人上回っています。",
+    "萩から山口、下関への標高断面図を見ると、",
+    "県庁のある山口が山に囲まれた、",
+    "内陸盆地に収まっていることが分かります。"
+   ],
+   "visual_spec": {
+    "callout_label": "山口市との人口差",
+    "callout_value": "+6.1万人",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": true,
+     "end_value": 255051,
+     "prefix": "下関市 ",
+     "start_value": 193966,
+     "suffix": "人"
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "山あいの山口盆地と海峡の下関",
+    "highlight_region_name": "山口県下関市・山口市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図・標高データ: 国土地理院 陰影起伏図・標高タイル",
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.18,
+     "lon": 131.3,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 34.4081,
+      "lon": 131.399,
+      "name": "萩"
+     },
+     {
+      "kind": "city",
+      "lat": 34.1785,
+      "lon": 131.4737,
+      "name": "山口盆地"
+     },
+     {
+      "kind": "port",
+      "lat": 33.9578,
+      "lon": 130.9415,
+      "name": "下関市"
+     }
+    ],
+    "routes": [
+     {
+      "curved": false,
+      "kind": "border",
+      "label": "萩〜山口盆地〜下関 標高測線",
+      "mode_label": "地形断面測線",
+      "waypoints": [
+       {
+        "lat": 34.4081,
+        "lon": 131.399
+       },
+       {
+        "lat": 34.29,
+        "lon": 131.44
+       },
+       {
+        "lat": 34.1785,
+        "lon": 131.4737
+       },
+       {
+        "lat": 34.07,
+        "lon": 131.22
+       },
+       {
+        "lat": 33.9578,
+        "lon": 130.9415
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局「令和2年国勢調査」・国土地理院「標高タイル」",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "title": "令和2年国勢調査 人口等基本集計",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521&tstat=000001136464",
+      "year": "2021年公表（2020年調査）"
+     },
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図 標高タイル・陰影起伏図",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "継続更新"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "terrain_profile"
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "1863年・長州藩の山口移鎮と海防危機",
+   "chapter_title": "山口県下関市｜なぜ県庁は山あいの山口にあり、最大の街は海峡にあるのか",
+   "highlight_tokens": [
+    "1863年",
+    "山口移鎮",
+    "艦砲射撃",
+    "内陸防衛"
+   ],
+   "narration": "なぜ山口が県庁所在地になったのでしょうか。山口県史によると、幕末の1863年、長州藩は外国艦隊の艦砲射撃を受けやすい日本海側の萩から、山に守られた内陸の山口へ藩庁を移しました。いわゆる山口移鎮です。防衛優先のこの決定が、廃藩置県後もそのまま山口県庁として引き継がれたのです。",
+   "scene_id": "scene_18",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "なぜ山口が県庁所在地になったのでしょうか。",
+    "幕末の1863年、長州藩は外国艦隊の、",
+    "艦砲射撃を受けやすい海沿いの萩から、",
+    "山に守られた内陸の山口へ藩庁を移しました。",
+    "いわゆる「山口移鎮」です。",
+    "この防衛優先の決定がそのまま県庁になりました。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "official_record",
+     "publisher": "山口県",
+     "title": "山口県史 通史編 幕末維新",
+     "year": "2015年"
+    },
+    "headline": "1863年 艦砲射撃を避けた山口移鎮",
+    "highlight_region_name": "山口県山口市・萩市",
+    "image_caption": "",
+    "image_query": "",
+    "literature_card": {
+     "author_or_institution": "山口県",
+     "citation_text": "山口県『山口県史 通史編 幕末維新』（2015年）",
+     "commentary_focus": "海防危機による藩庁の内陸移転",
+     "display_style": "paper_excerpt",
+     "excerpt_quote": "1863年（文久3年）、長州藩は外国艦隊の艦砲射撃にさらされやすい日本海側の萩から、山に囲まれた内陸盆地で室町期の大内氏ゆかりの山口へ藩庁を移転（山口移鎮）し、これが県庁所在地へ引き継がれた。",
+     "highlight_phrases": [
+      "1863年（文久3年）",
+      "外国艦隊の艦砲射撃",
+      "山口移鎮"
+     ],
+     "key_points": [
+      "海沿いの萩は近代艦砲射撃に脆弱",
+      "山あいの山口盆地を軍事防衛拠点に選定",
+      "廃藩置県後も県庁がそのまま定着"
+     ],
+     "page_or_section": "通史編 幕末維新",
+     "publication_year": "2015年",
+     "source_category": "local_history",
+     "source_title": "山口県史 通史編 幕末維新",
+     "source_url": "https://www.pref.yamaguchi.lg.jp/"
+    },
+    "map_credit": "出典: 山口県史 通史編 幕末維新",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.1785,
+     "lon": 131.4737,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "山口県「山口県史 通史編 幕末維新」（2015年）",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "山口県",
+      "title": "山口県史 通史編 幕末維新",
+      "url": "https://www.pref.yamaguchi.lg.jp/",
+      "year": "2015年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "literature_quote"
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "山陽鉄道・関釜連絡船・関門鉄道トンネル",
+   "chapter_title": "山口県下関市｜なぜ県庁は山あいの山口にあり、最大の街は海峡にあるのか",
+   "highlight_tokens": [
+    "1901年",
+    "山陽鉄道全通",
+    "関釜連絡船",
+    "関門鉄道トンネル"
+   ],
+   "narration": "一方、近代化が選んだのは本州と九州を隔てる関門海峡の下関でした。1901年に山陽鉄道が全通し、1905年には朝鮮半島を結ぶ関釜連絡船が就航。さらに1942年には世界初の海底鉄道トンネルである関門鉄道トンネルが開通し、下関は西日本の国家的な玄関口へと急成長したのです。",
+   "scene_id": "scene_19",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "一方、近代化が選んだのは関門海峡の下関でした。",
+    "1901年に山陽鉄道が全通し、",
+    "1905年には関釜連絡船が就航します。",
+    "さらに1942年には世界初の海底鉄道トンネル、",
+    "関門鉄道トンネルが開通しました。",
+    "下関は西日本の国家的玄関口へ急成長します。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "historic_photo",
+     "publisher": "国立公文書館・下関市史",
+     "title": "関門海峡鉄道連絡・関門鉄道トンネル関係史料",
+     "year": "1901年〜1942年"
+    },
+    "headline": "海峡を結ぶ鉄道と連絡船の玄関口",
+    "highlight_region_name": "山口県下関市・関門海峡",
+    "image_caption": "関門海峡と下関の鉄道・港湾結節点（歴史資料・関連写真）",
+    "image_query": "下関 関門海峡 関門鉄道トンネル 歴史",
+    "map_credit": "出典: 下関市史・国立公文書館（アジア歴史資料センター）",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.9578,
+     "lon": 130.9415,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 33.9578,
+      "lon": 130.9415,
+      "name": "下関港"
+     }
+    ],
+    "media_kind": "archive",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "下関市史 終戦まで・国立公文書館（アジア歴史資料センター）",
+    "source_refs": [
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "国立公文書館（アジア歴史資料センター）",
+      "title": "関門海峡鉄道連絡・関門鉄道トンネル開通関係公文書",
+      "url": "https://www.archives.go.jp/",
+      "year": "1901年〜1942年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "document_archive"
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "20年で人口2.7倍の急膨張と最終章への引き",
+   "chapter_title": "山口県下関市｜なぜ県庁は山あいの山口にあり、最大の街は海峡にあるのか",
+   "highlight_tokens": [
+    "約2.7倍",
+    "19万6022人",
+    "県内3位",
+    "東北の逆転構造"
+   ],
+   "narration": "国勢調査によると、1920年に7万2300人だった下関市の人口は、1940年には19万6022人へとわずか20年で約2.7倍に膨れ上がり、戦前から一貫して山口市を引き離してきました。そして最後は最も衝撃的なケースです。県庁所在地が2位ですらなく県内3位に沈んでいる、東北の巨大な逆転構造を解き明かします。",
+   "scene_id": "scene_20",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "1920年に7万2300人だった下関市の人口は、",
+    "1940年には19万6022人へと、",
+    "20年間で約2.7倍に膨れ上がりました。",
+    "戦前から一貫して山口市を引き離しています。",
+    "最後は県庁所在地が2位ですらなく、",
+    "県内3位に沈む東北の衝撃的な事例です。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "red",
+       "label": "1940年",
+       "text": "20年で約2.7倍に急増"
+      },
+      {
+       "color": "cyan",
+       "label": "2020年",
+       "text": "山口市を約6.1万人上回る"
+      }
+     ],
+     "chart_type": "line",
+     "footnote": "出典：国勢調査報告（大正9年・昭和15年・令和2年）",
+     "items": [
+      {
+       "highlight": false,
+       "label": "1920年",
+       "note": "戦前初期",
+       "value": 72300
+      },
+      {
+       "highlight": true,
+       "label": "1940年",
+       "note": "大陸・九州連絡で急増",
+       "value": 196022
+      },
+      {
+       "highlight": true,
+       "label": "2020年",
+       "note": "山口県内1位（確定値）",
+       "value": 255051
+      }
+     ],
+     "subtitle": "戦前の急成長と現代の人口規模（下関市）",
+     "title": "下関市の人口推移（1920年〜2020年）",
+     "unit": "人",
+     "x_axis_label": "調査年",
+     "y_axis_label": "人口（人）"
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "20年で約2.7倍に伸びた下関市",
+    "highlight_region_name": "山口県下関市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "出典: 国勢調査報告（大正9年・昭和15年・令和2年）",
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.9578,
+     "lon": 130.9415,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国勢調査報告（大正9年・昭和15年・令和2年）",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "title": "国勢調査報告（大正9年・昭和15年・令和2年）",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521&tstat=000001136464",
+      "year": "1920年〜2020年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "mesh_chart"
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "まさかの県庁所在地が『県内3位』！ 3分断地形と炭鉱危機が生んだ巨大合併",
+   "chapter_title": "福島県いわき市｜なぜ福島市は3位に沈み、浜通りの合併都市が首位に立ったのか",
+   "highlight_tokens": [
+    "いわき市",
+    "郡山市",
+    "福島市が3位",
+    "奥羽山脈と阿武隈高地"
+   ],
+   "item_index": 5,
+   "item_label": "第5選 / 福島県いわき市",
+   "item_total": 5,
+   "narration": "第5選は福島県いわき市です。令和2年国勢調査で1位はいわき市の33万2931人、2位は郡山市の32万7692人、県庁所在地の福島市は28万2693人で、全国唯一の県内3位です。色別標高図を見ると、奥羽山脈と阿武隈高地が県内を会津、中通り、浜通りの三つに大きく分断していることが分かります。",
+   "scene_id": "scene_21",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "第5選は福島県いわき市です。",
+    "1位はいわき市33万2931人、2位は郡山市32万7692人。",
+    "県庁所在地の福島市は28万2693人で、",
+    "全国で唯一、県内3位にとどまっています。",
+    "奥羽山脈と阿武隈高地が福島県を、",
+    "会津、中通り、浜通りの三つに分断しています。"
+   ],
+   "visual_spec": {
+    "callout_label": "県庁・福島市の順位",
+    "callout_value": "県内3位",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": true,
+     "end_value": 332931,
+     "prefix": "いわき市 ",
+     "start_value": 282693,
+     "suffix": "人"
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "山地が3分断する福島県の人口構造",
+    "highlight_region_name": "福島県いわき市・郡山市・福島市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 色別標高図",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "1位 いわき市（33.3万人）",
+       "name": "福島県いわき市",
+       "prefecture": "福島県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "2位 郡山市（32.8万人）",
+       "name": "福島県郡山市",
+       "prefecture": "福島県",
+       "show_label": true,
+       "style": "amber_glow"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "3位 福島市（28.3万人）",
+       "name": "福島県福島市",
+       "prefecture": "福島県",
+       "show_label": true,
+       "style": "blue_contour"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 37.38,
+     "lon": 140.45,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 37.0504,
+      "lon": 140.8877,
+      "name": "いわき市"
+     },
+     {
+      "kind": "city",
+      "lat": 37.4005,
+      "lon": 140.3597,
+      "name": "郡山市"
+     },
+     {
+      "kind": "city",
+      "lat": 37.7608,
+      "lon": 140.4747,
+      "name": "福島市"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局「令和2年国勢調査」・国土地理院「色別標高図」",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "title": "令和2年国勢調査 人口等基本集計",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521&tstat=000001136464",
+      "year": "2021年公表（2020年調査）"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_elevation"
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "1876年の3県統合と福島本庁の決定",
+   "chapter_title": "福島県いわき市｜なぜ福島市は3位に沈み、浜通りの合併都市が首位に立ったのか",
+   "highlight_tokens": [
+    "1876年",
+    "3県統合",
+    "奥州街道と阿武隈川",
+    "安積疎水開通前"
+   ],
+   "narration": "1876年、明治9年に福島県、磐前県、若松県の3県が統合された際、戊辰戦争後の政治状況や奥州街道と阿武隈川水運の既存基盤から、北端に近い福島に本庁が置かれました。当時の郡山は安積疎水の開通前でまだ小さな集落に過ぎず、この明治の配置が県庁と経済圏のズレの起点になります。",
+   "scene_id": "scene_22",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "1876年に福島、磐前、若松の3県が統合された際、",
+    "戊辰戦争後の政治状況や奥州街道、",
+    "阿武隈川水運の基盤から福島に本庁が置かれました。",
+    "当時の郡山は安積疎水の開通前で、",
+    "まだ小さな集落に過ぎなかったのです。",
+    "この明治の配置が県庁と経済のズレを生みました。"
+   ],
+   "visual_spec": {
+    "callout_label": "3県統合の年",
+    "callout_value": "1876年",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "1876年 3県統合で決まった福島本庁",
+    "highlight_region_name": "福島県（旧3県エリア）",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 淡色地図／出典: 福島県史 近代編",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 37.42,
+     "lon": 140.4,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 37.7608,
+      "lon": 140.4747,
+      "name": "旧福島県（本庁）"
+     },
+     {
+      "kind": "castle",
+      "lat": 37.4877,
+      "lon": 139.9298,
+      "name": "旧若松県（会津）"
+     },
+     {
+      "kind": "castle",
+      "lat": 37.0504,
+      "lon": 140.8877,
+      "name": "旧磐前県（浜通り）"
+     },
+     {
+      "kind": "station",
+      "lat": 37.4005,
+      "lon": 140.3597,
+      "name": "郡山（当時小集落）"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "福島県史 近代編・国立国会図書館デジタルコレクション",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "福島県",
+      "title": "福島県史 近代編",
+      "url": "https://dl.ndl.go.jp/",
+      "year": "1964年〜1972年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_standard"
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "常磐炭田の衰退と1964年・新産業都市指定",
+   "chapter_title": "福島県いわき市｜なぜ福島市は3位に沈み、浜通りの合併都市が首位に立ったのか",
+   "highlight_tokens": [
+    "常磐炭田",
+    "エネルギー革命",
+    "1964年",
+    "新産業都市指定"
+   ],
+   "narration": "ではなぜ浜通りのいわき市が首位に立ったのでしょうか。戦後のエネルギー革命で石炭から石油への転換が進み、地域を支えていた常磐炭田は深刻な衰退危機に直面します。そこで1964年、浜通り南部は国から新産業都市の指定を受け、小名浜港を軸とした臨海工業都市への大転換を図ったのです。",
+   "scene_id": "scene_23",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "なぜ浜通りのいわき市が首位に立ったのでしょうか。",
+    "戦後のエネルギー革命で常磐炭田が衰退し、",
+    "地域は深刻な産業危機に直面します。",
+    "そこで1964年、国から新産業都市の指定を受け、",
+    "小名浜港を軸とした臨海工業都市へ、",
+    "構造転換を図ることになったのです。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "historic_photo",
+     "publisher": "いわき市教育委員会・いわき市史編さん委員会",
+     "title": "小名浜港と臨海工業地帯の整備",
+     "year": "1964年〜"
+    },
+    "headline": "炭鉱危機から臨海工業都市へ転換",
+    "highlight_region_name": "福島県いわき市小名浜",
+    "image_caption": "小名浜港周辺（常磐・郡山地区 新産業都市の臨海拠点）",
+    "image_query": "小名浜港 いわき市 福島県 臨海工業",
+    "map_credit": "出典: いわき市史 第4巻 近代・現代",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.9435,
+     "lon": 140.9056,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 36.9435,
+      "lon": 140.9056,
+      "name": "小名浜港"
+     }
+    ],
+    "media_kind": "photo",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "いわき市教育委員会・いわき市史編さん委員会「いわき市史 第4巻 近代・現代」（1994年）",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "いわき市教育委員会・いわき市史編さん委員会",
+      "title": "いわき市史 第4巻 近代・現代",
+      "url": "https://www.city.iwaki.lg.jp/",
+      "year": "1994年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "photo_archive"
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "1966年・5市4町5村の14市町村大合併",
+   "chapter_title": "福島県いわき市｜なぜ福島市は3位に沈み、浜通りの合併都市が首位に立ったのか",
+   "highlight_tokens": [
+    "1966年10月",
+    "5市4町5村",
+    "14市町村対等合併",
+    "共通の法則"
+   ],
+   "narration": "新産業都市を一体で整備するため、1966年10月に5市4町5村、実に14もの市町村が対等合併し、広域都市いわき市が誕生しました。これが福島市と郡山市を上回る県内最大人口を生んだのです。5つの県の地図を並べたとき、日本の地方都市に共通する普遍的な法則が見えてきます。最後に全体で答え合わせをしましょう。",
+   "scene_id": "scene_24",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "新産業都市の一体整備を進めるため、",
+    "1966年10月に5市4町5村の計14市町村が、",
+    "対等合併して広域都市いわき市が誕生しました。",
+    "これが県内最大人口を生んだ背景です。",
+    "5つの県の地図を並べたとき、共通する法則が浮かびます。",
+    "最後に全体を俯瞰して答え合わせをしましょう。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [
+     {
+      "detail": "石炭産業の衰退と雇用危機",
+      "highlight": false,
+      "label": "① 常磐炭田の転換点"
+     },
+     {
+      "detail": "1964年 新産業都市に指定",
+      "highlight": true,
+      "label": "② 国家プロジェクト誘致"
+     },
+     {
+      "detail": "5市4町5村が一体の広域市へ",
+      "highlight": true,
+      "label": "③ 1966年 14市町村合併"
+     }
+    ],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "14市町村合併で誕生したいわき市",
+    "highlight_region_name": "福島県いわき市",
+    "illustration_prompt": "Clean editorial mechanism diagram on warm cream paper without any text or numbers, showing multiple separate coastal and inland town clusters merging along radiating connecting paths into one unified coastal industrial city with a modern harbor, mountains in the west and Pacific ocean in the east, crisp architectural map illustration style, muted navy, terracotta, and sage green palette",
+    "illustration_style": "mechanism_map",
+    "image_caption": "5市4町5村の統合による広域都市いわき市形成の構造（イメージ）",
+    "image_query": "いわき市 14市町村合併 広域都市 構造図",
+    "map_credit": "イラスト: AI生成（イメージ）／出典: いわき市「いわき市のあゆみ」",
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 37.0504,
+     "lon": 140.8877,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [],
+    "media_kind": "illustration",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "いわき市「いわき市のあゆみ」・福島県統計年鑑",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "いわき市",
+      "title": "いわき市のあゆみ・いわき市史 第4巻 近代・現代",
+      "url": "https://www.city.iwaki.lg.jp/",
+      "year": "1994年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "illustration_diagram"
+  },
+  {
+   "chapter_no": 99,
+   "chapter_subtitle": "5県の人口差比較とデータを見るうえでの注意点",
+   "chapter_title": "まとめ：地図で見える逆転の法則",
+   "highlight_tokens": [
+    "令和2年国勢調査",
+    "DIDや通勤圏",
+    "つくば市と水戸市",
+    "調査時点の違い"
+   ],
+   "narration": "5県の人口差を並べると、浜松市の約9.7万人差を筆頭に、下関、いわき、高崎、四日市と続きます。ただし重要な注意点もあります。これは令和2年国勢調査の行政区域ベースの順位であり、人口集中地区や通勤圏で測れば印象は変わります。また最新動向では茨城県のつくば市と水戸市や、いわき市と郡山市の順位変動も注目されています。",
+   "scene_id": "scene_25",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "5県の人口差を並べると浜松市の約9.7万人差を筆頭に、",
+    "下関、いわき、高崎、四日市と続きます。",
+    "ただし令和2年国勢調査の行政区域ベースの数値であり、",
+    "人口集中地区や通勤圏で測れば見え方は変わります。",
+    "最新動向ではつくば市と水戸市の動きなど、",
+    "調査時点による順位変動にも注意が必要です。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "yellow",
+       "label": "静岡県（浜松−静岡）",
+       "text": "全国唯一の政令市同士の逆転"
+      }
+     ],
+     "chart_type": "horizontal_bar",
+     "footnote": "出典：総務省統計局「令和2年国勢調査（確定値）」。調査時点やDID基準により見え方は異なる。",
+     "items": [
+      {
+       "highlight": true,
+       "label": "静岡県（浜松−静岡）",
+       "note": "79.1万 vs 69.3万",
+       "value": 97329
+      },
+      {
+       "highlight": true,
+       "label": "山口県（下関−山口）",
+       "note": "25.5万 vs 19.4万",
+       "value": 61085
+      },
+      {
+       "highlight": true,
+       "label": "福島県（いわき−福島）",
+       "note": "33.3万 vs 28.3万（3位）",
+       "value": 50238
+      },
+      {
+       "highlight": false,
+       "label": "群馬県（高崎−前橋）",
+       "note": "37.3万 vs 33.2万",
+       "value": 40824
+      },
+      {
+       "highlight": false,
+       "label": "三重県（四日市−津）",
+       "note": "30.5万 vs 27.5万",
+       "value": 30887
+      }
+     ],
+     "subtitle": "県内最大市と県庁所在市の人口差（令和2年国勢調査確定値）",
+     "title": "全国5県・非県庁最大市と県庁所在市の人口差",
+     "unit": "人",
+     "x_axis_label": "人口差（人）",
+     "y_axis_label": "対象県"
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "5県の人口差と統計の注意点",
+    "highlight_region_name": "全国5県比較",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "出典: 総務省統計局「令和2年国勢調査 人口等基本集計」",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.2,
+     "lon": 137.9,
+     "pitch": 0,
+     "zoom": 6
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局「令和2年国勢調査 人口等基本集計」・茨城県統計資料",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "title": "令和2年国勢調査 人口等基本集計（全国・都道府県・市区町村別人口）",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521&tstat=000001136464",
+      "year": "2021年公表（2020年調査）"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "mesh_chart"
+  },
+  {
+   "chapter_no": 99,
+   "chapter_subtitle": "行政の固定と経済の合理性が生んだ逆転劇",
+   "chapter_title": "まとめ：地図で見える逆転の法則",
+   "highlight_tokens": [
+    "幕末・明治の行政判断",
+    "鉄道・港湾・工業・合併",
+    "立地のズレ",
+    "地形と歴史の積み重ね"
+   ],
+   "narration": "全国5県に共通する答えは明快です。県庁所在地は幕末・明治初期の防衛や政治、旧藩バランスという一度きりの判断で固定される一方、近代以降の人口は鉄道や港湾、工業、広域合併という経済と地形の合理性へ吸い寄せられました。その二つが別の場所に分かれた県だけで逆転が起きたのです。身近な街の地図を眺め直すと、地形と歴史の積み重ねが鮮やかに浮かび上がってくるかもしれません。",
+   "scene_id": "scene_26",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "県庁は幕末・明治の防衛や政治の判断で固定され、",
+    "近代以降の人口は鉄道や港湾、工業、合併という、",
+    "経済と地形の合理性へ吸い寄せられました。",
+    "その二つが別の場所に分かれた県だけで、",
+    "逆転現象が起きたのです。",
+    "地図を眺め直すと地形と歴史の積み重ねが見えてきます。"
+   ],
+   "visual_spec": {
+    "callout_label": "5県共通の法則",
+    "callout_value": "行政と経済の分離",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "行政の固定と経済の合理性が生む逆転",
+    "highlight_region_name": "日本全国（5県俯瞰）",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 地理院タイル（シームレス空中写真・陰影起伏図）",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "prefecture",
+       "label": "群馬県",
+       "name": "群馬県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "label": "三重県",
+       "name": "三重県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "label": "静岡県",
+       "name": "静岡県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "label": "山口県",
+       "name": "山口県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "label": "福島県",
+       "name": "福島県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": -20,
+     "bearing_start": 16,
+     "camera_motion": "orbit",
+     "lat": 36.2048,
+     "lon": 137.9,
+     "pitch": 48,
+     "zoom": 6
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.3219,
+      "lon": 139.0033,
+      "name": "高崎市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.965,
+      "lon": 136.6244,
+      "name": "四日市市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.7108,
+      "lon": 137.7261,
+      "name": "浜松市"
+     },
+     {
+      "kind": "city",
+      "lat": 33.9578,
+      "lon": 130.9415,
+      "name": "下関市"
+     },
+     {
+      "kind": "city",
+      "lat": 37.0504,
+      "lon": 140.8877,
+      "name": "いわき市"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局「令和2年国勢調査」・各県史・市史・国土地理院",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "title": "令和2年国勢調査 人口等基本集計（全国・都道府県・市区町村別人口）",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521&tstat=000001136464",
+      "year": "2021年公表（2020年調査）"
+     },
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図・標高タイル・年代別空中写真",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "継続更新"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "earth_3d"
+  }
+ ],
+ "target_place": "全国5県の非県庁所在地・県内最大都市（高崎市・四日市市・浜松市・下関市・いわき市）",
+ "theme_slug": "non-capital-largest-cities-5",
+ "video_title": "全国でたった5県！ 県庁所在地じゃないのに県内最大都市5選 地図で見える逆転の法則"
+}

@@ -1,0 +1,191 @@
+{
+ "badge_text": "2都市比較",
+ "bottom_impact": "昔は松本が1.34倍",
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "color_scheme": "yellow_red",
+ "concept": "illustration_compare",
+ "emphasis_word": "1.34倍",
+ "illustration_elements": {
+  "compare_items": [
+   {
+    "highlight": true,
+    "icon": "skyscraper",
+    "label": "長野市",
+    "lat": 36.6486,
+    "lon": 138.1942,
+    "position": "right",
+    "scale": "large",
+    "tag_text": "37.3万・県庁"
+   },
+   {
+    "highlight": false,
+    "icon": "building",
+    "label": "松本市",
+    "lat": 36.238,
+    "lon": 137.972,
+    "position": "left",
+    "scale": "small",
+    "tag_text": "24.1万・商都"
+   }
+  ],
+  "highlight_region_name": "長野市・松本市",
+  "motif": "compare_buildings",
+  "neighbor_labels": [],
+  "pointer_arrow": false
+ },
+ "map_callout": "長野市 37.3万",
+ "question_mark_accent": true,
+ "rationale": "2都市の比較企画の本質に合わせ、現在の人口・役割タグ（37.3万・県庁 vs 24.1万・商都）と過去の逆転倍率（1.34倍）のギャップを建物サイズ差で直感的に見せる最有力案。",
+ "selected_scene_id": "s34",
+ "text_layout": "outlined",
+ "top_hook": "長野と松本 なぜ逆転",
+ "variant_id": "v2",
+ "visual_style": "illustrated_compare",
+ "variants": [
+  {
+   "badge_text": "信州2極",
+   "bottom_impact": "50kmでなぜ二分",
+   "boundary_overlay": {
+    "mode": "on",
+    "level": "both",
+    "emphasize": [
+     "長野県",
+     "長野市",
+     "松本市"
+    ],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": false
+   },
+   "color_scheme": "yellow_red",
+   "concept": "map_focus",
+   "emphasis_word": "50km",
+   "illustration_elements": {
+    "highlight_region_name": "長野市・松本市",
+    "motif": "region_highlight",
+    "neighbor_labels": [
+     "松本市",
+     "上田市"
+    ],
+    "pointer_arrow": true
+   },
+   "map_callout": "長野市（県庁）",
+   "question_mark_accent": true,
+   "rationale": "長野市（赤）と松本市（青）の位置と県・市町村境界を色別標高図上に示し、わずか50kmの近さで機能が二分された地理的違和感を0.5秒で伝える。",
+   "selected_scene_id": "s08",
+   "text_layout": "outlined",
+   "top_hook": "県庁の長野と商都松本",
+   "variant_id": "v1",
+   "visual_style": "illustrated_map"
+  },
+  {
+   "badge_text": "2都市比較",
+   "bottom_impact": "昔は松本が1.34倍",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "illustration_compare",
+   "emphasis_word": "1.34倍",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "skyscraper",
+      "label": "長野市",
+      "lat": 36.6486,
+      "lon": 138.1942,
+      "position": "right",
+      "scale": "large",
+      "tag_text": "37.3万・県庁"
+     },
+     {
+      "highlight": false,
+      "icon": "building",
+      "label": "松本市",
+      "lat": 36.238,
+      "lon": 137.972,
+      "position": "left",
+      "scale": "small",
+      "tag_text": "24.1万・商都"
+     }
+    ],
+    "highlight_region_name": "長野市・松本市",
+    "motif": "compare_buildings",
+    "neighbor_labels": [],
+    "pointer_arrow": false
+   },
+   "map_callout": "長野市 37.3万",
+   "question_mark_accent": true,
+   "rationale": "2都市の比較企画の本質に合わせ、現在の人口・役割タグ（37.3万・県庁 vs 24.1万・商都）と過去の逆転倍率（1.34倍）のギャップを建物サイズ差で直感的に見せる最有力案。",
+   "selected_scene_id": "s34",
+   "text_layout": "outlined",
+   "top_hook": "長野と松本 なぜ逆転",
+   "variant_id": "v2",
+   "visual_style": "illustrated_compare"
+  },
+  {
+   "badge_text": "2極の謎",
+   "bottom_impact": "1876年が分けた",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "hook_banner",
+   "emphasis_word": "1876年",
+   "illustration_elements": {
+    "highlight_region_name": "長野市・松本市",
+    "motif": "bullseye_pins",
+    "neighbor_labels": [],
+    "pointer_arrow": false
+   },
+   "map_callout": "長野・松本",
+   "question_mark_accent": true,
+   "rationale": "白帯＋赤帯の2段バナーに「県庁長野・日銀は松本」と歴史的分岐点「1876年」をぶつけ、一覧画面での視認性を最大化する。",
+   "selected_scene_id": "s15",
+   "text_layout": "banner",
+   "top_hook": "県庁長野・日銀は松本",
+   "variant_id": "v3",
+   "visual_style": "banner_impact"
+  }
+ ],
+ "recommended_index": 1,
+ "youtube_titles": {
+  "options": [
+   {
+    "pattern": "contrast",
+    "rationale": "冒頭28字に長野vs松本・50km・問いを置き、県庁と商都・学都の対比でクリックを誘う対比型。",
+    "title": "長野vs松本｜なぜ約50kmで「県庁の街」と「商都・学都」に割れた？日銀と合併が示す2極の謎"
+   },
+   {
+    "pattern": "number_gap",
+    "rationale": "1920年国勢調査の正確な実数（49,999人＞37,308人）と現在の人口差を冒頭からぶつける数字ギャップ型。",
+    "title": "1920年は松本49,999人＞長野37,308人！なぜ今は37万と24万に開いたのか？"
+   },
+   {
+    "pattern": "question",
+    "rationale": "県庁が北端・日銀支店が松本という非対称な配置を問いに立て、火災と鉄道14年差を匂わせる疑問型。",
+    "title": "なぜ長野県庁は北端で、日銀支店は松本なのか？1876年の火災と鉄道14年差が分けた役割"
+   },
+   {
+    "pattern": "reveal",
+    "rationale": "1876年焼失・鉄道14年差・1966年大合併の3つの転換点を地図上で重ねる構成を予告する種明かし予告型。",
+    "title": "地図を重ねて解く長野と松本の分業史｜1876年の県庁焼失・鉄道14年差・1966年大合併"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

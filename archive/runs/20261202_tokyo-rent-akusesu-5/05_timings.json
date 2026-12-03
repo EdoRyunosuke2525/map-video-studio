@@ -1,0 +1,3811 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech",
+ "total_duration_sec": 1125.167,
+ "total_frames": 33755,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/s01.wav",
+   "audio_duration_sec": 24.582,
+   "scene_duration_sec": 26.3,
+   "start_frame": 0,
+   "duration_frames": 789,
+   "subtitle_chunks": [
+    {
+     "text": "新宿から立川まで27.2キロ。",
+     "start_frame": 30,
+     "end_frame": 145,
+     "highlight_tokens": [
+      "27.2キロ",
+      "約0.8周",
+      "つくば",
+      "最速45分"
+     ]
+    },
+    {
+     "text": "山手線一周の約0.8周分を、",
+     "start_frame": 145,
+     "end_frame": 243,
+     "highlight_tokens": [
+      "27.2キロ",
+      "約0.8周",
+      "つくば",
+      "最速45分"
+     ]
+    },
+    {
+     "text": "線路はほとんど曲がらずに走ります。",
+     "start_frame": 243,
+     "end_frame": 336,
+     "highlight_tokens": [
+      "27.2キロ",
+      "約0.8周",
+      "つくば",
+      "最速45分"
+     ]
+    },
+    {
+     "text": "ところが、その倍以上の距離があるつくばにも、",
+     "start_frame": 336,
+     "end_frame": 444,
+     "highlight_tokens": [
+      "27.2キロ",
+      "約0.8周",
+      "つくば",
+      "最速45分"
+     ]
+    },
+    {
+     "text": "秋葉原から最速45分で着きます。",
+     "start_frame": 444,
+     "end_frame": 556,
+     "highlight_tokens": [
+      "27.2キロ",
+      "約0.8周",
+      "つくば",
+      "最速45分"
+     ]
+    },
+    {
+     "text": "距離が倍なのに、時間は変わらない。",
+     "start_frame": 556,
+     "end_frame": 656,
+     "highlight_tokens": [
+      "27.2キロ",
+      "約0.8周",
+      "つくば",
+      "最速45分"
+     ]
+    },
+    {
+     "text": "あなたの最寄り駅は、都心まで何分ですか。",
+     "start_frame": 656,
+     "end_frame": 774,
+     "highlight_tokens": [
+      "27.2キロ",
+      "約0.8周",
+      "つくば",
+      "最速45分"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s02.wav",
+   "audio_duration_sec": 28.462,
+   "scene_duration_sec": 29.0,
+   "start_frame": 789,
+   "duration_frames": 870,
+   "subtitle_chunks": [
+    {
+     "text": "家賃は、都心からの距離で決まる。",
+     "start_frame": 0,
+     "end_frame": 99,
+     "highlight_tokens": [
+      "58.3キロ",
+      "45分圏",
+      "約78キロ"
+     ]
+    },
+    {
+     "text": "遠い路線ほど安く、近い路線ほど高い。",
+     "start_frame": 99,
+     "end_frame": 224,
+     "highlight_tokens": [
+      "58.3キロ",
+      "45分圏",
+      "約78キロ"
+     ]
+    },
+    {
+     "text": "そう考えるのが普通ですよね。",
+     "start_frame": 224,
+     "end_frame": 315,
+     "highlight_tokens": [
+      "58.3キロ",
+      "45分圏",
+      "約78キロ"
+     ]
+    },
+    {
+     "text": "でも、5本の路線の距離を並べると、",
+     "start_frame": 315,
+     "end_frame": 413,
+     "highlight_tokens": [
+      "58.3キロ",
+      "45分圏",
+      "約78キロ"
+     ]
+    },
+    {
+     "text": "その前提がまず崩れます。",
+     "start_frame": 413,
+     "end_frame": 493,
+     "highlight_tokens": [
+      "58.3キロ",
+      "45分圏",
+      "約78キロ"
+     ]
+    },
+    {
+     "text": "58.3キロのつくばエクスプレスが、",
+     "start_frame": 493,
+     "end_frame": 575,
+     "highlight_tokens": [
+      "58.3キロ",
+      "45分圏",
+      "約78キロ"
+     ]
+    },
+    {
+     "text": "30キロ前後の路線と同じ45分圏に入っているんです。",
+     "start_frame": 575,
+     "end_frame": 735,
+     "highlight_tokens": [
+      "58.3キロ",
+      "45分圏",
+      "約78キロ"
+     ]
+    },
+    {
+     "text": "平均時速にすると、約78キロです。",
+     "start_frame": 735,
+     "end_frame": 860,
+     "highlight_tokens": [
+      "58.3キロ",
+      "45分圏",
+      "約78キロ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s03.wav",
+   "audio_duration_sec": 32.665,
+   "scene_duration_sec": 33.2,
+   "start_frame": 1659,
+   "duration_frames": 996,
+   "subtitle_chunks": [
+    {
+     "text": "対象は、都心のターミナルまで乗り換えなしの最速で、",
+     "start_frame": 0,
+     "end_frame": 119,
+     "highlight_tokens": [
+      "45分以内",
+      "4つの物差し",
+      "一直線",
+      "どちらが先",
+      "低地"
+     ]
+    },
+    {
+     "text": "45分以内に着く5路線。",
+     "start_frame": 119,
+     "end_frame": 213,
+     "highlight_tokens": [
+      "45分以内",
+      "4つの物差し",
+      "一直線",
+      "どちらが先",
+      "低地"
+     ]
+    },
+    {
+     "text": "物差しは、所要時間、統計上の1畳あたり家賃、",
+     "start_frame": 213,
+     "end_frame": 345,
+     "highlight_tokens": [
+      "45分以内",
+      "4つの物差し",
+      "一直線",
+      "どちらが先",
+      "低地"
+     ]
+    },
+    {
+     "text": "ピーク時の混雑率、そして駅の標高です。",
+     "start_frame": 345,
+     "end_frame": 470,
+     "highlight_tokens": [
+      "45分以内",
+      "4つの物差し",
+      "一直線",
+      "どちらが先",
+      "低地"
+     ]
+    },
+    {
+     "text": "なぜ線路は一直線に引けたのか。",
+     "start_frame": 470,
+     "end_frame": 570,
+     "highlight_tokens": [
+      "45分以内",
+      "4つの物差し",
+      "一直線",
+      "どちらが先",
+      "低地"
+     ]
+    },
+    {
+     "text": "線路と街は、どちらが先だったのか。",
+     "start_frame": 570,
+     "end_frame": 685,
+     "highlight_tokens": [
+      "45分以内",
+      "4つの物差し",
+      "一直線",
+      "どちらが先",
+      "低地"
+     ]
+    },
+    {
+     "text": "なぜ都心に近い低地の路線が、いちばん混むのか。",
+     "start_frame": 685,
+     "end_frame": 821,
+     "highlight_tokens": [
+      "45分以内",
+      "4つの物差し",
+      "一直線",
+      "どちらが先",
+      "低地"
+     ]
+    },
+    {
+     "text": "5本を1枚の標高図に重ねたとき、",
+     "start_frame": 821,
+     "end_frame": 914,
+     "highlight_tokens": [
+      "45分以内",
+      "4つの物差し",
+      "一直線",
+      "どちらが先",
+      "低地"
+     ]
+    },
+    {
+     "text": "答えがそろって見えてきます。",
+     "start_frame": 914,
+     "end_frame": 986,
+     "highlight_tokens": [
+      "45分以内",
+      "4つの物差し",
+      "一直線",
+      "どちらが先",
+      "低地"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s04.wav",
+   "audio_duration_sec": 28.584,
+   "scene_duration_sec": 31.933,
+   "start_frame": 2655,
+   "duration_frames": 958,
+   "subtitle_chunks": [
+    {
+     "text": "27.2キロ。",
+     "start_frame": 84,
+     "end_frame": 151,
+     "highlight_tokens": [
+      "27.2キロ",
+      "約0.8周分",
+      "直線"
+     ]
+    },
+    {
+     "text": "新宿から立川までの営業キロです。",
+     "start_frame": 161,
+     "end_frame": 265,
+     "highlight_tokens": [
+      "27.2キロ",
+      "約0.8周分",
+      "直線"
+     ]
+    },
+    {
+     "text": "東京駅から立川までの37.5キロと、",
+     "start_frame": 265,
+     "end_frame": 366,
+     "highlight_tokens": [
+      "27.2キロ",
+      "約0.8周分",
+      "直線"
+     ]
+    },
+    {
+     "text": "新宿までの10.3キロの差で、",
+     "start_frame": 366,
+     "end_frame": 453,
+     "highlight_tokens": [
+      "27.2キロ",
+      "約0.8周分",
+      "直線"
+     ]
+    },
+    {
+     "text": "山手線一周の約0.8周分にあたります。",
+     "start_frame": 453,
+     "end_frame": 579,
+     "highlight_tokens": [
+      "27.2キロ",
+      "約0.8周分",
+      "直線"
+     ]
+    },
+    {
+     "text": "地図に線路を引くと、中野の先から立川まで、",
+     "start_frame": 579,
+     "end_frame": 701,
+     "highlight_tokens": [
+      "27.2キロ",
+      "約0.8周分",
+      "直線"
+     ]
+    },
+    {
+     "text": "定規で引いたような直線が続きます。",
+     "start_frame": 701,
+     "end_frame": 799,
+     "highlight_tokens": [
+      "27.2キロ",
+      "約0.8周分",
+      "直線"
+     ]
+    },
+    {
+     "text": "この直線が、所要時間を短くする最初の鍵です。",
+     "start_frame": 799,
+     "end_frame": 948,
+     "highlight_tokens": [
+      "27.2キロ",
+      "約0.8周分",
+      "直線"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s05.wav",
+   "audio_duration_sec": 26.675,
+   "scene_duration_sec": 27.233,
+   "start_frame": 3613,
+   "duration_frames": 817,
+   "subtitle_chunks": [
+    {
+     "text": "では、この直線の下には何があるのか。",
+     "start_frame": 0,
+     "end_frame": 116,
+     "highlight_tokens": [
+      "約55メートル",
+      "約2メートル",
+      "武蔵野台地"
+     ]
+    },
+    {
+     "text": "新宿駅と立川駅の標高を比べると、",
+     "start_frame": 116,
+     "end_frame": 219,
+     "highlight_tokens": [
+      "約55メートル",
+      "約2メートル",
+      "武蔵野台地"
+     ]
+    },
+    {
+     "text": "差は約55メートルです。",
+     "start_frame": 219,
+     "end_frame": 302,
+     "highlight_tokens": [
+      "約55メートル",
+      "約2メートル",
+      "武蔵野台地"
+     ]
+    },
+    {
+     "text": "27.2キロで割ると、",
+     "start_frame": 302,
+     "end_frame": 370,
+     "highlight_tokens": [
+      "約55メートル",
+      "約2メートル",
+      "武蔵野台地"
+     ]
+    },
+    {
+     "text": "1キロ進んで約2メートル上るだけ。",
+     "start_frame": 370,
+     "end_frame": 485,
+     "highlight_tokens": [
+      "約55メートル",
+      "約2メートル",
+      "武蔵野台地"
+     ]
+    },
+    {
+     "text": "断面図に起こすと、山も谷もほとんどない、",
+     "start_frame": 485,
+     "end_frame": 594,
+     "highlight_tokens": [
+      "約55メートル",
+      "約2メートル",
+      "武蔵野台地"
+     ]
+    },
+    {
+     "text": "ゆるやかな坂になります。",
+     "start_frame": 594,
+     "end_frame": 665,
+     "highlight_tokens": [
+      "約55メートル",
+      "約2メートル",
+      "武蔵野台地"
+     ]
+    },
+    {
+     "text": "線路は、武蔵野台地の平らな面の上を進んでいるんです。",
+     "start_frame": 665,
+     "end_frame": 807,
+     "highlight_tokens": [
+      "約55メートル",
+      "約2メートル",
+      "武蔵野台地"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s06.wav",
+   "audio_duration_sec": 32.335,
+   "scene_duration_sec": 32.9,
+   "start_frame": 4430,
+   "duration_frames": 987,
+   "subtitle_chunks": [
+    {
+     "text": "甲武鉄道が走る約235年前、",
+     "start_frame": 0,
+     "end_frame": 109,
+     "highlight_tokens": [
+      "1653年",
+      "松平信綱",
+      "玉川上水",
+      "約43キロ",
+      "約92メートル"
+     ]
+    },
+    {
+     "text": "同じ台地に通された水の道があります。",
+     "start_frame": 109,
+     "end_frame": 221,
+     "highlight_tokens": [
+      "1653年",
+      "松平信綱",
+      "玉川上水",
+      "約43キロ",
+      "約92メートル"
+     ]
+    },
+    {
+     "text": "1653年、老中の松平信綱を総奉行として、",
+     "start_frame": 221,
+     "end_frame": 374,
+     "highlight_tokens": [
+      "1653年",
+      "松平信綱",
+      "玉川上水",
+      "約43キロ",
+      "約92メートル"
+     ]
+    },
+    {
+     "text": "玉川上水の工事が始まりました。",
+     "start_frame": 374,
+     "end_frame": 474,
+     "highlight_tokens": [
+      "1653年",
+      "松平信綱",
+      "玉川上水",
+      "約43キロ",
+      "約92メートル"
+     ]
+    },
+    {
+     "text": "羽村から四谷大木戸まで約43キロ。",
+     "start_frame": 474,
+     "end_frame": 591,
+     "highlight_tokens": [
+      "1653年",
+      "松平信綱",
+      "玉川上水",
+      "約43キロ",
+      "約92メートル"
+     ]
+    },
+    {
+     "text": "標高差は約92メートルです。",
+     "start_frame": 591,
+     "end_frame": 685,
+     "highlight_tokens": [
+      "1653年",
+      "松平信綱",
+      "玉川上水",
+      "約43キロ",
+      "約92メートル"
+     ]
+    },
+    {
+     "text": "人の手で掘る水路は、",
+     "start_frame": 685,
+     "end_frame": 743,
+     "highlight_tokens": [
+      "1653年",
+      "松平信綱",
+      "玉川上水",
+      "約43キロ",
+      "約92メートル"
+     ]
+    },
+    {
+     "text": "わずかな上り坂でも水が止まります。",
+     "start_frame": 743,
+     "end_frame": 842,
+     "highlight_tokens": [
+      "1653年",
+      "松平信綱",
+      "玉川上水",
+      "約43キロ",
+      "約92メートル"
+     ]
+    },
+    {
+     "text": "だから、台地の高い筋を選んで掘り進められました。",
+     "start_frame": 842,
+     "end_frame": 977,
+     "highlight_tokens": [
+      "1653年",
+      "松平信綱",
+      "玉川上水",
+      "約43キロ",
+      "約92メートル"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s07.wav",
+   "audio_duration_sec": 26.932,
+   "scene_duration_sec": 27.467,
+   "start_frame": 5417,
+   "duration_frames": 824,
+   "subtitle_chunks": [
+    {
+     "text": "1889年4月11日、",
+     "start_frame": 0,
+     "end_frame": 93,
+     "highlight_tokens": [
+      "1889年4月11日",
+      "甲武鉄道",
+      "約2.1メートル",
+      "約2メートル"
+     ]
+    },
+    {
+     "text": "甲武鉄道が新宿と立川を結びます。",
+     "start_frame": 93,
+     "end_frame": 215,
+     "highlight_tokens": [
+      "1889年4月11日",
+      "甲武鉄道",
+      "約2.1メートル",
+      "約2メートル"
+     ]
+    },
+    {
+     "text": "重ねてみると、線路と玉川上水は、",
+     "start_frame": 215,
+     "end_frame": 314,
+     "highlight_tokens": [
+      "1889年4月11日",
+      "甲武鉄道",
+      "約2.1メートル",
+      "約2メートル"
+     ]
+    },
+    {
+     "text": "三鷹から武蔵境のあたりで並んで進みます。",
+     "start_frame": 314,
+     "end_frame": 428,
+     "highlight_tokens": [
+      "1889年4月11日",
+      "甲武鉄道",
+      "約2.1メートル",
+      "約2メートル"
+     ]
+    },
+    {
+     "text": "1キロで約2.1メートル下る上水と、",
+     "start_frame": 428,
+     "end_frame": 534,
+     "highlight_tokens": [
+      "1889年4月11日",
+      "甲武鉄道",
+      "約2.1メートル",
+      "約2メートル"
+     ]
+    },
+    {
+     "text": "約2メートル上る線路。",
+     "start_frame": 534,
+     "end_frame": 610,
+     "highlight_tokens": [
+      "1889年4月11日",
+      "甲武鉄道",
+      "約2.1メートル",
+      "約2メートル"
+     ]
+    },
+    {
+     "text": "水を流せる緩さと、線路をまっすぐ引ける緩さが、",
+     "start_frame": 610,
+     "end_frame": 734,
+     "highlight_tokens": [
+      "1889年4月11日",
+      "甲武鉄道",
+      "約2.1メートル",
+      "約2メートル"
+     ]
+    },
+    {
+     "text": "ほぼ同じ数字で重なりました。",
+     "start_frame": 734,
+     "end_frame": 814,
+     "highlight_tokens": [
+      "1889年4月11日",
+      "甲武鉄道",
+      "約2.1メートル",
+      "約2メートル"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s08.wav",
+   "audio_duration_sec": 24.296,
+   "scene_duration_sec": 24.833,
+   "start_frame": 6241,
+   "duration_frames": 745,
+   "subtitle_chunks": [
+    {
+     "text": "いま三鷹駅の近くを歩くと、玉川上水の緑道が、",
+     "start_frame": 0,
+     "end_frame": 127,
+     "highlight_tokens": [
+      "三鷹駅",
+      "玉川上水の緑道",
+      "地形がつくった近さ"
+     ]
+    },
+    {
+     "text": "線路からほど近い場所を流れています。",
+     "start_frame": 127,
+     "end_frame": 236,
+     "highlight_tokens": [
+      "三鷹駅",
+      "玉川上水の緑道",
+      "地形がつくった近さ"
+     ]
+    },
+    {
+     "text": "江戸の水路と明治の鉄道が、同じ台地の、",
+     "start_frame": 236,
+     "end_frame": 346,
+     "highlight_tokens": [
+      "三鷹駅",
+      "玉川上水の緑道",
+      "地形がつくった近さ"
+     ]
+    },
+    {
+     "text": "同じような緩い坂を使った跡です。",
+     "start_frame": 346,
+     "end_frame": 438,
+     "highlight_tokens": [
+      "三鷹駅",
+      "玉川上水の緑道",
+      "地形がつくった近さ"
+     ]
+    },
+    {
+     "text": "平らな台地の上なら、遠くまでまっすぐ速く走れる。",
+     "start_frame": 438,
+     "end_frame": 584,
+     "highlight_tokens": [
+      "三鷹駅",
+      "玉川上水の緑道",
+      "地形がつくった近さ"
+     ]
+    },
+    {
+     "text": "中央線の45分圏は、地形がつくった近さでした。",
+     "start_frame": 584,
+     "end_frame": 735,
+     "highlight_tokens": [
+      "三鷹駅",
+      "玉川上水の緑道",
+      "地形がつくった近さ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s09.wav",
+   "audio_duration_sec": 23.374,
+   "scene_duration_sec": 24.1,
+   "start_frame": 6986,
+   "duration_frames": 723,
+   "subtitle_chunks": [
+    {
+     "text": "台地の上は平らで速い。",
+     "start_frame": 0,
+     "end_frame": 74,
+     "highlight_tokens": [
+      "細い谷",
+      "約17分",
+      "渋谷"
+     ]
+    },
+    {
+     "text": "そう結論づけたくなります。",
+     "start_frame": 84,
+     "end_frame": 159,
+     "highlight_tokens": [
+      "細い谷",
+      "約17分",
+      "渋谷"
+     ]
+    },
+    {
+     "text": "ところが、色別標高図を広げると、",
+     "start_frame": 169,
+     "end_frame": 262,
+     "highlight_tokens": [
+      "細い谷",
+      "約17分",
+      "渋谷"
+     ]
+    },
+    {
+     "text": "台地には細い谷が何本も刻まれています。",
+     "start_frame": 262,
+     "end_frame": 380,
+     "highlight_tokens": [
+      "細い谷",
+      "約17分",
+      "渋谷"
+     ]
+    },
+    {
+     "text": "次の路線は、その谷をいくつも渡るのに、",
+     "start_frame": 380,
+     "end_frame": 481,
+     "highlight_tokens": [
+      "細い谷",
+      "約17分",
+      "渋谷"
+     ]
+    },
+    {
+     "text": "渋谷まで約17分で着くんです。",
+     "start_frame": 481,
+     "end_frame": 573,
+     "highlight_tokens": [
+      "細い谷",
+      "約17分",
+      "渋谷"
+     ]
+    },
+    {
+     "text": "谷を避けなかった線路は、",
+     "start_frame": 573,
+     "end_frame": 635,
+     "highlight_tokens": [
+      "細い谷",
+      "約17分",
+      "渋谷"
+     ]
+    },
+    {
+     "text": "なぜ遅くならないのでしょうか。",
+     "start_frame": 635,
+     "end_frame": 708,
+     "highlight_tokens": [
+      "細い谷",
+      "約17分",
+      "渋谷"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s10.wav",
+   "audio_duration_sec": 26.552,
+   "scene_duration_sec": 29.9,
+   "start_frame": 7709,
+   "duration_frames": 897,
+   "subtitle_chunks": [
+    {
+     "text": "吉祥寺の駅から少し歩くと、井の頭公園の池に出ます。",
+     "start_frame": 84,
+     "end_frame": 241,
+     "highlight_tokens": [
+      "井の頭公園",
+      "神田川",
+      "約25キロ",
+      "12.7キロ"
+     ]
+    },
+    {
+     "text": "ここが神田川の始まりです。",
+     "start_frame": 241,
+     "end_frame": 319,
+     "highlight_tokens": [
+      "井の頭公園",
+      "神田川",
+      "約25キロ",
+      "12.7キロ"
+     ]
+    },
+    {
+     "text": "池から流れ出た水は、都心を横切り、",
+     "start_frame": 329,
+     "end_frame": 430,
+     "highlight_tokens": [
+      "井の頭公園",
+      "神田川",
+      "約25キロ",
+      "12.7キロ"
+     ]
+    },
+    {
+     "text": "隅田川まで約25キロを流れます。",
+     "start_frame": 430,
+     "end_frame": 538,
+     "highlight_tokens": [
+      "井の頭公園",
+      "神田川",
+      "約25キロ",
+      "12.7キロ"
+     ]
+    },
+    {
+     "text": "台地の上を一直線に進んだ中央線とは違い、",
+     "start_frame": 538,
+     "end_frame": 644,
+     "highlight_tokens": [
+      "井の頭公園",
+      "神田川",
+      "約25キロ",
+      "12.7キロ"
+     ]
+    },
+    {
+     "text": "渋谷へ向かう12.7キロの井の頭線は、",
+     "start_frame": 644,
+     "end_frame": 751,
+     "highlight_tokens": [
+      "井の頭公園",
+      "神田川",
+      "約25キロ",
+      "12.7キロ"
+     ]
+    },
+    {
+     "text": "神田川や、その周りの谷をいくつもまたいで走ります。",
+     "start_frame": 751,
+     "end_frame": 887,
+     "highlight_tokens": [
+      "井の頭公園",
+      "神田川",
+      "約25キロ",
+      "12.7キロ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s11.wav",
+   "audio_duration_sec": 27.882,
+   "scene_duration_sec": 28.433,
+   "start_frame": 8606,
+   "duration_frames": 853,
+   "subtitle_chunks": [
+    {
+     "text": "水系の地図に線路を重ねると、違いがはっきりします。",
+     "start_frame": 0,
+     "end_frame": 147,
+     "highlight_tokens": [
+      "高井戸",
+      "尾根と谷",
+      "半分以下"
+     ]
+    },
+    {
+     "text": "中央線は、神田川の北側の台地を、ほぼまっすぐ。",
+     "start_frame": 147,
+     "end_frame": 296,
+     "highlight_tokens": [
+      "高井戸",
+      "尾根と谷",
+      "半分以下"
+     ]
+    },
+    {
+     "text": "井の頭線は、神田川の谷に沿って入り、",
+     "start_frame": 296,
+     "end_frame": 396,
+     "highlight_tokens": [
+      "高井戸",
+      "尾根と谷",
+      "半分以下"
+     ]
+    },
+    {
+     "text": "高井戸のあたりで川を越えて、",
+     "start_frame": 396,
+     "end_frame": 474,
+     "highlight_tokens": [
+      "高井戸",
+      "尾根と谷",
+      "半分以下"
+     ]
+    },
+    {
+     "text": "尾根と谷を交互に横切りながら渋谷へ向かいます。",
+     "start_frame": 474,
+     "end_frame": 603,
+     "highlight_tokens": [
+      "高井戸",
+      "尾根と谷",
+      "半分以下"
+     ]
+    },
+    {
+     "text": "距離は中央線の半分以下。",
+     "start_frame": 603,
+     "end_frame": 681,
+     "highlight_tokens": [
+      "高井戸",
+      "尾根と谷",
+      "半分以下"
+     ]
+    },
+    {
+     "text": "短い路線なので、",
+     "start_frame": 691,
+     "end_frame": 742,
+     "highlight_tokens": [
+      "高井戸",
+      "尾根と谷",
+      "半分以下"
+     ]
+    },
+    {
+     "text": "上り下りがあっても時間は延びにくいのです。",
+     "start_frame": 742,
+     "end_frame": 843,
+     "highlight_tokens": [
+      "高井戸",
+      "尾根と谷",
+      "半分以下"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s12.wav",
+   "audio_duration_sec": 24.33,
+   "scene_duration_sec": 24.867,
+   "start_frame": 9459,
+   "duration_frames": 746,
+   "subtitle_chunks": [
+    {
+     "text": "断面図に起こすと、その凸凹が見えてきます。",
+     "start_frame": 0,
+     "end_frame": 135,
+     "highlight_tokens": [
+      "谷底",
+      "小さな波",
+      "立っている高さ"
+     ]
+    },
+    {
+     "text": "渋谷の谷底から上がり、",
+     "start_frame": 135,
+     "end_frame": 197,
+     "highlight_tokens": [
+      "谷底",
+      "小さな波",
+      "立っている高さ"
+     ]
+    },
+    {
+     "text": "いくつもの台地と谷を越えて、吉祥寺へ向かう。",
+     "start_frame": 197,
+     "end_frame": 324,
+     "highlight_tokens": [
+      "谷底",
+      "小さな波",
+      "立っている高さ"
+     ]
+    },
+    {
+     "text": "中央線の断面がゆるやかな一本の坂だったのに対し、",
+     "start_frame": 324,
+     "end_frame": 454,
+     "highlight_tokens": [
+      "谷底",
+      "小さな波",
+      "立っている高さ"
+     ]
+    },
+    {
+     "text": "こちらは小さな波が続きます。",
+     "start_frame": 454,
+     "end_frame": 546,
+     "highlight_tokens": [
+      "谷底",
+      "小さな波",
+      "立っている高さ"
+     ]
+    },
+    {
+     "text": "同じ路線の中でも、台地の駅と谷の駅とで、",
+     "start_frame": 546,
+     "end_frame": 664,
+     "highlight_tokens": [
+      "谷底",
+      "小さな波",
+      "立っている高さ"
+     ]
+    },
+    {
+     "text": "立っている高さが違うんです。",
+     "start_frame": 664,
+     "end_frame": 736,
+     "highlight_tokens": [
+      "谷底",
+      "小さな波",
+      "立っている高さ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s13.wav",
+   "audio_duration_sec": 30.263,
+   "scene_duration_sec": 30.8,
+   "start_frame": 10205,
+   "duration_frames": 924,
+   "subtitle_chunks": [
+    {
+     "text": "この線路を最初に引いたのは、",
+     "start_frame": 0,
+     "end_frame": 69,
+     "highlight_tokens": [
+      "1933年8月1日",
+      "帝都電鉄",
+      "1934年4月1日",
+      "1948年"
+     ]
+    },
+    {
+     "text": "京王ではありませんでした。",
+     "start_frame": 69,
+     "end_frame": 143,
+     "highlight_tokens": [
+      "1933年8月1日",
+      "帝都電鉄",
+      "1934年4月1日",
+      "1948年"
+     ]
+    },
+    {
+     "text": "1933年8月1日、",
+     "start_frame": 143,
+     "end_frame": 225,
+     "highlight_tokens": [
+      "1933年8月1日",
+      "帝都電鉄",
+      "1934年4月1日",
+      "1948年"
+     ]
+    },
+    {
+     "text": "帝都電鉄が渋谷から井の頭公園までを開業します。",
+     "start_frame": 225,
+     "end_frame": 384,
+     "highlight_tokens": [
+      "1933年8月1日",
+      "帝都電鉄",
+      "1934年4月1日",
+      "1948年"
+     ]
+    },
+    {
+     "text": "翌1934年4月1日には、吉祥寺まで全通しました。",
+     "start_frame": 384,
+     "end_frame": 564,
+     "highlight_tokens": [
+      "1933年8月1日",
+      "帝都電鉄",
+      "1934年4月1日",
+      "1948年"
+     ]
+    },
+    {
+     "text": "京王帝都電鉄の一路線になったのは、",
+     "start_frame": 564,
+     "end_frame": 658,
+     "highlight_tokens": [
+      "1933年8月1日",
+      "帝都電鉄",
+      "1934年4月1日",
+      "1948年"
+     ]
+    },
+    {
+     "text": "戦後の1948年です。",
+     "start_frame": 658,
+     "end_frame": 761,
+     "highlight_tokens": [
+      "1933年8月1日",
+      "帝都電鉄",
+      "1934年4月1日",
+      "1948年"
+     ]
+    },
+    {
+     "text": "中央線の開業から、40年以上あとに引かれた線でした。",
+     "start_frame": 761,
+     "end_frame": 914,
+     "highlight_tokens": [
+      "1933年8月1日",
+      "帝都電鉄",
+      "1934年4月1日",
+      "1948年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s14.wav",
+   "audio_duration_sec": 28.211,
+   "scene_duration_sec": 28.767,
+   "start_frame": 11129,
+   "duration_frames": 863,
+   "subtitle_chunks": [
+    {
+     "text": "長さを並べると、意外な関係が見えます。",
+     "start_frame": 0,
+     "end_frame": 127,
+     "highlight_tokens": [
+      "約25キロ",
+      "約2倍",
+      "川1本の半分"
+     ]
+    },
+    {
+     "text": "神田川は約25キロ。",
+     "start_frame": 127,
+     "end_frame": 206,
+     "highlight_tokens": [
+      "約25キロ",
+      "約2倍",
+      "川1本の半分"
+     ]
+    },
+    {
+     "text": "井の頭線12.7キロの約2倍です。",
+     "start_frame": 216,
+     "end_frame": 335,
+     "highlight_tokens": [
+      "約25キロ",
+      "約2倍",
+      "川1本の半分"
+     ]
+    },
+    {
+     "text": "中央線の新宿から立川は27.2キロ。",
+     "start_frame": 335,
+     "end_frame": 469,
+     "highlight_tokens": [
+      "約25キロ",
+      "約2倍",
+      "川1本の半分"
+     ]
+    },
+    {
+     "text": "つまり井の頭線は、川1本の半分ほどしかない、",
+     "start_frame": 469,
+     "end_frame": 594,
+     "highlight_tokens": [
+      "約25キロ",
+      "約2倍",
+      "川1本の半分"
+     ]
+    },
+    {
+     "text": "短い路線なんです。",
+     "start_frame": 594,
+     "end_frame": 660,
+     "highlight_tokens": [
+      "約25キロ",
+      "約2倍",
+      "川1本の半分"
+     ]
+    },
+    {
+     "text": "距離が短ければ、谷を何度渡っても、",
+     "start_frame": 660,
+     "end_frame": 762,
+     "highlight_tokens": [
+      "約25キロ",
+      "約2倍",
+      "川1本の半分"
+     ]
+    },
+    {
+     "text": "都心までの時間は短く保てます。",
+     "start_frame": 762,
+     "end_frame": 853,
+     "highlight_tokens": [
+      "約25キロ",
+      "約2倍",
+      "川1本の半分"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s15.wav",
+   "audio_duration_sec": 24.765,
+   "scene_duration_sec": 25.467,
+   "start_frame": 11992,
+   "duration_frames": 764,
+   "subtitle_chunks": [
+    {
+     "text": "ここまでの2路線は、すでにあった台地や谷に、",
+     "start_frame": 0,
+     "end_frame": 102,
+     "highlight_tokens": [
+      "順番が逆",
+      "約5,000ヘクタール",
+      "丘陵"
+     ]
+    },
+    {
+     "text": "線路を合わせた路線でした。",
+     "start_frame": 102,
+     "end_frame": 185,
+     "highlight_tokens": [
+      "順番が逆",
+      "約5,000ヘクタール",
+      "丘陵"
+     ]
+    },
+    {
+     "text": "ところが、渋谷から南西へ延びる次の路線は、",
+     "start_frame": 185,
+     "end_frame": 301,
+     "highlight_tokens": [
+      "順番が逆",
+      "約5,000ヘクタール",
+      "丘陵"
+     ]
+    },
+    {
+     "text": "順番が逆です。",
+     "start_frame": 301,
+     "end_frame": 358,
+     "highlight_tokens": [
+      "順番が逆",
+      "約5,000ヘクタール",
+      "丘陵"
+     ]
+    },
+    {
+     "text": "線路が通るより先に、丘陵に約5,",
+     "start_frame": 358,
+     "end_frame": 441,
+     "highlight_tokens": [
+      "順番が逆",
+      "約5,000ヘクタール",
+      "丘陵"
+     ]
+    },
+    {
+     "text": "000ヘクタールの街が描かれていました。",
+     "start_frame": 441,
+     "end_frame": 543,
+     "highlight_tokens": [
+      "順番が逆",
+      "約5,000ヘクタール",
+      "丘陵"
+     ]
+    },
+    {
+     "text": "地形に線路を合わせるのではなく、",
+     "start_frame": 543,
+     "end_frame": 616,
+     "highlight_tokens": [
+      "順番が逆",
+      "約5,000ヘクタール",
+      "丘陵"
+     ]
+    },
+    {
+     "text": "丘を切り開いて、街そのものを計画した路線です。",
+     "start_frame": 616,
+     "end_frame": 749,
+     "highlight_tokens": [
+      "順番が逆",
+      "約5,000ヘクタール",
+      "丘陵"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s16.wav",
+   "audio_duration_sec": 29.355,
+   "scene_duration_sec": 32.7,
+   "start_frame": 12756,
+   "duration_frames": 981,
+   "subtitle_chunks": [
+    {
+     "text": "1953年、東急の五島慶太が、",
+     "start_frame": 84,
+     "end_frame": 198,
+     "highlight_tokens": [
+      "1953年",
+      "五島慶太",
+      "城西南地区開発趣意書",
+      "溝の口"
+     ]
+    },
+    {
+     "text": "一つの文書を発表します。",
+     "start_frame": 198,
+     "end_frame": 278,
+     "highlight_tokens": [
+      "1953年",
+      "五島慶太",
+      "城西南地区開発趣意書",
+      "溝の口"
+     ]
+    },
+    {
+     "text": "城西南地区開発趣意書。",
+     "start_frame": 278,
+     "end_frame": 364,
+     "highlight_tokens": [
+      "1953年",
+      "五島慶太",
+      "城西南地区開発趣意書",
+      "溝の口"
+     ]
+    },
+    {
+     "text": "多摩丘陵の大規模な開発を打ち出した構想です。",
+     "start_frame": 364,
+     "end_frame": 495,
+     "highlight_tokens": [
+      "1953年",
+      "五島慶太",
+      "城西南地区開発趣意書",
+      "溝の口"
+     ]
+    },
+    {
+     "text": "このとき、溝の口から先に、まだ線路はありません。",
+     "start_frame": 495,
+     "end_frame": 646,
+     "highlight_tokens": [
+      "1953年",
+      "五島慶太",
+      "城西南地区開発趣意書",
+      "溝の口"
+     ]
+    },
+    {
+     "text": "井の頭線が谷を縫った路線なら、",
+     "start_frame": 646,
+     "end_frame": 733,
+     "highlight_tokens": [
+      "1953年",
+      "五島慶太",
+      "城西南地区開発趣意書",
+      "溝の口"
+     ]
+    },
+    {
+     "text": "こちらは丘を描き直した路線。",
+     "start_frame": 733,
+     "end_frame": 818,
+     "highlight_tokens": [
+      "1953年",
+      "五島慶太",
+      "城西南地区開発趣意書",
+      "溝の口"
+     ]
+    },
+    {
+     "text": "地図に先に描かれたのは、駅ではなく街の広がりでした。",
+     "start_frame": 818,
+     "end_frame": 971,
+     "highlight_tokens": [
+      "1953年",
+      "五島慶太",
+      "城西南地区開発趣意書",
+      "溝の口"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s17.wav",
+   "audio_duration_sec": 27.362,
+   "scene_duration_sec": 27.9,
+   "start_frame": 13737,
+   "duration_frames": 837,
+   "subtitle_chunks": [
+    {
+     "text": "たまプラーザ駅のあたりで、旧版の空中写真と、",
+     "start_frame": 0,
+     "end_frame": 116,
+     "highlight_tokens": [
+      "たまプラーザ",
+      "1960年代",
+      "区画の整った住宅地"
+     ]
+    },
+    {
+     "text": "現在の写真を重ねます。",
+     "start_frame": 116,
+     "end_frame": 192,
+     "highlight_tokens": [
+      "たまプラーザ",
+      "1960年代",
+      "区画の整った住宅地"
+     ]
+    },
+    {
+     "text": "1960年代の写真には、丘と谷、",
+     "start_frame": 192,
+     "end_frame": 308,
+     "highlight_tokens": [
+      "たまプラーザ",
+      "1960年代",
+      "区画の整った住宅地"
+     ]
+    },
+    {
+     "text": "畑や林が広がっています。",
+     "start_frame": 308,
+     "end_frame": 395,
+     "highlight_tokens": [
+      "たまプラーザ",
+      "1960年代",
+      "区画の整った住宅地"
+     ]
+    },
+    {
+     "text": "いまの写真では、同じ場所に駅と、",
+     "start_frame": 395,
+     "end_frame": 487,
+     "highlight_tokens": [
+      "たまプラーザ",
+      "1960年代",
+      "区画の整った住宅地"
+     ]
+    },
+    {
+     "text": "区画の整った住宅地が並びます。",
+     "start_frame": 487,
+     "end_frame": 585,
+     "highlight_tokens": [
+      "たまプラーザ",
+      "1960年代",
+      "区画の整った住宅地"
+     ]
+    },
+    {
+     "text": "線路が通るのと前後して、",
+     "start_frame": 585,
+     "end_frame": 655,
+     "highlight_tokens": [
+      "たまプラーザ",
+      "1960年代",
+      "区画の整った住宅地"
+     ]
+    },
+    {
+     "text": "丘陵そのものが宅地に変わったことが、",
+     "start_frame": 655,
+     "end_frame": 743,
+     "highlight_tokens": [
+      "たまプラーザ",
+      "1960年代",
+      "区画の整った住宅地"
+     ]
+    },
+    {
+     "text": "2枚の重なりから読み取れます。",
+     "start_frame": 743,
+     "end_frame": 827,
+     "highlight_tokens": [
+      "たまプラーザ",
+      "1960年代",
+      "区画の整った住宅地"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s18.wav",
+   "audio_duration_sec": 25.594,
+   "scene_duration_sec": 26.133,
+   "start_frame": 14574,
+   "duration_frames": 784,
+   "subtitle_chunks": [
+    {
+     "text": "多摩田園都市の開発面積は、約5,000ヘクタール。",
+     "start_frame": 0,
+     "end_frame": 133,
+     "highlight_tokens": [
+      "約5,000ヘクタール",
+      "約1,070個分",
+      "順番"
+     ]
+    },
+    {
+     "text": "東京ドームに換算すると、約1,070個分です。",
+     "start_frame": 133,
+     "end_frame": 275,
+     "highlight_tokens": [
+      "約5,000ヘクタール",
+      "約1,070個分",
+      "順番"
+     ]
+    },
+    {
+     "text": "範囲は、",
+     "start_frame": 275,
+     "end_frame": 296,
+     "highlight_tokens": [
+      "約5,000ヘクタール",
+      "約1,070個分",
+      "順番"
+     ]
+    },
+    {
+     "text": "いまの横浜市青葉区や川崎市宮前区などにまたがります。",
+     "start_frame": 296,
+     "end_frame": 445,
+     "highlight_tokens": [
+      "約5,000ヘクタール",
+      "約1,070個分",
+      "順番"
+     ]
+    },
+    {
+     "text": "これだけの面積を、一つの鉄道会社が、",
+     "start_frame": 445,
+     "end_frame": 541,
+     "highlight_tokens": [
+      "約5,000ヘクタール",
+      "約1,070個分",
+      "順番"
+     ]
+    },
+    {
+     "text": "線路と一緒に計画しました。",
+     "start_frame": 541,
+     "end_frame": 629,
+     "highlight_tokens": [
+      "約5,000ヘクタール",
+      "約1,070個分",
+      "順番"
+     ]
+    },
+    {
+     "text": "ここで効いてくるのは、面積よりも、つくった順番です。",
+     "start_frame": 629,
+     "end_frame": 774,
+     "highlight_tokens": [
+      "約5,000ヘクタール",
+      "約1,070個分",
+      "順番"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s19.wav",
+   "audio_duration_sec": 31.662,
+   "scene_duration_sec": 32.2,
+   "start_frame": 15358,
+   "duration_frames": 966,
+   "subtitle_chunks": [
+    {
+     "text": "順番を年表で追います。",
+     "start_frame": 0,
+     "end_frame": 66,
+     "highlight_tokens": [
+      "1966年",
+      "1977年",
+      "1984年",
+      "31.5キロ",
+      "約30年"
+     ]
+    },
+    {
+     "text": "1953年に趣意書。",
+     "start_frame": 76,
+     "end_frame": 160,
+     "highlight_tokens": [
+      "1966年",
+      "1977年",
+      "1984年",
+      "31.5キロ",
+      "約30年"
+     ]
+    },
+    {
+     "text": "1966年に、溝の口から長津田までが開業します。",
+     "start_frame": 170,
+     "end_frame": 347,
+     "highlight_tokens": [
+      "1966年",
+      "1977年",
+      "1984年",
+      "31.5キロ",
+      "約30年"
+     ]
+    },
+    {
+     "text": "1977年には、",
+     "start_frame": 347,
+     "end_frame": 404,
+     "highlight_tokens": [
+      "1966年",
+      "1977年",
+      "1984年",
+      "31.5キロ",
+      "約30年"
+     ]
+    },
+    {
+     "text": "渋谷と二子玉川園を結ぶ新玉川線が開業しました。",
+     "start_frame": 404,
+     "end_frame": 567,
+     "highlight_tokens": [
+      "1966年",
+      "1977年",
+      "1984年",
+      "31.5キロ",
+      "約30年"
+     ]
+    },
+    {
+     "text": "1984年、中央林間まで延びて、",
+     "start_frame": 567,
+     "end_frame": 685,
+     "highlight_tokens": [
+      "1966年",
+      "1977年",
+      "1984年",
+      "31.5キロ",
+      "約30年"
+     ]
+    },
+    {
+     "text": "渋谷から31.5キロ、",
+     "start_frame": 685,
+     "end_frame": 748,
+     "highlight_tokens": [
+      "1966年",
+      "1977年",
+      "1984年",
+      "31.5キロ",
+      "約30年"
+     ]
+    },
+    {
+     "text": "27駅の路線になります。",
+     "start_frame": 748,
+     "end_frame": 837,
+     "highlight_tokens": [
+      "1966年",
+      "1977年",
+      "1984年",
+      "31.5キロ",
+      "約30年"
+     ]
+    },
+    {
+     "text": "構想から全通まで、約30年です。",
+     "start_frame": 837,
+     "end_frame": 956,
+     "highlight_tokens": [
+      "1966年",
+      "1977年",
+      "1984年",
+      "31.5キロ",
+      "約30年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s20.wav",
+   "audio_duration_sec": 25.827,
+   "scene_duration_sec": 26.367,
+   "start_frame": 16324,
+   "duration_frames": 791,
+   "subtitle_chunks": [
+    {
+     "text": "ここで、2つの型が見えてきます。",
+     "start_frame": 0,
+     "end_frame": 102,
+     "highlight_tokens": [
+      "2つの型",
+      "同じ計画",
+      "つくった順番"
+     ]
+    },
+    {
+     "text": "一つは、すでにある台地や谷に、線路を合わせた路線。",
+     "start_frame": 102,
+     "end_frame": 243,
+     "highlight_tokens": [
+      "2つの型",
+      "同じ計画",
+      "つくった順番"
+     ]
+    },
+    {
+     "text": "中央線と井の頭線です。",
+     "start_frame": 243,
+     "end_frame": 320,
+     "highlight_tokens": [
+      "2つの型",
+      "同じ計画",
+      "つくった順番"
+     ]
+    },
+    {
+     "text": "もう一つは、宅地と線路を、同じ計画の中で描いた路線。",
+     "start_frame": 330,
+     "end_frame": 491,
+     "highlight_tokens": [
+      "2つの型",
+      "同じ計画",
+      "つくった順番"
+     ]
+    },
+    {
+     "text": "駅と住宅地の配置を、最初から一緒に決められます。",
+     "start_frame": 491,
+     "end_frame": 632,
+     "highlight_tokens": [
+      "2つの型",
+      "同じ計画",
+      "つくった順番"
+     ]
+    },
+    {
+     "text": "速さは地形だけでなく、",
+     "start_frame": 632,
+     "end_frame": 693,
+     "highlight_tokens": [
+      "2つの型",
+      "同じ計画",
+      "つくった順番"
+     ]
+    },
+    {
+     "text": "つくった順番からも生まれていました。",
+     "start_frame": 693,
+     "end_frame": 781,
+     "highlight_tokens": [
+      "2つの型",
+      "同じ計画",
+      "つくった順番"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s21.wav",
+   "audio_duration_sec": 27.6,
+   "scene_duration_sec": 28.4,
+   "start_frame": 17115,
+   "duration_frames": 852,
+   "subtitle_chunks": [
+    {
+     "text": "台地や丘陵なら、速さも街も手に入る。",
+     "start_frame": 0,
+     "end_frame": 131,
+     "highlight_tokens": [
+      "地図の色が一変",
+      "下町",
+      "約15分"
+     ]
+    },
+    {
+     "text": "そう思ったところで、地図の色が一変します。",
+     "start_frame": 131,
+     "end_frame": 260,
+     "highlight_tokens": [
+      "地図の色が一変",
+      "下町",
+      "約15分"
+     ]
+    },
+    {
+     "text": "東へ目を向けると、標高図の色が、",
+     "start_frame": 260,
+     "end_frame": 353,
+     "highlight_tokens": [
+      "地図の色が一変",
+      "下町",
+      "約15分"
+     ]
+    },
+    {
+     "text": "ぐっと低い側へ沈む一帯が広がります。",
+     "start_frame": 353,
+     "end_frame": 464,
+     "highlight_tokens": [
+      "地図の色が一変",
+      "下町",
+      "約15分"
+     ]
+    },
+    {
+     "text": "海抜の低い下町です。",
+     "start_frame": 464,
+     "end_frame": 535,
+     "highlight_tokens": [
+      "地図の色が一変",
+      "下町",
+      "約15分"
+     ]
+    },
+    {
+     "text": "この低地を、都心まで約15分で結ぶ路線があります。",
+     "start_frame": 547,
+     "end_frame": 689,
+     "highlight_tokens": [
+      "地図の色が一変",
+      "下町",
+      "約15分"
+     ]
+    },
+    {
+     "text": "ところが、そこには別の数字が待っていました。",
+     "start_frame": 710,
+     "end_frame": 834,
+     "highlight_tokens": [
+      "地図の色が一変",
+      "下町",
+      "約15分"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s22.wav",
+   "audio_duration_sec": 29.521,
+   "scene_duration_sec": 32.867,
+   "start_frame": 17967,
+   "duration_frames": 986,
+   "subtitle_chunks": [
+    {
+     "text": "1947年9月、カスリーン台風の大雨で、",
+     "start_frame": 84,
+     "end_frame": 214,
+     "highlight_tokens": [
+      "1947年9月",
+      "カスリーン台風",
+      "利根川",
+      "1964年12月23日"
+     ]
+    },
+    {
+     "text": "利根川の堤防が埼玉県内で切れました。",
+     "start_frame": 214,
+     "end_frame": 342,
+     "highlight_tokens": [
+      "1947年9月",
+      "カスリーン台風",
+      "利根川",
+      "1964年12月23日"
+     ]
+    },
+    {
+     "text": "あふれた水は南へ流れ下り、",
+     "start_frame": 342,
+     "end_frame": 414,
+     "highlight_tokens": [
+      "1947年9月",
+      "カスリーン台風",
+      "利根川",
+      "1964年12月23日"
+     ]
+    },
+    {
+     "text": "数日をかけて東京東部の低地にまで達します。",
+     "start_frame": 414,
+     "end_frame": 543,
+     "highlight_tokens": [
+      "1947年9月",
+      "カスリーン台風",
+      "利根川",
+      "1964年12月23日"
+     ]
+    },
+    {
+     "text": "丘を切り開いた田園都市線とは、正反対の土地です。",
+     "start_frame": 543,
+     "end_frame": 693,
+     "highlight_tokens": [
+      "1947年9月",
+      "カスリーン台風",
+      "利根川",
+      "1964年12月23日"
+     ]
+    },
+    {
+     "text": "その17年後の1964年12月23日、",
+     "start_frame": 693,
+     "end_frame": 830,
+     "highlight_tokens": [
+      "1947年9月",
+      "カスリーン台風",
+      "利根川",
+      "1964年12月23日"
+     ]
+    },
+    {
+     "text": "東西線が高田馬場と九段下の間で開業しました。",
+     "start_frame": 830,
+     "end_frame": 976,
+     "highlight_tokens": [
+      "1947年9月",
+      "カスリーン台風",
+      "利根川",
+      "1964年12月23日"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s23.wav",
+   "audio_duration_sec": 27.569,
+   "scene_duration_sec": 28.133,
+   "start_frame": 18953,
+   "duration_frames": 844,
+   "subtitle_chunks": [
+    {
+     "text": "井の頭池から流れ出た神田川の水は、",
+     "start_frame": 0,
+     "end_frame": 101,
+     "highlight_tokens": [
+      "神田川",
+      "隅田川",
+      "30.8キロ",
+      "23駅",
+      "約15分"
+     ]
+    },
+    {
+     "text": "最後に隅田川へ注ぎます。",
+     "start_frame": 101,
+     "end_frame": 187,
+     "highlight_tokens": [
+      "神田川",
+      "隅田川",
+      "30.8キロ",
+      "23駅",
+      "約15分"
+     ]
+    },
+    {
+     "text": "その先の低地を、東へ進むのが東西線です。",
+     "start_frame": 187,
+     "end_frame": 327,
+     "highlight_tokens": [
+      "神田川",
+      "隅田川",
+      "30.8キロ",
+      "23駅",
+      "約15分"
+     ]
+    },
+    {
+     "text": "1969年、中野から西船橋まで30.8キロ、",
+     "start_frame": 327,
+     "end_frame": 491,
+     "highlight_tokens": [
+      "神田川",
+      "隅田川",
+      "30.8キロ",
+      "23駅",
+      "約15分"
+     ]
+    },
+    {
+     "text": "23駅が全通しました。",
+     "start_frame": 491,
+     "end_frame": 577,
+     "highlight_tokens": [
+      "神田川",
+      "隅田川",
+      "30.8キロ",
+      "23駅",
+      "約15分"
+     ]
+    },
+    {
+     "text": "台地の水が集まる低い土地の上を、",
+     "start_frame": 577,
+     "end_frame": 659,
+     "highlight_tokens": [
+      "神田川",
+      "隅田川",
+      "30.8キロ",
+      "23駅",
+      "約15分"
+     ]
+    },
+    {
+     "text": "線路はまっすぐ東へ延び、",
+     "start_frame": 659,
+     "end_frame": 723,
+     "highlight_tokens": [
+      "神田川",
+      "隅田川",
+      "30.8キロ",
+      "23駅",
+      "約15分"
+     ]
+    },
+    {
+     "text": "西葛西から大手町までは約15分です。",
+     "start_frame": 723,
+     "end_frame": 834,
+     "highlight_tokens": [
+      "神田川",
+      "隅田川",
+      "30.8キロ",
+      "23駅",
+      "約15分"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s24.wav",
+   "audio_duration_sec": 29.914,
+   "scene_duration_sec": 30.467,
+   "start_frame": 19797,
+   "duration_frames": 914,
+   "subtitle_chunks": [
+    {
+     "text": "ところが、2019年度の混雑率を見ると、",
+     "start_frame": 0,
+     "end_frame": 116,
+     "highlight_tokens": [
+      "2019年度",
+      "199％",
+      "木場",
+      "門前仲町"
+     ]
+    },
+    {
+     "text": "木場から門前仲町の区間で199％。",
+     "start_frame": 116,
+     "end_frame": 252,
+     "highlight_tokens": [
+      "2019年度",
+      "199％",
+      "木場",
+      "門前仲町"
+     ]
+    },
+    {
+     "text": "この年の全国で最も高い値でした。",
+     "start_frame": 252,
+     "end_frame": 367,
+     "highlight_tokens": [
+      "2019年度",
+      "199％",
+      "木場",
+      "門前仲町"
+     ]
+    },
+    {
+     "text": "国土交通省の目安では、180％で、",
+     "start_frame": 367,
+     "end_frame": 474,
+     "highlight_tokens": [
+      "2019年度",
+      "199％",
+      "木場",
+      "門前仲町"
+     ]
+    },
+    {
+     "text": "新聞を折りたためば何とか読める程度。",
+     "start_frame": 474,
+     "end_frame": 587,
+     "highlight_tokens": [
+      "2019年度",
+      "199％",
+      "木場",
+      "門前仲町"
+     ]
+    },
+    {
+     "text": "200％になると、体が触れ合い、",
+     "start_frame": 587,
+     "end_frame": 681,
+     "highlight_tokens": [
+      "2019年度",
+      "199％",
+      "木場",
+      "門前仲町"
+     ]
+    },
+    {
+     "text": "相当な圧迫感があります。",
+     "start_frame": 681,
+     "end_frame": 764,
+     "highlight_tokens": [
+      "2019年度",
+      "199％",
+      "木場",
+      "門前仲町"
+     ]
+    },
+    {
+     "text": "近さの裏側で、この線は混雑を抱えていました。",
+     "start_frame": 764,
+     "end_frame": 904,
+     "highlight_tokens": [
+      "2019年度",
+      "199％",
+      "木場",
+      "門前仲町"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s25.wav",
+   "audio_duration_sec": 28.861,
+   "scene_duration_sec": 29.4,
+   "start_frame": 20711,
+   "duration_frames": 882,
+   "subtitle_chunks": [
+    {
+     "text": "ここで、有力そうな別の説明を立ててみます。",
+     "start_frame": 0,
+     "end_frame": 130,
+     "highlight_tokens": [
+      "別の説明",
+      "2018年",
+      "江東5区",
+      "約250万人"
+     ]
+    },
+    {
+     "text": "近いのに選ばれる理由は、低地だからではないか。",
+     "start_frame": 130,
+     "end_frame": 254,
+     "highlight_tokens": [
+      "別の説明",
+      "2018年",
+      "江東5区",
+      "約250万人"
+     ]
+    },
+    {
+     "text": "手がかりになる資料があります。",
+     "start_frame": 254,
+     "end_frame": 337,
+     "highlight_tokens": [
+      "別の説明",
+      "2018年",
+      "江東5区",
+      "約250万人"
+     ]
+    },
+    {
+     "text": "2018年、",
+     "start_frame": 337,
+     "end_frame": 385,
+     "highlight_tokens": [
+      "別の説明",
+      "2018年",
+      "江東5区",
+      "約250万人"
+     ]
+    },
+    {
+     "text": "江東・墨田・江戸川・葛飾・足立の江東5区が、",
+     "start_frame": 385,
+     "end_frame": 511,
+     "highlight_tokens": [
+      "別の説明",
+      "2018年",
+      "江東5区",
+      "約250万人"
+     ]
+    },
+    {
+     "text": "大規模水害の広域避難計画をまとめました。",
+     "start_frame": 511,
+     "end_frame": 639,
+     "highlight_tokens": [
+      "別の説明",
+      "2018年",
+      "江東5区",
+      "約250万人"
+     ]
+    },
+    {
+     "text": "5区に暮らす人は、約250万人。",
+     "start_frame": 639,
+     "end_frame": 754,
+     "highlight_tokens": [
+      "別の説明",
+      "2018年",
+      "江東5区",
+      "約250万人"
+     ]
+    },
+    {
+     "text": "低い土地の上に、それだけの人が住んでいます。",
+     "start_frame": 754,
+     "end_frame": 872,
+     "highlight_tokens": [
+      "別の説明",
+      "2018年",
+      "江東5区",
+      "約250万人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s26.wav",
+   "audio_duration_sec": 25.638,
+   "scene_duration_sec": 26.2,
+   "start_frame": 21593,
+   "duration_frames": 786,
+   "subtitle_chunks": [
+    {
+     "text": "荒川の堤防に上ると、その内側には、",
+     "start_frame": 0,
+     "end_frame": 108,
+     "highlight_tokens": [
+      "荒川の堤防",
+      "満潮時の水面より低い",
+      "199％"
+     ]
+    },
+    {
+     "text": "満潮時の水面より低い街が広がっています。",
+     "start_frame": 108,
+     "end_frame": 231,
+     "highlight_tokens": [
+      "荒川の堤防",
+      "満潮時の水面より低い",
+      "199％"
+     ]
+    },
+    {
+     "text": "数字を並べると、見えてくる構造があります。",
+     "start_frame": 231,
+     "end_frame": 353,
+     "highlight_tokens": [
+      "荒川の堤防",
+      "満潮時の水面より低い",
+      "199％"
+     ]
+    },
+    {
+     "text": "低い土地に多くの人が住み、その人たちが、",
+     "start_frame": 353,
+     "end_frame": 462,
+     "highlight_tokens": [
+      "荒川の堤防",
+      "満潮時の水面より低い",
+      "199％"
+     ]
+    },
+    {
+     "text": "都心へ向かう一本の線に集まる。",
+     "start_frame": 462,
+     "end_frame": 555,
+     "highlight_tokens": [
+      "荒川の堤防",
+      "満潮時の水面より低い",
+      "199％"
+     ]
+    },
+    {
+     "text": "199％という数字は、",
+     "start_frame": 555,
+     "end_frame": 626,
+     "highlight_tokens": [
+      "荒川の堤防",
+      "満潮時の水面より低い",
+      "199％"
+     ]
+    },
+    {
+     "text": "近さの代わりに生まれた、",
+     "start_frame": 626,
+     "end_frame": 698,
+     "highlight_tokens": [
+      "荒川の堤防",
+      "満潮時の水面より低い",
+      "199％"
+     ]
+    },
+    {
+     "text": "その集まり方の結果でした。",
+     "start_frame": 698,
+     "end_frame": 776,
+     "highlight_tokens": [
+      "荒川の堤防",
+      "満潮時の水面より低い",
+      "199％"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s27.wav",
+   "audio_duration_sec": 23.764,
+   "scene_duration_sec": 24.467,
+   "start_frame": 22379,
+   "duration_frames": 734,
+   "subtitle_chunks": [
+    {
+     "text": "低地の線は近いけれど、混む。",
+     "start_frame": 0,
+     "end_frame": 92,
+     "highlight_tokens": [
+      "遠くて速い",
+      "58.3キロ",
+      "最速45分"
+     ]
+    },
+    {
+     "text": "では、都心から遠く離れていて、",
+     "start_frame": 102,
+     "end_frame": 184,
+     "highlight_tokens": [
+      "遠くて速い",
+      "58.3キロ",
+      "最速45分"
+     ]
+    },
+    {
+     "text": "しかも速い路線はつくれるのでしょうか。",
+     "start_frame": 184,
+     "end_frame": 274,
+     "highlight_tokens": [
+      "遠くて速い",
+      "58.3キロ",
+      "最速45分"
+     ]
+    },
+    {
+     "text": "ここで一度、立ち止まって考えてみてください。",
+     "start_frame": 289,
+     "end_frame": 405,
+     "highlight_tokens": [
+      "遠くて速い",
+      "58.3キロ",
+      "最速45分"
+     ]
+    },
+    {
+     "text": "58.3キロ先のつくばに、最速45分で着く理由。",
+     "start_frame": 405,
+     "end_frame": 577,
+     "highlight_tokens": [
+      "遠くて速い",
+      "58.3キロ",
+      "最速45分"
+     ]
+    },
+    {
+     "text": "ヒントは、ここまでの4本の中に、すでに出ています。",
+     "start_frame": 577,
+     "end_frame": 719,
+     "highlight_tokens": [
+      "遠くて速い",
+      "58.3キロ",
+      "最速45分"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s28.wav",
+   "audio_duration_sec": 28.469,
+   "scene_duration_sec": 31.833,
+   "start_frame": 23113,
+   "duration_frames": 955,
+   "subtitle_chunks": [
+    {
+     "text": "58.3キロ。",
+     "start_frame": 84,
+     "end_frame": 142,
+     "highlight_tokens": [
+      "58.3キロ",
+      "約2倍",
+      "時速約78キロ",
+      "2005年8月24日"
+     ]
+    },
+    {
+     "text": "秋葉原からつくばまでの営業キロです。",
+     "start_frame": 152,
+     "end_frame": 257,
+     "highlight_tokens": [
+      "58.3キロ",
+      "約2倍",
+      "時速約78キロ",
+      "2005年8月24日"
+     ]
+    },
+    {
+     "text": "東京から横浜までの約2倍の距離を、",
+     "start_frame": 257,
+     "end_frame": 354,
+     "highlight_tokens": [
+      "58.3キロ",
+      "約2倍",
+      "時速約78キロ",
+      "2005年8月24日"
+     ]
+    },
+    {
+     "text": "最速45分で走ります。",
+     "start_frame": 354,
+     "end_frame": 445,
+     "highlight_tokens": [
+      "58.3キロ",
+      "約2倍",
+      "時速約78キロ",
+      "2005年8月24日"
+     ]
+    },
+    {
+     "text": "平均すると時速約78キロ。",
+     "start_frame": 445,
+     "end_frame": 542,
+     "highlight_tokens": [
+      "58.3キロ",
+      "約2倍",
+      "時速約78キロ",
+      "2005年8月24日"
+     ]
+    },
+    {
+     "text": "2005年8月24日の開業から、",
+     "start_frame": 552,
+     "end_frame": 656,
+     "highlight_tokens": [
+      "58.3キロ",
+      "約2倍",
+      "時速約78キロ",
+      "2005年8月24日"
+     ]
+    },
+    {
+     "text": "20の駅を結んできました。",
+     "start_frame": 656,
+     "end_frame": 740,
+     "highlight_tokens": [
+      "58.3キロ",
+      "約2倍",
+      "時速約78キロ",
+      "2005年8月24日"
+     ]
+    },
+    {
+     "text": "混雑を抱えた東西線の約2倍の長さなのに、",
+     "start_frame": 740,
+     "end_frame": 854,
+     "highlight_tokens": [
+      "58.3キロ",
+      "約2倍",
+      "時速約78キロ",
+      "2005年8月24日"
+     ]
+    },
+    {
+     "text": "同じ45分圏に入っています。",
+     "start_frame": 854,
+     "end_frame": 945,
+     "highlight_tokens": [
+      "58.3キロ",
+      "約2倍",
+      "時速約78キロ",
+      "2005年8月24日"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s29.wav",
+   "audio_duration_sec": 29.386,
+   "scene_duration_sec": 29.933,
+   "start_frame": 24068,
+   "duration_frames": 898,
+   "subtitle_chunks": [
+    {
+     "text": "その出発点は、1989年に作られた一つの法律です。",
+     "start_frame": 0,
+     "end_frame": 187,
+     "highlight_tokens": [
+      "1989年",
+      "宅鉄法",
+      "一体的に推進"
+     ]
+    },
+    {
+     "text": "大都市地域における宅地開発及び鉄道整備の",
+     "start_frame": 187,
+     "end_frame": 296,
+     "highlight_tokens": [
+      "1989年",
+      "宅鉄法",
+      "一体的に推進"
+     ]
+    },
+    {
+     "text": "一体的推進に関する特別措置法。",
+     "start_frame": 296,
+     "end_frame": 398,
+     "highlight_tokens": [
+      "1989年",
+      "宅鉄法",
+      "一体的に推進"
+     ]
+    },
+    {
+     "text": "宅鉄法です。",
+     "start_frame": 398,
+     "end_frame": 447,
+     "highlight_tokens": [
+      "1989年",
+      "宅鉄法",
+      "一体的に推進"
+     ]
+    },
+    {
+     "text": "条文には、宅地の開発と鉄道の整備を一体的に",
+     "start_frame": 457,
+     "end_frame": 574,
+     "highlight_tokens": [
+      "1989年",
+      "宅鉄法",
+      "一体的に推進"
+     ]
+    },
+    {
+     "text": "推進すると書かれています。",
+     "start_frame": 574,
+     "end_frame": 648,
+     "highlight_tokens": [
+      "1989年",
+      "宅鉄法",
+      "一体的に推進"
+     ]
+    },
+    {
+     "text": "東急が民間で進めた、線路と街を一緒に、",
+     "start_frame": 648,
+     "end_frame": 762,
+     "highlight_tokens": [
+      "1989年",
+      "宅鉄法",
+      "一体的に推進"
+     ]
+    },
+    {
+     "text": "という順番が、ここでは法律の言葉になっています。",
+     "start_frame": 762,
+     "end_frame": 888,
+     "highlight_tokens": [
+      "1989年",
+      "宅鉄法",
+      "一体的に推進"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s30.wav",
+   "audio_duration_sec": 30.756,
+   "scene_duration_sec": 31.7,
+   "start_frame": 24966,
+   "duration_frames": 951,
+   "subtitle_chunks": [
+    {
+     "text": "重ねてみると——。",
+     "start_frame": 0,
+     "end_frame": 53,
+     "highlight_tokens": [
+      "2つの型",
+      "地形と順番",
+      "混雑"
+     ]
+    },
+    {
+     "text": "5本の線は、2つの型に分かれます。",
+     "start_frame": 65,
+     "end_frame": 181,
+     "highlight_tokens": [
+      "2つの型",
+      "地形と順番",
+      "混雑"
+     ]
+    },
+    {
+     "text": "すでにある台地と谷に、",
+     "start_frame": 181,
+     "end_frame": 243,
+     "highlight_tokens": [
+      "2つの型",
+      "地形と順番",
+      "混雑"
+     ]
+    },
+    {
+     "text": "早くから引かれた中央線と井の頭線。",
+     "start_frame": 243,
+     "end_frame": 358,
+     "highlight_tokens": [
+      "2つの型",
+      "地形と順番",
+      "混雑"
+     ]
+    },
+    {
+     "text": "宅地と線路を一緒に計画した、",
+     "start_frame": 358,
+     "end_frame": 438,
+     "highlight_tokens": [
+      "2つの型",
+      "地形と順番",
+      "混雑"
+     ]
+    },
+    {
+     "text": "田園都市線とつくばエクスプレス。",
+     "start_frame": 438,
+     "end_frame": 533,
+     "highlight_tokens": [
+      "2つの型",
+      "地形と順番",
+      "混雑"
+     ]
+    },
+    {
+     "text": "どちらにも当てはまらない東西線だけが、",
+     "start_frame": 533,
+     "end_frame": 627,
+     "highlight_tokens": [
+      "2つの型",
+      "地形と順番",
+      "混雑"
+     ]
+    },
+    {
+     "text": "低地の近さと引き換えに、",
+     "start_frame": 627,
+     "end_frame": 686,
+     "highlight_tokens": [
+      "2つの型",
+      "地形と順番",
+      "混雑"
+     ]
+    },
+    {
+     "text": "混雑を背負っていました。",
+     "start_frame": 686,
+     "end_frame": 752,
+     "highlight_tokens": [
+      "2つの型",
+      "地形と順番",
+      "混雑"
+     ]
+    },
+    {
+     "text": "速さを決めていたのは、距離ではなく、地形と順番です。",
+     "start_frame": 774,
+     "end_frame": 929,
+     "highlight_tokens": [
+      "2つの型",
+      "地形と順番",
+      "混雑"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s31",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s31.wav",
+   "audio_duration_sec": 26.549,
+   "scene_duration_sec": 27.267,
+   "start_frame": 25917,
+   "duration_frames": 818,
+   "subtitle_chunks": [
+    {
+     "text": "ところが、謎はもう一つ残っています。",
+     "start_frame": 0,
+     "end_frame": 115,
+     "highlight_tokens": [
+      "守谷",
+      "直流1,500ボルト",
+      "交流2万ボルト"
+     ]
+    },
+    {
+     "text": "つくばエクスプレスに乗ると、守谷の先で、",
+     "start_frame": 115,
+     "end_frame": 203,
+     "highlight_tokens": [
+      "守谷",
+      "直流1,500ボルト",
+      "交流2万ボルト"
+     ]
+    },
+    {
+     "text": "電気の方式が切り替わるんです。",
+     "start_frame": 203,
+     "end_frame": 295,
+     "highlight_tokens": [
+      "守谷",
+      "直流1,500ボルト",
+      "交流2万ボルト"
+     ]
+    },
+    {
+     "text": "秋葉原から守谷までは直流1,500ボルト。",
+     "start_frame": 295,
+     "end_frame": 420,
+     "highlight_tokens": [
+      "守谷",
+      "直流1,500ボルト",
+      "交流2万ボルト"
+     ]
+    },
+    {
+     "text": "守谷からつくばまでは、交流2万ボルトです。",
+     "start_frame": 420,
+     "end_frame": 548,
+     "highlight_tokens": [
+      "守谷",
+      "直流1,500ボルト",
+      "交流2万ボルト"
+     ]
+    },
+    {
+     "text": "同じ路線の途中で、なぜわざわざ電気を変えたのか。",
+     "start_frame": 548,
+     "end_frame": 688,
+     "highlight_tokens": [
+      "守谷",
+      "直流1,500ボルト",
+      "交流2万ボルト"
+     ]
+    },
+    {
+     "text": "答えは、90年以上前の出来事にあります。",
+     "start_frame": 688,
+     "end_frame": 803,
+     "highlight_tokens": [
+      "守谷",
+      "直流1,500ボルト",
+      "交流2万ボルト"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s32",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s32.wav",
+   "audio_duration_sec": 29.737,
+   "scene_duration_sec": 30.3,
+   "start_frame": 26735,
+   "duration_frames": 909,
+   "subtitle_chunks": [
+    {
+     "text": "1913年。",
+     "start_frame": 0,
+     "end_frame": 68,
+     "highlight_tokens": [
+      "1913年",
+      "地磁気",
+      "柿岡",
+      "約90年後"
+     ]
+    },
+    {
+     "text": "東京では路面電車が走り始めて、",
+     "start_frame": 78,
+     "end_frame": 169,
+     "highlight_tokens": [
+      "1913年",
+      "地磁気",
+      "柿岡",
+      "約90年後"
+     ]
+    },
+    {
+     "text": "10年ほどがたっていました。",
+     "start_frame": 169,
+     "end_frame": 249,
+     "highlight_tokens": [
+      "1913年",
+      "地磁気",
+      "柿岡",
+      "約90年後"
+     ]
+    },
+    {
+     "text": "電車のレールから地面へ漏れる電流が、",
+     "start_frame": 249,
+     "end_frame": 340,
+     "highlight_tokens": [
+      "1913年",
+      "地磁気",
+      "柿岡",
+      "約90年後"
+     ]
+    },
+    {
+     "text": "地磁気の観測を乱します。",
+     "start_frame": 340,
+     "end_frame": 422,
+     "highlight_tokens": [
+      "1913年",
+      "地磁気",
+      "柿岡",
+      "約90年後"
+     ]
+    },
+    {
+     "text": "そこで観測は、茨城県の柿岡へ移されました。",
+     "start_frame": 422,
+     "end_frame": 567,
+     "highlight_tokens": [
+      "1913年",
+      "地磁気",
+      "柿岡",
+      "約90年後"
+     ]
+    },
+    {
+     "text": "いまの気象庁地磁気観測所です。",
+     "start_frame": 567,
+     "end_frame": 662,
+     "highlight_tokens": [
+      "1913年",
+      "地磁気",
+      "柿岡",
+      "約90年後"
+     ]
+    },
+    {
+     "text": "直流の電車が生む乱れから逃れるための移転が、",
+     "start_frame": 662,
+     "end_frame": 773,
+     "highlight_tokens": [
+      "1913年",
+      "地磁気",
+      "柿岡",
+      "約90年後"
+     ]
+    },
+    {
+     "text": "約90年後の新線の設計に関わってきます。",
+     "start_frame": 773,
+     "end_frame": 899,
+     "highlight_tokens": [
+      "1913年",
+      "地磁気",
+      "柿岡",
+      "約90年後"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s33",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s33.wav",
+   "audio_duration_sec": 29.699,
+   "scene_duration_sec": 30.233,
+   "start_frame": 27644,
+   "duration_frames": 907,
+   "subtitle_chunks": [
+    {
+     "text": "気象庁地磁気観測所の沿革には、",
+     "start_frame": 0,
+     "end_frame": 86,
+     "highlight_tokens": [
+      "1913年",
+      "柿岡",
+      "交流",
+      "約90年後"
+     ]
+    },
+    {
+     "text": "東京の電車の影響を避けるため、",
+     "start_frame": 86,
+     "end_frame": 162,
+     "highlight_tokens": [
+      "1913年",
+      "柿岡",
+      "交流",
+      "約90年後"
+     ]
+    },
+    {
+     "text": "1913年に柿岡へ移った経緯が記されています。",
+     "start_frame": 162,
+     "end_frame": 305,
+     "highlight_tokens": [
+      "1913年",
+      "柿岡",
+      "交流",
+      "約90年後"
+     ]
+    },
+    {
+     "text": "観測所は、いまも柿岡で観測を続けています。",
+     "start_frame": 305,
+     "end_frame": 448,
+     "highlight_tokens": [
+      "1913年",
+      "柿岡",
+      "交流",
+      "約90年後"
+     ]
+    },
+    {
+     "text": "そのため、観測所に近づく守谷から先は、",
+     "start_frame": 448,
+     "end_frame": 560,
+     "highlight_tokens": [
+      "1913年",
+      "柿岡",
+      "交流",
+      "約90年後"
+     ]
+    },
+    {
+     "text": "影響の小さい交流の方式が選ばれました。",
+     "start_frame": 560,
+     "end_frame": 677,
+     "highlight_tokens": [
+      "1913年",
+      "柿岡",
+      "交流",
+      "約90年後"
+     ]
+    },
+    {
+     "text": "都市の電車から離れた観測所に、約90年後、",
+     "start_frame": 677,
+     "end_frame": 810,
+     "highlight_tokens": [
+      "1913年",
+      "柿岡",
+      "交流",
+      "約90年後"
+     ]
+    },
+    {
+     "text": "ふたたび電車が近づいてきたわけです。",
+     "start_frame": 810,
+     "end_frame": 897,
+     "highlight_tokens": [
+      "1913年",
+      "柿岡",
+      "交流",
+      "約90年後"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s34",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s34.wav",
+   "audio_duration_sec": 28.526,
+   "scene_duration_sec": 29.067,
+   "start_frame": 28551,
+   "duration_frames": 872,
+   "subtitle_chunks": [
+    {
+     "text": "仕組みを図にすると、こうなります。",
+     "start_frame": 0,
+     "end_frame": 102,
+     "highlight_tokens": [
+      "直流",
+      "交流",
+      "両方の電気"
+     ]
+    },
+    {
+     "text": "直流の電車では、レールから地面へ漏れた電流が、",
+     "start_frame": 102,
+     "end_frame": 224,
+     "highlight_tokens": [
+      "直流",
+      "交流",
+      "両方の電気"
+     ]
+    },
+    {
+     "text": "向きの変わらない磁気の乱れをつくります。",
+     "start_frame": 224,
+     "end_frame": 323,
+     "highlight_tokens": [
+      "直流",
+      "交流",
+      "両方の電気"
+     ]
+    },
+    {
+     "text": "交流は電流の向きが絶えず入れ替わるので、",
+     "start_frame": 323,
+     "end_frame": 421,
+     "highlight_tokens": [
+      "直流",
+      "交流",
+      "両方の電気"
+     ]
+    },
+    {
+     "text": "観測への影響を抑えやすい。",
+     "start_frame": 421,
+     "end_frame": 507,
+     "highlight_tokens": [
+      "直流",
+      "交流",
+      "両方の電気"
+     ]
+    },
+    {
+     "text": "その代わり、",
+     "start_frame": 507,
+     "end_frame": 542,
+     "highlight_tokens": [
+      "直流",
+      "交流",
+      "両方の電気"
+     ]
+    },
+    {
+     "text": "車両には両方の電気に対応する装置が要ります。",
+     "start_frame": 542,
+     "end_frame": 669,
+     "highlight_tokens": [
+      "直流",
+      "交流",
+      "両方の電気"
+     ]
+    },
+    {
+     "text": "この線路は、地形だけでなく、",
+     "start_frame": 669,
+     "end_frame": 745,
+     "highlight_tokens": [
+      "直流",
+      "交流",
+      "両方の電気"
+     ]
+    },
+    {
+     "text": "観測所との距離にも合わせて設計されていました。",
+     "start_frame": 745,
+     "end_frame": 862,
+     "highlight_tokens": [
+      "直流",
+      "交流",
+      "両方の電気"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s35",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s35.wav",
+   "audio_duration_sec": 31.644,
+   "scene_duration_sec": 32.2,
+   "start_frame": 29423,
+   "duration_frames": 966,
+   "subtitle_chunks": [
+    {
+     "text": "では、線路と一緒に描かれた街に、人は集まったのか。",
+     "start_frame": 0,
+     "end_frame": 158,
+     "highlight_tokens": [
+      "流山市",
+      "約15万3千人",
+      "約20万人",
+      "約4万7千人"
+     ]
+    },
+    {
+     "text": "沿線の流山市を国勢調査で見ると、",
+     "start_frame": 158,
+     "end_frame": 247,
+     "highlight_tokens": [
+      "流山市",
+      "約15万3千人",
+      "約20万人",
+      "約4万7千人"
+     ]
+    },
+    {
+     "text": "2005年に約15万3千人。",
+     "start_frame": 247,
+     "end_frame": 358,
+     "highlight_tokens": [
+      "流山市",
+      "約15万3千人",
+      "約20万人",
+      "約4万7千人"
+     ]
+    },
+    {
+     "text": "2010年は約16万4千人、",
+     "start_frame": 358,
+     "end_frame": 450,
+     "highlight_tokens": [
+      "流山市",
+      "約15万3千人",
+      "約20万人",
+      "約4万7千人"
+     ]
+    },
+    {
+     "text": "2015年は約17万4千人。",
+     "start_frame": 450,
+     "end_frame": 557,
+     "highlight_tokens": [
+      "流山市",
+      "約15万3千人",
+      "約20万人",
+      "約4万7千人"
+     ]
+    },
+    {
+     "text": "2020年には、約20万人に達しました。",
+     "start_frame": 557,
+     "end_frame": 696,
+     "highlight_tokens": [
+      "流山市",
+      "約15万3千人",
+      "約20万人",
+      "約4万7千人"
+     ]
+    },
+    {
+     "text": "15年で、約4万7千人の増加です。",
+     "start_frame": 696,
+     "end_frame": 826,
+     "highlight_tokens": [
+      "流山市",
+      "約15万3千人",
+      "約20万人",
+      "約4万7千人"
+     ]
+    },
+    {
+     "text": "開業の年から、グラフは右肩上がりを描いています。",
+     "start_frame": 826,
+     "end_frame": 956,
+     "highlight_tokens": [
+      "流山市",
+      "約15万3千人",
+      "約20万人",
+      "約4万7千人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s36",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s36.wav",
+   "audio_duration_sec": 23.903,
+   "scene_duration_sec": 24.467,
+   "start_frame": 30389,
+   "duration_frames": 734,
+   "subtitle_chunks": [
+    {
+     "text": "流山おおたかの森駅は、",
+     "start_frame": 0,
+     "end_frame": 60,
+     "highlight_tokens": [
+      "流山おおたかの森駅",
+      "土地区画整理",
+      "駅前の地図"
+     ]
+    },
+    {
+     "text": "路線の開業と同時に生まれた駅です。",
+     "start_frame": 60,
+     "end_frame": 176,
+     "highlight_tokens": [
+      "流山おおたかの森駅",
+      "土地区画整理",
+      "駅前の地図"
+     ]
+    },
+    {
+     "text": "駅のまわりには、新しい道路と、",
+     "start_frame": 176,
+     "end_frame": 266,
+     "highlight_tokens": [
+      "流山おおたかの森駅",
+      "土地区画整理",
+      "駅前の地図"
+     ]
+    },
+    {
+     "text": "整った区画が広がります。",
+     "start_frame": 266,
+     "end_frame": 348,
+     "highlight_tokens": [
+      "流山おおたかの森駅",
+      "土地区画整理",
+      "駅前の地図"
+     ]
+    },
+    {
+     "text": "周辺では、",
+     "start_frame": 348,
+     "end_frame": 374,
+     "highlight_tokens": [
+      "流山おおたかの森駅",
+      "土地区画整理",
+      "駅前の地図"
+     ]
+    },
+    {
+     "text": "鉄道と同じ時期に土地区画整理が進められました。",
+     "start_frame": 374,
+     "end_frame": 510,
+     "highlight_tokens": [
+      "流山おおたかの森駅",
+      "土地区画整理",
+      "駅前の地図"
+     ]
+    },
+    {
+     "text": "線路と宅地を一緒につくる仕組みが、",
+     "start_frame": 510,
+     "end_frame": 595,
+     "highlight_tokens": [
+      "流山おおたかの森駅",
+      "土地区画整理",
+      "駅前の地図"
+     ]
+    },
+    {
+     "text": "いまも駅前の地図の形に、",
+     "start_frame": 595,
+     "end_frame": 663,
+     "highlight_tokens": [
+      "流山おおたかの森駅",
+      "土地区画整理",
+      "駅前の地図"
+     ]
+    },
+    {
+     "text": "そのまま残っています。",
+     "start_frame": 663,
+     "end_frame": 724,
+     "highlight_tokens": [
+      "流山おおたかの森駅",
+      "土地区画整理",
+      "駅前の地図"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s37",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s37.wav",
+   "audio_duration_sec": 27.177,
+   "scene_duration_sec": 27.733,
+   "start_frame": 31123,
+   "duration_frames": 832,
+   "subtitle_chunks": [
+    {
+     "text": "冒頭で見た、つくばまで最速45分という数字。",
+     "start_frame": 0,
+     "end_frame": 149,
+     "highlight_tokens": [
+      "最速45分",
+      "58.3キロ",
+      "関東平野",
+      "約2メートル"
+     ]
+    },
+    {
+     "text": "その正体を、もう一度断面図で確かめます。",
+     "start_frame": 149,
+     "end_frame": 279,
+     "highlight_tokens": [
+      "最速45分",
+      "58.3キロ",
+      "関東平野",
+      "約2メートル"
+     ]
+    },
+    {
+     "text": "秋葉原からつくばまで、58.3キロの断面は、",
+     "start_frame": 279,
+     "end_frame": 414,
+     "highlight_tokens": [
+      "最速45分",
+      "58.3キロ",
+      "関東平野",
+      "約2メートル"
+     ]
+    },
+    {
+     "text": "関東平野の上を、ほとんど平らに進みます。",
+     "start_frame": 414,
+     "end_frame": 540,
+     "highlight_tokens": [
+      "最速45分",
+      "58.3キロ",
+      "関東平野",
+      "約2メートル"
+     ]
+    },
+    {
+     "text": "中央線で見た、1キロで約2メートルの緩い坂。",
+     "start_frame": 540,
+     "end_frame": 685,
+     "highlight_tokens": [
+      "最速45分",
+      "58.3キロ",
+      "関東平野",
+      "約2メートル"
+     ]
+    },
+    {
+     "text": "あの平らさが、ここでも速さの土台になっていました。",
+     "start_frame": 685,
+     "end_frame": 822,
+     "highlight_tokens": [
+      "最速45分",
+      "58.3キロ",
+      "関東平野",
+      "約2メートル"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s38",
+   "chapter_no": 99,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s38.wav",
+   "audio_duration_sec": 22.111,
+   "scene_duration_sec": 26.033,
+   "start_frame": 31955,
+   "duration_frames": 781,
+   "subtitle_chunks": [
+    {
+     "text": "あなたの最寄り駅は、台地、谷、",
+     "start_frame": 84,
+     "end_frame": 170,
+     "highlight_tokens": [
+      "台地",
+      "谷",
+      "低地",
+      "駅の標高"
+     ]
+    },
+    {
+     "text": "低地のどこにありますか。",
+     "start_frame": 170,
+     "end_frame": 233,
+     "highlight_tokens": [
+      "台地",
+      "谷",
+      "低地",
+      "駅の標高"
+     ]
+    },
+    {
+     "text": "地理院地図で駅の標高を調べると、すぐに分かります。",
+     "start_frame": 251,
+     "end_frame": 388,
+     "highlight_tokens": [
+      "台地",
+      "谷",
+      "低地",
+      "駅の標高"
+     ]
+    },
+    {
+     "text": "標高が分かったら、家賃と通勤時間の実感と一緒に、",
+     "start_frame": 398,
+     "end_frame": 535,
+     "highlight_tokens": [
+      "台地",
+      "谷",
+      "低地",
+      "駅の標高"
+     ]
+    },
+    {
+     "text": "ぜひコメントで教えてください。",
+     "start_frame": 535,
+     "end_frame": 604,
+     "highlight_tokens": [
+      "台地",
+      "谷",
+      "低地",
+      "駅の標高"
+     ]
+    },
+    {
+     "text": "同じ路線でも、駅ごとに違う答えが集まるはずです。",
+     "start_frame": 614,
+     "end_frame": 754,
+     "highlight_tokens": [
+      "台地",
+      "谷",
+      "低地",
+      "駅の標高"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s39",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s39.wav",
+   "audio_duration_sec": 28.56,
+   "scene_duration_sec": 33.967,
+   "start_frame": 32736,
+   "duration_frames": 1019,
+   "subtitle_chunks": [
+    {
+     "text": "都心への近さは、距離だけでは決まりません。",
+     "start_frame": 0,
+     "end_frame": 126,
+     "highlight_tokens": [
+      "地形",
+      "どちらが先",
+      "三鷹の緑道",
+      "荒川の堤防",
+      "守谷"
+     ]
+    },
+    {
+     "text": "線路がどの地形を通り、",
+     "start_frame": 126,
+     "end_frame": 190,
+     "highlight_tokens": [
+      "地形",
+      "どちらが先",
+      "三鷹の緑道",
+      "荒川の堤防",
+      "守谷"
+     ]
+    },
+    {
+     "text": "線路と街のどちらが先につくられたのか。",
+     "start_frame": 190,
+     "end_frame": 304,
+     "highlight_tokens": [
+      "地形",
+      "どちらが先",
+      "三鷹の緑道",
+      "荒川の堤防",
+      "守谷"
+     ]
+    },
+    {
+     "text": "その2つが、5本の線の速さと混み方を分けていました。",
+     "start_frame": 304,
+     "end_frame": 461,
+     "highlight_tokens": [
+      "地形",
+      "どちらが先",
+      "三鷹の緑道",
+      "荒川の堤防",
+      "守谷"
+     ]
+    },
+    {
+     "text": "三鷹の緑道、荒川の堤防、守谷の先の電気の切り替え。",
+     "start_frame": 461,
+     "end_frame": 654,
+     "highlight_tokens": [
+      "地形",
+      "どちらが先",
+      "三鷹の緑道",
+      "荒川の堤防",
+      "守谷"
+     ]
+    },
+    {
+     "text": "地図と歴史を重ねてみると、",
+     "start_frame": 654,
+     "end_frame": 727,
+     "highlight_tokens": [
+      "地形",
+      "どちらが先",
+      "三鷹の緑道",
+      "荒川の堤防",
+      "守谷"
+     ]
+    },
+    {
+     "text": "毎日の通勤路もまた、",
+     "start_frame": 727,
+     "end_frame": 788,
+     "highlight_tokens": [
+      "地形",
+      "どちらが先",
+      "三鷹の緑道",
+      "荒川の堤防",
+      "守谷"
+     ]
+    },
+    {
+     "text": "違って見えてくるかもしれません。",
+     "start_frame": 788,
+     "end_frame": 863,
+     "highlight_tokens": [
+      "地形",
+      "どちらが先",
+      "三鷹の緑道",
+      "荒川の堤防",
+      "守谷"
+     ]
+    }
+   ]
+  }
+ ]
+}

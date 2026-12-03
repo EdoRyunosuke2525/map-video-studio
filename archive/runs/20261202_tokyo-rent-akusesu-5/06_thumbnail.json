@@ -1,0 +1,267 @@
+{
+ "badge_text": "5選",
+ "bottom_impact": "つくば58kmも45分",
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "color_scheme": "cyan_yellow",
+ "concept": "illustration_compare",
+ "ctr_estimate": 9,
+ "ctr_reason": "27kmと58kmが同じ45分の数値ギャップが強烈",
+ "emphasis_word": "58km",
+ "illustration_elements": {
+  "compare_items": [
+   {
+    "highlight": false,
+    "icon": "train",
+    "label": "立川駅",
+    "lat": 35.698,
+    "lon": 139.4138,
+    "position": "left",
+    "scale": "medium",
+    "tag_text": "27km/45分"
+   },
+   {
+    "highlight": true,
+    "icon": "train",
+    "label": "西船橋駅",
+    "lat": 35.7073,
+    "lon": 139.9595,
+    "position": "center",
+    "scale": "medium",
+    "tag_text": "混雑199%"
+   },
+   {
+    "highlight": true,
+    "icon": "train",
+    "label": "つくば駅",
+    "lat": 36.0825,
+    "lon": 140.1117,
+    "position": "right",
+    "scale": "large",
+    "tag_text": "58km/45分"
+   }
+  ],
+  "highlight_region_name": "つくば駅",
+  "motif": "compare_buildings",
+  "neighbor_labels": [
+   "新宿駅",
+   "秋葉原駅",
+   "渋谷駅"
+  ],
+  "pointer_arrow": false
+ },
+ "map_callout": "58kmが45分",
+ "question_mark_accent": false,
+ "rationale": "27kmの中央線・混雑199%の東西線・58kmのつくばを数字カードで並べ、距離と所要時間の矛盾を一目で示す案。",
+ "selected_scene_id": "s28",
+ "text_layout": "outlined",
+ "top_hook": "中央線27kmなのに",
+ "variant_id": "v2",
+ "visual_style": "illustrated_compare",
+ "ctr": {
+  "score": 92.9,
+  "breakdown": {
+   "rules": 88.0,
+   "render": 100.0,
+   "llm": 88.9
+  },
+  "notes": [
+   "impact line too long",
+   "27kmと58kmが同じ45分の数値ギャップが強烈"
+  ]
+ },
+ "variants": [
+  {
+   "badge_text": "5選",
+   "bottom_impact": "45分で着く街どこ",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "map_focus",
+   "ctr_estimate": 8,
+   "ctr_reason": "都心45分と安い街の疑問が0.5秒で伝わる",
+   "emphasis_word": "45分",
+   "illustration_elements": {
+    "highlight_region_name": "東京都",
+    "motif": "bullseye_pins",
+    "neighbor_labels": [
+     "立川市",
+     "渋谷区",
+     "つくば市"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "都心45分圏",
+   "question_mark_accent": true,
+   "rationale": "明るい色別標高図と番号ピンで首都圏5路線の位置関係を直感的に見せ、「どこが狙い目か」を問う王道案。",
+   "selected_scene_id": "s03",
+   "text_layout": "outlined",
+   "top_hook": "東京で家賃が安いのに",
+   "variant_id": "v1",
+   "visual_style": "illustrated_map"
+  },
+  {
+   "badge_text": "5選",
+   "bottom_impact": "つくば58kmも45分",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "cyan_yellow",
+   "concept": "illustration_compare",
+   "ctr_estimate": 9,
+   "ctr_reason": "27kmと58kmが同じ45分の数値ギャップが強烈",
+   "emphasis_word": "58km",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": false,
+      "icon": "train",
+      "label": "立川駅",
+      "lat": 35.698,
+      "lon": 139.4138,
+      "position": "left",
+      "scale": "medium",
+      "tag_text": "27km/45分"
+     },
+     {
+      "highlight": true,
+      "icon": "train",
+      "label": "西船橋駅",
+      "lat": 35.7073,
+      "lon": 139.9595,
+      "position": "center",
+      "scale": "medium",
+      "tag_text": "混雑199%"
+     },
+     {
+      "highlight": true,
+      "icon": "train",
+      "label": "つくば駅",
+      "lat": 36.0825,
+      "lon": 140.1117,
+      "position": "right",
+      "scale": "large",
+      "tag_text": "58km/45分"
+     }
+    ],
+    "highlight_region_name": "つくば駅",
+    "motif": "compare_buildings",
+    "neighbor_labels": [
+     "新宿駅",
+     "秋葉原駅",
+     "渋谷駅"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "58kmが45分",
+   "question_mark_accent": false,
+   "rationale": "27kmの中央線・混雑199%の東西線・58kmのつくばを数字カードで並べ、距離と所要時間の矛盾を一目で示す案。",
+   "selected_scene_id": "s28",
+   "text_layout": "outlined",
+   "top_hook": "中央線27kmなのに",
+   "variant_id": "v2",
+   "visual_style": "illustrated_compare",
+   "ctr": {
+    "score": 92.9,
+    "breakdown": {
+     "rules": 88.0,
+     "render": 100.0,
+     "llm": 88.9
+    },
+    "notes": [
+     "impact line too long",
+     "27kmと58kmが同じ45分の数値ギャップが強烈"
+    ]
+   }
+  },
+  {
+   "badge_text": "",
+   "bottom_impact": "地形で逆転する5選",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "gold_white",
+   "concept": "hook_banner",
+   "ctr_estimate": 8,
+   "ctr_reason": "通説を否定する白赤2段バナーが一覧で目立つ",
+   "emphasis_word": "逆転",
+   "illustration_elements": {
+    "highlight_region_name": "東京都",
+    "motif": "bullseye_pins",
+    "neighbor_labels": [
+     "新宿区",
+     "江東区",
+     "流山市"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "台地と低地",
+   "question_mark_accent": false,
+   "rationale": "「近い＝高い」という視聴者の思い込みを白赤2段バナーで覆し、地形による逆転への好奇心を引く高コントラスト案。",
+   "selected_scene_id": "s09",
+   "text_layout": "banner",
+   "top_hook": "東京は近いほど高い？",
+   "variant_id": "v3",
+   "visual_style": "banner_impact"
+  }
+ ],
+ "recommended_index": 1,
+ "youtube_titles": {
+  "options": [
+   {
+    "pattern": "list",
+    "rationale": "冒頭に「なぜ＋ない＋5選＋標高55m」と地名を集約し、サムネに無い家賃と標高の視点を補完してクリックを誘う。",
+    "title": "なぜ家賃は距離で決まらない？ 東京・中央線5選と標高55mの法則"
+   },
+   {
+    "pattern": "number_gap",
+    "rationale": "サムネに見えない「5000ha」という巨大開発規模を冒頭に置き、鉄道と宅地の順番の謎へ引き込む数字ギャップ型。",
+    "title": "5000haの街が先だった？ 田園都市線・つくば等5選と東京45分圏"
+   },
+   {
+    "pattern": "contrast",
+    "rationale": "低地人口250万人と台地標高差55mの対比を冒頭に並べ、地形による路線の明暗を強調する対比型。",
+    "title": "低地250万人と台地55mの差 東西線など東京5選を分けた順番"
+   },
+   {
+    "pattern": "question",
+    "rationale": "流山市の急増という一次統計の疑問を先頭に置き、新線と街づくりの裏側を問いかける疑問型。",
+    "title": "15年で4.7万人増の理由は？ 東京・地形で見る路線5選の法則"
+   },
+   {
+    "pattern": "reveal",
+    "rationale": "国土地理院の標高図というチャンネル独自の検証切り口を前面に出し、知的好奇心を刺激する種明かし予告型。",
+    "title": "中央線と東西線を標高図で比べると 東京・路線5選の意外な開発順"
+   }
+  ],
+  "recommended_index": 0
+ },
+ "ctr_selection": {
+  "method": "rules45+render40+llm15",
+  "selected_index": 1,
+  "scores": [
+   0.0,
+   92.9,
+   0.0
+  ],
+  "reason": "variant 2 (illustration_compare) scored 92.9 (rules 88.0, render 100.0, llm 88.9)"
+ }
+}

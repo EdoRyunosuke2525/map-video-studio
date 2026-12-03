@@ -1,0 +1,223 @@
+{
+ "mode": "auto_claude",
+ "candidates": [
+  {
+   "title": "なぜ北九州は福岡に抜かれた？ 100万都市を分けた鉄道と港の差",
+   "theme_slug": "kitakyushu-fukuoka-overtaken",
+   "region": "九州地方（福岡県）",
+   "target_place": "福岡県北九州市・福岡市",
+   "core_paradox": "かつて九州最大の工業都市だった北九州が、1970年代末に福岡市に人口で逆転され、いまは約90万人対約160万人まで開いた",
+   "hypothesis_hook": "逆転は工業の衰退だけでなく、新幹線・空港・港湾の「地形に縛られた立地」の差だったのではないか",
+   "primary_sources_hint": "国勢調査（五市合併後の人口推移）、国土数値情報（鉄道・空港）、地理院標高図、旧版地形図、北九州市史・福岡市史",
+   "novelty_reason": "fallen_number_one×versus_compare。九州・西日本で地域が直近と離れ、2都市を同じ物差し（合併後の範囲に揃えた人口）で比べられる。ただし松山・高松と形式が近く、freshnessは中程度",
+   "format_type": "versus_compare",
+   "hook_angle": "fallen_number_one",
+   "reveal_layers": [
+    "statistics",
+    "transport",
+    "elevation"
+   ],
+   "featured_places": [
+    "北九州市",
+    "福岡市",
+    "小倉駅",
+    "博多駅"
+   ],
+   "key_question": "なぜ人口で並んでいた北九州と福岡は、半世紀で約70万人も差が開いたのか？",
+   "thumbnail_hook": "北九州は抜かれた",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 4,
+    "map_reveal": 3,
+    "relatability": 4,
+    "verifiability": 5,
+    "freshness": 3
+   }
+  },
+  {
+   "title": "なぜ海面より低い土地に79万人？ 新潟市が河口に築いた街",
+   "theme_slug": "niigata-below-sea-level-delta",
+   "region": "北陸・甲信越（新潟県）",
+   "target_place": "新潟県新潟市",
+   "core_paradox": "信濃川・阿賀野川の河口の低湿地、海面より低い土地を含む場所に、日本海側最大級の約79万人が暮らしている",
+   "hypothesis_hook": "不利な低地に見えて、河口港・北前船・河川の付け替え（松ヶ崎掘割や大河津分水）が街を成り立たせたのではないか",
+   "primary_sources_hint": "地理院標高タイル・色別標高図、迅速測図、旧版空中写真、国勢調査、新潟市史、国土交通省河川資料（大河津分水）",
+   "novelty_reason": "extreme_site_big_city。標高図と旧河道を重ねると一枚で謎が解け、map_revealが強い。北陸・甲信越は直近履歴にない地域。青森の豪雪都市と近い題材なので、freshnessは少し減点",
+   "format_type": "single_deep_dive",
+   "hook_angle": "extreme_site_big_city",
+   "reveal_layers": [
+    "elevation",
+    "hydrology",
+    "old_map",
+    "aerial_old_new"
+   ],
+   "featured_places": [
+    "新潟市",
+    "信濃川河口",
+    "阿賀野川河口",
+    "大河津分水"
+   ],
+   "key_question": "なぜ海面より低い湿地に、日本海側最大級の都市が生まれ、洪水を抑えながら続いてきたのか？",
+   "thumbnail_hook": "海面より低い79万都市",
+   "scores": {
+    "gap": 5,
+    "myth_bust": 4,
+    "map_reveal": 5,
+    "relatability": 4,
+    "verifiability": 4,
+    "freshness": 3
+   }
+  },
+  {
+   "title": "なぜ愛知と三重の県境はいびつ？ 木曽三川の流路変更で解く境界ミステリー",
+   "theme_slug": "kiso-sansen-border-mystery",
+   "region": "東海地方（愛知県・三重県・岐阜県）",
+   "target_place": "愛知県弥富市・三重県桑名市長島町・木曽岬町周辺",
+   "core_paradox": "今の木曽川の流れと県境が一致せず、川の対岸に別の県の土地が入り込んでいるように見える",
+   "hypothesis_hook": "県境は現在の川ではなく、近世の流路や旧国境を引き継いでいるのではないか",
+   "primary_sources_hint": "国土数値情報（行政区域）、迅速測図、旧版地形図、地理院標高図、桑名市史、弥富市史",
+   "novelty_reason": "unnatural_border×boundary_mystery。東海の輪中地帯で関東の利根川と違う地域。ただし直近2本が境界ミステリーで形式が重なり、因果が書かれた資料が少ないため verifiability は低め",
+   "format_type": "boundary_mystery",
+   "hook_angle": "unnatural_border",
+   "reveal_layers": [
+    "boundary",
+    "hydrology",
+    "old_map"
+   ],
+   "featured_places": [
+    "愛知県弥富市",
+    "三重県桑名市長島町",
+    "三重県木曽岬町"
+   ],
+   "key_question": "なぜ木曽三川の下流では、川筋と県境が一致しないのか？",
+   "thumbnail_hook": "県境と川がズレる",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 4,
+    "map_reveal": 5,
+    "relatability": 3,
+    "verifiability": 3,
+    "freshness": 2
+   }
+  },
+  {
+   "title": "なぜ東海道本線は箱根を避けた？ 御殿場が本線から外れた日",
+   "theme_slug": "gotemba-line-tokaido-reroute",
+   "region": "東海地方（静岡県）",
+   "target_place": "静岡県御殿場市・熱海市・三島市",
+   "core_paradox": "かつて東海道本線の主役だった御殿場経由の線路が、丹那トンネル開通（1934年）で支線になり、熱海・三島の地位が逆転した",
+   "hypothesis_hook": "勾配と補機に頼る山越えルートから、長大トンネルで直線化した決断が駅前の盛衰を分けたのではないか",
+   "primary_sources_hint": "国土数値情報（鉄道）、地理院標高図、旧版地形図、国勢調査、御殿場市史、鉄道統計",
+   "novelty_reason": "infrastructure_fork。標高断面に旧線と新線を重ねると勾配の差が一目で分かる。孤立新幹線駅とは別の「本線が外れた街」で、直近形式とも違う",
+   "format_type": "single_deep_dive",
+   "hook_angle": "infrastructure_fork",
+   "reveal_layers": [
+    "transport",
+    "elevation",
+    "old_map",
+    "statistics"
+   ],
+   "featured_places": [
+    "御殿場駅",
+    "丹那トンネル",
+    "熱海駅",
+    "三島駅"
+   ],
+   "key_question": "なぜ東海道本線は御殿場の山越えをやめ、丹那トンネルを選んだのか？",
+   "thumbnail_hook": "本線が消えた町",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 4,
+    "map_reveal": 4,
+    "relatability": 3,
+    "verifiability": 5,
+    "freshness": 4
+   }
+  },
+  {
+   "title": "なぜ田んぼや住宅地の下に湖があった？ 地図から消えた湖と潟5選",
+   "theme_slug": "vanished-lakes-five",
+   "region": "日本全国（近畿・北陸・中国・東北）",
+   "target_place": "巨椋池・河内湖・紫雲寺潟・児島湾・八郎潟の旧湖底",
+   "core_paradox": "いま農地や住宅地として使われる場所に、かつて広大な湖や潟があった",
+   "hypothesis_hook": "消えた湖は自然に消えたのではなく、干拓・排水・治水の決断で作られた土地だったのではないか",
+   "primary_sources_hint": "迅速測図、旧版地形図、新旧空中写真、地理院標高図（微地形）、各自治体史、国土交通省資料",
+   "novelty_reason": "vanished_place×multi_city_list。旧湖岸線を現在の地図に重ねると一枚で分かる。履歴の「消えた川」とは別の対象で、広域で地域も散る",
+   "format_type": "multi_city_list",
+   "hook_angle": "vanished_place",
+   "reveal_layers": [
+    "old_map",
+    "aerial_old_new",
+    "elevation"
+   ],
+   "featured_places": [
+    "巨椋池（京都府）",
+    "河内湖（大阪府）",
+    "紫雲寺潟（新潟県）",
+    "児島湾（岡山県）",
+    "八郎潟（秋田県）"
+   ],
+   "key_question": "なぜ日本各地の大きな湖や潟は消え、その跡地はどんな街や農地になったのか？",
+   "thumbnail_hook": "消えた湖5選",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 3,
+    "map_reveal": 5,
+    "relatability": 4,
+    "verifiability": 5,
+    "freshness": 4
+   }
+  }
+ ],
+ "selected_index": 1,
+ "selected_theme": {
+  "title": "なぜ海面より低い土地に79万人？ 新潟市が河口に築いた街",
+  "theme_slug": "niigata-below-sea-level-delta",
+  "region": "北陸・甲信越（新潟県）",
+  "target_place": "新潟県新潟市",
+  "core_paradox": "信濃川・阿賀野川の河口の低湿地、海面より低い土地を含む場所に、日本海側最大級の約79万人が暮らしている",
+  "key_question": "なぜ海面より低い湿地に、日本海側最大級の都市が生まれ、洪水を抑えながら続いてきたのか？",
+  "format_type": "single_deep_dive",
+  "hook_angle": "extreme_site_big_city",
+  "reveal_layers": [
+   "elevation",
+   "hydrology",
+   "old_map",
+   "aerial_old_new"
+  ],
+  "featured_places": [
+   "新潟市",
+   "信濃川河口",
+   "阿賀野川河口",
+   "大河津分水"
+  ],
+  "thumbnail_hook": "海面より低い79万都市"
+ },
+ "ranking": [
+  {
+   "index": 1,
+   "title": "なぜ海面より低い土地に79万人？ 新潟市が河口に築いた街",
+   "score": 28.6
+  },
+  {
+   "index": 4,
+   "title": "なぜ田んぼや住宅地の下に湖があった？ 地図から消えた湖と潟5選",
+   "score": 27.45
+  },
+  {
+   "index": 3,
+   "title": "なぜ東海道本線は箱根を避けた？ 御殿場が本線から外れた日",
+   "score": 27.0
+  },
+  {
+   "index": 0,
+   "title": "なぜ北九州は福岡に抜かれた？ 100万都市を分けた鉄道と港の差",
+   "score": 25.6
+  },
+  {
+   "index": 2,
+   "title": "なぜ愛知と三重の県境はいびつ？ 木曽三川の流路変更で解く境界ミステリー",
+   "score": 21.3
+  }
+ ]
+}

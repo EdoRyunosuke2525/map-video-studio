@@ -1,0 +1,4936 @@
+{
+ "featured_places": [
+  "宮城県仙台市",
+  "岩手県盛岡市",
+  "福島県郡山市",
+  "秋田県秋田市"
+ ],
+ "format_type": "single_deep_dive",
+ "map_center": {
+  "lat": 38.2682,
+  "lon": 140.8694,
+  "zoom": 7
+ },
+ "reading_overrides": [
+  {
+   "kind": "place",
+   "reading": "せんだいわんちく",
+   "surface": "仙台湾地区"
+  },
+  {
+   "kind": "place",
+   "reading": "せんだいわん",
+   "surface": "仙台湾"
+  },
+  {
+   "kind": "facility",
+   "reading": "のびるちっこう",
+   "surface": "野蒜築港"
+  },
+  {
+   "kind": "place",
+   "reading": "のびる",
+   "surface": "野蒜"
+  },
+  {
+   "kind": "person",
+   "reading": "おおくぼとしみち",
+   "surface": "大久保利通"
+  },
+  {
+   "kind": "place",
+   "reading": "なるせがわ",
+   "surface": "鳴瀬川"
+  },
+  {
+   "kind": "person",
+   "reading": "だてまさむね",
+   "surface": "伊達政宗"
+  },
+  {
+   "kind": "place",
+   "reading": "いわでやま",
+   "surface": "岩出山"
+  },
+  {
+   "kind": "place",
+   "reading": "ひろせがわ",
+   "surface": "広瀬川"
+  },
+  {
+   "kind": "place",
+   "reading": "あおばやま",
+   "surface": "青葉山"
+  },
+  {
+   "kind": "term",
+   "reading": "なわばり",
+   "surface": "縄張り"
+  },
+  {
+   "kind": "facility",
+   "reading": "おうしゅうかいどう",
+   "surface": "奥州街道"
+  },
+  {
+   "kind": "place",
+   "reading": "せんだいはん",
+   "surface": "仙台藩"
+  },
+  {
+   "kind": "term",
+   "reading": "おもてだか",
+   "surface": "表高"
+  },
+  {
+   "kind": "term",
+   "reading": "ろくじゅうにまんごく",
+   "surface": "62万石"
+  },
+  {
+   "kind": "term",
+   "reading": "にじゅうまんごく",
+   "surface": "20万石"
+  },
+  {
+   "kind": "term",
+   "reading": "にじゅうまんごせんごく",
+   "surface": "20万5000石"
+  },
+  {
+   "kind": "facility",
+   "reading": "ていざんうんが",
+   "surface": "貞山運河"
+  },
+  {
+   "kind": "place",
+   "reading": "きたかみがわ",
+   "surface": "北上川"
+  },
+  {
+   "kind": "place",
+   "reading": "きたかみぼんち",
+   "surface": "北上盆地"
+  },
+  {
+   "kind": "place",
+   "reading": "しおがま",
+   "surface": "塩竈"
+  },
+  {
+   "kind": "term",
+   "reading": "しせいしこう",
+   "surface": "市制施行"
+  },
+  {
+   "kind": "place",
+   "reading": "おううさんみゃく",
+   "surface": "奥羽山脈"
+  },
+  {
+   "kind": "facility",
+   "reading": "おううほんせん",
+   "surface": "奥羽本線"
+  },
+  {
+   "kind": "term",
+   "reading": "おううえつれっぱんどうめい",
+   "surface": "奥羽越列藩同盟"
+  },
+  {
+   "kind": "place",
+   "reading": "となんむら",
+   "surface": "都南村"
+  },
+  {
+   "kind": "place",
+   "reading": "たまやまむら",
+   "surface": "玉山村"
+  },
+  {
+   "kind": "facility",
+   "reading": "だいにこうとうちゅうがっこう",
+   "surface": "第二高等中学校"
+  },
+  {
+   "kind": "facility",
+   "reading": "せんだいちんだい",
+   "surface": "仙台鎮台"
+  },
+  {
+   "kind": "place",
+   "reading": "にのまる",
+   "surface": "二の丸"
+  },
+  {
+   "kind": "facility",
+   "reading": "せんだいこうそいん",
+   "surface": "仙台控訴院"
+  },
+  {
+   "kind": "place",
+   "reading": "ばしょうのつじ",
+   "surface": "芭蕉の辻"
+  },
+  {
+   "kind": "person",
+   "reading": "おかざきえいまつ",
+   "surface": "岡崎栄松"
+  },
+  {
+   "kind": "person",
+   "reading": "たかはしじんや",
+   "surface": "高橋甚也"
+  },
+  {
+   "kind": "place",
+   "reading": "あおばどおり",
+   "surface": "青葉通"
+  },
+  {
+   "kind": "place",
+   "reading": "ひがしにばんちょうどおり",
+   "surface": "東二番丁通"
+  },
+  {
+   "kind": "place",
+   "reading": "ひろせどおり",
+   "surface": "広瀬通"
+  },
+  {
+   "kind": "place",
+   "reading": "じょうぜんじどおり",
+   "surface": "定禅寺通"
+  },
+  {
+   "kind": "term",
+   "reading": "ほりこみしきこうわん",
+   "surface": "掘込式港湾"
+  },
+  {
+   "kind": "term",
+   "reading": "ほりこみこう",
+   "surface": "掘込港"
+  },
+  {
+   "kind": "term",
+   "reading": "とおあさ",
+   "surface": "遠浅"
+  },
+  {
+   "kind": "term",
+   "reading": "かじゅちめんせき",
+   "surface": "可住地面積"
+  },
+  {
+   "kind": "term",
+   "reading": "かじゅち",
+   "surface": "可住地"
+  },
+  {
+   "kind": "term",
+   "reading": "じんこうしゅうちゅうちく",
+   "surface": "人口集中地区"
+  },
+  {
+   "kind": "term",
+   "reading": "ねんさいしんせきせつ",
+   "surface": "年最深積雪"
+  },
+  {
+   "kind": "term",
+   "reading": "えいぎょうキロ",
+   "surface": "営業キロ"
+  },
+  {
+   "kind": "term",
+   "reading": "おろしうりぎょう",
+   "surface": "卸売業"
+  },
+  {
+   "kind": "term",
+   "reading": "せいれいしていとし",
+   "surface": "政令指定都市"
+  },
+  {
+   "kind": "place",
+   "reading": "せんだいだいとしけん",
+   "surface": "仙台大都市圏"
+  },
+  {
+   "kind": "term",
+   "reading": "しんさんぎょうとし",
+   "surface": "新産業都市"
+  }
+ ],
+ "scenes": [
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "平地の広さでは説明できない東北の一極集中",
+   "chapter_title": "導入",
+   "highlight_tokens": [
+    "350キロ",
+    "109万6704人",
+    "3倍以上",
+    "郡山市"
+   ],
+   "narration": "東京駅から北へ、およそ350キロ。宮城県仙台市の人口は109万6704人で、東北第2位の郡山市や秋田市、盛岡市の3倍以上にのぼります。ところが、人が住める平地の広さを比べると、仙台市と郡山市はほぼ同じなんです。なぜ仙台だけが、100万人を超えて突出したのでしょうか。",
+   "scene_id": "s01",
+   "story_beat": "cold_open",
+   "visual_spec": {
+    "callout_label": "仙台市人口（2020年）",
+    "callout_value": "109.7万人",
+    "headline": "平地同面積で仙台だけ109万人",
+    "highlight_region_name": "仙台市",
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 18,
+     "bearing_start": -22,
+     "camera_motion": "fly_in",
+     "lat": 38.2682,
+     "lon": 140.8694,
+     "pitch": 52,
+     "zoom": 7
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 38.2682,
+      "lon": 140.8694,
+      "name": "仙台市"
+     },
+     {
+      "kind": "city",
+      "lat": 37.4005,
+      "lon": 140.3597,
+      "name": "郡山市"
+     },
+     {
+      "kind": "city",
+      "lat": 39.72,
+      "lon": 140.1026,
+      "name": "秋田市"
+     },
+     {
+      "kind": "city",
+      "lat": 39.702,
+      "lon": 141.1545,
+      "name": "盛岡市"
+     }
+    ],
+    "source_citation": "総務省統計局「令和2年国勢調査」・国土地理院",
+    "source_ids": [
+     0,
+     1,
+     2
+    ],
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計・従業地通学地集計および国勢調査時系列データ",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "令和2年国勢調査 仙台市の人口確定値および人口集中地区（DID）統計",
+      "publisher_or_institution": "仙台市",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.city.sendai.jp/chosha/shise/toke/jinko/kokuse/index.html"
+     },
+     {
+      "title": "地理院地図（電子国土Web・標高タイル・陰影起伏図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "visual_type": "earth_3d",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "東京駅から北へ、およそ350キロ。",
+    "宮城県仙台市の人口は109万6704人で、",
+    "東北第2位の郡山市や秋田市、",
+    "盛岡市の3倍以上にのぼります。",
+    "ところが、人が住める平地の広さを比べると、",
+    "仙台市と郡山市はほぼ同じなんです。",
+    "なぜ仙台だけが、",
+    "100万人を超えて突出したのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "highlight_tokens": [
+    "4つの選択",
+    "国勢調査",
+    "可住地面積",
+    "経済センサス"
+   ],
+   "narration": "鍵を握るのは、自然条件のうえに積み重なった4つの選択です。まずは国勢調査の人口と可住地面積、気候の平年値、鉄道の営業キロ、そして経済センサスを共通の物差しにして、仙台と郡山・盛岡・秋田の4都市を同じ地図の上で比べていきます。",
+   "scene_id": "s02",
+   "story_beat": "yardstick",
+   "visual_spec": {
+    "headline": "4つの物差しで4都市を比較",
+    "map_style": "night_lights",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 38.85,
+     "lon": 140.7,
+     "pitch": 0,
+     "zoom": 7
+    },
+    "night_lights": {
+     "comparison_stats": [
+      {
+       "accent_color": "amber",
+       "highlight": true,
+       "label": "仙台市（2020年）",
+       "side": "right",
+       "subtext": "東北唯一の政令指定都市",
+       "value": "1,096,704人"
+      },
+      {
+       "accent_color": "cyan",
+       "highlight": false,
+       "label": "東北主要3市平均",
+       "side": "right",
+       "subtext": "郡山・秋田・盛岡は30万人前後",
+       "value": "約30.8万人"
+      }
+     ],
+     "definition_note": "物差し：令和2年国勢調査・可住地面積・気象平年値・営業キロ・経済センサス",
+     "dim_non_highlighted": true,
+     "eyebrow": "TOHOKU URBAN SCALE",
+     "featured_cities": [
+      {
+       "highlight": true,
+       "lat": 38.2682,
+       "lon": 140.8694,
+       "name": "仙台市",
+       "note": "東北の約4分の1を占める大都市圏の中心",
+       "population_label": "109万6,704人",
+       "reveal_order": 0,
+       "side": "right"
+      },
+      {
+       "highlight": false,
+       "lat": 37.4005,
+       "lon": 140.3597,
+       "name": "郡山市",
+       "population_label": "32万7,692人",
+       "reveal_order": 1,
+       "side": "left"
+      },
+      {
+       "highlight": false,
+       "lat": 39.72,
+       "lon": 140.1026,
+       "name": "秋田市",
+       "population_label": "30万7,672人",
+       "reveal_order": 2,
+       "side": "left"
+      },
+      {
+       "highlight": false,
+       "lat": 39.702,
+       "lon": 141.1545,
+       "name": "盛岡市",
+       "population_label": "28万9,731人",
+       "reveal_order": 3,
+       "side": "right"
+      }
+     ],
+     "highlight_prefectures": [
+      "宮城県",
+      "福島県",
+      "岩手県",
+      "秋田県",
+      "山形県",
+      "青森県"
+     ],
+     "highlight_region_label": "東北6県・主要都市の人口集中",
+     "use_viirs_backdrop": true
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査」・NASA VIIRS",
+    "source_ids": [
+     0,
+     1,
+     3,
+     6,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計・従業地通学地集計および国勢調査時系列データ",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "令和2年国勢調査 仙台市の人口確定値および人口集中地区（DID）統計",
+      "publisher_or_institution": "仙台市",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.city.sendai.jp/chosha/shise/toke/jinko/kokuse/index.html"
+     },
+     {
+      "title": "過去の気象データ検索・平年値（1991-2020年）",
+      "publisher_or_institution": "気象庁",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.data.jma.go.jp/stats/etrn/index.php"
+     },
+     {
+      "title": "各駅の乗車人員（2019年度）および東北新幹線・東北本線路線データ",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/passenger/"
+     },
+     {
+      "title": "経済センサス-活動調査（卸売業・事業所統計）および地域経済分析資料",
+      "publisher_or_institution": "総務省・経済産業省",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "visual_type": "map_night_lights",
+   "show_chapter_card": false,
+   "chapter_subtitle": "平地の広さでは説明できない東北の一極集中",
+   "subtitle_lines": [
+    "鍵を握るのは、",
+    "自然条件のうえに積み重なった4つの選択です。",
+    "まずは国勢調査の人口と可住地面積、",
+    "気候の平年値、鉄道の営業キロ、",
+    "そして経済センサスを共通の物差しにして、",
+    "仙台と郡山・盛岡・秋田の4都市を",
+    "同じ地図の上で比べていきます。"
+   ]
+  },
+  {
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "highlight_tokens": [
+    "3つ",
+    "郡山",
+    "351.8キロ",
+    "支店経済"
+   ],
+   "narration": "たどる手がかりは3つあります。なぜ同じ広さの平地を持つ郡山ではなく、仙台に3倍の密度で人が集まったのか。なぜ明治の国家は、敗戦藩だった仙台を東北の司令塔に選んだのか。そして、351.8キロの距離と戦後の大通りがどう支店経済を生んだのかを見ていきましょう。",
+   "scene_id": "s03",
+   "story_beat": "clue",
+   "visual_spec": {
+    "callout_label": "仙台と他3市の集積規模",
+    "callout_value": "3倍以上の差",
+    "headline": "仙台突出を読み解く3つの問い",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 38.55,
+     "lon": 140.65,
+     "pitch": 0,
+     "zoom": 7
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 38.2682,
+      "lon": 140.8694,
+      "name": "仙台市"
+     },
+     {
+      "kind": "city",
+      "lat": 37.4005,
+      "lon": 140.3597,
+      "name": "郡山市"
+     },
+     {
+      "kind": "city",
+      "lat": 39.72,
+      "lon": 140.1026,
+      "name": "秋田市"
+     },
+     {
+      "kind": "city",
+      "lat": 39.702,
+      "lon": 141.1545,
+      "name": "盛岡市"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "rail",
+      "label": "東北新幹線・都市軸",
+      "mode_label": "新幹線軸",
+      "waypoints": [
+       {
+        "lat": 37.4005,
+        "lon": 140.3597
+       },
+       {
+        "lat": 38.2682,
+        "lon": 140.8694
+       },
+       {
+        "lat": 39.702,
+        "lon": 141.1545
+       }
+      ]
+     }
+    ],
+    "source_citation": "総務省統計局「令和2年国勢調査」・JR東日本",
+    "source_ids": [
+     0,
+     2,
+     6
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計・従業地通学地集計および国勢調査時系列データ",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "地理院地図（電子国土Web・標高タイル・陰影起伏図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "各駅の乗車人員（2019年度）および東北新幹線・東北本線路線データ",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/passenger/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）"
+   },
+   "visual_type": "map_route",
+   "show_chapter_card": false,
+   "chapter_subtitle": "平地の広さでは説明できない東北の一極集中",
+   "subtitle_lines": [
+    "たどる手がかりは3つあります。",
+    "なぜ同じ広さの平地を持つ郡山ではなく、",
+    "仙台に3倍の密度で人が集まったのか。",
+    "なぜ明治の国家は、",
+    "敗戦藩だった仙台を東北の司令塔に選んだのか。",
+    "そして、351.8キロの距離と戦後の大通りが",
+    "どう支店経済を生んだのかを見ていきましょう。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "自然条件だけで説明しきれない人口密度3倍の壁",
+   "chapter_title": "なぜ平地の広さでは決まらなかったのか",
+   "highlight_tokens": [
+    "仙台平野",
+    "17センチ",
+    "1915時間"
+   ],
+   "narration": "仙台は雪の少ない太平洋側にあり、広い仙台平野を抱えているから大都市になった。そう考えれば、とても自然に見えます。実際、気象庁の平年値では、仙台の年最深積雪は17センチ、年間日照時間はおよそ1915時間と、冬でも晴れの日が多い環境です。",
+   "scene_id": "s04",
+   "story_beat": "misconception",
+   "visual_spec": {
+    "callout_label": "仙台の年最深積雪平年値",
+    "callout_value": "積雪 17cm",
+    "headline": "仙台は少雪で日照が多い太平洋側",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "仙台市",
+       "name": "宮城県仙台市",
+       "prefecture": "宮城県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ]
+    },
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 38.2682,
+     "lon": 140.8694,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 38.2682,
+      "lon": 140.8694,
+      "name": "仙台市"
+     }
+    ],
+    "source_citation": "気象庁「過去の気象データ・平年値（1991-2020年）」",
+    "source_ids": [
+     2,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web・標高タイル・陰影起伏図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "過去の気象データ検索・平年値（1991-2020年）",
+      "publisher_or_institution": "気象庁",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.data.jma.go.jp/stats/etrn/index.php"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_elevation",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "仙台は雪の少ない太平洋側にあり、",
+    "広い仙台平野を抱えているから大都市になった。",
+    "そう考えれば、とても自然に見えます。",
+    "実際、気象庁の平年値では、",
+    "仙台の年最深積雪は17センチ、",
+    "年間日照時間はおよそ1915時間と、",
+    "冬でも晴れの日が多い環境です。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "なぜ平地の広さでは決まらなかったのか",
+   "highlight_tokens": [
+    "可住地面積",
+    "346.81平方キロメートル",
+    "334平方キロメートル",
+    "3倍"
+   ],
+   "narration": "ところが、統計を開くとその前提が崩れます。人が住める平地の広さである可住地面積を比べると、仙台市のおよそ346.81平方キロメートルに対して、郡山市もおよそ334平方キロメートルとほぼ同規模です。それなのに、可住地の人口密度は仙台が3倍を超えています。",
+   "scene_id": "s05",
+   "story_beat": "twist",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "yellow",
+       "label": "密度3倍超の壁",
+       "text": "可住地面積はほぼ同規模"
+      }
+     ],
+     "chart_type": "horizontal_bar",
+     "footnote": "※総務省統計局「令和2年国勢調査」「社会・人口統計体系」より作成",
+     "items": [
+      {
+       "highlight": true,
+       "label": "仙台市",
+       "note": "可住地 346.81㎢ / 109.7万人",
+       "value": 3208.7
+      },
+      {
+       "highlight": false,
+       "label": "秋田市",
+       "note": "可住地 291.94㎢ / 30.8万人",
+       "value": 1058.5
+      },
+      {
+       "highlight": false,
+       "label": "郡山市",
+       "note": "可住地 約334㎢ / 32.8万人",
+       "value": 971.4
+      }
+     ],
+     "subtitle": "可住地人口密度（2020年）",
+     "title": "4都市の可住地面積と人口密度",
+     "unit": "人/㎢",
+     "x_axis_label": "可住地人口密度（人/㎢）",
+     "y_axis_label": "比較都市"
+    },
+    "headline": "可住地は郡山と同等で密度は3倍",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 37.85,
+     "lon": 140.6,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査」・仙台市統計情報",
+    "source_ids": [
+     0,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計・従業地通学地集計および国勢調査時系列データ",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "令和2年国勢調査 仙台市の人口確定値および人口集中地区（DID）統計",
+      "publisher_or_institution": "仙台市",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.city.sendai.jp/chosha/shise/toke/jinko/kokuse/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "自然条件だけで説明しきれない人口密度3倍の壁",
+   "subtitle_lines": [
+    "ところが、統計を開くとその前提が崩れます。",
+    "人が住める平地の広さである可住地面積を比べると、",
+    "仙台市のおよそ346.81平方キロメートルに対して、",
+    "郡山市もおよそ334平方キロメートルと",
+    "ほぼ同規模です。",
+    "それなのに、",
+    "可住地の人口密度は仙台が3倍を超えています。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "なぜ平地の広さでは決まらなかったのか",
+   "highlight_tokens": [
+    "人口集中地区",
+    "149.18平方キロメートル",
+    "約150平方キロメートル"
+   ],
+   "narration": "さらに市街地の広がりにも決定的な差があります。総務省の人口集中地区の面積は、仙台市が149.18平方キロメートル。これは郡山市、秋田市、盛岡市の3つの市街地をすべて足し合わせた約150平方キロメートルに匹敵します。なぜ、これほど街の器が違うのでしょうか。",
+   "scene_id": "s06",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "headline": "市街地は他3市の合計に匹敵",
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 38.258,
+     "lon": 140.915,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 38.2525,
+      "lon": 140.8562,
+      "name": "仙台城跡"
+     },
+     {
+      "kind": "city",
+      "lat": 38.2682,
+      "lon": 140.8694,
+      "name": "仙台市中心部"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "road",
+      "label": "青葉山〜広瀬川段丘〜仙台湾断面",
+      "mode_label": "地形断面測線",
+      "waypoints": [
+       {
+        "lat": 38.2535,
+        "lon": 140.835
+       },
+       {
+        "lat": 38.2595,
+        "lon": 140.875
+       },
+       {
+        "lat": 38.257,
+        "lon": 140.935
+       },
+       {
+        "lat": 38.254,
+        "lon": 141.015
+       }
+      ]
+     }
+    ],
+    "source_citation": "総務省統計局「令和2年国勢調査」・国土地理院標高タイル",
+    "source_ids": [
+     0,
+     1,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計・従業地通学地集計および国勢調査時系列データ",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "令和2年国勢調査 仙台市の人口確定値および人口集中地区（DID）統計",
+      "publisher_or_institution": "仙台市",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.city.sendai.jp/chosha/shise/toke/jinko/kokuse/index.html"
+     },
+     {
+      "title": "地理院地図（電子国土Web・標高タイル・陰影起伏図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "visual_type": "terrain_profile",
+   "show_chapter_card": false,
+   "chapter_subtitle": "自然条件だけで説明しきれない人口密度3倍の壁",
+   "subtitle_lines": [
+    "さらに市街地の広がりにも決定的な差があります。",
+    "総務省の人口集中地区の面積は、",
+    "仙台市が149.18平方キロメートル。",
+    "これは郡山市、秋田市、盛岡市の3つの市街地を",
+    "すべて足し合わせた約150平方キロメートルに",
+    "匹敵します。",
+    "なぜ、これほど街の器が違うのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "なぜ平地の広さでは決まらなかったのか",
+   "highlight_tokens": [
+    "41センチ",
+    "36センチ",
+    "200時間"
+   ],
+   "narration": "もちろん気候の差も無関係ではありません。秋田市の年最深積雪は約41センチ、盛岡市は約36センチで、年間日照時間も仙台よりおよそ200時間短くなります。ただ、同じ太平洋側に近い郡山と仙台の3倍もの人口差は、冬の晴れ間だけでは説明しきれません。",
+   "scene_id": "s07",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "冬季気象だけでは3倍差を説明不可",
+    "image_caption": "仙台市：積雪17cm・年間日照1,915時間",
+    "image_query": "仙台市 駅前 青葉区 街並み",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 38.98,
+     "lon": 140.48,
+     "pitch": 0,
+     "zoom": 7
+    },
+    "media_kind": "photo",
+    "secondary_image_caption": "秋田市：積雪41cm・盛岡市：積雪36cm",
+    "secondary_image_query": "秋田市 市街地 冬 風景",
+    "source_citation": "気象庁「過去の気象データ・平年値（1991-2020年）」",
+    "source_ids": [
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "過去の気象データ検索・平年値（1991-2020年）",
+      "publisher_or_institution": "気象庁",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.data.jma.go.jp/stats/etrn/index.php"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "comparison_split",
+   "show_chapter_card": false,
+   "chapter_subtitle": "自然条件だけで説明しきれない人口密度3倍の壁",
+   "subtitle_lines": [
+    "もちろん気候の差も無関係ではありません。",
+    "秋田市の年最深積雪は約41センチ、",
+    "盛岡市は約36センチで、",
+    "年間日照時間も仙台よりおよそ200時間短くなります。",
+    "ただ、",
+    "同じ太平洋側に近い郡山と仙台の3倍もの人口差は、",
+    "冬の晴れ間だけでは説明しきれません。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "なぜ平地の広さでは決まらなかったのか",
+   "highlight_tokens": [
+    "遠浅の砂浜",
+    "1878年",
+    "大久保利通",
+    "野蒜築港"
+   ],
+   "narration": "実は仙台には、大都市にとって大きな弱点がありました。海側が遠浅の砂浜で、天然の良港に乏しかったのです。1878年、内務卿の大久保利通とオランダ人技師ファン・ドールンが鳴瀬川河口で野蒜築港に挑みますが、台風被害で廃港に追い込まれました。海にも優位はないなら、最初の差はいつ生まれたのでしょうか。",
+   "scene_id": "s08",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "天然の良港を欠いた仙台湾の砂浜",
+    "map_overlay": {
+     "eyebrow": "SENDAI BAY COASTLINE",
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "仙台市沿岸部",
+       "name": "宮城県仙台市",
+       "prefecture": "宮城県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ],
+     "show_coastline_highlight": true
+    },
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 38.27,
+     "lon": 141.06,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 38.3789,
+      "lon": 141.1753,
+      "name": "野蒜築港跡"
+     },
+     {
+      "kind": "port",
+      "lat": 38.3168,
+      "lon": 141.0294,
+      "name": "塩竈港"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "coastline",
+      "label": "仙台湾の遠浅砂浜海岸線",
+      "mode_label": "海岸線",
+      "waypoints": [
+       {
+        "lat": 38.176,
+        "lon": 140.962
+       },
+       {
+        "lat": 38.2155,
+        "lon": 140.9905
+       },
+       {
+        "lat": 38.2485,
+        "lon": 141.0125
+       },
+       {
+        "lat": 38.268,
+        "lon": 141.0285
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院・国土交通省東北地方整備局資料",
+    "source_ids": [
+     2,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web・標高タイル・陰影起伏図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "仙台市史・仙台市戦災復興誌（デジタルアーカイブ・郷土資料）",
+      "publisher_or_institution": "仙台市史編さん委員会（国立国会図書館デジタルコレクション所蔵）",
+      "year": "1950-2000",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_coastline_glow",
+   "show_chapter_card": false,
+   "chapter_subtitle": "自然条件だけで説明しきれない人口密度3倍の壁",
+   "subtitle_lines": [
+    "実は仙台には、大都市にとって大きな弱点がありました。",
+    "海側が遠浅の砂浜で、天然の良港に乏しかったのです。",
+    "1878年、",
+    "内務卿の大久保利通とオランダ人技師ファン・ドールンが",
+    "鳴瀬川河口で野蒜築港に挑みますが、",
+    "台風被害で廃港に追い込まれました。",
+    "海にも優位はないなら、",
+    "最初の差はいつ生まれたのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "青葉山の城下町が生んだ全国8位の都市基盤",
+   "chapter_title": "伊達62万石のスタートライン",
+   "highlight_tokens": [
+    "1600年",
+    "伊達政宗",
+    "青葉山",
+    "1601年"
+   ],
+   "narration": "時計の針を江戸時代の始まりまで巻き戻します。1600年の関ヶ原の戦いのあと、伊達政宗は岩出山から広瀬川を見下ろす青葉山へ居城を移しました。翌1601年に仙台城の築城と城下町の縄張りを始め、奥州街道と河岸段丘を組み合わせた都市の骨格を築きます。",
+   "scene_id": "s09",
+   "story_beat": "episode",
+   "visual_spec": {
+    "callout_label": "仙台城と城下町の縄張り",
+    "callout_value": "1601年",
+    "headline": "1601年・青葉山への城下町建設",
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 38.45,
+     "lon": 140.865,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 38.6558,
+      "lon": 140.8628,
+      "name": "岩出山城跡"
+     },
+     {
+      "kind": "castle",
+      "lat": 38.2525,
+      "lon": 140.8562,
+      "name": "仙台城跡"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "road",
+      "label": "岩出山から青葉山への移転と奥州街道軸",
+      "mode_label": "城下町移転軸",
+      "waypoints": [
+       {
+        "lat": 38.6558,
+        "lon": 140.8628
+       },
+       {
+        "lat": 38.45,
+        "lon": 140.87
+       },
+       {
+        "lat": 38.2682,
+        "lon": 140.8694
+       },
+       {
+        "lat": 38.2525,
+        "lon": 140.8562
+       }
+      ]
+     }
+    ],
+    "source_citation": "『仙台市史』・国土地理院陰影起伏図",
+    "source_ids": [
+     2,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web・標高タイル・陰影起伏図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "仙台市史・仙台市戦災復興誌（デジタルアーカイブ・郷土資料）",
+      "publisher_or_institution": "仙台市史編さん委員会（国立国会図書館デジタルコレクション所蔵）",
+      "year": "1950-2000",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "visual_type": "map_elevation",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "時計の針を江戸時代の始まりまで巻き戻します。",
+    "1600年の関ヶ原の戦いのあと、",
+    "伊達政宗は岩出山から広瀬川を",
+    "見下ろす青葉山へ居城を移しました。",
+    "翌1601年に仙台城の築城と城下町の縄張りを始め、",
+    "奥州街道と河岸段丘を",
+    "組み合わせた都市の骨格を築きます。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "伊達62万石のスタートライン",
+   "highlight_tokens": [
+    "表高",
+    "62万石",
+    "20万石",
+    "貞山運河"
+   ],
+   "narration": "仙台藩の公式な石高である表高は62万石でした。盛岡藩は20万石、秋田藩は20万5000石ですから、経済規模はすでに約3倍の開きがありました。さらに仙台藩は貞山運河などの水運網を整え、北上川から阿武隈川までの米と物資を城下圏と塩竈方面へ結んだのです。",
+   "scene_id": "s10",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "表高62万石と貞山運河の経済圏",
+    "map_overlay": {
+     "eyebrow": "EDO CANAL & RIVERS",
+     "info_cards": [
+      {
+       "accent_color": "yellow",
+       "side": "right",
+       "stat_value": "62万石",
+       "subtext": "盛岡20万石・秋田20.5万石の約3倍",
+       "title": "仙台藩 表高"
+      },
+      {
+       "accent_color": "cyan",
+       "side": "right",
+       "stat_value": "水運の動脈",
+       "subtext": "河川水系と塩竈方面を連絡",
+       "title": "貞山運河網"
+      }
+     ]
+    },
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 38.23,
+     "lon": 140.95,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 38.2525,
+      "lon": 140.8562,
+      "name": "仙台城跡"
+     },
+     {
+      "kind": "port",
+      "lat": 38.3168,
+      "lon": 141.0294,
+      "name": "塩竈港"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "river",
+      "label": "広瀬川・名取川水系",
+      "mode_label": "河川",
+      "osm_query_name": "広瀬川",
+      "waypoints": [
+       {
+        "lat": 38.262,
+        "lon": 140.83
+       },
+       {
+        "lat": 38.2525,
+        "lon": 140.862
+       },
+       {
+        "lat": 38.22,
+        "lon": 140.91
+       },
+       {
+        "lat": 38.176,
+        "lon": 140.96
+       }
+      ]
+     },
+     {
+      "highlight_band": true,
+      "kind": "diversion",
+      "label": "貞山運河",
+      "mode_label": "江戸期の運河",
+      "waypoints": [
+       {
+        "lat": 38.174,
+        "lon": 140.952
+       },
+       {
+        "lat": 38.235,
+        "lon": 140.996
+       },
+       {
+        "lat": 38.295,
+        "lon": 141.032
+       }
+      ]
+     }
+    ],
+    "source_citation": "『仙台市史』・国土地理院水系データ",
+    "source_ids": [
+     2,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web・標高タイル・陰影起伏図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "仙台市史・仙台市戦災復興誌（デジタルアーカイブ・郷土資料）",
+      "publisher_or_institution": "仙台市史編さん委員会（国立国会図書館デジタルコレクション所蔵）",
+      "year": "1950-2000",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "visual_type": "map_hydrology",
+   "show_chapter_card": false,
+   "chapter_subtitle": "青葉山の城下町が生んだ全国8位の都市基盤",
+   "subtitle_lines": [
+    "仙台藩の公式な石高である表高は62万石でした。",
+    "盛岡藩は20万石、秋田藩は20万5000石ですから、",
+    "経済規模はすでに約3倍の開きがありました。",
+    "さらに仙台藩は貞山運河などの水運網を整え、",
+    "北上川から阿武隈川までの米と物資を",
+    "城下圏と塩竈方面へ結んだのです。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "伊達62万石のスタートライン",
+   "highlight_tokens": [
+    "1889年",
+    "9万231人",
+    "全国第8位",
+    "約3倍の差"
+   ],
+   "narration": "その近世の厚みは、近代統計の出発点にはっきり表れています。1889年の市制施行前後、仙台の人口は約9万231人で全国第8位でした。同じ時期に盛岡市は約3万1153人、秋田市は約2万9568人、郡山町は約1万4000人です。明治の初めから、すでに約3倍の差がついていたのです。",
+   "scene_id": "s11",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "1889年時点ですでについた全国8位の差",
+    "literature_card": {
+     "author_or_institution": "仙台市史編さん委員会・内閣統計局",
+     "citation_text": "『仙台市史』・内閣統計局「大正9年国勢調査」",
+     "commentary_focus": "市制施行時にすでに存在した3倍の人口差",
+     "display_style": "highlight_strip",
+     "excerpt_quote": "1889年の市制施行前後、仙台市の人口は約90,231人で全国第8位に達し、盛岡・秋田の約3万人台や郡山町の約1.4万人を大きく上回っていた。",
+     "highlight_phrases": [
+      "90,231人",
+      "全国第8位",
+      "約3万人台"
+     ],
+     "key_points": [
+      "1889年時点で盛岡・秋田の約3倍の人口規模",
+      "1920年第1回国勢調査では118,984人に到達"
+     ],
+     "publication_year": "1889-1920",
+     "source_category": "local_history",
+     "source_title": "仙台市史・明治期都市人口統計"
+    },
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 38.2682,
+     "lon": 140.8694,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "『仙台市史』・明治期都市人口統計",
+    "source_ids": [
+     0,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計・従業地通学地集計および国勢調査時系列データ",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "仙台市史・仙台市戦災復興誌（デジタルアーカイブ・郷土資料）",
+      "publisher_or_institution": "仙台市史編さん委員会（国立国会図書館デジタルコレクション所蔵）",
+      "year": "1950-2000",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "show_chapter_card": false,
+   "chapter_subtitle": "青葉山の城下町が生んだ全国8位の都市基盤",
+   "subtitle_lines": [
+    "その近世の厚みは、",
+    "近代統計の出発点にはっきり表れています。",
+    "1889年の市制施行前後、",
+    "仙台の人口は約9万231人で全国第8位でした。",
+    "同じ時期に盛岡市は約3万1153人、",
+    "秋田市は約2万9568人、",
+    "郡山町は約1万4000人です。",
+    "明治の初めから、すでに約3倍の差がついていたのです。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "伊達62万石のスタートライン",
+   "highlight_tokens": [
+    "1920年",
+    "11万8984人",
+    "立ち止まって考えてみてください",
+    "郡山"
+   ],
+   "narration": "1920年の第1回国勢調査でも仙台市は11万8984人に達し、盛岡市の約3.6倍の規模を保っていました。ここで一度、立ち止まって考えてみてください。東京にずっと近く、水と鉄道を先に手に入れた郡山や、同じく県庁所在地だった盛岡と秋田は、なぜ追い抜けなかったのでしょうか。",
+   "scene_id": "s12",
+   "story_beat": "rehook",
+   "visual_spec": {
+    "document_meta": {
+     "document_type": "old_map",
+     "publisher": "仙台市史編さん委員会（国立国会図書館デジタルコレクション）",
+     "title": "仙台城下町図・明治期市制施行記録",
+     "year": "江戸〜明治期"
+    },
+    "headline": "東京に近い郡山はなぜ追い抜けぬ",
+    "image_caption": "江戸の町割りを引き継いだ明治期の仙台市街",
+    "image_query": "仙台城下絵図 仙台市博物館 古地図",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 38.2601,
+     "lon": 140.8824,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "media_kind": "archive",
+    "source_citation": "国立国会図書館デジタルコレクション・内閣統計局「大正9年国勢調査」",
+    "source_ids": [
+     0,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計・従業地通学地集計および国勢調査時系列データ",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "仙台市史・仙台市戦災復興誌（デジタルアーカイブ・郷土資料）",
+      "publisher_or_institution": "仙台市史編さん委員会（国立国会図書館デジタルコレクション所蔵）",
+      "year": "1950-2000",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "visual_type": "document_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "青葉山の城下町が生んだ全国8位の都市基盤",
+   "subtitle_lines": [
+    "1920年の第1回国勢調査でも",
+    "仙台市は11万8984人に達し、",
+    "盛岡市の約3.6倍の規模を保っていました。",
+    "ここで一度、立ち止まって考えてみてください。",
+    "東京にずっと近く、水と鉄道を先に手に入れた郡山や、",
+    "同じく県庁所在地だった盛岡と秋田は、",
+    "なぜ追い抜けなかったのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "北東北の拠点、日本海の港、内陸の鉄道十字路それぞれの限界",
+   "chapter_title": "なぜ盛岡・秋田・郡山は止まったのか",
+   "highlight_tokens": [
+    "20万石級",
+    "県庁所在地",
+    "226.7キロ"
+   ],
+   "narration": "仙台だけの理由を決める前に、他3都市の条件を確かめます。盛岡と秋田は20万石級の城下町で、明治以降は県庁所在地でした。そして郡山は、東京駅から営業キロ226.7キロと仙台より125キロも東京に近く、内陸の交通の十字路に位置していました。",
+   "scene_id": "s13",
+   "story_beat": "counter_argument",
+   "visual_spec": {
+    "callout_label": "郡山・秋田・盛岡の現在人口",
+    "callout_value": "約30万人",
+    "headline": "県庁と鉄道を持つ3都市の出発点",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 38.55,
+     "lon": 140.55,
+     "pitch": 0,
+     "zoom": 7
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 37.4005,
+      "lon": 140.3597,
+      "name": "郡山市"
+     },
+     {
+      "kind": "city",
+      "lat": 39.72,
+      "lon": 140.1026,
+      "name": "秋田市"
+     },
+     {
+      "kind": "city",
+      "lat": 39.702,
+      "lon": 141.1545,
+      "name": "盛岡市"
+     },
+     {
+      "kind": "city",
+      "lat": 38.2682,
+      "lon": 140.8694,
+      "name": "仙台市"
+     }
+    ],
+    "source_citation": "総務省統計局「令和2年国勢調査」・JR東日本",
+    "source_ids": [
+     0,
+     2,
+     6
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計・従業地通学地集計および国勢調査時系列データ",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "地理院地図（電子国土Web・標高タイル・陰影起伏図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "各駅の乗車人員（2019年度）および東北新幹線・東北本線路線データ",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/passenger/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "visual_type": "map_standard",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "仙台だけの理由を決める前に、",
+    "他3都市の条件を確かめます。",
+    "盛岡と秋田は20万石級の城下町で、",
+    "明治以降は県庁所在地でした。",
+    "そして郡山は、東京駅から営業キロ226.7キロと",
+    "仙台より125キロも東京に近く、",
+    "内陸の交通の十字路に位置していました。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "なぜ盛岡・秋田・郡山は止まったのか",
+   "highlight_tokens": [
+    "安積疏水",
+    "猪苗代湖",
+    "1887年7月16日",
+    "1965年5月"
+   ],
+   "narration": "特に郡山の追い上げは強烈でした。1882年完成の安積疏水は猪苗代湖から奥羽山脈を貫いて水を運び、農業と水力発電の土台を作ります。さらに仙台駅より5か月早い1887年7月16日に郡山駅が開業し、1965年5月の大規模合併で20万人規模へ急成長しました。",
+   "scene_id": "s14",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "安積疏水と東北本線が育てた郡山",
+    "map_overlay": {
+     "eyebrow": "ASAKA CANAL & KORIYAMA",
+     "info_cards": [
+      {
+       "accent_color": "orange",
+       "side": "left",
+       "stat_value": "1882年",
+       "subtext": "猪苗代湖から安積原野へ通水",
+       "title": "安積疏水完成"
+      },
+      {
+       "accent_color": "cyan",
+       "side": "right",
+       "stat_value": "1887年7月",
+       "subtext": "仙台駅より5か月早い開業",
+       "title": "JR郡山駅開業"
+      }
+     ]
+    },
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 37.45,
+     "lon": 140.23,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 37.4005,
+      "lon": 140.3597,
+      "name": "郡山市"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "river",
+      "label": "阿武隈川",
+      "mode_label": "一級河川",
+      "osm_query_name": "阿武隈川",
+      "waypoints": [
+       {
+        "lat": 37.28,
+        "lon": 140.35
+       },
+       {
+        "lat": 37.4005,
+        "lon": 140.38
+       },
+       {
+        "lat": 37.55,
+        "lon": 140.42
+       }
+      ]
+     },
+     {
+      "highlight_band": true,
+      "kind": "diversion",
+      "label": "安積疏水",
+      "mode_label": "人工水路",
+      "waypoints": [
+       {
+        "lat": 37.534,
+        "lon": 140.118
+       },
+       {
+        "lat": 37.485,
+        "lon": 140.22
+       },
+       {
+        "lat": 37.41,
+        "lon": 140.34
+       }
+      ]
+     }
+    ],
+    "source_citation": "郡山市史・農林水産省「安積疏水」・国土地理院",
+    "source_ids": [
+     0,
+     2,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計・従業地通学地集計および国勢調査時系列データ",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "地理院地図（電子国土Web・標高タイル・陰影起伏図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "各駅の乗車人員（2019年度）および東北新幹線・東北本線路線データ",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/passenger/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "visual_type": "map_hydrology",
+   "show_chapter_card": false,
+   "chapter_subtitle": "北東北の拠点、日本海の港、内陸の鉄道十字路それぞれの限界",
+   "subtitle_lines": [
+    "特に郡山の追い上げは強烈でした。",
+    "1882年完成の安積疏水は",
+    "猪苗代湖から奥羽山脈を貫いて水を運び、",
+    "農業と水力発電の土台を作ります。",
+    "さらに仙台駅より",
+    "5か月早い1887年7月16日に郡山駅が開業し、",
+    "1965年5月の大規模合併で",
+    "20万人規模へ急成長しました。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "なぜ盛岡・秋田・郡山は止まったのか",
+   "highlight_tokens": [
+    "32万7692人",
+    "1890年",
+    "北上盆地",
+    "約28パーセント"
+   ],
+   "narration": "しかし3都市には構造的な壁がありました。郡山は県庁所在地ではなく、2020年の人口は32万7692人にとどまります。一方、1890年に東北本線が到達した盛岡市は山地に囲まれた北上盆地にあり、市域の可住地面積割合が約28パーセントに限られました。",
+   "scene_id": "s15",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "callout_label": "山地に囲まれた盛岡市域",
+    "callout_value": "可住地28%",
+    "headline": "山に囲まれた盛岡と県庁なしの壁",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "盛岡市（可住地率約28%）",
+       "name": "岩手県盛岡市",
+       "prefecture": "岩手県",
+       "show_label": true,
+       "style": "blue_contour"
+      }
+     ]
+    },
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 39.702,
+     "lon": 141.1545,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 39.702,
+      "lon": 141.1545,
+      "name": "盛岡市"
+     }
+    ],
+    "source_citation": "盛岡市「盛岡市人口ビジョン」・国土地理院",
+    "source_ids": [
+     0,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計・従業地通学地集計および国勢調査時系列データ",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "地理院地図（電子国土Web・標高タイル・陰影起伏図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_elevation",
+   "show_chapter_card": false,
+   "chapter_subtitle": "北東北の拠点、日本海の港、内陸の鉄道十字路それぞれの限界",
+   "subtitle_lines": [
+    "しかし3都市には構造的な壁がありました。",
+    "郡山は県庁所在地ではなく、",
+    "2020年の人口は32万7692人にとどまります。",
+    "一方、1890年に東北本線が到達した盛岡市は",
+    "山地に囲まれた北上盆地にあり、",
+    "市域の可住地面積割合が",
+    "約28パーセントに限られました。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "なぜ盛岡・秋田・郡山は止まったのか",
+   "highlight_tokens": [
+    "30万2857人",
+    "28万9731人",
+    "奥羽本線",
+    "1902年"
+   ],
+   "narration": "盛岡市は都南村や玉山村の編入後、2000年の30万2857人をピークに、2020年は28万9731人へ減少しました。日本海側最大の秋田市も、奥羽本線による秋田駅開業が1902年と太平洋側より遅れ、2000年の33万6646人から30万7672人へ転じます。",
+   "scene_id": "s16",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "奥羽本線開通が遅れた日本海側",
+    "image_caption": "1902年の秋田駅開業で結ばれた日本海側の拠点・秋田市",
+    "image_query": "秋田駅 西口 秋田市",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 39.72,
+     "lon": 140.1026,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "media_kind": "photo",
+    "source_citation": "秋田市統計・総務省統計局「国勢調査」",
+    "source_ids": [
+     0,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計・従業地通学地集計および国勢調査時系列データ",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "各駅の乗車人員（2019年度）および東北新幹線・東北本線路線データ",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/passenger/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "北東北の拠点、日本海の港、内陸の鉄道十字路それぞれの限界",
+   "subtitle_lines": [
+    "盛岡市は都南村や玉山村の編入後、",
+    "2000年の30万2857人をピークに、",
+    "2020年は28万9731人へ減少しました。",
+    "日本海側最大の秋田市も、",
+    "奥羽本線による秋田駅開業が",
+    "1902年と太平洋側より遅れ、",
+    "2000年の33万6646人から",
+    "30万7672人へ転じます。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "なぜ盛岡・秋田・郡山は止まったのか",
+   "highlight_tokens": [
+    "1964年",
+    "新産業都市",
+    "9万699人",
+    "5倍以上"
+   ],
+   "narration": "1964年の新産業都市でも、仙台湾地区と同時に郡山地区や秋田湾地区が指定されました。それでも工業や地域の商工業拠点にとどまった他市に対し、広域中枢の差は駅に表れます。2019年度のJR乗車人員は、郡山駅と盛岡駅の約1万7000人台に対し、仙台駅は9万699人と5倍以上です。",
+   "scene_id": "s17",
+   "story_beat": "counter_argument",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "yellow",
+       "label": "圧倒的ハブ差",
+       "text": "他3駅の5〜9倍の乗車人員"
+      }
+     ],
+     "chart_type": "bar",
+     "footnote": "※JR東日本「各駅の乗車人員（2019年度）」に基づく比較",
+     "items": [
+      {
+       "highlight": true,
+       "label": "仙台駅",
+       "note": "うち新幹線 26,653人",
+       "value": 90699
+      },
+      {
+       "highlight": false,
+       "label": "盛岡駅",
+       "value": 17695
+      },
+      {
+       "highlight": false,
+       "label": "郡山駅",
+       "note": "うち新幹線 9,024人",
+       "value": 17508
+      },
+      {
+       "highlight": false,
+       "label": "秋田駅",
+       "value": 10390
+      }
+     ],
+     "subtitle": "2019年度 1日平均乗車人員",
+     "title": "JR主要4駅の乗車人員比較",
+     "unit": "人/日",
+     "x_axis_label": "駅名",
+     "y_axis_label": "1日平均乗車人員（人）"
+    },
+    "headline": "JR乗車人員で開く5倍以上の差",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 38.55,
+     "lon": 140.65,
+     "pitch": 0,
+     "zoom": 7
+    },
+    "source_citation": "JR東日本「各駅の乗車人員（2019年度）」",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "各駅の乗車人員（2019年度）および東北新幹線・東北本線路線データ",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/passenger/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "北東北の拠点、日本海の港、内陸の鉄道十字路それぞれの限界",
+   "subtitle_lines": [
+    "1964年の新産業都市でも、",
+    "仙台湾地区と同時に",
+    "郡山地区や秋田湾地区が指定されました。",
+    "それでも工業や地域の商工業拠点に",
+    "とどまった他市に対し、",
+    "広域中枢の差は駅に表れます。",
+    "2019年度のJR乗車人員は、",
+    "郡山駅と盛岡駅の約1万7000人台に対し、",
+    "仙台駅は9万699人と5倍以上です。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "なぜ盛岡・秋田・郡山は止まったのか",
+   "highlight_tokens": [
+    "東北6県",
+    "奥羽越列藩同盟",
+    "敗戦藩"
+   ],
+   "narration": "郡山には水と鉄道の十字路があり、盛岡や秋田には県庁の歴史がありました。それでも東北6県を束ねる広域の司令塔が置かれたのは、仙台だけです。しかも幕末の戊辰戦争で、仙台藩は奥羽越列藩同盟の側でした。にもかかわらず、いつ何が仙台を東北の拠点に定めたのでしょうか。",
+   "scene_id": "s18",
+   "story_beat": "twist",
+   "visual_spec": {
+    "headline": "なぜ敗戦藩の仙台が司令塔に？",
+    "map_overlay": {
+     "banner_text": "明治国家の中枢機関はなぜ仙台に集まったのか",
+     "highlight_regions": [
+      {
+       "admin_level": "prefecture",
+       "label": "宮城県（仙台）",
+       "name": "宮城県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 38.5,
+     "lon": 140.65,
+     "pitch": 0,
+     "zoom": 7
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 38.2682,
+      "lon": 140.8694,
+      "name": "仙台市"
+     },
+     {
+      "kind": "city",
+      "lat": 37.4005,
+      "lon": 140.3597,
+      "name": "郡山市"
+     },
+     {
+      "kind": "city",
+      "lat": 39.702,
+      "lon": 141.1545,
+      "name": "盛岡市"
+     },
+     {
+      "kind": "city",
+      "lat": 39.72,
+      "lon": 140.1026,
+      "name": "秋田市"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "南東北からの接続軸",
+      "mode_label": "広域集積",
+      "waypoints": [
+       {
+        "lat": 37.4005,
+        "lon": 140.3597
+       },
+       {
+        "lat": 38.2682,
+        "lon": 140.8694
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "北東北からの統括軸",
+      "mode_label": "広域統括",
+      "waypoints": [
+       {
+        "lat": 39.702,
+        "lon": 141.1545
+       },
+       {
+        "lat": 38.2682,
+        "lon": 140.8694
+       }
+      ]
+     }
+    ],
+    "source_citation": "『仙台市史』・JR東日本路線データ",
+    "source_ids": [
+     4,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "仙台市史・仙台市戦災復興誌（デジタルアーカイブ・郷土資料）",
+      "publisher_or_institution": "仙台市史編さん委員会（国立国会図書館デジタルコレクション所蔵）",
+      "year": "1950-2000",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "各駅の乗車人員（2019年度）および東北新幹線・東北本線路線データ",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/passenger/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "visual_type": "map_vector_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "北東北の拠点、日本海の港、内陸の鉄道十字路それぞれの限界",
+   "subtitle_lines": [
+    "郡山には水と鉄道の十字路があり、",
+    "盛岡や秋田には県庁の歴史がありました。",
+    "それでも東北6県を束ねる広域の司令塔が置かれたのは、",
+    "仙台だけです。",
+    "しかも幕末の戊辰戦争で、",
+    "仙台藩は奥羽越列藩同盟の側でした。",
+    "にもかかわらず、",
+    "いつ何が仙台を東北の拠点に定めたのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "1887〜1907年の20年間が作った東北の中枢構造",
+   "chapter_title": "明治国家の「東北拠点」指定",
+   "highlight_tokens": [
+    "1887年4月",
+    "第二高等中学校",
+    "仙台駅"
+   ],
+   "narration": "答えは、明治20年からの集中配置にありました。1887年4月、東北の高等教育を担う官立の第二高等中学校が仙台に設立されます。同じ年、野蒜築港の廃港後に日本鉄道が仙台駅まで開通し、東北の主軸が海上から仙台を通る太平洋側の鉄道路線へ切り替わりました。",
+   "scene_id": "s19",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "明治20年からの国家機能集中",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 38.26,
+     "lon": 140.87,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "source_citation": "『仙台市史』・JR東日本・日本銀行仙台支店資料",
+    "source_ids": [
+     4,
+     5,
+     6
+    ],
+    "timeline_events": [
+     {
+      "detail": "東北全域から人材が集積",
+      "highlight": false,
+      "title": "第二高等中学校",
+      "year": "1887年4月"
+     },
+     {
+      "detail": "日本鉄道が太平洋側へ到達",
+      "highlight": true,
+      "title": "仙台駅が開業",
+      "year": "1887年12月"
+     },
+     {
+      "detail": "仙台城二の丸跡に軍事拠点",
+      "highlight": false,
+      "title": "陸軍第二師団",
+      "year": "1888年5月"
+     },
+     {
+      "detail": "全国3番目の帝国大学創設",
+      "highlight": true,
+      "title": "東北帝国大学",
+      "year": "1907年6月"
+     },
+     {
+      "detail": "全国18番目・芭蕉の辻に開設",
+      "highlight": true,
+      "title": "日銀仙台支店",
+      "year": "1941年10月"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "仙台市史・仙台市戦災復興誌（デジタルアーカイブ・郷土資料）",
+      "publisher_or_institution": "仙台市史編さん委員会（国立国会図書館デジタルコレクション所蔵）",
+      "year": "1950-2000",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "日本銀行仙台支店 沿革・東北地域経済統計（東北短観等）",
+      "publisher_or_institution": "日本銀行仙台支店",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www3.boj.or.jp/sendai/"
+     },
+     {
+      "title": "各駅の乗車人員（2019年度）および東北新幹線・東北本線路線データ",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/passenger/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "timeline",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "答えは、明治20年からの集中配置にありました。",
+    "1887年4月、東北の高等教育を担う官立の",
+    "第二高等中学校が仙台に設立されます。",
+    "同じ年、",
+    "野蒜築港の廃港後に日本鉄道が仙台駅まで開通し、",
+    "東北の主軸が海上から仙台を通る太平洋側の",
+    "鉄道路線へ切り替わりました。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "明治国家の「東北拠点」指定",
+   "highlight_tokens": [
+    "1888年5月14日",
+    "仙台鎮台",
+    "第二師団"
+   ],
+   "narration": "国の機関は立て続けに重なります。1888年5月14日には仙台鎮台が改編され、仙台城の二の丸跡に陸軍の第二師団が置かれました。東北の軍事拠点の設置は、部隊と家族の定住や物資調達を通じて、仙台に恒常的な人口流入と消費需要をもたらします。",
+   "scene_id": "s20",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "仙台城二の丸に置かれた第二師団",
+    "image_caption": "仙台城二の丸跡（陸軍第二師団を経て現在の東北大学川内地区）",
+    "image_query": "仙台城跡 青葉城址 石垣",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 38.2525,
+     "lon": 140.8562,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 38.2525,
+      "lon": 140.8562,
+      "name": "仙台城跡"
+     },
+     {
+      "kind": "station",
+      "lat": 38.2601,
+      "lon": 140.8824,
+      "name": "仙台駅"
+     }
+    ],
+    "media_kind": "photo",
+    "source_citation": "『仙台市史』・陸軍関係公文書",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "仙台市史・仙台市戦災復興誌（デジタルアーカイブ・郷土資料）",
+      "publisher_or_institution": "仙台市史編さん委員会（国立国会図書館デジタルコレクション所蔵）",
+      "year": "1950-2000",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "1887〜1907年の20年間が作った東北の中枢構造",
+   "subtitle_lines": [
+    "国の機関は立て続けに重なります。",
+    "1888年5月14日には仙台鎮台が改編され、",
+    "仙台城の二の丸跡に陸軍の第二師団が置かれました。",
+    "東北の軍事拠点の設置は、",
+    "部隊と家族の定住や物資調達を通じて、",
+    "仙台に恒常的な人口流入と消費需要をもたらします。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "明治国家の「東北拠点」指定",
+   "highlight_tokens": [
+    "1907年6月22日",
+    "東北帝国大学",
+    "仙台控訴院"
+   ],
+   "narration": "さらに1907年6月22日、東京帝国大学と京都帝国大学に次ぐ全国3番目の帝国大学として、東北帝国大学が仙台に創設されました。あわせて仙台控訴院などの司法機関や国の出先機関も置かれ、東北で学ぶ、裁く、管理する中枢機能が仙台一点へ固定されたのです。",
+   "scene_id": "s21",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "document_meta": {
+     "document_type": "historic_photo",
+     "publisher": "東北大学・『仙台市史』編さん委員会",
+     "title": "東北帝国大学創設資料（1907年）",
+     "year": "1907年"
+    },
+    "headline": "全国3番目の東北帝国大学創設",
+    "image_caption": "1907年6月22日創設の東北帝国大学（現・東北大学片平地区）",
+    "image_query": "東北帝国大学 片平 歴史的建造物",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 38.2537,
+     "lon": 140.8726,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "media_kind": "archive",
+    "source_citation": "東北大学公式沿革・『仙台市史』",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "仙台市史・仙台市戦災復興誌（デジタルアーカイブ・郷土資料）",
+      "publisher_or_institution": "仙台市史編さん委員会（国立国会図書館デジタルコレクション所蔵）",
+      "year": "1950-2000",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "visual_type": "document_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "1887〜1907年の20年間が作った東北の中枢構造",
+   "subtitle_lines": [
+    "さらに1907年6月22日、",
+    "東京帝国大学と京都帝国大学に",
+    "次ぐ全国3番目の帝国大学として、",
+    "東北帝国大学が仙台に創設されました。",
+    "あわせて仙台控訴院などの",
+    "司法機関や国の出先機関も置かれ、東北で学ぶ、",
+    "裁く、管理する中枢機能が仙台一点へ固定されたのです。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "明治国家の「東北拠点」指定",
+   "highlight_tokens": [
+    "1941年10月10日",
+    "18番目",
+    "日本銀行仙台支店",
+    "芭蕉の辻"
+   ],
+   "narration": "決定打となったのが金融です。1941年10月10日、全国18番目の日本銀行支店として日本銀行仙台支店が城下町時代からの中心、芭蕉の辻に開設されました。軍、帝国大学、控訴院、鉄道、そして中央銀行の支店。東北を束ねる中枢がこうして揃いました。",
+   "scene_id": "s22",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "日銀仙台支店で確定した金融中枢",
+    "literature_card": {
+     "author_or_institution": "日本銀行仙台支店",
+     "citation_text": "日本銀行仙台支店 沿革資料",
+     "commentary_focus": "金融中枢の確定と東北統括機能の完成",
+     "display_style": "paper_excerpt",
+     "excerpt_quote": "昭和16年（1941年）10月10日、全国で18番目の日本銀行支店として仙台の金融街・芭蕉の辻北東角に開設され、東北の金融中枢を担った。",
+     "highlight_phrases": [
+      "全国で18番目",
+      "芭蕉の辻",
+      "東北の金融中枢"
+     ],
+     "key_points": [
+      "軍事・大学・司法に続き中央銀行支店が仙台へ集中",
+      "1945年空襲焼失後も1946年11月に同地で再建"
+     ],
+     "publication_year": "1941",
+     "source_category": "primary_document",
+     "source_title": "日本銀行仙台支店 沿革"
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 38.2624,
+     "lon": 140.8722,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "source_citation": "日本銀行仙台支店 沿革・東北地域経済統計",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "日本銀行仙台支店 沿革・東北地域経済統計（東北短観等）",
+      "publisher_or_institution": "日本銀行仙台支店",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www3.boj.or.jp/sendai/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "show_chapter_card": false,
+   "chapter_subtitle": "1887〜1907年の20年間が作った東北の中枢構造",
+   "subtitle_lines": [
+    "決定打となったのが金融です。",
+    "1941年10月10日、",
+    "全国18番目の日本銀行支店として",
+    "日本銀行仙台支店が城下町時代からの中心、",
+    "芭蕉の辻に開設されました。",
+    "軍、帝国大学、控訴院、鉄道、そして中央銀行の支店。",
+    "東北を束ねる中枢がこうして揃いました。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "明治国家の「東北拠点」指定",
+   "highlight_tokens": [
+    "1945年7月10日",
+    "仙台空襲",
+    "立ち止まって考えてみてください"
+   ],
+   "narration": "ところが1945年7月10日の仙台空襲で、市街地中心部は一面の焼け野原になります。しかも江戸時代からの狭い城下町の道と、天然の良港がない弱点も残ったままでした。ここで一度、立ち止まって考えてみてください。この2つの制約のまま、どうやって100万人の器を作れたのでしょうか。",
+   "scene_id": "s23",
+   "story_beat": "twist",
+   "visual_spec": {
+    "diagram_callouts": [
+     {
+      "detail": "1945年7月の空襲で都心焼失",
+      "highlight": true,
+      "label": "戦災の焦土化"
+     },
+     {
+      "detail": "江戸期の狭い町割りのまま",
+      "highlight": false,
+      "label": "狭小な街路網"
+     },
+     {
+      "detail": "遠浅砂浜で近代港が未完成",
+      "highlight": false,
+      "label": "天然良港不在"
+     }
+    ],
+    "headline": "空襲と狭い街路・無港という壁",
+    "illustration_prompt": "Editorial urban history diagram contrasting burned narrow Edo castle-town street blocks against a shallow sandy coastline without a natural deep harbor, clean dark-navy blueprint schematic style without any text or numbers",
+    "illustration_style": "editorial_diagram",
+    "image_caption": "戦災直後の仙台が直面した都心街路と港湾の制約",
+    "image_query": "仙台 広瀬川 段丘 城下町",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 38.261,
+     "lon": 140.876,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "media_kind": "illustration",
+    "source_citation": "『仙台市戦災復興誌』・仙台市史料",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "仙台市史・仙台市戦災復興誌（デジタルアーカイブ・郷土資料）",
+      "publisher_or_institution": "仙台市史編さん委員会（国立国会図書館デジタルコレクション所蔵）",
+      "year": "1950-2000",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "visual_type": "illustration_diagram",
+   "show_chapter_card": false,
+   "chapter_subtitle": "1887〜1907年の20年間が作った東北の中枢構造",
+   "subtitle_lines": [
+    "ところが1945年7月10日の仙台空襲で、",
+    "市街地中心部は一面の焼け野原になります。",
+    "しかも江戸時代からの狭い城下町の道と、",
+    "天然の良港がない弱点も残ったままでした。",
+    "ここで一度、立ち止まって考えてみてください。",
+    "この2つの制約のまま、",
+    "どうやって100万人の器を作れたのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "幅員50mの青葉通と掘込式・仙台港による器の完成",
+   "chapter_title": "戦災復興と「砂浜を掘る港」",
+   "highlight_tokens": [
+    "1946年6月",
+    "岡崎栄松",
+    "高橋甚也",
+    "幅員50メートル"
+   ],
+   "narration": "焼け野原となった翌1946年6月、全国初のモデル市長公選で初代公選市長に就任した岡崎栄松と助役の高橋甚也らは、大胆な戦災復興区画整理を断行します。仙台駅前から東二番丁通までを幅員50メートル、以西の青葉通や広瀬通も36メートルで貫く計画でした。",
+   "scene_id": "s24",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "1946年・幅員50m道路の決断",
+    "image_caption": "戦災復興で整備された仙台都心の大通り・青葉通",
+    "image_query": "青葉通 仙台市 ケヤキ並木",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 38.2608,
+     "lon": 140.8786,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 38.2608,
+      "lon": 140.8786,
+      "name": "あおば通・青葉通"
+     }
+    ],
+    "media_kind": "photo",
+    "source_citation": "『仙台市戦災復興誌』・仙台市公文書",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "仙台市史・仙台市戦災復興誌（デジタルアーカイブ・郷土資料）",
+      "publisher_or_institution": "仙台市史編さん委員会（国立国会図書館デジタルコレクション所蔵）",
+      "year": "1950-2000",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "焼け野原となった翌1946年6月、",
+    "全国初のモデル市長公選で初代公選市長に",
+    "就任した岡崎栄松と助役の高橋甚也らは、",
+    "大胆な戦災復興区画整理を断行します。",
+    "仙台駅前から東二番丁通までを幅員50メートル、",
+    "以西の青葉通や広瀬通も36メートルで貫く計画でした。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "戦災復興と「砂浜を掘る港」",
+   "highlight_tokens": [
+    "飛行機の滑走路",
+    "東二番丁通",
+    "定禅寺通"
+   ],
+   "narration": "当時は「飛行機の滑走路ができるのか」と市民が驚くほどの広さでした。しかし、この青葉通や東二番丁通、そしてケヤキ並木の定禅寺通が、狭い城下町の街路を現代の大都市に耐える都心骨格へ作り変えたのです。では、もう1つの弱点だった港はどう克服されたのでしょうか。",
+   "scene_id": "s25",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "callout_label": "青葉通の戦災復興計画",
+    "callout_value": "幅員 50m",
+    "headline": "滑走路と呼ばれた都心大通り",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 38.2608,
+     "lon": 140.874,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 38.2601,
+      "lon": 140.8824,
+      "name": "仙台駅"
+     },
+     {
+      "kind": "city",
+      "lat": 38.2596,
+      "lon": 140.8723,
+      "name": "東一番丁青葉通"
+     },
+     {
+      "kind": "castle",
+      "lat": 38.2525,
+      "lon": 140.8562,
+      "name": "仙台城跡"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "road",
+      "label": "青葉通（仙台駅〜東二番丁通）",
+      "mode_label": "幅員50m幹線",
+      "waypoints": [
+       {
+        "lat": 38.2601,
+        "lon": 140.881
+       },
+       {
+        "lat": 38.2598,
+        "lon": 140.874
+       },
+       {
+        "lat": 38.2593,
+        "lon": 140.862
+       }
+      ]
+     }
+    ],
+    "source_citation": "仙台市戦災復興資料・国土地理院",
+    "source_ids": [
+     2,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web・標高タイル・陰影起伏図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "仙台市史・仙台市戦災復興誌（デジタルアーカイブ・郷土資料）",
+      "publisher_or_institution": "仙台市史編さん委員会（国立国会図書館デジタルコレクション所蔵）",
+      "year": "1950-2000",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "visual_type": "map_standard",
+   "show_chapter_card": false,
+   "chapter_subtitle": "幅員50mの青葉通と掘込式・仙台港による器の完成",
+   "subtitle_lines": [
+    "当時は「飛行機の滑走路ができるのか」と",
+    "市民が驚くほどの広さでした。",
+    "しかし、この青葉通や東二番丁通、",
+    "そしてケヤキ並木の定禅寺通が、",
+    "狭い城下町の街路を現代の大都市に",
+    "耐える都心骨格へ作り変えたのです。",
+    "では、",
+    "もう1つの弱点だった港はどう克服されたのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "戦災復興と「砂浜を掘る港」",
+   "highlight_tokens": [
+    "掘込式港湾",
+    "1971年7月",
+    "仙台港",
+    "野蒜築港"
+   ],
+   "narration": "答えは、海が浅いなら陸を掘るという発想でした。1964年に仙台湾地区が新産業都市に指定されると、仙台東部の砂浜海岸を内陸へ掘り込む掘込式港湾の建設が進みます。そして1971年7月に仙台港が開港し、明治の野蒜築港の挫折から約90年越しに海の玄関口が完成しました。",
+   "scene_id": "s26",
+   "story_beat": "payoff",
+   "visual_spec": {
+    "diagram_callouts": [
+     {
+      "detail": "明治の野蒜築港を阻んだ遠浅海岸",
+      "highlight": false,
+      "label": "遠浅の砂浜"
+     },
+     {
+      "detail": "陸地を掘り込み水深を確保",
+      "highlight": true,
+      "label": "掘込式港湾"
+     },
+     {
+      "detail": "1971年7月に仙台港が開港",
+      "highlight": true,
+      "label": "海の玄関口完成"
+     }
+    ],
+    "headline": "砂浜を内陸へ掘った仙台港開港",
+    "illustration_prompt": "Technical cross-section and bird-eye schematic of an excavated inland seaport dug straight inward from a flat shallow sandy shoreline, showing protective breakwaters and deep harbor basins, clean architectural illustration without any text or numbers",
+    "illustration_style": "cross_section",
+    "image_caption": "遠浅の砂浜を内陸へ掘り込んで造られた仙台港の構造",
+    "image_query": "仙台港 仙台塩釜港 掘込式港湾",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 38.2707,
+     "lon": 141.0245,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "media_kind": "illustration",
+    "source_citation": "宮城県・仙台塩釜港関係資料・国土交通省",
+    "source_ids": [
+     2,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web・標高タイル・陰影起伏図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "仙台市史・仙台市戦災復興誌（デジタルアーカイブ・郷土資料）",
+      "publisher_or_institution": "仙台市史編さん委員会（国立国会図書館デジタルコレクション所蔵）",
+      "year": "1950-2000",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "visual_type": "illustration_diagram",
+   "show_chapter_card": false,
+   "chapter_subtitle": "幅員50mの青葉通と掘込式・仙台港による器の完成",
+   "subtitle_lines": [
+    "答えは、海が浅いなら陸を掘るという発想でした。",
+    "1964年に仙台湾地区が新産業都市に指定されると、",
+    "仙台東部の砂浜海岸を内陸へ",
+    "掘り込む掘込式港湾の建設が進みます。",
+    "そして1971年7月に仙台港が開港し、",
+    "明治の野蒜築港の挫折から約90年越しに",
+    "海の玄関口が完成しました。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "戦災復興と「砂浜を掘る港」",
+   "highlight_tokens": [
+    "重ねてみると",
+    "1960年代",
+    "掘込港",
+    "物理的な器"
+   ],
+   "narration": "1960年代の古い空中写真と現在の地図を重ねてみると、変化が一目瞭然です。かつて単調な砂浜だった陸地に、巨大な掘込港の青い水路がくっきりと刻み込まれました。幅員50メートルの都心大通りと人工の仙台港が揃い、100万人を受け入れる物理的な器が完成したのです。",
+   "scene_id": "s27",
+   "story_beat": "aha_reveal",
+   "visual_spec": {
+    "headline": "古地図と重なる現代都市の器",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 38.272,
+     "lon": 141.015,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 38.2707,
+      "lon": 141.0245,
+      "name": "仙台港"
+     }
+    ],
+    "source_citation": "国土地理院 空中写真（1960年代・現在）",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web・標高タイル・陰影起伏図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "visual_type": "map_historical_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "幅員50mの青葉通と掘込式・仙台港による器の完成",
+   "subtitle_lines": [
+    "1960年代の古い空中写真と",
+    "現在の地図を重ねてみると、",
+    "変化が一目瞭然です。",
+    "かつて単調な砂浜だった陸地に、",
+    "巨大な掘込港の青い水路がくっきりと刻み込まれました。",
+    "幅員50メートルの都心大通りと人工の仙台港が揃い、",
+    "100万人を受け入れる物理的な器が完成したのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "戦災復興と「砂浜を掘る港」",
+   "highlight_tokens": [
+    "1950年",
+    "34万1849人",
+    "79万2036人",
+    "351.8キロ"
+   ],
+   "narration": "実際、仙台市の国勢調査人口は1950年の34万1849人から、1980年には79万2036人へと急拡大しました。ところが、全国の工業都市の多くが高度成長のあとに伸び悩む中、なぜ仙台だけはバブル期以降も109万人まで伸び続けられたのでしょうか。鍵は東京からの351.8キロという距離にあります。",
+   "scene_id": "s28",
+   "story_beat": "rehook",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "cyan",
+       "label": "30年で2.3倍",
+       "text": "復興・臨海開発と編入で急拡大"
+      }
+     ],
+     "chart_type": "bar",
+     "footnote": "※各時点の行政区域における国勢調査確定値",
+     "items": [
+      {
+       "highlight": false,
+       "label": "1950年",
+       "value": 341849
+      },
+      {
+       "highlight": false,
+       "label": "1960年",
+       "value": 425014
+      },
+      {
+       "highlight": false,
+       "label": "1970年",
+       "value": 545512
+      },
+      {
+       "highlight": true,
+       "label": "1980年",
+       "note": "約79.2万人到達",
+       "value": 792036
+      }
+     ],
+     "subtitle": "国勢調査確定値（1950〜1980年）",
+     "title": "戦後・仙台市人口の急拡大",
+     "unit": "人",
+     "x_axis_label": "調査年",
+     "y_axis_label": "人口（人）"
+    },
+    "headline": "1980年に迫った80万人都市",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 38.2682,
+     "lon": 140.8694,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "source_citation": "総務省統計局「国勢調査」",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計・従業地通学地集計および国勢調査時系列データ",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "幅員50mの青葉通と掘込式・仙台港による器の完成",
+   "subtitle_lines": [
+    "実際、仙台市の国勢調査人口は",
+    "1950年の34万1849人から、",
+    "1980年には79万2036人へと急拡大しました。",
+    "ところが、",
+    "全国の工業都市の多くが高度成長のあとに伸び悩む中、",
+    "なぜ仙台だけはバブル期以降も",
+    "109万人まで伸び続けられたのでしょうか。",
+    "鍵は東京からの351.8キロという距離にあります。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_subtitle": "新幹線がもたらした東北卸売シェア約半分の一極集中",
+   "chapter_title": "「東京から351.8km」と支店経済",
+   "highlight_tokens": [
+    "1982年6月23日",
+    "東北新幹線",
+    "226.7キロ",
+    "351.8キロ"
+   ],
+   "narration": "1982年6月23日、大宮と盛岡を結ぶ東北新幹線が開業しました。東京駅からの営業キロは郡山が226.7キロ、仙台が351.8キロ、盛岡が535.3キロです。東京と新幹線でつながれば東京へ機能を取られそうですが、仙台では逆の現象が起きました。",
+   "scene_id": "s29",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "東北新幹線が開いた支店経済網",
+    "map_overlay": {
+     "banner_text": "東北新幹線が開いた距離 351.8km の分岐点",
+     "highlight_regions": [
+      {
+       "admin_level": "prefecture",
+       "label": "宮城県（仙台）",
+       "name": "宮城県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 37.6,
+     "lon": 140.4,
+     "pitch": 0,
+     "zoom": 6
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 35.6895,
+      "lon": 139.6917,
+      "name": "東京駅"
+     },
+     {
+      "kind": "station",
+      "lat": 37.4005,
+      "lon": 140.3597,
+      "name": "郡山駅"
+     },
+     {
+      "kind": "station",
+      "lat": 38.2682,
+      "lon": 140.8694,
+      "name": "仙台駅"
+     },
+     {
+      "kind": "station",
+      "lat": 39.702,
+      "lon": 141.1545,
+      "name": "盛岡駅"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "東京〜郡山 226.7km",
+      "mode_label": "新幹線 226.7km",
+      "waypoints": [
+       {
+        "lat": 35.6895,
+        "lon": 139.6917
+       },
+       {
+        "lat": 37.4005,
+        "lon": 140.3597
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "東京〜仙台 351.8km",
+      "mode_label": "新幹線 351.8km",
+      "waypoints": [
+       {
+        "lat": 35.6895,
+        "lon": 139.6917
+       },
+       {
+        "lat": 38.2682,
+        "lon": 140.8694
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "仙台〜盛岡（計535.3km）",
+      "mode_label": "北東北接続",
+      "waypoints": [
+       {
+        "lat": 38.2682,
+        "lon": 140.8694
+       },
+       {
+        "lat": 39.702,
+        "lon": 141.1545
+       }
+      ]
+     }
+    ],
+    "source_citation": "JR東日本路線データ・鉄道開業記録",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "各駅の乗車人員（2019年度）および東北新幹線・東北本線路線データ",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/passenger/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "visual_type": "map_vector_compare",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1982年6月23日、",
+    "大宮と盛岡を結ぶ東北新幹線が開業しました。",
+    "東京駅からの営業キロは郡山が226.7キロ、",
+    "仙台が351.8キロ、",
+    "盛岡が535.3キロです。",
+    "東京と新幹線でつながれば東京へ",
+    "機能を取られそうですが、",
+    "仙台では逆の現象が起きました。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_title": "「東京から351.8km」と支店経済",
+   "highlight_tokens": [
+    "1.55倍",
+    "約125キロ北",
+    "東北支社"
+   ],
+   "narration": "351.8キロという距離は、東京から郡山までのおよそ1.55倍にあたり、郡山からさらに約125キロ北へ進んだ位置です。東京から日帰り出張できながら東北6県の広がりの中央に位置し、東京本社が仙台に東北支社を置いて他県を束ねる拠点となったのです。",
+   "scene_id": "s30",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "callout_label": "東京駅からの新幹線営業距離",
+    "callout_value": "351.8km",
+    "headline": "東京から351.8kmの絶妙な距離",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 37.8,
+     "lon": 140.4,
+     "pitch": 0,
+     "zoom": 7
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 37.4005,
+      "lon": 140.3597,
+      "name": "郡山市"
+     },
+     {
+      "kind": "city",
+      "lat": 38.2682,
+      "lon": 140.8694,
+      "name": "仙台市"
+     },
+     {
+      "kind": "city",
+      "lat": 39.702,
+      "lon": 141.1545,
+      "name": "盛岡市"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "rail",
+      "label": "東北新幹線ルート",
+      "mode_label": "営業キロ比較",
+      "waypoints": [
+       {
+        "lat": 35.6895,
+        "lon": 139.6917
+       },
+       {
+        "lat": 37.4005,
+        "lon": 140.3597
+       },
+       {
+        "lat": 38.2682,
+        "lon": 140.8694
+       },
+       {
+        "lat": 39.702,
+        "lon": 141.1545
+       }
+      ]
+     }
+    ],
+    "source_citation": "JR東日本路線データ・国土地理院",
+    "source_ids": [
+     2,
+     6
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web・標高タイル・陰影起伏図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "各駅の乗車人員（2019年度）および東北新幹線・東北本線路線データ",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/passenger/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "visual_type": "map_route",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新幹線がもたらした東北卸売シェア約半分の一極集中",
+   "subtitle_lines": [
+    "351.8キロという距離は、",
+    "東京から郡山までのおよそ1.55倍にあたり、",
+    "郡山からさらに約125キロ北へ進んだ位置です。",
+    "東京から日帰り出張できなが",
+    "ら東北6県の広がりの中央に位置し、",
+    "東京本社が仙台に東北支社を",
+    "置いて他県を束ねる拠点となったのです。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_title": "「東京から351.8km」と支店経済",
+   "highlight_tokens": [
+    "49.6パーセント",
+    "約27.9パーセント",
+    "41.5パーセント",
+    "支店経済都市"
+   ],
+   "narration": "その集中ぶりは経済センサスの数字が物語ります。宮城県は東北6県の卸売業における年間商品販売額のおよそ49.6パーセント、実に約半分を占めています。さらに仙台市内の事業所の約27.9パーセント、就業者の約41.5パーセントが県外企業の支店に勤める支店経済都市となったのです。",
+   "scene_id": "s31",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "東北卸売の約半分を宮城が占拠",
+    "map_overlay": {
+     "choropleth_data": {
+      "focus_prefectures": [
+       "宮城県",
+       "福島県",
+       "青森県",
+       "岩手県",
+       "山形県",
+       "秋田県"
+      ],
+      "items": [
+       {
+        "highlight": true,
+        "note": "東北卸売シェア約49.6%",
+        "prefecture": "宮城県",
+        "rank": 1,
+        "side": "right",
+        "value": 2301996
+       },
+       {
+        "highlight": false,
+        "note": "郡山市 327,692人",
+        "prefecture": "福島県",
+        "rank": 2,
+        "side": "right",
+        "value": 1833152
+       },
+       {
+        "highlight": false,
+        "prefecture": "青森県",
+        "rank": 3,
+        "side": "left",
+        "value": 1237984
+       },
+       {
+        "highlight": false,
+        "note": "盛岡市 289,731人",
+        "prefecture": "岩手県",
+        "rank": 4,
+        "side": "left",
+        "value": 1210534
+       },
+       {
+        "highlight": false,
+        "prefecture": "山形県",
+        "rank": 5,
+        "side": "left",
+        "value": 1068027
+       },
+       {
+        "highlight": false,
+        "note": "秋田市 307,672人",
+        "prefecture": "秋田県",
+        "rank": 6,
+        "side": "left",
+        "value": 959502
+       }
+      ],
+      "region_name": "東北地方",
+      "scope": "region",
+      "scope_label": "東北6県（2020年国勢調査）",
+      "show_context_prefectures": true,
+      "show_okinawa_inset": false,
+      "unit": "人",
+      "value_label": "県別人口・宮城県の卸売集積"
+     }
+    },
+    "map_style": "choropleth_grid",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 38.8,
+     "lon": 140.6,
+     "pitch": 0,
+     "zoom": 7
+    },
+    "source_citation": "総務省・経済産業省「経済センサス」・令和2年国勢調査",
+    "source_ids": [
+     0,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計・従業地通学地集計および国勢調査時系列データ",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "経済センサス-活動調査（卸売業・事業所統計）および地域経済分析資料",
+      "publisher_or_institution": "総務省・経済産業省",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土数値情報 行政区域データをもとに作成"
+   },
+   "visual_type": "map_choropleth",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新幹線がもたらした東北卸売シェア約半分の一極集中",
+   "subtitle_lines": [
+    "その集中ぶりは経済センサスの数字が物語ります。",
+    "宮城県は東北6県の卸売業に",
+    "おける年間商品販売額のおよそ49.6パーセント、",
+    "実に約半分を占めています。",
+    "さらに仙台市内の事業所の約27.9パーセント、",
+    "就業者の約41.5パーセントが県外企業の",
+    "支店に勤める支店経済都市となったのです。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_title": "「東京から351.8km」と支店経済",
+   "highlight_tokens": [
+    "1989年",
+    "政令指定都市",
+    "100万8130人",
+    "好循環"
+   ],
+   "narration": "そして1989年、仙台市は東北で唯一の政令指定都市に移行し、2000年には100万8130人と東北初の100万都市に到達しました。明治22年の全国8位という初期規模と機関の集積が、新幹線時代にさらなる支店を呼び込む好循環を生んだのです。",
+   "scene_id": "s32",
+   "story_beat": "payoff",
+   "visual_spec": {
+    "headline": "東北初の政令指定都市と100万人",
+    "image_caption": "1989年に東北初の政令指定都市となった仙台駅西口都心部",
+    "image_query": "仙台駅 西口 ペデストリアンデッキ",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 38.2601,
+     "lon": 140.8824,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 38.2601,
+      "lon": 140.8824,
+      "name": "仙台駅"
+     }
+    ],
+    "media_kind": "photo",
+    "source_citation": "仙台市公式・総務省統計局「国勢調査」",
+    "source_ids": [
+     0,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計・従業地通学地集計および国勢調査時系列データ",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "令和2年国勢調査 仙台市の人口確定値および人口集中地区（DID）統計",
+      "publisher_or_institution": "仙台市",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.city.sendai.jp/chosha/shise/toke/jinko/kokuse/index.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新幹線がもたらした東北卸売シェア約半分の一極集中",
+   "subtitle_lines": [
+    "そして1989年、",
+    "仙台市は東北で唯一の政令指定都市に移行し、",
+    "2000年には100万8130人と",
+    "東北初の100万都市に到達しました。",
+    "明治22年の全国8位という初期規模と機関の集積が、",
+    "新幹線時代にさらなる支店を",
+    "呼び込む好循環を生んだのです。"
+   ]
+  },
+  {
+   "chapter_no": 7,
+   "chapter_subtitle": "盛岡・郡山・秋田と決定的に分かれた4段階の積み上げ",
+   "chapter_title": "130年統計が示す決着",
+   "highlight_tokens": [
+    "130年分",
+    "約3.2倍",
+    "2000年頃"
+   ],
+   "narration": "1889年から2020年まで130年分の統計を一本の線に並べると、決着は明確です。市町村合併を含む各時点の市域で見ると、仙台市は1950年から2020年にかけて約3.2倍へ伸び続けました。一方、盛岡、秋田、郡山の3都市は2000年頃を境に減少または横ばいへ転じています。",
+   "scene_id": "s33",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "yellow",
+       "label": "1950→2020年",
+       "text": "仙台市は約3.2倍へ拡大"
+      }
+     ],
+     "chart_type": "line",
+     "footnote": "※各時点の行政区域による確定値（1889年市制期統計・1920〜2020年国勢調査）",
+     "items": [
+      {
+       "highlight": false,
+       "label": "1889年",
+       "value": 90231
+      },
+      {
+       "highlight": false,
+       "label": "1920年",
+       "value": 118984
+      },
+      {
+       "highlight": false,
+       "label": "1950年",
+       "value": 341849
+      },
+      {
+       "highlight": false,
+       "label": "1970年",
+       "value": 545512
+      },
+      {
+       "highlight": false,
+       "label": "1980年",
+       "value": 792036
+      },
+      {
+       "highlight": false,
+       "label": "1990年",
+       "value": 918398
+      },
+      {
+       "highlight": true,
+       "label": "2000年",
+       "note": "100万人突破",
+       "value": 1008130
+      },
+      {
+       "highlight": true,
+       "label": "2020年",
+       "note": "109.7万人",
+       "value": 1096704
+      }
+     ],
+     "subtitle": "仙台市の長期人口推移（各時点市域）",
+     "title": "1889〜2020年 仙台市の人口曲線",
+     "unit": "人",
+     "x_axis_label": "調査年",
+     "y_axis_label": "人口（人）"
+    },
+    "headline": "130年統計で分かれた成長曲線",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 38.55,
+     "lon": 140.65,
+     "pitch": 0,
+     "zoom": 7
+    },
+    "source_citation": "内閣統計局・総務省統計局「国勢調査」・各市統計書",
+    "source_ids": [
+     0,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計・従業地通学地集計および国勢調査時系列データ",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "令和2年国勢調査 仙台市の人口確定値および人口集中地区（DID）統計",
+      "publisher_or_institution": "仙台市",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.city.sendai.jp/chosha/shise/toke/jinko/kokuse/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1889年から2020年まで",
+    "130年分の統計を一本の線に並べると、",
+    "決着は明確です。",
+    "市町村合併を含む各時点の市域で見ると、",
+    "仙台市は1950年から2020年に",
+    "かけて約3.2倍へ伸び続けました。",
+    "一方、盛岡、秋田、郡山の3都市は2000年頃を境に",
+    "減少または横ばいへ転じています。"
+   ]
+  },
+  {
+   "chapter_no": 7,
+   "chapter_title": "130年統計が示す決着",
+   "highlight_tokens": [
+    "92万5095人",
+    "約17万人",
+    "仙台大都市圏",
+    "222万8837人",
+    "約4分の1"
+   ],
+   "narration": "現在の数字を並べると、その規模感が際立ちます。仙台市の109万6704人は、郡山市、秋田市、盛岡市の3市を合計した92万5095人を、なお約17万人上回ります。さらに仙台大都市圏の人口は222万8837人に達し、東北6県のおよそ4分の1が仙台圏に集まっているのです。",
+   "scene_id": "s34",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "headline": "東北人口の約4分の1が仙台圏へ",
+    "map_style": "night_lights",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 38.55,
+     "lon": 140.65,
+     "pitch": 0,
+     "zoom": 7
+    },
+    "night_lights": {
+     "comparison_stats": [
+      {
+       "accent_color": "gold",
+       "highlight": true,
+       "label": "仙台市単独人口",
+       "side": "right",
+       "subtext": "郡山・秋田・盛岡の計925,095人超",
+       "value": "1,096,704人"
+      },
+      {
+       "accent_color": "amber",
+       "highlight": false,
+       "label": "仙台大都市圏",
+       "side": "right",
+       "subtext": "東北6県（約861万人）の約25.9%",
+       "value": "2,228,837人"
+      }
+     ],
+     "definition_note": "総務省統計局「令和2年国勢調査」大都市圏統計に基づく比較",
+     "dim_non_highlighted": true,
+     "eyebrow": "SENDAI METROPOLITAN AREA",
+     "featured_cities": [
+      {
+       "highlight": true,
+       "lat": 38.2682,
+       "lon": 140.8694,
+       "name": "仙台市",
+       "note": "東北6県の約4分の1を集める都市圏核",
+       "population_label": "109万6,704人",
+       "reveal_order": 0,
+       "side": "right"
+      },
+      {
+       "highlight": false,
+       "lat": 37.4005,
+       "lon": 140.3597,
+       "name": "郡山市",
+       "population_label": "32万7,692人",
+       "reveal_order": 1,
+       "side": "left"
+      },
+      {
+       "highlight": false,
+       "lat": 39.72,
+       "lon": 140.1026,
+       "name": "秋田市",
+       "population_label": "30万7,672人",
+       "reveal_order": 2,
+       "side": "left"
+      },
+      {
+       "highlight": false,
+       "lat": 39.702,
+       "lon": 141.1545,
+       "name": "盛岡市",
+       "population_label": "28万9,731人",
+       "reveal_order": 3,
+       "side": "right"
+      }
+     ],
+     "highlight_prefectures": [
+      "宮城県"
+     ],
+     "highlight_region_label": "仙台大都市圏 222万8,837人",
+     "use_viirs_backdrop": true
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査」・宮城県統計資料",
+    "source_ids": [
+     0,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計・従業地通学地集計および国勢調査時系列データ",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "令和2年国勢調査 仙台市の人口確定値および人口集中地区（DID）統計",
+      "publisher_or_institution": "仙台市",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.city.sendai.jp/chosha/shise/toke/jinko/kokuse/index.html"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "visual_type": "map_night_lights",
+   "show_chapter_card": false,
+   "chapter_subtitle": "盛岡・郡山・秋田と決定的に分かれた4段階の積み上げ",
+   "subtitle_lines": [
+    "現在の数字を並べると、その規模感が際立ちます。",
+    "仙台市の109万6704人は、郡山市、",
+    "秋田市、盛岡市の3市を合計した92万5095人を、",
+    "なお約17万人上回ります。",
+    "さらに仙台大都市圏の人口は222万8837人に達し、",
+    "東北6県のおよそ4分の1が",
+    "仙台圏に集まっているのです。"
+   ]
+  },
+  {
+   "chapter_no": 7,
+   "chapter_title": "130年統計が示す決着",
+   "highlight_tokens": [
+    "伊達62万石",
+    "50メートル街路",
+    "掘込式仙台港",
+    "4層の選択"
+   ],
+   "narration": "つまり仙台の一極集中は、1つの自然条件で決まったのではありません。伊達62万石の城下町、明治の軍と大学と日銀の集中、戦後の50メートル街路と掘込式仙台港、そして新幹線時代の支店経済。この4層の選択が同じ場所へ積み重なった結果、3倍以上の差が開きました。",
+   "scene_id": "s35",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "diagram_callouts": [
+     {
+      "detail": "1889年9万人・全国8位の土台",
+      "highlight": false,
+      "label": "① 江戸62万石"
+     },
+     {
+      "detail": "軍・帝国大学・鉄道・日銀集中",
+      "highlight": true,
+      "label": "② 明治の拠点指定"
+     },
+     {
+      "detail": "50m道路・仙台港・東北卸売約半分",
+      "highlight": true,
+      "label": "③戦後の器＋④新幹線"
+     }
+    ],
+    "headline": "109万人を生んだ4段階の累積",
+    "illustration_prompt": "Clean editorial mechanism diagram illustrating four stacked historical layers of a Japanese regional capital city: Edo castle-town layout at the base, Meiji railway and university hub above, post-war wide avenue and excavated seaport, and Shinkansen branch-office skyline on top, crisp infographic aesthetic without any text or numbers",
+    "illustration_style": "mechanism_map",
+    "image_caption": "4段階の制度・インフラ投資が重なった仙台の集積構造",
+    "image_query": "仙台市 都心部 高層ビル街",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 38.2682,
+     "lon": 140.8694,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "media_kind": "illustration",
+    "source_citation": "『仙台市史』・国勢調査・経済センサス総合整理",
+    "source_ids": [
+     0,
+     4,
+     5,
+     6,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計・従業地通学地集計および国勢調査時系列データ",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "仙台市史・仙台市戦災復興誌（デジタルアーカイブ・郷土資料）",
+      "publisher_or_institution": "仙台市史編さん委員会（国立国会図書館デジタルコレクション所蔵）",
+      "year": "1950-2000",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "日本銀行仙台支店 沿革・東北地域経済統計（東北短観等）",
+      "publisher_or_institution": "日本銀行仙台支店",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www3.boj.or.jp/sendai/"
+     },
+     {
+      "title": "各駅の乗車人員（2019年度）および東北新幹線・東北本線路線データ",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/passenger/"
+     },
+     {
+      "title": "経済センサス-活動調査（卸売業・事業所統計）および地域経済分析資料",
+      "publisher_or_institution": "総務省・経済産業省",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "visual_type": "illustration_diagram",
+   "show_chapter_card": false,
+   "chapter_subtitle": "盛岡・郡山・秋田と決定的に分かれた4段階の積み上げ",
+   "subtitle_lines": [
+    "つまり仙台の一極集中は、",
+    "1つの自然条件で決まったのではありません。",
+    "伊達62万石の城下町、",
+    "明治の軍と大学と日銀の集中、",
+    "戦後の50メートル街路と掘込式仙台港、",
+    "そして新幹線時代の支店経済。",
+    "この4層の選択が同じ場所へ積み重なった結果、",
+    "3倍以上の差が開きました。"
+   ]
+  },
+  {
+   "chapter_no": 7,
+   "chapter_title": "130年統計が示す決着",
+   "highlight_tokens": [
+    "JR仙台駅西口",
+    "青葉通",
+    "定禅寺通",
+    "仙台港"
+   ],
+   "narration": "その積み重なりは、現在の街を歩けばそのまま目に映ります。JR仙台駅西口を出ると正面に伸びる幅員50メートルの青葉通、定禅寺通のケヤキ並木、沿道に並ぶ大手企業の東北支社ビル、そして東の臨海部に切り開かれた仙台港。歴史の選択が今も都市の風景を作っています。",
+   "scene_id": "s36",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "駅前の大通りと港に残る選択",
+    "image_caption": "定禅寺通のケヤキ並木と仙台都心のオフィス街",
+    "image_query": "定禅寺通 ケヤキ並木 仙台",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 38.2605,
+     "lon": 140.876,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "media_kind": "photo",
+    "secondary_image_caption": "砂浜を内陸へ掘り込んで造られた仙台港",
+    "secondary_image_query": "仙台港 埠頭 船舶",
+    "source_citation": "『仙台市戦災復興誌』・宮城県港湾資料",
+    "source_ids": [
+     4,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "仙台市史・仙台市戦災復興誌（デジタルアーカイブ・郷土資料）",
+      "publisher_or_institution": "仙台市史編さん委員会（国立国会図書館デジタルコレクション所蔵）",
+      "year": "1950-2000",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "経済センサス-活動調査（卸売業・事業所統計）および地域経済分析資料",
+      "publisher_or_institution": "総務省・経済産業省",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "comparison_split",
+   "show_chapter_card": false,
+   "chapter_subtitle": "盛岡・郡山・秋田と決定的に分かれた4段階の積み上げ",
+   "subtitle_lines": [
+    "その積み重なりは、",
+    "現在の街を歩けばそのまま目に映ります。",
+    "JR仙台駅西口を出ると正面に",
+    "伸びる幅員50メートルの青葉通、",
+    "定禅寺通のケヤキ並木、",
+    "沿道に並ぶ大手企業の東北支社ビル、",
+    "そして東の臨海部に切り開かれた仙台港。",
+    "歴史の選択が今も都市の風景を作っています。"
+   ]
+  },
+  {
+   "chapter_no": 99,
+   "chapter_subtitle": "地図と歴史が重なる仙台の現在地",
+   "chapter_title": "まとめ",
+   "highlight_tokens": [
+    "新幹線や道路",
+    "支店や大学",
+    "開拓や港づくり"
+   ],
+   "narration": "あなたの街や出身地にも、新幹線や道路の開通、支店や大学の集積、開拓や港づくりによって周辺の街と大きく姿が変わった場所はありますか。実際に歩いて感じた街のスケール感とあわせて、ぜひコメント欄で教えてください。",
+   "scene_id": "s37",
+   "story_beat": "viewer_question",
+   "visual_spec": {
+    "headline": "あなたの街を変えた転換点は？",
+    "image_caption": "東北の都市機能を支える仙台市街の広がり",
+    "image_query": "仙台市 俯瞰 広瀬川 市街地",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 38.2682,
+     "lon": 140.8694,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "media_kind": "photo",
+    "source_citation": "総務省統計局「令和2年国勢調査」・仙台市",
+    "source_ids": [
+     0,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計・従業地通学地集計および国勢調査時系列データ",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "令和2年国勢調査 仙台市の人口確定値および人口集中地区（DID）統計",
+      "publisher_or_institution": "仙台市",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.city.sendai.jp/chosha/shise/toke/jinko/kokuse/index.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "あなたの街や出身地にも、新幹線や道路の開通、",
+    "支店や大学の集積、開拓や港づくりによって周辺の街と",
+    "大きく姿が変わった場所はありますか。",
+    "実際に歩いて感じた街のスケール感とあわせて、",
+    "ぜひコメント欄で教えてください。"
+   ]
+  },
+  {
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "highlight_tokens": [
+    "4層の選択",
+    "地図と一次資料"
+   ],
+   "narration": "仙台が109万人を超える大都市になったのは、平地の広さではなく、江戸から平成までの4層の選択が1つの都市に重なり続けた結果でした。地図と一次資料を重ねてみると、駅前の大通りや港の風景もまた違って見えてくるかもしれません。",
+   "scene_id": "s38",
+   "story_beat": "conclusion",
+   "visual_spec": {
+    "callout_label": "平地ではなく累積が決めた差",
+    "callout_value": "4層の選択",
+    "headline": "4層の選択が形づくった仙台の今",
+    "highlight_region_name": "仙台市",
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 22,
+     "bearing_start": -15,
+     "camera_motion": "zoom_out",
+     "lat": 38.2682,
+     "lon": 140.8694,
+     "pitch": 50,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 38.2682,
+      "lon": 140.8694,
+      "name": "仙台市"
+     },
+     {
+      "kind": "city",
+      "lat": 37.4005,
+      "lon": 140.3597,
+      "name": "郡山市"
+     },
+     {
+      "kind": "city",
+      "lat": 39.72,
+      "lon": 140.1026,
+      "name": "秋田市"
+     },
+     {
+      "kind": "city",
+      "lat": 39.702,
+      "lon": 141.1545,
+      "name": "盛岡市"
+     }
+    ],
+    "source_citation": "総務省統計局・国土地理院・『仙台市史』・JR東日本",
+    "source_ids": [
+     0,
+     1,
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計・従業地通学地集計および国勢調査時系列データ",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "令和2年国勢調査 仙台市の人口確定値および人口集中地区（DID）統計",
+      "publisher_or_institution": "仙台市",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.city.sendai.jp/chosha/shise/toke/jinko/kokuse/index.html"
+     },
+     {
+      "title": "地理院地図（電子国土Web・標高タイル・陰影起伏図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "仙台市史・仙台市戦災復興誌（デジタルアーカイブ・郷土資料）",
+      "publisher_or_institution": "仙台市史編さん委員会（国立国会図書館デジタルコレクション所蔵）",
+      "year": "1950-2000",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "日本銀行仙台支店 沿革・東北地域経済統計（東北短観等）",
+      "publisher_or_institution": "日本銀行仙台支店",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www3.boj.or.jp/sendai/"
+     },
+     {
+      "title": "各駅の乗車人員（2019年度）および東北新幹線・東北本線路線データ",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/passenger/"
+     },
+     {
+      "title": "経済センサス-活動調査（卸売業・事業所統計）および地域経済分析資料",
+      "publisher_or_institution": "総務省・経済産業省",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "visual_type": "earth_3d",
+   "show_chapter_card": false,
+   "chapter_subtitle": "地図と歴史が重なる仙台の現在地",
+   "subtitle_lines": [
+    "仙台が109万人を超える大都市になったのは、",
+    "平地の広さではなく、",
+    "江戸から平成までの4層の選択が",
+    "1つの都市に重なり続けた結果でした。",
+    "地図と一次資料を重ねてみると、",
+    "駅前の大通りや港の風景も",
+    "また違って見えてくるかもしれません。"
+   ]
+  }
+ ],
+ "target_place": "宮城県仙台市",
+ "theme_slug": "theme-3b62f5",
+ "video_title": "なぜ仙台だけ109万人？ 郡山と平地が同じなのに3倍差がついた4層の選択"
+}

@@ -1,0 +1,216 @@
+{
+ "mode": "auto_claude",
+ "candidates": [
+  {
+   "title": "なぜ海抜0m以下に25万人？ 江戸川区・江東5区が水没前提で暮らす地図の理由",
+   "theme_slug": "koto-delta-below-sea-level",
+   "region": "関東地方（東京都江東5区）",
+   "target_place": "東京都江東区・墨田区・江戸川区・葛飾区・足立区",
+   "core_paradox": "満潮位より低い土地に約250万人が暮らす世界的にも珍しい都市",
+   "hypothesis_hook": "地盤沈下の履歴と旧河道・堤防の標高を重ねると、住宅地の拡大が水害対策より先に進んだことが見える",
+   "primary_sources_hint": "国土地理院 標高タイル・地盤沈下量、東京都建設局 江東内部河川資料、国勢調査",
+   "novelty_reason": "過去の新潟市(海抜0m以下)と近いため freshness は中程度。ただし関東・東京東部で地域は異なる。",
+   "format_type": "single_deep_dive",
+   "hook_angle": "extreme_site_big_city",
+   "reveal_layers": [
+    "elevation",
+    "hydrology",
+    "statistics"
+   ],
+   "featured_places": [
+    "江戸川区",
+    "江東区"
+   ],
+   "thumbnail_hook": "海抜0m以下に250万人",
+   "key_question": "なぜ満潮位より低い江東5区に多くの人が住むようになったのか？",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 3,
+    "map_reveal": 5,
+    "relatability": 4,
+    "verifiability": 5,
+    "freshness": 2
+   }
+  },
+  {
+   "title": "なぜ駅が街の外れに？ 新幹線が素通りした日本の城下町5選と在来線の分岐点",
+   "theme_slug": "shinkansen-bypassed-castle-towns",
+   "region": "日本全国（東海・北陸・東北）",
+   "target_place": "新幹線ルートから外れた城下町",
+   "core_paradox": "県内有数の歴史都市なのに新幹線が通らず、停車駅の街と人口差がついた",
+   "hypothesis_hook": "計画ルートと地形・用地を重ねると、素通りの理由が見える街と、資料で確かめられない街に分かれる",
+   "primary_sources_hint": "国土数値情報 鉄道、国勢調査、国立公文書館、鉄道史資料",
+   "novelty_reason": "過去の孤立新幹線駅5選と近く、freshness は低め。",
+   "format_type": "multi_city_list",
+   "hook_angle": "infrastructure_fork",
+   "reveal_layers": [
+    "transport",
+    "statistics"
+   ],
+   "featured_places": [
+    "小田原市",
+    "彦根市",
+    "福山市",
+    "松江市",
+    "金沢市"
+   ],
+   "thumbnail_hook": "新幹線が来なかった街",
+   "key_question": "同じ城下町でも新幹線の有無で何が変わったのか？",
+   "scores": {
+    "gap": 3,
+    "myth_bust": 3,
+    "map_reveal": 3,
+    "relatability": 4,
+    "verifiability": 3,
+    "freshness": 1
+   }
+  },
+  {
+   "title": "なぜ霞ヶ浦は日本2位の湖に？ 地図から消えた「香取の海」と内陸だった水戸の港",
+   "theme_slug": "katori-no-umi-vanished-bay",
+   "region": "関東地方（茨城・千葉・埼玉東部）",
+   "target_place": "茨城県・千葉県の旧香取海（霞ヶ浦・北浦・利根川下流）",
+   "core_paradox": "関東平野の内陸部に、かつて海が入り込んでいたのに現在は湖と水田になっている",
+   "hypothesis_hook": "縄文海進の貝塚分布と標高図、旧河道、迅速測図を重ねると、消えた内海の輪郭が浮かぶ",
+   "primary_sources_hint": "国土地理院 標高タイル・迅速測図、貝塚遺跡データ、『常陸国風土記』",
+   "novelty_reason": "過去の利根川境界ネタと水系が重なるが、境界ではなく『消えた海』が主題で切り口が異なる。",
+   "format_type": "single_deep_dive",
+   "hook_angle": "vanished_place",
+   "reveal_layers": [
+    "elevation",
+    "hydrology",
+    "old_map"
+   ],
+   "featured_places": [
+    "霞ヶ浦",
+    "潮来市",
+    "香取市"
+   ],
+   "thumbnail_hook": "関東にあった内海",
+   "key_question": "関東平野の内陸にあった海はいつ・なぜ消えたのか？",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 3,
+    "map_reveal": 5,
+    "relatability": 3,
+    "verifiability": 4,
+    "freshness": 2
+   }
+  },
+  {
+   "title": "なぜ静岡は伸びず浜松は70万都市に？ 県庁所在地を逆転した東海道の2都市",
+   "theme_slug": "hamamatsu-vs-shizuoka",
+   "region": "中部地方（静岡県）",
+   "target_place": "静岡県浜松市・静岡市",
+   "core_paradox": "県庁所在地の静岡市より浜松市の方が人口が多かった時期があるのに、県庁は静岡に置かれ続けた",
+   "hypothesis_hook": "合併範囲を揃えた人口推移と、東海道線・新幹線・工業立地を重ねると、差の大きさが見える",
+   "primary_sources_hint": "国勢調査（現市域に揃えた補正値）、国土数値情報、市史",
+   "novelty_reason": "過去の非県庁所在地最大都市5選に浜松が含まれており重複感が強く、freshness 低め。",
+   "format_type": "versus_compare",
+   "hook_angle": "fallen_number_one",
+   "reveal_layers": [
+    "statistics",
+    "transport"
+   ],
+   "featured_places": [
+    "浜松市",
+    "静岡市"
+   ],
+   "thumbnail_hook": "県庁より大きい浜松",
+   "key_question": "人口と県庁の位置が食い違った理由は何か？",
+   "scores": {
+    "gap": 3,
+    "myth_bust": 3,
+    "map_reveal": 3,
+    "relatability": 3,
+    "verifiability": 4,
+    "freshness": 1
+   }
+  },
+  {
+   "title": "なぜ住宅街の真下に川が？ 谷埋め盛土と暗渠が地図で見える日本の「見えない川」5選",
+   "theme_slug": "hidden-rivers-under-suburbs",
+   "region": "日本全国（関東・近畿・中部）",
+   "target_place": "暗渠・谷埋め盛土の上に造成された住宅地",
+   "core_paradox": "今は平らな住宅街が、旧版地形図では谷や川だった土地",
+   "hypothesis_hook": "明治の迅速測図と現在の陰影起伏図・空中写真を重ねると、住宅地の中に消えた谷筋が現れる",
+   "primary_sources_hint": "国土地理院 迅速測図・旧版地形図・陰影起伏図・大規模盛土造成地マップ",
+   "novelty_reason": "過去に未扱いの hidden_terrain_trap で、身近な地元に置き換えやすい。ただし5都市の個別検証が必要で verifiability はやや落ちる。",
+   "format_type": "multi_city_list",
+   "hook_angle": "hidden_terrain_trap",
+   "reveal_layers": [
+    "old_map",
+    "elevation",
+    "aerial_old_new"
+   ],
+   "featured_places": [
+    "仙台市",
+    "横浜市",
+    "神戸市",
+    "広島市",
+    "札幌市"
+   ],
+   "thumbnail_hook": "家の下に川がある",
+   "key_question": "住宅街の下に消えた谷や川は、新旧の地図でどう見つけられるのか？",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 4,
+    "map_reveal": 5,
+    "relatability": 5,
+    "verifiability": 4,
+    "freshness": 5
+   }
+  }
+ ],
+ "selected_index": 4,
+ "selected_theme": {
+  "title": "なぜ住宅街の真下に川が？ 谷埋め盛土と暗渠が地図で見える日本の「見えない川」5選",
+  "theme_slug": "hidden-rivers-under-suburbs",
+  "region": "日本全国（関東・近畿・中部）",
+  "target_place": "暗渠・谷埋め盛土の上に造成された住宅地",
+  "core_paradox": "今は平らな住宅街が、旧版地形図では谷や川だった土地",
+  "key_question": "住宅街の下に消えた谷や川は、新旧の地図でどう見つけられるのか？",
+  "format_type": "multi_city_list",
+  "hook_angle": "hidden_terrain_trap",
+  "reveal_layers": [
+   "old_map",
+   "elevation",
+   "aerial_old_new"
+  ],
+  "featured_places": [
+   "仙台市",
+   "横浜市",
+   "神戸市",
+   "広島市",
+   "札幌市"
+  ],
+  "thumbnail_hook": "家の下に川がある"
+ },
+ "ranking": [
+  {
+   "index": 4,
+   "title": "なぜ住宅街の真下に川が？ 谷埋め盛土と暗渠が地図で見える日本の「見えない川」5選",
+   "score": 30.1
+  },
+  {
+   "index": 0,
+   "title": "なぜ海抜0m以下に25万人？ 江戸川区・江東5区が水没前提で暮らす地図の理由",
+   "score": 25.45
+  },
+  {
+   "index": 2,
+   "title": "なぜ霞ヶ浦は日本2位の湖に？ 地図から消えた「香取の海」と内陸だった水戸の港",
+   "score": 23.55
+  },
+  {
+   "index": 3,
+   "title": "なぜ静岡は伸びず浜松は70万都市に？ 県庁所在地を逆転した東海道の2都市",
+   "score": 19.3
+  },
+  {
+   "index": 1,
+   "title": "なぜ駅が街の外れに？ 新幹線が素通りした日本の城下町5選と在来線の分岐点",
+   "score": 19.2
+  }
+ ]
+}

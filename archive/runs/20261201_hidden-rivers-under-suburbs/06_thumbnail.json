@@ -1,0 +1,283 @@
+{
+ "badge_text": "5選",
+ "bottom_impact": "100年前の古地図",
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "color_scheme": "cyan_yellow",
+ "concept": "illustration_compare",
+ "ctr_estimate": 7,
+ "ctr_reason": "3都市の年数カードと地図で100年前の差が即座に伝わる",
+ "emphasis_word": "100年前",
+ "illustration_elements": {
+  "compare_items": [
+   {
+    "highlight": true,
+    "icon": "skyscraper",
+    "label": "神戸市",
+    "lat": 34.6901,
+    "lon": 135.1955,
+    "position": "left",
+    "scale": "large",
+    "tag_text": "155年前は川"
+   },
+   {
+    "highlight": false,
+    "icon": "port",
+    "label": "横浜市",
+    "lat": 35.4437,
+    "lon": 139.638,
+    "position": "center",
+    "scale": "medium",
+    "tag_text": "埋立300年"
+   },
+   {
+    "highlight": false,
+    "icon": "house",
+    "label": "仙台市",
+    "lat": 38.2682,
+    "lon": 140.8694,
+    "position": "right",
+    "scale": "medium",
+    "tag_text": "33年で2度"
+   }
+  ],
+  "highlight_region_name": "神戸市",
+  "motif": "compare_buildings",
+  "neighbor_labels": [
+   "横浜市",
+   "仙台市"
+  ],
+  "pointer_arrow": false
+ },
+ "map_callout": "神戸・横浜・仙台",
+ "question_mark_accent": false,
+ "rationale": "左の年数・回数カードと右の3都市地図で「時代と構造のギャップ」を直感的に対比する構成。",
+ "selected_scene_id": "s15",
+ "text_layout": "outlined",
+ "top_hook": "神戸は川、横浜は海？",
+ "variant_id": "v2",
+ "visual_style": "illustrated_compare",
+ "ctr": {
+  "score": 95.0,
+  "breakdown": {
+   "rules": 100.0,
+   "render": 100.0,
+   "llm": 66.7
+  },
+  "notes": [
+   "3都市の年数カードと地図で100年前の差が即座に伝わる"
+  ]
+ },
+ "variants": [
+  {
+   "badge_text": "5選",
+   "bottom_impact": "5都市の消えた川",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "map_focus",
+   "ctr_estimate": 8,
+   "ctr_reason": "5都市ピンと疑問文で自分の街を探したくなる構図",
+   "emphasis_word": "5都市",
+   "illustration_elements": {
+    "highlight_region_name": "神戸市",
+    "motif": "bullseye_pins",
+    "neighbor_labels": [
+     "横浜市",
+     "仙台市",
+     "札幌市"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "全国5都市の谷跡",
+   "question_mark_accent": false,
+   "rationale": "日本地図上の全5都市を番号ピンで示し「どこに眠るのか」を一目で伝える王道構成。",
+   "selected_scene_id": "s22",
+   "text_layout": "outlined",
+   "top_hook": "札幌・仙台も昔は谷？",
+   "variant_id": "v1",
+   "visual_style": "illustrated_map",
+   "ctr": {
+    "score": 88.7,
+    "breakdown": {
+     "rules": 100.0,
+     "render": 80.0,
+     "llm": 77.8
+    },
+    "notes": [
+     "3 subject(s) not drawn",
+     "5都市ピンと疑問文で自分の街を探したくなる構図"
+    ]
+   }
+  },
+  {
+   "badge_text": "5選",
+   "bottom_impact": "100年前の古地図",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "cyan_yellow",
+   "concept": "illustration_compare",
+   "ctr_estimate": 7,
+   "ctr_reason": "3都市の年数カードと地図で100年前の差が即座に伝わる",
+   "emphasis_word": "100年前",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "skyscraper",
+      "label": "神戸市",
+      "lat": 34.6901,
+      "lon": 135.1955,
+      "position": "left",
+      "scale": "large",
+      "tag_text": "155年前は川"
+     },
+     {
+      "highlight": false,
+      "icon": "port",
+      "label": "横浜市",
+      "lat": 35.4437,
+      "lon": 139.638,
+      "position": "center",
+      "scale": "medium",
+      "tag_text": "埋立300年"
+     },
+     {
+      "highlight": false,
+      "icon": "house",
+      "label": "仙台市",
+      "lat": 38.2682,
+      "lon": 140.8694,
+      "position": "right",
+      "scale": "medium",
+      "tag_text": "33年で2度"
+     }
+    ],
+    "highlight_region_name": "神戸市",
+    "motif": "compare_buildings",
+    "neighbor_labels": [
+     "横浜市",
+     "仙台市"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "神戸・横浜・仙台",
+   "question_mark_accent": false,
+   "rationale": "左の年数・回数カードと右の3都市地図で「時代と構造のギャップ」を直感的に対比する構成。",
+   "selected_scene_id": "s15",
+   "text_layout": "outlined",
+   "top_hook": "神戸は川、横浜は海？",
+   "variant_id": "v2",
+   "visual_style": "illustrated_compare",
+   "ctr": {
+    "score": 95.0,
+    "breakdown": {
+     "rules": 100.0,
+     "render": 100.0,
+     "llm": 66.7
+    },
+    "notes": [
+     "3都市の年数カードと地図で100年前の差が即座に伝わる"
+    ]
+   }
+  },
+  {
+   "badge_text": "",
+   "bottom_impact": "神戸ほか隠れた川5選",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "gold_white",
+   "concept": "hook_banner",
+   "ctr_estimate": 7,
+   "ctr_reason": "白赤2段バナーの強い対比と疑問で一覧画面の視認性が高い",
+   "emphasis_word": "5選",
+   "illustration_elements": {
+    "highlight_region_name": "神戸市",
+    "motif": "bullseye_pins",
+    "neighbor_labels": [],
+    "pointer_arrow": false
+   },
+   "map_callout": "神戸市 旧生田川",
+   "question_mark_accent": false,
+   "rationale": "白帯の問いと赤帯の5選を暗い地図に重ね、一覧画面での視認性と意外性を最大化する構成。",
+   "selected_scene_id": "s05",
+   "text_layout": "banner",
+   "top_hook": "なぜ大通りが川跡？",
+   "variant_id": "v3",
+   "visual_style": "banner_impact",
+   "ctr": {
+    "score": 89.4,
+    "breakdown": {
+     "rules": 100.0,
+     "render": 86.0,
+     "llm": 66.7
+    },
+    "notes": [
+     "2 subject(s) not drawn",
+     "白赤2段バナーの強い対比と疑問で一覧画面の視認性が高い"
+    ]
+   }
+  }
+ ],
+ "recommended_index": 1,
+ "youtube_titles": {
+  "options": [
+   {
+    "pattern": "list",
+    "rationale": "冒頭28字に地名・155年前・共通・5選を集約し、スマホ一覧でも条件の落差が瞬時に伝わる。",
+    "title": "神戸は155年前まで川？足元に共通する「見えない川」5選｜仙台と札幌"
+   },
+   {
+    "pattern": "question",
+    "rationale": "大通りの川跡という冒頭の疑問から始め、新旧地図で複数都市の谷をたどる本編へ誘導する。",
+    "title": "なぜ神戸の大通りは川だった？新旧の地図でたどる札幌・仙台の隠れた谷"
+   },
+   {
+    "pattern": "number_gap",
+    "rationale": "サムネにない50km余・33年で2度・3000㎡の具体数値で事実の落差を補強する。",
+    "title": "震源50km余の札幌と33年で2度揺れた仙台、3000㎡の谷を旧地図で追う"
+   },
+   {
+    "pattern": "contrast",
+    "rationale": "現在の街並みと155年前の川の落差を正面から対比させ、3都市の現在地への関心を引く。",
+    "title": "今の大通りと155年前の川の差が神戸・横浜・広島の地面にそのまま残る"
+   },
+   {
+    "pattern": "reveal",
+    "rationale": "動画後半の重ね合わせによる種明かしを予告し、地図比較の知的好奇心を刺激する。",
+    "title": "神戸や横浜の旧版地形図を今の標高図に重ねると消えた谷が一本に繋がる"
+   }
+  ],
+  "recommended_index": 0
+ },
+ "ctr_selection": {
+  "method": "rules45+render40+llm15",
+  "selected_index": 1,
+  "scores": [
+   88.7,
+   95.0,
+   89.4
+  ],
+  "reason": "variant 2 (illustration_compare) scored 95.0 (rules 100.0, render 100.0, llm 66.7)"
+ }
+}

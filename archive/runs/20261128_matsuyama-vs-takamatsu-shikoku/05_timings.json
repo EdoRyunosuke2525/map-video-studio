@@ -1,0 +1,1907 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech->gemini_tts->edge_tts",
+ "total_duration_sec": 730.433,
+ "total_frames": 21913,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/s01.wav",
+   "audio_duration_sec": 28.095,
+   "scene_duration_sec": 29.633,
+   "start_frame": 0,
+   "duration_frames": 889,
+   "subtitle_chunks": [
+    {
+     "text": "本州と最短で結ばれる四国の玄関口、高松市。",
+     "start_frame": 30,
+     "end_frame": 144,
+     "highlight_tokens": [
+      "高松市",
+      "41万7千人",
+      "松山市",
+      "51万1千人",
+      "9万4千人"
+     ]
+    },
+    {
+     "text": "国の四国機関や大企業の支店が集まります。",
+     "start_frame": 144,
+     "end_frame": 256,
+     "highlight_tokens": [
+      "高松市",
+      "41万7千人",
+      "松山市",
+      "51万1千人",
+      "9万4千人"
+     ]
+    },
+    {
+     "text": "その人口は、約41万7千人です。",
+     "start_frame": 256,
+     "end_frame": 374,
+     "highlight_tokens": [
+      "高松市",
+      "41万7千人",
+      "松山市",
+      "51万1千人",
+      "9万4千人"
+     ]
+    },
+    {
+     "text": "ところが四国西部の松山市は、約51万1千人。",
+     "start_frame": 374,
+     "end_frame": 516,
+     "highlight_tokens": [
+      "高松市",
+      "41万7千人",
+      "松山市",
+      "51万1千人",
+      "9万4千人"
+     ]
+    },
+    {
+     "text": "市の人口では、松山が約9万4千人も上回ります。",
+     "start_frame": 516,
+     "end_frame": 685,
+     "highlight_tokens": [
+      "高松市",
+      "41万7千人",
+      "松山市",
+      "51万1千人",
+      "9万4千人"
+     ]
+    },
+    {
+     "text": "しかし地図の物差しを一つ変えると、",
+     "start_frame": 685,
+     "end_frame": 776,
+     "highlight_tokens": [
+      "高松市",
+      "41万7千人",
+      "松山市",
+      "51万1千人",
+      "9万4千人"
+     ]
+    },
+    {
+     "text": "2つの都市の大小は鮮やかに逆転します。",
+     "start_frame": 776,
+     "end_frame": 879,
+     "highlight_tokens": [
+      "高松市",
+      "41万7千人",
+      "松山市",
+      "51万1千人",
+      "9万4千人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s02.wav",
+   "audio_duration_sec": 28.446,
+   "scene_duration_sec": 29.0,
+   "start_frame": 889,
+   "duration_frames": 870,
+   "subtitle_chunks": [
+    {
+     "text": "香川県が狭いから松山が大きい、と思いますよね。",
+     "start_frame": 0,
+     "end_frame": 177,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "DID人口",
+      "都市雇用圏",
+      "1920年",
+      "4,700人"
+     ]
+    },
+    {
+     "text": "でも1920年の第1回国勢調査では、",
+     "start_frame": 177,
+     "end_frame": 234,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "DID人口",
+      "都市雇用圏",
+      "1920年",
+      "4,700人"
+     ]
+    },
+    {
+     "text": "松山5万1千人、高松4万6千人とほぼ互角でした。",
+     "start_frame": 234,
+     "end_frame": 415,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "DID人口",
+      "都市雇用圏",
+      "1920年",
+      "4,700人"
+     ]
+    },
+    {
+     "text": "差はわずか4,700人しかなかったのです。",
+     "start_frame": 415,
+     "end_frame": 549,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "DID人口",
+      "都市雇用圏",
+      "1920年",
+      "4,700人"
+     ]
+    },
+    {
+     "text": "今回は2020年国勢調査の市人口、DID人口、",
+     "start_frame": 549,
+     "end_frame": 678,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "DID人口",
+      "都市雇用圏",
+      "1920年",
+      "4,700人"
+     ]
+    },
+    {
+     "text": "そして通勤10%の都市雇用圏という",
+     "start_frame": 678,
+     "end_frame": 759,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "DID人口",
+      "都市雇用圏",
+      "1920年",
+      "4,700人"
+     ]
+    },
+    {
+     "text": "3つの物差しで2都市の差を検証します。",
+     "start_frame": 759,
+     "end_frame": 860,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "DID人口",
+      "都市雇用圏",
+      "1920年",
+      "4,700人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s03.wav",
+   "audio_duration_sec": 24.937,
+   "scene_duration_sec": 25.5,
+   "start_frame": 1759,
+   "duration_frames": 765,
+   "subtitle_chunks": [
+    {
+     "text": "手がかりは、3つあります。",
+     "start_frame": 0,
+     "end_frame": 76,
+     "highlight_tokens": [
+      "3つの手がかり",
+      "地形の器",
+      "近代交通",
+      "都市雇用圏"
+     ]
+    },
+    {
+     "text": "1つ目は、松山平野と讃岐平野の地形の器。",
+     "start_frame": 76,
+     "end_frame": 271,
+     "highlight_tokens": [
+      "3つの手がかり",
+      "地形の器",
+      "近代交通",
+      "都市雇用圏"
+     ]
+    },
+    {
+     "text": "2つ目は、玄関口の高松と独自鉄道の松山。",
+     "start_frame": 271,
+     "end_frame": 500,
+     "highlight_tokens": [
+      "3つの手がかり",
+      "地形の器",
+      "近代交通",
+      "都市雇用圏"
+     ]
+    },
+    {
+     "text": "3つ目は、市人口と都市雇用圏の逆転です。",
+     "start_frame": 500,
+     "end_frame": 652,
+     "highlight_tokens": [
+      "3つの手がかり",
+      "地形の器",
+      "近代交通",
+      "都市雇用圏"
+     ]
+    },
+    {
+     "text": "まずは2つの平野の地形から確かめましょう。",
+     "start_frame": 652,
+     "end_frame": 755,
+     "highlight_tokens": [
+      "3つの手がかり",
+      "地形の器",
+      "近代交通",
+      "都市雇用圏"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s04.wav",
+   "audio_duration_sec": 27.259,
+   "scene_duration_sec": 30.6,
+   "start_frame": 2524,
+   "duration_frames": 918,
+   "subtitle_chunks": [
+    {
+     "text": "色別標高図で2つの平野を見比べてみます。",
+     "start_frame": 84,
+     "end_frame": 199,
+     "highlight_tokens": [
+      "松山平野",
+      "東西約20km",
+      "重信川",
+      "讃岐平野"
+     ]
+    },
+    {
+     "text": "松山平野は高縄半島と四国山地に挟まれた、",
+     "start_frame": 199,
+     "end_frame": 334,
+     "highlight_tokens": [
+      "松山平野",
+      "東西約20km",
+      "重信川",
+      "讃岐平野"
+     ]
+    },
+    {
+     "text": "東西約20キロ、南北約17キロのラッパ状平野です。",
+     "start_frame": 334,
+     "end_frame": 509,
+     "highlight_tokens": [
+      "松山平野",
+      "東西約20km",
+      "重信川",
+      "讃岐平野"
+     ]
+    },
+    {
+     "text": "重信川と石手川の扇状地に街がすっぽり収まります。",
+     "start_frame": 509,
+     "end_frame": 726,
+     "highlight_tokens": [
+      "松山平野",
+      "東西約20km",
+      "重信川",
+      "讃岐平野"
+     ]
+    },
+    {
+     "text": "一方の讃岐平野は、瀬戸内海沿いに",
+     "start_frame": 726,
+     "end_frame": 807,
+     "highlight_tokens": [
+      "松山平野",
+      "東西約20km",
+      "重信川",
+      "讃岐平野"
+     ]
+    },
+    {
+     "text": "丸亀や坂出方面へ横に細長く続いています。",
+     "start_frame": 807,
+     "end_frame": 908,
+     "highlight_tokens": [
+      "松山平野",
+      "東西約20km",
+      "重信川",
+      "讃岐平野"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s05.wav",
+   "audio_duration_sec": 24.53,
+   "scene_duration_sec": 25.067,
+   "start_frame": 3442,
+   "duration_frames": 752,
+   "subtitle_chunks": [
+    {
+     "text": "松山平野を海から山麓へ切った実標高断面図です。",
+     "start_frame": 0,
+     "end_frame": 170,
+     "highlight_tokens": [
+      "標高断面図",
+      "松山城",
+      "四国山地",
+      "一点集中"
+     ]
+    },
+    {
+     "text": "伊予灘から内陸へ平坦な扇状地が広がり、",
+     "start_frame": 170,
+     "end_frame": 325,
+     "highlight_tokens": [
+      "標高断面図",
+      "松山城",
+      "四国山地",
+      "一点集中"
+     ]
+    },
+    {
+     "text": "その先で一気に四国山地の急斜面へ突き当たります。",
+     "start_frame": 325,
+     "end_frame": 529,
+     "highlight_tokens": [
+      "標高断面図",
+      "松山城",
+      "四国山地",
+      "一点集中"
+     ]
+    },
+    {
+     "text": "外へ逃げ道が少ない地形のため、",
+     "start_frame": 529,
+     "end_frame": 611,
+     "highlight_tokens": [
+      "標高断面図",
+      "松山城",
+      "四国山地",
+      "一点集中"
+     ]
+    },
+    {
+     "text": "住宅も商業も平野の中心へ集まりやすいのです。",
+     "start_frame": 611,
+     "end_frame": 742,
+     "highlight_tokens": [
+      "標高断面図",
+      "松山城",
+      "四国山地",
+      "一点集中"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s06.wav",
+   "audio_duration_sec": 29.407,
+   "scene_duration_sec": 29.967,
+   "start_frame": 4194,
+   "duration_frames": 899,
+   "subtitle_chunks": [
+    {
+     "text": "この地形の差は、市街地の密度に表れています。",
+     "start_frame": 0,
+     "end_frame": 134,
+     "highlight_tokens": [
+      "42万7千人",
+      "83.6%",
+      "21万7千人",
+      "52.1%",
+      "約2倍"
+     ]
+    },
+    {
+     "text": "2020年の人口集中地区、DID人口を見ると、",
+     "start_frame": 134,
+     "end_frame": 299,
+     "highlight_tokens": [
+      "42万7千人",
+      "83.6%",
+      "21万7千人",
+      "52.1%",
+      "約2倍"
+     ]
+    },
+    {
+     "text": "松山市は42万7,540人、総人口の83.6%が集中。",
+     "start_frame": 299,
+     "end_frame": 532,
+     "highlight_tokens": [
+      "42万7千人",
+      "83.6%",
+      "21万7千人",
+      "52.1%",
+      "約2倍"
+     ]
+    },
+    {
+     "text": "一方の高松市は21万7,410人、比率は52.1%です。",
+     "start_frame": 532,
+     "end_frame": 734,
+     "highlight_tokens": [
+      "42万7千人",
+      "83.6%",
+      "21万7千人",
+      "52.1%",
+      "約2倍"
+     ]
+    },
+    {
+     "text": "密集市街地の規模では、松山が高松の約2倍です。",
+     "start_frame": 734,
+     "end_frame": 889,
+     "highlight_tokens": [
+      "42万7千人",
+      "83.6%",
+      "21万7千人",
+      "52.1%",
+      "約2倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s07.wav",
+   "audio_duration_sec": 26.783,
+   "scene_duration_sec": 27.333,
+   "start_frame": 5093,
+   "duration_frames": 820,
+   "subtitle_chunks": [
+    {
+     "text": "さらに水資源の条件も対照的です。",
+     "start_frame": 0,
+     "end_frame": 101,
+     "highlight_tokens": [
+      "1,150ミリ",
+      "1万2,200箇所",
+      "香川用水",
+      "1975年"
+     ]
+    },
+    {
+     "text": "讃岐平野は年降水量が約1,150ミリと少なく、",
+     "start_frame": 101,
+     "end_frame": 246,
+     "highlight_tokens": [
+      "1,150ミリ",
+      "1万2,200箇所",
+      "香川用水",
+      "1975年"
+     ]
+    },
+    {
+     "text": "香川県内には約1万2,200箇所のため池があります。",
+     "start_frame": 246,
+     "end_frame": 421,
+     "highlight_tokens": [
+      "1,150ミリ",
+      "1万2,200箇所",
+      "香川用水",
+      "1975年"
+     ]
+    },
+    {
+     "text": "1975年には吉野川から導水する香川用水も通水。",
+     "start_frame": 421,
+     "end_frame": 619,
+     "highlight_tokens": [
+      "1,150ミリ",
+      "1万2,200箇所",
+      "香川用水",
+      "1975年"
+     ]
+    },
+    {
+     "text": "農村と町が平野全体に広がる土地利用が定着しました。",
+     "start_frame": 619,
+     "end_frame": 810,
+     "highlight_tokens": [
+      "1,150ミリ",
+      "1万2,200箇所",
+      "香川用水",
+      "1975年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s08.wav",
+   "audio_duration_sec": 21.163,
+   "scene_duration_sec": 21.7,
+   "start_frame": 5913,
+   "duration_frames": 651,
+   "subtitle_chunks": [
+    {
+     "text": "松山は一つの器に詰まる一点集中型、",
+     "start_frame": 0,
+     "end_frame": 157,
+     "highlight_tokens": [
+      "一点集中型",
+      "横展開型",
+      "城下町",
+      "明治"
+     ]
+    },
+    {
+     "text": "高松は隣町とつながる横展開型です。",
+     "start_frame": 157,
+     "end_frame": 322,
+     "highlight_tokens": [
+      "一点集中型",
+      "横展開型",
+      "城下町",
+      "明治"
+     ]
+    },
+    {
+     "text": "地形の器と市街地の形は確かに違います。",
+     "start_frame": 322,
+     "end_frame": 446,
+     "highlight_tokens": [
+      "一点集中型",
+      "横展開型",
+      "城下町",
+      "明治"
+     ]
+    },
+    {
+     "text": "では江戸から明治にかけて、2つの城下町は",
+     "start_frame": 446,
+     "end_frame": 548,
+     "highlight_tokens": [
+      "一点集中型",
+      "横展開型",
+      "城下町",
+      "明治"
+     ]
+    },
+    {
+     "text": "どれほどの規模でスタートしたのでしょうか？",
+     "start_frame": 548,
+     "end_frame": 641,
+     "highlight_tokens": [
+      "一点集中型",
+      "横展開型",
+      "城下町",
+      "明治"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s09.wav",
+   "audio_duration_sec": 24.066,
+   "scene_duration_sec": 27.4,
+   "start_frame": 6564,
+   "duration_frames": 822,
+   "subtitle_chunks": [
+    {
+     "text": "江戸時代、伊予松山藩は親藩・松平家の15万石、",
+     "start_frame": 84,
+     "end_frame": 244,
+     "highlight_tokens": [
+      "伊予松山藩",
+      "15万石",
+      "讃岐高松藩",
+      "12万石"
+     ]
+    },
+    {
+     "text": "讃岐高松藩は水戸徳川家分家の12万石でした。",
+     "start_frame": 244,
+     "end_frame": 416,
+     "highlight_tokens": [
+      "伊予松山藩",
+      "15万石",
+      "讃岐高松藩",
+      "12万石"
+     ]
+    },
+    {
+     "text": "ともに四国を代表する有力な城下町です。",
+     "start_frame": 416,
+     "end_frame": 532,
+     "highlight_tokens": [
+      "伊予松山藩",
+      "15万石",
+      "讃岐高松藩",
+      "12万石"
+     ]
+    },
+    {
+     "text": "ただし石高は農業生産力の公称基準であり、",
+     "start_frame": 532,
+     "end_frame": 666,
+     "highlight_tokens": [
+      "伊予松山藩",
+      "15万石",
+      "讃岐高松藩",
+      "12万石"
+     ]
+    },
+    {
+     "text": "石高差だけで当時の人口差は断定できません。",
+     "start_frame": 666,
+     "end_frame": 812,
+     "highlight_tokens": [
+      "伊予松山藩",
+      "15万石",
+      "讃岐高松藩",
+      "12万石"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s10.wav",
+   "audio_duration_sec": 22.753,
+   "scene_duration_sec": 23.3,
+   "start_frame": 7386,
+   "duration_frames": 699,
+   "subtitle_chunks": [
+    {
+     "text": "高松城は海水を堀に引き込んだ日本有数の水城でした。",
+     "start_frame": 0,
+     "end_frame": 271,
+     "highlight_tokens": [
+      "高松城",
+      "水城",
+      "瀬戸内海",
+      "金刀比羅宮"
+     ]
+    },
+    {
+     "text": "城のすぐ目の前が瀬戸内海の港であり、",
+     "start_frame": 271,
+     "end_frame": 353,
+     "highlight_tokens": [
+      "高松城",
+      "水城",
+      "瀬戸内海",
+      "金刀比羅宮"
+     ]
+    },
+    {
+     "text": "岡山や大坂への渡海、塩田取引の拠点でした。",
+     "start_frame": 353,
+     "end_frame": 462,
+     "highlight_tokens": [
+      "高松城",
+      "水城",
+      "瀬戸内海",
+      "金刀比羅宮"
+     ]
+    },
+    {
+     "text": "金刀比羅宮への参詣客も集まる海運の玄関口として、",
+     "start_frame": 462,
+     "end_frame": 580,
+     "highlight_tokens": [
+      "高松城",
+      "水城",
+      "瀬戸内海",
+      "金刀比羅宮"
+     ]
+    },
+    {
+     "text": "江戸時代から高い人口密度を保っていたのです。",
+     "start_frame": 580,
+     "end_frame": 689,
+     "highlight_tokens": [
+      "高松城",
+      "水城",
+      "瀬戸内海",
+      "金刀比羅宮"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s11.wav",
+   "audio_duration_sec": 23.137,
+   "scene_duration_sec": 23.7,
+   "start_frame": 8085,
+   "duration_frames": 711,
+   "subtitle_chunks": [
+    {
+     "text": "一方の松山城下町は海から約5キロ内陸に築かれました。",
+     "start_frame": 0,
+     "end_frame": 205,
+     "highlight_tokens": [
+      "内陸の城下町",
+      "三津浜港",
+      "道後温泉",
+      "海運の玄関口"
+     ]
+    },
+    {
+     "text": "外港の三津浜港や道後温泉と結ばれ、",
+     "start_frame": 205,
+     "end_frame": 298,
+     "highlight_tokens": [
+      "内陸の城下町",
+      "三津浜港",
+      "道後温泉",
+      "海運の玄関口"
+     ]
+    },
+    {
+     "text": "伊予の政治と商業を束ねる内陸型の城下町です。",
+     "start_frame": 298,
+     "end_frame": 436,
+     "highlight_tokens": [
+      "内陸の城下町",
+      "三津浜港",
+      "道後温泉",
+      "海運の玄関口"
+     ]
+    },
+    {
+     "text": "海に開かれた高松と、平野中央に構える松山。",
+     "start_frame": 436,
+     "end_frame": 565,
+     "highlight_tokens": [
+      "内陸の城下町",
+      "三津浜港",
+      "道後温泉",
+      "海運の玄関口"
+     ]
+    },
+    {
+     "text": "2つの個性は江戸時代からすでに芽生えていました。",
+     "start_frame": 565,
+     "end_frame": 701,
+     "highlight_tokens": [
+      "内陸の城下町",
+      "三津浜港",
+      "道後温泉",
+      "海運の玄関口"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s12.wav",
+   "audio_duration_sec": 25.738,
+   "scene_duration_sec": 26.3,
+   "start_frame": 8796,
+   "duration_frames": 789,
+   "subtitle_chunks": [
+    {
+     "text": "全国共通の統計が揃った1920年の第1回国勢調査。",
+     "start_frame": 0,
+     "end_frame": 258,
+     "highlight_tokens": [
+      "1920年",
+      "51,250人",
+      "46,550人",
+      "4,700人"
+     ]
+    },
+    {
+     "text": "旧市域人口は松山市51,250人、高松市46,550人。",
+     "start_frame": 258,
+     "end_frame": 473,
+     "highlight_tokens": [
+      "1920年",
+      "51,250人",
+      "46,550人",
+      "4,700人"
+     ]
+    },
+    {
+     "text": "その差はわずか約4,700人で、ほぼ互角でした。",
+     "start_frame": 473,
+     "end_frame": 629,
+     "highlight_tokens": [
+      "1920年",
+      "51,250人",
+      "46,550人",
+      "4,700人"
+     ]
+    },
+    {
+     "text": "互角だった2都市を分けた、",
+     "start_frame": 629,
+     "end_frame": 685,
+     "highlight_tokens": [
+      "1920年",
+      "51,250人",
+      "46,550人",
+      "4,700人"
+     ]
+    },
+    {
+     "text": "近代交通の分岐点とは何だったのでしょうか？",
+     "start_frame": 685,
+     "end_frame": 779,
+     "highlight_tokens": [
+      "1920年",
+      "51,250人",
+      "46,550人",
+      "4,700人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s13.wav",
+   "audio_duration_sec": 29.251,
+   "scene_duration_sec": 32.6,
+   "start_frame": 9585,
+   "duration_frames": 978,
+   "subtitle_chunks": [
+    {
+     "text": "先に動いたのは、本州から遠い松山でした。",
+     "start_frame": 92,
+     "end_frame": 236,
+     "highlight_tokens": [
+      "1888年",
+      "伊予鉄道",
+      "三津浜港",
+      "1906年",
+      "高浜港"
+     ]
+    },
+    {
+     "text": "1888年、日本初の軽便鉄道・伊予鉄道が民間開業。",
+     "start_frame": 236,
+     "end_frame": 462,
+     "highlight_tokens": [
+      "1888年",
+      "伊予鉄道",
+      "三津浜港",
+      "1906年",
+      "高浜港"
+     ]
+    },
+    {
+     "text": "1906年には水深の深い高浜港へ延伸しました。",
+     "start_frame": 462,
+     "end_frame": 648,
+     "highlight_tokens": [
+      "1888年",
+      "伊予鉄道",
+      "三津浜港",
+      "1906年",
+      "高浜港"
+     ]
+    },
+    {
+     "text": "国の鉄道を待たず、松山平野の通勤と商業を束ねる",
+     "start_frame": 648,
+     "end_frame": 822,
+     "highlight_tokens": [
+      "1888年",
+      "伊予鉄道",
+      "三津浜港",
+      "1906年",
+      "高浜港"
+     ]
+    },
+    {
+     "text": "独自の私鉄ネットワークを築き上げたのです。",
+     "start_frame": 822,
+     "end_frame": 968,
+     "highlight_tokens": [
+      "1888年",
+      "伊予鉄道",
+      "三津浜港",
+      "1906年",
+      "高浜港"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s14.wav",
+   "audio_duration_sec": 26.971,
+   "scene_duration_sec": 27.533,
+   "start_frame": 10563,
+   "duration_frames": 826,
+   "subtitle_chunks": [
+    {
+     "text": "高松の運命を決めたのが1910年の宇高連絡船です。",
+     "start_frame": 5,
+     "end_frame": 196,
+     "highlight_tokens": [
+      "1910年",
+      "宇高連絡船",
+      "宇野駅",
+      "高松駅",
+      "四国の玄関口"
+     ]
+    },
+    {
+     "text": "岡山県の宇野駅と高松駅を国鉄航路が直結。",
+     "start_frame": 196,
+     "end_frame": 353,
+     "highlight_tokens": [
+      "1910年",
+      "宇高連絡船",
+      "宇野駅",
+      "高松駅",
+      "四国の玄関口"
+     ]
+    },
+    {
+     "text": "東京や大阪からの鉄道貨客がすべて高松を経由し、",
+     "start_frame": 353,
+     "end_frame": 518,
+     "highlight_tokens": [
+      "1910年",
+      "宇高連絡船",
+      "宇野駅",
+      "高松駅",
+      "四国の玄関口"
+     ]
+    },
+    {
+     "text": "四国各地へ流れる大動脈が完成しました。",
+     "start_frame": 518,
+     "end_frame": 650,
+     "highlight_tokens": [
+      "1910年",
+      "宇高連絡船",
+      "宇野駅",
+      "高松駅",
+      "四国の玄関口"
+     ]
+    },
+    {
+     "text": "高松は国家インフラ直結の玄関口となったのです。",
+     "start_frame": 650,
+     "end_frame": 816,
+     "highlight_tokens": [
+      "1910年",
+      "宇高連絡船",
+      "宇野駅",
+      "高松駅",
+      "四国の玄関口"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s15.wav",
+   "audio_duration_sec": 27.411,
+   "scene_duration_sec": 27.967,
+   "start_frame": 11389,
+   "duration_frames": 839,
+   "subtitle_chunks": [
+    {
+     "text": "国鉄の路線が松山に届いたのは1927年4月です。",
+     "start_frame": 10,
+     "end_frame": 202,
+     "highlight_tokens": [
+      "1927年",
+      "予讃線",
+      "松山市駅",
+      "JR松山駅"
+     ]
+    },
+    {
+     "text": "既存の伊予鉄道・松山駅は松山市駅へ改称され、",
+     "start_frame": 202,
+     "end_frame": 372,
+     "highlight_tokens": [
+      "1927年",
+      "予讃線",
+      "松山市駅",
+      "JR松山駅"
+     ]
+    },
+    {
+     "text": "繁華街の中心は私鉄の松山市駅側に残りました。",
+     "start_frame": 372,
+     "end_frame": 546,
+     "highlight_tokens": [
+      "1927年",
+      "予讃線",
+      "松山市駅",
+      "JR松山駅"
+     ]
+    },
+    {
+     "text": "JR駅と商業の中心が分かれる松山独自の構造が、",
+     "start_frame": 546,
+     "end_frame": 715,
+     "highlight_tokens": [
+      "1927年",
+      "予讃線",
+      "松山市駅",
+      "JR松山駅"
+     ]
+    },
+    {
+     "text": "この時期にしっかりと固まったのです。",
+     "start_frame": 715,
+     "end_frame": 829,
+     "highlight_tokens": [
+      "1927年",
+      "予讃線",
+      "松山市駅",
+      "JR松山駅"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s16.wav",
+   "audio_duration_sec": 22.891,
+   "scene_duration_sec": 23.433,
+   "start_frame": 12228,
+   "duration_frames": 703,
+   "subtitle_chunks": [
+    {
+     "text": "ここで一度、立ち止まって考えてみてください。",
+     "start_frame": 5,
+     "end_frame": 131,
+     "highlight_tokens": [
+      "1888年",
+      "1910年",
+      "1927年",
+      "立ち止まって考えてみてください"
+     ]
+    },
+    {
+     "text": "1910年に本州と直結し玄関口となった高松。",
+     "start_frame": 131,
+     "end_frame": 294,
+     "highlight_tokens": [
+      "1888年",
+      "1910年",
+      "1927年",
+      "立ち止まって考えてみてください"
+     ]
+    },
+    {
+     "text": "ならば戦後の人口でも高松が独走したはずです。",
+     "start_frame": 294,
+     "end_frame": 429,
+     "highlight_tokens": [
+      "1888年",
+      "1910年",
+      "1927年",
+      "立ち止まって考えてみてください"
+     ]
+    },
+    {
+     "text": "ところが市人口では松山が約9万4千人も先行。",
+     "start_frame": 429,
+     "end_frame": 589,
+     "highlight_tokens": [
+      "1888年",
+      "1910年",
+      "1927年",
+      "立ち止まって考えてみてください"
+     ]
+    },
+    {
+     "text": "なぜ逆の結果が起きたのでしょうか？",
+     "start_frame": 589,
+     "end_frame": 693,
+     "highlight_tokens": [
+      "1888年",
+      "1910年",
+      "1927年",
+      "立ち止まって考えてみてください"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s17.wav",
+   "audio_duration_sec": 29.211,
+   "scene_duration_sec": 29.767,
+   "start_frame": 12931,
+   "duration_frames": 893,
+   "subtitle_chunks": [
+    {
+     "text": "宇高連絡船の結節点だった高松には、",
+     "start_frame": 7,
+     "end_frame": 139,
+     "highlight_tokens": [
+      "四国地方整備局",
+      "四国財務局",
+      "支店経済",
+      "管理中枢"
+     ]
+    },
+    {
+     "text": "四国地方整備局や四国財務局など国の機関が集中。",
+     "start_frame": 139,
+     "end_frame": 344,
+     "highlight_tokens": [
+      "四国地方整備局",
+      "四国財務局",
+      "支店経済",
+      "管理中枢"
+     ]
+    },
+    {
+     "text": "大手企業の四国統括支店も集まり司令塔に特化します。",
+     "start_frame": 344,
+     "end_frame": 548,
+     "highlight_tokens": [
+      "四国地方整備局",
+      "四国財務局",
+      "支店経済",
+      "管理中枢"
+     ]
+    },
+    {
+     "text": "では戦後の都市拡張と1988年の大転換は、",
+     "start_frame": 548,
+     "end_frame": 724,
+     "highlight_tokens": [
+      "四国地方整備局",
+      "四国財務局",
+      "支店経済",
+      "管理中枢"
+     ]
+    },
+    {
+     "text": "2つの都市のバランスをどう変えたのでしょうか？",
+     "start_frame": 724,
+     "end_frame": 883,
+     "highlight_tokens": [
+      "四国地方整備局",
+      "四国財務局",
+      "支店経済",
+      "管理中枢"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s18.wav",
+   "audio_duration_sec": 30.331,
+   "scene_duration_sec": 33.667,
+   "start_frame": 13824,
+   "duration_frames": 1010,
+   "subtitle_chunks": [
+    {
+     "text": "1988年4月10日、瀬戸大橋が開業しました。",
+     "start_frame": 89,
+     "end_frame": 278,
+     "highlight_tokens": [
+      "1988年4月10日",
+      "瀬戸大橋",
+      "宇高連絡船廃止",
+      "坂出市",
+      "ストロー効果"
+     ]
+    },
+    {
+     "text": "前日には78年続いた宇高連絡船が廃止されます。",
+     "start_frame": 278,
+     "end_frame": 447,
+     "highlight_tokens": [
+      "1988年4月10日",
+      "瀬戸大橋",
+      "宇高連絡船廃止",
+      "坂出市",
+      "ストロー効果"
+     ]
+    },
+    {
+     "text": "橋の四国側拠点は高松ではなく坂出市側となり、",
+     "start_frame": 447,
+     "end_frame": 598,
+     "highlight_tokens": [
+      "1988年4月10日",
+      "瀬戸大橋",
+      "宇高連絡船廃止",
+      "坂出市",
+      "ストロー効果"
+     ]
+    },
+    {
+     "text": "岡山や京阪神との日帰り圏化も進みました。",
+     "start_frame": 598,
+     "end_frame": 739,
+     "highlight_tokens": [
+      "1988年4月10日",
+      "瀬戸大橋",
+      "宇高連絡船廃止",
+      "坂出市",
+      "ストロー効果"
+     ]
+    },
+    {
+     "text": "なおストロー効果の純粋な影響量については、",
+     "start_frame": 739,
+     "end_frame": 868,
+     "highlight_tokens": [
+      "1988年4月10日",
+      "瀬戸大橋",
+      "宇高連絡船廃止",
+      "坂出市",
+      "ストロー効果"
+     ]
+    },
+    {
+     "text": "郊外化などと切り分けて断定はできません。",
+     "start_frame": 868,
+     "end_frame": 1000,
+     "highlight_tokens": [
+      "1988年4月10日",
+      "瀬戸大橋",
+      "宇高連絡船廃止",
+      "坂出市",
+      "ストロー効果"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s19.wav",
+   "audio_duration_sec": 26.371,
+   "scene_duration_sec": 26.933,
+   "start_frame": 14834,
+   "duration_frames": 808,
+   "subtitle_chunks": [
+    {
+     "text": "松山市中心部の1960〜70年代と現在の比較です。",
+     "start_frame": 20,
+     "end_frame": 229,
+     "highlight_tokens": [
+      "1960年代",
+      "空中写真",
+      "松山平野",
+      "市街地化"
+     ]
+    },
+    {
+     "text": "城下町の外側に広がっていた水田や農地が、",
+     "start_frame": 229,
+     "end_frame": 365,
+     "highlight_tokens": [
+      "1960年代",
+      "空中写真",
+      "松山平野",
+      "市街地化"
+     ]
+    },
+    {
+     "text": "わずか数十年で住宅地と商業地へ塗り替わりました。",
+     "start_frame": 365,
+     "end_frame": 534,
+     "highlight_tokens": [
+      "1960年代",
+      "空中写真",
+      "松山平野",
+      "市街地化"
+     ]
+    },
+    {
+     "text": "平野という限られた器の内側で、",
+     "start_frame": 534,
+     "end_frame": 633,
+     "highlight_tokens": [
+      "1960年代",
+      "空中写真",
+      "松山平野",
+      "市街地化"
+     ]
+    },
+    {
+     "text": "人口が濃密に積み上がっていった様子が分かります。",
+     "start_frame": 633,
+     "end_frame": 798,
+     "highlight_tokens": [
+      "1960年代",
+      "空中写真",
+      "松山平野",
+      "市街地化"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s20.wav",
+   "audio_duration_sec": 27.011,
+   "scene_duration_sec": 27.567,
+   "start_frame": 15642,
+   "duration_frames": 827,
+   "subtitle_chunks": [
+    {
+     "text": "本州との距離の違いは、空港にも表れています。",
+     "start_frame": 10,
+     "end_frame": 162,
+     "highlight_tokens": [
+      "松山空港",
+      "約300万人",
+      "高松空港",
+      "約200万人"
+     ]
+    },
+    {
+     "text": "陸路で遠い松山空港は航空需要が強く、",
+     "start_frame": 162,
+     "end_frame": 301,
+     "highlight_tokens": [
+      "松山空港",
+      "約300万人",
+      "高松空港",
+      "約200万人"
+     ]
+    },
+    {
+     "text": "年間乗降客数は近年約300万人前後を維持。",
+     "start_frame": 301,
+     "end_frame": 491,
+     "highlight_tokens": [
+      "松山空港",
+      "約300万人",
+      "高松空港",
+      "約200万人"
+     ]
+    },
+    {
+     "text": "一方、瀬戸大橋など陸路と競合しやすい高松空港は、",
+     "start_frame": 491,
+     "end_frame": 671,
+     "highlight_tokens": [
+      "松山空港",
+      "約300万人",
+      "高松空港",
+      "約200万人"
+     ]
+    },
+    {
+     "text": "約200万人前後で推移しています。",
+     "start_frame": 671,
+     "end_frame": 817,
+     "highlight_tokens": [
+      "松山空港",
+      "約300万人",
+      "高松空港",
+      "約200万人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s21.wav",
+   "audio_duration_sec": 28.771,
+   "scene_duration_sec": 29.333,
+   "start_frame": 16469,
+   "duration_frames": 880,
+   "subtitle_chunks": [
+    {
+     "text": "2005〜2006年の平成の大合併で現市域が確定。",
+     "start_frame": 0,
+     "end_frame": 202,
+     "highlight_tokens": [
+      "2005年",
+      "平成の大合併",
+      "51.3万人",
+      "41.8万人",
+      "物差し"
+     ]
+    },
+    {
+     "text": "松山市は北条市・中島町を編入し約51.3万人に。",
+     "start_frame": 202,
+     "end_frame": 382,
+     "highlight_tokens": [
+      "2005年",
+      "平成の大合併",
+      "51.3万人",
+      "41.8万人",
+      "物差し"
+     ]
+    },
+    {
+     "text": "高松市は周辺6町を編入し約41.8万人となりました。",
+     "start_frame": 382,
+     "end_frame": 567,
+     "highlight_tokens": [
+      "2005年",
+      "平成の大合併",
+      "51.3万人",
+      "41.8万人",
+      "物差し"
+     ]
+    },
+    {
+     "text": "しかし本当に松山の方が大きいと言い切れるのか。",
+     "start_frame": 567,
+     "end_frame": 709,
+     "highlight_tokens": [
+      "2005年",
+      "平成の大合併",
+      "51.3万人",
+      "41.8万人",
+      "物差し"
+     ]
+    },
+    {
+     "text": "統計の物差しをもう一つ変えると地図が逆転します。",
+     "start_frame": 709,
+     "end_frame": 870,
+     "highlight_tokens": [
+      "2005年",
+      "平成の大合併",
+      "51.3万人",
+      "41.8万人",
+      "物差し"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s22.wav",
+   "audio_duration_sec": 28.931,
+   "scene_duration_sec": 32.267,
+   "start_frame": 17349,
+   "duration_frames": 968,
+   "subtitle_chunks": [
+    {
+     "text": "四国4県の県庁所在地を市単体人口で比べます。",
+     "start_frame": 91,
+     "end_frame": 254,
+     "highlight_tokens": [
+      "511,192人",
+      "417,496人",
+      "93,696人",
+      "四国最大市"
+     ]
+    },
+    {
+     "text": "2020年国勢調査では松山市が511,192人で四国1位。",
+     "start_frame": 254,
+     "end_frame": 490,
+     "highlight_tokens": [
+      "511,192人",
+      "417,496人",
+      "93,696人",
+      "四国最大市"
+     ]
+    },
+    {
+     "text": "高松市の417,496人を93,696人上回ります。",
+     "start_frame": 490,
+     "end_frame": 703,
+     "highlight_tokens": [
+      "511,192人",
+      "417,496人",
+      "93,696人",
+      "四国最大市"
+     ]
+    },
+    {
+     "text": "市域の中に住民がまとまって住む物差しでは、",
+     "start_frame": 703,
+     "end_frame": 826,
+     "highlight_tokens": [
+      "511,192人",
+      "417,496人",
+      "93,696人",
+      "四国最大市"
+     ]
+    },
+    {
+     "text": "松山が揺るぎない四国最大の都市です。",
+     "start_frame": 826,
+     "end_frame": 958,
+     "highlight_tokens": [
+      "511,192人",
+      "417,496人",
+      "93,696人",
+      "四国最大市"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s23.mp3",
+   "audio_duration_sec": 30.872,
+   "scene_duration_sec": 31.433,
+   "start_frame": 18317,
+   "duration_frames": 943,
+   "subtitle_chunks": [
+    {
+     "text": "ところが通勤率10%基準の都市雇用圏で測り直すと、",
+     "start_frame": 0,
+     "end_frame": 199,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "801,130人",
+      "630,338人",
+      "17万人逆転"
+     ]
+    },
+    {
+     "text": "2つの都市の順位が鮮やかにひっくり返ります。",
+     "start_frame": 199,
+     "end_frame": 363,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "801,130人",
+      "630,338人",
+      "17万人逆転"
+     ]
+    },
+    {
+     "text": "2020年基準で高松都市圏は801,130人。",
+     "start_frame": 363,
+     "end_frame": 664,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "801,130人",
+      "630,338人",
+      "17万人逆転"
+     ]
+    },
+    {
+     "text": "松山都市圏の630,338人を約17万1千人も上回ります。",
+     "start_frame": 664,
+     "end_frame": 815,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "801,130人",
+      "630,338人",
+      "17万人逆転"
+     ]
+    },
+    {
+     "text": "讃岐平野の隣町まで一体化した広域圏が見えるのです。",
+     "start_frame": 815,
+     "end_frame": 933,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "801,130人",
+      "630,338人",
+      "17万人逆転"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s24.mp3",
+   "audio_duration_sec": 32.076,
+   "scene_duration_sec": 32.633,
+   "start_frame": 19260,
+   "duration_frames": 979,
+   "subtitle_chunks": [
+    {
+     "text": "性格の違いは昼夜間人口比率にも表れています。",
+     "start_frame": 0,
+     "end_frame": 171,
+     "highlight_tokens": [
+      "106.0%",
+      "101.5%",
+      "卸売業",
+      "四国1位"
+     ]
+    },
+    {
+     "text": "高松市は約106.0%と周辺からの通勤流入が厚く、",
+     "start_frame": 171,
+     "end_frame": 347,
+     "highlight_tokens": [
+      "106.0%",
+      "101.5%",
+      "卸売業",
+      "四国1位"
+     ]
+    },
+    {
+     "text": "卸売業の年間販売額でも四国1位を占めます。",
+     "start_frame": 347,
+     "end_frame": 512,
+     "highlight_tokens": [
+      "106.0%",
+      "101.5%",
+      "卸売業",
+      "四国1位"
+     ]
+    },
+    {
+     "text": "一方の松山市は約101.5%と職住の完結度が高い構造。",
+     "start_frame": 512,
+     "end_frame": 649,
+     "highlight_tokens": [
+      "106.0%",
+      "101.5%",
+      "卸売業",
+      "四国1位"
+     ]
+    },
+    {
+     "text": "住む街の松山、働く拠点の高松という両面が見えます。",
+     "start_frame": 649,
+     "end_frame": 969,
+     "highlight_tokens": [
+      "106.0%",
+      "101.5%",
+      "卸売業",
+      "四国1位"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s25.mp3",
+   "audio_duration_sec": 27.128,
+   "scene_duration_sec": 27.667,
+   "start_frame": 20239,
+   "duration_frames": 830,
+   "subtitle_chunks": [
+    {
+     "text": "冒頭の問いを一文で答えるなら、こうなります。",
+     "start_frame": 0,
+     "end_frame": 141,
+     "highlight_tokens": [
+      "完結型の四国最大市",
+      "80万人都市圏の中核",
+      "地形の器",
+      "交通距離"
+     ]
+    },
+    {
+     "text": "松山は一つの平野に商圏がまとまる完結型の最大市へ。",
+     "start_frame": 141,
+     "end_frame": 302,
+     "highlight_tokens": [
+      "完結型の四国最大市",
+      "80万人都市圏の中核",
+      "地形の器",
+      "交通距離"
+     ]
+    },
+    {
+     "text": "高松は本州と四国を繋ぐ玄関口・司令塔として、",
+     "start_frame": 302,
+     "end_frame": 441,
+     "highlight_tokens": [
+      "完結型の四国最大市",
+      "80万人都市圏の中核",
+      "地形の器",
+      "交通距離"
+     ]
+    },
+    {
+     "text": "周辺市町まで広がる80万人都市圏の中核を担いました。",
+     "start_frame": 441,
+     "end_frame": 626,
+     "highlight_tokens": [
+      "完結型の四国最大市",
+      "80万人都市圏の中核",
+      "地形の器",
+      "交通距離"
+     ]
+    },
+    {
+     "text": "地形の器と交通距離の差が逆転を生んだのです。",
+     "start_frame": 626,
+     "end_frame": 820,
+     "highlight_tokens": [
+      "完結型の四国最大市",
+      "80万人都市圏の中核",
+      "地形の器",
+      "交通距離"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s26.mp3",
+   "audio_duration_sec": 23.096,
+   "scene_duration_sec": 28.133,
+   "start_frame": 21069,
+   "duration_frames": 844,
+   "subtitle_chunks": [
+    {
+     "text": "本動画の比較は2020年国勢調査の確定値を基準とし、",
+     "start_frame": 0,
+     "end_frame": 177,
+     "highlight_tokens": [
+      "市単体人口",
+      "都市雇用圏",
+      "地図と統計"
+     ]
+    },
+    {
+     "text": "最新年の推計では変動を伴います。",
+     "start_frame": 177,
+     "end_frame": 288,
+     "highlight_tokens": [
+      "市単体人口",
+      "都市雇用圏",
+      "地図と統計"
+     ]
+    },
+    {
+     "text": "一つの数字だけで街を測るのではなく、",
+     "start_frame": 288,
+     "end_frame": 438,
+     "highlight_tokens": [
+      "市単体人口",
+      "都市雇用圏",
+      "地図と統計"
+     ]
+    },
+    {
+     "text": "地形図と複数の統計を重ねてみると、",
+     "start_frame": 438,
+     "end_frame": 609,
+     "highlight_tokens": [
+      "市単体人口",
+      "都市雇用圏",
+      "地図と統計"
+     ]
+    },
+    {
+     "text": "身近な街の本当の役割も見えてくるかもしれません。",
+     "start_frame": 609,
+     "end_frame": 699,
+     "highlight_tokens": [
+      "市単体人口",
+      "都市雇用圏",
+      "地図と統計"
+     ]
+    }
+   ]
+  }
+ ]
+}

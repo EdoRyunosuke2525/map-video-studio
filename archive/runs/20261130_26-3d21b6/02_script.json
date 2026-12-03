@@ -1,0 +1,3040 @@
+{
+ "featured_places": [
+  "青森県青森市",
+  "青森県弘前市",
+  "青森県八戸市",
+  "北海道函館市"
+ ],
+ "format_type": "single_deep_dive",
+ "map_center": {
+  "lat": 40.8222,
+  "lon": 140.7474,
+  "zoom": 10
+ },
+ "scenes": [
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "世界有数の豪雪地帯に生まれた県都",
+   "chapter_title": "導入：雪と人口のパラドックス",
+   "highlight_tokens": [
+    "567cm",
+    "26万人",
+    "青森市"
+   ],
+   "narration": "年間降雪量およそ567センチ。人口10万人以上の都市として世界有数の豪雪地帯に、いま約26万人もの人が暮らしています。なぜ人々は、雪の少ない太平洋側の八戸や城下町の弘前ではなく、この厳しい雪の湾岸に集まったのでしょうか。",
+   "scene_id": "s01",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "年間降雪量およそ567センチ。",
+    "世界有数の豪雪地帯に、",
+    "いま約26万人が暮らしています。",
+    "なぜ人はこの雪の湾岸に集まったのか。"
+   ],
+   "visual_spec": {
+    "callout_label": "年間降雪量平年値",
+    "callout_value": "約567cm",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": true,
+     "end_value": 567,
+     "prefix": "年降雪量 約",
+     "start_value": 0,
+     "suffix": "cm"
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "世界有数の豪雪都市に26万人",
+    "highlight_region_name": "青森県青森市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 空中写真・標高データ",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "青森市",
+       "lat": 40.8222,
+       "lon": 140.7474,
+       "name": "青森県青森市",
+       "prefecture": "青森県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 25,
+     "bearing_start": -15,
+     "camera_motion": "fly_in",
+     "lat": 40.8222,
+     "lon": 140.7474,
+     "pitch": 52,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 40.8244,
+      "lon": 140.74,
+      "name": "青森市"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "気象庁 平年値（1991-2020年）・総務省 国勢調査（2025年）",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "気象庁",
+      "title": "過去の気象データ検索（青森地方気象台 平年値）",
+      "url": "https://www.data.jma.go.jp/stats/etrn/index.php",
+      "year": "2021"
+     },
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "国勢調査報告（令和7年）",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+      "year": "2025"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "earth_3d"
+  },
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "世界有数の豪雪地帯に生まれた県都",
+   "chapter_title": "導入：雪と人口のパラドックス",
+   "highlight_tokens": [
+    "1991〜2020年",
+    "25万5,953人",
+    "物差し"
+   ],
+   "narration": "青森市は古くから城下町として栄え、自然に県最大の都市になったと思われがちです。しかし実態は異なります。この動画では気象庁の平年値と国勢調査の人口推移を物差しにして、地図と一次資料からその理由をたどります。",
+   "scene_id": "s02",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "古くからの城下町ではありません。",
+    "気象庁平年値と国勢調査を物差しに、",
+    "地図と一次資料から理由をたどります。"
+   ],
+   "visual_spec": {
+    "callout_label": "2025年国勢調査人口",
+    "callout_value": "25.6万人",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "城下町ではない青森の成り立ち",
+    "highlight_region_name": "青森県",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 夜間光イメージ・総務省国勢調査に基づく可視化",
+    "map_style": "night_lights",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 40.75,
+     "lon": 140.85,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 40.8244,
+      "lon": 140.74,
+      "name": "青森市"
+     },
+     {
+      "kind": "city",
+      "lat": 40.6075,
+      "lon": 140.4641,
+      "name": "弘前市"
+     },
+     {
+      "kind": "city",
+      "lat": 40.5122,
+      "lon": 141.4883,
+      "name": "八戸市"
+     }
+    ],
+    "night_lights": {
+     "comparison_stats": [
+      {
+       "accent_color": "amber",
+       "highlight": true,
+       "label": "青森市（2025年）",
+       "side": "left",
+       "subtext": "県庁所在地・豪雪都市",
+       "value": "255,953人"
+      },
+      {
+       "accent_color": "cyan",
+       "highlight": false,
+       "label": "気象庁平年値（年降雪）",
+       "side": "right",
+       "subtext": "最深積雪平年値101cm",
+       "value": "約567cm"
+      }
+     ],
+     "definition_note": "物差し：気象庁1991-2020年平年値・総務省国勢調査",
+     "dim_non_highlighted": true,
+     "eyebrow": "青森県の都市分布と人口規模",
+     "featured_cities": [
+      {
+       "highlight": true,
+       "lat": 40.8244,
+       "lon": 140.74,
+       "name": "青森市",
+       "note": "県都・陸奥湾奥",
+       "population_label": "25.6万人",
+       "reveal_order": 1,
+       "side": "auto"
+      },
+      {
+       "highlight": false,
+       "lat": 40.5122,
+       "lon": 141.4883,
+       "name": "八戸市",
+       "note": "太平洋側の工業都市",
+       "population_label": "22万人規模",
+       "reveal_order": 2,
+       "side": "right"
+      },
+      {
+       "highlight": false,
+       "lat": 40.6075,
+       "lon": 140.4641,
+       "name": "弘前市",
+       "note": "旧津軽藩城下町",
+       "population_label": "16万人規模",
+       "reveal_order": 3,
+       "side": "left"
+      }
+     ],
+     "highlight_prefectures": [
+      "青森県"
+     ],
+     "highlight_region_label": "青森県エリア",
+     "imagery_disclaimer": "人口・統計データに基づくイメージ表現",
+     "use_viirs_backdrop": true
+    },
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局 国勢調査（2025年）・気象庁 平年値",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "国勢調査報告（令和7年）",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+      "year": "2025"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_night_lights"
+  },
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "世界有数の豪雪地帯に生まれた県都",
+   "chapter_title": "導入：雪と人口のパラドックス",
+   "highlight_tokens": [
+    "三つの手がかり",
+    "地形の逆説",
+    "北の結節点"
+   ],
+   "narration": "手がかりは、三つあります。一つ目は豪雪を生む山と海がつくった地形の逆説。二つ目は江戸の計画開港から明治の鉄道・連絡船へ続く連続投資。三つ目は連絡船廃止後も人口を支えた現代の都市再編です。",
+   "scene_id": "s03",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "手がかりは三つあります。",
+    "①地形の逆説、②海陸への連続投資、",
+    "③連絡船廃止後の現代の都市再編です。"
+   ],
+   "visual_spec": {
+    "callout_label": "本編で追う視点",
+    "callout_value": "3つの鍵",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "青森の謎を解く3つの手がかり",
+    "highlight_region_name": "津軽海峡・陸奥湾周辺",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 淡色地図",
+    "map_overlay": {
+     "info_cards": [
+      {
+       "accent_color": "orange",
+       "lat": 40.6589,
+       "lon": 140.8772,
+       "side": "right",
+       "stat_value": "① 地形の逆説",
+       "subtext": "豪雪と良港の同時形成",
+       "title": "八甲田山と陸奥湾"
+      },
+      {
+       "accent_color": "cyan",
+       "lat": 40.8288,
+       "lon": 140.7347,
+       "side": "left",
+       "stat_value": "② 連続投資",
+       "subtext": "開港・県庁・鉄道・連絡船",
+       "title": "海陸の結節点"
+      },
+      {
+       "accent_color": "yellow",
+       "lat": 40.8275,
+       "lon": 140.6934,
+       "side": "left",
+       "stat_value": "③ 役割交代後",
+       "subtext": "合併と新幹線・港湾維持",
+       "title": "現代の都市再編"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 41.05,
+     "lon": 140.75,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 40.8244,
+      "lon": 140.74,
+      "name": "青森市"
+     },
+     {
+      "kind": "port",
+      "lat": 41.7737,
+      "lon": 140.7264,
+      "name": "函館市"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "sea",
+      "label": "青函ルート",
+      "mode_label": "航路・トンネル",
+      "waypoints": [
+       {
+        "lat": 40.8312,
+        "lon": 140.7358
+       },
+       {
+        "lat": 41.7737,
+        "lon": 140.7264
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 地理院地図・新青森市史",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "2024"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_standard"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "豪雪を生む山と海が同時に『天然の良港』をつくった",
+   "chapter_title": "地形と気候のパラドックス",
+   "highlight_tokens": [
+    "101cm",
+    "209cm",
+    "1945年2月21日"
+   ],
+   "narration": "まず気候の実態を確認します。気象庁の平年値では、青森市の年間降雪量は約567センチ、年最深積雪の平年値は101センチに達します。1945年2月21日には観測史上最大の209センチを記録しました。",
+   "scene_id": "s04",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "年降雪量は約567センチ、",
+    "最深積雪の平年値は101センチに達します。",
+    "1945年には史上最大209センチを記録。"
+   ],
+   "visual_spec": {
+    "callout_label": "観測史上最大積雪",
+    "callout_value": "209cm",
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "red",
+       "label": "史上最大",
+       "text": "1945年2月21日に209cmを記録"
+      }
+     ],
+     "chart_type": "bar",
+     "footnote": "出典：気象庁 過去の気象データ検索（1991-2020年平年値・極値）",
+     "items": [
+      {
+       "highlight": true,
+       "label": "青森 年降雪量平年値",
+       "note": "567cm",
+       "value": 567
+      },
+      {
+       "highlight": false,
+       "label": "青森 最深積雪平年値",
+       "note": "101cm",
+       "value": 101
+      },
+      {
+       "highlight": true,
+       "label": "青森 史上最大積雪",
+       "note": "1945/2/21",
+       "value": 209
+      },
+      {
+       "highlight": false,
+       "label": "八戸 年降雪量平年値",
+       "note": "約190cm前後",
+       "value": 190
+      }
+     ],
+     "subtitle": "青森地方気象台 平年値（1991〜2020年）および観測極値",
+     "title": "青森市の降雪・積雪の規模",
+     "unit": "cm",
+     "x_axis_label": "観測項目",
+     "y_axis_label": "積雪・降雪量 (cm)"
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "世界有数の豪雪データの実態",
+    "highlight_region_name": "青森市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "統計: 気象庁 青森地方気象台",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 40.8244,
+     "lon": 140.74,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "気象庁 過去の気象データ検索（青森地方気象台 平年値・極値）",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "気象庁",
+      "title": "過去の気象データ検索（青森地方気象台）",
+      "url": "https://www.data.jma.go.jp/stats/etrn/index.php",
+      "year": "2021"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "mesh_chart"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "豪雪を生む山と海が同時に『天然の良港』をつくった",
+   "chapter_title": "地形と気候のパラドックス",
+   "highlight_tokens": [
+    "八甲田山系",
+    "1,584m",
+    "青森平野"
+   ],
+   "narration": "では、なぜこれほど雪が降るのでしょうか。地形断面図を見ると、市街地のすぐ南に標高1,584メートルの八甲田山大岳がそびえています。この急峻な山々が雪雲を堰き止める一方、堤川などが低平な青森平野をつくりました。",
+   "scene_id": "s05",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "市街地の南に標高1,584mの八甲田山系。",
+    "山々が雪雲を堰き止める一方、",
+    "堤川などが低平な青森平野をつくりました。"
+   ],
+   "visual_spec": {
+    "callout_label": "八甲田山大岳の標高",
+    "callout_value": "1,584m",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "八甲田山から青森平野への標高差",
+    "highlight_region_name": "八甲田山〜青森平野",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地形断面: 国土地理院 標高タイル（DEM）",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 40.75,
+     "lon": 140.8,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "peak",
+      "lat": 40.6589,
+      "lon": 140.8772,
+      "name": "八甲田山大岳"
+     },
+     {
+      "kind": "city",
+      "lat": 40.8244,
+      "lon": 140.74,
+      "name": "青森市街地"
+     }
+    ],
+    "routes": [
+     {
+      "curved": false,
+      "kind": "road",
+      "label": "八甲田山〜青森湾 地形断面測線",
+      "mode_label": "標高断面測線",
+      "waypoints": [
+       {
+        "lat": 40.8318,
+        "lon": 140.7575
+       },
+       {
+        "lat": 40.75,
+        "lon": 140.81
+       },
+       {
+        "lat": 40.6589,
+        "lon": 140.8772
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 地形図・標高データ",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図・標高データ",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "2024"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "terrain_profile"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "豪雪を生む山と海が同時に『天然の良港』をつくった",
+   "chapter_title": "地形と気候のパラドックス",
+   "highlight_tokens": [
+    "季節風",
+    "雪雲",
+    "沖積作用"
+   ],
+   "narration": "北西からの冷たい季節風が津軽海峡や陸奥湾の水分を含み、南の八甲田山や西の津軽山地にぶつかって大量の雪を降らせます。しかし同時に、山から流れ下る川が土砂を運び、港の背後に広い平坦地を育てたのです。",
+   "scene_id": "s06",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "季節風が海から水分を運び、",
+    "山地にぶつかり大量の雪を降らせます。",
+    "同時に川が港の背後に平坦地を育てました。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [
+     {
+      "detail": "海上の水蒸気を含む北西風",
+      "highlight": false,
+      "label": "季節風と雪雲"
+     },
+     {
+      "detail": "1,584m級の山並みが雪を降らせる",
+      "highlight": true,
+      "label": "八甲田山の壁"
+     },
+     {
+      "detail": "河川の土砂が平地と港を形成",
+      "highlight": true,
+      "label": "沖積平野と湾奥"
+     }
+    ],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "豪雪と平坦地を生む地形メカニズム",
+    "highlight_region_name": "青森平野・八甲田山系",
+    "illustration_prompt": "Editorial geographic cross-section illustration showing cold northwest winter wind picking up moisture over a calm dark blue bay, hitting tall snow-capped mountains on the right to form heavy snow clouds, while a gentle river flows down from the mountains to create a flat coastal alluvial plain beside the bay. Clean flat editorial book illustration style, muted navy blue, forest green, terracotta brown, off-white background, no text, no letters, no numbers.",
+    "illustration_style": "cross_section",
+    "image_caption": "山岳地形による降雪と沖積平野形成の模式図",
+    "image_query": "青森 八甲田山 地形 イメージ",
+    "map_credit": "図解: 地形形成メカニズム模式図",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 40.75,
+     "lon": 140.8,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 地形図・気象庁 平年値解説資料",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "2024"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "illustration_diagram"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "豪雪を生む山と海が同時に『天然の良港』をつくった",
+   "chapter_title": "地形と気候のパラドックス",
+   "highlight_tokens": [
+    "陸奥湾",
+    "津軽半島",
+    "下北半島"
+   ],
+   "narration": "さらに海側の地形も決定的でした。青森湾は、西の津軽半島と東の下北半島に二重に抱かれた陸奥湾の最奥部にあります。日本海や太平洋の荒波から完全に遮蔽された、きわめて波の静かな天然の良港だったのです。",
+   "scene_id": "s07",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "津軽半島と下北半島に抱かれた陸奥湾。",
+    "外海の荒波から遮蔽された、",
+    "きわめて波の静かな天然の良港でした。"
+   ],
+   "visual_spec": {
+    "callout_label": "地形的優位性",
+    "callout_value": "天然良港",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "二重の半島に守られた静かな青森湾",
+    "highlight_region_name": "陸奥湾・青森湾",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 空中写真・沿岸海域地形情報",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "青森湾奥",
+       "lat": 40.8312,
+       "lon": 140.7358,
+       "name": "青森県青森市",
+       "prefecture": "青森県",
+       "show_label": true,
+       "style": "blue_contour"
+      }
+     ],
+     "show_coastline_highlight": true
+    },
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 10,
+     "bearing_start": -10,
+     "camera_motion": "zoom_out",
+     "lat": 41.02,
+     "lon": 140.88,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 40.8312,
+      "lon": 140.7358,
+      "name": "青森港"
+     },
+     {
+      "kind": "mountain",
+      "lat": 41.2583,
+      "lon": 140.3439,
+      "name": "津軽半島"
+     },
+     {
+      "kind": "mountain",
+      "lat": 41.5444,
+      "lon": 140.9114,
+      "name": "下北半島"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "coastline",
+      "label": "陸奥湾 遮蔽湾岸ライン",
+      "mode_label": "内海沿岸",
+      "waypoints": [
+       {
+        "lat": 41.2583,
+        "lon": 140.3439
+       },
+       {
+        "lat": 40.95,
+        "lon": 140.66
+       },
+       {
+        "lat": 40.8312,
+        "lon": 140.7358
+       },
+       {
+        "lat": 40.95,
+        "lon": 141.15
+       },
+       {
+        "lat": 41.35,
+        "lon": 141.18
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土交通省・国土地理院 沿岸海域地形情報",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "沿岸海域地形情報",
+      "url": "https://www.gsi.go.jp/",
+      "year": "2024"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_coastline_glow"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "豪雪を生む山と海が同時に『天然の良港』をつくった",
+   "chapter_title": "地形と気候のパラドックス",
+   "highlight_tokens": [
+    "静かな湾",
+    "いつ、誰の決断"
+   ],
+   "narration": "雪を降らせる地形そのものが、同時に船を安全に泊められる湾と平地を生むという逆説。しかし、世界有数の豪雪と引き換えに手に入れたこの静かな湾は、いつ、誰の決断によって都市へと変えられたのでしょうか。",
+   "scene_id": "s08",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "雪を生む地形が良港と平地を生む逆説。",
+    "この静かな湾はいつ、誰の決断によって",
+    "都市へと変えられたのでしょうか。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "静穏な湾を都市に変えたのは誰か",
+    "highlight_region_name": "青森港",
+    "image_caption": "青森港周辺の冬の風景（Wikimedia Commons）",
+    "image_query": "Aomori Port winter snow Mutsu Bay",
+    "map_credit": "写真: Wikimedia Commons（商用利用可能ライセンス）",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 40.8312,
+     "lon": 140.7358,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "青森市史・国土交通省 青森港湾事務所沿革",
+    "source_refs": [
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "国土交通省 東北地方整備局 青森港湾事務所",
+      "title": "青森港のあゆみ・重要港湾整備資料",
+      "url": "https://www.pa.thr.mlit.go.jp/aomori/",
+      "year": "2020"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "photo_archive"
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "1626年・森山弥七郎の黒印状と10年免税の港町づくり",
+   "chapter_title": "ゼロから設計された港町",
+   "highlight_tokens": [
+    "弘前",
+    "外浜",
+    "津軽信枚"
+   ],
+   "narration": "時間を17世紀初頭へ戻します。当時、津軽地方の中心は内陸の城下町・弘前であり、現在の青森市一帯は「外浜」と呼ばれる小さな漁村群にすぎませんでした。そこへ目をつけたのが、弘前藩第2代藩主の津軽信枚です。",
+   "scene_id": "s09",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "17世紀初頭、中心は内陸の弘前でした。",
+    "青森一帯は「外浜」の小漁村にすぎません。",
+    "そこへ弘前藩主・津軽信枚が目をつけます。"
+   ],
+   "visual_spec": {
+    "callout_label": "江戸初期の中心地",
+    "callout_value": "弘前城下",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "開港前は「外浜」の小集落だった",
+    "highlight_region_name": "弘前〜外浜（青森）",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 陰影起伏図",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "当時の中心・弘前",
+       "lat": 40.6075,
+       "lon": 140.4641,
+       "name": "青森県弘前市",
+       "prefecture": "青森県",
+       "show_label": true,
+       "style": "amber_glow"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "外浜（後の青森）",
+       "lat": 40.8244,
+       "lon": 140.74,
+       "name": "青森県青森市",
+       "prefecture": "青森県",
+       "show_label": true,
+       "style": "dashed_outline"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 40.72,
+     "lon": 140.6,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 40.6075,
+      "lon": 140.4641,
+      "name": "弘前城"
+     },
+     {
+      "kind": "port",
+      "lat": 40.8312,
+      "lon": 140.7358,
+      "name": "外浜（青森湊予定地）"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "新青森市史 通史編・青森県史",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "青森市",
+      "title": "新青森市史（通史編・資料編）",
+      "url": "https://www.city.aomori.aomori.jp/",
+      "year": "2014"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_elevation"
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "1626年・森山弥七郎の黒印状と10年免税の港町づくり",
+   "chapter_title": "ゼロから設計された港町",
+   "highlight_tokens": [
+    "1626年",
+    "森山弥七郎",
+    "10年間免除"
+   ],
+   "narration": "江戸へ藩米を運ぶ湊をつくるため、信枚は1625年に幕府から廻船許可を得て、家臣の森山弥七郎を開港奉行に起用します。1626年4月6日の黒印状では、移住者への10年間の年貢や諸役の免除が明記されました。",
+   "scene_id": "s10",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "森山弥七郎を開港奉行に起用し、",
+    "1626年4月6日に黒印状を発行。",
+    "移住者へ10年間の年貢・諸役を免除します。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "official_record",
+     "publisher": "青森市（新青森市史 資料編）",
+     "title": "寛永3年（1626年）津軽信枚黒印状",
+     "year": "1626"
+    },
+    "headline": "1626年・黒印状による10年免税特権",
+    "highlight_region_name": "青森湊",
+    "image_caption": "寛永3年黒印状の記録（新青森市史 資料編）",
+    "image_query": "弘前藩 黒印状 古文書 青森",
+    "literature_card": {
+     "accessed_year": "2026",
+     "author_or_institution": "弘前藩（津軽信枚）／青森市『新青森市史 資料編』収録",
+     "citation_text": "新青森市史 資料編（寛永3年4月6日 森山弥七郎宛 津軽信枚黒印状）",
+     "commentary_focus": "人工的な港町づくりの法的起点",
+     "display_style": "paper_excerpt",
+     "excerpt_quote": "寛永三年四月六日、津軽信枚が森山弥七郎へ下付した黒印状により、青森湊への移住者に対し十箇年間の年貢・諸役を免除し、外浜の商船を青森へ集約する町割りが命じられた。",
+     "highlight_phrases": [
+      "十箇年間の年貢・諸役を免除",
+      "外浜の商船を青森へ集約"
+     ],
+     "key_points": [
+      "1625年の江戸廻船許可を受けた計画開港",
+      "減税と商船集中による人工的な都市創出"
+     ],
+     "page_or_section": "資料編・寛永3年黒印状解説",
+     "publication_year": "1626 / 2014",
+     "source_category": "primary_document",
+     "source_title": "新青森市史 資料編（寛永3年黒印状）",
+     "source_url": "https://www.city.aomori.aomori.jp/"
+    },
+    "map_credit": "史料: 新青森市史 資料編",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 40.8244,
+     "lon": 140.74,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "弘前藩庁日記・新青森市史 資料編（寛永3年黒印状）",
+    "source_refs": [
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "青森市",
+      "title": "新青森市史（通史編・資料編）",
+      "url": "https://www.city.aomori.aomori.jp/",
+      "year": "2014"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "literature_quote"
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "1626年・森山弥七郎の黒印状と10年免税の港町づくり",
+   "chapter_title": "ゼロから設計された港町",
+   "highlight_tokens": [
+    "商船集約",
+    "町割り"
+   ],
+   "narration": "さらに黒印状は、外浜一帯を往来する商人船を青森湊へ集中させる特権も与えました。自然発生の村ではなく、港と町割りをセットでゼロから設計した人工都市。それが江戸時代の青森の出発点でした。",
+   "scene_id": "s11",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "外浜の商船を青森へ集中させる特権も付与。",
+    "港と町割りをゼロから設計した人工都市、",
+    "それが江戸時代の青森の出発点でした。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "old_map",
+     "publisher": "国立国会図書館デジタルコレクション／青森県史資料",
+     "title": "青森湊古地図・町割り史料",
+     "year": "江戸時代〜明治初期"
+    },
+    "headline": "港と町割りを同時に設計した青森湊",
+    "highlight_region_name": "旧青森湊",
+    "image_caption": "旧青森湊周辺の絵図・古資料（国立国会図書館デジタルコレクション）",
+    "image_query": "青森 港 古地図 江戸 絵図 国立国会図書館",
+    "map_credit": "資料: 国立国会図書館デジタルコレクション・青森県史",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 40.827,
+     "lon": 140.745,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "青森県史・みなとまち青森史料",
+    "source_refs": [
+     {
+      "category": "historical_map",
+      "publisher_or_institution": "青森県",
+      "title": "青森県史・みなとまち青森史料",
+      "url": "https://www.pref.aomori.lg.jp/",
+      "year": "2011"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "document_archive"
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "1626年・森山弥七郎の黒印状と10年免税の港町づくり",
+   "chapter_title": "ゼロから設計された港町",
+   "highlight_tokens": [
+    "一次文書は確認できない",
+    "県都"
+   ],
+   "narration": "ただし、1626年の開港時に藩主や奉行が厳冬期の積雪リスクをどこまで計算に入れて立地を選んだかを示す一次文書は確認できません。藩の米を運ぶ湊だった青森は、なぜ明治に入ると弘前をしのぐ県都になったのでしょうか。",
+   "scene_id": "s12",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "積雪リスクを織り込んだ記録は確認できません。",
+    "では藩の米を運ぶ湊だった青森は、なぜ明治に",
+    "弘前をしのぐ「県都」になったのでしょうか。"
+   ],
+   "visual_spec": {
+    "callout_label": "江戸期の輸送網",
+    "callout_value": "藩米積出港",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "藩米の積出港から「県都」への飛躍",
+    "highlight_region_name": "津軽地方・青森湾",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 衛星画像ダークベース・歴史ルート構成",
+    "map_overlay": {
+     "banner_text": "弘前の藩米を陸奥湾の青森湊へ集約し江戸廻船へ接続",
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "弘前（藩庁）",
+       "lat": 40.6075,
+       "lon": 140.4641,
+       "name": "青森県弘前市",
+       "prefecture": "青森県",
+       "show_label": true,
+       "style": "amber_glow"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "青森湊（積出港）",
+       "lat": 40.8312,
+       "lon": 140.7358,
+       "name": "青森県青森市",
+       "prefecture": "青森県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 40.74,
+     "lon": 140.62,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 40.6075,
+      "lon": 140.4641,
+      "name": "弘前城"
+     },
+     {
+      "kind": "port",
+      "lat": 40.8312,
+      "lon": 140.7358,
+      "name": "青森湊"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "藩米輸送ルート",
+      "mode_label": "陸路・河川輸送",
+      "waypoints": [
+       {
+        "lat": 40.6075,
+        "lon": 140.4641
+       },
+       {
+        "lat": 40.72,
+        "lon": 140.58
+       },
+       {
+        "lat": 40.8312,
+        "lon": 140.7358
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "新青森市史 通史編・青森県史",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "青森市",
+      "title": "新青森市史（通史編）",
+      "url": "https://www.city.aomori.aomori.jp/",
+      "year": "2014"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_vector_compare"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "県庁移転・東北本線・青函連絡船が変えた北の地図",
+   "chapter_title": "近代の三連投資と北の玄関口",
+   "highlight_tokens": [
+    "1871年9月",
+    "弘前県",
+    "青森県"
+   ],
+   "narration": "転機は明治4年、1871年に訪れます。7月の廃藩置県で当初は弘前に県庁が置かれ「弘前県」となりましたが、わずか2か月後の9月、地理的な中心性と港の便などを理由に県庁は青森へ移り、「青森県」が誕生します。",
+   "scene_id": "s13",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1871年7月の廃藩置県で弘前県が成立。",
+    "しかし2か月後の9月に県庁が青森へ移転し、",
+    "「青森県」が誕生します。"
+   ],
+   "visual_spec": {
+    "callout_label": "県庁移転の時期",
+    "callout_value": "1871年9月",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "わずか2か月で弘前から青森へ県庁移転",
+    "highlight_region_name": "青森県・東北北部",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 都道府県データ可視化（総務省・青森県史）",
+    "map_overlay": {
+     "choropleth_data": {
+      "focus_prefectures": [
+       "青森県"
+      ],
+      "items": [
+       {
+        "highlight": true,
+        "note": "1871年9月に県庁移転・改称",
+        "prefecture": "青森県",
+        "rank": 1,
+        "side": "right",
+        "value": 255953
+       },
+       {
+        "highlight": false,
+        "note": "比較：東北日本海側",
+        "prefecture": "秋田県",
+        "rank": 2,
+        "side": "left",
+        "value": 897000
+       },
+       {
+        "highlight": false,
+        "note": "比較：東北太平洋側",
+        "prefecture": "岩手県",
+        "rank": 3,
+        "side": "right",
+        "value": 1145000
+       }
+      ],
+      "region_name": "東北地方北部",
+      "scope": "region",
+      "scope_label": "東北北部の県域と青森県の位置",
+      "show_context_prefectures": true,
+      "show_okinawa_inset": false,
+      "unit": "人（参考規模）",
+      "value_label": "青森県庁の立地"
+     },
+     "show_coastline_highlight": false
+    },
+    "map_style": "choropleth_grid",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 40.3,
+     "lon": 140.8,
+     "pitch": 0,
+     "zoom": 7
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 40.8244,
+      "lon": 140.74,
+      "name": "青森県庁"
+     },
+     {
+      "kind": "castle",
+      "lat": 40.6075,
+      "lon": 140.4641,
+      "name": "旧弘前県庁"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "青森県史・太政官布告関連史料",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "青森県",
+      "title": "青森県史・県政史資料",
+      "url": "https://www.pref.aomori.lg.jp/",
+      "year": "2011"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_choropleth"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "県庁移転・東北本線・青函連絡船が変えた北の地図",
+   "chapter_title": "近代の三連投資と北の玄関口",
+   "highlight_tokens": [
+    "1891年9月1日",
+    "東北本線",
+    "青森駅"
+   ],
+   "narration": "なお県庁移転には港の便だけでなく、幕末の戊辰戦争後の政治的配慮など複数の背景が議論されており、単一の理由に断定はできません。続いて1891年9月1日、上野と青森を結ぶ現在のJR東北本線が全線開通しました。",
+   "scene_id": "s14",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "移転の背景には政治的配慮の議論もあり、",
+    "単一要因には断定できません。",
+    "1891年9月、上野〜青森間の鉄道が全通します。"
+   ],
+   "visual_spec": {
+    "callout_label": "東北本線全通",
+    "callout_value": "1891年9月",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "1891年・上野から青森へ鉄道が全通",
+    "highlight_region_name": "東北本線・奥羽本線",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 標準地図",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 39.5,
+     "lon": 140.6,
+     "pitch": 0,
+     "zoom": 6
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 40.8288,
+      "lon": 140.7347,
+      "name": "青森駅"
+     },
+     {
+      "kind": "station",
+      "lat": 40.6075,
+      "lon": 140.4641,
+      "name": "弘前駅"
+     },
+     {
+      "kind": "station",
+      "lat": 35.7138,
+      "lon": 139.7773,
+      "name": "上野駅"
+     }
+    ],
+    "routes": [
+     {
+      "curved": false,
+      "kind": "rail",
+      "label": "日本鉄道（現・東北本線）",
+      "mode_label": "1891年全通",
+      "waypoints": [
+       {
+        "lat": 35.7138,
+        "lon": 139.7773
+       },
+       {
+        "lat": 38.2601,
+        "lon": 140.8824
+       },
+       {
+        "lat": 39.7016,
+        "lon": 141.1365
+       },
+       {
+        "lat": 40.5094,
+        "lon": 141.4319
+       },
+       {
+        "lat": 40.8288,
+        "lon": 140.7347
+       }
+      ]
+     },
+     {
+      "curved": false,
+      "kind": "rail",
+      "label": "奥羽本線（1894年開業）",
+      "mode_label": "青森〜弘前",
+      "waypoints": [
+       {
+        "lat": 40.8288,
+        "lon": 140.7347
+       },
+       {
+        "lat": 40.6075,
+        "lon": 140.4641
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "日本鉄道史・青森県鉄道史料",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "青森県",
+      "title": "青森県史・県政史資料",
+      "url": "https://www.pref.aomori.lg.jp/",
+      "year": "2011"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_route"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "県庁移転・東北本線・青函連絡船が変えた北の地図",
+   "chapter_title": "近代の三連投資と北の玄関口",
+   "highlight_tokens": [
+    "1908年3月7日",
+    "青函連絡船",
+    "比羅夫丸"
+   ],
+   "narration": "1894年には弘前と結ぶ奥羽本線も開業し、本州鉄道網の北端が青森駅に集約されます。そして1908年3月7日、国営の青函連絡船第一船・比羅夫丸が就航し、本州と北海道を直結する最大の結節点が完成しました。",
+   "scene_id": "s15",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "1894年に奥羽本線も青森駅へ接続。",
+    "1908年3月7日には国営青函連絡船が就航し、",
+    "本州と北海道を結ぶ最大の結節点となります。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "historic_photo",
+     "publisher": "Wikimedia Commons（パブリックドメイン・CC）",
+     "title": "青函連絡船・青森桟橋の歴史写真",
+     "year": "20世紀"
+    },
+    "headline": "1908年・青函連絡船が鉄道と海を直結",
+    "highlight_region_name": "青森駅・連絡船桟橋",
+    "image_caption": "青函連絡船（Wikimedia Commons）",
+    "image_query": "Seikan Ferry Aomori Hakodate ship",
+    "map_credit": "写真: Wikimedia Commons（商用利用可能ライセンス）",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 40.8312,
+     "lon": 140.7358,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土交通省・青函連絡船記念館八甲田丸史料",
+    "source_refs": [
+     {
+      "category": "archival_photo",
+      "publisher_or_institution": "国土交通省 東北地方整備局 青森港湾事務所",
+      "title": "青森港のあゆみ・重要港湾整備資料",
+      "url": "https://www.pa.thr.mlit.go.jp/aomori/",
+      "year": "2020"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "photo_archive"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "県庁移転・東北本線・青函連絡船が変えた北の地図",
+   "chapter_title": "近代の三連投資と北の玄関口",
+   "highlight_tokens": [
+    "三連投資",
+    "37年間"
+   ],
+   "narration": "年表で振り返ると、1871年の県庁移転から1891年の東北本線、1908年の青函連絡船まで、わずか37年の間に三つの巨大投資が青森へ集中しました。これが地方の湊を一気に「北の玄関口」へと押し上げたのです。",
+   "scene_id": "s16",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "県庁移転・鉄道全通・連絡船就航が、",
+    "わずか37年の間に青森へ集中しました。",
+    "この三連投資が「北の玄関口」を生みます。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "「北の玄関口」をつくった近代の転換点",
+    "highlight_region_name": "青森市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "年表: 青森県史・青森港湾事務所資料に基づく整理",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 40.8244,
+     "lon": 140.74,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "青森県史・国土交通省青森港湾事務所資料",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "青森県",
+      "title": "青森県史・県政史資料",
+      "url": "https://www.pref.aomori.lg.jp/",
+      "year": "2011"
+     }
+    ],
+    "timeline_events": [
+     {
+      "detail": "黒印状で計画開港",
+      "highlight": false,
+      "title": "青森湊開港",
+      "year": "1626年"
+     },
+     {
+      "detail": "弘前から青森へ移転",
+      "highlight": true,
+      "title": "青森県庁設置",
+      "year": "1871年"
+     },
+     {
+      "detail": "上野〜青森間が開通",
+      "highlight": true,
+      "title": "東北本線全通",
+      "year": "1891年"
+     },
+     {
+      "detail": "第一船・比羅夫丸就航",
+      "highlight": true,
+      "title": "青函連絡船就航",
+      "year": "1908年"
+     },
+     {
+      "detail": "トンネル開業で廃止",
+      "highlight": false,
+      "title": "連絡船の終焉",
+      "year": "1988年"
+     }
+    ]
+   },
+   "visual_type": "timeline"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "県庁移転・東北本線・青函連絡船が変えた北の地図",
+   "chapter_title": "近代の三連投資と北の玄関口",
+   "highlight_tokens": [
+    "立ち止まって考えてみてください",
+    "青函連絡船の廃止"
+   ],
+   "narration": "ここで一度、立ち止まって考えてみてください。もし青森市の最大の強みが「鉄道と連絡船の乗り継ぎ」だけだったなら、1988年に連絡船が廃止された時点で、街は急速に衰退したはずです。なぜ青森は残ったのでしょうか。",
+   "scene_id": "s17",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "ここで一度、立ち止まって考えてみてください。",
+    "強みが連絡船の乗り継ぎだけだったなら、",
+    "廃止後に街はどうなってしまったでしょうか。"
+   ],
+   "visual_spec": {
+    "callout_label": "青函連絡船の航路",
+    "callout_value": "80年の歴史",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "乗り継ぎ機能を失っても残った謎",
+    "highlight_region_name": "青森港・津軽海峡",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 空中写真",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "青森港湾エリア",
+       "lat": 40.8312,
+       "lon": 140.7358,
+       "name": "青森県青森市",
+       "prefecture": "青森県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ],
+     "show_coastline_highlight": true
+    },
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": -15,
+     "bearing_start": 10,
+     "camera_motion": "pan",
+     "lat": 40.84,
+     "lon": 140.74,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 40.8312,
+      "lon": 140.7358,
+      "name": "旧連絡船桟橋"
+     },
+     {
+      "kind": "station",
+      "lat": 40.8288,
+      "lon": 140.7347,
+      "name": "青森駅"
+     }
+    ],
+    "routes": [
+     {
+      "curved": false,
+      "kind": "coastline",
+      "label": "青森港湾岸ライン",
+      "mode_label": "港湾沿岸",
+      "waypoints": [
+       {
+        "lat": 40.824,
+        "lon": 140.715
+       },
+       {
+        "lat": 40.8312,
+        "lon": 140.7358
+       },
+       {
+        "lat": 40.836,
+        "lon": 140.775
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土交通省・JR北海道・青函連絡船記録",
+    "source_refs": [
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "国土交通省 東北地方整備局 青森港湾事務所",
+      "title": "青森港のあゆみ・重要港湾整備資料",
+      "url": "https://www.pa.thr.mlit.go.jp/aomori/",
+      "year": "2020"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_coastline_glow"
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "戦後合併・連絡船廃止・新幹線開業の都市再編",
+   "chapter_title": "役目を終えても残った理由",
+   "highlight_tokens": [
+    "1945年7月",
+    "1951年",
+    "26万4,222人"
+   ],
+   "narration": "1945年7月の空襲で市街地と連絡船は壊滅的被害を受けますが、戦後すぐ復興拠点として復旧し、1951年に青森港は国の重要港湾に指定されます。周辺町村の合併も重なり、1950年に約10.6万人だった人口は1975年に約26.4万人へ倍増しました。",
+   "scene_id": "s18",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1945年の空襲から復興拠点として復旧し、",
+    "1951年に青森港は重要港湾に指定。",
+    "合併と集積で1975年に26.4万人へ倍増します。"
+   ],
+   "visual_spec": {
+    "callout_label": "1950→1975年人口",
+    "callout_value": "2.48倍",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "戦後の復興と高度成長期の市街地拡大",
+    "highlight_region_name": "青森市街地",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "空中写真: 国土地理院（1960〜70年代 vs 現代）",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 40.8244,
+     "lon": 140.74,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 40.8244,
+      "lon": 140.74,
+      "name": "青森市中心部"
+     },
+     {
+      "kind": "port",
+      "lat": 40.8312,
+      "lon": 140.7358,
+      "name": "青森港"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "青森市史・総務省統計局 国勢調査（1950年・1975年）",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "国勢調査報告（1950年・1975年）",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+      "year": "2025"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_historical_compare"
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "戦後合併・連絡船廃止・新幹線開業の都市再編",
+   "chapter_title": "役目を終えても残った理由",
+   "highlight_tokens": [
+    "1988年3月13日",
+    "青函トンネル",
+    "北海道フェリー"
+   ],
+   "narration": "そして1988年3月13日、青函トンネルが開業し、80年続いた青函連絡船は幕を閉じます。しかし青森港そのものは役目を終えず、北海道へ向かう自動車航送フェリーや大型物流の拠点として、海運機能をしっかり維持し続けました。",
+   "scene_id": "s19",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "1988年3月、青函トンネル開業で連絡船廃止。",
+    "それでも青森港は北海道フェリーと、",
+    "物流の拠点として海運機能を維持しました。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "連絡船廃止後もフェリー物流拠点として存続",
+    "highlight_region_name": "青森港フェリー埠頭",
+    "image_caption": "青函連絡船メモリアルシップ八甲田丸と青森港（Wikimedia Commons）",
+    "image_query": "Hakkodamaru Aomori Port ferry",
+    "map_credit": "写真: Wikimedia Commons（商用利用可能ライセンス）",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 40.8312,
+     "lon": 140.7358,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土交通省・JR北海道・青函連絡船記録",
+    "source_refs": [
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "国土交通省 東北地方整備局 青森港湾事務所",
+      "title": "青森港のあゆみ・重要港湾整備資料",
+      "url": "https://www.pa.thr.mlit.go.jp/aomori/",
+      "year": "2020"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "photo_archive"
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "戦後合併・連絡船廃止・新幹線開業の都市再編",
+   "chapter_title": "役目を終えても残った理由",
+   "highlight_tokens": [
+    "2005年4月1日",
+    "824.66平方キロメートル",
+    "2010年12月4日"
+   ],
+   "narration": "2005年4月1日には南津軽郡浪岡町と新設合併し、市域は約824.66平方キロメートル、人口31万1,508人へと拡大します。さらに2010年12月4日には東北新幹線の新青森駅が開業し、首都圏と最短3時間10分台で結ばれました。",
+   "scene_id": "s20",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "2005年に浪岡町と合併し人口31.1万人に。",
+    "2010年12月には東北新幹線の新青森駅が開業。",
+    "首都圏と最短3時間10分台で直結しました。"
+   ],
+   "visual_spec": {
+    "callout_label": "合併後の市域面積",
+    "callout_value": "824.66㎢",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "2005年浪岡合併と2010年新幹線全通",
+    "highlight_region_name": "青森市・旧浪岡町",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 色別標高図・面積調",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "現青森市域（824.66㎢）",
+       "lat": 40.78,
+       "lon": 140.68,
+       "name": "青森県青森市",
+       "prefecture": "青森県",
+       "show_label": true,
+       "style": "green_fill"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 40.78,
+     "lon": 140.68,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 40.8275,
+      "lon": 140.6934,
+      "name": "新青森駅"
+     },
+     {
+      "kind": "city",
+      "lat": 40.7064,
+      "lon": 140.5892,
+      "name": "浪岡地区"
+     }
+    ],
+    "routes": [
+     {
+      "curved": false,
+      "kind": "rail",
+      "label": "東北新幹線（2010年全通）",
+      "mode_label": "新幹線",
+      "waypoints": [
+       {
+        "lat": 40.5094,
+        "lon": 141.4319
+       },
+       {
+        "lat": 40.72,
+        "lon": 141.1
+       },
+       {
+        "lat": 40.8275,
+        "lon": 140.6934
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 全国都道府県市区町村別面積調・青森県史資料",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "国土地理院",
+      "title": "全国都道府県市区町村別面積調",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm",
+      "year": "2024"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_elevation"
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "戦後合併・連絡船廃止・新幹線開業の都市再編",
+   "chapter_title": "役目を終えても残った理由",
+   "highlight_tokens": [
+    "青森駅周辺",
+    "新青森駅"
+   ],
+   "narration": "海と鉄路の結節点だった旧来の青森駅周辺と、高速鉄道の拠点として整備された新青森駅。役割の重心は時代とともに移り変わりましたが、では人口減少が進む現在、青森市はどのような岐路に立っているのでしょうか。",
+   "scene_id": "s21",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "旧来の青森駅と、高速鉄道の新青森駅。",
+    "結節点の姿は時代とともに変化しました。",
+    "人口減少時代のいま、街はどんな岐路に立つのか。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "青森駅と新青森駅・都市軸の二極化",
+    "highlight_region_name": "青森駅・新青森駅",
+    "image_caption": "青森駅と青森ベイブリッジ周辺（Wikimedia Commons）",
+    "image_query": "Aomori Station Aomori Bay Bridge",
+    "map_credit": "写真: Wikimedia Commons（商用利用可能ライセンス）",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 40.828,
+     "lon": 140.715,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "東北新幹線・新青森駅（Wikimedia Commons）",
+    "secondary_image_query": "Shin-Aomori Station Shinkansen building",
+    "source_citation": "青森県史・県政史資料（新幹線『新青森駅』建設のあゆみ）",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "青森県",
+      "title": "青森県史・県政史資料",
+      "url": "https://www.pref.aomori.lg.jp/",
+      "year": "2011"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "comparison_split"
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "2025年国勢調査25.6万人が示す『強みと限界』",
+   "chapter_title": "データで見る現在の青森市と両論検証",
+   "highlight_tokens": [
+    "27万5,192人",
+    "25万5,953人",
+    "7.0%減少"
+   ],
+   "narration": "総務省の国勢調査で100年余りの人口推移を見ます。1920年の約4.9万人から2005年の31.1万人まで伸び続けましたが、近年は減少に転じ、2020年の27万5,192人から2025年は25万5,953人へと5年間で約7.0%減少しました。",
+   "scene_id": "s22",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "2005年の31.1万人をピークに減少へ転じ、",
+    "2020年の27万5,192人から2025年は25万5,953人へ、",
+    "5年間で約7.0%の減少となりました。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "yellow",
+       "label": "合併ピーク",
+       "text": "2005年 浪岡町合併で311,508人"
+      },
+      {
+       "color": "red",
+       "label": "直近5年",
+       "text": "2020→2025年で19,239人（約7.0%）減"
+      }
+     ],
+     "chart_type": "line",
+     "footnote": "出典：総務省統計局 国勢調査報告（1920〜2025年、2005年以降は浪岡町合併後範囲）",
+     "items": [
+      {
+       "highlight": false,
+       "label": "1920年",
+       "note": "48,941人",
+       "value": 48941
+      },
+      {
+       "highlight": false,
+       "label": "1950年",
+       "note": "106,417人",
+       "value": 106417
+      },
+      {
+       "highlight": false,
+       "label": "1975年",
+       "note": "264,222人",
+       "value": 264222
+      },
+      {
+       "highlight": true,
+       "label": "2005年",
+       "note": "311,508人",
+       "value": 311508
+      },
+      {
+       "highlight": false,
+       "label": "2020年",
+       "note": "275,192人",
+       "value": 275192
+      },
+      {
+       "highlight": true,
+       "label": "2025年",
+       "note": "255,953人",
+       "value": 255953
+      }
+     ],
+     "subtitle": "青森市の長期人口推移（国勢調査）",
+     "title": "1920年〜2025年 青森市の人口推移",
+     "unit": "人",
+     "x_axis_label": "調査年",
+     "y_axis_label": "人口（人）"
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "2005年を頂点に減少へ転じた人口曲線",
+    "highlight_region_name": "青森市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "統計: 総務省統計局 国勢調査",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 40.8244,
+     "lon": 140.74,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局 国勢調査報告（大正9年〜令和7年）",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "国勢調査報告（大正9年〜令和7年）",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+      "year": "2025"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "mesh_chart"
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "2025年国勢調査25.6万人が示す『強みと限界』",
+   "chapter_title": "データで見る現在の青森市と両論検証",
+   "highlight_tokens": [
+    "八戸市",
+    "弘前市",
+    "最大都市の座"
+   ],
+   "narration": "それでも県内主要3市で比べると、2005年国勢調査時点で青森市は31.1万人、太平洋側の八戸市が24.4万人、城下町の弘前市が18.9万人です。豪雪という不利な条件を抱えながら、いまも県内最大都市の規模を保っています。",
+   "scene_id": "s23",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "県内主要3市を2005年国勢調査で比べると、",
+    "八戸24.4万、弘前18.9万に対し青森31.1万。",
+    "豪雪地帯でありながら県内最大規模を保ちます。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "map_bar",
+     "footnote": "出典：総務省統計局 国勢調査（2005年・青森県主要3市比較）",
+     "items": [
+      {
+       "highlight": true,
+       "label": "青森市",
+       "note": "県庁・陸奥湾奥",
+       "value": 311508
+      },
+      {
+       "highlight": false,
+       "label": "八戸市",
+       "note": "太平洋側工業港",
+       "value": 244700
+      },
+      {
+       "highlight": false,
+       "label": "弘前市",
+       "note": "内陸の旧城下町",
+       "value": 189043
+      }
+     ],
+     "subtitle": "2005年国勢調査における青森県主要3市の人口比較",
+     "title": "県内3市（青森・八戸・弘前）の人口比較",
+     "unit": "人",
+     "x_axis_label": "人口（人）",
+     "y_axis_label": "都市名"
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "八戸・弘前を上回る県都の集積規模",
+    "highlight_region_name": "青森県主要3市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図・統計: 国土地理院・総務省国勢調査",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 40.68,
+     "lon": 140.9,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 40.8244,
+      "lon": 140.74,
+      "name": "青森市"
+     },
+     {
+      "kind": "city",
+      "lat": 40.5122,
+      "lon": 141.4883,
+      "name": "八戸市"
+     },
+     {
+      "kind": "city",
+      "lat": 40.6075,
+      "lon": 140.4641,
+      "name": "弘前市"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局 国勢調査（青森県3市比較）",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "国勢調査報告",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+      "year": "2025"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "mesh_chart"
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "2025年国勢調査25.6万人が示す『強みと限界』",
+   "chapter_title": "データで見る現在の青森市と両論検証",
+   "highlight_tokens": [
+    "行政・交通集積",
+    "除排雪コスト",
+    "若年層流出"
+   ],
+   "narration": "現在の青森市には、強みと限界の両面があります。言える側の強みは、県庁や国の出先機関の集積、フェリー港と新幹線です。一方で、膨大な除排雪コストや冬の生活負担、若年層の流出が人口減少の重い圧力となっています。",
+   "scene_id": "s24",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "強みは県庁・国の機関・港湾・新幹線の集積。",
+    "一方で除排雪コストや冬の生活負担、",
+    "若年層の流出が人口維持の課題となっています。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [
+     {
+      "detail": "県庁・国の機関・港湾・新幹線が集積",
+      "highlight": true,
+      "label": "都市を支える強み"
+     },
+     {
+      "detail": "除排雪費・冬の生活負担が重い",
+      "highlight": false,
+      "label": "豪雪による制約"
+     },
+     {
+      "detail": "少子高齢化と若年層の域外流出",
+      "highlight": false,
+      "label": "人口減少の圧力"
+     }
+    ],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "行政・交通の集積と豪雪・人口減の両面",
+    "highlight_region_name": "青森市",
+    "illustration_prompt": "Clean editorial documentary diagram illustration showing a balanced scale of a snowy Japanese coastal city: on one side a train, ferry ship, and civic hall building representing infrastructure and administration; on the other side heavy snow piles and snowplows representing winter maintenance burdens. Warm off-white paper background, muted navy, terracotta, and gold palette, no text, no letters, no numbers.",
+    "illustration_style": "editorial_diagram",
+    "image_caption": "青森市の都市機能と制約要因の構造図解",
+    "image_query": "青森市 除雪 冬 市街地 イメージ",
+    "map_credit": "図解: 青森市統計書・県総合計画資料に基づく構造整理",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 40.8244,
+     "lon": 140.74,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "青森市統計書・青森県総合計画関連資料",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "青森市",
+      "title": "青森市統計書・総合計画資料",
+      "url": "https://www.city.aomori.aomori.jp/",
+      "year": "2024"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "illustration_diagram"
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "2025年国勢調査25.6万人が示す『強みと限界』",
+   "chapter_title": "データで見る現在の青森市と両論検証",
+   "highlight_tokens": [
+    "見方が分かれる所",
+    "純粋な効果は断定できない"
+   ],
+   "narration": "ここから先は、見方が分かれる所です。2010年の東北新幹線新青森駅開業が人口減少をどれだけ食い止めたかについては、全国的な少子高齢化や地方からの人口流出と切り離して、純粋な効果を数値で断定することはできません。",
+   "scene_id": "s25",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "ここから先は、見方が分かれる所です。",
+    "新幹線開業が人口減をどれだけ緩和したかは、",
+    "純粋な効果を数値で断定することはできません。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "official_record",
+     "publisher": "総務省統計局・青森県",
+     "title": "人口動態と交通整備の評価に関する検証注記",
+     "year": "2010-2025"
+    },
+    "headline": "新幹線効果の切り分けは断定不可",
+    "highlight_region_name": "青森市",
+    "image_caption": "総務省国勢調査・青森県資料の検証整理",
+    "image_query": "新青森駅 東北新幹線 青森市 統計",
+    "literature_card": {
+     "accessed_year": "2026",
+     "author_or_institution": "総務省統計局 国勢調査・青森県総合計画関連資料に基づく検証注記",
+     "citation_text": "総務省統計局 国勢調査（2020・2025年）および青森県『新幹線新青森駅建設のあゆみ』に基づく両論整理",
+     "commentary_focus": "統計から言える範囲と限界の明示",
+     "display_style": "quote_card",
+     "excerpt_quote": "2010年の新青森駅開業は首都圏アクセスを大幅に短縮した一方、2020〜2025年の人口減少（約7.0%減）から新幹線単独の人口維持効果を分離して断定することはできない。",
+     "highlight_phrases": [
+      "首都圏アクセスを大幅に短縮",
+      "単独の人口維持効果を分離して断定することはできない"
+     ],
+     "key_points": [
+      "言えること：交通時間短縮と都市機能集積の事実",
+      "言えないこと：全国的少子化と切り離した純粋効果の数値"
+     ],
+     "page_or_section": "検証メモ・統計比較",
+     "publication_year": "2025",
+     "source_category": "statistics",
+     "source_title": "国勢調査（2020・2025年）および青森県政史資料",
+     "source_url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+    },
+    "map_credit": "検証: 総務省統計局・青森県資料",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 40.8275,
+     "lon": 140.6934,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局 国勢調査（2020・2025年）・青森県総合計画資料",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "国勢調査報告（2020年・2025年）",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+      "year": "2025"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "literature_quote"
+  },
+  {
+   "chapter_no": 99,
+   "chapter_subtitle": "地形の逆説と連続投資が築いた北の都市",
+   "chapter_title": "まとめ：雪の湾岸に26万人が集まる構造",
+   "highlight_tokens": [
+    "豪雪を生む地形",
+    "天然の良港",
+    "連続投資"
+   ],
+   "narration": "冒頭の問いへの答えです。青森市が豪雪地帯でありながら約26万人の県都であり続けるのは、雪を生む山と湾の地形が同時に天然の良港をつくり、江戸の開港から近代の鉄道・連絡船、現代の新幹線へと続く連続投資が雪の不利を上回り続けたためです。",
+   "scene_id": "s26",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "雪を生む地形が同時に天然の良港をつくり、",
+    "江戸の開港から鉄道・連絡船・新幹線へと続く",
+    "連続投資が雪の不利を上回り続けました。"
+   ],
+   "visual_spec": {
+    "callout_label": "青森市の都市形成軸",
+    "callout_value": "約400年",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "良港の地形と400年の投資が生んだ県都",
+    "highlight_region_name": "青森市・陸奥湾",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 空中写真・標高データ",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "青森市",
+       "lat": 40.8244,
+       "lon": 140.74,
+       "name": "青森県青森市",
+       "prefecture": "青森県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": -25,
+     "bearing_start": 15,
+     "camera_motion": "orbit",
+     "lat": 40.8244,
+     "lon": 140.74,
+     "pitch": 48,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 40.8244,
+      "lon": 140.74,
+      "name": "青森市"
+     },
+     {
+      "kind": "peak",
+      "lat": 40.6589,
+      "lon": 140.8772,
+      "name": "八甲田山"
+     },
+     {
+      "kind": "station",
+      "lat": 40.8275,
+      "lon": 140.6934,
+      "name": "新青森駅"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "気象庁・総務省・国土地理院・新青森市史・青森県史",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "青森市",
+      "title": "新青森市史（通史編・資料編）",
+      "url": "https://www.city.aomori.aomori.jp/",
+      "year": "2014"
+     },
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "国勢調査報告（令和7年）",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+      "year": "2025"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "earth_3d"
+  },
+  {
+   "chapter_no": 99,
+   "chapter_subtitle": "地形の逆説と連続投資が築いた北の都市",
+   "chapter_title": "まとめ：雪の湾岸に26万人が集まる構造",
+   "highlight_tokens": [
+    "上越市",
+    "旭川市",
+    "地形と歴史"
+   ],
+   "narration": "こうして地形の制約と人の投資が重なり合い、現在の街の姿が形づくられました。次回も、新幹線が通らなかった豪雪都市・上越市や内陸盆地の旭川市など、厳しい自然と都市形成の関係を地図と一次資料から読み解いていきます。",
+   "scene_id": "s27",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "地形の制約と人の投資が重なり合い、",
+    "現在の街の姿が形づくられました。",
+    "次回も地図と一次資料から街を読み解きます。"
+   ],
+   "visual_spec": {
+    "callout_label": "調査データ総括",
+    "callout_value": "25.6万人",
+    "chart_data": {
+     "annotations": [],
+     "chart_type": "none",
+     "footnote": "",
+     "items": [],
+     "subtitle": "",
+     "title": "",
+     "unit": "",
+     "x_axis_label": "",
+     "y_axis_label": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "地形と歴史が形づくった現在の青森市",
+    "highlight_region_name": "青森県青森市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 淡色地図",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 40.8244,
+     "lon": 140.74,
+     "pitch": 0,
+     "zoom": 7
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 40.8244,
+      "lon": 140.74,
+      "name": "青森市"
+     },
+     {
+      "kind": "city",
+      "lat": 40.6075,
+      "lon": 140.4641,
+      "name": "弘前市"
+     },
+     {
+      "kind": "city",
+      "lat": 40.5122,
+      "lon": 141.4883,
+      "name": "八戸市"
+     },
+     {
+      "kind": "port",
+      "lat": 41.7737,
+      "lon": 140.7264,
+      "name": "函館市"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "気象庁・総務省・国土地理院・新青森市史・青森県史・国土交通省",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "気象庁",
+      "title": "過去の気象データ検索（青森地方気象台 平年値）",
+      "url": "https://www.data.jma.go.jp/stats/etrn/index.php",
+      "year": "2021"
+     },
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "国土交通省 東北地方整備局 青森港湾事務所",
+      "title": "青森港のあゆみ・重要港湾整備資料",
+      "url": "https://www.pa.thr.mlit.go.jp/aomori/",
+      "year": "2020"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_standard"
+  }
+ ],
+ "target_place": "青森県青森市",
+ "theme_slug": "26-3d21b6",
+ "video_title": "なぜ世界有数の豪雪都市に26万人も住む？ 地図と港湾史で解く青森市の立地戦略"
+}

@@ -1,0 +1,4863 @@
+{
+ "video_title": "名古屋・海部の海抜0m以下に約90万人　なぜ住み続ける？｜干拓と400年の守り",
+ "theme_slug": "nagoya-zero-meter-lowland",
+ "target_place": "濃尾平野の海抜ゼロメートル地帯（名古屋市南西部・海部地域・桑名市長島・海津市）",
+ "format_type": "single_deep_dive",
+ "featured_places": [
+  "愛知県弥富市",
+  "三重県桑名市",
+  "岐阜県海津市",
+  "名古屋市港区・南区"
+ ],
+ "map_center": {
+  "lat": 35.12,
+  "lon": 136.75,
+  "zoom": 10
+ },
+ "reading_overrides": [
+  {
+   "surface": "海部郡",
+   "reading": "あまぐん",
+   "kind": "place"
+  },
+  {
+   "surface": "海部",
+   "reading": "あま",
+   "kind": "place"
+  },
+  {
+   "surface": "海津市",
+   "reading": "かいづし",
+   "kind": "place"
+  },
+  {
+   "surface": "海津",
+   "reading": "かいづ",
+   "kind": "place"
+  },
+  {
+   "surface": "弥富市",
+   "reading": "やとみし",
+   "kind": "place"
+  },
+  {
+   "surface": "弥富",
+   "reading": "やとみ",
+   "kind": "place"
+  },
+  {
+   "surface": "桑名市長島",
+   "reading": "くわなしながしま",
+   "kind": "place"
+  },
+  {
+   "surface": "桑名宿",
+   "reading": "くわなじゅく",
+   "kind": "place"
+  },
+  {
+   "surface": "桑名",
+   "reading": "くわな",
+   "kind": "place"
+  },
+  {
+   "surface": "長島",
+   "reading": "ながしま",
+   "kind": "place"
+  },
+  {
+   "surface": "宮宿",
+   "reading": "みやじゅく",
+   "kind": "place"
+  },
+  {
+   "surface": "熱田",
+   "reading": "あつた",
+   "kind": "place"
+  },
+  {
+   "surface": "七里の渡し",
+   "reading": "しちりのわたし",
+   "kind": "place"
+  },
+  {
+   "surface": "犬山",
+   "reading": "いぬやま",
+   "kind": "place"
+  },
+  {
+   "surface": "養老山地",
+   "reading": "ようろうさんち",
+   "kind": "place"
+  },
+  {
+   "surface": "濃尾傾動運動",
+   "reading": "のうびけいどううんどう",
+   "kind": "term"
+  },
+  {
+   "surface": "濃尾",
+   "reading": "のうび",
+   "kind": "place"
+  },
+  {
+   "surface": "揖斐川",
+   "reading": "いびがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "清須市",
+   "reading": "きよすし",
+   "kind": "place"
+  },
+  {
+   "surface": "新川",
+   "reading": "しんかわ",
+   "kind": "place"
+  },
+  {
+   "surface": "江東区",
+   "reading": "こうとうく",
+   "kind": "place"
+  },
+  {
+   "surface": "江東5区",
+   "reading": "こうとうごく",
+   "kind": "place"
+  },
+  {
+   "surface": "墨田区",
+   "reading": "すみだく",
+   "kind": "place"
+  },
+  {
+   "surface": "平田靱負",
+   "reading": "ひらたゆきえ",
+   "kind": "person"
+  },
+  {
+   "surface": "ヨハネス・デ・レーケ",
+   "reading": "ヨハネス・デ・レーケ",
+   "kind": "person"
+  },
+  {
+   "surface": "宝暦治水",
+   "reading": "ほうれきちすい",
+   "kind": "term"
+  },
+  {
+   "surface": "御囲堤",
+   "reading": "おかこいづつみ",
+   "kind": "facility"
+  },
+  {
+   "surface": "輪中",
+   "reading": "わじゅう",
+   "kind": "term"
+  },
+  {
+   "surface": "水屋",
+   "reading": "みずや",
+   "kind": "facility"
+  },
+  {
+   "surface": "船頭平閘門",
+   "reading": "せんどうひらこうもん",
+   "kind": "facility"
+  },
+  {
+   "surface": "治水神社",
+   "reading": "ちすいじんじゃ",
+   "kind": "facility"
+  },
+  {
+   "surface": "長良川河口堰",
+   "reading": "ながらがわかこうぜき",
+   "kind": "facility"
+  },
+  {
+   "surface": "和名類聚抄",
+   "reading": "わみょうるいじゅしょう",
+   "kind": "document"
+  },
+  {
+   "surface": "手伝普請",
+   "reading": "てつだいぶしん",
+   "kind": "term"
+  },
+  {
+   "surface": "外様",
+   "reading": "とざま",
+   "kind": "term"
+  },
+  {
+   "surface": "総奉行",
+   "reading": "そうぶぎょう",
+   "kind": "term"
+  },
+  {
+   "surface": "家老",
+   "reading": "かろう",
+   "kind": "term"
+  },
+  {
+   "surface": "東京湾平均海面",
+   "reading": "とうきょうわんへいきんかいめん",
+   "kind": "term"
+  },
+  {
+   "surface": "T.P.",
+   "reading": "ティーピー",
+   "kind": "term"
+  },
+  {
+   "surface": "N.P.",
+   "reading": "エヌピー",
+   "kind": "term"
+  },
+  {
+   "surface": "内水氾濫",
+   "reading": "ないすいはんらん",
+   "kind": "term"
+  },
+  {
+   "surface": "外水氾濫",
+   "reading": "がいすいはんらん",
+   "kind": "term"
+  },
+  {
+   "surface": "遡上",
+   "reading": "そじょう",
+   "kind": "term"
+  },
+  {
+   "surface": "汲み上げ",
+   "reading": "くみあげ",
+   "kind": "term"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "show_chapter_card": false,
+   "chapter_subtitle": "海面下に暮らす約90万人",
+   "story_beat": "cold_open",
+   "narration": "1959年の伊勢湾台風では、5,098人が亡くなり、または行方不明になりました。それから67年。海面より低いその土地に、いま約90万人が暮らしています。しかも海から20キロ以上離れた内陸でも、地面は海抜ゼロメートル前後です。なぜ人は、ここに住み続けているのでしょうか。",
+   "subtitle_lines": [
+    "1959年の伊勢湾台風では、",
+    "5,098人が亡くなり、または行方不明に。",
+    "それから67年。海面より低いその土地に、",
+    "いま約90万人が暮らしています。",
+    "しかも海から20キロ以上離れた内陸でも、",
+    "地面は海抜ゼロメートル前後です。",
+    "なぜ人は、ここに住み続けているのでしょうか。"
+   ],
+   "highlight_tokens": [
+    "1959年",
+    "5,098人",
+    "67年",
+    "約90万人",
+    "海抜ゼロメートル"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "海面下に約90万人",
+    "callout_value": "約90万人",
+    "callout_label": "ゼロm地帯の人口",
+    "highlight_region_name": "濃尾平野南部",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 35.1,
+     "lon": 136.75,
+     "zoom": 10,
+     "pitch": 55,
+     "bearing_start": -20,
+     "bearing_end": 20,
+     "camera_motion": "fly_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 地理院タイル／気象庁 伊勢湾台風の記録",
+    "source_refs": [
+     {
+      "title": "地理院タイル（空中写真・陰影起伏図・標高タイル）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     },
+     {
+      "title": "災害をもたらした気象事例（昭和34年 伊勢湾台風）",
+      "publisher_or_institution": "気象庁",
+      "year": "1959",
+      "category": "statistics",
+      "url": "https://www.data.jma.go.jp/obd/stats/data/bosai/report/1959/19590926/19590926.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（加工）",
+    "markers": [
+     {
+      "name": "弥富市",
+      "lat": 35.1104,
+      "lon": 136.7243,
+      "kind": "city"
+     },
+     {
+      "name": "海津市",
+      "lat": 35.2205,
+      "lon": 136.6363,
+      "kind": "city"
+     },
+     {
+      "name": "名古屋港",
+      "lat": 35.0904,
+      "lon": 136.8817,
+      "kind": "port"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": true,
+     "start_value": 0,
+     "end_value": 900000,
+     "prefix": "約",
+     "suffix": "人",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "愛知県弥富市",
+       "prefecture": "愛知県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "弥富市",
+       "show_label": true
+      },
+      {
+       "name": "岐阜県海津市",
+       "prefecture": "岐阜県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "海津市",
+       "show_label": true
+      },
+      {
+       "name": "三重県桑名市",
+       "prefecture": "三重県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "桑名市",
+       "show_label": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "show_chapter_card": false,
+   "chapter_subtitle": "海面下に暮らす約90万人",
+   "story_beat": "misconception",
+   "narration": "危ない低地に人が多いのは、土地が安く、そこにしか住めない人が、無防備に住み続けてきたから。そう考えたくなりますよね。でも、地図と記録を重ねると、それでは説明がつかないんです。この低地には、江戸時代の堤から伊勢湾台風後の条例まで、400年以上にわたる守りの記録が残っています。",
+   "subtitle_lines": [
+    "危ない低地に人が多いのは、",
+    "土地が安く、そこにしか住めない人が、",
+    "無防備に住み続けてきたから。",
+    "そう考えたくなりますよね。",
+    "でも、地図と記録を重ねると、",
+    "それでは説明がつかないんです。",
+    "江戸時代の堤から伊勢湾台風後の条例まで、",
+    "400年以上の守りの記録が残っています。"
+   ],
+   "highlight_tokens": [
+    "無防備",
+    "400年以上",
+    "守りの記録"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "安いから住んだ？",
+    "callout_value": "400年",
+    "callout_label": "守りの記録",
+    "highlight_region_name": "木曽三川下流",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.13,
+     "lon": 136.75,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土交通省 木曽川下流河川事務所 木曽三川の治水の歴史",
+    "source_refs": [
+     {
+      "title": "木曽三川の治水の歴史",
+      "publisher_or_institution": "国土交通省 中部地方整備局 木曽川下流河川事務所",
+      "year": "2026",
+      "category": "local_history",
+      "url": "https://www.cbr.mlit.go.jp/kisokaryu/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 淡色地図（加工）",
+    "markers": [
+     {
+      "name": "名古屋市港区",
+      "lat": 35.1081,
+      "lon": 136.8853,
+      "kind": "city"
+     },
+     {
+      "name": "弥富市",
+      "lat": 35.1104,
+      "lon": 136.7243,
+      "kind": "city"
+     },
+     {
+      "name": "桑名市長島",
+      "lat": 35.087,
+      "lon": 136.701,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "名古屋市港区",
+       "prefecture": "愛知県",
+       "admin_level": "municipality",
+       "style": "amber_glow",
+       "label": "港区",
+       "show_label": true
+      },
+      {
+       "name": "愛知県弥富市",
+       "prefecture": "愛知県",
+       "admin_level": "municipality",
+       "style": "amber_glow",
+       "label": "弥富市",
+       "show_label": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "show_chapter_card": false,
+   "chapter_subtitle": "海面下に暮らす約90万人",
+   "story_beat": "clue",
+   "narration": "手がかりは3つです。海から遠い海津市まで、なぜ海抜ゼロメートル前後の土地が続くのか。5,098人が犠牲になった台風の後、この低地の人口は減ったのか、増えたのか。そして、この地面はもともと海だったのか、干潟だったのか。標高データと国勢調査、治水の記録を物差しに、この3つをたどります。",
+   "subtitle_lines": [
+    "手がかりは3つです。",
+    "海から遠い海津市まで、",
+    "なぜ海抜ゼロメートル前後が続くのか。",
+    "台風の後、人口は減ったのか、増えたのか。",
+    "この地面は、もともと海か、干潟か。",
+    "標高データと国勢調査、治水の記録で、",
+    "この3つをたどります。"
+   ],
+   "highlight_tokens": [
+    "3つ",
+    "海津市",
+    "人口",
+    "海",
+    "干潟"
+   ],
+   "visual_type": "map_hydrology",
+   "visual_spec": {
+    "headline": "3つの問い",
+    "callout_value": "3つ",
+    "callout_label": "手がかり",
+    "highlight_region_name": "木曽三川下流域",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "lat": 35.18,
+     "lon": 136.72,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 陰影起伏図／国土数値情報 河川",
+    "source_refs": [
+     {
+      "title": "地理院タイル（陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・OpenStreetMap 河川（加工）",
+    "markers": [
+     {
+      "name": "海津市",
+      "lat": 35.2205,
+      "lon": 136.6363,
+      "kind": "city"
+     },
+     {
+      "name": "弥富市",
+      "lat": 35.1104,
+      "lon": 136.7243,
+      "kind": "city"
+     }
+    ],
+    "routes": [
+     {
+      "label": "木曽川",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "木曽川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.3786,
+        "lon": 136.9445
+       },
+       {
+        "lat": 35.33,
+        "lon": 136.78
+       },
+       {
+        "lat": 35.2,
+        "lon": 136.72
+       },
+       {
+        "lat": 35.1,
+        "lon": 136.71
+       },
+       {
+        "lat": 35.03,
+        "lon": 136.73
+       }
+      ]
+     },
+     {
+      "label": "長良川",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "長良川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.42,
+        "lon": 136.76
+       },
+       {
+        "lat": 35.3,
+        "lon": 136.68
+       },
+       {
+        "lat": 35.17,
+        "lon": 136.69
+       },
+       {
+        "lat": 35.075,
+        "lon": 136.689
+       }
+      ]
+     },
+     {
+      "label": "揖斐川",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "揖斐川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.4,
+        "lon": 136.6
+       },
+       {
+        "lat": 35.25,
+        "lon": 136.63
+       },
+       {
+        "lat": 35.12,
+        "lon": 136.67
+       },
+       {
+        "lat": 35.05,
+        "lon": 136.69
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "eyebrow": "この動画の3つの手がかり",
+     "info_cards": [
+      {
+       "title": "内陸の低さ",
+       "stat_value": "海から20km超",
+       "subtext": "海津市",
+       "lat": 35.2205,
+       "lon": 136.6363,
+       "accent_color": "orange"
+      },
+      {
+       "title": "台風後の人口",
+       "stat_value": "減った？",
+       "subtext": "名古屋市南部",
+       "lat": 35.0951,
+       "lon": 136.931,
+       "accent_color": "red"
+      },
+      {
+       "title": "地面の正体",
+       "stat_value": "海か干潟か",
+       "subtext": "弥富市",
+       "lat": 35.1104,
+       "lon": 136.7243,
+       "accent_color": "cyan"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "chapter_title": "「海抜0m」の物差しを疑う",
+   "show_chapter_card": true,
+   "chapter_subtitle": "標高と基準面、海津の0m前後を測り直す",
+   "story_beat": "yardstick",
+   "narration": "この回では、東京湾平均海面、略してT.P.を基準に、標高ゼロメートル未満の土地を、ゼロメートル地帯と呼びます。国土交通省の資料では、濃尾平野の範囲は約336平方キロ、人口は約90万人とされます。ただ、この数字は集計年と定義で変わります。確定値ではなく、目安として扱います。",
+   "subtitle_lines": [
+    "東京湾平均海面、T.P.を基準に、",
+    "標高ゼロメートル未満の土地を、",
+    "ゼロメートル地帯と呼びます。",
+    "国の資料では、約336平方キロ、",
+    "人口は約90万人とされます。",
+    "ただ、集計年と定義で変わる数字です。",
+    "確定値ではなく、目安として扱います。"
+   ],
+   "highlight_tokens": [
+    "T.P.",
+    "ゼロメートル地帯",
+    "約336平方キロ",
+    "約90万人"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "T.P.0m未満を数える",
+    "callout_value": "336km²",
+    "callout_label": "伊勢湾ゼロm地帯",
+    "highlight_region_name": "濃尾平野南部",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 35.13,
+     "lon": 136.76,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 色別標高図／国土交通省 ゼロメートル地帯資料（数値は要確認）",
+    "source_refs": [
+     {
+      "title": "地理院タイル（色別標高図・標高タイル）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     },
+     {
+      "title": "ゼロメートル地帯の資料",
+      "publisher_or_institution": "国土交通省 水管理・国土保全局",
+      "year": "要確認",
+      "category": "statistics",
+      "url": "https://www.mlit.go.jp/river/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 色別標高図（加工）",
+    "markers": [
+     {
+      "name": "海津市",
+      "lat": 35.2205,
+      "lon": 136.6363,
+      "kind": "city"
+     },
+     {
+      "name": "弥富市",
+      "lat": 35.1104,
+      "lon": 136.7243,
+      "kind": "city"
+     },
+     {
+      "name": "名古屋港",
+      "lat": 35.0904,
+      "lon": 136.8817,
+      "kind": "port"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "岐阜県海津市",
+       "prefecture": "岐阜県",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "label": "海津市",
+       "show_label": true
+      },
+      {
+       "name": "愛知県弥富市",
+       "prefecture": "愛知県",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "label": "弥富市",
+       "show_label": true
+      },
+      {
+       "name": "名古屋市港区",
+       "prefecture": "愛知県",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "label": "港区",
+       "show_label": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "chapter_title": "「海抜0m」の物差しを疑う",
+   "show_chapter_card": false,
+   "chapter_subtitle": "標高と基準面、海津の0m前後を測り直す",
+   "story_beat": "evidence",
+   "narration": "海津市から弥富市を通り、伊勢湾の河口まで、地面の高さを一本の線で測ってみます。海から20キロ以上離れた海津市付近でも、断面はほとんど平らで、ゼロメートルの線の近くを這うように続きます。海に近いから低い、というだけなら、内陸ほど高くなるはずです。この平らさが、最初の違和感です。",
+   "subtitle_lines": [
+    "海津市から弥富市を通り、河口まで、",
+    "地面の高さを一本の線で測ります。",
+    "海から20キロ以上離れた海津市付近でも、",
+    "断面はほとんど平らで、",
+    "ゼロメートルの線の近くを這うように続きます。",
+    "海に近いから低いだけなら、",
+    "内陸ほど高くなるはずです。",
+    "この平らさが、最初の違和感です。"
+   ],
+   "highlight_tokens": [
+    "20キロ以上",
+    "ほとんど平ら",
+    "違和感"
+   ],
+   "visual_type": "terrain_profile",
+   "visual_spec": {
+    "headline": "内陸でも平ら",
+    "callout_value": "20km超",
+    "callout_label": "海までの距離",
+    "highlight_region_name": "海津市〜弥富市",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 35.13,
+     "lon": 136.69,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 標高タイル（DEM）から作成した断面",
+    "source_refs": [
+     {
+      "title": "標高タイル（DEM5A/DEM10B）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "地図・標高: 国土地理院 陰影起伏図・標高タイル（加工）",
+    "markers": [
+     {
+      "name": "海津市役所",
+      "lat": 35.2205,
+      "lon": 136.6363,
+      "kind": "city"
+     },
+     {
+      "name": "弥富市役所",
+      "lat": 35.1104,
+      "lon": 136.7243,
+      "kind": "city"
+     }
+    ],
+    "routes": [
+     {
+      "label": "断面測線（海津→弥富→河口）",
+      "kind": "road",
+      "mode_label": "断面測線",
+      "waypoints": [
+       {
+        "lat": 35.2205,
+        "lon": 136.6363
+       },
+       {
+        "lat": 35.1104,
+        "lon": 136.7243
+       },
+       {
+        "lat": 35.03,
+        "lon": 136.73
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "chapter_title": "「海抜0m」の物差しを疑う",
+   "show_chapter_card": false,
+   "chapter_subtitle": "標高と基準面、海津の0m前後を測り直す",
+   "story_beat": "episode",
+   "narration": "ここで、もう一つ厄介な事実があります。名古屋港の工事では、N.P.という別の基準面が使われ、東京湾平均海面より約1.4メートル低く置かれています。同じ場所でも、どの基準で測るかで、高さの数字が約1.4メートルずれるのです。海抜ゼロという言葉には、いつも基準面がついて回ります。",
+   "subtitle_lines": [
+    "ここで、もう一つ厄介な事実があります。",
+    "名古屋港の工事では、N.P.という",
+    "別の基準面が使われています。",
+    "東京湾平均海面より約1.4メートル低い面です。",
+    "どの基準で測るかで、",
+    "高さの数字が約1.4メートルずれます。",
+    "海抜ゼロには、いつも基準面がついて回ります。"
+   ],
+   "highlight_tokens": [
+    "N.P.",
+    "約1.4メートル",
+    "基準面"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "1.4mのずれ",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "名古屋港",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.0904,
+     "lon": 136.8817,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "名古屋港の基準面",
+     "publisher": "名古屋港管理組合",
+     "year": "現行",
+     "document_type": "official_record"
+    },
+    "source_citation": "名古屋港管理組合 名古屋港の基準面（N.P.=T.P.−1.412m）",
+    "source_refs": [
+     {
+      "title": "名古屋港の基準面と潮位",
+      "publisher_or_institution": "名古屋港管理組合",
+      "year": "2026",
+      "category": "other",
+      "url": "https://www.port-of-nagoya.jp/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "literature_card": {
+     "source_title": "名古屋港の工事用基準面（N.P.）",
+     "author_or_institution": "名古屋港管理組合",
+     "publication_year": "現行",
+     "source_category": "official_record",
+     "excerpt_quote": "名古屋港の工事用基準面（N.P.）は、東京湾平均海面（T.P.）より1.412m低い位置に定められている。（要旨）",
+     "highlight_phrases": [
+      "N.P.",
+      "1.412m低い"
+     ],
+     "key_points": [
+      "同じ地点でも表記が約1.4m違う",
+      "潮位・条例はN.P.表記が多い"
+     ],
+     "commentary_focus": "「海抜」はどの基準面か",
+     "citation_text": "名古屋港管理組合「名古屋港の基準面」（要旨）",
+     "source_url": "https://www.port-of-nagoya.jp/",
+     "page_or_section": "基準面の説明",
+     "display_style": "paper_excerpt"
+    }
+   }
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "chapter_title": "「海抜0m」の物差しを疑う",
+   "show_chapter_card": false,
+   "chapter_subtitle": "標高と基準面、海津の0m前後を測り直す",
+   "story_beat": "evidence",
+   "narration": "では、なぜ内陸まで低いのか。地質の解説では、濃尾平野は西の養老山地側が沈み、平野全体が西へ傾く、濃尾傾動運動の地域とされます。沈む西側に、木曽三川が運ぶ土砂がたまり続けてきました。海津の低さは、海の近さより、大地の傾きと川の働きに結びついている可能性があります。",
+   "subtitle_lines": [
+    "では、なぜ内陸まで低いのか。",
+    "濃尾平野は、西の養老山地側が沈み、",
+    "平野全体が西へ傾く地域とされます。",
+    "濃尾傾動運動です。",
+    "沈む西側に、木曽三川の土砂がたまってきました。",
+    "海津の低さは、海の近さより、",
+    "大地の傾きと川に結びつく可能性があります。"
+   ],
+   "highlight_tokens": [
+    "養老山地",
+    "濃尾傾動運動",
+    "西へ傾く"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "西へ傾く平野",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "濃尾平野",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.2,
+     "lon": 136.7,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "濃尾傾動運動 模式図",
+    "image_caption": "濃尾傾動運動のイメージ（断面模式図）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "産業技術総合研究所 地質図・濃尾平野の地質解説（定性的説明）",
+    "source_refs": [
+     {
+      "title": "地質図Navi・濃尾平野の地質",
+      "publisher_or_institution": "産業技術総合研究所 地質調査総合センター",
+      "year": "2026",
+      "category": "academic_paper",
+      "url": "https://gbank.gsj.jp/geonavi/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "media_kind": "illustration",
+    "illustration_style": "cross_section",
+    "illustration_prompt": "Geological cross-section of a wide alluvial plain tilting gently to the west, a mountain range on the left edge with a fault, thick sediment layers wedging toward the sinking western side, three rivers carrying sediment from the right, sea on the far bottom right, muted earth tones on warm off-white paper, no text, no numbers, no labels",
+    "diagram_callouts": [
+     {
+      "label": "養老山地側",
+      "detail": "西縁が沈む",
+      "highlight": true
+     },
+     {
+      "label": "木曽三川",
+      "detail": "土砂を運ぶ",
+      "highlight": false
+     },
+     {
+      "label": "海津付近",
+      "detail": "堆積と沈降",
+      "highlight": true
+     }
+    ]
+   }
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "chapter_title": "「海抜0m」の物差しを疑う",
+   "show_chapter_card": false,
+   "chapter_subtitle": "標高と基準面、海津の0m前後を測り直す",
+   "story_beat": "scale_compare",
+   "narration": "広さを身近な尺度に置き換えます。濃尾平野のゼロメートル地帯、約336平方キロは、山手線の内側の約5.3倍、東京23区のほぼ半分です。これだけ広い低地が、地形だけで生まれたのでしょうか。低さの理由は、地形だけではなさそうです。そしてこの土地は、ある夜、最悪の形で試されます。",
+   "subtitle_lines": [
+    "広さを身近な尺度に置き換えます。",
+    "約336平方キロは、",
+    "山手線の内側の約5.3倍、",
+    "東京23区のほぼ半分です。",
+    "これだけ広い低地が、地形だけで？",
+    "低さの理由は、地形だけではなさそうです。",
+    "この土地は、ある夜、最悪の形で試されます。"
+   ],
+   "highlight_tokens": [
+    "約336平方キロ",
+    "約5.3倍",
+    "ほぼ半分"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "山手線内側の5.3倍",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.13,
+     "lon": 136.76,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土交通省（ゼロメートル地帯面積・要確認）／国土地理院 全国都道府県市区町村別面積調",
+    "source_refs": [
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     },
+     {
+      "title": "ゼロメートル地帯の資料",
+      "publisher_or_institution": "国土交通省 水管理・国土保全局",
+      "year": "要確認",
+      "category": "statistics",
+      "url": "https://www.mlit.go.jp/river/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "広さを比べる",
+     "unit": "km²",
+     "subtitle": "濃尾のゼロメートル地帯と東京の尺度",
+     "y_axis_label": "面積（km²）",
+     "x_axis_label": "",
+     "footnote": "ゼロメートル地帯の面積は集計年・定義で変わる（要確認）",
+     "items": [
+      {
+       "label": "山手線の内側",
+       "value": 63,
+       "highlight": false
+      },
+      {
+       "label": "濃尾のゼロm地帯",
+       "value": 336,
+       "highlight": true,
+       "note": "約5.3倍"
+      },
+      {
+       "label": "東京23区",
+       "value": 627,
+       "highlight": false
+      }
+     ],
+     "annotations": [
+      {
+       "label": "濃尾",
+       "text": "23区のほぼ半分",
+       "color": "yellow"
+      }
+     ]
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "chapter_title": "1959年9月26日、沈んだ夜",
+   "show_chapter_card": true,
+   "chapter_subtitle": "伊勢湾台風と、それでも戻った町の人口",
+   "story_beat": "rehook",
+   "narration": "1959年9月26日の夕方、台風第15号が紀伊半島に上陸しました。上陸時の中心気圧は約929ヘクトパスカル。のちに伊勢湾台風と呼ばれるこの台風は、南からの強い風で、湾の奥へ海水を吹き寄せました。海面より低い町に、その夜、何が起きたのでしょうか。",
+   "subtitle_lines": [
+    "1959年9月26日の夕方、",
+    "台風第15号が紀伊半島に上陸しました。",
+    "中心気圧は約929ヘクトパスカル。",
+    "のちの伊勢湾台風です。",
+    "南からの強い風が、",
+    "湾の奥へ海水を吹き寄せました。",
+    "海面より低い町に、その夜、何が起きたのか。"
+   ],
+   "highlight_tokens": [
+    "1959年9月26日",
+    "約929ヘクトパスカル",
+    "伊勢湾台風"
+   ],
+   "visual_type": "map_coastline_glow",
+   "visual_spec": {
+    "headline": "1959年9月26日",
+    "callout_value": "929hPa",
+    "callout_label": "上陸時中心気圧",
+    "highlight_region_name": "伊勢湾奥",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 34.8,
+     "lon": 136.6,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "気象庁 災害をもたらした気象事例（伊勢湾台風）",
+    "source_refs": [
+     {
+      "title": "災害をもたらした気象事例（昭和34年 伊勢湾台風）",
+      "publisher_or_institution": "気象庁",
+      "year": "1959",
+      "category": "statistics",
+      "url": "https://www.data.jma.go.jp/obd/stats/data/bosai/report/1959/19590926/19590926.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（加工）／進路は概略",
+    "markers": [
+     {
+      "name": "名古屋港",
+      "lat": 35.0904,
+      "lon": 136.8817,
+      "kind": "port"
+     },
+     {
+      "name": "桑名",
+      "lat": 35.0659,
+      "lon": 136.695,
+      "kind": "city"
+     }
+    ],
+    "routes": [
+     {
+      "label": "伊勢湾奥の海岸線",
+      "kind": "coastline",
+      "mode_label": "海岸線",
+      "waypoints": [
+       {
+        "lat": 34.95,
+        "lon": 136.63
+       },
+       {
+        "lat": 35.03,
+        "lon": 136.7
+       },
+       {
+        "lat": 35.05,
+        "lon": 136.8
+       },
+       {
+        "lat": 35.03,
+        "lon": 136.86
+       },
+       {
+        "lat": 34.95,
+        "lon": 136.88
+       }
+      ]
+     },
+     {
+      "label": "台風の進路（概略）",
+      "kind": "vector_arrow",
+      "mode_label": "進路",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 33.8,
+        "lon": 135.8
+       },
+       {
+        "lat": 34.6,
+        "lon": 136.2
+       },
+       {
+        "lat": 35.5,
+        "lon": 136.6
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "show_coastline_highlight": true,
+     "banner_text": "伊勢湾の奥へ吹き寄せた高潮"
+    }
+   }
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "chapter_title": "1959年9月26日、沈んだ夜",
+   "show_chapter_card": false,
+   "chapter_subtitle": "伊勢湾台風と、それでも戻った町の人口",
+   "story_beat": "payoff",
+   "narration": "名古屋港の最高潮位は、東京湾平均海面からプラス3.89メートルでした。港の基準面N.P.で書くと、プラス約5.3メートルになります。第1章で見た、あの約1.4メートルのずれです。同じ水位でも、資料によって数字が違って見えます。高さの記録を読むときは、まず基準面を確かめる必要があるのです。",
+   "subtitle_lines": [
+    "名古屋港の最高潮位は、",
+    "東京湾平均海面からプラス3.89メートル。",
+    "N.P.で書くと、プラス約5.3メートルです。",
+    "第1章で見た、約1.4メートルのずれです。",
+    "同じ水位でも、資料で数字が違って見えます。",
+    "まず基準面を確かめる必要があるのです。"
+   ],
+   "highlight_tokens": [
+    "3.89メートル",
+    "約5.3メートル",
+    "約1.4メートル"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "同じ潮位、2つの数字",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.0904,
+     "lon": 136.8817,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "気象庁 伊勢湾台風の記録／名古屋港管理組合 基準面",
+    "source_refs": [
+     {
+      "title": "災害をもたらした気象事例（昭和34年 伊勢湾台風）",
+      "publisher_or_institution": "気象庁",
+      "year": "1959",
+      "category": "statistics",
+      "url": "https://www.data.jma.go.jp/obd/stats/data/bosai/report/1959/19590926/19590926.html"
+     },
+     {
+      "title": "名古屋港の基準面と潮位",
+      "publisher_or_institution": "名古屋港管理組合",
+      "year": "2026",
+      "category": "other",
+      "url": "https://www.port-of-nagoya.jp/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "名古屋港の高さ（T.P.基準）",
+     "unit": "m",
+     "subtitle": "1959年9月26日の最高潮位",
+     "y_axis_label": "T.P.からの高さ（m）",
+     "x_axis_label": "",
+     "footnote": "N.P.=T.P.−1.412m。最高潮位はN.P.表記で約+5.3m",
+     "items": [
+      {
+       "label": "N.P.基準面",
+       "value": -1.41,
+       "highlight": false,
+       "dashed": true
+      },
+      {
+       "label": "T.P. 0m",
+       "value": 0,
+       "highlight": false
+      },
+      {
+       "label": "最高潮位",
+       "value": 3.89,
+       "highlight": true,
+       "note": "N.P.+約5.3m"
+      }
+     ],
+     "annotations": [
+      {
+       "label": "差",
+       "text": "約1.4mのずれ",
+       "color": "yellow"
+      }
+     ]
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "chapter_title": "1959年9月26日、沈んだ夜",
+   "show_chapter_card": false,
+   "chapter_subtitle": "伊勢湾台風と、それでも戻った町の人口",
+   "story_beat": "episode",
+   "narration": "その夜の被害を大きくしたものの一つが、名古屋港の貯木場から流れ出た大量の材木でした。内閣府の災害教訓の報告書は、流木が南部の住宅地に押し寄せ、家々を壊したことを記録しています。水だけでなく、港の材木が住宅を襲ったのです。港と住宅地が隣り合う低地ならではの被害でした。",
+   "subtitle_lines": [
+    "被害を大きくしたものの一つが、",
+    "貯木場から流れ出た大量の材木でした。",
+    "内閣府の報告書は、流木が南部の住宅地に",
+    "押し寄せ、家々を壊したと記録しています。",
+    "水だけでなく、港の材木が住宅を襲いました。",
+    "港と住宅地が隣り合う低地の被害でした。"
+   ],
+   "highlight_tokens": [
+    "貯木場",
+    "材木",
+    "南部の住宅地"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "流れ出た貯木場の材木",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "名古屋市南区",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.0951,
+     "lon": 136.931,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "伊勢湾台風 1959 名古屋 浸水 流木 写真",
+    "image_caption": "伊勢湾台風後の名古屋市南部の被災状況（1959年）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "伊勢湾台風の被災写真",
+     "publisher": "Wikimedia Commons ほか（権利確認済み資料）",
+     "year": "1959",
+     "document_type": "historic_photo"
+    },
+    "source_citation": "内閣府 災害教訓の継承に関する専門調査会報告書（1959 伊勢湾台風）",
+    "source_refs": [
+     {
+      "title": "災害教訓の継承に関する専門調査会報告書（1959 伊勢湾台風）",
+      "publisher_or_institution": "内閣府 防災情報のページ",
+      "year": "2008",
+      "category": "primary_document",
+      "url": "https://www.bousai.go.jp/kyoiku/kyokun/index.html"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "media_kind": "archive"
+   }
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "chapter_title": "1959年9月26日、沈んだ夜",
+   "show_chapter_card": false,
+   "chapter_subtitle": "伊勢湾台風と、それでも戻った町の人口",
+   "story_beat": "evidence",
+   "narration": "気象庁の記録では、全国の死者は4,697人、行方不明者は401人、合わせて5,098人です。明治以降の台風で最大の人的被害とされ、犠牲者の多くは愛知県と三重県に集中しました。この災害をきっかけに、1961年、災害対策基本法が制定されます。この夜は、国の防災の出発点にもなりました。",
+   "subtitle_lines": [
+    "死者は4,697人、行方不明者は401人。",
+    "合わせて5,098人です。",
+    "明治以降の台風で最大の人的被害とされ、",
+    "犠牲者の多くは愛知県と三重県に集中しました。",
+    "1961年、災害対策基本法が制定されます。",
+    "国の防災の出発点にもなった夜でした。"
+   ],
+   "highlight_tokens": [
+    "4,697人",
+    "401人",
+    "5,098人",
+    "1961年",
+    "災害対策基本法"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "死者・行方不明5,098人",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.1,
+     "lon": 136.8,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "災害をもたらした気象事例（伊勢湾台風）",
+     "publisher": "気象庁",
+     "year": "1959",
+     "document_type": "official_record"
+    },
+    "source_citation": "気象庁 災害をもたらした気象事例／内閣府 防災情報のページ",
+    "source_refs": [
+     {
+      "title": "災害をもたらした気象事例（昭和34年 伊勢湾台風）",
+      "publisher_or_institution": "気象庁",
+      "year": "1959",
+      "category": "statistics",
+      "url": "https://www.data.jma.go.jp/obd/stats/data/bosai/report/1959/19590926/19590926.html"
+     },
+     {
+      "title": "災害教訓の継承に関する専門調査会報告書（1959 伊勢湾台風）",
+      "publisher_or_institution": "内閣府 防災情報のページ",
+      "year": "2008",
+      "category": "primary_document",
+      "url": "https://www.bousai.go.jp/kyoiku/kyokun/index.html"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "literature_card": {
+     "source_title": "災害をもたらした気象事例（昭和34年 伊勢湾台風）",
+     "author_or_institution": "気象庁",
+     "publication_year": "1959",
+     "source_category": "statistics",
+     "excerpt_quote": "死者4,697名、行方不明者401名。明治以降の台風災害のなかで最大の人的被害となった。（要旨）",
+     "highlight_phrases": [
+      "4,697名",
+      "401名",
+      "最大の人的被害"
+     ],
+     "key_points": [
+      "合計5,098人",
+      "1961年 災害対策基本法"
+     ],
+     "commentary_focus": "被害の規模と、その後の制度",
+     "citation_text": "気象庁「災害をもたらした気象事例 伊勢湾台風」（要旨）",
+     "source_url": "https://www.data.jma.go.jp/obd/stats/data/bosai/report/1959/19590926/19590926.html",
+     "page_or_section": "被害の概要",
+     "display_style": "quote_card"
+    }
+   }
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 2,
+   "chapter_title": "1959年9月26日、沈んだ夜",
+   "show_chapter_card": false,
+   "chapter_subtitle": "伊勢湾台風と、それでも戻った町の人口",
+   "story_beat": "twist",
+   "narration": "では、台風の後、人はこの低地を離れたのでしょうか。名古屋市全体の国勢調査人口は、1955年の約134万人から、1960年に約159万人、1965年に約194万人へと増えています。ただ、この間には周辺町村との合併も含まれます。被災した町ごとの増減は、この動画では確かめきれていません。少なくとも、街全体が低地を捨てたわけではなさそうです。",
+   "subtitle_lines": [
+    "台風の後、人は低地を離れたのでしょうか。",
+    "名古屋市の人口は、1955年の約134万人から、",
+    "1960年に約159万人、",
+    "1965年に約194万人へ増えています。",
+    "ただ、この間の合併も含まれます。",
+    "被災した町ごとの増減は確かめきれていません。",
+    "街全体が低地を捨てたわけではなさそうです。"
+   ],
+   "highlight_tokens": [
+    "約134万人",
+    "約159万人",
+    "約194万人",
+    "合併"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "台風後も増えた市人口",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.1709,
+     "lon": 136.8815,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "総務省統計局 国勢調査（名古屋市・各回の市域）",
+    "source_refs": [
+     {
+      "title": "国勢調査（1955〜2020）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1955–2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "line",
+     "title": "名古屋市の人口",
+     "unit": "万人",
+     "subtitle": "国勢調査・各回の市域",
+     "y_axis_label": "人口（万人）",
+     "x_axis_label": "調査年",
+     "footnote": "合併による市域拡大を含む。被災町丁別の増減は未確認",
+     "items": [
+      {
+       "label": "1955",
+       "value": 133.7,
+       "highlight": false
+      },
+      {
+       "label": "1960",
+       "value": 159.2,
+       "highlight": true
+      },
+      {
+       "label": "1965",
+       "value": 193.5,
+       "highlight": false
+      },
+      {
+       "label": "2020",
+       "value": 233.2,
+       "highlight": false
+      }
+     ],
+     "annotations": [
+      {
+       "label": "1959",
+       "text": "伊勢湾台風",
+       "color": "red"
+      }
+     ]
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "chapter_title": "街道が海を渡った場所",
+   "show_chapter_card": true,
+   "chapter_subtitle": "七里の渡し・御囲堤・輪中という起点",
+   "story_beat": "clue",
+   "narration": "そもそも、なぜこんな低地に、昔から町があったのでしょうか。江戸時代の東海道は、熱田の宮宿から桑名宿まで、海の上を船で渡りました。七里の渡しです。東海道五十三次で、唯一の海上区間でした。陸の道を通しにくい、水の多い土地だったことがうかがえます。",
+   "subtitle_lines": [
+    "そもそも、なぜこんな低地に、",
+    "昔から町があったのでしょうか。",
+    "東海道は、熱田の宮宿から桑名宿まで、",
+    "海の上を船で渡りました。七里の渡しです。",
+    "東海道五十三次で、唯一の海上区間でした。",
+    "陸の道を通しにくい、水の多い土地でした。"
+   ],
+   "highlight_tokens": [
+    "宮宿",
+    "桑名宿",
+    "七里の渡し",
+    "唯一の海上区間"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "海を渡った東海道",
+    "callout_value": "約28km",
+    "callout_label": "七里の渡し",
+    "highlight_region_name": "熱田〜桑名",
+    "map_style": "std",
+    "map_view": {
+     "lat": 35.09,
+     "lon": 136.8,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "名古屋市・桑名市の自治体史／観光資料（七里の渡し）",
+    "source_refs": [
+     {
+      "title": "七里の渡し跡（宮の渡し・桑名）",
+      "publisher_or_institution": "名古屋市・桑名市",
+      "year": "2026",
+      "category": "local_history",
+      "url": "https://www.city.kuwana.lg.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 標準地図（加工）／航路は概略",
+    "markers": [
+     {
+      "name": "宮の渡し（宮宿）",
+      "lat": 35.1199,
+      "lon": 136.9065,
+      "kind": "port"
+     },
+     {
+      "name": "七里の渡し跡（桑名宿）",
+      "lat": 35.0659,
+      "lon": 136.695,
+      "kind": "port"
+     }
+    ],
+    "routes": [
+     {
+      "label": "七里の渡し（概略）",
+      "kind": "sea",
+      "mode_label": "海路",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 35.1199,
+        "lon": 136.9065
+       },
+       {
+        "lat": 35.07,
+        "lon": 136.85
+       },
+       {
+        "lat": 35.05,
+        "lon": 136.76
+       },
+       {
+        "lat": 35.0659,
+        "lon": 136.695
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "chapter_title": "街道が海を渡った場所",
+   "show_chapter_card": false,
+   "chapter_subtitle": "七里の渡し・御囲堤・輪中という起点",
+   "story_beat": "scale_compare",
+   "narration": "海路は7里、約28キロ。東京駅から横浜駅までとほぼ同じ距離を、旅人は船で渡りました。いま桑名の七里の渡し跡には、伊勢国の入口を示す大きな鳥居が立っています。この航路が、当時どこを通っていたのか。実は後半で、意外な形で地図に戻ってきます。",
+   "subtitle_lines": [
+    "海路は7里、約28キロ。",
+    "東京駅から横浜駅までとほぼ同じ距離を、",
+    "旅人は船で渡りました。",
+    "桑名の七里の渡し跡には、",
+    "伊勢国の入口を示す鳥居が立っています。",
+    "この航路は、当時どこを通っていたのか。",
+    "後半で、意外な形で地図に戻ってきます。"
+   ],
+   "highlight_tokens": [
+    "約28キロ",
+    "東京駅から横浜駅",
+    "鳥居"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "旅人が上陸した桑名",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "三重県桑名市",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.0659,
+     "lon": 136.695,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "桑名 七里の渡し跡 鳥居",
+    "image_caption": "桑名の七里の渡し跡と鳥居（三重県桑名市）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "桑名市 七里の渡し跡の解説",
+    "source_refs": [
+     {
+      "title": "七里の渡し跡",
+      "publisher_or_institution": "桑名市",
+      "year": "2026",
+      "category": "local_history",
+      "url": "https://www.city.kuwana.lg.jp/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "media_kind": "photo"
+   }
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "chapter_title": "街道が海を渡った場所",
+   "show_chapter_card": false,
+   "chapter_subtitle": "七里の渡し・御囲堤・輪中という起点",
+   "story_beat": "episode",
+   "narration": "1609年、徳川家康の命で、木曽川の左岸、尾張側に長い堤が築かれたとされます。御囲堤です。犬山から弥富方面まで、延長は約48キロと伝わります。尾張側の堤は美濃側より高く築かれた、という言い伝えもあります。ただ、その決まりを直接示す一次史料は、この動画では確かめられていません。",
+   "subtitle_lines": [
+    "1609年、徳川家康の命で、",
+    "木曽川の尾張側に長い堤が築かれたとされます。",
+    "御囲堤です。",
+    "犬山から弥富方面まで、約48キロと伝わります。",
+    "尾張側の堤を高くした、という言い伝えも。",
+    "ただ、それを直接示す一次史料は、",
+    "この動画では確かめられていません。"
+   ],
+   "highlight_tokens": [
+    "1609年",
+    "御囲堤",
+    "約48キロ",
+    "言い伝え"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "御囲堤、1609年",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "木曽川左岸",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.25,
+     "lon": 136.8,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "木曽三川の治水の歴史",
+     "publisher": "国土交通省 木曽川下流河川事務所",
+     "year": "2026",
+     "document_type": "official_record"
+    },
+    "source_citation": "木曽川下流河川事務所 木曽三川の治水の歴史／愛知県史",
+    "source_refs": [
+     {
+      "title": "木曽三川の治水の歴史",
+      "publisher_or_institution": "国土交通省 中部地方整備局 木曽川下流河川事務所",
+      "year": "2026",
+      "category": "local_history",
+      "url": "https://www.cbr.mlit.go.jp/kisokaryu/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "literature_card": {
+     "source_title": "木曽三川の治水の歴史（御囲堤）",
+     "author_or_institution": "国土交通省 中部地方整備局 木曽川下流河川事務所",
+     "publication_year": "2026",
+     "source_category": "local_history",
+     "excerpt_quote": "慶長14年（1609年）、徳川家康の命により、木曽川左岸に犬山から弥富付近まで約48kmの堤防が築かれた。（要旨）",
+     "highlight_phrases": [
+      "1609年",
+      "約48km"
+     ],
+     "key_points": [
+      "築造年と延長は資料に記載",
+      "高さの差は伝承どまり"
+     ],
+     "commentary_focus": "言えることと伝承を分ける",
+     "citation_text": "木曽川下流河川事務所「木曽三川の治水の歴史」（要旨）",
+     "source_url": "https://www.cbr.mlit.go.jp/kisokaryu/",
+     "page_or_section": "御囲堤",
+     "display_style": "highlight_strip"
+    }
+   }
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "chapter_title": "街道が海を渡った場所",
+   "show_chapter_card": false,
+   "chapter_subtitle": "七里の渡し・御囲堤・輪中という起点",
+   "story_beat": "evidence",
+   "narration": "堤の西、美濃側の低地では、人々は別の守り方を重ねてきました。集落と田をぐるりと堤で囲む、輪中です。最も多い時期には、濃尾平野に約80の輪中があったとされます。水が来る前提で、囲んで暮らす。守りながら住む仕組みは、ここから始まっていました。",
+   "subtitle_lines": [
+    "堤の西、美濃側の低地では、",
+    "別の守り方が重ねられてきました。",
+    "集落と田をぐるりと堤で囲む、輪中です。",
+    "最も多い時期には、",
+    "約80の輪中があったとされます。",
+    "水が来る前提で、囲んで暮らす。",
+    "守りながら住む仕組みの始まりです。"
+   ],
+   "highlight_tokens": [
+    "輪中",
+    "約80",
+    "守りながら住む"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "集落を囲む輪中",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "海津市",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.2205,
+     "lon": 136.6363,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "輪中 模式図",
+    "image_caption": "輪中の構造のイメージ（鳥瞰図）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "海津市歴史民俗資料館／輪中研究の文献（輪中の数は要確認）",
+    "source_refs": [
+     {
+      "title": "海津市歴史民俗資料館 輪中の展示資料",
+      "publisher_or_institution": "海津市",
+      "year": "2026",
+      "category": "local_history",
+      "url": "https://www.city.kaizu.lg.jp/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "media_kind": "illustration",
+    "illustration_style": "historical_scene",
+    "illustration_prompt": "Bird's-eye view of a traditional Japanese ring-levee village in a flat river delta, a closed embankment surrounding houses and rice paddies, wide rivers flowing outside the embankment on both sides, some houses with storehouses on tall stone bases, Edo period, muted watercolor tones on warm paper, no text, no numbers",
+    "diagram_callouts": [
+     {
+      "label": "輪中堤",
+      "detail": "集落と田を囲う",
+      "highlight": true
+     },
+     {
+      "label": "水屋",
+      "detail": "高い基礎の蔵",
+      "highlight": false
+     },
+     {
+      "label": "大河",
+      "detail": "堤の外を流れる",
+      "highlight": false
+     }
+    ]
+   }
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 3,
+   "chapter_title": "街道が海を渡った場所",
+   "show_chapter_card": false,
+   "chapter_subtitle": "七里の渡し・御囲堤・輪中という起点",
+   "story_beat": "evidence",
+   "narration": "輪中の家には、もう一段の備えがありました。母屋より高い石垣の上に建てた、水屋です。洪水のとき、食料を守り、人が逃げ込む場所でした。海津市や桑名市長島には、いまも水屋が残っています。では、暴れる川そのものを変える決断は、誰が、どんな代償で下したのでしょうか。",
+   "subtitle_lines": [
+    "輪中の家には、もう一段の備えがありました。",
+    "母屋より高い石垣の上の、水屋です。",
+    "洪水のとき、食料を守り、",
+    "人が逃げ込む場所でした。",
+    "海津市や桑名市長島に、いまも残っています。",
+    "では、暴れる川そのものを変える決断は、",
+    "誰が、どんな代償で下したのでしょうか。"
+   ],
+   "highlight_tokens": [
+    "水屋",
+    "石垣",
+    "海津市",
+    "桑名市長島"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "石垣の上の水屋",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "岐阜県海津市",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.2205,
+     "lon": 136.6363,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "水屋 輪中 石垣 海津市",
+    "image_caption": "輪中地帯に残る水屋（岐阜県海津市）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "海津市・桑名市の文化財資料",
+    "source_refs": [
+     {
+      "title": "海津市の文化財（水屋）",
+      "publisher_or_institution": "海津市",
+      "year": "2026",
+      "category": "local_history",
+      "url": "https://www.city.kaizu.lg.jp/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "media_kind": "photo"
+   }
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "chapter_title": "川を分ける決断",
+   "show_chapter_card": true,
+   "chapter_subtitle": "宝暦治水と明治改修、「守る仕組み」の分岐点",
+   "story_beat": "rehook",
+   "narration": "木曽川、長良川、揖斐川。三つの大河は、かつて濃尾平野の南で網の目のように絡み合い、洪水を繰り返していました。1754年、幕府はこの川の工事を、遠く離れた薩摩藩に命じます。地元の美濃でも尾張でもなく、なぜ薩摩だったのか。ここで、話はもう一段重くなります。",
+   "subtitle_lines": [
+    "木曽川、長良川、揖斐川。",
+    "三つの大河は、平野の南で網の目のように",
+    "絡み合い、洪水を繰り返していました。",
+    "1754年、幕府はこの川の工事を、",
+    "遠く離れた薩摩藩に命じます。",
+    "なぜ薩摩だったのか。",
+    "ここで、話はもう一段重くなります。"
+   ],
+   "highlight_tokens": [
+    "木曽川",
+    "長良川",
+    "揖斐川",
+    "1754年",
+    "薩摩藩"
+   ],
+   "visual_type": "map_hydrology",
+   "visual_spec": {
+    "headline": "絡み合う三つの川",
+    "callout_value": "1754年",
+    "callout_label": "幕府が工事を命令",
+    "highlight_region_name": "木曽三川下流",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "lat": 35.15,
+     "lon": 136.69,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 陰影起伏図／木曽川下流河川事務所",
+    "source_refs": [
+     {
+      "title": "地理院タイル（陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     },
+     {
+      "title": "木曽三川の治水の歴史",
+      "publisher_or_institution": "国土交通省 中部地方整備局 木曽川下流河川事務所",
+      "year": "2026",
+      "category": "local_history",
+      "url": "https://www.cbr.mlit.go.jp/kisokaryu/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・OpenStreetMap 河川（加工）",
+    "markers": [
+     {
+      "name": "治水神社",
+      "lat": 35.165,
+      "lon": 136.672,
+      "kind": "city"
+     },
+     {
+      "name": "桑名市長島",
+      "lat": 35.087,
+      "lon": 136.701,
+      "kind": "city"
+     }
+    ],
+    "routes": [
+     {
+      "label": "木曽川",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "木曽川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.25,
+        "lon": 136.74
+       },
+       {
+        "lat": 35.15,
+        "lon": 136.71
+       },
+       {
+        "lat": 35.03,
+        "lon": 136.73
+       }
+      ]
+     },
+     {
+      "label": "長良川",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "長良川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.25,
+        "lon": 136.68
+       },
+       {
+        "lat": 35.15,
+        "lon": 136.69
+       },
+       {
+        "lat": 35.075,
+        "lon": 136.689
+       }
+      ]
+     },
+     {
+      "label": "揖斐川",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "揖斐川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.25,
+        "lon": 136.63
+       },
+       {
+        "lat": 35.12,
+        "lon": 136.67
+       },
+       {
+        "lat": 35.05,
+        "lon": 136.69
+       }
+      ]
+     },
+     {
+      "label": "油島締切堤（宝暦治水）",
+      "kind": "diversion",
+      "mode_label": "分流堤",
+      "highlight_band": true,
+      "waypoints": [
+       {
+        "lat": 35.175,
+        "lon": 136.672
+       },
+       {
+        "lat": 35.155,
+        "lon": 136.678
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "eyebrow": "木曽三川",
+     "info_cards": [
+      {
+       "title": "宝暦治水",
+       "stat_value": "1754〜55年",
+       "subtext": "薩摩藩に命令",
+       "lat": 35.165,
+       "lon": 136.672,
+       "accent_color": "yellow"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "chapter_title": "川を分ける決断",
+   "show_chapter_card": false,
+   "chapter_subtitle": "宝暦治水と明治改修、「守る仕組み」の分岐点",
+   "story_beat": "episode",
+   "narration": "宝暦治水と呼ばれるこの工事は、1754年に始まり、翌年に完成しました。総奉行は、薩摩藩家老の平田靱負です。工費は約40万両、犠牲になった藩士は約84人と伝えられます。平田は完成後の1755年に亡くなりました。その死因は、自害とも病死とも伝わり、確定していません。",
+   "subtitle_lines": [
+    "宝暦治水は、1754年に始まり、",
+    "翌年に完成しました。",
+    "総奉行は、薩摩藩家老の平田靱負です。",
+    "工費は約40万両、",
+    "犠牲になった藩士は約84人と伝えられます。",
+    "平田は完成後の1755年に亡くなりました。",
+    "死因は自害とも病死とも伝わり、確定していません。"
+   ],
+   "highlight_tokens": [
+    "宝暦治水",
+    "平田靱負",
+    "約40万両",
+    "約84人",
+    "1755年"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "総奉行・平田靱負",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "岐阜県海津市",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.165,
+     "lon": 136.672,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "平田靱負 像 海津市 治水神社",
+    "image_caption": "治水神社周辺に立つ平田靱負の像（岐阜県海津市）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "宝暦治水の記念像",
+     "publisher": "海津市",
+     "year": "現存",
+     "document_type": "monument"
+    },
+    "source_citation": "海津市・岐阜県の郷土史／木曽川下流河川事務所（工費・犠牲者数は伝承値）",
+    "source_refs": [
+     {
+      "title": "木曽三川の治水の歴史（宝暦治水）",
+      "publisher_or_institution": "国土交通省 中部地方整備局 木曽川下流河川事務所",
+      "year": "2026",
+      "category": "local_history",
+      "url": "https://www.cbr.mlit.go.jp/kisokaryu/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "media_kind": "archive"
+   }
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "chapter_title": "川を分ける決断",
+   "show_chapter_card": false,
+   "chapter_subtitle": "宝暦治水と明治改修、「守る仕組み」の分岐点",
+   "story_beat": "counter_argument",
+   "narration": "薩摩が選ばれたのは、外様の大藩の財力を削るためだった。そう語られることがよくあります。ただ、幕府が大名に工事を命じる手伝普請は、当時ほかにも例のある制度でした。薩摩を選んだ狙いをはっきり書いた幕府の文書は、この動画では確かめられていません。ここから先は、見方が分かれるところです。",
+   "subtitle_lines": [
+    "外様の大藩の財力を削るためだった。",
+    "そう語られることがよくあります。",
+    "ただ、大名に工事を命じる手伝普請は、",
+    "当時ほかにも例のある制度でした。",
+    "薩摩を選んだ狙いを書いた幕府の文書は、",
+    "この動画では確かめられていません。",
+    "ここから先は、見方が分かれるところです。"
+   ],
+   "highlight_tokens": [
+    "外様",
+    "手伝普請",
+    "見方が分かれる"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "なぜ薩摩だったのか",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.165,
+     "lon": 136.672,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "宝暦治水の記録",
+     "publisher": "木曽川下流河川事務所",
+     "year": "2026",
+     "document_type": "official_record"
+    },
+    "source_citation": "木曽川下流河川事務所／岐阜県史（宝暦治水）",
+    "source_refs": [
+     {
+      "title": "木曽三川の治水の歴史（宝暦治水）",
+      "publisher_or_institution": "国土交通省 中部地方整備局 木曽川下流河川事務所",
+      "year": "2026",
+      "category": "local_history",
+      "url": "https://www.cbr.mlit.go.jp/kisokaryu/"
+     },
+     {
+      "title": "国立国会図書館デジタルコレクション（岐阜県史ほか）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "2026",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "literature_card": {
+     "source_title": "木曽三川の治水の歴史（宝暦治水）",
+     "author_or_institution": "国土交通省 中部地方整備局 木曽川下流河川事務所",
+     "publication_year": "2026",
+     "source_category": "local_history",
+     "excerpt_quote": "宝暦治水は、幕府が諸大名に工事を課す「御手伝普請」として、薩摩藩に命じられた。（要旨）",
+     "highlight_phrases": [
+      "御手伝普請",
+      "薩摩藩"
+     ],
+     "key_points": [
+      "制度としての手伝普請",
+      "選定の狙いを示す文書は未確認"
+     ],
+     "commentary_focus": "狙いは史料で確かめられるか",
+     "citation_text": "木曽川下流河川事務所「木曽三川の治水の歴史」（要旨）",
+     "source_url": "https://www.cbr.mlit.go.jp/kisokaryu/",
+     "page_or_section": "宝暦治水",
+     "display_style": "paper_excerpt"
+    }
+   }
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "chapter_title": "川を分ける決断",
+   "show_chapter_card": false,
+   "chapter_subtitle": "宝暦治水と明治改修、「守る仕組み」の分岐点",
+   "story_beat": "evidence",
+   "narration": "川を本当に分けたのは、それから130年余り後の明治改修です。1887年に始まり、1912年に完了しました。オランダ人技師ヨハネス・デ・レーケらの計画で、三つの川は堤で切り分けられます。1938年には、宝暦治水の犠牲者を祀る治水神社が、海津市に建てられました。",
+   "subtitle_lines": [
+    "川を本当に分けたのは、",
+    "130年余り後の明治改修です。",
+    "1887年に始まり、1912年に完了しました。",
+    "オランダ人技師ヨハネス・デ・レーケらの計画で、",
+    "三つの川は堤で切り分けられます。",
+    "1938年には、海津市に治水神社が建てられました。"
+   ],
+   "highlight_tokens": [
+    "明治改修",
+    "1887年",
+    "1912年",
+    "ヨハネス・デ・レーケ",
+    "1938年"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "川を分けた300年",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.15,
+     "lon": 136.69,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "木曽川下流河川事務所／文化庁 国指定文化財等データベース／治水神社",
+    "source_refs": [
+     {
+      "title": "木曽三川の治水の歴史",
+      "publisher_or_institution": "国土交通省 中部地方整備局 木曽川下流河川事務所",
+      "year": "2026",
+      "category": "local_history",
+      "url": "https://www.cbr.mlit.go.jp/kisokaryu/"
+     },
+     {
+      "title": "国指定文化財等データベース",
+      "publisher_or_institution": "文化庁",
+      "year": "2026",
+      "category": "other",
+      "url": "https://kunishitei.bunka.go.jp/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [
+     {
+      "year": "1609",
+      "title": "御囲堤",
+      "detail": "尾張側に約48km",
+      "highlight": false
+     },
+     {
+      "year": "1754",
+      "title": "宝暦治水着工",
+      "detail": "薩摩藩が担う",
+      "highlight": true
+     },
+     {
+      "year": "1887",
+      "title": "明治改修開始",
+      "detail": "三川分流へ",
+      "highlight": true
+     },
+     {
+      "year": "1902",
+      "title": "船頭平閘門",
+      "detail": "船の通り道",
+      "highlight": false
+     },
+     {
+      "year": "1912",
+      "title": "明治改修完了",
+      "detail": "三川が分かれる",
+      "highlight": false
+     },
+     {
+      "year": "1938",
+      "title": "治水神社",
+      "detail": "犠牲者を祀る",
+      "highlight": false
+     }
+    ],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 4,
+   "chapter_title": "川を分ける決断",
+   "show_chapter_card": false,
+   "chapter_subtitle": "宝暦治水と明治改修、「守る仕組み」の分岐点",
+   "story_beat": "evidence",
+   "narration": "分けた川を、船が行き来できるようにした施設が、1902年にできた船頭平閘門です。木曽川と長良川の水位差を調整して、船を通しました。いまは国の重要文化財です。ただ、川を分けた後も、低地の地面は沈み続けたといいます。この低さは、人がつくったものなのでしょうか。",
+   "subtitle_lines": [
+    "分けた川を船が行き来できるようにしたのが、",
+    "1902年の船頭平閘門です。",
+    "木曽川と長良川の水位差を調整し、",
+    "船を通しました。いまは国の重要文化財です。",
+    "ただ、低地の地面は沈み続けたといいます。",
+    "この低さは、人がつくったものなのでしょうか。"
+   ],
+   "highlight_tokens": [
+    "1902年",
+    "船頭平閘門",
+    "重要文化財",
+    "沈み続けた"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "船頭平閘門、1902年",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "愛知県愛西市",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.14,
+     "lon": 136.703,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "船頭平閘門 愛西市",
+    "image_caption": "船頭平閘門（愛知県愛西市、国の重要文化財）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "文化庁 国指定文化財等データベース／木曽川下流河川事務所",
+    "source_refs": [
+     {
+      "title": "国指定文化財等データベース（船頭平閘門）",
+      "publisher_or_institution": "文化庁",
+      "year": "2026",
+      "category": "other",
+      "url": "https://kunishitei.bunka.go.jp/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "media_kind": "photo"
+   }
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "chapter_title": "別解の検討：「沈めたのは人間か」",
+   "show_chapter_card": true,
+   "chapter_subtitle": "地盤沈下説をデータで確かめる",
+   "story_beat": "counter_argument",
+   "narration": "ここで、有力な別の説明を一度立ててみます。ゼロメートル地帯の大半は、地下水の汲み上げによる地盤沈下、つまり人がつくった低さだ、という説です。地下水を大量に汲み上げると、地層が縮み、地面が下がります。もしこの説が正しいなら、沈下が始まる前、この土地は高かったはずです。",
+   "subtitle_lines": [
+    "ここで、有力な別の説明を立ててみます。",
+    "ゼロメートル地帯の大半は、",
+    "地下水の汲み上げによる地盤沈下、",
+    "人がつくった低さだ、という説です。",
+    "汲み上げると、地層が縮み、地面が下がります。",
+    "この説が正しいなら、",
+    "沈下の前、この土地は高かったはずです。"
+   ],
+   "highlight_tokens": [
+    "別の説明",
+    "地下水",
+    "地盤沈下"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "別解：人が沈めた？",
+    "callout_value": "別解",
+    "callout_label": "地盤沈下説",
+    "highlight_region_name": "弥富市・愛西市",
+    "beat_badge": "別解の検討",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.13,
+     "lon": 136.73,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "環境省 全国の地盤沈下地域の概況",
+    "source_refs": [
+     {
+      "title": "全国の地盤沈下地域の概況",
+      "publisher_or_institution": "環境省",
+      "year": "2026",
+      "category": "statistics",
+      "url": "https://www.env.go.jp/water/jiban/index.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 淡色地図（加工）",
+    "markers": [
+     {
+      "name": "弥富市",
+      "lat": 35.1104,
+      "lon": 136.7243,
+      "kind": "city"
+     },
+     {
+      "name": "愛西市",
+      "lat": 35.15,
+      "lon": 136.728,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "愛知県弥富市",
+       "prefecture": "愛知県",
+       "admin_level": "municipality",
+       "style": "purple_contour",
+       "label": "弥富市",
+       "show_label": true
+      },
+      {
+       "name": "愛知県愛西市",
+       "prefecture": "愛知県",
+       "admin_level": "municipality",
+       "style": "purple_contour",
+       "label": "愛西市",
+       "show_label": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "chapter_title": "別解の検討：「沈めたのは人間か」",
+   "show_chapter_card": false,
+   "chapter_subtitle": "地盤沈下説をデータで確かめる",
+   "story_beat": "evidence",
+   "narration": "国も、この沈下を問題にしてきました。1956年には工業用水法ができ、地下水の汲み上げに規制がかかります。濃尾平野は、筑後・佐賀平野、関東平野北部とともに、地盤沈下防止等対策要綱の対象地域です。環境省の資料では、累積で1メートルを超える沈下が記録された地点もあるとされています。",
+   "subtitle_lines": [
+    "国も、この沈下を問題にしてきました。",
+    "1956年、工業用水法で汲み上げに規制。",
+    "濃尾平野は、筑後・佐賀平野、関東平野北部と",
+    "並ぶ、地盤沈下防止等対策要綱の対象地域です。",
+    "累積で1メートルを超える沈下が",
+    "記録された地点もあるとされています。"
+   ],
+   "highlight_tokens": [
+    "1956年",
+    "工業用水法",
+    "対策要綱",
+    "1メートル"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "沈下を止める法と要綱",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.13,
+     "lon": 136.73,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "全国の地盤沈下地域の概況",
+     "publisher": "環境省",
+     "year": "2026",
+     "document_type": "statistics_table"
+    },
+    "source_citation": "環境省 全国の地盤沈下地域の概況／e-Gov 工業用水法（累積沈下量は地点別に要確認）",
+    "source_refs": [
+     {
+      "title": "全国の地盤沈下地域の概況",
+      "publisher_or_institution": "環境省",
+      "year": "2026",
+      "category": "statistics",
+      "url": "https://www.env.go.jp/water/jiban/index.html"
+     },
+     {
+      "title": "工業用水法",
+      "publisher_or_institution": "e-Gov法令検索",
+      "year": "1956",
+      "category": "primary_document",
+      "url": "https://laws.e-gov.go.jp/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "literature_card": {
+     "source_title": "全国の地盤沈下地域の概況",
+     "author_or_institution": "環境省 水・大気環境局",
+     "publication_year": "2026",
+     "source_category": "statistics",
+     "excerpt_quote": "濃尾平野は、筑後・佐賀平野、関東平野北部とともに、地盤沈下防止等対策要綱の対象地域とされている。（要旨）",
+     "highlight_phrases": [
+      "濃尾平野",
+      "地盤沈下防止等対策要綱"
+     ],
+     "key_points": [
+      "1956年 工業用水法",
+      "累積沈下量は地点で大差"
+     ],
+     "commentary_focus": "沈下はどこまで説明できるか",
+     "citation_text": "環境省「全国の地盤沈下地域の概況」（要旨）",
+     "source_url": "https://www.env.go.jp/water/jiban/index.html",
+     "page_or_section": "濃尾平野",
+     "display_style": "highlight_strip"
+    }
+   }
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 5,
+   "chapter_title": "別解の検討：「沈めたのは人間か」",
+   "show_chapter_card": false,
+   "chapter_subtitle": "地盤沈下説をデータで確かめる",
+   "story_beat": "evidence",
+   "narration": "では、沈下が始まる前、この土地は高かったのでしょうか。明治期の旧版地形図を開くと、いまの弥富周辺には、新田の名と、海を締め切る堤防が並んでいます。そこはすでに、海沿いの低い干拓地でした。沈下だけが原因なら、明治の地図には、もっと高い土地が描かれていたはずです。",
+   "subtitle_lines": [
+    "沈下の前、この土地は高かったのでしょうか。",
+    "明治期の旧版地形図を開くと、",
+    "弥富周辺には、新田の名と、",
+    "海を締め切る堤防が並んでいます。",
+    "そこはすでに、海沿いの低い干拓地でした。",
+    "沈下だけが原因なら、",
+    "もっと高い土地が描かれていたはずです。"
+   ],
+   "highlight_tokens": [
+    "明治期",
+    "旧版地形図",
+    "新田",
+    "干拓地"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "明治の弥富は新田",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "愛知県弥富市",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.1104,
+     "lon": 136.7243,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "旧版地形図 弥富 明治 新田 堤防",
+    "image_caption": "明治期の旧版地形図に見る弥富周辺の新田と堤防",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "旧版地形図（弥富周辺）",
+     "publisher": "国土地理院（旧 陸地測量部）",
+     "year": "明治期",
+     "document_type": "old_map"
+    },
+    "source_citation": "国土地理院 地図・空中写真閲覧サービス（旧版地形図）",
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（旧版地形図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1890s",
+      "category": "historical_map",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     }
+    ],
+    "map_credit": "旧版地形図: 国土地理院",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "media_kind": "archive"
+   }
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 5,
+   "chapter_title": "別解の検討：「沈めたのは人間か」",
+   "show_chapter_card": false,
+   "chapter_subtitle": "地盤沈下説をデータで確かめる",
+   "story_beat": "counter_argument",
+   "narration": "つまり地盤沈下は、この低地をさらに低くしましたが、低さの出発点ではなさそうです。内閣府の報告書は、伊勢湾台風で水が長く引かなかった一因に、沈下による排水の悪さを挙げています。ただ、低さ全体のうち沈下がどれだけを占めるか、その割合は、この動画では確定できません。",
+   "subtitle_lines": [
+    "地盤沈下は、この低地をさらに低くしましたが、",
+    "低さの出発点ではなさそうです。",
+    "伊勢湾台風で水が長く引かなかった一因に、",
+    "沈下による排水の悪さが挙げられています。",
+    "ただ、沈下が占める割合は、",
+    "この動画では確定できません。"
+   ],
+   "highlight_tokens": [
+    "出発点ではなさそう",
+    "排水",
+    "確定できません"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "寄与の割合は保留",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "愛知県弥富市",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.1104,
+     "lon": 136.7243,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "排水機場 弥富市 ポンプ場",
+    "image_caption": "低地の水をくみ出す排水機場（愛知県弥富市周辺）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "内閣府 災害教訓の継承に関する専門調査会報告書（1959 伊勢湾台風）",
+    "source_refs": [
+     {
+      "title": "災害教訓の継承に関する専門調査会報告書（1959 伊勢湾台風）",
+      "publisher_or_institution": "内閣府 防災情報のページ",
+      "year": "2008",
+      "category": "primary_document",
+      "url": "https://www.bousai.go.jp/kyoiku/kyokun/index.html"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "media_kind": "photo"
+   }
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 6,
+   "chapter_title": "重ねると、海が現れる",
+   "show_chapter_card": true,
+   "chapter_subtitle": "旧版地形図・空中写真・標高図を重ねた瞬間",
+   "story_beat": "rehook",
+   "narration": "沈下だけでは、この広さは説明がつきません。では、もともとこの地面は何だったのか。色別標高図で、標高ゼロメートル未満を赤く塗ると、赤い範囲の縁は、ところどころ不自然なほど真っすぐです。自然の地形に、こんな直線ができるでしょうか。ここで一度、止めて考えてみてください。",
+   "subtitle_lines": [
+    "沈下だけでは、この広さは説明がつきません。",
+    "もともとこの地面は何だったのか。",
+    "標高ゼロメートル未満を赤く塗ると、",
+    "赤い縁は、不自然なほど真っすぐです。",
+    "自然の地形に、こんな直線ができるでしょうか。",
+    "ここで一度、止めて考えてみてください。"
+   ],
+   "highlight_tokens": [
+    "赤く塗る",
+    "真っすぐ",
+    "直線"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "赤い縁が真っすぐ",
+    "callout_value": "0m未満",
+    "callout_label": "色別標高図で赤",
+    "highlight_region_name": "弥富市・名古屋市港区",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 35.09,
+     "lon": 136.78,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 標高タイル（DEM）から作成した色別標高図",
+    "source_refs": [
+     {
+      "title": "地理院タイル（色別標高図・標高タイル）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 色別標高図（加工）",
+    "markers": [
+     {
+      "name": "弥富市",
+      "lat": 35.1104,
+      "lon": 136.7243,
+      "kind": "city"
+     },
+     {
+      "name": "名古屋市港区",
+      "lat": 35.1081,
+      "lon": 136.8853,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "愛知県弥富市",
+       "prefecture": "愛知県",
+       "admin_level": "municipality",
+       "style": "dashed_outline",
+       "label": "弥富市",
+       "show_label": true
+      },
+      {
+       "name": "名古屋市港区",
+       "prefecture": "愛知県",
+       "admin_level": "municipality",
+       "style": "dashed_outline",
+       "label": "港区",
+       "show_label": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 6,
+   "chapter_title": "重ねると、海が現れる",
+   "show_chapter_card": false,
+   "chapter_subtitle": "旧版地形図・空中写真・標高図を重ねた瞬間",
+   "story_beat": "clue",
+   "narration": "手がかりは、地名にも残っています。平安時代の辞書、和名類聚抄には、尾張国の海部郡という名が見えます。海部は海の民に由来する名とされ、この一帯が古くから海と結びついていたことをうかがわせます。ただ、地名だけで当時の海岸線は決められません。必要なのは、地図です。",
+   "subtitle_lines": [
+    "手がかりは、地名にも残っています。",
+    "平安時代の辞書、和名類聚抄には、",
+    "尾張国の海部郡という名が見えます。",
+    "海部は海の民に由来する名とされ、",
+    "古くから海と結びついていたことを示します。",
+    "ただ、地名だけで海岸線は決められません。",
+    "必要なのは、地図です。"
+   ],
+   "highlight_tokens": [
+    "和名類聚抄",
+    "海部郡",
+    "海の民"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "地名に残る「海部」",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "愛知県海部地域",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.18,
+     "lon": 136.75,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "和名類聚抄 国立国会図書館デジタルコレクション",
+    "image_caption": "『和名類聚抄』（国立国会図書館デジタルコレクション）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "和名類聚抄",
+     "publisher": "国立国会図書館デジタルコレクション",
+     "year": "平安時代（10世紀）原著",
+     "document_type": "official_record"
+    },
+    "source_citation": "国立国会図書館デジタルコレクション『和名類聚抄』（引用箇所は要確認）",
+    "source_refs": [
+     {
+      "title": "和名類聚抄",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "10世紀（刊本は後年）",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "media_kind": "archive"
+   }
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 6,
+   "chapter_title": "重ねると、海が現れる",
+   "show_chapter_card": false,
+   "chapter_subtitle": "旧版地形図・空中写真・標高図を重ねた瞬間",
+   "story_beat": "aha_reveal",
+   "narration": "重ねてみると——。明治の旧版地形図の海岸線と、江戸時代から続く干拓の堤防線。そこに、いまの標高ゼロメートル未満の範囲を置くと、赤い縁の多くが、昔の堤防線や海岸線とほぼ重なります。真っすぐな縁の正体は、人が海を締め切った堤でした。ゼロメートル地帯の多くは、海や干潟を、人が土地にした場所だったのです。",
+   "subtitle_lines": [
+    "重ねてみると——。",
+    "明治の海岸線と、干拓の堤防線。",
+    "そこに、いまの0m未満の範囲を置くと、",
+    "赤い縁の多くが、昔の堤防線とほぼ重なります。",
+    "真っすぐな縁の正体は、海を締め切った堤。",
+    "ゼロメートル地帯の多くは、",
+    "海や干潟を、人が土地にした場所でした。"
+   ],
+   "highlight_tokens": [
+    "重ねてみると",
+    "干拓の堤防線",
+    "ほぼ重なります",
+    "海や干潟"
+   ],
+   "visual_type": "map_historical_compare",
+   "visual_spec": {
+    "headline": "重ねると海が現れる",
+    "callout_value": "干拓堤",
+    "callout_label": "赤い縁の正体",
+    "highlight_region_name": "愛知県弥富市",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "lat": 35.08,
+     "lon": 136.76,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 旧版地形図・旧版空中写真・色別標高図（重なりの程度はGIS計測で要確認）",
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（旧版地形図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1890s–1970s",
+      "category": "aerial_photo",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     },
+     {
+      "title": "治水地形分類図",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://www.gsi.go.jp/bousaichiri/lcmfc_index.html"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（旧版・現在）",
+    "markers": [
+     {
+      "name": "弥富市（鍋田干拓付近）",
+      "lat": 35.06,
+      "lon": 136.77,
+      "kind": "city"
+     },
+     {
+      "name": "弥富市役所",
+      "lat": 35.1104,
+      "lon": 136.7243,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s31",
+   "chapter_no": 6,
+   "chapter_title": "重ねると、海が現れる",
+   "show_chapter_card": false,
+   "chapter_subtitle": "旧版地形図・空中写真・標高図を重ねた瞬間",
+   "story_beat": "payoff",
+   "narration": "江戸の旅人が渡った、七里の渡しを思い出してください。熱田から桑名へ向かう航路を、いまの地図に重ねると、当時は海だった場所の一部に、港や工場、住宅地が広がっています。1907年に名古屋港が開港すると、臨海部の埋立はさらに進みました。旅人が船で渡った海の上に、いま人が暮らしているのです。",
+   "subtitle_lines": [
+    "江戸の旅人が渡った、七里の渡し。",
+    "その航路を、いまの地図に重ねると、",
+    "海だった場所の一部に、",
+    "港や工場、住宅地が広がっています。",
+    "1907年の名古屋港開港で、埋立はさらに進みました。",
+    "旅人が渡った海の上に、いま人が暮らしています。"
+   ],
+   "highlight_tokens": [
+    "七里の渡し",
+    "1907年",
+    "名古屋港",
+    "埋立"
+   ],
+   "visual_type": "map_coastline_glow",
+   "visual_spec": {
+    "headline": "渡しの海は、いま陸",
+    "callout_value": "1907年",
+    "callout_label": "名古屋港開港",
+    "highlight_region_name": "名古屋市港区",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 35.08,
+     "lon": 136.82,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 空中写真・旧版地形図／名古屋港管理組合",
+    "source_refs": [
+     {
+      "title": "地理院タイル（全国最新写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     },
+     {
+      "title": "名古屋港の歴史",
+      "publisher_or_institution": "名古屋港管理組合",
+      "year": "2026",
+      "category": "local_history",
+      "url": "https://www.port-of-nagoya.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（加工）／航路・旧海岸線は概略",
+    "markers": [
+     {
+      "name": "宮の渡し",
+      "lat": 35.1199,
+      "lon": 136.9065,
+      "kind": "port"
+     },
+     {
+      "name": "桑名",
+      "lat": 35.0659,
+      "lon": 136.695,
+      "kind": "port"
+     },
+     {
+      "name": "名古屋港",
+      "lat": 35.0904,
+      "lon": 136.8817,
+      "kind": "port"
+     }
+    ],
+    "routes": [
+     {
+      "label": "七里の渡し（概略）",
+      "kind": "sea",
+      "mode_label": "江戸の海路",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 35.1199,
+        "lon": 136.9065
+       },
+       {
+        "lat": 35.07,
+        "lon": 136.85
+       },
+       {
+        "lat": 35.05,
+        "lon": 136.76
+       },
+       {
+        "lat": 35.0659,
+        "lon": 136.695
+       }
+      ]
+     },
+     {
+      "label": "明治期の海岸線（概略）",
+      "kind": "coastline",
+      "mode_label": "旧海岸線",
+      "waypoints": [
+       {
+        "lat": 35.06,
+        "lon": 136.7
+       },
+       {
+        "lat": 35.08,
+        "lon": 136.76
+       },
+       {
+        "lat": 35.1,
+        "lon": 136.84
+       },
+       {
+        "lat": 35.11,
+        "lon": 136.9
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "show_coastline_highlight": true,
+     "banner_text": "旅人が渡った海に、いま人が住む"
+    }
+   }
+  },
+  {
+   "scene_id": "s32",
+   "chapter_no": 6,
+   "chapter_title": "重ねると、海が現れる",
+   "show_chapter_card": false,
+   "chapter_subtitle": "旧版地形図・空中写真・標高図を重ねた瞬間",
+   "story_beat": "payoff",
+   "narration": "海だった土地だと分かっているからこそ、守りの線も引かれました。名古屋市は伊勢湾台風の後、臨海部防災区域の建築条例を定め、区域ごとに1階の床の高さなどを決めています。その高さは、第1章で見た名古屋港の基準面、N.P.で示されています。低地を捨てるのではなく、建て方で守る仕組みです。",
+   "subtitle_lines": [
+    "海だった土地だからこそ、守りの線も引かれました。",
+    "名古屋市は伊勢湾台風の後、",
+    "臨海部防災区域の建築条例を定め、",
+    "1階の床の高さなどを決めています。",
+    "その高さは、第1章で見たN.P.で示されます。",
+    "低地を捨てず、建て方で守る仕組みです。"
+   ],
+   "highlight_tokens": [
+    "臨海部防災区域",
+    "床の高さ",
+    "N.P."
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "床の高さはN.P.で",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "名古屋市港区",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.1081,
+     "lon": 136.8853,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "名古屋市臨海部防災区域建築条例",
+     "publisher": "名古屋市",
+     "year": "伊勢湾台風後（制定年は要確認）",
+     "document_type": "official_record"
+    },
+    "source_citation": "名古屋市 臨海部防災区域建築条例（制定年・基準値は要確認）",
+    "source_refs": [
+     {
+      "title": "臨海部防災区域建築条例",
+      "publisher_or_institution": "名古屋市",
+      "year": "1961（要確認）",
+      "category": "primary_document",
+      "url": "https://www.city.nagoya.jp/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "literature_card": {
+     "source_title": "名古屋市臨海部防災区域建築条例",
+     "author_or_institution": "名古屋市",
+     "publication_year": "1961（要確認）",
+     "source_category": "official_record",
+     "excerpt_quote": "臨海部防災区域では、区域の種別に応じ、建築物の1階の床の高さを名古屋港基準面（N.P.）上の一定以上とすること等を定める。（要旨）",
+     "highlight_phrases": [
+      "1階の床の高さ",
+      "名古屋港基準面"
+     ],
+     "key_points": [
+      "伊勢湾台風を受けた条例",
+      "高さはN.P.で表記"
+     ],
+     "commentary_focus": "建て方で守る仕組み",
+     "citation_text": "名古屋市「臨海部防災区域建築条例」（要旨）",
+     "source_url": "https://www.city.nagoya.jp/",
+     "page_or_section": "区域と建築制限",
+     "display_style": "paper_excerpt"
+    }
+   }
+  },
+  {
+   "scene_id": "s33",
+   "chapter_no": 7,
+   "chapter_title": "東京・大阪と比べる",
+   "show_chapter_card": true,
+   "chapter_subtitle": "面積は最大、人口密度は低い。濃尾だけの理由",
+   "story_beat": "clue",
+   "narration": "海だった土地に人が住むのは、濃尾だけではありません。東京湾や大阪湾の沿岸にも、ゼロメートル地帯があります。国土交通省の資料として広く引かれる値では、三大湾を合わせて約577平方キロ、約404万人です。では、同じ条件の大都市と並べると、濃尾の低地は何が違うのでしょうか。",
+   "subtitle_lines": [
+    "海だった土地に人が住むのは、",
+    "濃尾だけではありません。",
+    "東京湾や大阪湾にも、ゼロメートル地帯があります。",
+    "三大湾を合わせて、",
+    "約577平方キロ、約404万人とされます。",
+    "同じ条件の大都市と並べると、",
+    "濃尾の低地は何が違うのでしょうか。"
+   ],
+   "highlight_tokens": [
+    "三大湾",
+    "約577平方キロ",
+    "約404万人"
+   ],
+   "visual_type": "map_night_lights",
+   "visual_spec": {
+    "headline": "三大湾の低地",
+    "callout_value": "約404万人",
+    "callout_label": "三大湾の合計",
+    "highlight_region_name": "東京湾・伊勢湾・大阪湾",
+    "map_style": "night_lights",
+    "map_view": {
+     "lat": 35.2,
+     "lon": 137.4,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土交通省 ゼロメートル地帯資料（数値・集計年は要確認）／総務省 国勢調査",
+    "source_refs": [
+     {
+      "title": "ゼロメートル地帯の資料",
+      "publisher_or_institution": "国土交通省 水管理・国土保全局",
+      "year": "要確認",
+      "category": "statistics",
+      "url": "https://www.mlit.go.jp/river/"
+     },
+     {
+      "title": "令和2年国勢調査",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（取得時）／人口: 総務省 国勢調査",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "night_lights": {
+     "eyebrow": "三大湾のゼロメートル地帯",
+     "use_viirs_backdrop": true,
+     "dim_non_highlighted": true,
+     "highlight_prefectures": [
+      "東京都",
+      "愛知県",
+      "大阪府"
+     ],
+     "highlight_region_label": "三大湾の沿岸",
+     "definition_note": "ゼロm地帯の面積・人口は国交省公表値（集計年・定義は要確認）",
+     "imagery_disclaimer": "人口・統計データに基づくイメージ表現",
+     "featured_cities": [
+      {
+       "name": "東京湾",
+       "lat": 35.67,
+       "lon": 139.82,
+       "population_label": "約176万人",
+       "highlight": false,
+       "reveal_order": 1
+      },
+      {
+       "name": "伊勢湾（濃尾）",
+       "lat": 35.1,
+       "lon": 136.78,
+       "population_label": "約90万人",
+       "highlight": true,
+       "reveal_order": 2
+      },
+      {
+       "name": "大阪湾",
+       "lat": 34.69,
+       "lon": 135.45,
+       "population_label": "—",
+       "highlight": false,
+       "reveal_order": 3
+      }
+     ],
+     "comparison_stats": [
+      {
+       "label": "三大湾 合計",
+       "value": "約577km²",
+       "subtext": "約404万人",
+       "accent_color": "gold",
+       "highlight": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "scene_id": "s34",
+   "chapter_no": 7,
+   "chapter_title": "東京・大阪と比べる",
+   "show_chapter_card": false,
+   "chapter_subtitle": "面積は最大、人口密度は低い。濃尾だけの理由",
+   "story_beat": "scale_compare",
+   "narration": "並べると、意外な差が見えます。東京湾のゼロメートル地帯は、約124平方キロ、約176万人とされます。濃尾は面積で東京の約2.7倍あるのに、人口は約半分です。人口密度に直すと、1平方キロあたり、東京湾の約1万4千人に対し、濃尾は約2,700人。およそ5分の1です。",
+   "subtitle_lines": [
+    "並べると、意外な差が見えます。",
+    "東京湾は約124平方キロ、約176万人。",
+    "濃尾は面積で東京の約2.7倍なのに、",
+    "人口は約半分です。",
+    "1平方キロあたり、東京湾の約1万4千人に対し、",
+    "濃尾は約2,700人。およそ5分の1です。"
+   ],
+   "highlight_tokens": [
+    "約2.7倍",
+    "約半分",
+    "約2,700人",
+    "5分の1"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "密度は東京の5分の1",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.4,
+     "lon": 138,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土交通省 ゼロメートル地帯資料（要確認）から算出",
+    "source_refs": [
+     {
+      "title": "ゼロメートル地帯の資料",
+      "publisher_or_institution": "国土交通省 水管理・国土保全局",
+      "year": "要確認",
+      "category": "statistics",
+      "url": "https://www.mlit.go.jp/river/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "ゼロm地帯の人口密度",
+     "unit": "人/km²",
+     "subtitle": "人口÷面積（計算値）",
+     "x_axis_label": "人口密度（人/km²）",
+     "y_axis_label": "",
+     "footnote": "東京湾 約176万人/約124km²、伊勢湾 約90万人/約336km²（集計年・定義は要確認）",
+     "items": [
+      {
+       "label": "東京湾",
+       "value": 14200,
+       "highlight": false
+      },
+      {
+       "label": "伊勢湾（濃尾）",
+       "value": 2700,
+       "highlight": true,
+       "note": "約5分の1"
+      }
+     ],
+     "annotations": [
+      {
+       "label": "面積",
+       "text": "濃尾は東京の約2.7倍",
+       "color": "cyan"
+      }
+     ]
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s35",
+   "chapter_no": 7,
+   "chapter_title": "東京・大阪と比べる",
+   "show_chapter_card": false,
+   "chapter_subtitle": "面積は最大、人口密度は低い。濃尾だけの理由",
+   "story_beat": "evidence",
+   "narration": "この差は、土地の使われ方の違いでもあります。東京の江東区や墨田区の低地には、高層住宅がびっしり並びます。一方、濃尾の低地には、水田と輪中の集落が広がり、人口の少ない町も多く含まれます。広く、薄く住んでいる。それが、濃尾のゼロメートル地帯の特徴です。",
+   "subtitle_lines": [
+    "この差は、土地の使われ方の違いでもあります。",
+    "江東区や墨田区の低地には、",
+    "高層住宅がびっしり並びます。",
+    "濃尾の低地には、水田と輪中の集落が広がり、",
+    "人口の少ない町も多く含まれます。",
+    "広く、薄く住んでいる。それが濃尾の特徴です。"
+   ],
+   "highlight_tokens": [
+    "江東区",
+    "墨田区",
+    "水田",
+    "広く、薄く"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "密集と分散",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.4,
+     "lon": 138,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "江東区 高層マンション 運河 低地",
+    "image_caption": "東京・江東区の低地に並ぶ高層住宅",
+    "secondary_image_query": "弥富市 水田 集落 空撮",
+    "secondary_image_caption": "濃尾平野南部、弥富市周辺の水田と集落",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "Wikimedia Commons（ライセンス確認済み画像）",
+    "source_refs": [
+     {
+      "title": "Wikimedia Commons",
+      "publisher_or_institution": "Wikimedia Foundation",
+      "year": "2026",
+      "category": "archival_photo",
+      "url": "https://commons.wikimedia.org/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "media_kind": "photo"
+   }
+  },
+  {
+   "scene_id": "s36",
+   "chapter_no": 7,
+   "chapter_title": "東京・大阪と比べる",
+   "show_chapter_card": false,
+   "chapter_subtitle": "面積は最大、人口密度は低い。濃尾だけの理由",
+   "story_beat": "episode",
+   "narration": "東京では2018年、江東5区が大規模水害の広域避難計画を公表し、最悪の場合は区の外へ逃げるよう呼びかけました。人が集中する低地では、逃げる場所と時間の確保が課題です。人が分散する濃尾は、条件が違います。ただ、分散しているから安全だとは言えません。この低地は、いま守れていると言えるのでしょうか。",
+   "subtitle_lines": [
+    "2018年、江東5区が広域避難計画を公表し、",
+    "最悪の場合は区の外へ逃げるよう呼びかけました。",
+    "人が集中する低地では、",
+    "逃げる場所と時間の確保が課題です。",
+    "分散する濃尾は、条件が違います。",
+    "ただ、分散していれば安全とは言えません。",
+    "この低地は、いま守れていると言えるのでしょうか。"
+   ],
+   "highlight_tokens": [
+    "2018年",
+    "江東5区",
+    "区の外へ",
+    "守れている"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "東京は区外へ逃げる",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "東京都江東5区",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.6726,
+     "lon": 139.8171,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "江東5区大規模水害ハザードマップ",
+     "publisher": "江東5区",
+     "year": "2018（要確認）",
+     "document_type": "official_record"
+    },
+    "source_citation": "江東5区大規模水害ハザードマップ・広域避難計画（公表年は要確認）",
+    "source_refs": [
+     {
+      "title": "江東5区大規模水害ハザードマップ",
+      "publisher_or_institution": "江東5区（墨田・江東・足立・葛飾・江戸川）",
+      "year": "2018",
+      "category": "primary_document",
+      "url": "https://www.city.koto.lg.jp/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "literature_card": {
+     "source_title": "江東5区大規模水害ハザードマップ",
+     "author_or_institution": "江東5区大規模水害対策協議会",
+     "publication_year": "2018",
+     "source_category": "official_record",
+     "excerpt_quote": "大規模水害のおそれがある場合、区外の浸水しない地域への広域避難を基本とする。（要旨）",
+     "highlight_phrases": [
+      "広域避難",
+      "区外"
+     ],
+     "key_points": [
+      "人口集中の低地の課題",
+      "濃尾とは条件が違う"
+     ],
+     "commentary_focus": "密集した低地の逃げ方",
+     "citation_text": "江東5区「大規模水害ハザードマップ」（要旨）",
+     "source_url": "https://www.city.koto.lg.jp/",
+     "page_or_section": "広域避難",
+     "display_style": "quote_card"
+    }
+   }
+  },
+  {
+   "scene_id": "s37",
+   "chapter_no": 8,
+   "chapter_title": "守れていると言えるのか",
+   "show_chapter_card": true,
+   "chapter_subtitle": "東海豪雨・河口堰・想定外力、言える側と言えない側",
+   "story_beat": "twist",
+   "narration": "伊勢湾台風の後、堤防は高くなり、排水機場も整いました。それでも2000年9月、名古屋周辺の低地は再び水につかります。東海豪雨です。名古屋地方気象台は、日降水量428ミリ、2日間で567ミリを記録しました。9月12日未明、新川の堤防が、いまの清須市で決壊します。",
+   "subtitle_lines": [
+    "伊勢湾台風の後、堤防は高くなり、",
+    "排水機場も整いました。",
+    "それでも2000年9月、低地は再び水につかります。",
+    "東海豪雨です。",
+    "日降水量428ミリ、2日間で567ミリ。",
+    "9月12日未明、新川の堤防が、",
+    "いまの清須市で決壊します。"
+   ],
+   "highlight_tokens": [
+    "2000年9月",
+    "東海豪雨",
+    "428ミリ",
+    "567ミリ",
+    "新川"
+   ],
+   "visual_type": "map_hydrology",
+   "visual_spec": {
+    "headline": "2000年、新川決壊",
+    "callout_value": "428mm",
+    "callout_label": "名古屋の日降水量",
+    "highlight_region_name": "愛知県清須市",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "lat": 35.19,
+     "lon": 136.86,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "気象庁 名古屋地方気象台／国土交通省 中部地方整備局 東海豪雨の記録",
+    "source_refs": [
+     {
+      "title": "東海豪雨（平成12年9月）の記録",
+      "publisher_or_institution": "気象庁 名古屋地方気象台",
+      "year": "2000",
+      "category": "statistics",
+      "url": "https://www.data.jma.go.jp/nagoya/"
+     },
+     {
+      "title": "東海豪雨の記録",
+      "publisher_or_institution": "国土交通省 中部地方整備局",
+      "year": "2000",
+      "category": "primary_document",
+      "url": "https://www.cbr.mlit.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・OpenStreetMap 河川（加工）",
+    "markers": [
+     {
+      "name": "新川決壊地点（清須市）",
+      "lat": 35.198,
+      "lon": 136.866,
+      "kind": "city"
+     },
+     {
+      "name": "名古屋駅",
+      "lat": 35.1709,
+      "lon": 136.8815,
+      "kind": "station"
+     }
+    ],
+    "routes": [
+     {
+      "label": "新川",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "新川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.24,
+        "lon": 136.9
+       },
+       {
+        "lat": 35.2,
+        "lon": 136.865
+       },
+       {
+        "lat": 35.15,
+        "lon": 136.84
+       },
+       {
+        "lat": 35.08,
+        "lon": 136.83
+       }
+      ]
+     },
+     {
+      "label": "庄内川",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "庄内川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.23,
+        "lon": 136.95
+       },
+       {
+        "lat": 35.19,
+        "lon": 136.875
+       },
+       {
+        "lat": 35.13,
+        "lon": 136.85
+       },
+       {
+        "lat": 35.06,
+        "lon": 136.85
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "eyebrow": "2000年9月11〜12日 東海豪雨",
+     "info_cards": [
+      {
+       "title": "日降水量",
+       "stat_value": "428mm",
+       "subtext": "名古屋地方気象台",
+       "lat": 35.1667,
+       "lon": 136.965,
+       "accent_color": "cyan"
+      },
+      {
+       "title": "総降水量",
+       "stat_value": "567mm",
+       "subtext": "9月11〜12日",
+       "lat": 35.15,
+       "lon": 136.82,
+       "accent_color": "cyan"
+      },
+      {
+       "title": "新川決壊",
+       "stat_value": "9月12日",
+       "subtext": "現在の清須市",
+       "lat": 35.198,
+       "lon": 136.866,
+       "accent_color": "red"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "scene_id": "s38",
+   "chapter_no": 8,
+   "chapter_title": "守れていると言えるのか",
+   "show_chapter_card": false,
+   "chapter_subtitle": "東海豪雨・河口堰・想定外力、言える側と言えない側",
+   "story_beat": "evidence",
+   "narration": "伊勢湾台風は、海からの高潮でした。東海豪雨は、空からの大雨です。川があふれる外水氾濫に加え、排水が追いつかない内水氾濫も起きました。海に向けて固めた守りは、別の方向から来た水には、必ずしも効きませんでした。守りは、想定した外力の範囲でしか働かないのです。",
+   "subtitle_lines": [
+    "伊勢湾台風は、海からの高潮。",
+    "東海豪雨は、空からの大雨です。",
+    "川があふれる外水氾濫に加え、",
+    "排水が追いつかない内水氾濫も起きました。",
+    "海に向けて固めた守りは、",
+    "別の方向の水には、必ずしも効きませんでした。",
+    "守りは、想定した外力の範囲でしか働きません。"
+   ],
+   "highlight_tokens": [
+    "高潮",
+    "大雨",
+    "外水氾濫",
+    "内水氾濫",
+    "想定した外力"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "海からの水、空からの水",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.15,
+     "lon": 136.85,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "伊勢湾台風 1959 高潮 浸水 名古屋",
+    "image_caption": "1959年 伊勢湾台風：高潮による浸水",
+    "secondary_image_query": "東海豪雨 2000 浸水 名古屋",
+    "secondary_image_caption": "2000年 東海豪雨：大雨による浸水",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "内閣府 災害教訓の継承／国土交通省 中部地方整備局 東海豪雨の記録",
+    "source_refs": [
+     {
+      "title": "災害教訓の継承に関する専門調査会報告書",
+      "publisher_or_institution": "内閣府 防災情報のページ",
+      "year": "2008",
+      "category": "primary_document",
+      "url": "https://www.bousai.go.jp/kyoiku/kyokun/index.html"
+     },
+     {
+      "title": "東海豪雨の記録",
+      "publisher_or_institution": "国土交通省 中部地方整備局",
+      "year": "2000",
+      "category": "primary_document",
+      "url": "https://www.cbr.mlit.go.jp/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "media_kind": "archive"
+   }
+  },
+  {
+   "scene_id": "s39",
+   "chapter_no": 8,
+   "chapter_title": "守れていると言えるのか",
+   "show_chapter_card": false,
+   "chapter_subtitle": "東海豪雨・河口堰・想定外力、言える側と言えない側",
+   "story_beat": "scale_compare",
+   "narration": "規模も確かめておきます。ゼロメートル地帯の約90万人は、名古屋市の人口、約233万人の約4割に当たる規模です。守りを担う施設の一つが、1995年に運用を始めた長良川河口堰で、塩水の遡上を防ぎます。一方で、伊勢湾台風を超える規模を想定した浸水想定も、県ごとに公表されています。",
+   "subtitle_lines": [
+    "約90万人は、名古屋市の人口、",
+    "約233万人の約4割に当たる規模です。",
+    "守りを担う施設の一つが、",
+    "1995年に運用を始めた長良川河口堰です。",
+    "一方で、伊勢湾台風を超える規模の",
+    "浸水想定も、県ごとに公表されています。"
+   ],
+   "highlight_tokens": [
+    "約90万人",
+    "約233万人",
+    "約4割",
+    "1995年",
+    "長良川河口堰"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "守りの施設と想定外力",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "三重県桑名市",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.075,
+     "lon": 136.689,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "長良川河口堰 桑名市",
+    "image_caption": "長良川河口堰（三重県桑名市、1995年運用開始）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "水資源機構 長良川河口堰管理所／総務省 令和2年国勢調査／愛知・三重・岐阜県 浸水想定区域図",
+    "source_refs": [
+     {
+      "title": "長良川河口堰",
+      "publisher_or_institution": "独立行政法人水資源機構",
+      "year": "2026",
+      "category": "other",
+      "url": "https://www.water.go.jp/chubu/nagara/"
+     },
+     {
+      "title": "令和2年国勢調査",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "media_kind": "photo"
+   }
+  },
+  {
+   "scene_id": "s40",
+   "chapter_no": 8,
+   "chapter_title": "守れていると言えるのか",
+   "show_chapter_card": false,
+   "chapter_subtitle": "東海豪雨・河口堰・想定外力、言える側と言えない側",
+   "story_beat": "counter_argument",
+   "narration": "第3章で見た、水屋を思い出してください。家の高さで備える、個人の守り。堤防と排水機場という、公共の守り。そして条例や避難計画という、ルールの守り。この低地は、何層もの守りに支えられています。言える側は、日常的な浸水が減ったとされること。言えない側は、想定を超える外力と、広域避難の難しさです。",
+   "subtitle_lines": [
+    "第3章で見た、水屋を思い出してください。",
+    "家の高さで備える、個人の守り。",
+    "堤防と排水機場という、公共の守り。",
+    "条例や避難計画という、ルールの守り。",
+    "言える側は、日常的な浸水が減ったとされること。",
+    "言えない側は、想定を超える外力と、",
+    "広域避難の難しさです。"
+   ],
+   "highlight_tokens": [
+    "個人の守り",
+    "公共の守り",
+    "ルールの守り",
+    "言える側",
+    "言えない側"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "何層もの守り",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.1,
+     "lon": 136.75,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "低地 多層防御 模式図",
+    "image_caption": "低地を支える多層の守りのイメージ",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "内閣府 防災情報／名古屋市 臨海部防災区域建築条例／海津市 文化財資料",
+    "source_refs": [
+     {
+      "title": "防災情報のページ",
+      "publisher_or_institution": "内閣府",
+      "year": "2026",
+      "category": "primary_document",
+      "url": "https://www.bousai.go.jp/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "media_kind": "illustration",
+    "illustration_style": "cross_section",
+    "illustration_prompt": "Cross-section of a low-lying Japanese delta town below sea level, a tall coastal levee and river levee on both sides, a pumping station pushing water over the levee, houses with raised first floors and an old storehouse on a high stone base, layered defensive structure concept, muted documentary palette on warm off-white paper, no text, no numbers",
+    "diagram_callouts": [
+     {
+      "label": "個人の守り",
+      "detail": "水屋・高い床",
+      "highlight": false
+     },
+     {
+      "label": "公共の守り",
+      "detail": "堤防・排水機場",
+      "highlight": true
+     },
+     {
+      "label": "ルールの守り",
+      "detail": "条例・避難計画",
+      "highlight": false
+     }
+    ]
+   }
+  },
+  {
+   "scene_id": "s41",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "show_chapter_card": true,
+   "chapter_subtitle": "守りながら住む低地",
+   "story_beat": "viewer_question",
+   "narration": "あなたの住む町や通学路に、海抜何メートルという標識や、水害に備えた高い基礎の家はありますか。その土地を守っているものは、何だと感じますか。堤防でしょうか、排水機場でしょうか、それとも、家の建て方でしょうか。気づいたことを、ぜひコメントで教えてください。",
+   "subtitle_lines": [
+    "あなたの町や通学路に、",
+    "海抜何メートルという標識や、",
+    "高い基礎の家はありますか。",
+    "その土地を守っているものは、何だと感じますか。",
+    "堤防か、排水機場か、それとも家の建て方か。",
+    "ぜひコメントで教えてください。"
+   ],
+   "highlight_tokens": [
+    "海抜",
+    "高い基礎",
+    "守っているもの"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "あなたの町の海抜は？",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.1081,
+     "lon": 136.8853,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "海抜表示 標識 電柱 名古屋市",
+    "image_caption": "街なかの海抜表示の標識",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "Wikimedia Commons（ライセンス確認済み画像）",
+    "source_refs": [
+     {
+      "title": "Wikimedia Commons",
+      "publisher_or_institution": "Wikimedia Foundation",
+      "year": "2026",
+      "category": "archival_photo",
+      "url": "https://commons.wikimedia.org/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "media_kind": "photo"
+   }
+  },
+  {
+   "scene_id": "s42",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "show_chapter_card": false,
+   "chapter_subtitle": "守りながら住む低地",
+   "story_beat": "conclusion",
+   "narration": "この低地に約90万人が暮らすのは、危険を知らずに住んだからでも、安い土地しかなかったからでもなさそうです。多くは海や干潟を人が土地にした場所で、そこへ地盤沈下が重なりました。その土地を、400年以上かけて守りながら住む場所にしてきたのです。堤防、海抜の標識、長島の水屋。地図と歴史を重ねると、見慣れた風景も違って見えてくるかもしれません。",
+   "subtitle_lines": [
+    "約90万人が暮らすのは、",
+    "危険を知らずに住んだからでも、",
+    "安い土地しかなかったからでもなさそうです。",
+    "海や干潟を人が土地にし、沈下が重なった場所。",
+    "それを400年以上かけて、",
+    "守りながら住む場所にしてきたのです。",
+    "堤防、海抜の標識、長島の水屋。",
+    "見慣れた風景も、違って見えてくるかもしれません。"
+   ],
+   "highlight_tokens": [
+    "約90万人",
+    "海や干潟",
+    "400年以上",
+    "守りながら住む"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "守りながら住む低地",
+    "callout_value": "400年",
+    "callout_label": "守りの積み重ね",
+    "highlight_region_name": "濃尾平野南部",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 35.1,
+     "lon": 136.76,
+     "zoom": 10,
+     "pitch": 50,
+     "bearing_start": 25,
+     "bearing_end": -15,
+     "camera_motion": "zoom_out"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 地理院タイル／総務省 国勢調査／国土交通省 木曽川下流河川事務所",
+    "source_refs": [
+     {
+      "title": "地理院タイル（空中写真・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     },
+     {
+      "title": "木曽三川の治水の歴史",
+      "publisher_or_institution": "国土交通省 中部地方整備局 木曽川下流河川事務所",
+      "year": "2026",
+      "category": "local_history",
+      "url": "https://www.cbr.mlit.go.jp/kisokaryu/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（加工）",
+    "markers": [
+     {
+      "name": "名古屋市港区",
+      "lat": 35.1081,
+      "lon": 136.8853,
+      "kind": "city"
+     },
+     {
+      "name": "弥富市",
+      "lat": 35.1104,
+      "lon": 136.7243,
+      "kind": "city"
+     },
+     {
+      "name": "桑名市長島",
+      "lat": 35.087,
+      "lon": 136.701,
+      "kind": "city"
+     },
+     {
+      "name": "海津市",
+      "lat": 35.2205,
+      "lon": 136.6363,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "名古屋市港区",
+       "prefecture": "愛知県",
+       "admin_level": "municipality",
+       "style": "green_fill",
+       "label": "港区",
+       "show_label": true
+      },
+      {
+       "name": "愛知県弥富市",
+       "prefecture": "愛知県",
+       "admin_level": "municipality",
+       "style": "green_fill",
+       "label": "弥富市",
+       "show_label": true
+      },
+      {
+       "name": "三重県桑名市",
+       "prefecture": "三重県",
+       "admin_level": "municipality",
+       "style": "green_fill",
+       "label": "桑名市",
+       "show_label": true
+      },
+      {
+       "name": "岐阜県海津市",
+       "prefecture": "岐阜県",
+       "admin_level": "municipality",
+       "style": "green_fill",
+       "label": "海津市",
+       "show_label": true
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

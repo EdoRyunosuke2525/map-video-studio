@@ -1,0 +1,208 @@
+{
+ "mode": "auto_claude",
+ "candidates": [
+  {
+   "title": "なぜ海抜0m以下に180万人？ 地図で見える名古屋・海部の「沈む低地」の守り方",
+   "theme_slug": "nagoya-zero-meter-lowland",
+   "region": "中部地方・愛知県／岐阜県／三重県（濃尾平野）",
+   "target_place": "愛知県海部地域・三重県桑名市・岐阜県海津市（濃尾平野の海抜ゼロメートル地帯）",
+   "core_paradox": "日本最大級の海抜ゼロメートル地帯に、100万人超が暮らす。伊勢湾台風で沈んだ場所に、なぜ住宅が増え続けたのか。",
+   "hypothesis_hook": "輪中の堤と地盤沈下が、低地に人を住まわせる仕組みを作った。標高図と旧輪中の重ね合わせで見える。",
+   "primary_sources_hint": "国土地理院 標高タイル・地盤沈下図、国勢調査、国土数値情報 行政区域、迅速測図",
+   "novelty_reason": "過去に濃尾平野・海抜ゼロ地帯は未扱い。標高図で一目瞭然で、地元の人がコメントしやすい。",
+   "format_type": "single_deep_dive",
+   "hook_angle": "extreme_site_big_city",
+   "reveal_layers": [
+    "elevation",
+    "hydrology",
+    "old_map"
+   ],
+   "scores": {
+    "gap": 4,
+    "myth_bust": 3,
+    "map_reveal": 5,
+    "relatability": 4,
+    "verifiability": 4,
+    "freshness": 4
+   },
+   "featured_places": [
+    "愛知県弥富市",
+    "三重県桑名市",
+    "岐阜県海津市"
+   ],
+   "thumbnail_hook": "海抜0m以下に180万人"
+  },
+  {
+   "title": "なぜ長崎より小さい？ かつて九州一だった長崎と福岡の人口逆転を地図で解く",
+   "theme_slug": "nagasaki-fukuoka-reversal",
+   "region": "九州地方・長崎県／福岡県",
+   "target_place": "長崎県長崎市・福岡県福岡市",
+   "core_paradox": "明治期の長崎は九州有数の大都市だった。いまは福岡市の約3分の1。何が分かれ目になったのか。",
+   "hypothesis_hook": "港の地形と鉄道・炭鉱の流れが、成長余地を分けた。人口推移と平地面積の重ね合わせで見える。",
+   "primary_sources_hint": "国勢調査、長崎市史、国土地理院 陰影起伏図、国土数値情報 鉄道",
+   "novelty_reason": "転落型・対比型で直近2本と異なる。九州は過去に未登場。",
+   "format_type": "versus_compare",
+   "hook_angle": "fallen_number_one",
+   "reveal_layers": [
+    "statistics",
+    "elevation",
+    "transport"
+   ],
+   "scores": {
+    "gap": 4,
+    "myth_bust": 3,
+    "map_reveal": 4,
+    "relatability": 4,
+    "verifiability": 4,
+    "freshness": 4
+   },
+   "featured_places": [
+    "長崎市",
+    "福岡市"
+   ],
+   "thumbnail_hook": "長崎はなぜ抜かれた"
+  },
+  {
+   "title": "なぜ山手線の内側に川がない？ 暗渠になった東京「消えた川」を地図で追う",
+   "theme_slug": "tokyo-vanished-rivers",
+   "region": "関東地方・東京都",
+   "target_place": "東京都渋谷区・新宿区・豊島区ほか（渋谷川・藍染川・桃園川など）",
+   "core_paradox": "世界有数の巨大都市の中心部に、数本の川が流れていた。いまは道路と遊歩道の下にある。",
+   "hypothesis_hook": "迅速測図の水系と現在の谷地形を重ねると、暗渠の道筋が浮かぶ。",
+   "primary_sources_hint": "迅速測図、標高タイル、国土数値情報、東京都下水道局資料",
+   "novelty_reason": "消えた川は新しいが、神戸の見えない川と近く、鮮度はやや低め。",
+   "format_type": "multi_city_list",
+   "hook_angle": "vanished_place",
+   "reveal_layers": [
+    "old_map",
+    "hydrology",
+    "elevation"
+   ],
+   "scores": {
+    "gap": 3,
+    "myth_bust": 3,
+    "map_reveal": 5,
+    "relatability": 5,
+    "verifiability": 4,
+    "freshness": 2
+   },
+   "featured_places": [
+    "渋谷川",
+    "藍染川",
+    "桃園川",
+    "石神井川",
+    "目黒川"
+   ],
+   "thumbnail_hook": "都心の消えた川"
+  },
+  {
+   "title": "なぜ鉄道は港を避けた？ 新幹線も在来線も曲がった町を地図で解く",
+   "theme_slug": "railway-bypass-towns",
+   "region": "日本全国",
+   "target_place": "鉄道が中心市街地を避けた町（例：宇都宮・草津など）",
+   "core_paradox": "中心地を外れる路線は、なぜ生まれたのか。",
+   "hypothesis_hook": "地形と用地の制約が路線を曲げた。",
+   "primary_sources_hint": "国土数値情報 鉄道、旧版地形図",
+   "novelty_reason": "孤立新幹線駅と近く、鮮度は低い。",
+   "format_type": "multi_city_list",
+   "hook_angle": "infrastructure_fork",
+   "reveal_layers": [
+    "transport",
+    "old_map"
+   ],
+   "scores": {
+    "gap": 3,
+    "myth_bust": 3,
+    "map_reveal": 3,
+    "relatability": 3,
+    "verifiability": 2,
+    "freshness": 1
+   },
+   "featured_places": [
+    "宇都宮市",
+    "草津市",
+    "大垣市",
+    "米原市",
+    "小田原市"
+   ],
+   "thumbnail_hook": "鉄道が避けた町"
+  },
+  {
+   "title": "なぜ内陸の山あいに漁港が？ 県境を越えて海を持つ飛び地の町を地図で解く",
+   "theme_slug": "inland-fishing-enclave",
+   "region": "近畿・中国地方",
+   "target_place": "海を持たない県の飛び地的な漁港・沿岸部",
+   "core_paradox": "内陸の県なのに海がある例は何か。",
+   "hypothesis_hook": "廃藩置県の線引きが残した。",
+   "primary_sources_hint": "国土数値情報 行政区域、廃藩置県資料",
+   "novelty_reason": "境界テーマは直近に多く、事実関係の検証が難しい。",
+   "format_type": "boundary_mystery",
+   "hook_angle": "unnatural_border",
+   "reveal_layers": [
+    "boundary",
+    "old_map"
+   ],
+   "scores": {
+    "gap": 3,
+    "myth_bust": 2,
+    "map_reveal": 3,
+    "relatability": 2,
+    "verifiability": 2,
+    "freshness": 2
+   },
+   "featured_places": [
+    "琵琶湖周辺"
+   ],
+   "thumbnail_hook": "山の中の漁港"
+  }
+ ],
+ "selected_index": 0,
+ "selected_theme": {
+  "title": "なぜ海抜0m以下に180万人？ 地図で見える名古屋・海部の「沈む低地」の守り方",
+  "theme_slug": "nagoya-zero-meter-lowland",
+  "region": "中部地方・愛知県／岐阜県／三重県（濃尾平野）",
+  "target_place": "愛知県海部地域・三重県桑名市・岐阜県海津市（濃尾平野の海抜ゼロメートル地帯）",
+  "core_paradox": "日本最大級の海抜ゼロメートル地帯に、100万人超が暮らす。伊勢湾台風で沈んだ場所に、なぜ住宅が増え続けたのか。",
+  "key_question": "濃尾平野の海抜ゼロメートル地帯に、なぜこれほど多くの人が住み続けているのか。",
+  "format_type": "single_deep_dive",
+  "hook_angle": "extreme_site_big_city",
+  "reveal_layers": [
+   "elevation",
+   "hydrology",
+   "old_map"
+  ],
+  "featured_places": [
+   "愛知県弥富市",
+   "三重県桑名市",
+   "岐阜県海津市"
+  ],
+  "thumbnail_hook": "海抜0m以下に180万人"
+ },
+ "ranking": [
+  {
+   "index": 0,
+   "title": "なぜ海抜0m以下に180万人？ 地図で見える名古屋・海部の「沈む低地」の守り方",
+   "score": 27.2
+  },
+  {
+   "index": 1,
+   "title": "なぜ長崎より小さい？ かつて九州一だった長崎と福岡の人口逆転を地図で解く",
+   "score": 25.9
+  },
+  {
+   "index": 2,
+   "title": "なぜ山手線の内側に川がない？ 暗渠になった東京「消えた川」を地図で追う",
+   "score": 23.95
+  },
+  {
+   "index": 3,
+   "title": "なぜ鉄道は港を避けた？ 新幹線も在来線も曲がった町を地図で解く",
+   "score": 12.55
+  },
+  {
+   "index": 4,
+   "title": "なぜ内陸の山あいに漁港が？ 県境を越えて海を持つ飛び地の町を地図で解く",
+   "score": 9.4
+  }
+ ]
+}

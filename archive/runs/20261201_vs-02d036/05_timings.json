@@ -1,0 +1,3611 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech->gemini_tts->edge_tts",
+ "total_duration_sec": 1089.933,
+ "total_frames": 32698,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/s01.wav",
+   "audio_duration_sec": 26.481,
+   "scene_duration_sec": 28.033,
+   "start_frame": 0,
+   "duration_frames": 841,
+   "subtitle_chunks": [
+    {
+     "text": "わずか50キロしか離れていないのに、",
+     "start_frame": 30,
+     "end_frame": 108,
+     "highlight_tokens": [
+      "50キロ",
+      "長野市",
+      "松本市",
+      "1920年",
+      "日銀支店"
+     ]
+    },
+    {
+     "text": "県の役割を真っ二つに分けた2つの街があります。",
+     "start_frame": 108,
+     "end_frame": 226,
+     "highlight_tokens": [
+      "50キロ",
+      "長野市",
+      "松本市",
+      "1920年",
+      "日銀支店"
+     ]
+    },
+    {
+     "text": "長野県北端の県庁所在地、長野市と、",
+     "start_frame": 226,
+     "end_frame": 326,
+     "highlight_tokens": [
+      "50キロ",
+      "長野市",
+      "松本市",
+      "1920年",
+      "日銀支店"
+     ]
+    },
+    {
+     "text": "中央部の松本市です。",
+     "start_frame": 326,
+     "end_frame": 390,
+     "highlight_tokens": [
+      "50キロ",
+      "長野市",
+      "松本市",
+      "1920年",
+      "日銀支店"
+     ]
+    },
+    {
+     "text": "しかも1920年の第1回国勢調査では、",
+     "start_frame": 390,
+     "end_frame": 505,
+     "highlight_tokens": [
+      "50キロ",
+      "長野市",
+      "松本市",
+      "1920年",
+      "日銀支店"
+     ]
+    },
+    {
+     "text": "松本の方が長野より人口が多かったのです。",
+     "start_frame": 505,
+     "end_frame": 618,
+     "highlight_tokens": [
+      "50キロ",
+      "長野市",
+      "松本市",
+      "1920年",
+      "日銀支店"
+     ]
+    },
+    {
+     "text": "それなのに、なぜ県庁は北端に置かれ、",
+     "start_frame": 618,
+     "end_frame": 709,
+     "highlight_tokens": [
+      "50キロ",
+      "長野市",
+      "松本市",
+      "1920年",
+      "日銀支店"
+     ]
+    },
+    {
+     "text": "日銀支店や大学本部は松本に集まったのでしょうか。",
+     "start_frame": 709,
+     "end_frame": 831,
+     "highlight_tokens": [
+      "50キロ",
+      "長野市",
+      "松本市",
+      "1920年",
+      "日銀支店"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s02.wav",
+   "audio_duration_sec": 25.971,
+   "scene_duration_sec": 26.533,
+   "start_frame": 841,
+   "duration_frames": 796,
+   "subtitle_chunks": [
+    {
+     "text": "2つの市役所を結ぶ直線距離は、わずか約50キロです。",
+     "start_frame": 5,
+     "end_frame": 160,
+     "highlight_tokens": [
+      "約50キロ",
+      "山手線1周",
+      "1.4倍",
+      "物差し",
+      "二極構造"
+     ]
+    },
+    {
+     "text": "これはJR山手線1周のおよそ1.4倍、",
+     "start_frame": 160,
+     "end_frame": 269,
+     "highlight_tokens": [
+      "約50キロ",
+      "山手線1周",
+      "1.4倍",
+      "物差し",
+      "二極構造"
+     ]
+    },
+    {
+     "text": "東京駅から横浜駅の約1.8倍にすぎません。",
+     "start_frame": 269,
+     "end_frame": 395,
+     "highlight_tokens": [
+      "約50キロ",
+      "山手線1周",
+      "1.4倍",
+      "物差し",
+      "二極構造"
+     ]
+    },
+    {
+     "text": "この回では、人口統計と市役所間の標高差、",
+     "start_frame": 395,
+     "end_frame": 520,
+     "highlight_tokens": [
+      "約50キロ",
+      "山手線1周",
+      "1.4倍",
+      "物差し",
+      "二極構造"
+     ]
+    },
+    {
+     "text": "鉄道や国家機関の配置を物差しにします。",
+     "start_frame": 520,
+     "end_frame": 636,
+     "highlight_tokens": [
+      "約50キロ",
+      "山手線1周",
+      "1.4倍",
+      "物差し",
+      "二極構造"
+     ]
+    },
+    {
+     "text": "数字と地図で、信州の二極構造を解き明かします。",
+     "start_frame": 636,
+     "end_frame": 786,
+     "highlight_tokens": [
+      "約50キロ",
+      "山手線1周",
+      "1.4倍",
+      "物差し",
+      "二極構造"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s03.mp3",
+   "audio_duration_sec": 25.596,
+   "scene_duration_sec": 26.133,
+   "start_frame": 1637,
+   "duration_frames": 784,
+   "subtitle_chunks": [
+    {
+     "text": "江戸時代から長野が信州一の都会だから、",
+     "start_frame": 0,
+     "end_frame": 111,
+     "highlight_tokens": [
+      "3つ",
+      "県庁",
+      "14年",
+      "日銀支店"
+     ]
+    },
+    {
+     "text": "県庁も人口も1位になったと思われがちです。",
+     "start_frame": 111,
+     "end_frame": 230,
+     "highlight_tokens": [
+      "3つ",
+      "県庁",
+      "14年",
+      "日銀支店"
+     ]
+    },
+    {
+     "text": "でも、地図と古い統計を見ると、",
+     "start_frame": 230,
+     "end_frame": 325,
+     "highlight_tokens": [
+      "3つ",
+      "県庁",
+      "14年",
+      "日銀支店"
+     ]
+    },
+    {
+     "text": "それでは説明がつきません。",
+     "start_frame": 325,
+     "end_frame": 409,
+     "highlight_tokens": [
+      "3つ",
+      "県庁",
+      "14年",
+      "日銀支店"
+     ]
+    },
+    {
+     "text": "鍵となる転換点は3つあります。",
+     "start_frame": 409,
+     "end_frame": 521,
+     "highlight_tokens": [
+      "3つ",
+      "県庁",
+      "14年",
+      "日銀支店"
+     ]
+    },
+    {
+     "text": "なぜ県庁が北へ一本化され、鉄道が14年ずれ、",
+     "start_frame": 521,
+     "end_frame": 659,
+     "highlight_tokens": [
+      "3つ",
+      "県庁",
+      "14年",
+      "日銀支店"
+     ]
+    },
+    {
+     "text": "日銀支店が松本に置かれたのでしょうか。",
+     "start_frame": 659,
+     "end_frame": 774,
+     "highlight_tokens": [
+      "3つ",
+      "県庁",
+      "14年",
+      "日銀支店"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s04.mp3",
+   "audio_duration_sec": 28.912,
+   "scene_duration_sec": 32.267,
+   "start_frame": 2421,
+   "duration_frames": 968,
+   "subtitle_chunks": [
+    {
+     "text": "まず注目したいのは地形の差です。",
+     "start_frame": 84,
+     "end_frame": 199,
+     "highlight_tokens": [
+      "362.5メートル",
+      "592.21メートル",
+      "約230メートル",
+      "善光寺平"
+     ]
+    },
+    {
+     "text": "国土地理院の標高データを見ると、",
+     "start_frame": 199,
+     "end_frame": 293,
+     "highlight_tokens": [
+      "362.5メートル",
+      "592.21メートル",
+      "約230メートル",
+      "善光寺平"
+     ]
+    },
+    {
+     "text": "長野市役所は約362.5メートルです。",
+     "start_frame": 293,
+     "end_frame": 424,
+     "highlight_tokens": [
+      "362.5メートル",
+      "592.21メートル",
+      "約230メートル",
+      "善光寺平"
+     ]
+    },
+    {
+     "text": "一方の松本市役所は592.21メートルあります。",
+     "start_frame": 424,
+     "end_frame": 602,
+     "highlight_tokens": [
+      "362.5メートル",
+      "592.21メートル",
+      "約230メートル",
+      "善光寺平"
+     ]
+    },
+    {
+     "text": "標高差は約230メートル。",
+     "start_frame": 602,
+     "end_frame": 712,
+     "highlight_tokens": [
+      "362.5メートル",
+      "592.21メートル",
+      "約230メートル",
+      "善光寺平"
+     ]
+    },
+    {
+     "text": "東京都庁第一本庁舎ほぼ1棟分も長野の方が低く、",
+     "start_frame": 712,
+     "end_frame": 868,
+     "highlight_tokens": [
+      "362.5メートル",
+      "592.21メートル",
+      "約230メートル",
+      "善光寺平"
+     ]
+    },
+    {
+     "text": "広い善光寺平に広がります。",
+     "start_frame": 868,
+     "end_frame": 958,
+     "highlight_tokens": [
+      "362.5メートル",
+      "592.21メートル",
+      "約230メートル",
+      "善光寺平"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s05.mp3",
+   "audio_duration_sec": 28.62,
+   "scene_duration_sec": 29.167,
+   "start_frame": 3389,
+   "duration_frames": 875,
+   "subtitle_chunks": [
+    {
+     "text": "広い低地にあるから長野が当然の",
+     "start_frame": 0,
+     "end_frame": 82,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "102.9パーセント",
+      "105.8パーセント"
+     ]
+    },
+    {
+     "text": "中心だったように見えますよね。",
+     "start_frame": 82,
+     "end_frame": 166,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "102.9パーセント",
+      "105.8パーセント"
+     ]
+    },
+    {
+     "text": "ところが2020年国勢調査の数字を並べると、",
+     "start_frame": 166,
+     "end_frame": 295,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "102.9パーセント",
+      "105.8パーセント"
+     ]
+    },
+    {
+     "text": "意外なねじれが浮かびます。",
+     "start_frame": 295,
+     "end_frame": 372,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "102.9パーセント",
+      "105.8パーセント"
+     ]
+    },
+    {
+     "text": "総人口は長野約37.3万人に",
+     "start_frame": 372,
+     "end_frame": 476,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "102.9パーセント",
+      "105.8パーセント"
+     ]
+    },
+    {
+     "text": "対し松本約24.1万人です。",
+     "start_frame": 476,
+     "end_frame": 592,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "102.9パーセント",
+      "105.8パーセント"
+     ]
+    },
+    {
+     "text": "しかし昼夜間人口比率は、",
+     "start_frame": 592,
+     "end_frame": 666,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "102.9パーセント",
+      "105.8パーセント"
+     ]
+    },
+    {
+     "text": "長野の102.9パーセントを松本が",
+     "start_frame": 666,
+     "end_frame": 762,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "102.9パーセント",
+      "105.8パーセント"
+     ]
+    },
+    {
+     "text": "105.8パーセントで上回ります。",
+     "start_frame": 762,
+     "end_frame": 865,
+     "highlight_tokens": [
+      "2020年国勢調査",
+      "102.9パーセント",
+      "105.8パーセント"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s06.mp3",
+   "audio_duration_sec": 26.676,
+   "scene_duration_sec": 27.233,
+   "start_frame": 4264,
+   "duration_frames": 817,
+   "subtitle_chunks": [
+    {
+     "text": "さらに時計を江戸時代へ戻すと、",
+     "start_frame": 0,
+     "end_frame": 87,
+     "highlight_tokens": [
+      "6万石",
+      "1,000石",
+      "4,500人",
+      "約1万人"
+     ]
+    },
+    {
+     "text": "立場は今とまったく逆でした。",
+     "start_frame": 87,
+     "end_frame": 173,
+     "highlight_tokens": [
+      "6万石",
+      "1,000石",
+      "4,500人",
+      "約1万人"
+     ]
+    },
+    {
+     "text": "松本は戸田家表高6万石を誇る信州屈指の城下町でした。",
+     "start_frame": 173,
+     "end_frame": 360,
+     "highlight_tokens": [
+      "6万石",
+      "1,000石",
+      "4,500人",
+      "約1万人"
+     ]
+    },
+    {
+     "text": "対する善光寺領は、1601年に寄進された1,",
+     "start_frame": 360,
+     "end_frame": 484,
+     "highlight_tokens": [
+      "6万石",
+      "1,000石",
+      "4,500人",
+      "約1万人"
+     ]
+    },
+    {
+     "text": "000石です。",
+     "start_frame": 484,
+     "end_frame": 540,
+     "highlight_tokens": [
+      "6万石",
+      "1,000石",
+      "4,500人",
+      "約1万人"
+     ]
+    },
+    {
+     "text": "善光寺八町の人口は約4,500人、",
+     "start_frame": 540,
+     "end_frame": 653,
+     "highlight_tokens": [
+      "6万石",
+      "1,000石",
+      "4,500人",
+      "約1万人"
+     ]
+    },
+    {
+     "text": "周辺を含めても約1万人規模の",
+     "start_frame": 653,
+     "end_frame": 734,
+     "highlight_tokens": [
+      "6万石",
+      "1,000石",
+      "4,500人",
+      "約1万人"
+     ]
+    },
+    {
+     "text": "門前町にとどまっていました。",
+     "start_frame": 734,
+     "end_frame": 807,
+     "highlight_tokens": [
+      "6万石",
+      "1,000石",
+      "4,500人",
+      "約1万人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s07.mp3",
+   "audio_duration_sec": 29.62,
+   "scene_duration_sec": 30.167,
+   "start_frame": 5081,
+   "duration_frames": 905,
+   "subtitle_chunks": [
+    {
+     "text": "なぜその門前町に県庁が来たのでしょうか。",
+     "start_frame": 0,
+     "end_frame": 122,
+     "highlight_tokens": [
+      "1871年2月",
+      "中野騒動",
+      "立木兼善",
+      "長野村"
+     ]
+    },
+    {
+     "text": "転機は1871年2月の中野騒動でした。",
+     "start_frame": 133,
+     "end_frame": 282,
+     "highlight_tokens": [
+      "1871年2月",
+      "中野騒動",
+      "立木兼善",
+      "長野村"
+     ]
+    },
+    {
+     "text": "年貢や増税をめぐり約2,",
+     "start_frame": 282,
+     "end_frame": 345,
+     "highlight_tokens": [
+      "1871年2月",
+      "中野騒動",
+      "立木兼善",
+      "長野村"
+     ]
+    },
+    {
+     "text": "000人の農民が蜂起し、",
+     "start_frame": 345,
+     "end_frame": 415,
+     "highlight_tokens": [
+      "1871年2月",
+      "中野騒動",
+      "立木兼善",
+      "長野村"
+     ]
+    },
+    {
+     "text": "中野県庁が焼き討ちされたのです。",
+     "start_frame": 415,
+     "end_frame": 505,
+     "highlight_tokens": [
+      "1871年2月",
+      "中野騒動",
+      "立木兼善",
+      "長野村"
+     ]
+    },
+    {
+     "text": "新任の権知事・立木兼善は中野での再建を見送りました。",
+     "start_frame": 505,
+     "end_frame": 676,
+     "highlight_tokens": [
+      "1871年2月",
+      "中野騒動",
+      "立木兼善",
+      "長野村"
+     ]
+    },
+    {
+     "text": "そして北国街道で賑わう長野村への移庁を上申し、",
+     "start_frame": 676,
+     "end_frame": 814,
+     "highlight_tokens": [
+      "1871年2月",
+      "中野騒動",
+      "立木兼善",
+      "長野村"
+     ]
+    },
+    {
+     "text": "長野県が誕生したのです。",
+     "start_frame": 814,
+     "end_frame": 895,
+     "highlight_tokens": [
+      "1871年2月",
+      "中野騒動",
+      "立木兼善",
+      "長野村"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s08.mp3",
+   "audio_duration_sec": 24.32,
+   "scene_duration_sec": 24.867,
+   "start_frame": 5986,
+   "duration_frames": 746,
+   "subtitle_chunks": [
+    {
+     "text": "つまり長野村への移庁は、信州全体の中心として",
+     "start_frame": 0,
+     "end_frame": 127,
+     "highlight_tokens": [
+      "1871年",
+      "筑摩県",
+      "5年後"
+     ]
+    },
+    {
+     "text": "選ばれたわけではありませんでした。",
+     "start_frame": 127,
+     "end_frame": 215,
+     "highlight_tokens": [
+      "1871年",
+      "筑摩県",
+      "5年後"
+     ]
+    },
+    {
+     "text": "同じ1871年、",
+     "start_frame": 215,
+     "end_frame": 280,
+     "highlight_tokens": [
+      "1871年",
+      "筑摩県",
+      "5年後"
+     ]
+    },
+    {
+     "text": "信州の南半分と飛騨は別の「筑摩県」となり、",
+     "start_frame": 280,
+     "end_frame": 409,
+     "highlight_tokens": [
+      "1871年",
+      "筑摩県",
+      "5年後"
+     ]
+    },
+    {
+     "text": "県庁は人口最大の松本に置かれます。",
+     "start_frame": 409,
+     "end_frame": 537,
+     "highlight_tokens": [
+      "1871年",
+      "筑摩県",
+      "5年後"
+     ]
+    },
+    {
+     "text": "ではなぜわずか5年後、",
+     "start_frame": 537,
+     "end_frame": 597,
+     "highlight_tokens": [
+      "1871年",
+      "筑摩県",
+      "5年後"
+     ]
+    },
+    {
+     "text": "松本の県庁だけが地図から消えてしまったのでしょうか。",
+     "start_frame": 597,
+     "end_frame": 736,
+     "highlight_tokens": [
+      "1871年",
+      "筑摩県",
+      "5年後"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s09.mp3",
+   "audio_duration_sec": 27.372,
+   "scene_duration_sec": 30.733,
+   "start_frame": 6732,
+   "duration_frames": 922,
+   "subtitle_chunks": [
+    {
+     "text": "1871年の廃藩置県で並立した2つの県。",
+     "start_frame": 84,
+     "end_frame": 243,
+     "highlight_tokens": [
+      "二の丸御殿",
+      "1876年6月19日",
+      "全焼"
+     ]
+    },
+    {
+     "text": "中南信と飛騨を管轄する筑摩県の庁舎は、",
+     "start_frame": 243,
+     "end_frame": 355,
+     "highlight_tokens": [
+      "二の丸御殿",
+      "1876年6月19日",
+      "全焼"
+     ]
+    },
+    {
+     "text": "松本城の二の丸御殿に置かれていました。",
+     "start_frame": 355,
+     "end_frame": 468,
+     "highlight_tokens": [
+      "二の丸御殿",
+      "1876年6月19日",
+      "全焼"
+     ]
+    },
+    {
+     "text": "ところが5年後の1876年6月19日未明、",
+     "start_frame": 468,
+     "end_frame": 611,
+     "highlight_tokens": [
+      "二の丸御殿",
+      "1876年6月19日",
+      "全焼"
+     ]
+    },
+    {
+     "text": "この筑摩県庁が火災で全焼してしまいます。",
+     "start_frame": 611,
+     "end_frame": 734,
+     "highlight_tokens": [
+      "二の丸御殿",
+      "1876年6月19日",
+      "全焼"
+     ]
+    },
+    {
+     "text": "このたった一夜の出来事が、",
+     "start_frame": 734,
+     "end_frame": 804,
+     "highlight_tokens": [
+      "二の丸御殿",
+      "1876年6月19日",
+      "全焼"
+     ]
+    },
+    {
+     "text": "信州の県庁配置を一変させました。",
+     "start_frame": 804,
+     "end_frame": 912,
+     "highlight_tokens": [
+      "二の丸御殿",
+      "1876年6月19日",
+      "全焼"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s10.mp3",
+   "audio_duration_sec": 27.132,
+   "scene_duration_sec": 27.667,
+   "start_frame": 7654,
+   "duration_frames": 830,
+   "subtitle_chunks": [
+    {
+     "text": "長野県の公式沿革と太政官布告が",
+     "start_frame": 0,
+     "end_frame": 103,
+     "highlight_tokens": [
+      "2か月後",
+      "1876年8月21日",
+      "筑摩県を廃止",
+      "長野県に統合"
+     ]
+    },
+    {
+     "text": "示す動きは極めて迅速でした。",
+     "start_frame": 103,
+     "end_frame": 195,
+     "highlight_tokens": [
+      "2か月後",
+      "1876年8月21日",
+      "筑摩県を廃止",
+      "長野県に統合"
+     ]
+    },
+    {
+     "text": "6月19日の庁舎全焼から、",
+     "start_frame": 195,
+     "end_frame": 288,
+     "highlight_tokens": [
+      "2か月後",
+      "1876年8月21日",
+      "筑摩県を廃止",
+      "長野県に統合"
+     ]
+    },
+    {
+     "text": "わずか2か月後の1876年8月21日。",
+     "start_frame": 288,
+     "end_frame": 440,
+     "highlight_tokens": [
+      "2か月後",
+      "1876年8月21日",
+      "筑摩県を廃止",
+      "長野県に統合"
+     ]
+    },
+    {
+     "text": "明治政府は全国的な府県統合の中で筑摩県を廃止します。",
+     "start_frame": 440,
+     "end_frame": 619,
+     "highlight_tokens": [
+      "2か月後",
+      "1876年8月21日",
+      "筑摩県を廃止",
+      "長野県に統合"
+     ]
+    },
+    {
+     "text": "飛騨国は岐阜県へ移され、",
+     "start_frame": 619,
+     "end_frame": 694,
+     "highlight_tokens": [
+      "2か月後",
+      "1876年8月21日",
+      "筑摩県を廃止",
+      "長野県に統合"
+     ]
+    },
+    {
+     "text": "信濃国全域が長野県に統合されたのです。",
+     "start_frame": 694,
+     "end_frame": 820,
+     "highlight_tokens": [
+      "2か月後",
+      "1876年8月21日",
+      "筑摩県を廃止",
+      "長野県に統合"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s11.mp3",
+   "audio_duration_sec": 27.072,
+   "scene_duration_sec": 27.633,
+   "start_frame": 8484,
+   "duration_frames": 829,
+   "subtitle_chunks": [
+    {
+     "text": "なぜ統合後の県庁が、",
+     "start_frame": 0,
+     "end_frame": 62,
+     "highlight_tokens": [
+      "1872年",
+      "西長野",
+      "受け皿"
+     ]
+    },
+    {
+     "text": "人口の多い松本ではなく長野に固定されたのでしょうか。",
+     "start_frame": 62,
+     "end_frame": 210,
+     "highlight_tokens": [
+      "1872年",
+      "西長野",
+      "受け皿"
+     ]
+    },
+    {
+     "text": "大きな鍵は庁舎の整備状況にありました。",
+     "start_frame": 222,
+     "end_frame": 353,
+     "highlight_tokens": [
+      "1872年",
+      "西長野",
+      "受け皿"
+     ]
+    },
+    {
+     "text": "長野側では1872年に、",
+     "start_frame": 353,
+     "end_frame": 437,
+     "highlight_tokens": [
+      "1872年",
+      "西長野",
+      "受け皿"
+     ]
+    },
+    {
+     "text": "現在の西長野へ本格的な県庁舎の",
+     "start_frame": 437,
+     "end_frame": 537,
+     "highlight_tokens": [
+      "1872年",
+      "西長野",
+      "受け皿"
+     ]
+    },
+    {
+     "text": "用地を決めて整えていたのです。",
+     "start_frame": 537,
+     "end_frame": 630,
+     "highlight_tokens": [
+      "1872年",
+      "西長野",
+      "受け皿"
+     ]
+    },
+    {
+     "text": "庁舎を失った松本と、",
+     "start_frame": 630,
+     "end_frame": 689,
+     "highlight_tokens": [
+      "1872年",
+      "西長野",
+      "受け皿"
+     ]
+    },
+    {
+     "text": "受け皿が整っていた長野で明暗が分かれました。",
+     "start_frame": 689,
+     "end_frame": 819,
+     "highlight_tokens": [
+      "1872年",
+      "西長野",
+      "受け皿"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s12.mp3",
+   "audio_duration_sec": 28.572,
+   "scene_duration_sec": 29.133,
+   "start_frame": 9313,
+   "duration_frames": 874,
+   "subtitle_chunks": [
+    {
+     "text": "年表で追うと、",
+     "start_frame": 0,
+     "end_frame": 44,
+     "highlight_tokens": [
+      "1889年4月",
+      "松本町",
+      "約2万9,319人"
+     ]
+    },
+    {
+     "text": "そのタイミングの重なりがよく分かります。",
+     "start_frame": 44,
+     "end_frame": 155,
+     "highlight_tokens": [
+      "1889年4月",
+      "松本町",
+      "約2万9,319人"
+     ]
+    },
+    {
+     "text": "1876年に県庁は北端の長野へ一本化されました。",
+     "start_frame": 155,
+     "end_frame": 334,
+     "highlight_tokens": [
+      "1889年4月",
+      "松本町",
+      "約2万9,319人"
+     ]
+    },
+    {
+     "text": "しかし、",
+     "start_frame": 334,
+     "end_frame": 355,
+     "highlight_tokens": [
+      "1889年4月",
+      "松本町",
+      "約2万9,319人"
+     ]
+    },
+    {
+     "text": "街の規模そのものが逆転したわけではありません。",
+     "start_frame": 355,
+     "end_frame": 491,
+     "highlight_tokens": [
+      "1889年4月",
+      "松本町",
+      "約2万9,319人"
+     ]
+    },
+    {
+     "text": "1889年4月の町村制施行時点でも、",
+     "start_frame": 491,
+     "end_frame": 619,
+     "highlight_tokens": [
+      "1889年4月",
+      "松本町",
+      "約2万9,319人"
+     ]
+    },
+    {
+     "text": "松本町の人口は約2万9,319人に達し、",
+     "start_frame": 619,
+     "end_frame": 759,
+     "highlight_tokens": [
+      "1889年4月",
+      "松本町",
+      "約2万9,319人"
+     ]
+    },
+    {
+     "text": "信州最大の町の座を保っていました。",
+     "start_frame": 759,
+     "end_frame": 864,
+     "highlight_tokens": [
+      "1889年4月",
+      "松本町",
+      "約2万9,319人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s13.mp3",
+   "audio_duration_sec": 27.036,
+   "scene_duration_sec": 27.6,
+   "start_frame": 10187,
+   "duration_frames": 828,
+   "subtitle_chunks": [
+    {
+     "text": "ところが、ここで話はもう一段ねじれます。",
+     "start_frame": 0,
+     "end_frame": 133,
+     "highlight_tokens": [
+      "10年",
+      "14年",
+      "1914年",
+      "東京のある巨大機関"
+     ]
+    },
+    {
+     "text": "人口で信州一だった松本は、",
+     "start_frame": 133,
+     "end_frame": 211,
+     "highlight_tokens": [
+      "10年",
+      "14年",
+      "1914年",
+      "東京のある巨大機関"
+     ]
+    },
+    {
+     "text": "県庁を失ったあと激しい移庁運動に揺れました。",
+     "start_frame": 211,
+     "end_frame": 349,
+     "highlight_tokens": [
+      "10年",
+      "14年",
+      "1914年",
+      "東京のある巨大機関"
+     ]
+    },
+    {
+     "text": "その結果、市制施行では長野より10年、",
+     "start_frame": 349,
+     "end_frame": 467,
+     "highlight_tokens": [
+      "10年",
+      "14年",
+      "1914年",
+      "東京のある巨大機関"
+     ]
+    },
+    {
+     "text": "鉄道開通でも14年の後れを取ります。",
+     "start_frame": 467,
+     "end_frame": 587,
+     "highlight_tokens": [
+      "10年",
+      "14年",
+      "1914年",
+      "東京のある巨大機関"
+     ]
+    },
+    {
+     "text": "しかしその遅れこそが、",
+     "start_frame": 587,
+     "end_frame": 637,
+     "highlight_tokens": [
+      "10年",
+      "14年",
+      "1914年",
+      "東京のある巨大機関"
+     ]
+    },
+    {
+     "text": "1914年に東京のある巨大機関を",
+     "start_frame": 637,
+     "end_frame": 744,
+     "highlight_tokens": [
+      "10年",
+      "14年",
+      "1914年",
+      "東京のある巨大機関"
+     ]
+    },
+    {
+     "text": "松本へ呼び込むのです。",
+     "start_frame": 744,
+     "end_frame": 818,
+     "highlight_tokens": [
+      "10年",
+      "14年",
+      "1914年",
+      "東京のある巨大機関"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s14.mp3",
+   "audio_duration_sec": 30.516,
+   "scene_duration_sec": 33.867,
+   "start_frame": 11015,
+   "duration_frames": 1016,
+   "subtitle_chunks": [
+    {
+     "text": "県庁を長野に固定された中南信の反発は、",
+     "start_frame": 84,
+     "end_frame": 204,
+     "highlight_tokens": [
+      "1890年12月",
+      "県庁移転ノ建議書",
+      "松本騒擾事件"
+     ]
+    },
+    {
+     "text": "1890年代に臨界点に達します。",
+     "start_frame": 204,
+     "end_frame": 327,
+     "highlight_tokens": [
+      "1890年12月",
+      "県庁移転ノ建議書",
+      "松本騒擾事件"
+     ]
+    },
+    {
+     "text": "1890年12月の長野県会へ",
+     "start_frame": 327,
+     "end_frame": 431,
+     "highlight_tokens": [
+      "1890年12月",
+      "県庁移転ノ建議書",
+      "松本騒擾事件"
+     ]
+    },
+    {
+     "text": "中南信議員が「県庁移転ノ建議書」を提出。",
+     "start_frame": 431,
+     "end_frame": 572,
+     "highlight_tokens": [
+      "1890年12月",
+      "県庁移転ノ建議書",
+      "松本騒擾事件"
+     ]
+    },
+    {
+     "text": "すると12月5日、",
+     "start_frame": 572,
+     "end_frame": 627,
+     "highlight_tokens": [
+      "1890年12月",
+      "県庁移転ノ建議書",
+      "松本騒擾事件"
+     ]
+    },
+    {
+     "text": "移庁賛成派議員が暴徒に襲われ負傷します。",
+     "start_frame": 627,
+     "end_frame": 761,
+     "highlight_tokens": [
+      "1890年12月",
+      "県庁移転ノ建議書",
+      "松本騒擾事件"
+     ]
+    },
+    {
+     "text": "翌1891年には松本でも郡長宅などが",
+     "start_frame": 761,
+     "end_frame": 881,
+     "highlight_tokens": [
+      "1890年12月",
+      "県庁移転ノ建議書",
+      "松本騒擾事件"
+     ]
+    },
+    {
+     "text": "襲われる松本騒擾事件へ発展しました。",
+     "start_frame": 881,
+     "end_frame": 1006,
+     "highlight_tokens": [
+      "1890年12月",
+      "県庁移転ノ建議書",
+      "松本騒擾事件"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s15.mp3",
+   "audio_duration_sec": 29.604,
+   "scene_duration_sec": 30.167,
+   "start_frame": 12031,
+   "duration_frames": 905,
+   "subtitle_chunks": [
+    {
+     "text": "この対立の裏で、",
+     "start_frame": 0,
+     "end_frame": 47,
+     "highlight_tokens": [
+      "1888年5月1日",
+      "直江津",
+      "長野駅",
+      "碓氷峠"
+     ]
+    },
+    {
+     "text": "先に近代交通を手にしたのは長野でした。",
+     "start_frame": 47,
+     "end_frame": 174,
+     "highlight_tokens": [
+      "1888年5月1日",
+      "直江津",
+      "長野駅",
+      "碓氷峠"
+     ]
+    },
+    {
+     "text": "1888年5月1日、",
+     "start_frame": 174,
+     "end_frame": 256,
+     "highlight_tokens": [
+      "1888年5月1日",
+      "直江津",
+      "長野駅",
+      "碓氷峠"
+     ]
+    },
+    {
+     "text": "日本海側の直江津と長野を結ぶ鉄道が開通し、",
+     "start_frame": 256,
+     "end_frame": 398,
+     "highlight_tokens": [
+      "1888年5月1日",
+      "直江津",
+      "長野駅",
+      "碓氷峠"
+     ]
+    },
+    {
+     "text": "長野駅が開業します。",
+     "start_frame": 398,
+     "end_frame": 477,
+     "highlight_tokens": [
+      "1888年5月1日",
+      "直江津",
+      "長野駅",
+      "碓氷峠"
+     ]
+    },
+    {
+     "text": "さらに1893年には碓氷峠を",
+     "start_frame": 477,
+     "end_frame": 574,
+     "highlight_tokens": [
+      "1888年5月1日",
+      "直江津",
+      "長野駅",
+      "碓氷峠"
+     ]
+    },
+    {
+     "text": "越えて東京と直結しました。",
+     "start_frame": 574,
+     "end_frame": 672,
+     "highlight_tokens": [
+      "1888年5月1日",
+      "直江津",
+      "長野駅",
+      "碓氷峠"
+     ]
+    },
+    {
+     "text": "長野は県庁と東京直通ルートを併せ持つ、",
+     "start_frame": 672,
+     "end_frame": 788,
+     "highlight_tokens": [
+      "1888年5月1日",
+      "直江津",
+      "長野駅",
+      "碓氷峠"
+     ]
+    },
+    {
+     "text": "北信の行政拠点へと固まったのです。",
+     "start_frame": 788,
+     "end_frame": 895,
+     "highlight_tokens": [
+      "1888年5月1日",
+      "直江津",
+      "長野駅",
+      "碓氷峠"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s16.mp3",
+   "audio_duration_sec": 29.168,
+   "scene_duration_sec": 29.733,
+   "start_frame": 12936,
+   "duration_frames": 892,
+   "subtitle_chunks": [
+    {
+     "text": "鉄道の開通を受けた長野は1897年4月1日、",
+     "start_frame": 0,
+     "end_frame": 147,
+     "highlight_tokens": [
+      "1897年4月1日",
+      "2万9,285人",
+      "1907年5月1日",
+      "3万1,866人"
+     ]
+    },
+    {
+     "text": "当時の人口約2万9,",
+     "start_frame": 147,
+     "end_frame": 219,
+     "highlight_tokens": [
+      "1897年4月1日",
+      "2万9,285人",
+      "1907年5月1日",
+      "3万1,866人"
+     ]
+    },
+    {
+     "text": "285人で長野県初の市制を施行します。",
+     "start_frame": 219,
+     "end_frame": 355,
+     "highlight_tokens": [
+      "1897年4月1日",
+      "2万9,285人",
+      "1907年5月1日",
+      "3万1,866人"
+     ]
+    },
+    {
+     "text": "一方の松本市が市制を施行したのは、",
+     "start_frame": 355,
+     "end_frame": 448,
+     "highlight_tokens": [
+      "1897年4月1日",
+      "2万9,285人",
+      "1907年5月1日",
+      "3万1,866人"
+     ]
+    },
+    {
+     "text": "10年遅れの1907年5月1日でした。",
+     "start_frame": 448,
+     "end_frame": 583,
+     "highlight_tokens": [
+      "1897年4月1日",
+      "2万9,285人",
+      "1907年5月1日",
+      "3万1,866人"
+     ]
+    },
+    {
+     "text": "ところが当時の人口を比べると、松本は3万1,",
+     "start_frame": 583,
+     "end_frame": 718,
+     "highlight_tokens": [
+      "1897年4月1日",
+      "2万9,285人",
+      "1907年5月1日",
+      "3万1,866人"
+     ]
+    },
+    {
+     "text": "866人と、10年前の長野を上回っていたのです。",
+     "start_frame": 718,
+     "end_frame": 882,
+     "highlight_tokens": [
+      "1897年4月1日",
+      "2万9,285人",
+      "1907年5月1日",
+      "3万1,866人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s17.mp3",
+   "audio_duration_sec": 28.644,
+   "scene_duration_sec": 29.2,
+   "start_frame": 13828,
+   "duration_frames": 876,
+   "subtitle_chunks": [
+    {
+     "text": "松本に鉄道が開通したのは、",
+     "start_frame": 0,
+     "end_frame": 72,
+     "highlight_tokens": [
+      "1902年6月15日",
+      "篠ノ井線",
+      "1911年",
+      "中央本線",
+      "十字路"
+     ]
+    },
+    {
+     "text": "長野より14年後の1902年6月15日。",
+     "start_frame": 72,
+     "end_frame": 228,
+     "highlight_tokens": [
+      "1902年6月15日",
+      "篠ノ井線",
+      "1911年",
+      "中央本線",
+      "十字路"
+     ]
+    },
+    {
+     "text": "篠ノ井線の松本駅開業でした。",
+     "start_frame": 228,
+     "end_frame": 337,
+     "highlight_tokens": [
+      "1902年6月15日",
+      "篠ノ井線",
+      "1911年",
+      "中央本線",
+      "十字路"
+     ]
+    },
+    {
+     "text": "同年12月に塩尻へ達し、",
+     "start_frame": 337,
+     "end_frame": 420,
+     "highlight_tokens": [
+      "1902年6月15日",
+      "篠ノ井線",
+      "1911年",
+      "中央本線",
+      "十字路"
+     ]
+    },
+    {
+     "text": "1911年には中央本線が",
+     "start_frame": 420,
+     "end_frame": 506,
+     "highlight_tokens": [
+      "1902年6月15日",
+      "篠ノ井線",
+      "1911年",
+      "中央本線",
+      "十字路"
+     ]
+    },
+    {
+     "text": "東京から名古屋まで全通します。",
+     "start_frame": 506,
+     "end_frame": 612,
+     "highlight_tokens": [
+      "1902年6月15日",
+      "篠ノ井線",
+      "1911年",
+      "中央本線",
+      "十字路"
+     ]
+    },
+    {
+     "text": "こうして塩尻と松本は、",
+     "start_frame": 612,
+     "end_frame": 672,
+     "highlight_tokens": [
+      "1902年6月15日",
+      "篠ノ井線",
+      "1911年",
+      "中央本線",
+      "十字路"
+     ]
+    },
+    {
+     "text": "北信と東京・中京圏を同時に",
+     "start_frame": 672,
+     "end_frame": 751,
+     "highlight_tokens": [
+      "1902年6月15日",
+      "篠ノ井線",
+      "1911年",
+      "中央本線",
+      "十字路"
+     ]
+    },
+    {
+     "text": "結ぶ鉄道の十字路へと躍り出たのです。",
+     "start_frame": 751,
+     "end_frame": 866,
+     "highlight_tokens": [
+      "1902年6月15日",
+      "篠ノ井線",
+      "1911年",
+      "中央本線",
+      "十字路"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s18.mp3",
+   "audio_duration_sec": 25.304,
+   "scene_duration_sec": 25.867,
+   "start_frame": 14704,
+   "duration_frames": 776,
+   "subtitle_chunks": [
+    {
+     "text": "つまり鉄道の14年遅れは、",
+     "start_frame": 0,
+     "end_frame": 79,
+     "highlight_tokens": [
+      "14年遅れ",
+      "生糸輸出",
+      "諏訪・岡谷"
+     ]
+    },
+    {
+     "text": "松本にとって単なる停滞ではありませんでした。",
+     "start_frame": 79,
+     "end_frame": 200,
+     "highlight_tokens": [
+      "14年遅れ",
+      "生糸輸出",
+      "諏訪・岡谷"
+     ]
+    },
+    {
+     "text": "北の長野が県庁と信越本線で東京と",
+     "start_frame": 200,
+     "end_frame": 304,
+     "highlight_tokens": [
+      "14年遅れ",
+      "生糸輸出",
+      "諏訪・岡谷"
+     ]
+    },
+    {
+     "text": "日本海を結ぶ行政の街になったのに対し、",
+     "start_frame": 304,
+     "end_frame": 410,
+     "highlight_tokens": [
+      "14年遅れ",
+      "生糸輸出",
+      "諏訪・岡谷"
+     ]
+    },
+    {
+     "text": "松本は別の役割を担います。",
+     "start_frame": 410,
+     "end_frame": 503,
+     "highlight_tokens": [
+      "14年遅れ",
+      "生糸輸出",
+      "諏訪・岡谷"
+     ]
+    },
+    {
+     "text": "日本の生糸輸出を支えた諏訪・岡谷と、",
+     "start_frame": 503,
+     "end_frame": 608,
+     "highlight_tokens": [
+      "14年遅れ",
+      "生糸輸出",
+      "諏訪・岡谷"
+     ]
+    },
+    {
+     "text": "東京・名古屋をつなぐ経済の",
+     "start_frame": 608,
+     "end_frame": 677,
+     "highlight_tokens": [
+      "14年遅れ",
+      "生糸輸出",
+      "諏訪・岡谷"
+     ]
+    },
+    {
+     "text": "要衝へと姿を変え始めたのです。",
+     "start_frame": 677,
+     "end_frame": 766,
+     "highlight_tokens": [
+      "14年遅れ",
+      "生糸輸出",
+      "諏訪・岡谷"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s19.mp3",
+   "audio_duration_sec": 25.376,
+   "scene_duration_sec": 28.733,
+   "start_frame": 15480,
+   "duration_frames": 862,
+   "subtitle_chunks": [
+    {
+     "text": "県庁でも市制でも鉄道でも先行した長野に、",
+     "start_frame": 84,
+     "end_frame": 201,
+     "highlight_tokens": [
+      "一極集中",
+      "1914年7月1日",
+      "日本銀行",
+      "全国10番目"
+     ]
+    },
+    {
+     "text": "県内機能がすべて集まっていったようにも見えますよね。",
+     "start_frame": 201,
+     "end_frame": 338,
+     "highlight_tokens": [
+      "一極集中",
+      "1914年7月1日",
+      "日本銀行",
+      "全国10番目"
+     ]
+    },
+    {
+     "text": "しかし、もし本当に長野への一極集中が",
+     "start_frame": 338,
+     "end_frame": 441,
+     "highlight_tokens": [
+      "一極集中",
+      "1914年7月1日",
+      "日本銀行",
+      "全国10番目"
+     ]
+    },
+    {
+     "text": "起きていたなら説明できない事実があります。",
+     "start_frame": 441,
+     "end_frame": 561,
+     "highlight_tokens": [
+      "一極集中",
+      "1914年7月1日",
+      "日本銀行",
+      "全国10番目"
+     ]
+    },
+    {
+     "text": "1914年7月1日、",
+     "start_frame": 561,
+     "end_frame": 640,
+     "highlight_tokens": [
+      "一極集中",
+      "1914年7月1日",
+      "日本銀行",
+      "全国10番目"
+     ]
+    },
+    {
+     "text": "日本銀行が全国10番目の支店を、",
+     "start_frame": 640,
+     "end_frame": 749,
+     "highlight_tokens": [
+      "一極集中",
+      "1914年7月1日",
+      "日本銀行",
+      "全国10番目"
+     ]
+    },
+    {
+     "text": "長野ではなく松本に開設したのです。",
+     "start_frame": 749,
+     "end_frame": 852,
+     "highlight_tokens": [
+      "一極集中",
+      "1914年7月1日",
+      "日本銀行",
+      "全国10番目"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s20.mp3",
+   "audio_duration_sec": 28.088,
+   "scene_duration_sec": 28.633,
+   "start_frame": 16342,
+   "duration_frames": 859,
+   "subtitle_chunks": [
+    {
+     "text": "日本銀行の全国32支店の中でも、",
+     "start_frame": 0,
+     "end_frame": 102,
+     "highlight_tokens": [
+      "全国32支店",
+      "生糸の産地",
+      "山梨県",
+      "1945年7月"
+     ]
+    },
+    {
+     "text": "県庁所在地以外に置かれた支店は少数例にとどまります。",
+     "start_frame": 102,
+     "end_frame": 263,
+     "highlight_tokens": [
+      "全国32支店",
+      "生糸の産地",
+      "山梨県",
+      "1945年7月"
+     ]
+    },
+    {
+     "text": "日銀松本支店は当時の日本最大の",
+     "start_frame": 263,
+     "end_frame": 360,
+     "highlight_tokens": [
+      "全国32支店",
+      "生糸の産地",
+      "山梨県",
+      "1945年7月"
+     ]
+    },
+    {
+     "text": "輸出品だった生糸の産地、諏訪や岡谷、",
+     "start_frame": 360,
+     "end_frame": 470,
+     "highlight_tokens": [
+      "全国32支店",
+      "生糸の産地",
+      "山梨県",
+      "1945年7月"
+     ]
+    },
+    {
+     "text": "そして山梨県まで管轄しました。",
+     "start_frame": 470,
+     "end_frame": 562,
+     "highlight_tokens": [
+      "全国32支店",
+      "生糸の産地",
+      "山梨県",
+      "1945年7月"
+     ]
+    },
+    {
+     "text": "1945年7月に長野駐在員事務所ができるまで、",
+     "start_frame": 562,
+     "end_frame": 714,
+     "highlight_tokens": [
+      "全国32支店",
+      "生糸の産地",
+      "山梨県",
+      "1945年7月"
+     ]
+    },
+    {
+     "text": "北信の銀行も現金調達に松本へ通ったのです。",
+     "start_frame": 714,
+     "end_frame": 849,
+     "highlight_tokens": [
+      "全国32支店",
+      "生糸の産地",
+      "山梨県",
+      "1945年7月"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s21.mp3",
+   "audio_duration_sec": 29.964,
+   "scene_duration_sec": 30.5,
+   "start_frame": 17201,
+   "duration_frames": 915,
+   "subtitle_chunks": [
+    {
+     "text": "松本に置かれた国家機関は日銀だけではありません。",
+     "start_frame": 0,
+     "end_frame": 150,
+     "highlight_tokens": [
+      "1908年",
+      "歩兵第50連隊",
+      "1919年",
+      "旧制松本高等学校"
+     ]
+    },
+    {
+     "text": "1908年には帝国陸軍歩兵第50連隊が松本へ転営し、",
+     "start_frame": 150,
+     "end_frame": 326,
+     "highlight_tokens": [
+      "1908年",
+      "歩兵第50連隊",
+      "1919年",
+      "旧制松本高等学校"
+     ]
+    },
+    {
+     "text": "軍都としての拠点が築かれました。",
+     "start_frame": 326,
+     "end_frame": 424,
+     "highlight_tokens": [
+      "1908年",
+      "歩兵第50連隊",
+      "1919年",
+      "旧制松本高等学校"
+     ]
+    },
+    {
+     "text": "さらに1919年には、",
+     "start_frame": 424,
+     "end_frame": 493,
+     "highlight_tokens": [
+      "1908年",
+      "歩兵第50連隊",
+      "1919年",
+      "旧制松本高等学校"
+     ]
+    },
+    {
+     "text": "地名を冠した官立の旧制高校として",
+     "start_frame": 493,
+     "end_frame": 590,
+     "highlight_tokens": [
+      "1908年",
+      "歩兵第50連隊",
+      "1919年",
+      "旧制松本高等学校"
+     ]
+    },
+    {
+     "text": "全国初の旧制松本高等学校が設立されます。",
+     "start_frame": 590,
+     "end_frame": 738,
+     "highlight_tokens": [
+      "1908年",
+      "歩兵第50連隊",
+      "1919年",
+      "旧制松本高等学校"
+     ]
+    },
+    {
+     "text": "こうして経済・軍事・教育の",
+     "start_frame": 738,
+     "end_frame": 807,
+     "highlight_tokens": [
+      "1908年",
+      "歩兵第50連隊",
+      "1919年",
+      "旧制松本高等学校"
+     ]
+    },
+    {
+     "text": "中枢が松本へ集中したのです。",
+     "start_frame": 807,
+     "end_frame": 905,
+     "highlight_tokens": [
+      "1908年",
+      "歩兵第50連隊",
+      "1919年",
+      "旧制松本高等学校"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s22.mp3",
+   "audio_duration_sec": 28.28,
+   "scene_duration_sec": 28.833,
+   "start_frame": 18116,
+   "duration_frames": 865,
+   "subtitle_chunks": [
+    {
+     "text": "冒頭でお見せした数字の謎が、ここでつながります。",
+     "start_frame": 0,
+     "end_frame": 151,
+     "highlight_tokens": [
+      "1920年",
+      "3万7,308人",
+      "4万9,999人",
+      "約1.34倍"
+     ]
+    },
+    {
+     "text": "1920年の第1回国勢調査における当時市域の人口は、",
+     "start_frame": 151,
+     "end_frame": 322,
+     "highlight_tokens": [
+      "1920年",
+      "3万7,308人",
+      "4万9,999人",
+      "約1.34倍"
+     ]
+    },
+    {
+     "text": "長野市3万7,308人に対し、",
+     "start_frame": 322,
+     "end_frame": 430,
+     "highlight_tokens": [
+      "1920年",
+      "3万7,308人",
+      "4万9,999人",
+      "約1.34倍"
+     ]
+    },
+    {
+     "text": "松本市は4万9,999人。",
+     "start_frame": 430,
+     "end_frame": 542,
+     "highlight_tokens": [
+      "1920年",
+      "3万7,308人",
+      "4万9,999人",
+      "約1.34倍"
+     ]
+    },
+    {
+     "text": "実に約1.34倍も松本が多く、「県庁は長野、",
+     "start_frame": 542,
+     "end_frame": 690,
+     "highlight_tokens": [
+      "1920年",
+      "3万7,308人",
+      "4万9,999人",
+      "約1.34倍"
+     ]
+    },
+    {
+     "text": "経済と人口のトップは松本」と",
+     "start_frame": 690,
+     "end_frame": 765,
+     "highlight_tokens": [
+      "1920年",
+      "3万7,308人",
+      "4万9,999人",
+      "約1.34倍"
+     ]
+    },
+    {
+     "text": "いう分担が成立していました。",
+     "start_frame": 765,
+     "end_frame": 855,
+     "highlight_tokens": [
+      "1920年",
+      "3万7,308人",
+      "4万9,999人",
+      "約1.34倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s23.mp3",
+   "audio_duration_sec": 25.664,
+   "scene_duration_sec": 26.2,
+   "start_frame": 18981,
+   "duration_frames": 786,
+   "subtitle_chunks": [
+    {
+     "text": "しかし、今の地図を思い出してください。",
+     "start_frame": 0,
+     "end_frame": 126,
+     "highlight_tokens": [
+      "2020年",
+      "9.05平方キロメートル",
+      "抜き去った"
+     ]
+    },
+    {
+     "text": "2020年の国勢調査では長野市約37.3万人、",
+     "start_frame": 126,
+     "end_frame": 283,
+     "highlight_tokens": [
+      "2020年",
+      "9.05平方キロメートル",
+      "抜き去った"
+     ]
+    },
+    {
+     "text": "松本市約24.1万人と完全に逆転しています。",
+     "start_frame": 283,
+     "end_frame": 432,
+     "highlight_tokens": [
+      "2020年",
+      "9.05平方キロメートル",
+      "抜き去った"
+     ]
+    },
+    {
+     "text": "1920年当時、",
+     "start_frame": 432,
+     "end_frame": 497,
+     "highlight_tokens": [
+      "2020年",
+      "9.05平方キロメートル",
+      "抜き去った"
+     ]
+    },
+    {
+     "text": "わずか9.05平方キロメートルしかなかった長野市は、",
+     "start_frame": 497,
+     "end_frame": 634,
+     "highlight_tokens": [
+      "2020年",
+      "9.05平方キロメートル",
+      "抜き去った"
+     ]
+    },
+    {
+     "text": "いつ、どのような方法で松本を抜き去ったのでしょうか。",
+     "start_frame": 634,
+     "end_frame": 776,
+     "highlight_tokens": [
+      "2020年",
+      "9.05平方キロメートル",
+      "抜き去った"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s24.mp3",
+   "audio_duration_sec": 27.032,
+   "scene_duration_sec": 30.367,
+   "start_frame": 19767,
+   "duration_frames": 911,
+   "subtitle_chunks": [
+    {
+     "text": "逆転の第1幕は、",
+     "start_frame": 84,
+     "end_frame": 138,
+     "highlight_tokens": [
+      "1923年",
+      "4町村を編入",
+      "1925年"
+     ]
+    },
+    {
+     "text": "第1回国勢調査からわずか3年後に訪れます。",
+     "start_frame": 138,
+     "end_frame": 283,
+     "highlight_tokens": [
+      "1923年",
+      "4町村を編入",
+      "1925年"
+     ]
+    },
+    {
+     "text": "1923年、長野市は隣接する吉田町、芹田村、",
+     "start_frame": 283,
+     "end_frame": 446,
+     "highlight_tokens": [
+      "1923年",
+      "4町村を編入",
+      "1925年"
+     ]
+    },
+    {
+     "text": "古牧村、三輪村の4町村を編入しました。",
+     "start_frame": 446,
+     "end_frame": 588,
+     "highlight_tokens": [
+      "1923年",
+      "4町村を編入",
+      "1925年"
+     ]
+    },
+    {
+     "text": "これによって市街地の受け皿が一気に広がり、",
+     "start_frame": 588,
+     "end_frame": 696,
+     "highlight_tokens": [
+      "1923年",
+      "4町村を編入",
+      "1925年"
+     ]
+    },
+    {
+     "text": "1925年の国勢調査で長野市は",
+     "start_frame": 696,
+     "end_frame": 797,
+     "highlight_tokens": [
+      "1923年",
+      "4町村を編入",
+      "1925年"
+     ]
+    },
+    {
+     "text": "ついに松本市の人口を上回ったのです。",
+     "start_frame": 797,
+     "end_frame": 901,
+     "highlight_tokens": [
+      "1923年",
+      "4町村を編入",
+      "1925年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s25.mp3",
+   "audio_duration_sec": 28.644,
+   "scene_duration_sec": 29.2,
+   "start_frame": 20678,
+   "duration_frames": 876,
+   "subtitle_chunks": [
+    {
+     "text": "とはいえ、南北の対抗心が消えたわけではありません。",
+     "start_frame": 0,
+     "end_frame": 149,
+     "highlight_tokens": [
+      "1948年",
+      "分県案",
+      "浅井洌",
+      "『信濃の国』"
+     ]
+    },
+    {
+     "text": "戦後の1948年にも県議会で",
+     "start_frame": 149,
+     "end_frame": 249,
+     "highlight_tokens": [
+      "1948年",
+      "分県案",
+      "浅井洌",
+      "『信濃の国』"
+     ]
+    },
+    {
+     "text": "分県案をめぐり南北が対立し、",
+     "start_frame": 249,
+     "end_frame": 337,
+     "highlight_tokens": [
+      "1948年",
+      "分県案",
+      "浅井洌",
+      "『信濃の国』"
+     ]
+    },
+    {
+     "text": "議場が紛糾しました。",
+     "start_frame": 337,
+     "end_frame": 414,
+     "highlight_tokens": [
+      "1948年",
+      "分県案",
+      "浅井洌",
+      "『信濃の国』"
+     ]
+    },
+    {
+     "text": "そのとき傍聴席から、",
+     "start_frame": 414,
+     "end_frame": 467,
+     "highlight_tokens": [
+      "1948年",
+      "分県案",
+      "浅井洌",
+      "『信濃の国』"
+     ]
+    },
+    {
+     "text": "旧松本藩士族出身の浅井洌が作詞した『信濃の国』の",
+     "start_frame": 467,
+     "end_frame": 612,
+     "highlight_tokens": [
+      "1948年",
+      "分県案",
+      "浅井洌",
+      "『信濃の国』"
+     ]
+    },
+    {
+     "text": "合唱が起きたと記録されています。",
+     "start_frame": 612,
+     "end_frame": 712,
+     "highlight_tokens": [
+      "1948年",
+      "分県案",
+      "浅井洌",
+      "『信濃の国』"
+     ]
+    },
+    {
+     "text": "この曲が、ひとつの県として留まる象徴になったのです。",
+     "start_frame": 712,
+     "end_frame": 866,
+     "highlight_tokens": [
+      "1948年",
+      "分県案",
+      "浅井洌",
+      "『信濃の国』"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s26.mp3",
+   "audio_duration_sec": 28.856,
+   "scene_duration_sec": 29.4,
+   "start_frame": 21554,
+   "duration_frames": 882,
+   "subtitle_chunks": [
+    {
+     "text": "1960年代の空中写真に今の境界線と鉄道路線を",
+     "start_frame": 0,
+     "end_frame": 150,
+     "highlight_tokens": [
+      "1966年10月16日",
+      "2市3町3村",
+      "約17.3万人",
+      "約26.9万人"
+     ]
+    },
+    {
+     "text": "重ねてみると——逆転の決め手が",
+     "start_frame": 150,
+     "end_frame": 215,
+     "highlight_tokens": [
+      "1966年10月16日",
+      "2市3町3村",
+      "約17.3万人",
+      "約26.9万人"
+     ]
+    },
+    {
+     "text": "一目で浮かび上がります。",
+     "start_frame": 215,
+     "end_frame": 292,
+     "highlight_tokens": [
+      "1966年10月16日",
+      "2市3町3村",
+      "約17.3万人",
+      "約26.9万人"
+     ]
+    },
+    {
+     "text": "1966年10月16日、",
+     "start_frame": 292,
+     "end_frame": 384,
+     "highlight_tokens": [
+      "1966年10月16日",
+      "2市3町3村",
+      "約17.3万人",
+      "約26.9万人"
+     ]
+    },
+    {
+     "text": "旧長野市は篠ノ井市や松代町、",
+     "start_frame": 384,
+     "end_frame": 475,
+     "highlight_tokens": [
+      "1966年10月16日",
+      "2市3町3村",
+      "約17.3万人",
+      "約26.9万人"
+     ]
+    },
+    {
+     "text": "川中島町など計2市3町3村で新設合併しました。",
+     "start_frame": 475,
+     "end_frame": 634,
+     "highlight_tokens": [
+      "1966年10月16日",
+      "2市3町3村",
+      "約17.3万人",
+      "約26.9万人"
+     ]
+    },
+    {
+     "text": "これにより総人口は約17.3万人から",
+     "start_frame": 634,
+     "end_frame": 741,
+     "highlight_tokens": [
+      "1966年10月16日",
+      "2市3町3村",
+      "約17.3万人",
+      "約26.9万人"
+     ]
+    },
+    {
+     "text": "一気に約26.9万人へ跳躍したのです。",
+     "start_frame": 741,
+     "end_frame": 872,
+     "highlight_tokens": [
+      "1966年10月16日",
+      "2市3町3村",
+      "約17.3万人",
+      "約26.9万人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s27.mp3",
+   "audio_duration_sec": 30.228,
+   "scene_duration_sec": 30.767,
+   "start_frame": 22436,
+   "duration_frames": 923,
+   "subtitle_chunks": [
+    {
+     "text": "第3章で見た通り、",
+     "start_frame": 0,
+     "end_frame": 58,
+     "highlight_tokens": [
+      "13万1,615人",
+      "ドーム球場およそ2.4杯分",
+      "境界線の再編"
+     ]
+    },
+    {
+     "text": "市制当時の人口は松本の方が上でした。",
+     "start_frame": 58,
+     "end_frame": 184,
+     "highlight_tokens": [
+      "13万1,615人",
+      "ドーム球場およそ2.4杯分",
+      "境界線の再編"
+     ]
+    },
+    {
+     "text": "しかし1923年の編入と1966年の大合併で、",
+     "start_frame": 184,
+     "end_frame": 348,
+     "highlight_tokens": [
+      "13万1,615人",
+      "ドーム球場およそ2.4杯分",
+      "境界線の再編"
+     ]
+    },
+    {
+     "text": "長野市は善光寺平一帯の人口を統合したのです。",
+     "start_frame": 348,
+     "end_frame": 509,
+     "highlight_tokens": [
+      "13万1,615人",
+      "ドーム球場およそ2.4杯分",
+      "境界線の再編"
+     ]
+    },
+    {
+     "text": "2020年の人口差は13万1,615人。",
+     "start_frame": 509,
+     "end_frame": 674,
+     "highlight_tokens": [
+      "13万1,615人",
+      "ドーム球場およそ2.4杯分",
+      "境界線の再編"
+     ]
+    },
+    {
+     "text": "収容5.5万人のドーム球場およそ2.4杯分の差が、",
+     "start_frame": 674,
+     "end_frame": 820,
+     "highlight_tokens": [
+      "13万1,615人",
+      "ドーム球場およそ2.4杯分",
+      "境界線の再編"
+     ]
+    },
+    {
+     "text": "境界線の再編から生まれました。",
+     "start_frame": 820,
+     "end_frame": 913,
+     "highlight_tokens": [
+      "13万1,615人",
+      "ドーム球場およそ2.4杯分",
+      "境界線の再編"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s28.mp3",
+   "audio_duration_sec": 26.264,
+   "scene_duration_sec": 26.8,
+   "start_frame": 23359,
+   "duration_frames": 804,
+   "subtitle_chunks": [
+    {
+     "text": "ここで一度、立ち止まって考えてみてください。",
+     "start_frame": 0,
+     "end_frame": 132,
+     "highlight_tokens": [
+      "1.55倍",
+      "1万9,286人",
+      "1万5,292人",
+      "1.26倍差"
+     ]
+    },
+    {
+     "text": "人口で長野が1.55倍もの差をつけた現代でも、",
+     "start_frame": 132,
+     "end_frame": 264,
+     "highlight_tokens": [
+      "1.55倍",
+      "1万9,286人",
+      "1万5,292人",
+      "1.26倍差"
+     ]
+    },
+    {
+     "text": "駅の1日乗客数は長野1万9,",
+     "start_frame": 264,
+     "end_frame": 362,
+     "highlight_tokens": [
+      "1.55倍",
+      "1万9,286人",
+      "1万5,292人",
+      "1.26倍差"
+     ]
+    },
+    {
+     "text": "286人に対し松本1万5,292人で、",
+     "start_frame": 362,
+     "end_frame": 498,
+     "highlight_tokens": [
+      "1.55倍",
+      "1万9,286人",
+      "1万5,292人",
+      "1.26倍差"
+     ]
+    },
+    {
+     "text": "1.26倍差に縮まります。",
+     "start_frame": 498,
+     "end_frame": 591,
+     "highlight_tokens": [
+      "1.55倍",
+      "1万9,286人",
+      "1万5,292人",
+      "1.26倍差"
+     ]
+    },
+    {
+     "text": "この数字のからくりこそが、",
+     "start_frame": 591,
+     "end_frame": 657,
+     "highlight_tokens": [
+      "1.55倍",
+      "1万9,286人",
+      "1万5,292人",
+      "1.26倍差"
+     ]
+    },
+    {
+     "text": "信州ならではの二極システムを解く鍵になります。",
+     "start_frame": 657,
+     "end_frame": 794,
+     "highlight_tokens": [
+      "1.55倍",
+      "1万9,286人",
+      "1万5,292人",
+      "1.26倍差"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 6,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s29.mp3",
+   "audio_duration_sec": 27.8,
+   "scene_duration_sec": 31.133,
+   "start_frame": 24163,
+   "duration_frames": 934,
+   "subtitle_chunks": [
+    {
+     "text": "戦後の制度設計でも、",
+     "start_frame": 84,
+     "end_frame": 148,
+     "highlight_tokens": [
+      "1949年",
+      "信州大学",
+      "松本市旭",
+      "分散"
+     ]
+    },
+    {
+     "text": "2つの街の役割は巧みに分けられました。",
+     "start_frame": 148,
+     "end_frame": 263,
+     "highlight_tokens": [
+      "1949年",
+      "信州大学",
+      "松本市旭",
+      "分散"
+     ]
+    },
+    {
+     "text": "1949年に新制の信州大学が発足した際、",
+     "start_frame": 263,
+     "end_frame": 394,
+     "highlight_tokens": [
+      "1949年",
+      "信州大学",
+      "松本市旭",
+      "分散"
+     ]
+    },
+    {
+     "text": "旧制松本高校などを母体に、",
+     "start_frame": 394,
+     "end_frame": 474,
+     "highlight_tokens": [
+      "1949年",
+      "信州大学",
+      "松本市旭",
+      "分散"
+     ]
+    },
+    {
+     "text": "大学本部と人文学部や理学部、",
+     "start_frame": 474,
+     "end_frame": 568,
+     "highlight_tokens": [
+      "1949年",
+      "信州大学",
+      "松本市旭",
+      "分散"
+     ]
+    },
+    {
+     "text": "医学部が松本市旭に置かれたのです。",
+     "start_frame": 568,
+     "end_frame": 679,
+     "highlight_tokens": [
+      "1949年",
+      "信州大学",
+      "松本市旭",
+      "分散"
+     ]
+    },
+    {
+     "text": "一方、教育と工学は長野、繊維は上田、",
+     "start_frame": 679,
+     "end_frame": 811,
+     "highlight_tokens": [
+      "1949年",
+      "信州大学",
+      "松本市旭",
+      "分散"
+     ]
+    },
+    {
+     "text": "農学は南箕輪村へ分散されました。",
+     "start_frame": 811,
+     "end_frame": 924,
+     "highlight_tokens": [
+      "1949年",
+      "信州大学",
+      "松本市旭",
+      "分散"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s30.mp3",
+   "audio_duration_sec": 24.68,
+   "scene_duration_sec": 25.233,
+   "start_frame": 25097,
+   "duration_frames": 757,
+   "subtitle_chunks": [
+    {
+     "text": "日本銀行の体制も、",
+     "start_frame": 0,
+     "end_frame": 61,
+     "highlight_tokens": [
+      "長野事務所",
+      "支店",
+      "松本市丸の内",
+      "住み分け"
+     ]
+    },
+    {
+     "text": "1914年の構図を現代まで引き継いでいます。",
+     "start_frame": 61,
+     "end_frame": 211,
+     "highlight_tokens": [
+      "長野事務所",
+      "支店",
+      "松本市丸の内",
+      "住み分け"
+     ]
+    },
+    {
+     "text": "県庁のある長野市は「長野事務所」にとどまる一方、",
+     "start_frame": 211,
+     "end_frame": 340,
+     "highlight_tokens": [
+      "長野事務所",
+      "支店",
+      "松本市丸の内",
+      "住み分け"
+     ]
+    },
+    {
+     "text": "「支店」は今も松本市丸の内に置かれたままです。",
+     "start_frame": 340,
+     "end_frame": 470,
+     "highlight_tokens": [
+      "長野事務所",
+      "支店",
+      "松本市丸の内",
+      "住み分け"
+     ]
+    },
+    {
+     "text": "県庁と出先機関は長野、",
+     "start_frame": 470,
+     "end_frame": 546,
+     "highlight_tokens": [
+      "長野事務所",
+      "支店",
+      "松本市丸の内",
+      "住み分け"
+     ]
+    },
+    {
+     "text": "日銀支店と大学本部は松本という住み分けが、",
+     "start_frame": 546,
+     "end_frame": 674,
+     "highlight_tokens": [
+      "長野事務所",
+      "支店",
+      "松本市丸の内",
+      "住み分け"
+     ]
+    },
+    {
+     "text": "現在まで息づいています。",
+     "start_frame": 674,
+     "end_frame": 747,
+     "highlight_tokens": [
+      "長野事務所",
+      "支店",
+      "松本市丸の内",
+      "住み分け"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s31",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s31.mp3",
+   "audio_duration_sec": 27.32,
+   "scene_duration_sec": 27.867,
+   "start_frame": 25854,
+   "duration_frames": 836,
+   "subtitle_chunks": [
+    {
+     "text": "経済統計を見ても、",
+     "start_frame": 0,
+     "end_frame": 55,
+     "highlight_tokens": [
+      "約1.6兆円",
+      "約1兆円",
+      "約1万7,800件",
+      "約1万2,450件"
+     ]
+    },
+    {
+     "text": "一方がもう一方を飲み込んだわけではありません。",
+     "start_frame": 55,
+     "end_frame": 183,
+     "highlight_tokens": [
+      "約1.6兆円",
+      "約1兆円",
+      "約1万7,800件",
+      "約1万2,450件"
+     ]
+    },
+    {
+     "text": "年間商品販売額は長野市が約1.6兆円、",
+     "start_frame": 183,
+     "end_frame": 309,
+     "highlight_tokens": [
+      "約1.6兆円",
+      "約1兆円",
+      "約1万7,800件",
+      "約1万2,450件"
+     ]
+    },
+    {
+     "text": "松本市が約1兆円規模で、",
+     "start_frame": 309,
+     "end_frame": 387,
+     "highlight_tokens": [
+      "約1.6兆円",
+      "約1兆円",
+      "約1万7,800件",
+      "約1万2,450件"
+     ]
+    },
+    {
+     "text": "県内の1位と2位を占めます。",
+     "start_frame": 387,
+     "end_frame": 483,
+     "highlight_tokens": [
+      "約1.6兆円",
+      "約1兆円",
+      "約1万7,800件",
+      "約1万2,450件"
+     ]
+    },
+    {
+     "text": "民営事業所数も長野約1万7,800件、",
+     "start_frame": 483,
+     "end_frame": 616,
+     "highlight_tokens": [
+      "約1.6兆円",
+      "約1兆円",
+      "約1万7,800件",
+      "約1万2,450件"
+     ]
+    },
+    {
+     "text": "松本約1万2,450件と、",
+     "start_frame": 616,
+     "end_frame": 707,
+     "highlight_tokens": [
+      "約1.6兆円",
+      "約1兆円",
+      "約1万7,800件",
+      "約1万2,450件"
+     ]
+    },
+    {
+     "text": "2つの都市がそれぞれの商圏を支えているのです。",
+     "start_frame": 707,
+     "end_frame": 826,
+     "highlight_tokens": [
+      "約1.6兆円",
+      "約1兆円",
+      "約1万7,800件",
+      "約1万2,450件"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s32",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s32.mp3",
+   "audio_duration_sec": 29.264,
+   "scene_duration_sec": 29.8,
+   "start_frame": 26690,
+   "duration_frames": 894,
+   "subtitle_chunks": [
+    {
+     "text": "その均衡がもっとも表れるのが鉄道の乗客数です。",
+     "start_frame": 0,
+     "end_frame": 157,
+     "highlight_tokens": [
+      "1万9,286人",
+      "7,412人",
+      "1万5,292人",
+      "約79パーセント"
+     ]
+    },
+    {
+     "text": "JR東日本の2023年度1日平均乗車人員は、",
+     "start_frame": 157,
+     "end_frame": 314,
+     "highlight_tokens": [
+      "1万9,286人",
+      "7,412人",
+      "1万5,292人",
+      "約79パーセント"
+     ]
+    },
+    {
+     "text": "長野駅が1万9,286人、うち新幹線が7,",
+     "start_frame": 314,
+     "end_frame": 462,
+     "highlight_tokens": [
+      "1万9,286人",
+      "7,412人",
+      "1万5,292人",
+      "約79パーセント"
+     ]
+    },
+    {
+     "text": "412人でした。",
+     "start_frame": 462,
+     "end_frame": 530,
+     "highlight_tokens": [
+      "1万9,286人",
+      "7,412人",
+      "1万5,292人",
+      "約79パーセント"
+     ]
+    },
+    {
+     "text": "対する松本駅は1万5,292人で、",
+     "start_frame": 530,
+     "end_frame": 653,
+     "highlight_tokens": [
+      "1万9,286人",
+      "7,412人",
+      "1万5,292人",
+      "約79パーセント"
+     ]
+    },
+    {
+     "text": "長野駅の約79パーセントに達し、",
+     "start_frame": 653,
+     "end_frame": 748,
+     "highlight_tokens": [
+      "1万9,286人",
+      "7,412人",
+      "1万5,292人",
+      "約79パーセント"
+     ]
+    },
+    {
+     "text": "人口差以上に高い利用水準を保っています。",
+     "start_frame": 748,
+     "end_frame": 884,
+     "highlight_tokens": [
+      "1万9,286人",
+      "7,412人",
+      "1万5,292人",
+      "約79パーセント"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s33",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s33.mp3",
+   "audio_duration_sec": 26.648,
+   "scene_duration_sec": 27.2,
+   "start_frame": 27584,
+   "duration_frames": 816,
+   "subtitle_chunks": [
+    {
+     "text": "他県で県庁都市と経済都市が分かれる場合、",
+     "start_frame": 0,
+     "end_frame": 116,
+     "highlight_tokens": [
+      "日本海・新幹線軸",
+      "中京・東京軸",
+      "二極均衡"
+     ]
+    },
+    {
+     "text": "多くは港湾や重工業などの特定産業で片方が突出します。",
+     "start_frame": 116,
+     "end_frame": 272,
+     "highlight_tokens": [
+      "日本海・新幹線軸",
+      "中京・東京軸",
+      "二極均衡"
+     ]
+    },
+    {
+     "text": "しかし信州では、北の日本海・新幹線軸にある長野と、",
+     "start_frame": 272,
+     "end_frame": 423,
+     "highlight_tokens": [
+      "日本海・新幹線軸",
+      "中京・東京軸",
+      "二極均衡"
+     ]
+    },
+    {
+     "text": "中央の中京・東京軸にある松本が、",
+     "start_frame": 423,
+     "end_frame": 522,
+     "highlight_tokens": [
+      "日本海・新幹線軸",
+      "中京・東京軸",
+      "二極均衡"
+     ]
+    },
+    {
+     "text": "それぞれの盆地を背負います。",
+     "start_frame": 522,
+     "end_frame": 614,
+     "highlight_tokens": [
+      "日本海・新幹線軸",
+      "中京・東京軸",
+      "二極均衡"
+     ]
+    },
+    {
+     "text": "異なる交通軸を束ねることで、",
+     "start_frame": 614,
+     "end_frame": 695,
+     "highlight_tokens": [
+      "日本海・新幹線軸",
+      "中京・東京軸",
+      "二極均衡"
+     ]
+    },
+    {
+     "text": "独自の二極均衡を保ってきたのです。",
+     "start_frame": 695,
+     "end_frame": 806,
+     "highlight_tokens": [
+      "日本海・新幹線軸",
+      "中京・東京軸",
+      "二極均衡"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s34",
+   "chapter_no": 7,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s34.mp3",
+   "audio_duration_sec": 30.824,
+   "scene_duration_sec": 34.167,
+   "start_frame": 28400,
+   "duration_frames": 1025,
+   "subtitle_chunks": [
+    {
+     "text": "2020年国勢調査で市域の面積を比べると、",
+     "start_frame": 84,
+     "end_frame": 219,
+     "highlight_tokens": [
+      "834.81平方キロメートル",
+      "978.47平方キロメートル",
+      "1.56倍",
+      "東京ドーム約690個分"
+     ]
+    },
+    {
+     "text": "別の逆転も見えてきます。",
+     "start_frame": 219,
+     "end_frame": 297,
+     "highlight_tokens": [
+      "834.81平方キロメートル",
+      "978.47平方キロメートル",
+      "1.56倍",
+      "東京ドーム約690個分"
+     ]
+    },
+    {
+     "text": "長野市が834.81平方キロメートルで",
+     "start_frame": 297,
+     "end_frame": 414,
+     "highlight_tokens": [
+      "834.81平方キロメートル",
+      "978.47平方キロメートル",
+      "1.56倍",
+      "東京ドーム約690個分"
+     ]
+    },
+    {
+     "text": "東京23区の約1.33倍なのに対し、",
+     "start_frame": 414,
+     "end_frame": 535,
+     "highlight_tokens": [
+      "834.81平方キロメートル",
+      "978.47平方キロメートル",
+      "1.56倍",
+      "東京ドーム約690個分"
+     ]
+    },
+    {
+     "text": "松本市は県内最大の978.47平方キロメートル。",
+     "start_frame": 535,
+     "end_frame": 706,
+     "highlight_tokens": [
+      "834.81平方キロメートル",
+      "978.47平方キロメートル",
+      "1.56倍",
+      "東京ドーム約690個分"
+     ]
+    },
+    {
+     "text": "東京23区の約1.56倍にあたり、",
+     "start_frame": 706,
+     "end_frame": 816,
+     "highlight_tokens": [
+      "834.81平方キロメートル",
+      "978.47平方キロメートル",
+      "1.56倍",
+      "東京ドーム約690個分"
+     ]
+    },
+    {
+     "text": "人口集中地区の面積だけでも",
+     "start_frame": 816,
+     "end_frame": 896,
+     "highlight_tokens": [
+      "834.81平方キロメートル",
+      "978.47平方キロメートル",
+      "1.56倍",
+      "東京ドーム約690個分"
+     ]
+    },
+    {
+     "text": "東京ドーム約690個分に広がります。",
+     "start_frame": 896,
+     "end_frame": 1015,
+     "highlight_tokens": [
+      "834.81平方キロメートル",
+      "978.47平方キロメートル",
+      "1.56倍",
+      "東京ドーム約690個分"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s35",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s35.mp3",
+   "audio_duration_sec": 28.04,
+   "scene_duration_sec": 28.6,
+   "start_frame": 29425,
+   "duration_frames": 858,
+   "subtitle_chunks": [
+    {
+     "text": "この歴史の積み重ねは、",
+     "start_frame": 0,
+     "end_frame": 64,
+     "highlight_tokens": [
+      "西長野の県庁街",
+      "善光寺の表参道",
+      "松本城二の丸",
+      "旧制松本高校本館"
+     ]
+    },
+    {
+     "text": "今の街並みにそのまま残っています。",
+     "start_frame": 64,
+     "end_frame": 166,
+     "highlight_tokens": [
+      "西長野の県庁街",
+      "善光寺の表参道",
+      "松本城二の丸",
+      "旧制松本高校本館"
+     ]
+    },
+    {
+     "text": "長野駅を出れば、北陸新幹線の高架の先に、",
+     "start_frame": 166,
+     "end_frame": 294,
+     "highlight_tokens": [
+      "西長野の県庁街",
+      "善光寺の表参道",
+      "松本城二の丸",
+      "旧制松本高校本館"
+     ]
+    },
+    {
+     "text": "1872年決定から続く西長野の",
+     "start_frame": 294,
+     "end_frame": 394,
+     "highlight_tokens": [
+      "西長野の県庁街",
+      "善光寺の表参道",
+      "松本城二の丸",
+      "旧制松本高校本館"
+     ]
+    },
+    {
+     "text": "県庁街と善光寺の表参道が延びます。",
+     "start_frame": 394,
+     "end_frame": 515,
+     "highlight_tokens": [
+      "西長野の県庁街",
+      "善光寺の表参道",
+      "松本城二の丸",
+      "旧制松本高校本館"
+     ]
+    },
+    {
+     "text": "一方の松本駅周辺では、",
+     "start_frame": 515,
+     "end_frame": 584,
+     "highlight_tokens": [
+      "西長野の県庁街",
+      "善光寺の表参道",
+      "松本城二の丸",
+      "旧制松本高校本館"
+     ]
+    },
+    {
+     "text": "筑摩県庁跡の松本城二の丸や日銀松本支店、",
+     "start_frame": 584,
+     "end_frame": 719,
+     "highlight_tokens": [
+      "西長野の県庁街",
+      "善光寺の表参道",
+      "松本城二の丸",
+      "旧制松本高校本館"
+     ]
+    },
+    {
+     "text": "旧制松本高校本館が徒歩圏に並ぶのです。",
+     "start_frame": 719,
+     "end_frame": 848,
+     "highlight_tokens": [
+      "西長野の県庁街",
+      "善光寺の表参道",
+      "松本城二の丸",
+      "旧制松本高校本館"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s36",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s36.mp3",
+   "audio_duration_sec": 25.616,
+   "scene_duration_sec": 26.167,
+   "start_frame": 30283,
+   "duration_frames": 785,
+   "subtitle_chunks": [
+    {
+     "text": "かつて1890年に議員襲撃まで",
+     "start_frame": 0,
+     "end_frame": 87,
+     "highlight_tokens": [
+      "1993年3月",
+      "75.8キロ",
+      "長野自動車道",
+      "1997年",
+      "北陸新幹線"
+     ]
+    },
+    {
+     "text": "起きた約50キロ圏の2大都市。",
+     "start_frame": 87,
+     "end_frame": 191,
+     "highlight_tokens": [
+      "1993年3月",
+      "75.8キロ",
+      "長野自動車道",
+      "1997年",
+      "北陸新幹線"
+     ]
+    },
+    {
+     "text": "しかし1993年3月に岡谷ジャンクションから",
+     "start_frame": 191,
+     "end_frame": 306,
+     "highlight_tokens": [
+      "1993年3月",
+      "75.8キロ",
+      "長野自動車道",
+      "1997年",
+      "北陸新幹線"
+     ]
+    },
+    {
+     "text": "更埴ジャンクションまで75.8キロの",
+     "start_frame": 306,
+     "end_frame": 390,
+     "highlight_tokens": [
+      "1993年3月",
+      "75.8キロ",
+      "長野自動車道",
+      "1997年",
+      "北陸新幹線"
+     ]
+    },
+    {
+     "text": "長野自動車道が全通しました。",
+     "start_frame": 390,
+     "end_frame": 491,
+     "highlight_tokens": [
+      "1993年3月",
+      "75.8キロ",
+      "長野自動車道",
+      "1997年",
+      "北陸新幹線"
+     ]
+    },
+    {
+     "text": "さらに1997年に北陸新幹線が開業し、",
+     "start_frame": 491,
+     "end_frame": 618,
+     "highlight_tokens": [
+      "1993年3月",
+      "75.8キロ",
+      "長野自動車道",
+      "1997年",
+      "北陸新幹線"
+     ]
+    },
+    {
+     "text": "両市は約1時間圏で補い合う関係へと変わったのです。",
+     "start_frame": 618,
+     "end_frame": 775,
+     "highlight_tokens": [
+      "1993年3月",
+      "75.8キロ",
+      "長野自動車道",
+      "1997年",
+      "北陸新幹線"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s37",
+   "chapter_no": 99,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s37.mp3",
+   "audio_duration_sec": 18.232,
+   "scene_duration_sec": 21.567,
+   "start_frame": 31068,
+   "duration_frames": 647,
+   "subtitle_chunks": [
+    {
+     "text": "あなたの住む県やよく行く地域にも、",
+     "start_frame": 84,
+     "end_frame": 175,
+     "highlight_tokens": [
+      "県庁のある街",
+      "中心の街",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "「県庁のある街」と「商業や大学・交通の中心の街」が",
+     "start_frame": 175,
+     "end_frame": 300,
+     "highlight_tokens": [
+      "県庁のある街",
+      "中心の街",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "別の都市に分かれている場所はありますか？",
+     "start_frame": 300,
+     "end_frame": 417,
+     "highlight_tokens": [
+      "県庁のある街",
+      "中心の街",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "実際に歩いて感じた街の雰囲気の違いがあれば、",
+     "start_frame": 428,
+     "end_frame": 551,
+     "highlight_tokens": [
+      "県庁のある街",
+      "中心の街",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "ぜひコメント欄で教えてください。",
+     "start_frame": 551,
+     "end_frame": 637,
+     "highlight_tokens": [
+      "県庁のある街",
+      "中心の街",
+      "コメント欄"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s38",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s38.mp3",
+   "audio_duration_sec": 27.732,
+   "scene_duration_sec": 32.767,
+   "start_frame": 31715,
+   "duration_frames": 983,
+   "subtitle_chunks": [
+    {
+     "text": "1876年の火災を機に北端へ",
+     "start_frame": 0,
+     "end_frame": 96,
+     "highlight_tokens": [
+      "1876年",
+      "長野",
+      "松本",
+      "相補構造"
+     ]
+    },
+    {
+     "text": "定まった県庁と大合併の長野。",
+     "start_frame": 96,
+     "end_frame": 198,
+     "highlight_tokens": [
+      "1876年",
+      "長野",
+      "松本",
+      "相補構造"
+     ]
+    },
+    {
+     "text": "そして中央本線や日銀支店、",
+     "start_frame": 198,
+     "end_frame": 282,
+     "highlight_tokens": [
+      "1876年",
+      "長野",
+      "松本",
+      "相補構造"
+     ]
+    },
+    {
+     "text": "信州大学本部によって商都・学都を築いた松本。",
+     "start_frame": 282,
+     "end_frame": 429,
+     "highlight_tokens": [
+      "1876年",
+      "長野",
+      "松本",
+      "相補構造"
+     ]
+    },
+    {
+     "text": "2つの街の分業は勝敗ではなく、",
+     "start_frame": 429,
+     "end_frame": 512,
+     "highlight_tokens": [
+      "1876年",
+      "長野",
+      "松本",
+      "相補構造"
+     ]
+    },
+    {
+     "text": "南北2つの盆地が生んだ相補構造でした。",
+     "start_frame": 512,
+     "end_frame": 640,
+     "highlight_tokens": [
+      "1876年",
+      "長野",
+      "松本",
+      "相補構造"
+     ]
+    },
+    {
+     "text": "こうして地形と歴史が重なり合い、",
+     "start_frame": 640,
+     "end_frame": 735,
+     "highlight_tokens": [
+      "1876年",
+      "長野",
+      "松本",
+      "相補構造"
+     ]
+    },
+    {
+     "text": "現在の街の姿が形づくられました。",
+     "start_frame": 735,
+     "end_frame": 838,
+     "highlight_tokens": [
+      "1876年",
+      "長野",
+      "松本",
+      "相補構造"
+     ]
+    }
+   ]
+  }
+ ]
+}

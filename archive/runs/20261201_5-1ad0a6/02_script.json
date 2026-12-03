@@ -1,0 +1,4634 @@
+{
+ "video_title": "都心30分の西葛西と立川、標高差80m超？ 地形と鉄道で見る路線5選",
+ "theme_slug": "5-1ad0a6",
+ "target_place": "東京圏の5路線（中央線・井の頭線・田園都市線・東西線・つくばエクスプレス）",
+ "format_type": "multi_city_list",
+ "featured_places": [
+  "JR中央線（新宿〜国分寺〜立川）",
+  "京王井の頭線（渋谷〜吉祥寺）",
+  "東急田園都市線（渋谷〜中央林間）",
+  "東京メトロ東西線（大手町〜西葛西〜西船橋）",
+  "つくばエクスプレス（秋葉原〜六町〜流山おおたかの森）"
+ ],
+ "map_center": {
+  "lat": 35.7,
+  "lon": 139.65,
+  "zoom": 9
+ },
+ "reading_overrides": [
+  {
+   "surface": "西葛西",
+   "reading": "にしかさい",
+   "kind": "place"
+  },
+  {
+   "surface": "葛西",
+   "reading": "かさい",
+   "kind": "place"
+  },
+  {
+   "surface": "井の頭線",
+   "reading": "いのかしらせん",
+   "kind": "facility"
+  },
+  {
+   "surface": "井の頭池",
+   "reading": "いのかしらいけ",
+   "kind": "place"
+  },
+  {
+   "surface": "井の頭公園",
+   "reading": "いのかしらこうえん",
+   "kind": "place"
+  },
+  {
+   "surface": "玉川上水",
+   "reading": "たまがわじょうすい",
+   "kind": "facility"
+  },
+  {
+   "surface": "羽村",
+   "reading": "はむら",
+   "kind": "place"
+  },
+  {
+   "surface": "四谷大木戸",
+   "reading": "よつやおおきど",
+   "kind": "place"
+  },
+  {
+   "surface": "武蔵野台地",
+   "reading": "むさしのだいち",
+   "kind": "place"
+  },
+  {
+   "surface": "甲武鉄道",
+   "reading": "こうぶてつどう",
+   "kind": "facility"
+  },
+  {
+   "surface": "飯田町",
+   "reading": "いいだまち",
+   "kind": "place"
+  },
+  {
+   "surface": "下北沢",
+   "reading": "しもきたざわ",
+   "kind": "place"
+  },
+  {
+   "surface": "駒場",
+   "reading": "こまば",
+   "kind": "place"
+  },
+  {
+   "surface": "久我山",
+   "reading": "くがやま",
+   "kind": "place"
+  },
+  {
+   "surface": "帝都電鉄",
+   "reading": "ていとでんてつ",
+   "kind": "facility"
+  },
+  {
+   "surface": "谷戸",
+   "reading": "やと",
+   "kind": "term"
+  },
+  {
+   "surface": "五島慶太",
+   "reading": "ごとうけいた",
+   "kind": "person"
+  },
+  {
+   "surface": "城西南地区開発趣意書",
+   "reading": "じょうせいなんちくかいはつしゅいしょ",
+   "kind": "document"
+  },
+  {
+   "surface": "溝の口",
+   "reading": "みぞのくち",
+   "kind": "place"
+  },
+  {
+   "surface": "長津田",
+   "reading": "ながつた",
+   "kind": "place"
+  },
+  {
+   "surface": "中央林間",
+   "reading": "ちゅうおうりんかん",
+   "kind": "place"
+  },
+  {
+   "surface": "二子玉川園",
+   "reading": "ふたこたまがわえん",
+   "kind": "place"
+  },
+  {
+   "surface": "二子玉川",
+   "reading": "ふたこたまがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "盛土",
+   "reading": "もりど",
+   "kind": "term"
+  },
+  {
+   "surface": "青山士",
+   "reading": "あおやまあきら",
+   "kind": "person"
+  },
+  {
+   "surface": "旧岩淵水門",
+   "reading": "きゅういわぶちすいもん",
+   "kind": "facility"
+  },
+  {
+   "surface": "岩淵水門",
+   "reading": "いわぶちすいもん",
+   "kind": "facility"
+  },
+  {
+   "surface": "岩淵",
+   "reading": "いわぶち",
+   "kind": "place"
+  },
+  {
+   "surface": "赤水門",
+   "reading": "あかすいもん",
+   "kind": "facility"
+  },
+  {
+   "surface": "旧江戸川",
+   "reading": "きゅうえどがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "江東5区",
+   "reading": "こうとうごく",
+   "kind": "other"
+  },
+  {
+   "surface": "六町",
+   "reading": "ろくちょう",
+   "kind": "place"
+  },
+  {
+   "surface": "流山おおたかの森",
+   "reading": "ながれやまおおたかのもり",
+   "kind": "place"
+  },
+  {
+   "surface": "流山市",
+   "reading": "ながれやまし",
+   "kind": "place"
+  },
+  {
+   "surface": "常磐新線",
+   "reading": "じょうばんしんせん",
+   "kind": "facility"
+  },
+  {
+   "surface": "宅鉄法",
+   "reading": "たくてつほう",
+   "kind": "document"
+  },
+  {
+   "surface": "下総台地",
+   "reading": "しもうさだいち",
+   "kind": "place"
+  },
+  {
+   "surface": "放水路",
+   "reading": "ほうすいろ",
+   "kind": "term"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "chapter_subtitle": "同じ30分圏、違う地面",
+   "story_beat": "cold_open",
+   "narration": "大手町まで約15分の、西葛西。新宿まで約25分の、立川。どちらも、都心から30分以内の駅です。ところが、駅が立つ地面の高さは、80m以上も違います。片方は台地の上、もう片方は海とほぼ同じ高さです。同じ都心30分圏なのに、なぜ地面はこれほど違うのでしょうか。",
+   "highlight_tokens": [
+    "約15分",
+    "約25分",
+    "80m以上",
+    "西葛西",
+    "立川"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "標高差80m超の30分圏",
+    "callout_value": "80m超",
+    "callout_label": "立川と西葛西の標高差",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 35.69,
+     "lon": 139.62,
+     "zoom": 10,
+     "pitch": 55,
+     "bearing_start": -20,
+     "bearing_end": 20,
+     "camera_motion": "fly_in"
+    },
+    "markers": [
+     {
+      "name": "立川",
+      "lat": 35.698,
+      "lon": 139.4137,
+      "kind": "station"
+     },
+     {
+      "name": "西葛西",
+      "lat": 35.6646,
+      "lon": 139.8592,
+      "kind": "station"
+     },
+     {
+      "name": "新宿",
+      "lat": 35.6896,
+      "lon": 139.7006,
+      "kind": "station"
+     },
+     {
+      "name": "大手町",
+      "lat": 35.6862,
+      "lon": 139.766,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 標高タイル",
+    "source_ids": [
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "大手町まで約15分の、西葛西。",
+    "新宿まで約25分の、立川。",
+    "どちらも、都心から30分以内の駅です。",
+    "ところが、駅が立つ地面の高さは、",
+    "80m以上も違います。",
+    "片方は台地の上、もう片方は海とほぼ同じ高さです。",
+    "同じ都心30分圏なのに、",
+    "なぜ地面はこれほど違うのでしょうか。"
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "misconception",
+   "narration": "家賃も通勤のしやすさも、都心までの距離と時間で決まる。安くて近い駅は、ただのお得な穴場だ。普通は、そう考えますよね。でも、5つの路線を色別標高図に重ねると、それでは説明がつかないんです。駅の高さも、線路が通った年も、路線ごとにまるで違います。",
+   "highlight_tokens": [
+    "距離と時間",
+    "お得な穴場",
+    "色別標高図"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "距離だけで決まる？",
+    "callout_value": "5路線",
+    "callout_label": "色別標高図に重ねる",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 35.72,
+     "lon": 139.68,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "立川",
+      "lat": 35.698,
+      "lon": 139.4137,
+      "kind": "station"
+     },
+     {
+      "name": "吉祥寺",
+      "lat": 35.7031,
+      "lon": 139.5797,
+      "kind": "station"
+     },
+     {
+      "name": "中央林間",
+      "lat": 35.5076,
+      "lon": 139.4445,
+      "kind": "station"
+     },
+     {
+      "name": "西葛西",
+      "lat": 35.6646,
+      "lon": 139.8592,
+      "kind": "station"
+     },
+     {
+      "name": "流山おおたかの森",
+      "lat": 35.8718,
+      "lon": 139.9251,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 色別標高図",
+    "source_ids": [
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "同じ30分圏、違う地面",
+   "subtitle_lines": [
+    "家賃も通勤のしやすさも、",
+    "都心までの距離と時間で決まる。",
+    "安くて近い駅は、ただのお得な穴場だ。",
+    "普通は、そう考えますよね。",
+    "でも、5つの路線を色別標高図に重ねると、",
+    "それでは説明がつかないんです。",
+    "駅の高さも、線路が通った年も、",
+    "路線ごとにまるで違います。"
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "clue",
+   "narration": "物差しは3つです。主要ターミナルから乗車30分以内の駅を選び、乗車時間、区市別の家賃統計、駅の標高を並べます。なぜ同じ30分圏で、駅の高さが80m以上も違うのか。なぜ新しい路線ほど、台地の外へ延びたのか。そして、川や崖の境目をまたぐと、何が変わるのか。",
+   "highlight_tokens": [
+    "物差しは3つ",
+    "乗車時間",
+    "家賃統計",
+    "駅の標高"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "3つの物差しで測る",
+    "callout_value": "30分以内",
+    "callout_label": "主要ターミナルから",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.73,
+     "lon": 139.7,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "中央線",
+      "kind": "rail",
+      "mode_label": "1889年",
+      "waypoints": [
+       {
+        "lat": 35.6896,
+        "lon": 139.7006
+       },
+       {
+        "lat": 35.7056,
+        "lon": 139.6658
+       },
+       {
+        "lat": 35.7031,
+        "lon": 139.5797
+       },
+       {
+        "lat": 35.7002,
+        "lon": 139.4803
+       },
+       {
+        "lat": 35.698,
+        "lon": 139.4137
+       }
+      ]
+     },
+     {
+      "label": "井の頭線",
+      "kind": "rail",
+      "mode_label": "1933年",
+      "waypoints": [
+       {
+        "lat": 35.658,
+        "lon": 139.7016
+       },
+       {
+        "lat": 35.6616,
+        "lon": 139.6669
+       },
+       {
+        "lat": 35.6683,
+        "lon": 139.6505
+       },
+       {
+        "lat": 35.688,
+        "lon": 139.5995
+       },
+       {
+        "lat": 35.7031,
+        "lon": 139.5797
+       }
+      ]
+     },
+     {
+      "label": "田園都市線",
+      "kind": "rail",
+      "mode_label": "1966年",
+      "waypoints": [
+       {
+        "lat": 35.658,
+        "lon": 139.7016
+       },
+       {
+        "lat": 35.6436,
+        "lon": 139.6714
+       },
+       {
+        "lat": 35.6116,
+        "lon": 139.6268
+       },
+       {
+        "lat": 35.5779,
+        "lon": 139.5585
+       },
+       {
+        "lat": 35.5315,
+        "lon": 139.495
+       },
+       {
+        "lat": 35.5076,
+        "lon": 139.4445
+       }
+      ]
+     },
+     {
+      "label": "東西線",
+      "kind": "rail",
+      "mode_label": "1969年",
+      "waypoints": [
+       {
+        "lat": 35.6862,
+        "lon": 139.766
+       },
+       {
+        "lat": 35.672,
+        "lon": 139.7963
+       },
+       {
+        "lat": 35.6646,
+        "lon": 139.8592
+       },
+       {
+        "lat": 35.6656,
+        "lon": 139.8933
+       },
+       {
+        "lat": 35.7074,
+        "lon": 139.959
+       }
+      ]
+     },
+     {
+      "label": "つくばエクスプレス",
+      "kind": "rail",
+      "mode_label": "2005年",
+      "waypoints": [
+       {
+        "lat": 35.6984,
+        "lon": 139.7731
+       },
+       {
+        "lat": 35.7493,
+        "lon": 139.8051
+       },
+       {
+        "lat": 35.7856,
+        "lon": 139.8222
+       },
+       {
+        "lat": 35.8718,
+        "lon": 139.9251
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土数値情報 鉄道データ／住宅・土地統計調査／地理院標高タイル",
+    "source_ids": [
+     3,
+     0,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報 鉄道データ（N02）・駅別乗降客数データ（S12）",
+      "publisher_or_institution": "国土交通省 国土政策局",
+      "year": "2022",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-v3_1.html"
+     },
+     {
+      "title": "住宅・土地統計調査（市区町村別 民営借家の家賃）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2023",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200522"
+     },
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "同じ30分圏、違う地面",
+   "subtitle_lines": [
+    "物差しは3つです。",
+    "主要ターミナルから乗車30分以内の駅を選び、",
+    "乗車時間、区市別の家賃統計、",
+    "駅の標高を並べます。",
+    "なぜ同じ30分圏で、駅の高さが80m以上も違うのか。",
+    "なぜ新しい路線ほど、台地の外へ延びたのか。",
+    "そして、川や崖の境目をまたぐと、何が変わるのか。"
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "chapter_title": "中央線：水のない台地に引かれた一直線",
+   "chapter_subtitle": "武蔵野台地の尾根と、1889年の甲武鉄道",
+   "item_index": 1,
+   "item_total": 5,
+   "item_label": "第1選 / JR中央線",
+   "story_beat": "evidence",
+   "narration": "第1の路線は、JR中央線です。新宿を出て中野を過ぎると、線路は定規で引いたように、まっすぐ西へ延びます。中野から立川まで、およそ25km。ほとんど曲がりません。この線路が開業したのは、1889年。東京から西の郊外へ向かう、最も古い鉄道の一つです。",
+   "highlight_tokens": [
+    "中央線",
+    "約25km",
+    "1889年",
+    "中野",
+    "立川"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "25kmの一直線",
+    "callout_value": "約25km",
+    "callout_label": "中野〜立川の直線",
+    "map_style": "std",
+    "map_view": {
+     "lat": 35.702,
+     "lon": 139.54,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "中央線 中野〜立川",
+      "kind": "rail",
+      "mode_label": "直線区間",
+      "snap_to_geo": true,
+      "osm_query_name": "中央線",
+      "waypoints": [
+       {
+        "lat": 35.7056,
+        "lon": 139.6658
+       },
+       {
+        "lat": 35.7031,
+        "lon": 139.5797
+       },
+       {
+        "lat": 35.7002,
+        "lon": 139.4803
+       },
+       {
+        "lat": 35.698,
+        "lon": 139.4137
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "中野",
+      "lat": 35.7056,
+      "lon": 139.6658,
+      "kind": "station"
+     },
+     {
+      "name": "立川",
+      "lat": 35.698,
+      "lon": 139.4137,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 地理院地図／国土数値情報 鉄道データ",
+    "source_ids": [
+     2,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国土数値情報 鉄道データ（N02）・駅別乗降客数データ（S12）",
+      "publisher_or_institution": "国土交通省 国土政策局",
+      "year": "2022",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-v3_1.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "第1の路線は、JR中央線です。",
+    "新宿を出て中野を過ぎると、",
+    "線路は定規で引いたように、",
+    "まっすぐ西へ延びます。",
+    "中野から立川まで、およそ25km。",
+    "ほとんど曲がりません。",
+    "この線路が開業したのは、1889年。",
+    "東京から西の郊外へ向かう、最も古い鉄道の一つです。"
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "chapter_title": "中央線：水のない台地に引かれた一直線",
+   "story_beat": "evidence",
+   "narration": "断面を引くと、その手がかりが見えます。新宿から立川まで、線路は武蔵野台地の上を、ゆるやかに上り続けます。途中で深い谷を横切る場所が、ほとんどありません。起伏が小さい地面だから、まっすぐ線を引けたのです。冒頭の立川の高さは、この台地を西へ上った先の高さです。",
+   "highlight_tokens": [
+    "武蔵野台地",
+    "ゆるやかに上り続け",
+    "深い谷"
+   ],
+   "visual_type": "terrain_profile",
+   "visual_spec": {
+    "headline": "台地をゆるやかに上る",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 35.7,
+     "lon": 139.56,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "routes": [
+     {
+      "label": "新宿〜立川 断面",
+      "kind": "rail",
+      "mode_label": "断面測線",
+      "waypoints": [
+       {
+        "lat": 35.6896,
+        "lon": 139.7006
+       },
+       {
+        "lat": 35.7056,
+        "lon": 139.6658
+       },
+       {
+        "lat": 35.7031,
+        "lon": 139.5797
+       },
+       {
+        "lat": 35.7002,
+        "lon": 139.4803
+       },
+       {
+        "lat": 35.698,
+        "lon": 139.4137
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "新宿",
+      "lat": 35.6896,
+      "lon": 139.7006,
+      "kind": "station"
+     },
+     {
+      "name": "吉祥寺",
+      "lat": 35.7031,
+      "lon": 139.5797,
+      "kind": "station"
+     },
+     {
+      "name": "立川",
+      "lat": 35.698,
+      "lon": 139.4137,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 標高タイル（DEM）",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "武蔵野台地の尾根と、1889年の甲武鉄道",
+   "subtitle_lines": [
+    "断面を引くと、その手がかりが見えます。",
+    "新宿から立川まで、線路は武蔵野台地の上を、",
+    "ゆるやかに上り続けます。",
+    "途中で深い谷を横切る場所が、ほとんどありません。",
+    "起伏が小さい地面だから、まっすぐ線を引けたのです。",
+    "冒頭の立川の高さは、",
+    "この台地を西へ上った先の高さです。"
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "chapter_title": "中央線：水のない台地に引かれた一直線",
+   "story_beat": "scale_compare",
+   "narration": "ただ、この台地には大きな弱点がありました。水です。大きな川から遠く、井戸も深く掘らなければなりません。1654年、羽村から四谷大木戸まで、約43kmの玉川上水が通されました。山手線一周より、およそ9km長い水路です。台地の暮らしは、水を引くことから始まりました。",
+   "highlight_tokens": [
+    "1654年",
+    "約43km",
+    "玉川上水",
+    "山手線一周"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "台地を潤す43km",
+    "media_kind": "photo",
+    "image_query": "玉川上水 小平 水路 緑道",
+    "image_caption": "現在の玉川上水",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.72,
+     "lon": 139.48,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "東京都水道局 東京都水道歴史館",
+    "source_refs": [
+     {
+      "title": "玉川上水の歴史",
+      "publisher_or_institution": "東京都水道局 東京都水道歴史館",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.waterworks.metro.tokyo.lg.jp/"
+     },
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "武蔵野台地の尾根と、1889年の甲武鉄道",
+   "subtitle_lines": [
+    "ただ、この台地には大きな弱点がありました。",
+    "水です。",
+    "大きな川から遠く、井戸も深く掘らなければなりません。",
+    "1654年、羽村から四谷大木戸まで、",
+    "約43kmの玉川上水が通されました。",
+    "山手線一周より、およそ9km長い水路です。",
+    "台地の暮らしは、水を引くことから始まりました。"
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "chapter_title": "中央線：水のない台地に引かれた一直線",
+   "story_beat": "episode",
+   "narration": "1889年4月、甲武鉄道が新宿と立川の間を開業します。台地の上を走る、蒸気機関車の鉄道でした。転機は1904年です。甲武鉄道は、飯田町と中野の間で電車の運転を始めます。蒸気鉄道の会社が、市街の区間に電車を走らせた先駆けでした。いまの快速運転の土台になる区間です。",
+   "highlight_tokens": [
+    "1889年4月",
+    "甲武鉄道",
+    "1904年",
+    "電車の運転"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "甲武鉄道の開業",
+    "media_kind": "archive",
+    "image_query": "甲武鉄道 明治 写真",
+    "image_caption": "甲武鉄道の記録",
+    "document_meta": {
+     "title": "日本鉄道史",
+     "publisher": "鉄道省",
+     "year": "1921",
+     "document_type": "official_record"
+    },
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.7,
+     "lon": 139.6,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "国立国会図書館デジタルコレクション『日本鉄道史』",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション（『日本鉄道史』ほか鉄道・都市計画史料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "武蔵野台地の尾根と、1889年の甲武鉄道",
+   "subtitle_lines": [
+    "1889年4月、",
+    "甲武鉄道が新宿と立川の間を開業します。",
+    "台地の上を走る、蒸気機関車の鉄道でした。",
+    "転機は1904年です。",
+    "甲武鉄道は、飯田町と中野の間で電車の運転を始めます。",
+    "蒸気鉄道の会社が、",
+    "市街の区間に電車を走らせた先駆けでした。",
+    "いまの快速運転の土台になる区間です。"
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "chapter_title": "中央線：水のない台地に引かれた一直線",
+   "story_beat": "evidence",
+   "narration": "年表に並べると、台地の開発には順番があったことが分かります。まず水、次に鉄道です。玉川上水から甲武鉄道の開業まで、235年。1906年には甲武鉄道が国有化され、国の中央線の一部になります。水の道が先に台地を横切り、その上に鉄の道が重なりました。",
+   "highlight_tokens": [
+    "まず水、次に鉄道",
+    "235年",
+    "1906年",
+    "国有化"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "水が先、鉄道が後",
+    "timeline_events": [
+     {
+      "year": "1654",
+      "title": "玉川上水通水",
+      "detail": "羽村〜四谷 約43km",
+      "highlight": false
+     },
+     {
+      "year": "1889",
+      "title": "甲武鉄道開業",
+      "detail": "新宿〜立川",
+      "highlight": true
+     },
+     {
+      "year": "1904",
+      "title": "電車運転開始",
+      "detail": "飯田町〜中野",
+      "highlight": false
+     },
+     {
+      "year": "1906",
+      "title": "国有化",
+      "detail": "中央線の一部へ",
+      "highlight": false
+     }
+    ],
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.7,
+     "lon": 139.6,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "国立国会図書館デジタルコレクション『日本鉄道史』／東京都水道歴史館",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション（『日本鉄道史』ほか鉄道・都市計画史料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "武蔵野台地の尾根と、1889年の甲武鉄道",
+   "subtitle_lines": [
+    "年表に並べると、",
+    "台地の開発には順番があったことが分かります。",
+    "まず水、次に鉄道です。",
+    "玉川上水から甲武鉄道の開業まで、235年。",
+    "1906年には甲武鉄道が国有化され、",
+    "国の中央線の一部になります。",
+    "水の道が先に台地を横切り、",
+    "その上に鉄の道が重なりました。"
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 1,
+   "chapter_title": "中央線：水のない台地に引かれた一直線",
+   "story_beat": "counter_argument",
+   "narration": "ここで、一つの別解を立てておきます。家賃は、都心からの距離だけで決まる、という説明です。中央線だけを見ていると、これで十分に思えます。どの駅も同じ台地の上にあり、違うのは距離だけだからです。この別解が通用するかどうか、残りの4路線で確かめます。",
+   "highlight_tokens": [
+    "別解",
+    "距離だけ",
+    "残りの4路線"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "別解：距離で決まる",
+    "media_kind": "illustration",
+    "illustration_style": "cross_section",
+    "illustration_prompt": "Cross-section diagram of a broad flat plateau gently rising to the west, a straight railway running along its top, small towns spaced evenly along the line, distant city skyline at the eastern low end, clean editorial style, muted colors, no text, no numbers",
+    "diagram_callouts": [
+     {
+      "label": "同じ台地",
+      "detail": "地面の条件がそろう",
+      "highlight": true
+     },
+     {
+      "label": "残る差",
+      "detail": "都心からの距離",
+      "highlight": false
+     }
+    ],
+    "image_query": "武蔵野台地 断面 図解",
+    "image_caption": "中央線沿線の地形イメージ",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.7,
+     "lon": 139.55,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "国土地理院 標高タイルをもとに作図",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "武蔵野台地の尾根と、1889年の甲武鉄道",
+   "subtitle_lines": [
+    "ここで、一つの別解を立てておきます。",
+    "家賃は、都心からの距離だけで決まる、という説明です。",
+    "中央線だけを見ていると、これで十分に思えます。",
+    "どの駅も同じ台地の上にあり、",
+    "違うのは距離だけだからです。",
+    "この別解が通用するかどうか、",
+    "残りの4路線で確かめます。"
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 1,
+   "chapter_title": "中央線：水のない台地に引かれた一直線",
+   "story_beat": "clue",
+   "narration": "では、台地の上なら、どこも同じ条件なのでしょうか。吉祥寺駅の南には、井の頭池があります。神田川の水源です。台地の上にも、水が湧き、川が谷を刻んだ場所がある。そして同じ西側には、その谷筋を縫うように走る路線があります。",
+   "highlight_tokens": [
+    "吉祥寺",
+    "井の頭池",
+    "神田川の水源"
+   ],
+   "visual_type": "map_aerial",
+   "visual_spec": {
+    "headline": "台地に刻まれた谷",
+    "callout_value": "水源",
+    "callout_label": "井の頭池",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 35.7005,
+     "lon": 139.5765,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "markers": [
+     {
+      "name": "吉祥寺駅",
+      "lat": 35.7031,
+      "lon": 139.5797,
+      "kind": "station"
+     },
+     {
+      "name": "井の頭池",
+      "lat": 35.6998,
+      "lon": 139.5747,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土地理院 空中写真",
+    "source_ids": [
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "武蔵野台地の尾根と、1889年の甲武鉄道",
+   "subtitle_lines": [
+    "では、台地の上なら、どこも同じ条件なのでしょうか。",
+    "吉祥寺駅の南には、井の頭池があります。",
+    "神田川の水源です。",
+    "台地の上にも、水が湧き、川が谷を刻んだ場所がある。",
+    "そして同じ西側には、",
+    "その谷筋を縫うように走る路線があります。"
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "chapter_title": "井の頭線：渋谷の谷から吉祥寺の台地へ",
+   "chapter_subtitle": "谷と尾根を縫う12.7km",
+   "item_index": 2,
+   "item_total": 5,
+   "item_label": "第2選 / 京王井の頭線",
+   "story_beat": "scale_compare",
+   "narration": "第2の路線は、京王井の頭線です。渋谷から吉祥寺まで、12.7km、17駅。山手線一周の、3分の1をわずかに超える長さです。中央線のような長い直線はありません。短い路線ですが、この区間で線路は、谷と台地を何度も行き来します。",
+   "highlight_tokens": [
+    "井の頭線",
+    "12.7km",
+    "17駅",
+    "山手線一周"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "渋谷〜吉祥寺12.7km",
+    "callout_value": "12.7km",
+    "callout_label": "17駅の短い路線",
+    "map_style": "std",
+    "map_view": {
+     "lat": 35.68,
+     "lon": 139.64,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "京王井の頭線",
+      "kind": "rail",
+      "mode_label": "12.7km",
+      "snap_to_geo": true,
+      "osm_query_name": "京王井の頭線",
+      "waypoints": [
+       {
+        "lat": 35.658,
+        "lon": 139.7016
+       },
+       {
+        "lat": 35.6616,
+        "lon": 139.6669
+       },
+       {
+        "lat": 35.6683,
+        "lon": 139.6505
+       },
+       {
+        "lat": 35.688,
+        "lon": 139.5995
+       },
+       {
+        "lat": 35.7031,
+        "lon": 139.5797
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "渋谷",
+      "lat": 35.658,
+      "lon": 139.7016,
+      "kind": "station"
+     },
+     {
+      "name": "下北沢",
+      "lat": 35.6616,
+      "lon": 139.6669,
+      "kind": "station"
+     },
+     {
+      "name": "吉祥寺",
+      "lat": 35.7031,
+      "lon": 139.5797,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土数値情報 鉄道データ",
+    "source_ids": [
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報 鉄道データ（N02）・駅別乗降客数データ（S12）",
+      "publisher_or_institution": "国土交通省 国土政策局",
+      "year": "2022",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-v3_1.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "第2の路線は、京王井の頭線です。",
+    "渋谷から吉祥寺まで、12.7km、17駅。",
+    "山手線一周の、3分の1をわずかに超える長さです。",
+    "中央線のような長い直線はありません。",
+    "短い路線ですが、この区間で線路は、",
+    "谷と台地を何度も行き来します。"
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "chapter_title": "井の頭線：渋谷の谷から吉祥寺の台地へ",
+   "story_beat": "evidence",
+   "narration": "断面を引くと、中央線とは別物です。渋谷は名前の通り、谷の底にあります。線路は駒場の台地へ上り、下北沢の周りで起伏を越え、久我山の付近では神田川の谷に寄り添います。そして終点の吉祥寺で、ようやく台地の上へ戻ります。",
+   "highlight_tokens": [
+    "谷の底",
+    "駒場",
+    "下北沢",
+    "久我山",
+    "神田川"
+   ],
+   "visual_type": "terrain_profile",
+   "visual_spec": {
+    "headline": "上って下る12.7km",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 35.68,
+     "lon": 139.64,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "routes": [
+     {
+      "label": "渋谷〜吉祥寺 断面",
+      "kind": "rail",
+      "mode_label": "断面測線",
+      "waypoints": [
+       {
+        "lat": 35.658,
+        "lon": 139.7016
+       },
+       {
+        "lat": 35.6583,
+        "lon": 139.6847
+       },
+       {
+        "lat": 35.6616,
+        "lon": 139.6669
+       },
+       {
+        "lat": 35.6683,
+        "lon": 139.6505
+       },
+       {
+        "lat": 35.688,
+        "lon": 139.5995
+       },
+       {
+        "lat": 35.7031,
+        "lon": 139.5797
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "渋谷",
+      "lat": 35.658,
+      "lon": 139.7016,
+      "kind": "station"
+     },
+     {
+      "name": "久我山",
+      "lat": 35.688,
+      "lon": 139.5995,
+      "kind": "station"
+     },
+     {
+      "name": "吉祥寺",
+      "lat": 35.7031,
+      "lon": 139.5797,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 標高タイル（DEM）",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "谷と尾根を縫う12.7km",
+   "subtitle_lines": [
+    "断面を引くと、中央線とは別物です。",
+    "渋谷は名前の通り、谷の底にあります。",
+    "線路は駒場の台地へ上り、",
+    "下北沢の周りで起伏を越え、",
+    "久我山の付近では神田川の谷に寄り添います。",
+    "そして終点の吉祥寺で、ようやく台地の上へ戻ります。"
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 2,
+   "chapter_title": "井の頭線：渋谷の谷から吉祥寺の台地へ",
+   "story_beat": "rehook",
+   "narration": "ここで、話はもう一段ややこしくなります。台地の上を走る中央線と、谷を縫う井の頭線。この2本は、吉祥寺で同じ駅に集まります。性格のまったく違う地面を通ってきた線路が、一つの駅で出会うわけです。ここで一度、立ち止まって考えてみてください。線路が通った順番は、地面とどう関係しているのでしょうか。",
+   "highlight_tokens": [
+    "吉祥寺",
+    "同じ駅",
+    "通った順番"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "2本が出会う吉祥寺",
+    "callout_value": "2路線",
+    "callout_label": "台地と谷の合流点",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 35.7015,
+     "lon": 139.58,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "markers": [
+     {
+      "name": "吉祥寺",
+      "lat": 35.7031,
+      "lon": 139.5797,
+      "kind": "station"
+     },
+     {
+      "name": "井の頭公園",
+      "lat": 35.6997,
+      "lon": 139.5763,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 色別標高図",
+    "source_ids": [
+     2,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国土数値情報 鉄道データ（N02）・駅別乗降客数データ（S12）",
+      "publisher_or_institution": "国土交通省 国土政策局",
+      "year": "2022",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-v3_1.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "谷と尾根を縫う12.7km",
+   "subtitle_lines": [
+    "ここで、話はもう一段ややこしくなります。",
+    "台地の上を走る中央線と、谷を縫う井の頭線。",
+    "この2本は、吉祥寺で同じ駅に集まります。",
+    "性格のまったく違う地面を通ってきた線路が、",
+    "一つの駅で出会うわけです。",
+    "ここで一度、立ち止まって考えてみてください。",
+    "線路が通った順番は、",
+    "地面とどう関係しているのでしょうか。"
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 2,
+   "chapter_title": "井の頭線：渋谷の谷から吉祥寺の台地へ",
+   "story_beat": "episode",
+   "narration": "この路線を建設したのは、帝都電鉄という会社です。1933年に渋谷と井の頭公園の間を開業し、翌1934年に吉祥寺まで全通しました。ただ、途中の下北沢には、すでに小田急が走っていました。小田急の新宿と小田原の間の開業は、1927年です。帝都電鉄は、先に通った線路と交差する形で、後から入り込んだのです。",
+   "highlight_tokens": [
+    "帝都電鉄",
+    "1933年",
+    "1934年",
+    "1927年",
+    "下北沢"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "後発の帝都電鉄",
+    "media_kind": "archive",
+    "image_query": "帝都電鉄 昭和初期 渋谷",
+    "image_caption": "帝都電鉄の開業期資料",
+    "document_meta": {
+     "title": "帝都電鉄 開業期の記録",
+     "publisher": "国立国会図書館デジタルコレクション",
+     "year": "1933",
+     "document_type": "historic_photo"
+    },
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.6616,
+     "lon": 139.6669,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "国立国会図書館デジタルコレクション／京王電鉄 沿革",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション（『日本鉄道史』ほか鉄道・都市計画史料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "谷と尾根を縫う12.7km",
+   "subtitle_lines": [
+    "この路線を建設したのは、帝都電鉄という会社です。",
+    "1933年に渋谷と井の頭公園の間を開業し、",
+    "翌1934年に吉祥寺まで全通しました。",
+    "ただ、途中の下北沢には、",
+    "すでに小田急が走っていました。",
+    "小田急の新宿と小田原の間の開業は、1927年です。",
+    "帝都電鉄は、先に通った線路と交差する形で、",
+    "後から入り込んだのです。"
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 2,
+   "chapter_title": "井の頭線：渋谷の谷から吉祥寺の台地へ",
+   "story_beat": "evidence",
+   "narration": "開業のころ、東京の西の郊外では、人が増え続けていました。国勢調査を年ごとにたどると、1923年の関東大震災のあと、いまの世田谷区や杉並区にあたる地域の人口が急増しています。谷と台地が入り組む土地に、住宅と線路が、追いかけるように広がっていきました。",
+   "highlight_tokens": [
+    "1923年",
+    "関東大震災",
+    "世田谷区",
+    "杉並区"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "震災後に増えた郊外",
+    "media_kind": "photo",
+    "image_query": "京王井の頭線 電車 下北沢",
+    "image_caption": "井の頭線の電車",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.67,
+     "lon": 139.65,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局 国勢調査",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列・市区町村別人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "谷と尾根を縫う12.7km",
+   "subtitle_lines": [
+    "開業のころ、東京の西の郊外では、",
+    "人が増え続けていました。",
+    "国勢調査を年ごとにたどると、",
+    "1923年の関東大震災のあと、",
+    "いまの世田谷区や杉並区に",
+    "あたる地域の人口が急増しています。",
+    "谷と台地が入り組む土地に、住宅と線路が、",
+    "追いかけるように広がっていきました。"
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 2,
+   "chapter_title": "井の頭線：渋谷の谷から吉祥寺の台地へ",
+   "story_beat": "clue",
+   "narration": "井の頭池から流れ出した神田川は、線路の北側を東へ流れていきます。地図で見ると、線路の一部が、川の刻んだ谷に沿っているのが分かります。谷を縫えば、短い距離で台地と台地をつなげる。では、谷そのものを埋めて、街を丸ごとつくった路線では、何が起きたのでしょうか。",
+   "highlight_tokens": [
+    "神田川",
+    "谷に沿って",
+    "谷そのものを埋めて"
+   ],
+   "visual_type": "map_hydrology",
+   "visual_spec": {
+    "headline": "神田川の谷と線路",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "lat": 35.69,
+     "lon": 139.63,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "map_overlay": {
+     "eyebrow": "谷を縫う線路",
+     "info_cards": [
+      {
+       "title": "神田川の水源",
+       "stat_value": "井の頭池",
+       "lat": 35.6998,
+       "lon": 139.5747,
+       "accent_color": "cyan"
+      }
+     ]
+    },
+    "routes": [
+     {
+      "label": "神田川",
+      "kind": "river",
+      "mode_label": "河川",
+      "snap_to_geo": true,
+      "osm_query_name": "神田川",
+      "waypoints": [
+       {
+        "lat": 35.6998,
+        "lon": 139.5747
+       },
+       {
+        "lat": 35.69,
+        "lon": 139.588
+       },
+       {
+        "lat": 35.683,
+        "lon": 139.615
+       },
+       {
+        "lat": 35.68,
+        "lon": 139.64
+       },
+       {
+        "lat": 35.688,
+        "lon": 139.66
+       },
+       {
+        "lat": 35.696,
+        "lon": 139.68
+       }
+      ]
+     },
+     {
+      "label": "井の頭線",
+      "kind": "rail",
+      "mode_label": "鉄道",
+      "waypoints": [
+       {
+        "lat": 35.7031,
+        "lon": 139.5797
+       },
+       {
+        "lat": 35.688,
+        "lon": 139.5995
+       },
+       {
+        "lat": 35.6683,
+        "lon": 139.6505
+       },
+       {
+        "lat": 35.6616,
+        "lon": 139.6669
+       },
+       {
+        "lat": 35.658,
+        "lon": 139.7016
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院 陰影起伏図／国土数値情報",
+    "source_ids": [
+     2,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国土数値情報 鉄道データ（N02）・駅別乗降客数データ（S12）",
+      "publisher_or_institution": "国土交通省 国土政策局",
+      "year": "2022",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-v3_1.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "谷と尾根を縫う12.7km",
+   "subtitle_lines": [
+    "井の頭池から流れ出した神田川は、",
+    "線路の北側を東へ流れていきます。",
+    "地図で見ると、線路の一部が、",
+    "川の刻んだ谷に沿っているのが分かります。",
+    "谷を縫えば、短い距離で台地と台地をつなげる。",
+    "では、谷そのものを埋めて、",
+    "街を丸ごとつくった路線では、",
+    "何が起きたのでしょうか。"
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "chapter_title": "田園都市線：谷戸を埋めてつくった街",
+   "chapter_subtitle": "多摩丘陵、約5,000haの宅地開発",
+   "item_index": 3,
+   "item_total": 5,
+   "item_label": "第3選 / 東急田園都市線",
+   "story_beat": "evidence",
+   "narration": "第3の路線は、東急田園都市線です。渋谷から中央林間まで、31.5km。二子玉川で多摩川を渡ると、地形が一変します。小さな尾根と細長い谷が入り組む、多摩丘陵です。谷戸と呼ばれる谷が、木の枝のように刻まれた土地でした。",
+   "highlight_tokens": [
+    "田園都市線",
+    "31.5km",
+    "多摩川",
+    "多摩丘陵",
+    "谷戸"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "多摩川の先の丘陵",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 35.57,
+     "lon": 139.55,
+     "zoom": 11,
+     "pitch": 52,
+     "bearing_start": -30,
+     "bearing_end": 10,
+     "camera_motion": "orbit"
+    },
+    "routes": [
+     {
+      "label": "田園都市線",
+      "kind": "rail",
+      "mode_label": "31.5km",
+      "waypoints": [
+       {
+        "lat": 35.6116,
+        "lon": 139.6268
+       },
+       {
+        "lat": 35.5998,
+        "lon": 139.6107
+       },
+       {
+        "lat": 35.5779,
+        "lon": 139.5585
+       },
+       {
+        "lat": 35.5315,
+        "lon": 139.495
+       },
+       {
+        "lat": 35.5076,
+        "lon": 139.4445
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "二子玉川",
+      "lat": 35.6116,
+      "lon": 139.6268,
+      "kind": "station"
+     },
+     {
+      "name": "中央林間",
+      "lat": 35.5076,
+      "lon": 139.4445,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 標高タイル",
+    "source_ids": [
+     2,
+     9
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "多摩田園都市・沿革／田園都市線 路線情報",
+      "publisher_or_institution": "東急株式会社",
+      "year": "現行",
+      "category": "other",
+      "url": "https://www.tokyu.co.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "第3の路線は、東急田園都市線です。",
+    "渋谷から中央林間まで、31.5km。",
+    "二子玉川で多摩川を渡ると、地形が一変します。",
+    "小さな尾根と細長い谷が入り組む、多摩丘陵です。",
+    "谷戸と呼ばれる谷が、",
+    "木の枝のように刻まれた土地でした。"
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 3,
+   "chapter_title": "田園都市線：谷戸を埋めてつくった街",
+   "story_beat": "episode",
+   "narration": "1953年、東急の五島慶太が、一つの構想を示します。城西南地区開発趣意書。多摩丘陵に鉄道を通し、大規模な住宅地をつくる計画でした。鍵は順番です。地主が組合をつくって土地区画整理を進め、道路と宅地の骨格を整える。そこへ鉄道を通す方式が採られました。",
+   "highlight_tokens": [
+    "1953年",
+    "五島慶太",
+    "城西南地区開発趣意書",
+    "土地区画整理"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "1953年の開発構想",
+    "literature_card": {
+     "source_title": "多摩田園都市の沿革",
+     "author_or_institution": "東急株式会社",
+     "publication_year": "現行",
+     "source_category": "local_history",
+     "excerpt_quote": "城西南地区開発趣意書",
+     "highlight_phrases": [
+      "城西南地区開発趣意書"
+     ],
+     "key_points": [
+      "1953年に五島慶太が提示",
+      "組合方式の土地区画整理"
+     ],
+     "commentary_focus": "鉄道より先に街の骨格",
+     "citation_text": "東急株式会社「多摩田園都市」沿革",
+     "source_url": "https://www.tokyu.co.jp/",
+     "display_style": "paper_excerpt"
+    },
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.56,
+     "lon": 139.53,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "東急株式会社 多摩田園都市・沿革",
+    "source_ids": [
+     9
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "多摩田園都市・沿革／田園都市線 路線情報",
+      "publisher_or_institution": "東急株式会社",
+      "year": "現行",
+      "category": "other",
+      "url": "https://www.tokyu.co.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "多摩丘陵、約5,000haの宅地開発",
+   "subtitle_lines": [
+    "1953年、東急の五島慶太が、一つの構想を示します。",
+    "城西南地区開発趣意書。",
+    "多摩丘陵に鉄道を通し、",
+    "大規模な住宅地をつくる計画でした。",
+    "鍵は順番です。",
+    "地主が組合をつくって土地区画整理を進め、",
+    "道路と宅地の骨格を整える。",
+    "そこへ鉄道を通す方式が採られました。"
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 3,
+   "chapter_title": "田園都市線：谷戸を埋めてつくった街",
+   "story_beat": "evidence",
+   "narration": "1966年、溝の口と長津田の間が開業します。1977年には、渋谷と二子玉川園を結ぶ新玉川線が開業し、のちに半蔵門線と直通しました。1984年、中央林間まで延びて全線がそろいます。構想から全通まで、およそ30年。線路と街は、並んで丘陵の奥へ進んでいきました。",
+   "highlight_tokens": [
+    "1966年",
+    "1977年",
+    "1984年",
+    "およそ30年"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "構想から全通まで30年",
+    "timeline_events": [
+     {
+      "year": "1953",
+      "title": "開発趣意書",
+      "detail": "多摩丘陵の構想",
+      "highlight": false
+     },
+     {
+      "year": "1966",
+      "title": "溝の口〜長津田",
+      "detail": "丘陵区間が開業",
+      "highlight": true
+     },
+     {
+      "year": "1977",
+      "title": "新玉川線開業",
+      "detail": "渋谷〜二子玉川園",
+      "highlight": false
+     },
+     {
+      "year": "1984",
+      "title": "中央林間延伸",
+      "detail": "全線31.5km",
+      "highlight": false
+     }
+    ],
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.56,
+     "lon": 139.53,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "東急株式会社 沿革",
+    "source_ids": [
+     9
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "多摩田園都市・沿革／田園都市線 路線情報",
+      "publisher_or_institution": "東急株式会社",
+      "year": "現行",
+      "category": "other",
+      "url": "https://www.tokyu.co.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "多摩丘陵、約5,000haの宅地開発",
+   "subtitle_lines": [
+    "1966年、溝の口と長津田の間が開業します。",
+    "1977年には、",
+    "渋谷と二子玉川園を結ぶ新玉川線が開業し、",
+    "のちに半蔵門線と直通しました。",
+    "1984年、中央林間まで延びて全線がそろいます。",
+    "構想から全通まで、およそ30年。",
+    "線路と街は、並んで丘陵の奥へ進んでいきました。"
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 3,
+   "chapter_title": "田園都市線：谷戸を埋めてつくった街",
+   "story_beat": "evidence",
+   "narration": "たまプラーザ駅の周りを、1960年代の空中写真と重ねます。昔の写真では、尾根と谷戸に、畑と雑木林が広がっています。今は同じ場所に、整った区画の住宅地が並びます。尾根が削られ、谷が埋められて、地形そのものが均されました。",
+   "highlight_tokens": [
+    "たまプラーザ",
+    "1960年代",
+    "尾根が削られ",
+    "谷が埋められ"
+   ],
+   "visual_type": "map_historical_compare",
+   "visual_spec": {
+    "headline": "丘陵が住宅地に",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "lat": 35.5779,
+     "lon": 139.5585,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "markers": [
+     {
+      "name": "たまプラーザ駅",
+      "lat": 35.5779,
+      "lon": 139.5585,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 空中写真（1960年代・現在）",
+    "source_ids": [
+     2,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "今昔マップ on the web（時系列地形図閲覧サイト）",
+      "publisher_or_institution": "埼玉大学 谷謙二研究室",
+      "year": "現行",
+      "category": "historical_map",
+      "url": "https://ktgis.net/kjmapw/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "多摩丘陵、約5,000haの宅地開発",
+   "subtitle_lines": [
+    "たまプラーザ駅の周りを、",
+    "1960年代の空中写真と重ねます。",
+    "昔の写真では、尾根と谷戸に、",
+    "畑と雑木林が広がっています。",
+    "今は同じ場所に、整った区画の住宅地が並びます。",
+    "尾根が削られ、谷が埋められて、",
+    "地形そのものが均されました。"
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 3,
+   "chapter_title": "田園都市線：谷戸を埋めてつくった街",
+   "story_beat": "scale_compare",
+   "narration": "開発された面積は、約5,000ha。東京ドームなら、およそ1,000個分です。山手線の内側の面積の、8割ほどにあたります。その丘陵に、いま約60万人が暮らしています。地形を変えるほどの造成が、この規模で進められたのです。",
+   "highlight_tokens": [
+    "約5,000ha",
+    "東京ドーム",
+    "1,000個分",
+    "約60万人"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "山手線内側の8割",
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "面積の比較",
+     "unit": "km²",
+     "subtitle": "多摩田園都市の開発面積",
+     "x_axis_label": "面積（km²）",
+     "footnote": "東京ドームは約4.7haで換算",
+     "items": [
+      {
+       "label": "多摩田園都市",
+       "value": 50,
+       "highlight": true,
+       "note": "約5,000ha"
+      },
+      {
+       "label": "山手線の内側",
+       "value": 63,
+       "highlight": false,
+       "note": "約63km²"
+      },
+      {
+       "label": "千代田区",
+       "value": 11.66,
+       "highlight": false
+      }
+     ]
+    },
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.56,
+     "lon": 139.53,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "東急株式会社 多摩田園都市の概要／国土地理院 面積調",
+    "source_ids": [
+     9,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "多摩田園都市・沿革／田園都市線 路線情報",
+      "publisher_or_institution": "東急株式会社",
+      "year": "現行",
+      "category": "other",
+      "url": "https://www.tokyu.co.jp/"
+     },
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "多摩丘陵、約5,000haの宅地開発",
+   "subtitle_lines": [
+    "開発された面積は、約5,000ha。",
+    "東京ドームなら、およそ1,000個分です。",
+    "山手線の内側の面積の、8割ほどにあたります。",
+    "その丘陵に、いま約60万人が暮らしています。",
+    "地形を変えるほどの造成が、",
+    "この規模で進められたのです。"
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 3,
+   "chapter_title": "田園都市線：谷戸を埋めてつくった街",
+   "story_beat": "clue",
+   "narration": "ただ、均した地面には履歴が残ります。国土交通省と自治体は、谷を埋めた大規模盛土造成地の位置を、地図で公表しています。駅前から続く坂道も、もとの尾根と谷の名残です。丘陵なら、削って均すことができました。では、削る土地すらない、川より低い場所ではどうでしょうか。",
+   "highlight_tokens": [
+    "大規模盛土造成地",
+    "坂道",
+    "川より低い場所"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "均した地面の履歴",
+    "callout_value": "盛土",
+    "callout_label": "谷を埋めた造成地",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 35.565,
+     "lon": 139.54,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "markers": [
+     {
+      "name": "たまプラーザ",
+      "lat": 35.5779,
+      "lon": 139.5585,
+      "kind": "station"
+     },
+     {
+      "name": "長津田",
+      "lat": 35.5315,
+      "lon": 139.495,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 陰影起伏図／国土交通省 大規模盛土造成地マップ",
+    "source_refs": [
+     {
+      "title": "大規模盛土造成地マップ",
+      "publisher_or_institution": "国土交通省",
+      "year": "2021",
+      "category": "modern_map",
+      "url": "https://www.mlit.go.jp/"
+     },
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "source_ids": [
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "多摩丘陵、約5,000haの宅地開発",
+   "subtitle_lines": [
+    "ただ、均した地面には履歴が残ります。",
+    "国土交通省と自治体は、",
+    "谷を埋めた大規模盛土造成地の位置を、",
+    "地図で公表しています。",
+    "駅前から続く坂道も、もとの尾根と谷の名残です。",
+    "丘陵なら、削って均すことができました。",
+    "では、削る土地すらない、",
+    "川より低い場所ではどうでしょうか。"
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 4,
+   "chapter_title": "東西線：川より低い土地を走る地下鉄",
+   "chapter_subtitle": "荒川の向こう側、海抜ゼロメートル地帯",
+   "item_index": 4,
+   "item_total": 5,
+   "item_label": "第4選 / 東京メトロ東西線",
+   "story_beat": "evidence",
+   "narration": "第4の路線は、東京メトロ東西線です。1969年3月、中野と西船橋の間、30.8kmが全線開通しました。大手町を出て東へ向かうと、隅田川の下をくぐり、荒川と中川を渡り、旧江戸川を越えていきます。その途中に、冒頭の西葛西があります。",
+   "highlight_tokens": [
+    "東西線",
+    "1969年3月",
+    "30.8km",
+    "荒川",
+    "西葛西"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "川を越えて東へ",
+    "callout_value": "30.8km",
+    "callout_label": "1969年に全線開通",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 35.68,
+     "lon": 139.86,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "東西線",
+      "kind": "rail",
+      "mode_label": "30.8km",
+      "snap_to_geo": true,
+      "osm_query_name": "東京メトロ東西線",
+      "waypoints": [
+       {
+        "lat": 35.6862,
+        "lon": 139.766
+       },
+       {
+        "lat": 35.672,
+        "lon": 139.7963
+       },
+       {
+        "lat": 35.6696,
+        "lon": 139.817
+       },
+       {
+        "lat": 35.6646,
+        "lon": 139.8592
+       },
+       {
+        "lat": 35.6656,
+        "lon": 139.8933
+       },
+       {
+        "lat": 35.7074,
+        "lon": 139.959
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "大手町",
+      "lat": 35.6862,
+      "lon": 139.766,
+      "kind": "station"
+     },
+     {
+      "name": "西葛西",
+      "lat": 35.6646,
+      "lon": 139.8592,
+      "kind": "station"
+     },
+     {
+      "name": "西船橋",
+      "lat": 35.7074,
+      "lon": 139.959,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土数値情報 鉄道データ",
+    "source_ids": [
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報 鉄道データ（N02）・駅別乗降客数データ（S12）",
+      "publisher_or_institution": "国土交通省 国土政策局",
+      "year": "2022",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-v3_1.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "第4の路線は、東京メトロ東西線です。",
+    "1969年3月、中野と西船橋の間、",
+    "30.8kmが全線開通しました。",
+    "大手町を出て東へ向かうと、",
+    "隅田川の下をくぐり、荒川と中川を渡り、",
+    "旧江戸川を越えていきます。",
+    "その途中に、冒頭の西葛西があります。"
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 4,
+   "chapter_title": "東西線：川より低い土地を走る地下鉄",
+   "story_beat": "evidence",
+   "narration": "その荒川は、昔からここを流れていた川ではありません。1911年、北区の岩淵から海まで、約22kmの放水路を掘る工事が始まりました。完成は1930年。東西線が長い橋で渡る大きな川は、人の手で掘られた川です。そして放水路の東側には、低い土地が広がっていました。",
+   "highlight_tokens": [
+    "1911年",
+    "約22km",
+    "放水路",
+    "1930年"
+   ],
+   "visual_type": "map_hydrology",
+   "visual_spec": {
+    "headline": "人が掘った荒川",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "lat": 35.72,
+     "lon": 139.8,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "map_overlay": {
+     "eyebrow": "荒川放水路",
+     "info_cards": [
+      {
+       "title": "放水路の全長",
+       "stat_value": "約22km",
+       "subtext": "1911〜1930年",
+       "lat": 35.75,
+       "lon": 139.81,
+       "accent_color": "orange"
+      }
+     ]
+    },
+    "routes": [
+     {
+      "label": "荒川放水路",
+      "kind": "diversion",
+      "mode_label": "人工河川",
+      "highlight_band": true,
+      "snap_to_geo": true,
+      "osm_query_name": "荒川",
+      "waypoints": [
+       {
+        "lat": 35.7853,
+        "lon": 139.7225
+       },
+       {
+        "lat": 35.7745,
+        "lon": 139.765
+       },
+       {
+        "lat": 35.748,
+        "lon": 139.824
+       },
+       {
+        "lat": 35.705,
+        "lon": 139.85
+       },
+       {
+        "lat": 35.665,
+        "lon": 139.853
+       },
+       {
+        "lat": 35.638,
+        "lon": 139.844
+       }
+      ]
+     },
+     {
+      "label": "隅田川",
+      "kind": "river",
+      "mode_label": "旧流路",
+      "snap_to_geo": true,
+      "osm_query_name": "隅田川",
+      "waypoints": [
+       {
+        "lat": 35.7853,
+        "lon": 139.7225
+       },
+       {
+        "lat": 35.75,
+        "lon": 139.79
+       },
+       {
+        "lat": 35.71,
+        "lon": 139.8
+       },
+       {
+        "lat": 35.67,
+        "lon": 139.79
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土交通省 荒川下流河川事務所／国土地理院 陰影起伏図",
+    "source_ids": [
+     7,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "荒川放水路の歴史・荒川下流河川事務所 公表資料",
+      "publisher_or_institution": "国土交通省 関東地方整備局 荒川下流河川事務所",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.ktr.mlit.go.jp/arage/"
+     },
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "荒川の向こう側、海抜ゼロメートル地帯",
+   "subtitle_lines": [
+    "その荒川は、昔からここを流れていた川ではありません。",
+    "1911年、北区の岩淵から海まで、",
+    "約22kmの放水路を掘る工事が始まりました。",
+    "完成は1930年。",
+    "東西線が長い橋で渡る大きな川は、",
+    "人の手で掘られた川です。",
+    "そして放水路の東側には、低い土地が広がっていました。"
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 4,
+   "chapter_title": "東西線：川より低い土地を走る地下鉄",
+   "story_beat": "episode",
+   "narration": "工事を率いた技術者の一人が、青山士です。パナマ運河の建設に加わった、ただ一人の日本人技術者として知られます。1924年、放水路の入り口に岩淵水門が完成しました。赤い色から赤水門と呼ばれ、いまは旧岩淵水門として北区に残っています。",
+   "highlight_tokens": [
+    "青山士",
+    "パナマ運河",
+    "1924年",
+    "旧岩淵水門"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "1924年の赤水門",
+    "media_kind": "photo",
+    "image_query": "旧岩淵水門 赤水門 北区",
+    "image_caption": "旧岩淵水門（東京都北区）",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.7853,
+     "lon": 139.7225,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "国土交通省 荒川下流河川事務所",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "荒川放水路の歴史・荒川下流河川事務所 公表資料",
+      "publisher_or_institution": "国土交通省 関東地方整備局 荒川下流河川事務所",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.ktr.mlit.go.jp/arage/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "荒川の向こう側、海抜ゼロメートル地帯",
+   "subtitle_lines": [
+    "工事を率いた技術者の一人が、青山士です。",
+    "パナマ運河の建設に加わった、",
+    "ただ一人の日本人技術者として知られます。",
+    "1924年、放水路の入り口に岩淵水門が完成しました。",
+    "赤い色から赤水門と呼ばれ、",
+    "いまは旧岩淵水門として北区に残っています。"
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 4,
+   "chapter_title": "東西線：川より低い土地を走る地下鉄",
+   "story_beat": "rehook",
+   "narration": "ところが、ここで冒頭の謎が別の顔を見せます。大手町から西葛西へ断面を引くと、荒川を越えた先の地面は、ほぼ海の高さです。場所によっては、川の水面より低い土地もあります。大手町まで約15分。その駅が立つ地面は、立川より80m以上も低いのです。",
+   "highlight_tokens": [
+    "ほぼ海の高さ",
+    "川の水面より低い",
+    "約15分",
+    "80m以上"
+   ],
+   "visual_type": "terrain_profile",
+   "visual_spec": {
+    "headline": "川より低い地面",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 35.675,
+     "lon": 139.81,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "routes": [
+     {
+      "label": "大手町〜西葛西 断面",
+      "kind": "rail",
+      "mode_label": "断面測線",
+      "waypoints": [
+       {
+        "lat": 35.6862,
+        "lon": 139.766
+       },
+       {
+        "lat": 35.672,
+        "lon": 139.7963
+       },
+       {
+        "lat": 35.6696,
+        "lon": 139.817
+       },
+       {
+        "lat": 35.6687,
+        "lon": 139.8375
+       },
+       {
+        "lat": 35.6646,
+        "lon": 139.8592
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "大手町",
+      "lat": 35.6862,
+      "lon": 139.766,
+      "kind": "station"
+     },
+     {
+      "name": "西葛西",
+      "lat": 35.6646,
+      "lon": 139.8592,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 標高タイル（DEM）",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "荒川の向こう側、海抜ゼロメートル地帯",
+   "subtitle_lines": [
+    "ところが、ここで冒頭の謎が別の顔を見せます。",
+    "大手町から西葛西へ断面を引くと、",
+    "荒川を越えた先の地面は、ほぼ海の高さです。",
+    "場所によっては、川の水面より低い土地もあります。",
+    "大手町まで約15分。",
+    "その駅が立つ地面は、立川より80m以上も低いのです。"
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 4,
+   "chapter_title": "東西線：川より低い土地を走る地下鉄",
+   "story_beat": "evidence",
+   "narration": "2018年、江東5区は、大規模水害のハザードマップを公表しました。荒川や江戸川の氾濫と、高潮を想定した地図です。そして江戸川区のハザードマップの表紙には、こんな言葉が書かれました。ここにいてはダメです。区の外への広域避難を、区自らが呼びかけたのです。",
+   "highlight_tokens": [
+    "2018年",
+    "江東5区",
+    "ここにいてはダメです",
+    "広域避難"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "区が書いた一文",
+    "literature_card": {
+     "source_title": "江戸川区水害ハザードマップ",
+     "author_or_institution": "江戸川区／江東5区広域避難推進協議会",
+     "publication_year": "2019",
+     "source_category": "official_record",
+     "excerpt_quote": "ここにいてはダメです",
+     "highlight_phrases": [
+      "ここにいてはダメです"
+     ],
+     "key_points": [
+      "江東5区のマップ公表は2018年",
+      "区外への広域避難を呼びかけ"
+     ],
+     "commentary_focus": "区自らが広域避難を呼びかけ",
+     "citation_text": "江戸川区「水害ハザードマップ」表紙",
+     "source_url": "https://www.city.edogawa.tokyo.jp/",
+     "display_style": "quote_card"
+    },
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.68,
+     "lon": 139.87,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "江東5区広域避難推進協議会／江戸川区 水害ハザードマップ",
+    "source_ids": [
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "江東5区大規模水害ハザードマップ／水害ハザードマップ",
+      "publisher_or_institution": "江東5区広域避難推進協議会／江戸川区",
+      "year": "2018",
+      "category": "primary_document",
+      "url": "https://www.city.edogawa.tokyo.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "荒川の向こう側、海抜ゼロメートル地帯",
+   "subtitle_lines": [
+    "2018年、江東5区は、",
+    "大規模水害のハザードマップを公表しました。",
+    "荒川や江戸川の氾濫と、高潮を想定した地図です。",
+    "そして江戸川区のハザードマップの表紙には、",
+    "こんな言葉が書かれました。",
+    "ここにいてはダメです。",
+    "区の外への広域避難を、区自らが呼びかけたのです。"
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 4,
+   "chapter_title": "東西線：川より低い土地を走る地下鉄",
+   "story_beat": "evidence",
+   "narration": "西葛西駅の開業は、1979年です。全線開通から10年後、すでにある線路の上に、新しい駅が加わりました。駅の周りは、区画整理によって住宅地になっていきます。街なかには、想定される浸水の深さを示す表示も設けられています。低地で暮らす条件が、街の風景に書き込まれているのです。",
+   "highlight_tokens": [
+    "1979年",
+    "10年後",
+    "区画整理",
+    "浸水の深さ"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "線路が先、駅が後",
+    "media_kind": "photo",
+    "image_query": "西葛西駅 東西線 高架",
+    "image_caption": "東西線 西葛西駅",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.6646,
+     "lon": 139.8592,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "東京メトロ 東西線の沿革／江戸川区",
+    "source_ids": [
+     8,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "江東5区大規模水害ハザードマップ／水害ハザードマップ",
+      "publisher_or_institution": "江東5区広域避難推進協議会／江戸川区",
+      "year": "2018",
+      "category": "primary_document",
+      "url": "https://www.city.edogawa.tokyo.jp/"
+     },
+     {
+      "title": "国土数値情報 鉄道データ（N02）・駅別乗降客数データ（S12）",
+      "publisher_or_institution": "国土交通省 国土政策局",
+      "year": "2022",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-v3_1.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "荒川の向こう側、海抜ゼロメートル地帯",
+   "subtitle_lines": [
+    "西葛西駅の開業は、1979年です。",
+    "全線開通から10年後、すでにある線路の上に、",
+    "新しい駅が加わりました。",
+    "駅の周りは、区画整理によって住宅地になっていきます。",
+    "街なかには、",
+    "想定される浸水の深さを示す表示も設けられています。",
+    "低地で暮らす条件が、",
+    "街の風景に書き込まれているのです。"
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 4,
+   "chapter_title": "東西線：川より低い土地を走る地下鉄",
+   "story_beat": "aha_reveal",
+   "narration": "ここで、4本の路線を一枚の地図に重ねてみます。開業の順に並べると——。1889年の中央線は、台地の尾根。1933年の井の頭線は、谷筋。1966年の田園都市線は、丘陵。1969年の東西線は、川向こうの低地。新しい線路ほど、台地の外側へ進んでいたのです。",
+   "highlight_tokens": [
+    "1889年",
+    "1933年",
+    "1966年",
+    "1969年",
+    "台地の外側"
+   ],
+   "visual_type": "map_vector_compare",
+   "visual_spec": {
+    "headline": "開業順に重ねると",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 35.65,
+     "lon": 139.65,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "map_overlay": {
+     "banner_text": "新しい線路ほど台地の外へ",
+     "highlight_regions": [
+      {
+       "name": "東京都",
+       "admin_level": "prefecture",
+       "style": "coral_contour",
+       "show_label": false
+      }
+     ]
+    },
+    "routes": [
+     {
+      "label": "1889 中央線（台地）",
+      "kind": "vector_arrow",
+      "mode_label": "台地",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 35.6896,
+        "lon": 139.7006
+       },
+       {
+        "lat": 35.7031,
+        "lon": 139.5797
+       },
+       {
+        "lat": 35.698,
+        "lon": 139.4137
+       }
+      ]
+     },
+     {
+      "label": "1933 井の頭線（谷）",
+      "kind": "vector_arrow",
+      "mode_label": "谷",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 35.658,
+        "lon": 139.7016
+       },
+       {
+        "lat": 35.6683,
+        "lon": 139.6505
+       },
+       {
+        "lat": 35.7031,
+        "lon": 139.5797
+       }
+      ]
+     },
+     {
+      "label": "1966 田園都市線（丘陵）",
+      "kind": "vector_arrow",
+      "mode_label": "丘陵",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 35.6116,
+        "lon": 139.6268
+       },
+       {
+        "lat": 35.5779,
+        "lon": 139.5585
+       },
+       {
+        "lat": 35.5076,
+        "lon": 139.4445
+       }
+      ]
+     },
+     {
+      "label": "1969 東西線（低地）",
+      "kind": "vector_arrow",
+      "mode_label": "低地",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 35.6862,
+        "lon": 139.766
+       },
+       {
+        "lat": 35.6646,
+        "lon": 139.8592
+       },
+       {
+        "lat": 35.7074,
+        "lon": 139.959
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "立川",
+      "lat": 35.698,
+      "lon": 139.4137,
+      "kind": "station"
+     },
+     {
+      "name": "西葛西",
+      "lat": 35.6646,
+      "lon": 139.8592,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土数値情報 鉄道データ／国土地理院 標高タイル",
+    "source_ids": [
+     3,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報 鉄道データ（N02）・駅別乗降客数データ（S12）",
+      "publisher_or_institution": "国土交通省 国土政策局",
+      "year": "2022",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-v3_1.html"
+     },
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "荒川の向こう側、海抜ゼロメートル地帯",
+   "subtitle_lines": [
+    "ここで、4本の路線を一枚の地図に重ねてみます。",
+    "開業の順に並べると——。",
+    "1889年の中央線は、台地の尾根。",
+    "1933年の井の頭線は、谷筋。",
+    "1966年の田園都市線は、丘陵。",
+    "1969年の東西線は、川向こうの低地。",
+    "新しい線路ほど、台地の外側へ進んでいたのです。"
+   ]
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 4,
+   "chapter_title": "東西線：川より低い土地を走る地下鉄",
+   "story_beat": "counter_argument",
+   "narration": "ここで、第1章の別解に戻ります。家賃は都心からの距離だけで決まる、という説明でした。冒頭の立川と西葛西は、この地図の両端にあたります。時間はどちらも30分以内。でも、地面の高さも、水害の想定もまるで違います。距離という物差し1本では、この2つの駅を並べきれないのです。",
+   "highlight_tokens": [
+    "別解",
+    "立川",
+    "西葛西",
+    "物差し1本"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "立川と西葛西",
+    "media_kind": "photo",
+    "image_query": "立川駅 北口 街並み",
+    "image_caption": "立川（武蔵野台地）",
+    "secondary_image_query": "西葛西 荒川 堤防 街並み",
+    "secondary_image_caption": "西葛西（荒川の東の低地）",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.69,
+     "lon": 139.64,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "国土地理院 標高タイル／江東5区大規模水害ハザードマップ",
+    "source_ids": [
+     2,
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "江東5区大規模水害ハザードマップ／水害ハザードマップ",
+      "publisher_or_institution": "江東5区広域避難推進協議会／江戸川区",
+      "year": "2018",
+      "category": "primary_document",
+      "url": "https://www.city.edogawa.tokyo.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "荒川の向こう側、海抜ゼロメートル地帯",
+   "subtitle_lines": [
+    "ここで、第1章の別解に戻ります。",
+    "家賃は都心からの距離だけで決まる、という説明でした。",
+    "冒頭の立川と西葛西は、この地図の両端にあたります。",
+    "時間はどちらも30分以内。",
+    "でも、地面の高さも、水害の想定もまるで違います。",
+    "距離という物差し1本では、",
+    "この2つの駅を並べきれないのです。"
+   ]
+  },
+  {
+   "scene_id": "s31",
+   "chapter_no": 5,
+   "chapter_title": "つくばエクスプレス：線路が先、街が後",
+   "chapter_subtitle": "2005年開業、地面ごとつくった新線",
+   "item_index": 5,
+   "item_total": 5,
+   "item_label": "第5選 / つくばエクスプレス",
+   "story_beat": "scale_compare",
+   "narration": "第5の路線は、つくばエクスプレスです。2005年8月24日、秋葉原とつくばの間、58.3kmが開業しました。東京から横浜までのJRの距離の、およそ2倍です。この距離を、快速は最速45分で結びます。5つの中で、ただ1本だけ平成に生まれた線路です。",
+   "highlight_tokens": [
+    "2005年8月24日",
+    "58.3km",
+    "およそ2倍",
+    "45分"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "58.3kmを45分",
+    "callout_value": "58.3km",
+    "callout_label": "東京〜横浜の約2倍",
+    "map_style": "std",
+    "map_view": {
+     "lat": 35.89,
+     "lon": 139.95,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "つくばエクスプレス",
+      "kind": "rail",
+      "mode_label": "58.3km",
+      "snap_to_geo": true,
+      "osm_query_name": "つくばエクスプレス",
+      "waypoints": [
+       {
+        "lat": 35.6984,
+        "lon": 139.7731
+       },
+       {
+        "lat": 35.7493,
+        "lon": 139.8051
+       },
+       {
+        "lat": 35.7856,
+        "lon": 139.8222
+       },
+       {
+        "lat": 35.8079,
+        "lon": 139.8445
+       },
+       {
+        "lat": 35.8718,
+        "lon": 139.9251
+       },
+       {
+        "lat": 35.95,
+        "lon": 140.0437
+       },
+       {
+        "lat": 36.0826,
+        "lon": 140.1116
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "秋葉原",
+      "lat": 35.6984,
+      "lon": 139.7731,
+      "kind": "station"
+     },
+     {
+      "name": "六町",
+      "lat": 35.7856,
+      "lon": 139.8222,
+      "kind": "station"
+     },
+     {
+      "name": "流山おおたかの森",
+      "lat": 35.8718,
+      "lon": 139.9251,
+      "kind": "station"
+     },
+     {
+      "name": "つくば",
+      "lat": 36.0826,
+      "lon": 140.1116,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "首都圏新都市鉄道 路線情報",
+    "source_ids": [
+     10
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "つくばエクスプレス 沿革・路線情報",
+      "publisher_or_institution": "首都圏新都市鉄道",
+      "year": "現行",
+      "category": "other",
+      "url": "https://www.mir.co.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "第5の路線は、つくばエクスプレスです。",
+    "2005年8月24日、秋葉原とつくばの間、",
+    "58.3kmが開業しました。",
+    "東京から横浜までのJRの距離の、およそ2倍です。",
+    "この距離を、快速は最速45分で結びます。",
+    "5つの中で、ただ1本だけ平成に生まれた線路です。"
+   ]
+  },
+  {
+   "scene_id": "s32",
+   "chapter_no": 5,
+   "chapter_title": "つくばエクスプレス：線路が先、街が後",
+   "story_beat": "episode",
+   "narration": "この線路の裏には、二つの決定があります。1985年、運輸政策審議会の答申第7号が、常磐新線の整備を打ち出しました。そして1989年、一つの法律が成立します。大都市地域における宅地開発及び鉄道整備の一体的推進に関する特別措置法。略して、宅鉄法です。",
+   "highlight_tokens": [
+    "1985年",
+    "答申第7号",
+    "1989年",
+    "宅鉄法"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "1989年の宅鉄法",
+    "literature_card": {
+     "source_title": "大都市地域における宅地開発及び鉄道整備の一体的推進に関する特別措置法",
+     "author_or_institution": "e-Gov法令検索",
+     "publication_year": "1989",
+     "source_category": "official_record",
+     "excerpt_quote": "大都市地域における宅地開発及び鉄道整備の一体的推進に関する特別措置法",
+     "highlight_phrases": [
+      "宅地開発",
+      "鉄道整備",
+      "一体的推進"
+     ],
+     "key_points": [
+      "1985年 答申第7号で常磐新線",
+      "1989年に法律が成立"
+     ],
+     "commentary_focus": "線路と宅地を同時に整備",
+     "citation_text": "平成元年法律第61号（e-Gov法令検索）",
+     "source_url": "https://laws.e-gov.go.jp/",
+     "display_style": "paper_excerpt"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.85,
+     "lon": 139.92,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "e-Gov法令検索／首都圏新都市鉄道 沿革",
+    "source_refs": [
+     {
+      "title": "大都市地域における宅地開発及び鉄道整備の一体的推進に関する特別措置法",
+      "publisher_or_institution": "e-Gov法令検索（デジタル庁）",
+      "year": "1989",
+      "category": "primary_document",
+      "url": "https://laws.e-gov.go.jp/"
+     },
+     {
+      "title": "つくばエクスプレス 沿革・路線情報",
+      "publisher_or_institution": "首都圏新都市鉄道",
+      "year": "現行",
+      "category": "other",
+      "url": "https://www.mir.co.jp/"
+     }
+    ],
+    "source_ids": [
+     10
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "2005年開業、地面ごとつくった新線",
+   "subtitle_lines": [
+    "この線路の裏には、二つの決定があります。",
+    "1985年、運輸政策審議会の答申第7号が、",
+    "常磐新線の整備を打ち出しました。",
+    "そして1989年、一つの法律が成立します。",
+    "大都市地域における宅地開発及び鉄道整備の",
+    "一体的推進に関する特別措置法。",
+    "略して、宅鉄法です。"
+   ]
+  },
+  {
+   "scene_id": "s33",
+   "chapter_no": 5,
+   "chapter_title": "つくばエクスプレス：線路が先、街が後",
+   "story_beat": "evidence",
+   "narration": "仕組みは、こうです。沿線で土地区画整理を行い、区画の中で鉄道の用地をまとめて生み出します。同時に、駅の周りに新しい宅地をつくる。線路と街を、同じ図面の上で一緒に描く方式です。地形に合わせて線路を通すのではなく、線路に合わせて街を整えたのです。",
+   "highlight_tokens": [
+    "土地区画整理",
+    "鉄道の用地",
+    "同じ図面"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "線路と街を同時に",
+    "media_kind": "illustration",
+    "illustration_style": "mechanism_map",
+    "illustration_prompt": "Top-down planning diagram of scattered irregular farm plots being reorganized into a neat grid of residential blocks, with a continuous strip of land reserved through the middle for a new railway and a station plaza at the center, clean editorial infographic style, soft colors, no text, no numbers",
+    "diagram_callouts": [
+     {
+      "label": "区画整理",
+      "detail": "土地を並べ直す",
+      "highlight": false
+     },
+     {
+      "label": "鉄道用地",
+      "detail": "区画の中で生み出す",
+      "highlight": true
+     },
+     {
+      "label": "駅前の宅地",
+      "detail": "線路と同時に整備",
+      "highlight": false
+     }
+    ],
+    "image_query": "一体型土地区画整理事業 図解",
+    "image_caption": "宅鉄法の一体型区画整理イメージ",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.87,
+     "lon": 139.925,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "e-Gov法令検索 宅鉄法をもとに作図",
+    "source_ids": [
+     10
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "つくばエクスプレス 沿革・路線情報",
+      "publisher_or_institution": "首都圏新都市鉄道",
+      "year": "現行",
+      "category": "other",
+      "url": "https://www.mir.co.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "2005年開業、地面ごとつくった新線",
+   "subtitle_lines": [
+    "仕組みは、こうです。",
+    "沿線で土地区画整理を行い、",
+    "区画の中で鉄道の用地をまとめて生み出します。",
+    "同時に、駅の周りに新しい宅地をつくる。",
+    "線路と街を、同じ図面の上で一緒に描く方式です。",
+    "地形に合わせて線路を通すのではなく、",
+    "線路に合わせて街を整えたのです。"
+   ]
+  },
+  {
+   "scene_id": "s34",
+   "chapter_no": 5,
+   "chapter_title": "つくばエクスプレス：線路が先、街が後",
+   "story_beat": "evidence",
+   "narration": "流山おおたかの森駅の周りを、昔の空中写真と重ねます。かつては、林と畑が広がる下総台地の一角でした。今は駅を中心に、整った道路と街区が広がっています。足立区の六町駅の周りでも、区画整理によって、ほとんどゼロから街がつくられました。",
+   "highlight_tokens": [
+    "流山おおたかの森",
+    "下総台地",
+    "六町",
+    "区画整理"
+   ],
+   "visual_type": "map_historical_compare",
+   "visual_spec": {
+    "headline": "林と畑が駅前に",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "lat": 35.8718,
+     "lon": 139.9251,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "markers": [
+     {
+      "name": "流山おおたかの森駅",
+      "lat": 35.8718,
+      "lon": 139.9251,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 空中写真（旧版・現在）",
+    "source_ids": [
+     2,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "今昔マップ on the web（時系列地形図閲覧サイト）",
+      "publisher_or_institution": "埼玉大学 谷謙二研究室",
+      "year": "現行",
+      "category": "historical_map",
+      "url": "https://ktgis.net/kjmapw/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "2005年開業、地面ごとつくった新線",
+   "subtitle_lines": [
+    "流山おおたかの森駅の周りを、昔の空中写真と重ねます。",
+    "かつては、林と畑が広がる下総台地の一角でした。",
+    "今は駅を中心に、整った道路と街区が広がっています。",
+    "足立区の六町駅の周りでも、区画整理によって、",
+    "ほとんどゼロから街がつくられました。"
+   ]
+  },
+  {
+   "scene_id": "s35",
+   "chapter_no": 5,
+   "chapter_title": "つくばエクスプレス：線路が先、街が後",
+   "story_beat": "evidence",
+   "narration": "国勢調査で流山市の人口をたどると、開業した2005年は約15万3千人。2020年には、約20万人になりました。15年で、3割ほど増えたことになります。沿線では、線路と同じ時期に、区画整理で宅地がつくられました。地面の形より、区画整理の図面が、街の形を決めた路線です。",
+   "highlight_tokens": [
+    "2005年",
+    "約15万3千人",
+    "約20万人",
+    "3割"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "流山市の人口推移",
+    "chart_data": {
+     "chart_type": "line",
+     "title": "流山市の人口",
+     "unit": "人",
+     "subtitle": "国勢調査",
+     "x_axis_label": "調査年",
+     "y_axis_label": "人口（人）",
+     "footnote": "各年10月1日現在",
+     "items": [
+      {
+       "label": "2005",
+       "value": 152641,
+       "highlight": true,
+       "note": "TX開業"
+      },
+      {
+       "label": "2010",
+       "value": 163984,
+       "highlight": false
+      },
+      {
+       "label": "2015",
+       "value": 174373,
+       "highlight": false
+      },
+      {
+       "label": "2020",
+       "value": 199849,
+       "highlight": true
+      }
+     ],
+     "annotations": [
+      {
+       "label": "2005",
+       "text": "TX開業",
+       "color": "yellow"
+      }
+     ]
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.856,
+     "lon": 139.903,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局 国勢調査（2005〜2020年）",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列・市区町村別人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "2005年開業、地面ごとつくった新線",
+   "subtitle_lines": [
+    "国勢調査で流山市の人口をたどると、",
+    "開業した2005年は約15万3千人。",
+    "2020年には、約20万人になりました。",
+    "15年で、3割ほど増えたことになります。",
+    "沿線では、線路と同じ時期に、",
+    "区画整理で宅地がつくられました。",
+    "地面の形より、区画整理の図面が、",
+    "街の形を決めた路線です。"
+   ]
+  },
+  {
+   "scene_id": "s36",
+   "chapter_no": 5,
+   "chapter_title": "つくばエクスプレス：線路が先、街が後",
+   "story_beat": "payoff",
+   "narration": "冒頭近くで見た、玉川上水の43km。台地に人が住むには、まず水を引く必要がありました。水が引かれた台地の尾根に、最初の鉄道が乗りました。その外側へ、谷、丘陵、低地と線路が延び、最後の新線は、区画整理で地面ごと街をつくり直しました。5本の線路は、その順番を地図に残しています。",
+   "highlight_tokens": [
+    "玉川上水",
+    "台地の尾根",
+    "谷、丘陵、低地",
+    "新線"
+   ],
+   "visual_type": "map_night_lights",
+   "visual_spec": {
+    "headline": "5本が残した順番",
+    "map_style": "night_lights",
+    "map_view": {
+     "lat": 35.72,
+     "lon": 139.68,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "night_lights": {
+     "eyebrow": "東京圏の5路線",
+     "use_viirs_backdrop": true,
+     "dim_non_highlighted": true,
+     "highlight_prefectures": [
+      "東京都",
+      "神奈川県",
+      "埼玉県",
+      "千葉県"
+     ],
+     "featured_cities": [
+      {
+       "name": "立川",
+       "lat": 35.698,
+       "lon": 139.4137,
+       "note": "台地",
+       "reveal_order": 1
+      },
+      {
+       "name": "吉祥寺",
+       "lat": 35.7031,
+       "lon": 139.5797,
+       "note": "谷",
+       "reveal_order": 2
+      },
+      {
+       "name": "中央林間",
+       "lat": 35.5076,
+       "lon": 139.4445,
+       "note": "丘陵",
+       "reveal_order": 3
+      },
+      {
+       "name": "西葛西",
+       "lat": 35.6646,
+       "lon": 139.8592,
+       "note": "低地",
+       "reveal_order": 4,
+       "highlight": true
+      },
+      {
+       "name": "流山おおたかの森",
+       "lat": 35.8718,
+       "lon": 139.9251,
+       "note": "新線",
+       "reveal_order": 5
+      }
+     ],
+     "imagery_disclaimer": "人口・統計データに基づくイメージ表現"
+    },
+    "source_citation": "NASA Black Marble／総務省統計局 国勢調査",
+    "source_ids": [
+     1,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列・市区町村別人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/"
+     },
+     {
+      "title": "国土数値情報 鉄道データ（N02）・駅別乗降客数データ（S12）",
+      "publisher_or_institution": "国土交通省 国土政策局",
+      "year": "2022",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-v3_1.html"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "2005年開業、地面ごとつくった新線",
+   "subtitle_lines": [
+    "冒頭近くで見た、玉川上水の43km。",
+    "台地に人が住むには、まず水を引く必要がありました。",
+    "水が引かれた台地の尾根に、最初の鉄道が乗りました。",
+    "その外側へ、谷、丘陵、低地と線路が延び、",
+    "最後の新線は、",
+    "区画整理で地面ごと街をつくり直しました。",
+    "5本の線路は、その順番を地図に残しています。"
+   ]
+  },
+  {
+   "scene_id": "s37",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "chapter_subtitle": "あなたの駅の地面",
+   "story_beat": "viewer_question",
+   "narration": "あなたの最寄り駅は、台地の上ですか、谷ですか、それとも川より低い土地ですか。地理院地図を開くと、画面の中心の標高が表示されます。駅の位置に合わせて、自治体のハザードマップと見比べてみてください。結果を、ぜひコメントで教えてください。",
+   "highlight_tokens": [
+    "台地",
+    "谷",
+    "川より低い土地",
+    "地理院地図"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "あなたの駅の標高は",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 35.7,
+     "lon": 139.68,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "source_citation": "国土地理院 地理院地図／色別標高図",
+    "source_ids": [
+     2,
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "江東5区大規模水害ハザードマップ／水害ハザードマップ",
+      "publisher_or_institution": "江東5区広域避難推進協議会／江戸川区",
+      "year": "2018",
+      "category": "primary_document",
+      "url": "https://www.city.edogawa.tokyo.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "あなたの最寄り駅は、台地の上ですか、",
+    "谷ですか、それとも川より低い土地ですか。",
+    "地理院地図を開くと、画面の中心の標高が表示されます。",
+    "駅の位置に合わせて、",
+    "自治体のハザードマップと見比べてみてください。",
+    "結果を、ぜひコメントで教えてください。"
+   ]
+  },
+  {
+   "scene_id": "s38",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "story_beat": "conclusion",
+   "narration": "都心まで同じ30分でも、駅が立つ地面は同じではありません。時間と家賃という2つの物差しに、標高と開業年を重ねると、台地、谷、丘陵、低地、そして新線という順番が浮かび上がります。駅前の坂道、堤防の高さ、整いすぎた区画。地図と歴史を重ねてみると、毎日の通勤路もまた違って見えてくるかもしれません。",
+   "highlight_tokens": [
+    "同じ30分",
+    "標高と開業年",
+    "坂道",
+    "堤防の高さ"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "30分圏の5つの地面",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 35.7,
+     "lon": 139.65,
+     "zoom": 9,
+     "pitch": 48,
+     "bearing_start": 20,
+     "bearing_end": -20,
+     "camera_motion": "zoom_out"
+    },
+    "source_citation": "国土地理院 標高タイル／国土数値情報 鉄道データ",
+    "source_ids": [
+     2,
+     3,
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／標高タイル（DEM）／色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国土数値情報 鉄道データ（N02）・駅別乗降客数データ（S12）",
+      "publisher_or_institution": "国土交通省 国土政策局",
+      "year": "2022",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-v3_1.html"
+     },
+     {
+      "title": "住宅・土地統計調査（市区町村別 民営借家の家賃）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2023",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200522"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "あなたの駅の地面",
+   "subtitle_lines": [
+    "都心まで同じ30分でも、",
+    "駅が立つ地面は同じではありません。",
+    "時間と家賃という2つの物差しに、",
+    "標高と開業年を重ねると、台地、谷、丘陵、",
+    "低地、そして新線という順番が浮かび上がります。",
+    "駅前の坂道、堤防の高さ、整いすぎた区画。",
+    "地図と歴史を重ねてみると、",
+    "毎日の通勤路もまた違って見えてくるかもしれません。"
+   ]
+  }
+ ]
+}

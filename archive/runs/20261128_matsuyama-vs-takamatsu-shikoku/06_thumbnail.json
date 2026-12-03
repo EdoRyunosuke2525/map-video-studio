@@ -1,0 +1,44 @@
+{
+ "badge_text": "人口逆転",
+ "bottom_impact": "9.4万人も多い謎",
+ "color_scheme": "yellow_red",
+ "emphasis_word": "9.4万人",
+ "illustration_elements": {
+  "compare_items": [
+   {
+    "highlight": true,
+    "icon": "skyscraper",
+    "label": "松山市",
+    "lat": 33.8392,
+    "lon": 132.7657,
+    "position": "left",
+    "scale": "large",
+    "tag_text": "51万人"
+   },
+   {
+    "highlight": false,
+    "icon": "port",
+    "label": "高松市",
+    "lat": 34.3428,
+    "lon": 134.0466,
+    "position": "right",
+    "scale": "medium",
+    "tag_text": "42万人・玄関口"
+   }
+  ],
+  "highlight_region_name": "松山市・高松市",
+  "motif": "compare_buildings",
+  "neighbor_labels": [
+   "瀬戸内海",
+   "岡山県",
+   "四国山地"
+  ],
+  "pointer_arrow": false
+ },
+ "map_callout": "松山vs高松",
+ "question_mark_accent": true,
+ "selected_scene_id": "s04",
+ "text_layout": "outlined",
+ "top_hook": "なぜ高松より松山が",
+ "visual_style": "illustrated_compare"
+}

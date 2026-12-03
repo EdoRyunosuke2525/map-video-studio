@@ -1,0 +1,3413 @@
+{
+ "video_title": "なぜ川を渡らずに県境を越える？ 古地図と川筋で解く渡良瀬川・邑楽郡の境界ミステリー",
+ "theme_slug": "watarase-river-border-mystery",
+ "target_place": "群馬県邑楽郡（板倉町・明和町・千代田町・大泉町・邑楽町）と渡良瀬遊水地周辺",
+ "format_type": "boundary_mystery",
+ "featured_places": [
+  "群馬県邑楽郡板倉町",
+  "群馬県邑楽郡明和町（川俣）",
+  "群馬県邑楽郡千代田町",
+  "群馬県館林市",
+  "栃木県足利市",
+  "渡良瀬遊水地（栃木市・小山市・野木町・古河市・板倉町・加須市）",
+  "埼玉県羽生市（川俣）"
+ ],
+ "reading_overrides": [
+  {
+   "surface": "邑楽郡",
+   "reading": "おうらぐん",
+   "kind": "place"
+  },
+  {
+   "surface": "邑楽町",
+   "reading": "おうらまち",
+   "kind": "place"
+  },
+  {
+   "surface": "邑楽",
+   "reading": "おうら",
+   "kind": "place"
+  },
+  {
+   "surface": "渡良瀬遊水地",
+   "reading": "わたらせゆうすいち",
+   "kind": "facility"
+  },
+  {
+   "surface": "渡良瀬川",
+   "reading": "わたらせがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "渡良瀬",
+   "reading": "わたらせ",
+   "kind": "place"
+  },
+  {
+   "surface": "遊水地",
+   "reading": "ゆうすいち",
+   "kind": "term"
+  },
+  {
+   "surface": "板倉町",
+   "reading": "いたくらまち",
+   "kind": "place"
+  },
+  {
+   "surface": "明和町",
+   "reading": "めいわまち",
+   "kind": "place"
+  },
+  {
+   "surface": "館林",
+   "reading": "たてばやし",
+   "kind": "place"
+  },
+  {
+   "surface": "足利",
+   "reading": "あしかが",
+   "kind": "place"
+  },
+  {
+   "surface": "川俣",
+   "reading": "かわまた",
+   "kind": "place"
+  },
+  {
+   "surface": "会の川",
+   "reading": "あいのかわ",
+   "kind": "place"
+  },
+  {
+   "surface": "伊奈忠次",
+   "reading": "いなただつぐ",
+   "kind": "person"
+  },
+  {
+   "surface": "関東代官頭",
+   "reading": "かんとうだいかんがしら",
+   "kind": "term"
+  },
+  {
+   "surface": "新川通",
+   "reading": "しんかわどおり",
+   "kind": "place"
+  },
+  {
+   "surface": "赤堀川",
+   "reading": "あかほりがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "常陸川",
+   "reading": "ひたちがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "利根川東遷",
+   "reading": "とねがわとうせん",
+   "kind": "term"
+  },
+  {
+   "surface": "谷中村",
+   "reading": "やなかむら",
+   "kind": "place"
+  },
+  {
+   "surface": "田中正造",
+   "reading": "たなかしょうぞう",
+   "kind": "person"
+  },
+  {
+   "surface": "足尾銅山",
+   "reading": "あしおどうざん",
+   "kind": "facility"
+  },
+  {
+   "surface": "直訴",
+   "reading": "じきそ",
+   "kind": "term"
+  },
+  {
+   "surface": "藤岡町",
+   "reading": "ふじおかまち",
+   "kind": "place"
+  },
+  {
+   "surface": "迅速測図",
+   "reading": "じんそくそくず",
+   "kind": "document"
+  },
+  {
+   "surface": "古河市",
+   "reading": "こがし",
+   "kind": "place"
+  },
+  {
+   "surface": "加須市",
+   "reading": "かぞし",
+   "kind": "place"
+  },
+  {
+   "surface": "北川辺",
+   "reading": "きたかわべ",
+   "kind": "place"
+  },
+  {
+   "surface": "羽生市",
+   "reading": "はにゅうし",
+   "kind": "place"
+  },
+  {
+   "surface": "小山市",
+   "reading": "おやまし",
+   "kind": "place"
+  },
+  {
+   "surface": "野木町",
+   "reading": "のぎまち",
+   "kind": "place"
+  },
+  {
+   "surface": "上野国",
+   "reading": "こうずけのくに",
+   "kind": "place"
+  },
+  {
+   "surface": "熊谷県",
+   "reading": "くまがやけん",
+   "kind": "place"
+  },
+  {
+   "surface": "入間県",
+   "reading": "いるまけん",
+   "kind": "place"
+  },
+  {
+   "surface": "文禄3年",
+   "reading": "ぶんろくさんねん",
+   "kind": "term"
+  },
+  {
+   "surface": "銚子",
+   "reading": "ちょうし",
+   "kind": "place"
+  },
+  {
+   "surface": "農研機構",
+   "reading": "のうけんきこう",
+   "kind": "facility"
+  }
+ ],
+ "map_center": {
+  "lat": 36.22,
+  "lon": 139.58,
+  "zoom": 10
+ },
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "show_chapter_card": false,
+   "chapter_subtitle": "川のない場所に集まる4県の線",
+   "story_beat": "cold_open",
+   "narration": "栃木、群馬、埼玉、茨城。4つの県の境が集まるのは、大きな川の真ん中ではありません。面積およそ33平方キロ、人の手で造られた湿地、渡良瀬遊水地とその周りです。県境は川で決まるはずなのに、なぜ川のない場所に、4つの県の線が集まるのでしょうか。",
+   "subtitle_lines": [
+    "栃木、群馬、埼玉、茨城。",
+    "4つの県の境が集まるのは、",
+    "大きな川の真ん中ではありません。",
+    "面積およそ33平方キロ、",
+    "人の手で造られた湿地、",
+    "渡良瀬遊水地とその周りです。",
+    "県境は川で決まるはずなのに、",
+    "なぜ川のない場所に、",
+    "4つの県の線が集まるのでしょうか。"
+   ],
+   "highlight_tokens": [
+    "4つの県",
+    "33平方キロ",
+    "渡良瀬遊水地"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "川のない湿地に4県の線",
+    "callout_value": "約33km²",
+    "callout_label": "渡良瀬遊水地",
+    "highlight_region_name": "渡良瀬遊水地",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 36.225,
+     "lon": 139.665,
+     "zoom": 11,
+     "pitch": 55,
+     "bearing_start": -25,
+     "bearing_end": 15,
+     "camera_motion": "fly_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "地理院地図／国土交通省 利根川上流河川事務所",
+    "source_refs": [
+     {
+      "title": "地理院地図",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "渡良瀬遊水地",
+      "publisher_or_institution": "国土交通省 関東地方整備局 利根川上流河川事務所",
+      "year": "2026",
+      "category": "other",
+      "url": "https://www.ktr.mlit.go.jp/tonejo/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（空中写真・陰影起伏図）",
+    "markers": [
+     {
+      "name": "渡良瀬遊水地",
+      "lat": 36.227,
+      "lon": 139.674,
+      "kind": "city"
+     },
+     {
+      "name": "板倉町",
+      "lat": 36.2228,
+      "lon": 139.6103,
+      "kind": "city"
+     },
+     {
+      "name": "古河市",
+      "lat": 36.1784,
+      "lon": 139.7553,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "map_overlay": {
+     "show_coastline_highlight": false,
+     "highlight_regions": [
+      {
+       "name": "栃木県",
+       "admin_level": "prefecture",
+       "style": "coral_contour",
+       "label": "栃木",
+       "show_label": true
+      },
+      {
+       "name": "群馬県",
+       "admin_level": "prefecture",
+       "style": "amber_glow",
+       "label": "群馬",
+       "show_label": true
+      },
+      {
+       "name": "埼玉県",
+       "admin_level": "prefecture",
+       "style": "blue_contour",
+       "label": "埼玉",
+       "show_label": true
+      },
+      {
+       "name": "茨城県",
+       "admin_level": "prefecture",
+       "style": "purple_contour",
+       "label": "茨城",
+       "show_label": true
+      }
+     ]
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "show_chapter_card": false,
+   "chapter_subtitle": "川のない場所に集まる4県の線",
+   "story_beat": "misconception",
+   "narration": "県境といえば、川の真ん中を通るもの。そう考える方は多いと思います。北関東でも、群馬と栃木の境の一部は渡良瀬川に、群馬と埼玉の境の一部は利根川に沿っています。だとすれば、川が動けば、県境も一緒に動くはずです。でも、地図を拡大すると、それでは説明がつかない場所が出てくるんです。",
+   "subtitle_lines": [
+    "県境といえば、川の真ん中を通るもの。",
+    "そう考える方は多いと思います。",
+    "群馬と栃木の境の一部は渡良瀬川に、",
+    "群馬と埼玉の境の一部は利根川に、",
+    "沿っています。",
+    "だとすれば、川が動けば、",
+    "県境も一緒に動くはずです。",
+    "でも、地図を拡大すると、",
+    "説明がつかない場所が出てくるんです。"
+   ],
+   "highlight_tokens": [
+    "渡良瀬川",
+    "利根川",
+    "県境"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "県境＝川の真ん中？",
+    "callout_value": "2本の川",
+    "callout_label": "北と南の県境",
+    "highlight_region_name": "群馬県邑楽郡",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 36.235,
+     "lon": 139.56,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "地理院地図（行政界・河川）",
+    "source_refs": [
+     {
+      "title": "地理院地図",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）",
+    "markers": [
+     {
+      "name": "足利市",
+      "lat": 36.34,
+      "lon": 139.4497,
+      "kind": "city"
+     },
+     {
+      "name": "館林市",
+      "lat": 36.245,
+      "lon": 139.542,
+      "kind": "city"
+     },
+     {
+      "name": "羽生市",
+      "lat": 36.1726,
+      "lon": 139.5486,
+      "kind": "city"
+     }
+    ],
+    "routes": [
+     {
+      "label": "渡良瀬川",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "渡良瀬川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.338,
+        "lon": 139.44
+       },
+       {
+        "lat": 36.305,
+        "lon": 139.5
+       },
+       {
+        "lat": 36.28,
+        "lon": 139.56
+       },
+       {
+        "lat": 36.26,
+        "lon": 139.615
+       },
+       {
+        "lat": 36.235,
+        "lon": 139.68
+       },
+       {
+        "lat": 36.195,
+        "lon": 139.715
+       },
+       {
+        "lat": 36.155,
+        "lon": 139.73
+       }
+      ]
+     },
+     {
+      "label": "利根川",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "利根川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.205,
+        "lon": 139.4
+       },
+       {
+        "lat": 36.2,
+        "lon": 139.46
+       },
+       {
+        "lat": 36.203,
+        "lon": 139.52
+       },
+       {
+        "lat": 36.185,
+        "lon": 139.59
+       },
+       {
+        "lat": 36.165,
+        "lon": 139.65
+       },
+       {
+        "lat": 36.138,
+        "lon": 139.7
+       },
+       {
+        "lat": 36.115,
+        "lon": 139.75
+       }
+      ]
+     }
+    ],
+    "map_overlay": {
+     "show_coastline_highlight": false,
+     "highlight_regions": [
+      {
+       "name": "群馬県",
+       "admin_level": "prefecture",
+       "style": "dashed_outline",
+       "label": "群馬県",
+       "show_label": true
+      }
+     ]
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "show_chapter_card": false,
+   "chapter_subtitle": "川のない場所に集まる4県の線",
+   "story_beat": "clue",
+   "narration": "この動画では、3つの手がかりをたどります。なぜ4県の境は、川ではなく遊水地の中に集まるのか。江戸時代に動かされた利根川に、県境はどこまで付いてきたのか。そして、明治の地図に今の県境を重ねたとき、線は何をなぞっているのか。舞台は、2つの川に挟まれた群馬県の邑楽郡です。",
+   "subtitle_lines": [
+    "この動画では、3つの手がかりをたどります。",
+    "なぜ4県の境は、",
+    "川ではなく遊水地の中に集まるのか。",
+    "江戸時代に動かされた利根川に、",
+    "県境はどこまで付いてきたのか。",
+    "明治の地図に今の県境を重ねたとき、",
+    "線は何をなぞっているのか。",
+    "舞台は、2つの川に挟まれた",
+    "群馬県の邑楽郡です。"
+   ],
+   "highlight_tokens": [
+    "3つの手がかり",
+    "利根川",
+    "明治の地図",
+    "邑楽郡"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "3つの手がかり",
+    "callout_value": "5町",
+    "callout_label": "群馬県邑楽郡",
+    "highlight_region_name": "群馬県邑楽郡",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 36.235,
+     "lon": 139.52,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "地理院地図（色別標高図）",
+    "source_refs": [
+     {
+      "title": "地理院地図 色別標高図",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）",
+    "markers": [
+     {
+      "name": "板倉町",
+      "lat": 36.2228,
+      "lon": 139.6103,
+      "kind": "city"
+     },
+     {
+      "name": "明和町",
+      "lat": 36.2117,
+      "lon": 139.5339,
+      "kind": "city"
+     },
+     {
+      "name": "千代田町",
+      "lat": 36.217,
+      "lon": 139.443,
+      "kind": "city"
+     },
+     {
+      "name": "大泉町",
+      "lat": 36.2477,
+      "lon": 139.4049,
+      "kind": "city"
+     },
+     {
+      "name": "邑楽町",
+      "lat": 36.2526,
+      "lon": 139.4627,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "map_overlay": {
+     "show_coastline_highlight": false,
+     "highlight_regions": [
+      {
+       "name": "群馬県板倉町",
+       "admin_level": "municipality",
+       "prefecture": "群馬県",
+       "style": "coral_contour",
+       "show_label": true
+      },
+      {
+       "name": "群馬県明和町",
+       "admin_level": "municipality",
+       "prefecture": "群馬県",
+       "style": "coral_contour",
+       "show_label": true
+      },
+      {
+       "name": "群馬県千代田町",
+       "admin_level": "municipality",
+       "prefecture": "群馬県",
+       "style": "coral_contour",
+       "show_label": true
+      },
+      {
+       "name": "群馬県大泉町",
+       "admin_level": "municipality",
+       "prefecture": "群馬県",
+       "style": "coral_contour",
+       "show_label": true
+      },
+      {
+       "name": "群馬県邑楽町",
+       "admin_level": "municipality",
+       "prefecture": "群馬県",
+       "style": "coral_contour",
+       "show_label": true
+      }
+     ]
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "chapter_title": "「川が県境」は本当か",
+   "show_chapter_card": true,
+   "chapter_subtitle": "渡良瀬川と利根川に挟まれた邑楽郡",
+   "story_beat": "yardstick",
+   "narration": "物差しを先に決めておきます。今の行政界と、今の川の中心線、そして1880年代の地図の川筋を、同じ縮尺で重ねます。県境が今の川の中心線から200メートル以上離れている区間を、いまの川からずれた境、と数えます。200メートルは、この動画独自の基準で、地理院地図で測れる長さです。",
+   "subtitle_lines": [
+    "物差しを先に決めておきます。",
+    "今の行政界と、今の川の中心線、",
+    "1880年代の地図の川筋を、",
+    "同じ縮尺で重ねます。",
+    "県境が川の中心線から",
+    "200メートル以上離れる区間を、",
+    "いまの川からずれた境、と数えます。",
+    "200メートルは、この動画独自の基準で、",
+    "地理院地図で測れる長さです。"
+   ],
+   "highlight_tokens": [
+    "物差し",
+    "200メートル",
+    "1880年代"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "物差しは「200m」",
+    "callout_value": "200m以上",
+    "callout_label": "川からずれた境",
+    "highlight_region_name": "群馬県邑楽郡",
+    "map_style": "std",
+    "map_view": {
+     "lat": 36.215,
+     "lon": 139.6,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "地理院地図／国土数値情報 行政区域データ（N03）",
+    "source_refs": [
+     {
+      "title": "地理院地図",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国土数値情報 行政区域データ（N03）",
+      "publisher_or_institution": "国土交通省",
+      "year": "2025",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）／行政界: 国土数値情報",
+    "markers": [
+     {
+      "name": "板倉町",
+      "lat": 36.2228,
+      "lon": 139.6103,
+      "kind": "city"
+     },
+     {
+      "name": "加須市北川辺",
+      "lat": 36.196,
+      "lon": 139.656,
+      "kind": "city"
+     }
+    ],
+    "routes": [
+     {
+      "label": "県境（概略）",
+      "kind": "border",
+      "mode_label": "県境",
+      "waypoints": [
+       {
+        "lat": 36.245,
+        "lon": 139.6
+       },
+       {
+        "lat": 36.222,
+        "lon": 139.632
+       },
+       {
+        "lat": 36.205,
+        "lon": 139.665
+       },
+       {
+        "lat": 36.19,
+        "lon": 139.7
+       }
+      ]
+     },
+     {
+      "label": "利根川",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "利根川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.185,
+        "lon": 139.59
+       },
+       {
+        "lat": 36.165,
+        "lon": 139.65
+       },
+       {
+        "lat": 36.138,
+        "lon": 139.7
+       }
+      ]
+     }
+    ],
+    "map_overlay": {
+     "show_coastline_highlight": false,
+     "info_cards": [
+      {
+       "title": "本動画の物差し",
+       "stat_value": "200m",
+       "subtext": "県境と川の中心線の距離",
+       "accent_color": "yellow",
+       "side": "right"
+      }
+     ]
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "chapter_title": "「川が県境」は本当か",
+   "show_chapter_card": false,
+   "chapter_subtitle": "渡良瀬川と利根川に挟まれた邑楽郡",
+   "story_beat": "evidence",
+   "narration": "邑楽郡を、北の渡良瀬川から南の利根川まで、南北に切ってみます。標高はおおむね15メートルから30メートルほどで、目立った起伏はありません。山や台地が流れを押さえる土地ではない、ということです。平らな低地では、川は洪水のたびに流れを変えやすくなります。境の目印としては、実は不安定な存在なんです。",
+   "subtitle_lines": [
+    "邑楽郡を、北の渡良瀬川から",
+    "南の利根川まで、南北に切ってみます。",
+    "標高はおおむね15〜30メートル、",
+    "目立った起伏はありません。",
+    "山や台地が流れを押さえる",
+    "土地ではない、ということです。",
+    "平らな低地の川は、",
+    "洪水のたびに流れを変えやすい。",
+    "境の目印としては、不安定なんです。"
+   ],
+   "highlight_tokens": [
+    "15〜30メートル",
+    "低地",
+    "洪水"
+   ],
+   "visual_type": "terrain_profile",
+   "visual_spec": {
+    "headline": "起伏のない低地",
+    "callout_value": "約15〜30m",
+    "callout_label": "南北断面の標高",
+    "highlight_region_name": "群馬県邑楽郡",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 36.248,
+     "lon": 139.5,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 標高タイル（DEM）による断面",
+    "source_refs": [
+     {
+      "title": "地理院タイル 標高タイル",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "地図・標高: 国土地理院 地理院タイル（色別標高図・DEM）",
+    "markers": [
+     {
+      "name": "渡良瀬川側",
+      "lat": 36.3,
+      "lon": 139.5,
+      "kind": "city"
+     },
+     {
+      "name": "利根川側",
+      "lat": 36.195,
+      "lon": 139.5,
+      "kind": "city"
+     }
+    ],
+    "routes": [
+     {
+      "label": "南北断面線",
+      "kind": "road",
+      "mode_label": "断面測線",
+      "waypoints": [
+       {
+        "lat": 36.3,
+        "lon": 139.5
+       },
+       {
+        "lat": 36.195,
+        "lon": 139.5
+       }
+      ]
+     }
+    ],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "chapter_title": "「川が県境」は本当か",
+   "show_chapter_card": false,
+   "chapter_subtitle": "渡良瀬川と利根川に挟まれた邑楽郡",
+   "story_beat": "scale_compare",
+   "narration": "北の渡良瀬川は、国土交通省の公表値で、幹川流路延長がおよそ107.6キロ。東京駅から横浜駅までの営業キロ、約29キロの3.7倍ほどです。流域面積は約2,621平方キロに及びます。これほど広い範囲の水を集める川が、平らな低地を流れてきた。境の目印になる川が、いつも同じ場所にあったとは限りません。",
+   "subtitle_lines": [
+    "北の渡良瀬川は、幹川流路延長",
+    "およそ107.6キロ。",
+    "東京駅〜横浜駅の約29キロの、",
+    "3.7倍ほどです。",
+    "流域面積は約2,621平方キロ。",
+    "広い範囲の水を集める川が、",
+    "平らな低地を流れてきた。",
+    "境の目印になる川が、",
+    "いつも同じ場所だったとは限りません。"
+   ],
+   "highlight_tokens": [
+    "107.6キロ",
+    "3.7倍",
+    "2,621平方キロ"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "渡良瀬川は東京〜横浜の3.7倍",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "渡良瀬川",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 36.25,
+     "lon": 139.55,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土交通省 関東地方整備局 渡良瀬川河川事務所／JR東日本 営業キロ",
+    "source_refs": [
+     {
+      "title": "渡良瀬川の河川概要",
+      "publisher_or_institution": "国土交通省 関東地方整備局 渡良瀬川河川事務所",
+      "year": "2026",
+      "category": "other",
+      "url": "https://www.ktr.mlit.go.jp/watarase/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "川の長さを身近な距離で",
+     "subtitle": "渡良瀬川の幹川流路延長",
+     "unit": "km",
+     "x_axis_label": "距離（km）",
+     "footnote": "出典: 国土交通省 関東地方整備局／東京〜横浜はJR営業キロ",
+     "items": [
+      {
+       "label": "渡良瀬川",
+       "value": 107.6,
+       "highlight": true,
+       "note": "約3.7倍"
+      },
+      {
+       "label": "東京駅〜横浜駅",
+       "value": 28.8,
+       "highlight": false
+      }
+     ],
+     "annotations": [
+      {
+       "label": "流域面積",
+       "text": "約2,621km²",
+       "color": "cyan"
+      }
+     ]
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "chapter_title": "「川が県境」は本当か",
+   "show_chapter_card": false,
+   "chapter_subtitle": "渡良瀬川と利根川に挟まれた邑楽郡",
+   "story_beat": "episode",
+   "narration": "ここで一つ、小さな出来事を置いておきます。1954年、館林町は周りの村と合併して館林市になり、邑楽郡から外れました。郡の範囲は、このとき変わりました。ところが、群馬県の範囲は少しも動いていません。郡の線と県の線は、別の仕組みで動いている。この違いは、後で効いてきます。",
+   "subtitle_lines": [
+    "ここで一つ、小さな出来事を。",
+    "1954年、館林町は周りの村と合併し、",
+    "館林市になって邑楽郡から外れました。",
+    "郡の範囲は、このとき変わりました。",
+    "ところが、群馬県の範囲は",
+    "少しも動いていません。",
+    "郡の線と県の線は、",
+    "別の仕組みで動いている。",
+    "この違いは、後で効いてきます。"
+   ],
+   "highlight_tokens": [
+    "1954年",
+    "館林市",
+    "郡の線",
+    "県の線"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "1954年 館林市の誕生",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "群馬県館林市",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 36.245,
+     "lon": 139.542,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Tatebayashi city hall Gunma",
+    "image_caption": "館林市役所（群馬県館林市）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "総務省 全国地方公共団体コード／館林市 市のあゆみ",
+    "source_refs": [
+     {
+      "title": "全国地方公共団体コード",
+      "publisher_or_institution": "総務省",
+      "year": "2026",
+      "category": "statistics",
+      "url": "https://www.soumu.go.jp/denshijiti/code.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "chapter_title": "「川が県境」は本当か",
+   "show_chapter_card": false,
+   "chapter_subtitle": "渡良瀬川と利根川に挟まれた邑楽郡",
+   "story_beat": "twist",
+   "narration": "では、川と県境は本当に重なっているのでしょうか。地理院地図で拡大すると、境の線が川の流れから離れ、田畑や水路の間を通る区間が見えてきます。川を渡らずに、県境をまたいでしまう場所があるんです。川が境だとしても、その川は、いつから今の場所を流れているのでしょうか。",
+   "subtitle_lines": [
+    "では、川と県境は",
+    "本当に重なっているのでしょうか。",
+    "地理院地図で拡大すると、",
+    "境の線が川から離れ、",
+    "田畑や水路の間を通る区間が見えます。",
+    "川を渡らずに、",
+    "県境をまたいでしまう場所があるんです。",
+    "その川は、いつから",
+    "今の場所を流れているのでしょうか。"
+   ],
+   "highlight_tokens": [
+    "川を渡らずに",
+    "県境",
+    "いつから"
+   ],
+   "visual_type": "map_vector_compare",
+   "visual_spec": {
+    "headline": "川から離れる県境",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "群馬県板倉町",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 36.21,
+     "lon": 139.635,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "地理院地図／国土数値情報 行政区域データ（N03）",
+    "source_refs": [
+     {
+      "title": "国土数値情報 行政区域データ（N03）",
+      "publisher_or_institution": "国土交通省",
+      "year": "2025",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     },
+     {
+      "title": "地理院地図",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（空中写真）／行政界: 国土数値情報",
+    "markers": [
+     {
+      "name": "板倉町",
+      "lat": 36.2228,
+      "lon": 139.6103,
+      "kind": "city"
+     },
+     {
+      "name": "加須市北川辺",
+      "lat": 36.196,
+      "lon": 139.656,
+      "kind": "city"
+     }
+    ],
+    "routes": [
+     {
+      "label": "川を渡らずに県境へ",
+      "kind": "vector_arrow",
+      "mode_label": "陸続き",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 36.2228,
+        "lon": 139.6103
+       },
+       {
+        "lat": 36.196,
+        "lon": 139.656
+       }
+      ]
+     },
+     {
+      "label": "利根川",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "利根川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.185,
+        "lon": 139.59
+       },
+       {
+        "lat": 36.165,
+        "lon": 139.65
+       },
+       {
+        "lat": 36.138,
+        "lon": 139.7
+       }
+      ]
+     }
+    ],
+    "map_overlay": {
+     "banner_text": "川を渡らずに越える県境",
+     "show_coastline_highlight": false,
+     "highlight_regions": [
+      {
+       "name": "群馬県板倉町",
+       "admin_level": "municipality",
+       "prefecture": "群馬県",
+       "style": "coral_contour",
+       "show_label": true
+      },
+      {
+       "name": "埼玉県加須市",
+       "admin_level": "municipality",
+       "prefecture": "埼玉県",
+       "style": "blue_contour",
+       "show_label": true
+      }
+     ]
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "chapter_title": "川は動いた",
+   "show_chapter_card": true,
+   "chapter_subtitle": "利根川東遷と川筋の組み替え",
+   "story_beat": "evidence",
+   "narration": "答えの一つは、江戸時代にあります。かつて利根川は、今よりずっと南へ向かい、江戸の方へ注いでいたとされます。その流れを東へ、銚子の方へ向け直したのが、利根川東遷と呼ばれる一連の工事です。昔の流れと今の流れを並べると、川そのものが人の手で組み替えられたことが見えてきます。",
+   "subtitle_lines": [
+    "答えの一つは、江戸時代にあります。",
+    "かつて利根川は、ずっと南へ向かい、",
+    "江戸の方へ注いでいたとされます。",
+    "その流れを東へ、銚子の方へ。",
+    "利根川東遷と呼ばれる工事です。",
+    "昔と今の流れを並べると、",
+    "川そのものが人の手で",
+    "組み替えられたと見えてきます。"
+   ],
+   "highlight_tokens": [
+    "江戸時代",
+    "利根川東遷",
+    "銚子"
+   ],
+   "visual_type": "map_hydrology",
+   "visual_spec": {
+    "headline": "利根川は東へ向け直された",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "利根川中流域",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "lat": 36.16,
+     "lon": 139.62,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土交通省 利根川上流河川事務所「利根川の歴史」",
+    "source_refs": [
+     {
+      "title": "利根川の歴史（利根川東遷）",
+      "publisher_or_institution": "国土交通省 関東地方整備局 利根川上流河川事務所",
+      "year": "2026",
+      "category": "other",
+      "url": "https://www.ktr.mlit.go.jp/tonejo/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）／流路は概略",
+    "markers": [
+     {
+      "name": "川俣",
+      "lat": 36.205,
+      "lon": 139.518,
+      "kind": "city"
+     },
+     {
+      "name": "栗橋",
+      "lat": 36.134,
+      "lon": 139.706,
+      "kind": "city"
+     },
+     {
+      "name": "関宿",
+      "lat": 36.089,
+      "lon": 139.784,
+      "kind": "city"
+     }
+    ],
+    "routes": [
+     {
+      "label": "利根川（現在）",
+      "kind": "river",
+      "mode_label": "現在の流れ",
+      "osm_query_name": "利根川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.205,
+        "lon": 139.4
+       },
+       {
+        "lat": 36.203,
+        "lon": 139.52
+       },
+       {
+        "lat": 36.185,
+        "lon": 139.59
+       },
+       {
+        "lat": 36.165,
+        "lon": 139.65
+       },
+       {
+        "lat": 36.138,
+        "lon": 139.7
+       },
+       {
+        "lat": 36.115,
+        "lon": 139.75
+       },
+       {
+        "lat": 36.089,
+        "lon": 139.784
+       }
+      ]
+     },
+     {
+      "label": "会の川（旧流路）",
+      "kind": "tributary",
+      "mode_label": "南へ向かった流れ",
+      "osm_query_name": "会の川",
+      "waypoints": [
+       {
+        "lat": 36.205,
+        "lon": 139.518
+       },
+       {
+        "lat": 36.18,
+        "lon": 139.55
+       },
+       {
+        "lat": 36.15,
+        "lon": 139.58
+       },
+       {
+        "lat": 36.115,
+        "lon": 139.61
+       }
+      ]
+     },
+     {
+      "label": "新川通・赤堀川",
+      "kind": "diversion",
+      "mode_label": "開削された水路",
+      "highlight_band": true,
+      "waypoints": [
+       {
+        "lat": 36.165,
+        "lon": 139.65
+       },
+       {
+        "lat": 36.138,
+        "lon": 139.7
+       },
+       {
+        "lat": 36.115,
+        "lon": 139.76
+       }
+      ]
+     }
+    ],
+    "map_overlay": {
+     "eyebrow": "利根川東遷",
+     "show_coastline_highlight": false,
+     "info_cards": [
+      {
+       "title": "東遷事業",
+       "stat_value": "約60年",
+       "subtext": "1594〜1654年",
+       "accent_color": "orange",
+       "side": "right"
+      }
+     ]
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "chapter_title": "川は動いた",
+   "show_chapter_card": false,
+   "chapter_subtitle": "利根川東遷と川筋の組み替え",
+   "story_beat": "episode",
+   "narration": "始まりは1594年、文禄3年とされています。今の明和町と羽生市にまたがる川俣のあたりで、利根川の分かれ流れだった会の川が締め切られました。関東代官頭の伊奈忠次が関わったと語られますが、誰がどう進めたのかは、資料によって扱いが分かれます。ここでは、そう伝えられている、という形で受け止めておきます。",
+   "subtitle_lines": [
+    "始まりは1594年、",
+    "文禄3年とされています。",
+    "明和町と羽生市にまたがる川俣で、",
+    "分かれ流れの会の川が",
+    "締め切られました。",
+    "伊奈忠次が関わったと語られますが、",
+    "誰がどう進めたかは、",
+    "資料によって扱いが分かれます。",
+    "ここでは、伝承として受け止めます。"
+   ],
+   "highlight_tokens": [
+    "1594年",
+    "川俣",
+    "会の川",
+    "伊奈忠次"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "1594年 川俣の締め切り",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "川俣（明和町・羽生市）",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 36.205,
+     "lon": 139.518,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "illustration",
+    "illustration_style": "historical_scene",
+    "illustration_prompt": "Early Edo period riverside scene on a flat Kanto plain: laborers in straw hats carrying earth in baskets to build an earthen embankment that closes off a branch river channel, the main river flowing away to the side, reeds and paddy fields, muted natural colors, documentary book illustration style, no text, no numbers, no letters",
+    "diagram_callouts": [
+     {
+      "label": "会の川",
+      "detail": "締め切られた流れ",
+      "highlight": true
+     },
+     {
+      "label": "利根川",
+      "detail": "東へ向きを変える",
+      "highlight": false
+     },
+     {
+      "label": "川俣",
+      "detail": "1594年とされる",
+      "highlight": false
+     }
+    ],
+    "image_query": "利根川東遷 会の川 締切 イメージ",
+    "image_caption": "会の川締め切りのイメージ（イラスト: AI生成）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土交通省 利根川上流河川事務所「利根川の歴史」",
+    "source_refs": [
+     {
+      "title": "利根川の歴史（利根川東遷）",
+      "publisher_or_institution": "国土交通省 関東地方整備局 利根川上流河川事務所",
+      "year": "2026",
+      "category": "other",
+      "url": "https://www.ktr.mlit.go.jp/tonejo/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "chapter_title": "川は動いた",
+   "show_chapter_card": false,
+   "chapter_subtitle": "利根川東遷と川筋の組み替え",
+   "story_beat": "scale_compare",
+   "narration": "その後、1621年に新川通と赤堀川の開削が始まります。そして1654年、赤堀川の通水によって、利根川が常陸川の方へ流れる形が整いました。最初の締め切りから、およそ60年。親子三代にわたるほどの時間です。完成から数えると、今からおよそ370年前。川筋は、それだけ昔に組み替えられていたのです。",
+   "subtitle_lines": [
+    "1621年、新川通と赤堀川の",
+    "開削が始まります。",
+    "1654年、赤堀川の通水で、",
+    "常陸川へ流れる形が整いました。",
+    "最初の締め切りから、およそ60年。",
+    "親子三代にわたるほどの時間です。",
+    "完成から数えると、",
+    "今からおよそ370年前。",
+    "川筋は、それだけ昔に組み替えられた。"
+   ],
+   "highlight_tokens": [
+    "1621年",
+    "1654年",
+    "60年",
+    "370年前"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "東遷の60年",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "利根川",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 36.16,
+     "lon": 139.62,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土交通省 利根川上流河川事務所「利根川の歴史」",
+    "source_refs": [
+     {
+      "title": "利根川の歴史（利根川東遷）",
+      "publisher_or_institution": "国土交通省 関東地方整備局 利根川上流河川事務所",
+      "year": "2026",
+      "category": "other",
+      "url": "https://www.ktr.mlit.go.jp/tonejo/"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [
+     {
+      "year": "1594",
+      "title": "会の川締め切り",
+      "detail": "川俣で締め切る",
+      "highlight": false
+     },
+     {
+      "year": "1621",
+      "title": "新川通・赤堀川",
+      "detail": "開削が始まる",
+      "highlight": false
+     },
+     {
+      "year": "1654",
+      "title": "赤堀川通水",
+      "detail": "東への流れが整う",
+      "highlight": true
+     },
+     {
+      "year": "2026",
+      "title": "現在",
+      "detail": "完成から約370年",
+      "highlight": false
+     }
+    ],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "chapter_title": "川は動いた",
+   "show_chapter_card": false,
+   "chapter_subtitle": "利根川東遷と川筋の組み替え",
+   "story_beat": "rehook",
+   "narration": "川筋は、人の手で動かされました。ならば県境も、それに合わせて引き直されたのでしょうか。ところが、4つの県の境が集まる場所には、川の跡だけでなく、ある村の跡が眠っています。洪水を受け止める遊水地を造るために、村ごと地図から消えた場所。栃木県の谷中村です。",
+   "subtitle_lines": [
+    "川筋は、人の手で動かされました。",
+    "ならば県境も、",
+    "合わせて引き直されたのでしょうか。",
+    "ところが、4県の境が集まる場所には、",
+    "ある村の跡が眠っています。",
+    "遊水地を造るために、",
+    "村ごと地図から消えた場所。",
+    "栃木県の谷中村です。"
+   ],
+   "highlight_tokens": [
+    "村の跡",
+    "谷中村"
+   ],
+   "visual_type": "map_aerial",
+   "visual_spec": {
+    "headline": "湿地に眠る村の跡",
+    "callout_value": "谷中村",
+    "callout_label": "地図から消えた村",
+    "highlight_region_name": "渡良瀬遊水地",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 36.235,
+     "lon": 139.665,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "地理院地図（全国最新写真）",
+    "source_refs": [
+     {
+      "title": "地理院地図 全国最新写真（シームレス）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）",
+    "markers": [
+     {
+      "name": "谷中村跡",
+      "lat": 36.242,
+      "lon": 139.664,
+      "kind": "city"
+     },
+     {
+      "name": "谷中湖",
+      "lat": 36.227,
+      "lon": 139.674,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 3,
+   "chapter_title": "遊水地に消えた村",
+   "show_chapter_card": true,
+   "chapter_subtitle": "谷中村と、4県が接する場所",
+   "story_beat": "scale_compare",
+   "narration": "渡良瀬遊水地の面積は、およそ33平方キロ。東京ドームの建築面積、約4.7ヘクタールで割ると、およそ700個分です。山手線の内側、約63平方キロと比べると、ほぼ半分にあたります。2012年には、ラムサール条約の登録湿地にもなりました。この広い湿地の中を、県の線が走っています。",
+   "subtitle_lines": [
+    "渡良瀬遊水地の面積は、",
+    "およそ33平方キロ。",
+    "東京ドームの建築面積で割ると、",
+    "およそ700個分です。",
+    "山手線の内側、約63平方キロの",
+    "ほぼ半分にあたります。",
+    "2012年には、ラムサール条約の",
+    "登録湿地にもなりました。",
+    "この湿地の中を、県の線が走ります。"
+   ],
+   "highlight_tokens": [
+    "33平方キロ",
+    "700個分",
+    "ほぼ半分",
+    "2012年"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "東京ドーム約700個分",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "渡良瀬遊水地",
+    "map_style": "std",
+    "map_view": {
+     "lat": 36.227,
+     "lon": 139.674,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Watarase Retarding Basin Yanaka Lake aerial",
+    "image_caption": "渡良瀬遊水地と谷中湖",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土交通省 利根川上流河川事務所／環境省 ラムサール条約湿地",
+    "source_refs": [
+     {
+      "title": "渡良瀬遊水地",
+      "publisher_or_institution": "国土交通省 関東地方整備局 利根川上流河川事務所",
+      "year": "2026",
+      "category": "other",
+      "url": "https://www.ktr.mlit.go.jp/tonejo/"
+     },
+     {
+      "title": "ラムサール条約と条約湿地",
+      "publisher_or_institution": "環境省",
+      "year": "2026",
+      "category": "other",
+      "url": "https://www.env.go.jp/nature/ramsar/conv/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": true,
+     "start_value": 0,
+     "end_value": 700,
+     "prefix": "約",
+     "suffix": "個分",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "chapter_title": "遊水地に消えた村",
+   "show_chapter_card": false,
+   "chapter_subtitle": "谷中村と、4県が接する場所",
+   "story_beat": "evidence",
+   "narration": "国土交通省の資料では、渡良瀬遊水地は4県6市町にまたがります。栃木県の栃木市、小山市、野木町。群馬県の板倉町。埼玉県の加須市。そして茨城県の古河市です。1つの湿地に、これだけの自治体の線が入り込んでいる。川の流れだけで線を引いたなら、こうした形にはなりにくいはずです。",
+   "subtitle_lines": [
+    "渡良瀬遊水地は、",
+    "4県6市町にまたがります。",
+    "栃木市、小山市、野木町。",
+    "群馬県の板倉町。",
+    "埼玉県の加須市。茨城県の古河市。",
+    "1つの湿地に、",
+    "これだけの自治体の線が入り込む。",
+    "川の流れだけで線を引いたなら、",
+    "こうした形にはなりにくいはずです。"
+   ],
+   "highlight_tokens": [
+    "4県6市町",
+    "板倉町",
+    "加須市",
+    "古河市"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "1つの湿地に4県6市町",
+    "callout_value": "4県6市町",
+    "callout_label": "遊水地にまたがる",
+    "highlight_region_name": "渡良瀬遊水地",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 36.23,
+     "lon": 139.67,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土交通省 利根川上流河川事務所／国土数値情報 行政区域データ",
+    "source_refs": [
+     {
+      "title": "渡良瀬遊水地",
+      "publisher_or_institution": "国土交通省 関東地方整備局 利根川上流河川事務所",
+      "year": "2026",
+      "category": "other",
+      "url": "https://www.ktr.mlit.go.jp/tonejo/"
+     },
+     {
+      "title": "国土数値情報 行政区域データ（N03）",
+      "publisher_or_institution": "国土交通省",
+      "year": "2025",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）／行政界: 国土数値情報",
+    "markers": [
+     {
+      "name": "谷中湖",
+      "lat": 36.227,
+      "lon": 139.674,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "map_overlay": {
+     "show_coastline_highlight": false,
+     "highlight_regions": [
+      {
+       "name": "栃木県栃木市",
+       "admin_level": "municipality",
+       "prefecture": "栃木県",
+       "style": "coral_contour",
+       "show_label": true
+      },
+      {
+       "name": "栃木県小山市",
+       "admin_level": "municipality",
+       "prefecture": "栃木県",
+       "style": "coral_contour",
+       "show_label": true
+      },
+      {
+       "name": "栃木県野木町",
+       "admin_level": "municipality",
+       "prefecture": "栃木県",
+       "style": "coral_contour",
+       "show_label": true
+      },
+      {
+       "name": "群馬県板倉町",
+       "admin_level": "municipality",
+       "prefecture": "群馬県",
+       "style": "amber_glow",
+       "show_label": true
+      },
+      {
+       "name": "埼玉県加須市",
+       "admin_level": "municipality",
+       "prefecture": "埼玉県",
+       "style": "blue_contour",
+       "show_label": true
+      },
+      {
+       "name": "茨城県古河市",
+       "admin_level": "municipality",
+       "prefecture": "茨城県",
+       "style": "purple_contour",
+       "show_label": true
+      }
+     ]
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "chapter_title": "遊水地に消えた村",
+   "show_chapter_card": false,
+   "chapter_subtitle": "谷中村と、4県が接する場所",
+   "story_beat": "episode",
+   "narration": "1901年12月10日。足尾銅山の鉱毒被害を訴えてきた田中正造が、天皇への直訴を試みました。下流の村々では、渡良瀬川の洪水が、鉱毒を田畑へ運ぶことが問題になっていました。その対策として浮かび上がったのが、洪水をためる遊水地の計画です。その予定地の中心にあったのが、谷中村でした。",
+   "subtitle_lines": [
+    "1901年12月10日。",
+    "鉱毒被害を訴えてきた田中正造が、",
+    "天皇への直訴を試みました。",
+    "下流の村々では、洪水が",
+    "鉱毒を田畑へ運ぶことが問題でした。",
+    "対策として浮かび上がったのが、",
+    "洪水をためる遊水地の計画。",
+    "その予定地の中心が、谷中村でした。"
+   ],
+   "highlight_tokens": [
+    "1901年12月10日",
+    "田中正造",
+    "直訴",
+    "谷中村"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "1901年 田中正造の直訴",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "谷中村",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 36.242,
+     "lon": 139.664,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "archive",
+    "image_query": "田中正造 直訴状 1901",
+    "image_caption": "田中正造の直訴状（1901年）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "田中正造 直訴状",
+     "publisher": "国立国会図書館デジタルコレクション／Wikimedia Commons（権利確認済み資料のみ）",
+     "year": "1901",
+     "document_type": "official_record"
+    },
+    "source_citation": "国立国会図書館デジタルコレクション（足尾鉱毒事件関係資料）",
+    "source_refs": [
+     {
+      "title": "足尾鉱毒事件・谷中村関係資料",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1901",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "chapter_title": "遊水地に消えた村",
+   "show_chapter_card": false,
+   "chapter_subtitle": "谷中村と、4県が接する場所",
+   "story_beat": "episode",
+   "narration": "谷中村は1906年に藤岡町へ合併され、村としての名前を失います。翌1907年6月、それでも残っていた住民の家屋が、強制的に取り壊されました。川の流れだけでなく、人の判断が地図を描き変えた場面です。この村の区切りは、湿地の中の線にどう関わるのか。答えの手がかりは、古い地図の中にあります。",
+   "subtitle_lines": [
+    "谷中村は1906年、藤岡町へ合併され、",
+    "村としての名前を失います。",
+    "翌1907年6月、残っていた家屋が、",
+    "強制的に取り壊されました。",
+    "人の判断が、",
+    "地図を描き変えた場面です。",
+    "この村の区切りは、",
+    "湿地の中の線にどう関わるのか。",
+    "手がかりは、古い地図の中にあります。"
+   ],
+   "highlight_tokens": [
+    "1906年",
+    "1907年6月",
+    "藤岡町",
+    "強制的に取り壊され"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "消えた谷中村",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "谷中村跡",
+    "map_style": "std",
+    "map_view": {
+     "lat": 36.242,
+     "lon": 139.664,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Yanaka village ruins Watarase retarding basin",
+    "image_caption": "渡良瀬遊水地内の旧谷中村跡",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "足尾鉱毒事件関係の自治体史・研究書（国立国会図書館デジタルコレクション等）",
+    "source_refs": [
+     {
+      "title": "足尾鉱毒事件・谷中村関係資料",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1906-1907",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "chapter_title": "遊水地に消えた村",
+   "show_chapter_card": false,
+   "chapter_subtitle": "谷中村と、4県が接する場所",
+   "story_beat": "rehook",
+   "narration": "ここで一度、立ち止まって考えてみてください。もし県境が川をなぞっているなら、川が動いた場所では、境も動いているはずです。もし動いていないなら、境は何を覚えているのでしょうか。1880年代の地図に、今の県境を重ねてみます。ただし、すべての区間が一致するとは限りません。",
+   "subtitle_lines": [
+    "ここで一度、",
+    "立ち止まって考えてみてください。",
+    "県境が川をなぞっているなら、",
+    "川が動けば、境も動くはずです。",
+    "動いていないなら、",
+    "境は何を覚えているのでしょうか。",
+    "1880年代の地図に、",
+    "今の県境を重ねてみます。",
+    "ただし、全区間が一致するとは限りません。"
+   ],
+   "highlight_tokens": [
+    "立ち止まって",
+    "1880年代",
+    "重ねて"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "境は何を覚えている？",
+    "callout_value": "1880年代",
+    "callout_label": "の地図と重ねる",
+    "highlight_region_name": "渡良瀬遊水地南部",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 36.215,
+     "lon": 139.645,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "地理院地図（陰影起伏図）／国土数値情報 行政区域データ",
+    "source_refs": [
+     {
+      "title": "地理院地図 陰影起伏図",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）",
+    "markers": [
+     {
+      "name": "三県境付近",
+      "lat": 36.2203,
+      "lon": 139.6325,
+      "kind": "city"
+     },
+     {
+      "name": "板倉町",
+      "lat": 36.2228,
+      "lon": 139.6103,
+      "kind": "city"
+     }
+    ],
+    "routes": [
+     {
+      "label": "県境（概略）",
+      "kind": "border",
+      "mode_label": "県境",
+      "waypoints": [
+       {
+        "lat": 36.245,
+        "lon": 139.6
+       },
+       {
+        "lat": 36.2203,
+        "lon": 139.6325
+       },
+       {
+        "lat": 36.205,
+        "lon": 139.665
+       },
+       {
+        "lat": 36.19,
+        "lon": 139.7
+       }
+      ]
+     }
+    ],
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 4,
+   "chapter_title": "重ねた瞬間",
+   "show_chapter_card": true,
+   "chapter_subtitle": "明治前期の地図に、現在の県境を重ねる",
+   "story_beat": "evidence",
+   "narration": "使うのは、迅速測図と呼ばれる地図です。1880年から1886年にかけて、陸軍が関東平野で作った縮尺2万分の1の地図で、今は農研機構のシステムで誰でも見られます。描かれているのは、明治前期の川筋、堤防、そして集落の並び。今の川が整えられる前の姿です。",
+   "subtitle_lines": [
+    "使うのは、迅速測図という地図です。",
+    "1880年から1886年にかけて、",
+    "陸軍が関東平野で作った、",
+    "縮尺2万分の1の地図です。",
+    "今は農研機構のシステムで見られます。",
+    "描かれているのは、明治前期の川筋、",
+    "堤防、そして集落の並び。",
+    "今の川が整えられる前の姿です。"
+   ],
+   "highlight_tokens": [
+    "迅速測図",
+    "1880年",
+    "2万分の1",
+    "明治前期"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "明治前期の迅速測図",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "渡良瀬遊水地周辺",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 36.22,
+     "lon": 139.65,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "archive",
+    "image_query": "迅速測図 関東 古河 渡良瀬",
+    "image_caption": "迅速測図（1880〜1886年作成）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "迅速測図（関東平野）",
+     "publisher": "農研機構 歴史的農業環境閲覧システム",
+     "year": "1880-1886",
+     "document_type": "old_map"
+    },
+    "source_citation": "農研機構 歴史的農業環境閲覧システム（迅速測図）",
+    "source_refs": [
+     {
+      "title": "歴史的農業環境閲覧システム（迅速測図）",
+      "publisher_or_institution": "農研機構 農業環境研究部門",
+      "year": "1880-1886",
+      "category": "historical_map",
+      "url": "https://habs.rad.naro.affrc.go.jp/"
+     }
+    ],
+    "map_credit": "古地図: 農研機構 歴史的農業環境閲覧システム（迅速測図）",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "chapter_title": "重ねた瞬間",
+   "show_chapter_card": false,
+   "chapter_subtitle": "明治前期の地図に、現在の県境を重ねる",
+   "story_beat": "evidence",
+   "narration": "もう一つ、間をつなぐ資料があります。国土地理院が公開している、戦後に撮られた空中写真です。今の写真と並べると、遊水地の南側では、曲がりくねった水路や、田畑の区切りの向きが、今とは違う形で写っている所があります。古い川の跡は、地面の模様としても残っているのです。",
+   "subtitle_lines": [
+    "もう一つ、間をつなぐ資料があります。",
+    "戦後に撮られた空中写真です。",
+    "今の写真と並べると、",
+    "遊水地の南側では、",
+    "曲がりくねった水路や田畑の区切りが、",
+    "今と違う形で写っている所があります。",
+    "古い川の跡は、",
+    "地面の模様としても残っているのです。"
+   ],
+   "highlight_tokens": [
+    "空中写真",
+    "曲がりくねった水路",
+    "古い川の跡"
+   ],
+   "visual_type": "map_historical_compare",
+   "visual_spec": {
+    "headline": "空中写真に残る川の跡",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "渡良瀬遊水地南部",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "lat": 36.215,
+     "lon": 139.645,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "左: 国土地理院の過去の空中写真／右: 現在",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "国土地理院 地図・空中写真閲覧サービス／地理院タイル",
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947-1969",
+      "category": "aerial_photo",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     },
+     {
+      "title": "地理院タイル 全国最新写真",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）",
+    "markers": [
+     {
+      "name": "三県境付近",
+      "lat": 36.2203,
+      "lon": 139.6325,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "chapter_title": "重ねた瞬間",
+   "show_chapter_card": false,
+   "chapter_subtitle": "明治前期の地図に、現在の県境を重ねる",
+   "story_beat": "aha_reveal",
+   "narration": "では、重ねてみます。——迅速測図の川筋に、今の県境を落とすと、境の線が、今の利根川や渡良瀬川ではなく、明治の地図に描かれた昔の流れの側に寄っていく区間があります。境は、川が動く前の位置を覚えていたのです。ただし、ずれの大きさは区間ごとに違い、すべてがこの形ではありません。",
+   "subtitle_lines": [
+    "では、重ねてみます。",
+    "迅速測図の川筋に、今の県境を落とすと、",
+    "境の線が、今の川ではなく、",
+    "明治の地図の昔の流れの側に",
+    "寄っていく区間があります。",
+    "境は、川が動く前の位置を",
+    "覚えていたのです。",
+    "ただし、ずれは区間ごとに違い、",
+    "すべてがこの形ではありません。"
+   ],
+   "highlight_tokens": [
+    "重ねてみます",
+    "昔の流れ",
+    "覚えていた"
+   ],
+   "visual_type": "map_hydrology",
+   "visual_spec": {
+    "headline": "境は昔の川筋を覚えていた",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "渡良瀬遊水地南部",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "lat": 36.215,
+     "lon": 139.65,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "農研機構 迅速測図／国土数値情報 行政区域データ／地理院地図",
+    "source_refs": [
+     {
+      "title": "歴史的農業環境閲覧システム（迅速測図）",
+      "publisher_or_institution": "農研機構 農業環境研究部門",
+      "year": "1880-1886",
+      "category": "historical_map",
+      "url": "https://habs.rad.naro.affrc.go.jp/"
+     },
+     {
+      "title": "国土数値情報 行政区域データ（N03）",
+      "publisher_or_institution": "国土交通省",
+      "year": "2025",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図／古地図: 農研機構 迅速測図／行政界: 国土数値情報（流路は概略）",
+    "markers": [
+     {
+      "name": "三県境付近",
+      "lat": 36.2203,
+      "lon": 139.6325,
+      "kind": "city"
+     },
+     {
+      "name": "加須市北川辺",
+      "lat": 36.196,
+      "lon": 139.656,
+      "kind": "city"
+     }
+    ],
+    "routes": [
+     {
+      "label": "渡良瀬川（現在）",
+      "kind": "river",
+      "mode_label": "現在の川",
+      "osm_query_name": "渡良瀬川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.26,
+        "lon": 139.615
+       },
+       {
+        "lat": 36.235,
+        "lon": 139.68
+       },
+       {
+        "lat": 36.195,
+        "lon": 139.715
+       },
+       {
+        "lat": 36.155,
+        "lon": 139.73
+       }
+      ]
+     },
+     {
+      "label": "利根川（現在）",
+      "kind": "river",
+      "mode_label": "現在の川",
+      "osm_query_name": "利根川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.185,
+        "lon": 139.59
+       },
+       {
+        "lat": 36.165,
+        "lon": 139.65
+       },
+       {
+        "lat": 36.138,
+        "lon": 139.7
+       }
+      ]
+     },
+     {
+      "label": "明治の川筋（迅速測図）",
+      "kind": "tributary",
+      "mode_label": "昔の流れ",
+      "waypoints": [
+       {
+        "lat": 36.24,
+        "lon": 139.6
+       },
+       {
+        "lat": 36.222,
+        "lon": 139.63
+       },
+       {
+        "lat": 36.208,
+        "lon": 139.66
+       },
+       {
+        "lat": 36.195,
+        "lon": 139.695
+       }
+      ]
+     },
+     {
+      "label": "県境（現在）",
+      "kind": "border",
+      "mode_label": "県境",
+      "waypoints": [
+       {
+        "lat": 36.245,
+        "lon": 139.6
+       },
+       {
+        "lat": 36.2203,
+        "lon": 139.6325
+       },
+       {
+        "lat": 36.205,
+        "lon": 139.665
+       },
+       {
+        "lat": 36.19,
+        "lon": 139.7
+       }
+      ]
+     }
+    ],
+    "map_overlay": {
+     "eyebrow": "重ね合わせ",
+     "show_coastline_highlight": false,
+     "info_cards": [
+      {
+       "title": "物差し",
+       "stat_value": "200m以上",
+       "subtext": "川からずれた境",
+       "accent_color": "yellow",
+       "side": "right"
+      }
+     ]
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "chapter_title": "重ねた瞬間",
+   "show_chapter_card": false,
+   "chapter_subtitle": "明治前期の地図に、現在の県境を重ねる",
+   "story_beat": "payoff",
+   "narration": "冒頭で見た、川のない湿地に集まる4県の線。その正体が見えてきます。明治の地図では、遊水地の場所に村と田畑が広がり、その間を昔の流れが通っていました。少なくとも確かめられた区間では、県の線はその頃の川筋や村の区切りを残したまま、あとから湿地の中に入った。だから川のない場所に、境が集まって見えるのです。",
+   "subtitle_lines": [
+    "冒頭で見た、",
+    "川のない湿地に集まる4県の線。",
+    "その正体が見えてきます。",
+    "明治の地図では、村と田畑が広がり、",
+    "その間を昔の流れが通っていました。",
+    "確かめられた区間では、県の線は",
+    "昔の川筋や村の区切りを残したまま、",
+    "あとから湿地の中に入った。",
+    "だから、境が集まって見えるのです。"
+   ],
+   "highlight_tokens": [
+    "冒頭で見た",
+    "昔の川筋",
+    "村の区切り"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "明治の村と今の湿地",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "渡良瀬遊水地",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 36.23,
+     "lon": 139.665,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "迅速測図 谷中村 渡良瀬川 明治",
+    "image_caption": "明治前期（迅速測図）",
+    "secondary_image_query": "渡良瀬遊水地 空中写真 現在",
+    "secondary_image_caption": "現在（渡良瀬遊水地）",
+    "document_meta": {
+     "title": "迅速測図（関東平野）",
+     "publisher": "農研機構",
+     "year": "1880-1886",
+     "document_type": "old_map"
+    },
+    "source_citation": "農研機構 迅速測図／国土地理院 全国最新写真",
+    "source_refs": [
+     {
+      "title": "歴史的農業環境閲覧システム（迅速測図）",
+      "publisher_or_institution": "農研機構 農業環境研究部門",
+      "year": "1880-1886",
+      "category": "historical_map",
+      "url": "https://habs.rad.naro.affrc.go.jp/"
+     },
+     {
+      "title": "地理院タイル 全国最新写真",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "古地図: 農研機構 迅速測図／空中写真: 国土地理院",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 5,
+   "chapter_title": "言えること、言えないこと",
+   "show_chapter_card": true,
+   "chapter_subtitle": "旧国境・郡境と、法律が境を固定する",
+   "story_beat": "evidence",
+   "narration": "なぜ、境は川に付いていかなかったのか。手がかりは法律にあります。地方自治法第6条は、都道府県の境界を変えるときは、法律で定めると決めています。例外は、県をまたいで市町村の境が変わる場合などに限られます。川の流れが変わっただけでは、県境は動きません。県境は、とても動きにくい線なのです。",
+   "subtitle_lines": [
+    "なぜ、境は川に付いていかなかったのか。",
+    "手がかりは法律にあります。",
+    "地方自治法第6条は、",
+    "県の境界を変えるときは、",
+    "法律で定めると決めています。",
+    "例外は、県をまたぐ",
+    "市町村の境の変更などに限られます。",
+    "川の流れが変わっただけでは、",
+    "県境は動きません。"
+   ],
+   "highlight_tokens": [
+    "地方自治法第6条",
+    "法律で定める",
+    "動きません"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "境は法律でしか動かない",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 36.22,
+     "lon": 139.58,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "地方自治法",
+     "publisher": "e-Gov法令検索",
+     "year": "1947",
+     "document_type": "official_record"
+    },
+    "literature_card": {
+     "source_title": "地方自治法 第6条",
+     "author_or_institution": "e-Gov法令検索（デジタル庁）",
+     "publication_year": "1947",
+     "accessed_year": "2026",
+     "source_category": "primary_document",
+     "excerpt_quote": "都道府県の廃置分合又は境界変更をしようとするときは、法律でこれを定める。",
+     "highlight_phrases": [
+      "境界変更",
+      "法律でこれを定める"
+     ],
+     "key_points": [
+      "川が動いても境は自動で動かない",
+      "例外は県をまたぐ市町村の境界変更など"
+     ],
+     "commentary_focus": "川が動いても境は動かない",
+     "citation_text": "地方自治法 第6条第1項（e-Gov法令検索）",
+     "source_url": "https://laws.e-gov.go.jp/law/322AC0000000067",
+     "page_or_section": "第6条",
+     "display_style": "paper_excerpt"
+    },
+    "source_citation": "地方自治法 第6条（e-Gov法令検索）",
+    "source_refs": [
+     {
+      "title": "地方自治法",
+      "publisher_or_institution": "e-Gov法令検索（デジタル庁）",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://laws.e-gov.go.jp/law/322AC0000000067"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 5,
+   "chapter_title": "言えること、言えないこと",
+   "show_chapter_card": false,
+   "chapter_subtitle": "旧国境・郡境と、法律が境を固定する",
+   "story_beat": "episode",
+   "narration": "では、その動きにくい線は、どこから来たのでしょうか。1873年、群馬県は入間県と合わさって熊谷県になります。ところが1876年、熊谷県は廃止され、旧上野国の範囲が、改めて群馬県として置かれました。邑楽郡は、旧上野国に属していた郡です。県境の下には、もっと古い国の区切りが敷かれていたのです。",
+   "subtitle_lines": [
+    "その動きにくい線は、",
+    "どこから来たのでしょうか。",
+    "1873年、群馬県は入間県と合わさり、",
+    "熊谷県になります。",
+    "1876年、熊谷県は廃止され、",
+    "旧上野国の範囲が群馬県に。",
+    "邑楽郡は、旧上野国の郡です。",
+    "県境の下には、",
+    "もっと古い国の区切りがありました。"
+   ],
+   "highlight_tokens": [
+    "1873年",
+    "熊谷県",
+    "1876年",
+    "上野国"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "県境の下にある旧国",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "群馬県",
+    "map_style": "std",
+    "map_view": {
+     "lat": 36.4,
+     "lon": 139.3,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "群馬県史・埼玉県史／総務省 地方自治法",
+    "source_refs": [
+     {
+      "title": "群馬県史",
+      "publisher_or_institution": "群馬県",
+      "year": "1990",
+      "category": "local_history",
+      "url": "https://www.pref.gunma.jp/"
+     },
+     {
+      "title": "地方自治法",
+      "publisher_or_institution": "e-Gov法令検索（デジタル庁）",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://laws.e-gov.go.jp/law/322AC0000000067"
+     }
+    ],
+    "map_credit": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [
+     {
+      "year": "1873",
+      "title": "熊谷県の成立",
+      "detail": "群馬と入間が合併",
+      "highlight": false
+     },
+     {
+      "year": "1876",
+      "title": "群馬県の再置",
+      "detail": "旧上野国の範囲で",
+      "highlight": true
+     },
+     {
+      "year": "1947",
+      "title": "地方自治法",
+      "detail": "境界変更は法律で",
+      "highlight": false
+     },
+     {
+      "year": "1954",
+      "title": "館林市の誕生",
+      "detail": "邑楽郡から外れる",
+      "highlight": false
+     }
+    ],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "chapter_title": "言えること、言えないこと",
+   "show_chapter_card": false,
+   "chapter_subtitle": "旧国境・郡境と、法律が境を固定する",
+   "story_beat": "payoff",
+   "narration": "第1章で見た、1954年の館林市を思い出してください。郡の範囲は、合併のたびに動きました。一方、県の線は、旧国の区切りを引き継ぎ、法律でしか動かない。利根川が付け替えられたあとも、古い国の区切りが残り、それが明治の県境の土台になった。そう考えると、川と境のずれに説明がつきます。",
+   "subtitle_lines": [
+    "第1章で見た、",
+    "1954年の館林市を思い出してください。",
+    "郡の範囲は、合併のたびに動きました。",
+    "一方、県の線は旧国の区切りを継ぎ、",
+    "法律でしか動かない。",
+    "川が付け替えられたあとも、",
+    "古い区切りが県境の土台になった。",
+    "そう考えると、",
+    "川と境のずれに説明がつきます。"
+   ],
+   "highlight_tokens": [
+    "館林市",
+    "郡の範囲",
+    "旧国の区切り",
+    "法律"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "動く線と動かない線",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "群馬県邑楽郡",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 36.22,
+     "lon": 139.58,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "illustration",
+    "illustration_style": "editorial_diagram",
+    "illustration_prompt": "Layered editorial diagram of a flat lowland landscape seen at an oblique angle, three stacked translucent map sheets: the bottom sheet shows an old winding river and village plots, the middle sheet shows a shifting dotted county line, the top sheet shows a fixed bold boundary line that follows the old winding river instead of a newer straight river channel, warm off-white paper background, muted earth tones with one red accent line, no text, no numbers, no letters",
+    "diagram_callouts": [
+     {
+      "label": "旧国の区切り",
+      "detail": "県境の土台",
+      "highlight": true
+     },
+     {
+      "label": "郡の線",
+      "detail": "合併で動く",
+      "highlight": false
+     },
+     {
+      "label": "県の線",
+      "detail": "法律でのみ動く",
+      "highlight": false
+     }
+    ],
+    "image_query": "県境 旧国境 郡境 重なり 図解",
+    "image_caption": "境界の重なりのイメージ（イラスト: AI生成）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "地方自治法 第6条／群馬県史",
+    "source_refs": [
+     {
+      "title": "地方自治法",
+      "publisher_or_institution": "e-Gov法令検索（デジタル庁）",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://laws.e-gov.go.jp/law/322AC0000000067"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "chapter_title": "言えること、言えないこと",
+   "show_chapter_card": false,
+   "chapter_subtitle": "旧国境・郡境と、法律が境を固定する",
+   "story_beat": "counter_argument",
+   "narration": "ただし、ここから先は見方が分かれるところです。言える側の例は、利根川の北にありながら埼玉県に属する、加須市の北川辺のような土地です。一方で、なぜその線がその位置に引かれたのかを、はっきり書いた文書は、この動画では確かめられていません。重ならない区間もあり、すべてを川の記憶で説明することはできません。",
+   "subtitle_lines": [
+    "ただし、ここから先は",
+    "見方が分かれるところです。",
+    "言える側の例は、利根川の北なのに",
+    "埼玉県に属する、加須市の北川辺。",
+    "一方、なぜその位置に線が引かれたか、",
+    "はっきり書いた文書は、",
+    "この動画では確かめられていません。",
+    "重ならない区間もあり、",
+    "すべては川の記憶で説明できません。"
+   ],
+   "highlight_tokens": [
+    "見方が分かれる",
+    "北川辺",
+    "確かめられていません"
+   ],
+   "visual_type": "map_aerial",
+   "visual_spec": {
+    "headline": "川の北にある埼玉県",
+    "callout_value": "北川辺",
+    "callout_label": "利根川の北の埼玉",
+    "highlight_region_name": "埼玉県加須市北川辺",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 36.195,
+     "lon": 139.655,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "地理院地図／国土数値情報 行政区域データ",
+    "source_refs": [
+     {
+      "title": "地理院地図 全国最新写真",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国土数値情報 行政区域データ（N03）",
+      "publisher_or_institution": "国土交通省",
+      "year": "2025",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）／行政界: 国土数値情報",
+    "markers": [
+     {
+      "name": "加須市北川辺",
+      "lat": 36.196,
+      "lon": 139.656,
+      "kind": "city"
+     },
+     {
+      "name": "板倉町",
+      "lat": 36.2228,
+      "lon": 139.6103,
+      "kind": "city"
+     }
+    ],
+    "routes": [
+     {
+      "label": "利根川",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "利根川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.185,
+        "lon": 139.59
+       },
+       {
+        "lat": 36.165,
+        "lon": 139.65
+       },
+       {
+        "lat": 36.138,
+        "lon": 139.7
+       }
+      ]
+     }
+    ],
+    "map_overlay": {
+     "show_coastline_highlight": false,
+     "highlight_regions": [
+      {
+       "name": "埼玉県加須市",
+       "admin_level": "municipality",
+       "prefecture": "埼玉県",
+       "style": "blue_contour",
+       "show_label": true
+      },
+      {
+       "name": "群馬県板倉町",
+       "admin_level": "municipality",
+       "prefecture": "群馬県",
+       "style": "dashed_outline",
+       "show_label": true
+      }
+     ]
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "show_chapter_card": true,
+   "chapter_subtitle": "境界は何を覚えているか",
+   "story_beat": "viewer_question",
+   "narration": "県境は、そこにある川ではなく、境が決まった時代の川筋や区切りを記憶しているのかもしれません。では、あなたの身近な境はどうでしょう。あなたの家の近くの県境や市境は、川、道、堤防、それとも何かの跡をなぞっていますか？ 地図で見つけた不思議な境界を、コメントで教えてください。",
+   "subtitle_lines": [
+    "県境は、そこにある川ではなく、",
+    "境が決まった時代の川筋や区切りを",
+    "記憶しているのかもしれません。",
+    "あなたの家の近くの県境や市境は、",
+    "川、道、堤防、",
+    "それとも何かの跡をなぞっていますか？",
+    "地図で見つけた不思議な境界を、",
+    "コメントで教えてください。"
+   ],
+   "highlight_tokens": [
+    "記憶",
+    "県境や市境",
+    "コメント"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "境は何をなぞっている？",
+    "callout_value": "4県",
+    "callout_label": "川のない湿地の境",
+    "highlight_region_name": "渡良瀬遊水地",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 36.22,
+     "lon": 139.64,
+     "zoom": 10,
+     "pitch": 50,
+     "bearing_start": 20,
+     "bearing_end": -20,
+     "camera_motion": "orbit"
+    },
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "地理院地図",
+    "source_refs": [
+     {
+      "title": "地理院地図",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（空中写真・陰影起伏図）",
+    "markers": [
+     {
+      "name": "渡良瀬遊水地",
+      "lat": 36.227,
+      "lon": 139.674,
+      "kind": "city"
+     },
+     {
+      "name": "板倉町",
+      "lat": 36.2228,
+      "lon": 139.6103,
+      "kind": "city"
+     },
+     {
+      "name": "館林市",
+      "lat": 36.245,
+      "lon": 139.542,
+      "kind": "city"
+     }
+    ],
+    "routes": [],
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "show_chapter_card": false,
+   "chapter_subtitle": "境界は何を覚えているか",
+   "story_beat": "conclusion",
+   "narration": "川を渡らずに県境を越えられるのは、確かめられた区間では、川が動き、境が動かなかったからでした。今、渡良瀬遊水地の周りを歩けば、堤防の上の道や、田んぼの間の水路に、昔の川筋の名残を探すことができます。地図と歴史を重ねてみると、身近な境界線もまた、違って見えてくるかもしれません。",
+   "subtitle_lines": [
+    "川を渡らずに県境を越えられるのは、",
+    "川が動き、境が動かなかったから。",
+    "今、渡良瀬遊水地の周りを歩けば、",
+    "堤防の上の道や田んぼの間の水路に、",
+    "昔の川筋の名残を探せます。",
+    "地図と歴史を重ねてみると、",
+    "身近な境界線もまた、",
+    "違って見えてくるかもしれません。"
+   ],
+   "highlight_tokens": [
+    "川が動き",
+    "境が動かなかった",
+    "昔の川筋"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "川が動き、境が残った",
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "渡良瀬遊水地",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 36.2203,
+     "lon": 139.6325,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "三県境 板倉町 栃木 群馬 埼玉",
+    "image_caption": "栃木・群馬・埼玉の三県境付近（板倉町）",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "source_citation": "板倉町公式サイト／国土地理院 地理院地図",
+    "source_refs": [
+     {
+      "title": "板倉町公式サイト",
+      "publisher_or_institution": "群馬県板倉町",
+      "year": "2026",
+      "category": "local_history",
+      "url": "https://www.town.itakura.gunma.jp/"
+     },
+     {
+      "title": "地理院地図",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    }
+   }
+  }
+ ]
+}

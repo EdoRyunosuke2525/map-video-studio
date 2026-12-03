@@ -1,0 +1,216 @@
+{
+ "variant_id": "v1",
+ "concept": "map_focus",
+ "top_hook": "なぜ大阪より横浜が",
+ "bottom_impact": "100万人も多い謎",
+ "emphasis_word": "100万人",
+ "badge_text": "人口逆転",
+ "question_mark_accent": true,
+ "selected_scene_id": "s08",
+ "visual_style": "illustrated_map",
+ "color_scheme": "yellow_red",
+ "text_layout": "outlined",
+ "map_callout": "横浜市 377万人",
+ "illustration_elements": {
+  "motif": "compare_buildings",
+  "highlight_region_name": "横浜市",
+  "pointer_arrow": false,
+  "neighbor_labels": [],
+  "compare_items": [
+   {
+    "label": "大阪市",
+    "tag_text": "275万人",
+    "lat": 34.6937,
+    "lon": 135.5023,
+    "scale": "medium",
+    "icon": "skyscraper",
+    "position": "left",
+    "highlight": false
+   },
+   {
+    "label": "横浜市",
+    "tag_text": "377万人",
+    "lat": 35.4437,
+    "lon": 139.638,
+    "scale": "large",
+    "icon": "skyscraper",
+    "position": "right",
+    "highlight": true
+   }
+  ]
+ },
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "ctr_estimate": 8,
+ "ctr_reason": "両市の実座標で建物の大小差が一目で分かる",
+ "rationale": "実測の勝ち構図（2都市建物＋数値タグ＋人口逆転バッジ）を踏襲した王道案。",
+ "variants": [
+  {
+   "variant_id": "v1",
+   "concept": "map_focus",
+   "top_hook": "なぜ大阪より横浜が",
+   "bottom_impact": "100万人も多い謎",
+   "emphasis_word": "100万人",
+   "badge_text": "人口逆転",
+   "question_mark_accent": true,
+   "selected_scene_id": "s08",
+   "visual_style": "illustrated_map",
+   "color_scheme": "yellow_red",
+   "text_layout": "outlined",
+   "map_callout": "横浜市 377万人",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "横浜市",
+    "pointer_arrow": false,
+    "neighbor_labels": [],
+    "compare_items": [
+     {
+      "label": "大阪市",
+      "tag_text": "275万人",
+      "lat": 34.6937,
+      "lon": 135.5023,
+      "scale": "medium",
+      "icon": "skyscraper",
+      "position": "left",
+      "highlight": false
+     },
+     {
+      "label": "横浜市",
+      "tag_text": "377万人",
+      "lat": 35.4437,
+      "lon": 139.638,
+      "scale": "large",
+      "icon": "skyscraper",
+      "position": "right",
+      "highlight": true
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 8,
+   "ctr_reason": "両市の実座標で建物の大小差が一目で分かる",
+   "rationale": "実測の勝ち構図（2都市建物＋数値タグ＋人口逆転バッジ）を踏襲した王道案。"
+  },
+  {
+   "variant_id": "v2",
+   "concept": "illustration_compare",
+   "top_hook": "第2の都市なのに",
+   "bottom_impact": "横浜に100万人差",
+   "emphasis_word": "100万人",
+   "badge_text": "市域の差",
+   "question_mark_accent": true,
+   "selected_scene_id": "s13",
+   "visual_style": "illustrated_compare",
+   "color_scheme": "gold_white",
+   "text_layout": "outlined",
+   "map_callout": "大阪市 約225km²",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "大阪市",
+    "pointer_arrow": false,
+    "neighbor_labels": [],
+    "compare_items": [
+     {
+      "label": "大阪市",
+      "tag_text": "275万人",
+      "lat": 34.6937,
+      "lon": 135.5023,
+      "scale": "medium",
+      "icon": "building",
+      "position": "left",
+      "highlight": true
+     },
+     {
+      "label": "横浜市",
+      "tag_text": "377万人",
+      "lat": 35.4437,
+      "lon": 139.638,
+      "scale": "large",
+      "icon": "skyscraper",
+      "position": "right",
+      "highlight": false
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 7,
+   "ctr_reason": "数字カードで差の構造が伝わる",
+   "rationale": "2者の人口差をカードで見せ、構造の差を訴求する対比案。"
+  },
+  {
+   "variant_id": "v3",
+   "concept": "hook_banner",
+   "top_hook": "大阪は第2の都市？",
+   "bottom_impact": "横浜に100万人負け",
+   "emphasis_word": "100万人",
+   "badge_text": "",
+   "question_mark_accent": true,
+   "selected_scene_id": "s01",
+   "visual_style": "banner_impact",
+   "color_scheme": "yellow_red",
+   "text_layout": "banner",
+   "map_callout": "大阪市",
+   "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "大阪市",
+    "pointer_arrow": true,
+    "neighbor_labels": [
+     "横浜市"
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 7,
+   "ctr_reason": "常識への問いと負け数字の衝突",
+   "rationale": "『第2の都市』という常識を問いで突く意外性重視の案。"
+  }
+ ],
+ "recommended_index": 0,
+ "youtube_titles": {
+  "options": [
+   {
+    "title": "なぜ日本第2の都市・大阪より横浜の方が人口が多い？ 377万人と275万人を分けた市域と交通の差",
+    "pattern": "contrast",
+    "rationale": "常識の肩書きとその逆転を冒頭に置く実測の勝ち構文。"
+   },
+   {
+    "title": "大阪 vs 横浜 人口は本当に横浜が上？ 面積・密度・昼間人口で並べ直す",
+    "pattern": "question",
+    "rationale": "冒頭にA vs Bと問いを置き、物差しを替える種明かしを予告する。"
+   },
+   {
+    "title": "日本第2の都市のはずが抜かれた大阪市 1965年から20年で横浜が約120万人増えた理由",
+    "pattern": "number_gap",
+    "rationale": "肩書きの逆転に、サムネにない120万人増の事実を重ねる。"
+   },
+   {
+    "title": "大阪市は225km²、横浜市は438km² 人口の差は面積だけで説明できるのか",
+    "pattern": "reveal",
+    "rationale": "面積という通説を提示し、否定を予告して続きを促す。"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

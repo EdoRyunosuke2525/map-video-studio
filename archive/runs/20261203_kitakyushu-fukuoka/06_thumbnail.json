@@ -1,0 +1,217 @@
+{
+ "variant_id": "v1",
+ "concept": "map_focus",
+ "top_hook": "1975年は北九州が上",
+ "bottom_impact": "今は67万人も差",
+ "emphasis_word": "67万人",
+ "badge_text": "人口逆転",
+ "question_mark_accent": true,
+ "selected_scene_id": "s06",
+ "visual_style": "illustrated_map",
+ "color_scheme": "yellow_red",
+ "map_callout": "北九州市 福岡市",
+ "text_layout": "outlined",
+ "illustration_elements": {
+  "motif": "compare_buildings",
+  "highlight_region_name": "北九州市",
+  "pointer_arrow": false,
+  "neighbor_labels": [],
+  "compare_items": [
+   {
+    "label": "北九州市",
+    "tag_text": "94万人",
+    "icon": "building",
+    "scale": "medium",
+    "position": "right",
+    "highlight": false,
+    "lat": 33.8835,
+    "lon": 130.8752
+   },
+   {
+    "label": "福岡市",
+    "tag_text": "161万人",
+    "icon": "skyscraper",
+    "scale": "large",
+    "position": "left",
+    "highlight": true,
+    "lat": 33.5904,
+    "lon": 130.4017
+   }
+  ]
+ },
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "ctr_estimate": 8,
+ "ctr_reason": "実測の勝ち構図。逆転と差の数字が一目で伝わる",
+ "rationale": "2都市の実座標に大小の建物と人口タグを置く、実測で勝った versus 構図。",
+ "variants": [
+  {
+   "variant_id": "v1",
+   "concept": "map_focus",
+   "top_hook": "1975年は北九州が上",
+   "bottom_impact": "今は67万人も差",
+   "emphasis_word": "67万人",
+   "badge_text": "人口逆転",
+   "question_mark_accent": true,
+   "selected_scene_id": "s06",
+   "visual_style": "illustrated_map",
+   "color_scheme": "yellow_red",
+   "map_callout": "北九州市 福岡市",
+   "text_layout": "outlined",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "北九州市",
+    "pointer_arrow": false,
+    "neighbor_labels": [],
+    "compare_items": [
+     {
+      "label": "北九州市",
+      "tag_text": "94万人",
+      "icon": "building",
+      "scale": "medium",
+      "position": "right",
+      "highlight": false,
+      "lat": 33.8835,
+      "lon": 130.8752
+     },
+     {
+      "label": "福岡市",
+      "tag_text": "161万人",
+      "icon": "skyscraper",
+      "scale": "large",
+      "position": "left",
+      "highlight": true,
+      "lat": 33.5904,
+      "lon": 130.4017
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 8,
+   "ctr_reason": "実測の勝ち構図。逆転と差の数字が一目で伝わる",
+   "rationale": "2都市の実座標に大小の建物と人口タグを置く、実測で勝った versus 構図。"
+  },
+  {
+   "variant_id": "v2",
+   "concept": "illustration_compare",
+   "top_hook": "北九州vs福岡の人口",
+   "bottom_impact": "差は67万人も",
+   "emphasis_word": "67万人",
+   "badge_text": "45年の差",
+   "question_mark_accent": true,
+   "selected_scene_id": "s29",
+   "visual_style": "illustrated_compare",
+   "color_scheme": "gold_white",
+   "map_callout": "中心の間隔 約20km",
+   "text_layout": "outlined",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "福岡市",
+    "pointer_arrow": false,
+    "neighbor_labels": [],
+    "compare_items": [
+     {
+      "label": "北九州市",
+      "tag_text": "94万人",
+      "icon": "building",
+      "scale": "medium",
+      "position": "left",
+      "highlight": false,
+      "lat": 33.8835,
+      "lon": 130.8752
+     },
+     {
+      "label": "福岡市",
+      "tag_text": "161万人",
+      "icon": "skyscraper",
+      "scale": "large",
+      "position": "right",
+      "highlight": true,
+      "lat": 33.5904,
+      "lon": 130.4017
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 7,
+   "ctr_reason": "数字カードで差が明確だが王道案と近い",
+   "rationale": "両市の実数カードで構造の差を見せる数字ギャップ型。"
+  },
+  {
+   "variant_id": "v3",
+   "concept": "hook_banner",
+   "top_hook": "九州最大は福岡？",
+   "bottom_impact": "1975年は北九州",
+   "emphasis_word": "1975年",
+   "badge_text": "逆転の謎",
+   "question_mark_accent": true,
+   "selected_scene_id": "s19",
+   "visual_style": "banner_impact",
+   "color_scheme": "cyan_yellow",
+   "map_callout": "小倉 vs 天神",
+   "text_layout": "banner",
+   "illustration_elements": {
+    "motif": "bullseye_pins",
+    "highlight_region_name": "北九州市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "福岡市"
+    ],
+    "compare_items": []
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 6,
+   "ctr_reason": "常識を覆す問いだが数字の衝撃は弱め",
+   "rationale": "常識への問いと意外な年号をぶつける意外性型。"
+  }
+ ],
+ "recommended_index": 0,
+ "youtube_titles": {
+  "options": [
+   {
+    "title": "なぜ九州最大だった北九州が福岡に抜かれた？ 94万人と161万人を分けた分岐点",
+    "pattern": "contrast",
+    "rationale": "常識の肩書き＋逆転を冒頭に置き、両市の実数で補完する。"
+   },
+   {
+    "title": "北九州vs福岡 1975年に逆転した九州の大都市、物差しを変えると再逆転",
+    "pattern": "reveal",
+    "rationale": "versus型の冒頭に、製造業での再逆転という2つ目の事実を予告する。"
+   },
+   {
+    "title": "九州の中心は福岡市なのに、1975年は北九州市の方が大きかった理由",
+    "pattern": "question",
+    "rationale": "県庁所在地という常識と1975年の逆転を対置する。"
+   },
+   {
+    "title": "北九州は5つの街、福岡は1つの都心 人口の差を生んだ構造とは",
+    "pattern": "reveal",
+    "rationale": "人口の差を核の数という構造から説明する種明かし型。"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

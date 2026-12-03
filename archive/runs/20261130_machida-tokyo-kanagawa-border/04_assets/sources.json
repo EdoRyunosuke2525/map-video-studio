@@ -1,0 +1,860 @@
+{
+ "generated_at": "2026-12-02T07:15:29.809284+09:00",
+ "video_title": "なぜ東京の町田市だけ神奈川に突き出ている？ 古地図と川筋で解く境界ミステリー",
+ "target_place": "東京都町田市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(35.5467, 139.4469), zoom=11"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "global",
+    "s03",
+    "s05"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z11_35_54670_139_44690.png",
+   "notes": "zoom=11, center=(35.5467, 139.4469)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s10",
+    "s14",
+    "s15",
+    "s22",
+    "s24",
+    "s25",
+    "s26"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 東京都町田市"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s19",
+    "s22",
+    "s25",
+    "s26"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01",
+    "s04",
+    "s06",
+    "s25",
+    "s26"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s02",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s16",
+    "s17",
+    "s18",
+    "s20",
+    "s21",
+    "s23",
+    "s24"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z10_35_56500_139_43000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Hydrology tributaries"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s10"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z12_35_56500_139_39500.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z10_35_57000_139_55000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_35_58860_139_36530.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "primary_document",
+   "title": "東京府及神奈川県境域変更ニ関スル件法律・御署名原本・明治二十六年・法律第十二号（請求番号：御01331100）／公文類聚・第十七編・明治二十六年",
+   "publisher_or_institution": "国立公文書館デジタルアーカイブ",
+   "year": "1893",
+   "url": "https://www.digital.archives.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "明治26年3月公布・同年4月1日施行の三多摩東京府移管に関する法律原本および閣議・稟議記録。章3の文献引用シーンで法律名・施行日・公式趣旨（水道水源及衛生行政）の根拠として参照。"
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "local_history",
+   "title": "町田市史（上巻・下巻・近代編）および町田市行政沿革資料",
+   "publisher_or_institution": "東京都町田市（町田市史編纂委員会）",
+   "year": "1974-1976",
+   "url": "https://www.city.machida.tokyo.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "文禄3年（1594年）検地による高座川から境川への呼称・国境確定、浜街道（絹の道）の原町田宿、自由民権運動の石阪昌孝・村野常右衛門の動向、1958年市制施行と団地開発の記述を参照。"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "statistics",
+   "title": "令和2年国勢調査 人口等基本集計結果および町田市統計書",
+   "publisher_or_institution": "総務省統計局／東京都町田市",
+   "year": "2020",
+   "url": "https://www.e-stat.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "町田市の人口推移（1970年202,499人、1980年295,405人、2020年431,079人・192,015世帯）および住民基本台帳人口の一次統計根拠。章5の人口推移グラフに使用。"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "modern_map",
+   "title": "地理院地図（電子国土Web）・全国都道府県市区町村別面積調・数値標高モデル（DEM）・空中写真アーカイブ",
+   "publisher_or_institution": "国土地理院",
+   "year": "2024",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "町田市の総面積（約71.55km2）、多摩丘陵・草戸山（標高約364m）〜低地の標高断面データ、境川沿いの旧流路と現行都県境の乖離、1960年代〜現代の新旧空中写真比較に使用。"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "primary_document",
+   "title": "境川水系河川整備計画および町田市・相模原市行政境界変更関係資料",
+   "publisher_or_institution": "神奈川県・相模原市・町田市",
+   "year": "2020",
+   "url": "https://www.city.sagamihara.kanagawa.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "二級河川境川の延長（約52.1km）・流域面積（約211km2）および1995年基本方針に基づく2020年12月1日の町田市・相模原市間境界変更（相原町・小山町周辺約1.3〜1.4km区間、町田市面積+約1,230m2）の公式記録。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "statistics",
+   "title": "令和2年国勢調査 人口等基本集計結果",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2020",
+   "url": "https://www.e-stat.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "modern_map",
+   "title": "全国都道府県市区町村別面積調",
+   "publisher_or_institution": "国土地理院",
+   "year": "2024",
+   "url": "https://www.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s01"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "modern_map",
+   "title": "地理院地図（電子国土Web）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2024",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s02",
+    "s24",
+    "s26"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "local_history",
+   "title": "町田市史（上巻・下巻・近代編）",
+   "publisher_or_institution": "東京都町田市",
+   "year": "1974-1976",
+   "url": "https://www.city.machida.tokyo.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s03",
+    "s25"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "modern_map",
+   "title": "地理院地図 陰影起伏図・DEMデータ",
+   "publisher_or_institution": "国土地理院",
+   "year": "2024",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s04"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "modern_map",
+   "title": "基盤地図情報 数値標高モデル",
+   "publisher_or_institution": "国土地理院",
+   "year": "2024",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "primary_document",
+   "title": "境川水系河川整備計画",
+   "publisher_or_institution": "神奈川県",
+   "year": "2020",
+   "url": "https://www.pref.kanagawa.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "modern_map",
+   "title": "地理院地図（境川周辺の行政界）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2024",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "local_history",
+   "title": "町田市史 上巻",
+   "publisher_or_institution": "東京都町田市",
+   "year": "1974",
+   "url": "https://www.city.machida.tokyo.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s08",
+    "s09"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "historical_map",
+   "title": "武蔵国・相模国境界古地図（新編武蔵風土記稿関連資料）",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション／歴史地図資料",
+   "year": "江戸期",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "local_history",
+   "title": "町田市史（近世の境川と村落境界に関する記述要旨）",
+   "publisher_or_institution": "町田市史編纂委員会",
+   "year": "1974",
+   "url": "https://www.city.machida.tokyo.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "",
+   "notes": "近世編・村落沿革 / 川が村を分断し対岸に同名地名が定着",
+   "citation_text": "町田市史編纂委員会『町田市史』・『皇国地誌』地域資料"
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "modern_map",
+   "title": "地理院地図（標準地図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2024",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s10"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "local_history",
+   "title": "町田市史・自由民権資料館展示資料",
+   "publisher_or_institution": "町田市",
+   "year": "1976",
+   "url": "https://www.city.machida.tokyo.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "primary_document",
+   "title": "原町田・絹の道（浜街道）周辺の町並み・歴史風景",
+   "publisher_or_institution": "Wikimedia Commons / 地域資料",
+   "year": "近代〜現代",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "primary_document",
+   "title": "東京府及神奈川県境域変更ニ関スル件法律・御署名原本・明治二十六年・法律第十二号（請求番号：御01331100）",
+   "publisher_or_institution": "国立公文書館デジタルアーカイブ",
+   "year": "1893",
+   "url": "https://www.digital.archives.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "primary_document",
+   "title": "東京府及神奈川県境域変更ニ関スル件法律・御署名原本・明治二十六年・法律第十二号",
+   "publisher_or_institution": "国立公文書館デジタルアーカイブ",
+   "year": "1893",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "primary_document",
+   "title": "公文類聚・第十七編・明治二十六年",
+   "publisher_or_institution": "国立公文書館デジタルアーカイブ",
+   "year": "1893",
+   "url": "https://www.digital.archives.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s13",
+    "s23",
+    "s25"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "primary_document",
+   "title": "公文類聚・第十七編（明治26年）および『町田市史』記述要旨",
+   "publisher_or_institution": "国立公文書館／町田市史編纂委員会",
+   "year": "1893",
+   "url": "https://www.digital.archives.go.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "",
+   "notes": "明治26年法律第12号関連記録・近代編 / 衛生行政の一元化と自由党勢力への政治的背景",
+   "citation_text": "国立公文書館「公文類聚・第十七編・明治二十六年」・『町田市史』"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "local_history",
+   "title": "町田市史 近代編",
+   "publisher_or_institution": "東京都町田市",
+   "year": "1976",
+   "url": "https://www.city.machida.tokyo.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "local_history",
+   "title": "町田市史 近代編・交通史",
+   "publisher_or_institution": "東京都町田市",
+   "year": "1976",
+   "url": "https://www.city.machida.tokyo.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "local_history",
+   "title": "町田市行政沿革資料",
+   "publisher_or_institution": "東京都町田市",
+   "year": "2020",
+   "url": "https://www.city.machida.tokyo.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "primary_document",
+   "title": "町田市公式市史・合併記録",
+   "publisher_or_institution": "町田市",
+   "year": "1958",
+   "url": "https://www.city.machida.tokyo.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "primary_document",
+   "title": "町田駅周辺の市街地と商業集積",
+   "publisher_or_institution": "Wikimedia Commons",
+   "year": "現代",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "local_history",
+   "title": "町田山崎団地整備・人口統計資料",
+   "publisher_or_institution": "町田市・UR都市機構",
+   "year": "1970",
+   "url": "https://www.city.machida.tokyo.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-041",
+   "category": "primary_document",
+   "title": "町田山崎団地（公団住宅団地）の街並み",
+   "publisher_or_institution": "Wikimedia Commons",
+   "year": "現代",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-042",
+   "category": "aerial_photo",
+   "title": "地図・空中写真閲覧サービス（1960年代・現代）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2024",
+   "url": "https://mapps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-043",
+   "category": "primary_document",
+   "title": "町田市・相模原市間の境界変更に関する資料",
+   "publisher_or_institution": "相模原市・町田市",
+   "year": "2020",
+   "url": "https://www.city.sagamihara.kanagawa.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-044",
+   "category": "statistics",
+   "title": "国勢調査 時系列データ・令和2年国勢調査",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2020",
+   "url": "https://www.e-stat.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s21"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-045",
+   "category": "primary_document",
+   "title": "町田市との境界変更（令和2年12月1日施行）発表資料",
+   "publisher_or_institution": "相模原市",
+   "year": "2020",
+   "url": "https://www.city.sagamihara.kanagawa.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-046",
+   "category": "ai_illustration",
+   "title": "Straightened River Cuckmere - geograph.org.uk - 23916.jpg",
+   "publisher_or_institution": "Peter Home (Wikimedia Commons)",
+   "year": "2005",
+   "url": "https://commons.wikimedia.org/wiki/File:Straightened_River_Cuckmere_-_geograph.org.uk_-_23916.jpg",
+   "license": "CC BY-SA 2.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "04_assets/images/s07_illustration.png",
+   "notes": "イラスト: Peter Home / Wikimedia Commons (CC BY-SA 2.0)"
+  },
+  {
+   "source_id": "SRC-047",
+   "category": "archival_photo",
+   "title": "2 Chome Haramachida, Machida-shi, Tōkyō-to 194-0013, Japan - panoramio.jpg",
+   "publisher_or_institution": "運転太郎 (Wikimedia Commons)",
+   "year": "2015",
+   "url": "https://commons.wikimedia.org/wiki/File:2_Chome_Haramachida,_Machida-shi,_T%C5%8Dky%C5%8D-to_194-0013,_Japan_-_panoramio.jpg",
+   "license": "CC BY 3.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "04_assets/images/s11.jpg",
+   "notes": "資料・写真: 運転太郎 / Wikimedia Commons (CC BY 3.0)"
+  },
+  {
+   "source_id": "SRC-048",
+   "category": "archival_photo",
+   "title": "MachidaStminami.jpg",
+   "publisher_or_institution": "Kouchiumi at Japanese Wikipedia (Wikimedia Commons)",
+   "year": "2005",
+   "url": "https://commons.wikimedia.org/wiki/File:MachidaStminami.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "04_assets/images/s17.jpg",
+   "notes": "資料・写真: Kouchiumi at Japanese Wikipedia / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-049",
+   "category": "archival_photo",
+   "title": "Yamazaki-Danchi-4gaiku2023.jpg",
+   "publisher_or_institution": "Machiro (Wikimedia Commons)",
+   "year": "2023",
+   "url": "https://commons.wikimedia.org/wiki/File:Yamazaki-Danchi-4gaiku2023.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "04_assets/images/s18.jpg",
+   "notes": "資料・写真: Machiro / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-050",
+   "category": "ai_illustration",
+   "title": "MB Boundary stone (south), Burnley.jpg",
+   "publisher_or_institution": "Trappedinburnley (Wikimedia Commons)",
+   "year": "2017",
+   "url": "https://commons.wikimedia.org/wiki/File:MB_Boundary_stone_(south),_Burnley.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "04_assets/images/s20_illustration.png",
+   "notes": "イラスト: Trappedinburnley / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-051",
+   "category": "archival_photo",
+   "title": "Seibu-railway-haijima-line-Tamagawa-josui-station-platform.jpg",
+   "publisher_or_institution": "LERK (talk · contribs) (Wikimedia Commons)",
+   "year": "",
+   "url": "https://commons.wikimedia.org/wiki/File:Seibu-railway-haijima-line-Tamagawa-josui-station-platform.jpg",
+   "license": "CC BY 3.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s23"
+   ],
+   "local_path": "04_assets/images/s23.jpg",
+   "notes": "資料・写真: LERK (talk · contribs) / Wikimedia Commons (CC BY 3.0)"
+  },
+  {
+   "source_id": "SRC-052",
+   "category": "archival_photo",
+   "title": "JiyuMinkenInstiture-of-MachidaCity.jpg",
+   "publisher_or_institution": "machiro (Wikimedia Commons)",
+   "year": "2015",
+   "url": "https://commons.wikimedia.org/wiki/File:JiyuMinkenInstiture-of-MachidaCity.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "s23"
+   ],
+   "local_path": "04_assets/images/s23_secondary.jpg",
+   "notes": "資料・写真: machiro / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-053",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-02",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

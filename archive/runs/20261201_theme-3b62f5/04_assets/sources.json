@@ -1,0 +1,749 @@
+{
+ "generated_at": "2026-12-01T23:00:16.592287+09:00",
+ "video_title": "なぜ仙台だけ109万人？ 郡山と平地が同じなのに3倍差がついた4層の選択",
+ "target_place": "宮城県仙台市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(38.2682, 140.8694), zoom=7"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global",
+    "s04",
+    "s15",
+    "s20",
+    "s30",
+    "s35"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z7_38_26820_140_86940.png",
+   "notes": "zoom=7, center=(38.2682, 140.8694)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s08",
+    "s24",
+    "s27",
+    "s32",
+    "s38"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s06",
+    "s09",
+    "s10",
+    "s14",
+    "s38"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "aerial_photo",
+   "title": "NASA VIIRS Black Marble（夜間光衛星タイル）",
+   "publisher_or_institution": "NASA EOSDIS GIBS",
+   "year": "",
+   "url": "https://earthdata.nasa.gov/gibs",
+   "license": "Public Domain (NASA EOSDIS GIBS)",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02",
+    "s34"
+   ],
+   "local_path": "04_assets/maps/gsi_viirs_black_marble_z7_38_85000_140_70000.png",
+   "notes": "VIIRS Black Marble mosaic"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02",
+    "s34"
+   ],
+   "local_path": "04_assets/maps/nightlights_s02.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02",
+    "s18",
+    "s29",
+    "s31",
+    "s34"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Night-light prefecture boundaries"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03",
+    "s07",
+    "s10",
+    "s12",
+    "s14",
+    "s16",
+    "s19",
+    "s22",
+    "s26",
+    "s28",
+    "s33",
+    "s37"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z7_38_55000_140_65000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03",
+    "s10",
+    "s14"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 東北新幹線・都市軸"
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s04",
+    "s08"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 宮城県仙台市"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s05",
+    "s11",
+    "s13",
+    "s17",
+    "s21",
+    "s23",
+    "s25",
+    "s36"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z8_37_85000_140_60000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "modern_map",
+   "title": "国土地理院 最適化ベクトルタイル（海岸線 / experimental_bvmap coastline）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/vt.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Coastline: 仙台湾の遠浅砂浜海岸線"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "modern_map",
+   "title": "OpenStreetMap Nominatim 行政区域ポリゴン",
+   "publisher_or_institution": "OpenStreetMap contributors",
+   "year": "",
+   "url": "https://www.openstreetmap.org/copyright",
+   "license": "ODbL (© OpenStreetMap contributors)",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 岩手県盛岡市"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s18",
+    "s29"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z7_38_50000_140_65000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s27"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_38_27200_141_01500.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "statistics",
+   "title": "令和2年国勢調査 人口等基本集計・従業地通学地集計および国勢調査時系列データ",
+   "publisher_or_institution": "総務省統計局（e-Stat）",
+   "year": "2021",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s05",
+    "s06",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s28",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s37",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "令和2年国勢調査確定値（仙台市1,096,704人、DID人口1,004,465人・91.6%、DID面積149.18㎢、郡山市327,692人、秋田市307,672人、盛岡市289,731人、仙台大都市圏2,228,837人、東北6県合計約861万人）および1950〜2020年の国勢調査人口推移の典拠。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "statistics",
+   "title": "令和2年国勢調査 仙台市の人口確定値および人口集中地区（DID）統計",
+   "publisher_or_institution": "仙台市",
+   "year": "2021",
+   "url": "https://www.city.sendai.jp/chosha/shise/toke/jinko/kokuse/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s05",
+    "s06",
+    "s32",
+    "s33",
+    "s34",
+    "s37",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "仙台市公式の令和2年国勢調査確定値（人口1,096,704人、男531,617人、女565,087人、525,455世帯、DID人口割合91.6%）の統計表。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "modern_map",
+   "title": "地理院地図（電子国土Web・標高タイル・陰影起伏図・年代別空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2024",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s03",
+    "s04",
+    "s06",
+    "s08",
+    "s09",
+    "s10",
+    "s13",
+    "s14",
+    "s15",
+    "s25",
+    "s26",
+    "s27",
+    "s30",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "仙台平野・広瀬川河岸段丘・青葉山、盛岡の北上盆地、郡山盆地、秋田平野の地形断面および標高・陰影起伏図、仙台湾岸（野蒜・仙台港）の新旧空中写真比較の典拠。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "statistics",
+   "title": "過去の気象データ検索・平年値（1991-2020年）",
+   "publisher_or_institution": "気象庁",
+   "year": "2021",
+   "url": "https://www.data.jma.go.jp/stats/etrn/index.php",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02",
+    "s04",
+    "s07"
+   ],
+   "local_path": "",
+   "notes": "平年値（1991〜2020年）に基づく仙台（年最深積雪17cm・年間日照時間約1,915時間）、盛岡（積雪36cm・日照1,732時間）、秋田（積雪41cm・日照1,719時間）、郡山（日照1,781時間）の観測統計。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "local_history",
+   "title": "仙台市史・仙台市戦災復興誌（デジタルアーカイブ・郷土資料）",
+   "publisher_or_institution": "仙台市史編さん委員会（国立国会図書館デジタルコレクション所蔵）",
+   "year": "1950-2000",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s35",
+    "s36",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "1600〜1601年の伊達政宗による仙台開府、仙台藩表高62万石、貞山運河、1887年第二高等中学校・1888年第二師団・1907年東北帝国大学創設、1945年仙台空襲と戦災復興（幅員50mの青葉通等）の歴史記録。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "primary_document",
+   "title": "日本銀行仙台支店 沿革・東北地域経済統計（東北短観等）",
+   "publisher_or_institution": "日本銀行仙台支店",
+   "year": "2024",
+   "url": "https://www3.boj.or.jp/sendai/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s19",
+    "s22",
+    "s35",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "1941年10月に全国18番目の支店として芭蕉の辻に開設された日本銀行仙台支店の沿革および東北経済統計・地域金融の一次資料。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "statistics",
+   "title": "各駅の乗車人員（2019年度）および東北新幹線・東北本線路線データ",
+   "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+   "year": "2020",
+   "url": "https://www.jreast.co.jp/passenger/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02",
+    "s03",
+    "s13",
+    "s14",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s29",
+    "s30",
+    "s35",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "2019年度の1日平均乗車人員（仙台駅90,699人＝管内4位・うち新幹線26,653人、盛岡駅17,695人、郡山駅17,508人、秋田駅10,390人）および東京駅からの営業キロ（郡山226.7km、仙台351.8km、盛岡535.3km）。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "statistics",
+   "title": "経済センサス-活動調査（卸売業・事業所統計）および地域経済分析資料",
+   "publisher_or_institution": "総務省・経済産業省",
+   "year": "2021",
+   "url": "https://www.e-stat.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02",
+    "s31",
+    "s35",
+    "s36",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "宮城県（大半が仙台市）が東北6県の卸売業年間商品販売額の約49.6%を占める流通構造と、仙台市内の事業所・就業者における県外企業支店勤務割合（事業所約27.9%・就業者約41.5%）の統計典拠。"
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "local_history",
+   "title": "仙台市史・明治期都市人口統計",
+   "publisher_or_institution": "仙台市史編さん委員会・内閣統計局",
+   "year": "1889-1920",
+   "url": "",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "",
+   "notes": "市制施行時にすでに存在した3倍の人口差",
+   "citation_text": "『仙台市史』・内閣統計局「大正9年国勢調査」"
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "historical_map",
+   "title": "仙台城下町図・明治期市制施行記録",
+   "publisher_or_institution": "仙台市史編さん委員会（国立国会図書館デジタルコレクション）",
+   "year": "江戸〜明治期",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "primary_document",
+   "title": "東北帝国大学創設資料（1907年）",
+   "publisher_or_institution": "東北大学・『仙台市史』編さん委員会",
+   "year": "1907年",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s21"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "primary_document",
+   "title": "日本銀行仙台支店 沿革",
+   "publisher_or_institution": "日本銀行仙台支店",
+   "year": "1941",
+   "url": "",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "",
+   "notes": "金融中枢の確定と東北統括機能の完成",
+   "citation_text": "日本銀行仙台支店 沿革資料"
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "archival_photo",
+   "title": "Tokyo Metro and JR East at Ochanomizu, Tokyo.jpg",
+   "publisher_or_institution": "Kabelleger / David Gubler (Wikimedia Commons)",
+   "year": "2017",
+   "url": "https://commons.wikimedia.org/wiki/File:Tokyo_Metro_and_JR_East_at_Ochanomizu,_Tokyo.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "04_assets/images/s07.jpg",
+   "notes": "資料・写真: Kabelleger / David Gubler / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "archival_photo",
+   "title": "Yokote EAST.jpg",
+   "publisher_or_institution": "掬茶 (Wikimedia Commons)",
+   "year": "2013",
+   "url": "https://commons.wikimedia.org/wiki/File:Yokote_EAST.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "04_assets/images/s07_secondary.jpg",
+   "notes": "資料・写真: 掬茶 / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "archival_photo",
+   "title": "Sendai Castle Town map (1789).webp",
+   "publisher_or_institution": "片倉家伝来 (Wikimedia Commons)",
+   "year": "1789",
+   "url": "https://commons.wikimedia.org/wiki/File:Sendai_Castle_Town_map_(1789).webp",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "04_assets/images/s12.webp",
+   "notes": "資料・写真: 片倉家伝来 / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "archival_photo",
+   "title": "Bazaar in front of the Akita station 20240525b.jpg",
+   "publisher_or_institution": "掬茶 (Wikimedia Commons)",
+   "year": "2024",
+   "url": "https://commons.wikimedia.org/wiki/File:Bazaar_in_front_of_the_Akita_station_20240525b.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "04_assets/images/s16.jpg",
+   "notes": "資料・写真: 掬茶 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "ai_illustration",
+   "title": "Ohhashi sendai01s3872 cropped.jpg",
+   "publisher_or_institution": "Ohhashi_sendai01s3872.jpg: 663highland derivative work: 0607crp (talk) (Wikimedia Commons)",
+   "year": "2010",
+   "url": "https://commons.wikimedia.org/wiki/File:Ohhashi_sendai01s3872_cropped.jpg",
+   "license": "CC BY 2.5",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s23"
+   ],
+   "local_path": "04_assets/images/s23_illustration.png",
+   "notes": "イラスト: Ohhashi_sendai01s3872.jpg: 663highland derivative work: 0607crp (talk) / Wikimedia Commons (CC BY 2.5)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "archival_photo",
+   "title": "Mitsubishi UFJ Trust and Banking Sendai Branch 2022-02.jpg",
+   "publisher_or_institution": "Kinori (Wikimedia Commons)",
+   "year": "2022",
+   "url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_UFJ_Trust_and_Banking_Sendai_Branch_2022-02.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "04_assets/images/s24.jpg",
+   "notes": "資料・写真: Kinori / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "ai_illustration",
+   "title": "仙台港 フェリー埠頭 - panoramio.jpg",
+   "publisher_or_institution": "cora_cola 茶々丸 (Wikimedia Commons)",
+   "year": "2008",
+   "url": "https://commons.wikimedia.org/wiki/File:%E4%BB%99%E5%8F%B0%E6%B8%AF_%E3%83%95%E3%82%A7%E3%83%AA%E3%83%BC%E5%9F%A0%E9%A0%AD_-_panoramio.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s26"
+   ],
+   "local_path": "04_assets/images/s26_illustration.png",
+   "notes": "イラスト: cora_cola 茶々丸 / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "archival_photo",
+   "title": "仙台駅西口20060620001.jpg",
+   "publisher_or_institution": "田中幹生 (Wikimedia Commons)",
+   "year": "2006",
+   "url": "https://commons.wikimedia.org/wiki/File:%E4%BB%99%E5%8F%B0%E9%A7%85%E8%A5%BF%E5%8F%A320060620001.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s32"
+   ],
+   "local_path": "04_assets/images/s32.jpg",
+   "notes": "資料・写真: 田中幹生 / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "ai_illustration",
+   "title": "Sendai City Panorama from Atago Shrine 2010-06-06.jpg",
+   "publisher_or_institution": "Enirac Sum (Wikimedia Commons)",
+   "year": "2010",
+   "url": "https://commons.wikimedia.org/wiki/File:Sendai_City_Panorama_from_Atago_Shrine_2010-06-06.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s35"
+   ],
+   "local_path": "04_assets/images/s35_illustration.png",
+   "notes": "イラスト: Enirac Sum / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "archival_photo",
+   "title": "Takasago container terminal and surfing area at the Port of Sendai.JPG",
+   "publisher_or_institution": "neuropower (Wikimedia Commons)",
+   "year": "2009",
+   "url": "https://commons.wikimedia.org/wiki/File:Takasago_container_terminal_and_surfing_area_at_the_Port_of_Sendai.JPG",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s36"
+   ],
+   "local_path": "04_assets/images/s36_secondary.jpg",
+   "notes": "資料・写真: neuropower / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

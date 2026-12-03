@@ -1,0 +1,1609 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech",
+ "total_duration_sec": 639.8,
+ "total_frames": 19194,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/s01.wav",
+   "audio_duration_sec": 24.182,
+   "scene_duration_sec": 25.733,
+   "start_frame": 0,
+   "duration_frames": 772,
+   "subtitle_chunks": [
+    {
+     "text": "面積48.20km²、人口は404人。",
+     "start_frame": 30,
+     "end_frame": 206,
+     "highlight_tokens": [
+      "48.20平方キロメートル",
+      "404人",
+      "0735",
+      "北山村",
+      "飛び地"
+     ]
+    },
+    {
+     "text": "周囲360度を三重と奈良に囲まれ、",
+     "start_frame": 206,
+     "end_frame": 312,
+     "highlight_tokens": [
+      "48.20平方キロメートル",
+      "404人",
+      "0735",
+      "北山村",
+      "飛び地"
+     ]
+    },
+    {
+     "text": "和歌山県本土とは1mも接していません。",
+     "start_frame": 312,
+     "end_frame": 418,
+     "highlight_tokens": [
+      "48.20平方キロメートル",
+      "404人",
+      "0735",
+      "北山村",
+      "飛び地"
+     ]
+    },
+    {
+     "text": "それでも市外局番は新宮と同じ0735。",
+     "start_frame": 418,
+     "end_frame": 617,
+     "highlight_tokens": [
+      "48.20平方キロメートル",
+      "404人",
+      "0735",
+      "北山村",
+      "飛び地"
+     ]
+    },
+    {
+     "text": "なぜ日本唯一の飛び地村が残ったのか。",
+     "start_frame": 617,
+     "end_frame": 762,
+     "highlight_tokens": [
+      "48.20平方キロメートル",
+      "404人",
+      "0735",
+      "北山村",
+      "飛び地"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s02.wav",
+   "audio_duration_sec": 21.489,
+   "scene_duration_sec": 22.033,
+   "start_frame": 772,
+   "duration_frames": 661,
+   "subtitle_chunks": [
+    {
+     "text": "全域が所属県と接しない「飛び地」が物差し。",
+     "start_frame": 0,
+     "end_frame": 225,
+     "highlight_tokens": [
+      "自治体まるごと飛び地",
+      "物差し",
+      "線引きミス",
+      "北山川",
+      "新宮市"
+     ]
+    },
+    {
+     "text": "明治の線引きミス、と思いますよね。",
+     "start_frame": 225,
+     "end_frame": 354,
+     "highlight_tokens": [
+      "自治体まるごと飛び地",
+      "物差し",
+      "線引きミス",
+      "北山川",
+      "新宮市"
+     ]
+    },
+    {
+     "text": "でも川の流れを重ねると見え方が一変します。",
+     "start_frame": 354,
+     "end_frame": 488,
+     "highlight_tokens": [
+      "自治体まるごと飛び地",
+      "物差し",
+      "線引きミス",
+      "北山川",
+      "新宮市"
+     ]
+    },
+    {
+     "text": "北山川は下流の新宮市へ直結しているのです。",
+     "start_frame": 488,
+     "end_frame": 651,
+     "highlight_tokens": [
+      "自治体まるごと飛び地",
+      "物差し",
+      "線引きミス",
+      "北山川",
+      "新宮市"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s03.wav",
+   "audio_duration_sec": 23.672,
+   "scene_duration_sec": 24.233,
+   "start_frame": 1433,
+   "duration_frames": 727,
+   "subtitle_chunks": [
+    {
+     "text": "謎を解く手がかりは、三つあります。",
+     "start_frame": 0,
+     "end_frame": 104,
+     "highlight_tokens": [
+      "三つの手がかり",
+      "森林率97%",
+      "明治4年",
+      "平成の大合併"
+     ]
+    },
+    {
+     "text": "①森林率97%の山と川で開かれた地形。",
+     "start_frame": 104,
+     "end_frame": 308,
+     "highlight_tokens": [
+      "三つの手がかり",
+      "森林率97%",
+      "明治4年",
+      "平成の大合併"
+     ]
+    },
+    {
+     "text": "②明治4年の県境分割と5村の帰属。",
+     "start_frame": 308,
+     "end_frame": 454,
+     "highlight_tokens": [
+      "三つの手がかり",
+      "森林率97%",
+      "明治4年",
+      "平成の大合併"
+     ]
+    },
+    {
+     "text": "③ダム・道路整備後の平成の決断です。",
+     "start_frame": 454,
+     "end_frame": 588,
+     "highlight_tokens": [
+      "三つの手がかり",
+      "森林率97%",
+      "明治4年",
+      "平成の大合併"
+     ]
+    },
+    {
+     "text": "地図と一次資料から順に確かめます。",
+     "start_frame": 588,
+     "end_frame": 717,
+     "highlight_tokens": [
+      "三つの手がかり",
+      "森林率97%",
+      "明治4年",
+      "平成の大合併"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s04.wav",
+   "audio_duration_sec": 25.134,
+   "scene_duration_sec": 28.5,
+   "start_frame": 2160,
+   "duration_frames": 855,
+   "subtitle_chunks": [
+    {
+     "text": "色別標高図で北山村の地形を確かめます。",
+     "start_frame": 84,
+     "end_frame": 220,
+     "highlight_tokens": [
+      "48.20平方キロメートル",
+      "約97%",
+      "河岸段丘",
+      "三重県熊野市",
+      "下北山村"
+     ]
+    },
+    {
+     "text": "面積48.20km²のうち約97%が山林です。",
+     "start_frame": 220,
+     "end_frame": 451,
+     "highlight_tokens": [
+      "48.20平方キロメートル",
+      "約97%",
+      "河岸段丘",
+      "三重県熊野市",
+      "下北山村"
+     ]
+    },
+    {
+     "text": "北と西は奈良県、南東は三重県に囲まれます。",
+     "start_frame": 451,
+     "end_frame": 669,
+     "highlight_tokens": [
+      "48.20平方キロメートル",
+      "約97%",
+      "河岸段丘",
+      "三重県熊野市",
+      "下北山村"
+     ]
+    },
+    {
+     "text": "平地は北山川沿いのわずかな段丘のみです。",
+     "start_frame": 669,
+     "end_frame": 845,
+     "highlight_tokens": [
+      "48.20平方キロメートル",
+      "約97%",
+      "河岸段丘",
+      "三重県熊野市",
+      "下北山村"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s05.wav",
+   "audio_duration_sec": 22.116,
+   "scene_duration_sec": 22.667,
+   "start_frame": 3015,
+   "duration_frames": 680,
+   "subtitle_chunks": [
+    {
+     "text": "村を横切る実標高の断面図を見てみます。",
+     "start_frame": 0,
+     "end_frame": 134,
+     "highlight_tokens": [
+      "標高断面図",
+      "V字谷",
+      "130〜390m",
+      "急峻な尾根"
+     ]
+    },
+    {
+     "text": "周囲には600〜1000m級の急峻な尾根。",
+     "start_frame": 134,
+     "end_frame": 311,
+     "highlight_tokens": [
+      "標高断面図",
+      "V字谷",
+      "130〜390m",
+      "急峻な尾根"
+     ]
+    },
+    {
+     "text": "その底を北山川が深いV字谷で刻みます。",
+     "start_frame": 311,
+     "end_frame": 553,
+     "highlight_tokens": [
+      "標高断面図",
+      "V字谷",
+      "130〜390m",
+      "急峻な尾根"
+     ]
+    },
+    {
+     "text": "陸路で隣県へ越える壁の険しさが際立ちます。",
+     "start_frame": 553,
+     "end_frame": 670,
+     "highlight_tokens": [
+      "標高断面図",
+      "V字谷",
+      "130〜390m",
+      "急峻な尾根"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s06.wav",
+   "audio_duration_sec": 23.161,
+   "scene_duration_sec": 23.7,
+   "start_frame": 3695,
+   "duration_frames": 711,
+   "subtitle_chunks": [
+    {
+     "text": "水系の広がりを陰影図で追ってみます。",
+     "start_frame": 0,
+     "end_frame": 114,
+     "highlight_tokens": [
+      "大台ヶ原",
+      "多雨地帯",
+      "北山川",
+      "熊野川",
+      "新宮市"
+     ]
+    },
+    {
+     "text": "多雨な大台ヶ原を源流とする北山川。",
+     "start_frame": 114,
+     "end_frame": 343,
+     "highlight_tokens": [
+      "大台ヶ原",
+      "多雨地帯",
+      "北山川",
+      "熊野川",
+      "新宮市"
+     ]
+    },
+    {
+     "text": "村を貫き、瀞峡を抜けて熊野川へ合流します。",
+     "start_frame": 343,
+     "end_frame": 571,
+     "highlight_tokens": [
+      "大台ヶ原",
+      "多雨地帯",
+      "北山川",
+      "熊野川",
+      "新宮市"
+     ]
+    },
+    {
+     "text": "水は一本道で和歌山県新宮市へ注ぎます。",
+     "start_frame": 571,
+     "end_frame": 701,
+     "highlight_tokens": [
+      "大台ヶ原",
+      "多雨地帯",
+      "北山川",
+      "熊野川",
+      "新宮市"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s07.wav",
+   "audio_duration_sec": 20.734,
+   "scene_duration_sec": 21.3,
+   "start_frame": 4406,
+   "duration_frames": 639,
+   "subtitle_chunks": [
+    {
+     "text": "北山川下流に広がる瀞峡の風景です。",
+     "start_frame": 0,
+     "end_frame": 135,
+     "highlight_tokens": [
+      "瀞峡",
+      "断崖絶壁",
+      "熊野杉",
+      "湿潤な気候"
+     ]
+    },
+    {
+     "text": "両岸に迫る断崖絶壁が陸路を阻みました。",
+     "start_frame": 135,
+     "end_frame": 356,
+     "highlight_tokens": [
+      "瀞峡",
+      "断崖絶壁",
+      "熊野杉",
+      "湿潤な気候"
+     ]
+    },
+    {
+     "text": "一方で豊かな雨量と急峻な斜面は、",
+     "start_frame": 356,
+     "end_frame": 474,
+     "highlight_tokens": [
+      "瀞峡",
+      "断崖絶壁",
+      "熊野杉",
+      "湿潤な気候"
+     ]
+    },
+    {
+     "text": "良質な熊野杉を育む理想的な条件でした。",
+     "start_frame": 474,
+     "end_frame": 629,
+     "highlight_tokens": [
+      "瀞峡",
+      "断崖絶壁",
+      "熊野杉",
+      "湿潤な気候"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s08.wav",
+   "audio_duration_sec": 20.002,
+   "scene_duration_sec": 20.567,
+   "start_frame": 5045,
+   "duration_frames": 617,
+   "subtitle_chunks": [
+    {
+     "text": "直線距離では三重や奈良が近く見えます。",
+     "start_frame": 0,
+     "end_frame": 205,
+     "highlight_tokens": [
+      "陸の距離",
+      "川の距離",
+      "逆転現象"
+     ]
+    },
+    {
+     "text": "しかし峠を越える「陸の距離」よりも、",
+     "start_frame": 205,
+     "end_frame": 322,
+     "highlight_tokens": [
+      "陸の距離",
+      "川の距離",
+      "逆転現象"
+     ]
+    },
+    {
+     "text": "流れに乗る「川の距離」がはるかに近い。",
+     "start_frame": 322,
+     "end_frame": 467,
+     "highlight_tokens": [
+      "陸の距離",
+      "川の距離",
+      "逆転現象"
+     ]
+    },
+    {
+     "text": "かつての人々はどう暮らしを支えたのか。",
+     "start_frame": 467,
+     "end_frame": 607,
+     "highlight_tokens": [
+      "陸の距離",
+      "川の距離",
+      "逆転現象"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s09.wav",
+   "audio_duration_sec": 20.304,
+   "scene_duration_sec": 23.667,
+   "start_frame": 5662,
+   "duration_frames": 710,
+   "subtitle_chunks": [
+    {
+     "text": "江戸時代、北山村は紀州藩・牟婁郡でした。",
+     "start_frame": 84,
+     "end_frame": 279,
+     "highlight_tokens": [
+      "紀州藩",
+      "牟婁郡",
+      "木の国",
+      "伏見城",
+      "江戸城"
+     ]
+    },
+    {
+     "text": "「木の国」紀州を代表する杉・桧の産地。",
+     "start_frame": 279,
+     "end_frame": 405,
+     "highlight_tokens": [
+      "紀州藩",
+      "牟婁郡",
+      "木の国",
+      "伏見城",
+      "江戸城"
+     ]
+    },
+    {
+     "text": "伏見城や江戸城の用材にも関わりました。",
+     "start_frame": 405,
+     "end_frame": 550,
+     "highlight_tokens": [
+      "紀州藩",
+      "牟婁郡",
+      "木の国",
+      "伏見城",
+      "江戸城"
+     ]
+    },
+    {
+     "text": "当時は熊野市側も同じ紀州藩領だったのです。",
+     "start_frame": 550,
+     "end_frame": 700,
+     "highlight_tokens": [
+      "紀州藩",
+      "牟婁郡",
+      "木の国",
+      "伏見城",
+      "江戸城"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s10.wav",
+   "audio_duration_sec": 22.046,
+   "scene_duration_sec": 22.6,
+   "start_frame": 6372,
+   "duration_frames": 678,
+   "subtitle_chunks": [
+    {
+     "text": "道路のない時代、巨木を運ぶ手段は川だけ。",
+     "start_frame": 0,
+     "end_frame": 166,
+     "highlight_tokens": [
+      "筏流し",
+      "約600年",
+      "旧5村",
+      "大沼",
+      "新宮"
+     ]
+    },
+    {
+     "text": "丸太を筏に組んで新宮へ運ぶ「筏流し」。",
+     "start_frame": 166,
+     "end_frame": 304,
+     "highlight_tokens": [
+      "筏流し",
+      "約600年",
+      "旧5村",
+      "大沼",
+      "新宮"
+     ]
+    },
+    {
+     "text": "その歴史は約600年にも及びました。",
+     "start_frame": 304,
+     "end_frame": 456,
+     "highlight_tokens": [
+      "筏流し",
+      "約600年",
+      "旧5村",
+      "大沼",
+      "新宮"
+     ]
+    },
+    {
+     "text": "母体となった旧5村も川筋に沿って並びます。",
+     "start_frame": 456,
+     "end_frame": 668,
+     "highlight_tokens": [
+      "筏流し",
+      "約600年",
+      "旧5村",
+      "大沼",
+      "新宮"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s11.wav",
+   "audio_duration_sec": 22.801,
+   "scene_duration_sec": 23.367,
+   "start_frame": 7050,
+   "duration_frames": 701,
+   "subtitle_chunks": [
+    {
+     "text": "『北山村史』が伝える川沿いの暮らし。",
+     "start_frame": 0,
+     "end_frame": 155,
+     "highlight_tokens": [
+      "北山村史",
+      "筏師",
+      "木材問屋",
+      "共存共栄"
+     ]
+    },
+    {
+     "text": "最盛期は働き手の多くが「筏師」でした。",
+     "start_frame": 155,
+     "end_frame": 341,
+     "highlight_tokens": [
+      "北山村史",
+      "筏師",
+      "木材問屋",
+      "共存共栄"
+     ]
+    },
+    {
+     "text": "新宮の木材問屋から収入と物資を得る。",
+     "start_frame": 341,
+     "end_frame": 523,
+     "highlight_tokens": [
+      "北山村史",
+      "筏師",
+      "木材問屋",
+      "共存共栄"
+     ]
+    },
+    {
+     "text": "北山村と新宮は共存共栄の経済圏でした。",
+     "start_frame": 523,
+     "end_frame": 691,
+     "highlight_tokens": [
+      "北山村史",
+      "筏師",
+      "木材問屋",
+      "共存共栄"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s12.wav",
+   "audio_duration_sec": 22.255,
+   "scene_duration_sec": 22.8,
+   "start_frame": 7751,
+   "duration_frames": 684,
+   "subtitle_chunks": [
+    {
+     "text": "新宮に集まった木材は江戸や大坂へ。",
+     "start_frame": 0,
+     "end_frame": 184,
+     "highlight_tokens": [
+      "熊野川河口",
+      "新宮",
+      "明治4年",
+      "5つの村"
+     ]
+    },
+    {
+     "text": "村の視線は常に下流の新宮を向いていました。",
+     "start_frame": 184,
+     "end_frame": 393,
+     "highlight_tokens": [
+      "熊野川河口",
+      "新宮",
+      "明治4年",
+      "5つの村"
+     ]
+    },
+    {
+     "text": "では藩領が解体された明治4年、",
+     "start_frame": 393,
+     "end_frame": 523,
+     "highlight_tokens": [
+      "熊野川河口",
+      "新宮",
+      "明治4年",
+      "5つの村"
+     ]
+    },
+    {
+     "text": "なぜこの5村だけが和歌山に残ったのか。",
+     "start_frame": 523,
+     "end_frame": 674,
+     "highlight_tokens": [
+      "熊野川河口",
+      "新宮",
+      "明治4年",
+      "5つの村"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s13.wav",
+   "audio_duration_sec": 26.411,
+   "scene_duration_sec": 29.767,
+   "start_frame": 8435,
+   "duration_frames": 893,
+   "subtitle_chunks": [
+    {
+     "text": "県境誕生の歩みを時系列で整理します。",
+     "start_frame": 84,
+     "end_frame": 198,
+     "highlight_tokens": [
+      "1871年",
+      "廃藩置県",
+      "第1次府県統合",
+      "度会県",
+      "1889年"
+     ]
+    },
+    {
+     "text": "1871年11月、牟婁郡が2県に分割。",
+     "start_frame": 198,
+     "end_frame": 550,
+     "highlight_tokens": [
+      "1871年",
+      "廃藩置県",
+      "第1次府県統合",
+      "度会県",
+      "1889年"
+     ]
+    },
+    {
+     "text": "和歌山県と、のちの三重県になる度会県です。",
+     "start_frame": 550,
+     "end_frame": 657,
+     "highlight_tokens": [
+      "1871年",
+      "廃藩置県",
+      "第1次府県統合",
+      "度会県",
+      "1889年"
+     ]
+    },
+    {
+     "text": "1889年4月、5村合併で北山村が発足します。",
+     "start_frame": 657,
+     "end_frame": 883,
+     "highlight_tokens": [
+      "1871年",
+      "廃藩置県",
+      "第1次府県統合",
+      "度会県",
+      "1889年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s14.wav",
+   "audio_duration_sec": 23.451,
+   "scene_duration_sec": 24.0,
+   "start_frame": 9328,
+   "duration_frames": 720,
+   "subtitle_chunks": [
+    {
+     "text": "白地図で1871年の分割線を確認します。",
+     "start_frame": 0,
+     "end_frame": 156,
+     "highlight_tokens": [
+      "牟婁郡",
+      "度会県",
+      "熊野川",
+      "北山川沿い5村"
+     ]
+    },
+    {
+     "text": "旧紀州藩の東側は度会県へ移されました。",
+     "start_frame": 156,
+     "end_frame": 347,
+     "highlight_tokens": [
+      "牟婁郡",
+      "度会県",
+      "熊野川",
+      "北山川沿い5村"
+     ]
+    },
+    {
+     "text": "おおむね熊野川を境に東西へ分けられます。",
+     "start_frame": 347,
+     "end_frame": 467,
+     "highlight_tokens": [
+      "牟婁郡",
+      "度会県",
+      "熊野川",
+      "北山川沿い5村"
+     ]
+    },
+    {
+     "text": "しかし北山川沿い5村だけ和歌山に残りました。",
+     "start_frame": 467,
+     "end_frame": 710,
+     "highlight_tokens": [
+      "牟婁郡",
+      "度会県",
+      "熊野川",
+      "北山川沿い5村"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s15.wav",
+   "audio_duration_sec": 23.764,
+   "scene_duration_sec": 24.3,
+   "start_frame": 10048,
+   "duration_frames": 729,
+   "subtitle_chunks": [
+    {
+     "text": "地元では「新宮と同じ和歌山を望んだ」と伝承。",
+     "start_frame": 0,
+     "end_frame": 325,
+     "highlight_tokens": [
+      "伝承",
+      "和歌山県史",
+      "公文書",
+      "確かめられていません"
+     ]
+    },
+    {
+     "text": "ただし、ここで大切な検証があります。",
+     "start_frame": 325,
+     "end_frame": 436,
+     "highlight_tokens": [
+      "伝承",
+      "和歌山県史",
+      "公文書",
+      "確かめられていません"
+     ]
+    },
+    {
+     "text": "飛び地にした理由を直接記した当時の公文書や、",
+     "start_frame": 436,
+     "end_frame": 593,
+     "highlight_tokens": [
+      "伝承",
+      "和歌山県史",
+      "公文書",
+      "確かめられていません"
+     ]
+    },
+    {
+     "text": "上申書は現存が確かめられていません。",
+     "start_frame": 593,
+     "end_frame": 719,
+     "highlight_tokens": [
+      "伝承",
+      "和歌山県史",
+      "公文書",
+      "確かめられていません"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s16.wav",
+   "audio_duration_sec": 22.656,
+   "scene_duration_sec": 23.2,
+   "start_frame": 10777,
+   "duration_frames": 696,
+   "subtitle_chunks": [
+    {
+     "text": "ここで一度、立ち止まって考えてみてください。",
+     "start_frame": 0,
+     "end_frame": 106,
+     "highlight_tokens": [
+      "立ち止まって考えてみてください",
+      "行政の線引き",
+      "生活圏"
+     ]
+    },
+    {
+     "text": "もし新宮と切り離されていたらどうなるか。",
+     "start_frame": 106,
+     "end_frame": 329,
+     "highlight_tokens": [
+      "立ち止まって考えてみてください",
+      "行政の線引き",
+      "生活圏"
+     ]
+    },
+    {
+     "text": "木材も生活物資も別県をまたぐことになります。",
+     "start_frame": 340,
+     "end_frame": 531,
+     "highlight_tokens": [
+      "立ち止まって考えてみてください",
+      "行政の線引き",
+      "生活圏"
+     ]
+    },
+    {
+     "text": "川筋の経済圏が優先された構造が見えます。",
+     "start_frame": 531,
+     "end_frame": 686,
+     "highlight_tokens": [
+      "立ち止まって考えてみてください",
+      "行政の線引き",
+      "生活圏"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s17.wav",
+   "audio_duration_sec": 24.484,
+   "scene_duration_sec": 25.033,
+   "start_frame": 11473,
+   "duration_frames": 751,
+   "subtitle_chunks": [
+    {
+     "text": "1889年、川沿いの5つの村が合併。",
+     "start_frame": 0,
+     "end_frame": 173,
+     "highlight_tokens": [
+      "1889年",
+      "大沼",
+      "下尾井",
+      "小松",
+      "竹原",
+      "七色"
+     ]
+    },
+    {
+     "text": "和歌山県東牟婁郡北山村が誕生しました。",
+     "start_frame": 173,
+     "end_frame": 361,
+     "highlight_tokens": [
+      "1889年",
+      "大沼",
+      "下尾井",
+      "小松",
+      "竹原",
+      "七色"
+     ]
+    },
+    {
+     "text": "川筋の結びつきが村の輪郭になったのです。",
+     "start_frame": 361,
+     "end_frame": 534,
+     "highlight_tokens": [
+      "1889年",
+      "大沼",
+      "下尾井",
+      "小松",
+      "竹原",
+      "七色"
+     ]
+    },
+    {
+     "text": "しかし戦後、その川が大きく作り替えられます。",
+     "start_frame": 534,
+     "end_frame": 741,
+     "highlight_tokens": [
+      "1889年",
+      "大沼",
+      "下尾井",
+      "小松",
+      "竹原",
+      "七色"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s18.wav",
+   "audio_duration_sec": 24.623,
+   "scene_duration_sec": 27.967,
+   "start_frame": 12224,
+   "duration_frames": 839,
+   "subtitle_chunks": [
+    {
+     "text": "高度成長期と現在の空中写真を比べます。",
+     "start_frame": 84,
+     "end_frame": 216,
+     "highlight_tokens": [
+      "1965年",
+      "七色ダム",
+      "小森ダム",
+      "1963年頃",
+      "筏流し終了"
+     ]
+    },
+    {
+     "text": "1965年、七色ダムと小森ダムが完成。",
+     "start_frame": 216,
+     "end_frame": 508,
+     "highlight_tokens": [
+      "1965年",
+      "七色ダム",
+      "小森ダム",
+      "1963年頃",
+      "筏流し終了"
+     ]
+    },
+    {
+     "text": "流路の分断とトラック輸送への移行により、",
+     "start_frame": 508,
+     "end_frame": 644,
+     "highlight_tokens": [
+      "1965年",
+      "七色ダム",
+      "小森ダム",
+      "1963年頃",
+      "筏流し終了"
+     ]
+    },
+    {
+     "text": "商業用の筏流しは1963年頃に終わりました。",
+     "start_frame": 644,
+     "end_frame": 829,
+     "highlight_tokens": [
+      "1965年",
+      "七色ダム",
+      "小森ダム",
+      "1963年頃",
+      "筏流し終了"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s19.wav",
+   "audio_duration_sec": 27.236,
+   "scene_duration_sec": 27.8,
+   "start_frame": 13063,
+   "duration_frames": 834,
+   "subtitle_chunks": [
+    {
+     "text": "川の時代が終わった後、陸路整備は難航。",
+     "start_frame": 0,
+     "end_frame": 148,
+     "highlight_tokens": [
+      "1975年",
+      "国道169号",
+      "分断国道",
+      "1996年",
+      "奥瀞道路"
+     ]
+    },
+    {
+     "text": "1975年に国道169号が北山村ルートへ変更。",
+     "start_frame": 148,
+     "end_frame": 354,
+     "highlight_tokens": [
+      "1975年",
+      "国道169号",
+      "分断国道",
+      "1996年",
+      "奥瀞道路"
+     ]
+    },
+    {
+     "text": "しかし急峻な渓谷で長く「分断国道」に。",
+     "start_frame": 354,
+     "end_frame": 593,
+     "highlight_tokens": [
+      "1975年",
+      "国道169号",
+      "分断国道",
+      "1996年",
+      "奥瀞道路"
+     ]
+    },
+    {
+     "text": "1996年の奥瀞道路でようやく車道が貫通。",
+     "start_frame": 593,
+     "end_frame": 824,
+     "highlight_tokens": [
+      "1975年",
+      "国道169号",
+      "分断国道",
+      "1996年",
+      "奥瀞道路"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s20.wav",
+   "audio_duration_sec": 23.462,
+   "scene_duration_sec": 24.0,
+   "start_frame": 13897,
+   "duration_frames": 720,
+   "subtitle_chunks": [
+    {
+     "text": "村は川の伝統をそのまま終わらせませんでした。",
+     "start_frame": 0,
+     "end_frame": 157,
+     "highlight_tokens": [
+      "1979年",
+      "観光筏下り",
+      "日本唯一",
+      "林業遺産"
+     ]
+    },
+    {
+     "text": "1979年、「観光筏下り」として復活させます。",
+     "start_frame": 157,
+     "end_frame": 416,
+     "highlight_tokens": [
+      "1979年",
+      "観光筏下り",
+      "日本唯一",
+      "林業遺産"
+     ]
+    },
+    {
+     "text": "ダムの放流を活かした日本唯一の体験。",
+     "start_frame": 416,
+     "end_frame": 547,
+     "highlight_tokens": [
+      "1979年",
+      "観光筏下り",
+      "日本唯一",
+      "林業遺産"
+     ]
+    },
+    {
+     "text": "県無形民俗文化財・国林業遺産になりました。",
+     "start_frame": 547,
+     "end_frame": 710,
+     "highlight_tokens": [
+      "1979年",
+      "観光筏下り",
+      "日本唯一",
+      "林業遺産"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s21.wav",
+   "audio_duration_sec": 20.455,
+   "scene_duration_sec": 21.0,
+   "start_frame": 14617,
+   "duration_frames": 630,
+   "subtitle_chunks": [
+    {
+     "text": "ダムと道路で「陸の時代」へ移行しました。",
+     "start_frame": 0,
+     "end_frame": 327,
+     "highlight_tokens": [
+      "川の時代",
+      "陸の時代",
+      "平成の大合併",
+      "飛び地を解消"
+     ]
+    },
+    {
+     "text": "もはや水運に頼る必要はなくなった現代。",
+     "start_frame": 327,
+     "end_frame": 439,
+     "highlight_tokens": [
+      "川の時代",
+      "陸の時代",
+      "平成の大合併",
+      "飛び地を解消"
+     ]
+    },
+    {
+     "text": "それでもなぜ「平成の大合併」で、",
+     "start_frame": 439,
+     "end_frame": 519,
+     "highlight_tokens": [
+      "川の時代",
+      "陸の時代",
+      "平成の大合併",
+      "飛び地を解消"
+     ]
+    },
+    {
+     "text": "飛び地を解消しなかったのでしょうか。",
+     "start_frame": 519,
+     "end_frame": 620,
+     "highlight_tokens": [
+      "川の時代",
+      "陸の時代",
+      "平成の大合併",
+      "飛び地を解消"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s22.wav",
+   "audio_duration_sec": 25.505,
+   "scene_duration_sec": 28.867,
+   "start_frame": 15247,
+   "duration_frames": 866,
+   "subtitle_chunks": [
+    {
+     "text": "国勢調査の確定値で人口推移を見ます。",
+     "start_frame": 84,
+     "end_frame": 256,
+     "highlight_tokens": [
+      "国勢調査",
+      "1,135人",
+      "790人",
+      "404人",
+      "過疎・高齢化"
+     ]
+    },
+    {
+     "text": "1970年の1,135人から1980年は790人。",
+     "start_frame": 256,
+     "end_frame": 470,
+     "highlight_tokens": [
+      "国勢調査",
+      "1,135人",
+      "790人",
+      "404人",
+      "過疎・高齢化"
+     ]
+    },
+    {
+     "text": "2020年には404人まで減少しました。",
+     "start_frame": 470,
+     "end_frame": 629,
+     "highlight_tokens": [
+      "国勢調査",
+      "1,135人",
+      "790人",
+      "404人",
+      "過疎・高齢化"
+     ]
+    },
+    {
+     "text": "過疎・高齢化と災害時の孤立が重い課題です。",
+     "start_frame": 629,
+     "end_frame": 856,
+     "highlight_tokens": [
+      "国勢調査",
+      "1,135人",
+      "790人",
+      "404人",
+      "過疎・高齢化"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s23.wav",
+   "audio_duration_sec": 27.119,
+   "scene_duration_sec": 27.667,
+   "start_frame": 16113,
+   "duration_frames": 830,
+   "subtitle_chunks": [
+    {
+     "text": "平成の大合併では新宮市等との協議に参加。",
+     "start_frame": 0,
+     "end_frame": 253,
+     "highlight_tokens": [
+      "2004年",
+      "合併協議会を離脱",
+      "単独村政",
+      "0735",
+      "647-1603"
+     ]
+    },
+    {
+     "text": "しかし2004年に協議会を離脱し単独存続を選択。",
+     "start_frame": 253,
+     "end_frame": 496,
+     "highlight_tokens": [
+      "2004年",
+      "合併協議会を離脱",
+      "単独村政",
+      "0735",
+      "647-1603"
+     ]
+    },
+    {
+     "text": "日常移動は熊野市や新宮市にまたがる一方、",
+     "start_frame": 496,
+     "end_frame": 639,
+     "highlight_tokens": [
+      "2004年",
+      "合併協議会を離脱",
+      "単独村政",
+      "0735",
+      "647-1603"
+     ]
+    },
+    {
+     "text": "市外局番0735など和歌山との繋がりが残ります。",
+     "start_frame": 639,
+     "end_frame": 820,
+     "highlight_tokens": [
+      "2004年",
+      "合併協議会を離脱",
+      "単独村政",
+      "0735",
+      "647-1603"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s24.wav",
+   "audio_duration_sec": 22.208,
+   "scene_duration_sec": 22.767,
+   "start_frame": 16943,
+   "duration_frames": 683,
+   "subtitle_chunks": [
+    {
+     "text": "単独存続を支える切り札が柑橘「じゃばら」。",
+     "start_frame": 0,
+     "end_frame": 168,
+     "highlight_tokens": [
+      "じゃばら",
+      "100%村出資",
+      "じゃばらいず北山",
+      "約4.5億円"
+     ]
+    },
+    {
+     "text": "100%村出資の会社で全国ブランド化しました。",
+     "start_frame": 168,
+     "end_frame": 384,
+     "highlight_tokens": [
+      "じゃばら",
+      "100%村出資",
+      "じゃばらいず北山",
+      "約4.5億円"
+     ]
+    },
+    {
+     "text": "年商は約4.5億円規模へと成長。",
+     "start_frame": 384,
+     "end_frame": 524,
+     "highlight_tokens": [
+      "じゃばら",
+      "100%村出資",
+      "じゃばらいず北山",
+      "約4.5億円"
+     ]
+    },
+    {
+     "text": "小さな村の自立を支える財政基盤です。",
+     "start_frame": 524,
+     "end_frame": 673,
+     "highlight_tokens": [
+      "じゃばら",
+      "100%村出資",
+      "じゃばらいず北山",
+      "約4.5億円"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s25.wav",
+   "audio_duration_sec": 23.428,
+   "scene_duration_sec": 23.967,
+   "start_frame": 17626,
+   "duration_frames": 719,
+   "subtitle_chunks": [
+    {
+     "text": "飛び地の単独村政は正解なのか。",
+     "start_frame": 0,
+     "end_frame": 138,
+     "highlight_tokens": [
+      "見方が分かれるところ",
+      "機動的なブランド展開",
+      "広域負担",
+      "災害時の遮断リスク"
+     ]
+    },
+    {
+     "text": "ここから先は、見方が分かれるところです。",
+     "start_frame": 138,
+     "end_frame": 246,
+     "highlight_tokens": [
+      "見方が分かれるところ",
+      "機動的なブランド展開",
+      "広域負担",
+      "災害時の遮断リスク"
+     ]
+    },
+    {
+     "text": "独自ブランドの機動力と歴史継承の強み。",
+     "start_frame": 246,
+     "end_frame": 411,
+     "highlight_tokens": [
+      "見方が分かれるところ",
+      "機動的なブランド展開",
+      "広域負担",
+      "災害時の遮断リスク"
+     ]
+    },
+    {
+     "text": "一方で災害遮断やインフラ維持の課題も。",
+     "start_frame": 411,
+     "end_frame": 587,
+     "highlight_tokens": [
+      "見方が分かれるところ",
+      "機動的なブランド展開",
+      "広域負担",
+      "災害時の遮断リスク"
+     ]
+    },
+    {
+     "text": "小規模ゆえの強みと課題が隣り合わせです。",
+     "start_frame": 587,
+     "end_frame": 709,
+     "highlight_tokens": [
+      "見方が分かれるところ",
+      "機動的なブランド展開",
+      "広域負担",
+      "災害時の遮断リスク"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s26.wav",
+   "audio_duration_sec": 23.265,
+   "scene_duration_sec": 28.3,
+   "start_frame": 18345,
+   "duration_frames": 849,
+   "subtitle_chunks": [
+    {
+     "text": "北山村の飛び地は偶然ではありません。",
+     "start_frame": 0,
+     "end_frame": 118,
+     "highlight_tokens": [
+      "山の尾根",
+      "川の流れ",
+      "経済圏",
+      "歴史的アイデンティティ"
+     ]
+    },
+    {
+     "text": "山の尾根ではなく川の流れが決めた経済圏。",
+     "start_frame": 118,
+     "end_frame": 315,
+     "highlight_tokens": [
+      "山の尾根",
+      "川の流れ",
+      "経済圏",
+      "歴史的アイデンティティ"
+     ]
+    },
+    {
+     "text": "その名残と独自資源で今も自立を選びます。",
+     "start_frame": 315,
+     "end_frame": 528,
+     "highlight_tokens": [
+      "山の尾根",
+      "川の流れ",
+      "経済圏",
+      "歴史的アイデンティティ"
+     ]
+    },
+    {
+     "text": "地図と歴史を重ねてみると、",
+     "start_frame": 528,
+     "end_frame": 592,
+     "highlight_tokens": [
+      "山の尾根",
+      "川の流れ",
+      "経済圏",
+      "歴史的アイデンティティ"
+     ]
+    },
+    {
+     "text": "身近な街の境界も違って見えるかもしれません。",
+     "start_frame": 592,
+     "end_frame": 704,
+     "highlight_tokens": [
+      "山の尾根",
+      "川の流れ",
+      "経済圏",
+      "歴史的アイデンティティ"
+     ]
+    }
+   ]
+  }
+ ]
+}

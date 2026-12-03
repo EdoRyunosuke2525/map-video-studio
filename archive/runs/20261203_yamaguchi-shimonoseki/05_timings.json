@@ -1,0 +1,3372 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech",
+ "total_duration_sec": 974.933,
+ "total_frames": 29248,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "sc01",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/sc01.wav",
+   "audio_duration_sec": 16.389,
+   "scene_duration_sec": 18.1,
+   "start_frame": 0,
+   "duration_frames": 543,
+   "subtitle_chunks": [
+    {
+     "text": "山口県の県庁所在地・山口市は約19万人。",
+     "start_frame": 30,
+     "end_frame": 185,
+     "highlight_tokens": [
+      "山口市",
+      "約19万人",
+      "下関市",
+      "約23万8千人",
+      "約4万7千人"
+     ]
+    },
+    {
+     "text": "ところが、同じ県内の下関市は約23万8千人と、",
+     "start_frame": 185,
+     "end_frame": 335,
+     "highlight_tokens": [
+      "山口市",
+      "約19万人",
+      "下関市",
+      "約23万8千人",
+      "約4万7千人"
+     ]
+    },
+    {
+     "text": "約4万7千人も多いんです。",
+     "start_frame": 335,
+     "end_frame": 437,
+     "highlight_tokens": [
+      "山口市",
+      "約19万人",
+      "下関市",
+      "約23万8千人",
+      "約4万7千人"
+     ]
+    },
+    {
+     "text": "なぜ県都のほうが小さいのでしょうか？",
+     "start_frame": 437,
+     "end_frame": 528,
+     "highlight_tokens": [
+      "山口市",
+      "約19万人",
+      "下関市",
+      "約23万8千人",
+      "約4万7千人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc02",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc02.wav",
+   "audio_duration_sec": 10.899,
+   "scene_duration_sec": 11.433,
+   "start_frame": 543,
+   "duration_frames": 343,
+   "subtitle_chunks": [
+    {
+     "text": "市役所の境界では、下関が上です。",
+     "start_frame": 0,
+     "end_frame": 120,
+     "highlight_tokens": [
+      "下関",
+      "通勤圏",
+      "逆転"
+     ]
+    },
+    {
+     "text": "ただ、統計の物差しを「通勤圏」へ一つ変えた瞬間、",
+     "start_frame": 120,
+     "end_frame": 245,
+     "highlight_tokens": [
+      "下関",
+      "通勤圏",
+      "逆転"
+     ]
+    },
+    {
+     "text": "この大小は逆転してしまいます。",
+     "start_frame": 245,
+     "end_frame": 333,
+     "highlight_tokens": [
+      "下関",
+      "通勤圏",
+      "逆転"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc03",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc03.wav",
+   "audio_duration_sec": 10.402,
+   "scene_duration_sec": 10.967,
+   "start_frame": 886,
+   "duration_frames": 329,
+   "subtitle_chunks": [
+    {
+     "text": "山に囲まれた山口は、街が狭いからと思いますよね。",
+     "start_frame": 0,
+     "end_frame": 152,
+     "highlight_tokens": [
+      "山口市",
+      "約1.4倍"
+     ]
+    },
+    {
+     "text": "実は市の面積は、",
+     "start_frame": 152,
+     "end_frame": 205,
+     "highlight_tokens": [
+      "山口市",
+      "約1.4倍"
+     ]
+    },
+    {
+     "text": "山口市のほうが約1.4倍も広いんです。",
+     "start_frame": 205,
+     "end_frame": 319,
+     "highlight_tokens": [
+      "山口市",
+      "約1.4倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc04",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc04.wav",
+   "audio_duration_sec": 12.916,
+   "scene_duration_sec": 13.467,
+   "start_frame": 1215,
+   "duration_frames": 404,
+   "subtitle_chunks": [
+    {
+     "text": "なぜ内陸に県庁が？",
+     "start_frame": 0,
+     "end_frame": 73,
+     "highlight_tokens": [
+      "県庁",
+      "新幹線",
+      "通勤圏"
+     ]
+    },
+    {
+     "text": "なぜ新幹線は南を通った？",
+     "start_frame": 88,
+     "end_frame": 175,
+     "highlight_tokens": [
+      "県庁",
+      "新幹線",
+      "通勤圏"
+     ]
+    },
+    {
+     "text": "そして逆転する通勤圏の正体とは？",
+     "start_frame": 190,
+     "end_frame": 297,
+     "highlight_tokens": [
+      "県庁",
+      "新幹線",
+      "通勤圏"
+     ]
+    },
+    {
+     "text": "三つの手がかりをたどります。",
+     "start_frame": 312,
+     "end_frame": 394,
+     "highlight_tokens": [
+      "県庁",
+      "新幹線",
+      "通勤圏"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc05",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/sc05.wav",
+   "audio_duration_sec": 28.04,
+   "scene_duration_sec": 31.4,
+   "start_frame": 1619,
+   "duration_frames": 942,
+   "subtitle_chunks": [
+    {
+     "text": "2025年国勢調査の確定値では、",
+     "start_frame": 84,
+     "end_frame": 194,
+     "highlight_tokens": [
+      "23万7,611人",
+      "19万271人",
+      "4万7,340人",
+      "東京ドーム"
+     ]
+    },
+    {
+     "text": "下関市が23万7,611人、",
+     "start_frame": 194,
+     "end_frame": 295,
+     "highlight_tokens": [
+      "23万7,611人",
+      "19万271人",
+      "4万7,340人",
+      "東京ドーム"
+     ]
+    },
+    {
+     "text": "山口市が19万271人です。",
+     "start_frame": 295,
+     "end_frame": 412,
+     "highlight_tokens": [
+      "23万7,611人",
+      "19万271人",
+      "4万7,340人",
+      "東京ドーム"
+     ]
+    },
+    {
+     "text": "人口差は4万7,340人。",
+     "start_frame": 412,
+     "end_frame": 522,
+     "highlight_tokens": [
+      "23万7,611人",
+      "19万271人",
+      "4万7,340人",
+      "東京ドーム"
+     ]
+    },
+    {
+     "text": "東京ドームおよそ1杯分に近い人数だけ、",
+     "start_frame": 532,
+     "end_frame": 631,
+     "highlight_tokens": [
+      "23万7,611人",
+      "19万271人",
+      "4万7,340人",
+      "東京ドーム"
+     ]
+    },
+    {
+     "text": "県庁所在地のほうが少なくなっています。",
+     "start_frame": 631,
+     "end_frame": 734,
+     "highlight_tokens": [
+      "23万7,611人",
+      "19万271人",
+      "4万7,340人",
+      "東京ドーム"
+     ]
+    },
+    {
+     "text": "山口県全体の人口約126万人のうち、",
+     "start_frame": 734,
+     "end_frame": 856,
+     "highlight_tokens": [
+      "23万7,611人",
+      "19万271人",
+      "4万7,340人",
+      "東京ドーム"
+     ]
+    },
+    {
+     "text": "実に2強がこの2市です。",
+     "start_frame": 856,
+     "end_frame": 932,
+     "highlight_tokens": [
+      "23万7,611人",
+      "19万271人",
+      "4万7,340人",
+      "東京ドーム"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc06",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc06.wav",
+   "audio_duration_sec": 26.804,
+   "scene_duration_sec": 27.367,
+   "start_frame": 2561,
+   "duration_frames": 821,
+   "subtitle_chunks": [
+    {
+     "text": "では、山口市は土地が狭くて人が住めないのでしょうか？",
+     "start_frame": 0,
+     "end_frame": 130,
+     "highlight_tokens": [
+      "1,023.23平方キロ",
+      "東京23区",
+      "716.26平方キロ"
+     ]
+    },
+    {
+     "text": "国土地理院の市区町村別面積調を比べると、",
+     "start_frame": 145,
+     "end_frame": 264,
+     "highlight_tokens": [
+      "1,023.23平方キロ",
+      "東京23区",
+      "716.26平方キロ"
+     ]
+    },
+    {
+     "text": "答えは逆です。",
+     "start_frame": 264,
+     "end_frame": 323,
+     "highlight_tokens": [
+      "1,023.23平方キロ",
+      "東京23区",
+      "716.26平方キロ"
+     ]
+    },
+    {
+     "text": "山口市の総面積は1,023.23平方キロで県内最大。",
+     "start_frame": 323,
+     "end_frame": 505,
+     "highlight_tokens": [
+      "1,023.23平方キロ",
+      "東京23区",
+      "716.26平方キロ"
+     ]
+    },
+    {
+     "text": "東京23区の約1.6倍もあり、",
+     "start_frame": 505,
+     "end_frame": 606,
+     "highlight_tokens": [
+      "1,023.23平方キロ",
+      "東京23区",
+      "716.26平方キロ"
+     ]
+    },
+    {
+     "text": "下関市の716.26平方キロを",
+     "start_frame": 606,
+     "end_frame": 704,
+     "highlight_tokens": [
+      "1,023.23平方キロ",
+      "東京23区",
+      "716.26平方キロ"
+     ]
+    },
+    {
+     "text": "約307平方キロも上回ります。",
+     "start_frame": 704,
+     "end_frame": 811,
+     "highlight_tokens": [
+      "1,023.23平方キロ",
+      "東京23区",
+      "716.26平方キロ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc07",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc07.wav",
+   "audio_duration_sec": 27.675,
+   "scene_duration_sec": 28.5,
+   "start_frame": 3382,
+   "duration_frames": 855,
+   "subtitle_chunks": [
+    {
+     "text": "ところが、2020年国勢調査で実質的な市街地を",
+     "start_frame": 0,
+     "end_frame": 139,
+     "highlight_tokens": [
+      "人口集中地区",
+      "23.13平方キロ",
+      "山手線内側",
+      "51.0%",
+      "9万8,987人"
+     ]
+    },
+    {
+     "text": "示す「人口集中地区」を測ると景色が変わります。",
+     "start_frame": 139,
+     "end_frame": 273,
+     "highlight_tokens": [
+      "人口集中地区",
+      "23.13平方キロ",
+      "山手線内側",
+      "51.0%",
+      "9万8,987人"
+     ]
+    },
+    {
+     "text": "山口市の市街地はわずか23.13平方キロ、",
+     "start_frame": 273,
+     "end_frame": 402,
+     "highlight_tokens": [
+      "人口集中地区",
+      "23.13平方キロ",
+      "山手線内側",
+      "51.0%",
+      "9万8,987人"
+     ]
+    },
+    {
+     "text": "山手線内側の約3分の1強しかありません。",
+     "start_frame": 402,
+     "end_frame": 519,
+     "highlight_tokens": [
+      "人口集中地区",
+      "23.13平方キロ",
+      "山手線内側",
+      "51.0%",
+      "9万8,987人"
+     ]
+    },
+    {
+     "text": "市全体の2.3%の土地に、",
+     "start_frame": 540,
+     "end_frame": 628,
+     "highlight_tokens": [
+      "人口集中地区",
+      "23.13平方キロ",
+      "山手線内側",
+      "51.0%",
+      "9万8,987人"
+     ]
+    },
+    {
+     "text": "市民の51.0%にあたる9万8,",
+     "start_frame": 628,
+     "end_frame": 737,
+     "highlight_tokens": [
+      "人口集中地区",
+      "23.13平方キロ",
+      "山手線内側",
+      "51.0%",
+      "9万8,987人"
+     ]
+    },
+    {
+     "text": "987人が集中しています。",
+     "start_frame": 737,
+     "end_frame": 837,
+     "highlight_tokens": [
+      "人口集中地区",
+      "23.13平方キロ",
+      "山手線内側",
+      "51.0%",
+      "9万8,987人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc08",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc08.wav",
+   "audio_duration_sec": 25.74,
+   "scene_duration_sec": 26.3,
+   "start_frame": 4237,
+   "duration_frames": 789,
+   "subtitle_chunks": [
+    {
+     "text": "標高図で断面を切ると理由が見えます。",
+     "start_frame": 0,
+     "end_frame": 116,
+     "highlight_tokens": [
+      "山口盆地",
+      "佐波山",
+      "関門海峡",
+      "内陸盆地"
+     ]
+    },
+    {
+     "text": "山口の中心部は標高20から",
+     "start_frame": 116,
+     "end_frame": 194,
+     "highlight_tokens": [
+      "山口盆地",
+      "佐波山",
+      "関門海峡",
+      "内陸盆地"
+     ]
+    },
+    {
+     "text": "40メートルほどの山口盆地にあり、",
+     "start_frame": 194,
+     "end_frame": 286,
+     "highlight_tokens": [
+      "山口盆地",
+      "佐波山",
+      "関門海峡",
+      "内陸盆地"
+     ]
+    },
+    {
+     "text": "佐波山など周囲の山地に囲まれています。",
+     "start_frame": 286,
+     "end_frame": 393,
+     "highlight_tokens": [
+      "山口盆地",
+      "佐波山",
+      "関門海峡",
+      "内陸盆地"
+     ]
+    },
+    {
+     "text": "一方の下関は、関門海峡に面した天然の良港です。",
+     "start_frame": 393,
+     "end_frame": 565,
+     "highlight_tokens": [
+      "山口盆地",
+      "佐波山",
+      "関門海峡",
+      "内陸盆地"
+     ]
+    },
+    {
+     "text": "しかし、なぜ海沿いの港町ではなく、",
+     "start_frame": 565,
+     "end_frame": 655,
+     "highlight_tokens": [
+      "山口盆地",
+      "佐波山",
+      "関門海峡",
+      "内陸盆地"
+     ]
+    },
+    {
+     "text": "この内陸盆地に県庁が置かれたのでしょうか？",
+     "start_frame": 655,
+     "end_frame": 779,
+     "highlight_tokens": [
+      "山口盆地",
+      "佐波山",
+      "関門海峡",
+      "内陸盆地"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc09",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/sc09.wav",
+   "audio_duration_sec": 22.07,
+   "scene_duration_sec": 25.433,
+   "start_frame": 5026,
+   "duration_frames": 763,
+   "subtitle_chunks": [
+    {
+     "text": "山口盆地が政治の舞台になったのは、",
+     "start_frame": 84,
+     "end_frame": 175,
+     "highlight_tokens": [
+      "1360年ごろ",
+      "大内弘世",
+      "一の坂川",
+      "西の京"
+     ]
+    },
+    {
+     "text": "江戸時代よりずっと前のことでした。",
+     "start_frame": 175,
+     "end_frame": 266,
+     "highlight_tokens": [
+      "1360年ごろ",
+      "大内弘世",
+      "一の坂川",
+      "西の京"
+     ]
+    },
+    {
+     "text": "南北朝時代の1360年ごろ、",
+     "start_frame": 266,
+     "end_frame": 360,
+     "highlight_tokens": [
+      "1360年ごろ",
+      "大内弘世",
+      "一の坂川",
+      "西の京"
+     ]
+    },
+    {
+     "text": "守護大名の大内弘世が吉敷郡の盆地へ本拠を移します。",
+     "start_frame": 360,
+     "end_frame": 511,
+     "highlight_tokens": [
+      "1360年ごろ",
+      "大内弘世",
+      "一の坂川",
+      "西の京"
+     ]
+    },
+    {
+     "text": "街を流れる一の坂川を京都の鴨川に見立て、",
+     "start_frame": 511,
+     "end_frame": 633,
+     "highlight_tokens": [
+      "1360年ごろ",
+      "大内弘世",
+      "一の坂川",
+      "西の京"
+     ]
+    },
+    {
+     "text": "京都を模した「西の京」の町割りを整えました。",
+     "start_frame": 633,
+     "end_frame": 753,
+     "highlight_tokens": [
+      "1360年ごろ",
+      "大内弘世",
+      "一の坂川",
+      "西の京"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc10",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc10.wav",
+   "audio_duration_sec": 24.336,
+   "scene_duration_sec": 24.9,
+   "start_frame": 5789,
+   "duration_frames": 747,
+   "subtitle_chunks": [
+    {
+     "text": "ところが関ヶ原の戦い後、状況が一変します。",
+     "start_frame": 0,
+     "end_frame": 140,
+     "highlight_tokens": [
+      "1604年",
+      "毛利輝元",
+      "萩城",
+      "約260年間"
+     ]
+    },
+    {
+     "text": "1604年、毛利輝元は徳川幕府の意向を受けて、",
+     "start_frame": 140,
+     "end_frame": 286,
+     "highlight_tokens": [
+      "1604年",
+      "毛利輝元",
+      "萩城",
+      "約260年間"
+     ]
+    },
+    {
+     "text": "交通の要衝だった山口ではなく、",
+     "start_frame": 286,
+     "end_frame": 370,
+     "highlight_tokens": [
+      "1604年",
+      "毛利輝元",
+      "萩城",
+      "約260年間"
+     ]
+    },
+    {
+     "text": "日本海側の萩に萩城を築きました。",
+     "start_frame": 370,
+     "end_frame": 484,
+     "highlight_tokens": [
+      "1604年",
+      "毛利輝元",
+      "萩城",
+      "約260年間"
+     ]
+    },
+    {
+     "text": "それ以来およそ260年間、",
+     "start_frame": 484,
+     "end_frame": 564,
+     "highlight_tokens": [
+      "1604年",
+      "毛利輝元",
+      "萩城",
+      "約260年間"
+     ]
+    },
+    {
+     "text": "長州藩の表向きの藩庁は、",
+     "start_frame": 564,
+     "end_frame": 641,
+     "highlight_tokens": [
+      "1604年",
+      "毛利輝元",
+      "萩城",
+      "約260年間"
+     ]
+    },
+    {
+     "text": "この海沿いの萩に置かれ続けたのです。",
+     "start_frame": 641,
+     "end_frame": 737,
+     "highlight_tokens": [
+      "1604年",
+      "毛利輝元",
+      "萩城",
+      "約260年間"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc11",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc11.wav",
+   "audio_duration_sec": 22.49,
+   "scene_duration_sec": 23.033,
+   "start_frame": 6536,
+   "duration_frames": 691,
+   "subtitle_chunks": [
+    {
+     "text": "その常識を破ったのが幕末の対外危機でした。",
+     "start_frame": 0,
+     "end_frame": 134,
+     "highlight_tokens": [
+      "1863年",
+      "毛利敬親",
+      "山口移鎮",
+      "山口移鎮記",
+      "尊攘日誌"
+     ]
+    },
+    {
+     "text": "1863年、長州藩主の毛利敬親は外国艦隊の艦砲射撃に",
+     "start_frame": 134,
+     "end_frame": 318,
+     "highlight_tokens": [
+      "1863年",
+      "毛利敬親",
+      "山口移鎮",
+      "山口移鎮記",
+      "尊攘日誌"
+     ]
+    },
+    {
+     "text": "さらされやすい萩から内陸の山口へ政庁を移します。",
+     "start_frame": 318,
+     "end_frame": 462,
+     "highlight_tokens": [
+      "1863年",
+      "毛利敬親",
+      "山口移鎮",
+      "山口移鎮記",
+      "尊攘日誌"
+     ]
+    },
+    {
+     "text": "これが「山口移鎮」で、",
+     "start_frame": 462,
+     "end_frame": 511,
+     "highlight_tokens": [
+      "1863年",
+      "毛利敬親",
+      "山口移鎮",
+      "山口移鎮記",
+      "尊攘日誌"
+     ]
+    },
+    {
+     "text": "『山口移鎮記』や『尊攘日誌』などの",
+     "start_frame": 511,
+     "end_frame": 589,
+     "highlight_tokens": [
+      "1863年",
+      "毛利敬親",
+      "山口移鎮",
+      "山口移鎮記",
+      "尊攘日誌"
+     ]
+    },
+    {
+     "text": "史料に詳しい経緯が残っています。",
+     "start_frame": 589,
+     "end_frame": 681,
+     "highlight_tokens": [
+      "1863年",
+      "毛利敬親",
+      "山口移鎮",
+      "山口移鎮記",
+      "尊攘日誌"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc12",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc12.wav",
+   "audio_duration_sec": 21.659,
+   "scene_duration_sec": 22.2,
+   "start_frame": 7227,
+   "duration_frames": 666,
+   "subtitle_chunks": [
+    {
+     "text": "長州藩が山口盆地を選んだ最大の武器は、",
+     "start_frame": 0,
+     "end_frame": 116,
+     "highlight_tokens": [
+      "天然の防壁",
+      "山口政事堂",
+      "1871年",
+      "廃藩置県"
+     ]
+    },
+    {
+     "text": "周囲の山々が天然の防壁になり、",
+     "start_frame": 116,
+     "end_frame": 197,
+     "highlight_tokens": [
+      "天然の防壁",
+      "山口政事堂",
+      "1871年",
+      "廃藩置県"
+     ]
+    },
+    {
+     "text": "海からの砲撃が届かないことでした。",
+     "start_frame": 197,
+     "end_frame": 298,
+     "highlight_tokens": [
+      "天然の防壁",
+      "山口政事堂",
+      "1871年",
+      "廃藩置県"
+     ]
+    },
+    {
+     "text": "山口政事堂と御屋形が整備された結果、",
+     "start_frame": 298,
+     "end_frame": 408,
+     "highlight_tokens": [
+      "天然の防壁",
+      "山口政事堂",
+      "1871年",
+      "廃藩置県"
+     ]
+    },
+    {
+     "text": "1871年の廃藩置県で山口県が置かれた際も、",
+     "start_frame": 408,
+     "end_frame": 546,
+     "highlight_tokens": [
+      "天然の防壁",
+      "山口政事堂",
+      "1871年",
+      "廃藩置県"
+     ]
+    },
+    {
+     "text": "そのまま山口県庁として引き継がれたのです。",
+     "start_frame": 546,
+     "end_frame": 656,
+     "highlight_tokens": [
+      "天然の防壁",
+      "山口政事堂",
+      "1871年",
+      "廃藩置県"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc13",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc13.wav",
+   "audio_duration_sec": 21.664,
+   "scene_duration_sec": 22.467,
+   "start_frame": 7893,
+   "duration_frames": 674,
+   "subtitle_chunks": [
+    {
+     "text": "こうして政治の中枢は山口に固定されました。",
+     "start_frame": 0,
+     "end_frame": 127,
+     "highlight_tokens": [
+      "山陽鉄道",
+      "素通り",
+      "地元の旅館が反対"
+     ]
+    },
+    {
+     "text": "ところが明治に入り、",
+     "start_frame": 127,
+     "end_frame": 183,
+     "highlight_tokens": [
+      "山陽鉄道",
+      "素通り",
+      "地元の旅館が反対"
+     ]
+    },
+    {
+     "text": "近代日本の大動脈となる山陽鉄道が建設されると、",
+     "start_frame": 183,
+     "end_frame": 320,
+     "highlight_tokens": [
+      "山陽鉄道",
+      "素通り",
+      "地元の旅館が反対"
+     ]
+    },
+    {
+     "text": "今度は県庁の山口市街が素通りされてしまいます。",
+     "start_frame": 320,
+     "end_frame": 445,
+     "highlight_tokens": [
+      "山陽鉄道",
+      "素通り",
+      "地元の旅館が反対"
+     ]
+    },
+    {
+     "text": "よく語られる「地元の旅館が反対したから」という話は、",
+     "start_frame": 466,
+     "end_frame": 594,
+     "highlight_tokens": [
+      "山陽鉄道",
+      "素通り",
+      "地元の旅館が反対"
+     ]
+    },
+    {
+     "text": "本当だったのでしょうか？",
+     "start_frame": 594,
+     "end_frame": 656,
+     "highlight_tokens": [
+      "山陽鉄道",
+      "素通り",
+      "地元の旅館が反対"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc14",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/sc14.wav",
+   "audio_duration_sec": 22.697,
+   "scene_duration_sec": 26.2,
+   "start_frame": 8567,
+   "duration_frames": 786,
+   "subtitle_chunks": [
+    {
+     "text": "「地元の反対で鉄道を逃した」と",
+     "start_frame": 84,
+     "end_frame": 161,
+     "highlight_tokens": [
+      "勾配の壁",
+      "山陽鉄道",
+      "10パーミル"
+     ]
+    },
+    {
+     "text": "いう伝説は各地で語られます。",
+     "start_frame": 161,
+     "end_frame": 256,
+     "highlight_tokens": [
+      "勾配の壁",
+      "山陽鉄道",
+      "10パーミル"
+     ]
+    },
+    {
+     "text": "ただ、一次史料がはっきりと示すのは、",
+     "start_frame": 256,
+     "end_frame": 350,
+     "highlight_tokens": [
+      "勾配の壁",
+      "山陽鉄道",
+      "10パーミル"
+     ]
+    },
+    {
+     "text": "反対運動ではなく「勾配の壁」でした。",
+     "start_frame": 350,
+     "end_frame": 469,
+     "highlight_tokens": [
+      "勾配の壁",
+      "山陽鉄道",
+      "10パーミル"
+     ]
+    },
+    {
+     "text": "民間会社の山陽鉄道は、",
+     "start_frame": 469,
+     "end_frame": 541,
+     "highlight_tokens": [
+      "勾配の壁",
+      "山陽鉄道",
+      "10パーミル"
+     ]
+    },
+    {
+     "text": "おおむね10パーミルを超える急勾配を避け、",
+     "start_frame": 541,
+     "end_frame": 632,
+     "highlight_tokens": [
+      "勾配の壁",
+      "山陽鉄道",
+      "10パーミル"
+     ]
+    },
+    {
+     "text": "海沿いの平坦地を優先する設計方針を貫いたのです。",
+     "start_frame": 632,
+     "end_frame": 771,
+     "highlight_tokens": [
+      "勾配の壁",
+      "山陽鉄道",
+      "10パーミル"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc15",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc15.wav",
+   "audio_duration_sec": 24.393,
+   "scene_duration_sec": 24.933,
+   "start_frame": 9353,
+   "duration_frames": 748,
+   "subtitle_chunks": [
+    {
+     "text": "防府の三田尻から山口市街へ直結しようとすると、",
+     "start_frame": 0,
+     "end_frame": 123,
+     "highlight_tokens": [
+      "佐波山",
+      "1900年",
+      "小郡駅",
+      "1901年",
+      "馬関"
+     ]
+    },
+    {
+     "text": "佐波山の峠越えが立ちはだかります。",
+     "start_frame": 123,
+     "end_frame": 225,
+     "highlight_tokens": [
+      "佐波山",
+      "1900年",
+      "小郡駅",
+      "1901年",
+      "馬関"
+     ]
+    },
+    {
+     "text": "幕末に長州藩を守った山々が、",
+     "start_frame": 225,
+     "end_frame": 302,
+     "highlight_tokens": [
+      "佐波山",
+      "1900年",
+      "小郡駅",
+      "1901年",
+      "馬関"
+     ]
+    },
+    {
+     "text": "明治になると機関車の行く手を阻んだのです。",
+     "start_frame": 302,
+     "end_frame": 429,
+     "highlight_tokens": [
+      "佐波山",
+      "1900年",
+      "小郡駅",
+      "1901年",
+      "馬関"
+     ]
+    },
+    {
+     "text": "こうして1900年に南の平坦な小郡駅が開業し、",
+     "start_frame": 429,
+     "end_frame": 566,
+     "highlight_tokens": [
+      "佐波山",
+      "1900年",
+      "小郡駅",
+      "1901年",
+      "馬関"
+     ]
+    },
+    {
+     "text": "1901年には馬関、",
+     "start_frame": 566,
+     "end_frame": 631,
+     "highlight_tokens": [
+      "佐波山",
+      "1900年",
+      "小郡駅",
+      "1901年",
+      "馬関"
+     ]
+    },
+    {
+     "text": "翌年改称の下関まで全通しました。",
+     "start_frame": 631,
+     "end_frame": 738,
+     "highlight_tokens": [
+      "佐波山",
+      "1900年",
+      "小郡駅",
+      "1901年",
+      "馬関"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc16",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc16.wav",
+   "audio_duration_sec": 25.17,
+   "scene_duration_sec": 25.733,
+   "start_frame": 10101,
+   "duration_frames": 772,
+   "subtitle_chunks": [
+    {
+     "text": "幹線を外された山口市街では、",
+     "start_frame": 0,
+     "end_frame": 76,
+     "highlight_tokens": [
+      "1908年",
+      "1913年2月20日",
+      "国鉄山口線",
+      "仁保",
+      "25パーミル"
+     ]
+    },
+    {
+     "text": "1908年に地元の力で小郡と山口を",
+     "start_frame": 76,
+     "end_frame": 186,
+     "highlight_tokens": [
+      "1908年",
+      "1913年2月20日",
+      "国鉄山口線",
+      "仁保",
+      "25パーミル"
+     ]
+    },
+    {
+     "text": "結ぶ大日本軌道軽便線が開業します。",
+     "start_frame": 186,
+     "end_frame": 307,
+     "highlight_tokens": [
+      "1908年",
+      "1913年2月20日",
+      "国鉄山口線",
+      "仁保",
+      "25パーミル"
+     ]
+    },
+    {
+     "text": "続く1913年2月20日には",
+     "start_frame": 307,
+     "end_frame": 406,
+     "highlight_tokens": [
+      "1908年",
+      "1913年2月20日",
+      "国鉄山口線",
+      "仁保",
+      "25パーミル"
+     ]
+    },
+    {
+     "text": "国鉄山口線が開通しました。",
+     "start_frame": 406,
+     "end_frame": 499,
+     "highlight_tokens": [
+      "1908年",
+      "1913年2月20日",
+      "国鉄山口線",
+      "仁保",
+      "25パーミル"
+     ]
+    },
+    {
+     "text": "山口から先の仁保周辺など山間区間は、",
+     "start_frame": 499,
+     "end_frame": 604,
+     "highlight_tokens": [
+      "1908年",
+      "1913年2月20日",
+      "国鉄山口線",
+      "仁保",
+      "25パーミル"
+     ]
+    },
+    {
+     "text": "最大25パーミルの急勾配を",
+     "start_frame": 604,
+     "end_frame": 677,
+     "highlight_tokens": [
+      "1908年",
+      "1913年2月20日",
+      "国鉄山口線",
+      "仁保",
+      "25パーミル"
+     ]
+    },
+    {
+     "text": "抱える難所路線となったのです。",
+     "start_frame": 677,
+     "end_frame": 762,
+     "highlight_tokens": [
+      "1908年",
+      "1913年2月20日",
+      "国鉄山口線",
+      "仁保",
+      "25パーミル"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc17",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc17.wav",
+   "audio_duration_sec": 23.911,
+   "scene_duration_sec": 24.467,
+   "start_frame": 10873,
+   "duration_frames": 734,
+   "subtitle_chunks": [
+    {
+     "text": "一方、本州最西端の関門海峡を握った下関は、",
+     "start_frame": 0,
+     "end_frame": 139,
+     "highlight_tokens": [
+      "関門海峡",
+      "関門連絡船",
+      "1905年",
+      "関釜連絡船"
+     ]
+    },
+    {
+     "text": "地形と海運を味方につけます。",
+     "start_frame": 139,
+     "end_frame": 238,
+     "highlight_tokens": [
+      "関門海峡",
+      "関門連絡船",
+      "1905年",
+      "関釜連絡船"
+     ]
+    },
+    {
+     "text": "1901年の山陽鉄道全通と関門連絡船、",
+     "start_frame": 238,
+     "end_frame": 363,
+     "highlight_tokens": [
+      "関門海峡",
+      "関門連絡船",
+      "1905年",
+      "関釜連絡船"
+     ]
+    },
+    {
+     "text": "さらに1905年の関釜連絡船が就航したことで、",
+     "start_frame": 363,
+     "end_frame": 492,
+     "highlight_tokens": [
+      "関門海峡",
+      "関門連絡船",
+      "1905年",
+      "関釜連絡船"
+     ]
+    },
+    {
+     "text": "下関は本州と九州、そして大陸までを結ぶ貿易と旅客の",
+     "start_frame": 492,
+     "end_frame": 634,
+     "highlight_tokens": [
+      "関門海峡",
+      "関門連絡船",
+      "1905年",
+      "関釜連絡船"
+     ]
+    },
+    {
+     "text": "玄関口へ急成長を遂げました。",
+     "start_frame": 634,
+     "end_frame": 724,
+     "highlight_tokens": [
+      "関門海峡",
+      "関門連絡船",
+      "1905年",
+      "関釜連絡船"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc18",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc18.wav",
+   "audio_duration_sec": 25.304,
+   "scene_duration_sec": 25.867,
+   "start_frame": 11607,
+   "duration_frames": 776,
+   "subtitle_chunks": [
+    {
+     "text": "下関を決定づけたのが、1942年、",
+     "start_frame": 0,
+     "end_frame": 116,
+     "highlight_tokens": [
+      "1942年",
+      "関門隧道",
+      "関門鉄道トンネル"
+     ]
+    },
+    {
+     "text": "昭和17年の出来事でした。",
+     "start_frame": 116,
+     "end_frame": 224,
+     "highlight_tokens": [
+      "1942年",
+      "関門隧道",
+      "関門鉄道トンネル"
+     ]
+    },
+    {
+     "text": "国立公文書館の文書や運輸省の",
+     "start_frame": 224,
+     "end_frame": 315,
+     "highlight_tokens": [
+      "1942年",
+      "関門隧道",
+      "関門鉄道トンネル"
+     ]
+    },
+    {
+     "text": "記録『関門隧道』が伝える通り、7月に貨物、",
+     "start_frame": 315,
+     "end_frame": 429,
+     "highlight_tokens": [
+      "1942年",
+      "関門隧道",
+      "関門鉄道トンネル"
+     ]
+    },
+    {
+     "text": "11月に旅客で日本初の",
+     "start_frame": 429,
+     "end_frame": 507,
+     "highlight_tokens": [
+      "1942年",
+      "関門隧道",
+      "関門鉄道トンネル"
+     ]
+    },
+    {
+     "text": "海底鉄道「関門鉄道トンネル」が開通します。",
+     "start_frame": 507,
+     "end_frame": 634,
+     "highlight_tokens": [
+      "1942年",
+      "関門隧道",
+      "関門鉄道トンネル"
+     ]
+    },
+    {
+     "text": "本州と九州のレールが海の下で直結したのです。",
+     "start_frame": 634,
+     "end_frame": 766,
+     "highlight_tokens": [
+      "1942年",
+      "関門隧道",
+      "関門鉄道トンネル"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc19",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc19.wav",
+   "audio_duration_sec": 23.779,
+   "scene_duration_sec": 24.333,
+   "start_frame": 12383,
+   "duration_frames": 730,
+   "subtitle_chunks": [
+    {
+     "text": "トンネル開通に伴う線路変更で、",
+     "start_frame": 0,
+     "end_frame": 85,
+     "highlight_tokens": [
+      "細江町",
+      "竹崎町",
+      "1950年",
+      "19万3,572人",
+      "中国地方第2位"
+     ]
+    },
+    {
+     "text": "下関駅は細江町から竹崎町へ移り、",
+     "start_frame": 85,
+     "end_frame": 188,
+     "highlight_tokens": [
+      "細江町",
+      "竹崎町",
+      "1950年",
+      "19万3,572人",
+      "中国地方第2位"
+     ]
+    },
+    {
+     "text": "1950年の旧下関市は19万3,",
+     "start_frame": 188,
+     "end_frame": 301,
+     "highlight_tokens": [
+      "細江町",
+      "竹崎町",
+      "1950年",
+      "19万3,572人",
+      "中国地方第2位"
+     ]
+    },
+    {
+     "text": "572人と中国地方第2位へ膨張します。",
+     "start_frame": 301,
+     "end_frame": 444,
+     "highlight_tokens": [
+      "細江町",
+      "竹崎町",
+      "1950年",
+      "19万3,572人",
+      "中国地方第2位"
+     ]
+    },
+    {
+     "text": "支線の先に残された山口との差を",
+     "start_frame": 444,
+     "end_frame": 518,
+     "highlight_tokens": [
+      "細江町",
+      "竹崎町",
+      "1950年",
+      "19万3,572人",
+      "中国地方第2位"
+     ]
+    },
+    {
+     "text": "2000年代に動かし始めた、",
+     "start_frame": 518,
+     "end_frame": 591,
+     "highlight_tokens": [
+      "細江町",
+      "竹崎町",
+      "1950年",
+      "19万3,572人",
+      "中国地方第2位"
+     ]
+    },
+    {
+     "text": "「駅名変更」と「合併」の",
+     "start_frame": 591,
+     "end_frame": 645,
+     "highlight_tokens": [
+      "細江町",
+      "竹崎町",
+      "1950年",
+      "19万3,572人",
+      "中国地方第2位"
+     ]
+    },
+    {
+     "text": "仕掛けとは何だったのでしょうか？",
+     "start_frame": 645,
+     "end_frame": 720,
+     "highlight_tokens": [
+      "細江町",
+      "竹崎町",
+      "1950年",
+      "19万3,572人",
+      "中国地方第2位"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc20",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/sc20.wav",
+   "audio_duration_sec": 26.497,
+   "scene_duration_sec": 29.833,
+   "start_frame": 13113,
+   "duration_frames": 895,
+   "subtitle_chunks": [
+    {
+     "text": "平成の大合併後の現在の市域にそろえて、",
+     "start_frame": 84,
+     "end_frame": 189,
+     "highlight_tokens": [
+      "1980年",
+      "32万5,478人",
+      "8万7,867人",
+      "9割"
+     ]
+    },
+    {
+     "text": "長期の人口カーブを見てみます。",
+     "start_frame": 189,
+     "end_frame": 280,
+     "highlight_tokens": [
+      "1980年",
+      "32万5,478人",
+      "8万7,867人",
+      "9割"
+     ]
+    },
+    {
+     "text": "下関市は1980年の32万5,",
+     "start_frame": 280,
+     "end_frame": 396,
+     "highlight_tokens": [
+      "1980年",
+      "32万5,478人",
+      "8万7,867人",
+      "9割"
+     ]
+    },
+    {
+     "text": "478人をピークに減少が続き、",
+     "start_frame": 396,
+     "end_frame": 489,
+     "highlight_tokens": [
+      "1980年",
+      "32万5,478人",
+      "8万7,867人",
+      "9割"
+     ]
+    },
+    {
+     "text": "2025年までの45年間で8万7,",
+     "start_frame": 489,
+     "end_frame": 615,
+     "highlight_tokens": [
+      "1980年",
+      "32万5,478人",
+      "8万7,867人",
+      "9割"
+     ]
+    },
+    {
+     "text": "867人減りました。",
+     "start_frame": 615,
+     "end_frame": 699,
+     "highlight_tokens": [
+      "1980年",
+      "32万5,478人",
+      "8万7,867人",
+      "9割"
+     ]
+    },
+    {
+     "text": "今の山口市の市街地人口のおよそ9割に",
+     "start_frame": 699,
+     "end_frame": 798,
+     "highlight_tokens": [
+      "1980年",
+      "32万5,478人",
+      "8万7,867人",
+      "9割"
+     ]
+    },
+    {
+     "text": "匹敵する人数が減った計算です。",
+     "start_frame": 798,
+     "end_frame": 885,
+     "highlight_tokens": [
+      "1980年",
+      "32万5,478人",
+      "8万7,867人",
+      "9割"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc21",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc21.wav",
+   "audio_duration_sec": 28.08,
+   "scene_duration_sec": 28.9,
+   "start_frame": 14008,
+   "duration_frames": 867,
+   "subtitle_chunks": [
+    {
+     "text": "対する山口市は、まったく違う軌跡を描きます。",
+     "start_frame": 0,
+     "end_frame": 138,
+     "highlight_tokens": [
+      "17万3,590人",
+      "19万7,115人",
+      "19万7,422人",
+      "旧山口市"
+     ]
+    },
+    {
+     "text": "現市域ベースでは、1980年の17万3,",
+     "start_frame": 138,
+     "end_frame": 263,
+     "highlight_tokens": [
+      "17万3,590人",
+      "19万7,115人",
+      "19万7,422人",
+      "旧山口市"
+     ]
+    },
+    {
+     "text": "590人から2005年に19万7,115人、",
+     "start_frame": 263,
+     "end_frame": 416,
+     "highlight_tokens": [
+      "17万3,590人",
+      "19万7,115人",
+      "19万7,422人",
+      "旧山口市"
+     ]
+    },
+    {
+     "text": "2015年には19万7,",
+     "start_frame": 416,
+     "end_frame": 500,
+     "highlight_tokens": [
+      "17万3,590人",
+      "19万7,115人",
+      "19万7,422人",
+      "旧山口市"
+     ]
+    },
+    {
+     "text": "422人まで緩やかに増加しました。",
+     "start_frame": 500,
+     "end_frame": 601,
+     "highlight_tokens": [
+      "17万3,590人",
+      "19万7,115人",
+      "19万7,422人",
+      "旧山口市"
+     ]
+    },
+    {
+     "text": "合併前の旧山口市は2000年に14万人台でしたが、",
+     "start_frame": 622,
+     "end_frame": 772,
+     "highlight_tokens": [
+      "17万3,590人",
+      "19万7,115人",
+      "19万7,422人",
+      "旧山口市"
+     ]
+    },
+    {
+     "text": "ここで大きな転機が訪れます。",
+     "start_frame": 772,
+     "end_frame": 849,
+     "highlight_tokens": [
+      "17万3,590人",
+      "19万7,115人",
+      "19万7,422人",
+      "旧山口市"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc22",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc22.wav",
+   "audio_duration_sec": 22.686,
+   "scene_duration_sec": 23.233,
+   "start_frame": 14875,
+   "duration_frames": 697,
+   "subtitle_chunks": [
+    {
+     "text": "鍵を握ったのは、南にある小郡町でした。",
+     "start_frame": 0,
+     "end_frame": 134,
+     "highlight_tokens": [
+      "小郡町",
+      "1975年",
+      "新山口",
+      "山口市の一部に見られる"
+     ]
+    },
+    {
+     "text": "1975年に山陽新幹線が開業した際、",
+     "start_frame": 134,
+     "end_frame": 265,
+     "highlight_tokens": [
+      "小郡町",
+      "1975年",
+      "新山口",
+      "山口市の一部に見られる"
+     ]
+    },
+    {
+     "text": "国鉄は駅名を「新山口」へ改称する案を打診します。",
+     "start_frame": 265,
+     "end_frame": 414,
+     "highlight_tokens": [
+      "小郡町",
+      "1975年",
+      "新山口",
+      "山口市の一部に見られる"
+     ]
+    },
+    {
+     "text": "しかし小郡町は",
+     "start_frame": 414,
+     "end_frame": 452,
+     "highlight_tokens": [
+      "小郡町",
+      "1975年",
+      "新山口",
+      "山口市の一部に見られる"
+     ]
+    },
+    {
+     "text": "「山口市の一部に見られる」と改称を拒み、",
+     "start_frame": 452,
+     "end_frame": 559,
+     "highlight_tokens": [
+      "小郡町",
+      "1975年",
+      "新山口",
+      "山口市の一部に見られる"
+     ]
+    },
+    {
+     "text": "新幹線駅は小郡駅のまま開業を迎えたのです。",
+     "start_frame": 559,
+     "end_frame": 687,
+     "highlight_tokens": [
+      "小郡町",
+      "1975年",
+      "新山口",
+      "山口市の一部に見られる"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc23",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc23.wav",
+   "audio_duration_sec": 25.893,
+   "scene_duration_sec": 26.433,
+   "start_frame": 15572,
+   "duration_frames": 793,
+   "subtitle_chunks": [
+    {
+     "text": "事態が動いたのは28年後でした。",
+     "start_frame": 0,
+     "end_frame": 111,
+     "highlight_tokens": [
+      "2003年10月1日",
+      "新山口駅",
+      "2005年10月1日",
+      "1市4町",
+      "豊浦郡4町"
+     ]
+    },
+    {
+     "text": "2003年10月1日に「新山口駅」へ",
+     "start_frame": 111,
+     "end_frame": 218,
+     "highlight_tokens": [
+      "2003年10月1日",
+      "新山口駅",
+      "2005年10月1日",
+      "1市4町",
+      "豊浦郡4町"
+     ]
+    },
+    {
+     "text": "改称してのぞみが停車すると、",
+     "start_frame": 218,
+     "end_frame": 290,
+     "highlight_tokens": [
+      "2003年10月1日",
+      "新山口駅",
+      "2005年10月1日",
+      "1市4町",
+      "豊浦郡4町"
+     ]
+    },
+    {
+     "text": "2005年10月1日には",
+     "start_frame": 290,
+     "end_frame": 364,
+     "highlight_tokens": [
+      "2003年10月1日",
+      "新山口駅",
+      "2005年10月1日",
+      "1市4町",
+      "豊浦郡4町"
+     ]
+    },
+    {
+     "text": "小郡町や徳地町など1市4町が山口市と合併します。",
+     "start_frame": 364,
+     "end_frame": 519,
+     "highlight_tokens": [
+      "2003年10月1日",
+      "新山口駅",
+      "2005年10月1日",
+      "1市4町",
+      "豊浦郡4町"
+     ]
+    },
+    {
+     "text": "下関市も同年2月に豊浦郡4町と合併しましたが、",
+     "start_frame": 519,
+     "end_frame": 661,
+     "highlight_tokens": [
+      "2003年10月1日",
+      "新山口駅",
+      "2005年10月1日",
+      "1市4町",
+      "豊浦郡4町"
+     ]
+    },
+    {
+     "text": "山口市は新幹線の玄関口を取り込みました。",
+     "start_frame": 661,
+     "end_frame": 783,
+     "highlight_tokens": [
+      "2003年10月1日",
+      "新山口駅",
+      "2005年10月1日",
+      "1市4町",
+      "豊浦郡4町"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc24",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc24.wav",
+   "audio_duration_sec": 23.225,
+   "scene_duration_sec": 23.767,
+   "start_frame": 16365,
+   "duration_frames": 713,
+   "subtitle_chunks": [
+    {
+     "text": "主要駅の1日平均乗降人員でも、",
+     "start_frame": 0,
+     "end_frame": 96,
+     "highlight_tokens": [
+      "下関駅",
+      "約1万7千人台",
+      "新山口駅",
+      "山口駅",
+      "通勤圏"
+     ]
+    },
+    {
+     "text": "下関駅の約1万7千人台に対し、",
+     "start_frame": 96,
+     "end_frame": 190,
+     "highlight_tokens": [
+      "下関駅",
+      "約1万7千人台",
+      "新山口駅",
+      "山口駅",
+      "通勤圏"
+     ]
+    },
+    {
+     "text": "新山口駅は約1万4千から1万5千人台と迫り、",
+     "start_frame": 190,
+     "end_frame": 338,
+     "highlight_tokens": [
+      "下関駅",
+      "約1万7千人台",
+      "新山口駅",
+      "山口駅",
+      "通勤圏"
+     ]
+    },
+    {
+     "text": "県庁に近い山口駅の約2,",
+     "start_frame": 338,
+     "end_frame": 403,
+     "highlight_tokens": [
+      "下関駅",
+      "約1万7千人台",
+      "新山口駅",
+      "山口駅",
+      "通勤圏"
+     ]
+    },
+    {
+     "text": "900人台を大きく上回ります。",
+     "start_frame": 403,
+     "end_frame": 506,
+     "highlight_tokens": [
+      "下関駅",
+      "約1万7千人台",
+      "新山口駅",
+      "山口駅",
+      "通勤圏"
+     ]
+    },
+    {
+     "text": "ところが、市境を外して「通勤圏」で数え直すと、",
+     "start_frame": 506,
+     "end_frame": 628,
+     "highlight_tokens": [
+      "下関駅",
+      "約1万7千人台",
+      "新山口駅",
+      "山口駅",
+      "通勤圏"
+     ]
+    },
+    {
+     "text": "一体何が起きるのでしょうか？",
+     "start_frame": 628,
+     "end_frame": 703,
+     "highlight_tokens": [
+      "下関駅",
+      "約1万7千人台",
+      "新山口駅",
+      "山口駅",
+      "通勤圏"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc25",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/sc25.wav",
+   "audio_duration_sec": 22.952,
+   "scene_duration_sec": 26.467,
+   "start_frame": 17078,
+   "duration_frames": 794,
+   "subtitle_chunks": [
+    {
+     "text": "本当に下関のほうが大きな都市圏と",
+     "start_frame": 84,
+     "end_frame": 163,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "10%以上",
+      "反転"
+     ]
+    },
+    {
+     "text": "言い切れるのでしょうか？",
+     "start_frame": 163,
+     "end_frame": 219,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "10%以上",
+      "反転"
+     ]
+    },
+    {
+     "text": "ここで、市役所の境界線を外します。",
+     "start_frame": 234,
+     "end_frame": 349,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "10%以上",
+      "反転"
+     ]
+    },
+    {
+     "text": "東京大学空間情報科学研究センターがまと",
+     "start_frame": 349,
+     "end_frame": 455,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "10%以上",
+      "反転"
+     ]
+    },
+    {
+     "text": "めた2020年国勢調査基準の「都市雇用圏」、",
+     "start_frame": 455,
+     "end_frame": 584,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "10%以上",
+      "反転"
+     ]
+    },
+    {
+     "text": "すなわち中心都市へ10%以上が通う通勤圏で見ると、",
+     "start_frame": 584,
+     "end_frame": 716,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "10%以上",
+      "反転"
+     ]
+    },
+    {
+     "text": "景色が反転します。",
+     "start_frame": 716,
+     "end_frame": 779,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "10%以上",
+      "反転"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc26",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc26.wav",
+   "audio_duration_sec": 27.061,
+   "scene_duration_sec": 28.0,
+   "start_frame": 17872,
+   "duration_frames": 840,
+   "subtitle_chunks": [
+    {
+     "text": "明治の山陽本線や合併後の市域、",
+     "start_frame": 0,
+     "end_frame": 101,
+     "highlight_tokens": [
+      "防府市",
+      "30万7,945人",
+      "山口都市圏",
+      "25万5,051人",
+      "5万2,894人"
+     ]
+    },
+    {
+     "text": "そして通勤データを地図に重ねてみると——。",
+     "start_frame": 101,
+     "end_frame": 213,
+     "highlight_tokens": [
+      "防府市",
+      "30万7,945人",
+      "山口都市圏",
+      "25万5,051人",
+      "5万2,894人"
+     ]
+    },
+    {
+     "text": "山口市は隣接する防府市を郊外として組み込み、",
+     "start_frame": 213,
+     "end_frame": 336,
+     "highlight_tokens": [
+      "防府市",
+      "30万7,945人",
+      "山口都市圏",
+      "25万5,051人",
+      "5万2,894人"
+     ]
+    },
+    {
+     "text": "30万7,945人の「山口都市圏」を作ります。",
+     "start_frame": 336,
+     "end_frame": 497,
+     "highlight_tokens": [
+      "防府市",
+      "30万7,945人",
+      "山口都市圏",
+      "25万5,051人",
+      "5万2,894人"
+     ]
+    },
+    {
+     "text": "対する下関都市圏は単独の25万5,051人。",
+     "start_frame": 497,
+     "end_frame": 645,
+     "highlight_tokens": [
+      "防府市",
+      "30万7,945人",
+      "山口都市圏",
+      "25万5,051人",
+      "5万2,894人"
+     ]
+    },
+    {
+     "text": "ここで順位が5万2,894人も逆転するのです。",
+     "start_frame": 666,
+     "end_frame": 818,
+     "highlight_tokens": [
+      "防府市",
+      "30万7,945人",
+      "山口都市圏",
+      "25万5,051人",
+      "5万2,894人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc27",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc27.wav",
+   "audio_duration_sec": 24.704,
+   "scene_duration_sec": 25.267,
+   "start_frame": 18712,
+   "duration_frames": 758,
+   "subtitle_chunks": [
+    {
+     "text": "さらに昼間の人の流れを示す2020年国勢調査の",
+     "start_frame": 0,
+     "end_frame": 130,
+     "highlight_tokens": [
+      "昼夜間人口比率",
+      "101.5%",
+      "流入超過",
+      "98.5%",
+      "流出超過"
+     ]
+    },
+    {
+     "text": "昼夜間人口比率を見ると、",
+     "start_frame": 130,
+     "end_frame": 198,
+     "highlight_tokens": [
+      "昼夜間人口比率",
+      "101.5%",
+      "流入超過",
+      "98.5%",
+      "流出超過"
+     ]
+    },
+    {
+     "text": "逆転の構図がより鮮明になります。",
+     "start_frame": 198,
+     "end_frame": 299,
+     "highlight_tokens": [
+      "昼夜間人口比率",
+      "101.5%",
+      "流入超過",
+      "98.5%",
+      "流出超過"
+     ]
+    },
+    {
+     "text": "山口市は101.5%と昼間に人が",
+     "start_frame": 299,
+     "end_frame": 402,
+     "highlight_tokens": [
+      "昼夜間人口比率",
+      "101.5%",
+      "流入超過",
+      "98.5%",
+      "流出超過"
+     ]
+    },
+    {
+     "text": "増える流入超過であるのに対し、",
+     "start_frame": 402,
+     "end_frame": 487,
+     "highlight_tokens": [
+      "昼夜間人口比率",
+      "101.5%",
+      "流入超過",
+      "98.5%",
+      "流出超過"
+     ]
+    },
+    {
+     "text": "下関市は98.5%の流出超過。",
+     "start_frame": 487,
+     "end_frame": 606,
+     "highlight_tokens": [
+      "昼夜間人口比率",
+      "101.5%",
+      "流入超過",
+      "98.5%",
+      "流出超過"
+     ]
+    },
+    {
+     "text": "働き手や学生が集まる中枢は山口側にあるのです。",
+     "start_frame": 606,
+     "end_frame": 748,
+     "highlight_tokens": [
+      "昼夜間人口比率",
+      "101.5%",
+      "流入超過",
+      "98.5%",
+      "流出超過"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc28",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc28.wav",
+   "audio_duration_sec": 29.483,
+   "scene_duration_sec": 30.033,
+   "start_frame": 19470,
+   "duration_frames": 901,
+   "subtitle_chunks": [
+    {
+     "text": "最新の2025年国勢調査でも差は縮まっています。",
+     "start_frame": 0,
+     "end_frame": 152,
+     "highlight_tokens": [
+      "1万7,440人減",
+      "マイナス6.8%",
+      "3,695人減",
+      "マイナス1.9%"
+     ]
+    },
+    {
+     "text": "2020年から2025年にかけ、",
+     "start_frame": 152,
+     "end_frame": 263,
+     "highlight_tokens": [
+      "1万7,440人減",
+      "マイナス6.8%",
+      "3,695人減",
+      "マイナス1.9%"
+     ]
+    },
+    {
+     "text": "下関市は1万7,440人減、",
+     "start_frame": 263,
+     "end_frame": 371,
+     "highlight_tokens": [
+      "1万7,440人減",
+      "マイナス6.8%",
+      "3,695人減",
+      "マイナス1.9%"
+     ]
+    },
+    {
+     "text": "マイナス6.8%と県内最大の減少幅を記録しました。",
+     "start_frame": 371,
+     "end_frame": 533,
+     "highlight_tokens": [
+      "1万7,440人減",
+      "マイナス6.8%",
+      "3,695人減",
+      "マイナス1.9%"
+     ]
+    },
+    {
+     "text": "一方の山口市は3,695人減、",
+     "start_frame": 533,
+     "end_frame": 650,
+     "highlight_tokens": [
+      "1万7,440人減",
+      "マイナス6.8%",
+      "3,695人減",
+      "マイナス1.9%"
+     ]
+    },
+    {
+     "text": "マイナス1.9%にとどまり、",
+     "start_frame": 650,
+     "end_frame": 709,
+     "highlight_tokens": [
+      "1万7,440人減",
+      "マイナス6.8%",
+      "3,695人減",
+      "マイナス1.9%"
+     ]
+    },
+    {
+     "text": "人口差は6万1千人超から4万7千人台へ縮んでいます。",
+     "start_frame": 709,
+     "end_frame": 891,
+     "highlight_tokens": [
+      "1万7,440人減",
+      "マイナス6.8%",
+      "3,695人減",
+      "マイナス1.9%"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc29",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc29.wav",
+   "audio_duration_sec": 23.327,
+   "scene_duration_sec": 23.867,
+   "start_frame": 20371,
+   "duration_frames": 716,
+   "subtitle_chunks": [
+    {
+     "text": "ただし、ここで大切な疑問が浮かびます。",
+     "start_frame": 0,
+     "end_frame": 122,
+     "highlight_tokens": [
+      "福岡県北九州市",
+      "約5,700人から5,819人",
+      "北九州経済圏の一部"
+     ]
+    },
+    {
+     "text": "下関市の昼夜間比率が下がる一因は、",
+     "start_frame": 122,
+     "end_frame": 223,
+     "highlight_tokens": [
+      "福岡県北九州市",
+      "約5,700人から5,819人",
+      "北九州経済圏の一部"
+     ]
+    },
+    {
+     "text": "関門海峡を越えて福岡県北九州市へ",
+     "start_frame": 223,
+     "end_frame": 315,
+     "highlight_tokens": [
+      "福岡県北九州市",
+      "約5,700人から5,819人",
+      "北九州経済圏の一部"
+     ]
+    },
+    {
+     "text": "通勤・通学する人が約5,700人から5,",
+     "start_frame": 315,
+     "end_frame": 431,
+     "highlight_tokens": [
+      "福岡県北九州市",
+      "約5,700人から5,819人",
+      "北九州経済圏の一部"
+     ]
+    },
+    {
+     "text": "819人にのぼる点です。",
+     "start_frame": 431,
+     "end_frame": 511,
+     "highlight_tokens": [
+      "福岡県北九州市",
+      "約5,700人から5,819人",
+      "北九州経済圏の一部"
+     ]
+    },
+    {
+     "text": "下関は事実上、北九州経済圏の一部だから",
+     "start_frame": 511,
+     "end_frame": 624,
+     "highlight_tokens": [
+      "福岡県北九州市",
+      "約5,700人から5,819人",
+      "北九州経済圏の一部"
+     ]
+    },
+    {
+     "text": "小さく見えるだけではないでしょうか？",
+     "start_frame": 624,
+     "end_frame": 706,
+     "highlight_tokens": [
+      "福岡県北九州市",
+      "約5,700人から5,819人",
+      "北九州経済圏の一部"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc30",
+   "chapter_no": 6,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/sc30.wav",
+   "audio_duration_sec": 25.042,
+   "scene_duration_sec": 28.4,
+   "start_frame": 21087,
+   "duration_frames": 852,
+   "subtitle_chunks": [
+    {
+     "text": "北九州経済圏とのつながりを2020年国勢調査の",
+     "start_frame": 84,
+     "end_frame": 216,
+     "highlight_tokens": [
+      "約5,800人",
+      "門司区",
+      "1,415人",
+      "約3,500人",
+      "10%の通勤基準"
+     ]
+    },
+    {
+     "text": "移動データで確かめましょう。",
+     "start_frame": 216,
+     "end_frame": 292,
+     "highlight_tokens": [
+      "約5,800人",
+      "門司区",
+      "1,415人",
+      "約3,500人",
+      "10%の通勤基準"
+     ]
+    },
+    {
+     "text": "下関から北九州への約5,800人に対し、",
+     "start_frame": 292,
+     "end_frame": 416,
+     "highlight_tokens": [
+      "約5,800人",
+      "門司区",
+      "1,415人",
+      "約3,500人",
+      "10%の通勤基準"
+     ]
+    },
+    {
+     "text": "北九州からも門司区の1,415人など約3,",
+     "start_frame": 416,
+     "end_frame": 532,
+     "highlight_tokens": [
+      "約5,800人",
+      "門司区",
+      "1,415人",
+      "約3,500人",
+      "10%の通勤基準"
+     ]
+    },
+    {
+     "text": "500人が下関へ通っています。",
+     "start_frame": 532,
+     "end_frame": 627,
+     "highlight_tokens": [
+      "約5,800人",
+      "門司区",
+      "1,415人",
+      "約3,500人",
+      "10%の通勤基準"
+     ]
+    },
+    {
+     "text": "双方向の交流はあるものの、",
+     "start_frame": 627,
+     "end_frame": 701,
+     "highlight_tokens": [
+      "約5,800人",
+      "門司区",
+      "1,415人",
+      "約3,500人",
+      "10%の通勤基準"
+     ]
+    },
+    {
+     "text": "都市圏を統合する10%の通勤基準には届きません。",
+     "start_frame": 701,
+     "end_frame": 842,
+     "highlight_tokens": [
+      "約5,800人",
+      "門司区",
+      "1,415人",
+      "約3,500人",
+      "10%の通勤基準"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc31",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc31.wav",
+   "audio_duration_sec": 21.469,
+   "scene_duration_sec": 22.033,
+   "start_frame": 21939,
+   "duration_frames": 661,
+   "subtitle_chunks": [
+    {
+     "text": "つまり下関は北九州に吸収されたのではなく、",
+     "start_frame": 0,
+     "end_frame": 109,
+     "highlight_tokens": [
+      "独立した都市圏",
+      "防府市",
+      "約30万8千人"
+     ]
+    },
+    {
+     "text": "統計上も独立した都市圏のまま人口減少を迎えています。",
+     "start_frame": 109,
+     "end_frame": 276,
+     "highlight_tokens": [
+      "独立した都市圏",
+      "防府市",
+      "約30万8千人"
+     ]
+    },
+    {
+     "text": "一方で山口市は防府市を含めた通勤圏の核となり、",
+     "start_frame": 276,
+     "end_frame": 410,
+     "highlight_tokens": [
+      "独立した都市圏",
+      "防府市",
+      "約30万8千人"
+     ]
+    },
+    {
+     "text": "広域の雇用を吸収し続けました。",
+     "start_frame": 410,
+     "end_frame": 513,
+     "highlight_tokens": [
+      "独立した都市圏",
+      "防府市",
+      "約30万8千人"
+     ]
+    },
+    {
+     "text": "この二つの力関係が、第2の逆転を生んでいるのです。",
+     "start_frame": 513,
+     "end_frame": 651,
+     "highlight_tokens": [
+      "独立した都市圏",
+      "防府市",
+      "約30万8千人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc32",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc32.wav",
+   "audio_duration_sec": 24.394,
+   "scene_duration_sec": 24.933,
+   "start_frame": 22600,
+   "duration_frames": 748,
+   "subtitle_chunks": [
+    {
+     "text": "さらに視野を全国へ広げると、",
+     "start_frame": 0,
+     "end_frame": 77,
+     "highlight_tokens": [
+      "5県",
+      "福島",
+      "静岡",
+      "三重",
+      "群馬"
+     ]
+    },
+    {
+     "text": "驚くべき事実が見えてきます。",
+     "start_frame": 77,
+     "end_frame": 167,
+     "highlight_tokens": [
+      "5県",
+      "福島",
+      "静岡",
+      "三重",
+      "群馬"
+     ]
+    },
+    {
+     "text": "2020年国勢調査時点で、",
+     "start_frame": 167,
+     "end_frame": 250,
+     "highlight_tokens": [
+      "5県",
+      "福島",
+      "静岡",
+      "三重",
+      "群馬"
+     ]
+    },
+    {
+     "text": "県庁所在地が県内最大都市ではない県は、",
+     "start_frame": 250,
+     "end_frame": 351,
+     "highlight_tokens": [
+      "5県",
+      "福島",
+      "静岡",
+      "三重",
+      "群馬"
+     ]
+    },
+    {
+     "text": "全国でわずか5県しかありません。",
+     "start_frame": 351,
+     "end_frame": 441,
+     "highlight_tokens": [
+      "5県",
+      "福島",
+      "静岡",
+      "三重",
+      "群馬"
+     ]
+    },
+    {
+     "text": "山口のほかには福島、静岡、三重、そして群馬。",
+     "start_frame": 441,
+     "end_frame": 582,
+     "highlight_tokens": [
+      "5県",
+      "福島",
+      "静岡",
+      "三重",
+      "群馬"
+     ]
+    },
+    {
+     "text": "この5県を並べると、共通する配置の法則が浮かびます。",
+     "start_frame": 582,
+     "end_frame": 738,
+     "highlight_tokens": [
+      "5県",
+      "福島",
+      "静岡",
+      "三重",
+      "群馬"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc33",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc33.wav",
+   "audio_duration_sec": 24.536,
+   "scene_duration_sec": 25.1,
+   "start_frame": 23348,
+   "duration_frames": 753,
+   "subtitle_chunks": [
+    {
+     "text": "福島では福島市よりいわき市と郡山市が大きく、",
+     "start_frame": 0,
+     "end_frame": 121,
+     "highlight_tokens": [
+      "いわき市",
+      "郡山市",
+      "浜松市",
+      "四日市市",
+      "高崎市"
+     ]
+    },
+    {
+     "text": "静岡では浜松市が静岡市を約9.7万人上回ります。",
+     "start_frame": 121,
+     "end_frame": 290,
+     "highlight_tokens": [
+      "いわき市",
+      "郡山市",
+      "浜松市",
+      "四日市市",
+      "高崎市"
+     ]
+    },
+    {
+     "text": "三重県では津市より工業港の四日市市、",
+     "start_frame": 290,
+     "end_frame": 391,
+     "highlight_tokens": [
+      "いわき市",
+      "郡山市",
+      "浜松市",
+      "四日市市",
+      "高崎市"
+     ]
+    },
+    {
+     "text": "群馬県では前橋市より新幹線分岐点の高崎市が上位です。",
+     "start_frame": 391,
+     "end_frame": 553,
+     "highlight_tokens": [
+      "いわき市",
+      "郡山市",
+      "浜松市",
+      "四日市市",
+      "高崎市"
+     ]
+    },
+    {
+     "text": "どの県でも、",
+     "start_frame": 553,
+     "end_frame": 590,
+     "highlight_tokens": [
+      "いわき市",
+      "郡山市",
+      "浜松市",
+      "四日市市",
+      "高崎市"
+     ]
+    },
+    {
+     "text": "交通と港湾・工業の結節点が県都を上回っているのです。",
+     "start_frame": 590,
+     "end_frame": 743,
+     "highlight_tokens": [
+      "いわき市",
+      "郡山市",
+      "浜松市",
+      "四日市市",
+      "高崎市"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc34",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc34.wav",
+   "audio_duration_sec": 21.625,
+   "scene_duration_sec": 22.167,
+   "start_frame": 24101,
+   "duration_frames": 665,
+   "subtitle_chunks": [
+    {
+     "text": "こうして見ると、",
+     "start_frame": 0,
+     "end_frame": 42,
+     "highlight_tokens": [
+      "政治都心",
+      "交通港湾都市",
+      "分担"
+     ]
+    },
+    {
+     "text": "山口の「政治都心」と下関の「交通港湾都市」の分担は、",
+     "start_frame": 42,
+     "end_frame": 179,
+     "highlight_tokens": [
+      "政治都心",
+      "交通港湾都市",
+      "分担"
+     ]
+    },
+    {
+     "text": "日本各地に現れる歴史的分離の典型例だと言えます。",
+     "start_frame": 179,
+     "end_frame": 339,
+     "highlight_tokens": [
+      "政治都心",
+      "交通港湾都市",
+      "分担"
+     ]
+    },
+    {
+     "text": "では、この160年近い歴史の違いは、",
+     "start_frame": 339,
+     "end_frame": 449,
+     "highlight_tokens": [
+      "政治都心",
+      "交通港湾都市",
+      "分担"
+     ]
+    },
+    {
+     "text": "いま実際に2つの街を歩いたとき、",
+     "start_frame": 449,
+     "end_frame": 536,
+     "highlight_tokens": [
+      "政治都心",
+      "交通港湾都市",
+      "分担"
+     ]
+    },
+    {
+     "text": "どのような風景として目の前に残っているのでしょうか？",
+     "start_frame": 536,
+     "end_frame": 655,
+     "highlight_tokens": [
+      "政治都心",
+      "交通港湾都市",
+      "分担"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc35",
+   "chapter_no": 7,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/sc35.wav",
+   "audio_duration_sec": 25.205,
+   "scene_duration_sec": 28.567,
+   "start_frame": 24766,
+   "duration_frames": 857,
+   "subtitle_chunks": [
+    {
+     "text": "現在の山口県庁の敷地を歩くと、",
+     "start_frame": 84,
+     "end_frame": 179,
+     "highlight_tokens": [
+      "旧山口藩庁門",
+      "1916年",
+      "国の重要文化財",
+      "山口県政資料館"
+     ]
+    },
+    {
+     "text": "歴史の層がそのまま見えます。",
+     "start_frame": 179,
+     "end_frame": 264,
+     "highlight_tokens": [
+      "旧山口藩庁門",
+      "1916年",
+      "国の重要文化財",
+      "山口県政資料館"
+     ]
+    },
+    {
+     "text": "1863年の山口移鎮期から",
+     "start_frame": 264,
+     "end_frame": 351,
+     "highlight_tokens": [
+      "旧山口藩庁門",
+      "1916年",
+      "国の重要文化財",
+      "山口県政資料館"
+     ]
+    },
+    {
+     "text": "残る「旧山口藩庁門」の奥に、",
+     "start_frame": 351,
+     "end_frame": 428,
+     "highlight_tokens": [
+      "旧山口藩庁門",
+      "1916年",
+      "国の重要文化財",
+      "山口県政資料館"
+     ]
+    },
+    {
+     "text": "1916年竣工で国の重要文化財に指定された旧県庁舎、",
+     "start_frame": 428,
+     "end_frame": 599,
+     "highlight_tokens": [
+      "旧山口藩庁門",
+      "1916年",
+      "国の重要文化財",
+      "山口県政資料館"
+     ]
+    },
+    {
+     "text": "現在の山口県政資料館が並んでいるのです。",
+     "start_frame": 599,
+     "end_frame": 730,
+     "highlight_tokens": [
+      "旧山口藩庁門",
+      "1916年",
+      "国の重要文化財",
+      "山口県政資料館"
+     ]
+    },
+    {
+     "text": "行政の中枢は今もここに根付いています。",
+     "start_frame": 730,
+     "end_frame": 847,
+     "highlight_tokens": [
+      "旧山口藩庁門",
+      "1916年",
+      "国の重要文化財",
+      "山口県政資料館"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc36",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc36.wav",
+   "audio_duration_sec": 24.156,
+   "scene_duration_sec": 24.7,
+   "start_frame": 25623,
+   "duration_frames": 741,
+   "subtitle_chunks": [
+    {
+     "text": "そして県庁街の最寄りであるJR山口駅から、",
+     "start_frame": 0,
+     "end_frame": 112,
+     "highlight_tokens": [
+      "12.7キロ",
+      "東京駅",
+      "横浜駅",
+      "二極構造"
+     ]
+    },
+    {
+     "text": "新幹線が発着する新山口駅までは",
+     "start_frame": 112,
+     "end_frame": 208,
+     "highlight_tokens": [
+      "12.7キロ",
+      "東京駅",
+      "横浜駅",
+      "二極構造"
+     ]
+    },
+    {
+     "text": "営業キロで12.7キロ離れています。",
+     "start_frame": 208,
+     "end_frame": 318,
+     "highlight_tokens": [
+      "12.7キロ",
+      "東京駅",
+      "横浜駅",
+      "二極構造"
+     ]
+    },
+    {
+     "text": "これは東京駅から横浜駅までの",
+     "start_frame": 318,
+     "end_frame": 387,
+     "highlight_tokens": [
+      "12.7キロ",
+      "東京駅",
+      "横浜駅",
+      "二極構造"
+     ]
+    },
+    {
+     "text": "およそ半分弱の距離にあたります。",
+     "start_frame": 387,
+     "end_frame": 480,
+     "highlight_tokens": [
+      "12.7キロ",
+      "東京駅",
+      "横浜駅",
+      "二極構造"
+     ]
+    },
+    {
+     "text": "行政の中心と鉄道の玄関口が",
+     "start_frame": 480,
+     "end_frame": 564,
+     "highlight_tokens": [
+      "12.7キロ",
+      "東京駅",
+      "横浜駅",
+      "二極構造"
+     ]
+    },
+    {
+     "text": "12.7キロ離れた二極構造が、",
+     "start_frame": 564,
+     "end_frame": 656,
+     "highlight_tokens": [
+      "12.7キロ",
+      "東京駅",
+      "横浜駅",
+      "二極構造"
+     ]
+    },
+    {
+     "text": "今の山口市の姿です。",
+     "start_frame": 656,
+     "end_frame": 731,
+     "highlight_tokens": [
+      "12.7キロ",
+      "東京駅",
+      "横浜駅",
+      "二極構造"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc37",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc37.wav",
+   "audio_duration_sec": 26.415,
+   "scene_duration_sec": 26.967,
+   "start_frame": 26364,
+   "duration_frames": 809,
+   "subtitle_chunks": [
+    {
+     "text": "一方の下関市でも、",
+     "start_frame": 0,
+     "end_frame": 64,
+     "highlight_tokens": [
+      "細江町",
+      "唐戸",
+      "竹崎町"
+     ]
+    },
+    {
+     "text": "鉄道と港が街の重心を動かした跡が残ります。",
+     "start_frame": 64,
+     "end_frame": 199,
+     "highlight_tokens": [
+      "細江町",
+      "唐戸",
+      "竹崎町"
+     ]
+    },
+    {
+     "text": "1901年の山陽鉄道開業時の",
+     "start_frame": 199,
+     "end_frame": 297,
+     "highlight_tokens": [
+      "細江町",
+      "唐戸",
+      "竹崎町"
+     ]
+    },
+    {
+     "text": "中心だった細江町や唐戸の古い港町と、",
+     "start_frame": 297,
+     "end_frame": 398,
+     "highlight_tokens": [
+      "細江町",
+      "唐戸",
+      "竹崎町"
+     ]
+    },
+    {
+     "text": "1942年の関門鉄道トンネル開通で",
+     "start_frame": 398,
+     "end_frame": 507,
+     "highlight_tokens": [
+      "細江町",
+      "唐戸",
+      "竹崎町"
+     ]
+    },
+    {
+     "text": "駅が移転した竹崎町の駅前エリア。",
+     "start_frame": 507,
+     "end_frame": 616,
+     "highlight_tokens": [
+      "細江町",
+      "唐戸",
+      "竹崎町"
+     ]
+    },
+    {
+     "text": "二つの中心が海峡沿いに並ぶ風景が、",
+     "start_frame": 616,
+     "end_frame": 717,
+     "highlight_tokens": [
+      "細江町",
+      "唐戸",
+      "竹崎町"
+     ]
+    },
+    {
+     "text": "下関の歴史を伝えています。",
+     "start_frame": 717,
+     "end_frame": 799,
+     "highlight_tokens": [
+      "細江町",
+      "唐戸",
+      "竹崎町"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc38",
+   "chapter_no": 99,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/sc38.wav",
+   "audio_duration_sec": 29.865,
+   "scene_duration_sec": 33.767,
+   "start_frame": 27173,
+   "duration_frames": 1013,
+   "subtitle_chunks": [
+    {
+     "text": "幕末の海防で内陸へ移った山口と、",
+     "start_frame": 84,
+     "end_frame": 186,
+     "highlight_tokens": [
+      "県庁所在地",
+      "県内最大の都市",
+      "合併"
+     ]
+    },
+    {
+     "text": "海峡の玄関口として成長した下関。",
+     "start_frame": 186,
+     "end_frame": 297,
+     "highlight_tokens": [
+      "県庁所在地",
+      "県内最大の都市",
+      "合併"
+     ]
+    },
+    {
+     "text": "街を分けた地形と線路は今も現地に刻まれています。",
+     "start_frame": 306,
+     "end_frame": 446,
+     "highlight_tokens": [
+      "県庁所在地",
+      "県内最大の都市",
+      "合併"
+     ]
+    },
+    {
+     "text": "あなたの都道府県や地元でも、「県庁所在地」と",
+     "start_frame": 455,
+     "end_frame": 573,
+     "highlight_tokens": [
+      "県庁所在地",
+      "県内最大の都市",
+      "合併"
+     ]
+    },
+    {
+     "text": "「県内最大の都市・新幹線や港の拠点」が",
+     "start_frame": 573,
+     "end_frame": 675,
+     "highlight_tokens": [
+      "県庁所在地",
+      "県内最大の都市",
+      "合併"
+     ]
+    },
+    {
+     "text": "別の街に分かれている例や、",
+     "start_frame": 675,
+     "end_frame": 748,
+     "highlight_tokens": [
+      "県庁所在地",
+      "県内最大の都市",
+      "合併"
+     ]
+    },
+    {
+     "text": "合併で駅名や街の玄関口が変わった場所はありますか？",
+     "start_frame": 748,
+     "end_frame": 885,
+     "highlight_tokens": [
+      "県庁所在地",
+      "県内最大の都市",
+      "合併"
+     ]
+    },
+    {
+     "text": "ぜひコメント欄で教えてください。",
+     "start_frame": 903,
+     "end_frame": 986,
+     "highlight_tokens": [
+      "県庁所在地",
+      "県内最大の都市",
+      "合併"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc39",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc39.wav",
+   "audio_duration_sec": 29.993,
+   "scene_duration_sec": 35.4,
+   "start_frame": 28186,
+   "duration_frames": 1062,
+   "subtitle_chunks": [
+    {
+     "text": "市域人口では下関が約4万7千人上回りながら、",
+     "start_frame": 0,
+     "end_frame": 147,
+     "highlight_tokens": [
+      "約4万7千人",
+      "新山口駅",
+      "約5万3千人"
+     ]
+    },
+    {
+     "text": "歴史が作った県庁と合併で得た新山口駅を核に、",
+     "start_frame": 147,
+     "end_frame": 277,
+     "highlight_tokens": [
+      "約4万7千人",
+      "新山口駅",
+      "約5万3千人"
+     ]
+    },
+    {
+     "text": "通勤圏では山口が約5万3千人上回るという二重の構造。",
+     "start_frame": 277,
+     "end_frame": 456,
+     "highlight_tokens": [
+      "約4万7千人",
+      "新山口駅",
+      "約5万3千人"
+     ]
+    },
+    {
+     "text": "地図と歴史を重ねてみると、",
+     "start_frame": 456,
+     "end_frame": 528,
+     "highlight_tokens": [
+      "約4万7千人",
+      "新山口駅",
+      "約5万3千人"
+     ]
+    },
+    {
+     "text": "身近な街の姿もまた違って見えてくるかもしれません。",
+     "start_frame": 528,
+     "end_frame": 667,
+     "highlight_tokens": [
+      "約4万7千人",
+      "新山口駅",
+      "約5万3千人"
+     ]
+    },
+    {
+     "text": "ご視聴ありがとうございました。",
+     "start_frame": 667,
+     "end_frame": 744,
+     "highlight_tokens": [
+      "約4万7千人",
+      "新山口駅",
+      "約5万3千人"
+     ]
+    },
+    {
+     "text": "この動画が役に立ったら、",
+     "start_frame": 744,
+     "end_frame": 809,
+     "highlight_tokens": [
+      "約4万7千人",
+      "新山口駅",
+      "約5万3千人"
+     ]
+    },
+    {
+     "text": "高評価とチャンネル登録をお願いします。",
+     "start_frame": 809,
+     "end_frame": 906,
+     "highlight_tokens": [
+      "約4万7千人",
+      "新山口駅",
+      "約5万3千人"
+     ]
+    }
+   ]
+  }
+ ]
+}

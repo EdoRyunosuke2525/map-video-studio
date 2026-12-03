@@ -1,0 +1,7 @@
+{"stage": "theme", "runner": "agy", "attempt": 1, "ok": false, "elapsed_sec": 93.6, "prompt_chars": 5763, "input_tokens": 36560, "output_tokens": 12322, "num_turns": 1}
+{"stage": "theme", "runner": "agy", "attempt": 2, "ok": true, "elapsed_sec": 57.9, "prompt_chars": 6006, "input_tokens": 36761, "output_tokens": 7033, "num_turns": 1}
+{"stage": "plan", "runner": "agy", "attempt": 1, "ok": true, "elapsed_sec": 174.6, "prompt_chars": 10788, "input_tokens": 66608, "output_tokens": 11641, "num_turns": 1}
+{"stage": "script", "runner": "agy", "attempt": 1, "ok": true, "elapsed_sec": 194.8, "prompt_chars": 28269, "input_tokens": 80235, "output_tokens": 43200, "num_turns": 1}
+{"stage": "thumbnail", "runner": "agy", "attempt": 1, "ok": true, "elapsed_sec": 50.5, "prompt_chars": 10013, "input_tokens": 38372, "output_tokens": 6383, "num_turns": 1}
+{"stage": "shorts", "runner": "agy", "attempt": 1, "ok": true, "elapsed_sec": 61.3, "prompt_chars": 14681, "input_tokens": 48117, "output_tokens": 9568, "num_turns": 1}
+{"stage": "thumbnail", "runner": "claude", "attempt": 1, "ok": true, "elapsed_sec": 26.3, "prompt_chars": 10576, "input_tokens": 2, "cache_creation_input_tokens": 24068, "cache_read_input_tokens": 0, "output_tokens": 3415, "models": ["claude-sonnet-5-5"], "total_cost_usd": 0.130426, "num_turns": 2}

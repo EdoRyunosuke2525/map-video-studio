@@ -1,0 +1,3428 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech",
+ "total_duration_sec": 986.0,
+ "total_frames": 29580,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/s01.wav",
+   "audio_duration_sec": 15.581,
+   "scene_duration_sec": 17.3,
+   "start_frame": 0,
+   "duration_frames": 519,
+   "subtitle_chunks": [
+    {
+     "text": "日本第2の都市、大阪。",
+     "start_frame": 30,
+     "end_frame": 115,
+     "highlight_tokens": [
+      "日本第2の都市",
+      "377万人",
+      "275万人",
+      "100万人"
+     ]
+    },
+    {
+     "text": "ところが人口は、横浜市の377万人に対して、",
+     "start_frame": 126,
+     "end_frame": 275,
+     "highlight_tokens": [
+      "日本第2の都市",
+      "377万人",
+      "275万人",
+      "100万人"
+     ]
+    },
+    {
+     "text": "大阪市は275万人。",
+     "start_frame": 275,
+     "end_frame": 369,
+     "highlight_tokens": [
+      "日本第2の都市",
+      "377万人",
+      "275万人",
+      "100万人"
+     ]
+    },
+    {
+     "text": "100万人以上も少ないんです。",
+     "start_frame": 369,
+     "end_frame": 452,
+     "highlight_tokens": [
+      "日本第2の都市",
+      "377万人",
+      "275万人",
+      "100万人"
+     ]
+    },
+    {
+     "text": "なぜでしょうか？",
+     "start_frame": 452,
+     "end_frame": 504,
+     "highlight_tokens": [
+      "日本第2の都市",
+      "377万人",
+      "275万人",
+      "100万人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s02.wav",
+   "audio_duration_sec": 12.68,
+   "scene_duration_sec": 13.233,
+   "start_frame": 519,
+   "duration_frames": 397,
+   "subtitle_chunks": [
+    {
+     "text": "大阪の方が大都会のはず。",
+     "start_frame": 0,
+     "end_frame": 84,
+     "highlight_tokens": [
+      "大都会",
+      "広いだけ",
+      "説明がつかない"
+     ]
+    },
+    {
+     "text": "横浜は、市が広いだけ。",
+     "start_frame": 94,
+     "end_frame": 174,
+     "highlight_tokens": [
+      "大都会",
+      "広いだけ",
+      "説明がつかない"
+     ]
+    },
+    {
+     "text": "そう思いますよね。",
+     "start_frame": 184,
+     "end_frame": 242,
+     "highlight_tokens": [
+      "大都会",
+      "広いだけ",
+      "説明がつかない"
+     ]
+    },
+    {
+     "text": "でも、広さだけでは、この差は説明がつかないんです。",
+     "start_frame": 253,
+     "end_frame": 387,
+     "highlight_tokens": [
+      "大都会",
+      "広いだけ",
+      "説明がつかない"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s03.wav",
+   "audio_duration_sec": 13.301,
+   "scene_duration_sec": 13.867,
+   "start_frame": 916,
+   "duration_frames": 416,
+   "subtitle_chunks": [
+    {
+     "text": "1920年、最初の国勢調査では、",
+     "start_frame": 0,
+     "end_frame": 118,
+     "highlight_tokens": [
+      "1920年",
+      "約3倍",
+      "数え方",
+      "ひっくり返ります"
+     ]
+    },
+    {
+     "text": "大阪市は横浜市の約3倍でした。",
+     "start_frame": 118,
+     "end_frame": 229,
+     "highlight_tokens": [
+      "1920年",
+      "約3倍",
+      "数え方",
+      "ひっくり返ります"
+     ]
+    },
+    {
+     "text": "しかも、数え方を一つ変えると、",
+     "start_frame": 229,
+     "end_frame": 310,
+     "highlight_tokens": [
+      "1920年",
+      "約3倍",
+      "数え方",
+      "ひっくり返ります"
+     ]
+    },
+    {
+     "text": "大小はもう一度ひっくり返ります。",
+     "start_frame": 310,
+     "end_frame": 406,
+     "highlight_tokens": [
+      "1920年",
+      "約3倍",
+      "数え方",
+      "ひっくり返ります"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s04.wav",
+   "audio_duration_sec": 11.652,
+   "scene_duration_sec": 12.2,
+   "start_frame": 1332,
+   "duration_frames": 366,
+   "subtitle_chunks": [
+    {
+     "text": "市の広さは、差をどこまで説明できるのか？",
+     "start_frame": 0,
+     "end_frame": 114,
+     "highlight_tokens": [
+      "市の広さ",
+      "横浜にだけ",
+      "昼の人口"
+     ]
+    },
+    {
+     "text": "横浜にだけ人が増え続けたのは、なぜか？",
+     "start_frame": 129,
+     "end_frame": 241,
+     "highlight_tokens": [
+      "市の広さ",
+      "横浜にだけ",
+      "昼の人口"
+     ]
+    },
+    {
+     "text": "そして、昼の人口で数えると？",
+     "start_frame": 256,
+     "end_frame": 356,
+     "highlight_tokens": [
+      "市の広さ",
+      "横浜にだけ",
+      "昼の人口"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s05.wav",
+   "audio_duration_sec": 26.132,
+   "scene_duration_sec": 29.467,
+   "start_frame": 1698,
+   "duration_frames": 884,
+   "subtitle_chunks": [
+    {
+     "text": "1925年、大正14年の国勢調査です。",
+     "start_frame": 84,
+     "end_frame": 229,
+     "highlight_tokens": [
+      "1925年",
+      "約211万人",
+      "約200万人",
+      "大大阪",
+      "日本一"
+     ]
+    },
+    {
+     "text": "大阪市の人口は、約211万人に達しました。",
+     "start_frame": 229,
+     "end_frame": 385,
+     "highlight_tokens": [
+      "1925年",
+      "約211万人",
+      "約200万人",
+      "大大阪",
+      "日本一"
+     ]
+    },
+    {
+     "text": "同じ年の東京市は、約200万人。",
+     "start_frame": 385,
+     "end_frame": 504,
+     "highlight_tokens": [
+      "1925年",
+      "約211万人",
+      "約200万人",
+      "大大阪",
+      "日本一"
+     ]
+    },
+    {
+     "text": "大阪は、日本で最も人口の多い市になったんです。",
+     "start_frame": 504,
+     "end_frame": 651,
+     "highlight_tokens": [
+      "1925年",
+      "約211万人",
+      "約200万人",
+      "大大阪",
+      "日本一"
+     ]
+    },
+    {
+     "text": "大大阪と呼ばれたのは、この時代です。",
+     "start_frame": 651,
+     "end_frame": 759,
+     "highlight_tokens": [
+      "1925年",
+      "約211万人",
+      "約200万人",
+      "大大阪",
+      "日本一"
+     ]
+    },
+    {
+     "text": "第2どころか、人口では日本一でした。",
+     "start_frame": 759,
+     "end_frame": 874,
+     "highlight_tokens": [
+      "1925年",
+      "約211万人",
+      "約200万人",
+      "大大阪",
+      "日本一"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s06.wav",
+   "audio_duration_sec": 29.689,
+   "scene_duration_sec": 30.233,
+   "start_frame": 2582,
+   "duration_frames": 907,
+   "subtitle_chunks": [
+    {
+     "text": "ところが、その後の国勢調査を並べると、",
+     "start_frame": 0,
+     "end_frame": 104,
+     "highlight_tokens": [
+      "1965年",
+      "約316万人",
+      "頭打ち",
+      "下る線と、上る線"
+     ]
+    },
+    {
+     "text": "大阪市の線は思わぬ形を描きます。",
+     "start_frame": 104,
+     "end_frame": 212,
+     "highlight_tokens": [
+      "1965年",
+      "約316万人",
+      "頭打ち",
+      "下る線と、上る線"
+     ]
+    },
+    {
+     "text": "戦争で一度大きく落ち込み、",
+     "start_frame": 212,
+     "end_frame": 292,
+     "highlight_tokens": [
+      "1965年",
+      "約316万人",
+      "頭打ち",
+      "下る線と、上る線"
+     ]
+    },
+    {
+     "text": "戦後に持ち直したあと、",
+     "start_frame": 292,
+     "end_frame": 352,
+     "highlight_tokens": [
+      "1965年",
+      "約316万人",
+      "頭打ち",
+      "下る線と、上る線"
+     ]
+    },
+    {
+     "text": "1965年の約316万人で頭打ち。",
+     "start_frame": 352,
+     "end_frame": 492,
+     "highlight_tokens": [
+      "1965年",
+      "約316万人",
+      "頭打ち",
+      "下る線と、上る線"
+     ]
+    },
+    {
+     "text": "そこから、線は下り始めます。",
+     "start_frame": 492,
+     "end_frame": 587,
+     "highlight_tokens": [
+      "1965年",
+      "約316万人",
+      "頭打ち",
+      "下る線と、上る線"
+     ]
+    },
+    {
+     "text": "同じころ、横浜市は、角度を上げて伸びていました。",
+     "start_frame": 597,
+     "end_frame": 745,
+     "highlight_tokens": [
+      "1965年",
+      "約316万人",
+      "頭打ち",
+      "下る線と、上る線"
+     ]
+    },
+    {
+     "text": "下る線と、上る線。",
+     "start_frame": 745,
+     "end_frame": 821,
+     "highlight_tokens": [
+      "1965年",
+      "約316万人",
+      "頭打ち",
+      "下る線と、上る線"
+     ]
+    },
+    {
+     "text": "どこかで交わるはずです。",
+     "start_frame": 831,
+     "end_frame": 897,
+     "highlight_tokens": [
+      "1965年",
+      "約316万人",
+      "頭打ち",
+      "下る線と、上る線"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s07.wav",
+   "audio_duration_sec": 32.432,
+   "scene_duration_sec": 33.233,
+   "start_frame": 3489,
+   "duration_frames": 997,
+   "subtitle_chunks": [
+    {
+     "text": "交わるのは、1975年から1980年の間です。",
+     "start_frame": 0,
+     "end_frame": 189,
+     "highlight_tokens": [
+      "1975年",
+      "1980年",
+      "たった5年",
+      "40年以上"
+     ]
+    },
+    {
+     "text": "1975年は、大阪約278万人、横浜約262万人。",
+     "start_frame": 189,
+     "end_frame": 432,
+     "highlight_tokens": [
+      "1975年",
+      "1980年",
+      "たった5年",
+      "40年以上"
+     ]
+    },
+    {
+     "text": "5年後の1980年は、横浜約277万人、",
+     "start_frame": 432,
+     "end_frame": 597,
+     "highlight_tokens": [
+      "1975年",
+      "1980年",
+      "たった5年",
+      "40年以上"
+     ]
+    },
+    {
+     "text": "大阪約265万人。",
+     "start_frame": 597,
+     "end_frame": 689,
+     "highlight_tokens": [
+      "1975年",
+      "1980年",
+      "たった5年",
+      "40年以上"
+     ]
+    },
+    {
+     "text": "たった5年で、順位が入れ替わりました。",
+     "start_frame": 689,
+     "end_frame": 785,
+     "highlight_tokens": [
+      "1975年",
+      "1980年",
+      "たった5年",
+      "40年以上"
+     ]
+    },
+    {
+     "text": "国勢調査の上では、それから40年以上、",
+     "start_frame": 805,
+     "end_frame": 916,
+     "highlight_tokens": [
+      "1975年",
+      "1980年",
+      "たった5年",
+      "40年以上"
+     ]
+    },
+    {
+     "text": "横浜が上にいます。",
+     "start_frame": 916,
+     "end_frame": 979,
+     "highlight_tokens": [
+      "1975年",
+      "1980年",
+      "たった5年",
+      "40年以上"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s08.wav",
+   "audio_duration_sec": 25.382,
+   "scene_duration_sec": 25.933,
+   "start_frame": 4486,
+   "duration_frames": 778,
+   "subtitle_chunks": [
+    {
+     "text": "そして2020年。",
+     "start_frame": 0,
+     "end_frame": 61,
+     "highlight_tokens": [
+      "2020年",
+      "約102万5千人",
+      "東京ドーム",
+      "19杯分"
+     ]
+    },
+    {
+     "text": "横浜市は約377万7千人、大阪市は約275万2千人。",
+     "start_frame": 71,
+     "end_frame": 293,
+     "highlight_tokens": [
+      "2020年",
+      "約102万5千人",
+      "東京ドーム",
+      "19杯分"
+     ]
+    },
+    {
+     "text": "差は約102万5千人です。",
+     "start_frame": 293,
+     "end_frame": 377,
+     "highlight_tokens": [
+      "2020年",
+      "約102万5千人",
+      "東京ドーム",
+      "19杯分"
+     ]
+    },
+    {
+     "text": "東京ドームの観客を約5万5千人とすると、",
+     "start_frame": 387,
+     "end_frame": 502,
+     "highlight_tokens": [
+      "2020年",
+      "約102万5千人",
+      "東京ドーム",
+      "19杯分"
+     ]
+    },
+    {
+     "text": "およそ19杯分。",
+     "start_frame": 502,
+     "end_frame": 571,
+     "highlight_tokens": [
+      "2020年",
+      "約102万5千人",
+      "東京ドーム",
+      "19杯分"
+     ]
+    },
+    {
+     "text": "では、この100万人の差は、",
+     "start_frame": 571,
+     "end_frame": 643,
+     "highlight_tokens": [
+      "2020年",
+      "約102万5千人",
+      "東京ドーム",
+      "19杯分"
+     ]
+    },
+    {
+     "text": "横浜が大阪より広いから、",
+     "start_frame": 643,
+     "end_frame": 710,
+     "highlight_tokens": [
+      "2020年",
+      "約102万5千人",
+      "東京ドーム",
+      "19杯分"
+     ]
+    },
+    {
+     "text": "というだけなのでしょうか？",
+     "start_frame": 710,
+     "end_frame": 768,
+     "highlight_tokens": [
+      "2020年",
+      "約102万5千人",
+      "東京ドーム",
+      "19杯分"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s09.wav",
+   "audio_duration_sec": 26.841,
+   "scene_duration_sec": 30.2,
+   "start_frame": 5264,
+   "duration_frames": 906,
+   "subtitle_chunks": [
+    {
+     "text": "よく聞く説明があります。",
+     "start_frame": 84,
+     "end_frame": 147,
+     "highlight_tokens": [
+      "約2倍",
+      "約225平方キロ",
+      "約438平方キロ",
+      "約1.9倍"
+     ]
+    },
+    {
+     "text": "横浜市は、面積が大阪市の約2倍。",
+     "start_frame": 158,
+     "end_frame": 279,
+     "highlight_tokens": [
+      "約2倍",
+      "約225平方キロ",
+      "約438平方キロ",
+      "約1.9倍"
+     ]
+    },
+    {
+     "text": "だから人口も多い、というものです。",
+     "start_frame": 279,
+     "end_frame": 378,
+     "highlight_tokens": [
+      "約2倍",
+      "約225平方キロ",
+      "約438平方キロ",
+      "約1.9倍"
+     ]
+    },
+    {
+     "text": "確かめてみます。",
+     "start_frame": 378,
+     "end_frame": 431,
+     "highlight_tokens": [
+      "約2倍",
+      "約225平方キロ",
+      "約438平方キロ",
+      "約1.9倍"
+     ]
+    },
+    {
+     "text": "大阪市は約225平方キロ。",
+     "start_frame": 441,
+     "end_frame": 548,
+     "highlight_tokens": [
+      "約2倍",
+      "約225平方キロ",
+      "約438平方キロ",
+      "約1.9倍"
+     ]
+    },
+    {
+     "text": "横浜市は約438平方キロ。",
+     "start_frame": 558,
+     "end_frame": 675,
+     "highlight_tokens": [
+      "約2倍",
+      "約225平方キロ",
+      "約438平方キロ",
+      "約1.9倍"
+     ]
+    },
+    {
+     "text": "たしかに、約1.9倍の広さがあります。",
+     "start_frame": 685,
+     "end_frame": 814,
+     "highlight_tokens": [
+      "約2倍",
+      "約225平方キロ",
+      "約438平方キロ",
+      "約1.9倍"
+     ]
+    },
+    {
+     "text": "ここまでは、通説のとおりです。",
+     "start_frame": 814,
+     "end_frame": 896,
+     "highlight_tokens": [
+      "約2倍",
+      "約225平方キロ",
+      "約438平方キロ",
+      "約1.9倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s10.wav",
+   "audio_duration_sec": 27.064,
+   "scene_duration_sec": 27.6,
+   "start_frame": 6170,
+   "duration_frames": 828,
+   "subtitle_chunks": [
+    {
+     "text": "身近な物差しに置き換えます。",
+     "start_frame": 0,
+     "end_frame": 89,
+     "highlight_tokens": [
+      "約63平方キロ",
+      "3.6個分",
+      "低地",
+      "上町台地"
+     ]
+    },
+    {
+     "text": "山手線の内側は、約63平方キロ。",
+     "start_frame": 89,
+     "end_frame": 228,
+     "highlight_tokens": [
+      "約63平方キロ",
+      "3.6個分",
+      "低地",
+      "上町台地"
+     ]
+    },
+    {
+     "text": "大阪市は、そのおよそ3.6個分です。",
+     "start_frame": 228,
+     "end_frame": 354,
+     "highlight_tokens": [
+      "約63平方キロ",
+      "3.6個分",
+      "低地",
+      "上町台地"
+     ]
+    },
+    {
+     "text": "標高で色分けすると、大阪市のほとんどは、",
+     "start_frame": 354,
+     "end_frame": 466,
+     "highlight_tokens": [
+      "約63平方キロ",
+      "3.6個分",
+      "低地",
+      "上町台地"
+     ]
+    },
+    {
+     "text": "標高数メートルの低地。",
+     "start_frame": 466,
+     "end_frame": 544,
+     "highlight_tokens": [
+      "約63平方キロ",
+      "3.6個分",
+      "低地",
+      "上町台地"
+     ]
+    },
+    {
+     "text": "盛り上がるのは、",
+     "start_frame": 544,
+     "end_frame": 584,
+     "highlight_tokens": [
+      "約63平方キロ",
+      "3.6個分",
+      "低地",
+      "上町台地"
+     ]
+    },
+    {
+     "text": "市の中央を南北に延びる上町台地だけです。",
+     "start_frame": 584,
+     "end_frame": 698,
+     "highlight_tokens": [
+      "約63平方キロ",
+      "3.6個分",
+      "低地",
+      "上町台地"
+     ]
+    },
+    {
+     "text": "平らな土地に、市街がすき間なく続いています。",
+     "start_frame": 698,
+     "end_frame": 818,
+     "highlight_tokens": [
+      "約63平方キロ",
+      "3.6個分",
+      "低地",
+      "上町台地"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s11.wav",
+   "audio_duration_sec": 26.225,
+   "scene_duration_sec": 26.767,
+   "start_frame": 6998,
+   "duration_frames": 803,
+   "subtitle_chunks": [
+    {
+     "text": "横浜市は、山手線の内側の約7個分。",
+     "start_frame": 0,
+     "end_frame": 142,
+     "highlight_tokens": [
+      "約7個分",
+      "下末吉台地",
+      "多摩丘陵",
+      "谷戸"
+     ]
+    },
+    {
+     "text": "ただし、中身が違います。",
+     "start_frame": 142,
+     "end_frame": 225,
+     "highlight_tokens": [
+      "約7個分",
+      "下末吉台地",
+      "多摩丘陵",
+      "谷戸"
+     ]
+    },
+    {
+     "text": "港から北西の丘陵へ断面を切ると、",
+     "start_frame": 235,
+     "end_frame": 333,
+     "highlight_tokens": [
+      "約7個分",
+      "下末吉台地",
+      "多摩丘陵",
+      "谷戸"
+     ]
+    },
+    {
+     "text": "線はのこぎりの歯のように上下します。",
+     "start_frame": 333,
+     "end_frame": 438,
+     "highlight_tokens": [
+      "約7個分",
+      "下末吉台地",
+      "多摩丘陵",
+      "谷戸"
+     ]
+    },
+    {
+     "text": "下末吉台地と多摩丘陵に、",
+     "start_frame": 438,
+     "end_frame": 515,
+     "highlight_tokens": [
+      "約7個分",
+      "下末吉台地",
+      "多摩丘陵",
+      "谷戸"
+     ]
+    },
+    {
+     "text": "谷戸と呼ばれる細い谷が、",
+     "start_frame": 515,
+     "end_frame": 578,
+     "highlight_tokens": [
+      "約7個分",
+      "下末吉台地",
+      "多摩丘陵",
+      "谷戸"
+     ]
+    },
+    {
+     "text": "いくつも刻まれているからです。",
+     "start_frame": 578,
+     "end_frame": 656,
+     "highlight_tokens": [
+      "約7個分",
+      "下末吉台地",
+      "多摩丘陵",
+      "谷戸"
+     ]
+    },
+    {
+     "text": "広い市域の多くは、もともと坂と谷の土地でした。",
+     "start_frame": 656,
+     "end_frame": 793,
+     "highlight_tokens": [
+      "約7個分",
+      "下末吉台地",
+      "多摩丘陵",
+      "谷戸"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s12.wav",
+   "audio_duration_sec": 30.978,
+   "scene_duration_sec": 31.8,
+   "start_frame": 7801,
+   "duration_frames": 954,
+   "subtitle_chunks": [
+    {
+     "text": "では、人口を面積で割ってみます。",
+     "start_frame": 0,
+     "end_frame": 98,
+     "highlight_tokens": [
+      "人口密度",
+      "約1万2千2百人",
+      "約8千6百人",
+      "約1.4倍",
+      "逆転"
+     ]
+    },
+    {
+     "text": "1平方キロあたり、大阪市は約1万2千2百人。",
+     "start_frame": 98,
+     "end_frame": 246,
+     "highlight_tokens": [
+      "人口密度",
+      "約1万2千2百人",
+      "約8千6百人",
+      "約1.4倍",
+      "逆転"
+     ]
+    },
+    {
+     "text": "横浜市は約8千6百人。",
+     "start_frame": 246,
+     "end_frame": 337,
+     "highlight_tokens": [
+      "人口密度",
+      "約1万2千2百人",
+      "約8千6百人",
+      "約1.4倍",
+      "逆転"
+     ]
+    },
+    {
+     "text": "人口密度では、大阪が約1.4倍、上なんです。",
+     "start_frame": 349,
+     "end_frame": 503,
+     "highlight_tokens": [
+      "人口密度",
+      "約1万2千2百人",
+      "約8千6百人",
+      "約1.4倍",
+      "逆転"
+     ]
+    },
+    {
+     "text": "冒頭で予告した逆転の1つ目が、ここで起きました。",
+     "start_frame": 503,
+     "end_frame": 647,
+     "highlight_tokens": [
+      "人口密度",
+      "約1万2千2百人",
+      "約8千6百人",
+      "約1.4倍",
+      "逆転"
+     ]
+    },
+    {
+     "text": "面積は約1.9倍なのに、人口は約1.4倍にとどまる。",
+     "start_frame": 647,
+     "end_frame": 819,
+     "highlight_tokens": [
+      "人口密度",
+      "約1万2千2百人",
+      "約8千6百人",
+      "約1.4倍",
+      "逆転"
+     ]
+    },
+    {
+     "text": "広さだけでは、説明が合いません。",
+     "start_frame": 840,
+     "end_frame": 936,
+     "highlight_tokens": [
+      "人口密度",
+      "約1万2千2百人",
+      "約8千6百人",
+      "約1.4倍",
+      "逆転"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s13.wav",
+   "audio_duration_sec": 18.493,
+   "scene_duration_sec": 19.2,
+   "start_frame": 8755,
+   "duration_frames": 576,
+   "subtitle_chunks": [
+    {
+     "text": "ところが、ここで新しい謎が生まれます。",
+     "start_frame": 0,
+     "end_frame": 116,
+     "highlight_tokens": [
+      "新しい謎",
+      "100万人",
+      "3分の1"
+     ]
+    },
+    {
+     "text": "密度では負けている横浜が、なぜ100万人も多いのか？",
+     "start_frame": 116,
+     "end_frame": 258,
+     "highlight_tokens": [
+      "新しい謎",
+      "100万人",
+      "3分の1"
+     ]
+    },
+    {
+     "text": "100年前には、大阪の3分の1しかなかった港町です。",
+     "start_frame": 273,
+     "end_frame": 427,
+     "highlight_tokens": [
+      "新しい謎",
+      "100万人",
+      "3分の1"
+     ]
+    },
+    {
+     "text": "その100万人は、いつ、",
+     "start_frame": 427,
+     "end_frame": 493,
+     "highlight_tokens": [
+      "新しい謎",
+      "100万人",
+      "3分の1"
+     ]
+    },
+    {
+     "text": "どこからやって来たのでしょうか？",
+     "start_frame": 493,
+     "end_frame": 561,
+     "highlight_tokens": [
+      "新しい謎",
+      "100万人",
+      "3分の1"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s14.wav",
+   "audio_duration_sec": 23.988,
+   "scene_duration_sec": 27.333,
+   "start_frame": 9331,
+   "duration_frames": 820,
+   "subtitle_chunks": [
+    {
+     "text": "1859年、安政6年。",
+     "start_frame": 84,
+     "end_frame": 190,
+     "highlight_tokens": [
+      "1859年",
+      "神奈川宿",
+      "横浜村",
+      "砂州"
+     ]
+    },
+    {
+     "text": "幕府は、東海道の神奈川宿ではなく、",
+     "start_frame": 200,
+     "end_frame": 305,
+     "highlight_tokens": [
+      "1859年",
+      "神奈川宿",
+      "横浜村",
+      "砂州"
+     ]
+    },
+    {
+     "text": "入り江を隔てた対岸の横浜村に、",
+     "start_frame": 305,
+     "end_frame": 391,
+     "highlight_tokens": [
+      "1859年",
+      "神奈川宿",
+      "横浜村",
+      "砂州"
+     ]
+    },
+    {
+     "text": "開港場を設けました。",
+     "start_frame": 391,
+     "end_frame": 462,
+     "highlight_tokens": [
+      "1859年",
+      "神奈川宿",
+      "横浜村",
+      "砂州"
+     ]
+    },
+    {
+     "text": "当時の横浜村は、海に突き出た砂州の上の、",
+     "start_frame": 462,
+     "end_frame": 573,
+     "highlight_tokens": [
+      "1859年",
+      "神奈川宿",
+      "横浜村",
+      "砂州"
+     ]
+    },
+    {
+     "text": "小さな村です。",
+     "start_frame": 573,
+     "end_frame": 628,
+     "highlight_tokens": [
+      "1859年",
+      "神奈川宿",
+      "横浜村",
+      "砂州"
+     ]
+    },
+    {
+     "text": "のちに377万人が暮らす市は、",
+     "start_frame": 628,
+     "end_frame": 733,
+     "highlight_tokens": [
+      "1859年",
+      "神奈川宿",
+      "横浜村",
+      "砂州"
+     ]
+    },
+    {
+     "text": "この一点から始まりました。",
+     "start_frame": 733,
+     "end_frame": 810,
+     "highlight_tokens": [
+      "1859年",
+      "神奈川宿",
+      "横浜村",
+      "砂州"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s15.wav",
+   "audio_duration_sec": 32.639,
+   "scene_duration_sec": 33.2,
+   "start_frame": 10151,
+   "duration_frames": 996,
+   "subtitle_chunks": [
+    {
+     "text": "それから30年。",
+     "start_frame": 0,
+     "end_frame": 59,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "同じ日",
+      "天下の台所",
+      "約42万人",
+      "約125万人"
+     ]
+    },
+    {
+     "text": "1889年4月1日、市制が施行されました。",
+     "start_frame": 69,
+     "end_frame": 232,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "同じ日",
+      "天下の台所",
+      "約42万人",
+      "約125万人"
+     ]
+    },
+    {
+     "text": "この日、大阪と横浜は、同じ日に市になります。",
+     "start_frame": 232,
+     "end_frame": 369,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "同じ日",
+      "天下の台所",
+      "約42万人",
+      "約125万人"
+     ]
+    },
+    {
+     "text": "片や、江戸時代から天下の台所と呼ばれた商都。",
+     "start_frame": 369,
+     "end_frame": 512,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "同じ日",
+      "天下の台所",
+      "約42万人",
+      "約125万人"
+     ]
+    },
+    {
+     "text": "片や、開港から30年の港町。",
+     "start_frame": 512,
+     "end_frame": 625,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "同じ日",
+      "天下の台所",
+      "約42万人",
+      "約125万人"
+     ]
+    },
+    {
+     "text": "1920年の最初の国勢調査で、",
+     "start_frame": 635,
+     "end_frame": 738,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "同じ日",
+      "天下の台所",
+      "約42万人",
+      "約125万人"
+     ]
+    },
+    {
+     "text": "横浜は約42万人、大阪は約125万人。",
+     "start_frame": 738,
+     "end_frame": 900,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "同じ日",
+      "天下の台所",
+      "約42万人",
+      "約125万人"
+     ]
+    },
+    {
+     "text": "3倍の差からの出発でした。",
+     "start_frame": 900,
+     "end_frame": 986,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "同じ日",
+      "天下の台所",
+      "約42万人",
+      "約125万人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s16.wav",
+   "audio_duration_sec": 25.403,
+   "scene_duration_sec": 25.967,
+   "start_frame": 11147,
+   "duration_frames": 779,
+   "subtitle_chunks": [
+    {
+     "text": "1923年9月1日、関東大震災。",
+     "start_frame": 0,
+     "end_frame": 143,
+     "highlight_tokens": [
+      "1923年9月1日",
+      "関東大震災",
+      "市街の大半"
+     ]
+    },
+    {
+     "text": "横浜は、揺れと、そのあとの火災で、",
+     "start_frame": 143,
+     "end_frame": 242,
+     "highlight_tokens": [
+      "1923年9月1日",
+      "関東大震災",
+      "市街の大半"
+     ]
+    },
+    {
+     "text": "市街の大半を失いました。",
+     "start_frame": 242,
+     "end_frame": 325,
+     "highlight_tokens": [
+      "1923年9月1日",
+      "関東大震災",
+      "市街の大半"
+     ]
+    },
+    {
+     "text": "港の岸壁も崩れています。",
+     "start_frame": 325,
+     "end_frame": 403,
+     "highlight_tokens": [
+      "1923年9月1日",
+      "関東大震災",
+      "市街の大半"
+     ]
+    },
+    {
+     "text": "開港から60年あまりで積み上げた街が、",
+     "start_frame": 413,
+     "end_frame": 515,
+     "highlight_tokens": [
+      "1923年9月1日",
+      "関東大震災",
+      "市街の大半"
+     ]
+    },
+    {
+     "text": "わずかな間に焼けたんです。",
+     "start_frame": 515,
+     "end_frame": 589,
+     "highlight_tokens": [
+      "1923年9月1日",
+      "関東大震災",
+      "市街の大半"
+     ]
+    },
+    {
+     "text": "ところが横浜は、この壊滅のあと、",
+     "start_frame": 589,
+     "end_frame": 676,
+     "highlight_tokens": [
+      "1923年9月1日",
+      "関東大震災",
+      "市街の大半"
+     ]
+    },
+    {
+     "text": "市の形そのものを変えていきます。",
+     "start_frame": 676,
+     "end_frame": 769,
+     "highlight_tokens": [
+      "1923年9月1日",
+      "関東大震災",
+      "市街の大半"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s17.wav",
+   "audio_duration_sec": 26.337,
+   "scene_duration_sec": 26.9,
+   "start_frame": 11926,
+   "duration_frames": 807,
+   "subtitle_chunks": [
+    {
+     "text": "1927年、横浜市は周りの町や村を編入し、",
+     "start_frame": 0,
+     "end_frame": 150,
+     "highlight_tokens": [
+      "1927年",
+      "区制",
+      "5区",
+      "再出発"
+     ]
+    },
+    {
+     "text": "区制を敷きます。",
+     "start_frame": 150,
+     "end_frame": 218,
+     "highlight_tokens": [
+      "1927年",
+      "区制",
+      "5区",
+      "再出発"
+     ]
+    },
+    {
+     "text": "鶴見、神奈川、中、保土ケ谷、磯子の5区です。",
+     "start_frame": 218,
+     "end_frame": 357,
+     "highlight_tokens": [
+      "1927年",
+      "区制",
+      "5区",
+      "再出発"
+     ]
+    },
+    {
+     "text": "港の街から、丘陵まで含む市へ。",
+     "start_frame": 357,
+     "end_frame": 470,
+     "highlight_tokens": [
+      "1927年",
+      "区制",
+      "5区",
+      "再出発"
+     ]
+    },
+    {
+     "text": "枠を大きく広げての再出発でした。",
+     "start_frame": 470,
+     "end_frame": 579,
+     "highlight_tokens": [
+      "1927年",
+      "区制",
+      "5区",
+      "再出発"
+     ]
+    },
+    {
+     "text": "一方、出発点で3倍近く大きかった大阪は、",
+     "start_frame": 579,
+     "end_frame": 707,
+     "highlight_tokens": [
+      "1927年",
+      "区制",
+      "5区",
+      "再出発"
+     ]
+    },
+    {
+     "text": "いつ、追われる側に回ったのでしょうか？",
+     "start_frame": 707,
+     "end_frame": 797,
+     "highlight_tokens": [
+      "1927年",
+      "区制",
+      "5区",
+      "再出発"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s18.wav",
+   "audio_duration_sec": 28.143,
+   "scene_duration_sec": 31.5,
+   "start_frame": 12733,
+   "duration_frames": 945,
+   "subtitle_chunks": [
+    {
+     "text": "大阪の分かれ目は、横浜より2年早い1925年です。",
+     "start_frame": 84,
+     "end_frame": 266,
+     "highlight_tokens": [
+      "1925年",
+      "44の町村",
+      "約181平方キロ",
+      "約44平方キロ"
+     ]
+    },
+    {
+     "text": "東成郡と西成郡の44の町村を編入し、",
+     "start_frame": 266,
+     "end_frame": 396,
+     "highlight_tokens": [
+      "1925年",
+      "44の町村",
+      "約181平方キロ",
+      "約44平方キロ"
+     ]
+    },
+    {
+     "text": "市の面積は約181平方キロへ。",
+     "start_frame": 396,
+     "end_frame": 512,
+     "highlight_tokens": [
+      "1925年",
+      "44の町村",
+      "約181平方キロ",
+      "約44平方キロ"
+     ]
+    },
+    {
+     "text": "大大阪の211万人は、",
+     "start_frame": 512,
+     "end_frame": 594,
+     "highlight_tokens": [
+      "1925年",
+      "44の町村",
+      "約181平方キロ",
+      "約44平方キロ"
+     ]
+    },
+    {
+     "text": "この拡張で生まれた数字でもありました。",
+     "start_frame": 594,
+     "end_frame": 693,
+     "highlight_tokens": [
+      "1925年",
+      "44の町村",
+      "約181平方キロ",
+      "約44平方キロ"
+     ]
+    },
+    {
+     "text": "ところが、その後の広がりは、",
+     "start_frame": 693,
+     "end_frame": 771,
+     "highlight_tokens": [
+      "1925年",
+      "44の町村",
+      "約181平方キロ",
+      "約44平方キロ"
+     ]
+    },
+    {
+     "text": "編入と埋め立てを合わせても、",
+     "start_frame": 771,
+     "end_frame": 835,
+     "highlight_tokens": [
+      "1925年",
+      "44の町村",
+      "約181平方キロ",
+      "約44平方キロ"
+     ]
+    },
+    {
+     "text": "約44平方キロにとどまります。",
+     "start_frame": 835,
+     "end_frame": 935,
+     "highlight_tokens": [
+      "1925年",
+      "44の町村",
+      "約181平方キロ",
+      "約44平方キロ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s19.wav",
+   "audio_duration_sec": 28.779,
+   "scene_duration_sec": 29.333,
+   "start_frame": 13678,
+   "duration_frames": 880,
+   "subtitle_chunks": [
+    {
+     "text": "このころの市長が、關一です。",
+     "start_frame": 0,
+     "end_frame": 103,
+     "highlight_tokens": [
+      "關一",
+      "1933年",
+      "1937年",
+      "幅約44メートル",
+      "御堂筋"
+     ]
+    },
+    {
+     "text": "1933年、梅田と心斎橋を結ぶ地下鉄が開業します。",
+     "start_frame": 103,
+     "end_frame": 286,
+     "highlight_tokens": [
+      "關一",
+      "1933年",
+      "1937年",
+      "幅約44メートル",
+      "御堂筋"
+     ]
+    },
+    {
+     "text": "1937年には、",
+     "start_frame": 286,
+     "end_frame": 354,
+     "highlight_tokens": [
+      "關一",
+      "1933年",
+      "1937年",
+      "幅約44メートル",
+      "御堂筋"
+     ]
+    },
+    {
+     "text": "幅約44メートルの御堂筋が完成しました。",
+     "start_frame": 354,
+     "end_frame": 485,
+     "highlight_tokens": [
+      "關一",
+      "1933年",
+      "1937年",
+      "幅約44メートル",
+      "御堂筋"
+     ]
+    },
+    {
+     "text": "広げた市域の中で、都心の骨格を、",
+     "start_frame": 485,
+     "end_frame": 588,
+     "highlight_tokens": [
+      "關一",
+      "1933年",
+      "1937年",
+      "幅約44メートル",
+      "御堂筋"
+     ]
+    },
+    {
+     "text": "先に太く整える街づくりでした。",
+     "start_frame": 588,
+     "end_frame": 681,
+     "highlight_tokens": [
+      "關一",
+      "1933年",
+      "1937年",
+      "幅約44メートル",
+      "御堂筋"
+     ]
+    },
+    {
+     "text": "今も御堂筋のイチョウ並木は、その幅のまま、",
+     "start_frame": 681,
+     "end_frame": 786,
+     "highlight_tokens": [
+      "關一",
+      "1933年",
+      "1937年",
+      "幅約44メートル",
+      "御堂筋"
+     ]
+    },
+    {
+     "text": "梅田から難波へ続いています。",
+     "start_frame": 786,
+     "end_frame": 870,
+     "highlight_tokens": [
+      "關一",
+      "1933年",
+      "1937年",
+      "幅約44メートル",
+      "御堂筋"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s20.wav",
+   "audio_duration_sec": 29.379,
+   "scene_duration_sec": 29.933,
+   "start_frame": 14558,
+   "duration_frames": 898,
+   "subtitle_chunks": [
+    {
+     "text": "そして1965年、大阪市の人口は、",
+     "start_frame": 0,
+     "end_frame": 122,
+     "highlight_tokens": [
+      "1965年",
+      "約52万人",
+      "約666万人",
+      "約867万人",
+      "市の外側"
+     ]
+    },
+    {
+     "text": "戦後の頂点の約316万人に達します。",
+     "start_frame": 122,
+     "end_frame": 253,
+     "highlight_tokens": [
+      "1965年",
+      "約52万人",
+      "約666万人",
+      "約867万人",
+      "市の外側"
+     ]
+    },
+    {
+     "text": "そこから20年で、約52万人が減りました。",
+     "start_frame": 253,
+     "end_frame": 392,
+     "highlight_tokens": [
+      "1965年",
+      "約52万人",
+      "約666万人",
+      "約867万人",
+      "市の外側"
+     ]
+    },
+    {
+     "text": "ところが同じ20年、大阪府全体は、",
+     "start_frame": 392,
+     "end_frame": 506,
+     "highlight_tokens": [
+      "1965年",
+      "約52万人",
+      "約666万人",
+      "約867万人",
+      "市の外側"
+     ]
+    },
+    {
+     "text": "約666万人から約867万人へ。",
+     "start_frame": 506,
+     "end_frame": 645,
+     "highlight_tokens": [
+      "1965年",
+      "約52万人",
+      "約666万人",
+      "約867万人",
+      "市の外側"
+     ]
+    },
+    {
+     "text": "200万人も増えています。",
+     "start_frame": 645,
+     "end_frame": 719,
+     "highlight_tokens": [
+      "1965年",
+      "約52万人",
+      "約666万人",
+      "約867万人",
+      "市の外側"
+     ]
+    },
+    {
+     "text": "市が人を減らした時期に、市の外側では、",
+     "start_frame": 729,
+     "end_frame": 828,
+     "highlight_tokens": [
+      "1965年",
+      "約52万人",
+      "約666万人",
+      "約867万人",
+      "市の外側"
+     ]
+    },
+    {
+     "text": "人が増えていたんです。",
+     "start_frame": 828,
+     "end_frame": 888,
+     "highlight_tokens": [
+      "1965年",
+      "約52万人",
+      "約666万人",
+      "約867万人",
+      "市の外側"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s21.wav",
+   "audio_duration_sec": 28.221,
+   "scene_duration_sec": 28.767,
+   "start_frame": 15456,
+   "duration_frames": 863,
+   "subtitle_chunks": [
+    {
+     "text": "2020年の数字でも確かめます。",
+     "start_frame": 0,
+     "end_frame": 105,
+     "highlight_tokens": [
+      "約609万人",
+      "約546万人",
+      "約63万人",
+      "大大阪の線"
+     ]
+    },
+    {
+     "text": "大阪府から大阪市を除くと、約609万人。",
+     "start_frame": 105,
+     "end_frame": 256,
+     "highlight_tokens": [
+      "約609万人",
+      "約546万人",
+      "約63万人",
+      "大大阪の線"
+     ]
+    },
+    {
+     "text": "神奈川県から横浜市を除くと、約546万人。",
+     "start_frame": 256,
+     "end_frame": 416,
+     "highlight_tokens": [
+      "約609万人",
+      "約546万人",
+      "約63万人",
+      "大大阪の線"
+     ]
+    },
+    {
+     "text": "市の外側の人口は、大阪の側が約63万人厚いんです。",
+     "start_frame": 416,
+     "end_frame": 592,
+     "highlight_tokens": [
+      "約609万人",
+      "約546万人",
+      "約63万人",
+      "大大阪の線"
+     ]
+    },
+    {
+     "text": "1925年に引いた大大阪の線。",
+     "start_frame": 592,
+     "end_frame": 716,
+     "highlight_tokens": [
+      "約609万人",
+      "約546万人",
+      "約63万人",
+      "大大阪の線"
+     ]
+    },
+    {
+     "text": "その外側に、大阪の人口は広がっていました。",
+     "start_frame": 716,
+     "end_frame": 853,
+     "highlight_tokens": [
+      "約609万人",
+      "約546万人",
+      "約63万人",
+      "大大阪の線"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s22.wav",
+   "audio_duration_sec": 23.521,
+   "scene_duration_sec": 24.067,
+   "start_frame": 16319,
+   "duration_frames": 722,
+   "subtitle_chunks": [
+    {
+     "text": "夜の光で見ると、明るい帯は大阪市の境界で途切れず、",
+     "start_frame": 0,
+     "end_frame": 148,
+     "highlight_tokens": [
+      "堺",
+      "東大阪",
+      "豊中",
+      "市の線をまたいで"
+     ]
+    },
+    {
+     "text": "堺や東大阪、豊中の方へ、切れ目なく続きます。",
+     "start_frame": 148,
+     "end_frame": 307,
+     "highlight_tokens": [
+      "堺",
+      "東大阪",
+      "豊中",
+      "市の線をまたいで"
+     ]
+    },
+    {
+     "text": "大阪の人口は、減ったというより、",
+     "start_frame": 307,
+     "end_frame": 389,
+     "highlight_tokens": [
+      "堺",
+      "東大阪",
+      "豊中",
+      "市の線をまたいで"
+     ]
+    },
+    {
+     "text": "市の線をまたいで広がったように見えます。",
+     "start_frame": 389,
+     "end_frame": 487,
+     "highlight_tokens": [
+      "堺",
+      "東大阪",
+      "豊中",
+      "市の線をまたいで"
+     ]
+    },
+    {
+     "text": "では、同じ1960年代、横浜では何が、",
+     "start_frame": 487,
+     "end_frame": 607,
+     "highlight_tokens": [
+      "堺",
+      "東大阪",
+      "豊中",
+      "市の線をまたいで"
+     ]
+    },
+    {
+     "text": "市の中へ人を呼び込んでいたのでしょうか？",
+     "start_frame": 607,
+     "end_frame": 712,
+     "highlight_tokens": [
+      "堺",
+      "東大阪",
+      "豊中",
+      "市の線をまたいで"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s23.wav",
+   "audio_duration_sec": 24.992,
+   "scene_duration_sec": 28.333,
+   "start_frame": 17041,
+   "duration_frames": 850,
+   "subtitle_chunks": [
+    {
+     "text": "1964年10月1日、東海道新幹線が開業します。",
+     "start_frame": 84,
+     "end_frame": 273,
+     "highlight_tokens": [
+      "1964年10月1日",
+      "東海道新幹線",
+      "新横浜駅"
+     ]
+    },
+    {
+     "text": "横浜の停車駅は、中心の横浜駅ではありませんでした。",
+     "start_frame": 273,
+     "end_frame": 430,
+     "highlight_tokens": [
+      "1964年10月1日",
+      "東海道新幹線",
+      "新横浜駅"
+     ]
+    },
+    {
+     "text": "北の郊外に新しく設けられた、新横浜駅です。",
+     "start_frame": 430,
+     "end_frame": 577,
+     "highlight_tokens": [
+      "1964年10月1日",
+      "東海道新幹線",
+      "新横浜駅"
+     ]
+    },
+    {
+     "text": "開業したころの駅の周りは、",
+     "start_frame": 577,
+     "end_frame": 647,
+     "highlight_tokens": [
+      "1964年10月1日",
+      "東海道新幹線",
+      "新横浜駅"
+     ]
+    },
+    {
+     "text": "まだ市街になる前の土地でした。",
+     "start_frame": 647,
+     "end_frame": 732,
+     "highlight_tokens": [
+      "1964年10月1日",
+      "東海道新幹線",
+      "新横浜駅"
+     ]
+    },
+    {
+     "text": "今そこには、ビルが立ち並んでいます。",
+     "start_frame": 732,
+     "end_frame": 840,
+     "highlight_tokens": [
+      "1964年10月1日",
+      "東海道新幹線",
+      "新横浜駅"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s24.wav",
+   "audio_duration_sec": 29.142,
+   "scene_duration_sec": 29.7,
+   "start_frame": 17891,
+   "duration_frames": 891,
+   "subtitle_chunks": [
+    {
+     "text": "翌1965年、飛鳥田一雄市長が、",
+     "start_frame": 0,
+     "end_frame": 109,
+     "highlight_tokens": [
+      "1965年",
+      "飛鳥田一雄",
+      "六大事業",
+      "1968年",
+      "宅地開発要綱"
+     ]
+    },
+    {
+     "text": "六大事業を打ち出します。",
+     "start_frame": 109,
+     "end_frame": 191,
+     "highlight_tokens": [
+      "1965年",
+      "飛鳥田一雄",
+      "六大事業",
+      "1968年",
+      "宅地開発要綱"
+     ]
+    },
+    {
+     "text": "都心部の強化、港北ニュータウン、",
+     "start_frame": 191,
+     "end_frame": 283,
+     "highlight_tokens": [
+      "1965年",
+      "飛鳥田一雄",
+      "六大事業",
+      "1968年",
+      "宅地開発要綱"
+     ]
+    },
+    {
+     "text": "金沢地先の埋め立て、高速道路、高速鉄道、",
+     "start_frame": 283,
+     "end_frame": 416,
+     "highlight_tokens": [
+      "1965年",
+      "飛鳥田一雄",
+      "六大事業",
+      "1968年",
+      "宅地開発要綱"
+     ]
+    },
+    {
+     "text": "そしてベイブリッジ。",
+     "start_frame": 416,
+     "end_frame": 475,
+     "highlight_tokens": [
+      "1965年",
+      "飛鳥田一雄",
+      "六大事業",
+      "1968年",
+      "宅地開発要綱"
+     ]
+    },
+    {
+     "text": "1968年には宅地開発要綱を定め、",
+     "start_frame": 475,
+     "end_frame": 593,
+     "highlight_tokens": [
+      "1965年",
+      "飛鳥田一雄",
+      "六大事業",
+      "1968年",
+      "宅地開発要綱"
+     ]
+    },
+    {
+     "text": "開発する側に、学校や公園などの負担を求めました。",
+     "start_frame": 593,
+     "end_frame": 748,
+     "highlight_tokens": [
+      "1965年",
+      "飛鳥田一雄",
+      "六大事業",
+      "1968年",
+      "宅地開発要綱"
+     ]
+    },
+    {
+     "text": "急増する住宅開発を、受け止めるための仕組みです。",
+     "start_frame": 748,
+     "end_frame": 881,
+     "highlight_tokens": [
+      "1965年",
+      "飛鳥田一雄",
+      "六大事業",
+      "1968年",
+      "宅地開発要綱"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s25.wav",
+   "audio_duration_sec": 26.729,
+   "scene_duration_sec": 27.267,
+   "start_frame": 18782,
+   "duration_frames": 818,
+   "subtitle_chunks": [
+    {
+     "text": "通勤の鉄道も、同じ時期に伸びます。",
+     "start_frame": 0,
+     "end_frame": 116,
+     "highlight_tokens": [
+      "1966年",
+      "田園都市線",
+      "1972年",
+      "市営地下鉄",
+      "8年"
+     ]
+    },
+    {
+     "text": "1966年、東急田園都市線の溝の口から長津田が開業。",
+     "start_frame": 116,
+     "end_frame": 305,
+     "highlight_tokens": [
+      "1966年",
+      "田園都市線",
+      "1972年",
+      "市営地下鉄",
+      "8年"
+     ]
+    },
+    {
+     "text": "丘陵の真ん中を、東京へ向かう線が貫きました。",
+     "start_frame": 305,
+     "end_frame": 444,
+     "highlight_tokens": [
+      "1966年",
+      "田園都市線",
+      "1972年",
+      "市営地下鉄",
+      "8年"
+     ]
+    },
+    {
+     "text": "1972年には、市営地下鉄が伊勢佐木長者町から",
+     "start_frame": 444,
+     "end_frame": 586,
+     "highlight_tokens": [
+      "1966年",
+      "田園都市線",
+      "1972年",
+      "市営地下鉄",
+      "8年"
+     ]
+    },
+    {
+     "text": "上大岡まで走り始めます。",
+     "start_frame": 586,
+     "end_frame": 664,
+     "highlight_tokens": [
+      "1966年",
+      "田園都市線",
+      "1972年",
+      "市営地下鉄",
+      "8年"
+     ]
+    },
+    {
+     "text": "新幹線から地下鉄まで、わずか8年の出来事です。",
+     "start_frame": 664,
+     "end_frame": 808,
+     "highlight_tokens": [
+      "1966年",
+      "田園都市線",
+      "1972年",
+      "市営地下鉄",
+      "8年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s26.wav",
+   "audio_duration_sec": 29.416,
+   "scene_duration_sec": 30.133,
+   "start_frame": 19600,
+   "duration_frames": 904,
+   "subtitle_chunks": [
+    {
+     "text": "横浜市の人口は、1965年の約179万人から、",
+     "start_frame": 0,
+     "end_frame": 181,
+     "highlight_tokens": [
+      "約179万人",
+      "約299万人",
+      "約120万人",
+      "福岡市",
+      "4分の3"
+     ]
+    },
+    {
+     "text": "1985年には約299万人へ。",
+     "start_frame": 181,
+     "end_frame": 324,
+     "highlight_tokens": [
+      "約179万人",
+      "約299万人",
+      "約120万人",
+      "福岡市",
+      "4分の3"
+     ]
+    },
+    {
+     "text": "20年で約120万人増えました。",
+     "start_frame": 324,
+     "end_frame": 436,
+     "highlight_tokens": [
+      "約179万人",
+      "約299万人",
+      "約120万人",
+      "福岡市",
+      "4分の3"
+     ]
+    },
+    {
+     "text": "今の福岡市の人口の、およそ4分の3が、",
+     "start_frame": 436,
+     "end_frame": 551,
+     "highlight_tokens": [
+      "約179万人",
+      "約299万人",
+      "約120万人",
+      "福岡市",
+      "4分の3"
+     ]
+    },
+    {
+     "text": "20年で加わった計算です。",
+     "start_frame": 551,
+     "end_frame": 636,
+     "highlight_tokens": [
+      "約179万人",
+      "約299万人",
+      "約120万人",
+      "福岡市",
+      "4分の3"
+     ]
+    },
+    {
+     "text": "ここで一度、立ち止まって考えてみてください。",
+     "start_frame": 636,
+     "end_frame": 751,
+     "highlight_tokens": [
+      "約179万人",
+      "約299万人",
+      "約120万人",
+      "福岡市",
+      "4分の3"
+     ]
+    },
+    {
+     "text": "この120万人は、横浜のどこに住んだのでしょうか？",
+     "start_frame": 751,
+     "end_frame": 889,
+     "highlight_tokens": [
+      "約179万人",
+      "約299万人",
+      "約120万人",
+      "福岡市",
+      "4分の3"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s27.wav",
+   "audio_duration_sec": 23.157,
+   "scene_duration_sec": 24.1,
+   "start_frame": 20504,
+   "duration_frames": 723,
+   "subtitle_chunks": [
+    {
+     "text": "1960年代の空中写真と、",
+     "start_frame": 0,
+     "end_frame": 93,
+     "highlight_tokens": [
+      "重ねてみると",
+      "住宅地",
+      "丘陵",
+      "鉄道の沿線"
+     ]
+    },
+    {
+     "text": "今の地図を重ねてみると——。",
+     "start_frame": 93,
+     "end_frame": 174,
+     "highlight_tokens": [
+      "重ねてみると",
+      "住宅地",
+      "丘陵",
+      "鉄道の沿線"
+     ]
+    },
+    {
+     "text": "田園都市線の駅の周り、畑と林、",
+     "start_frame": 174,
+     "end_frame": 270,
+     "highlight_tokens": [
+      "重ねてみると",
+      "住宅地",
+      "丘陵",
+      "鉄道の沿線"
+     ]
+    },
+    {
+     "text": "谷戸の田んぼだった丘が、",
+     "start_frame": 270,
+     "end_frame": 331,
+     "highlight_tokens": [
+      "重ねてみると",
+      "住宅地",
+      "丘陵",
+      "鉄道の沿線"
+     ]
+    },
+    {
+     "text": "住宅地に置き換わっています。",
+     "start_frame": 331,
+     "end_frame": 423,
+     "highlight_tokens": [
+      "重ねてみると",
+      "住宅地",
+      "丘陵",
+      "鉄道の沿線"
+     ]
+    },
+    {
+     "text": "答えは、港の古い市街ではありません。",
+     "start_frame": 423,
+     "end_frame": 534,
+     "highlight_tokens": [
+      "重ねてみると",
+      "住宅地",
+      "丘陵",
+      "鉄道の沿線"
+     ]
+    },
+    {
+     "text": "北部と西部の丘陵、それも鉄道の沿線でした。",
+     "start_frame": 555,
+     "end_frame": 701,
+     "highlight_tokens": [
+      "重ねてみると",
+      "住宅地",
+      "丘陵",
+      "鉄道の沿線"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s28.wav",
+   "audio_duration_sec": 22.984,
+   "scene_duration_sec": 23.533,
+   "start_frame": 21227,
+   "duration_frames": 706,
+   "subtitle_chunks": [
+    {
+     "text": "第2章で見た、",
+     "start_frame": 0,
+     "end_frame": 44,
+     "highlight_tokens": [
+      "谷戸",
+      "広さそのもの",
+      "受け皿",
+      "規制"
+     ]
+    },
+    {
+     "text": "谷戸の刻まれた広い市域を思い出してください。",
+     "start_frame": 44,
+     "end_frame": 157,
+     "highlight_tokens": [
+      "谷戸",
+      "広さそのもの",
+      "受け皿",
+      "規制"
+     ]
+    },
+    {
+     "text": "広さそのものが、人を呼んだのではありません。",
+     "start_frame": 157,
+     "end_frame": 271,
+     "highlight_tokens": [
+      "谷戸",
+      "広さそのもの",
+      "受け皿",
+      "規制"
+     ]
+    },
+    {
+     "text": "丘陵に鉄道が通り、宅地が開かれたとき、",
+     "start_frame": 271,
+     "end_frame": 385,
+     "highlight_tokens": [
+      "谷戸",
+      "広さそのもの",
+      "受け皿",
+      "規制"
+     ]
+    },
+    {
+     "text": "その広さが、東京へ通う人の受け皿に変わったんです。",
+     "start_frame": 385,
+     "end_frame": 530,
+     "highlight_tokens": [
+      "谷戸",
+      "広さそのもの",
+      "受け皿",
+      "規制"
+     ]
+    },
+    {
+     "text": "では、大阪が市の人口を失ったのは、",
+     "start_frame": 530,
+     "end_frame": 628,
+     "highlight_tokens": [
+      "谷戸",
+      "広さそのもの",
+      "受け皿",
+      "規制"
+     ]
+    },
+    {
+     "text": "規制のせいだったのでしょうか？",
+     "start_frame": 628,
+     "end_frame": 696,
+     "highlight_tokens": [
+      "谷戸",
+      "広さそのもの",
+      "受け皿",
+      "規制"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 6,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s29.wav",
+   "audio_duration_sec": 23.099,
+   "scene_duration_sec": 26.433,
+   "start_frame": 21933,
+   "duration_frames": 793,
+   "subtitle_chunks": [
+    {
+     "text": "ここで、別の説明を一度立ててみます。",
+     "start_frame": 84,
+     "end_frame": 194,
+     "highlight_tokens": [
+      "別の説明",
+      "1964年",
+      "工場",
+      "大学",
+      "制限"
+     ]
+    },
+    {
+     "text": "大阪の人口が減ったのは、法律の規制のせいではないか。",
+     "start_frame": 194,
+     "end_frame": 345,
+     "highlight_tokens": [
+      "別の説明",
+      "1964年",
+      "工場",
+      "大学",
+      "制限"
+     ]
+    },
+    {
+     "text": "1964年、近畿圏の既成都市区域で、",
+     "start_frame": 345,
+     "end_frame": 473,
+     "highlight_tokens": [
+      "別の説明",
+      "1964年",
+      "工場",
+      "大学",
+      "制限"
+     ]
+    },
+    {
+     "text": "大きな工場や大学の新増設を",
+     "start_frame": 473,
+     "end_frame": 546,
+     "highlight_tokens": [
+      "別の説明",
+      "1964年",
+      "工場",
+      "大学",
+      "制限"
+     ]
+    },
+    {
+     "text": "制限する法律が施行されました。",
+     "start_frame": 546,
+     "end_frame": 644,
+     "highlight_tokens": [
+      "別の説明",
+      "1964年",
+      "工場",
+      "大学",
+      "制限"
+     ]
+    },
+    {
+     "text": "工場や学校を、市の中心に増やしにくくする制度です。",
+     "start_frame": 644,
+     "end_frame": 783,
+     "highlight_tokens": [
+      "別の説明",
+      "1964年",
+      "工場",
+      "大学",
+      "制限"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s30.wav",
+   "audio_duration_sec": 28.495,
+   "scene_duration_sec": 29.033,
+   "start_frame": 22726,
+   "duration_frames": 871,
+   "subtitle_chunks": [
+    {
+     "text": "ところが、法令をたどると、",
+     "start_frame": 0,
+     "end_frame": 65,
+     "highlight_tokens": [
+      "1959年",
+      "既成市街地",
+      "2002年",
+      "規制だけでは"
+     ]
+    },
+    {
+     "text": "首都圏には5年早い1959年に、",
+     "start_frame": 65,
+     "end_frame": 181,
+     "highlight_tokens": [
+      "1959年",
+      "既成市街地",
+      "2002年",
+      "規制だけでは"
+     ]
+    },
+    {
+     "text": "同じ趣旨の法律ができていました。",
+     "start_frame": 181,
+     "end_frame": 276,
+     "highlight_tokens": [
+      "1959年",
+      "既成市街地",
+      "2002年",
+      "規制だけでは"
+     ]
+    },
+    {
+     "text": "横浜の既成市街地も、制限の対象です。",
+     "start_frame": 276,
+     "end_frame": 413,
+     "highlight_tokens": [
+      "1959年",
+      "既成市街地",
+      "2002年",
+      "規制だけでは"
+     ]
+    },
+    {
+     "text": "2つの法律は、",
+     "start_frame": 413,
+     "end_frame": 452,
+     "highlight_tokens": [
+      "1959年",
+      "既成市街地",
+      "2002年",
+      "規制だけでは"
+     ]
+    },
+    {
+     "text": "どちらも2002年に廃止されるまで続きます。",
+     "start_frame": 452,
+     "end_frame": 582,
+     "highlight_tokens": [
+      "1959年",
+      "既成市街地",
+      "2002年",
+      "規制だけでは"
+     ]
+    },
+    {
+     "text": "同じ種類の規制の下で、横浜は増え、",
+     "start_frame": 582,
+     "end_frame": 686,
+     "highlight_tokens": [
+      "1959年",
+      "既成市街地",
+      "2002年",
+      "規制だけでは"
+     ]
+    },
+    {
+     "text": "大阪市は減りました。",
+     "start_frame": 686,
+     "end_frame": 752,
+     "highlight_tokens": [
+      "1959年",
+      "既成市街地",
+      "2002年",
+      "規制だけでは"
+     ]
+    },
+    {
+     "text": "規制だけでは、この違いは説明できません。",
+     "start_frame": 752,
+     "end_frame": 861,
+     "highlight_tokens": [
+      "1959年",
+      "既成市街地",
+      "2002年",
+      "規制だけでは"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s31",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s31.wav",
+   "audio_duration_sec": 35.768,
+   "scene_duration_sec": 36.333,
+   "start_frame": 23597,
+   "duration_frames": 1090,
+   "subtitle_chunks": [
+    {
+     "text": "他の大都市と並べると、どうでしょう。",
+     "start_frame": 0,
+     "end_frame": 103,
+     "highlight_tokens": [
+      "名古屋",
+      "札幌",
+      "川崎市",
+      "約1万8百人"
+     ]
+    },
+    {
+     "text": "2020年、横浜377万、大阪275万、",
+     "start_frame": 103,
+     "end_frame": 274,
+     "highlight_tokens": [
+      "名古屋",
+      "札幌",
+      "川崎市",
+      "約1万8百人"
+     ]
+    },
+    {
+     "text": "名古屋233万、札幌197万。",
+     "start_frame": 274,
+     "end_frame": 410,
+     "highlight_tokens": [
+      "名古屋",
+      "札幌",
+      "川崎市",
+      "約1万8百人"
+     ]
+    },
+    {
+     "text": "横浜は抜けて大きい市です。",
+     "start_frame": 410,
+     "end_frame": 490,
+     "highlight_tokens": [
+      "名古屋",
+      "札幌",
+      "川崎市",
+      "約1万8百人"
+     ]
+    },
+    {
+     "text": "一方、同じ神奈川の川崎市は、",
+     "start_frame": 500,
+     "end_frame": 595,
+     "highlight_tokens": [
+      "名古屋",
+      "札幌",
+      "川崎市",
+      "約1万8百人"
+     ]
+    },
+    {
+     "text": "約143平方キロに約154万人。",
+     "start_frame": 595,
+     "end_frame": 735,
+     "highlight_tokens": [
+      "名古屋",
+      "札幌",
+      "川崎市",
+      "約1万8百人"
+     ]
+    },
+    {
+     "text": "1平方キロあたり約1万8百人と、",
+     "start_frame": 735,
+     "end_frame": 840,
+     "highlight_tokens": [
+      "名古屋",
+      "札幌",
+      "川崎市",
+      "約1万8百人"
+     ]
+    },
+    {
+     "text": "横浜より密に住んでいます。",
+     "start_frame": 840,
+     "end_frame": 926,
+     "highlight_tokens": [
+      "名古屋",
+      "札幌",
+      "川崎市",
+      "約1万8百人"
+     ]
+    },
+    {
+     "text": "県が同じでも、市の線の引き方で、",
+     "start_frame": 926,
+     "end_frame": 1012,
+     "highlight_tokens": [
+      "名古屋",
+      "札幌",
+      "川崎市",
+      "約1万8百人"
+     ]
+    },
+    {
+     "text": "数字の顔は変わるんです。",
+     "start_frame": 1012,
+     "end_frame": 1080,
+     "highlight_tokens": [
+      "名古屋",
+      "札幌",
+      "川崎市",
+      "約1万8百人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s32",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s32.wav",
+   "audio_duration_sec": 19.666,
+   "scene_duration_sec": 20.367,
+   "start_frame": 24687,
+   "duration_frames": 611,
+   "subtitle_chunks": [
+    {
+     "text": "ここまで見ると、市の人口では、横浜の圧勝に見えます。",
+     "start_frame": 0,
+     "end_frame": 149,
+     "highlight_tokens": [
+      "横浜の圧勝",
+      "数え方",
+      "本当に言い切れる"
+     ]
+    },
+    {
+     "text": "でも、冒頭の予告を思い出してください。",
+     "start_frame": 149,
+     "end_frame": 267,
+     "highlight_tokens": [
+      "横浜の圧勝",
+      "数え方",
+      "本当に言い切れる"
+     ]
+    },
+    {
+     "text": "数え方を一つ変えると、大小はもう一度ひっくり返る。",
+     "start_frame": 267,
+     "end_frame": 407,
+     "highlight_tokens": [
+      "横浜の圧勝",
+      "数え方",
+      "本当に言い切れる"
+     ]
+    },
+    {
+     "text": "夜に数えた人口が、街の大きさのすべてだと、",
+     "start_frame": 407,
+     "end_frame": 516,
+     "highlight_tokens": [
+      "横浜の圧勝",
+      "数え方",
+      "本当に言い切れる"
+     ]
+    },
+    {
+     "text": "本当に言い切れるでしょうか？",
+     "start_frame": 516,
+     "end_frame": 596,
+     "highlight_tokens": [
+      "横浜の圧勝",
+      "数え方",
+      "本当に言い切れる"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s33",
+   "chapter_no": 7,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s33.wav",
+   "audio_duration_sec": 24.689,
+   "scene_duration_sec": 28.033,
+   "start_frame": 25298,
+   "duration_frames": 841,
+   "subtitle_chunks": [
+    {
+     "text": "国勢調査には、もう一つの数え方があります。",
+     "start_frame": 84,
+     "end_frame": 214,
+     "highlight_tokens": [
+      "常住人口",
+      "昼間人口",
+      "市境を越える"
+     ]
+    },
+    {
+     "text": "夜に眠る場所で数えるのが、常住人口。",
+     "start_frame": 214,
+     "end_frame": 335,
+     "highlight_tokens": [
+      "常住人口",
+      "昼間人口",
+      "市境を越える"
+     ]
+    },
+    {
+     "text": "昼に働き、学ぶ場所で数え直すのが、昼間人口です。",
+     "start_frame": 335,
+     "end_frame": 511,
+     "highlight_tokens": [
+      "常住人口",
+      "昼間人口",
+      "市境を越える"
+     ]
+    },
+    {
+     "text": "住む街と通う街が分かれていると、",
+     "start_frame": 511,
+     "end_frame": 598,
+     "highlight_tokens": [
+      "常住人口",
+      "昼間人口",
+      "市境を越える"
+     ]
+    },
+    {
+     "text": "この2つは大きくずれます。",
+     "start_frame": 598,
+     "end_frame": 679,
+     "highlight_tokens": [
+      "常住人口",
+      "昼間人口",
+      "市境を越える"
+     ]
+    },
+    {
+     "text": "朝、市境を越える人の流れが、",
+     "start_frame": 679,
+     "end_frame": 764,
+     "highlight_tokens": [
+      "常住人口",
+      "昼間人口",
+      "市境を越える"
+     ]
+    },
+    {
+     "text": "そのまま数字に出るんです。",
+     "start_frame": 764,
+     "end_frame": 831,
+     "highlight_tokens": [
+      "常住人口",
+      "昼間人口",
+      "市境を越える"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s34",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s34.wav",
+   "audio_duration_sec": 23.992,
+   "scene_duration_sec": 24.533,
+   "start_frame": 26139,
+   "duration_frames": 736,
+   "subtitle_chunks": [
+    {
+     "text": "大阪市には、毎朝、",
+     "start_frame": 0,
+     "end_frame": 66,
+     "highlight_tokens": [
+      "毎朝",
+      "昼間人口",
+      "東京都区部",
+      "順位は裏返り"
+     ]
+    },
+    {
+     "text": "周りの市から大勢の人が通ってきます。",
+     "start_frame": 66,
+     "end_frame": 170,
+     "highlight_tokens": [
+      "毎朝",
+      "昼間人口",
+      "東京都区部",
+      "順位は裏返り"
+     ]
+    },
+    {
+     "text": "昼間人口は、夜の人口を大きく上回ります。",
+     "start_frame": 170,
+     "end_frame": 306,
+     "highlight_tokens": [
+      "毎朝",
+      "昼間人口",
+      "東京都区部",
+      "順位は裏返り"
+     ]
+    },
+    {
+     "text": "横浜市は逆です。",
+     "start_frame": 306,
+     "end_frame": 368,
+     "highlight_tokens": [
+      "毎朝",
+      "昼間人口",
+      "東京都区部",
+      "順位は裏返り"
+     ]
+    },
+    {
+     "text": "東京都区部などへ働きに出る人が多く、",
+     "start_frame": 378,
+     "end_frame": 472,
+     "highlight_tokens": [
+      "毎朝",
+      "昼間人口",
+      "東京都区部",
+      "順位は裏返り"
+     ]
+    },
+    {
+     "text": "昼の方が人が少なくなります。",
+     "start_frame": 472,
+     "end_frame": 558,
+     "highlight_tokens": [
+      "毎朝",
+      "昼間人口",
+      "東京都区部",
+      "順位は裏返り"
+     ]
+    },
+    {
+     "text": "昼の人口で並べると、順位は裏返り、",
+     "start_frame": 558,
+     "end_frame": 658,
+     "highlight_tokens": [
+      "毎朝",
+      "昼間人口",
+      "東京都区部",
+      "順位は裏返り"
+     ]
+    },
+    {
+     "text": "大阪市が上に立ちます。",
+     "start_frame": 658,
+     "end_frame": 726,
+     "highlight_tokens": [
+      "毎朝",
+      "昼間人口",
+      "東京都区部",
+      "順位は裏返り"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s35",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s35.wav",
+   "audio_duration_sec": 24.595,
+   "scene_duration_sec": 25.133,
+   "start_frame": 26875,
+   "duration_frames": 754,
+   "subtitle_chunks": [
+    {
+     "text": "物差しを並べ直します。",
+     "start_frame": 0,
+     "end_frame": 73,
+     "highlight_tokens": [
+      "夜の人口",
+      "密度",
+      "昼の人口",
+      "どこに線を引き"
+     ]
+    },
+    {
+     "text": "夜の人口では、横浜。",
+     "start_frame": 83,
+     "end_frame": 168,
+     "highlight_tokens": [
+      "夜の人口",
+      "密度",
+      "昼の人口",
+      "どこに線を引き"
+     ]
+    },
+    {
+     "text": "1平方キロあたりの密度では、大阪。",
+     "start_frame": 178,
+     "end_frame": 289,
+     "highlight_tokens": [
+      "夜の人口",
+      "密度",
+      "昼の人口",
+      "どこに線を引き"
+     ]
+    },
+    {
+     "text": "市の外側まで含めた広がりも、大阪の側が厚い。",
+     "start_frame": 289,
+     "end_frame": 433,
+     "highlight_tokens": [
+      "夜の人口",
+      "密度",
+      "昼の人口",
+      "どこに線を引き"
+     ]
+    },
+    {
+     "text": "そして昼の人口では、大阪です。",
+     "start_frame": 433,
+     "end_frame": 539,
+     "highlight_tokens": [
+      "夜の人口",
+      "密度",
+      "昼の人口",
+      "どこに線を引き"
+     ]
+    },
+    {
+     "text": "順位を分けていたのは、街の力そのものより、",
+     "start_frame": 539,
+     "end_frame": 646,
+     "highlight_tokens": [
+      "夜の人口",
+      "密度",
+      "昼の人口",
+      "どこに線を引き"
+     ]
+    },
+    {
+     "text": "どこに線を引き、いつ数えるかでした。",
+     "start_frame": 646,
+     "end_frame": 744,
+     "highlight_tokens": [
+      "夜の人口",
+      "密度",
+      "昼の人口",
+      "どこに線を引き"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s36",
+   "chapter_no": 99,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s36.wav",
+   "audio_duration_sec": 18.735,
+   "scene_duration_sec": 22.667,
+   "start_frame": 27629,
+   "duration_frames": 680,
+   "subtitle_chunks": [
+    {
+     "text": "朝の御堂筋や、梅田の駅に集まる人の流れは、",
+     "start_frame": 84,
+     "end_frame": 204,
+     "highlight_tokens": [
+      "御堂筋",
+      "梅田",
+      "通う街",
+      "眠る街"
+     ]
+    },
+    {
+     "text": "大阪の昼の大きさそのものです。",
+     "start_frame": 204,
+     "end_frame": 285,
+     "highlight_tokens": [
+      "御堂筋",
+      "梅田",
+      "通う街",
+      "眠る街"
+     ]
+    },
+    {
+     "text": "あなたが毎日通う街と、眠る街では、",
+     "start_frame": 295,
+     "end_frame": 396,
+     "highlight_tokens": [
+      "御堂筋",
+      "梅田",
+      "通う街",
+      "眠る街"
+     ]
+    },
+    {
+     "text": "どちらの方が人が多いでしょうか？",
+     "start_frame": 396,
+     "end_frame": 477,
+     "highlight_tokens": [
+      "御堂筋",
+      "梅田",
+      "通う街",
+      "眠る街"
+     ]
+    },
+    {
+     "text": "通勤や通学で出入りする街の風景を、",
+     "start_frame": 495,
+     "end_frame": 588,
+     "highlight_tokens": [
+      "御堂筋",
+      "梅田",
+      "通う街",
+      "眠る街"
+     ]
+    },
+    {
+     "text": "コメントで教えてください。",
+     "start_frame": 588,
+     "end_frame": 653,
+     "highlight_tokens": [
+      "御堂筋",
+      "梅田",
+      "通う街",
+      "眠る街"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s37",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s37.wav",
+   "audio_duration_sec": 36.935,
+   "scene_duration_sec": 42.367,
+   "start_frame": 28309,
+   "duration_frames": 1271,
+   "subtitle_chunks": [
+    {
+     "text": "夜の人口で横浜が上回ったのは、",
+     "start_frame": 0,
+     "end_frame": 94,
+     "highlight_tokens": [
+      "丘陵",
+      "鉄道と宅地",
+      "新横浜",
+      "田園都市線",
+      "物差し"
+     ]
+    },
+    {
+     "text": "広い丘陵に鉄道と宅地が重なり、",
+     "start_frame": 94,
+     "end_frame": 184,
+     "highlight_tokens": [
+      "丘陵",
+      "鉄道と宅地",
+      "新横浜",
+      "田園都市線",
+      "物差し"
+     ]
+    },
+    {
+     "text": "東京の受け皿になったからでした。",
+     "start_frame": 184,
+     "end_frame": 275,
+     "highlight_tokens": [
+      "丘陵",
+      "鉄道と宅地",
+      "新横浜",
+      "田園都市線",
+      "物差し"
+     ]
+    },
+    {
+     "text": "新横浜のビル群や、田園都市線の沿線の住宅地は、",
+     "start_frame": 275,
+     "end_frame": 422,
+     "highlight_tokens": [
+      "丘陵",
+      "鉄道と宅地",
+      "新横浜",
+      "田園都市線",
+      "物差し"
+     ]
+    },
+    {
+     "text": "その跡です。",
+     "start_frame": 422,
+     "end_frame": 480,
+     "highlight_tokens": [
+      "丘陵",
+      "鉄道と宅地",
+      "新横浜",
+      "田園都市線",
+      "物差し"
+     ]
+    },
+    {
+     "text": "日本第2の都市とは、",
+     "start_frame": 480,
+     "end_frame": 538,
+     "highlight_tokens": [
+      "丘陵",
+      "鉄道と宅地",
+      "新横浜",
+      "田園都市線",
+      "物差し"
+     ]
+    },
+    {
+     "text": "測る物差しで姿を変える肩書きでした。",
+     "start_frame": 538,
+     "end_frame": 654,
+     "highlight_tokens": [
+      "丘陵",
+      "鉄道と宅地",
+      "新横浜",
+      "田園都市線",
+      "物差し"
+     ]
+    },
+    {
+     "text": "地図と数字を重ねてみると、見慣れた街の姿も、",
+     "start_frame": 654,
+     "end_frame": 784,
+     "highlight_tokens": [
+      "丘陵",
+      "鉄道と宅地",
+      "新横浜",
+      "田園都市線",
+      "物差し"
+     ]
+    },
+    {
+     "text": "違って見えてくるかもしれません。",
+     "start_frame": 784,
+     "end_frame": 869,
+     "highlight_tokens": [
+      "丘陵",
+      "鉄道と宅地",
+      "新横浜",
+      "田園都市線",
+      "物差し"
+     ]
+    },
+    {
+     "text": "ご視聴ありがとうございました。",
+     "start_frame": 869,
+     "end_frame": 953,
+     "highlight_tokens": [
+      "丘陵",
+      "鉄道と宅地",
+      "新横浜",
+      "田園都市線",
+      "物差し"
+     ]
+    },
+    {
+     "text": "この動画が役に立ったら、",
+     "start_frame": 953,
+     "end_frame": 1016,
+     "highlight_tokens": [
+      "丘陵",
+      "鉄道と宅地",
+      "新横浜",
+      "田園都市線",
+      "物差し"
+     ]
+    },
+    {
+     "text": "高評価とチャンネル登録をお願いします。",
+     "start_frame": 1016,
+     "end_frame": 1115,
+     "highlight_tokens": [
+      "丘陵",
+      "鉄道と宅地",
+      "新横浜",
+      "田園都市線",
+      "物差し"
+     ]
+    }
+   ]
+  }
+ ]
+}

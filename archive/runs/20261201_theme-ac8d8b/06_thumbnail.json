@@ -1,0 +1,192 @@
+{
+ "variant_id": "v2",
+ "concept": "illustration_compare",
+ "top_hook": "1920年は小樽が上",
+ "bottom_impact": "10万vs197万",
+ "emphasis_word": "197万",
+ "badge_text": "100年後",
+ "question_mark_accent": false,
+ "selected_scene_id": "s30",
+ "visual_style": "illustrated_compare",
+ "color_scheme": "yellow_red",
+ "text_layout": "outlined",
+ "map_callout": "小樽市と札幌市",
+ "rationale": "小さな港の建物と巨大なビル群を並べ、100年で開いた規模差を直感的に見せる。",
+ "illustration_elements": {
+  "motif": "compare_buildings",
+  "highlight_region_name": "札幌市",
+  "pointer_arrow": false,
+  "compare_items": [
+   {
+    "label": "小樽市",
+    "tag_text": "11万人",
+    "scale": "small",
+    "icon": "port",
+    "position": "left",
+    "highlight": false,
+    "lat": 43.19,
+    "lon": 140.99
+   },
+   {
+    "label": "札幌市",
+    "tag_text": "197万人",
+    "scale": "large",
+    "icon": "skyscraper",
+    "position": "right",
+    "highlight": true,
+    "lat": 43.06,
+    "lon": 141.35
+   }
+  ]
+ },
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "variants": [
+  {
+   "variant_id": "v1",
+   "concept": "map_focus",
+   "top_hook": "小樽と札幌の分岐点",
+   "bottom_impact": "たった約34km",
+   "emphasis_word": "34km",
+   "badge_text": "約34km",
+   "question_mark_accent": true,
+   "selected_scene_id": "s03",
+   "visual_style": "illustrated_map",
+   "color_scheme": "yellow_red",
+   "text_layout": "outlined",
+   "map_callout": "小樽〜札幌",
+   "rationale": "石狩湾岸の約34kmという近さを地図で見せ、同じ距離の二都市に差がついた謎を0.5秒で伝える。",
+   "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "札幌市",
+    "pointer_arrow": true,
+    "neighbor_labels": [
+     "小樽市",
+     "石狩市"
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   }
+  },
+  {
+   "variant_id": "v2",
+   "concept": "illustration_compare",
+   "top_hook": "1920年は小樽が上",
+   "bottom_impact": "10万vs197万",
+   "emphasis_word": "197万",
+   "badge_text": "100年後",
+   "question_mark_accent": false,
+   "selected_scene_id": "s30",
+   "visual_style": "illustrated_compare",
+   "color_scheme": "yellow_red",
+   "text_layout": "outlined",
+   "map_callout": "小樽市と札幌市",
+   "rationale": "小さな港の建物と巨大なビル群を並べ、100年で開いた規模差を直感的に見せる。",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "札幌市",
+    "pointer_arrow": false,
+    "compare_items": [
+     {
+      "label": "小樽市",
+      "tag_text": "11万人",
+      "scale": "small",
+      "icon": "port",
+      "position": "left",
+      "highlight": false,
+      "lat": 43.19,
+      "lon": 140.99
+     },
+     {
+      "label": "札幌市",
+      "tag_text": "197万人",
+      "scale": "large",
+      "icon": "skyscraper",
+      "position": "right",
+      "highlight": true,
+      "lat": 43.06,
+      "lon": 141.35
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   }
+  },
+  {
+   "variant_id": "v3",
+   "concept": "hook_banner",
+   "top_hook": "なぜ小樽は止まった？",
+   "bottom_impact": "札幌は19倍に",
+   "emphasis_word": "19倍",
+   "badge_text": "19倍",
+   "question_mark_accent": true,
+   "selected_scene_id": "s01",
+   "visual_style": "banner_impact",
+   "color_scheme": "yellow_red",
+   "text_layout": "banner",
+   "map_callout": "札幌市",
+   "rationale": "問いと19倍という数字を白帯と赤帯でぶつけ、一覧画面での引きを最大化する。",
+   "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "札幌市",
+    "pointer_arrow": true,
+    "neighbor_labels": [
+     "小樽市"
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   }
+  }
+ ],
+ "recommended_index": 1,
+ "youtube_titles": {
+  "options": [
+   {
+    "title": "1920年は小樽が札幌より大きかった 100年で19倍の差がついた理由",
+    "pattern": "number_gap",
+    "rationale": "冒頭に年号と逆転の事実を置き、数字のギャップで興味を引く。"
+   },
+   {
+    "title": "小樽は衰退したから札幌に抜かれたのか 人口ピークは1964年だった",
+    "pattern": "question",
+    "rationale": "通説への疑問と意外な事実で、見る理由を作る。"
+   },
+   {
+    "title": "小樽は入口、札幌は受け皿 地図を重ねて見える北海道の中心の測り方",
+    "pattern": "reveal",
+    "rationale": "結論の輪郭を予告し、地図で確かめる動画だと伝える。"
+   },
+   {
+    "title": "人口・行政・金融・港 4つの物差しで比べる小樽と札幌の100年",
+    "pattern": "list",
+    "rationale": "4つの物差しという構成を示し、検証型の内容を伝える。"
+   },
+   {
+    "title": "港町の小樽と道庁の札幌 約34kmの間で首位が入れ替わった年",
+    "pattern": "contrast",
+    "rationale": "役割の対比と距離で、二都市の差の起点を想像させる。"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

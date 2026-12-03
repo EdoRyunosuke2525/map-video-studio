@@ -1,0 +1,864 @@
+{
+ "generated_at": "2026-12-01T12:26:10.003273+09:00",
+ "video_title": "なぜ川を渡らずに県境を越える？ 古地図と川筋で解く渡良瀬川・邑楽郡の境界ミステリー",
+ "target_place": "群馬県邑楽郡（板倉町・明和町・千代田町・大泉町・邑楽町）と渡良瀬遊水地周辺",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(36.22, 139.58), zoom=10"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global",
+    "s03",
+    "s05",
+    "s27"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z10_36_22000_139_58000.png",
+   "notes": "zoom=10, center=(36.22, 139.58)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 栃木県"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s12",
+    "s19",
+    "s25",
+    "s26"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s09",
+    "s17",
+    "s20",
+    "s26"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02",
+    "s07",
+    "s09",
+    "s11",
+    "s14",
+    "s20",
+    "s21"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z10_36_23500_139_56000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02",
+    "s04",
+    "s08",
+    "s09",
+    "s20",
+    "s25"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 渡良瀬川"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03",
+    "s08",
+    "s14",
+    "s25"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 群馬県板倉町"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s04",
+    "s13",
+    "s16",
+    "s23"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z12_36_21500_139_60000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06",
+    "s10",
+    "s15",
+    "s18",
+    "s22",
+    "s24"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z9_36_25000_139_55000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z12_36_21000_139_63500.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_36_21500_139_64500.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "modern_map",
+   "title": "地理院地図（標準地図・色別標高図・陰影起伏図・行政区画）",
+   "publisher_or_institution": "国土地理院",
+   "year": "随時更新",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "邑楽郡周辺の現在の県境・河道・標高の確認と、断面図・重ね合わせの下地に使う。県境と現河道の距離（200m物差し）はここで計測する。"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "aerial_photo",
+   "title": "地図・空中写真閲覧サービス（米軍撮影空中写真 1947〜48年）",
+   "publisher_or_institution": "国土地理院",
+   "year": "1947〜1948",
+   "url": "https://mapps.gsi.go.jp/maplibSearch.do",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "遊水地・利根川・渡良瀬川沿いの旧河道、堤防、集落の位置を確認する。撮影年・整理番号・利用条件は脚本化前に記録する。"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "historical_map",
+   "title": "歴史的農業環境閲覧システム（迅速測図・関東平野）",
+   "publisher_or_institution": "農研機構 農業環境研究部門",
+   "year": "1880〜1886（地図作成年）",
+   "url": "https://habs.rad.naro.affrc.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "明治前期の川筋・堤防・集落界を確認し、現在の行政界を重ねる第4章の主資料。利用規約と出典表記を確認する。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "statistics",
+   "title": "国土数値情報 行政区域データ（N03）",
+   "publisher_or_institution": "国土交通省",
+   "year": "年度更新",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s04",
+    "s08",
+    "s14",
+    "s20",
+    "s25"
+   ],
+   "local_path": "",
+   "notes": "県境・町境をGIS上に重ねるための現行行政界。使用した年度版を記録する。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "other",
+   "title": "渡良瀬遊水地・利根川上流河川事務所の公表資料",
+   "publisher_or_institution": "国土交通省 関東地方整備局 利根川上流河川事務所",
+   "year": "随時更新",
+   "url": "https://www.ktr.mlit.go.jp/tonejo/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "遊水地の面積・関係自治体・整備経緯・利根川東遷の解説の裏取りに使う。引用する数値は頁と更新日を控える。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "other",
+   "title": "渡良瀬川の河川概要（幹川流路延長・流域面積）",
+   "publisher_or_institution": "国土交通省 関東地方整備局 渡良瀬川河川事務所",
+   "year": "随時更新",
+   "url": "https://www.ktr.mlit.go.jp/watarase/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "渡良瀬川の幹川流路延長107.6km、流域面積約2,621km²の原典確認に使う。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "primary_document",
+   "title": "地方自治法（第6条）",
+   "publisher_or_institution": "e-Gov法令検索（デジタル庁）",
+   "year": "現行",
+   "url": "https://laws.e-gov.go.jp/law/322AC0000000067",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "都道府県の廃置分合・境界変更を法律で定めると規定する第6条。条文の最新内容を確認してから引用する。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "primary_document",
+   "title": "国立国会図書館デジタルコレクション（足尾鉱毒事件・谷中村・利根川改修関連資料）",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "随時",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "谷中村の合併・強制破壊、田中正造直訴、利根川改修に関する自治体史・当時の記録を探す。インターネット公開で権利確認できた資料のみ使う。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "primary_document",
+   "title": "アジア歴史資料センター（公文書の検索）",
+   "publisher_or_institution": "国立公文書館 アジア歴史資料センター",
+   "year": "随時",
+   "url": "https://www.jacar.archives.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "明治期の行政区画・河川改修に関する公文書が見つかるか検索し、見つかった場合のみ引用する（現時点では該当資料は未確認）。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "local_history",
+   "title": "板倉町・明和町・千代田町など関係自治体の町史・公式資料",
+   "publisher_or_institution": "各自治体",
+   "year": "随時",
+   "url": "https://www.town.itakura.gunma.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "邑楽郡各町の沿革、川と村境の関係、県境に関する地域の記述を確認する。引用する場合は書名・頁を控える。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "modern_map",
+   "title": "地理院地図",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s04",
+    "s08",
+    "s26",
+    "s27"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "other",
+   "title": "渡良瀬遊水地",
+   "publisher_or_institution": "国土交通省 関東地方整備局 利根川上流河川事務所",
+   "year": "2026",
+   "url": "https://www.ktr.mlit.go.jp/tonejo/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s13",
+    "s14"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "modern_map",
+   "title": "地理院地図 色別標高図",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "modern_map",
+   "title": "地理院タイル 標高タイル",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "other",
+   "title": "渡良瀬川の河川概要",
+   "publisher_or_institution": "国土交通省 関東地方整備局 渡良瀬川河川事務所",
+   "year": "2026",
+   "url": "https://www.ktr.mlit.go.jp/watarase/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "statistics",
+   "title": "全国地方公共団体コード",
+   "publisher_or_institution": "総務省",
+   "year": "2026",
+   "url": "https://www.soumu.go.jp/denshijiti/code.html",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "other",
+   "title": "利根川の歴史（利根川東遷）",
+   "publisher_or_institution": "国土交通省 関東地方整備局 利根川上流河川事務所",
+   "year": "2026",
+   "url": "https://www.ktr.mlit.go.jp/tonejo/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s09",
+    "s10",
+    "s11"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "aerial_photo",
+   "title": "地理院地図 全国最新写真（シームレス）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "other",
+   "title": "ラムサール条約と条約湿地",
+   "publisher_or_institution": "環境省",
+   "year": "2026",
+   "url": "https://www.env.go.jp/nature/ramsar/conv/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "primary_document",
+   "title": "足尾鉱毒事件・谷中村関係資料",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "1901",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s15",
+    "s16"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "primary_document",
+   "title": "田中正造 直訴状",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション／Wikimedia Commons（権利確認済み資料のみ）",
+   "year": "1901",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "modern_map",
+   "title": "地理院地図 陰影起伏図",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "historical_map",
+   "title": "歴史的農業環境閲覧システム（迅速測図）",
+   "publisher_or_institution": "農研機構 農業環境研究部門",
+   "year": "1880-1886",
+   "url": "https://habs.rad.naro.affrc.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s18",
+    "s20",
+    "s21"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "historical_map",
+   "title": "迅速測図（関東平野）",
+   "publisher_or_institution": "農研機構 歴史的農業環境閲覧システム",
+   "year": "1880-1886",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "aerial_photo",
+   "title": "地図・空中写真閲覧サービス",
+   "publisher_or_institution": "国土地理院",
+   "year": "1947-1969",
+   "url": "https://mapps.gsi.go.jp/maplibSearch.do",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "aerial_photo",
+   "title": "地理院タイル 全国最新写真",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s19",
+    "s21"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "historical_map",
+   "title": "迅速測図（関東平野）",
+   "publisher_or_institution": "農研機構",
+   "year": "1880-1886",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s21"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-041",
+   "category": "primary_document",
+   "title": "地方自治法",
+   "publisher_or_institution": "e-Gov法令検索（デジタル庁）",
+   "year": "現行",
+   "url": "https://laws.e-gov.go.jp/law/322AC0000000067",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s22",
+    "s23",
+    "s24"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-042",
+   "category": "primary_document",
+   "title": "地方自治法",
+   "publisher_or_institution": "e-Gov法令検索",
+   "year": "1947",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-043",
+   "category": "primary_document",
+   "title": "地方自治法 第6条",
+   "publisher_or_institution": "e-Gov法令検索（デジタル庁）",
+   "year": "1947",
+   "url": "https://laws.e-gov.go.jp/law/322AC0000000067",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "",
+   "notes": "第6条 / 川が動いても境は動かない",
+   "citation_text": "地方自治法 第6条第1項（e-Gov法令検索）"
+  },
+  {
+   "source_id": "SRC-044",
+   "category": "local_history",
+   "title": "群馬県史",
+   "publisher_or_institution": "群馬県",
+   "year": "1990",
+   "url": "https://www.pref.gunma.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s23"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-045",
+   "category": "aerial_photo",
+   "title": "地理院地図 全国最新写真",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s25"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-046",
+   "category": "local_history",
+   "title": "板倉町公式サイト",
+   "publisher_or_institution": "群馬県板倉町",
+   "year": "2026",
+   "url": "https://www.town.itakura.gunma.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s27"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-047",
+   "category": "archival_photo",
+   "title": "Tatebayashi city office.jpg",
+   "publisher_or_institution": "photo: Qurren (talk) Taken with Canon IXY 10S (Digital IXUS 210) (Wikimedia Commons)",
+   "year": "2014",
+   "url": "https://commons.wikimedia.org/wiki/File:Tatebayashi_city_office.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "04_assets/images/s07.jpg",
+   "notes": "資料・写真: photo: Qurren (talk) Taken with Canon IXY 10S (Digital IXUS 210) / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-048",
+   "category": "ai_illustration",
+   "title": "会の川締め切りのイメージ（イラスト: AI生成）",
+   "publisher_or_institution": "map-video-studio（模式図生成）",
+   "year": "",
+   "url": "",
+   "license": "Generated local schematic illustration",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s10"
+   ],
+   "local_path": "04_assets/images/s10_diagram.svg",
+   "notes": "模式図: ローカル図解生成 / 要約: Early Edo period riverside scene on a flat Kanto plain: laborers in straw hats carrying earth in baskets to build an earthen embankment that"
+  },
+  {
+   "source_id": "SRC-049",
+   "category": "archival_photo",
+   "title": "Watarase Retarding Basin observation tower.jpg",
+   "publisher_or_institution": "photo: Qurren (talk) Taken with Canon PowerShot G9 X (Wikimedia Commons)",
+   "year": "2019",
+   "url": "https://commons.wikimedia.org/wiki/File:Watarase_Retarding_Basin_observation_tower.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "04_assets/images/s13.jpg",
+   "notes": "資料・写真: photo: Qurren (talk) Taken with Canon PowerShot G9 X / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-050",
+   "category": "archival_photo",
+   "title": "Former Yanaka village office 2.jpg",
+   "publisher_or_institution": "photo: Qurren (talk) Taken with Canon PowerShot G9 X (Wikimedia Commons)",
+   "year": "2019",
+   "url": "https://commons.wikimedia.org/wiki/File:Former_Yanaka_village_office_2.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "04_assets/images/s16.jpg",
+   "notes": "資料・写真: photo: Qurren (talk) Taken with Canon PowerShot G9 X / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-051",
+   "category": "ai_illustration",
+   "title": "境界の重なりのイメージ（イラスト: AI生成）",
+   "publisher_or_institution": "map-video-studio（模式図生成）",
+   "year": "",
+   "url": "",
+   "license": "Generated local schematic illustration",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "04_assets/images/s24_diagram.svg",
+   "notes": "模式図: ローカル図解生成 / 要約: Layered editorial diagram of a flat lowland landscape seen at an oblique angle, three stacked translucent map sheets: the bottom sheet shows"
+  },
+  {
+   "source_id": "SRC-052",
+   "category": "archival_photo",
+   "title": "三県境（栃木県栃木市・群馬県板倉町・埼玉県加須市にまたがる県境）20210612-P1190881.jpg",
+   "publisher_or_institution": "くろふね (Wikimedia Commons)",
+   "year": "2021",
+   "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E7%9C%8C%E5%A2%83%EF%BC%88%E6%A0%83%E6%9C%A8%E7%9C%8C%E6%A0%83%E6%9C%A8%E5%B8%82%E3%83%BB%E7%BE%A4%E9%A6%AC%E7%9C%8C%E6%9D%BF%E5%80%89%E7%94%BA%E3%83%BB%E5%9F%BC%E7%8E%89%E7%9C%8C%E5%8A%A0%E9%A0%88%E5%B8%82%E3%81%AB%E3%81%BE%E3%81%9F%E3%81%8C%E3%82%8B%E7%9C%8C%E5%A2%83%EF%BC%8920210612-P1190881.jpg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s27"
+   ],
+   "local_path": "04_assets/images/s27.jpg",
+   "notes": "資料・写真: くろふね / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-053",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

@@ -1,0 +1,3459 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech->gemini_tts->edge_tts",
+ "total_duration_sec": 894.4,
+ "total_frames": 26832,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/s01.wav",
+   "audio_duration_sec": 20.931,
+   "scene_duration_sec": 22.467,
+   "start_frame": 0,
+   "duration_frames": 674,
+   "subtitle_chunks": [
+    {
+     "text": "東京23区も大阪市も、",
+     "start_frame": 30,
+     "end_frame": 102,
+     "highlight_tokens": [
+      "73万8,865人",
+      "熊本市",
+      "100％",
+      "天然の地下水"
+     ]
+    },
+    {
+     "text": "日本の大都市はみな川やダムの水を",
+     "start_frame": 102,
+     "end_frame": 169,
+     "highlight_tokens": [
+      "73万8,865人",
+      "熊本市",
+      "100％",
+      "天然の地下水"
+     ]
+    },
+    {
+     "text": "浄水場でろ過して飲んでいます。",
+     "start_frame": 169,
+     "end_frame": 252,
+     "highlight_tokens": [
+      "73万8,865人",
+      "熊本市",
+      "100％",
+      "天然の地下水"
+     ]
+    },
+    {
+     "text": "ところが人口73万8,",
+     "start_frame": 252,
+     "end_frame": 317,
+     "highlight_tokens": [
+      "73万8,865人",
+      "熊本市",
+      "100％",
+      "天然の地下水"
+     ]
+    },
+    {
+     "text": "865人の熊本市だけは、",
+     "start_frame": 317,
+     "end_frame": 389,
+     "highlight_tokens": [
+      "73万8,865人",
+      "熊本市",
+      "100％",
+      "天然の地下水"
+     ]
+    },
+    {
+     "text": "蛇口の水の100％が天然の地下水。",
+     "start_frame": 389,
+     "end_frame": 507,
+     "highlight_tokens": [
+      "73万8,865人",
+      "熊本市",
+      "100％",
+      "天然の地下水"
+     ]
+    },
+    {
+     "text": "人口50万人以上の都市で、",
+     "start_frame": 507,
+     "end_frame": 578,
+     "highlight_tokens": [
+      "73万8,865人",
+      "熊本市",
+      "100％",
+      "天然の地下水"
+     ]
+    },
+    {
+     "text": "なぜ熊本市だけが成り立つのでしょうか？",
+     "start_frame": 578,
+     "end_frame": 664,
+     "highlight_tokens": [
+      "73万8,865人",
+      "熊本市",
+      "100％",
+      "天然の地下水"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s02.wav",
+   "audio_duration_sec": 20.165,
+   "scene_duration_sec": 20.7,
+   "start_frame": 674,
+   "duration_frames": 621,
+   "subtitle_chunks": [
+    {
+     "text": "この回では、2020年国勢調査で人口50万人以上の",
+     "start_frame": 0,
+     "end_frame": 138,
+     "highlight_tokens": [
+      "人口50万人以上",
+      "水道統計",
+      "熊本地域11市町村"
+     ]
+    },
+    {
+     "text": "都市を物差しにします。",
+     "start_frame": 138,
+     "end_frame": 202,
+     "highlight_tokens": [
+      "人口50万人以上",
+      "水道統計",
+      "熊本地域11市町村"
+     ]
+    },
+    {
+     "text": "厚生労働省の水道統計と各市の事業年報を比べ、",
+     "start_frame": 202,
+     "end_frame": 326,
+     "highlight_tokens": [
+      "人口50万人以上",
+      "水道統計",
+      "熊本地域11市町村"
+     ]
+    },
+    {
+     "text": "さらに熊本地域11市町村の",
+     "start_frame": 326,
+     "end_frame": 391,
+     "highlight_tokens": [
+      "人口50万人以上",
+      "水道統計",
+      "熊本地域11市町村"
+     ]
+    },
+    {
+     "text": "地下水収支を時系列で照合します。",
+     "start_frame": 391,
+     "end_frame": 490,
+     "highlight_tokens": [
+      "人口50万人以上",
+      "水道統計",
+      "熊本地域11市町村"
+     ]
+    },
+    {
+     "text": "すると熊本市だけの突出した数字が浮かび上がります。",
+     "start_frame": 490,
+     "end_frame": 611,
+     "highlight_tokens": [
+      "人口50万人以上",
+      "水道統計",
+      "熊本地域11市町村"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s03.wav",
+   "audio_duration_sec": 20.178,
+   "scene_duration_sec": 20.733,
+   "start_frame": 1295,
+   "duration_frames": 622,
+   "subtitle_chunks": [
+    {
+     "text": "阿蘇の周りは雨が多いから、と思いますよね。",
+     "start_frame": 0,
+     "end_frame": 107,
+     "highlight_tokens": [
+      "約9万年前",
+      "400年前",
+      "湧水半減",
+      "3つの手がかり"
+     ]
+    },
+    {
+     "text": "でも、地図を見るとそれだけでは説明がつかないんです。",
+     "start_frame": 107,
+     "end_frame": 227,
+     "highlight_tokens": [
+      "約9万年前",
+      "400年前",
+      "湧水半減",
+      "3つの手がかり"
+     ]
+    },
+    {
+     "text": "なぜ約9万年前の噴火が巨大な地下タンクを作ったのか。",
+     "start_frame": 227,
+     "end_frame": 370,
+     "highlight_tokens": [
+      "約9万年前",
+      "400年前",
+      "湧水半減",
+      "3つの手がかり"
+     ]
+    },
+    {
+     "text": "なぜ400年前の水路が蛇口を支えるのか。",
+     "start_frame": 370,
+     "end_frame": 487,
+     "highlight_tokens": [
+      "約9万年前",
+      "400年前",
+      "湧水半減",
+      "3つの手がかり"
+     ]
+    },
+    {
+     "text": "そしてなぜ湧水半減から回復できたのかを辿ります。",
+     "start_frame": 487,
+     "end_frame": 612,
+     "highlight_tokens": [
+      "約9万年前",
+      "400年前",
+      "湧水半減",
+      "3つの手がかり"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s04.wav",
+   "audio_duration_sec": 20.408,
+   "scene_duration_sec": 23.767,
+   "start_frame": 1917,
+   "duration_frames": 713,
+   "subtitle_chunks": [
+    {
+     "text": "最初は「火山灰の大地で雨が多いから自然に湧く」と",
+     "start_frame": 84,
+     "end_frame": 194,
+     "highlight_tokens": [
+      "東西約18キロ",
+      "南北約25キロ",
+      "約350平方キロ",
+      "東京23区の半分強"
+     ]
+    },
+    {
+     "text": "考えがちです。",
+     "start_frame": 194,
+     "end_frame": 238,
+     "highlight_tokens": [
+      "東西約18キロ",
+      "南北約25キロ",
+      "約350平方キロ",
+      "東京23区の半分強"
+     ]
+    },
+    {
+     "text": "確かに東西約18キロ、南北約25キロ、",
+     "start_frame": 238,
+     "end_frame": 350,
+     "highlight_tokens": [
+      "東西約18キロ",
+      "南北約25キロ",
+      "約350平方キロ",
+      "東京23区の半分強"
+     ]
+    },
+    {
+     "text": "面積約350平方キロの阿蘇カルデラは",
+     "start_frame": 350,
+     "end_frame": 449,
+     "highlight_tokens": [
+      "東西約18キロ",
+      "南北約25キロ",
+      "約350平方キロ",
+      "東京23区の半分強"
+     ]
+    },
+    {
+     "text": "東京23区の半分強にあたる巨大な雨水の受け皿で、",
+     "start_frame": 449,
+     "end_frame": 589,
+     "highlight_tokens": [
+      "東西約18キロ",
+      "南北約25キロ",
+      "約350平方キロ",
+      "東京23区の半分強"
+     ]
+    },
+    {
+     "text": "内部を流れる白川と黒川の水を集めています。",
+     "start_frame": 589,
+     "end_frame": 703,
+     "highlight_tokens": [
+      "東西約18キロ",
+      "南北約25キロ",
+      "約350平方キロ",
+      "東京23区の半分強"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s05.wav",
+   "audio_duration_sec": 18.864,
+   "scene_duration_sec": 19.4,
+   "start_frame": 2630,
+   "duration_frames": 582,
+   "subtitle_chunks": [
+    {
+     "text": "色別標高図と断面図を重ねると、",
+     "start_frame": 0,
+     "end_frame": 86,
+     "highlight_tokens": [
+      "立野火口瀬",
+      "約30キロ",
+      "東京駅から横浜駅"
+     ]
+    },
+    {
+     "text": "その地形の特殊な形が見えてきます。",
+     "start_frame": 86,
+     "end_frame": 181,
+     "highlight_tokens": [
+      "立野火口瀬",
+      "約30キロ",
+      "東京駅から横浜駅"
+     ]
+    },
+    {
+     "text": "カルデラ内の川はすべて西側の切れ目で",
+     "start_frame": 181,
+     "end_frame": 260,
+     "highlight_tokens": [
+      "立野火口瀬",
+      "約30キロ",
+      "東京駅から横浜駅"
+     ]
+    },
+    {
+     "text": "ある「立野火口瀬」ただ1か所を抜け、",
+     "start_frame": 260,
+     "end_frame": 343,
+     "highlight_tokens": [
+      "立野火口瀬",
+      "約30キロ",
+      "東京駅から横浜駅"
+     ]
+    },
+    {
+     "text": "約30キロ先、東京駅から横浜駅とほぼ同じ距離に",
+     "start_frame": 343,
+     "end_frame": 464,
+     "highlight_tokens": [
+      "立野火口瀬",
+      "約30キロ",
+      "東京駅から横浜駅"
+     ]
+    },
+    {
+     "text": "ある熊本平野へと一気に流れ下っていきます。",
+     "start_frame": 464,
+     "end_frame": 572,
+     "highlight_tokens": [
+      "立野火口瀬",
+      "約30キロ",
+      "東京駅から横浜駅"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s06.wav",
+   "audio_duration_sec": 22.092,
+   "scene_duration_sec": 22.633,
+   "start_frame": 3212,
+   "duration_frames": 679,
+   "subtitle_chunks": [
+    {
+     "text": "約27万年前から約9万年前に起きた4回の巨大噴火で、",
+     "start_frame": 0,
+     "end_frame": 148,
+     "highlight_tokens": [
+      "約27万年前から約9万年前",
+      "阿蘇4火砕流堆積物",
+      "砥川溶岩",
+      "約871億立方メートル",
+      "琵琶湖の約3.2倍"
+     ]
+    },
+    {
+     "text": "隙間の多い阿蘇4火砕流堆積物や穴だらけの",
+     "start_frame": 148,
+     "end_frame": 246,
+     "highlight_tokens": [
+      "約27万年前から約9万年前",
+      "阿蘇4火砕流堆積物",
+      "砥川溶岩",
+      "約871億立方メートル",
+      "琵琶湖の約3.2倍"
+     ]
+    },
+    {
+     "text": "砥川溶岩が厚く積み重なりました。",
+     "start_frame": 246,
+     "end_frame": 336,
+     "highlight_tokens": [
+      "約27万年前から約9万年前",
+      "阿蘇4火砕流堆積物",
+      "砥川溶岩",
+      "約871億立方メートル",
+      "琵琶湖の約3.2倍"
+     ]
+    },
+    {
+     "text": "地下全体の貯水量は約871億立方メートルで",
+     "start_frame": 336,
+     "end_frame": 448,
+     "highlight_tokens": [
+      "約27万年前から約9万年前",
+      "阿蘇4火砕流堆積物",
+      "砥川溶岩",
+      "約871億立方メートル",
+      "琵琶湖の約3.2倍"
+     ]
+    },
+    {
+     "text": "琵琶湖の約3.2倍、",
+     "start_frame": 448,
+     "end_frame": 507,
+     "highlight_tokens": [
+      "約27万年前から約9万年前",
+      "阿蘇4火砕流堆積物",
+      "砥川溶岩",
+      "約871億立方メートル",
+      "琵琶湖の約3.2倍"
+     ]
+    },
+    {
+     "text": "浅い第1・第2帯水層だけでも",
+     "start_frame": 507,
+     "end_frame": 574,
+     "highlight_tokens": [
+      "約27万年前から約9万年前",
+      "阿蘇4火砕流堆積物",
+      "砥川溶岩",
+      "約871億立方メートル",
+      "琵琶湖の約3.2倍"
+     ]
+    },
+    {
+     "text": "約100億立方メートルに達します。",
+     "start_frame": 574,
+     "end_frame": 669,
+     "highlight_tokens": [
+      "約27万年前から約9万年前",
+      "阿蘇4火砕流堆積物",
+      "砥川溶岩",
+      "約871億立方メートル",
+      "琵琶湖の約3.2倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s07.wav",
+   "audio_duration_sec": 19.886,
+   "scene_duration_sec": 20.433,
+   "start_frame": 3891,
+   "duration_frames": 613,
+   "subtitle_chunks": [
+    {
+     "text": "2016年4月の熊本地震では、",
+     "start_frame": 0,
+     "end_frame": 92,
+     "highlight_tokens": [
+      "2016年4月",
+      "熊本地震",
+      "約32万6,000戸",
+      "水前寺成趣園"
+     ]
+    },
+    {
+     "text": "この巨大な地下タンクが一つなが",
+     "start_frame": 92,
+     "end_frame": 154,
+     "highlight_tokens": [
+      "2016年4月",
+      "熊本地震",
+      "約32万6,000戸",
+      "水前寺成趣園"
+     ]
+    },
+    {
+     "text": "りである現実が露呈しました。",
+     "start_frame": 154,
+     "end_frame": 230,
+     "highlight_tokens": [
+      "2016年4月",
+      "熊本地震",
+      "約32万6,000戸",
+      "水前寺成趣園"
+     ]
+    },
+    {
+     "text": "最大震度7の揺れによって熊本市内の",
+     "start_frame": 230,
+     "end_frame": 308,
+     "highlight_tokens": [
+      "2016年4月",
+      "熊本地震",
+      "約32万6,000戸",
+      "水前寺成趣園"
+     ]
+    },
+    {
+     "text": "水道網は一時約32万6,000戸で断水し、",
+     "start_frame": 308,
+     "end_frame": 424,
+     "highlight_tokens": [
+      "2016年4月",
+      "熊本地震",
+      "約32万6,000戸",
+      "水前寺成趣園"
+     ]
+    },
+    {
+     "text": "水前寺成趣園の湧水池も一時干上がるほど、",
+     "start_frame": 424,
+     "end_frame": 524,
+     "highlight_tokens": [
+      "2016年4月",
+      "熊本地震",
+      "約32万6,000戸",
+      "水前寺成趣園"
+     ]
+    },
+    {
+     "text": "地層と水位が直結していたのです。",
+     "start_frame": 524,
+     "end_frame": 603,
+     "highlight_tokens": [
+      "2016年4月",
+      "熊本地震",
+      "約32万6,000戸",
+      "水前寺成趣園"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s08.wav",
+   "audio_duration_sec": 19.689,
+   "scene_duration_sec": 20.233,
+   "start_frame": 4504,
+   "duration_frames": 607,
+   "subtitle_chunks": [
+    {
+     "text": "ところが、ここで矛盾にぶつかります。",
+     "start_frame": 0,
+     "end_frame": 99,
+     "highlight_tokens": [
+      "白川から有明海へ逃げてしまいます",
+      "400年前の地図"
+     ]
+    },
+    {
+     "text": "火山の地層は水を通しやすい反面、",
+     "start_frame": 99,
+     "end_frame": 180,
+     "highlight_tokens": [
+      "白川から有明海へ逃げてしまいます",
+      "400年前の地図"
+     ]
+    },
+    {
+     "text": "そのままでは雨水が表面を滑り落ち、",
+     "start_frame": 180,
+     "end_frame": 263,
+     "highlight_tokens": [
+      "白川から有明海へ逃げてしまいます",
+      "400年前の地図"
+     ]
+    },
+    {
+     "text": "白川から有明海へ逃げてしまいます。",
+     "start_frame": 263,
+     "end_frame": 355,
+     "highlight_tokens": [
+      "白川から有明海へ逃げてしまいます",
+      "400年前の地図"
+     ]
+    },
+    {
+     "text": "なぜ熊本平野の地下にこれほど大量の",
+     "start_frame": 355,
+     "end_frame": 436,
+     "highlight_tokens": [
+      "白川から有明海へ逃げてしまいます",
+      "400年前の地図"
+     ]
+    },
+    {
+     "text": "水が押し込められたのか。",
+     "start_frame": 436,
+     "end_frame": 504,
+     "highlight_tokens": [
+      "白川から有明海へ逃げてしまいます",
+      "400年前の地図"
+     ]
+    },
+    {
+     "text": "答えは400年前の地図にありました。",
+     "start_frame": 504,
+     "end_frame": 597,
+     "highlight_tokens": [
+      "白川から有明海へ逃げてしまいます",
+      "400年前の地図"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s09.wav",
+   "audio_duration_sec": 19.119,
+   "scene_duration_sec": 22.467,
+   "start_frame": 5111,
+   "duration_frames": 674,
+   "subtitle_chunks": [
+    {
+     "text": "熊本市街から上流へ進んだ菊陽町と",
+     "start_frame": 84,
+     "end_frame": 167,
+     "highlight_tokens": [
+      "菊陽町",
+      "大津町",
+      "白川中流域",
+      "400年前"
+     ]
+    },
+    {
+     "text": "大津町の白川中流域は、",
+     "start_frame": 167,
+     "end_frame": 236,
+     "highlight_tokens": [
+      "菊陽町",
+      "大津町",
+      "白川中流域",
+      "400年前"
+     ]
+    },
+    {
+     "text": "阿蘇の火砕流堆積物に覆われた水持ちの悪い台地でした。",
+     "start_frame": 236,
+     "end_frame": 378,
+     "highlight_tokens": [
+      "菊陽町",
+      "大津町",
+      "白川中流域",
+      "400年前"
+     ]
+    },
+    {
+     "text": "それなのに、",
+     "start_frame": 378,
+     "end_frame": 401,
+     "highlight_tokens": [
+      "菊陽町",
+      "大津町",
+      "白川中流域",
+      "400年前"
+     ]
+    },
+    {
+     "text": "なぜ400年前にここで大規模な水田地帯が生まれ、",
+     "start_frame": 401,
+     "end_frame": 521,
+     "highlight_tokens": [
+      "菊陽町",
+      "大津町",
+      "白川中流域",
+      "400年前"
+     ]
+    },
+    {
+     "text": "それが現代の74万人の水道水に直結したのでしょうか。",
+     "start_frame": 521,
+     "end_frame": 664,
+     "highlight_tokens": [
+      "菊陽町",
+      "大津町",
+      "白川中流域",
+      "400年前"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s10.wav",
+   "audio_duration_sec": 19.561,
+   "scene_duration_sec": 20.1,
+   "start_frame": 5785,
+   "duration_frames": 603,
+   "subtitle_chunks": [
+    {
+     "text": "慶長13年、1608年ごろ、",
+     "start_frame": 0,
+     "end_frame": 88,
+     "highlight_tokens": [
+      "慶長13年",
+      "1608年ごろ",
+      "加藤清正",
+      "馬場楠井手",
+      "鼻ぐり井手",
+      "約20メートル"
+     ]
+    },
+    {
+     "text": "初代熊本藩主の加藤清正はこの地で",
+     "start_frame": 88,
+     "end_frame": 176,
+     "highlight_tokens": [
+      "慶長13年",
+      "1608年ごろ",
+      "加藤清正",
+      "馬場楠井手",
+      "鼻ぐり井手",
+      "約20メートル"
+     ]
+    },
+    {
+     "text": "「馬場楠井手」の築造に挑みます。",
+     "start_frame": 176,
+     "end_frame": 266,
+     "highlight_tokens": [
+      "慶長13年",
+      "1608年ごろ",
+      "加藤清正",
+      "馬場楠井手",
+      "鼻ぐり井手",
+      "約20メートル"
+     ]
+    },
+    {
+     "text": "火山灰が水路に詰まるのを防ぐため、",
+     "start_frame": 266,
+     "end_frame": 343,
+     "highlight_tokens": [
+      "慶長13年",
+      "1608年ごろ",
+      "加藤清正",
+      "馬場楠井手",
+      "鼻ぐり井手",
+      "約20メートル"
+     ]
+    },
+    {
+     "text": "硬い岩盤を約20メートルも掘り下げ、",
+     "start_frame": 343,
+     "end_frame": 428,
+     "highlight_tokens": [
+      "慶長13年",
+      "1608年ごろ",
+      "加藤清正",
+      "馬場楠井手",
+      "鼻ぐり井手",
+      "約20メートル"
+     ]
+    },
+    {
+     "text": "仕切り壁の底穴の渦で泥を",
+     "start_frame": 428,
+     "end_frame": 486,
+     "highlight_tokens": [
+      "慶長13年",
+      "1608年ごろ",
+      "加藤清正",
+      "馬場楠井手",
+      "鼻ぐり井手",
+      "約20メートル"
+     ]
+    },
+    {
+     "text": "押し流す「鼻ぐり井手」を約80基築きました。",
+     "start_frame": 486,
+     "end_frame": 593,
+     "highlight_tokens": [
+      "慶長13年",
+      "1608年ごろ",
+      "加藤清正",
+      "馬場楠井手",
+      "鼻ぐり井手",
+      "約20メートル"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s11.wav",
+   "audio_duration_sec": 20.919,
+   "scene_duration_sec": 21.467,
+   "start_frame": 6388,
+   "duration_frames": 644,
+   "subtitle_chunks": [
+    {
+     "text": "菊陽町と農林水産省の世界かんがい施設遺産の記録にも、",
+     "start_frame": 0,
+     "end_frame": 133,
+     "highlight_tokens": [
+      "全長約12から13キロ",
+      "24基の遺構",
+      "瀬田上井手",
+      "瀬田下井手"
+     ]
+    },
+    {
+     "text": "馬場楠井手は全長約12から13キロに及び、",
+     "start_frame": 133,
+     "end_frame": 247,
+     "highlight_tokens": [
+      "全長約12から13キロ",
+      "24基の遺構",
+      "瀬田上井手",
+      "瀬田下井手"
+     ]
+    },
+    {
+     "text": "曲手から辛川までの約390メートル区間に",
+     "start_frame": 247,
+     "end_frame": 343,
+     "highlight_tokens": [
+      "全長約12から13キロ",
+      "24基の遺構",
+      "瀬田上井手",
+      "瀬田下井手"
+     ]
+    },
+    {
+     "text": "今も24基の遺構が残ると記されています。",
+     "start_frame": 343,
+     "end_frame": 451,
+     "highlight_tokens": [
+      "全長約12から13キロ",
+      "24基の遺構",
+      "瀬田上井手",
+      "瀬田下井手"
+     ]
+    },
+    {
+     "text": "清正は対岸にも瀬田上井手や瀬田下井手を引き、",
+     "start_frame": 451,
+     "end_frame": 567,
+     "highlight_tokens": [
+      "全長約12から13キロ",
+      "24基の遺構",
+      "瀬田上井手",
+      "瀬田下井手"
+     ]
+    },
+    {
+     "text": "段丘面へ水を導きました。",
+     "start_frame": 567,
+     "end_frame": 634,
+     "highlight_tokens": [
+      "全長約12から13キロ",
+      "24基の遺構",
+      "瀬田上井手",
+      "瀬田下井手"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s12.wav",
+   "audio_duration_sec": 19.677,
+   "scene_duration_sec": 20.233,
+   "start_frame": 7032,
+   "duration_frames": 607,
+   "subtitle_chunks": [
+    {
+     "text": "こうして生まれた白川中流域の水田は、",
+     "start_frame": 0,
+     "end_frame": 93,
+     "highlight_tokens": [
+      "約110ミリ",
+      "5倍から10倍",
+      "ざる田"
+     ]
+    },
+    {
+     "text": "驚くべき性質を持っていました。",
+     "start_frame": 93,
+     "end_frame": 177,
+     "highlight_tokens": [
+      "約110ミリ",
+      "5倍から10倍",
+      "ざる田"
+     ]
+    },
+    {
+     "text": "一般の水田では1日に10から",
+     "start_frame": 177,
+     "end_frame": 241,
+     "highlight_tokens": [
+      "約110ミリ",
+      "5倍から10倍",
+      "ざる田"
+     ]
+    },
+    {
+     "text": "20ミリしか減らない水位が、",
+     "start_frame": 241,
+     "end_frame": 304,
+     "highlight_tokens": [
+      "約110ミリ",
+      "5倍から10倍",
+      "ざる田"
+     ]
+    },
+    {
+     "text": "ここでは約110ミリと5倍から",
+     "start_frame": 304,
+     "end_frame": 363,
+     "highlight_tokens": [
+      "約110ミリ",
+      "5倍から10倍",
+      "ざる田"
+     ]
+    },
+    {
+     "text": "10倍も地下へしみ込みます。",
+     "start_frame": 363,
+     "end_frame": 439,
+     "highlight_tokens": [
+      "約110ミリ",
+      "5倍から10倍",
+      "ざる田"
+     ]
+    },
+    {
+     "text": "地元で「ざる田」と呼ばれるこの水田が、",
+     "start_frame": 439,
+     "end_frame": 527,
+     "highlight_tokens": [
+      "約110ミリ",
+      "5倍から10倍",
+      "ざる田"
+     ]
+    },
+    {
+     "text": "水を地下へ注ぎ込んだのです。",
+     "start_frame": 527,
+     "end_frame": 597,
+     "highlight_tokens": [
+      "約110ミリ",
+      "5倍から10倍",
+      "ざる田"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s13.wav",
+   "audio_duration_sec": 24.088,
+   "scene_duration_sec": 24.633,
+   "start_frame": 7639,
+   "duration_frames": 739,
+   "subtitle_chunks": [
+    {
+     "text": "水収支の評価では、",
+     "start_frame": 0,
+     "end_frame": 54,
+     "highlight_tokens": [
+      "約9,000万立方メートル",
+      "約7,903万立方メートル",
+      "東京ドーム約63杯分",
+      "約20年"
+     ]
+    },
+    {
+     "text": "熊本地域全体の年間涵養量約6億立方メートルの",
+     "start_frame": 54,
+     "end_frame": 167,
+     "highlight_tokens": [
+      "約9,000万立方メートル",
+      "約7,903万立方メートル",
+      "東京ドーム約63杯分",
+      "約20年"
+     ]
+    },
+    {
+     "text": "うち水田が約2億立方メートル、",
+     "start_frame": 167,
+     "end_frame": 240,
+     "highlight_tokens": [
+      "約9,000万立方メートル",
+      "約7,903万立方メートル",
+      "東京ドーム約63杯分",
+      "約20年"
+     ]
+    },
+    {
+     "text": "なかでも白川中流域が約9,",
+     "start_frame": 240,
+     "end_frame": 306,
+     "highlight_tokens": [
+      "約9,000万立方メートル",
+      "約7,903万立方メートル",
+      "東京ドーム約63杯分",
+      "約20年"
+     ]
+    },
+    {
+     "text": "000万立方メートルを担ってきました。",
+     "start_frame": 306,
+     "end_frame": 406,
+     "highlight_tokens": [
+      "約9,000万立方メートル",
+      "約7,903万立方メートル",
+      "東京ドーム約63杯分",
+      "約20年"
+     ]
+    },
+    {
+     "text": "熊本市の年間配水量約7,",
+     "start_frame": 406,
+     "end_frame": 483,
+     "highlight_tokens": [
+      "約9,000万立方メートル",
+      "約7,903万立方メートル",
+      "東京ドーム約63杯分",
+      "約20年"
+     ]
+    },
+    {
+     "text": "903万立方メートル、",
+     "start_frame": 483,
+     "end_frame": 542,
+     "highlight_tokens": [
+      "約9,000万立方メートル",
+      "約7,903万立方メートル",
+      "東京ドーム約63杯分",
+      "約20年"
+     ]
+    },
+    {
+     "text": "東京ドーム約63杯分を上回る規模で、",
+     "start_frame": 542,
+     "end_frame": 643,
+     "highlight_tokens": [
+      "約9,000万立方メートル",
+      "約7,903万立方メートル",
+      "東京ドーム約63杯分",
+      "約20年"
+     ]
+    },
+    {
+     "text": "約20年かけて西へ届きます。",
+     "start_frame": 643,
+     "end_frame": 729,
+     "highlight_tokens": [
+      "約9,000万立方メートル",
+      "約7,903万立方メートル",
+      "東京ドーム約63杯分",
+      "約20年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s14.wav",
+   "audio_duration_sec": 19.526,
+   "scene_duration_sec": 20.067,
+   "start_frame": 8378,
+   "duration_frames": 602,
+   "subtitle_chunks": [
+    {
+     "text": "400年前、農業のための水路が",
+     "start_frame": 0,
+     "end_frame": 77,
+     "highlight_tokens": [
+      "巨大な地下水注入装置",
+      "100％井戸",
+      "なぜ近代の熊本市は"
+     ]
+    },
+    {
+     "text": "意図せず「巨大な地下水注入装置」を完成させました。",
+     "start_frame": 77,
+     "end_frame": 204,
+     "highlight_tokens": [
+      "巨大な地下水注入装置",
+      "100％井戸",
+      "なぜ近代の熊本市は"
+     ]
+    },
+    {
+     "text": "しかし、地下に水があることと、",
+     "start_frame": 204,
+     "end_frame": 277,
+     "highlight_tokens": [
+      "巨大な地下水注入装置",
+      "100％井戸",
+      "なぜ近代の熊本市は"
+     ]
+    },
+    {
+     "text": "近代都市の水道を100％井戸にすることは別の話です。",
+     "start_frame": 277,
+     "end_frame": 415,
+     "highlight_tokens": [
+      "巨大な地下水注入装置",
+      "100％井戸",
+      "なぜ近代の熊本市は"
+     ]
+    },
+    {
+     "text": "なぜ近代の熊本市は、",
+     "start_frame": 415,
+     "end_frame": 468,
+     "highlight_tokens": [
+      "巨大な地下水注入装置",
+      "100％井戸",
+      "なぜ近代の熊本市は"
+     ]
+    },
+    {
+     "text": "川に大きな浄水場を作らず井戸を選んだのでしょうか。",
+     "start_frame": 468,
+     "end_frame": 592,
+     "highlight_tokens": [
+      "巨大な地下水注入装置",
+      "100％井戸",
+      "なぜ近代の熊本市は"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s15.wav",
+   "audio_duration_sec": 19.595,
+   "scene_duration_sec": 22.933,
+   "start_frame": 8980,
+   "duration_frames": 688,
+   "subtitle_chunks": [
+    {
+     "text": "明治42年、",
+     "start_frame": 84,
+     "end_frame": 129,
+     "highlight_tokens": [
+      "明治42年",
+      "1909年",
+      "水利権の調整",
+      "湧水と深井戸"
+     ]
+    },
+    {
+     "text": "1909年に熊本市が上水道計画を発表してから、",
+     "start_frame": 129,
+     "end_frame": 247,
+     "highlight_tokens": [
+      "明治42年",
+      "1909年",
+      "水利権の調整",
+      "湧水と深井戸"
+     ]
+    },
+    {
+     "text": "水利権の調整などで10年以上の歳月がかかりました。",
+     "start_frame": 247,
+     "end_frame": 383,
+     "highlight_tokens": [
+      "明治42年",
+      "1909年",
+      "水利権の調整",
+      "湧水と深井戸"
+     ]
+    },
+    {
+     "text": "ダムや川の水を引く大都市が多い中、",
+     "start_frame": 383,
+     "end_frame": 467,
+     "highlight_tokens": [
+      "明治42年",
+      "1909年",
+      "水利権の調整",
+      "湧水と深井戸"
+     ]
+    },
+    {
+     "text": "熊本市が明治から大正にかけてたどり着いたのは、",
+     "start_frame": 467,
+     "end_frame": 568,
+     "highlight_tokens": [
+      "明治42年",
+      "1909年",
+      "水利権の調整",
+      "湧水と深井戸"
+     ]
+    },
+    {
+     "text": "湧水と深井戸を直接結ぶという決断でした。",
+     "start_frame": 568,
+     "end_frame": 678,
+     "highlight_tokens": [
+      "明治42年",
+      "1909年",
+      "水利権の調整",
+      "湧水と深井戸"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s16.wav",
+   "audio_duration_sec": 22.115,
+   "scene_duration_sec": 22.667,
+   "start_frame": 9668,
+   "duration_frames": 680,
+   "subtitle_chunks": [
+    {
+     "text": "計画の認可を受けたのは大正11年、",
+     "start_frame": 0,
+     "end_frame": 90,
+     "highlight_tokens": [
+      "大正11年",
+      "大正13年11月27日",
+      "八景水谷",
+      "立田山"
+     ]
+    },
+    {
+     "text": "1922年のことでした。",
+     "start_frame": 90,
+     "end_frame": 179,
+     "highlight_tokens": [
+      "大正11年",
+      "大正13年11月27日",
+      "八景水谷",
+      "立田山"
+     ]
+    },
+    {
+     "text": "そして大正13年11月27日、",
+     "start_frame": 179,
+     "end_frame": 280,
+     "highlight_tokens": [
+      "大正11年",
+      "大正13年11月27日",
+      "八景水谷",
+      "立田山"
+     ]
+    },
+    {
+     "text": "熊本市は北部の湧水地・八景水谷を主水源とし、",
+     "start_frame": 280,
+     "end_frame": 405,
+     "highlight_tokens": [
+      "大正11年",
+      "大正13年11月27日",
+      "八景水谷",
+      "立田山"
+     ]
+    },
+    {
+     "text": "立田山を配水池とする近代上水道を通水させます。",
+     "start_frame": 405,
+     "end_frame": 540,
+     "highlight_tokens": [
+      "大正11年",
+      "大正13年11月27日",
+      "八景水谷",
+      "立田山"
+     ]
+    },
+    {
+     "text": "これが熊本市の地下水100％水道の始まりです。",
+     "start_frame": 540,
+     "end_frame": 670,
+     "highlight_tokens": [
+      "大正11年",
+      "大正13年11月27日",
+      "八景水谷",
+      "立田山"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s17.wav",
+   "audio_duration_sec": 22.045,
+   "scene_duration_sec": 22.6,
+   "start_frame": 10348,
+   "duration_frames": 678,
+   "subtitle_chunks": [
+    {
+     "text": "戦後の水需要急増に応えたのが、昭和23年、",
+     "start_frame": 0,
+     "end_frame": 123,
+     "highlight_tokens": [
+      "昭和23年",
+      "1948年2月",
+      "健軍水源地",
+      "約4分の1"
+     ]
+    },
+    {
+     "text": "1948年2月に通水した「健軍水源地」です。",
+     "start_frame": 123,
+     "end_frame": 265,
+     "highlight_tokens": [
+      "昭和23年",
+      "1948年2月",
+      "健軍水源地",
+      "約4分の1"
+     ]
+    },
+    {
+     "text": "旧三菱重工業の専用水道施設を活用したこの拠点は、",
+     "start_frame": 265,
+     "end_frame": 398,
+     "highlight_tokens": [
+      "昭和23年",
+      "1948年2月",
+      "健軍水源地",
+      "約4分の1"
+     ]
+    },
+    {
+     "text": "自噴井を含めて現在も熊本市全体の",
+     "start_frame": 398,
+     "end_frame": 481,
+     "highlight_tokens": [
+      "昭和23年",
+      "1948年2月",
+      "健軍水源地",
+      "約4分の1"
+     ]
+    },
+    {
+     "text": "約4分の1を賄う最大の水源地となり、",
+     "start_frame": 481,
+     "end_frame": 575,
+     "highlight_tokens": [
+      "昭和23年",
+      "1948年2月",
+      "健軍水源地",
+      "約4分の1"
+     ]
+    },
+    {
+     "text": "井戸一本の体制が盤石になりました。",
+     "start_frame": 575,
+     "end_frame": 668,
+     "highlight_tokens": [
+      "昭和23年",
+      "1948年2月",
+      "健軍水源地",
+      "約4分の1"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s18.wav",
+   "audio_duration_sec": 24.239,
+   "scene_duration_sec": 24.8,
+   "start_frame": 11026,
+   "duration_frames": 744,
+   "subtitle_chunks": [
+    {
+     "text": "熊本市上下水道局の年報によれば、",
+     "start_frame": 0,
+     "end_frame": 89,
+     "highlight_tokens": [
+      "39か所",
+      "102か所",
+      "22万1,834立方メートル",
+      "自然ろ過",
+      "71万2,066人"
+     ]
+    },
+    {
+     "text": "現在も市内39か所の水源地と102か所の",
+     "start_frame": 89,
+     "end_frame": 200,
+     "highlight_tokens": [
+      "39か所",
+      "102か所",
+      "22万1,834立方メートル",
+      "自然ろ過",
+      "71万2,066人"
+     ]
+    },
+    {
+     "text": "取水箇所から1日平均約22万1,",
+     "start_frame": 200,
+     "end_frame": 299,
+     "highlight_tokens": [
+      "39か所",
+      "102か所",
+      "22万1,834立方メートル",
+      "自然ろ過",
+      "71万2,066人"
+     ]
+    },
+    {
+     "text": "834立方メートルを配水しています。",
+     "start_frame": 299,
+     "end_frame": 400,
+     "highlight_tokens": [
+      "39か所",
+      "102か所",
+      "22万1,834立方メートル",
+      "自然ろ過",
+      "71万2,066人"
+     ]
+    },
+    {
+     "text": "阿蘇の礫層を通る間に自然ろ過されるため、",
+     "start_frame": 400,
+     "end_frame": 498,
+     "highlight_tokens": [
+      "39か所",
+      "102か所",
+      "22万1,834立方メートル",
+      "自然ろ過",
+      "71万2,066人"
+     ]
+    },
+    {
+     "text": "大規模な凝集沈殿や急速ろ過場を持たず、",
+     "start_frame": 498,
+     "end_frame": 593,
+     "highlight_tokens": [
+      "39か所",
+      "102か所",
+      "22万1,834立方メートル",
+      "自然ろ過",
+      "71万2,066人"
+     ]
+    },
+    {
+     "text": "塩素消毒中心で71万2,",
+     "start_frame": 593,
+     "end_frame": 664,
+     "highlight_tokens": [
+      "39か所",
+      "102か所",
+      "22万1,834立方メートル",
+      "自然ろ過",
+      "71万2,066人"
+     ]
+    },
+    {
+     "text": "066人へ届けています。",
+     "start_frame": 664,
+     "end_frame": 734,
+     "highlight_tokens": [
+      "39か所",
+      "102か所",
+      "22万1,834立方メートル",
+      "自然ろ過",
+      "71万2,066人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s19.wav",
+   "audio_duration_sec": 20.025,
+   "scene_duration_sec": 20.567,
+   "start_frame": 11770,
+   "duration_frames": 617,
+   "subtitle_chunks": [
+    {
+     "text": "さらに周辺10市町村を",
+     "start_frame": 0,
+     "end_frame": 55,
+     "highlight_tokens": [
+      "熊本地域11市町村",
+      "約100万人",
+      "1960年代から2004年",
+      "江津湖",
+      "半分以下"
+     ]
+    },
+    {
+     "text": "含む熊本地域11市町村の約100万人が、",
+     "start_frame": 55,
+     "end_frame": 166,
+     "highlight_tokens": [
+      "熊本地域11市町村",
+      "約100万人",
+      "1960年代から2004年",
+      "江津湖",
+      "半分以下"
+     ]
+    },
+    {
+     "text": "同じ地下水盆を頼って暮らしています。",
+     "start_frame": 166,
+     "end_frame": 258,
+     "highlight_tokens": [
+      "熊本地域11市町村",
+      "約100万人",
+      "1960年代から2004年",
+      "江津湖",
+      "半分以下"
+     ]
+    },
+    {
+     "text": "ところが戦後の拡張が終わった矢先、",
+     "start_frame": 258,
+     "end_frame": 341,
+     "highlight_tokens": [
+      "熊本地域11市町村",
+      "約100万人",
+      "1960年代から2004年",
+      "江津湖",
+      "半分以下"
+     ]
+    },
+    {
+     "text": "1960年代から2004年にかけ、",
+     "start_frame": 341,
+     "end_frame": 427,
+     "highlight_tokens": [
+      "熊本地域11市町村",
+      "約100万人",
+      "1960年代から2004年",
+      "江津湖",
+      "半分以下"
+     ]
+    },
+    {
+     "text": "市内の名勝・江津湖で湧水量が半分以下に",
+     "start_frame": 427,
+     "end_frame": 525,
+     "highlight_tokens": [
+      "熊本地域11市町村",
+      "約100万人",
+      "1960年代から2004年",
+      "江津湖",
+      "半分以下"
+     ]
+    },
+    {
+     "text": "急落する異常事態が起きました。",
+     "start_frame": 525,
+     "end_frame": 607,
+     "highlight_tokens": [
+      "熊本地域11市町村",
+      "約100万人",
+      "1960年代から2004年",
+      "江津湖",
+      "半分以下"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s20.wav",
+   "audio_duration_sec": 20.141,
+   "scene_duration_sec": 23.5,
+   "start_frame": 12387,
+   "duration_frames": 705,
+   "subtitle_chunks": [
+    {
+     "text": "熊本市とくまもと地下水財団の観測記録を見ると、",
+     "start_frame": 84,
+     "end_frame": 198,
+     "highlight_tokens": [
+      "1960年ごろ",
+      "約80万立方メートル",
+      "1992年",
+      "2004年ごろ",
+      "約35万立方メートル"
+     ]
+    },
+    {
+     "text": "危機の深刻さが分かります。",
+     "start_frame": 198,
+     "end_frame": 271,
+     "highlight_tokens": [
+      "1960年ごろ",
+      "約80万立方メートル",
+      "1992年",
+      "2004年ごろ",
+      "約35万立方メートル"
+     ]
+    },
+    {
+     "text": "1960年ごろ1日約80万立方",
+     "start_frame": 271,
+     "end_frame": 363,
+     "highlight_tokens": [
+      "1960年ごろ",
+      "約80万立方メートル",
+      "1992年",
+      "2004年ごろ",
+      "約35万立方メートル"
+     ]
+    },
+    {
+     "text": "メートルあった江津湖の湧水量は、",
+     "start_frame": 363,
+     "end_frame": 440,
+     "highlight_tokens": [
+      "1960年ごろ",
+      "約80万立方メートル",
+      "1992年",
+      "2004年ごろ",
+      "約35万立方メートル"
+     ]
+    },
+    {
+     "text": "1992年には約50万立方メートルへ減り、",
+     "start_frame": 440,
+     "end_frame": 544,
+     "highlight_tokens": [
+      "1960年ごろ",
+      "約80万立方メートル",
+      "1992年",
+      "2004年ごろ",
+      "約35万立方メートル"
+     ]
+    },
+    {
+     "text": "2004年ごろには",
+     "start_frame": 544,
+     "end_frame": 591,
+     "highlight_tokens": [
+      "1960年ごろ",
+      "約80万立方メートル",
+      "1992年",
+      "2004年ごろ",
+      "約35万立方メートル"
+     ]
+    },
+    {
+     "text": "約35万立方メートルまで落ち込みました。",
+     "start_frame": 591,
+     "end_frame": 695,
+     "highlight_tokens": [
+      "1960年ごろ",
+      "約80万立方メートル",
+      "1992年",
+      "2004年ごろ",
+      "約35万立方メートル"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s21.wav",
+   "audio_duration_sec": 19.746,
+   "scene_duration_sec": 20.3,
+   "start_frame": 13092,
+   "duration_frames": 609,
+   "subtitle_chunks": [
+    {
+     "text": "地下水位の低下を受け、",
+     "start_frame": 0,
+     "end_frame": 62,
+     "highlight_tokens": [
+      "1976年",
+      "地下水保全都市宣言",
+      "1977年",
+      "熊本市地下水保全条例"
+     ]
+    },
+    {
+     "text": "熊本市は1976年に「地下水保全都市宣言」を行い、",
+     "start_frame": 62,
+     "end_frame": 198,
+     "highlight_tokens": [
+      "1976年",
+      "地下水保全都市宣言",
+      "1977年",
+      "熊本市地下水保全条例"
+     ]
+    },
+    {
+     "text": "1977年には",
+     "start_frame": 198,
+     "end_frame": 243,
+     "highlight_tokens": [
+      "1976年",
+      "地下水保全都市宣言",
+      "1977年",
+      "熊本市地下水保全条例"
+     ]
+    },
+    {
+     "text": "「熊本市地下水保全条例」を制定しました。",
+     "start_frame": 243,
+     "end_frame": 358,
+     "highlight_tokens": [
+      "1976年",
+      "地下水保全都市宣言",
+      "1977年",
+      "熊本市地下水保全条例"
+     ]
+    },
+    {
+     "text": "一定規模以上の井戸に届出と規制を",
+     "start_frame": 358,
+     "end_frame": 440,
+     "highlight_tokens": [
+      "1976年",
+      "地下水保全都市宣言",
+      "1977年",
+      "熊本市地下水保全条例"
+     ]
+    },
+    {
+     "text": "かけてくみ上げを抑えましたが、",
+     "start_frame": 440,
+     "end_frame": 492,
+     "highlight_tokens": [
+      "1976年",
+      "地下水保全都市宣言",
+      "1977年",
+      "熊本市地下水保全条例"
+     ]
+    },
+    {
+     "text": "それでも江津湖の湧水低下は止まりませんでした。",
+     "start_frame": 492,
+     "end_frame": 599,
+     "highlight_tokens": [
+      "1976年",
+      "地下水保全都市宣言",
+      "1977年",
+      "熊本市地下水保全条例"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s22.wav",
+   "audio_duration_sec": 22.611,
+   "scene_duration_sec": 23.167,
+   "start_frame": 13701,
+   "duration_frames": 695,
+   "subtitle_chunks": [
+    {
+     "text": "なぜ、",
+     "start_frame": 5,
+     "end_frame": 19,
+     "highlight_tokens": [
+      "1960年代と2000年代",
+      "菊陽町",
+      "合志市",
+      "空中写真"
+     ]
+    },
+    {
+     "text": "街の井戸を規制しても水は減り続けたのでしょうか。",
+     "start_frame": 19,
+     "end_frame": 140,
+     "highlight_tokens": [
+      "1960年代と2000年代",
+      "菊陽町",
+      "合志市",
+      "空中写真"
+     ]
+    },
+    {
+     "text": "1960年代と2000年代の国土地理院の空中写真を、",
+     "start_frame": 140,
+     "end_frame": 304,
+     "highlight_tokens": [
+      "1960年代と2000年代",
+      "菊陽町",
+      "合志市",
+      "空中写真"
+     ]
+    },
+    {
+     "text": "熊本市街から菊陽町・合志市方面まで並べて見比べると、",
+     "start_frame": 304,
+     "end_frame": 458,
+     "highlight_tokens": [
+      "1960年代と2000年代",
+      "菊陽町",
+      "合志市",
+      "空中写真"
+     ]
+    },
+    {
+     "text": "異変の正体が浮かびます。",
+     "start_frame": 458,
+     "end_frame": 525,
+     "highlight_tokens": [
+      "1960年代と2000年代",
+      "菊陽町",
+      "合志市",
+      "空中写真"
+     ]
+    },
+    {
+     "text": "かつての農地や水田が、",
+     "start_frame": 525,
+     "end_frame": 577,
+     "highlight_tokens": [
+      "1960年代と2000年代",
+      "菊陽町",
+      "合志市",
+      "空中写真"
+     ]
+    },
+    {
+     "text": "急速に宅地と道路に変わっていたのです。",
+     "start_frame": 577,
+     "end_frame": 685,
+     "highlight_tokens": [
+      "1960年代と2000年代",
+      "菊陽町",
+      "合志市",
+      "空中写真"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s23.wav",
+   "audio_duration_sec": 25.731,
+   "scene_duration_sec": 26.267,
+   "start_frame": 14396,
+   "duration_frames": 788,
+   "subtitle_chunks": [
+    {
+     "text": "ここで1960年代からの土地利用の変化と、",
+     "start_frame": 8,
+     "end_frame": 135,
+     "highlight_tokens": [
+      "重ねてみます",
+      "白川中流域",
+      "ざる田",
+      "入口が詰まった",
+      "約20年のタイムラグ"
+     ]
+    },
+    {
+     "text": "江津湖の湧水量データ、",
+     "start_frame": 135,
+     "end_frame": 216,
+     "highlight_tokens": [
+      "重ねてみます",
+      "白川中流域",
+      "ざる田",
+      "入口が詰まった",
+      "約20年のタイムラグ"
+     ]
+    },
+    {
+     "text": "そして第1章の地質図を重ねてみます——。",
+     "start_frame": 216,
+     "end_frame": 309,
+     "highlight_tokens": [
+      "重ねてみます",
+      "白川中流域",
+      "ざる田",
+      "入口が詰まった",
+      "約20年のタイムラグ"
+     ]
+    },
+    {
+     "text": "すると、約20〜30キロ上流の白川中流域で",
+     "start_frame": 309,
+     "end_frame": 447,
+     "highlight_tokens": [
+      "重ねてみます",
+      "白川中流域",
+      "ざる田",
+      "入口が詰まった",
+      "約20年のタイムラグ"
+     ]
+    },
+    {
+     "text": "「ざる田」が減って地面が舗装され、",
+     "start_frame": 447,
+     "end_frame": 529,
+     "highlight_tokens": [
+      "重ねてみます",
+      "白川中流域",
+      "ざる田",
+      "入口が詰まった",
+      "約20年のタイムラグ"
+     ]
+    },
+    {
+     "text": "入口が詰まった結果が、",
+     "start_frame": 529,
+     "end_frame": 592,
+     "highlight_tokens": [
+      "重ねてみます",
+      "白川中流域",
+      "ざる田",
+      "入口が詰まった",
+      "約20年のタイムラグ"
+     ]
+    },
+    {
+     "text": "約20年のタイムラグで下流の",
+     "start_frame": 592,
+     "end_frame": 671,
+     "highlight_tokens": [
+      "重ねてみます",
+      "白川中流域",
+      "ざる田",
+      "入口が詰まった",
+      "約20年のタイムラグ"
+     ]
+    },
+    {
+     "text": "江津湖を直撃していたと分かります。",
+     "start_frame": 671,
+     "end_frame": 778,
+     "highlight_tokens": [
+      "重ねてみます",
+      "白川中流域",
+      "ざる田",
+      "入口が詰まった",
+      "約20年のタイムラグ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s24.mp3",
+   "audio_duration_sec": 24.796,
+   "scene_duration_sec": 25.333,
+   "start_frame": 15184,
+   "duration_frames": 760,
+   "subtitle_chunks": [
+    {
+     "text": "第1章で見た巨大な帯水層は、",
+     "start_frame": 0,
+     "end_frame": 89,
+     "highlight_tokens": [
+      "遅効性のタンク",
+      "非涵養域",
+      "2008年",
+      "1億6,550万から1億7,000万立方メートル"
+     ]
+    },
+    {
+     "text": "上流の変化が約20年遅れて下流へ",
+     "start_frame": 89,
+     "end_frame": 191,
+     "highlight_tokens": [
+      "遅効性のタンク",
+      "非涵養域",
+      "2008年",
+      "1億6,550万から1億7,000万立方メートル"
+     ]
+    },
+    {
+     "text": "現れる「遅効性のタンク」だったのです。",
+     "start_frame": 191,
+     "end_frame": 287,
+     "highlight_tokens": [
+      "遅効性のタンク",
+      "非涵養域",
+      "2008年",
+      "1億6,550万から1億7,000万立方メートル"
+     ]
+    },
+    {
+     "text": "さらに2008年の旧計画以降、",
+     "start_frame": 287,
+     "end_frame": 374,
+     "highlight_tokens": [
+      "遅効性のタンク",
+      "非涵養域",
+      "2008年",
+      "1億6,550万から1億7,000万立方メートル"
+     ]
+    },
+    {
+     "text": "熊本地域11市町村は年間約1億6,",
+     "start_frame": 374,
+     "end_frame": 484,
+     "highlight_tokens": [
+      "遅効性のタンク",
+      "非涵養域",
+      "2008年",
+      "1億6,550万から1億7,000万立方メートル"
+     ]
+    },
+    {
+     "text": "550万から1億7,",
+     "start_frame": 484,
+     "end_frame": 547,
+     "highlight_tokens": [
+      "遅効性のタンク",
+      "非涵養域",
+      "2008年",
+      "1億6,550万から1億7,000万立方メートル"
+     ]
+    },
+    {
+     "text": "000万立方メートルの採取上限を設け、",
+     "start_frame": 547,
+     "end_frame": 650,
+     "highlight_tokens": [
+      "遅効性のタンク",
+      "非涵養域",
+      "2008年",
+      "1億6,550万から1億7,000万立方メートル"
+     ]
+    },
+    {
+     "text": "広域で水収支を抑える舵を切りました。",
+     "start_frame": 650,
+     "end_frame": 750,
+     "highlight_tokens": [
+      "遅効性のタンク",
+      "非涵養域",
+      "2008年",
+      "1億6,550万から1億7,000万立方メートル"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s25.mp3",
+   "audio_duration_sec": 25.308,
+   "scene_duration_sec": 25.867,
+   "start_frame": 15944,
+   "duration_frames": 776,
+   "subtitle_chunks": [
+    {
+     "text": "ここで一度、立ち止まって考えてみてください。",
+     "start_frame": 0,
+     "end_frame": 132,
+     "highlight_tokens": [
+      "立ち止まって考えてみてください",
+      "鹿児島市",
+      "静岡市・浜松市",
+      "100％ではありません"
+     ]
+    },
+    {
+     "text": "火山の地層と上流の水が鍵なら、",
+     "start_frame": 132,
+     "end_frame": 218,
+     "highlight_tokens": [
+      "立ち止まって考えてみてください",
+      "鹿児島市",
+      "静岡市・浜松市",
+      "100％ではありません"
+     ]
+    },
+    {
+     "text": "同じように火山の麓にあり雨も多い鹿児島市や、",
+     "start_frame": 218,
+     "end_frame": 336,
+     "highlight_tokens": [
+      "立ち止まって考えてみてください",
+      "鹿児島市",
+      "静岡市・浜松市",
+      "100％ではありません"
+     ]
+    },
+    {
+     "text": "地下水が豊かな静岡市・浜松市も",
+     "start_frame": 336,
+     "end_frame": 421,
+     "highlight_tokens": [
+      "立ち止まって考えてみてください",
+      "鹿児島市",
+      "静岡市・浜松市",
+      "100％ではありません"
+     ]
+    },
+    {
+     "text": "100％になりそうですよね。",
+     "start_frame": 421,
+     "end_frame": 504,
+     "highlight_tokens": [
+      "立ち止まって考えてみてください",
+      "鹿児島市",
+      "静岡市・浜松市",
+      "100％ではありません"
+     ]
+    },
+    {
+     "text": "ところが水道統計を見ると、",
+     "start_frame": 504,
+     "end_frame": 575,
+     "highlight_tokens": [
+      "立ち止まって考えてみてください",
+      "鹿児島市",
+      "静岡市・浜松市",
+      "100％ではありません"
+     ]
+    },
+    {
+     "text": "他の大都市はどこも100％ではありません。",
+     "start_frame": 575,
+     "end_frame": 702,
+     "highlight_tokens": [
+      "立ち止まって考えてみてください",
+      "鹿児島市",
+      "静岡市・浜松市",
+      "100％ではありません"
+     ]
+    },
+    {
+     "text": "なぜでしょうか。",
+     "start_frame": 702,
+     "end_frame": 766,
+     "highlight_tokens": [
+      "立ち止まって考えてみてください",
+      "鹿児島市",
+      "静岡市・浜松市",
+      "100％ではありません"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s26.mp3",
+   "audio_duration_sec": 18.772,
+   "scene_duration_sec": 22.133,
+   "start_frame": 16720,
+   "duration_frames": 664,
+   "subtitle_chunks": [
+    {
+     "text": "「雨が多い火山地帯や大きな川の扇状地なら、",
+     "start_frame": 84,
+     "end_frame": 198,
+     "highlight_tokens": [
+      "別解",
+      "鹿児島市",
+      "静岡市",
+      "浜松市"
+     ]
+    },
+    {
+     "text": "どこでも水道水は地下水100％に",
+     "start_frame": 198,
+     "end_frame": 289,
+     "highlight_tokens": [
+      "別解",
+      "鹿児島市",
+      "静岡市",
+      "浜松市"
+     ]
+    },
+    {
+     "text": "なる」――この有力な別解をデータで検証します。",
+     "start_frame": 289,
+     "end_frame": 409,
+     "highlight_tokens": [
+      "別解",
+      "鹿児島市",
+      "静岡市",
+      "浜松市"
+     ]
+    },
+    {
+     "text": "比較のテーブルに並べるのは、鹿児島市、",
+     "start_frame": 409,
+     "end_frame": 517,
+     "highlight_tokens": [
+      "別解",
+      "鹿児島市",
+      "静岡市",
+      "浜松市"
+     ]
+    },
+    {
+     "text": "静岡市、そして浜松市の3つの大都市です。",
+     "start_frame": 517,
+     "end_frame": 654,
+     "highlight_tokens": [
+      "別解",
+      "鹿児島市",
+      "静岡市",
+      "浜松市"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s27.mp3",
+   "audio_duration_sec": 23.528,
+   "scene_duration_sec": 24.067,
+   "start_frame": 17384,
+   "duration_frames": 722,
+   "subtitle_chunks": [
+    {
+     "text": "厚生労働省の水道統計によると、",
+     "start_frame": 0,
+     "end_frame": 88,
+     "highlight_tokens": [
+      "全国平均で約2割",
+      "熊本県全体では約8割",
+      "熊本市の上水道は100％"
+     ]
+    },
+    {
+     "text": "日本の生活用水における地下水依存率は",
+     "start_frame": 88,
+     "end_frame": 194,
+     "highlight_tokens": [
+      "全国平均で約2割",
+      "熊本県全体では約8割",
+      "熊本市の上水道は100％"
+     ]
+    },
+    {
+     "text": "全国平均で約2割にとどまります。",
+     "start_frame": 194,
+     "end_frame": 295,
+     "highlight_tokens": [
+      "全国平均で約2割",
+      "熊本県全体では約8割",
+      "熊本市の上水道は100％"
+     ]
+    },
+    {
+     "text": "対照的に熊本県全体では約8割、",
+     "start_frame": 295,
+     "end_frame": 400,
+     "highlight_tokens": [
+      "全国平均で約2割",
+      "熊本県全体では約8割",
+      "熊本市の上水道は100％"
+     ]
+    },
+    {
+     "text": "熊本市の上水道は100％に達しています。",
+     "start_frame": 400,
+     "end_frame": 539,
+     "highlight_tokens": [
+      "全国平均で約2割",
+      "熊本県全体では約8割",
+      "熊本市の上水道は100％"
+     ]
+    },
+    {
+     "text": "では、同じ火山灰のシラス台地を",
+     "start_frame": 539,
+     "end_frame": 622,
+     "highlight_tokens": [
+      "全国平均で約2割",
+      "熊本県全体では約8割",
+      "熊本市の上水道は100％"
+     ]
+    },
+    {
+     "text": "持つ鹿児島市はどうでしょうか。",
+     "start_frame": 622,
+     "end_frame": 712,
+     "highlight_tokens": [
+      "全国平均で約2割",
+      "熊本県全体では約8割",
+      "熊本市の上水道は100％"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s28.mp3",
+   "audio_duration_sec": 23.644,
+   "scene_duration_sec": 24.2,
+   "start_frame": 18106,
+   "duration_frames": 726,
+   "subtitle_chunks": [
+    {
+     "text": "「湧水の街」とも呼ばれる鹿児島市でも、",
+     "start_frame": 0,
+     "end_frame": 98,
+     "highlight_tokens": [
+      "鹿児島市",
+      "甲突川などの表流水",
+      "約60％",
+      "約40％"
+     ]
+    },
+    {
+     "text": "水道施設能力と給水量ベースで見ると、",
+     "start_frame": 98,
+     "end_frame": 206,
+     "highlight_tokens": [
+      "鹿児島市",
+      "甲突川などの表流水",
+      "約60％",
+      "約40％"
+     ]
+    },
+    {
+     "text": "甲突川などの表流水を使う河頭・滝之神・平川の",
+     "start_frame": 206,
+     "end_frame": 334,
+     "highlight_tokens": [
+      "鹿児島市",
+      "甲突川などの表流水",
+      "約60％",
+      "約40％"
+     ]
+    },
+    {
+     "text": "3大浄水場が約60％を占めています。",
+     "start_frame": 334,
+     "end_frame": 457,
+     "highlight_tokens": [
+      "鹿児島市",
+      "甲突川などの表流水",
+      "約60％",
+      "約40％"
+     ]
+    },
+    {
+     "text": "湧水や深井戸などの地下水は約40％にとどまり、",
+     "start_frame": 457,
+     "end_frame": 589,
+     "highlight_tokens": [
+      "鹿児島市",
+      "甲突川などの表流水",
+      "約60％",
+      "約40％"
+     ]
+    },
+    {
+     "text": "多雨と火山だけでは100％になれないのです。",
+     "start_frame": 589,
+     "end_frame": 716,
+     "highlight_tokens": [
+      "鹿児島市",
+      "甲突川などの表流水",
+      "約60％",
+      "約40％"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s29.mp3",
+   "audio_duration_sec": 29.12,
+   "scene_duration_sec": 29.667,
+   "start_frame": 18832,
+   "duration_frames": 890,
+   "subtitle_chunks": [
+    {
+     "text": "大河川の扇状地にある静岡市や浜松市も同じです。",
+     "start_frame": 0,
+     "end_frame": 152,
+     "highlight_tokens": [
+      "静岡市",
+      "約75％",
+      "安倍川の伏流水を約25％",
+      "浜松市",
+      "遠州水道から配水能力の約44％"
+     ]
+    },
+    {
+     "text": "旧静岡市域では計画給水量ベースで",
+     "start_frame": 152,
+     "end_frame": 251,
+     "highlight_tokens": [
+      "静岡市",
+      "約75％",
+      "安倍川の伏流水を約25％",
+      "浜松市",
+      "遠州水道から配水能力の約44％"
+     ]
+    },
+    {
+     "text": "地下水が約75％を占めますが、",
+     "start_frame": 251,
+     "end_frame": 340,
+     "highlight_tokens": [
+      "静岡市",
+      "約75％",
+      "安倍川の伏流水を約25％",
+      "浜松市",
+      "遠州水道から配水能力の約44％"
+     ]
+    },
+    {
+     "text": "安倍川の伏流水を約25％組み合わせ、",
+     "start_frame": 340,
+     "end_frame": 456,
+     "highlight_tokens": [
+      "静岡市",
+      "約75％",
+      "安倍川の伏流水を約25％",
+      "浜松市",
+      "遠州水道から配水能力の約44％"
+     ]
+    },
+    {
+     "text": "市内全域では表流水も使います。",
+     "start_frame": 456,
+     "end_frame": 563,
+     "highlight_tokens": [
+      "静岡市",
+      "約75％",
+      "安倍川の伏流水を約25％",
+      "浜松市",
+      "遠州水道から配水能力の約44％"
+     ]
+    },
+    {
+     "text": "浜松市も天竜川の伏流水や地下水に加え、",
+     "start_frame": 563,
+     "end_frame": 695,
+     "highlight_tokens": [
+      "静岡市",
+      "約75％",
+      "安倍川の伏流水を約25％",
+      "浜松市",
+      "遠州水道から配水能力の約44％"
+     ]
+    },
+    {
+     "text": "県営の遠州水道から配水能力の",
+     "start_frame": 695,
+     "end_frame": 790,
+     "highlight_tokens": [
+      "静岡市",
+      "約75％",
+      "安倍川の伏流水を約25％",
+      "浜松市",
+      "遠州水道から配水能力の約44％"
+     ]
+    },
+    {
+     "text": "約44％を受水しています。",
+     "start_frame": 790,
+     "end_frame": 880,
+     "highlight_tokens": [
+      "静岡市",
+      "約75％",
+      "安倍川の伏流水を約25％",
+      "浜松市",
+      "遠州水道から配水能力の約44％"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s30.mp3",
+   "audio_duration_sec": 26.188,
+   "scene_duration_sec": 26.733,
+   "start_frame": 19722,
+   "duration_frames": 802,
+   "subtitle_chunks": [
+    {
+     "text": "全国地下水資料台帳によれば、",
+     "start_frame": 0,
+     "end_frame": 77,
+     "highlight_tokens": [
+      "約100億立方メートル",
+      "約1億7,000万立方メートル",
+      "約60年分",
+      "3条件"
+     ]
+    },
+    {
+     "text": "熊本地域の第1・第2帯水層約",
+     "start_frame": 77,
+     "end_frame": 157,
+     "highlight_tokens": [
+      "約100億立方メートル",
+      "約1億7,000万立方メートル",
+      "約60年分",
+      "3条件"
+     ]
+    },
+    {
+     "text": "100億立方メートルだけでも、",
+     "start_frame": 157,
+     "end_frame": 230,
+     "highlight_tokens": [
+      "約100億立方メートル",
+      "約1億7,000万立方メートル",
+      "約60年分",
+      "3条件"
+     ]
+    },
+    {
+     "text": "地域全体の年間取水量約1億7,",
+     "start_frame": 230,
+     "end_frame": 324,
+     "highlight_tokens": [
+      "約100億立方メートル",
+      "約1億7,000万立方メートル",
+      "約60年分",
+      "3条件"
+     ]
+    },
+    {
+     "text": "000万立方メートルの約60年分を蓄えています。",
+     "start_frame": 324,
+     "end_frame": 462,
+     "highlight_tokens": [
+      "約100億立方メートル",
+      "約1億7,000万立方メートル",
+      "約60年分",
+      "3条件"
+     ]
+    },
+    {
+     "text": "広大なカルデラ流域、厚い火砕流帯水層、",
+     "start_frame": 462,
+     "end_frame": 576,
+     "highlight_tokens": [
+      "約100億立方メートル",
+      "約1億7,000万立方メートル",
+      "約60年分",
+      "3条件"
+     ]
+    },
+    {
+     "text": "そして貯水余裕の3条件が揃う、",
+     "start_frame": 576,
+     "end_frame": 663,
+     "highlight_tokens": [
+      "約100億立方メートル",
+      "約1億7,000万立方メートル",
+      "約60年分",
+      "3条件"
+     ]
+    },
+    {
+     "text": "人口50万人以上で唯一の都市なのです。",
+     "start_frame": 663,
+     "end_frame": 792,
+     "highlight_tokens": [
+      "約100億立方メートル",
+      "約1億7,000万立方メートル",
+      "約60年分",
+      "3条件"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s31",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s31.mp3",
+   "audio_duration_sec": 24.464,
+   "scene_duration_sec": 25.0,
+   "start_frame": 20524,
+   "duration_frames": 750,
+   "subtitle_chunks": [
+    {
+     "text": "ところが2020年代、",
+     "start_frame": 0,
+     "end_frame": 68,
+     "highlight_tokens": [
+      "2020年代",
+      "JASM",
+      "半導体工場",
+      "菊陽町周辺"
+     ]
+    },
+    {
+     "text": "その奇跡のバランスに新たな試練が訪れました。",
+     "start_frame": 68,
+     "end_frame": 189,
+     "highlight_tokens": [
+      "2020年代",
+      "JASM",
+      "半導体工場",
+      "菊陽町周辺"
+     ]
+    },
+    {
+     "text": "まさに清正が築いた「ざる田」のすぐ隣、",
+     "start_frame": 189,
+     "end_frame": 284,
+     "highlight_tokens": [
+      "2020年代",
+      "JASM",
+      "半導体工場",
+      "菊陽町周辺"
+     ]
+    },
+    {
+     "text": "菊陽町周辺にJASMなど巨大な半導体工場が進出し、",
+     "start_frame": 284,
+     "end_frame": 453,
+     "highlight_tokens": [
+      "2020年代",
+      "JASM",
+      "半導体工場",
+      "菊陽町周辺"
+     ]
+    },
+    {
+     "text": "宅地開発も加速しています。",
+     "start_frame": 453,
+     "end_frame": 552,
+     "highlight_tokens": [
+      "2020年代",
+      "JASM",
+      "半導体工場",
+      "菊陽町周辺"
+     ]
+    },
+    {
+     "text": "水田が減る時代に、",
+     "start_frame": 552,
+     "end_frame": 612,
+     "highlight_tokens": [
+      "2020年代",
+      "JASM",
+      "半導体工場",
+      "菊陽町周辺"
+     ]
+    },
+    {
+     "text": "なぜ熊本は100％を守れているのでしょうか。",
+     "start_frame": 612,
+     "end_frame": 740,
+     "highlight_tokens": [
+      "2020年代",
+      "JASM",
+      "半導体工場",
+      "菊陽町周辺"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s32",
+   "chapter_no": 6,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s32.mp3",
+   "audio_duration_sec": 22.228,
+   "scene_duration_sec": 25.567,
+   "start_frame": 21274,
+   "duration_frames": 767,
+   "subtitle_chunks": [
+    {
+     "text": "驚くべきことに、一時は約35万立方メートルまで",
+     "start_frame": 84,
+     "end_frame": 198,
+     "highlight_tokens": [
+      "2024年",
+      "約56万4,800立方メートル",
+      "熊本地域11市町村"
+     ]
+    },
+    {
+     "text": "落ち込んだ江津湖の日平均湧水量は、",
+     "start_frame": 198,
+     "end_frame": 297,
+     "highlight_tokens": [
+      "2024年",
+      "約56万4,800立方メートル",
+      "熊本地域11市町村"
+     ]
+    },
+    {
+     "text": "2024年には約56万4,",
+     "start_frame": 297,
+     "end_frame": 383,
+     "highlight_tokens": [
+      "2024年",
+      "約56万4,800立方メートル",
+      "熊本地域11市町村"
+     ]
+    },
+    {
+     "text": "800立方メートルまで回復しました。",
+     "start_frame": 383,
+     "end_frame": 489,
+     "highlight_tokens": [
+      "2024年",
+      "約56万4,800立方メートル",
+      "熊本地域11市町村"
+     ]
+    },
+    {
+     "text": "開発が進む菊陽町や熊本地域11市町村は、",
+     "start_frame": 489,
+     "end_frame": 623,
+     "highlight_tokens": [
+      "2024年",
+      "約56万4,800立方メートル",
+      "熊本地域11市町村"
+     ]
+    },
+    {
+     "text": "いったいどんな方法で地下へ",
+     "start_frame": 623,
+     "end_frame": 684,
+     "highlight_tokens": [
+      "2024年",
+      "約56万4,800立方メートル",
+      "熊本地域11市町村"
+     ]
+    },
+    {
+     "text": "水を戻しているのでしょうか。",
+     "start_frame": 684,
+     "end_frame": 757,
+     "highlight_tokens": [
+      "2024年",
+      "約56万4,800立方メートル",
+      "熊本地域11市町村"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s33",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s33.mp3",
+   "audio_duration_sec": 25.444,
+   "scene_duration_sec": 26.0,
+   "start_frame": 22041,
+   "duration_frames": 780,
+   "subtitle_chunks": [
+    {
+     "text": "切り札となったのが、",
+     "start_frame": 0,
+     "end_frame": 45,
+     "highlight_tokens": [
+      "2004年度から",
+      "水田湛水事業",
+      "2012年",
+      "くまもと地下水財団",
+      "延べ約500から800ヘクタール"
+     ]
+    },
+    {
+     "text": "2004年度から白川中流域で",
+     "start_frame": 45,
+     "end_frame": 139,
+     "highlight_tokens": [
+      "2004年度から",
+      "水田湛水事業",
+      "2012年",
+      "くまもと地下水財団",
+      "延べ約500から800ヘクタール"
+     ]
+    },
+    {
+     "text": "本格化した「水田湛水事業」です。",
+     "start_frame": 139,
+     "end_frame": 242,
+     "highlight_tokens": [
+      "2004年度から",
+      "水田湛水事業",
+      "2012年",
+      "くまもと地下水財団",
+      "延べ約500から800ヘクタール"
+     ]
+    },
+    {
+     "text": "稲作をしない冬場の休閑期や減反田に、",
+     "start_frame": 242,
+     "end_frame": 341,
+     "highlight_tokens": [
+      "2004年度から",
+      "水田湛水事業",
+      "2012年",
+      "くまもと地下水財団",
+      "延べ約500から800ヘクタール"
+     ]
+    },
+    {
+     "text": "地域農家と行政、2012年設立のくまもと",
+     "start_frame": 341,
+     "end_frame": 460,
+     "highlight_tokens": [
+      "2004年度から",
+      "水田湛水事業",
+      "2012年",
+      "くまもと地下水財団",
+      "延べ約500から800ヘクタール"
+     ]
+    },
+    {
+     "text": "地下水財団が連携して水を張り続け、",
+     "start_frame": 460,
+     "end_frame": 556,
+     "highlight_tokens": [
+      "2004年度から",
+      "水田湛水事業",
+      "2012年",
+      "くまもと地下水財団",
+      "延べ約500から800ヘクタール"
+     ]
+    },
+    {
+     "text": "近年は延べ約500から800ヘクタール規模で",
+     "start_frame": 556,
+     "end_frame": 676,
+     "highlight_tokens": [
+      "2004年度から",
+      "水田湛水事業",
+      "2012年",
+      "くまもと地下水財団",
+      "延べ約500から800ヘクタール"
+     ]
+    },
+    {
+     "text": "人工的に地下へ水を戻しています。",
+     "start_frame": 676,
+     "end_frame": 770,
+     "highlight_tokens": [
+      "2004年度から",
+      "水田湛水事業",
+      "2012年",
+      "くまもと地下水財団",
+      "延べ約500から800ヘクタール"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s34",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s34.mp3",
+   "audio_duration_sec": 32.356,
+   "scene_duration_sec": 32.9,
+   "start_frame": 22821,
+   "duration_frames": 987,
+   "subtitle_chunks": [
+    {
+     "text": "水循環型営農推進協議会の推計で年間約1,",
+     "start_frame": 0,
+     "end_frame": 122,
+     "highlight_tokens": [
+      "年間3,000万立方メートル超",
+      "2026年3月",
+      "第二期熊本地域地下水総合保全管理計画",
+      "1億6,700万立方メートル",
+      "4,820万立方メートル",
+      "原則10割還元"
+     ]
+    },
+    {
+     "text": "500万から2,600万立方メートル、",
+     "start_frame": 122,
+     "end_frame": 229,
+     "highlight_tokens": [
+      "年間3,000万立方メートル超",
+      "2026年3月",
+      "第二期熊本地域地下水総合保全管理計画",
+      "1億6,700万立方メートル",
+      "4,820万立方メートル",
+      "原則10割還元"
+     ]
+    },
+    {
+     "text": "県の拡大施策も含めると年間3,",
+     "start_frame": 229,
+     "end_frame": 309,
+     "highlight_tokens": [
+      "年間3,000万立方メートル超",
+      "2026年3月",
+      "第二期熊本地域地下水総合保全管理計画",
+      "1億6,700万立方メートル",
+      "4,820万立方メートル",
+      "原則10割還元"
+     ]
+    },
+    {
+     "text": "000万立方メートル超の年度実績も報告されています。",
+     "start_frame": 309,
+     "end_frame": 454,
+     "highlight_tokens": [
+      "年間3,000万立方メートル超",
+      "2026年3月",
+      "第二期熊本地域地下水総合保全管理計画",
+      "1億6,700万立方メートル",
+      "4,820万立方メートル",
+      "原則10割還元"
+     ]
+    },
+    {
+     "text": "2026年3月の",
+     "start_frame": 454,
+     "end_frame": 510,
+     "highlight_tokens": [
+      "年間3,000万立方メートル超",
+      "2026年3月",
+      "第二期熊本地域地下水総合保全管理計画",
+      "1億6,700万立方メートル",
+      "4,820万立方メートル",
+      "原則10割還元"
+     ]
+    },
+    {
+     "text": "「第二期熊本地域地下水総合保全管理計画」では、",
+     "start_frame": 510,
+     "end_frame": 647,
+     "highlight_tokens": [
+      "年間3,000万立方メートル超",
+      "2026年3月",
+      "第二期熊本地域地下水総合保全管理計画",
+      "1億6,700万立方メートル",
+      "4,820万立方メートル",
+      "原則10割還元"
+     ]
+    },
+    {
+     "text": "採取上限1億6,700万立方メートル、",
+     "start_frame": 647,
+     "end_frame": 769,
+     "highlight_tokens": [
+      "年間3,000万立方メートル超",
+      "2026年3月",
+      "第二期熊本地域地下水総合保全管理計画",
+      "1億6,700万立方メートル",
+      "4,820万立方メートル",
+      "原則10割還元"
+     ]
+    },
+    {
+     "text": "目標涵養量4,820万立方メートルと、",
+     "start_frame": 769,
+     "end_frame": 885,
+     "highlight_tokens": [
+      "年間3,000万立方メートル超",
+      "2026年3月",
+      "第二期熊本地域地下水総合保全管理計画",
+      "1億6,700万立方メートル",
+      "4,820万立方メートル",
+      "原則10割還元"
+     ]
+    },
+    {
+     "text": "原則10割還元を定めました。",
+     "start_frame": 885,
+     "end_frame": 977,
+     "highlight_tokens": [
+      "年間3,000万立方メートル超",
+      "2026年3月",
+      "第二期熊本地域地下水総合保全管理計画",
+      "1億6,700万立方メートル",
+      "4,820万立方メートル",
+      "原則10割還元"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s35",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s35.mp3",
+   "audio_duration_sec": 24.224,
+   "scene_duration_sec": 24.767,
+   "start_frame": 23808,
+   "duration_frames": 743,
+   "subtitle_chunks": [
+    {
+     "text": "ここで第2章の伏線が完全に回収されます。",
+     "start_frame": 0,
+     "end_frame": 134,
+     "highlight_tokens": [
+      "第2章の伏線",
+      "400年前に加藤清正が鼻ぐり井手で開いた",
+      "ざる田"
+     ]
+    },
+    {
+     "text": "現代の「水田湛水事業」や10割還元が",
+     "start_frame": 134,
+     "end_frame": 240,
+     "highlight_tokens": [
+      "第2章の伏線",
+      "400年前に加藤清正が鼻ぐり井手で開いた",
+      "ざる田"
+     ]
+    },
+    {
+     "text": "水を注ぐ場所こそ、400年前に加藤清正が鼻ぐり井手で",
+     "start_frame": 240,
+     "end_frame": 399,
+     "highlight_tokens": [
+      "第2章の伏線",
+      "400年前に加藤清正が鼻ぐり井手で開いた",
+      "ざる田"
+     ]
+    },
+    {
+     "text": "開いた白川中流域の「ざる田」なのです。",
+     "start_frame": 399,
+     "end_frame": 506,
+     "highlight_tokens": [
+      "第2章の伏線",
+      "400年前に加藤清正が鼻ぐり井手で開いた",
+      "ざる田"
+     ]
+    },
+    {
+     "text": "江戸時代の農業遺産が、",
+     "start_frame": 506,
+     "end_frame": 580,
+     "highlight_tokens": [
+      "第2章の伏線",
+      "400年前に加藤清正が鼻ぐり井手で開いた",
+      "ざる田"
+     ]
+    },
+    {
+     "text": "そのまま現代の都市水道と最先端工場を支えています。",
+     "start_frame": 580,
+     "end_frame": 733,
+     "highlight_tokens": [
+      "第2章の伏線",
+      "400年前に加藤清正が鼻ぐり井手で開いた",
+      "ざる田"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s36",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s36.mp3",
+   "audio_duration_sec": 23.548,
+   "scene_duration_sec": 24.1,
+   "start_frame": 24551,
+   "duration_frames": 723,
+   "subtitle_chunks": [
+    {
+     "text": "2016年の熊本地震では",
+     "start_frame": 0,
+     "end_frame": 78,
+     "highlight_tokens": [
+      "鼻ぐり井手公園",
+      "24基の岩盤トンネル",
+      "湛水田",
+      "江津湖"
+     ]
+    },
+    {
+     "text": "単一水源ゆえの断水も経験しましたが、",
+     "start_frame": 78,
+     "end_frame": 174,
+     "highlight_tokens": [
+      "鼻ぐり井手公園",
+      "24基の岩盤トンネル",
+      "湛水田",
+      "江津湖"
+     ]
+    },
+    {
+     "text": "広域保全と配水網の維持で循環は守られました。",
+     "start_frame": 174,
+     "end_frame": 314,
+     "highlight_tokens": [
+      "鼻ぐり井手公園",
+      "24基の岩盤トンネル",
+      "湛水田",
+      "江津湖"
+     ]
+    },
+    {
+     "text": "今も菊陽町の「鼻ぐり井手公園」では24基の",
+     "start_frame": 314,
+     "end_frame": 436,
+     "highlight_tokens": [
+      "鼻ぐり井手公園",
+      "24基の岩盤トンネル",
+      "湛水田",
+      "江津湖"
+     ]
+    },
+    {
+     "text": "岩盤トンネルを間近に見ることができ、",
+     "start_frame": 436,
+     "end_frame": 530,
+     "highlight_tokens": [
+      "鼻ぐり井手公園",
+      "24基の岩盤トンネル",
+      "湛水田",
+      "江津湖"
+     ]
+    },
+    {
+     "text": "冬場の白川中流域には水を",
+     "start_frame": 530,
+     "end_frame": 608,
+     "highlight_tokens": [
+      "鼻ぐり井手公園",
+      "24基の岩盤トンネル",
+      "湛水田",
+      "江津湖"
+     ]
+    },
+    {
+     "text": "張った湛水田が静かに広がっています。",
+     "start_frame": 608,
+     "end_frame": 713,
+     "highlight_tokens": [
+      "鼻ぐり井手公園",
+      "24基の岩盤トンネル",
+      "湛水田",
+      "江津湖"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s37",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s37.mp3",
+   "audio_duration_sec": 21.524,
+   "scene_duration_sec": 22.067,
+   "start_frame": 25274,
+   "duration_frames": 662,
+   "subtitle_chunks": [
+    {
+     "text": "熊本のように地下水を頼る街は全国にも点在します。",
+     "start_frame": 0,
+     "end_frame": 161,
+     "highlight_tokens": [
+      "川やダムの水ですか",
+      "それとも地下水ですか",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "あなたの住む街の水道水は、",
+     "start_frame": 161,
+     "end_frame": 240,
+     "highlight_tokens": [
+      "川やダムの水ですか",
+      "それとも地下水ですか",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "川やダムの水ですか、それとも地下水ですか？",
+     "start_frame": 240,
+     "end_frame": 369,
+     "highlight_tokens": [
+      "川やダムの水ですか",
+      "それとも地下水ですか",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "地元ならではの「蛇口の水の味」や、",
+     "start_frame": 380,
+     "end_frame": 469,
+     "highlight_tokens": [
+      "川やダムの水ですか",
+      "それとも地下水ですか",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "かつての井戸・湧水の記憶があれば、",
+     "start_frame": 469,
+     "end_frame": 562,
+     "highlight_tokens": [
+      "川やダムの水ですか",
+      "それとも地下水ですか",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "ぜひコメント欄で教えてください。",
+     "start_frame": 562,
+     "end_frame": 652,
+     "highlight_tokens": [
+      "川やダムの水ですか",
+      "それとも地下水ですか",
+      "コメント欄"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s38",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s38.mp3",
+   "audio_duration_sec": 24.82,
+   "scene_duration_sec": 29.867,
+   "start_frame": 25936,
+   "duration_frames": 896,
+   "subtitle_chunks": [
+    {
+     "text": "熊本市が人口50万人以上の都市で",
+     "start_frame": 0,
+     "end_frame": 91,
+     "highlight_tokens": [
+      "阿蘇4火砕流と砥川溶岩",
+      "400年前のざる田",
+      "10割還元"
+     ]
+    },
+    {
+     "text": "唯一「水道水100％地下水」を実現できた理由は、",
+     "start_frame": 91,
+     "end_frame": 210,
+     "highlight_tokens": [
+      "阿蘇4火砕流と砥川溶岩",
+      "400年前のざる田",
+      "10割還元"
+     ]
+    },
+    {
+     "text": "阿蘇4火砕流と砥川溶岩の巨大な地下タンクに、",
+     "start_frame": 210,
+     "end_frame": 325,
+     "highlight_tokens": [
+      "阿蘇4火砕流と砥川溶岩",
+      "400年前のざる田",
+      "10割還元"
+     ]
+    },
+    {
+     "text": "加藤清正が築いた400年前のざる田、",
+     "start_frame": 325,
+     "end_frame": 419,
+     "highlight_tokens": [
+      "阿蘇4火砕流と砥川溶岩",
+      "400年前のざる田",
+      "10割還元"
+     ]
+    },
+    {
+     "text": "そして現代の10割還元という人の",
+     "start_frame": 419,
+     "end_frame": 495,
+     "highlight_tokens": [
+      "阿蘇4火砕流と砥川溶岩",
+      "400年前のざる田",
+      "10割還元"
+     ]
+    },
+    {
+     "text": "管理が噛み合ったからでした。",
+     "start_frame": 495,
+     "end_frame": 567,
+     "highlight_tokens": [
+      "阿蘇4火砕流と砥川溶岩",
+      "400年前のざる田",
+      "10割還元"
+     ]
+    },
+    {
+     "text": "地図と歴史を重ねてみると、",
+     "start_frame": 567,
+     "end_frame": 645,
+     "highlight_tokens": [
+      "阿蘇4火砕流と砥川溶岩",
+      "400年前のざる田",
+      "10割還元"
+     ]
+    },
+    {
+     "text": "日常の風景も違って見えてきます。",
+     "start_frame": 645,
+     "end_frame": 751,
+     "highlight_tokens": [
+      "阿蘇4火砕流と砥川溶岩",
+      "400年前のざる田",
+      "10割還元"
+     ]
+    }
+   ]
+  }
+ ]
+}

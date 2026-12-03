@@ -1,0 +1,187 @@
+{
+ "variant_id": "v2",
+ "concept": "illustration_compare",
+ "top_hook": "同じ都心30分でも",
+ "bottom_impact": "標高差80m超",
+ "emphasis_word": "80m超",
+ "badge_text": "高台vs低地",
+ "question_mark_accent": false,
+ "selected_scene_id": "s30",
+ "visual_style": "illustrated_compare",
+ "color_scheme": "yellow_red",
+ "text_layout": "outlined",
+ "map_callout": "立川と西葛西",
+ "rationale": "冒頭の謎である立川と西葛西の地面の高さの差を、大小の建物と比較タグで見せる。",
+ "illustration_elements": {
+  "motif": "compare_buildings",
+  "pointer_arrow": false,
+  "compare_items": [
+   {
+    "label": "立川駅",
+    "tag_text": "高台",
+    "scale": "large",
+    "icon": "building",
+    "position": "left",
+    "highlight": true,
+    "lat": 35.6982,
+    "lon": 139.4137
+   },
+   {
+    "label": "西葛西駅",
+    "tag_text": "低地",
+    "scale": "small",
+    "icon": "house",
+    "position": "right",
+    "highlight": true,
+    "lat": 35.6643,
+    "lon": 139.8596
+   }
+  ]
+ },
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "variants": [
+  {
+   "variant_id": "v1",
+   "concept": "map_focus",
+   "top_hook": "都心30分なのに",
+   "bottom_impact": "家賃が割れる5選",
+   "emphasis_word": "5選",
+   "badge_text": "5選",
+   "question_mark_accent": false,
+   "selected_scene_id": "s02",
+   "visual_style": "illustrated_map",
+   "color_scheme": "yellow_red",
+   "text_layout": "outlined",
+   "map_callout": "東京圏5路線",
+   "rationale": "5路線すべてを番号ピンで示し、東京圏の話だと0.5秒で伝える広域地図案。",
+   "illustration_elements": {
+    "motif": "bullseye_pins",
+    "highlight_region_name": "東京都",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "立川駅",
+     "西葛西駅",
+     "流山おおたかの森駅"
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   }
+  },
+  {
+   "variant_id": "v2",
+   "concept": "illustration_compare",
+   "top_hook": "同じ都心30分でも",
+   "bottom_impact": "標高差80m超",
+   "emphasis_word": "80m超",
+   "badge_text": "高台vs低地",
+   "question_mark_accent": false,
+   "selected_scene_id": "s30",
+   "visual_style": "illustrated_compare",
+   "color_scheme": "yellow_red",
+   "text_layout": "outlined",
+   "map_callout": "立川と西葛西",
+   "rationale": "冒頭の謎である立川と西葛西の地面の高さの差を、大小の建物と比較タグで見せる。",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "pointer_arrow": false,
+    "compare_items": [
+     {
+      "label": "立川駅",
+      "tag_text": "高台",
+      "scale": "large",
+      "icon": "building",
+      "position": "left",
+      "highlight": true,
+      "lat": 35.6982,
+      "lon": 139.4137
+     },
+     {
+      "label": "西葛西駅",
+      "tag_text": "低地",
+      "scale": "small",
+      "icon": "house",
+      "position": "right",
+      "highlight": true,
+      "lat": 35.6643,
+      "lon": 139.8596
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   }
+  },
+  {
+   "variant_id": "v3",
+   "concept": "hook_banner",
+   "top_hook": "なぜ家賃が割れる？",
+   "bottom_impact": "地面が80m違う",
+   "emphasis_word": "80m",
+   "badge_text": "地形×鉄道",
+   "question_mark_accent": true,
+   "selected_scene_id": "s05",
+   "visual_style": "banner_impact",
+   "color_scheme": "yellow_red",
+   "text_layout": "banner",
+   "map_callout": "東京圏",
+   "rationale": "問いと数字を白帯と赤帯にぶつけ、一覧画面で最も強く引っかかる案。",
+   "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "東京都",
+    "pointer_arrow": true,
+    "neighbor_labels": [
+     "立川市",
+     "江戸川区"
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   }
+  }
+ ],
+ "recommended_index": 1,
+ "youtube_titles": {
+  "options": [
+   {
+    "title": "都心30分でも家賃が違うのはなぜ？立川と西葛西、地形と鉄道で読む東京5路線",
+    "pattern": "question",
+    "rationale": "疑問と地名を冒頭に置き、5路線という内容の輪郭も示す。"
+   },
+   {
+    "title": "新宿25分の立川と大手町15分の西葛西 駅の地面は80m以上の落差",
+    "pattern": "number_gap",
+    "rationale": "所要時間と落差の数字で、冒頭の謎を具体化する。"
+   },
+   {
+    "title": "中央線から東西線まで 東京5路線を台地・谷・低地で読み解く",
+    "pattern": "list",
+    "rationale": "路線名と地形語で5選構成を明確に伝える。"
+   },
+   {
+    "title": "開業順に標高断面を並べると見えた、家賃の段差と川・崖線の位置",
+    "pattern": "reveal",
+    "rationale": "動画の見せ場である重ね合わせを予告する。"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

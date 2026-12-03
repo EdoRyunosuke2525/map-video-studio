@@ -1,0 +1,1201 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech",
+ "total_duration_sec": 564.233,
+ "total_frames": 16927,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/s01.wav",
+   "audio_duration_sec": 17.436,
+   "scene_duration_sec": 19.0,
+   "start_frame": 0,
+   "duration_frames": 570,
+   "subtitle_chunks": [
+    {
+     "text": "人口約43万人、東京のベッドタウン町田市。",
+     "start_frame": 30,
+     "end_frame": 196,
+     "highlight_tokens": [
+      "43万人",
+      "町田市",
+      "6つの自治体",
+      "4つが神奈川県"
+     ]
+    },
+    {
+     "text": "しかし地図を見ると、隣接6市のうち4市が神奈川県です。",
+     "start_frame": 196,
+     "end_frame": 433,
+     "highlight_tokens": [
+      "43万人",
+      "町田市",
+      "6つの自治体",
+      "4つが神奈川県"
+     ]
+    },
+    {
+     "text": "なぜ町田だけが、神奈川に突き出ているのでしょうか。",
+     "start_frame": 433,
+     "end_frame": 560,
+     "highlight_tokens": [
+      "43万人",
+      "町田市",
+      "6つの自治体",
+      "4つが神奈川県"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s02.wav",
+   "audio_duration_sec": 20.165,
+   "scene_duration_sec": 20.7,
+   "start_frame": 570,
+   "duration_frames": 621,
+   "subtitle_chunks": [
+    {
+     "text": "戦後の合併や区割りミスと思われがちです。",
+     "start_frame": 0,
+     "end_frame": 201,
+     "highlight_tokens": [
+      "区割りミス",
+      "武蔵国",
+      "境川",
+      "三多摩移管"
+     ]
+    },
+    {
+     "text": "しかし町田はもともと武蔵国に属していました。",
+     "start_frame": 201,
+     "end_frame": 432,
+     "highlight_tokens": [
+      "区割りミス",
+      "武蔵国",
+      "境川",
+      "三多摩移管"
+     ]
+    },
+    {
+     "text": "今回は隣接6市の境界と川筋のズレを物差しにします。",
+     "start_frame": 432,
+     "end_frame": 611,
+     "highlight_tokens": [
+      "区割りミス",
+      "武蔵国",
+      "境川",
+      "三多摩移管"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s03.wav",
+   "audio_duration_sec": 20.839,
+   "scene_duration_sec": 21.4,
+   "start_frame": 1191,
+   "duration_frames": 642,
+   "subtitle_chunks": [
+    {
+     "text": "手がかりは三つあります。",
+     "start_frame": 0,
+     "end_frame": 68,
+     "highlight_tokens": [
+      "三つの手がかり",
+      "1594年",
+      "1893年",
+      "団地開発と直線化"
+     ]
+    },
+    {
+     "text": "①1594年検地の境川、②1893年の三多摩移管。",
+     "start_frame": 68,
+     "end_frame": 383,
+     "highlight_tokens": [
+      "三つの手がかり",
+      "1594年",
+      "1893年",
+      "団地開発と直線化"
+     ]
+    },
+    {
+     "text": "③二本の鉄路と団地開発、川の直線化です。",
+     "start_frame": 383,
+     "end_frame": 632,
+     "highlight_tokens": [
+      "三つの手がかり",
+      "1594年",
+      "1893年",
+      "団地開発と直線化"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s04.wav",
+   "audio_duration_sec": 16.647,
+   "scene_duration_sec": 20.0,
+   "start_frame": 1833,
+   "duration_frames": 600,
+   "subtitle_chunks": [
+    {
+     "text": "町田市の北から中央には多摩丘陵が広がります。",
+     "start_frame": 84,
+     "end_frame": 156,
+     "highlight_tokens": [
+      "多摩丘陵",
+      "相模原台地",
+      "南西の境界"
+     ]
+    },
+    {
+     "text": "南西の相模原台地との間を境川が刻んでいます。",
+     "start_frame": 156,
+     "end_frame": 419,
+     "highlight_tokens": [
+      "多摩丘陵",
+      "相模原台地",
+      "南西の境界"
+     ]
+    },
+    {
+     "text": "町田の輪郭は、この地形境界に乗っています。",
+     "start_frame": 419,
+     "end_frame": 590,
+     "highlight_tokens": [
+      "多摩丘陵",
+      "相模原台地",
+      "南西の境界"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s05.wav",
+   "audio_duration_sec": 17.355,
+   "scene_duration_sec": 17.9,
+   "start_frame": 2433,
+   "duration_frames": 537,
+   "subtitle_chunks": [
+    {
+     "text": "市域西端の草戸山は標高約364メートルです。",
+     "start_frame": 0,
+     "end_frame": 149,
+     "highlight_tokens": [
+      "草戸山",
+      "標高約364m",
+      "平均標高は約80m"
+     ]
+    },
+    {
+     "text": "東や南東へ下り、平均標高は約80メートル前後。",
+     "start_frame": 149,
+     "end_frame": 361,
+     "highlight_tokens": [
+      "草戸山",
+      "標高約364m",
+      "平均標高は約80m"
+     ]
+    },
+    {
+     "text": "起伏ある丘陵を縫って集落が形成されました。",
+     "start_frame": 361,
+     "end_frame": 527,
+     "highlight_tokens": [
+      "草戸山",
+      "標高約364m",
+      "平均標高は約80m"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s06.wav",
+   "audio_duration_sec": 18.772,
+   "scene_duration_sec": 19.333,
+   "start_frame": 2970,
+   "duration_frames": 580,
+   "subtitle_chunks": [
+    {
+     "text": "市中央を東へ流れ東京湾へ注ぐ鶴見川水系。",
+     "start_frame": 0,
+     "end_frame": 102,
+     "highlight_tokens": [
+      "鶴見川水系",
+      "境川水系",
+      "延長約52.1km",
+      "分水界"
+     ]
+    },
+    {
+     "text": "南西の境界を流れ相模湾へ注ぐ境川水系。",
+     "start_frame": 102,
+     "end_frame": 437,
+     "highlight_tokens": [
+      "鶴見川水系",
+      "境川水系",
+      "延長約52.1km",
+      "分水界"
+     ]
+    },
+    {
+     "text": "市内で二つの水系の分水界が近接しています。",
+     "start_frame": 437,
+     "end_frame": 570,
+     "highlight_tokens": [
+      "鶴見川水系",
+      "境川水系",
+      "延長約52.1km",
+      "分水界"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s07.wav",
+   "audio_duration_sec": 22.035,
+   "scene_duration_sec": 22.6,
+   "start_frame": 3550,
+   "duration_frames": 678,
+   "subtitle_chunks": [
+    {
+     "text": "かつて境川は大きく蛇行していました。",
+     "start_frame": 0,
+     "end_frame": 112,
+     "highlight_tokens": [
+      "河川の直線化",
+      "旧川筋",
+      "飛び地状の境界",
+      "400年以上"
+     ]
+    },
+    {
+     "text": "改修で川が直線化されても、境界は旧川筋に残ります。",
+     "start_frame": 112,
+     "end_frame": 462,
+     "highlight_tokens": [
+      "河川の直線化",
+      "旧川筋",
+      "飛び地状の境界",
+      "400年以上"
+     ]
+    },
+    {
+     "text": "なぜこの川が境界になったのか、400年前へ戻ります。",
+     "start_frame": 462,
+     "end_frame": 668,
+     "highlight_tokens": [
+      "河川の直線化",
+      "旧川筋",
+      "飛び地状の境界",
+      "400年以上"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s08.wav",
+   "audio_duration_sec": 19.34,
+   "scene_duration_sec": 22.7,
+   "start_frame": 4228,
+   "duration_frames": 681,
+   "subtitle_chunks": [
+    {
+     "text": "江戸初期まで、川は高座川と呼ばれていました。",
+     "start_frame": 84,
+     "end_frame": 232,
+     "highlight_tokens": [
+      "高座川",
+      "1594年",
+      "文禄3年",
+      "武蔵国と相模国の国境"
+     ]
+    },
+    {
+     "text": "1594年、文禄3年の検地で国境が川筋に確定。",
+     "start_frame": 232,
+     "end_frame": 527,
+     "highlight_tokens": [
+      "高座川",
+      "1594年",
+      "文禄3年",
+      "武蔵国と相模国の国境"
+     ]
+    },
+    {
+     "text": "ここから「境川」と呼ばれるようになりました。",
+     "start_frame": 527,
+     "end_frame": 671,
+     "highlight_tokens": [
+      "高座川",
+      "1594年",
+      "文禄3年",
+      "武蔵国と相模国の国境"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s09.wav",
+   "audio_duration_sec": 19.758,
+   "scene_duration_sec": 20.3,
+   "start_frame": 4909,
+   "duration_frames": 609,
+   "subtitle_chunks": [
+    {
+     "text": "川で村々が東西に分けられた結果、",
+     "start_frame": 0,
+     "end_frame": 259,
+     "highlight_tokens": [
+      "対岸同士",
+      "相原",
+      "小山",
+      "矢部・鶴間"
+     ]
+    },
+    {
+     "text": "町田側と相模原側の対岸同士に、",
+     "start_frame": 259,
+     "end_frame": 403,
+     "highlight_tokens": [
+      "対岸同士",
+      "相原",
+      "小山",
+      "矢部・鶴間"
+     ]
+    },
+    {
+     "text": "相原・小山・矢部・鶴間など同じ地名が残りました。",
+     "start_frame": 403,
+     "end_frame": 599,
+     "highlight_tokens": [
+      "対岸同士",
+      "相原",
+      "小山",
+      "矢部・鶴間"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s10.wav",
+   "audio_duration_sec": 17.483,
+   "scene_duration_sec": 18.033,
+   "start_frame": 5518,
+   "duration_frames": 541,
+   "subtitle_chunks": [
+    {
+     "text": "北西の相原から小山、南東の鶴間まで、",
+     "start_frame": 0,
+     "end_frame": 77,
+     "highlight_tokens": [
+      "相原",
+      "小山",
+      "鶴間"
+     ]
+    },
+    {
+     "text": "境川を挟んで両岸に同じ地名が並びます。",
+     "start_frame": 77,
+     "end_frame": 404,
+     "highlight_tokens": [
+      "相原",
+      "小山",
+      "鶴間"
+     ]
+    },
+    {
+     "text": "生活圏そのものが川の両岸にまたがっていました。",
+     "start_frame": 404,
+     "end_frame": 531,
+     "highlight_tokens": [
+      "相原",
+      "小山",
+      "鶴間"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s11.wav",
+   "audio_duration_sec": 21.221,
+   "scene_duration_sec": 21.767,
+   "start_frame": 6059,
+   "duration_frames": 653,
+   "subtitle_chunks": [
+    {
+     "text": "1859年の横浜開港後、絹の道の中継地として、",
+     "start_frame": 0,
+     "end_frame": 343,
+     "highlight_tokens": [
+      "1859年",
+      "浜街道",
+      "原町田宿",
+      "横浜との結びつき"
+     ]
+    },
+    {
+     "text": "原町田宿が商業の要衝として栄えました。",
+     "start_frame": 343,
+     "end_frame": 531,
+     "highlight_tokens": [
+      "1859年",
+      "浜街道",
+      "原町田宿",
+      "横浜との結びつき"
+     ]
+    },
+    {
+     "text": "ではなぜ、明治になり東京府へ移ったのでしょうか。",
+     "start_frame": 531,
+     "end_frame": 643,
+     "highlight_tokens": [
+      "1859年",
+      "浜街道",
+      "原町田宿",
+      "横浜との結びつき"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s12.wav",
+   "audio_duration_sec": 19.224,
+   "scene_duration_sec": 22.567,
+   "start_frame": 6712,
+   "duration_frames": 677,
+   "subtitle_chunks": [
+    {
+     "text": "1893年4月1日施行の明治26年法律第12号。",
+     "start_frame": 84,
+     "end_frame": 323,
+     "highlight_tokens": [
+      "1893年",
+      "明治26年法律第12号",
+      "三多摩地域",
+      "東京府へ移管"
+     ]
+    },
+    {
+     "text": "この法律により、西・北・南の三多摩地域が、",
+     "start_frame": 323,
+     "end_frame": 481,
+     "highlight_tokens": [
+      "1893年",
+      "明治26年法律第12号",
+      "三多摩地域",
+      "東京府へ移管"
+     ]
+    },
+    {
+     "text": "神奈川県から東京府へと移管されました。",
+     "start_frame": 481,
+     "end_frame": 667,
+     "highlight_tokens": [
+      "1893年",
+      "明治26年法律第12号",
+      "三多摩地域",
+      "東京府へ移管"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s13.wav",
+   "audio_duration_sec": 18.179,
+   "scene_duration_sec": 18.733,
+   "start_frame": 7389,
+   "duration_frames": 562,
+   "subtitle_chunks": [
+    {
+     "text": "公式理由はコレラ対策と玉川上水の水源管理。",
+     "start_frame": 0,
+     "end_frame": 269,
+     "highlight_tokens": [
+      "コレラ対策",
+      "玉川上水",
+      "自由民権運動",
+      "石阪昌孝"
+     ]
+    },
+    {
+     "text": "一方で、石阪昌孝らが主導した自由民権運動を、",
+     "start_frame": 269,
+     "end_frame": 402,
+     "highlight_tokens": [
+      "コレラ対策",
+      "玉川上水",
+      "自由民権運動",
+      "石阪昌孝"
+     ]
+    },
+    {
+     "text": "神奈川県政から切り離す政治的意図も指摘されます。",
+     "start_frame": 402,
+     "end_frame": 552,
+     "highlight_tokens": [
+      "コレラ対策",
+      "玉川上水",
+      "自由民権運動",
+      "石阪昌孝"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s14.wav",
+   "audio_duration_sec": 21.588,
+   "scene_duration_sec": 22.133,
+   "start_frame": 7951,
+   "duration_frames": 664,
+   "subtitle_chunks": [
+    {
+     "text": "ここで一度、立ち止まって考えてみてください。",
+     "start_frame": 0,
+     "end_frame": 103,
+     "highlight_tokens": [
+      "立ち止まって考えてみてください",
+      "玉川上水",
+      "境川流域"
+     ]
+    },
+    {
+     "text": "なぜ水源と離れた町田まで東京になったのか。",
+     "start_frame": 103,
+     "end_frame": 502,
+     "highlight_tokens": [
+      "立ち止まって考えてみてください",
+      "玉川上水",
+      "境川流域"
+     ]
+    },
+    {
+     "text": "南多摩郡ごと一括移管されたためでした。",
+     "start_frame": 502,
+     "end_frame": 654,
+     "highlight_tokens": [
+      "立ち止まって考えてみてください",
+      "玉川上水",
+      "境川流域"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s15.wav",
+   "audio_duration_sec": 23.822,
+   "scene_duration_sec": 24.367,
+   "start_frame": 8615,
+   "duration_frames": 731,
+   "subtitle_chunks": [
+    {
+     "text": "1908年、横浜鉄道（現JR横浜線）が開通。",
+     "start_frame": 0,
+     "end_frame": 156,
+     "highlight_tokens": [
+      "1908年",
+      "横浜鉄道",
+      "1927年",
+      "小田原急行鉄道"
+     ]
+    },
+    {
+     "text": "続いて1927年に小田急線が開通し、",
+     "start_frame": 156,
+     "end_frame": 458,
+     "highlight_tokens": [
+      "1908年",
+      "横浜鉄道",
+      "1927年",
+      "小田原急行鉄道"
+     ]
+    },
+    {
+     "text": "横浜と新宿の双方へ直結する交差点が誕生します。",
+     "start_frame": 458,
+     "end_frame": 721,
+     "highlight_tokens": [
+      "1908年",
+      "横浜鉄道",
+      "1927年",
+      "小田原急行鉄道"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s16.wav",
+   "audio_duration_sec": 18.946,
+   "scene_duration_sec": 19.5,
+   "start_frame": 9346,
+   "duration_frames": 585,
+   "subtitle_chunks": [
+    {
+     "text": "町田は行政上東京、鉄路は横浜と新宿へ繋がりました。",
+     "start_frame": 0,
+     "end_frame": 226,
+     "highlight_tokens": [
+      "約6万1000人",
+      "43万人都市",
+      "境川の境界線"
+     ]
+    },
+    {
+     "text": "しかし戦後しばらくは人口約6万人の町でした。",
+     "start_frame": 226,
+     "end_frame": 370,
+     "highlight_tokens": [
+      "約6万1000人",
+      "43万人都市",
+      "境川の境界線"
+     ]
+    },
+    {
+     "text": "急膨張の裏で、境川の境界線に何が起きたのでしょう。",
+     "start_frame": 370,
+     "end_frame": 575,
+     "highlight_tokens": [
+      "約6万1000人",
+      "43万人都市",
+      "境川の境界線"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s17.wav",
+   "audio_duration_sec": 21.233,
+   "scene_duration_sec": 24.6,
+   "start_frame": 9931,
+   "duration_frames": 738,
+   "subtitle_chunks": [
+    {
+     "text": "1958年2月1日、1町3村が合併し町田市が誕生。",
+     "start_frame": 84,
+     "end_frame": 535,
+     "highlight_tokens": [
+      "1958年2月1日",
+      "1町3村が合併",
+      "東京都9番目の市",
+      "約6万1000人"
+     ]
+    },
+    {
+     "text": "東京都で9番目の市、当時の人口は約6万1000人。",
+     "start_frame": 535,
+     "end_frame": 628,
+     "highlight_tokens": [
+      "1958年2月1日",
+      "1町3村が合併",
+      "東京都9番目の市",
+      "約6万1000人"
+     ]
+    },
+    {
+     "text": "ここから多摩丘陵の風景が一変していきます。",
+     "start_frame": 628,
+     "end_frame": 728,
+     "highlight_tokens": [
+      "1958年2月1日",
+      "1町3村が合併",
+      "東京都9番目の市",
+      "約6万1000人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s18.wav",
+   "audio_duration_sec": 22.463,
+   "scene_duration_sec": 23.0,
+   "start_frame": 10669,
+   "duration_frames": 690,
+   "subtitle_chunks": [
+    {
+     "text": "高度成長期、多摩丘陵で大型団地開発が相次ぎます。",
+     "start_frame": 0,
+     "end_frame": 197,
+     "highlight_tokens": [
+      "1966年",
+      "鶴川団地",
+      "町田山崎団地",
+      "総戸数約3920戸"
+     ]
+    },
+    {
+     "text": "1968〜69年建設の山崎団地は総戸数約3920戸。",
+     "start_frame": 197,
+     "end_frame": 482,
+     "highlight_tokens": [
+      "1966年",
+      "鶴川団地",
+      "町田山崎団地",
+      "総戸数約3920戸"
+     ]
+    },
+    {
+     "text": "最盛期には1万5000人を超える人が暮らしました。",
+     "start_frame": 482,
+     "end_frame": 680,
+     "highlight_tokens": [
+      "1966年",
+      "鶴川団地",
+      "町田山崎団地",
+      "総戸数約3920戸"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s19.wav",
+   "audio_duration_sec": 19.236,
+   "scene_duration_sec": 19.8,
+   "start_frame": 11359,
+   "duration_frames": 594,
+   "subtitle_chunks": [
+    {
+     "text": "1960年代の空中写真と現在を比較します。",
+     "start_frame": 0,
+     "end_frame": 211,
+     "highlight_tokens": [
+      "1960年代の空中写真",
+      "現在の航空写真",
+      "境川の直線化",
+      "無数の飛び地"
+     ]
+    },
+    {
+     "text": "宅地化に伴う水害対策で境川が直線化されました。",
+     "start_frame": 211,
+     "end_frame": 366,
+     "highlight_tokens": [
+      "1960年代の空中写真",
+      "現在の航空写真",
+      "境川の直線化",
+      "無数の飛び地"
+     ]
+    },
+    {
+     "text": "しかし都県境は旧川筋に残り、飛び地が生まれます。",
+     "start_frame": 366,
+     "end_frame": 584,
+     "highlight_tokens": [
+      "1960年代の空中写真",
+      "現在の航空写真",
+      "境川の直線化",
+      "無数の飛び地"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s20.wav",
+   "audio_duration_sec": 16.694,
+   "scene_duration_sec": 17.233,
+   "start_frame": 11953,
+   "duration_frames": 517,
+   "subtitle_chunks": [
+    {
+     "text": "境界のズレは住民の生活に不便を生みました。",
+     "start_frame": 0,
+     "end_frame": 160,
+     "highlight_tokens": [
+      "住民の生活",
+      "ごみ収集や学校区",
+      "境界調整"
+     ]
+    },
+    {
+     "text": "道路や川の片側だけ行政管轄が違う場所もあったのです。",
+     "start_frame": 160,
+     "end_frame": 384,
+     "highlight_tokens": [
+      "住民の生活",
+      "ごみ収集や学校区",
+      "境界調整"
+     ]
+    },
+    {
+     "text": "そこで現代になり、市境の整理が動き出します。",
+     "start_frame": 384,
+     "end_frame": 507,
+     "highlight_tokens": [
+      "住民の生活",
+      "ごみ収集や学校区",
+      "境界調整"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s21.wav",
+   "audio_duration_sec": 28.779,
+   "scene_duration_sec": 32.133,
+   "start_frame": 12470,
+   "duration_frames": 964,
+   "subtitle_chunks": [
+    {
+     "text": "国勢調査で町田市の人口推移を見ていきます。",
+     "start_frame": 84,
+     "end_frame": 232,
+     "highlight_tokens": [
+      "国勢調査",
+      "20万2499人",
+      "29万5405人",
+      "43万1079人"
+     ]
+    },
+    {
+     "text": "1970年20.2万人から2020年には43.1万人へ急増。",
+     "start_frame": 232,
+     "end_frame": 752,
+     "highlight_tokens": [
+      "国勢調査",
+      "20万2499人",
+      "29万5405人",
+      "43万1079人"
+     ]
+    },
+    {
+     "text": "一方、初期の団地では少子高齢化も進んでいます。",
+     "start_frame": 752,
+     "end_frame": 954,
+     "highlight_tokens": [
+      "国勢調査",
+      "20万2499人",
+      "29万5405人",
+      "43万1079人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s22.wav",
+   "audio_duration_sec": 26.446,
+   "scene_duration_sec": 27.0,
+   "start_frame": 13434,
+   "duration_frames": 810,
+   "subtitle_chunks": [
+    {
+     "text": "1995年の方針に基づき、段階的に境界を変更。",
+     "start_frame": 0,
+     "end_frame": 276,
+     "highlight_tokens": [
+      "1995年",
+      "2020年12月1日",
+      "延長約1.3〜1.4km",
+      "約1230平方メートル増加"
+     ]
+    },
+    {
+     "text": "2020年12月にも延長約1.3〜1.4kmで変更を実施。",
+     "start_frame": 276,
+     "end_frame": 681,
+     "highlight_tokens": [
+      "1995年",
+      "2020年12月1日",
+      "延長約1.3〜1.4km",
+      "約1230平方メートル増加"
+     ]
+    },
+    {
+     "text": "ただし地権者合意などから、全区間の解消は途上です。",
+     "start_frame": 681,
+     "end_frame": 800,
+     "highlight_tokens": [
+      "1995年",
+      "2020年12月1日",
+      "延長約1.3〜1.4km",
+      "約1230平方メートル増加"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s23.wav",
+   "audio_duration_sec": 20.489,
+   "scene_duration_sec": 21.033,
+   "start_frame": 14244,
+   "duration_frames": 631,
+   "subtitle_chunks": [
+    {
+     "text": "三多摩移管の主因をめぐっては見方が分かれます。",
+     "start_frame": 0,
+     "end_frame": 133,
+     "highlight_tokens": [
+      "水源衛生説",
+      "政治抑止説",
+      "一次史料だけでは断定できない"
+     ]
+    },
+    {
+     "text": "公文書上の「水源衛生説」と、民権運動への「政治抑止説」。",
+     "start_frame": 133,
+     "end_frame": 410,
+     "highlight_tokens": [
+      "水源衛生説",
+      "政治抑止説",
+      "一次史料だけでは断定できない"
+     ]
+    },
+    {
+     "text": "一次史料だけで単一要因に断定はできません。",
+     "start_frame": 410,
+     "end_frame": 621,
+     "highlight_tokens": [
+      "水源衛生説",
+      "政治抑止説",
+      "一次史料だけでは断定できない"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s24.wav",
+   "audio_duration_sec": 18.748,
+   "scene_duration_sec": 19.3,
+   "start_frame": 14875,
+   "duration_frames": 579,
+   "subtitle_chunks": [
+    {
+     "text": "1893年の移管は複数の背景が重なった決定でした。",
+     "start_frame": 0,
+     "end_frame": 162,
+     "highlight_tokens": [
+      "約43万人の大都市",
+      "神奈川との境界線"
+     ]
+    },
+    {
+     "text": "その行政枠が現在まで引き継がれています。",
+     "start_frame": 162,
+     "end_frame": 286,
+     "highlight_tokens": [
+      "約43万人の大都市",
+      "神奈川との境界線"
+     ]
+    },
+    {
+     "text": "町田の境界線は、江戸と明治の記憶を残しています。",
+     "start_frame": 286,
+     "end_frame": 569,
+     "highlight_tokens": [
+      "約43万人の大都市",
+      "神奈川との境界線"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 99,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s25.wav",
+   "audio_duration_sec": 20.201,
+   "scene_duration_sec": 23.567,
+   "start_frame": 15454,
+   "duration_frames": 707,
+   "subtitle_chunks": [
+    {
+     "text": "1594年に国境とされた境川のラインが、",
+     "start_frame": 92,
+     "end_frame": 272,
+     "highlight_tokens": [
+      "1594年",
+      "1893年",
+      "鉄道と団地開発",
+      "川の直線化"
+     ]
+    },
+    {
+     "text": "1893年の三多摩移管でそのまま都県境となり、",
+     "start_frame": 272,
+     "end_frame": 480,
+     "highlight_tokens": [
+      "1594年",
+      "1893年",
+      "鉄道と団地開発",
+      "川の直線化"
+     ]
+    },
+    {
+     "text": "鉄道・団地・河川改修が現代の町田をつくりました。",
+     "start_frame": 480,
+     "end_frame": 697,
+     "highlight_tokens": [
+      "1594年",
+      "1893年",
+      "鉄道と団地開発",
+      "川の直線化"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s26.wav",
+   "audio_duration_sec": 20.496,
+   "scene_duration_sec": 25.533,
+   "start_frame": 16161,
+   "duration_frames": 766,
+   "subtitle_chunks": [
+    {
+     "text": "川の跡や街道が現代の住所を分ける場所は各地にあります。",
+     "start_frame": 0,
+     "end_frame": 289,
+     "highlight_tokens": [
+      "身近な街の地図",
+      "地形と歴史"
+     ]
+    },
+    {
+     "text": "身近な街の地図を眺めると、どんな歴史が見えるでしょうか。",
+     "start_frame": 289,
+     "end_frame": 442,
+     "highlight_tokens": [
+      "身近な街の地図",
+      "地形と歴史"
+     ]
+    },
+    {
+     "text": "地形と歴史が重なり合い、現在の街が形づくられました。",
+     "start_frame": 453,
+     "end_frame": 621,
+     "highlight_tokens": [
+      "身近な街の地図",
+      "地形と歴史"
+     ]
+    }
+   ]
+  }
+ ]
+}

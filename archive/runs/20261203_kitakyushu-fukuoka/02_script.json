@@ -1,0 +1,4049 @@
+{
+ "video_title": "1975年は北九州が福岡より大きかった｜94万人vs161万人、45年で67万人差がついたのはなぜ？",
+ "theme_slug": "kitakyushu-fukuoka",
+ "target_place": "福岡県北九州市と福岡市",
+ "format_type": "versus_compare",
+ "featured_places": [
+  "福岡県北九州市",
+  "福岡県福岡市"
+ ],
+ "map_center": {
+  "lat": 33.74,
+  "lon": 130.65,
+  "zoom": 9
+ },
+ "reading_overrides": [
+  {
+   "surface": "官営八幡製鐵所",
+   "reading": "かんえいやはたせいてつしょ",
+   "kind": "facility"
+  },
+  {
+   "surface": "八幡製鐵",
+   "reading": "やはたせいてつ",
+   "kind": "facility"
+  },
+  {
+   "surface": "富士製鐵",
+   "reading": "ふじせいてつ",
+   "kind": "facility"
+  },
+  {
+   "surface": "新日本製鐵",
+   "reading": "しんにっぽんせいてつ",
+   "kind": "facility"
+  },
+  {
+   "surface": "八幡",
+   "reading": "やはた",
+   "kind": "place"
+  },
+  {
+   "surface": "門司港駅",
+   "reading": "もじこうえき",
+   "kind": "facility"
+  },
+  {
+   "surface": "門司港",
+   "reading": "もじこう",
+   "kind": "place"
+  },
+  {
+   "surface": "門司",
+   "reading": "もじ",
+   "kind": "place"
+  },
+  {
+   "surface": "小倉",
+   "reading": "こくら",
+   "kind": "place"
+  },
+  {
+   "surface": "戸畑区",
+   "reading": "とばたく",
+   "kind": "place"
+  },
+  {
+   "surface": "戸畑",
+   "reading": "とばた",
+   "kind": "place"
+  },
+  {
+   "surface": "若松",
+   "reading": "わかまつ",
+   "kind": "place"
+  },
+  {
+   "surface": "黒崎",
+   "reading": "くろさき",
+   "kind": "place"
+  },
+  {
+   "surface": "洞海湾",
+   "reading": "どうかいわん",
+   "kind": "place"
+  },
+  {
+   "surface": "皿倉山",
+   "reading": "さらくらやま",
+   "kind": "place"
+  },
+  {
+   "surface": "筑豊",
+   "reading": "ちくほう",
+   "kind": "place"
+  },
+  {
+   "surface": "那珂川",
+   "reading": "なかがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "博多",
+   "reading": "はかた",
+   "kind": "place"
+  },
+  {
+   "surface": "天神",
+   "reading": "てんじん",
+   "kind": "place"
+  },
+  {
+   "surface": "周防灘",
+   "reading": "すおうなだ",
+   "kind": "place"
+  },
+  {
+   "surface": "黒田長政",
+   "reading": "くろだながまさ",
+   "kind": "person"
+  },
+  {
+   "surface": "52万石",
+   "reading": "ごじゅうにまんごく",
+   "kind": "term"
+  },
+  {
+   "surface": "降下ばいじん",
+   "reading": "こうかばいじん",
+   "kind": "term"
+  },
+  {
+   "surface": "製造品出荷額等",
+   "reading": "せいぞうひんしゅっかがくとう",
+   "kind": "term"
+  },
+  {
+   "surface": "7区",
+   "reading": "ななく",
+   "kind": "term"
+  },
+  {
+   "surface": "分がある",
+   "reading": "ぶがある",
+   "kind": "other"
+  },
+  {
+   "surface": "家並み",
+   "reading": "いえなみ",
+   "kind": "other"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "chapter_subtitle": "人口で上だったのは、どちらか",
+   "story_beat": "cold_open",
+   "narration": "九州最大の都市、福岡市。ところが1975年、人口で上だったのは北九州市でした。いまは逆に、福岡が67万人も多い。何が起きたのでしょうか？",
+   "highlight_tokens": [
+    "1975年",
+    "北九州市",
+    "67万人"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "45年で67万人の差",
+    "callout_value": "67万人",
+    "callout_label": "2020年の人口差",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 33.74,
+     "lon": 130.65,
+     "zoom": 9,
+     "pitch": 55,
+     "bearing_start": -20,
+     "bearing_end": 15,
+     "camera_motion": "fly_in"
+    },
+    "markers": [
+     {
+      "name": "北九州市",
+      "lat": 33.8834,
+      "lon": 130.8752,
+      "kind": "city"
+     },
+     {
+      "name": "福岡市",
+      "lat": 33.5902,
+      "lon": 130.4017,
+      "kind": "city"
+     }
+    ],
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "北九州市",
+       "prefecture": "福岡県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "北九州市",
+       "show_label": true
+      },
+      {
+       "name": "福岡市",
+       "prefecture": "福岡県",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "label": "福岡市",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "総務省統計局 国勢調査",
+    "source_ids": [
+     0,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査(1975年・1980年・2015年・2020年 市区町村別人口)",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1975-2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "地理院地図(標準地図・色別標高図・陰影起伏図・距離計測)",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "九州最大の都市、福岡市。",
+    "ところが1975年、",
+    "人口で上だったのは北九州市でした。",
+    "いまは逆に、福岡が67万人も多い。",
+    "何が起きたのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "misconception",
+   "narration": "福岡が県庁所在地だから。北九州は公害の街だったから。そう思いますよね。でも北九州の人口のピークは1980年。公害が最も深刻だった時代より、後なんです。",
+   "highlight_tokens": [
+    "県庁所在地",
+    "公害",
+    "1980年"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "ピークは1980年",
+    "media_kind": "photo",
+    "image_query": "Tenjin district skyline Chuo-ku Fukuoka",
+    "image_caption": "福岡市・天神の街並み",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 33.5911,
+     "lon": 130.399,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局 国勢調査／写真: Wikimedia Commons",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査(1975年・1980年・2015年・2020年 市区町村別人口)",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1975-2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口で上だったのは、どちらか",
+   "subtitle_lines": [
+    "福岡が県庁所在地だから。",
+    "北九州は公害の街だったから。",
+    "そう思いますよね。",
+    "でも北九州の人口のピークは1980年。",
+    "公害が最も深刻だった時代より、後なんです。"
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "clue",
+   "narration": "なぜ北九州は、都心を1つに絞れなかったのか？1975年の新幹線は、何を変えたのか？答えは、同じ縮尺で重ねた地図にあります。",
+   "highlight_tokens": [
+    "都心",
+    "1975年",
+    "新幹線"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "2つの街の位置",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 33.74,
+     "lon": 130.65,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "markers": [
+     {
+      "name": "小倉",
+      "lat": 33.8868,
+      "lon": 130.8823,
+      "kind": "station"
+     },
+     {
+      "name": "博多",
+      "lat": 33.5902,
+      "lon": 130.4206,
+      "kind": "station"
+     }
+    ],
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "北九州市",
+       "prefecture": "福岡県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "北九州市",
+       "show_label": true
+      },
+      {
+       "name": "福岡市",
+       "prefecture": "福岡県",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "label": "福岡市",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "国土地理院 地理院地図／国土数値情報",
+    "source_ids": [
+     2,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図(標準地図・色別標高図・陰影起伏図・距離計測)",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国土数値情報(行政区域・鉄道・駅別乗降客数)",
+      "publisher_or_institution": "国土交通省",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口で上だったのは、どちらか",
+   "subtitle_lines": [
+    "なぜ北九州は、都心を1つに絞れなかったのか？",
+    "1975年の新幹線は、何を変えたのか？",
+    "答えは、同じ縮尺で重ねた地図にあります。"
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "yardstick",
+   "narration": "物差しは国勢調査の人口。ただ、製造業で数え直すと、この大小は、もう一度ひっくり返ります。",
+   "highlight_tokens": [
+    "国勢調査の人口",
+    "製造業",
+    "ひっくり返ります"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "物差しは2つ",
+    "media_kind": "photo",
+    "image_query": "Yawata steel works Tobata Kitakyushu Fukuoka",
+    "image_caption": "北九州・八幡の製鉄所",
+    "secondary_image_query": "Tenjin Fukuoka city skyline Chuo-ku Fukuoka",
+    "secondary_image_caption": "福岡・天神の都心",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 33.74,
+     "lon": 130.65,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局 国勢調査／経済センサス",
+    "source_ids": [
+     0,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査(1975年・1980年・2015年・2020年 市区町村別人口)",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1975-2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "経済センサス-活動調査 / 工業統計調査(製造品出荷額等)",
+      "publisher_or_institution": "総務省・経済産業省",
+      "year": "最新年",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/e-census/index.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口で上だったのは、どちらか",
+   "subtitle_lines": [
+    "物差しは国勢調査の人口。",
+    "ただ、製造業で数え直すと、この大小は、",
+    "もう一度ひっくり返ります。"
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "chapter_title": "1975年、先に100万人を超えていたのは北九州だった",
+   "chapter_subtitle": "国勢調査の数字で「昔から福岡が大きい」を確かめる",
+   "story_beat": "evidence",
+   "narration": "1975年の国勢調査です。北九州市は105万8千人。福岡市は100万2千人。差はおよそ5万6千人で、北九州の方が大きかったんです。いま67万人の差がある2つの街は、45年前、ほぼ肩を並べていました。昔から福岡が大きかった、という常識は、ここで崩れます。",
+   "highlight_tokens": [
+    "1975年",
+    "105万8千人",
+    "100万2千人",
+    "5万6千人"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "1975年は北九州が上",
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "国勢調査の人口",
+     "subtitle": "各年の市域",
+     "unit": "万人",
+     "y_axis_label": "人口(万人)",
+     "x_axis_label": "調査年・都市",
+     "items": [
+      {
+       "label": "1975 北九州",
+       "value": 105.8,
+       "highlight": true
+      },
+      {
+       "label": "1975 福岡",
+       "value": 100.2,
+       "highlight": false
+      },
+      {
+       "label": "1980 北九州",
+       "value": 106.5,
+       "highlight": false
+      },
+      {
+       "label": "1980 福岡",
+       "value": 108.9,
+       "highlight": true
+      }
+     ],
+     "annotations": [
+      {
+       "label": "1975",
+       "text": "北九州が5.6万人多い",
+       "color": "yellow"
+      },
+      {
+       "label": "1980",
+       "text": "順位が逆転",
+       "color": "red"
+      }
+     ],
+     "footnote": "出典: 総務省統計局 国勢調査(1975・1980年)"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 33.74,
+     "lon": 130.65,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局 国勢調査(1975・1980年)",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査(1975年・1980年・2015年・2020年 市区町村別人口)",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1975-2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1975年の国勢調査です。",
+    "北九州市は105万8千人。",
+    "福岡市は100万2千人。",
+    "差はおよそ5万6千人で、",
+    "北九州の方が大きかったんです。",
+    "いま67万人の差がある2つの街は、45年前、",
+    "ほぼ肩を並べていました。",
+    "昔から福岡が大きかった、という常識は、",
+    "ここで崩れます。"
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "chapter_title": "1975年、先に100万人を超えていたのは北九州だった",
+   "story_beat": "twist",
+   "narration": "逆転は、次の5年で起きます。1980年、福岡市は108万9千人。北九州市は106万5千人。福岡はわずか5年で、約8万6千人も増え、順位が入れ替わりました。見落としやすいのは、北九州もこの5年で、約7千人増えていたことです。減ったから抜かれたのではありません。",
+   "highlight_tokens": [
+    "1980年",
+    "108万9千人",
+    "8万6千人",
+    "7千人"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "1980年、順位が逆転",
+    "callout_value": "+8.6万人",
+    "callout_label": "福岡 1975→80年",
+    "map_style": "std",
+    "map_view": {
+     "lat": 33.74,
+     "lon": 130.65,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "markers": [
+     {
+      "name": "北九州市",
+      "lat": 33.8834,
+      "lon": 130.8752,
+      "kind": "city"
+     },
+     {
+      "name": "福岡市",
+      "lat": 33.5902,
+      "lon": 130.4017,
+      "kind": "city"
+     }
+    ],
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "北九州市",
+       "prefecture": "福岡県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "北九州 106.5万",
+       "show_label": true
+      },
+      {
+       "name": "福岡市",
+       "prefecture": "福岡県",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "label": "福岡 108.9万",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "総務省統計局 国勢調査(1975・1980年)",
+    "source_ids": [
+     0,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査(1975年・1980年・2015年・2020年 市区町村別人口)",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1975-2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "地理院地図(標準地図・色別標高図・陰影起伏図・距離計測)",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "国勢調査の数字で「昔から福岡が大きい」を確かめる",
+   "subtitle_lines": [
+    "逆転は、次の5年で起きます。",
+    "1980年、福岡市は108万9千人。",
+    "北九州市は106万5千人。",
+    "福岡はわずか5年で、約8万6千人も増え、",
+    "順位が入れ替わりました。",
+    "見落としやすいのは、北九州もこの5年で、",
+    "約7千人増えていたことです。",
+    "減ったから抜かれたのではありません。"
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "chapter_title": "1975年、先に100万人を超えていたのは北九州だった",
+   "story_beat": "scale_compare",
+   "narration": "その後の40年で、差は一気に開きます。1975年から2020年までに、福岡市は約61万人増えました。満員の東京ドーム、約5万5千人の、およそ11杯分です。一方の北九州市は、1980年の106万5千人をピークに、2020年には93万9千人。約12万6千人減りました。",
+   "highlight_tokens": [
+    "61万人",
+    "東京ドーム",
+    "11杯分",
+    "12万6千人"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "開き続けた差",
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "人口の増減",
+     "subtitle": "福岡は1975年から、北九州はピークの1980年から",
+     "unit": "万人",
+     "items": [
+      {
+       "label": "福岡 1975→2020",
+       "value": 61,
+       "highlight": true,
+       "note": "東京ドーム約11杯分"
+      },
+      {
+       "label": "北九州 1980→2020",
+       "value": -12.6,
+       "highlight": false
+      }
+     ],
+     "footnote": "出典: 総務省統計局 国勢調査"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 33.74,
+     "lon": 130.65,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局 国勢調査(1975〜2020年)",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査(1975年・1980年・2015年・2020年 市区町村別人口)",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1975-2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "国勢調査の数字で「昔から福岡が大きい」を確かめる",
+   "subtitle_lines": [
+    "その後の40年で、差は一気に開きます。",
+    "1975年から2020年までに、",
+    "福岡市は約61万人増えました。",
+    "満員の東京ドーム、約5万5千人の、",
+    "およそ11杯分です。",
+    "一方の北九州市は、",
+    "1980年の106万5千人をピークに、",
+    "2020年には93万9千人。",
+    "約12万6千人減りました。"
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "chapter_title": "1975年、先に100万人を超えていたのは北九州だった",
+   "story_beat": "clue",
+   "narration": "2020年の差は、67万3千人。北九州市の人口の、約7割にあたる人数です。福岡の方が、約1.7倍も多い計算です。北九州の人口は、2020年までの40年間、減り続けてきました。では、1975年に上だった北九州は、そもそもどんな街の寄せ集めとして生まれたのでしょうか？",
+   "highlight_tokens": [
+    "67万3千人",
+    "約7割",
+    "1.7倍"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "差は北九州の約7割",
+    "callout_value": "約1.7倍",
+    "callout_label": "2020年 福岡÷北九州",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 33.88,
+     "lon": 130.83,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "北九州市",
+       "prefecture": "福岡県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "北九州市",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "総務省統計局 国勢調査(2020年)／国土地理院 色別標高図",
+    "source_ids": [
+     0,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査(1975年・1980年・2015年・2020年 市区町村別人口)",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1975-2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "地理院地図(標準地図・色別標高図・陰影起伏図・距離計測)",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "国勢調査の数字で「昔から福岡が大きい」を確かめる",
+   "subtitle_lines": [
+    "2020年の差は、67万3千人。",
+    "北九州市の人口の、約7割にあたる人数です。",
+    "福岡の方が、約1.7倍も多い計算です。",
+    "北九州の人口は、2020年までの40年間、",
+    "減り続けてきました。",
+    "では、1975年に上だった北九州は、",
+    "そもそもどんな街の寄せ集めと",
+    "して生まれたのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "chapter_title": "洞海湾を囲んだ5つの街",
+   "chapter_subtitle": "製鉄所と港が育てた帯状の都市",
+   "story_beat": "episode",
+   "narration": "1901年、官営八幡製鐵所が操業を始めます。燃料の石炭は、筑豊の炭田から。原料や製品の出し入れには、洞海湾の水運。石炭と港がそろうこの湾の岸に、日本の鉄づくりの拠点が置かれました。当時の事務所などの建物は、2015年に世界遺産の構成資産になっています。",
+   "highlight_tokens": [
+    "1901年",
+    "官営八幡製鐵所",
+    "筑豊",
+    "洞海湾"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "1901年、製鉄所が操業",
+    "media_kind": "archive",
+    "image_query": "Yawata Steel Works Higashida blast furnace Kitakyushu Fukuoka",
+    "image_caption": "官営八幡製鐵所 東田第一高炉",
+    "document_meta": {
+     "title": "官営八幡製鐵所",
+     "publisher": "国立国会図書館デジタルコレクション",
+     "year": "明治後期",
+     "document_type": "historic_photo"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 33.8696,
+     "lon": 130.8131,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "国立国会図書館デジタルコレクション／明治日本の産業革命遺産",
+    "source_ids": [
+     8,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション(福岡市史・北九州市史・製鉄所関連資料)",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "各年",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "明治日本の産業革命遺産 公式サイト(八幡製鐵所・東田第一高炉跡)",
+      "publisher_or_institution": "『明治日本の産業革命遺産』世界遺産協議会",
+      "year": "2015",
+      "category": "other",
+      "url": "https://www.sangyosekaiisan.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1901年、官営八幡製鐵所が操業を始めます。",
+    "燃料の石炭は、筑豊の炭田から。",
+    "原料や製品の出し入れには、洞海湾の水運。",
+    "石炭と港がそろうこの湾の岸に、",
+    "日本の鉄づくりの拠点が置かれました。",
+    "当時の事務所などの建物は、",
+    "2015年に世界遺産の構成資産になっています。"
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "chapter_title": "洞海湾を囲んだ5つの街",
+   "story_beat": "evidence",
+   "narration": "洞海湾の南岸を、なぞってみます。海岸線の多くは、自然の浜ではなく、工場の岸壁です。製鉄所や工場の敷地が、湾に沿って細長く続いています。その周りに人が住み、湾の口の若松と戸畑、南岸の八幡に街が育ちました。湾の東には、城下町の小倉がありました。",
+   "highlight_tokens": [
+    "洞海湾",
+    "工場の岸壁",
+    "若松",
+    "戸畑",
+    "八幡"
+   ],
+   "visual_type": "map_coastline_glow",
+   "visual_spec": {
+    "headline": "工場が並ぶ洞海湾",
+    "callout_value": "工場の岸",
+    "callout_label": "洞海湾の南岸",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 33.89,
+     "lon": 130.79,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "洞海湾の海岸線",
+      "kind": "coastline",
+      "mode_label": "海岸線",
+      "waypoints": [
+       {
+        "lat": 33.901,
+        "lon": 130.82
+       },
+       {
+        "lat": 33.893,
+        "lon": 130.805
+       },
+       {
+        "lat": 33.889,
+        "lon": 130.785
+       },
+       {
+        "lat": 33.882,
+        "lon": 130.765
+       },
+       {
+        "lat": 33.877,
+        "lon": 130.745
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "若松",
+      "lat": 33.905,
+      "lon": 130.811,
+      "kind": "city"
+     },
+     {
+      "name": "戸畑",
+      "lat": 33.8992,
+      "lon": 130.8197,
+      "kind": "city"
+     },
+     {
+      "name": "八幡",
+      "lat": 33.8636,
+      "lon": 130.8106,
+      "kind": "city"
+     }
+    ],
+    "map_overlay": {
+     "show_coastline_highlight": true
+    },
+    "source_citation": "国土地理院 地理院地図(空中写真・海岸線)",
+    "source_ids": [
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図(標準地図・色別標高図・陰影起伏図・距離計測)",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "製鉄所と港が育てた帯状の都市",
+   "subtitle_lines": [
+    "洞海湾の南岸を、なぞってみます。",
+    "海岸線の多くは、自然の浜ではなく、工場の岸壁です。",
+    "製鉄所や工場の敷地が、湾に沿って細長く続いています。",
+    "その周りに人が住み、湾の口の若松と戸畑、",
+    "南岸の八幡に街が育ちました。",
+    "湾の東には、城下町の小倉がありました。"
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "chapter_title": "洞海湾を囲んだ5つの街",
+   "story_beat": "clue",
+   "narration": "湾の外にも、もう一つの玄関がありました。関門海峡に面した門司港です。いまの門司港駅の駅舎は1914年に建てられ、国の重要文化財になっています。九州の鉄道の起点だったこの港町も、のちに北九州を形づくる5つの市の1つでした。",
+   "highlight_tokens": [
+    "門司港",
+    "1914年",
+    "重要文化財"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "門司港という玄関",
+    "media_kind": "photo",
+    "image_query": "Mojiko Station building Moji-ku Kitakyushu Fukuoka",
+    "image_caption": "門司港駅駅舎",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 33.9449,
+     "lon": 130.962,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "写真: Wikimedia Commons",
+    "source_ids": [
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション(福岡市史・北九州市史・製鉄所関連資料)",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "各年",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "製鉄所と港が育てた帯状の都市",
+   "subtitle_lines": [
+    "湾の外にも、もう一つの玄関がありました。",
+    "関門海峡に面した門司港です。",
+    "いまの門司港駅の駅舎は1914年に建てられ、",
+    "国の重要文化財になっています。",
+    "九州の鉄道の起点だったこの港町も、",
+    "のちに北九州を形づくる5つの市の1つでした。"
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "chapter_title": "洞海湾を囲んだ5つの街",
+   "story_beat": "evidence",
+   "narration": "八幡の岸から南へ、地形の断面を切ってみます。海沿いの平地は狭く、5キロほど進むと、標高およそ620メートルの皿倉山が立ち上がります。工場と家と線路は、海と山に挟まれた細い帯に、並ぶしかありませんでした。だから街は、1か所に丸く固まらず、海岸に沿って横に延びていきます。",
+   "highlight_tokens": [
+    "5キロ",
+    "620メートル",
+    "皿倉山",
+    "細い帯"
+   ],
+   "visual_type": "terrain_profile",
+   "visual_spec": {
+    "headline": "海と山に挟まれた帯",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 33.868,
+     "lon": 130.806,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "routes": [
+     {
+      "label": "洞海湾〜皿倉山 断面",
+      "kind": "road",
+      "mode_label": "断面測線",
+      "waypoints": [
+       {
+        "lat": 33.893,
+        "lon": 130.805
+       },
+       {
+        "lat": 33.87,
+        "lon": 130.807
+       },
+       {
+        "lat": 33.8467,
+        "lon": 130.8053
+       },
+       {
+        "lat": 33.83,
+        "lon": 130.8
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "皿倉山",
+      "lat": 33.8467,
+      "lon": 130.8053,
+      "kind": "peak"
+     }
+    ],
+    "source_citation": "国土地理院 標高タイル・陰影起伏図",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図(標準地図・色別標高図・陰影起伏図・距離計測)",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "製鉄所と港が育てた帯状の都市",
+   "subtitle_lines": [
+    "八幡の岸から南へ、地形の断面を切ってみます。",
+    "海沿いの平地は狭く、5キロほど進むと、",
+    "標高およそ620メートルの皿倉山が立ち上がります。",
+    "工場と家と線路は、海と山に挟まれた細い帯に、",
+    "並ぶしかありませんでした。",
+    "だから街は、1か所に丸く固まらず、",
+    "海岸に沿って横に延びていきます。"
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 2,
+   "chapter_title": "洞海湾を囲んだ5つの街",
+   "story_beat": "evidence",
+   "narration": "北九州市の沿革をたどると、1963年2月10日、門司、小倉、若松、八幡、戸畑の5市が合併し、北九州市が発足します。どこか1つの市が、他を吸収したのではありません。5つの市が対等に1つになった合併でした。同じ年の4月には、九州で最初の政令指定都市になります。",
+   "highlight_tokens": [
+    "1963年2月10日",
+    "5市が合併",
+    "対等",
+    "政令指定都市"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "5市の対等合併",
+    "literature_card": {
+     "source_title": "北九州市 市制の沿革",
+     "author_or_institution": "北九州市",
+     "publication_year": "1963",
+     "source_category": "official_record",
+     "display_style": "highlight_strip",
+     "excerpt_quote": "昭和38年2月10日、門司・小倉・若松・八幡・戸畑の5市が対等合併し、北九州市が誕生。同年4月1日、政令指定都市に移行。",
+     "highlight_phrases": [
+      "5市が対等合併",
+      "政令指定都市"
+     ],
+     "key_points": [
+      "吸収ではなく対等合併",
+      "九州初の政令指定都市"
+     ],
+     "commentary_focus": "中心を1つに決めない合併",
+     "citation_text": "北九州市『市制の沿革』",
+     "source_url": "https://www.city.kitakyushu.lg.jp/",
+     "page_or_section": "市の沿革"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 33.8834,
+     "lon": 130.8752,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "北九州市 市制の沿革",
+    "source_ids": [
+     8
+    ],
+    "source_refs": [
+     {
+      "title": "市制の沿革",
+      "publisher_or_institution": "北九州市",
+      "year": "1963",
+      "category": "primary_document",
+      "url": "https://www.city.kitakyushu.lg.jp/"
+     },
+     {
+      "title": "国立国会図書館デジタルコレクション(福岡市史・北九州市史・製鉄所関連資料)",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "各年",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "製鉄所と港が育てた帯状の都市",
+   "subtitle_lines": [
+    "北九州市の沿革をたどると、",
+    "1963年2月10日、門司、小倉、若松、",
+    "八幡、戸畑の5市が合併し、",
+    "北九州市が発足します。",
+    "どこか1つの市が、他を吸収したのではありません。",
+    "5つの市が対等に1つになった合併でした。",
+    "同じ年の4月には、",
+    "九州で最初の政令指定都市になります。"
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 2,
+   "chapter_title": "洞海湾を囲んだ5つの街",
+   "story_beat": "rehook",
+   "narration": "ここで、街の中心を数えてみます。合併前の5つの市には、それぞれ駅前の繁華街と市役所がありました。合併しても、中心が1つに移るわけではありません。北九州は、生まれたときから中心が5つある街でした。一方の福岡は、1889年に、川を挟んだ2つの町を、1つの市にしていました。決定的な違いは、どこにあったのでしょうか？",
+   "highlight_tokens": [
+    "中心が5つ",
+    "1889年",
+    "決定的な違い"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "中心は5つか、1つか",
+    "media_kind": "illustration",
+    "illustration_style": "editorial_diagram",
+    "illustration_prompt": "Top-down stylized diagram of a long narrow coastal strip squeezed between a bay and green mountains with five separate small town clusters spaced along it, contrasted on the right with one compact dense town cluster on a flat plain beside a river, muted editorial colors, clean lines, no text, no numbers",
+    "diagram_callouts": [
+     {
+      "label": "北九州",
+      "detail": "中心が5つ",
+      "highlight": true
+     },
+     {
+      "label": "福岡",
+      "detail": "川を挟む2つの町",
+      "highlight": false
+     }
+    ],
+    "image_query": "Kitakyushu five former cities merger diagram Fukuoka",
+    "image_caption": "中心が5つの街と1つの街(イメージ)",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 33.74,
+     "lon": 130.65,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "北九州市 市制の沿革／福岡市の沿革",
+    "source_ids": [
+     8,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション(福岡市史・北九州市史・製鉄所関連資料)",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "各年",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "地理院地図(標準地図・色別標高図・陰影起伏図・距離計測)",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "製鉄所と港が育てた帯状の都市",
+   "subtitle_lines": [
+    "ここで、街の中心を数えてみます。",
+    "合併前の5つの市には、",
+    "それぞれ駅前の繁華街と市役所がありました。",
+    "合併しても、中心が1つに移るわけではありません。",
+    "北九州は、生まれたときから中心が5つある街でした。",
+    "一方の福岡は、1889年に、",
+    "川を挟んだ2つの町を、",
+    "1つの市にしていました。",
+    "決定的な違いは、どこにあったのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "chapter_title": "川を挟んだ二つの町が、1つの福岡になった日",
+   "chapter_subtitle": "城下町・福岡と商人の町・博多",
+   "story_beat": "episode",
+   "narration": "那珂川の西に、黒田家52万石の城下町・福岡。東に、商人の町・博多。1601年に黒田長政が城を築き始めてから、武士の町と商人の町は、1本の川を挟んで向かい合ってきました。古い地図を開くと、2つの町の家並みは、川の両岸でほとんど接しています。",
+   "highlight_tokens": [
+    "那珂川",
+    "52万石",
+    "1601年",
+    "黒田長政"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "川を挟む福岡と博多",
+    "media_kind": "archive",
+    "image_query": "old map Fukuoka castle town Hakata Fukuoka",
+    "image_caption": "福岡・博多の古地図",
+    "document_meta": {
+     "title": "福岡博多の古地図",
+     "publisher": "国立国会図書館デジタルコレクション",
+     "year": "江戸〜明治期",
+     "document_type": "old_map"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 33.5905,
+     "lon": 130.4,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "国立国会図書館デジタルコレクション(福岡市史)",
+    "source_ids": [
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション(福岡市史・北九州市史・製鉄所関連資料)",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "各年",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "那珂川の西に、黒田家52万石の城下町・福岡。",
+    "東に、商人の町・博多。",
+    "1601年に黒田長政が城を築き始めてから、",
+    "武士の町と商人の町は、",
+    "1本の川を挟んで向かい合ってきました。",
+    "古い地図を開くと、2つの町の家並みは、",
+    "川の両岸でほとんど接しています。"
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "chapter_title": "川を挟んだ二つの町が、1つの福岡になった日",
+   "story_beat": "evidence",
+   "narration": "1889年4月1日、この2つの町は、1つの福岡市として市制を施行します。市の名前は福岡になりました。けれど、博多の名前は消えていません。同じ年に開業した駅は博多駅。港も、祭りも、博多の名で呼ばれています。市の名前と駅の名前が違う食い違いは、ここから始まっています。",
+   "highlight_tokens": [
+    "1889年4月1日",
+    "福岡市",
+    "博多駅"
+   ],
+   "visual_type": "map_hydrology",
+   "visual_spec": {
+    "headline": "那珂川が分けた2つの町",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "lat": 33.59,
+     "lon": 130.403,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "routes": [
+     {
+      "label": "那珂川",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "那珂川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 33.602,
+        "lon": 130.398
+       },
+       {
+        "lat": 33.5955,
+        "lon": 130.4015
+       },
+       {
+        "lat": 33.589,
+        "lon": 130.404
+       },
+       {
+        "lat": 33.58,
+        "lon": 130.406
+       },
+       {
+        "lat": 33.57,
+        "lon": 130.409
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "福岡城跡",
+      "lat": 33.5847,
+      "lon": 130.3836,
+      "kind": "castle"
+     },
+     {
+      "name": "博多駅",
+      "lat": 33.5902,
+      "lon": 130.4206,
+      "kind": "station"
+     }
+    ],
+    "map_overlay": {
+     "eyebrow": "1889年 市制施行",
+     "info_cards": [
+      {
+       "title": "福岡",
+       "subtext": "川の西・城下町",
+       "accent_color": "cyan",
+       "lat": 33.588,
+       "lon": 130.39,
+       "side": "left"
+      },
+      {
+       "title": "博多",
+       "subtext": "川の東・商人の町",
+       "accent_color": "orange",
+       "lat": 33.593,
+       "lon": 130.412,
+       "side": "right"
+      }
+     ]
+    },
+    "source_citation": "国土地理院 陰影起伏図／福岡市の沿革",
+    "source_ids": [
+     2,
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図(標準地図・色別標高図・陰影起伏図・距離計測)",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国立国会図書館デジタルコレクション(福岡市史・北九州市史・製鉄所関連資料)",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "各年",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "城下町・福岡と商人の町・博多",
+   "subtitle_lines": [
+    "1889年4月1日、この2つの町は、",
+    "1つの福岡市として市制を施行します。",
+    "市の名前は福岡になりました。",
+    "けれど、博多の名前は消えていません。",
+    "同じ年に開業した駅は博多駅。",
+    "港も、祭りも、博多の名で呼ばれています。",
+    "市の名前と駅の名前が違う食い違いは、",
+    "ここから始まっています。"
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "chapter_title": "川を挟んだ二つの町が、1つの福岡になった日",
+   "story_beat": "clue",
+   "narration": "地図の上で、天神と博多駅の間を測ってみます。直線で、およそ2キロ。歩いても30分ほどの距離に、2つの中心が収まっています。もう一つ、覚えておいてほしい数字があります。福岡空港から博多駅まで、地下鉄でおよそ5分。空港が、都心のすぐ隣にあるんです。",
+   "highlight_tokens": [
+    "2キロ",
+    "福岡空港",
+    "5分"
+   ],
+   "visual_type": "map_aerial",
+   "visual_spec": {
+    "headline": "天神〜博多は約2km",
+    "callout_value": "約2km",
+    "callout_label": "天神〜博多駅",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 33.589,
+     "lon": 130.425,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "天神〜博多駅",
+      "kind": "road",
+      "mode_label": "直線距離",
+      "waypoints": [
+       {
+        "lat": 33.5911,
+        "lon": 130.399
+       },
+       {
+        "lat": 33.5902,
+        "lon": 130.4206
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "天神",
+      "lat": 33.5911,
+      "lon": 130.399,
+      "kind": "station"
+     },
+     {
+      "name": "博多駅",
+      "lat": 33.5902,
+      "lon": 130.4206,
+      "kind": "station"
+     },
+     {
+      "name": "福岡空港",
+      "lat": 33.5859,
+      "lon": 130.4507,
+      "kind": "port"
+     }
+    ],
+    "source_citation": "国土地理院 地理院地図(距離計測)／福岡市交通局",
+    "source_ids": [
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図(標準地図・色別標高図・陰影起伏図・距離計測)",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "城下町・福岡と商人の町・博多",
+   "subtitle_lines": [
+    "地図の上で、天神と博多駅の間を測ってみます。",
+    "直線で、およそ2キロ。",
+    "歩いても30分ほどの距離に、",
+    "2つの中心が収まっています。",
+    "もう一つ、覚えておいてほしい数字があります。",
+    "福岡空港から博多駅まで、地下鉄でおよそ5分。",
+    "空港が、都心のすぐ隣にあるんです。"
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 3,
+   "chapter_title": "川を挟んだ二つの町が、1つの福岡になった日",
+   "story_beat": "scale_compare",
+   "narration": "人の暮らし方の濃さも比べます。人口密度は、福岡市が1平方キロに約4,700人。北九州市は約1,900人。福岡の方が、約2.5倍も密に暮らしています。政令指定都市になったのは、北九州の9年後の1972年でした。その福岡で、1975年3月に新幹線が終点になったことは、何を変えたのでしょうか？",
+   "highlight_tokens": [
+    "4,700人",
+    "1,900人",
+    "2.5倍",
+    "1972年"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "密度は約2.5倍",
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "人口密度(2020年)",
+     "unit": "人/km²",
+     "items": [
+      {
+       "label": "福岡市",
+       "value": 4700,
+       "highlight": true
+      },
+      {
+       "label": "北九州市",
+       "value": 1900,
+       "highlight": false
+      }
+     ],
+     "footnote": "国勢調査2020人口÷国土地理院面積調(算出)"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 33.74,
+     "lon": 130.65,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "国勢調査2020／国土地理院 面積調(算出)",
+    "source_ids": [
+     0,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査(1975年・1980年・2015年・2020年 市区町村別人口)",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1975-2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "城下町・福岡と商人の町・博多",
+   "subtitle_lines": [
+    "人の暮らし方の濃さも比べます。",
+    "人口密度は、福岡市が1平方キロに約4,700人。",
+    "北九州市は約1,900人。",
+    "福岡の方が、約2.5倍も密に暮らしています。",
+    "政令指定都市になったのは、",
+    "北九州の9年後の1972年でした。",
+    "その福岡で、",
+    "1975年3月に新幹線が終点になったことは、",
+    "何を変えたのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "chapter_title": "1975年3月10日、新幹線は博多で終わった",
+   "chapter_subtitle": "交通の分岐点と、鉄の街の1970年代",
+   "story_beat": "episode",
+   "narration": "1975年3月10日、山陽新幹線が岡山から博多まで延び、新大阪と博多が1本のレールでつながりました。同じ日、小倉にも新幹線の駅ができています。北九州にも、新幹線は来ていたんです。違ったのは、博多が終点になったことでした。いま、博多と小倉は、のぞみの最速でおよそ16分です。",
+   "highlight_tokens": [
+    "1975年3月10日",
+    "小倉",
+    "終点",
+    "16分"
+   ],
+   "visual_type": "map_vector_compare",
+   "visual_spec": {
+    "headline": "終点は博多",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 34.25,
+     "lon": 132.6,
+     "zoom": 7,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "山陽新幹線",
+      "kind": "vector_arrow",
+      "mode_label": "1975年全線開業",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 34.7335,
+        "lon": 135.5003
+       },
+       {
+        "lat": 34.6664,
+        "lon": 133.918
+       },
+       {
+        "lat": 34.3976,
+        "lon": 132.4754
+       },
+       {
+        "lat": 33.8868,
+        "lon": 130.8823
+       },
+       {
+        "lat": 33.5902,
+        "lon": 130.4206
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "新大阪",
+      "lat": 34.7335,
+      "lon": 135.5003,
+      "kind": "station"
+     },
+     {
+      "name": "岡山",
+      "lat": 34.6664,
+      "lon": 133.918,
+      "kind": "station"
+     },
+     {
+      "name": "小倉",
+      "lat": 33.8868,
+      "lon": 130.8823,
+      "kind": "station"
+     },
+     {
+      "name": "博多",
+      "lat": 33.5902,
+      "lon": 130.4206,
+      "kind": "station"
+     }
+    ],
+    "map_overlay": {
+     "banner_text": "1975年3月10日 山陽新幹線 博多開業",
+     "highlight_regions": [
+      {
+       "name": "北九州市",
+       "prefecture": "福岡県",
+       "admin_level": "municipality",
+       "style": "coral_contour"
+      },
+      {
+       "name": "福岡市",
+       "prefecture": "福岡県",
+       "admin_level": "municipality",
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "source_citation": "JR西日本・JR九州 沿革／国土数値情報(鉄道)",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報(行政区域・鉄道・駅別乗降客数)",
+      "publisher_or_institution": "国土交通省",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1975年3月10日、",
+    "山陽新幹線が岡山から博多まで延び、",
+    "新大阪と博多が1本のレールでつながりました。",
+    "同じ日、小倉にも新幹線の駅ができています。",
+    "北九州にも、新幹線は来ていたんです。",
+    "違ったのは、博多が終点になったことでした。",
+    "いま、博多と小倉は、のぞみの最速でおよそ16分です。"
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "chapter_title": "1975年3月10日、新幹線は博多で終わった",
+   "story_beat": "evidence",
+   "narration": "終点になった博多駅は、その12年前、1963年に今の場所へ移っていました。北九州市が生まれたのと同じ年です。いまの駅ビルは、2011年、九州新幹線の全線開業に合わせて開業しました。博多は、南北の新幹線の中継点にもなったんです。",
+   "highlight_tokens": [
+    "1963年",
+    "2011年",
+    "九州新幹線",
+    "中継点"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "南北の中継点・博多",
+    "media_kind": "photo",
+    "image_query": "Hakata Station JR Hakata City Hakata-ku Fukuoka",
+    "image_caption": "博多駅(JR博多シティ)",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 33.5902,
+     "lon": 130.4206,
+     "zoom": 15,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "JR九州 沿革／写真: Wikimedia Commons",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報(行政区域・鉄道・駅別乗降客数)",
+      "publisher_or_institution": "国土交通省",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "交通の分岐点と、鉄の街の1970年代",
+   "subtitle_lines": [
+    "終点になった博多駅は、その12年前、",
+    "1963年に今の場所へ移っていました。",
+    "北九州市が生まれたのと同じ年です。",
+    "いまの駅ビルは、2011年、",
+    "九州新幹線の全線開業に合わせて開業しました。",
+    "博多は、南北の新幹線の中継点にもなったんです。"
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "chapter_title": "1975年3月10日、新幹線は博多で終わった",
+   "story_beat": "evidence",
+   "narration": "鉄道会社の沿革では、この日は、岡山から博多までの開業として記録されています。東京から博多までが、新幹線1本で結ばれた日です。博多から先、九州の各地へ向かう人は、ここで在来線や飛行機に乗り換えることになりました。終点の駅が、乗り換えの拠点になったんです。",
+   "highlight_tokens": [
+    "岡山から博多",
+    "新幹線1本",
+    "乗り換えの拠点"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "沿革に残る開業日",
+    "literature_card": {
+     "source_title": "会社概要・沿革",
+     "author_or_institution": "西日本旅客鉄道(JR西日本)",
+     "publication_year": "1975",
+     "source_category": "official_record",
+     "display_style": "paper_excerpt",
+     "excerpt_quote": "1975年(昭和50年)3月10日、山陽新幹線 岡山〜博多間開業。東京〜博多間が新幹線で結ばれる。",
+     "highlight_phrases": [
+      "岡山〜博多間開業",
+      "東京〜博多間"
+     ],
+     "key_points": [
+      "博多が終点に",
+      "小倉も同日開業"
+     ],
+     "commentary_focus": "終点が乗り換えの拠点に",
+     "citation_text": "JR西日本『会社概要・沿革』",
+     "source_url": "https://www.westjr.co.jp/",
+     "page_or_section": "沿革"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 33.5902,
+     "lon": 130.4206,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "JR西日本 会社概要・沿革",
+    "source_ids": [
+     7
+    ],
+    "source_refs": [
+     {
+      "title": "会社概要・沿革",
+      "publisher_or_institution": "西日本旅客鉄道",
+      "year": "1975",
+      "category": "primary_document",
+      "url": "https://www.westjr.co.jp/"
+     },
+     {
+      "title": "国土数値情報(行政区域・鉄道・駅別乗降客数)",
+      "publisher_or_institution": "国土交通省",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "交通の分岐点と、鉄の街の1970年代",
+   "subtitle_lines": [
+    "鉄道会社の沿革では、この日は、",
+    "岡山から博多までの開業として記録されています。",
+    "東京から博多までが、新幹線1本で結ばれた日です。",
+    "博多から先、九州の各地へ向かう人は、",
+    "ここで在来線や飛行機に乗り換えることになりました。",
+    "終点の駅が、乗り換えの拠点になったんです。"
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "chapter_title": "1975年3月10日、新幹線は博多で終わった",
+   "story_beat": "clue",
+   "narration": "出来事を、年表に並べてみます。1970年、八幡製鐵と富士製鐵が合併し、新日本製鐵が生まれます。1972年、福岡市が政令指定都市に。1975年、新幹線が博多へ。そして1975年から80年の間に、人口の順位が入れ替わります。鉄の会社の再編、行政の格上げ、交通の終点。3つの変化が、同じ数年に重なっています。",
+   "highlight_tokens": [
+    "1970年",
+    "1972年",
+    "1975年",
+    "同じ数年"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "同じ数年に重なる変化",
+    "timeline_events": [
+     {
+      "year": "1963",
+      "title": "北九州市発足",
+      "detail": "5市が対等合併",
+      "highlight": false
+     },
+     {
+      "year": "1970",
+      "title": "新日本製鐵発足",
+      "detail": "八幡と富士が合併",
+      "highlight": false
+     },
+     {
+      "year": "1972",
+      "title": "福岡が政令市に",
+      "detail": "北九州の9年後",
+      "highlight": false
+     },
+     {
+      "year": "1975",
+      "title": "新幹線が博多へ",
+      "detail": "3月10日全線開業",
+      "highlight": true
+     },
+     {
+      "year": "1980",
+      "title": "人口が逆転",
+      "detail": "福岡108.9万人",
+      "highlight": true
+     },
+     {
+      "year": "2011",
+      "title": "九州新幹線全通",
+      "detail": "博多が中継点に",
+      "highlight": false
+     }
+    ],
+    "map_style": "pale",
+    "map_view": {
+     "lat": 33.74,
+     "lon": 130.65,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "日本製鉄 沿革／JR各社 沿革／国勢調査",
+    "source_ids": [
+     0,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査(1975年・1980年・2015年・2020年 市区町村別人口)",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1975-2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "国土数値情報(行政区域・鉄道・駅別乗降客数)",
+      "publisher_or_institution": "国土交通省",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "交通の分岐点と、鉄の街の1970年代",
+   "subtitle_lines": [
+    "出来事を、年表に並べてみます。",
+    "1970年、八幡製鐵と富士製鐵が合併し、",
+    "新日本製鐵が生まれます。",
+    "1972年、福岡市が政令指定都市に。",
+    "1975年、新幹線が博多へ。",
+    "そして1975年から80年の間に、",
+    "人口の順位が入れ替わります。",
+    "鉄の会社の再編、行政の格上げ、交通の終点。",
+    "3つの変化が、同じ数年に重なっています。"
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 4,
+   "chapter_title": "1975年3月10日、新幹線は博多で終わった",
+   "story_beat": "rehook",
+   "narration": "博多駅のまわりを、1970年代の空中写真と、いまの姿で比べてみます。駅を囲む街区が、大きな建物でぎっしり埋まっていきます。新幹線の終点と、人口の逆転。2つの時期は重なります。でも、もう一つ有力な説明があります。北九州から人が減ったのは、公害のまちだったからではないのでしょうか？",
+   "highlight_tokens": [
+    "1970年代",
+    "空中写真",
+    "公害"
+   ],
+   "visual_type": "map_historical_compare",
+   "visual_spec": {
+    "headline": "博多駅前の50年",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "lat": 33.5902,
+     "lon": 130.4206,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "markers": [
+     {
+      "name": "博多駅",
+      "lat": 33.5902,
+      "lon": 130.4206,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 空中写真(1970年代)・地理院地図",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図(標準地図・色別標高図・陰影起伏図・距離計測)",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "交通の分岐点と、鉄の街の1970年代",
+   "subtitle_lines": [
+    "博多駅のまわりを、1970年代の空中写真と、",
+    "いまの姿で比べてみます。",
+    "駅を囲む街区が、",
+    "大きな建物でぎっしり埋まっていきます。",
+    "新幹線の終点と、人口の逆転。",
+    "2つの時期は重なります。",
+    "でも、もう一つ有力な説明があります。",
+    "北九州から人が減ったのは、",
+    "公害のまちだったからではないのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "chapter_title": "『公害のまちだから人が減った』説を検証する",
+   "chapter_subtitle": "別解を立てて、年表とデータで確かめる",
+   "story_beat": "counter_argument",
+   "narration": "1960年代、洞海湾は工場の排水で汚れ、死の海と呼ばれました。空には工場の煙が広がり、降り積もるばいじんが、洗濯物も家の窓も汚します。こんな街から、人が逃げ出した。そう考えるのは、とても自然な見方です。この説を、年表と国勢調査で確かめてみます。",
+   "highlight_tokens": [
+    "1960年代",
+    "死の海",
+    "ばいじん"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "煙の街という説",
+    "media_kind": "archive",
+    "image_query": "Yawata steel works smoke chimneys Kitakyushu Fukuoka",
+    "image_caption": "八幡の工場と煙突",
+    "document_meta": {
+     "title": "八幡の工場地帯",
+     "publisher": "国立国会図書館デジタルコレクション",
+     "year": "1960年代",
+     "document_type": "historic_photo"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 33.89,
+     "lon": 130.8,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "国立国会図書館デジタルコレクション(北九州市史)",
+    "source_ids": [
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション(福岡市史・北九州市史・製鉄所関連資料)",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "各年",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1960年代、洞海湾は工場の排水で汚れ、",
+    "死の海と呼ばれました。",
+    "空には工場の煙が広がり、",
+    "降り積もるばいじんが、",
+    "洗濯物も家の窓も汚します。",
+    "こんな街から、人が逃げ出した。",
+    "そう考えるのは、とても自然な見方です。",
+    "この説を、年表と国勢調査で確かめてみます。"
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "chapter_title": "『公害のまちだから人が減った』説を検証する",
+   "story_beat": "episode",
+   "narration": "声を上げたのは、戸畑区の婦人会でした。1960年代、主婦たちは自分たちで降下ばいじんの量を調べ、その結果をもとに、市と企業に対策を迫ります。住民が測った数字が、公害対策を動かしていきました。北九州はその後、空と海を取り戻した街として知られるようになり、1990年には国連環境計画のグローバル500を受賞しています。",
+   "highlight_tokens": [
+    "戸畑区の婦人会",
+    "降下ばいじん",
+    "1990年",
+    "グローバル500"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "住民が測った数字",
+    "media_kind": "illustration",
+    "illustration_style": "historical_scene",
+    "illustration_prompt": "1960s Japanese housewives in an industrial coastal town checking dust collection jars on a rooftop, factory smokestacks and hazy sky in the background, documentary painting style, muted colors, no text, no numbers",
+    "diagram_callouts": [
+     {
+      "label": "1960年代",
+      "detail": "ばいじんを自ら測定",
+      "highlight": true
+     },
+     {
+      "label": "1990年",
+      "detail": "グローバル500受賞",
+      "highlight": false
+     }
+    ],
+    "image_query": "Tobata women's association pollution survey Kitakyushu Fukuoka",
+    "image_caption": "戸畑区婦人会の降下ばいじん調査(イメージ)",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 33.8992,
+     "lon": 130.8197,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "北九州市 公害対策史／北九州市史",
+    "source_ids": [
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション(福岡市史・北九州市史・製鉄所関連資料)",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "各年",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "別解を立てて、年表とデータで確かめる",
+   "subtitle_lines": [
+    "声を上げたのは、戸畑区の婦人会でした。",
+    "1960年代、",
+    "主婦たちは自分たちで降下ばいじんの量を調べ、",
+    "その結果をもとに、市と企業に対策を迫ります。",
+    "住民が測った数字が、公害対策を動かしていきました。",
+    "北九州はその後、",
+    "空と海を取り戻した街として知られるようになり、",
+    "1990年には国連環境計画の",
+    "グローバル500を受賞しています。"
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 5,
+   "chapter_title": "『公害のまちだから人が減った』説を検証する",
+   "story_beat": "twist",
+   "narration": "では、人口の動きと重ねます。北九州の人口は、1975年から80年にかけても、まだ増えていました。ピークは1980年の106万5千人。公害が最も深刻だった1960年代の、後です。減り始めたのは、空がきれいになっていった後でした。公害説が成り立たないなら、2都市の差は、地図の上のどこに見えてくるのでしょうか？",
+   "highlight_tokens": [
+    "1980年",
+    "106万5千人",
+    "ピーク"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "ピークは公害の後",
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "北九州市の人口",
+     "unit": "万人",
+     "y_axis_label": "人口(万人)",
+     "items": [
+      {
+       "label": "1975",
+       "value": 105.8,
+       "highlight": false
+      },
+      {
+       "label": "1980",
+       "value": 106.5,
+       "highlight": true,
+       "note": "ピーク"
+      },
+      {
+       "label": "2015",
+       "value": 96.1,
+       "highlight": false
+      },
+      {
+       "label": "2020",
+       "value": 93.9,
+       "highlight": false
+      }
+     ],
+     "annotations": [
+      {
+       "label": "1980",
+       "text": "人口のピーク",
+       "color": "red"
+      }
+     ],
+     "footnote": "出典: 総務省統計局 国勢調査"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 33.8834,
+     "lon": 130.8752,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局 国勢調査",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査(1975年・1980年・2015年・2020年 市区町村別人口)",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1975-2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "別解を立てて、年表とデータで確かめる",
+   "subtitle_lines": [
+    "では、人口の動きと重ねます。",
+    "北九州の人口は、1975年から80年にかけても、",
+    "まだ増えていました。",
+    "ピークは1980年の106万5千人。",
+    "公害が最も深刻だった1960年代の、後です。",
+    "減り始めたのは、空がきれいになっていった後でした。",
+    "公害説が成り立たないなら、2都市の差は、",
+    "地図の上のどこに見えてくるのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 6,
+   "chapter_title": "同じ縮尺で重ねた瞬間、5つの核が見えた",
+   "chapter_subtitle": "都心の数と距離を地図で測る",
+   "story_beat": "payoff",
+   "narration": "2つの街を、同じ縮尺で並べてみます。北九州市は約492平方キロ。福岡市は約343平方キロで、北九州の方が約1.4倍広い。そして、どちらも7つの区を持つ政令市です。ところが1区あたりの人口は、福岡が約23万人、北九州が約13万4千人。同じ7区でも、中身の濃さが約1.7倍違います。",
+   "highlight_tokens": [
+    "492平方キロ",
+    "343平方キロ",
+    "7区",
+    "23万人",
+    "13万4千人"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "同じ7区、違う濃さ",
+    "callout_value": "約1.7倍",
+    "callout_label": "1区あたり人口",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 33.74,
+     "lon": 130.65,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "北九州市",
+       "prefecture": "福岡県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "約492km²・7区",
+       "show_label": true
+      },
+      {
+       "name": "福岡市",
+       "prefecture": "福岡県",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "label": "約343km²・7区",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "国土地理院 面積調／国勢調査2020(算出)",
+    "source_ids": [
+     1,
+     0
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     },
+     {
+      "title": "国勢調査(1975年・1980年・2015年・2020年 市区町村別人口)",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1975-2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "2つの街を、同じ縮尺で並べてみます。",
+    "北九州市は約492平方キロ。",
+    "福岡市は約343平方キロで、",
+    "北九州の方が約1.4倍広い。",
+    "そして、どちらも7つの区を持つ政令市です。",
+    "ところが1区あたりの人口は、",
+    "福岡が約23万人、北九州が約13万4千人。",
+    "同じ7区でも、中身の濃さが約1.7倍違います。"
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 6,
+   "chapter_title": "同じ縮尺で重ねた瞬間、5つの核が見えた",
+   "story_beat": "aha_reveal",
+   "narration": "ここで、人が暮らす場所を、光にして重ねてみると——。北九州の光は、門司港、小倉、戸畑、八幡、黒崎と、海沿いに点々と分かれます。福岡の光は、天神から博多にかけて、1つの塊に集まります。中心が5つの街と、中心が1つの街。人口の差は、この形の違いとして、地図に現れていたんです。",
+   "highlight_tokens": [
+    "中心が5つ",
+    "中心が1つ",
+    "形の違い"
+   ],
+   "visual_type": "map_night_lights",
+   "visual_spec": {
+    "headline": "5つの光と1つの塊",
+    "map_style": "night_lights",
+    "map_view": {
+     "lat": 33.74,
+     "lon": 130.65,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "night_lights": {
+     "use_viirs_backdrop": true,
+     "dim_non_highlighted": true,
+     "eyebrow": "人が暮らす場所を光で",
+     "highlight_prefectures": [
+      "福岡県"
+     ],
+     "highlight_region_label": "北九州市・福岡市",
+     "featured_cities": [
+      {
+       "name": "門司港",
+       "lat": 33.9449,
+       "lon": 130.962,
+       "reveal_order": 1,
+       "side": "right"
+      },
+      {
+       "name": "小倉",
+       "lat": 33.8868,
+       "lon": 130.8823,
+       "reveal_order": 2,
+       "highlight": true,
+       "side": "right"
+      },
+      {
+       "name": "戸畑",
+       "lat": 33.8992,
+       "lon": 130.8197,
+       "reveal_order": 3,
+       "side": "right"
+      },
+      {
+       "name": "八幡",
+       "lat": 33.8636,
+       "lon": 130.8106,
+       "reveal_order": 4,
+       "side": "right"
+      },
+      {
+       "name": "黒崎",
+       "lat": 33.8669,
+       "lon": 130.7675,
+       "reveal_order": 5,
+       "side": "right"
+      },
+      {
+       "name": "天神〜博多",
+       "lat": 33.5905,
+       "lon": 130.41,
+       "reveal_order": 6,
+       "highlight": true,
+       "population_label": "福岡市 161.2万人",
+       "side": "left"
+      }
+     ],
+     "comparison_stats": [
+      {
+       "label": "北九州の中心",
+       "value": "5つ",
+       "subtext": "93.9万人",
+       "accent_color": "amber",
+       "side": "right"
+      },
+      {
+       "label": "福岡の中心",
+       "value": "1つ",
+       "subtext": "161.2万人",
+       "accent_color": "gold",
+       "highlight": true,
+       "side": "left"
+      }
+     ],
+     "definition_note": "人口は2020年国勢調査",
+     "imagery_disclaimer": "人口・統計データに基づくイメージ表現"
+    },
+    "source_citation": "総務省統計局 地域メッシュ統計／国勢調査2020",
+    "source_ids": [
+     3,
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地域メッシュ統計(国勢調査 1975年・2020年)",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1975-2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/mesh/index.html"
+     },
+     {
+      "title": "国勢調査(1975年・1980年・2015年・2020年 市区町村別人口)",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1975-2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "都心の数と距離を地図で測る",
+   "subtitle_lines": [
+    "ここで、人が暮らす場所を、光にして重ねてみると——。",
+    "北九州の光は、門司港、小倉、戸畑、八幡、",
+    "黒崎と、海沿いに点々と分かれます。",
+    "福岡の光は、天神から博多にかけて、",
+    "1つの塊に集まります。",
+    "中心が5つの街と、中心が1つの街。",
+    "人口の差は、この形の違いとして、",
+    "地図に現れていたんです。"
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 6,
+   "chapter_title": "同じ縮尺で重ねた瞬間、5つの核が見えた",
+   "story_beat": "payoff",
+   "narration": "距離を測ると、違いはもっとはっきりします。北九州の門司港から黒崎まで、直線でおよそ20キロ。福岡の天神から博多駅までは、およそ2キロ。中心と中心の間隔が、10倍も違うんです。さっき見た、地下鉄5分の福岡空港。北九州空港は2006年、周防灘の海の上に開港しました。空港の位置まで、2つの街は対照的です。",
+   "highlight_tokens": [
+    "20キロ",
+    "2キロ",
+    "10倍",
+    "2006年"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "中心の間隔は10倍",
+    "callout_value": "約20km",
+    "callout_label": "門司港〜黒崎",
+    "map_style": "std",
+    "map_view": {
+     "lat": 33.75,
+     "lon": 130.72,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "門司港〜黒崎 約20km",
+      "kind": "road",
+      "mode_label": "直線距離",
+      "waypoints": [
+       {
+        "lat": 33.9449,
+        "lon": 130.962
+       },
+       {
+        "lat": 33.8669,
+        "lon": 130.7675
+       }
+      ]
+     },
+     {
+      "label": "天神〜博多 約2km",
+      "kind": "road",
+      "mode_label": "直線距離",
+      "waypoints": [
+       {
+        "lat": 33.5911,
+        "lon": 130.399
+       },
+       {
+        "lat": 33.5902,
+        "lon": 130.4206
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "北九州空港",
+      "lat": 33.8459,
+      "lon": 131.0349,
+      "kind": "port"
+     },
+     {
+      "name": "福岡空港",
+      "lat": 33.5859,
+      "lon": 130.4507,
+      "kind": "port"
+     },
+     {
+      "name": "門司港",
+      "lat": 33.9449,
+      "lon": 130.962,
+      "kind": "station"
+     },
+     {
+      "name": "黒崎",
+      "lat": 33.8669,
+      "lon": 130.7675,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 地理院地図(距離計測)／国土交通省 空港データ",
+    "source_ids": [
+     2,
+     7
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図(標準地図・色別標高図・陰影起伏図・距離計測)",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国土数値情報(行政区域・鉄道・駅別乗降客数)",
+      "publisher_or_institution": "国土交通省",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "都心の数と距離を地図で測る",
+   "subtitle_lines": [
+    "距離を測ると、違いはもっとはっきりします。",
+    "北九州の門司港から黒崎まで、直線でおよそ20キロ。",
+    "福岡の天神から博多駅までは、およそ2キロ。",
+    "中心と中心の間隔が、10倍も違うんです。",
+    "さっき見た、地下鉄5分の福岡空港。",
+    "北九州空港は2006年、",
+    "周防灘の海の上に開港しました。",
+    "空港の位置まで、2つの街は対照的です。"
+   ]
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 6,
+   "chapter_title": "同じ縮尺で重ねた瞬間、5つの核が見えた",
+   "story_beat": "rehook",
+   "narration": "人口では、福岡が1.7倍。都心の形も、空港の近さも、福岡の側に分があるように見えます。では、これで福岡の方が大きいと、本当に言い切れるでしょうか？冒頭で予告した、もう一つの物差しがあります。ここで一度、止めて考えてみてください。北九州が上に立つ数字とは、何でしょうか？",
+   "highlight_tokens": [
+    "1.7倍",
+    "本当に言い切れる",
+    "もう一つの物差し"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "本当に福岡が上か",
+    "media_kind": "photo",
+    "image_query": "Kitakyushu Airport terminal Kokuraminami-ku Kitakyushu Fukuoka",
+    "image_caption": "北九州空港",
+    "secondary_image_query": "Fukuoka Airport domestic terminal Hakata-ku Fukuoka",
+    "secondary_image_caption": "福岡空港",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 33.74,
+     "lon": 130.65,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "写真: Wikimedia Commons",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報(行政区域・鉄道・駅別乗降客数)",
+      "publisher_or_institution": "国土交通省",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "都心の数と距離を地図で測る",
+   "subtitle_lines": [
+    "人口では、福岡が1.7倍。",
+    "都心の形も、空港の近さも、",
+    "福岡の側に分があるように見えます。",
+    "では、これで福岡の方が大きいと、",
+    "本当に言い切れるでしょうか？",
+    "冒頭で予告した、もう一つの物差しがあります。",
+    "ここで一度、止めて考えてみてください。",
+    "北九州が上に立つ数字とは、何でしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s31",
+   "chapter_no": 7,
+   "chapter_title": "物差しを変えると、大小は逆転する",
+   "chapter_subtitle": "人口と製造業、2つの数え方",
+   "story_beat": "evidence",
+   "narration": "その前に、2020年までの5年を確かめます。2015年から2020年までに、福岡市は約7万4千人増えました。北九州市は約2万2千人減っています。人口の差は、この5年でも、さらに約9万6千人開きました。人口という物差しでは、福岡の優位は揺らぎません。",
+   "highlight_tokens": [
+    "7万4千人",
+    "2万2千人",
+    "9万6千人"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "5年でさらに開く差",
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "2015→2020年の人口増減",
+     "unit": "万人",
+     "items": [
+      {
+       "label": "福岡市",
+       "value": 7.4,
+       "highlight": true
+      },
+      {
+       "label": "北九州市",
+       "value": -2.2,
+       "highlight": false
+      }
+     ],
+     "footnote": "出典: 総務省統計局 国勢調査(2015・2020年)"
+    },
+    "map_style": "pale",
+    "map_view": {
+     "lat": 33.74,
+     "lon": 130.65,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局 国勢調査(2015・2020年)",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査(1975年・1980年・2015年・2020年 市区町村別人口)",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1975-2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "その前に、2020年までの5年を確かめます。",
+    "2015年から2020年までに、",
+    "福岡市は約7万4千人増えました。",
+    "北九州市は約2万2千人減っています。",
+    "人口の差は、この5年でも、",
+    "さらに約9万6千人開きました。",
+    "人口という物差しでは、福岡の優位は揺らぎません。"
+   ]
+  },
+  {
+   "scene_id": "s32",
+   "chapter_no": 7,
+   "chapter_title": "物差しを変えると、大小は逆転する",
+   "story_beat": "payoff",
+   "narration": "では、物差しを製造業に替えます。工場が出荷した製品の金額、製造品出荷額等で数えると、北九州市は福岡市を上回ります。人口で1.7倍の差をつけられた街が、ものづくりの物差しでは上に立つ。冒頭で予告した、もう一つの逆転です。製鉄所の煙突は、いまも洞海湾の岸に立っています。",
+   "highlight_tokens": [
+    "製造品出荷額等",
+    "上回ります",
+    "もう一つの逆転"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "製造業では北九州",
+    "media_kind": "photo",
+    "image_query": "Nippon Steel Yawata works Tobata Kitakyushu Fukuoka",
+    "image_caption": "日本製鉄 九州製鉄所 八幡地区",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 33.9,
+     "lon": 130.81,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "経済センサス-活動調査／写真: Wikimedia Commons",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "経済センサス-活動調査 / 工業統計調査(製造品出荷額等)",
+      "publisher_or_institution": "総務省・経済産業省",
+      "year": "最新年",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/e-census/index.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口と製造業、2つの数え方",
+   "subtitle_lines": [
+    "では、物差しを製造業に替えます。",
+    "工場が出荷した製品の金額、",
+    "製造品出荷額等で数えると、",
+    "北九州市は福岡市を上回ります。",
+    "人口で1.7倍の差をつけられた街が、",
+    "ものづくりの物差しでは上に立つ。",
+    "冒頭で予告した、もう一つの逆転です。",
+    "製鉄所の煙突は、いまも洞海湾の岸に立っています。"
+   ]
+  },
+  {
+   "scene_id": "s33",
+   "chapter_no": 7,
+   "chapter_title": "物差しを変えると、大小は逆転する",
+   "story_beat": "counter_argument",
+   "narration": "ただ、この数字が何を語るかは、確かめておきます。製造品出荷額等は、市内の事業所が1年間に出荷した製品の額などを、合計したものです。工場の大きさは測れますが、そこで働く人が、どの市に住んでいるかまでは表しません。2つの物差しは、別のものを数えているんです。",
+   "highlight_tokens": [
+    "製造品出荷額等",
+    "1年間",
+    "別のもの"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "この数字が測るもの",
+    "literature_card": {
+     "source_title": "経済センサス-活動調査 用語の解説",
+     "author_or_institution": "総務省・経済産業省",
+     "publication_year": "最新年",
+     "source_category": "statistics",
+     "display_style": "quote_card",
+     "excerpt_quote": "製造品出荷額等とは、1年間の製造品出荷額、加工賃収入額、くず廃物の出荷額及びその他収入額の合計である。",
+     "highlight_phrases": [
+      "1年間",
+      "合計"
+     ],
+     "key_points": [
+      "工場の生産の大きさ",
+      "住む人の数ではない"
+     ],
+     "commentary_focus": "人口とは別のものを数える",
+     "citation_text": "総務省・経済産業省『経済センサス-活動調査』用語の解説",
+     "source_url": "https://www.e-stat.go.jp/",
+     "page_or_section": "用語の解説"
+    },
+    "map_style": "pale",
+    "map_view": {
+     "lat": 33.74,
+     "lon": 130.65,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "経済センサス-活動調査 用語の解説",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "経済センサス-活動調査 / 工業統計調査(製造品出荷額等)",
+      "publisher_or_institution": "総務省・経済産業省",
+      "year": "最新年",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/e-census/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口と製造業、2つの数え方",
+   "subtitle_lines": [
+    "ただ、この数字が何を語るかは、確かめておきます。",
+    "製造品出荷額等は、",
+    "市内の事業所が1年間に出荷した製品の額などを、",
+    "合計したものです。",
+    "工場の大きさは測れますが、そこで働く人が、",
+    "どの市に住んでいるかまでは表しません。",
+    "2つの物差しは、別のものを数えているんです。"
+   ]
+  },
+  {
+   "scene_id": "s34",
+   "chapter_no": 7,
+   "chapter_title": "物差しを変えると、大小は逆転する",
+   "story_beat": "payoff",
+   "narration": "つまり、どちらが大きいかは、物差し次第です。人口で数えれば福岡。製造業で数えれば北九州。そして2つの街は、新幹線でおよそ16分の距離にあります。広い面積に5つの中心と工場の岸を持つ街と、狭い範囲に1つの都心を持つ街。2つは、違う形の大きさを持つ隣どうしなんです。",
+   "highlight_tokens": [
+    "物差し次第",
+    "人口",
+    "製造業",
+    "16分"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "大きさは物差し次第",
+    "callout_value": "約16分",
+    "callout_label": "博多〜小倉 新幹線",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 33.74,
+     "lon": 130.65,
+     "zoom": 9,
+     "pitch": 50,
+     "bearing_start": 10,
+     "bearing_end": 45,
+     "camera_motion": "orbit"
+    },
+    "markers": [
+     {
+      "name": "小倉",
+      "lat": 33.8868,
+      "lon": 130.8823,
+      "kind": "station"
+     },
+     {
+      "name": "博多",
+      "lat": 33.5902,
+      "lon": 130.4206,
+      "kind": "station"
+     }
+    ],
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "北九州市",
+       "prefecture": "福岡県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "北九州市",
+       "show_label": true
+      },
+      {
+       "name": "福岡市",
+       "prefecture": "福岡県",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "label": "福岡市",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "国勢調査／経済センサス／JR九州・JR西日本 時刻表",
+    "source_ids": [
+     0,
+     5,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査(1975年・1980年・2015年・2020年 市区町村別人口)",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1975-2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "経済センサス-活動調査 / 工業統計調査(製造品出荷額等)",
+      "publisher_or_institution": "総務省・経済産業省",
+      "year": "最新年",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/e-census/index.html"
+     },
+     {
+      "title": "地理院地図(標準地図・色別標高図・陰影起伏図・距離計測)",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口と製造業、2つの数え方",
+   "subtitle_lines": [
+    "つまり、どちらが大きいかは、物差し次第です。",
+    "人口で数えれば福岡。",
+    "製造業で数えれば北九州。",
+    "そして2つの街は、",
+    "新幹線でおよそ16分の距離にあります。",
+    "広い面積に5つの中心と工場の岸を持つ街と、",
+    "狭い範囲に1つの都心を持つ街。",
+    "2つは、違う形の大きさを持つ隣どうしなんです。"
+   ]
+  },
+  {
+   "scene_id": "s35",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "chapter_subtitle": "地図に残る、2つの街の形",
+   "story_beat": "viewer_question",
+   "narration": "あなたの街にも、昔は隣より大きかったのに、いつの間にか追い抜かれた場所はありますか？きっかけは何だったと思いますか？ぜひコメントで教えてください。駅の位置、合併の年、川や湾の形。地図を開くと、意外な答えが見つかるかもしれません。",
+   "highlight_tokens": [
+    "追い抜かれた場所",
+    "コメント"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "あなたの街では？",
+    "media_kind": "photo",
+    "image_query": "Kokura Station Shinkansen platform Kokurakita-ku Kitakyushu Fukuoka",
+    "image_caption": "小倉駅の新幹線",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 33.8868,
+     "lon": 130.8823,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "写真: Wikimedia Commons",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報(行政区域・鉄道・駅別乗降客数)",
+      "publisher_or_institution": "国土交通省",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "あなたの街にも、昔は隣より大きかったのに、",
+    "いつの間にか追い抜かれた場所はありますか？",
+    "きっかけは何だったと思いますか？",
+    "ぜひコメントで教えてください。",
+    "駅の位置、合併の年、川や湾の形。",
+    "地図を開くと、意外な答えが見つかるかもしれません。"
+   ]
+  },
+  {
+   "scene_id": "s36",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "story_beat": "conclusion",
+   "narration": "1975年に上だった北九州が抜かれたのは、公害の時代に人が減ったからではありませんでした。中心が5つの街と、1つの都心にまとまった街。その違いは、博多という名の駅と、小倉に停まるのぞみに、いまも残っています。地図と歴史を重ねてみると、身近な街の姿も違って見えてくるかもしれません。ご視聴ありがとうございました。高評価とチャンネル登録をお願いします。",
+   "highlight_tokens": [
+    "1975年",
+    "中心が5つ",
+    "1つの都心"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "5つの中心と1つの都心",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 33.74,
+     "lon": 130.65,
+     "zoom": 8,
+     "pitch": 48,
+     "bearing_start": 30,
+     "bearing_end": -5,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "北九州市",
+      "lat": 33.8834,
+      "lon": 130.8752,
+      "kind": "city"
+     },
+     {
+      "name": "福岡市",
+      "lat": 33.5902,
+      "lon": 130.4017,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "総務省統計局 国勢調査／国土地理院 地理院地図",
+    "source_ids": [
+     0,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査(1975年・1980年・2015年・2020年 市区町村別人口)",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1975-2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "地理院地図(標準地図・色別標高図・陰影起伏図・距離計測)",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "地図に残る、2つの街の形",
+   "subtitle_lines": [
+    "1975年に上だった北九州が抜かれたのは、",
+    "公害の時代に人が減ったからではありませんでした。",
+    "中心が5つの街と、1つの都心にまとまった街。",
+    "その違いは、博多という名の駅と、",
+    "小倉に停まるのぞみに、いまも残っています。",
+    "地図と歴史を重ねてみると、",
+    "身近な街の姿も違って見えてくるかもしれません。",
+    "ご視聴ありがとうございました。",
+    "高評価とチャンネル登録をお願いします。"
+   ]
+  }
+ ]
+}

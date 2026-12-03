@@ -1,0 +1,4602 @@
+{
+ "featured_places": [
+  "熊本市",
+  "阿蘇カルデラ・立野火口瀬",
+  "菊陽町・大津町（白川中流域）",
+  "熊本市東区（江津湖・健軍水源地）",
+  "鹿児島市・静岡市・浜松市（比較対象）"
+ ],
+ "format_type": "single_deep_dive",
+ "map_center": {
+  "lat": 32.835,
+  "lon": 130.82,
+  "zoom": 10
+ },
+ "reading_overrides": [
+  {
+   "kind": "place",
+   "reading": "くまもとし",
+   "surface": "熊本市"
+  },
+  {
+   "kind": "place",
+   "reading": "くまもとけん",
+   "surface": "熊本県"
+  },
+  {
+   "kind": "place",
+   "reading": "くまもとへいや",
+   "surface": "熊本平野"
+  },
+  {
+   "kind": "place",
+   "reading": "くまもとちいき",
+   "surface": "熊本地域"
+  },
+  {
+   "kind": "term",
+   "reading": "くまもとじしん",
+   "surface": "熊本地震"
+  },
+  {
+   "kind": "place",
+   "reading": "くまもと",
+   "surface": "熊本"
+  },
+  {
+   "kind": "place",
+   "reading": "あそかるでら",
+   "surface": "阿蘇カルデラ"
+  },
+  {
+   "kind": "term",
+   "reading": "あそよんかさいりゅう",
+   "surface": "阿蘇4火砕流"
+  },
+  {
+   "kind": "place",
+   "reading": "たてのかこうせ",
+   "surface": "立野火口瀬"
+  },
+  {
+   "kind": "term",
+   "reading": "とがわようがん",
+   "surface": "砥川溶岩"
+  },
+  {
+   "kind": "term",
+   "reading": "たいすいそう",
+   "surface": "帯水層"
+  },
+  {
+   "kind": "facility",
+   "reading": "すいぜんじじょうじゅえん",
+   "surface": "水前寺成趣園"
+  },
+  {
+   "kind": "place",
+   "reading": "えづこ",
+   "surface": "江津湖"
+  },
+  {
+   "kind": "place",
+   "reading": "はけのみや",
+   "surface": "八景水谷"
+  },
+  {
+   "kind": "place",
+   "reading": "たつだやま",
+   "surface": "立田山"
+  },
+  {
+   "kind": "facility",
+   "reading": "けんぐんすいげんち",
+   "surface": "健軍水源地"
+  },
+  {
+   "kind": "place",
+   "reading": "きくようまち",
+   "surface": "菊陽町"
+  },
+  {
+   "kind": "place",
+   "reading": "おおづまち",
+   "surface": "大津町"
+  },
+  {
+   "kind": "place",
+   "reading": "こうしし",
+   "surface": "合志市"
+  },
+  {
+   "kind": "facility",
+   "reading": "ばばくすいで",
+   "surface": "馬場楠井手"
+  },
+  {
+   "kind": "facility",
+   "reading": "はなぐりいで",
+   "surface": "鼻ぐり井手"
+  },
+  {
+   "kind": "facility",
+   "reading": "せたかみいで",
+   "surface": "瀬田上井手"
+  },
+  {
+   "kind": "facility",
+   "reading": "せたしもいで",
+   "surface": "瀬田下井手"
+  },
+  {
+   "kind": "place",
+   "reading": "まがて",
+   "surface": "曲手"
+  },
+  {
+   "kind": "place",
+   "reading": "からかわ",
+   "surface": "辛川"
+  },
+  {
+   "kind": "place",
+   "reading": "しらかわ",
+   "surface": "白川"
+  },
+  {
+   "kind": "place",
+   "reading": "くろかわ",
+   "surface": "黒川"
+  },
+  {
+   "kind": "place",
+   "reading": "ありあけかい",
+   "surface": "有明海"
+  },
+  {
+   "kind": "person",
+   "reading": "かとうきよまさ",
+   "surface": "加藤清正"
+  },
+  {
+   "kind": "term",
+   "reading": "けいちょう",
+   "surface": "慶長"
+  },
+  {
+   "kind": "term",
+   "reading": "かんよう",
+   "surface": "涵養"
+  },
+  {
+   "kind": "term",
+   "reading": "すいでんたんすいじぎょう",
+   "surface": "水田湛水事業"
+  },
+  {
+   "kind": "term",
+   "reading": "たんすいでん",
+   "surface": "湛水田"
+  },
+  {
+   "kind": "term",
+   "reading": "ざるだ",
+   "surface": "ざる田"
+  },
+  {
+   "kind": "term",
+   "reading": "げんすいしん",
+   "surface": "減水深"
+  },
+  {
+   "kind": "term",
+   "reading": "ひょうりゅうすい",
+   "surface": "表流水"
+  },
+  {
+   "kind": "term",
+   "reading": "ふくりゅうすい",
+   "surface": "伏流水"
+  },
+  {
+   "kind": "term",
+   "reading": "じふんせい",
+   "surface": "自噴井"
+  },
+  {
+   "kind": "term",
+   "reading": "すいりけん",
+   "surface": "水利権"
+  },
+  {
+   "kind": "term",
+   "reading": "ぎょうしゅうちんでん",
+   "surface": "凝集沈殿"
+  },
+  {
+   "kind": "place",
+   "reading": "こうつきがわ",
+   "surface": "甲突川"
+  },
+  {
+   "kind": "place",
+   "reading": "あべかわ",
+   "surface": "安倍川"
+  },
+  {
+   "kind": "place",
+   "reading": "てんりゅうがわ",
+   "surface": "天竜川"
+  },
+  {
+   "kind": "facility",
+   "reading": "えんしゅうすいどう",
+   "surface": "遠州水道"
+  },
+  {
+   "kind": "facility",
+   "reading": "かわがしら",
+   "surface": "河頭"
+  },
+  {
+   "kind": "facility",
+   "reading": "たきのかみ",
+   "surface": "滝之神"
+  },
+  {
+   "kind": "facility",
+   "reading": "ジェイエーエスエム",
+   "surface": "JASM"
+  },
+  {
+   "kind": "term",
+   "reading": "じゅうわり",
+   "surface": "10割"
+  }
+ ],
+ "scenes": [
+  {
+   "chapter_no": 0,
+   "chapter_title": "導入：なぜ熊本市だけが水道水100％地下水なのか",
+   "highlight_tokens": [
+    "73万8,865人",
+    "熊本市",
+    "100％",
+    "天然の地下水"
+   ],
+   "narration": "東京23区も大阪市も、日本の大都市はみな川やダムの水を浄水場でろ過して飲んでいます。ところが人口73万8,865人の熊本市だけは、蛇口の水の100％が天然の地下水。人口50万人以上の都市で、なぜ熊本市だけが成り立つのでしょうか？",
+   "scene_id": "s01",
+   "story_beat": "cold_open",
+   "visual_spec": {
+    "callout_label": "熊本市の水道水（地下水）",
+    "callout_value": "100％",
+    "headline": "74万都市・唯一の水道水100％",
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 18,
+     "bearing_start": -24,
+     "camera_motion": "fly_in",
+     "lat": 32.8032,
+     "lon": 130.7079,
+     "pitch": 52,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 32.8032,
+      "lon": 130.7079,
+      "name": "熊本市"
+     }
+    ],
+    "source_citation": "出典: 総務省統計局「令和2年国勢調査」・熊本市上下水道局「事業年報」",
+    "source_ids": [
+     0,
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "熊本市上下水道事業年報（統計早見表・沿革）および公式水道施設解説",
+      "publisher_or_institution": "熊本市上下水道局",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.kumamoto-waterworks.jp/"
+     },
+     {
+      "title": "令和2年国勢調査 人口等基本集計結果（熊本県熊本市）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "visual_type": "earth_3d",
+   "show_chapter_card": false,
+   "chapter_subtitle": "",
+   "subtitle_lines": [
+    "東京23区も大阪市も、",
+    "日本の大都市はみな川やダムの水を",
+    "浄水場でろ過して飲んでいます。",
+    "ところが人口73万8,",
+    "865人の熊本市だけは、",
+    "蛇口の水の100％が天然の地下水。",
+    "人口50万人以上の都市で、",
+    "なぜ熊本市だけが成り立つのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 0,
+   "chapter_title": "導入：なぜ熊本市だけが水道水100％地下水なのか",
+   "highlight_tokens": [
+    "人口50万人以上",
+    "水道統計",
+    "熊本地域11市町村"
+   ],
+   "narration": "この回では、2020年国勢調査で人口50万人以上の都市を物差しにします。厚生労働省の水道統計と各市の事業年報を比べ、さらに熊本地域11市町村の地下水収支を時系列で照合します。すると熊本市だけの突出した数字が浮かび上がります。",
+   "scene_id": "s02",
+   "story_beat": "yardstick",
+   "visual_spec": {
+    "headline": "人口50万人以上の都市で唯一",
+    "map_style": "night_lights",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 34.8,
+     "lon": 135.2,
+     "pitch": 0,
+     "zoom": 6
+    },
+    "night_lights": {
+     "comparison_stats": [
+      {
+       "accent_color": "amber",
+       "highlight": true,
+       "label": "熊本市（73.9万人）",
+       "side": "left",
+       "subtext": "50万人以上の都市で日本唯一",
+       "value": "地下水100％"
+      },
+      {
+       "accent_color": "cyan",
+       "highlight": false,
+       "label": "他の大都市（東京・大阪等）",
+       "side": "right",
+       "subtext": "生活用水の全国平均は地下水約2割",
+       "value": "川・ダム主体"
+      }
+     ],
+     "definition_note": "対象：2020年国勢調査 人口50万人以上の都市 × 厚労省「水道統計」",
+     "dim_non_highlighted": true,
+     "eyebrow": "物差しの定義｜水道統計×国勢調査",
+     "featured_cities": [
+      {
+       "highlight": true,
+       "lat": 32.8032,
+       "lon": 130.7079,
+       "name": "熊本市",
+       "note": "上水道地下水100％",
+       "population_label": "738,865人",
+       "reveal_order": 0,
+       "side": "left"
+      },
+      {
+       "highlight": false,
+       "lat": 35.6762,
+       "lon": 139.6503,
+       "name": "東京23区",
+       "note": "河川・ダム表流水主体",
+       "population_label": "主要大都市",
+       "reveal_order": 1,
+       "side": "right"
+      },
+      {
+       "highlight": false,
+       "lat": 34.6937,
+       "lon": 135.5023,
+       "name": "大阪市",
+       "note": "河川表流水主体",
+       "population_label": "主要大都市",
+       "reveal_order": 2,
+       "side": "right"
+      },
+      {
+       "highlight": false,
+       "lat": 31.5966,
+       "lon": 130.5571,
+       "name": "鹿児島市",
+       "note": "表流水約6割・地下水約4割",
+       "population_label": "比較都市",
+       "reveal_order": 3,
+       "side": "left"
+      }
+     ],
+     "highlight_prefectures": [
+      "熊本県"
+     ],
+     "highlight_region_label": "熊本市（唯一100％地下水）",
+     "imagery_disclaimer": "※ 夜景の光は国勢調査等の人口・統計データに基づくイメージ表現です",
+     "use_viirs_backdrop": true
+    },
+    "source_citation": "出典: 総務省統計局「令和2年国勢調査」・厚生労働省「水道統計」",
+    "source_ids": [
+     1,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計結果（熊本県熊本市）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "水道統計および主要比較都市（鹿児島市・静岡市・浜松市）水道事業公表データ",
+      "publisher_or_institution": "厚生労働省（および鹿児島市・静岡市・浜松市各水道局）",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.city.kagoshima.lg.jp/suido/"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "visual_type": "map_night_lights",
+   "show_chapter_card": false,
+   "chapter_subtitle": "",
+   "subtitle_lines": [
+    "この回では、2020年国勢調査で人口50万人以上の",
+    "都市を物差しにします。",
+    "厚生労働省の水道統計と各市の事業年報を比べ、",
+    "さらに熊本地域11市町村の",
+    "地下水収支を時系列で照合します。",
+    "すると熊本市だけの突出した数字が浮かび上がります。"
+   ]
+  },
+  {
+   "chapter_no": 0,
+   "chapter_title": "導入：なぜ熊本市だけが水道水100％地下水なのか",
+   "highlight_tokens": [
+    "約9万年前",
+    "400年前",
+    "湧水半減",
+    "3つの手がかり"
+   ],
+   "narration": "阿蘇の周りは雨が多いから、と思いますよね。でも、地図を見るとそれだけでは説明がつかないんです。なぜ約9万年前の噴火が巨大な地下タンクを作ったのか。なぜ400年前の水路が蛇口を支えるのか。そしてなぜ湧水半減から回復できたのかを辿ります。",
+   "scene_id": "s03",
+   "story_beat": "clue",
+   "visual_spec": {
+    "callout_label": "地形・江戸水路・現代管理",
+    "callout_value": "3つの謎",
+    "headline": "鍵は阿蘇の火山と400年水路",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 32.845,
+     "lon": 130.88,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "mountain",
+      "lat": 32.8842,
+      "lon": 131.084,
+      "name": "阿蘇カルデラ"
+     },
+     {
+      "kind": "peak",
+      "lat": 32.8783,
+      "lon": 130.9854,
+      "name": "立野火口瀬"
+     },
+     {
+      "kind": "city",
+      "lat": 32.8634,
+      "lon": 130.8245,
+      "name": "菊陽町（白川中流域）"
+     },
+     {
+      "kind": "city",
+      "lat": 32.8032,
+      "lon": 130.7079,
+      "name": "熊本市中心部"
+     }
+    ],
+    "source_citation": "出典: 国土地理院「地理院地図（色別標高図）」・熊本県地下水資料",
+    "source_ids": [
+     3,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "5万分の1地質図幅・阿蘇火山および熊本地域の地質・火砕流堆積物資料",
+      "publisher_or_institution": "産業技術総合研究所 地質調査総合センター",
+      "year": "2023",
+      "category": "academic_paper",
+      "url": "https://www.gsj.jp/"
+     },
+     {
+      "title": "地理院地図（陰影起伏図・色別標高図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "visual_type": "map_elevation",
+   "show_chapter_card": false,
+   "chapter_subtitle": "",
+   "subtitle_lines": [
+    "阿蘇の周りは雨が多いから、と思いますよね。",
+    "でも、地図を見るとそれだけでは説明がつかないんです。",
+    "なぜ約9万年前の噴火が巨大な地下タンクを作ったのか。",
+    "なぜ400年前の水路が蛇口を支えるのか。",
+    "そしてなぜ湧水半減から回復できたのかを辿ります。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "阿蘇4火砕流と砥川溶岩が作った「琵琶湖3.2倍」の地下タンク",
+   "chapter_title": "通説の検証：自然の火山地形だけで74万人の水は賄えるのか",
+   "highlight_tokens": [
+    "東西約18キロ",
+    "南北約25キロ",
+    "約350平方キロ",
+    "東京23区の半分強"
+   ],
+   "narration": "最初は「火山灰の大地で雨が多いから自然に湧く」と考えがちです。確かに東西約18キロ、南北約25キロ、面積約350平方キロの阿蘇カルデラは東京23区の半分強にあたる巨大な雨水の受け皿で、内部を流れる白川と黒川の水を集めています。",
+   "scene_id": "s04",
+   "story_beat": "misconception",
+   "visual_spec": {
+    "headline": "阿蘇カルデラから伸びる白川",
+    "map_overlay": {
+     "banner_text": "白川・黒川が「立野火口瀬」1か所から西へ流出",
+     "eyebrow": "第1章｜自然の巨大タンク",
+     "info_cards": [
+      {
+       "accent_color": "orange",
+       "lat": 32.91,
+       "lon": 131.06,
+       "side": "right",
+       "stat_value": "約350km²",
+       "subtext": "東西18km×南北25kmの受け皿",
+       "title": "阿蘇カルデラ"
+      },
+      {
+       "accent_color": "cyan",
+       "lat": 32.8783,
+       "lon": 130.9854,
+       "side": "left",
+       "stat_value": "唯一の出口",
+       "subtext": "カルデラ内の河川水が集中",
+       "title": "立野火口瀬"
+      }
+     ]
+    },
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 32.86,
+     "lon": 130.92,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "mountain",
+      "lat": 32.8842,
+      "lon": 131.084,
+      "name": "阿蘇カルデラ"
+     },
+     {
+      "kind": "peak",
+      "lat": 32.8783,
+      "lon": 130.9854,
+      "name": "立野火口瀬"
+     },
+     {
+      "kind": "city",
+      "lat": 32.8032,
+      "lon": 130.7079,
+      "name": "熊本市"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "river",
+      "label": "白川",
+      "mode_label": "自然河川",
+      "osm_query_name": "白川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 32.8783,
+        "lon": 130.9854
+       },
+       {
+        "lat": 32.8725,
+        "lon": 130.8725
+       },
+       {
+        "lat": 32.8575,
+        "lon": 130.8245
+       },
+       {
+        "lat": 32.7945,
+        "lon": 130.706
+       }
+      ]
+     }
+    ],
+    "source_citation": "出典: 国土地理院「陰影起伏図」・国土交通省九州地方整備局データ",
+    "source_ids": [
+     2,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国地下水資料台帳・日本の水資源の現況（熊本地域地下水データ）",
+      "publisher_or_institution": "国土交通省 水管理・国土保全局",
+      "year": "2023",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/mizukokudo/mizsei/mizukokudo_mizsei_tk2_000017.html"
+     },
+     {
+      "title": "地理院地図（陰影起伏図・色別標高図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "visual_type": "map_hydrology",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "最初は「火山灰の大地で雨が多いから自然に湧く」と",
+    "考えがちです。",
+    "確かに東西約18キロ、南北約25キロ、",
+    "面積約350平方キロの阿蘇カルデラは",
+    "東京23区の半分強にあたる巨大な雨水の受け皿で、",
+    "内部を流れる白川と黒川の水を集めています。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "通説の検証：自然の火山地形だけで74万人の水は賄えるのか",
+   "highlight_tokens": [
+    "立野火口瀬",
+    "約30キロ",
+    "東京駅から横浜駅"
+   ],
+   "narration": "色別標高図と断面図を重ねると、その地形の特殊な形が見えてきます。カルデラ内の川はすべて西側の切れ目である「立野火口瀬」ただ1か所を抜け、約30キロ先、東京駅から横浜駅とほぼ同じ距離にある熊本平野へと一気に流れ下っていきます。",
+   "scene_id": "s05",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "立野火口瀬から熊本平野の断面",
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 32.845,
+     "lon": 130.86,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "peak",
+      "lat": 32.8783,
+      "lon": 130.9854,
+      "name": "立野火口瀬"
+     },
+     {
+      "kind": "city",
+      "lat": 32.8032,
+      "lon": 130.7079,
+      "name": "熊本市"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "road",
+      "label": "立野〜熊本市 断面測線",
+      "mode_label": "標高断面測線",
+      "waypoints": [
+       {
+        "lat": 32.8842,
+        "lon": 131.084
+       },
+       {
+        "lat": 32.8783,
+        "lon": 130.9854
+       },
+       {
+        "lat": 32.8634,
+        "lon": 130.8245
+       },
+       {
+        "lat": 32.8032,
+        "lon": 130.7079
+       }
+      ]
+     }
+    ],
+    "source_citation": "出典: 国土地理院「標高タイル・陰影起伏図」",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（陰影起伏図・色別標高図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "visual_type": "terrain_profile",
+   "show_chapter_card": false,
+   "chapter_subtitle": "阿蘇4火砕流と砥川溶岩が作った「琵琶湖3.2倍」の地下タンク",
+   "subtitle_lines": [
+    "色別標高図と断面図を重ねると、",
+    "その地形の特殊な形が見えてきます。",
+    "カルデラ内の川はすべて西側の切れ目で",
+    "ある「立野火口瀬」ただ1か所を抜け、",
+    "約30キロ先、東京駅から横浜駅とほぼ同じ距離に",
+    "ある熊本平野へと一気に流れ下っていきます。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "通説の検証：自然の火山地形だけで74万人の水は賄えるのか",
+   "highlight_tokens": [
+    "約27万年前から約9万年前",
+    "阿蘇4火砕流堆積物",
+    "砥川溶岩",
+    "約871億立方メートル",
+    "琵琶湖の約3.2倍"
+   ],
+   "narration": "約27万年前から約9万年前に起きた4回の巨大噴火で、隙間の多い阿蘇4火砕流堆積物や穴だらけの砥川溶岩が厚く積み重なりました。地下全体の貯水量は約871億立方メートルで琵琶湖の約3.2倍、浅い第1・第2帯水層だけでも約100億立方メートルに達します。",
+   "scene_id": "s06",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "diagram_callouts": [
+     {
+      "detail": "約27万〜9万年の4回噴火で厚く堆積",
+      "highlight": true,
+      "label": "阿蘇4火砕流（約9万年前）"
+     },
+     {
+      "detail": "多孔質・亀裂が第1・第2帯水層を形成",
+      "highlight": true,
+      "label": "砥川溶岩の隙間"
+     },
+     {
+      "detail": "琵琶湖（約275億m³）の約3.2倍",
+      "highlight": false,
+      "label": "全帯水層 約871億m³"
+     }
+    ],
+    "headline": "琵琶湖約3.2倍の地下帯水層",
+    "illustration_prompt": "Clean geological cross-section diagram of Kumamoto plain beneath Aso volcano showing layered porous Aso-4 pyroclastic flow deposits and fractured Togawa lava aquifers holding vast deep blue groundwater flowing slowly westward toward city springs, muted slate blue and terracotta tones on warm off-white paper, strictly no text, no letters, no numbers",
+    "illustration_style": "cross_section",
+    "image_caption": "火砕流堆積物と砥川溶岩による帯水層イメージ",
+    "image_query": "Kumamoto volcanic aquifer geological cross section diagram",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 32.835,
+     "lon": 130.84,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "media_kind": "illustration",
+    "source_citation": "出典: 産総研地質調査総合センター・国土交通省「全国地下水資料台帳」",
+    "source_ids": [
+     2,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国地下水資料台帳・日本の水資源の現況（熊本地域地下水データ）",
+      "publisher_or_institution": "国土交通省 水管理・国土保全局",
+      "year": "2023",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/mizukokudo/mizsei/mizukokudo_mizsei_tk2_000017.html"
+     },
+     {
+      "title": "5万分の1地質図幅・阿蘇火山および熊本地域の地質・火砕流堆積物資料",
+      "publisher_or_institution": "産業技術総合研究所 地質調査総合センター",
+      "year": "2023",
+      "category": "academic_paper",
+      "url": "https://www.gsj.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "visual_type": "illustration_diagram",
+   "show_chapter_card": false,
+   "chapter_subtitle": "阿蘇4火砕流と砥川溶岩が作った「琵琶湖3.2倍」の地下タンク",
+   "subtitle_lines": [
+    "約27万年前から約9万年前に起きた4回の巨大噴火で、",
+    "隙間の多い阿蘇4火砕流堆積物や穴だらけの",
+    "砥川溶岩が厚く積み重なりました。",
+    "地下全体の貯水量は約871億立方メートルで",
+    "琵琶湖の約3.2倍、",
+    "浅い第1・第2帯水層だけでも",
+    "約100億立方メートルに達します。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "通説の検証：自然の火山地形だけで74万人の水は賄えるのか",
+   "highlight_tokens": [
+    "2016年4月",
+    "熊本地震",
+    "約32万6,000戸",
+    "水前寺成趣園"
+   ],
+   "narration": "2016年4月の熊本地震では、この巨大な地下タンクが一つながりである現実が露呈しました。最大震度7の揺れによって熊本市内の水道網は一時約32万6,000戸で断水し、水前寺成趣園の湧水池も一時干上がるほど、地層と水位が直結していたのです。",
+   "scene_id": "s07",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "熊本地震が示した地下の一体性",
+    "image_caption": "湧水が支える熊本市内の水前寺成趣園",
+    "image_query": "Suizenji Jojuen Garden Kumamoto spring pond",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 32.7913,
+     "lon": 130.7339,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 32.7913,
+      "lon": 130.7339,
+      "name": "水前寺成趣園"
+     }
+    ],
+    "media_kind": "photo",
+    "source_citation": "出典: 熊本市上下水道局・水資源機構（みずネット）資料",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "熊本市上下水道事業年報（統計早見表・沿革）および公式水道施設解説",
+      "publisher_or_institution": "熊本市上下水道局",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.kumamoto-waterworks.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "阿蘇4火砕流と砥川溶岩が作った「琵琶湖3.2倍」の地下タンク",
+   "subtitle_lines": [
+    "2016年4月の熊本地震では、",
+    "この巨大な地下タンクが一つなが",
+    "りである現実が露呈しました。",
+    "最大震度7の揺れによって熊本市内の",
+    "水道網は一時約32万6,000戸で断水し、",
+    "水前寺成趣園の湧水池も一時干上がるほど、",
+    "地層と水位が直結していたのです。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "通説の検証：自然の火山地形だけで74万人の水は賄えるのか",
+   "highlight_tokens": [
+    "白川から有明海へ逃げてしまいます",
+    "400年前の地図"
+   ],
+   "narration": "ところが、ここで矛盾にぶつかります。火山の地層は水を通しやすい反面、そのままでは雨水が表面を滑り落ち、白川から有明海へ逃げてしまいます。なぜ熊本平野の地下にこれほど大量の水が押し込められたのか。答えは400年前の地図にありました。",
+   "scene_id": "s08",
+   "story_beat": "twist",
+   "visual_spec": {
+    "headline": "水を通しすぎて海へ逃げる壁",
+    "map_overlay": {
+     "banner_text": "雨水が表面を流れて有明海へ逃げるジレンマ",
+     "eyebrow": "通説のほころび",
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "熊本市",
+       "lat": 32.8032,
+       "lon": 130.7079,
+       "name": "熊本県熊本市",
+       "prefecture": "熊本県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 32.83,
+     "lon": 130.82,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "peak",
+      "lat": 32.8783,
+      "lon": 130.9854,
+      "name": "立野火口瀬"
+     },
+     {
+      "kind": "city",
+      "lat": 32.8032,
+      "lon": 130.7079,
+      "name": "熊本市"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "白川から有明海への表面流出",
+      "mode_label": "表面流出",
+      "waypoints": [
+       {
+        "lat": 32.8783,
+        "lon": 130.9854
+       },
+       {
+        "lat": 32.82,
+        "lon": 130.78
+       },
+       {
+        "lat": 32.7715,
+        "lon": 130.618
+       }
+      ]
+     }
+    ],
+    "source_citation": "出典: 国土地理院地図・熊本県水文地質資料",
+    "source_ids": [
+     3,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "5万分の1地質図幅・阿蘇火山および熊本地域の地質・火砕流堆積物資料",
+      "publisher_or_institution": "産業技術総合研究所 地質調査総合センター",
+      "year": "2023",
+      "category": "academic_paper",
+      "url": "https://www.gsj.jp/"
+     },
+     {
+      "title": "地理院地図（陰影起伏図・色別標高図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "visual_type": "map_vector_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "阿蘇4火砕流と砥川溶岩が作った「琵琶湖3.2倍」の地下タンク",
+   "subtitle_lines": [
+    "ところが、ここで矛盾にぶつかります。",
+    "火山の地層は水を通しやすい反面、",
+    "そのままでは雨水が表面を滑り落ち、",
+    "白川から有明海へ逃げてしまいます。",
+    "なぜ熊本平野の地下にこれほど大量の",
+    "水が押し込められたのか。",
+    "答えは400年前の地図にありました。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "加藤清正の「鼻ぐり井手」と5〜10倍しみ込む「ざる田」の仕組み",
+   "chapter_title": "起点の章：400年前の治水と農業が作った巨大な注入装置",
+   "highlight_tokens": [
+    "菊陽町",
+    "大津町",
+    "白川中流域",
+    "400年前"
+   ],
+   "narration": "熊本市街から上流へ進んだ菊陽町と大津町の白川中流域は、阿蘇の火砕流堆積物に覆われた水持ちの悪い台地でした。それなのに、なぜ400年前にここで大規模な水田地帯が生まれ、それが現代の74万人の水道水に直結したのでしょうか。",
+   "scene_id": "s09",
+   "story_beat": "clue",
+   "visual_spec": {
+    "callout_label": "馬場楠井手（鼻ぐり井手）",
+    "callout_value": "1608年",
+    "headline": "白川中流域の台地と用水網",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 32.865,
+     "lon": 130.825,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 32.8634,
+      "lon": 130.8245,
+      "name": "馬場楠井手（鼻ぐり井手）"
+     },
+     {
+      "kind": "city",
+      "lat": 32.877,
+      "lon": 130.8705,
+      "name": "大津町"
+     },
+     {
+      "kind": "city",
+      "lat": 32.8528,
+      "lon": 130.7852,
+      "name": "菊陽町"
+     }
+    ],
+    "source_citation": "出典: 国土地理院「標準地図」・菊陽町文化財資料",
+    "source_ids": [
+     4,
+     8
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（陰影起伏図・色別標高図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "世界かんがい施設遺産「馬場楠井手（鼻ぐり井手）」調査記録",
+      "publisher_or_institution": "菊陽町・農林水産省",
+      "year": "2016",
+      "category": "local_history",
+      "url": "https://www.town.kikuyo.lg.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "visual_type": "map_standard",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "熊本市街から上流へ進んだ菊陽町と",
+    "大津町の白川中流域は、",
+    "阿蘇の火砕流堆積物に覆われた水持ちの悪い台地でした。",
+    "それなのに、",
+    "なぜ400年前にここで大規模な水田地帯が生まれ、",
+    "それが現代の74万人の水道水に直結したのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "起点の章：400年前の治水と農業が作った巨大な注入装置",
+   "highlight_tokens": [
+    "慶長13年",
+    "1608年ごろ",
+    "加藤清正",
+    "馬場楠井手",
+    "鼻ぐり井手",
+    "約20メートル"
+   ],
+   "narration": "慶長13年、1608年ごろ、初代熊本藩主の加藤清正はこの地で「馬場楠井手」の築造に挑みます。火山灰が水路に詰まるのを防ぐため、硬い岩盤を約20メートルも掘り下げ、仕切り壁の底穴の渦で泥を押し流す「鼻ぐり井手」を約80基築きました。",
+   "scene_id": "s10",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "岩盤を掘った「鼻ぐり井手」",
+    "image_caption": "菊陽町に現存する「鼻ぐり井手」の岩盤水路",
+    "image_query": "Hanaguri Ide Kikuyo Kumamoto irrigation canal",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 32.8634,
+     "lon": 130.8245,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 32.8634,
+      "lon": 130.8245,
+      "name": "鼻ぐり井手公園"
+     }
+    ],
+    "media_kind": "photo",
+    "source_citation": "出典: 菊陽町・農林水産省世界かんがい施設遺産資料",
+    "source_ids": [
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "世界かんがい施設遺産「馬場楠井手（鼻ぐり井手）」調査記録",
+      "publisher_or_institution": "菊陽町・農林水産省",
+      "year": "2016",
+      "category": "local_history",
+      "url": "https://www.town.kikuyo.lg.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "加藤清正の「鼻ぐり井手」と5〜10倍しみ込む「ざる田」の仕組み",
+   "subtitle_lines": [
+    "慶長13年、1608年ごろ、",
+    "初代熊本藩主の加藤清正はこの地で",
+    "「馬場楠井手」の築造に挑みます。",
+    "火山灰が水路に詰まるのを防ぐため、",
+    "硬い岩盤を約20メートルも掘り下げ、",
+    "仕切り壁の底穴の渦で泥を",
+    "押し流す「鼻ぐり井手」を約80基築きました。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "起点の章：400年前の治水と農業が作った巨大な注入装置",
+   "highlight_tokens": [
+    "全長約12から13キロ",
+    "24基の遺構",
+    "瀬田上井手",
+    "瀬田下井手"
+   ],
+   "narration": "菊陽町と農林水産省の世界かんがい施設遺産の記録にも、馬場楠井手は全長約12から13キロに及び、曲手から辛川までの約390メートル区間に今も24基の遺構が残ると記されています。清正は対岸にも瀬田上井手や瀬田下井手を引き、段丘面へ水を導きました。",
+   "scene_id": "s11",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "世界遺産記録が伝える延長13km",
+    "literature_card": {
+     "author_or_institution": "菊陽町・農林水産省",
+     "citation_text": "菊陽町・農林水産省「世界かんがい施設遺産調査記録」（2016）",
+     "commentary_focus": "火山灰の詰まりを防ぐ岩盤水路の実寸記録",
+     "display_style": "paper_excerpt",
+     "excerpt_quote": "慶長13年築造と伝えられる馬場楠井手は全長約12〜13kmに及び、曲手から辛川間の約390m区間に現在も24基の鼻ぐり遺構が残されている。",
+     "highlight_phrases": [
+      "全長約12〜13km",
+      "24基の鼻ぐり遺構"
+     ],
+     "key_points": [
+      "慶長13年（1608年）築造の農業用水路",
+      "当初約80基のうち24基が岩盤に現存"
+     ],
+     "page_or_section": "遺産登録概要",
+     "publication_year": "2016",
+     "source_category": "local_history",
+     "source_title": "世界かんがい施設遺産「馬場楠井手（鼻ぐり井手）」調査記録",
+     "source_url": "https://www.town.kikuyo.lg.jp/"
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 32.8634,
+     "lon": 130.8245,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "source_citation": "出典: 菊陽町・農林水産省「世界かんがい施設遺産調査記録」（2016）",
+    "source_ids": [
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "世界かんがい施設遺産「馬場楠井手（鼻ぐり井手）」調査記録",
+      "publisher_or_institution": "菊陽町・農林水産省",
+      "year": "2016",
+      "category": "local_history",
+      "url": "https://www.town.kikuyo.lg.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "show_chapter_card": false,
+   "chapter_subtitle": "加藤清正の「鼻ぐり井手」と5〜10倍しみ込む「ざる田」の仕組み",
+   "subtitle_lines": [
+    "菊陽町と農林水産省の世界かんがい施設遺産の記録にも、",
+    "馬場楠井手は全長約12から13キロに及び、",
+    "曲手から辛川までの約390メートル区間に",
+    "今も24基の遺構が残ると記されています。",
+    "清正は対岸にも瀬田上井手や瀬田下井手を引き、",
+    "段丘面へ水を導きました。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "起点の章：400年前の治水と農業が作った巨大な注入装置",
+   "highlight_tokens": [
+    "約110ミリ",
+    "5倍から10倍",
+    "ざる田"
+   ],
+   "narration": "こうして生まれた白川中流域の水田は、驚くべき性質を持っていました。一般の水田では1日に10から20ミリしか減らない水位が、ここでは約110ミリと5倍から10倍も地下へしみ込みます。地元で「ざる田」と呼ばれるこの水田が、水を地下へ注ぎ込んだのです。",
+   "scene_id": "s12",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "diagram_callouts": [
+     {
+      "detail": "一般水田（10〜20mm）の5〜10倍浸透",
+      "highlight": true,
+      "label": "ざる田：約110mm/日"
+     },
+     {
+      "detail": "年間約9,000万m³を地下へ涵養",
+      "highlight": true,
+      "label": "白川中流域水田"
+     },
+     {
+      "detail": "約20年かけて熊本市街へ到達",
+      "highlight": false,
+      "label": "帯水層での移動"
+     }
+    ],
+    "headline": "5〜10倍しみ込む「ざる田」",
+    "illustration_prompt": "Clean Japanese documentary book diagram showing cross section of Shirakawa mid-basin rice paddy on porous volcanic pyroclastic soil vs normal clay paddy, illustrating rapid vertical water infiltration downward into deep underground aquifer flowing toward city wells, warm off-white paper, dark charcoal lines, muted blue water arrows, strictly no text or numbers",
+    "illustration_style": "mechanism_map",
+    "image_caption": "「ざる田」による高速浸透と約20年の地下移動",
+    "image_query": "porous volcanic paddy infiltration groundwater recharge diagram",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 32.866,
+     "lon": 130.84,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "media_kind": "illustration",
+    "source_citation": "出典: 熊本県地下水涵養指針・くまもと地下水財団資料",
+    "source_ids": [
+     6,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "第二期熊本地域地下水総合保全管理計画および地下水保全条例関連資料",
+      "publisher_or_institution": "熊本県・熊本市ほか熊本地域11市町村",
+      "year": "2026",
+      "category": "primary_document",
+      "url": "https://www.pref.kumamoto.jp/soshiki/50/"
+     },
+     {
+      "title": "江津湖湧水量観測記録・白川中流域水田湛水事業実績報告",
+      "publisher_or_institution": "公益財団法人くまもと地下水財団",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://kumamotogwf.or.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "visual_type": "illustration_diagram",
+   "show_chapter_card": false,
+   "chapter_subtitle": "加藤清正の「鼻ぐり井手」と5〜10倍しみ込む「ざる田」の仕組み",
+   "subtitle_lines": [
+    "こうして生まれた白川中流域の水田は、",
+    "驚くべき性質を持っていました。",
+    "一般の水田では1日に10から",
+    "20ミリしか減らない水位が、",
+    "ここでは約110ミリと5倍から",
+    "10倍も地下へしみ込みます。",
+    "地元で「ざる田」と呼ばれるこの水田が、",
+    "水を地下へ注ぎ込んだのです。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "起点の章：400年前の治水と農業が作った巨大な注入装置",
+   "highlight_tokens": [
+    "約9,000万立方メートル",
+    "約7,903万立方メートル",
+    "東京ドーム約63杯分",
+    "約20年"
+   ],
+   "narration": "水収支の評価では、熊本地域全体の年間涵養量約6億立方メートルのうち水田が約2億立方メートル、なかでも白川中流域が約9,000万立方メートルを担ってきました。熊本市の年間配水量約7,903万立方メートル、東京ドーム約63杯分を上回る規模で、約20年かけて西へ届きます。",
+   "scene_id": "s13",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "callout_label": "上流から街への地下水旅",
+    "callout_value": "約20年",
+    "headline": "年9,000万m³が20年で西へ",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 32.835,
+     "lon": 130.785,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 32.865,
+      "lon": 130.835,
+      "name": "白川中流域（涵養域）"
+     },
+     {
+      "kind": "city",
+      "lat": 32.8032,
+      "lon": 130.7079,
+      "name": "熊本市中心部"
+     }
+    ],
+    "routes": [
+     {
+      "highlight_band": true,
+      "kind": "diversion",
+      "label": "地下水の西方流動（約20年）",
+      "mode_label": "帯水層流動",
+      "waypoints": [
+       {
+        "lat": 32.87,
+        "lon": 130.865
+       },
+       {
+        "lat": 32.845,
+        "lon": 130.805
+       },
+       {
+        "lat": 32.81,
+        "lon": 130.75
+       },
+       {
+        "lat": 32.785,
+        "lon": 130.72
+       }
+      ]
+     }
+    ],
+    "source_citation": "出典: 熊本市上下水道事業年報・熊本大学地下水循環研究資料",
+    "source_ids": [
+     0,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "熊本市上下水道事業年報（統計早見表・沿革）および公式水道施設解説",
+      "publisher_or_institution": "熊本市上下水道局",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.kumamoto-waterworks.jp/"
+     },
+     {
+      "title": "全国地下水資料台帳・日本の水資源の現況（熊本地域地下水データ）",
+      "publisher_or_institution": "国土交通省 水管理・国土保全局",
+      "year": "2023",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/mizukokudo/mizsei/mizukokudo_mizsei_tk2_000017.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "visual_type": "map_route",
+   "show_chapter_card": false,
+   "chapter_subtitle": "加藤清正の「鼻ぐり井手」と5〜10倍しみ込む「ざる田」の仕組み",
+   "subtitle_lines": [
+    "水収支の評価では、",
+    "熊本地域全体の年間涵養量約6億立方メートルの",
+    "うち水田が約2億立方メートル、",
+    "なかでも白川中流域が約9,",
+    "000万立方メートルを担ってきました。",
+    "熊本市の年間配水量約7,",
+    "903万立方メートル、",
+    "東京ドーム約63杯分を上回る規模で、",
+    "約20年かけて西へ届きます。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "起点の章：400年前の治水と農業が作った巨大な注入装置",
+   "highlight_tokens": [
+    "巨大な地下水注入装置",
+    "100％井戸",
+    "なぜ近代の熊本市は"
+   ],
+   "narration": "400年前、農業のための水路が意図せず「巨大な地下水注入装置」を完成させました。しかし、地下に水があることと、近代都市の水道を100％井戸にすることは別の話です。なぜ近代の熊本市は、川に大きな浄水場を作らず井戸を選んだのでしょうか。",
+   "scene_id": "s14",
+   "story_beat": "rehook",
+   "visual_spec": {
+    "callout_label": "近代上水道は井戸を選択",
+    "callout_value": "1924年",
+    "headline": "なぜ川でなく100％井戸なのか",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 32.82,
+     "lon": 130.73,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 32.8439,
+      "lon": 130.7204,
+      "name": "八景水谷"
+     },
+     {
+      "kind": "factory",
+      "lat": 32.7852,
+      "lon": 130.7615,
+      "name": "健軍水源地"
+     }
+    ],
+    "source_citation": "出典: 国土地理院「全国最新写真」・熊本市上下水道局沿革",
+    "source_ids": [
+     0,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "熊本市上下水道事業年報（統計早見表・沿革）および公式水道施設解説",
+      "publisher_or_institution": "熊本市上下水道局",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.kumamoto-waterworks.jp/"
+     },
+     {
+      "title": "地理院地図（陰影起伏図・色別標高図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "visual_type": "map_aerial",
+   "show_chapter_card": false,
+   "chapter_subtitle": "加藤清正の「鼻ぐり井手」と5〜10倍しみ込む「ざる田」の仕組み",
+   "subtitle_lines": [
+    "400年前、農業のための水路が",
+    "意図せず「巨大な地下水注入装置」を完成させました。",
+    "しかし、地下に水があることと、",
+    "近代都市の水道を100％井戸にすることは別の話です。",
+    "なぜ近代の熊本市は、",
+    "川に大きな浄水場を作らず井戸を選んだのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "大正13年「八景水谷」から昭和23年「健軍」へ――浄水場を持たない水道の選択",
+   "chapter_title": "分岐点の章：なぜ川ではなく「地下の井戸」を選んだのか",
+   "highlight_tokens": [
+    "明治42年",
+    "1909年",
+    "水利権の調整",
+    "湧水と深井戸"
+   ],
+   "narration": "明治42年、1909年に熊本市が上水道計画を発表してから、水利権の調整などで10年以上の歳月がかかりました。ダムや川の水を引く大都市が多い中、熊本市が明治から大正にかけてたどり着いたのは、湧水と深井戸を直接結ぶという決断でした。",
+   "scene_id": "s15",
+   "story_beat": "clue",
+   "visual_spec": {
+    "headline": "熊本市水道・井戸一本の歩み",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 32.82,
+     "lon": 130.73,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "source_citation": "出典: 熊本市上下水道局「熊本市上下水道事業年報」沿革",
+    "source_ids": [
+     0
+    ],
+    "timeline_events": [
+     {
+      "detail": "水利権調整など難航続く",
+      "highlight": false,
+      "title": "上水道計画を発表",
+      "year": "1909年"
+     },
+     {
+      "detail": "北部の湧水地を主水源へ",
+      "highlight": false,
+      "title": "八景水谷計画を認可",
+      "year": "1922年"
+     },
+     {
+      "detail": "11月27日 八景水谷より給水",
+      "highlight": true,
+      "title": "近代上水道が通水",
+      "year": "1924年"
+     },
+     {
+      "detail": "旧軍施設転用・最大の拠点",
+      "highlight": true,
+      "title": "健軍水源地が通水",
+      "year": "1948年"
+     },
+     {
+      "detail": "71万人超へ100％地下水",
+      "highlight": false,
+      "title": "39水源地・102か所",
+      "year": "現在"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "熊本市上下水道事業年報（統計早見表・沿革）および公式水道施設解説",
+      "publisher_or_institution": "熊本市上下水道局",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.kumamoto-waterworks.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "timeline",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "明治42年、",
+    "1909年に熊本市が上水道計画を発表してから、",
+    "水利権の調整などで10年以上の歳月がかかりました。",
+    "ダムや川の水を引く大都市が多い中、",
+    "熊本市が明治から大正にかけてたどり着いたのは、",
+    "湧水と深井戸を直接結ぶという決断でした。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "分岐点の章：なぜ川ではなく「地下の井戸」を選んだのか",
+   "highlight_tokens": [
+    "大正11年",
+    "大正13年11月27日",
+    "八景水谷",
+    "立田山"
+   ],
+   "narration": "計画の認可を受けたのは大正11年、1922年のことでした。そして大正13年11月27日、熊本市は北部の湧水地・八景水谷を主水源とし、立田山を配水池とする近代上水道を通水させます。これが熊本市の地下水100％水道の始まりです。",
+   "scene_id": "s16",
+   "story_beat": "episode",
+   "visual_spec": {
+    "document_meta": {
+     "document_type": "official_record",
+     "publisher": "熊本市上下水道局",
+     "title": "熊本市上下水道事業年報（沿革）",
+     "year": "1924"
+    },
+    "headline": "大正13年・八景水谷からの通水",
+    "image_caption": "大正13年（1924年）に通水した熊本市近代水道",
+    "image_query": "Kumamoto Hakenomiya waterworks historical facility 1924",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 32.8439,
+     "lon": 130.7204,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "media_kind": "archive",
+    "source_citation": "出典: 熊本市上下水道局「熊本市上下水道事業年報」沿革",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "熊本市上下水道事業年報（統計早見表・沿革）および公式水道施設解説",
+      "publisher_or_institution": "熊本市上下水道局",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.kumamoto-waterworks.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "visual_type": "document_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "大正13年「八景水谷」から昭和23年「健軍」へ――浄水場を持たない水道の選択",
+   "subtitle_lines": [
+    "計画の認可を受けたのは大正11年、",
+    "1922年のことでした。",
+    "そして大正13年11月27日、",
+    "熊本市は北部の湧水地・八景水谷を主水源とし、",
+    "立田山を配水池とする近代上水道を通水させます。",
+    "これが熊本市の地下水100％水道の始まりです。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "分岐点の章：なぜ川ではなく「地下の井戸」を選んだのか",
+   "highlight_tokens": [
+    "昭和23年",
+    "1948年2月",
+    "健軍水源地",
+    "約4分の1"
+   ],
+   "narration": "戦後の水需要急増に応えたのが、昭和23年、1948年2月に通水した「健軍水源地」です。旧三菱重工業の専用水道施設を活用したこの拠点は、自噴井を含めて現在も熊本市全体の約4分の1を賄う最大の水源地となり、井戸一本の体制が盤石になりました。",
+   "scene_id": "s17",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "昭和23年・健軍水源地の拡張",
+    "image_caption": "全市配水の約4分の1を賄う健軍水源地周辺",
+    "image_query": "Kumamoto Kengun water source pumping station",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 32.7852,
+     "lon": 130.7615,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "markers": [
+     {
+      "kind": "factory",
+      "lat": 32.7852,
+      "lon": 130.7615,
+      "name": "健軍水源地"
+     }
+    ],
+    "media_kind": "photo",
+    "source_citation": "出典: 熊本市上下水道局公式資料",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "熊本市上下水道事業年報（統計早見表・沿革）および公式水道施設解説",
+      "publisher_or_institution": "熊本市上下水道局",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.kumamoto-waterworks.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "大正13年「八景水谷」から昭和23年「健軍」へ――浄水場を持たない水道の選択",
+   "subtitle_lines": [
+    "戦後の水需要急増に応えたのが、昭和23年、",
+    "1948年2月に通水した「健軍水源地」です。",
+    "旧三菱重工業の専用水道施設を活用したこの拠点は、",
+    "自噴井を含めて現在も熊本市全体の",
+    "約4分の1を賄う最大の水源地となり、",
+    "井戸一本の体制が盤石になりました。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "分岐点の章：なぜ川ではなく「地下の井戸」を選んだのか",
+   "highlight_tokens": [
+    "39か所",
+    "102か所",
+    "22万1,834立方メートル",
+    "自然ろ過",
+    "71万2,066人"
+   ],
+   "narration": "熊本市上下水道局の年報によれば、現在も市内39か所の水源地と102か所の取水箇所から1日平均約22万1,834立方メートルを配水しています。阿蘇の礫層を通る間に自然ろ過されるため、大規模な凝集沈殿や急速ろ過場を持たず、塩素消毒中心で71万2,066人へ届けています。",
+   "scene_id": "s18",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "大規模浄水場を持たない仕組み",
+    "literature_card": {
+     "author_or_institution": "熊本市上下水道局",
+     "citation_text": "熊本市上下水道局「熊本市上下水道事業年報」（2024）",
+     "commentary_focus": "自然ろ過を前提とした市公式の配水システム",
+     "display_style": "highlight_strip",
+     "excerpt_quote": "阿蘇火砕流堆積物等の地層で自然にろ過されるため、大規模な浄水場を要せず、市内39か所・102か所の取水箇所から塩素消毒のみで1日平均約22万立方メートルを配水している。",
+     "highlight_phrases": [
+      "大規模な浄水場を要せず",
+      "39か所・102か所"
+     ],
+     "key_points": [
+      "令和4年度年間配水量約7,903万m³（給水人口712,066人）",
+      "熊本地域11市町村約100万人が同一地下水盆を利用"
+     ],
+     "page_or_section": "統計早見表・施設概要",
+     "publication_year": "2024",
+     "source_category": "official_record",
+     "source_title": "熊本市上下水道事業年報および公式水道施設解説",
+     "source_url": "https://www.kumamoto-waterworks.jp/"
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 32.8032,
+     "lon": 130.7079,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "出典: 熊本市上下水道局「熊本市上下水道事業年報」（2024）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "熊本市上下水道事業年報（統計早見表・沿革）および公式水道施設解説",
+      "publisher_or_institution": "熊本市上下水道局",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.kumamoto-waterworks.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "show_chapter_card": false,
+   "chapter_subtitle": "大正13年「八景水谷」から昭和23年「健軍」へ――浄水場を持たない水道の選択",
+   "subtitle_lines": [
+    "熊本市上下水道局の年報によれば、",
+    "現在も市内39か所の水源地と102か所の",
+    "取水箇所から1日平均約22万1,",
+    "834立方メートルを配水しています。",
+    "阿蘇の礫層を通る間に自然ろ過されるため、",
+    "大規模な凝集沈殿や急速ろ過場を持たず、",
+    "塩素消毒中心で71万2,",
+    "066人へ届けています。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "分岐点の章：なぜ川ではなく「地下の井戸」を選んだのか",
+   "highlight_tokens": [
+    "熊本地域11市町村",
+    "約100万人",
+    "1960年代から2004年",
+    "江津湖",
+    "半分以下"
+   ],
+   "narration": "さらに周辺10市町村を含む熊本地域11市町村の約100万人が、同じ地下水盆を頼って暮らしています。ところが戦後の拡張が終わった矢先、1960年代から2004年にかけ、市内の名勝・江津湖で湧水量が半分以下に急落する異常事態が起きました。",
+   "scene_id": "s19",
+   "story_beat": "twist",
+   "visual_spec": {
+    "callout_label": "江津湖の湧水量が急落",
+    "callout_value": "半分以下",
+    "headline": "江津湖の湧水が半分以下に急落",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 32.775,
+     "lon": 130.745,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 32.7689,
+      "lon": 130.7438,
+      "name": "江津湖"
+     },
+     {
+      "kind": "factory",
+      "lat": 32.7852,
+      "lon": 130.7615,
+      "name": "健軍水源地"
+     },
+     {
+      "kind": "city",
+      "lat": 32.8032,
+      "lon": 130.7079,
+      "name": "熊本市中心部"
+     }
+    ],
+    "source_citation": "出典: 国土地理院「色別標高図」・くまもと地下水財団観測データ",
+    "source_ids": [
+     4,
+     7
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（陰影起伏図・色別標高図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "江津湖湧水量観測記録・白川中流域水田湛水事業実績報告",
+      "publisher_or_institution": "公益財団法人くまもと地下水財団",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://kumamotogwf.or.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "visual_type": "map_elevation",
+   "show_chapter_card": false,
+   "chapter_subtitle": "大正13年「八景水谷」から昭和23年「健軍」へ――浄水場を持たない水道の選択",
+   "subtitle_lines": [
+    "さらに周辺10市町村を",
+    "含む熊本地域11市町村の約100万人が、",
+    "同じ地下水盆を頼って暮らしています。",
+    "ところが戦後の拡張が終わった矢先、",
+    "1960年代から2004年にかけ、",
+    "市内の名勝・江津湖で湧水量が半分以下に",
+    "急落する異常事態が起きました。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "新旧空中写真と江津湖80万→35万m³データが暴く「入口の目詰まり」",
+   "chapter_title": "変貌の章：地図を重ねて見えた「湧水半減」の犯人",
+   "highlight_tokens": [
+    "1960年ごろ",
+    "約80万立方メートル",
+    "1992年",
+    "2004年ごろ",
+    "約35万立方メートル"
+   ],
+   "narration": "熊本市とくまもと地下水財団の観測記録を見ると、危機の深刻さが分かります。1960年ごろ1日約80万立方メートルあった江津湖の湧水量は、1992年には約50万立方メートルへ減り、2004年ごろには約35万立方メートルまで落ち込みました。",
+   "scene_id": "s20",
+   "story_beat": "clue",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "red",
+       "label": "危機",
+       "text": "約40年で半分以下に低下"
+      },
+      {
+       "color": "cyan",
+       "label": "回復",
+       "text": "2024年は約56.48万m³"
+      }
+     ],
+     "chart_type": "line",
+     "footnote": "出典：熊本市水保全資料・公益財団法人くまもと地下水財団",
+     "items": [
+      {
+       "highlight": false,
+       "label": "1960年頃",
+       "value": 80
+      },
+      {
+       "highlight": false,
+       "label": "1992年",
+       "value": 50
+      },
+      {
+       "highlight": true,
+       "label": "2004年頃",
+       "note": "半分以下に落ち込む",
+       "value": 35
+      },
+      {
+       "highlight": true,
+       "label": "2024年",
+       "note": "対策後に回復傾向",
+       "value": 56.48
+      }
+     ],
+     "subtitle": "1960年頃から2024年の観測値",
+     "title": "江津湖の日平均湧水量の推移",
+     "unit": "万m³/日",
+     "x_axis_label": "年",
+     "y_axis_label": "日平均湧水量（万m³）"
+    },
+    "headline": "80万→35万m³へ落ちた湧水",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 32.7689,
+     "lon": 130.7438,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "source_citation": "出典: 熊本市水保全資料・公益財団法人くまもと地下水財団観測記録",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "江津湖湧水量観測記録・白川中流域水田湛水事業実績報告",
+      "publisher_or_institution": "公益財団法人くまもと地下水財団",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://kumamotogwf.or.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "熊本市とくまもと地下水財団の観測記録を見ると、",
+    "危機の深刻さが分かります。",
+    "1960年ごろ1日約80万立方",
+    "メートルあった江津湖の湧水量は、",
+    "1992年には約50万立方メートルへ減り、",
+    "2004年ごろには",
+    "約35万立方メートルまで落ち込みました。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "変貌の章：地図を重ねて見えた「湧水半減」の犯人",
+   "highlight_tokens": [
+    "1976年",
+    "地下水保全都市宣言",
+    "1977年",
+    "熊本市地下水保全条例"
+   ],
+   "narration": "地下水位の低下を受け、熊本市は1976年に「地下水保全都市宣言」を行い、1977年には「熊本市地下水保全条例」を制定しました。一定規模以上の井戸に届出と規制をかけてくみ上げを抑えましたが、それでも江津湖の湧水低下は止まりませんでした。",
+   "scene_id": "s21",
+   "story_beat": "episode",
+   "visual_spec": {
+    "document_meta": {
+     "document_type": "official_record",
+     "publisher": "熊本市",
+     "title": "熊本市地下水保全都市宣言・保全条例資料",
+     "year": "1977"
+    },
+    "headline": "全国初の都市宣言と保全条例",
+    "image_caption": "1977年に制定された熊本市地下水保全条例の記録",
+    "image_query": "Kumamoto city groundwater conservation ordinance 1977 official document",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 32.8032,
+     "lon": 130.7079,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "media_kind": "archive",
+    "source_citation": "出典: 熊本市公式資料・地下水保全条例関連資料",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "第二期熊本地域地下水総合保全管理計画および地下水保全条例関連資料",
+      "publisher_or_institution": "熊本県・熊本市ほか熊本地域11市町村",
+      "year": "2026",
+      "category": "primary_document",
+      "url": "https://www.pref.kumamoto.jp/soshiki/50/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "visual_type": "document_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新旧空中写真と江津湖80万→35万m³データが暴く「入口の目詰まり」",
+   "subtitle_lines": [
+    "地下水位の低下を受け、",
+    "熊本市は1976年に「地下水保全都市宣言」を行い、",
+    "1977年には",
+    "「熊本市地下水保全条例」を制定しました。",
+    "一定規模以上の井戸に届出と規制を",
+    "かけてくみ上げを抑えましたが、",
+    "それでも江津湖の湧水低下は止まりませんでした。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "変貌の章：地図を重ねて見えた「湧水半減」の犯人",
+   "highlight_tokens": [
+    "1960年代と2000年代",
+    "菊陽町",
+    "合志市",
+    "空中写真"
+   ],
+   "narration": "なぜ、街の井戸を規制しても水は減り続けたのでしょうか。1960年代と2000年代の国土地理院の空中写真を、熊本市街から菊陽町・合志市方面まで並べて見比べると、異変の正体が浮かびます。かつての農地や水田が、急速に宅地と道路に変わっていたのです。",
+   "scene_id": "s22",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "1960年代vs現在・菊陽町",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 32.858,
+     "lon": 130.802,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 32.858,
+      "lon": 130.802,
+      "name": "菊陽町・白川中流域"
+     }
+    ],
+    "source_citation": "出典: 国土地理院「過去の空中写真・全国最新写真」",
+    "source_ids": [
+     4,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（陰影起伏図・色別標高図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "江津湖湧水量観測記録・白川中流域水田湛水事業実績報告",
+      "publisher_or_institution": "公益財団法人くまもと地下水財団",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://kumamotogwf.or.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "visual_type": "map_historical_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新旧空中写真と江津湖80万→35万m³データが暴く「入口の目詰まり」",
+   "subtitle_lines": [
+    "なぜ、",
+    "街の井戸を規制しても水は減り続けたのでしょうか。",
+    "1960年代と2000年代の国土地理院の空中写真を、",
+    "熊本市街から菊陽町・合志市方面まで並べて見比べると、",
+    "異変の正体が浮かびます。",
+    "かつての農地や水田が、",
+    "急速に宅地と道路に変わっていたのです。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "変貌の章：地図を重ねて見えた「湧水半減」の犯人",
+   "highlight_tokens": [
+    "重ねてみます",
+    "白川中流域",
+    "ざる田",
+    "入口が詰まった",
+    "約20年のタイムラグ"
+   ],
+   "narration": "ここで1960年代からの土地利用の変化と、江津湖の湧水量データ、そして第1章の地質図を重ねてみます——。すると、約20〜30キロ上流の白川中流域で「ざる田」が減って地面が舗装され、入口が詰まった結果が、約20年のタイムラグで下流の江津湖を直撃していたと分かります。",
+   "scene_id": "s23",
+   "story_beat": "aha_reveal",
+   "visual_spec": {
+    "headline": "重ねて見えた「入口の目詰まり」",
+    "map_overlay": {
+     "banner_text": "上流「ざる田」減少が約20年後に下流の湧水を直撃",
+     "eyebrow": "伏線回収｜遅効性タンクの正体",
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "菊陽町（ざる田減少域）",
+       "lat": 32.8528,
+       "lon": 130.7852,
+       "name": "熊本県菊池郡菊陽町",
+       "prefecture": "熊本県",
+       "show_label": true,
+       "style": "amber_glow"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "熊本市（江津湖湧水）",
+       "lat": 32.8032,
+       "lon": 130.7079,
+       "name": "熊本県熊本市",
+       "prefecture": "熊本県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ],
+     "info_cards": [
+      {
+       "accent_color": "orange",
+       "lat": 32.8634,
+       "lon": 130.8245,
+       "side": "right",
+       "stat_value": "減反・舗装拡大",
+       "subtext": "雨水が地下に入らず流出",
+       "title": "上流の涵養低下"
+      },
+      {
+       "accent_color": "red",
+       "lat": 32.7689,
+       "lon": 130.7438,
+       "side": "left",
+       "stat_value": "80万→35万m³/日",
+       "subtext": "第1章の巨大帯水層の裏返し",
+       "title": "タイムラグ約20年"
+      }
+     ]
+    },
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 32.835,
+     "lon": 130.785,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 32.8634,
+      "lon": 130.8245,
+      "name": "菊陽町・白川中流域"
+     },
+     {
+      "kind": "city",
+      "lat": 32.7689,
+      "lon": 130.7438,
+      "name": "江津湖"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "river",
+      "label": "白川",
+      "mode_label": "地表河川",
+      "osm_query_name": "白川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 32.8783,
+        "lon": 130.9854
+       },
+       {
+        "lat": 32.8634,
+        "lon": 130.8245
+       },
+       {
+        "lat": 32.7945,
+        "lon": 130.706
+       }
+      ]
+     },
+     {
+      "highlight_band": true,
+      "kind": "diversion",
+      "label": "20年遅れの地下流動経路",
+      "mode_label": "地下流動（約20年）",
+      "waypoints": [
+       {
+        "lat": 32.8634,
+        "lon": 130.8245
+       },
+       {
+        "lat": 32.825,
+        "lon": 130.77
+       },
+       {
+        "lat": 32.7689,
+        "lon": 130.7438
+       }
+      ]
+     }
+    ],
+    "source_citation": "出典: 国土地理院空中写真・くまもと地下水財団土地利用解析",
+    "source_ids": [
+     3,
+     4,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "5万分の1地質図幅・阿蘇火山および熊本地域の地質・火砕流堆積物資料",
+      "publisher_or_institution": "産業技術総合研究所 地質調査総合センター",
+      "year": "2023",
+      "category": "academic_paper",
+      "url": "https://www.gsj.jp/"
+     },
+     {
+      "title": "地理院地図（陰影起伏図・色別標高図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "江津湖湧水量観測記録・白川中流域水田湛水事業実績報告",
+      "publisher_or_institution": "公益財団法人くまもと地下水財団",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://kumamotogwf.or.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成／行政界: 国土数値情報"
+   },
+   "visual_type": "map_hydrology",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新旧空中写真と江津湖80万→35万m³データが暴く「入口の目詰まり」",
+   "subtitle_lines": [
+    "ここで1960年代からの土地利用の変化と、",
+    "江津湖の湧水量データ、",
+    "そして第1章の地質図を重ねてみます——。",
+    "すると、約20〜30キロ上流の白川中流域で",
+    "「ざる田」が減って地面が舗装され、",
+    "入口が詰まった結果が、",
+    "約20年のタイムラグで下流の",
+    "江津湖を直撃していたと分かります。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "変貌の章：地図を重ねて見えた「湧水半減」の犯人",
+   "highlight_tokens": [
+    "遅効性のタンク",
+    "非涵養域",
+    "2008年",
+    "1億6,550万から1億7,000万立方メートル"
+   ],
+   "narration": "第1章で見た巨大な帯水層は、上流の変化が約20年遅れて下流へ現れる「遅効性のタンク」だったのです。さらに2008年の旧計画以降、熊本地域11市町村は年間約1億6,550万から1億7,000万立方メートルの採取上限を設け、広域で水収支を抑える舵を切りました。",
+   "scene_id": "s24",
+   "story_beat": "payoff",
+   "visual_spec": {
+    "headline": "市街地舗装化と涵養上限管理",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 32.795,
+     "lon": 130.735,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 32.795,
+      "lon": 130.735,
+      "name": "熊本市東区・江津湖周辺"
+     }
+    ],
+    "source_citation": "出典: 国土地理院空中写真・熊本地域地下水総合保全管理計画",
+    "source_ids": [
+     4,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（陰影起伏図・色別標高図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "第二期熊本地域地下水総合保全管理計画および地下水保全条例関連資料",
+      "publisher_or_institution": "熊本県・熊本市ほか熊本地域11市町村",
+      "year": "2026",
+      "category": "primary_document",
+      "url": "https://www.pref.kumamoto.jp/soshiki/50/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "visual_type": "map_historical_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新旧空中写真と江津湖80万→35万m³データが暴く「入口の目詰まり」",
+   "subtitle_lines": [
+    "第1章で見た巨大な帯水層は、",
+    "上流の変化が約20年遅れて下流へ",
+    "現れる「遅効性のタンク」だったのです。",
+    "さらに2008年の旧計画以降、",
+    "熊本地域11市町村は年間約1億6,",
+    "550万から1億7,",
+    "000万立方メートルの採取上限を設け、",
+    "広域で水収支を抑える舵を切りました。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "変貌の章：地図を重ねて見えた「湧水半減」の犯人",
+   "highlight_tokens": [
+    "立ち止まって考えてみてください",
+    "鹿児島市",
+    "静岡市・浜松市",
+    "100％ではありません"
+   ],
+   "narration": "ここで一度、立ち止まって考えてみてください。火山の地層と上流の水が鍵なら、同じように火山の麓にあり雨も多い鹿児島市や、地下水が豊かな静岡市・浜松市も100％になりそうですよね。ところが水道統計を見ると、他の大都市はどこも100％ではありません。なぜでしょうか。",
+   "scene_id": "s25",
+   "story_beat": "rehook",
+   "visual_spec": {
+    "callout_label": "同じ火山・多雨の他都市は？",
+    "callout_value": "新たな謎",
+    "headline": "なぜ鹿児島や静岡は違うのか",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "fly_in",
+     "lat": 31.5966,
+     "lon": 130.5571,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 31.5966,
+      "lon": 130.5571,
+      "name": "鹿児島市"
+     }
+    ],
+    "source_citation": "出典: 厚生労働省「水道統計」・国土地理院「全国最新写真」",
+    "source_ids": [
+     4,
+     5
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（陰影起伏図・色別標高図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "水道統計および主要比較都市（鹿児島市・静岡市・浜松市）水道事業公表データ",
+      "publisher_or_institution": "厚生労働省（および鹿児島市・静岡市・浜松市各水道局）",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.city.kagoshima.lg.jp/suido/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "visual_type": "map_aerial",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新旧空中写真と江津湖80万→35万m³データが暴く「入口の目詰まり」",
+   "subtitle_lines": [
+    "ここで一度、立ち止まって考えてみてください。",
+    "火山の地層と上流の水が鍵なら、",
+    "同じように火山の麓にあり雨も多い鹿児島市や、",
+    "地下水が豊かな静岡市・浜松市も",
+    "100％になりそうですよね。",
+    "ところが水道統計を見ると、",
+    "他の大都市はどこも100％ではありません。",
+    "なぜでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "水道統計で検証する「多雨だから地下水100％」説の棄却",
+   "chapter_title": "比較と別解の章：なぜ他の大都市は100％になれなかったのか",
+   "highlight_tokens": [
+    "別解",
+    "鹿児島市",
+    "静岡市",
+    "浜松市"
+   ],
+   "narration": "「雨が多い火山地帯や大きな川の扇状地なら、どこでも水道水は地下水100％になる」――この有力な別解をデータで検証します。比較のテーブルに並べるのは、鹿児島市、静岡市、そして浜松市の3つの大都市です。",
+   "scene_id": "s26",
+   "story_beat": "counter_argument",
+   "visual_spec": {
+    "headline": "「火山と多雨」の別解を検証",
+    "map_overlay": {
+     "banner_text": "熊本市 vs 鹿児島市・静岡市・浜松市（水道統計比較）",
+     "eyebrow": "第5章｜他都市との比較検証",
+     "highlight_regions": [
+      {
+       "admin_level": "prefecture",
+       "label": "熊本県",
+       "name": "熊本県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "label": "鹿児島県",
+       "name": "鹿児島県",
+       "show_label": true,
+       "style": "blue_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "label": "静岡県",
+       "name": "静岡県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 33.4,
+     "lon": 134.5,
+     "pitch": 0,
+     "zoom": 6
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 32.8032,
+      "lon": 130.7079,
+      "name": "熊本市"
+     },
+     {
+      "kind": "city",
+      "lat": 31.5966,
+      "lon": 130.5571,
+      "name": "鹿児島市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.9756,
+      "lon": 138.3828,
+      "name": "静岡市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.7108,
+      "lon": 137.7261,
+      "name": "浜松市"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "比較4都市の水源対比",
+      "mode_label": "都市比較",
+      "waypoints": [
+       {
+        "lat": 32.8032,
+        "lon": 130.7079
+       },
+       {
+        "lat": 31.5966,
+        "lon": 130.5571
+       },
+       {
+        "lat": 34.7108,
+        "lon": 137.7261
+       },
+       {
+        "lat": 34.9756,
+        "lon": 138.3828
+       }
+      ]
+     }
+    ],
+    "source_citation": "出典: 厚生労働省「水道統計」・各市水道事業公表データ",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "水道統計および主要比較都市（鹿児島市・静岡市・浜松市）水道事業公表データ",
+      "publisher_or_institution": "厚生労働省（および鹿児島市・静岡市・浜松市各水道局）",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.city.kagoshima.lg.jp/suido/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "visual_type": "map_vector_compare",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "「雨が多い火山地帯や大きな川の扇状地なら、",
+    "どこでも水道水は地下水100％に",
+    "なる」――この有力な別解をデータで検証します。",
+    "比較のテーブルに並べるのは、鹿児島市、",
+    "静岡市、そして浜松市の3つの大都市です。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "比較と別解の章：なぜ他の大都市は100％になれなかったのか",
+   "highlight_tokens": [
+    "全国平均で約2割",
+    "熊本県全体では約8割",
+    "熊本市の上水道は100％"
+   ],
+   "narration": "厚生労働省の水道統計によると、日本の生活用水における地下水依存率は全国平均で約2割にとどまります。対照的に熊本県全体では約8割、熊本市の上水道は100％に達しています。では、同じ火山灰のシラス台地を持つ鹿児島市はどうでしょうか。",
+   "scene_id": "s27",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "yellow",
+       "label": "熊本市",
+       "text": "全量地下水（100％）"
+      },
+      {
+       "color": "cyan",
+       "label": "全国平均",
+       "text": "約2割が川やダムに依存"
+      }
+     ],
+     "chart_type": "horizontal_bar",
+     "footnote": "出典：厚労省水道統計・各市水道局・熊本県資料（静岡市は旧市域計画給水量）",
+     "items": [
+      {
+       "highlight": true,
+       "label": "熊本市（上水道）",
+       "note": "50万人以上で唯一",
+       "value": 100
+      },
+      {
+       "highlight": false,
+       "label": "熊本県全体（生活用水）",
+       "note": "県全体で約8割",
+       "value": 80
+      },
+      {
+       "highlight": false,
+       "label": "静岡市旧市域（地下水）",
+       "note": "残り25％は伏流水",
+       "value": 75
+      },
+      {
+       "highlight": false,
+       "label": "鹿児島市（地下水・湧水）",
+       "note": "約60％は表流水",
+       "value": 40
+      },
+      {
+       "highlight": false,
+       "label": "全国平均（生活用水）",
+       "note": "約2割にとどまる",
+       "value": 20
+      }
+     ],
+     "subtitle": "厚生労働省「水道統計」・各市公表値に基づく比較",
+     "title": "水道・生活用水の地下水比率比較",
+     "unit": "％",
+     "x_axis_label": "地下水依存率（％）",
+     "y_axis_label": "都市・地域"
+    },
+    "headline": "生活用水の地下水依存率を比較",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 32.8032,
+     "lon": 130.7079,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "source_citation": "出典: 厚生労働省「水道統計」・熊本県水資源資料・各市水道局",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "水道統計および主要比較都市（鹿児島市・静岡市・浜松市）水道事業公表データ",
+      "publisher_or_institution": "厚生労働省（および鹿児島市・静岡市・浜松市各水道局）",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.city.kagoshima.lg.jp/suido/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "水道統計で検証する「多雨だから地下水100％」説の棄却",
+   "subtitle_lines": [
+    "厚生労働省の水道統計によると、",
+    "日本の生活用水における地下水依存率は",
+    "全国平均で約2割にとどまります。",
+    "対照的に熊本県全体では約8割、",
+    "熊本市の上水道は100％に達しています。",
+    "では、同じ火山灰のシラス台地を",
+    "持つ鹿児島市はどうでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "比較と別解の章：なぜ他の大都市は100％になれなかったのか",
+   "highlight_tokens": [
+    "鹿児島市",
+    "甲突川などの表流水",
+    "約60％",
+    "約40％"
+   ],
+   "narration": "「湧水の街」とも呼ばれる鹿児島市でも、水道施設能力と給水量ベースで見ると、甲突川などの表流水を使う河頭・滝之神・平川の3大浄水場が約60％を占めています。湧水や深井戸などの地下水は約40％にとどまり、多雨と火山だけでは100％になれないのです。",
+   "scene_id": "s28",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "鹿児島は表流水6割・地下水4割",
+    "image_caption": "熊本市：地下水100％（39水源・102取水所）",
+    "image_query": "Kumamoto Shirakawa waterworks spring city",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 31.5966,
+     "lon": 130.5571,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "media_kind": "photo",
+    "secondary_image_caption": "鹿児島市：甲突川等の表流水約60％・地下水約40％",
+    "secondary_image_query": "Kagoshima Kotsuki River Sakurajima city view",
+    "source_citation": "出典: 鹿児島市水道局公式資料・熊本市上下水道事業年報",
+    "source_ids": [
+     0,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "熊本市上下水道事業年報（統計早見表・沿革）および公式水道施設解説",
+      "publisher_or_institution": "熊本市上下水道局",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.kumamoto-waterworks.jp/"
+     },
+     {
+      "title": "水道統計および主要比較都市（鹿児島市・静岡市・浜松市）水道事業公表データ",
+      "publisher_or_institution": "厚生労働省（および鹿児島市・静岡市・浜松市各水道局）",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.city.kagoshima.lg.jp/suido/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "comparison_split",
+   "show_chapter_card": false,
+   "chapter_subtitle": "水道統計で検証する「多雨だから地下水100％」説の棄却",
+   "subtitle_lines": [
+    "「湧水の街」とも呼ばれる鹿児島市でも、",
+    "水道施設能力と給水量ベースで見ると、",
+    "甲突川などの表流水を使う河頭・滝之神・平川の",
+    "3大浄水場が約60％を占めています。",
+    "湧水や深井戸などの地下水は約40％にとどまり、",
+    "多雨と火山だけでは100％になれないのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "比較と別解の章：なぜ他の大都市は100％になれなかったのか",
+   "highlight_tokens": [
+    "静岡市",
+    "約75％",
+    "安倍川の伏流水を約25％",
+    "浜松市",
+    "遠州水道から配水能力の約44％"
+   ],
+   "narration": "大河川の扇状地にある静岡市や浜松市も同じです。旧静岡市域では計画給水量ベースで地下水が約75％を占めますが、安倍川の伏流水を約25％組み合わせ、市内全域では表流水も使います。浜松市も天竜川の伏流水や地下水に加え、県営の遠州水道から配水能力の約44％を受水しています。",
+   "scene_id": "s29",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "chart_data": {
+     "chart_type": "map_bar",
+     "footnote": "出典：静岡市上下水道局・浜松市上下水道部公表資料",
+     "items": [
+      {
+       "highlight": true,
+       "label": "熊本市（地下水のみ）",
+       "value": 100
+      },
+      {
+       "highlight": false,
+       "label": "静岡市旧市域（地下水）",
+       "note": "伏流水約25％を併用",
+       "value": 75
+      },
+      {
+       "highlight": false,
+       "label": "浜松市（県営遠州水道比）",
+       "note": "伏流水・地下水と併用",
+       "value": 44
+      }
+     ],
+     "subtitle": "静岡市（旧市域）・浜松市の複合水源",
+     "title": "東海の地下水都市との水源構成比較",
+     "unit": "％"
+    },
+    "headline": "静岡・浜松も複合水源で運用",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 34.85,
+     "lon": 138.05,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 34.9756,
+      "lon": 138.3828,
+      "name": "静岡市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.7108,
+      "lon": 137.7261,
+      "name": "浜松市"
+     }
+    ],
+    "source_citation": "出典: 静岡市上下水道局・浜松市上下水道部公表資料",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "水道統計および主要比較都市（鹿児島市・静岡市・浜松市）水道事業公表データ",
+      "publisher_or_institution": "厚生労働省（および鹿児島市・静岡市・浜松市各水道局）",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.city.kagoshima.lg.jp/suido/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "水道統計で検証する「多雨だから地下水100％」説の棄却",
+   "subtitle_lines": [
+    "大河川の扇状地にある静岡市や浜松市も同じです。",
+    "旧静岡市域では計画給水量ベースで",
+    "地下水が約75％を占めますが、",
+    "安倍川の伏流水を約25％組み合わせ、",
+    "市内全域では表流水も使います。",
+    "浜松市も天竜川の伏流水や地下水に加え、",
+    "県営の遠州水道から配水能力の",
+    "約44％を受水しています。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "比較と別解の章：なぜ他の大都市は100％になれなかったのか",
+   "highlight_tokens": [
+    "約100億立方メートル",
+    "約1億7,000万立方メートル",
+    "約60年分",
+    "3条件"
+   ],
+   "narration": "全国地下水資料台帳によれば、熊本地域の第1・第2帯水層約100億立方メートルだけでも、地域全体の年間取水量約1億7,000万立方メートルの約60年分を蓄えています。広大なカルデラ流域、厚い火砕流帯水層、そして貯水余裕の3条件が揃う、人口50万人以上で唯一の都市なのです。",
+   "scene_id": "s30",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "callout_label": "第1・第2帯水層の貯水規模",
+    "callout_value": "約60年分",
+    "headline": "3条件が揃った60年分の貯水量",
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 32.85,
+     "lon": 130.88,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "mountain",
+      "lat": 32.8842,
+      "lon": 131.084,
+      "name": "阿蘇カルデラ"
+     },
+     {
+      "kind": "city",
+      "lat": 32.8634,
+      "lon": 130.8245,
+      "name": "菊陽町・大津町"
+     },
+     {
+      "kind": "city",
+      "lat": 32.8032,
+      "lon": 130.7079,
+      "name": "熊本市"
+     }
+    ],
+    "source_citation": "出典: 国土交通省「全国地下水資料台帳」・熊本市上下水道局",
+    "source_ids": [
+     0,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "熊本市上下水道事業年報（統計早見表・沿革）および公式水道施設解説",
+      "publisher_or_institution": "熊本市上下水道局",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.kumamoto-waterworks.jp/"
+     },
+     {
+      "title": "全国地下水資料台帳・日本の水資源の現況（熊本地域地下水データ）",
+      "publisher_or_institution": "国土交通省 水管理・国土保全局",
+      "year": "2023",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/mizukokudo/mizsei/mizukokudo_mizsei_tk2_000017.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "visual_type": "map_elevation",
+   "show_chapter_card": false,
+   "chapter_subtitle": "水道統計で検証する「多雨だから地下水100％」説の棄却",
+   "subtitle_lines": [
+    "全国地下水資料台帳によれば、",
+    "熊本地域の第1・第2帯水層約",
+    "100億立方メートルだけでも、",
+    "地域全体の年間取水量約1億7,",
+    "000万立方メートルの約60年分を蓄えています。",
+    "広大なカルデラ流域、厚い火砕流帯水層、",
+    "そして貯水余裕の3条件が揃う、",
+    "人口50万人以上で唯一の都市なのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "比較と別解の章：なぜ他の大都市は100％になれなかったのか",
+   "highlight_tokens": [
+    "2020年代",
+    "JASM",
+    "半導体工場",
+    "菊陽町周辺"
+   ],
+   "narration": "ところが2020年代、その奇跡のバランスに新たな試練が訪れました。まさに清正が築いた「ざる田」のすぐ隣、菊陽町周辺にJASMなど巨大な半導体工場が進出し、宅地開発も加速しています。水田が減る時代に、なぜ熊本は100％を守れているのでしょうか。",
+   "scene_id": "s31",
+   "story_beat": "twist",
+   "visual_spec": {
+    "headline": "2020年代・半導体工場の進出",
+    "image_caption": "白川中流域・菊陽町周辺に進出する先端半導体工場",
+    "image_query": "Kumamoto Kikuyo semiconductor factory industrial park aerial",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 32.8775,
+     "lon": 130.826,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "factory",
+      "lat": 32.8775,
+      "lon": 130.826,
+      "name": "菊陽町セミコンテクノパーク周辺"
+     }
+    ],
+    "media_kind": "photo",
+    "source_citation": "出典: 国土交通省・熊本県・菊陽町関連資料",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "第二期熊本地域地下水総合保全管理計画および地下水保全条例関連資料",
+      "publisher_or_institution": "熊本県・熊本市ほか熊本地域11市町村",
+      "year": "2026",
+      "category": "primary_document",
+      "url": "https://www.pref.kumamoto.jp/soshiki/50/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "水道統計で検証する「多雨だから地下水100％」説の棄却",
+   "subtitle_lines": [
+    "ところが2020年代、",
+    "その奇跡のバランスに新たな試練が訪れました。",
+    "まさに清正が築いた「ざる田」のすぐ隣、",
+    "菊陽町周辺にJASMなど巨大な半導体工場が進出し、",
+    "宅地開発も加速しています。",
+    "水田が減る時代に、",
+    "なぜ熊本は100％を守れているのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_subtitle": "水田湛水と2026年「10割還元」計画――400年水路を現代のインフラに変えた街",
+   "chapter_title": "決着と現代の章：74万人の蛇口を守る「人工涵養」の現在地",
+   "highlight_tokens": [
+    "2024年",
+    "約56万4,800立方メートル",
+    "熊本地域11市町村"
+   ],
+   "narration": "驚くべきことに、一時は約35万立方メートルまで落ち込んだ江津湖の日平均湧水量は、2024年には約56万4,800立方メートルまで回復しました。開発が進む菊陽町や熊本地域11市町村は、いったいどんな方法で地下へ水を戻しているのでしょうか。",
+   "scene_id": "s32",
+   "story_beat": "clue",
+   "visual_spec": {
+    "callout_label": "同一地下水盆を共同管理",
+    "callout_value": "11市町村",
+    "headline": "熊本地域11市町村の連携域",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "熊本市",
+       "lat": 32.8032,
+       "lon": 130.7079,
+       "name": "熊本県熊本市",
+       "prefecture": "熊本県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "菊陽町",
+       "lat": 32.8528,
+       "lon": 130.7852,
+       "name": "熊本県菊池郡菊陽町",
+       "prefecture": "熊本県",
+       "show_label": true,
+       "style": "amber_glow"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "大津町",
+       "lat": 32.877,
+       "lon": 130.8705,
+       "name": "熊本県菊池郡大津町",
+       "prefecture": "熊本県",
+       "show_label": true,
+       "style": "green_fill"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "合志市",
+       "lat": 32.8778,
+       "lon": 130.747,
+       "name": "熊本県合志市",
+       "prefecture": "熊本県",
+       "show_label": true,
+       "style": "blue_contour"
+      }
+     ]
+    },
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 32.84,
+     "lon": 130.79,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "出典: くまもと地下水財団観測記録・熊本県地下水保全管理計画",
+    "source_ids": [
+     6,
+     7
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "第二期熊本地域地下水総合保全管理計画および地下水保全条例関連資料",
+      "publisher_or_institution": "熊本県・熊本市ほか熊本地域11市町村",
+      "year": "2026",
+      "category": "primary_document",
+      "url": "https://www.pref.kumamoto.jp/soshiki/50/"
+     },
+     {
+      "title": "江津湖湧水量観測記録・白川中流域水田湛水事業実績報告",
+      "publisher_or_institution": "公益財団法人くまもと地下水財団",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://kumamotogwf.or.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_standard",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "驚くべきことに、一時は約35万立方メートルまで",
+    "落ち込んだ江津湖の日平均湧水量は、",
+    "2024年には約56万4,",
+    "800立方メートルまで回復しました。",
+    "開発が進む菊陽町や熊本地域11市町村は、",
+    "いったいどんな方法で地下へ",
+    "水を戻しているのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_title": "決着と現代の章：74万人の蛇口を守る「人工涵養」の現在地",
+   "highlight_tokens": [
+    "2004年度から",
+    "水田湛水事業",
+    "2012年",
+    "くまもと地下水財団",
+    "延べ約500から800ヘクタール"
+   ],
+   "narration": "切り札となったのが、2004年度から白川中流域で本格化した「水田湛水事業」です。稲作をしない冬場の休閑期や減反田に、地域農家と行政、2012年設立のくまもと地下水財団が連携して水を張り続け、近年は延べ約500から800ヘクタール規模で人工的に地下へ水を戻しています。",
+   "scene_id": "s33",
+   "story_beat": "episode",
+   "visual_spec": {
+    "diagram_callouts": [
+     {
+      "detail": "稲作休閑期や減反田に水を張る",
+      "highlight": true,
+      "label": "水田湛水事業（2004年度〜）"
+     },
+     {
+      "detail": "年間約1,500万〜3,000万m³超を涵養",
+      "highlight": true,
+      "label": "延べ約500〜800ha"
+     },
+     {
+      "detail": "自治体・企業・農家が官民連携",
+      "highlight": false,
+      "label": "2012年 財団設立"
+     }
+    ],
+    "headline": "休閑期に水を張る水田湛水",
+    "illustration_prompt": "Clean editorial book diagram showing winter-season rice paddies in Shirakawa mid-basin intentionally flooded with canal water for artificial groundwater recharge, water seeping downward into underground aquifer toward city wells and lakeside springs, warm off-white paper texture, fine dark charcoal linework, muted slate blue and amber accents, strictly no text, no letters, no numbers",
+    "illustration_style": "editorial_diagram",
+    "image_caption": "休閑期の水田に水を張る「水田湛水事業」の仕組み",
+    "image_query": "flooded winter rice paddy groundwater recharge Kumamoto",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 32.8634,
+     "lon": 130.8245,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "media_kind": "illustration",
+    "source_citation": "出典: 熊本県・水循環型営農推進協議会・くまもと地下水財団資料",
+    "source_ids": [
+     6,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "第二期熊本地域地下水総合保全管理計画および地下水保全条例関連資料",
+      "publisher_or_institution": "熊本県・熊本市ほか熊本地域11市町村",
+      "year": "2026",
+      "category": "primary_document",
+      "url": "https://www.pref.kumamoto.jp/soshiki/50/"
+     },
+     {
+      "title": "江津湖湧水量観測記録・白川中流域水田湛水事業実績報告",
+      "publisher_or_institution": "公益財団法人くまもと地下水財団",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://kumamotogwf.or.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "visual_type": "illustration_diagram",
+   "show_chapter_card": false,
+   "chapter_subtitle": "水田湛水と2026年「10割還元」計画――400年水路を現代のインフラに変えた街",
+   "subtitle_lines": [
+    "切り札となったのが、",
+    "2004年度から白川中流域で",
+    "本格化した「水田湛水事業」です。",
+    "稲作をしない冬場の休閑期や減反田に、",
+    "地域農家と行政、2012年設立のくまもと",
+    "地下水財団が連携して水を張り続け、",
+    "近年は延べ約500から800ヘクタール規模で",
+    "人工的に地下へ水を戻しています。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_title": "決着と現代の章：74万人の蛇口を守る「人工涵養」の現在地",
+   "highlight_tokens": [
+    "年間3,000万立方メートル超",
+    "2026年3月",
+    "第二期熊本地域地下水総合保全管理計画",
+    "1億6,700万立方メートル",
+    "4,820万立方メートル",
+    "原則10割還元"
+   ],
+   "narration": "水循環型営農推進協議会の推計で年間約1,500万から2,600万立方メートル、県の拡大施策も含めると年間3,000万立方メートル超の年度実績も報告されています。2026年3月の「第二期熊本地域地下水総合保全管理計画」では、採取上限1億6,700万立方メートル、目標涵養量4,820万立方メートルと、原則10割還元を定めました。",
+   "scene_id": "s34",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "2026年・原則10割還元計画",
+    "literature_card": {
+     "author_or_institution": "熊本県・熊本市ほか熊本地域11市町村",
+     "citation_text": "熊本県・熊本市ほか「第二期熊本地域地下水総合保全管理計画」（2026年3月）",
+     "commentary_focus": "開発と100％地下水を両立させる自治体ルール",
+     "display_style": "paper_excerpt",
+     "excerpt_quote": "2026年3月策定の第二期計画では、熊本地域の目標採取量上限を年間1億6,700万立方メートル、人工涵養等目標量を4,820万立方メートルと定め、重点地域の採取者へ原則10割還元を求めている。",
+     "highlight_phrases": [
+      "目標採取量上限を年間1億6,700万立方メートル",
+      "原則10割還元"
+     ],
+     "key_points": [
+      "人工涵養等目標量：年間4,820万立方メートル（令和8〜12年度）",
+      "県全体の拡大施策を含め年間3,000万m³超の人工涵養実績"
+     ],
+     "page_or_section": "計画目標・涵養指針",
+     "publication_year": "2026",
+     "source_category": "primary_document",
+     "source_title": "第二期熊本地域地下水総合保全管理計画（令和8〜12年度）",
+     "source_url": "https://www.pref.kumamoto.jp/soshiki/50/"
+    },
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 32.835,
+     "lon": 130.8,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "出典: 熊本県「第二期熊本地域地下水総合保全管理計画」（2026年3月）",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "第二期熊本地域地下水総合保全管理計画および地下水保全条例関連資料",
+      "publisher_or_institution": "熊本県・熊本市ほか熊本地域11市町村",
+      "year": "2026",
+      "category": "primary_document",
+      "url": "https://www.pref.kumamoto.jp/soshiki/50/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "show_chapter_card": false,
+   "chapter_subtitle": "水田湛水と2026年「10割還元」計画――400年水路を現代のインフラに変えた街",
+   "subtitle_lines": [
+    "水循環型営農推進協議会の推計で年間約1,",
+    "500万から2,600万立方メートル、",
+    "県の拡大施策も含めると年間3,",
+    "000万立方メートル超の年度実績も報告されています。",
+    "2026年3月の",
+    "「第二期熊本地域地下水総合保全管理計画」では、",
+    "採取上限1億6,700万立方メートル、",
+    "目標涵養量4,820万立方メートルと、",
+    "原則10割還元を定めました。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_title": "決着と現代の章：74万人の蛇口を守る「人工涵養」の現在地",
+   "highlight_tokens": [
+    "第2章の伏線",
+    "400年前に加藤清正が鼻ぐり井手で開いた",
+    "ざる田"
+   ],
+   "narration": "ここで第2章の伏線が完全に回収されます。現代の「水田湛水事業」や10割還元が水を注ぐ場所こそ、400年前に加藤清正が鼻ぐり井手で開いた白川中流域の「ざる田」なのです。江戸時代の農業遺産が、そのまま現代の都市水道と最先端工場を支えています。",
+   "scene_id": "s35",
+   "story_beat": "payoff",
+   "visual_spec": {
+    "headline": "400年の水路が現代インフラに",
+    "map_overlay": {
+     "banner_text": "清正の鼻ぐり井手・ざる田を現代の「10割還元」が引き継ぐ",
+     "eyebrow": "伏線回収｜江戸と現代の一体化",
+     "info_cards": [
+      {
+       "accent_color": "yellow",
+       "lat": 32.8634,
+       "lon": 130.8245,
+       "side": "right",
+       "stat_value": "1608年築造",
+       "subtext": "鼻ぐり井手と白川中流のざる田",
+       "title": "江戸の遺産"
+      },
+      {
+       "accent_color": "cyan",
+       "lat": 32.8032,
+       "lon": 130.7079,
+       "side": "left",
+       "stat_value": "原則10割還元",
+       "subtext": "使った分を同じ中流域で戻す",
+       "title": "現代の制度"
+      }
+     ]
+    },
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 32.845,
+     "lon": 130.81,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 32.8634,
+      "lon": 130.8245,
+      "name": "鼻ぐり井手（白川中流域）"
+     },
+     {
+      "kind": "city",
+      "lat": 32.8032,
+      "lon": 130.7079,
+      "name": "熊本市中心部"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "river",
+      "label": "白川",
+      "mode_label": "地表河川",
+      "osm_query_name": "白川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 32.8783,
+        "lon": 130.9854
+       },
+       {
+        "lat": 32.8634,
+        "lon": 130.8245
+       },
+       {
+        "lat": 32.7945,
+        "lon": 130.706
+       }
+      ]
+     },
+     {
+      "highlight_band": true,
+      "kind": "diversion",
+      "label": "馬場楠井手・中流域涵養帯",
+      "mode_label": "涵養ルート",
+      "waypoints": [
+       {
+        "lat": 32.872,
+        "lon": 130.87
+       },
+       {
+        "lat": 32.8634,
+        "lon": 130.8245
+       },
+       {
+        "lat": 32.845,
+        "lon": 130.785
+       }
+      ]
+     }
+    ],
+    "source_citation": "出典: 菊陽町文化財資料・熊本県地下水総合保全管理計画",
+    "source_ids": [
+     6,
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "第二期熊本地域地下水総合保全管理計画および地下水保全条例関連資料",
+      "publisher_or_institution": "熊本県・熊本市ほか熊本地域11市町村",
+      "year": "2026",
+      "category": "primary_document",
+      "url": "https://www.pref.kumamoto.jp/soshiki/50/"
+     },
+     {
+      "title": "世界かんがい施設遺産「馬場楠井手（鼻ぐり井手）」調査記録",
+      "publisher_or_institution": "菊陽町・農林水産省",
+      "year": "2016",
+      "category": "local_history",
+      "url": "https://www.town.kikuyo.lg.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "visual_type": "map_hydrology",
+   "show_chapter_card": false,
+   "chapter_subtitle": "水田湛水と2026年「10割還元」計画――400年水路を現代のインフラに変えた街",
+   "subtitle_lines": [
+    "ここで第2章の伏線が完全に回収されます。",
+    "現代の「水田湛水事業」や10割還元が",
+    "水を注ぐ場所こそ、400年前に加藤清正が鼻ぐり井手で",
+    "開いた白川中流域の「ざる田」なのです。",
+    "江戸時代の農業遺産が、",
+    "そのまま現代の都市水道と最先端工場を支えています。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_title": "決着と現代の章：74万人の蛇口を守る「人工涵養」の現在地",
+   "highlight_tokens": [
+    "鼻ぐり井手公園",
+    "24基の岩盤トンネル",
+    "湛水田",
+    "江津湖"
+   ],
+   "narration": "2016年の熊本地震では単一水源ゆえの断水も経験しましたが、広域保全と配水網の維持で循環は守られました。今も菊陽町の「鼻ぐり井手公園」では24基の岩盤トンネルを間近に見ることができ、冬場の白川中流域には水を張った湛水田が静かに広がっています。",
+   "scene_id": "s36",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "回復へ向かう2024年の江津湖",
+    "image_caption": "湧水量が回復傾向にある熊本市東区の江津湖",
+    "image_query": "Lake Ezu Ezuko Kumamoto spring water park",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 32.7689,
+     "lon": 130.7438,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 32.7689,
+      "lon": 130.7438,
+      "name": "江津湖"
+     }
+    ],
+    "media_kind": "photo",
+    "source_citation": "出典: くまもと地下水財団・熊本市上下水道局資料",
+    "source_ids": [
+     0,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "熊本市上下水道事業年報（統計早見表・沿革）および公式水道施設解説",
+      "publisher_or_institution": "熊本市上下水道局",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.kumamoto-waterworks.jp/"
+     },
+     {
+      "title": "江津湖湧水量観測記録・白川中流域水田湛水事業実績報告",
+      "publisher_or_institution": "公益財団法人くまもと地下水財団",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://kumamotogwf.or.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "水田湛水と2026年「10割還元」計画――400年水路を現代のインフラに変えた街",
+   "subtitle_lines": [
+    "2016年の熊本地震では",
+    "単一水源ゆえの断水も経験しましたが、",
+    "広域保全と配水網の維持で循環は守られました。",
+    "今も菊陽町の「鼻ぐり井手公園」では24基の",
+    "岩盤トンネルを間近に見ることができ、",
+    "冬場の白川中流域には水を",
+    "張った湛水田が静かに広がっています。"
+   ]
+  },
+  {
+   "chapter_no": 99,
+   "chapter_subtitle": "天然のタンクと人工涵養が支える74万人の水道水",
+   "chapter_title": "まとめ：火山地形と400年の人の営みが結ぶ100％",
+   "highlight_tokens": [
+    "川やダムの水ですか",
+    "それとも地下水ですか",
+    "コメント欄"
+   ],
+   "narration": "熊本のように地下水を頼る街は全国にも点在します。あなたの住む街の水道水は、川やダムの水ですか、それとも地下水ですか？ 地元ならではの「蛇口の水の味」や、かつての井戸・湧水の記憶があれば、ぜひコメント欄で教えてください。",
+   "scene_id": "s37",
+   "show_chapter_card": false,
+   "story_beat": "viewer_question",
+   "visual_spec": {
+    "headline": "あなたの街の水はどこから？",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 32.835,
+     "lon": 130.84,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "mountain",
+      "lat": 32.8842,
+      "lon": 131.084,
+      "name": "阿蘇カルデラ"
+     },
+     {
+      "kind": "castle",
+      "lat": 32.8634,
+      "lon": 130.8245,
+      "name": "菊陽町（鼻ぐり井手）"
+     },
+     {
+      "kind": "city",
+      "lat": 32.775,
+      "lon": 130.745,
+      "name": "熊本市（江津湖・健軍）"
+     }
+    ],
+    "source_citation": "出典: 国土地理院「色別標高図」・熊本市上下水道局資料",
+    "source_ids": [
+     0,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "熊本市上下水道事業年報（統計早見表・沿革）および公式水道施設解説",
+      "publisher_or_institution": "熊本市上下水道局",
+      "year": "2024",
+      "category": "statistics",
+      "url": "https://www.kumamoto-waterworks.jp/"
+     },
+     {
+      "title": "地理院地図（陰影起伏図・色別標高図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "visual_type": "map_elevation",
+   "subtitle_lines": [
+    "熊本のように地下水を頼る街は全国にも点在します。",
+    "あなたの住む街の水道水は、",
+    "川やダムの水ですか、それとも地下水ですか？",
+    "地元ならではの「蛇口の水の味」や、",
+    "かつての井戸・湧水の記憶があれば、",
+    "ぜひコメント欄で教えてください。"
+   ]
+  },
+  {
+   "chapter_no": 99,
+   "chapter_title": "まとめ：火山地形と400年の人の営みが結ぶ100％",
+   "highlight_tokens": [
+    "阿蘇4火砕流と砥川溶岩",
+    "400年前のざる田",
+    "10割還元"
+   ],
+   "narration": "熊本市が人口50万人以上の都市で唯一「水道水100％地下水」を実現できた理由は、阿蘇4火砕流と砥川溶岩の巨大な地下タンクに、加藤清正が築いた400年前のざる田、そして現代の10割還元という人の管理が噛み合ったからでした。地図と歴史を重ねてみると、日常の風景も違って見えてきます。",
+   "scene_id": "s38",
+   "show_chapter_card": false,
+   "story_beat": "conclusion",
+   "visual_spec": {
+    "callout_label": "自然と人の営みが噛み合う水",
+    "callout_value": "100％",
+    "headline": "火山と400年水路の100％",
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": -22,
+     "bearing_start": 20,
+     "camera_motion": "zoom_out",
+     "lat": 32.835,
+     "lon": 130.82,
+     "pitch": 50,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 32.8032,
+      "lon": 130.7079,
+      "name": "熊本市"
+     },
+     {
+      "kind": "mountain",
+      "lat": 32.8842,
+      "lon": 131.084,
+      "name": "阿蘇カルデラ"
+     }
+    ],
+    "source_citation": "出典: 国土地理院標高タイル・熊本県「第二期熊本地域地下水総合保全管理計画」",
+    "source_ids": [
+     4,
+     6
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（陰影起伏図・色別標高図・年代別空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "aerial_photo",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "第二期熊本地域地下水総合保全管理計画および地下水保全条例関連資料",
+      "publisher_or_institution": "熊本県・熊本市ほか熊本地域11市町村",
+      "year": "2026",
+      "category": "primary_document",
+      "url": "https://www.pref.kumamoto.jp/soshiki/50/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "visual_type": "earth_3d",
+   "chapter_subtitle": "天然のタンクと人工涵養が支える74万人の水道水",
+   "subtitle_lines": [
+    "熊本市が人口50万人以上の都市で",
+    "唯一「水道水100％地下水」を実現できた理由は、",
+    "阿蘇4火砕流と砥川溶岩の巨大な地下タンクに、",
+    "加藤清正が築いた400年前のざる田、",
+    "そして現代の10割還元という人の",
+    "管理が噛み合ったからでした。",
+    "地図と歴史を重ねてみると、",
+    "日常の風景も違って見えてきます。"
+   ]
+  }
+ ],
+ "target_place": "熊本県熊本市",
+ "theme_slug": "100-74-e51fe4",
+ "video_title": "なぜ熊本市は74万人の水道水を100％地下水で賄える？ 阿蘇カルデラと400年前の水路の謎"
+}

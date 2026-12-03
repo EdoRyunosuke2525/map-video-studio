@@ -1,0 +1,3079 @@
+{
+ "featured_places": [
+  "愛媛県松山市",
+  "香川県高松市"
+ ],
+ "format_type": "versus_compare",
+ "map_center": {
+  "lat": 34.0912,
+  "lon": 133.4025,
+  "zoom": 8
+ },
+ "scenes": [
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "51万人と42万人を分けた地図の逆転",
+   "chapter_title": "導入",
+   "highlight_tokens": [
+    "高松市",
+    "41万7千人",
+    "松山市",
+    "51万1千人",
+    "9万4千人"
+   ],
+   "narration": "本州と最短で結ばれ、国の四国機関や大企業の支店が集まる四国の玄関口、高松市。その人口は、約41万7千人です。ところが四国西部の松山市は、約51万1千人。市の人口では、松山が高松を約9万4千人も上回ります。しかし、地図の物差しを一つ変えると、2つの都市の大小は鮮やかに逆転します。",
+   "scene_id": "s01",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "本州と最短で結ばれる四国の玄関口、高松市。",
+    "国の四国機関や大企業の支店が集まります。",
+    "その人口は、約41万7千人です。",
+    "ところが四国西部の松山市は、約51万1千人。",
+    "市の人口では、松山が約9万4千人も上回ります。",
+    "しかし地図の物差しを一つ変えると、",
+    "2つの都市の大小は鮮やかに逆転します。"
+   ],
+   "visual_spec": {
+    "callout_label": "2020年 市人口差",
+    "callout_value": "+9.4万人",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": true,
+     "end_value": 93696,
+     "prefix": "+",
+     "start_value": 0,
+     "suffix": "人"
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "なぜ高松より松山が多いのか",
+    "highlight_region_name": "愛媛県松山市・香川県高松市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 地理院タイル（空中写真・陰影起伏）",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "松山市 51.1万人",
+       "lat": 33.8392,
+       "lon": 132.7657,
+       "name": "愛媛県松山市",
+       "prefecture": "愛媛県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "高松市 41.7万人",
+       "lat": 34.3428,
+       "lon": 134.0466,
+       "name": "香川県高松市",
+       "prefecture": "香川県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 14,
+     "bearing_start": -22,
+     "camera_motion": "fly_in",
+     "lat": 34.0912,
+     "lon": 133.4025,
+     "pitch": 52,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 33.8392,
+      "lon": 132.7657,
+      "name": "松山市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.3428,
+      "lon": 134.0466,
+      "name": "高松市"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局「令和2年国勢調査」",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "令和2年（2020年）国勢調査 人口等基本集計",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+      "year": "2021年公表（2020年調査）"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "earth_3d"
+  },
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "3つの物差しと通説の検証",
+   "chapter_title": "導入",
+   "highlight_tokens": [
+    "2020年国勢調査",
+    "DID人口",
+    "都市雇用圏",
+    "1920年",
+    "4,700人"
+   ],
+   "narration": "香川県は日本一狭いから土地がなく、松山は昔から大都会だった。そう思いますよね。でも、1920年の第1回国勢調査では、松山が5万1千人、高松が4万6千人と、差はわずか4,700人でした。今回は2020年国勢調査の市人口、人口集中地区、そして通勤10%の都市雇用圏という3つの物差しで検証します。",
+   "scene_id": "s02",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "香川県が狭いから松山が大きい、と思いますよね。",
+    "でも1920年の第1回国勢調査では、",
+    "松山5万1千人、高松4万6千人とほぼ互角でした。",
+    "差はわずか4,700人しかなかったのです。",
+    "今回は2020年国勢調査の市人口、DID人口、",
+    "そして通勤10%の都市雇用圏という",
+    "3つの物差しで2都市の差を検証します。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "3つの物差しで見る都市規模",
+    "highlight_region_name": "愛媛県・香川県",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 夜間光イメージ（総務省統計局国勢調査データ基準）",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "night_lights",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 34.12,
+     "lon": 133.42,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 33.8392,
+      "lon": 132.7657,
+      "name": "松山市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.3428,
+      "lon": 134.0466,
+      "name": "高松市"
+     }
+    ],
+    "night_lights": {
+     "comparison_stats": [
+      {
+       "accent_color": "coral",
+       "highlight": true,
+       "label": "松山市（2020年）",
+       "side": "left",
+       "subtext": "DID比率 83.6%",
+       "value": "511,192人"
+      },
+      {
+       "accent_color": "gold",
+       "highlight": true,
+       "label": "高松市（2020年）",
+       "side": "right",
+       "subtext": "DID比率 52.1%",
+       "value": "417,496人"
+      }
+     ],
+     "definition_note": "物差し：2020年国勢調査（市人口・DID・10%都市雇用圏）",
+     "dim_non_highlighted": true,
+     "eyebrow": "瀬戸内・四国 都市集積の分布",
+     "featured_cities": [
+      {
+       "highlight": true,
+       "lat": 33.8392,
+       "lon": 132.7657,
+       "name": "松山市",
+       "note": "平野内に高密度集中",
+       "population_label": "51.1万人",
+       "reveal_order": 1,
+       "side": "left"
+      },
+      {
+       "highlight": true,
+       "lat": 34.3428,
+       "lon": 134.0466,
+       "name": "高松市",
+       "note": "讃岐平野へ横に連続",
+       "population_label": "41.7万人",
+       "reveal_order": 2,
+       "side": "right"
+      }
+     ],
+     "highlight_prefectures": [
+      "愛媛県",
+      "香川県"
+     ],
+     "highlight_region_label": "愛媛県・香川県の都市光分布",
+     "imagery_disclaimer": "人口・統計データに基づくイメージ表現",
+     "use_viirs_backdrop": true
+    },
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局「令和2年国勢調査」・内閣統計局「大正9年国勢調査」",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "令和2年（2020年）国勢調査 人口等基本集計",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+      "year": "2021年公表（2020年調査）"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_night_lights"
+  },
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "地形・交通・統計の3つの手がかり",
+   "chapter_title": "導入",
+   "highlight_tokens": [
+    "3つの手がかり",
+    "地形の器",
+    "近代交通",
+    "都市雇用圏"
+   ],
+   "narration": "手がかりは、3つあります。1つ目は、山に囲まれた松山平野と横に開けた讃岐平野という地形の器の違い。2つ目は、宇高連絡船で玄関口になった高松と、独自鉄道網を育てた松山の交通の差。3つ目は、市人口と都市雇用圏で逆転する現代データです。まずは2つの平野の地形から確かめましょう。",
+   "scene_id": "s03",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "手がかりは、3つあります。",
+    "1つ目は、松山平野と讃岐平野の地形の器。",
+    "2つ目は、玄関口の高松と独自鉄道の松山。",
+    "3つ目は、市人口と都市雇用圏の逆転です。",
+    "まずは2つの平野の地形から確かめましょう。"
+   ],
+   "visual_spec": {
+    "callout_label": "検証する3つの軸",
+    "callout_value": "地形・交通・圏域",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "2都市を分けた3つの手がかり",
+    "highlight_region_name": "瀬戸内海・四国北部",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 衛星・空中写真ベース",
+    "map_overlay": {
+     "banner_text": "本州連絡の「高松」 vs 西部完結の「松山」",
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "松山市",
+       "lat": 33.8392,
+       "lon": 132.7657,
+       "name": "愛媛県松山市",
+       "prefecture": "愛媛県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "高松市",
+       "lat": 34.3428,
+       "lon": 134.0466,
+       "name": "香川県高松市",
+       "prefecture": "香川県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 34.18,
+     "lon": 133.48,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 33.8392,
+      "lon": 132.7657,
+      "name": "松山市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.3428,
+      "lon": 134.0466,
+      "name": "高松市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.6551,
+      "lon": 133.9195,
+      "name": "岡山市"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "本州最短連絡",
+      "mode_label": "宇野〜高松",
+      "waypoints": [
+       {
+        "lat": 34.6551,
+        "lon": 133.9195
+       },
+       {
+        "lat": 34.3428,
+        "lon": 134.0466
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "四国西部の拠点",
+      "mode_label": "高松〜松山 約150km",
+      "waypoints": [
+       {
+        "lat": 34.3428,
+        "lon": 134.0466
+       },
+       {
+        "lat": 33.8392,
+        "lon": 132.7657
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 地理院地図・総務省統計局「令和2年国勢調査」",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図（衛星・空中写真）",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "随時更新"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_vector_compare"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "松山平野の「一点集中」と讃岐平野の「横展開」",
+   "chapter_title": "地形と市街地の器を比べる",
+   "highlight_tokens": [
+    "松山平野",
+    "東西約20km",
+    "重信川",
+    "讃岐平野"
+   ],
+   "narration": "色別標高図で2つの平野を見比べてみます。松山平野は、北の高縄半島と南の四国山地に挟まれた、東西約20キロ、南北約17キロのラッパ状の平野です。一級河川の重信川と石手川がつくった扇状地に、街全体がすっぽり収まる形をしています。一方の讃岐平野は、瀬戸内海沿いに丸亀や坂出へ横に細長く続きます。",
+   "scene_id": "s04",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "色別標高図で2つの平野を見比べてみます。",
+    "松山平野は高縄半島と四国山地に挟まれた、",
+    "東西約20キロ、南北約17キロのラッパ状平野です。",
+    "重信川と石手川の扇状地に街がすっぽり収まります。",
+    "一方の讃岐平野は、瀬戸内海沿いに",
+    "丸亀や坂出方面へ横に細長く続いています。"
+   ],
+   "visual_spec": {
+    "callout_label": "松山平野の広がり",
+    "callout_value": "20×17km",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "囲まれた松山と横長の讃岐平野",
+    "highlight_region_name": "松山平野・讃岐平野",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 色別標高図",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "松山市",
+       "lat": 33.8392,
+       "lon": 132.7657,
+       "name": "愛媛県松山市",
+       "prefecture": "愛媛県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "高松市",
+       "lat": 34.3428,
+       "lon": 134.0466,
+       "name": "香川県高松市",
+       "prefecture": "香川県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 34.06,
+     "lon": 133.38,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 33.8392,
+      "lon": 132.7657,
+      "name": "松山市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.3428,
+      "lon": 134.0466,
+      "name": "高松市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.2897,
+      "lon": 133.7975,
+      "name": "丸亀市"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 地理院地図（色別標高図）・松山市資料",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図（色別標高図・DEM標高タイル）",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "随時更新"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_elevation"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "松山平野の「一点集中」と讃岐平野の「横展開」",
+   "chapter_title": "地形と市街地の器を比べる",
+   "highlight_tokens": [
+    "標高断面図",
+    "松山城",
+    "四国山地",
+    "一点集中"
+   ],
+   "narration": "松山平野を海から東の山麓へ切った、実標高の断面図です。伊予灘から内陸へ進むと、標高132メートルの松山城の丘を中心に平坦な扇状地が広がり、その先で一気に四国山地の急斜面へ突き当たります。外へ逃げ道が少ないため、住宅も商業施設も自然と平野の中心へ集まりやすい地形なのです。",
+   "scene_id": "s05",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "松山平野を海から山麓へ切った実標高断面図です。",
+    "伊予灘から内陸へ平坦な扇状地が広がり、",
+    "その先で一気に四国山地の急斜面へ突き当たります。",
+    "外へ逃げ道が少ない地形のため、",
+    "住宅も商業も平野の中心へ集まりやすいのです。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "山に囲まれた松山平野の断面",
+    "highlight_region_name": "松山平野断面（伊予灘〜皿ヶ嶺麓）",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図・断面: 国土地理院 陰影起伏図・DEM標高タイル",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.82,
+     "lon": 132.8,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 33.8272,
+      "lon": 132.6997,
+      "name": "伊予灘沿岸"
+     },
+     {
+      "kind": "castle",
+      "lat": 33.8456,
+      "lon": 132.7657,
+      "name": "松山城"
+     },
+     {
+      "kind": "mountain",
+      "lat": 33.7667,
+      "lon": 132.8933,
+      "name": "四国山地麓"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "road",
+      "label": "松山平野 標高測線",
+      "mode_label": "西→東 約20km",
+      "waypoints": [
+       {
+        "lat": 33.8272,
+        "lon": 132.6997
+       },
+       {
+        "lat": 33.8392,
+        "lon": 132.7657
+       },
+       {
+        "lat": 33.795,
+        "lon": 132.845
+       },
+       {
+        "lat": 33.7667,
+        "lon": 132.8933
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 DEM標高タイル・地理院地図",
+    "source_refs": [
+     {
+      "category": "modern_map",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図（陰影起伏図・DEM標高タイル）",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "随時更新"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "terrain_profile"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "松山平野の「一点集中」と讃岐平野の「横展開」",
+   "chapter_title": "地形と市街地の器を比べる",
+   "highlight_tokens": [
+    "42万7千人",
+    "83.6%",
+    "21万7千人",
+    "52.1%",
+    "約2倍"
+   ],
+   "narration": "この地形の差は、市街地の密度にはっきり表れています。2020年国勢調査の人口集中地区、いわゆるDID人口を見ると、松山市は42万7,540人で、市民の83.6%がまとまって暮らしています。一方の高松市は21万7,410人、比率は52.1%。密集市街地の規模では、松山が高松の約2倍に達します。",
+   "scene_id": "s06",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "この地形の差は、市街地の密度に表れています。",
+    "2020年の人口集中地区、DID人口を見ると、",
+    "松山市は42万7,540人、総人口の83.6%が集中。",
+    "一方の高松市は21万7,410人、比率は52.1%です。",
+    "密集市街地の規模では、松山が高松の約2倍です。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "red",
+       "label": "松山市DID",
+       "text": "総人口の83.6%が集中"
+      },
+      {
+       "color": "cyan",
+       "label": "高松市DID",
+       "text": "52.1%・郊外へ分散"
+      }
+     ],
+     "chart_type": "bar",
+     "footnote": "出典：総務省統計局「令和2年国勢調査」（DID面積：松山70.61km2・高松40.81km2）",
+     "items": [
+      {
+       "highlight": true,
+       "label": "松山市 総人口",
+       "note": "429.35km2",
+       "value": 51.1
+      },
+      {
+       "highlight": true,
+       "label": "松山市 DID人口",
+       "note": "83.6%",
+       "value": 42.8
+      },
+      {
+       "highlight": false,
+       "label": "高松市 総人口",
+       "note": "375.54km2",
+       "value": 41.7
+      },
+      {
+       "highlight": false,
+       "label": "高松市 DID人口",
+       "note": "52.1%",
+       "value": 21.7
+      }
+     ],
+     "subtitle": "2020年国勢調査 総人口と人口集中地区（DID）人口",
+     "title": "市街地への人口集中度の比較",
+     "unit": "万人",
+     "x_axis_label": "区分",
+     "y_axis_label": "人口（万人）"
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "DID人口は松山が高松の約2倍",
+    "highlight_region_name": "松山市・高松市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "データ: 総務省統計局「令和2年国勢調査」",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.0912,
+     "lon": 133.4025,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局「令和2年国勢調査」",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "令和2年（2020年）国勢調査 人口等基本集計",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+      "year": "2021年公表（2020年調査）"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "mesh_chart"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "松山平野の「一点集中」と讃岐平野の「横展開」",
+   "chapter_title": "地形と市街地の器を比べる",
+   "highlight_tokens": [
+    "1,150ミリ",
+    "1万2,200箇所",
+    "香川用水",
+    "1975年"
+   ],
+   "narration": "さらに水資源の条件も対照的です。讃岐平野は年間降水量が約1,150ミリと少なく、川も短いため、香川県内には約1万2,200箇所のため池が築かれました。さらに1975年には徳島県の吉野川から水を引く香川用水が通水。農村と町が平野全体に細かく広がる土地利用が、古くから定着していたのです。",
+   "scene_id": "s07",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "さらに水資源の条件も対照的です。",
+    "讃岐平野は年降水量が約1,150ミリと少なく、",
+    "香川県内には約1万2,200箇所のため池があります。",
+    "1975年には吉野川から導水する香川用水も通水。",
+    "農村と町が平野全体に広がる土地利用が定着しました。"
+   ],
+   "visual_spec": {
+    "callout_label": "香川県のため池数",
+    "callout_value": "約1.2万箇所",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "少雨の讃岐平野と香川用水",
+    "highlight_region_name": "讃岐平野・香川用水",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 陰影起伏図・水系データ",
+    "map_overlay": {
+     "eyebrow": "水資源インフラと平野構造",
+     "highlight_regions": [
+      {
+       "admin_level": "prefecture",
+       "label": "香川県",
+       "lat": 34.24,
+       "lon": 133.95,
+       "name": "香川県",
+       "prefecture": "香川県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ],
+     "info_cards": [
+      {
+       "accent_color": "cyan",
+       "lat": 34.1656,
+       "lon": 133.8256,
+       "prefecture": "香川県",
+       "side": "left",
+       "stat_value": "約12,200箇所",
+       "subtext": "年降水量 約1,150mm",
+       "title": "ため池群"
+      },
+      {
+       "accent_color": "orange",
+       "lat": 34.0275,
+       "lon": 133.7928,
+       "prefecture": "徳島県",
+       "side": "right",
+       "stat_value": "1975年通水",
+       "subtext": "吉野川から讃岐平野へ",
+       "title": "香川用水"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 34.18,
+     "lon": 133.92,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 34.3428,
+      "lon": 134.0466,
+      "name": "高松市"
+     },
+     {
+      "kind": "station",
+      "lat": 34.1656,
+      "lon": 133.8256,
+      "name": "満濃池"
+     },
+     {
+      "kind": "factory",
+      "lat": 34.0275,
+      "lon": 133.7928,
+      "name": "池田ダム（取水口）"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "river",
+      "label": "吉野川",
+      "mode_label": "一級河川",
+      "osm_query_name": "吉野川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 34.0275,
+        "lon": 133.7928
+       },
+       {
+        "lat": 34.045,
+        "lon": 133.95
+       },
+       {
+        "lat": 34.065,
+        "lon": 134.15
+       }
+      ]
+     },
+     {
+      "highlight_band": true,
+      "kind": "diversion",
+      "label": "香川用水幹線水路",
+      "mode_label": "1975年通水",
+      "waypoints": [
+       {
+        "lat": 34.0275,
+        "lon": 133.7928
+       },
+       {
+        "lat": 34.135,
+        "lon": 133.81
+       },
+       {
+        "lat": 34.19,
+        "lon": 133.93
+       },
+       {
+        "lat": 34.25,
+        "lon": 134.08
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "気象庁「過去の気象データ検索」・香川県ため池・香川用水資料",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "気象庁・香川県",
+      "title": "気象庁 過去の気象データ検索（高松・松山）／香川県 ため池・香川用水資料",
+      "url": "https://www.data.jma.go.jp/stats/etrn/",
+      "year": "平年値（1991〜2020年）・各年版"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_hydrology"
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "松山平野の「一点集中」と讃岐平野の「横展開」",
+   "chapter_title": "地形と市街地の器を比べる",
+   "highlight_tokens": [
+    "一点集中型",
+    "横展開型",
+    "城下町",
+    "明治"
+   ],
+   "narration": "つまり、松山は一つの器に市街地が詰まる一点集中型、高松は平野の隣町と緩やかにつながる横展開型という違いがあります。地形の器と市街地のまとまり方は確かに違います。では、江戸時代から明治にかけて、2つの城下町はどれほどの規模でスタートしたのでしょうか？",
+   "scene_id": "s08",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "松山は一つの器に詰まる一点集中型、",
+    "高松は隣町とつながる横展開型です。",
+    "地形の器と市街地の形は確かに違います。",
+    "では江戸から明治にかけて、2つの城下町は",
+    "どれほどの規模でスタートしたのでしょうか？"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "diagram_callouts": [
+     {
+      "detail": "山と海に囲まれDID83.6%が凝縮",
+      "highlight": true,
+      "label": "松山：一点集中型"
+     },
+     {
+      "detail": "ため池と隣町へ連続しDID52.1%",
+      "highlight": true,
+      "label": "高松：横展開型"
+     }
+    ],
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "一点集中の松山と横展開の高松",
+    "highlight_region_name": "松山平野・讃岐平野",
+    "illustration_prompt": "Clean editorial Japanese geography textbook isometric diagram on warm off-white paper comparing two coastal plain urban structures side by side without any text or numbers: left side shows a trumpet-shaped alluvial fan plain tightly enclosed by green mountains and blue sea with a dense compact urban core around a central hilltop castle; right side shows a wide flat coastal plain dotted with small irrigation ponds and dispersed towns spreading horizontally along the coastline. Muted editorial colors, crisp ink lines.",
+    "illustration_style": "editorial_diagram",
+    "image_caption": "松山平野と讃岐平野の都市構造模式図（イメージ）",
+    "image_query": "松山平野 讃岐平野 地形 模式図",
+    "map_credit": "イラスト: AI生成（地形・国勢調査データに基づく模式図）",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.0912,
+     "lon": 133.4025,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [],
+    "media_kind": "illustration",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 地理院地図・総務省統計局「令和2年国勢調査」",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "令和2年（2020年）国勢調査 人口等基本集計",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+      "year": "2021年公表（2020年調査）"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "illustration_diagram"
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "15万石の松山藩と12万石の高松藩、1920年時点の僅差",
+   "chapter_title": "江戸の城下町と海運の起点",
+   "highlight_tokens": [
+    "伊予松山藩",
+    "15万石",
+    "讃岐高松藩",
+    "12万石"
+   ],
+   "narration": "江戸時代、伊予松山藩は親藩の久松松平家が治める15万石、讃岐高松藩は水戸徳川家分家の松平家が治める12万石でした。ともに四国を代表する有力な城下町です。ただし石高は農業生産力の公称基準であり、石高の差だけで当時の城下町の正確な人口差を断定することはできません。",
+   "scene_id": "s09",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "江戸時代、伊予松山藩は親藩・松平家の15万石、",
+    "讃岐高松藩は水戸徳川家分家の12万石でした。",
+    "ともに四国を代表する有力な城下町です。",
+    "ただし石高は農業生産力の公称基準であり、",
+    "石高差だけで当時の人口差は断定できません。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "architecture",
+     "publisher": "自治体史・文化財資料",
+     "title": "松山城天守（現存十二天守）",
+     "year": "江戸時代"
+    },
+    "headline": "松山15万石と高松12万石の城下町",
+    "highlight_region_name": "松山市・高松市",
+    "image_caption": "松山城天守と城下町の景観",
+    "image_query": "Matsuyama Castle tenshu Ehime Japan",
+    "map_credit": "写真: Wikimedia Commons（商用利用可能ライセンス）",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.8456,
+     "lon": 132.7657,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 33.8456,
+      "lon": 132.7657,
+      "name": "松山城"
+     }
+    ],
+    "media_kind": "photo",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "松山市史・高松市史・近世藩政史料",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "松山市・高松市",
+      "title": "松山市史・高松市史（城下町編）",
+      "url": "https://www.city.matsuyama.ehime.jp/",
+      "year": "各年版"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "photo_archive"
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "15万石の松山藩と12万石の高松藩、1920年時点の僅差",
+   "chapter_title": "江戸の城下町と海運の起点",
+   "highlight_tokens": [
+    "高松城",
+    "水城",
+    "瀬戸内海",
+    "金刀比羅宮"
+   ],
+   "narration": "立地の特徴を見ると、高松城、別名・玉藻城は、瀬戸内海の海水を堀に引き込んだ日本有数の水城でした。城のすぐ目の前が港であり、岡山や大坂への渡海、塩田の取引、そして金刀比羅宮への参詣客が集まる海運の玄関口として、江戸時代から高い賑わいと人口密度を保っていたのです。",
+   "scene_id": "s10",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "高松城は海水を堀に引き込んだ日本有数の水城でした。",
+    "城のすぐ目の前が瀬戸内海の港であり、",
+    "岡山や大坂への渡海、塩田取引の拠点でした。",
+    "金刀比羅宮への参詣客も集まる海運の玄関口として、",
+    "江戸時代から高い人口密度を保っていたのです。"
+   ],
+   "visual_spec": {
+    "callout_label": "海運直結の水城",
+    "callout_value": "高松城・高松港",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "瀬戸内海に直結した水城・高松",
+    "highlight_region_name": "高松城・高松港沿岸",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 空中写真（沿岸ハイライト）",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "高松市沿岸部",
+       "lat": 34.3504,
+       "lon": 134.0516,
+       "name": "香川県高松市",
+       "prefecture": "香川県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ],
+     "show_coastline_highlight": true
+    },
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 34.351,
+     "lon": 134.049,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 34.3504,
+      "lon": 134.0516,
+      "name": "高松城（玉藻城）"
+     },
+     {
+      "kind": "port",
+      "lat": 34.354,
+      "lon": 134.0467,
+      "name": "高松港"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "coastline",
+      "label": "高松沿岸・海運ライン",
+      "mode_label": "瀬戸内海航路接続",
+      "waypoints": [
+       {
+        "lat": 34.355,
+        "lon": 134.015
+       },
+       {
+        "lat": 34.354,
+        "lon": 134.0467
+       },
+       {
+        "lat": 34.352,
+        "lon": 134.085
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "高松市史・国土地理院 地理院地図",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "高松市",
+      "title": "高松市史（近世・港湾編）",
+      "url": "https://www.city.takamatsu.kagawa.jp/",
+      "year": "各年版"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_coastline_glow"
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "15万石の松山藩と12万石の高松藩、1920年時点の僅差",
+   "chapter_title": "江戸の城下町と海運の起点",
+   "highlight_tokens": [
+    "内陸の城下町",
+    "三津浜港",
+    "道後温泉",
+    "海運の玄関口"
+   ],
+   "narration": "一方の松山城下町は、海から約5キロ内陸に入った勝山の麓に築かれました。外港の三津浜港や道後温泉と結ばれ、伊予一国の政治と商業を束ねる内陸型の城下町です。つまり江戸時代の段階で、海に開かれた高松と、平野の中央に構える松山という2つの個性がすでに芽生えていました。",
+   "scene_id": "s11",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "一方の松山城下町は海から約5キロ内陸に築かれました。",
+    "外港の三津浜港や道後温泉と結ばれ、",
+    "伊予の政治と商業を束ねる内陸型の城下町です。",
+    "海に開かれた高松と、平野中央に構える松山。",
+    "2つの個性は江戸時代からすでに芽生えていました。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "old_map",
+     "publisher": "国立国会図書館デジタルコレクション・自治体史",
+     "title": "讃岐・伊予城下町絵図および古地図資料",
+     "year": "近世〜明治期"
+    },
+    "headline": "内陸拠点の松山と港直結の高松",
+    "highlight_region_name": "松山城下町・高松城下町",
+    "image_caption": "高松城跡（玉藻公園）の堀と城郭構造",
+    "image_query": "Takamatsu Castle Tamamo Park moat Kagawa Japan",
+    "map_credit": "資料: Wikimedia Commons・国立国会図書館デジタルコレクション",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.8456,
+     "lon": 132.7657,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 33.8456,
+      "lon": 132.7657,
+      "name": "松山城"
+     },
+     {
+      "kind": "port",
+      "lat": 33.8669,
+      "lon": 132.7128,
+      "name": "三津浜港"
+     }
+    ],
+    "media_kind": "archive",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "松山市史・高松市史・古地図資料",
+    "source_refs": [
+     {
+      "category": "historical_map",
+      "publisher_or_institution": "松山市・高松市",
+      "title": "松山市史・高松市史（近世城下町図）",
+      "url": "https://www.city.matsuyama.ehime.jp/",
+      "year": "各年版"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "document_archive"
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "15万石の松山藩と12万石の高松藩、1920年時点の僅差",
+   "chapter_title": "江戸の城下町と海運の起点",
+   "highlight_tokens": [
+    "1920年",
+    "51,250人",
+    "46,550人",
+    "4,700人"
+   ],
+   "narration": "では、全国共通の物差しが初めて揃った1920年、大正9年の第1回国勢調査を見てみましょう。旧市域の人口は、松山市が51,250人、高松市が46,550人。その差はわずか約4,700人で、ほぼ互角のスタートでした。この2都市を分けた、近代交通の分岐点とは何だったのでしょうか？",
+   "scene_id": "s12",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "全国共通の統計が揃った1920年の第1回国勢調査。",
+    "旧市域人口は松山市51,250人、高松市46,550人。",
+    "その差はわずか約4,700人で、ほぼ互角でした。",
+    "互角だった2都市を分けた、",
+    "近代交通の分岐点とは何だったのでしょうか？"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "yellow",
+       "label": "松山市（旧市域）",
+       "text": "高松との差はわずか4,700人"
+      }
+     ],
+     "chart_type": "horizontal_bar",
+     "footnote": "出典：内閣統計局「大正9年（1920年）国勢調査」旧市域ベース",
+     "items": [
+      {
+       "highlight": true,
+       "label": "松山市（1920年）",
+       "note": "51,250人",
+       "value": 51250
+      },
+      {
+       "highlight": false,
+       "label": "高松市（1920年）",
+       "note": "46,550人",
+       "value": 46550
+      }
+     ],
+     "subtitle": "第1回国勢調査（大正9年・旧市域人口）",
+     "title": "1920年時点の両市はほぼ互角",
+     "unit": "人",
+     "x_axis_label": "人口（人）",
+     "y_axis_label": "都市"
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "1920年はわずか4,700人差",
+    "highlight_region_name": "松山市・高松市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "データ: 内閣統計局「大正9年国勢調査」",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.0912,
+     "lon": 133.4025,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "内閣統計局「大正9年国勢調査」",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "内閣統計局（現・総務省統計局）",
+      "title": "大正9年（1920年）第1回国勢調査報告",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+      "year": "1920年調査"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "mesh_chart"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "宇高連絡船の「玄関口・高松」と伊予鉄道の「完結都市・松山」",
+   "chapter_title": "近代交通が分けた都市の役割",
+   "highlight_tokens": [
+    "1888年",
+    "伊予鉄道",
+    "三津浜港",
+    "1906年",
+    "高浜港"
+   ],
+   "narration": "先に動いたのは、本州から遠い松山でした。1888年、明治21年に日本初の軽便鉄道となる伊予鉄道が、民間主導で松山と三津の間を開業します。さらに1906年には水深の深い高浜港へ延伸。国の鉄道を待たず、松山平野の通勤と商業を一手に束ねる独自の私鉄ネットワークを築き上げたのです。",
+   "scene_id": "s13",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "先に動いたのは、本州から遠い松山でした。",
+    "1888年、日本初の軽便鉄道・伊予鉄道が民間開業。",
+    "1906年には水深の深い高浜港へ延伸しました。",
+    "国の鉄道を待たず、松山平野の通勤と商業を束ねる",
+    "独自の私鉄ネットワークを築き上げたのです。"
+   ],
+   "visual_spec": {
+    "callout_label": "伊予鉄道の開業年",
+    "callout_value": "1888年",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "民間主導で伸びた伊予鉄道網",
+    "highlight_region_name": "松山市・伊予鉄道高浜線",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 標準地図",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "松山市",
+       "lat": 33.8392,
+       "lon": 132.7657,
+       "name": "愛媛県松山市",
+       "prefecture": "愛媛県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 33.855,
+     "lon": 132.738,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 33.8359,
+      "lon": 132.7629,
+      "name": "松山市駅"
+     },
+     {
+      "kind": "port",
+      "lat": 33.8669,
+      "lon": 132.7128,
+      "name": "三津浜港"
+     },
+     {
+      "kind": "port",
+      "lat": 33.8842,
+      "lon": 132.7042,
+      "name": "高浜港"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "rail",
+      "label": "伊予鉄道 高浜線",
+      "mode_label": "1888年開業・1906年延伸",
+      "waypoints": [
+       {
+        "lat": 33.8359,
+        "lon": 132.7629
+       },
+       {
+        "lat": 33.848,
+        "lon": 132.742
+       },
+       {
+        "lat": 33.8669,
+        "lon": 132.7128
+       },
+       {
+        "lat": 33.8842,
+        "lon": 132.7042
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "伊予鉄道史・愛媛県史",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "愛媛県・松山市",
+      "title": "愛媛県史・松山市史（近代交通編）",
+      "url": "https://www.city.matsuyama.ehime.jp/",
+      "year": "各年版"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_route"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "宇高連絡船の「玄関口・高松」と伊予鉄道の「完結都市・松山」",
+   "chapter_title": "近代交通が分けた都市の役割",
+   "highlight_tokens": [
+    "1910年",
+    "宇高連絡船",
+    "宇野駅",
+    "高松駅",
+    "四国の玄関口"
+   ],
+   "narration": "一方、高松の運命を決定づけたのが、1910年6月12日の国鉄・宇高連絡船の本格就航です。岡山県の宇野駅と高松駅を約1時間で結び、東京や大阪からの鉄道貨客がすべて高松を経由して四国各地へ流れる仕組みが完成しました。高松は名実ともに、国家インフラ直結の四国の玄関口となります。",
+   "scene_id": "s14",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "高松の運命を決めたのが1910年の宇高連絡船です。",
+    "岡山県の宇野駅と高松駅を国鉄航路が直結。",
+    "東京や大阪からの鉄道貨客がすべて高松を経由し、",
+    "四国各地へ流れる大動脈が完成しました。",
+    "高松は国家インフラ直結の玄関口となったのです。"
+   ],
+   "visual_spec": {
+    "callout_label": "宇高連絡船の就航",
+    "callout_value": "1910年",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "宇高連絡船が生んだ四国の玄関口",
+    "highlight_region_name": "宇野港〜高松港（宇高航路）",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 衛星・空中写真ベース",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "高松市",
+       "lat": 34.3428,
+       "lon": 134.0466,
+       "name": "香川県高松市",
+       "prefecture": "香川県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ],
+     "show_coastline_highlight": true
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 34.42,
+     "lon": 134,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 34.4922,
+      "lon": 133.9522,
+      "name": "宇野港（岡山県）"
+     },
+     {
+      "kind": "port",
+      "lat": 34.3511,
+      "lon": 134.0467,
+      "name": "高松港・高松駅"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "sea",
+      "label": "国鉄 宇高連絡船",
+      "mode_label": "1910年6月12日就航",
+      "waypoints": [
+       {
+        "lat": 34.4922,
+        "lon": 133.9522
+       },
+       {
+        "lat": 34.42,
+        "lon": 134.005
+       },
+       {
+        "lat": 34.3511,
+        "lon": 134.0467
+       }
+      ]
+     },
+     {
+      "kind": "coastline",
+      "label": "備讃瀬戸沿岸",
+      "mode_label": "本州・四国最短海峡",
+      "waypoints": [
+       {
+        "lat": 34.355,
+        "lon": 133.97
+       },
+       {
+        "lat": 34.3511,
+        "lon": 134.0467
+       },
+       {
+        "lat": 34.362,
+        "lon": 134.12
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "日本国有鉄道百年史・高松市史",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "高松市・旧日本国有鉄道",
+      "title": "日本国有鉄道百年史・高松市史",
+      "url": "https://www.city.takamatsu.kagawa.jp/",
+      "year": "各年版"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_coastline_glow"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "宇高連絡船の「玄関口・高松」と伊予鉄道の「完結都市・松山」",
+   "chapter_title": "近代交通が分けた都市の役割",
+   "highlight_tokens": [
+    "1927年",
+    "予讃線",
+    "松山市駅",
+    "JR松山駅"
+   ],
+   "narration": "その国鉄の路線が松山まで届いたのは、1927年4月3日と高松よりずっと後でした。このとき既存の伊予鉄道の松山駅は松山市駅へ改称され、繁華街の中心は私鉄の松山市駅側に残ります。JRの駅と商業の中心が分かれる、松山ならではの完結した都市構造がこの時期に固まりました。",
+   "scene_id": "s15",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "国鉄の路線が松山に届いたのは1927年4月です。",
+    "既存の伊予鉄道・松山駅は松山市駅へ改称され、",
+    "繁華街の中心は私鉄の松山市駅側に残りました。",
+    "JR駅と商業の中心が分かれる松山独自の構造が、",
+    "この時期にしっかりと固まったのです。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "historic_photo",
+     "publisher": "松山市・交通資料",
+     "title": "松山市内の路面電車と中心市街地",
+     "year": "現代"
+    },
+    "headline": "私鉄が握った松山の中心商業地",
+    "highlight_region_name": "松山市駅・JR松山駅",
+    "image_caption": "松山市内を走る伊予鉄道の路面電車と中心市街地",
+    "image_query": "Iyo Railway tram Matsuyama Ehime Japan",
+    "map_credit": "写真: Wikimedia Commons（商用利用可能ライセンス）",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.838,
+     "lon": 132.757,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 33.8359,
+      "lon": 132.7629,
+      "name": "松山市駅"
+     },
+     {
+      "kind": "station",
+      "lat": 33.8404,
+      "lon": 132.7515,
+      "name": "JR松山駅"
+     }
+    ],
+    "media_kind": "photo",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "鉄道省年報・松山市史",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "松山市",
+      "title": "松山市史（近代交通・予讃線開通）",
+      "url": "https://www.city.matsuyama.ehime.jp/",
+      "year": "各年版"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "photo_archive"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "宇高連絡船の「玄関口・高松」と伊予鉄道の「完結都市・松山」",
+   "chapter_title": "近代交通が分けた都市の役割",
+   "highlight_tokens": [
+    "1888年",
+    "1910年",
+    "1927年",
+    "立ち止まって考えてみてください"
+   ],
+   "narration": "ここで一度、立ち止まって考えてみてください。1910年に本州と直結し、国家投資の玄関口となった高松。ならば戦後から現代にかけて、人口でも高松が松山を大きく引き離したはずです。ところが現実には、市人口で松山が約9万4千人も先行しました。なぜ逆の結果が起きたのでしょうか？",
+   "scene_id": "s16",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "ここで一度、立ち止まって考えてみてください。",
+    "1910年に本州と直結し玄関口となった高松。",
+    "ならば戦後の人口でも高松が独走したはずです。",
+    "ところが市人口では松山が約9万4千人も先行。",
+    "なぜ逆の結果が起きたのでしょうか？"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "2都市の交通史タイムライン",
+    "highlight_region_name": "松山市・高松市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "年表: 鉄道省年報・国鉄資料・両市史に基づく整理",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.0912,
+     "lon": 133.4025,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "鉄道省年報・日本国有鉄道百年史・松山市史・高松市史",
+    "source_refs": [
+     {
+      "category": "local_history",
+      "publisher_or_institution": "松山市・高松市・愛媛県・香川県",
+      "title": "松山市史・高松市史・愛媛県史（交通・合併・城下町編）",
+      "url": "https://www.city.matsuyama.ehime.jp/",
+      "year": "各年版"
+     }
+    ],
+    "timeline_events": [
+     {
+      "detail": "松山〜三津が民間開業",
+      "highlight": true,
+      "title": "伊予鉄道開業",
+      "year": "1888年"
+     },
+     {
+      "detail": "水深の深い外港へ接続",
+      "highlight": false,
+      "title": "高浜港へ延伸",
+      "year": "1906年"
+     },
+     {
+      "detail": "宇野〜高松が国鉄直結",
+      "highlight": true,
+      "title": "宇高連絡船就航",
+      "year": "1910年"
+     },
+     {
+      "detail": "国鉄予讃線が松山到達",
+      "highlight": false,
+      "title": "国鉄松山駅開業",
+      "year": "1927年"
+     },
+     {
+      "detail": "宇高連絡船が廃止へ",
+      "highlight": true,
+      "title": "瀬戸大橋開業",
+      "year": "1988年"
+     }
+    ]
+   },
+   "visual_type": "timeline"
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "宇高連絡船の「玄関口・高松」と伊予鉄道の「完結都市・松山」",
+   "chapter_title": "近代交通が分けた都市の役割",
+   "highlight_tokens": [
+    "四国地方整備局",
+    "四国財務局",
+    "支店経済",
+    "管理中枢"
+   ],
+   "narration": "戦前から高度経済成長期にかけて、宇高連絡船の結節点だった高松には、四国地方整備局や四国財務局など国の四国出先機関、そして大手企業の四国統括支店が集中しました。高松は「四国の司令塔」へ特化していきます。では、その後の戦後拡張と1988年の大転換は、両市をどう変えたのでしょうか？",
+   "scene_id": "s17",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "宇高連絡船の結節点だった高松には、",
+    "四国地方整備局や四国財務局など国の機関が集中。",
+    "大手企業の四国統括支店も集まり司令塔に特化します。",
+    "では戦後の都市拡張と1988年の大転換は、",
+    "2つの都市のバランスをどう変えたのでしょうか？"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "official_record",
+     "publisher": "国土交通省・高松市統計資料",
+     "title": "国の四国出先機関と支店経済の集積記録",
+     "year": "戦前〜高度経済成長期"
+    },
+    "headline": "国の機関と支店が集まった高松",
+    "highlight_region_name": "香川県高松市",
+    "image_caption": "",
+    "image_query": "",
+    "literature_card": {
+     "author_or_institution": "国土交通省・高松市統計資料",
+     "citation_text": "国土交通省・高松市統計資料（国の四国ブロック機関配置および事業所集積）",
+     "commentary_focus": "玄関口立地が行政・支店機能を集中",
+     "display_style": "paper_excerpt",
+     "excerpt_quote": "宇高連絡船を起点とする交通結節点となった高松には、四国地方整備局・四国財務局など国の四国出先機関や大手企業の四国統括支店が集中し、四国の広域管理中枢としての性格が強まった。",
+     "highlight_phrases": [
+      "国の四国出先機関",
+      "四国統括支店",
+      "広域管理中枢"
+     ],
+     "key_points": [
+      "本州直結の鉄道航路が官公庁・企業の立地を誘引",
+      "四国全体の卸売・金融・行政の司令塔機能を形成"
+     ],
+     "page_or_section": "広域中枢管理機能の集積",
+     "publication_year": "戦前〜現代",
+     "source_category": "official_record",
+     "source_title": "高松市の広域中枢管理機能と交通結節性",
+     "source_url": "https://www.stat.go.jp/data/e-census/index.html"
+    },
+    "map_credit": "資料: 国土交通省・高松市統計資料",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.3428,
+     "lon": 134.0466,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土交通省・高松市統計資料",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局・経済産業省",
+      "title": "経済センサス-活動調査",
+      "url": "https://www.stat.go.jp/data/e-census/index.html",
+      "year": "2021年調査"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "literature_quote"
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "瀬戸大橋・空港需要・平成の大合併が生んだ構造差",
+   "chapter_title": "戦後拡張と1988年の衝撃",
+   "highlight_tokens": [
+    "1988年4月10日",
+    "瀬戸大橋",
+    "宇高連絡船廃止",
+    "坂出市",
+    "ストロー効果"
+   ],
+   "narration": "1988年4月10日、瀬戸大橋が開業し、前日の4月9日に宇高連絡船は廃止されました。本州との移動は劇的に短縮されます。一方、橋の四国側拠点は高松ではなく坂出市側となり、岡山や京阪神への日帰り圏化も進みました。ただし、いわゆるストロー効果の純粋な影響量は、郊外化や少子化と切り分けて一次資料だけで断定はできません。",
+   "scene_id": "s18",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1988年4月10日、瀬戸大橋が開業しました。",
+    "前日には78年続いた宇高連絡船が廃止されます。",
+    "橋の四国側拠点は高松ではなく坂出市側となり、",
+    "岡山や京阪神との日帰り圏化も進みました。",
+    "なおストロー効果の純粋な影響量については、",
+    "郊外化などと切り分けて断定はできません。"
+   ],
+   "visual_spec": {
+    "callout_label": "瀬戸大橋の開業",
+    "callout_value": "1988年4月",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "1988年・瀬戸大橋開業の転換点",
+    "highlight_region_name": "瀬戸大橋・坂出市・高松市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 衛星・空中写真ベース",
+    "map_overlay": {
+     "banner_text": "宇高連絡船廃止 → 坂出起点の瀬戸大橋へシフト",
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "高松市",
+       "lat": 34.3428,
+       "lon": 134.0466,
+       "name": "香川県高松市",
+       "prefecture": "香川県",
+       "show_label": true,
+       "style": "amber_glow"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "坂出市",
+       "lat": 34.3161,
+       "lon": 133.8606,
+       "name": "香川県坂出市",
+       "prefecture": "香川県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 34.37,
+     "lon": 133.92,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 34.4425,
+      "lon": 133.8069,
+      "name": "児島（岡山県）"
+     },
+     {
+      "kind": "station",
+      "lat": 34.3408,
+      "lon": 133.8356,
+      "name": "坂出（四国側拠点）"
+     },
+     {
+      "kind": "city",
+      "lat": 34.3428,
+      "lon": 134.0466,
+      "name": "高松市"
+     }
+    ],
+    "routes": [
+     {
+      "curved": false,
+      "kind": "vector_arrow",
+      "label": "瀬戸大橋ルート",
+      "mode_label": "1988年4月10日開業",
+      "waypoints": [
+       {
+        "lat": 34.4425,
+        "lon": 133.8069
+       },
+       {
+        "lat": 34.3408,
+        "lon": 133.8356
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "岡山・京阪神へ直結",
+      "mode_label": "日帰り圏化",
+      "waypoints": [
+       {
+        "lat": 34.3428,
+        "lon": 134.0466
+       },
+       {
+        "lat": 34.3408,
+        "lon": 133.8356
+       },
+       {
+        "lat": 34.6551,
+        "lon": 133.9195
+       }
+      ]
+     }
+    ],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "本州四国連絡橋公団資料・国土交通省",
+    "source_refs": [
+     {
+      "category": "primary_document",
+      "publisher_or_institution": "国土交通省・本州四国連絡橋公団",
+      "title": "瀬戸大橋開業・宇高連絡船廃止記録",
+      "url": "https://www.mlit.go.jp/",
+      "year": "1988年"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_vector_compare"
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "瀬戸大橋・空港需要・平成の大合併が生んだ構造差",
+   "chapter_title": "戦後拡張と1988年の衝撃",
+   "highlight_tokens": [
+    "1960年代",
+    "空中写真",
+    "松山平野",
+    "市街地化"
+   ],
+   "narration": "戦後の都市膨張を、松山市中心部の1960年代から70年代の空中写真と現在で比べてみましょう。かつて城下町の外側に広がっていた水田や農地が、わずか数十年で住宅地と商業地へびっしり塗り替わっています。平野という限られた器の内側で、人口が濃密に積み上がっていった様子が分かります。",
+   "scene_id": "s19",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "松山市中心部の1960〜70年代と現在の比較です。",
+    "城下町の外側に広がっていた水田や農地が、",
+    "わずか数十年で住宅地と商業地へ塗り替わりました。",
+    "平野という限られた器の内側で、",
+    "人口が濃密に積み上がっていった様子が分かります。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "新旧空中写真で見る松山の膨張",
+    "highlight_region_name": "松山市中心部",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "写真: 国土地理院 1960〜70年代空中写真・最新空中写真",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "historical_aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.8392,
+     "lon": 132.7657,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 33.8456,
+      "lon": 132.7657,
+      "name": "松山城"
+     },
+     {
+      "kind": "station",
+      "lat": 33.8359,
+      "lon": 132.7629,
+      "name": "松山市駅"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "国土地理院 地理院地図（空中写真・旧版空中写真）",
+    "source_refs": [
+     {
+      "category": "aerial_photo",
+      "publisher_or_institution": "国土地理院",
+      "title": "地理院地図（1960〜70年代空中写真・最新空中写真）",
+      "url": "https://maps.gsi.go.jp/",
+      "year": "1960〜70年代・現在"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_historical_compare"
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "瀬戸大橋・空港需要・平成の大合併が生んだ構造差",
+   "chapter_title": "戦後拡張と1988年の衝撃",
+   "highlight_tokens": [
+    "松山空港",
+    "約300万人",
+    "高松空港",
+    "約200万人"
+   ],
+   "narration": "本州との距離の違いは、空の玄関口にも表れています。国土交通省の空港管理状況調書によると、陸路で本州から遠い松山空港は航空需要が強く、近年の年間乗降客数は約300万人前後と中四国トップクラスを維持しています。一方、陸路と競合しやすい高松空港は約200万人前後で推移しています。",
+   "scene_id": "s20",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "本州との距離の違いは、空港にも表れています。",
+    "陸路で遠い松山空港は航空需要が強く、",
+    "年間乗降客数は近年約300万人前後を維持。",
+    "一方、瀬戸大橋など陸路と競合しやすい高松空港は、",
+    "約200万人前後で推移しています。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "空路の松山と陸路競合の高松",
+    "highlight_region_name": "松山空港・高松空港",
+    "image_caption": "松山空港（近年 年間乗降客数 約300万人前後）",
+    "image_query": "Matsuyama Airport terminal Ehime Japan",
+    "map_credit": "写真: Wikimedia Commons・データ: 国土交通省航空局",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.8272,
+     "lon": 132.6997,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 33.8272,
+      "lon": 132.6997,
+      "name": "松山空港"
+     },
+     {
+      "kind": "port",
+      "lat": 34.2142,
+      "lon": 134.0156,
+      "name": "高松空港"
+     }
+    ],
+    "media_kind": "photo",
+    "routes": [],
+    "secondary_image_caption": "高松空港（近年 年間乗降客数 約200万人前後）",
+    "secondary_image_query": "Takamatsu Airport terminal Kagawa Japan",
+    "source_citation": "国土交通省航空局「空港管理状況調書」",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "国土交通省航空局",
+      "title": "空港管理状況調書",
+      "url": "https://www.mlit.go.jp/koku/15_bf_000185.html",
+      "year": "各年版"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "comparison_split"
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "瀬戸大橋・空港需要・平成の大合併が生んだ構造差",
+   "chapter_title": "戦後拡張と1988年の衝撃",
+   "highlight_tokens": [
+    "2005年",
+    "平成の大合併",
+    "51.3万人",
+    "41.8万人",
+    "物差し"
+   ],
+   "narration": "さらに2005年から2006年の平成の大合併で、現在の市域が確定します。松山市は北条市と中島町を編入して約51.3万人、高松市は周辺6町を編入して約41.8万人となりました。市の人口では約9万4千人の差がついています。しかし本当に「松山の方が大きい都市」と言い切ってよいのでしょうか？ 次の物差しで地図が逆転します。",
+   "scene_id": "s21",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "2005〜2006年の平成の大合併で現市域が確定。",
+    "松山市は北条市・中島町を編入し約51.3万人に。",
+    "高松市は周辺6町を編入し約41.8万人となりました。",
+    "しかし本当に松山の方が大きいと言い切れるのか。",
+    "統計の物差しをもう一つ変えると地図が逆転します。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "red",
+       "label": "2005年",
+       "text": "平成の大合併で現市域確定"
+      },
+      {
+       "color": "yellow",
+       "label": "1920年",
+       "text": "旧市域はわずか4,700人差"
+      }
+     ],
+     "chart_type": "line",
+     "footnote": "出典：国勢調査（1920年は旧市域、2005年・2020年は合併後現市域ベース）",
+     "items": [
+      {
+       "highlight": false,
+       "label": "1920年 松山",
+       "note": "5.1万人",
+       "value": 5.1
+      },
+      {
+       "highlight": false,
+       "label": "1920年 高松",
+       "note": "4.7万人",
+       "value": 4.7
+      },
+      {
+       "highlight": true,
+       "label": "2005年 松山",
+       "note": "51.3万人",
+       "value": 51.3
+      },
+      {
+       "highlight": false,
+       "label": "2005年 高松",
+       "note": "41.8万人",
+       "value": 41.8
+      },
+      {
+       "highlight": true,
+       "label": "2020年 松山",
+       "note": "51.1万人",
+       "value": 51.1
+      },
+      {
+       "highlight": false,
+       "label": "2020年 高松",
+       "note": "41.7万人",
+       "value": 41.7
+      }
+     ],
+     "subtitle": "1920年（旧市域）から平成の大合併・2020年までの人口規模推移",
+     "title": "合併を経て確定した9.4万人差",
+     "unit": "万人",
+     "x_axis_label": "調査年・都市",
+     "y_axis_label": "人口（万人）"
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "平成の大合併と人口差の定着",
+    "highlight_region_name": "松山市・高松市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "データ: 総務省統計局 国勢調査・両市合併記録",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.0912,
+     "lon": 133.4025,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局「平成17年・令和2年国勢調査」・両市合併記録",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "令和2年（2020年）国勢調査・平成17年国勢調査",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+      "year": "2005年・2020年調査"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "mesh_chart"
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "「住む街・松山」と「働く拠点・高松」の両論検証",
+   "chapter_title": "現代データで見える逆転構造",
+   "highlight_tokens": [
+    "511,192人",
+    "417,496人",
+    "93,696人",
+    "四国最大市"
+   ],
+   "narration": "まず四国4県の県庁所在地を市単体の人口で並べてみます。2020年国勢調査では、松山市が511,192人で堂々の四国1位。高松市の417,496人を93,696人上回ります。市域の中にどれだけ住民がまとまって住んでいるかという物差しでは、松山が揺るぎない四国最大の都市です。",
+   "scene_id": "s22",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "四国4県の県庁所在地を市単体人口で比べます。",
+    "2020年国勢調査では松山市が511,192人で四国1位。",
+    "高松市の417,496人を93,696人上回ります。",
+    "市域の中に住民がまとまって住む物差しでは、",
+    "松山が揺るぎない四国最大の都市です。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "市単体人口は松山が四国1位",
+    "highlight_region_name": "四国4県",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図・データ: 総務省統計局「令和2年国勢調査」",
+    "map_overlay": {
+     "choropleth_data": {
+      "focus_prefectures": [
+       "愛媛県",
+       "香川県",
+       "高知県",
+       "徳島県"
+      ],
+      "items": [
+       {
+        "highlight": true,
+        "note": "松山市 511,192人",
+        "prefecture": "愛媛県",
+        "rank": 1,
+        "side": "left",
+        "value": 51.1
+       },
+       {
+        "highlight": true,
+        "note": "高松市 417,496人",
+        "prefecture": "香川県",
+        "rank": 2,
+        "side": "right",
+        "value": 41.7
+       },
+       {
+        "highlight": false,
+        "note": "高知市 326,545人",
+        "prefecture": "高知県",
+        "rank": 3,
+        "side": "left",
+        "value": 32.7
+       },
+       {
+        "highlight": false,
+        "note": "徳島市 252,391人",
+        "prefecture": "徳島県",
+        "rank": 4,
+        "side": "right",
+        "value": 25.2
+       }
+      ],
+      "region_name": "四国地方",
+      "scope": "region",
+      "scope_label": "四国4県 県庁所在市の人口比較（2020年）",
+      "show_context_prefectures": true,
+      "show_okinawa_inset": false,
+      "unit": "万人",
+      "value_label": "県庁所在市人口"
+     },
+     "show_coastline_highlight": false
+    },
+    "map_style": "choropleth_grid",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 33.75,
+     "lon": 133.55,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局「令和2年国勢調査」",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "令和2年（2020年）国勢調査 人口等基本集計",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+      "year": "2021年公表（2020年調査）"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "map_choropleth"
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "「住む街・松山」と「働く拠点・高松」の両論検証",
+   "chapter_title": "現代データで見える逆転構造",
+   "highlight_tokens": [
+    "都市雇用圏",
+    "801,130人",
+    "630,338人",
+    "17万人逆転"
+   ],
+   "narration": "ところが、行政の境界線を外し、通勤率10%以上で結びつく「都市雇用圏」で測り直すと、順位が鮮やかにひっくり返ります。2020年基準では、高松都市圏が801,130人、松山都市圏が630,338人。坂出や丸亀、さぬき市などを巻き込む高松都市圏が、松山を約17万1千人も上回るのです。",
+   "scene_id": "s23",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "ところが通勤率10%基準の都市雇用圏で測り直すと、",
+    "2つの都市の順位が鮮やかにひっくり返ります。",
+    "2020年基準で高松都市圏は801,130人。",
+    "松山都市圏の630,338人を約17万1千人も上回ります。",
+    "讃岐平野の隣町まで一体化した広域圏が見えるのです。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "yellow",
+       "label": "高松都市圏",
+       "text": "松山を約17.1万人逆転"
+      }
+     ],
+     "chart_type": "map_bar",
+     "footnote": "出典：東京大学空間情報科学研究センター 都市雇用圏（UEA）2020年基準データ",
+     "items": [
+      {
+       "highlight": true,
+       "label": "高松都市圏（UEA）",
+       "note": "801,130人",
+       "value": 80.1
+      },
+      {
+       "highlight": false,
+       "label": "松山都市圏（UEA）",
+       "note": "630,338人",
+       "value": 63
+      }
+     ],
+     "subtitle": "通勤率10%基準 都市雇用圏人口（2020年）",
+     "title": "都市雇用圏では高松が約17万人逆転",
+     "unit": "万人",
+     "x_axis_label": "都市雇用圏人口（万人）",
+     "y_axis_label": "都市圏"
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "通勤圏では高松が80万人で逆転",
+    "highlight_region_name": "高松都市圏・松山都市圏",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "データ: 東京大学CSIS 都市雇用圏（UEA）データセット",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.0912,
+     "lon": 133.4025,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 34.3428,
+      "lon": 134.0466,
+      "name": "高松都市圏 80.1万人"
+     },
+     {
+      "kind": "city",
+      "lat": 33.8392,
+      "lon": 132.7657,
+      "name": "松山都市圏 63.0万人"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "東京大学空間情報科学研究センター「都市雇用圏（UEA）データセット（2020年基準）」",
+    "source_refs": [
+     {
+      "category": "academic_paper",
+      "publisher_or_institution": "東京大学空間情報科学研究センター",
+      "title": "都市雇用圏（Urban Employment Area: UEA）データセット",
+      "url": "https://www.csis.u-tokyo.ac.jp/UEA/",
+      "year": "2020年基準"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "mesh_chart"
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "「住む街・松山」と「働く拠点・高松」の両論検証",
+   "chapter_title": "現代データで見える逆転構造",
+   "highlight_tokens": [
+    "106.0%",
+    "101.5%",
+    "卸売業",
+    "四国1位"
+   ],
+   "narration": "この性格の違いは、昼夜間人口比率にも表れています。高松市は約106.0%と周辺市町からの通勤流入が厚く、経済センサスの卸売業年間販売額でも四国1位を占めます。一方の松山市は約101.5%。つまり、住む街としての完結度は松山、広域から通勤が集まる働く拠点としては高松が強いという両面が見えてきます。",
+   "scene_id": "s24",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "性格の違いは昼夜間人口比率にも表れています。",
+    "高松市は約106.0%と周辺からの通勤流入が厚く、",
+    "卸売業の年間販売額でも四国1位を占めます。",
+    "一方の松山市は約101.5%と職住の完結度が高い構造。",
+    "住む街の松山、働く拠点の高松という両面が見えます。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "statistics_table",
+     "publisher": "総務省統計局・経済産業省",
+     "title": "令和2年国勢調査 従業地集計・経済センサス",
+     "year": "2020年・2021年"
+    },
+    "headline": "住む街・松山と働く拠点・高松",
+    "highlight_region_name": "松山市・高松市",
+    "image_caption": "",
+    "image_query": "",
+    "literature_card": {
+     "author_or_institution": "総務省統計局・経済産業省",
+     "citation_text": "総務省統計局「令和2年国勢調査」・経済センサス-活動調査（2021年）",
+     "commentary_focus": "指標により異なる2都市の主役機能",
+     "display_style": "quote_card",
+     "excerpt_quote": "昼夜間人口比率は高松市が約106.0%、松山市が約101.5%。高松市は周辺市町からの通勤流入が厚く、卸売業の年間販売額でも四国1位など広域中枢管理機能を担っている。",
+     "highlight_phrases": [
+      "高松市が約106.0%",
+      "松山市が約101.5%",
+      "卸売業の年間販売額でも四国1位"
+     ],
+     "key_points": [
+      "松山：市人口51.1万人・DID83.6%の完結型生活都市",
+      "高松：都市圏80.1万人・昼間流入と卸売の広域中枢"
+     ],
+     "page_or_section": "従業地・通学地集計および産業構造比較",
+     "publication_year": "2020〜2021年",
+     "source_category": "statistics",
+     "source_title": "令和2年国勢調査・経済センサス比較データ",
+     "source_url": "https://www.stat.go.jp/data/e-census/index.html"
+    },
+    "map_credit": "データ: 総務省統計局・経済産業省",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.0912,
+     "lon": 133.4025,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局「令和2年国勢調査」・経済センサス-活動調査",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局・経済産業省",
+      "title": "経済センサス-活動調査",
+      "url": "https://www.stat.go.jp/data/e-census/index.html",
+      "year": "2021年調査"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "literature_quote"
+  },
+  {
+   "chapter_no": 99,
+   "chapter_subtitle": "51万人と42万人を分けた構造の結論",
+   "chapter_title": "まとめ",
+   "highlight_tokens": [
+    "完結型の四国最大市",
+    "80万人都市圏の中核",
+    "地形の器",
+    "交通距離"
+   ],
+   "narration": "冒頭の問いを一文で答えるなら、こうなります。松山が一つの平野に市民と商圏がまとまる完結型の四国最大市として膨らんだ一方、高松は本州と四国を繋ぐ玄関口・司令塔として周辺市町まで横に広がる80万人都市圏の中核を担った。その地形の器と交通距離の差が、市人口と都市圏の逆転を生みました。",
+   "scene_id": "s25",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "冒頭の問いを一文で答えるなら、こうなります。",
+    "松山は一つの平野に商圏がまとまる完結型の最大市へ。",
+    "高松は本州と四国を繋ぐ玄関口・司令塔として、",
+    "周辺市町まで広がる80万人都市圏の中核を担いました。",
+    "地形の器と交通距離の差が逆転を生んだのです。"
+   ],
+   "visual_spec": {
+    "callout_label": "2つの四国1位",
+    "callout_value": "市松山・圏高松",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "地形の器と交通距離が生んだ逆転",
+    "highlight_region_name": "愛媛県松山市・香川県高松市",
+    "image_caption": "",
+    "image_query": "",
+    "map_credit": "地図: 国土地理院 地理院タイル（空中写真・陰影起伏）",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "label": "完結都市・松山市",
+       "lat": 33.8392,
+       "lon": 132.7657,
+       "name": "愛媛県松山市",
+       "prefecture": "愛媛県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "label": "広域中枢・高松市",
+       "lat": 34.3428,
+       "lon": 134.0466,
+       "name": "香川県高松市",
+       "prefecture": "香川県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ],
+     "show_coastline_highlight": false
+    },
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 20,
+     "bearing_start": -24,
+     "camera_motion": "orbit",
+     "lat": 34.0912,
+     "lon": 133.4025,
+     "pitch": 50,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 33.8392,
+      "lon": 132.7657,
+      "name": "松山市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.3428,
+      "lon": 134.0466,
+      "name": "高松市"
+     }
+    ],
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局「令和2年国勢調査」・東京大学CSIS「都市雇用圏データセット」",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "令和2年（2020年）国勢調査 人口等基本集計",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+      "year": "2021年公表（2020年調査）"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "earth_3d"
+  },
+  {
+   "chapter_no": 99,
+   "chapter_subtitle": "51万人と42万人を分けた構造の結論",
+   "chapter_title": "まとめ",
+   "highlight_tokens": [
+    "市単体人口",
+    "都市雇用圏",
+    "地図と統計"
+   ],
+   "narration": "なお本動画の比較は確定値が揃う2020年国勢調査を基準としており、最新年の推計では変動を伴います。一つの数字だけで街を測るのではなく、地形図と複数の統計を重ねてみると、身近な街の本当の役割も見えてくるかもしれません。ご視聴ありがとうございました。",
+   "scene_id": "s26",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "本動画の比較は2020年国勢調査の確定値を基準とし、",
+    "最新年の推計では変動を伴います。",
+    "一つの数字だけで街を測るのではなく、",
+    "地形図と複数の統計を重ねてみると、",
+    "身近な街の本当の役割も見えてくるかもしれません。"
+   ],
+   "visual_spec": {
+    "callout_label": "",
+    "callout_value": "",
+    "chart_data": {
+     "chart_type": "none",
+     "items": [],
+     "title": "",
+     "unit": ""
+    },
+    "counter": {
+     "decimals": 0,
+     "enabled": false,
+     "end_value": 0,
+     "prefix": "",
+     "start_value": 0,
+     "suffix": ""
+    },
+    "document_meta": {
+     "document_type": "none",
+     "publisher": "",
+     "title": "",
+     "year": ""
+    },
+    "headline": "地図と統計で見える街の本当の姿",
+    "highlight_region_name": "四国地方",
+    "illustration_prompt": "Minimal editorial Japanese book-style conceptual illustration on warm cream paper showing a clean topographic contour map of Shikoku with two balanced architectural silhouettes representing a compact castle-plain city on the west and a coastal gateway hub connected by bridge and sea to the east, no text, no letters, no numbers, calm documentary color palette of navy, terracotta, muted green, and warm gold.",
+    "illustration_style": "editorial_diagram",
+    "image_caption": "地形と交通が生んだ2都市の役割対比（イメージ）",
+    "image_query": "四国 地形 都市構造 図解",
+    "map_credit": "イラスト: AI生成・出典: 国土地理院・総務省統計局ほか",
+    "map_overlay": {
+     "show_coastline_highlight": false
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.0912,
+     "lon": 133.4025,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [],
+    "media_kind": "illustration",
+    "routes": [],
+    "secondary_image_caption": "",
+    "secondary_image_query": "",
+    "source_citation": "総務省統計局・国土地理院・東京大学CSIS・国土交通省・気象庁・各自治体史",
+    "source_refs": [
+     {
+      "category": "statistics",
+      "publisher_or_institution": "総務省統計局",
+      "title": "令和2年（2020年）国勢調査 人口等基本集計・従業地集計",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+      "year": "2021年公表（2020年調査）"
+     }
+    ],
+    "timeline_events": []
+   },
+   "visual_type": "illustration_diagram"
+  }
+ ],
+ "target_place": "愛媛県松山市・香川県高松市",
+ "theme_slug": "matsuyama-vs-takamatsu-shikoku",
+ "video_title": "なぜ四国の玄関口・高松より松山の方が人口が多い？ 51万人と42万人を分けた地形と交通の差"
+}

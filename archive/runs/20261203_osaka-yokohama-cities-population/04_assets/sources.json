@@ -1,0 +1,758 @@
+{
+ "generated_at": "2026-12-03T14:51:08.429739+09:00",
+ "video_title": "横浜377万人、大阪275万人。日本第2の都市はなぜ抜かれた？ 市域と鉄道が分けた100万人",
+ "target_place": "神奈川県横浜市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(35.0, 137.6), zoom=6"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "global",
+    "s10"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z6_35_00000_137_60000.png",
+   "notes": "zoom=6, center=(35.0, 137.6)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s01",
+    "s13",
+    "s27",
+    "s32",
+    "s37"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s01",
+    "s11",
+    "s13",
+    "s28",
+    "s32",
+    "s37"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s02",
+    "s05",
+    "s08",
+    "s14",
+    "s16",
+    "s19",
+    "s23",
+    "s30",
+    "s36"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z6_35_00000_137_60000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s03",
+    "s06",
+    "s07",
+    "s09",
+    "s12",
+    "s15",
+    "s20",
+    "s24",
+    "s26",
+    "s29",
+    "s31",
+    "s33",
+    "s35"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z6_35_00000_137_60000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "aerial_photo",
+   "title": "NASA VIIRS Black Marble（夜間光衛星タイル）",
+   "publisher_or_institution": "NASA EOSDIS GIBS",
+   "year": "",
+   "url": "https://earthdata.nasa.gov/gibs",
+   "license": "Public Domain (NASA EOSDIS GIBS)",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s04"
+   ],
+   "local_path": "04_assets/maps/gsi_viirs_black_marble_z6_35_00000_137_60000.png",
+   "notes": "VIIRS Black Marble mosaic"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s04",
+    "s22"
+   ],
+   "local_path": "04_assets/maps/nightlights_s04.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s04",
+    "s21",
+    "s22"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Night-light prefecture boundaries"
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s08",
+    "s10",
+    "s13",
+    "s17",
+    "s18",
+    "s28",
+    "s32",
+    "s34"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 大阪市"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s17",
+    "s18",
+    "s25"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z11_35_46000_139_62000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s25",
+    "s28"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 東急田園都市線（1966年）"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s27"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_35_57760_139_55900.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s34"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z10_34_70000_135_50000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "国勢調査（時系列データ・令和2年国勢調査 人口等基本集計・従業地・通学地集計）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "1920〜2020",
+   "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s12",
+    "s13",
+    "s15",
+    "s20",
+    "s21",
+    "s22",
+    "s26",
+    "s28",
+    "s31",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37"
+   ],
+   "local_path": "",
+   "notes": "大阪市・横浜市の1920〜2020年の人口推移、府県別人口、昼間人口・昼夜間人口比率を取得する基本資料。台本の数値は必ずここで原表に当たって確定する。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "statistics",
+   "title": "全国都道府県市区町村別面積調",
+   "publisher_or_institution": "国土地理院",
+   "year": "2020",
+   "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s09",
+    "s10",
+    "s12",
+    "s31",
+    "s35"
+   ],
+   "local_path": "",
+   "notes": "大阪市・横浜市・川崎市の面積。人口密度の算出に使う。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "modern_map",
+   "title": "地理院地図（色別標高図・陰影起伏図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "現在",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s01",
+    "s10",
+    "s11",
+    "s13",
+    "s27",
+    "s28",
+    "s32",
+    "s37"
+   ],
+   "local_path": "",
+   "notes": "大阪平野と横浜の丘陵・谷戸の地形差、市界の比較に使う。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "aerial_photo",
+   "title": "地図・空中写真閲覧サービス（旧版空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "1960年代〜70年代",
+   "url": "https://mapps.gsi.go.jp/maplibSearch.do",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s27",
+    "s37"
+   ],
+   "local_path": "",
+   "notes": "新横浜駅周辺・田園都市線沿線の開発前後を比較する旧版空中写真。撮影年と範囲を確認して使う。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "modern_map",
+   "title": "国土数値情報（行政区域・鉄道）",
+   "publisher_or_institution": "国土交通省",
+   "year": "現在",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s08",
+    "s10",
+    "s17",
+    "s18",
+    "s25",
+    "s28",
+    "s34",
+    "s37"
+   ],
+   "local_path": "",
+   "notes": "市界・鉄道路線データ。人口メッシュに路線を重ねる図解に使う。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "local_history",
+   "title": "横浜開港資料館 所蔵資料・展示解説",
+   "publisher_or_institution": "横浜開港資料館",
+   "year": "1859〜1930",
+   "url": "https://www.kaikou.city.yokohama.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s14",
+    "s16"
+   ],
+   "local_path": "",
+   "notes": "1859年の開港、関東大震災後の復興、1927年の区制施行に関する記述。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "statistics",
+   "title": "横浜市統計ポータルサイト",
+   "publisher_or_institution": "横浜市",
+   "year": "1889〜現在",
+   "url": "https://www.city.yokohama.lg.jp/city-info/yokohamashi/tokei-chosa/portal/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s07",
+    "s17",
+    "s23",
+    "s24",
+    "s25",
+    "s26"
+   ],
+   "local_path": "",
+   "notes": "横浜市の人口・区別人口・面積の推移。市域編入の沿革を確認する。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "local_history",
+   "title": "大阪市統計書／新修大阪市史",
+   "publisher_or_institution": "大阪市／大阪市立中央図書館",
+   "year": "1889〜現在",
+   "url": "https://www.oml.city.osaka.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s06",
+    "s07",
+    "s18",
+    "s19",
+    "s20"
+   ],
+   "local_path": "",
+   "notes": "1925年の第2次市域拡張、人口推移、御堂筋・地下鉄の整備に関する記述を確認する。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "primary_document",
+   "title": "国立国会図書館デジタルコレクション（大阪市・横浜市の旧統計書、古地図、市政関係資料）",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "1889〜1970",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s05",
+    "s14",
+    "s15",
+    "s24",
+    "s30"
+   ],
+   "local_path": "",
+   "notes": "インターネット公開かつ保護期間満了（pdm）の資料に限って取得する。"
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "primary_document",
+   "title": "首都圏・近畿圏の既成市街地等における工場等の制限に関する法律（e-Gov 法令検索）",
+   "publisher_or_institution": "デジタル庁（e-Gov）",
+   "year": "1959〜2002",
+   "url": "https://laws.e-gov.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s29",
+    "s30"
+   ],
+   "local_path": "",
+   "notes": "施行年・対象区域（横浜市域のどの範囲が含まれたか）を条文・政令で確認する。"
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "historical_map",
+   "title": "大阪市街全図（市域拡張後）",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "1925",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "historical_map",
+   "title": "開港期の横浜村周辺の絵図",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "1859年頃",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "primary_document",
+   "title": "市制（明治21年法律第1号）",
+   "publisher_or_institution": "内閣官報局（国立国会図書館所蔵）",
+   "year": "1888",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "",
+   "notes": "第1条 / 同じ日に生まれた2つの市",
+   "citation_text": "市制（明治21年法律第1号）第1条"
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "primary_document",
+   "title": "工場等の制限に関する法律（近畿圏・首都圏）",
+   "publisher_or_institution": "e-Gov 法令検索（デジタル庁）",
+   "year": "1959・1964",
+   "url": "https://elaws.e-gov.go.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s29"
+   ],
+   "local_path": "",
+   "notes": "規制は両方の地域に",
+   "citation_text": "e-Gov 法令検索（廃止法令）"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "primary_document",
+   "title": "首都圏の既成市街地における工業等の制限に関する法律",
+   "publisher_or_institution": "官報（大蔵省印刷局）",
+   "year": "1959",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s30"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "archival_photo",
+   "title": "Skyline of Osaka-Umeda,Japan.JPG",
+   "publisher_or_institution": "Osaka,Hiroshima,Yokohama,Hokkaido,Okinawa (Wikimedia Commons)",
+   "year": "2008",
+   "url": "https://commons.wikimedia.org/wiki/File:Skyline_of_Osaka-Umeda,Japan.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/images/s02.jpg",
+   "notes": "資料・写真: Osaka,Hiroshima,Yokohama,Hokkaido,Okinawa / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "archival_photo",
+   "title": "Minato mirai -03.jpg",
+   "publisher_or_institution": "Aimaimyi (Wikimedia Commons)",
+   "year": "2011",
+   "url": "https://commons.wikimedia.org/wiki/File:Minato_mirai_-03.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/images/s02_secondary.jpg",
+   "notes": "資料・写真: Aimaimyi / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "大阪市街全圖",
+   "publisher_or_institution": "和樂路屋 著 (国立国会図書館デジタルコレクション)",
+   "year": "1941",
+   "url": "https://dl.ndl.go.jp/pid/1123912",
+   "license": "国立国会図書館デジタルコレクション（保護期間満了・インターネット公開）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "04_assets/images/s05.jpg",
+   "notes": "資料: 大阪市街全圖（国立国会図書館デジタルコレクション）"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "archival_photo",
+   "title": "Full Map of Yokohama Port by Hashimoto Sadahide 1859-1860.jpg",
+   "publisher_or_institution": "Hashimoto Sadahide (Utagawa Sadahide) (Wikimedia Commons)",
+   "year": "1859",
+   "url": "https://commons.wikimedia.org/wiki/File:Full_Map_of_Yokohama_Port_by_Hashimoto_Sadahide_1859-1860.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "04_assets/images/s14.jpg",
+   "notes": "資料・写真: Hashimoto Sadahide (Utagawa Sadahide) / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "archival_photo",
+   "title": "Yokohama shokin bank Kanto Daishinsai.jpg",
+   "publisher_or_institution": "Unknown authorUnknown author (Wikimedia Commons)",
+   "year": "1923",
+   "url": "https://commons.wikimedia.org/wiki/File:Yokohama_shokin_bank_Kanto_Daishinsai.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "04_assets/images/s16.jpg",
+   "notes": "資料・写真: Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "archival_photo",
+   "title": "Shin-Mido-Suji on Higashi-Mikuni.jpg",
+   "publisher_or_institution": "excl-zoo (Wikimedia Commons)",
+   "year": "2006",
+   "url": "https://commons.wikimedia.org/wiki/File:Shin-Mido-Suji_on_Higashi-Mikuni.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "04_assets/images/s19.jpg",
+   "notes": "資料・写真: excl-zoo / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "archival_photo",
+   "title": "Buildings around Shin-Yokohama station 13.jpg",
+   "publisher_or_institution": "Syced (Wikimedia Commons)",
+   "year": "2024",
+   "url": "https://commons.wikimedia.org/wiki/File:Buildings_around_Shin-Yokohama_station_13.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s23"
+   ],
+   "local_path": "04_assets/images/s23.jpg",
+   "notes": "資料・写真: Syced / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "archival_photo",
+   "title": "官報 2017年03月09日 - Naha tomigusuku city border in kanpo 2017-03-09.png",
+   "publisher_or_institution": "Government of Japan (Wikimedia Commons)",
+   "year": "2017",
+   "url": "https://commons.wikimedia.org/wiki/File:%E5%AE%98%E5%A0%B1_2017%E5%B9%B403%E6%9C%8809%E6%97%A5_-_Naha_tomigusuku_city_border_in_kanpo_2017-03-09.png",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s30"
+   ],
+   "local_path": "04_assets/images/s30.png",
+   "notes": "資料・写真: Government of Japan / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "ai_illustration",
+   "title": "Parsons Blvd; Rush Hour E train to 179th St.jpg",
+   "publisher_or_institution": "DanTD (Wikimedia Commons)",
+   "year": "2016",
+   "url": "https://commons.wikimedia.org/wiki/File:Parsons_Blvd;_Rush_Hour_E_train_to_179th_St.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s33"
+   ],
+   "local_path": "04_assets/images/s33_illustration.png",
+   "notes": "イラスト: DanTD / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "archival_photo",
+   "title": "Osaka Station City.JPG",
+   "publisher_or_institution": "Own work (Wikimedia Commons)",
+   "year": "2010",
+   "url": "https://commons.wikimedia.org/wiki/File:Osaka_Station_City.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s36"
+   ],
+   "local_path": "04_assets/images/s36.jpg",
+   "notes": "資料・写真: Own work / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-041",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

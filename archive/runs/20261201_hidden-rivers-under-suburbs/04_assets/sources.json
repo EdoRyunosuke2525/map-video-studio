@@ -1,0 +1,918 @@
+{
+ "generated_at": "2026-12-01T13:08:54.386383+09:00",
+ "video_title": "神戸の大通りは155年前まで川だった？住宅街の下の「見えない川」5選",
+ "target_place": "神戸市中央区（冒頭の謎）ほか5都市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(37.0, 137.5), zoom=5"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global",
+    "s06",
+    "s15"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z5_37_00000_137_50000.png",
+   "notes": "zoom=5, center=(37.0, 137.5)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s09",
+    "s12",
+    "s15",
+    "s16",
+    "s19",
+    "s20",
+    "s22"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 神戸市中央区"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s12",
+    "s19",
+    "s21",
+    "s25"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s05",
+    "s12",
+    "s19",
+    "s20",
+    "s25"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03",
+    "s07",
+    "s10",
+    "s13",
+    "s17",
+    "s23"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z6_35_00000_137_00000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s04",
+    "s05",
+    "s11",
+    "s14",
+    "s18",
+    "s24"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z15_34_69300_135_19500.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 生田川（現在）"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s08",
+    "s16",
+    "s22"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z15_34_69010_135_19560.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z13_35_44400_139_63300.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 横浜港の海岸線"
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s21"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z14_34_49850_132_49600.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "modern_map",
+   "title": "地理院地図（色別標高図・陰影起伏図・空中写真・旧版地形図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "随時更新",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "5都市の現在の標高・陰影起伏・空中写真の重ね合わせに使用。谷線や旧河道の位置関係を確認する基準レイヤー。"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "historical_map",
+   "title": "旧版地図の閲覧（明治期〜昭和戦前の地形図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "明治〜昭和",
+   "url": "https://mapps.gsi.go.jp/maplibSearch.do",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "神戸（生田川・湊川）、横浜（吉田新田・谷戸）、仙台・札幌・広島の旧地形図の入手と比較。図歴・測量年は個別に記録する。"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "historical_map",
+   "title": "今昔マップ on the web",
+   "publisher_or_institution": "埼玉大学教育学部 谷謙二研究室",
+   "year": "随時更新",
+   "url": "https://ktgis.net/kjmapw/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s25"
+   ],
+   "local_path": "",
+   "notes": "同一範囲の新旧地形図を並べて表示できる。画面表示の構図づくりと、旧地形図の時期の確認に使用（利用条件は要確認）。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "primary_document",
+   "title": "大規模盛土造成地マップ作成・公表ガイドライン／大規模盛土造成地の公表状況",
+   "publisher_or_institution": "国土交通省",
+   "year": "2000年代〜2020年代",
+   "url": "https://www.mlit.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "谷埋め型（盛土面積3,000㎡以上）等の定義、公表状況、マップが安全性判定ではない旨の注意書き。個別ページURLは要確認。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "primary_document",
+   "title": "災害教訓の継承に関する専門調査会報告書「1938 阪神大水害」",
+   "publisher_or_institution": "内閣府 防災情報",
+   "year": "2008",
+   "url": "https://www.bousai.go.jp/kyoiku/kyokun/kyoukunnokeishou/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "",
+   "notes": "阪神大水害の被害規模、六甲山系の土砂・流木、湊川・生田川流域の記述を確認する。死者・行方不明者数は資料間の差を整理。; 報告書 概要 / 川を動かしても地形は残る",
+   "citation_text": "内閣府『1938 阪神大水害』報告書（要旨）"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "statistics",
+   "title": "令和2年国勢調査",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2020",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "横浜市の人口（3,777,491人）など、5都市の人口を同一の現市域で確認。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "statistics",
+   "title": "災害時の地震・気象に関する報告（宮城県沖地震、東北地方太平洋沖地震、北海道胆振東部地震、平成26年8月豪雨）",
+   "publisher_or_institution": "気象庁",
+   "year": "1978〜2018",
+   "url": "https://www.jma.go.jp/jma/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "各災害のマグニチュード、最大震度、降水量の一次データ。広島の1時間・3時間降水量は観測所別に確認。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "academic_paper",
+   "title": "北海道胆振東部地震 地盤災害調査報告",
+   "publisher_or_institution": "公益社団法人 地盤工学会",
+   "year": "2018〜2019",
+   "url": "https://www.jiban.or.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s17",
+    "s18"
+   ],
+   "local_path": "",
+   "notes": "札幌市清田区里塚・美しが丘の液状化、火山灰質盛土、谷埋め地形との関係の記述を確認。2011年の仙台の造成宅地被害の調査報告も併せて確認。; 札幌市清田区の宅地被害 / 原因は一つに絞れない",
+   "citation_text": "地盤工学会 北海道胆振東部地震 調査報告（要旨）"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "local_history",
+   "title": "自治体の治水・都市史・災害記録（神戸市・横浜市・仙台市・札幌市・広島市）",
+   "publisher_or_institution": "各市（神戸市／横浜市／仙台市／札幌市／広島市）",
+   "year": "各年",
+   "url": "https://www.city.kobe.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "生田川1871年・湊川1901年の付け替え、吉田新田、仙台市の宅地被害、札幌市の地震被害、広島市の平成26年8月豪雨の記録。他4市のURLは各市の公式サイト（神戸以外は要確認）。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "primary_document",
+   "title": "国立国会図書館デジタルコレクション（市史・地誌・旧記録）",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "随時",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "神戸市史、横浜市史、札幌市史等の公開資料から、付け替え・干拓・開削の経緯の記述を原典確認。インターネット公開（保護期間満了）の資料のみ使用。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "modern_map",
+   "title": "地理院地図",
+   "publisher_or_institution": "国土地理院",
+   "year": "随時更新",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s04",
+    "s09",
+    "s12",
+    "s19",
+    "s22",
+    "s25"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "primary_document",
+   "title": "大規模盛土造成地マップ作成・公表ガイドライン",
+   "publisher_or_institution": "国土交通省",
+   "year": "2000年代〜2020年代",
+   "url": "https://www.mlit.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02",
+    "s14",
+    "s23"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "historical_map",
+   "title": "旧版地図の閲覧",
+   "publisher_or_institution": "国土地理院",
+   "year": "明治〜昭和",
+   "url": "https://mapps.gsi.go.jp/maplibSearch.do",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "local_history",
+   "title": "神戸市の治水・都市史資料",
+   "publisher_or_institution": "神戸市",
+   "year": "各年",
+   "url": "https://www.city.kobe.lg.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "modern_map",
+   "title": "地理院地図（陰影起伏図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "随時更新",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s05",
+    "s20"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "modern_map",
+   "title": "地理院地図（標高タイル）",
+   "publisher_or_institution": "国土地理院",
+   "year": "随時更新",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "local_history",
+   "title": "神戸市の湊川・新開地関連資料",
+   "publisher_or_institution": "神戸市",
+   "year": "各年",
+   "url": "https://www.city.kobe.lg.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "primary_document",
+   "title": "1938 阪神大水害",
+   "publisher_or_institution": "内閣府",
+   "year": "2008",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "archival_photo",
+   "title": "Wikimedia Commons",
+   "publisher_or_institution": "Wikimedia Foundation",
+   "year": "随時",
+   "url": "https://commons.wikimedia.org/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s08",
+    "s24"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "local_history",
+   "title": "吉田新田関連資料",
+   "publisher_or_institution": "横浜市",
+   "year": "各年",
+   "url": "https://www.city.yokohama.lg.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s09",
+    "s10"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "primary_document",
+   "title": "国立国会図書館デジタルコレクション",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "随時",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s10"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "historical_map",
+   "title": "吉田新田周辺の古絵図",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション／Wikimedia Commons",
+   "year": "江戸〜明治",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s10"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "primary_document",
+   "title": "宅地造成等規制法の制度解説",
+   "publisher_or_institution": "国土交通省",
+   "year": "1961",
+   "url": "https://www.mlit.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "statistics",
+   "title": "災害時の地震に関する報告",
+   "publisher_or_institution": "気象庁",
+   "year": "1978〜2011",
+   "url": "https://www.jma.go.jp/jma/index.html",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "statistics",
+   "title": "災害時の地震に関する報告（宮城県沖地震）",
+   "publisher_or_institution": "気象庁",
+   "year": "1978",
+   "url": "https://www.jma.go.jp/jma/index.html",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "primary_document",
+   "title": "建築基準法施行令改正（新耐震基準）",
+   "publisher_or_institution": "国土交通省",
+   "year": "1981",
+   "url": "https://www.mlit.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "primary_document",
+   "title": "宮城県沖地震",
+   "publisher_or_institution": "気象庁",
+   "year": "1978",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-041",
+   "category": "primary_document",
+   "title": "1978年宮城県沖地震に関する資料",
+   "publisher_or_institution": "気象庁／内閣府 防災情報",
+   "year": "1978",
+   "url": "https://www.jma.go.jp/jma/index.html",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "",
+   "notes": "災害時地震報告 / 造成地被害が注目された",
+   "citation_text": "気象庁・内閣府資料（要旨）"
+  },
+  {
+   "source_id": "SRC-042",
+   "category": "local_history",
+   "title": "宅地被害・復旧事業資料",
+   "publisher_or_institution": "仙台市",
+   "year": "2011〜",
+   "url": "https://www.city.sendai.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-043",
+   "category": "academic_paper",
+   "title": "東日本大震災 地盤災害調査報告",
+   "publisher_or_institution": "公益社団法人 地盤工学会",
+   "year": "2011〜",
+   "url": "https://www.jiban.or.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-044",
+   "category": "statistics",
+   "title": "災害時地震・津波速報 平成30年北海道胆振東部地震",
+   "publisher_or_institution": "気象庁",
+   "year": "2018",
+   "url": "https://www.jma.go.jp/jma/index.html",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-045",
+   "category": "local_history",
+   "title": "地震被害調査資料",
+   "publisher_or_institution": "札幌市",
+   "year": "2018",
+   "url": "https://www.city.sapporo.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-046",
+   "category": "primary_document",
+   "title": "北海道胆振東部地震 地盤災害調査報告",
+   "publisher_or_institution": "地盤工学会",
+   "year": "2019",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-047",
+   "category": "local_history",
+   "title": "平成26年8月豪雨災害の記録",
+   "publisher_or_institution": "広島市",
+   "year": "2014〜",
+   "url": "https://www.city.hiroshima.lg.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-048",
+   "category": "primary_document",
+   "title": "土砂災害防止法の改正概要",
+   "publisher_or_institution": "国土交通省",
+   "year": "2014〜2015",
+   "url": "https://www.mlit.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-049",
+   "category": "aerial_photo",
+   "title": "地理院地図（空中写真 1961〜1969年・全国最新写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "1961〜現在",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s21"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-050",
+   "category": "primary_document",
+   "title": "大規模盛土造成地マップの公表状況",
+   "publisher_or_institution": "国土交通省",
+   "year": "2020年代",
+   "url": "https://www.mlit.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-051",
+   "category": "archival_photo",
+   "title": "20200605 114852経堂の緑道.jpg",
+   "publisher_or_institution": "Bject (Wikimedia Commons)",
+   "year": "2020",
+   "url": "https://commons.wikimedia.org/wiki/File:20200605_114852%E7%B5%8C%E5%A0%82%E3%81%AE%E7%B7%91%E9%81%93.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/images/s02.jpg",
+   "notes": "資料・写真: Bject / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-052",
+   "category": "ai_illustration",
+   "title": "2時点を重ねて確かめる（イメージ）",
+   "publisher_or_institution": "map-video-studio（模式図生成）",
+   "year": "",
+   "url": "",
+   "license": "Generated local schematic illustration",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03"
+   ],
+   "local_path": "04_assets/images/s03_diagram.svg",
+   "notes": "模式図: ローカル図解生成 / 要約: Two transparent map sheets stacked over each other, the lower sheet showing an old river valley line, the upper sheet showing a modern resid"
+  },
+  {
+   "source_id": "SRC-053",
+   "category": "archival_photo",
+   "title": "Flower road01 2816.jpg",
+   "publisher_or_institution": "663highland (Wikimedia Commons)",
+   "year": "2006",
+   "url": "https://commons.wikimedia.org/wiki/File:Flower_road01_2816.jpg",
+   "license": "CC BY 2.5",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "04_assets/images/s08.jpg",
+   "notes": "資料・写真: 663highland / Wikimedia Commons (CC BY 2.5)"
+  },
+  {
+   "source_id": "SRC-054",
+   "category": "archival_photo",
+   "title": "Subway Kobe-Kosoku Shinkaichi 2010 - panoramio.jpg",
+   "publisher_or_institution": "Nagono (Wikimedia Commons)",
+   "year": "2010",
+   "url": "https://commons.wikimedia.org/wiki/File:Subway_Kobe-Kosoku_Shinkaichi_2010_-_panoramio.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "04_assets/images/s08_secondary.jpg",
+   "notes": "資料・写真: Nagono / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-055",
+   "category": "ai_illustration",
+   "title": "谷埋め盛土の仕組み（イメージ）",
+   "publisher_or_institution": "map-video-studio（模式図生成）",
+   "year": "",
+   "url": "",
+   "license": "Generated local schematic illustration",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "04_assets/images/s17_diagram.svg",
+   "notes": "模式図: ローカル図解生成 / 要約: Cross-section of a filled valley under a residential neighborhood: original V-shaped valley floor, loose fill soil above it, groundwater col"
+  },
+  {
+   "source_id": "SRC-056",
+   "category": "archival_photo",
+   "title": "MeguroRiverBegin.jpg",
+   "publisher_or_institution": "Unknown (Wikimedia Commons)",
+   "year": "",
+   "url": "https://commons.wikimedia.org/wiki/File:MeguroRiverBegin.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "04_assets/images/s24.jpg",
+   "notes": "資料・写真: Unknown / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-057",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

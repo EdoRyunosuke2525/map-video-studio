@@ -1,0 +1,3279 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech",
+ "total_duration_sec": 996.0,
+ "total_frames": 29880,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/s01.wav",
+   "audio_duration_sec": 15.471,
+   "scene_duration_sec": 17.2,
+   "start_frame": 0,
+   "duration_frames": 516,
+   "subtitle_chunks": [
+    {
+     "text": "九州最大の都市、福岡市。",
+     "start_frame": 30,
+     "end_frame": 118,
+     "highlight_tokens": [
+      "1975年",
+      "北九州市",
+      "67万人"
+     ]
+    },
+    {
+     "text": "ところが1975年、",
+     "start_frame": 128,
+     "end_frame": 200,
+     "highlight_tokens": [
+      "1975年",
+      "北九州市",
+      "67万人"
+     ]
+    },
+    {
+     "text": "人口で上だったのは北九州市でした。",
+     "start_frame": 200,
+     "end_frame": 305,
+     "highlight_tokens": [
+      "1975年",
+      "北九州市",
+      "67万人"
+     ]
+    },
+    {
+     "text": "いまは逆に、福岡が67万人も多い。",
+     "start_frame": 305,
+     "end_frame": 435,
+     "highlight_tokens": [
+      "1975年",
+      "北九州市",
+      "67万人"
+     ]
+    },
+    {
+     "text": "何が起きたのでしょうか？",
+     "start_frame": 435,
+     "end_frame": 501,
+     "highlight_tokens": [
+      "1975年",
+      "北九州市",
+      "67万人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s02.wav",
+   "audio_duration_sec": 17.009,
+   "scene_duration_sec": 17.567,
+   "start_frame": 516,
+   "duration_frames": 527,
+   "subtitle_chunks": [
+    {
+     "text": "福岡が県庁所在地だから。",
+     "start_frame": 0,
+     "end_frame": 77,
+     "highlight_tokens": [
+      "県庁所在地",
+      "公害",
+      "1980年"
+     ]
+    },
+    {
+     "text": "北九州は公害の街だったから。",
+     "start_frame": 87,
+     "end_frame": 183,
+     "highlight_tokens": [
+      "県庁所在地",
+      "公害",
+      "1980年"
+     ]
+    },
+    {
+     "text": "そう思いますよね。",
+     "start_frame": 183,
+     "end_frame": 239,
+     "highlight_tokens": [
+      "県庁所在地",
+      "公害",
+      "1980年"
+     ]
+    },
+    {
+     "text": "でも北九州の人口のピークは1980年。",
+     "start_frame": 249,
+     "end_frame": 389,
+     "highlight_tokens": [
+      "県庁所在地",
+      "公害",
+      "1980年"
+     ]
+    },
+    {
+     "text": "公害が最も深刻だった時代より、後なんです。",
+     "start_frame": 389,
+     "end_frame": 517,
+     "highlight_tokens": [
+      "県庁所在地",
+      "公害",
+      "1980年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s03.wav",
+   "audio_duration_sec": 14.12,
+   "scene_duration_sec": 14.667,
+   "start_frame": 1043,
+   "duration_frames": 440,
+   "subtitle_chunks": [
+    {
+     "text": "なぜ北九州は、都心を1つに絞れなかったのか？",
+     "start_frame": 0,
+     "end_frame": 133,
+     "highlight_tokens": [
+      "都心",
+      "1975年",
+      "新幹線"
+     ]
+    },
+    {
+     "text": "1975年の新幹線は、何を変えたのか？",
+     "start_frame": 148,
+     "end_frame": 296,
+     "highlight_tokens": [
+      "都心",
+      "1975年",
+      "新幹線"
+     ]
+    },
+    {
+     "text": "答えは、同じ縮尺で重ねた地図にあります。",
+     "start_frame": 311,
+     "end_frame": 430,
+     "highlight_tokens": [
+      "都心",
+      "1975年",
+      "新幹線"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s04.wav",
+   "audio_duration_sec": 9.416,
+   "scene_duration_sec": 9.967,
+   "start_frame": 1483,
+   "duration_frames": 299,
+   "subtitle_chunks": [
+    {
+     "text": "物差しは国勢調査の人口。",
+     "start_frame": 0,
+     "end_frame": 92,
+     "highlight_tokens": [
+      "国勢調査の人口",
+      "製造業",
+      "ひっくり返ります"
+     ]
+    },
+    {
+     "text": "ただ、製造業で数え直すと、この大小は、",
+     "start_frame": 102,
+     "end_frame": 213,
+     "highlight_tokens": [
+      "国勢調査の人口",
+      "製造業",
+      "ひっくり返ります"
+     ]
+    },
+    {
+     "text": "もう一度ひっくり返ります。",
+     "start_frame": 213,
+     "end_frame": 289,
+     "highlight_tokens": [
+      "国勢調査の人口",
+      "製造業",
+      "ひっくり返ります"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s05.wav",
+   "audio_duration_sec": 28.392,
+   "scene_duration_sec": 31.733,
+   "start_frame": 1782,
+   "duration_frames": 952,
+   "subtitle_chunks": [
+    {
+     "text": "1975年の国勢調査です。",
+     "start_frame": 84,
+     "end_frame": 194,
+     "highlight_tokens": [
+      "1975年",
+      "105万8千人",
+      "100万2千人",
+      "5万6千人"
+     ]
+    },
+    {
+     "text": "北九州市は105万8千人。",
+     "start_frame": 204,
+     "end_frame": 295,
+     "highlight_tokens": [
+      "1975年",
+      "105万8千人",
+      "100万2千人",
+      "5万6千人"
+     ]
+    },
+    {
+     "text": "福岡市は100万2千人。",
+     "start_frame": 305,
+     "end_frame": 378,
+     "highlight_tokens": [
+      "1975年",
+      "105万8千人",
+      "100万2千人",
+      "5万6千人"
+     ]
+    },
+    {
+     "text": "差はおよそ5万6千人で、",
+     "start_frame": 388,
+     "end_frame": 461,
+     "highlight_tokens": [
+      "1975年",
+      "105万8千人",
+      "100万2千人",
+      "5万6千人"
+     ]
+    },
+    {
+     "text": "北九州の方が大きかったんです。",
+     "start_frame": 461,
+     "end_frame": 552,
+     "highlight_tokens": [
+      "1975年",
+      "105万8千人",
+      "100万2千人",
+      "5万6千人"
+     ]
+    },
+    {
+     "text": "いま67万人の差がある2つの街は、45年前、",
+     "start_frame": 552,
+     "end_frame": 699,
+     "highlight_tokens": [
+      "1975年",
+      "105万8千人",
+      "100万2千人",
+      "5万6千人"
+     ]
+    },
+    {
+     "text": "ほぼ肩を並べていました。",
+     "start_frame": 699,
+     "end_frame": 774,
+     "highlight_tokens": [
+      "1975年",
+      "105万8千人",
+      "100万2千人",
+      "5万6千人"
+     ]
+    },
+    {
+     "text": "昔から福岡が大きかった、という常識は、",
+     "start_frame": 774,
+     "end_frame": 889,
+     "highlight_tokens": [
+      "1975年",
+      "105万8千人",
+      "100万2千人",
+      "5万6千人"
+     ]
+    },
+    {
+     "text": "ここで崩れます。",
+     "start_frame": 889,
+     "end_frame": 942,
+     "highlight_tokens": [
+      "1975年",
+      "105万8千人",
+      "100万2千人",
+      "5万6千人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s06.wav",
+   "audio_duration_sec": 27.683,
+   "scene_duration_sec": 28.5,
+   "start_frame": 2734,
+   "duration_frames": 855,
+   "subtitle_chunks": [
+    {
+     "text": "逆転は、次の5年で起きます。",
+     "start_frame": 0,
+     "end_frame": 91,
+     "highlight_tokens": [
+      "1980年",
+      "108万9千人",
+      "8万6千人",
+      "7千人"
+     ]
+    },
+    {
+     "text": "1980年、福岡市は108万9千人。",
+     "start_frame": 103,
+     "end_frame": 256,
+     "highlight_tokens": [
+      "1980年",
+      "108万9千人",
+      "8万6千人",
+      "7千人"
+     ]
+    },
+    {
+     "text": "北九州市は106万5千人。",
+     "start_frame": 256,
+     "end_frame": 345,
+     "highlight_tokens": [
+      "1980年",
+      "108万9千人",
+      "8万6千人",
+      "7千人"
+     ]
+    },
+    {
+     "text": "福岡はわずか5年で、約8万6千人も増え、",
+     "start_frame": 357,
+     "end_frame": 482,
+     "highlight_tokens": [
+      "1980年",
+      "108万9千人",
+      "8万6千人",
+      "7千人"
+     ]
+    },
+    {
+     "text": "順位が入れ替わりました。",
+     "start_frame": 482,
+     "end_frame": 553,
+     "highlight_tokens": [
+      "1980年",
+      "108万9千人",
+      "8万6千人",
+      "7千人"
+     ]
+    },
+    {
+     "text": "見落としやすいのは、北九州もこの5年で、",
+     "start_frame": 553,
+     "end_frame": 663,
+     "highlight_tokens": [
+      "1980年",
+      "108万9千人",
+      "8万6千人",
+      "7千人"
+     ]
+    },
+    {
+     "text": "約7千人増えていたことです。",
+     "start_frame": 663,
+     "end_frame": 739,
+     "highlight_tokens": [
+      "1980年",
+      "108万9千人",
+      "8万6千人",
+      "7千人"
+     ]
+    },
+    {
+     "text": "減ったから抜かれたのではありません。",
+     "start_frame": 760,
+     "end_frame": 837,
+     "highlight_tokens": [
+      "1980年",
+      "108万9千人",
+      "8万6千人",
+      "7千人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s07.wav",
+   "audio_duration_sec": 29.867,
+   "scene_duration_sec": 30.4,
+   "start_frame": 3589,
+   "duration_frames": 912,
+   "subtitle_chunks": [
+    {
+     "text": "その後の40年で、差は一気に開きます。",
+     "start_frame": 0,
+     "end_frame": 128,
+     "highlight_tokens": [
+      "61万人",
+      "東京ドーム",
+      "11杯分",
+      "12万6千人"
+     ]
+    },
+    {
+     "text": "1975年から2020年までに、",
+     "start_frame": 128,
+     "end_frame": 232,
+     "highlight_tokens": [
+      "61万人",
+      "東京ドーム",
+      "11杯分",
+      "12万6千人"
+     ]
+    },
+    {
+     "text": "福岡市は約61万人増えました。",
+     "start_frame": 232,
+     "end_frame": 343,
+     "highlight_tokens": [
+      "61万人",
+      "東京ドーム",
+      "11杯分",
+      "12万6千人"
+     ]
+    },
+    {
+     "text": "満員の東京ドーム、約5万5千人の、",
+     "start_frame": 343,
+     "end_frame": 452,
+     "highlight_tokens": [
+      "61万人",
+      "東京ドーム",
+      "11杯分",
+      "12万6千人"
+     ]
+    },
+    {
+     "text": "およそ11杯分です。",
+     "start_frame": 452,
+     "end_frame": 524,
+     "highlight_tokens": [
+      "61万人",
+      "東京ドーム",
+      "11杯分",
+      "12万6千人"
+     ]
+    },
+    {
+     "text": "一方の北九州市は、",
+     "start_frame": 524,
+     "end_frame": 585,
+     "highlight_tokens": [
+      "61万人",
+      "東京ドーム",
+      "11杯分",
+      "12万6千人"
+     ]
+    },
+    {
+     "text": "1980年の106万5千人をピークに、",
+     "start_frame": 585,
+     "end_frame": 701,
+     "highlight_tokens": [
+      "61万人",
+      "東京ドーム",
+      "11杯分",
+      "12万6千人"
+     ]
+    },
+    {
+     "text": "2020年には93万9千人。",
+     "start_frame": 701,
+     "end_frame": 812,
+     "highlight_tokens": [
+      "61万人",
+      "東京ドーム",
+      "11杯分",
+      "12万6千人"
+     ]
+    },
+    {
+     "text": "約12万6千人減りました。",
+     "start_frame": 812,
+     "end_frame": 902,
+     "highlight_tokens": [
+      "61万人",
+      "東京ドーム",
+      "11杯分",
+      "12万6千人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s08.wav",
+   "audio_duration_sec": 28.565,
+   "scene_duration_sec": 29.1,
+   "start_frame": 4501,
+   "duration_frames": 873,
+   "subtitle_chunks": [
+    {
+     "text": "2020年の差は、67万3千人。",
+     "start_frame": 0,
+     "end_frame": 134,
+     "highlight_tokens": [
+      "67万3千人",
+      "約7割",
+      "1.7倍"
+     ]
+    },
+    {
+     "text": "北九州市の人口の、約7割にあたる人数です。",
+     "start_frame": 134,
+     "end_frame": 278,
+     "highlight_tokens": [
+      "67万3千人",
+      "約7割",
+      "1.7倍"
+     ]
+    },
+    {
+     "text": "福岡の方が、約1.7倍も多い計算です。",
+     "start_frame": 278,
+     "end_frame": 416,
+     "highlight_tokens": [
+      "67万3千人",
+      "約7割",
+      "1.7倍"
+     ]
+    },
+    {
+     "text": "北九州の人口は、2020年までの40年間、",
+     "start_frame": 416,
+     "end_frame": 553,
+     "highlight_tokens": [
+      "67万3千人",
+      "約7割",
+      "1.7倍"
+     ]
+    },
+    {
+     "text": "減り続けてきました。",
+     "start_frame": 553,
+     "end_frame": 614,
+     "highlight_tokens": [
+      "67万3千人",
+      "約7割",
+      "1.7倍"
+     ]
+    },
+    {
+     "text": "では、1975年に上だった北九州は、",
+     "start_frame": 614,
+     "end_frame": 727,
+     "highlight_tokens": [
+      "67万3千人",
+      "約7割",
+      "1.7倍"
+     ]
+    },
+    {
+     "text": "そもそもどんな街の寄せ集めと",
+     "start_frame": 727,
+     "end_frame": 794,
+     "highlight_tokens": [
+      "67万3千人",
+      "約7割",
+      "1.7倍"
+     ]
+    },
+    {
+     "text": "して生まれたのでしょうか？",
+     "start_frame": 794,
+     "end_frame": 863,
+     "highlight_tokens": [
+      "67万3千人",
+      "約7割",
+      "1.7倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s09.wav",
+   "audio_duration_sec": 26.398,
+   "scene_duration_sec": 29.733,
+   "start_frame": 5374,
+   "duration_frames": 892,
+   "subtitle_chunks": [
+    {
+     "text": "1901年、官営八幡製鐵所が操業を始めます。",
+     "start_frame": 84,
+     "end_frame": 247,
+     "highlight_tokens": [
+      "1901年",
+      "官営八幡製鐵所",
+      "筑豊",
+      "洞海湾"
+     ]
+    },
+    {
+     "text": "燃料の石炭は、筑豊の炭田から。",
+     "start_frame": 247,
+     "end_frame": 355,
+     "highlight_tokens": [
+      "1901年",
+      "官営八幡製鐵所",
+      "筑豊",
+      "洞海湾"
+     ]
+    },
+    {
+     "text": "原料や製品の出し入れには、洞海湾の水運。",
+     "start_frame": 355,
+     "end_frame": 485,
+     "highlight_tokens": [
+      "1901年",
+      "官営八幡製鐵所",
+      "筑豊",
+      "洞海湾"
+     ]
+    },
+    {
+     "text": "石炭と港がそろうこの湾の岸に、",
+     "start_frame": 485,
+     "end_frame": 572,
+     "highlight_tokens": [
+      "1901年",
+      "官営八幡製鐵所",
+      "筑豊",
+      "洞海湾"
+     ]
+    },
+    {
+     "text": "日本の鉄づくりの拠点が置かれました。",
+     "start_frame": 572,
+     "end_frame": 678,
+     "highlight_tokens": [
+      "1901年",
+      "官営八幡製鐵所",
+      "筑豊",
+      "洞海湾"
+     ]
+    },
+    {
+     "text": "当時の事務所などの建物は、",
+     "start_frame": 678,
+     "end_frame": 751,
+     "highlight_tokens": [
+      "1901年",
+      "官営八幡製鐵所",
+      "筑豊",
+      "洞海湾"
+     ]
+    },
+    {
+     "text": "2015年に世界遺産の構成資産になっています。",
+     "start_frame": 751,
+     "end_frame": 882,
+     "highlight_tokens": [
+      "1901年",
+      "官営八幡製鐵所",
+      "筑豊",
+      "洞海湾"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s10.wav",
+   "audio_duration_sec": 25.982,
+   "scene_duration_sec": 26.533,
+   "start_frame": 6266,
+   "duration_frames": 796,
+   "subtitle_chunks": [
+    {
+     "text": "洞海湾の南岸を、なぞってみます。",
+     "start_frame": 0,
+     "end_frame": 108,
+     "highlight_tokens": [
+      "洞海湾",
+      "工場の岸壁",
+      "若松",
+      "戸畑",
+      "八幡"
+     ]
+    },
+    {
+     "text": "海岸線の多くは、自然の浜ではなく、工場の岸壁です。",
+     "start_frame": 108,
+     "end_frame": 280,
+     "highlight_tokens": [
+      "洞海湾",
+      "工場の岸壁",
+      "若松",
+      "戸畑",
+      "八幡"
+     ]
+    },
+    {
+     "text": "製鉄所や工場の敷地が、湾に沿って細長く続いています。",
+     "start_frame": 280,
+     "end_frame": 443,
+     "highlight_tokens": [
+      "洞海湾",
+      "工場の岸壁",
+      "若松",
+      "戸畑",
+      "八幡"
+     ]
+    },
+    {
+     "text": "その周りに人が住み、湾の口の若松と戸畑、",
+     "start_frame": 443,
+     "end_frame": 566,
+     "highlight_tokens": [
+      "洞海湾",
+      "工場の岸壁",
+      "若松",
+      "戸畑",
+      "八幡"
+     ]
+    },
+    {
+     "text": "南岸の八幡に街が育ちました。",
+     "start_frame": 566,
+     "end_frame": 662,
+     "highlight_tokens": [
+      "洞海湾",
+      "工場の岸壁",
+      "若松",
+      "戸畑",
+      "八幡"
+     ]
+    },
+    {
+     "text": "湾の東には、城下町の小倉がありました。",
+     "start_frame": 662,
+     "end_frame": 786,
+     "highlight_tokens": [
+      "洞海湾",
+      "工場の岸壁",
+      "若松",
+      "戸畑",
+      "八幡"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s11.wav",
+   "audio_duration_sec": 22.195,
+   "scene_duration_sec": 22.733,
+   "start_frame": 7062,
+   "duration_frames": 682,
+   "subtitle_chunks": [
+    {
+     "text": "湾の外にも、もう一つの玄関がありました。",
+     "start_frame": 0,
+     "end_frame": 127,
+     "highlight_tokens": [
+      "門司港",
+      "1914年",
+      "重要文化財"
+     ]
+    },
+    {
+     "text": "関門海峡に面した門司港です。",
+     "start_frame": 127,
+     "end_frame": 218,
+     "highlight_tokens": [
+      "門司港",
+      "1914年",
+      "重要文化財"
+     ]
+    },
+    {
+     "text": "いまの門司港駅の駅舎は1914年に建てられ、",
+     "start_frame": 218,
+     "end_frame": 348,
+     "highlight_tokens": [
+      "門司港",
+      "1914年",
+      "重要文化財"
+     ]
+    },
+    {
+     "text": "国の重要文化財になっています。",
+     "start_frame": 348,
+     "end_frame": 442,
+     "highlight_tokens": [
+      "門司港",
+      "1914年",
+      "重要文化財"
+     ]
+    },
+    {
+     "text": "九州の鉄道の起点だったこの港町も、",
+     "start_frame": 442,
+     "end_frame": 546,
+     "highlight_tokens": [
+      "門司港",
+      "1914年",
+      "重要文化財"
+     ]
+    },
+    {
+     "text": "のちに北九州を形づくる5つの市の1つでした。",
+     "start_frame": 546,
+     "end_frame": 672,
+     "highlight_tokens": [
+      "門司港",
+      "1914年",
+      "重要文化財"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s12.wav",
+   "audio_duration_sec": 25.517,
+   "scene_duration_sec": 26.067,
+   "start_frame": 7744,
+   "duration_frames": 782,
+   "subtitle_chunks": [
+    {
+     "text": "八幡の岸から南へ、地形の断面を切ってみます。",
+     "start_frame": 0,
+     "end_frame": 136,
+     "highlight_tokens": [
+      "5キロ",
+      "620メートル",
+      "皿倉山",
+      "細い帯"
+     ]
+    },
+    {
+     "text": "海沿いの平地は狭く、5キロほど進むと、",
+     "start_frame": 136,
+     "end_frame": 242,
+     "highlight_tokens": [
+      "5キロ",
+      "620メートル",
+      "皿倉山",
+      "細い帯"
+     ]
+    },
+    {
+     "text": "標高およそ620メートルの皿倉山が立ち上がります。",
+     "start_frame": 242,
+     "end_frame": 392,
+     "highlight_tokens": [
+      "5キロ",
+      "620メートル",
+      "皿倉山",
+      "細い帯"
+     ]
+    },
+    {
+     "text": "工場と家と線路は、海と山に挟まれた細い帯に、",
+     "start_frame": 392,
+     "end_frame": 517,
+     "highlight_tokens": [
+      "5キロ",
+      "620メートル",
+      "皿倉山",
+      "細い帯"
+     ]
+    },
+    {
+     "text": "並ぶしかありませんでした。",
+     "start_frame": 517,
+     "end_frame": 590,
+     "highlight_tokens": [
+      "5キロ",
+      "620メートル",
+      "皿倉山",
+      "細い帯"
+     ]
+    },
+    {
+     "text": "だから街は、1か所に丸く固まらず、",
+     "start_frame": 590,
+     "end_frame": 688,
+     "highlight_tokens": [
+      "5キロ",
+      "620メートル",
+      "皿倉山",
+      "細い帯"
+     ]
+    },
+    {
+     "text": "海岸に沿って横に延びていきます。",
+     "start_frame": 688,
+     "end_frame": 772,
+     "highlight_tokens": [
+      "5キロ",
+      "620メートル",
+      "皿倉山",
+      "細い帯"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s13.wav",
+   "audio_duration_sec": 25.301,
+   "scene_duration_sec": 25.867,
+   "start_frame": 8526,
+   "duration_frames": 776,
+   "subtitle_chunks": [
+    {
+     "text": "北九州市の沿革をたどると、",
+     "start_frame": 0,
+     "end_frame": 71,
+     "highlight_tokens": [
+      "1963年2月10日",
+      "5市が合併",
+      "対等",
+      "政令指定都市"
+     ]
+    },
+    {
+     "text": "1963年2月10日、門司、小倉、若松、",
+     "start_frame": 71,
+     "end_frame": 203,
+     "highlight_tokens": [
+      "1963年2月10日",
+      "5市が合併",
+      "対等",
+      "政令指定都市"
+     ]
+    },
+    {
+     "text": "八幡、戸畑の5市が合併し、",
+     "start_frame": 203,
+     "end_frame": 278,
+     "highlight_tokens": [
+      "1963年2月10日",
+      "5市が合併",
+      "対等",
+      "政令指定都市"
+     ]
+    },
+    {
+     "text": "北九州市が発足します。",
+     "start_frame": 278,
+     "end_frame": 357,
+     "highlight_tokens": [
+      "1963年2月10日",
+      "5市が合併",
+      "対等",
+      "政令指定都市"
+     ]
+    },
+    {
+     "text": "どこか1つの市が、他を吸収したのではありません。",
+     "start_frame": 357,
+     "end_frame": 489,
+     "highlight_tokens": [
+      "1963年2月10日",
+      "5市が合併",
+      "対等",
+      "政令指定都市"
+     ]
+    },
+    {
+     "text": "5つの市が対等に1つになった合併でした。",
+     "start_frame": 489,
+     "end_frame": 607,
+     "highlight_tokens": [
+      "1963年2月10日",
+      "5市が合併",
+      "対等",
+      "政令指定都市"
+     ]
+    },
+    {
+     "text": "同じ年の4月には、",
+     "start_frame": 607,
+     "end_frame": 655,
+     "highlight_tokens": [
+      "1963年2月10日",
+      "5市が合併",
+      "対等",
+      "政令指定都市"
+     ]
+    },
+    {
+     "text": "九州で最初の政令指定都市になります。",
+     "start_frame": 655,
+     "end_frame": 766,
+     "highlight_tokens": [
+      "1963年2月10日",
+      "5市が合併",
+      "対等",
+      "政令指定都市"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s14.wav",
+   "audio_duration_sec": 31.056,
+   "scene_duration_sec": 31.767,
+   "start_frame": 9302,
+   "duration_frames": 953,
+   "subtitle_chunks": [
+    {
+     "text": "ここで、街の中心を数えてみます。",
+     "start_frame": 0,
+     "end_frame": 105,
+     "highlight_tokens": [
+      "中心が5つ",
+      "1889年",
+      "決定的な違い"
+     ]
+    },
+    {
+     "text": "合併前の5つの市には、",
+     "start_frame": 105,
+     "end_frame": 167,
+     "highlight_tokens": [
+      "中心が5つ",
+      "1889年",
+      "決定的な違い"
+     ]
+    },
+    {
+     "text": "それぞれ駅前の繁華街と市役所がありました。",
+     "start_frame": 167,
+     "end_frame": 289,
+     "highlight_tokens": [
+      "中心が5つ",
+      "1889年",
+      "決定的な違い"
+     ]
+    },
+    {
+     "text": "合併しても、中心が1つに移るわけではありません。",
+     "start_frame": 289,
+     "end_frame": 428,
+     "highlight_tokens": [
+      "中心が5つ",
+      "1889年",
+      "決定的な違い"
+     ]
+    },
+    {
+     "text": "北九州は、生まれたときから中心が5つある街でした。",
+     "start_frame": 428,
+     "end_frame": 573,
+     "highlight_tokens": [
+      "中心が5つ",
+      "1889年",
+      "決定的な違い"
+     ]
+    },
+    {
+     "text": "一方の福岡は、1889年に、",
+     "start_frame": 573,
+     "end_frame": 677,
+     "highlight_tokens": [
+      "中心が5つ",
+      "1889年",
+      "決定的な違い"
+     ]
+    },
+    {
+     "text": "川を挟んだ2つの町を、",
+     "start_frame": 677,
+     "end_frame": 741,
+     "highlight_tokens": [
+      "中心が5つ",
+      "1889年",
+      "決定的な違い"
+     ]
+    },
+    {
+     "text": "1つの市にしていました。",
+     "start_frame": 741,
+     "end_frame": 821,
+     "highlight_tokens": [
+      "中心が5つ",
+      "1889年",
+      "決定的な違い"
+     ]
+    },
+    {
+     "text": "決定的な違いは、どこにあったのでしょうか？",
+     "start_frame": 821,
+     "end_frame": 938,
+     "highlight_tokens": [
+      "中心が5つ",
+      "1889年",
+      "決定的な違い"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s15.wav",
+   "audio_duration_sec": 25.642,
+   "scene_duration_sec": 29.0,
+   "start_frame": 10255,
+   "duration_frames": 870,
+   "subtitle_chunks": [
+    {
+     "text": "那珂川の西に、黒田家52万石の城下町・福岡。",
+     "start_frame": 84,
+     "end_frame": 250,
+     "highlight_tokens": [
+      "那珂川",
+      "52万石",
+      "1601年",
+      "黒田長政"
+     ]
+    },
+    {
+     "text": "東に、商人の町・博多。",
+     "start_frame": 250,
+     "end_frame": 348,
+     "highlight_tokens": [
+      "那珂川",
+      "52万石",
+      "1601年",
+      "黒田長政"
+     ]
+    },
+    {
+     "text": "1601年に黒田長政が城を築き始めてから、",
+     "start_frame": 358,
+     "end_frame": 489,
+     "highlight_tokens": [
+      "那珂川",
+      "52万石",
+      "1601年",
+      "黒田長政"
+     ]
+    },
+    {
+     "text": "武士の町と商人の町は、",
+     "start_frame": 489,
+     "end_frame": 556,
+     "highlight_tokens": [
+      "那珂川",
+      "52万石",
+      "1601年",
+      "黒田長政"
+     ]
+    },
+    {
+     "text": "1本の川を挟んで向かい合ってきました。",
+     "start_frame": 556,
+     "end_frame": 664,
+     "highlight_tokens": [
+      "那珂川",
+      "52万石",
+      "1601年",
+      "黒田長政"
+     ]
+    },
+    {
+     "text": "古い地図を開くと、2つの町の家並みは、",
+     "start_frame": 664,
+     "end_frame": 773,
+     "highlight_tokens": [
+      "那珂川",
+      "52万石",
+      "1601年",
+      "黒田長政"
+     ]
+    },
+    {
+     "text": "川の両岸でほとんど接しています。",
+     "start_frame": 773,
+     "end_frame": 860,
+     "highlight_tokens": [
+      "那珂川",
+      "52万石",
+      "1601年",
+      "黒田長政"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s16.wav",
+   "audio_duration_sec": 28.197,
+   "scene_duration_sec": 28.733,
+   "start_frame": 11125,
+   "duration_frames": 862,
+   "subtitle_chunks": [
+    {
+     "text": "1889年4月1日、この2つの町は、",
+     "start_frame": 0,
+     "end_frame": 124,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "福岡市",
+      "博多駅"
+     ]
+    },
+    {
+     "text": "1つの福岡市として市制を施行します。",
+     "start_frame": 124,
+     "end_frame": 246,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "福岡市",
+      "博多駅"
+     ]
+    },
+    {
+     "text": "市の名前は福岡になりました。",
+     "start_frame": 246,
+     "end_frame": 335,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "福岡市",
+      "博多駅"
+     ]
+    },
+    {
+     "text": "けれど、博多の名前は消えていません。",
+     "start_frame": 335,
+     "end_frame": 444,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "福岡市",
+      "博多駅"
+     ]
+    },
+    {
+     "text": "同じ年に開業した駅は博多駅。",
+     "start_frame": 444,
+     "end_frame": 548,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "福岡市",
+      "博多駅"
+     ]
+    },
+    {
+     "text": "港も、祭りも、博多の名で呼ばれています。",
+     "start_frame": 548,
+     "end_frame": 691,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "福岡市",
+      "博多駅"
+     ]
+    },
+    {
+     "text": "市の名前と駅の名前が違う食い違いは、",
+     "start_frame": 691,
+     "end_frame": 787,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "福岡市",
+      "博多駅"
+     ]
+    },
+    {
+     "text": "ここから始まっています。",
+     "start_frame": 787,
+     "end_frame": 852,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "福岡市",
+      "博多駅"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s17.wav",
+   "audio_duration_sec": 24.879,
+   "scene_duration_sec": 25.433,
+   "start_frame": 11987,
+   "duration_frames": 763,
+   "subtitle_chunks": [
+    {
+     "text": "地図の上で、天神と博多駅の間を測ってみます。",
+     "start_frame": 0,
+     "end_frame": 135,
+     "highlight_tokens": [
+      "2キロ",
+      "福岡空港",
+      "5分"
+     ]
+    },
+    {
+     "text": "直線で、およそ2キロ。",
+     "start_frame": 135,
+     "end_frame": 204,
+     "highlight_tokens": [
+      "2キロ",
+      "福岡空港",
+      "5分"
+     ]
+    },
+    {
+     "text": "歩いても30分ほどの距離に、",
+     "start_frame": 215,
+     "end_frame": 290,
+     "highlight_tokens": [
+      "2キロ",
+      "福岡空港",
+      "5分"
+     ]
+    },
+    {
+     "text": "2つの中心が収まっています。",
+     "start_frame": 290,
+     "end_frame": 376,
+     "highlight_tokens": [
+      "2キロ",
+      "福岡空港",
+      "5分"
+     ]
+    },
+    {
+     "text": "もう一つ、覚えておいてほしい数字があります。",
+     "start_frame": 376,
+     "end_frame": 501,
+     "highlight_tokens": [
+      "2キロ",
+      "福岡空港",
+      "5分"
+     ]
+    },
+    {
+     "text": "福岡空港から博多駅まで、地下鉄でおよそ5分。",
+     "start_frame": 501,
+     "end_frame": 640,
+     "highlight_tokens": [
+      "2キロ",
+      "福岡空港",
+      "5分"
+     ]
+    },
+    {
+     "text": "空港が、都心のすぐ隣にあるんです。",
+     "start_frame": 640,
+     "end_frame": 753,
+     "highlight_tokens": [
+      "2キロ",
+      "福岡空港",
+      "5分"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s18.wav",
+   "audio_duration_sec": 30.958,
+   "scene_duration_sec": 31.5,
+   "start_frame": 12750,
+   "duration_frames": 945,
+   "subtitle_chunks": [
+    {
+     "text": "人の暮らし方の濃さも比べます。",
+     "start_frame": 0,
+     "end_frame": 93,
+     "highlight_tokens": [
+      "4,700人",
+      "1,900人",
+      "2.5倍",
+      "1972年"
+     ]
+    },
+    {
+     "text": "人口密度は、福岡市が1平方キロに約4,700人。",
+     "start_frame": 93,
+     "end_frame": 261,
+     "highlight_tokens": [
+      "4,700人",
+      "1,900人",
+      "2.5倍",
+      "1972年"
+     ]
+    },
+    {
+     "text": "北九州市は約1,900人。",
+     "start_frame": 261,
+     "end_frame": 341,
+     "highlight_tokens": [
+      "4,700人",
+      "1,900人",
+      "2.5倍",
+      "1972年"
+     ]
+    },
+    {
+     "text": "福岡の方が、約2.5倍も密に暮らしています。",
+     "start_frame": 351,
+     "end_frame": 499,
+     "highlight_tokens": [
+      "4,700人",
+      "1,900人",
+      "2.5倍",
+      "1972年"
+     ]
+    },
+    {
+     "text": "政令指定都市になったのは、",
+     "start_frame": 499,
+     "end_frame": 565,
+     "highlight_tokens": [
+      "4,700人",
+      "1,900人",
+      "2.5倍",
+      "1972年"
+     ]
+    },
+    {
+     "text": "北九州の9年後の1972年でした。",
+     "start_frame": 565,
+     "end_frame": 697,
+     "highlight_tokens": [
+      "4,700人",
+      "1,900人",
+      "2.5倍",
+      "1972年"
+     ]
+    },
+    {
+     "text": "その福岡で、",
+     "start_frame": 697,
+     "end_frame": 739,
+     "highlight_tokens": [
+      "4,700人",
+      "1,900人",
+      "2.5倍",
+      "1972年"
+     ]
+    },
+    {
+     "text": "1975年3月に新幹線が終点になったことは、",
+     "start_frame": 739,
+     "end_frame": 872,
+     "highlight_tokens": [
+      "4,700人",
+      "1,900人",
+      "2.5倍",
+      "1972年"
+     ]
+    },
+    {
+     "text": "何を変えたのでしょうか？",
+     "start_frame": 872,
+     "end_frame": 935,
+     "highlight_tokens": [
+      "4,700人",
+      "1,900人",
+      "2.5倍",
+      "1972年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s19.wav",
+   "audio_duration_sec": 27.349,
+   "scene_duration_sec": 30.7,
+   "start_frame": 13695,
+   "duration_frames": 921,
+   "subtitle_chunks": [
+    {
+     "text": "1975年3月10日、",
+     "start_frame": 84,
+     "end_frame": 176,
+     "highlight_tokens": [
+      "1975年3月10日",
+      "小倉",
+      "終点",
+      "16分"
+     ]
+    },
+    {
+     "text": "山陽新幹線が岡山から博多まで延び、",
+     "start_frame": 176,
+     "end_frame": 273,
+     "highlight_tokens": [
+      "1975年3月10日",
+      "小倉",
+      "終点",
+      "16分"
+     ]
+    },
+    {
+     "text": "新大阪と博多が1本のレールでつながりました。",
+     "start_frame": 273,
+     "end_frame": 396,
+     "highlight_tokens": [
+      "1975年3月10日",
+      "小倉",
+      "終点",
+      "16分"
+     ]
+    },
+    {
+     "text": "同じ日、小倉にも新幹線の駅ができています。",
+     "start_frame": 396,
+     "end_frame": 531,
+     "highlight_tokens": [
+      "1975年3月10日",
+      "小倉",
+      "終点",
+      "16分"
+     ]
+    },
+    {
+     "text": "北九州にも、新幹線は来ていたんです。",
+     "start_frame": 531,
+     "end_frame": 643,
+     "highlight_tokens": [
+      "1975年3月10日",
+      "小倉",
+      "終点",
+      "16分"
+     ]
+    },
+    {
+     "text": "違ったのは、博多が終点になったことでした。",
+     "start_frame": 643,
+     "end_frame": 761,
+     "highlight_tokens": [
+      "1975年3月10日",
+      "小倉",
+      "終点",
+      "16分"
+     ]
+    },
+    {
+     "text": "いま、博多と小倉は、のぞみの最速でおよそ16分です。",
+     "start_frame": 761,
+     "end_frame": 911,
+     "highlight_tokens": [
+      "1975年3月10日",
+      "小倉",
+      "終点",
+      "16分"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s20.wav",
+   "audio_duration_sec": 23.287,
+   "scene_duration_sec": 23.833,
+   "start_frame": 14616,
+   "duration_frames": 715,
+   "subtitle_chunks": [
+    {
+     "text": "終点になった博多駅は、その12年前、",
+     "start_frame": 0,
+     "end_frame": 109,
+     "highlight_tokens": [
+      "1963年",
+      "2011年",
+      "九州新幹線",
+      "中継点"
+     ]
+    },
+    {
+     "text": "1963年に今の場所へ移っていました。",
+     "start_frame": 109,
+     "end_frame": 243,
+     "highlight_tokens": [
+      "1963年",
+      "2011年",
+      "九州新幹線",
+      "中継点"
+     ]
+    },
+    {
+     "text": "北九州市が生まれたのと同じ年です。",
+     "start_frame": 243,
+     "end_frame": 346,
+     "highlight_tokens": [
+      "1963年",
+      "2011年",
+      "九州新幹線",
+      "中継点"
+     ]
+    },
+    {
+     "text": "いまの駅ビルは、2011年、",
+     "start_frame": 346,
+     "end_frame": 431,
+     "highlight_tokens": [
+      "1963年",
+      "2011年",
+      "九州新幹線",
+      "中継点"
+     ]
+    },
+    {
+     "text": "九州新幹線の全線開業に合わせて開業しました。",
+     "start_frame": 431,
+     "end_frame": 566,
+     "highlight_tokens": [
+      "1963年",
+      "2011年",
+      "九州新幹線",
+      "中継点"
+     ]
+    },
+    {
+     "text": "博多は、南北の新幹線の中継点にもなったんです。",
+     "start_frame": 566,
+     "end_frame": 705,
+     "highlight_tokens": [
+      "1963年",
+      "2011年",
+      "九州新幹線",
+      "中継点"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s21.wav",
+   "audio_duration_sec": 23.389,
+   "scene_duration_sec": 23.933,
+   "start_frame": 15331,
+   "duration_frames": 718,
+   "subtitle_chunks": [
+    {
+     "text": "鉄道会社の沿革では、この日は、",
+     "start_frame": 0,
+     "end_frame": 90,
+     "highlight_tokens": [
+      "岡山から博多",
+      "新幹線1本",
+      "乗り換えの拠点"
+     ]
+    },
+    {
+     "text": "岡山から博多までの開業として記録されています。",
+     "start_frame": 90,
+     "end_frame": 217,
+     "highlight_tokens": [
+      "岡山から博多",
+      "新幹線1本",
+      "乗り換えの拠点"
+     ]
+    },
+    {
+     "text": "東京から博多までが、新幹線1本で結ばれた日です。",
+     "start_frame": 217,
+     "end_frame": 371,
+     "highlight_tokens": [
+      "岡山から博多",
+      "新幹線1本",
+      "乗り換えの拠点"
+     ]
+    },
+    {
+     "text": "博多から先、九州の各地へ向かう人は、",
+     "start_frame": 371,
+     "end_frame": 474,
+     "highlight_tokens": [
+      "岡山から博多",
+      "新幹線1本",
+      "乗り換えの拠点"
+     ]
+    },
+    {
+     "text": "ここで在来線や飛行機に乗り換えることになりました。",
+     "start_frame": 474,
+     "end_frame": 596,
+     "highlight_tokens": [
+      "岡山から博多",
+      "新幹線1本",
+      "乗り換えの拠点"
+     ]
+    },
+    {
+     "text": "終点の駅が、乗り換えの拠点になったんです。",
+     "start_frame": 596,
+     "end_frame": 708,
+     "highlight_tokens": [
+      "岡山から博多",
+      "新幹線1本",
+      "乗り換えの拠点"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s22.wav",
+   "audio_duration_sec": 35.972,
+   "scene_duration_sec": 36.533,
+   "start_frame": 16049,
+   "duration_frames": 1096,
+   "subtitle_chunks": [
+    {
+     "text": "出来事を、年表に並べてみます。",
+     "start_frame": 0,
+     "end_frame": 106,
+     "highlight_tokens": [
+      "1970年",
+      "1972年",
+      "1975年",
+      "同じ数年"
+     ]
+    },
+    {
+     "text": "1970年、八幡製鐵と富士製鐵が合併し、",
+     "start_frame": 106,
+     "end_frame": 249,
+     "highlight_tokens": [
+      "1970年",
+      "1972年",
+      "1975年",
+      "同じ数年"
+     ]
+    },
+    {
+     "text": "新日本製鐵が生まれます。",
+     "start_frame": 249,
+     "end_frame": 334,
+     "highlight_tokens": [
+      "1970年",
+      "1972年",
+      "1975年",
+      "同じ数年"
+     ]
+    },
+    {
+     "text": "1972年、福岡市が政令指定都市に。",
+     "start_frame": 334,
+     "end_frame": 476,
+     "highlight_tokens": [
+      "1970年",
+      "1972年",
+      "1975年",
+      "同じ数年"
+     ]
+    },
+    {
+     "text": "1975年、新幹線が博多へ。",
+     "start_frame": 476,
+     "end_frame": 598,
+     "highlight_tokens": [
+      "1970年",
+      "1972年",
+      "1975年",
+      "同じ数年"
+     ]
+    },
+    {
+     "text": "そして1975年から80年の間に、",
+     "start_frame": 598,
+     "end_frame": 702,
+     "highlight_tokens": [
+      "1970年",
+      "1972年",
+      "1975年",
+      "同じ数年"
+     ]
+    },
+    {
+     "text": "人口の順位が入れ替わります。",
+     "start_frame": 702,
+     "end_frame": 796,
+     "highlight_tokens": [
+      "1970年",
+      "1972年",
+      "1975年",
+      "同じ数年"
+     ]
+    },
+    {
+     "text": "鉄の会社の再編、行政の格上げ、交通の終点。",
+     "start_frame": 796,
+     "end_frame": 958,
+     "highlight_tokens": [
+      "1970年",
+      "1972年",
+      "1975年",
+      "同じ数年"
+     ]
+    },
+    {
+     "text": "3つの変化が、同じ数年に重なっています。",
+     "start_frame": 958,
+     "end_frame": 1086,
+     "highlight_tokens": [
+      "1970年",
+      "1972年",
+      "1975年",
+      "同じ数年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s23.wav",
+   "audio_duration_sec": 28.624,
+   "scene_duration_sec": 29.333,
+   "start_frame": 17145,
+   "duration_frames": 880,
+   "subtitle_chunks": [
+    {
+     "text": "博多駅のまわりを、1970年代の空中写真と、",
+     "start_frame": 0,
+     "end_frame": 146,
+     "highlight_tokens": [
+      "1970年代",
+      "空中写真",
+      "公害"
+     ]
+    },
+    {
+     "text": "いまの姿で比べてみます。",
+     "start_frame": 146,
+     "end_frame": 226,
+     "highlight_tokens": [
+      "1970年代",
+      "空中写真",
+      "公害"
+     ]
+    },
+    {
+     "text": "駅を囲む街区が、",
+     "start_frame": 226,
+     "end_frame": 284,
+     "highlight_tokens": [
+      "1970年代",
+      "空中写真",
+      "公害"
+     ]
+    },
+    {
+     "text": "大きな建物でぎっしり埋まっていきます。",
+     "start_frame": 284,
+     "end_frame": 386,
+     "highlight_tokens": [
+      "1970年代",
+      "空中写真",
+      "公害"
+     ]
+    },
+    {
+     "text": "新幹線の終点と、人口の逆転。",
+     "start_frame": 386,
+     "end_frame": 492,
+     "highlight_tokens": [
+      "1970年代",
+      "空中写真",
+      "公害"
+     ]
+    },
+    {
+     "text": "2つの時期は重なります。",
+     "start_frame": 502,
+     "end_frame": 573,
+     "highlight_tokens": [
+      "1970年代",
+      "空中写真",
+      "公害"
+     ]
+    },
+    {
+     "text": "でも、もう一つ有力な説明があります。",
+     "start_frame": 584,
+     "end_frame": 702,
+     "highlight_tokens": [
+      "1970年代",
+      "空中写真",
+      "公害"
+     ]
+    },
+    {
+     "text": "北九州から人が減ったのは、",
+     "start_frame": 702,
+     "end_frame": 772,
+     "highlight_tokens": [
+      "1970年代",
+      "空中写真",
+      "公害"
+     ]
+    },
+    {
+     "text": "公害のまちだったからではないのでしょうか？",
+     "start_frame": 772,
+     "end_frame": 865,
+     "highlight_tokens": [
+      "1970年代",
+      "空中写真",
+      "公害"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s24.wav",
+   "audio_duration_sec": 26.184,
+   "scene_duration_sec": 29.533,
+   "start_frame": 18025,
+   "duration_frames": 886,
+   "subtitle_chunks": [
+    {
+     "text": "1960年代、洞海湾は工場の排水で汚れ、",
+     "start_frame": 84,
+     "end_frame": 233,
+     "highlight_tokens": [
+      "1960年代",
+      "死の海",
+      "ばいじん"
+     ]
+    },
+    {
+     "text": "死の海と呼ばれました。",
+     "start_frame": 233,
+     "end_frame": 303,
+     "highlight_tokens": [
+      "1960年代",
+      "死の海",
+      "ばいじん"
+     ]
+    },
+    {
+     "text": "空には工場の煙が広がり、",
+     "start_frame": 303,
+     "end_frame": 383,
+     "highlight_tokens": [
+      "1960年代",
+      "死の海",
+      "ばいじん"
+     ]
+    },
+    {
+     "text": "降り積もるばいじんが、",
+     "start_frame": 383,
+     "end_frame": 436,
+     "highlight_tokens": [
+      "1960年代",
+      "死の海",
+      "ばいじん"
+     ]
+    },
+    {
+     "text": "洗濯物も家の窓も汚します。",
+     "start_frame": 436,
+     "end_frame": 529,
+     "highlight_tokens": [
+      "1960年代",
+      "死の海",
+      "ばいじん"
+     ]
+    },
+    {
+     "text": "こんな街から、人が逃げ出した。",
+     "start_frame": 529,
+     "end_frame": 627,
+     "highlight_tokens": [
+      "1960年代",
+      "死の海",
+      "ばいじん"
+     ]
+    },
+    {
+     "text": "そう考えるのは、とても自然な見方です。",
+     "start_frame": 627,
+     "end_frame": 742,
+     "highlight_tokens": [
+      "1960年代",
+      "死の海",
+      "ばいじん"
+     ]
+    },
+    {
+     "text": "この説を、年表と国勢調査で確かめてみます。",
+     "start_frame": 742,
+     "end_frame": 876,
+     "highlight_tokens": [
+      "1960年代",
+      "死の海",
+      "ばいじん"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s25.wav",
+   "audio_duration_sec": 30.3,
+   "scene_duration_sec": 30.833,
+   "start_frame": 18911,
+   "duration_frames": 925,
+   "subtitle_chunks": [
+    {
+     "text": "声を上げたのは、戸畑区の婦人会でした。",
+     "start_frame": 0,
+     "end_frame": 113,
+     "highlight_tokens": [
+      "戸畑区の婦人会",
+      "降下ばいじん",
+      "1990年",
+      "グローバル500"
+     ]
+    },
+    {
+     "text": "1960年代、",
+     "start_frame": 113,
+     "end_frame": 172,
+     "highlight_tokens": [
+      "戸畑区の婦人会",
+      "降下ばいじん",
+      "1990年",
+      "グローバル500"
+     ]
+    },
+    {
+     "text": "主婦たちは自分たちで降下ばいじんの量を調べ、",
+     "start_frame": 172,
+     "end_frame": 277,
+     "highlight_tokens": [
+      "戸畑区の婦人会",
+      "降下ばいじん",
+      "1990年",
+      "グローバル500"
+     ]
+    },
+    {
+     "text": "その結果をもとに、市と企業に対策を迫ります。",
+     "start_frame": 277,
+     "end_frame": 406,
+     "highlight_tokens": [
+      "戸畑区の婦人会",
+      "降下ばいじん",
+      "1990年",
+      "グローバル500"
+     ]
+    },
+    {
+     "text": "住民が測った数字が、公害対策を動かしていきました。",
+     "start_frame": 406,
+     "end_frame": 566,
+     "highlight_tokens": [
+      "戸畑区の婦人会",
+      "降下ばいじん",
+      "1990年",
+      "グローバル500"
+     ]
+    },
+    {
+     "text": "北九州はその後、",
+     "start_frame": 566,
+     "end_frame": 618,
+     "highlight_tokens": [
+      "戸畑区の婦人会",
+      "降下ばいじん",
+      "1990年",
+      "グローバル500"
+     ]
+    },
+    {
+     "text": "空と海を取り戻した街として知られるようになり、",
+     "start_frame": 618,
+     "end_frame": 724,
+     "highlight_tokens": [
+      "戸畑区の婦人会",
+      "降下ばいじん",
+      "1990年",
+      "グローバル500"
+     ]
+    },
+    {
+     "text": "1990年には国連環境計画の",
+     "start_frame": 724,
+     "end_frame": 818,
+     "highlight_tokens": [
+      "戸畑区の婦人会",
+      "降下ばいじん",
+      "1990年",
+      "グローバル500"
+     ]
+    },
+    {
+     "text": "グローバル500を受賞しています。",
+     "start_frame": 818,
+     "end_frame": 915,
+     "highlight_tokens": [
+      "戸畑区の婦人会",
+      "降下ばいじん",
+      "1990年",
+      "グローバル500"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s26.wav",
+   "audio_duration_sec": 31.796,
+   "scene_duration_sec": 32.6,
+   "start_frame": 19836,
+   "duration_frames": 978,
+   "subtitle_chunks": [
+    {
+     "text": "では、人口の動きと重ねます。",
+     "start_frame": 0,
+     "end_frame": 87,
+     "highlight_tokens": [
+      "1980年",
+      "106万5千人",
+      "ピーク"
+     ]
+    },
+    {
+     "text": "北九州の人口は、1975年から80年にかけても、",
+     "start_frame": 98,
+     "end_frame": 260,
+     "highlight_tokens": [
+      "1980年",
+      "106万5千人",
+      "ピーク"
+     ]
+    },
+    {
+     "text": "まだ増えていました。",
+     "start_frame": 260,
+     "end_frame": 324,
+     "highlight_tokens": [
+      "1980年",
+      "106万5千人",
+      "ピーク"
+     ]
+    },
+    {
+     "text": "ピークは1980年の106万5千人。",
+     "start_frame": 324,
+     "end_frame": 459,
+     "highlight_tokens": [
+      "1980年",
+      "106万5千人",
+      "ピーク"
+     ]
+    },
+    {
+     "text": "公害が最も深刻だった1960年代の、後です。",
+     "start_frame": 459,
+     "end_frame": 620,
+     "highlight_tokens": [
+      "1980年",
+      "106万5千人",
+      "ピーク"
+     ]
+    },
+    {
+     "text": "減り始めたのは、空がきれいになっていった後でした。",
+     "start_frame": 620,
+     "end_frame": 744,
+     "highlight_tokens": [
+      "1980年",
+      "106万5千人",
+      "ピーク"
+     ]
+    },
+    {
+     "text": "公害説が成り立たないなら、2都市の差は、",
+     "start_frame": 765,
+     "end_frame": 873,
+     "highlight_tokens": [
+      "1980年",
+      "106万5千人",
+      "ピーク"
+     ]
+    },
+    {
+     "text": "地図の上のどこに見えてくるのでしょうか？",
+     "start_frame": 873,
+     "end_frame": 960,
+     "highlight_tokens": [
+      "1980年",
+      "106万5千人",
+      "ピーク"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 6,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s27.wav",
+   "audio_duration_sec": 32.071,
+   "scene_duration_sec": 35.433,
+   "start_frame": 20814,
+   "duration_frames": 1063,
+   "subtitle_chunks": [
+    {
+     "text": "2つの街を、同じ縮尺で並べてみます。",
+     "start_frame": 84,
+     "end_frame": 206,
+     "highlight_tokens": [
+      "492平方キロ",
+      "343平方キロ",
+      "7区",
+      "23万人",
+      "13万4千人"
+     ]
+    },
+    {
+     "text": "北九州市は約492平方キロ。",
+     "start_frame": 206,
+     "end_frame": 328,
+     "highlight_tokens": [
+      "492平方キロ",
+      "343平方キロ",
+      "7区",
+      "23万人",
+      "13万4千人"
+     ]
+    },
+    {
+     "text": "福岡市は約343平方キロで、",
+     "start_frame": 328,
+     "end_frame": 430,
+     "highlight_tokens": [
+      "492平方キロ",
+      "343平方キロ",
+      "7区",
+      "23万人",
+      "13万4千人"
+     ]
+    },
+    {
+     "text": "北九州の方が約1.4倍広い。",
+     "start_frame": 430,
+     "end_frame": 538,
+     "highlight_tokens": [
+      "492平方キロ",
+      "343平方キロ",
+      "7区",
+      "23万人",
+      "13万4千人"
+     ]
+    },
+    {
+     "text": "そして、どちらも7つの区を持つ政令市です。",
+     "start_frame": 538,
+     "end_frame": 667,
+     "highlight_tokens": [
+      "492平方キロ",
+      "343平方キロ",
+      "7区",
+      "23万人",
+      "13万4千人"
+     ]
+    },
+    {
+     "text": "ところが1区あたりの人口は、",
+     "start_frame": 667,
+     "end_frame": 740,
+     "highlight_tokens": [
+      "492平方キロ",
+      "343平方キロ",
+      "7区",
+      "23万人",
+      "13万4千人"
+     ]
+    },
+    {
+     "text": "福岡が約23万人、北九州が約13万4千人。",
+     "start_frame": 740,
+     "end_frame": 910,
+     "highlight_tokens": [
+      "492平方キロ",
+      "343平方キロ",
+      "7区",
+      "23万人",
+      "13万4千人"
+     ]
+    },
+    {
+     "text": "同じ7区でも、中身の濃さが約1.7倍違います。",
+     "start_frame": 910,
+     "end_frame": 1053,
+     "highlight_tokens": [
+      "492平方キロ",
+      "343平方キロ",
+      "7区",
+      "23万人",
+      "13万4千人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s28.wav",
+   "audio_duration_sec": 30.238,
+   "scene_duration_sec": 31.2,
+   "start_frame": 21877,
+   "duration_frames": 936,
+   "subtitle_chunks": [
+    {
+     "text": "ここで、人が暮らす場所を、光にして重ねてみると——。",
+     "start_frame": 0,
+     "end_frame": 147,
+     "highlight_tokens": [
+      "中心が5つ",
+      "中心が1つ",
+      "形の違い"
+     ]
+    },
+    {
+     "text": "北九州の光は、門司港、小倉、戸畑、八幡、",
+     "start_frame": 147,
+     "end_frame": 285,
+     "highlight_tokens": [
+      "中心が5つ",
+      "中心が1つ",
+      "形の違い"
+     ]
+    },
+    {
+     "text": "黒崎と、海沿いに点々と分かれます。",
+     "start_frame": 285,
+     "end_frame": 402,
+     "highlight_tokens": [
+      "中心が5つ",
+      "中心が1つ",
+      "形の違い"
+     ]
+    },
+    {
+     "text": "福岡の光は、天神から博多にかけて、",
+     "start_frame": 402,
+     "end_frame": 514,
+     "highlight_tokens": [
+      "中心が5つ",
+      "中心が1つ",
+      "形の違い"
+     ]
+    },
+    {
+     "text": "1つの塊に集まります。",
+     "start_frame": 514,
+     "end_frame": 600,
+     "highlight_tokens": [
+      "中心が5つ",
+      "中心が1つ",
+      "形の違い"
+     ]
+    },
+    {
+     "text": "中心が5つの街と、中心が1つの街。",
+     "start_frame": 600,
+     "end_frame": 722,
+     "highlight_tokens": [
+      "中心が5つ",
+      "中心が1つ",
+      "形の違い"
+     ]
+    },
+    {
+     "text": "人口の差は、この形の違いとして、",
+     "start_frame": 743,
+     "end_frame": 836,
+     "highlight_tokens": [
+      "中心が5つ",
+      "中心が1つ",
+      "形の違い"
+     ]
+    },
+    {
+     "text": "地図に現れていたんです。",
+     "start_frame": 836,
+     "end_frame": 914,
+     "highlight_tokens": [
+      "中心が5つ",
+      "中心が1つ",
+      "形の違い"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s29.wav",
+   "audio_duration_sec": 32.189,
+   "scene_duration_sec": 32.733,
+   "start_frame": 22813,
+   "duration_frames": 982,
+   "subtitle_chunks": [
+    {
+     "text": "距離を測ると、違いはもっとはっきりします。",
+     "start_frame": 0,
+     "end_frame": 123,
+     "highlight_tokens": [
+      "20キロ",
+      "2キロ",
+      "10倍",
+      "2006年"
+     ]
+    },
+    {
+     "text": "北九州の門司港から黒崎まで、直線でおよそ20キロ。",
+     "start_frame": 123,
+     "end_frame": 281,
+     "highlight_tokens": [
+      "20キロ",
+      "2キロ",
+      "10倍",
+      "2006年"
+     ]
+    },
+    {
+     "text": "福岡の天神から博多駅までは、およそ2キロ。",
+     "start_frame": 281,
+     "end_frame": 420,
+     "highlight_tokens": [
+      "20キロ",
+      "2キロ",
+      "10倍",
+      "2006年"
+     ]
+    },
+    {
+     "text": "中心と中心の間隔が、10倍も違うんです。",
+     "start_frame": 420,
+     "end_frame": 550,
+     "highlight_tokens": [
+      "20キロ",
+      "2キロ",
+      "10倍",
+      "2006年"
+     ]
+    },
+    {
+     "text": "さっき見た、地下鉄5分の福岡空港。",
+     "start_frame": 550,
+     "end_frame": 676,
+     "highlight_tokens": [
+      "20キロ",
+      "2キロ",
+      "10倍",
+      "2006年"
+     ]
+    },
+    {
+     "text": "北九州空港は2006年、",
+     "start_frame": 676,
+     "end_frame": 748,
+     "highlight_tokens": [
+      "20キロ",
+      "2キロ",
+      "10倍",
+      "2006年"
+     ]
+    },
+    {
+     "text": "周防灘の海の上に開港しました。",
+     "start_frame": 748,
+     "end_frame": 847,
+     "highlight_tokens": [
+      "20キロ",
+      "2キロ",
+      "10倍",
+      "2006年"
+     ]
+    },
+    {
+     "text": "空港の位置まで、2つの街は対照的です。",
+     "start_frame": 847,
+     "end_frame": 972,
+     "highlight_tokens": [
+      "20キロ",
+      "2キロ",
+      "10倍",
+      "2006年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s30.wav",
+   "audio_duration_sec": 27.26,
+   "scene_duration_sec": 27.967,
+   "start_frame": 23795,
+   "duration_frames": 839,
+   "subtitle_chunks": [
+    {
+     "text": "人口では、福岡が1.7倍。",
+     "start_frame": 0,
+     "end_frame": 100,
+     "highlight_tokens": [
+      "1.7倍",
+      "本当に言い切れる",
+      "もう一つの物差し"
+     ]
+    },
+    {
+     "text": "都心の形も、空港の近さも、",
+     "start_frame": 110,
+     "end_frame": 192,
+     "highlight_tokens": [
+      "1.7倍",
+      "本当に言い切れる",
+      "もう一つの物差し"
+     ]
+    },
+    {
+     "text": "福岡の側に分があるように見えます。",
+     "start_frame": 192,
+     "end_frame": 300,
+     "highlight_tokens": [
+      "1.7倍",
+      "本当に言い切れる",
+      "もう一つの物差し"
+     ]
+    },
+    {
+     "text": "では、これで福岡の方が大きいと、",
+     "start_frame": 300,
+     "end_frame": 379,
+     "highlight_tokens": [
+      "1.7倍",
+      "本当に言い切れる",
+      "もう一つの物差し"
+     ]
+    },
+    {
+     "text": "本当に言い切れるでしょうか？",
+     "start_frame": 379,
+     "end_frame": 454,
+     "highlight_tokens": [
+      "1.7倍",
+      "本当に言い切れる",
+      "もう一つの物差し"
+     ]
+    },
+    {
+     "text": "冒頭で予告した、もう一つの物差しがあります。",
+     "start_frame": 469,
+     "end_frame": 603,
+     "highlight_tokens": [
+      "1.7倍",
+      "本当に言い切れる",
+      "もう一つの物差し"
+     ]
+    },
+    {
+     "text": "ここで一度、止めて考えてみてください。",
+     "start_frame": 603,
+     "end_frame": 707,
+     "highlight_tokens": [
+      "1.7倍",
+      "本当に言い切れる",
+      "もう一つの物差し"
+     ]
+    },
+    {
+     "text": "北九州が上に立つ数字とは、何でしょうか？",
+     "start_frame": 707,
+     "end_frame": 824,
+     "highlight_tokens": [
+      "1.7倍",
+      "本当に言い切れる",
+      "もう一つの物差し"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s31",
+   "chapter_no": 7,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s31.wav",
+   "audio_duration_sec": 25.896,
+   "scene_duration_sec": 29.233,
+   "start_frame": 24634,
+   "duration_frames": 877,
+   "subtitle_chunks": [
+    {
+     "text": "その前に、2020年までの5年を確かめます。",
+     "start_frame": 84,
+     "end_frame": 222,
+     "highlight_tokens": [
+      "7万4千人",
+      "2万2千人",
+      "9万6千人"
+     ]
+    },
+    {
+     "text": "2015年から2020年までに、",
+     "start_frame": 222,
+     "end_frame": 314,
+     "highlight_tokens": [
+      "7万4千人",
+      "2万2千人",
+      "9万6千人"
+     ]
+    },
+    {
+     "text": "福岡市は約7万4千人増えました。",
+     "start_frame": 314,
+     "end_frame": 426,
+     "highlight_tokens": [
+      "7万4千人",
+      "2万2千人",
+      "9万6千人"
+     ]
+    },
+    {
+     "text": "北九州市は約2万2千人減っています。",
+     "start_frame": 426,
+     "end_frame": 543,
+     "highlight_tokens": [
+      "7万4千人",
+      "2万2千人",
+      "9万6千人"
+     ]
+    },
+    {
+     "text": "人口の差は、この5年でも、",
+     "start_frame": 543,
+     "end_frame": 625,
+     "highlight_tokens": [
+      "7万4千人",
+      "2万2千人",
+      "9万6千人"
+     ]
+    },
+    {
+     "text": "さらに約9万6千人開きました。",
+     "start_frame": 625,
+     "end_frame": 728,
+     "highlight_tokens": [
+      "7万4千人",
+      "2万2千人",
+      "9万6千人"
+     ]
+    },
+    {
+     "text": "人口という物差しでは、福岡の優位は揺らぎません。",
+     "start_frame": 728,
+     "end_frame": 867,
+     "highlight_tokens": [
+      "7万4千人",
+      "2万2千人",
+      "9万6千人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s32",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s32.wav",
+   "audio_duration_sec": 27.877,
+   "scene_duration_sec": 28.433,
+   "start_frame": 25511,
+   "duration_frames": 853,
+   "subtitle_chunks": [
+    {
+     "text": "では、物差しを製造業に替えます。",
+     "start_frame": 0,
+     "end_frame": 113,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "上回ります",
+      "もう一つの逆転"
+     ]
+    },
+    {
+     "text": "工場が出荷した製品の金額、",
+     "start_frame": 113,
+     "end_frame": 194,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "上回ります",
+      "もう一つの逆転"
+     ]
+    },
+    {
+     "text": "製造品出荷額等で数えると、",
+     "start_frame": 194,
+     "end_frame": 274,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "上回ります",
+      "もう一つの逆転"
+     ]
+    },
+    {
+     "text": "北九州市は福岡市を上回ります。",
+     "start_frame": 274,
+     "end_frame": 377,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "上回ります",
+      "もう一つの逆転"
+     ]
+    },
+    {
+     "text": "人口で1.7倍の差をつけられた街が、",
+     "start_frame": 377,
+     "end_frame": 480,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "上回ります",
+      "もう一つの逆転"
+     ]
+    },
+    {
+     "text": "ものづくりの物差しでは上に立つ。",
+     "start_frame": 480,
+     "end_frame": 574,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "上回ります",
+      "もう一つの逆転"
+     ]
+    },
+    {
+     "text": "冒頭で予告した、もう一つの逆転です。",
+     "start_frame": 574,
+     "end_frame": 699,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "上回ります",
+      "もう一つの逆転"
+     ]
+    },
+    {
+     "text": "製鉄所の煙突は、いまも洞海湾の岸に立っています。",
+     "start_frame": 699,
+     "end_frame": 843,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "上回ります",
+      "もう一つの逆転"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s33",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s33.wav",
+   "audio_duration_sec": 23.891,
+   "scene_duration_sec": 24.433,
+   "start_frame": 26364,
+   "duration_frames": 733,
+   "subtitle_chunks": [
+    {
+     "text": "ただ、この数字が何を語るかは、確かめておきます。",
+     "start_frame": 0,
+     "end_frame": 141,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "1年間",
+      "別のもの"
+     ]
+    },
+    {
+     "text": "製造品出荷額等は、",
+     "start_frame": 141,
+     "end_frame": 204,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "1年間",
+      "別のもの"
+     ]
+    },
+    {
+     "text": "市内の事業所が1年間に出荷した製品の額などを、",
+     "start_frame": 204,
+     "end_frame": 322,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "1年間",
+      "別のもの"
+     ]
+    },
+    {
+     "text": "合計したものです。",
+     "start_frame": 322,
+     "end_frame": 384,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "1年間",
+      "別のもの"
+     ]
+    },
+    {
+     "text": "工場の大きさは測れますが、そこで働く人が、",
+     "start_frame": 384,
+     "end_frame": 492,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "1年間",
+      "別のもの"
+     ]
+    },
+    {
+     "text": "どの市に住んでいるかまでは表しません。",
+     "start_frame": 492,
+     "end_frame": 595,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "1年間",
+      "別のもの"
+     ]
+    },
+    {
+     "text": "2つの物差しは、別のものを数えているんです。",
+     "start_frame": 595,
+     "end_frame": 723,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "1年間",
+      "別のもの"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s34",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s34.wav",
+   "audio_duration_sec": 27.383,
+   "scene_duration_sec": 27.933,
+   "start_frame": 27097,
+   "duration_frames": 838,
+   "subtitle_chunks": [
+    {
+     "text": "つまり、どちらが大きいかは、物差し次第です。",
+     "start_frame": 0,
+     "end_frame": 128,
+     "highlight_tokens": [
+      "物差し次第",
+      "人口",
+      "製造業",
+      "16分"
+     ]
+    },
+    {
+     "text": "人口で数えれば福岡。",
+     "start_frame": 128,
+     "end_frame": 204,
+     "highlight_tokens": [
+      "物差し次第",
+      "人口",
+      "製造業",
+      "16分"
+     ]
+    },
+    {
+     "text": "製造業で数えれば北九州。",
+     "start_frame": 214,
+     "end_frame": 298,
+     "highlight_tokens": [
+      "物差し次第",
+      "人口",
+      "製造業",
+      "16分"
+     ]
+    },
+    {
+     "text": "そして2つの街は、",
+     "start_frame": 308,
+     "end_frame": 352,
+     "highlight_tokens": [
+      "物差し次第",
+      "人口",
+      "製造業",
+      "16分"
+     ]
+    },
+    {
+     "text": "新幹線でおよそ16分の距離にあります。",
+     "start_frame": 352,
+     "end_frame": 474,
+     "highlight_tokens": [
+      "物差し次第",
+      "人口",
+      "製造業",
+      "16分"
+     ]
+    },
+    {
+     "text": "広い面積に5つの中心と工場の岸を持つ街と、",
+     "start_frame": 474,
+     "end_frame": 596,
+     "highlight_tokens": [
+      "物差し次第",
+      "人口",
+      "製造業",
+      "16分"
+     ]
+    },
+    {
+     "text": "狭い範囲に1つの都心を持つ街。",
+     "start_frame": 596,
+     "end_frame": 691,
+     "highlight_tokens": [
+      "物差し次第",
+      "人口",
+      "製造業",
+      "16分"
+     ]
+    },
+    {
+     "text": "2つは、違う形の大きさを持つ隣どうしなんです。",
+     "start_frame": 691,
+     "end_frame": 828,
+     "highlight_tokens": [
+      "物差し次第",
+      "人口",
+      "製造業",
+      "16分"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s35",
+   "chapter_no": 99,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s35.wav",
+   "audio_duration_sec": 22.449,
+   "scene_duration_sec": 26.367,
+   "start_frame": 27935,
+   "duration_frames": 791,
+   "subtitle_chunks": [
+    {
+     "text": "あなたの街にも、昔は隣より大きかったのに、",
+     "start_frame": 84,
+     "end_frame": 185,
+     "highlight_tokens": [
+      "追い抜かれた場所",
+      "コメント"
+     ]
+    },
+    {
+     "text": "いつの間にか追い抜かれた場所はありますか？",
+     "start_frame": 185,
+     "end_frame": 299,
+     "highlight_tokens": [
+      "追い抜かれた場所",
+      "コメント"
+     ]
+    },
+    {
+     "text": "きっかけは何だったと思いますか？",
+     "start_frame": 317,
+     "end_frame": 396,
+     "highlight_tokens": [
+      "追い抜かれた場所",
+      "コメント"
+     ]
+    },
+    {
+     "text": "ぜひコメントで教えてください。",
+     "start_frame": 414,
+     "end_frame": 488,
+     "highlight_tokens": [
+      "追い抜かれた場所",
+      "コメント"
+     ]
+    },
+    {
+     "text": "駅の位置、合併の年、川や湾の形。",
+     "start_frame": 497,
+     "end_frame": 625,
+     "highlight_tokens": [
+      "追い抜かれた場所",
+      "コメント"
+     ]
+    },
+    {
+     "text": "地図を開くと、意外な答えが見つかるかもしれません。",
+     "start_frame": 635,
+     "end_frame": 764,
+     "highlight_tokens": [
+      "追い抜かれた場所",
+      "コメント"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s36",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s36.wav",
+   "audio_duration_sec": 33.063,
+   "scene_duration_sec": 38.467,
+   "start_frame": 28726,
+   "duration_frames": 1154,
+   "subtitle_chunks": [
+    {
+     "text": "1975年に上だった北九州が抜かれたのは、",
+     "start_frame": 0,
+     "end_frame": 131,
+     "highlight_tokens": [
+      "1975年",
+      "中心が5つ",
+      "1つの都心"
+     ]
+    },
+    {
+     "text": "公害の時代に人が減ったからではありませんでした。",
+     "start_frame": 131,
+     "end_frame": 260,
+     "highlight_tokens": [
+      "1975年",
+      "中心が5つ",
+      "1つの都心"
+     ]
+    },
+    {
+     "text": "中心が5つの街と、1つの都心にまとまった街。",
+     "start_frame": 260,
+     "end_frame": 405,
+     "highlight_tokens": [
+      "1975年",
+      "中心が5つ",
+      "1つの都心"
+     ]
+    },
+    {
+     "text": "その違いは、博多という名の駅と、",
+     "start_frame": 405,
+     "end_frame": 498,
+     "highlight_tokens": [
+      "1975年",
+      "中心が5つ",
+      "1つの都心"
+     ]
+    },
+    {
+     "text": "小倉に停まるのぞみに、いまも残っています。",
+     "start_frame": 498,
+     "end_frame": 618,
+     "highlight_tokens": [
+      "1975年",
+      "中心が5つ",
+      "1つの都心"
+     ]
+    },
+    {
+     "text": "地図と歴史を重ねてみると、",
+     "start_frame": 618,
+     "end_frame": 690,
+     "highlight_tokens": [
+      "1975年",
+      "中心が5つ",
+      "1つの都心"
+     ]
+    },
+    {
+     "text": "身近な街の姿も違って見えてくるかもしれません。",
+     "start_frame": 690,
+     "end_frame": 821,
+     "highlight_tokens": [
+      "1975年",
+      "中心が5つ",
+      "1つの都心"
+     ]
+    },
+    {
+     "text": "ご視聴ありがとうございました。",
+     "start_frame": 821,
+     "end_frame": 900,
+     "highlight_tokens": [
+      "1975年",
+      "中心が5つ",
+      "1つの都心"
+     ]
+    },
+    {
+     "text": "高評価とチャンネル登録をお願いします。",
+     "start_frame": 900,
+     "end_frame": 998,
+     "highlight_tokens": [
+      "1975年",
+      "中心が5つ",
+      "1つの都心"
+     ]
+    }
+   ]
+  }
+ ]
+}

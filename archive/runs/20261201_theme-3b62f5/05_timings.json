@@ -1,0 +1,3471 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech->gemini_tts->edge_tts",
+ "total_duration_sec": 1020.5,
+ "total_frames": 30615,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/s01.wav",
+   "audio_duration_sec": 24.461,
+   "scene_duration_sec": 26.0,
+   "start_frame": 0,
+   "duration_frames": 780,
+   "subtitle_chunks": [
+    {
+     "text": "東京駅から北へ、およそ350キロ。",
+     "start_frame": 30,
+     "end_frame": 146,
+     "highlight_tokens": [
+      "350キロ",
+      "109万6704人",
+      "3倍以上",
+      "郡山市"
+     ]
+    },
+    {
+     "text": "宮城県仙台市の人口は109万6704人で、",
+     "start_frame": 146,
+     "end_frame": 275,
+     "highlight_tokens": [
+      "350キロ",
+      "109万6704人",
+      "3倍以上",
+      "郡山市"
+     ]
+    },
+    {
+     "text": "東北第2位の郡山市や秋田市、",
+     "start_frame": 275,
+     "end_frame": 356,
+     "highlight_tokens": [
+      "350キロ",
+      "109万6704人",
+      "3倍以上",
+      "郡山市"
+     ]
+    },
+    {
+     "text": "盛岡市の3倍以上にのぼります。",
+     "start_frame": 356,
+     "end_frame": 440,
+     "highlight_tokens": [
+      "350キロ",
+      "109万6704人",
+      "3倍以上",
+      "郡山市"
+     ]
+    },
+    {
+     "text": "ところが、人が住める平地の広さを比べると、",
+     "start_frame": 440,
+     "end_frame": 541,
+     "highlight_tokens": [
+      "350キロ",
+      "109万6704人",
+      "3倍以上",
+      "郡山市"
+     ]
+    },
+    {
+     "text": "仙台市と郡山市はほぼ同じなんです。",
+     "start_frame": 541,
+     "end_frame": 641,
+     "highlight_tokens": [
+      "350キロ",
+      "109万6704人",
+      "3倍以上",
+      "郡山市"
+     ]
+    },
+    {
+     "text": "なぜ仙台だけが、",
+     "start_frame": 641,
+     "end_frame": 674,
+     "highlight_tokens": [
+      "350キロ",
+      "109万6704人",
+      "3倍以上",
+      "郡山市"
+     ]
+    },
+    {
+     "text": "100万人を超えて突出したのでしょうか。",
+     "start_frame": 674,
+     "end_frame": 770,
+     "highlight_tokens": [
+      "350キロ",
+      "109万6704人",
+      "3倍以上",
+      "郡山市"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s02.wav",
+   "audio_duration_sec": 19.328,
+   "scene_duration_sec": 19.867,
+   "start_frame": 780,
+   "duration_frames": 596,
+   "subtitle_chunks": [
+    {
+     "text": "鍵を握るのは、",
+     "start_frame": 0,
+     "end_frame": 42,
+     "highlight_tokens": [
+      "4つの選択",
+      "国勢調査",
+      "可住地面積",
+      "経済センサス"
+     ]
+    },
+    {
+     "text": "自然条件のうえに積み重なった4つの選択です。",
+     "start_frame": 42,
+     "end_frame": 159,
+     "highlight_tokens": [
+      "4つの選択",
+      "国勢調査",
+      "可住地面積",
+      "経済センサス"
+     ]
+    },
+    {
+     "text": "まずは国勢調査の人口と可住地面積、",
+     "start_frame": 159,
+     "end_frame": 254,
+     "highlight_tokens": [
+      "4つの選択",
+      "国勢調査",
+      "可住地面積",
+      "経済センサス"
+     ]
+    },
+    {
+     "text": "気候の平年値、鉄道の営業キロ、",
+     "start_frame": 254,
+     "end_frame": 340,
+     "highlight_tokens": [
+      "4つの選択",
+      "国勢調査",
+      "可住地面積",
+      "経済センサス"
+     ]
+    },
+    {
+     "text": "そして経済センサスを共通の物差しにして、",
+     "start_frame": 340,
+     "end_frame": 430,
+     "highlight_tokens": [
+      "4つの選択",
+      "国勢調査",
+      "可住地面積",
+      "経済センサス"
+     ]
+    },
+    {
+     "text": "仙台と郡山・盛岡・秋田の4都市を",
+     "start_frame": 430,
+     "end_frame": 507,
+     "highlight_tokens": [
+      "4つの選択",
+      "国勢調査",
+      "可住地面積",
+      "経済センサス"
+     ]
+    },
+    {
+     "text": "同じ地図の上で比べていきます。",
+     "start_frame": 507,
+     "end_frame": 586,
+     "highlight_tokens": [
+      "4つの選択",
+      "国勢調査",
+      "可住地面積",
+      "経済センサス"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s03.wav",
+   "audio_duration_sec": 22.209,
+   "scene_duration_sec": 22.767,
+   "start_frame": 1376,
+   "duration_frames": 683,
+   "subtitle_chunks": [
+    {
+     "text": "たどる手がかりは3つあります。",
+     "start_frame": 0,
+     "end_frame": 80,
+     "highlight_tokens": [
+      "3つ",
+      "郡山",
+      "351.8キロ",
+      "支店経済"
+     ]
+    },
+    {
+     "text": "なぜ同じ広さの平地を持つ郡山ではなく、",
+     "start_frame": 80,
+     "end_frame": 179,
+     "highlight_tokens": [
+      "3つ",
+      "郡山",
+      "351.8キロ",
+      "支店経済"
+     ]
+    },
+    {
+     "text": "仙台に3倍の密度で人が集まったのか。",
+     "start_frame": 179,
+     "end_frame": 281,
+     "highlight_tokens": [
+      "3つ",
+      "郡山",
+      "351.8キロ",
+      "支店経済"
+     ]
+    },
+    {
+     "text": "なぜ明治の国家は、",
+     "start_frame": 281,
+     "end_frame": 334,
+     "highlight_tokens": [
+      "3つ",
+      "郡山",
+      "351.8キロ",
+      "支店経済"
+     ]
+    },
+    {
+     "text": "敗戦藩だった仙台を東北の司令塔に選んだのか。",
+     "start_frame": 334,
+     "end_frame": 461,
+     "highlight_tokens": [
+      "3つ",
+      "郡山",
+      "351.8キロ",
+      "支店経済"
+     ]
+    },
+    {
+     "text": "そして、351.8キロの距離と戦後の大通りが",
+     "start_frame": 461,
+     "end_frame": 569,
+     "highlight_tokens": [
+      "3つ",
+      "郡山",
+      "351.8キロ",
+      "支店経済"
+     ]
+    },
+    {
+     "text": "どう支店経済を生んだのかを見ていきましょう。",
+     "start_frame": 569,
+     "end_frame": 673,
+     "highlight_tokens": [
+      "3つ",
+      "郡山",
+      "351.8キロ",
+      "支店経済"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s04.wav",
+   "audio_duration_sec": 21.256,
+   "scene_duration_sec": 24.6,
+   "start_frame": 2059,
+   "duration_frames": 738,
+   "subtitle_chunks": [
+    {
+     "text": "仙台は雪の少ない太平洋側にあり、",
+     "start_frame": 84,
+     "end_frame": 170,
+     "highlight_tokens": [
+      "仙台平野",
+      "17センチ",
+      "1915時間"
+     ]
+    },
+    {
+     "text": "広い仙台平野を抱えているから大都市になった。",
+     "start_frame": 170,
+     "end_frame": 280,
+     "highlight_tokens": [
+      "仙台平野",
+      "17センチ",
+      "1915時間"
+     ]
+    },
+    {
+     "text": "そう考えれば、とても自然に見えます。",
+     "start_frame": 280,
+     "end_frame": 381,
+     "highlight_tokens": [
+      "仙台平野",
+      "17センチ",
+      "1915時間"
+     ]
+    },
+    {
+     "text": "実際、気象庁の平年値では、",
+     "start_frame": 381,
+     "end_frame": 456,
+     "highlight_tokens": [
+      "仙台平野",
+      "17センチ",
+      "1915時間"
+     ]
+    },
+    {
+     "text": "仙台の年最深積雪は17センチ、",
+     "start_frame": 456,
+     "end_frame": 542,
+     "highlight_tokens": [
+      "仙台平野",
+      "17センチ",
+      "1915時間"
+     ]
+    },
+    {
+     "text": "年間日照時間はおよそ1915時間と、",
+     "start_frame": 542,
+     "end_frame": 647,
+     "highlight_tokens": [
+      "仙台平野",
+      "17センチ",
+      "1915時間"
+     ]
+    },
+    {
+     "text": "冬でも晴れの日が多い環境です。",
+     "start_frame": 647,
+     "end_frame": 728,
+     "highlight_tokens": [
+      "仙台平野",
+      "17センチ",
+      "1915時間"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s05.wav",
+   "audio_duration_sec": 22.661,
+   "scene_duration_sec": 23.2,
+   "start_frame": 2797,
+   "duration_frames": 696,
+   "subtitle_chunks": [
+    {
+     "text": "ところが、統計を開くとその前提が崩れます。",
+     "start_frame": 0,
+     "end_frame": 124,
+     "highlight_tokens": [
+      "可住地面積",
+      "346.81平方キロメートル",
+      "334平方キロメートル",
+      "3倍"
+     ]
+    },
+    {
+     "text": "人が住める平地の広さである可住地面積を比べると、",
+     "start_frame": 124,
+     "end_frame": 251,
+     "highlight_tokens": [
+      "可住地面積",
+      "346.81平方キロメートル",
+      "334平方キロメートル",
+      "3倍"
+     ]
+    },
+    {
+     "text": "仙台市のおよそ346.81平方キロメートルに対して、",
+     "start_frame": 251,
+     "end_frame": 386,
+     "highlight_tokens": [
+      "可住地面積",
+      "346.81平方キロメートル",
+      "334平方キロメートル",
+      "3倍"
+     ]
+    },
+    {
+     "text": "郡山市もおよそ334平方キロメートルと",
+     "start_frame": 386,
+     "end_frame": 490,
+     "highlight_tokens": [
+      "可住地面積",
+      "346.81平方キロメートル",
+      "334平方キロメートル",
+      "3倍"
+     ]
+    },
+    {
+     "text": "ほぼ同規模です。",
+     "start_frame": 490,
+     "end_frame": 540,
+     "highlight_tokens": [
+      "可住地面積",
+      "346.81平方キロメートル",
+      "334平方キロメートル",
+      "3倍"
+     ]
+    },
+    {
+     "text": "それなのに、",
+     "start_frame": 540,
+     "end_frame": 562,
+     "highlight_tokens": [
+      "可住地面積",
+      "346.81平方キロメートル",
+      "334平方キロメートル",
+      "3倍"
+     ]
+    },
+    {
+     "text": "可住地の人口密度は仙台が3倍を超えています。",
+     "start_frame": 562,
+     "end_frame": 686,
+     "highlight_tokens": [
+      "可住地面積",
+      "346.81平方キロメートル",
+      "334平方キロメートル",
+      "3倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s06.wav",
+   "audio_duration_sec": 23.044,
+   "scene_duration_sec": 23.6,
+   "start_frame": 3493,
+   "duration_frames": 708,
+   "subtitle_chunks": [
+    {
+     "text": "さらに市街地の広がりにも決定的な差があります。",
+     "start_frame": 0,
+     "end_frame": 122,
+     "highlight_tokens": [
+      "人口集中地区",
+      "149.18平方キロメートル",
+      "約150平方キロメートル"
+     ]
+    },
+    {
+     "text": "総務省の人口集中地区の面積は、",
+     "start_frame": 122,
+     "end_frame": 209,
+     "highlight_tokens": [
+      "人口集中地区",
+      "149.18平方キロメートル",
+      "約150平方キロメートル"
+     ]
+    },
+    {
+     "text": "仙台市が149.18平方キロメートル。",
+     "start_frame": 209,
+     "end_frame": 330,
+     "highlight_tokens": [
+      "人口集中地区",
+      "149.18平方キロメートル",
+      "約150平方キロメートル"
+     ]
+    },
+    {
+     "text": "これは郡山市、秋田市、盛岡市の3つの市街地を",
+     "start_frame": 330,
+     "end_frame": 452,
+     "highlight_tokens": [
+      "人口集中地区",
+      "149.18平方キロメートル",
+      "約150平方キロメートル"
+     ]
+    },
+    {
+     "text": "すべて足し合わせた約150平方キロメートルに",
+     "start_frame": 452,
+     "end_frame": 552,
+     "highlight_tokens": [
+      "人口集中地区",
+      "149.18平方キロメートル",
+      "約150平方キロメートル"
+     ]
+    },
+    {
+     "text": "匹敵します。",
+     "start_frame": 552,
+     "end_frame": 597,
+     "highlight_tokens": [
+      "人口集中地区",
+      "149.18平方キロメートル",
+      "約150平方キロメートル"
+     ]
+    },
+    {
+     "text": "なぜ、これほど街の器が違うのでしょうか。",
+     "start_frame": 597,
+     "end_frame": 698,
+     "highlight_tokens": [
+      "人口集中地区",
+      "149.18平方キロメートル",
+      "約150平方キロメートル"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s07.wav",
+   "audio_duration_sec": 21.558,
+   "scene_duration_sec": 22.1,
+   "start_frame": 4201,
+   "duration_frames": 663,
+   "subtitle_chunks": [
+    {
+     "text": "もちろん気候の差も無関係ではありません。",
+     "start_frame": 0,
+     "end_frame": 100,
+     "highlight_tokens": [
+      "41センチ",
+      "36センチ",
+      "200時間"
+     ]
+    },
+    {
+     "text": "秋田市の年最深積雪は約41センチ、",
+     "start_frame": 100,
+     "end_frame": 202,
+     "highlight_tokens": [
+      "41センチ",
+      "36センチ",
+      "200時間"
+     ]
+    },
+    {
+     "text": "盛岡市は約36センチで、",
+     "start_frame": 202,
+     "end_frame": 260,
+     "highlight_tokens": [
+      "41センチ",
+      "36センチ",
+      "200時間"
+     ]
+    },
+    {
+     "text": "年間日照時間も仙台よりおよそ200時間短くなります。",
+     "start_frame": 260,
+     "end_frame": 412,
+     "highlight_tokens": [
+      "41センチ",
+      "36センチ",
+      "200時間"
+     ]
+    },
+    {
+     "text": "ただ、",
+     "start_frame": 412,
+     "end_frame": 432,
+     "highlight_tokens": [
+      "41センチ",
+      "36センチ",
+      "200時間"
+     ]
+    },
+    {
+     "text": "同じ太平洋側に近い郡山と仙台の3倍もの人口差は、",
+     "start_frame": 432,
+     "end_frame": 568,
+     "highlight_tokens": [
+      "41センチ",
+      "36センチ",
+      "200時間"
+     ]
+    },
+    {
+     "text": "冬の晴れ間だけでは説明しきれません。",
+     "start_frame": 568,
+     "end_frame": 653,
+     "highlight_tokens": [
+      "41センチ",
+      "36センチ",
+      "200時間"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s08.wav",
+   "audio_duration_sec": 28.651,
+   "scene_duration_sec": 29.2,
+   "start_frame": 4864,
+   "duration_frames": 876,
+   "subtitle_chunks": [
+    {
+     "text": "実は仙台には、大都市にとって大きな弱点がありました。",
+     "start_frame": 7,
+     "end_frame": 162,
+     "highlight_tokens": [
+      "遠浅の砂浜",
+      "1878年",
+      "大久保利通",
+      "野蒜築港"
+     ]
+    },
+    {
+     "text": "海側が遠浅の砂浜で、天然の良港に乏しかったのです。",
+     "start_frame": 162,
+     "end_frame": 304,
+     "highlight_tokens": [
+      "遠浅の砂浜",
+      "1878年",
+      "大久保利通",
+      "野蒜築港"
+     ]
+    },
+    {
+     "text": "1878年、",
+     "start_frame": 304,
+     "end_frame": 354,
+     "highlight_tokens": [
+      "遠浅の砂浜",
+      "1878年",
+      "大久保利通",
+      "野蒜築港"
+     ]
+    },
+    {
+     "text": "内務卿の大久保利通とオランダ人技師ファン・ドールンが",
+     "start_frame": 354,
+     "end_frame": 490,
+     "highlight_tokens": [
+      "遠浅の砂浜",
+      "1878年",
+      "大久保利通",
+      "野蒜築港"
+     ]
+    },
+    {
+     "text": "鳴瀬川河口で野蒜築港に挑みますが、",
+     "start_frame": 490,
+     "end_frame": 598,
+     "highlight_tokens": [
+      "遠浅の砂浜",
+      "1878年",
+      "大久保利通",
+      "野蒜築港"
+     ]
+    },
+    {
+     "text": "台風被害で廃港に追い込まれました。",
+     "start_frame": 598,
+     "end_frame": 705,
+     "highlight_tokens": [
+      "遠浅の砂浜",
+      "1878年",
+      "大久保利通",
+      "野蒜築港"
+     ]
+    },
+    {
+     "text": "海にも優位はないなら、",
+     "start_frame": 705,
+     "end_frame": 763,
+     "highlight_tokens": [
+      "遠浅の砂浜",
+      "1878年",
+      "大久保利通",
+      "野蒜築港"
+     ]
+    },
+    {
+     "text": "最初の差はいつ生まれたのでしょうか。",
+     "start_frame": 763,
+     "end_frame": 866,
+     "highlight_tokens": [
+      "遠浅の砂浜",
+      "1878年",
+      "大久保利通",
+      "野蒜築港"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s09.wav",
+   "audio_duration_sec": 23.971,
+   "scene_duration_sec": 27.333,
+   "start_frame": 5740,
+   "duration_frames": 820,
+   "subtitle_chunks": [
+    {
+     "text": "時計の針を江戸時代の始まりまで巻き戻します。",
+     "start_frame": 92,
+     "end_frame": 215,
+     "highlight_tokens": [
+      "1600年",
+      "伊達政宗",
+      "青葉山",
+      "1601年"
+     ]
+    },
+    {
+     "text": "1600年の関ヶ原の戦いのあと、",
+     "start_frame": 215,
+     "end_frame": 305,
+     "highlight_tokens": [
+      "1600年",
+      "伊達政宗",
+      "青葉山",
+      "1601年"
+     ]
+    },
+    {
+     "text": "伊達政宗は岩出山から広瀬川を",
+     "start_frame": 305,
+     "end_frame": 391,
+     "highlight_tokens": [
+      "1600年",
+      "伊達政宗",
+      "青葉山",
+      "1601年"
+     ]
+    },
+    {
+     "text": "見下ろす青葉山へ居城を移しました。",
+     "start_frame": 391,
+     "end_frame": 492,
+     "highlight_tokens": [
+      "1600年",
+      "伊達政宗",
+      "青葉山",
+      "1601年"
+     ]
+    },
+    {
+     "text": "翌1601年に仙台城の築城と城下町の縄張りを始め、",
+     "start_frame": 492,
+     "end_frame": 644,
+     "highlight_tokens": [
+      "1600年",
+      "伊達政宗",
+      "青葉山",
+      "1601年"
+     ]
+    },
+    {
+     "text": "奥州街道と河岸段丘を",
+     "start_frame": 644,
+     "end_frame": 708,
+     "highlight_tokens": [
+      "1600年",
+      "伊達政宗",
+      "青葉山",
+      "1601年"
+     ]
+    },
+    {
+     "text": "組み合わせた都市の骨格を築きます。",
+     "start_frame": 708,
+     "end_frame": 810,
+     "highlight_tokens": [
+      "1600年",
+      "伊達政宗",
+      "青葉山",
+      "1601年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s10.mp3",
+   "audio_duration_sec": 25.088,
+   "scene_duration_sec": 25.633,
+   "start_frame": 6560,
+   "duration_frames": 769,
+   "subtitle_chunks": [
+    {
+     "text": "仙台藩の公式な石高である表高は62万石でした。",
+     "start_frame": 0,
+     "end_frame": 166,
+     "highlight_tokens": [
+      "表高",
+      "62万石",
+      "20万石",
+      "貞山運河"
+     ]
+    },
+    {
+     "text": "盛岡藩は20万石、秋田藩は20万5000石ですから、",
+     "start_frame": 166,
+     "end_frame": 325,
+     "highlight_tokens": [
+      "表高",
+      "62万石",
+      "20万石",
+      "貞山運河"
+     ]
+    },
+    {
+     "text": "経済規模はすでに約3倍の開きがありました。",
+     "start_frame": 325,
+     "end_frame": 443,
+     "highlight_tokens": [
+      "表高",
+      "62万石",
+      "20万石",
+      "貞山運河"
+     ]
+    },
+    {
+     "text": "さらに仙台藩は貞山運河などの水運網を整え、",
+     "start_frame": 443,
+     "end_frame": 561,
+     "highlight_tokens": [
+      "表高",
+      "62万石",
+      "20万石",
+      "貞山運河"
+     ]
+    },
+    {
+     "text": "北上川から阿武隈川までの米と物資を",
+     "start_frame": 561,
+     "end_frame": 658,
+     "highlight_tokens": [
+      "表高",
+      "62万石",
+      "20万石",
+      "貞山運河"
+     ]
+    },
+    {
+     "text": "城下圏と塩竈方面へ結んだのです。",
+     "start_frame": 658,
+     "end_frame": 759,
+     "highlight_tokens": [
+      "表高",
+      "62万石",
+      "20万石",
+      "貞山運河"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s11.mp3",
+   "audio_duration_sec": 31.764,
+   "scene_duration_sec": 32.3,
+   "start_frame": 7329,
+   "duration_frames": 969,
+   "subtitle_chunks": [
+    {
+     "text": "その近世の厚みは、",
+     "start_frame": 0,
+     "end_frame": 54,
+     "highlight_tokens": [
+      "1889年",
+      "9万231人",
+      "全国第8位",
+      "約3倍の差"
+     ]
+    },
+    {
+     "text": "近代統計の出発点にはっきり表れています。",
+     "start_frame": 54,
+     "end_frame": 189,
+     "highlight_tokens": [
+      "1889年",
+      "9万231人",
+      "全国第8位",
+      "約3倍の差"
+     ]
+    },
+    {
+     "text": "1889年の市制施行前後、",
+     "start_frame": 189,
+     "end_frame": 289,
+     "highlight_tokens": [
+      "1889年",
+      "9万231人",
+      "全国第8位",
+      "約3倍の差"
+     ]
+    },
+    {
+     "text": "仙台の人口は約9万231人で全国第8位でした。",
+     "start_frame": 289,
+     "end_frame": 465,
+     "highlight_tokens": [
+      "1889年",
+      "9万231人",
+      "全国第8位",
+      "約3倍の差"
+     ]
+    },
+    {
+     "text": "同じ時期に盛岡市は約3万1153人、",
+     "start_frame": 465,
+     "end_frame": 588,
+     "highlight_tokens": [
+      "1889年",
+      "9万231人",
+      "全国第8位",
+      "約3倍の差"
+     ]
+    },
+    {
+     "text": "秋田市は約2万9568人、",
+     "start_frame": 588,
+     "end_frame": 683,
+     "highlight_tokens": [
+      "1889年",
+      "9万231人",
+      "全国第8位",
+      "約3倍の差"
+     ]
+    },
+    {
+     "text": "郡山町は約1万4000人です。",
+     "start_frame": 683,
+     "end_frame": 801,
+     "highlight_tokens": [
+      "1889年",
+      "9万231人",
+      "全国第8位",
+      "約3倍の差"
+     ]
+    },
+    {
+     "text": "明治の初めから、すでに約3倍の差がついていたのです。",
+     "start_frame": 801,
+     "end_frame": 959,
+     "highlight_tokens": [
+      "1889年",
+      "9万231人",
+      "全国第8位",
+      "約3倍の差"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s12.mp3",
+   "audio_duration_sec": 27.56,
+   "scene_duration_sec": 28.1,
+   "start_frame": 8298,
+   "duration_frames": 843,
+   "subtitle_chunks": [
+    {
+     "text": "1920年の第1回国勢調査でも",
+     "start_frame": 0,
+     "end_frame": 107,
+     "highlight_tokens": [
+      "1920年",
+      "11万8984人",
+      "立ち止まって考えてみてください",
+      "郡山"
+     ]
+    },
+    {
+     "text": "仙台市は11万8984人に達し、",
+     "start_frame": 107,
+     "end_frame": 222,
+     "highlight_tokens": [
+      "1920年",
+      "11万8984人",
+      "立ち止まって考えてみてください",
+      "郡山"
+     ]
+    },
+    {
+     "text": "盛岡市の約3.6倍の規模を保っていました。",
+     "start_frame": 222,
+     "end_frame": 360,
+     "highlight_tokens": [
+      "1920年",
+      "11万8984人",
+      "立ち止まって考えてみてください",
+      "郡山"
+     ]
+    },
+    {
+     "text": "ここで一度、立ち止まって考えてみてください。",
+     "start_frame": 360,
+     "end_frame": 492,
+     "highlight_tokens": [
+      "1920年",
+      "11万8984人",
+      "立ち止まって考えてみてください",
+      "郡山"
+     ]
+    },
+    {
+     "text": "東京にずっと近く、水と鉄道を先に手に入れた郡山や、",
+     "start_frame": 492,
+     "end_frame": 637,
+     "highlight_tokens": [
+      "1920年",
+      "11万8984人",
+      "立ち止まって考えてみてください",
+      "郡山"
+     ]
+    },
+    {
+     "text": "同じく県庁所在地だった盛岡と秋田は、",
+     "start_frame": 637,
+     "end_frame": 747,
+     "highlight_tokens": [
+      "1920年",
+      "11万8984人",
+      "立ち止まって考えてみてください",
+      "郡山"
+     ]
+    },
+    {
+     "text": "なぜ追い抜けなかったのでしょうか。",
+     "start_frame": 747,
+     "end_frame": 833,
+     "highlight_tokens": [
+      "1920年",
+      "11万8984人",
+      "立ち止まって考えてみてください",
+      "郡山"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s13.mp3",
+   "audio_duration_sec": 24.584,
+   "scene_duration_sec": 27.933,
+   "start_frame": 9141,
+   "duration_frames": 838,
+   "subtitle_chunks": [
+    {
+     "text": "仙台だけの理由を決める前に、",
+     "start_frame": 84,
+     "end_frame": 162,
+     "highlight_tokens": [
+      "20万石級",
+      "県庁所在地",
+      "226.7キロ"
+     ]
+    },
+    {
+     "text": "他3都市の条件を確かめます。",
+     "start_frame": 162,
+     "end_frame": 261,
+     "highlight_tokens": [
+      "20万石級",
+      "県庁所在地",
+      "226.7キロ"
+     ]
+    },
+    {
+     "text": "盛岡と秋田は20万石級の城下町で、",
+     "start_frame": 261,
+     "end_frame": 371,
+     "highlight_tokens": [
+      "20万石級",
+      "県庁所在地",
+      "226.7キロ"
+     ]
+    },
+    {
+     "text": "明治以降は県庁所在地でした。",
+     "start_frame": 371,
+     "end_frame": 474,
+     "highlight_tokens": [
+      "20万石級",
+      "県庁所在地",
+      "226.7キロ"
+     ]
+    },
+    {
+     "text": "そして郡山は、東京駅から営業キロ226.7キロと",
+     "start_frame": 474,
+     "end_frame": 611,
+     "highlight_tokens": [
+      "20万石級",
+      "県庁所在地",
+      "226.7キロ"
+     ]
+    },
+    {
+     "text": "仙台より125キロも東京に近く、",
+     "start_frame": 611,
+     "end_frame": 707,
+     "highlight_tokens": [
+      "20万石級",
+      "県庁所在地",
+      "226.7キロ"
+     ]
+    },
+    {
+     "text": "内陸の交通の十字路に位置していました。",
+     "start_frame": 707,
+     "end_frame": 828,
+     "highlight_tokens": [
+      "20万石級",
+      "県庁所在地",
+      "226.7キロ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s14.mp3",
+   "audio_duration_sec": 28.04,
+   "scene_duration_sec": 28.6,
+   "start_frame": 9979,
+   "duration_frames": 858,
+   "subtitle_chunks": [
+    {
+     "text": "特に郡山の追い上げは強烈でした。",
+     "start_frame": 0,
+     "end_frame": 113,
+     "highlight_tokens": [
+      "安積疏水",
+      "猪苗代湖",
+      "1887年7月16日",
+      "1965年5月"
+     ]
+    },
+    {
+     "text": "1882年完成の安積疏水は",
+     "start_frame": 113,
+     "end_frame": 208,
+     "highlight_tokens": [
+      "安積疏水",
+      "猪苗代湖",
+      "1887年7月16日",
+      "1965年5月"
+     ]
+    },
+    {
+     "text": "猪苗代湖から奥羽山脈を貫いて水を運び、",
+     "start_frame": 208,
+     "end_frame": 326,
+     "highlight_tokens": [
+      "安積疏水",
+      "猪苗代湖",
+      "1887年7月16日",
+      "1965年5月"
+     ]
+    },
+    {
+     "text": "農業と水力発電の土台を作ります。",
+     "start_frame": 326,
+     "end_frame": 442,
+     "highlight_tokens": [
+      "安積疏水",
+      "猪苗代湖",
+      "1887年7月16日",
+      "1965年5月"
+     ]
+    },
+    {
+     "text": "さらに仙台駅より",
+     "start_frame": 442,
+     "end_frame": 482,
+     "highlight_tokens": [
+      "安積疏水",
+      "猪苗代湖",
+      "1887年7月16日",
+      "1965年5月"
+     ]
+    },
+    {
+     "text": "5か月早い1887年7月16日に郡山駅が開業し、",
+     "start_frame": 482,
+     "end_frame": 644,
+     "highlight_tokens": [
+      "安積疏水",
+      "猪苗代湖",
+      "1887年7月16日",
+      "1965年5月"
+     ]
+    },
+    {
+     "text": "1965年5月の大規模合併で",
+     "start_frame": 644,
+     "end_frame": 742,
+     "highlight_tokens": [
+      "安積疏水",
+      "猪苗代湖",
+      "1887年7月16日",
+      "1965年5月"
+     ]
+    },
+    {
+     "text": "20万人規模へ急成長しました。",
+     "start_frame": 742,
+     "end_frame": 848,
+     "highlight_tokens": [
+      "安積疏水",
+      "猪苗代湖",
+      "1887年7月16日",
+      "1965年5月"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s15.mp3",
+   "audio_duration_sec": 26.144,
+   "scene_duration_sec": 26.7,
+   "start_frame": 10837,
+   "duration_frames": 801,
+   "subtitle_chunks": [
+    {
+     "text": "しかし3都市には構造的な壁がありました。",
+     "start_frame": 0,
+     "end_frame": 131,
+     "highlight_tokens": [
+      "32万7692人",
+      "1890年",
+      "北上盆地",
+      "約28パーセント"
+     ]
+    },
+    {
+     "text": "郡山は県庁所在地ではなく、",
+     "start_frame": 131,
+     "end_frame": 214,
+     "highlight_tokens": [
+      "32万7692人",
+      "1890年",
+      "北上盆地",
+      "約28パーセント"
+     ]
+    },
+    {
+     "text": "2020年の人口は32万7692人にとどまります。",
+     "start_frame": 214,
+     "end_frame": 403,
+     "highlight_tokens": [
+      "32万7692人",
+      "1890年",
+      "北上盆地",
+      "約28パーセント"
+     ]
+    },
+    {
+     "text": "一方、1890年に東北本線が到達した盛岡市は",
+     "start_frame": 403,
+     "end_frame": 546,
+     "highlight_tokens": [
+      "32万7692人",
+      "1890年",
+      "北上盆地",
+      "約28パーセント"
+     ]
+    },
+    {
+     "text": "山地に囲まれた北上盆地にあり、",
+     "start_frame": 546,
+     "end_frame": 630,
+     "highlight_tokens": [
+      "32万7692人",
+      "1890年",
+      "北上盆地",
+      "約28パーセント"
+     ]
+    },
+    {
+     "text": "市域の可住地面積割合が",
+     "start_frame": 630,
+     "end_frame": 702,
+     "highlight_tokens": [
+      "32万7692人",
+      "1890年",
+      "北上盆地",
+      "約28パーセント"
+     ]
+    },
+    {
+     "text": "約28パーセントに限られました。",
+     "start_frame": 702,
+     "end_frame": 791,
+     "highlight_tokens": [
+      "32万7692人",
+      "1890年",
+      "北上盆地",
+      "約28パーセント"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s16.mp3",
+   "audio_duration_sec": 29.524,
+   "scene_duration_sec": 30.067,
+   "start_frame": 11638,
+   "duration_frames": 902,
+   "subtitle_chunks": [
+    {
+     "text": "盛岡市は都南村や玉山村の編入後、",
+     "start_frame": 0,
+     "end_frame": 107,
+     "highlight_tokens": [
+      "30万2857人",
+      "28万9731人",
+      "奥羽本線",
+      "1902年"
+     ]
+    },
+    {
+     "text": "2000年の30万2857人をピークに、",
+     "start_frame": 107,
+     "end_frame": 240,
+     "highlight_tokens": [
+      "30万2857人",
+      "28万9731人",
+      "奥羽本線",
+      "1902年"
+     ]
+    },
+    {
+     "text": "2020年は28万9731人へ減少しました。",
+     "start_frame": 240,
+     "end_frame": 404,
+     "highlight_tokens": [
+      "30万2857人",
+      "28万9731人",
+      "奥羽本線",
+      "1902年"
+     ]
+    },
+    {
+     "text": "日本海側最大の秋田市も、",
+     "start_frame": 404,
+     "end_frame": 486,
+     "highlight_tokens": [
+      "30万2857人",
+      "28万9731人",
+      "奥羽本線",
+      "1902年"
+     ]
+    },
+    {
+     "text": "奥羽本線による秋田駅開業が",
+     "start_frame": 486,
+     "end_frame": 568,
+     "highlight_tokens": [
+      "30万2857人",
+      "28万9731人",
+      "奥羽本線",
+      "1902年"
+     ]
+    },
+    {
+     "text": "1902年と太平洋側より遅れ、",
+     "start_frame": 568,
+     "end_frame": 668,
+     "highlight_tokens": [
+      "30万2857人",
+      "28万9731人",
+      "奥羽本線",
+      "1902年"
+     ]
+    },
+    {
+     "text": "2000年の33万6646人から",
+     "start_frame": 668,
+     "end_frame": 785,
+     "highlight_tokens": [
+      "30万2857人",
+      "28万9731人",
+      "奥羽本線",
+      "1902年"
+     ]
+    },
+    {
+     "text": "30万7672人へ転じます。",
+     "start_frame": 785,
+     "end_frame": 892,
+     "highlight_tokens": [
+      "30万2857人",
+      "28万9731人",
+      "奥羽本線",
+      "1902年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s17.mp3",
+   "audio_duration_sec": 29.24,
+   "scene_duration_sec": 29.8,
+   "start_frame": 12540,
+   "duration_frames": 894,
+   "subtitle_chunks": [
+    {
+     "text": "1964年の新産業都市でも、",
+     "start_frame": 0,
+     "end_frame": 88,
+     "highlight_tokens": [
+      "1964年",
+      "新産業都市",
+      "9万699人",
+      "5倍以上"
+     ]
+    },
+    {
+     "text": "仙台湾地区と同時に",
+     "start_frame": 88,
+     "end_frame": 143,
+     "highlight_tokens": [
+      "1964年",
+      "新産業都市",
+      "9万699人",
+      "5倍以上"
+     ]
+    },
+    {
+     "text": "郡山地区や秋田湾地区が指定されました。",
+     "start_frame": 143,
+     "end_frame": 264,
+     "highlight_tokens": [
+      "1964年",
+      "新産業都市",
+      "9万699人",
+      "5倍以上"
+     ]
+    },
+    {
+     "text": "それでも工業や地域の商工業拠点に",
+     "start_frame": 264,
+     "end_frame": 359,
+     "highlight_tokens": [
+      "1964年",
+      "新産業都市",
+      "9万699人",
+      "5倍以上"
+     ]
+    },
+    {
+     "text": "とどまった他市に対し、",
+     "start_frame": 359,
+     "end_frame": 413,
+     "highlight_tokens": [
+      "1964年",
+      "新産業都市",
+      "9万699人",
+      "5倍以上"
+     ]
+    },
+    {
+     "text": "広域中枢の差は駅に表れます。",
+     "start_frame": 413,
+     "end_frame": 512,
+     "highlight_tokens": [
+      "1964年",
+      "新産業都市",
+      "9万699人",
+      "5倍以上"
+     ]
+    },
+    {
+     "text": "2019年度のJR乗車人員は、",
+     "start_frame": 512,
+     "end_frame": 610,
+     "highlight_tokens": [
+      "1964年",
+      "新産業都市",
+      "9万699人",
+      "5倍以上"
+     ]
+    },
+    {
+     "text": "郡山駅と盛岡駅の約1万7000人台に対し、",
+     "start_frame": 610,
+     "end_frame": 751,
+     "highlight_tokens": [
+      "1964年",
+      "新産業都市",
+      "9万699人",
+      "5倍以上"
+     ]
+    },
+    {
+     "text": "仙台駅は9万699人と5倍以上です。",
+     "start_frame": 751,
+     "end_frame": 884,
+     "highlight_tokens": [
+      "1964年",
+      "新産業都市",
+      "9万699人",
+      "5倍以上"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s18.mp3",
+   "audio_duration_sec": 26.7,
+   "scene_duration_sec": 27.233,
+   "start_frame": 13434,
+   "duration_frames": 817,
+   "subtitle_chunks": [
+    {
+     "text": "郡山には水と鉄道の十字路があり、",
+     "start_frame": 0,
+     "end_frame": 95,
+     "highlight_tokens": [
+      "東北6県",
+      "奥羽越列藩同盟",
+      "敗戦藩"
+     ]
+    },
+    {
+     "text": "盛岡や秋田には県庁の歴史がありました。",
+     "start_frame": 95,
+     "end_frame": 218,
+     "highlight_tokens": [
+      "東北6県",
+      "奥羽越列藩同盟",
+      "敗戦藩"
+     ]
+    },
+    {
+     "text": "それでも東北6県を束ねる広域の司令塔が置かれたのは、",
+     "start_frame": 218,
+     "end_frame": 365,
+     "highlight_tokens": [
+      "東北6県",
+      "奥羽越列藩同盟",
+      "敗戦藩"
+     ]
+    },
+    {
+     "text": "仙台だけです。",
+     "start_frame": 365,
+     "end_frame": 420,
+     "highlight_tokens": [
+      "東北6県",
+      "奥羽越列藩同盟",
+      "敗戦藩"
+     ]
+    },
+    {
+     "text": "しかも幕末の戊辰戦争で、",
+     "start_frame": 420,
+     "end_frame": 494,
+     "highlight_tokens": [
+      "東北6県",
+      "奥羽越列藩同盟",
+      "敗戦藩"
+     ]
+    },
+    {
+     "text": "仙台藩は奥羽越列藩同盟の側でした。",
+     "start_frame": 494,
+     "end_frame": 624,
+     "highlight_tokens": [
+      "東北6県",
+      "奥羽越列藩同盟",
+      "敗戦藩"
+     ]
+    },
+    {
+     "text": "にもかかわらず、",
+     "start_frame": 624,
+     "end_frame": 662,
+     "highlight_tokens": [
+      "東北6県",
+      "奥羽越列藩同盟",
+      "敗戦藩"
+     ]
+    },
+    {
+     "text": "いつ何が仙台を東北の拠点に定めたのでしょうか。",
+     "start_frame": 662,
+     "end_frame": 807,
+     "highlight_tokens": [
+      "東北6県",
+      "奥羽越列藩同盟",
+      "敗戦藩"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s19.mp3",
+   "audio_duration_sec": 26.792,
+   "scene_duration_sec": 30.133,
+   "start_frame": 14251,
+   "duration_frames": 904,
+   "subtitle_chunks": [
+    {
+     "text": "答えは、明治20年からの集中配置にありました。",
+     "start_frame": 84,
+     "end_frame": 235,
+     "highlight_tokens": [
+      "1887年4月",
+      "第二高等中学校",
+      "仙台駅"
+     ]
+    },
+    {
+     "text": "1887年4月、東北の高等教育を担う官立の",
+     "start_frame": 235,
+     "end_frame": 389,
+     "highlight_tokens": [
+      "1887年4月",
+      "第二高等中学校",
+      "仙台駅"
+     ]
+    },
+    {
+     "text": "第二高等中学校が仙台に設立されます。",
+     "start_frame": 389,
+     "end_frame": 524,
+     "highlight_tokens": [
+      "1887年4月",
+      "第二高等中学校",
+      "仙台駅"
+     ]
+    },
+    {
+     "text": "同じ年、",
+     "start_frame": 524,
+     "end_frame": 549,
+     "highlight_tokens": [
+      "1887年4月",
+      "第二高等中学校",
+      "仙台駅"
+     ]
+    },
+    {
+     "text": "野蒜築港の廃港後に日本鉄道が仙台駅まで開通し、",
+     "start_frame": 549,
+     "end_frame": 690,
+     "highlight_tokens": [
+      "1887年4月",
+      "第二高等中学校",
+      "仙台駅"
+     ]
+    },
+    {
+     "text": "東北の主軸が海上から仙台を通る太平洋側の",
+     "start_frame": 690,
+     "end_frame": 808,
+     "highlight_tokens": [
+      "1887年4月",
+      "第二高等中学校",
+      "仙台駅"
+     ]
+    },
+    {
+     "text": "鉄道路線へ切り替わりました。",
+     "start_frame": 808,
+     "end_frame": 894,
+     "highlight_tokens": [
+      "1887年4月",
+      "第二高等中学校",
+      "仙台駅"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s20.mp3",
+   "audio_duration_sec": 25.208,
+   "scene_duration_sec": 25.767,
+   "start_frame": 15155,
+   "duration_frames": 773,
+   "subtitle_chunks": [
+    {
+     "text": "国の機関は立て続けに重なります。",
+     "start_frame": 0,
+     "end_frame": 114,
+     "highlight_tokens": [
+      "1888年5月14日",
+      "仙台鎮台",
+      "第二師団"
+     ]
+    },
+    {
+     "text": "1888年5月14日には仙台鎮台が改編され、",
+     "start_frame": 114,
+     "end_frame": 264,
+     "highlight_tokens": [
+      "1888年5月14日",
+      "仙台鎮台",
+      "第二師団"
+     ]
+    },
+    {
+     "text": "仙台城の二の丸跡に陸軍の第二師団が置かれました。",
+     "start_frame": 264,
+     "end_frame": 421,
+     "highlight_tokens": [
+      "1888年5月14日",
+      "仙台鎮台",
+      "第二師団"
+     ]
+    },
+    {
+     "text": "東北の軍事拠点の設置は、",
+     "start_frame": 421,
+     "end_frame": 499,
+     "highlight_tokens": [
+      "1888年5月14日",
+      "仙台鎮台",
+      "第二師団"
+     ]
+    },
+    {
+     "text": "部隊と家族の定住や物資調達を通じて、",
+     "start_frame": 499,
+     "end_frame": 610,
+     "highlight_tokens": [
+      "1888年5月14日",
+      "仙台鎮台",
+      "第二師団"
+     ]
+    },
+    {
+     "text": "仙台に恒常的な人口流入と消費需要をもたらします。",
+     "start_frame": 610,
+     "end_frame": 763,
+     "highlight_tokens": [
+      "1888年5月14日",
+      "仙台鎮台",
+      "第二師団"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s21.mp3",
+   "audio_duration_sec": 25.084,
+   "scene_duration_sec": 25.633,
+   "start_frame": 15928,
+   "duration_frames": 769,
+   "subtitle_chunks": [
+    {
+     "text": "さらに1907年6月22日、",
+     "start_frame": 0,
+     "end_frame": 94,
+     "highlight_tokens": [
+      "1907年6月22日",
+      "東北帝国大学",
+      "仙台控訴院"
+     ]
+    },
+    {
+     "text": "東京帝国大学と京都帝国大学に",
+     "start_frame": 94,
+     "end_frame": 188,
+     "highlight_tokens": [
+      "1907年6月22日",
+      "東北帝国大学",
+      "仙台控訴院"
+     ]
+    },
+    {
+     "text": "次ぐ全国3番目の帝国大学として、",
+     "start_frame": 188,
+     "end_frame": 285,
+     "highlight_tokens": [
+      "1907年6月22日",
+      "東北帝国大学",
+      "仙台控訴院"
+     ]
+    },
+    {
+     "text": "東北帝国大学が仙台に創設されました。",
+     "start_frame": 285,
+     "end_frame": 405,
+     "highlight_tokens": [
+      "1907年6月22日",
+      "東北帝国大学",
+      "仙台控訴院"
+     ]
+    },
+    {
+     "text": "あわせて仙台控訴院などの",
+     "start_frame": 405,
+     "end_frame": 467,
+     "highlight_tokens": [
+      "1907年6月22日",
+      "東北帝国大学",
+      "仙台控訴院"
+     ]
+    },
+    {
+     "text": "司法機関や国の出先機関も置かれ、東北で学ぶ、",
+     "start_frame": 467,
+     "end_frame": 600,
+     "highlight_tokens": [
+      "1907年6月22日",
+      "東北帝国大学",
+      "仙台控訴院"
+     ]
+    },
+    {
+     "text": "裁く、管理する中枢機能が仙台一点へ固定されたのです。",
+     "start_frame": 600,
+     "end_frame": 759,
+     "highlight_tokens": [
+      "1907年6月22日",
+      "東北帝国大学",
+      "仙台控訴院"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s22.mp3",
+   "audio_duration_sec": 27.228,
+   "scene_duration_sec": 27.767,
+   "start_frame": 16697,
+   "duration_frames": 833,
+   "subtitle_chunks": [
+    {
+     "text": "決定打となったのが金融です。",
+     "start_frame": 0,
+     "end_frame": 101,
+     "highlight_tokens": [
+      "1941年10月10日",
+      "18番目",
+      "日本銀行仙台支店",
+      "芭蕉の辻"
+     ]
+    },
+    {
+     "text": "1941年10月10日、",
+     "start_frame": 101,
+     "end_frame": 187,
+     "highlight_tokens": [
+      "1941年10月10日",
+      "18番目",
+      "日本銀行仙台支店",
+      "芭蕉の辻"
+     ]
+    },
+    {
+     "text": "全国18番目の日本銀行支店として",
+     "start_frame": 187,
+     "end_frame": 284,
+     "highlight_tokens": [
+      "1941年10月10日",
+      "18番目",
+      "日本銀行仙台支店",
+      "芭蕉の辻"
+     ]
+    },
+    {
+     "text": "日本銀行仙台支店が城下町時代からの中心、",
+     "start_frame": 284,
+     "end_frame": 406,
+     "highlight_tokens": [
+      "1941年10月10日",
+      "18番目",
+      "日本銀行仙台支店",
+      "芭蕉の辻"
+     ]
+    },
+    {
+     "text": "芭蕉の辻に開設されました。",
+     "start_frame": 406,
+     "end_frame": 486,
+     "highlight_tokens": [
+      "1941年10月10日",
+      "18番目",
+      "日本銀行仙台支店",
+      "芭蕉の辻"
+     ]
+    },
+    {
+     "text": "軍、帝国大学、控訴院、鉄道、そして中央銀行の支店。",
+     "start_frame": 486,
+     "end_frame": 704,
+     "highlight_tokens": [
+      "1941年10月10日",
+      "18番目",
+      "日本銀行仙台支店",
+      "芭蕉の辻"
+     ]
+    },
+    {
+     "text": "東北を束ねる中枢がこうして揃いました。",
+     "start_frame": 704,
+     "end_frame": 823,
+     "highlight_tokens": [
+      "1941年10月10日",
+      "18番目",
+      "日本銀行仙台支店",
+      "芭蕉の辻"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s23.mp3",
+   "audio_duration_sec": 26.94,
+   "scene_duration_sec": 27.5,
+   "start_frame": 17530,
+   "duration_frames": 825,
+   "subtitle_chunks": [
+    {
+     "text": "ところが1945年7月10日の仙台空襲で、",
+     "start_frame": 0,
+     "end_frame": 133,
+     "highlight_tokens": [
+      "1945年7月10日",
+      "仙台空襲",
+      "立ち止まって考えてみてください"
+     ]
+    },
+    {
+     "text": "市街地中心部は一面の焼け野原になります。",
+     "start_frame": 133,
+     "end_frame": 263,
+     "highlight_tokens": [
+      "1945年7月10日",
+      "仙台空襲",
+      "立ち止まって考えてみてください"
+     ]
+    },
+    {
+     "text": "しかも江戸時代からの狭い城下町の道と、",
+     "start_frame": 263,
+     "end_frame": 372,
+     "highlight_tokens": [
+      "1945年7月10日",
+      "仙台空襲",
+      "立ち止まって考えてみてください"
+     ]
+    },
+    {
+     "text": "天然の良港がない弱点も残ったままでした。",
+     "start_frame": 372,
+     "end_frame": 491,
+     "highlight_tokens": [
+      "1945年7月10日",
+      "仙台空襲",
+      "立ち止まって考えてみてください"
+     ]
+    },
+    {
+     "text": "ここで一度、立ち止まって考えてみてください。",
+     "start_frame": 491,
+     "end_frame": 623,
+     "highlight_tokens": [
+      "1945年7月10日",
+      "仙台空襲",
+      "立ち止まって考えてみてください"
+     ]
+    },
+    {
+     "text": "この2つの制約のまま、",
+     "start_frame": 623,
+     "end_frame": 683,
+     "highlight_tokens": [
+      "1945年7月10日",
+      "仙台空襲",
+      "立ち止まって考えてみてください"
+     ]
+    },
+    {
+     "text": "どうやって100万人の器を作れたのでしょうか。",
+     "start_frame": 683,
+     "end_frame": 815,
+     "highlight_tokens": [
+      "1945年7月10日",
+      "仙台空襲",
+      "立ち止まって考えてみてください"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s24.mp3",
+   "audio_duration_sec": 25.996,
+   "scene_duration_sec": 29.333,
+   "start_frame": 18355,
+   "duration_frames": 880,
+   "subtitle_chunks": [
+    {
+     "text": "焼け野原となった翌1946年6月、",
+     "start_frame": 84,
+     "end_frame": 189,
+     "highlight_tokens": [
+      "1946年6月",
+      "岡崎栄松",
+      "高橋甚也",
+      "幅員50メートル"
+     ]
+    },
+    {
+     "text": "全国初のモデル市長公選で初代公選市長に",
+     "start_frame": 189,
+     "end_frame": 303,
+     "highlight_tokens": [
+      "1946年6月",
+      "岡崎栄松",
+      "高橋甚也",
+      "幅員50メートル"
+     ]
+    },
+    {
+     "text": "就任した岡崎栄松と助役の高橋甚也らは、",
+     "start_frame": 303,
+     "end_frame": 417,
+     "highlight_tokens": [
+      "1946年6月",
+      "岡崎栄松",
+      "高橋甚也",
+      "幅員50メートル"
+     ]
+    },
+    {
+     "text": "大胆な戦災復興区画整理を断行します。",
+     "start_frame": 417,
+     "end_frame": 543,
+     "highlight_tokens": [
+      "1946年6月",
+      "岡崎栄松",
+      "高橋甚也",
+      "幅員50メートル"
+     ]
+    },
+    {
+     "text": "仙台駅前から東二番丁通までを幅員50メートル、",
+     "start_frame": 543,
+     "end_frame": 694,
+     "highlight_tokens": [
+      "1946年6月",
+      "岡崎栄松",
+      "高橋甚也",
+      "幅員50メートル"
+     ]
+    },
+    {
+     "text": "以西の青葉通や広瀬通も36メートルで貫く計画でした。",
+     "start_frame": 694,
+     "end_frame": 870,
+     "highlight_tokens": [
+      "1946年6月",
+      "岡崎栄松",
+      "高橋甚也",
+      "幅員50メートル"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s25.mp3",
+   "audio_duration_sec": 24.776,
+   "scene_duration_sec": 25.333,
+   "start_frame": 19235,
+   "duration_frames": 760,
+   "subtitle_chunks": [
+    {
+     "text": "当時は「飛行機の滑走路ができるのか」と",
+     "start_frame": 0,
+     "end_frame": 101,
+     "highlight_tokens": [
+      "飛行機の滑走路",
+      "東二番丁通",
+      "定禅寺通"
+     ]
+    },
+    {
+     "text": "市民が驚くほどの広さでした。",
+     "start_frame": 101,
+     "end_frame": 194,
+     "highlight_tokens": [
+      "飛行機の滑走路",
+      "東二番丁通",
+      "定禅寺通"
+     ]
+    },
+    {
+     "text": "しかし、この青葉通や東二番丁通、",
+     "start_frame": 194,
+     "end_frame": 289,
+     "highlight_tokens": [
+      "飛行機の滑走路",
+      "東二番丁通",
+      "定禅寺通"
+     ]
+    },
+    {
+     "text": "そしてケヤキ並木の定禅寺通が、",
+     "start_frame": 289,
+     "end_frame": 370,
+     "highlight_tokens": [
+      "飛行機の滑走路",
+      "東二番丁通",
+      "定禅寺通"
+     ]
+    },
+    {
+     "text": "狭い城下町の街路を現代の大都市に",
+     "start_frame": 370,
+     "end_frame": 470,
+     "highlight_tokens": [
+      "飛行機の滑走路",
+      "東二番丁通",
+      "定禅寺通"
+     ]
+    },
+    {
+     "text": "耐える都心骨格へ作り変えたのです。",
+     "start_frame": 470,
+     "end_frame": 578,
+     "highlight_tokens": [
+      "飛行機の滑走路",
+      "東二番丁通",
+      "定禅寺通"
+     ]
+    },
+    {
+     "text": "では、",
+     "start_frame": 578,
+     "end_frame": 595,
+     "highlight_tokens": [
+      "飛行機の滑走路",
+      "東二番丁通",
+      "定禅寺通"
+     ]
+    },
+    {
+     "text": "もう1つの弱点だった港はどう克服されたのでしょうか。",
+     "start_frame": 595,
+     "end_frame": 750,
+     "highlight_tokens": [
+      "飛行機の滑走路",
+      "東二番丁通",
+      "定禅寺通"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s26.mp3",
+   "audio_duration_sec": 27.2,
+   "scene_duration_sec": 27.733,
+   "start_frame": 19995,
+   "duration_frames": 832,
+   "subtitle_chunks": [
+    {
+     "text": "答えは、海が浅いなら陸を掘るという発想でした。",
+     "start_frame": 0,
+     "end_frame": 146,
+     "highlight_tokens": [
+      "掘込式港湾",
+      "1971年7月",
+      "仙台港",
+      "野蒜築港"
+     ]
+    },
+    {
+     "text": "1964年に仙台湾地区が新産業都市に指定されると、",
+     "start_frame": 146,
+     "end_frame": 300,
+     "highlight_tokens": [
+      "掘込式港湾",
+      "1971年7月",
+      "仙台港",
+      "野蒜築港"
+     ]
+    },
+    {
+     "text": "仙台東部の砂浜海岸を内陸へ",
+     "start_frame": 300,
+     "end_frame": 381,
+     "highlight_tokens": [
+      "掘込式港湾",
+      "1971年7月",
+      "仙台港",
+      "野蒜築港"
+     ]
+    },
+    {
+     "text": "掘り込む掘込式港湾の建設が進みます。",
+     "start_frame": 381,
+     "end_frame": 498,
+     "highlight_tokens": [
+      "掘込式港湾",
+      "1971年7月",
+      "仙台港",
+      "野蒜築港"
+     ]
+    },
+    {
+     "text": "そして1971年7月に仙台港が開港し、",
+     "start_frame": 498,
+     "end_frame": 619,
+     "highlight_tokens": [
+      "掘込式港湾",
+      "1971年7月",
+      "仙台港",
+      "野蒜築港"
+     ]
+    },
+    {
+     "text": "明治の野蒜築港の挫折から約90年越しに",
+     "start_frame": 619,
+     "end_frame": 737,
+     "highlight_tokens": [
+      "掘込式港湾",
+      "1971年7月",
+      "仙台港",
+      "野蒜築港"
+     ]
+    },
+    {
+     "text": "海の玄関口が完成しました。",
+     "start_frame": 737,
+     "end_frame": 822,
+     "highlight_tokens": [
+      "掘込式港湾",
+      "1971年7月",
+      "仙台港",
+      "野蒜築港"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s27.mp3",
+   "audio_duration_sec": 25.04,
+   "scene_duration_sec": 25.6,
+   "start_frame": 20827,
+   "duration_frames": 768,
+   "subtitle_chunks": [
+    {
+     "text": "1960年代の古い空中写真と",
+     "start_frame": 0,
+     "end_frame": 97,
+     "highlight_tokens": [
+      "重ねてみると",
+      "1960年代",
+      "掘込港",
+      "物理的な器"
+     ]
+    },
+    {
+     "text": "現在の地図を重ねてみると、",
+     "start_frame": 97,
+     "end_frame": 169,
+     "highlight_tokens": [
+      "重ねてみると",
+      "1960年代",
+      "掘込港",
+      "物理的な器"
+     ]
+    },
+    {
+     "text": "変化が一目瞭然です。",
+     "start_frame": 169,
+     "end_frame": 249,
+     "highlight_tokens": [
+      "重ねてみると",
+      "1960年代",
+      "掘込港",
+      "物理的な器"
+     ]
+    },
+    {
+     "text": "かつて単調な砂浜だった陸地に、",
+     "start_frame": 249,
+     "end_frame": 328,
+     "highlight_tokens": [
+      "重ねてみると",
+      "1960年代",
+      "掘込港",
+      "物理的な器"
+     ]
+    },
+    {
+     "text": "巨大な掘込港の青い水路がくっきりと刻み込まれました。",
+     "start_frame": 328,
+     "end_frame": 478,
+     "highlight_tokens": [
+      "重ねてみると",
+      "1960年代",
+      "掘込港",
+      "物理的な器"
+     ]
+    },
+    {
+     "text": "幅員50メートルの都心大通りと人工の仙台港が揃い、",
+     "start_frame": 478,
+     "end_frame": 613,
+     "highlight_tokens": [
+      "重ねてみると",
+      "1960年代",
+      "掘込港",
+      "物理的な器"
+     ]
+    },
+    {
+     "text": "100万人を受け入れる物理的な器が完成したのです。",
+     "start_frame": 613,
+     "end_frame": 758,
+     "highlight_tokens": [
+      "重ねてみると",
+      "1960年代",
+      "掘込港",
+      "物理的な器"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s28.mp3",
+   "audio_duration_sec": 31.868,
+   "scene_duration_sec": 32.433,
+   "start_frame": 21595,
+   "duration_frames": 973,
+   "subtitle_chunks": [
+    {
+     "text": "実際、仙台市の国勢調査人口は",
+     "start_frame": 0,
+     "end_frame": 106,
+     "highlight_tokens": [
+      "1950年",
+      "34万1849人",
+      "79万2036人",
+      "351.8キロ"
+     ]
+    },
+    {
+     "text": "1950年の34万1849人から、",
+     "start_frame": 106,
+     "end_frame": 241,
+     "highlight_tokens": [
+      "1950年",
+      "34万1849人",
+      "79万2036人",
+      "351.8キロ"
+     ]
+    },
+    {
+     "text": "1980年には79万2036人へと急拡大しました。",
+     "start_frame": 241,
+     "end_frame": 438,
+     "highlight_tokens": [
+      "1950年",
+      "34万1849人",
+      "79万2036人",
+      "351.8キロ"
+     ]
+    },
+    {
+     "text": "ところが、",
+     "start_frame": 438,
+     "end_frame": 460,
+     "highlight_tokens": [
+      "1950年",
+      "34万1849人",
+      "79万2036人",
+      "351.8キロ"
+     ]
+    },
+    {
+     "text": "全国の工業都市の多くが高度成長のあとに伸び悩む中、",
+     "start_frame": 460,
+     "end_frame": 604,
+     "highlight_tokens": [
+      "1950年",
+      "34万1849人",
+      "79万2036人",
+      "351.8キロ"
+     ]
+    },
+    {
+     "text": "なぜ仙台だけはバブル期以降も",
+     "start_frame": 604,
+     "end_frame": 673,
+     "highlight_tokens": [
+      "1950年",
+      "34万1849人",
+      "79万2036人",
+      "351.8キロ"
+     ]
+    },
+    {
+     "text": "109万人まで伸び続けられたのでしょうか。",
+     "start_frame": 673,
+     "end_frame": 788,
+     "highlight_tokens": [
+      "1950年",
+      "34万1849人",
+      "79万2036人",
+      "351.8キロ"
+     ]
+    },
+    {
+     "text": "鍵は東京からの351.8キロという距離にあります。",
+     "start_frame": 799,
+     "end_frame": 963,
+     "highlight_tokens": [
+      "1950年",
+      "34万1849人",
+      "79万2036人",
+      "351.8キロ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 6,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s29.mp3",
+   "audio_duration_sec": 27.32,
+   "scene_duration_sec": 30.667,
+   "start_frame": 22568,
+   "duration_frames": 920,
+   "subtitle_chunks": [
+    {
+     "text": "1982年6月23日、",
+     "start_frame": 84,
+     "end_frame": 180,
+     "highlight_tokens": [
+      "1982年6月23日",
+      "東北新幹線",
+      "226.7キロ",
+      "351.8キロ"
+     ]
+    },
+    {
+     "text": "大宮と盛岡を結ぶ東北新幹線が開業しました。",
+     "start_frame": 180,
+     "end_frame": 336,
+     "highlight_tokens": [
+      "1982年6月23日",
+      "東北新幹線",
+      "226.7キロ",
+      "351.8キロ"
+     ]
+    },
+    {
+     "text": "東京駅からの営業キロは郡山が226.7キロ、",
+     "start_frame": 336,
+     "end_frame": 486,
+     "highlight_tokens": [
+      "1982年6月23日",
+      "東北新幹線",
+      "226.7キロ",
+      "351.8キロ"
+     ]
+    },
+    {
+     "text": "仙台が351.8キロ、",
+     "start_frame": 486,
+     "end_frame": 567,
+     "highlight_tokens": [
+      "1982年6月23日",
+      "東北新幹線",
+      "226.7キロ",
+      "351.8キロ"
+     ]
+    },
+    {
+     "text": "盛岡が535.3キロです。",
+     "start_frame": 567,
+     "end_frame": 673,
+     "highlight_tokens": [
+      "1982年6月23日",
+      "東北新幹線",
+      "226.7キロ",
+      "351.8キロ"
+     ]
+    },
+    {
+     "text": "東京と新幹線でつながれば東京へ",
+     "start_frame": 673,
+     "end_frame": 756,
+     "highlight_tokens": [
+      "1982年6月23日",
+      "東北新幹線",
+      "226.7キロ",
+      "351.8キロ"
+     ]
+    },
+    {
+     "text": "機能を取られそうですが、",
+     "start_frame": 756,
+     "end_frame": 816,
+     "highlight_tokens": [
+      "1982年6月23日",
+      "東北新幹線",
+      "226.7キロ",
+      "351.8キロ"
+     ]
+    },
+    {
+     "text": "仙台では逆の現象が起きました。",
+     "start_frame": 816,
+     "end_frame": 910,
+     "highlight_tokens": [
+      "1982年6月23日",
+      "東北新幹線",
+      "226.7キロ",
+      "351.8キロ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s30.mp3",
+   "audio_duration_sec": 22.516,
+   "scene_duration_sec": 23.067,
+   "start_frame": 23488,
+   "duration_frames": 692,
+   "subtitle_chunks": [
+    {
+     "text": "351.8キロという距離は、",
+     "start_frame": 0,
+     "end_frame": 82,
+     "highlight_tokens": [
+      "1.55倍",
+      "約125キロ北",
+      "東北支社"
+     ]
+    },
+    {
+     "text": "東京から郡山までのおよそ1.55倍にあたり、",
+     "start_frame": 82,
+     "end_frame": 203,
+     "highlight_tokens": [
+      "1.55倍",
+      "約125キロ北",
+      "東北支社"
+     ]
+    },
+    {
+     "text": "郡山からさらに約125キロ北へ進んだ位置です。",
+     "start_frame": 203,
+     "end_frame": 349,
+     "highlight_tokens": [
+      "1.55倍",
+      "約125キロ北",
+      "東北支社"
+     ]
+    },
+    {
+     "text": "東京から日帰り出張できなが",
+     "start_frame": 349,
+     "end_frame": 414,
+     "highlight_tokens": [
+      "1.55倍",
+      "約125キロ北",
+      "東北支社"
+     ]
+    },
+    {
+     "text": "ら東北6県の広がりの中央に位置し、",
+     "start_frame": 414,
+     "end_frame": 506,
+     "highlight_tokens": [
+      "1.55倍",
+      "約125キロ北",
+      "東北支社"
+     ]
+    },
+    {
+     "text": "東京本社が仙台に東北支社を",
+     "start_frame": 506,
+     "end_frame": 584,
+     "highlight_tokens": [
+      "1.55倍",
+      "約125キロ北",
+      "東北支社"
+     ]
+    },
+    {
+     "text": "置いて他県を束ねる拠点となったのです。",
+     "start_frame": 584,
+     "end_frame": 682,
+     "highlight_tokens": [
+      "1.55倍",
+      "約125キロ北",
+      "東北支社"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s31",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s31.mp3",
+   "audio_duration_sec": 27.176,
+   "scene_duration_sec": 27.733,
+   "start_frame": 24180,
+   "duration_frames": 832,
+   "subtitle_chunks": [
+    {
+     "text": "その集中ぶりは経済センサスの数字が物語ります。",
+     "start_frame": 0,
+     "end_frame": 156,
+     "highlight_tokens": [
+      "49.6パーセント",
+      "約27.9パーセント",
+      "41.5パーセント",
+      "支店経済都市"
+     ]
+    },
+    {
+     "text": "宮城県は東北6県の卸売業に",
+     "start_frame": 156,
+     "end_frame": 245,
+     "highlight_tokens": [
+      "49.6パーセント",
+      "約27.9パーセント",
+      "41.5パーセント",
+      "支店経済都市"
+     ]
+    },
+    {
+     "text": "おける年間商品販売額のおよそ49.6パーセント、",
+     "start_frame": 245,
+     "end_frame": 382,
+     "highlight_tokens": [
+      "49.6パーセント",
+      "約27.9パーセント",
+      "41.5パーセント",
+      "支店経済都市"
+     ]
+    },
+    {
+     "text": "実に約半分を占めています。",
+     "start_frame": 382,
+     "end_frame": 472,
+     "highlight_tokens": [
+      "49.6パーセント",
+      "約27.9パーセント",
+      "41.5パーセント",
+      "支店経済都市"
+     ]
+    },
+    {
+     "text": "さらに仙台市内の事業所の約27.9パーセント、",
+     "start_frame": 472,
+     "end_frame": 596,
+     "highlight_tokens": [
+      "49.6パーセント",
+      "約27.9パーセント",
+      "41.5パーセント",
+      "支店経済都市"
+     ]
+    },
+    {
+     "text": "就業者の約41.5パーセントが県外企業の",
+     "start_frame": 596,
+     "end_frame": 707,
+     "highlight_tokens": [
+      "49.6パーセント",
+      "約27.9パーセント",
+      "41.5パーセント",
+      "支店経済都市"
+     ]
+    },
+    {
+     "text": "支店に勤める支店経済都市となったのです。",
+     "start_frame": 707,
+     "end_frame": 822,
+     "highlight_tokens": [
+      "49.6パーセント",
+      "約27.9パーセント",
+      "41.5パーセント",
+      "支店経済都市"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s32",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s32.mp3",
+   "audio_duration_sec": 22.708,
+   "scene_duration_sec": 23.267,
+   "start_frame": 25012,
+   "duration_frames": 698,
+   "subtitle_chunks": [
+    {
+     "text": "そして1989年、",
+     "start_frame": 0,
+     "end_frame": 51,
+     "highlight_tokens": [
+      "1989年",
+      "政令指定都市",
+      "100万8130人",
+      "好循環"
+     ]
+    },
+    {
+     "text": "仙台市は東北で唯一の政令指定都市に移行し、",
+     "start_frame": 51,
+     "end_frame": 171,
+     "highlight_tokens": [
+      "1989年",
+      "政令指定都市",
+      "100万8130人",
+      "好循環"
+     ]
+    },
+    {
+     "text": "2000年には100万8130人と",
+     "start_frame": 171,
+     "end_frame": 280,
+     "highlight_tokens": [
+      "1989年",
+      "政令指定都市",
+      "100万8130人",
+      "好循環"
+     ]
+    },
+    {
+     "text": "東北初の100万都市に到達しました。",
+     "start_frame": 280,
+     "end_frame": 395,
+     "highlight_tokens": [
+      "1989年",
+      "政令指定都市",
+      "100万8130人",
+      "好循環"
+     ]
+    },
+    {
+     "text": "明治22年の全国8位という初期規模と機関の集積が、",
+     "start_frame": 395,
+     "end_frame": 538,
+     "highlight_tokens": [
+      "1989年",
+      "政令指定都市",
+      "100万8130人",
+      "好循環"
+     ]
+    },
+    {
+     "text": "新幹線時代にさらなる支店を",
+     "start_frame": 538,
+     "end_frame": 604,
+     "highlight_tokens": [
+      "1989年",
+      "政令指定都市",
+      "100万8130人",
+      "好循環"
+     ]
+    },
+    {
+     "text": "呼び込む好循環を生んだのです。",
+     "start_frame": 604,
+     "end_frame": 688,
+     "highlight_tokens": [
+      "1989年",
+      "政令指定都市",
+      "100万8130人",
+      "好循環"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s33",
+   "chapter_no": 7,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s33.mp3",
+   "audio_duration_sec": 29.456,
+   "scene_duration_sec": 32.8,
+   "start_frame": 25710,
+   "duration_frames": 984,
+   "subtitle_chunks": [
+    {
+     "text": "1889年から2020年まで",
+     "start_frame": 84,
+     "end_frame": 186,
+     "highlight_tokens": [
+      "130年分",
+      "約3.2倍",
+      "2000年頃"
+     ]
+    },
+    {
+     "text": "130年分の統計を一本の線に並べると、",
+     "start_frame": 186,
+     "end_frame": 311,
+     "highlight_tokens": [
+      "130年分",
+      "約3.2倍",
+      "2000年頃"
+     ]
+    },
+    {
+     "text": "決着は明確です。",
+     "start_frame": 311,
+     "end_frame": 379,
+     "highlight_tokens": [
+      "130年分",
+      "約3.2倍",
+      "2000年頃"
+     ]
+    },
+    {
+     "text": "市町村合併を含む各時点の市域で見ると、",
+     "start_frame": 379,
+     "end_frame": 487,
+     "highlight_tokens": [
+      "130年分",
+      "約3.2倍",
+      "2000年頃"
+     ]
+    },
+    {
+     "text": "仙台市は1950年から2020年に",
+     "start_frame": 487,
+     "end_frame": 595,
+     "highlight_tokens": [
+      "130年分",
+      "約3.2倍",
+      "2000年頃"
+     ]
+    },
+    {
+     "text": "かけて約3.2倍へ伸び続けました。",
+     "start_frame": 595,
+     "end_frame": 694,
+     "highlight_tokens": [
+      "130年分",
+      "約3.2倍",
+      "2000年頃"
+     ]
+    },
+    {
+     "text": "一方、盛岡、秋田、郡山の3都市は2000年頃を境に",
+     "start_frame": 694,
+     "end_frame": 878,
+     "highlight_tokens": [
+      "130年分",
+      "約3.2倍",
+      "2000年頃"
+     ]
+    },
+    {
+     "text": "減少または横ばいへ転じています。",
+     "start_frame": 878,
+     "end_frame": 974,
+     "highlight_tokens": [
+      "130年分",
+      "約3.2倍",
+      "2000年頃"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s34",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s34.mp3",
+   "audio_duration_sec": 30.032,
+   "scene_duration_sec": 30.567,
+   "start_frame": 26694,
+   "duration_frames": 917,
+   "subtitle_chunks": [
+    {
+     "text": "現在の数字を並べると、その規模感が際立ちます。",
+     "start_frame": 0,
+     "end_frame": 156,
+     "highlight_tokens": [
+      "92万5095人",
+      "約17万人",
+      "仙台大都市圏",
+      "222万8837人",
+      "約4分の1"
+     ]
+    },
+    {
+     "text": "仙台市の109万6704人は、郡山市、",
+     "start_frame": 156,
+     "end_frame": 294,
+     "highlight_tokens": [
+      "92万5095人",
+      "約17万人",
+      "仙台大都市圏",
+      "222万8837人",
+      "約4分の1"
+     ]
+    },
+    {
+     "text": "秋田市、盛岡市の3市を合計した92万5095人を、",
+     "start_frame": 294,
+     "end_frame": 465,
+     "highlight_tokens": [
+      "92万5095人",
+      "約17万人",
+      "仙台大都市圏",
+      "222万8837人",
+      "約4分の1"
+     ]
+    },
+    {
+     "text": "なお約17万人上回ります。",
+     "start_frame": 465,
+     "end_frame": 560,
+     "highlight_tokens": [
+      "92万5095人",
+      "約17万人",
+      "仙台大都市圏",
+      "222万8837人",
+      "約4分の1"
+     ]
+    },
+    {
+     "text": "さらに仙台大都市圏の人口は222万8837人に達し、",
+     "start_frame": 560,
+     "end_frame": 742,
+     "highlight_tokens": [
+      "92万5095人",
+      "約17万人",
+      "仙台大都市圏",
+      "222万8837人",
+      "約4分の1"
+     ]
+    },
+    {
+     "text": "東北6県のおよそ4分の1が",
+     "start_frame": 742,
+     "end_frame": 822,
+     "highlight_tokens": [
+      "92万5095人",
+      "約17万人",
+      "仙台大都市圏",
+      "222万8837人",
+      "約4分の1"
+     ]
+    },
+    {
+     "text": "仙台圏に集まっているのです。",
+     "start_frame": 822,
+     "end_frame": 907,
+     "highlight_tokens": [
+      "92万5095人",
+      "約17万人",
+      "仙台大都市圏",
+      "222万8837人",
+      "約4分の1"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s35",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s35.mp3",
+   "audio_duration_sec": 25.856,
+   "scene_duration_sec": 26.4,
+   "start_frame": 27611,
+   "duration_frames": 792,
+   "subtitle_chunks": [
+    {
+     "text": "つまり仙台の一極集中は、",
+     "start_frame": 0,
+     "end_frame": 73,
+     "highlight_tokens": [
+      "伊達62万石",
+      "50メートル街路",
+      "掘込式仙台港",
+      "4層の選択"
+     ]
+    },
+    {
+     "text": "1つの自然条件で決まったのではありません。",
+     "start_frame": 73,
+     "end_frame": 195,
+     "highlight_tokens": [
+      "伊達62万石",
+      "50メートル街路",
+      "掘込式仙台港",
+      "4層の選択"
+     ]
+    },
+    {
+     "text": "伊達62万石の城下町、",
+     "start_frame": 195,
+     "end_frame": 272,
+     "highlight_tokens": [
+      "伊達62万石",
+      "50メートル街路",
+      "掘込式仙台港",
+      "4層の選択"
+     ]
+    },
+    {
+     "text": "明治の軍と大学と日銀の集中、",
+     "start_frame": 272,
+     "end_frame": 358,
+     "highlight_tokens": [
+      "伊達62万石",
+      "50メートル街路",
+      "掘込式仙台港",
+      "4層の選択"
+     ]
+    },
+    {
+     "text": "戦後の50メートル街路と掘込式仙台港、",
+     "start_frame": 358,
+     "end_frame": 473,
+     "highlight_tokens": [
+      "伊達62万石",
+      "50メートル街路",
+      "掘込式仙台港",
+      "4層の選択"
+     ]
+    },
+    {
+     "text": "そして新幹線時代の支店経済。",
+     "start_frame": 473,
+     "end_frame": 575,
+     "highlight_tokens": [
+      "伊達62万石",
+      "50メートル街路",
+      "掘込式仙台港",
+      "4層の選択"
+     ]
+    },
+    {
+     "text": "この4層の選択が同じ場所へ積み重なった結果、",
+     "start_frame": 575,
+     "end_frame": 696,
+     "highlight_tokens": [
+      "伊達62万石",
+      "50メートル街路",
+      "掘込式仙台港",
+      "4層の選択"
+     ]
+    },
+    {
+     "text": "3倍以上の差が開きました。",
+     "start_frame": 696,
+     "end_frame": 782,
+     "highlight_tokens": [
+      "伊達62万石",
+      "50メートル街路",
+      "掘込式仙台港",
+      "4層の選択"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s36",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s36.mp3",
+   "audio_duration_sec": 25.592,
+   "scene_duration_sec": 26.133,
+   "start_frame": 28403,
+   "duration_frames": 784,
+   "subtitle_chunks": [
+    {
+     "text": "その積み重なりは、",
+     "start_frame": 0,
+     "end_frame": 49,
+     "highlight_tokens": [
+      "JR仙台駅西口",
+      "青葉通",
+      "定禅寺通",
+      "仙台港"
+     ]
+    },
+    {
+     "text": "現在の街を歩けばそのまま目に映ります。",
+     "start_frame": 49,
+     "end_frame": 171,
+     "highlight_tokens": [
+      "JR仙台駅西口",
+      "青葉通",
+      "定禅寺通",
+      "仙台港"
+     ]
+    },
+    {
+     "text": "JR仙台駅西口を出ると正面に",
+     "start_frame": 171,
+     "end_frame": 252,
+     "highlight_tokens": [
+      "JR仙台駅西口",
+      "青葉通",
+      "定禅寺通",
+      "仙台港"
+     ]
+    },
+    {
+     "text": "伸びる幅員50メートルの青葉通、",
+     "start_frame": 252,
+     "end_frame": 342,
+     "highlight_tokens": [
+      "JR仙台駅西口",
+      "青葉通",
+      "定禅寺通",
+      "仙台港"
+     ]
+    },
+    {
+     "text": "定禅寺通のケヤキ並木、",
+     "start_frame": 342,
+     "end_frame": 407,
+     "highlight_tokens": [
+      "JR仙台駅西口",
+      "青葉通",
+      "定禅寺通",
+      "仙台港"
+     ]
+    },
+    {
+     "text": "沿道に並ぶ大手企業の東北支社ビル、",
+     "start_frame": 407,
+     "end_frame": 511,
+     "highlight_tokens": [
+      "JR仙台駅西口",
+      "青葉通",
+      "定禅寺通",
+      "仙台港"
+     ]
+    },
+    {
+     "text": "そして東の臨海部に切り開かれた仙台港。",
+     "start_frame": 511,
+     "end_frame": 631,
+     "highlight_tokens": [
+      "JR仙台駅西口",
+      "青葉通",
+      "定禅寺通",
+      "仙台港"
+     ]
+    },
+    {
+     "text": "歴史の選択が今も都市の風景を作っています。",
+     "start_frame": 631,
+     "end_frame": 774,
+     "highlight_tokens": [
+      "JR仙台駅西口",
+      "青葉通",
+      "定禅寺通",
+      "仙台港"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s37",
+   "chapter_no": 99,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s37.mp3",
+   "audio_duration_sec": 19.84,
+   "scene_duration_sec": 23.2,
+   "start_frame": 29187,
+   "duration_frames": 696,
+   "subtitle_chunks": [
+    {
+     "text": "あなたの街や出身地にも、新幹線や道路の開通、",
+     "start_frame": 84,
+     "end_frame": 221,
+     "highlight_tokens": [
+      "新幹線や道路",
+      "支店や大学",
+      "開拓や港づくり"
+     ]
+    },
+    {
+     "text": "支店や大学の集積、開拓や港づくりによって周辺の街と",
+     "start_frame": 221,
+     "end_frame": 368,
+     "highlight_tokens": [
+      "新幹線や道路",
+      "支店や大学",
+      "開拓や港づくり"
+     ]
+    },
+    {
+     "text": "大きく姿が変わった場所はありますか。",
+     "start_frame": 368,
+     "end_frame": 471,
+     "highlight_tokens": [
+      "新幹線や道路",
+      "支店や大学",
+      "開拓や港づくり"
+     ]
+    },
+    {
+     "text": "実際に歩いて感じた街のスケール感とあわせて、",
+     "start_frame": 482,
+     "end_frame": 597,
+     "highlight_tokens": [
+      "新幹線や道路",
+      "支店や大学",
+      "開拓や港づくり"
+     ]
+    },
+    {
+     "text": "ぜひコメント欄で教えてください。",
+     "start_frame": 597,
+     "end_frame": 686,
+     "highlight_tokens": [
+      "新幹線や道路",
+      "支店や大学",
+      "開拓や港づくり"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s38",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s38.mp3",
+   "audio_duration_sec": 19.348,
+   "scene_duration_sec": 24.4,
+   "start_frame": 29883,
+   "duration_frames": 732,
+   "subtitle_chunks": [
+    {
+     "text": "仙台が109万人を超える大都市になったのは、",
+     "start_frame": 0,
+     "end_frame": 115,
+     "highlight_tokens": [
+      "4層の選択",
+      "地図と一次資料"
+     ]
+    },
+    {
+     "text": "平地の広さではなく、",
+     "start_frame": 115,
+     "end_frame": 162,
+     "highlight_tokens": [
+      "4層の選択",
+      "地図と一次資料"
+     ]
+    },
+    {
+     "text": "江戸から平成までの4層の選択が",
+     "start_frame": 162,
+     "end_frame": 241,
+     "highlight_tokens": [
+      "4層の選択",
+      "地図と一次資料"
+     ]
+    },
+    {
+     "text": "1つの都市に重なり続けた結果でした。",
+     "start_frame": 241,
+     "end_frame": 344,
+     "highlight_tokens": [
+      "4層の選択",
+      "地図と一次資料"
+     ]
+    },
+    {
+     "text": "地図と一次資料を重ねてみると、",
+     "start_frame": 344,
+     "end_frame": 429,
+     "highlight_tokens": [
+      "4層の選択",
+      "地図と一次資料"
+     ]
+    },
+    {
+     "text": "駅前の大通りや港の風景も",
+     "start_frame": 429,
+     "end_frame": 499,
+     "highlight_tokens": [
+      "4層の選択",
+      "地図と一次資料"
+     ]
+    },
+    {
+     "text": "また違って見えてくるかもしれません。",
+     "start_frame": 499,
+     "end_frame": 587,
+     "highlight_tokens": [
+      "4層の選択",
+      "地図と一次資料"
+     ]
+    }
+   ]
+  }
+ ]
+}

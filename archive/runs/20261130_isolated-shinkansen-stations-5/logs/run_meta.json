@@ -1,0 +1,54 @@
+{
+ "theme_title": "なぜ市街地から離れた場所に駅を？ 地図で明暗が分かれた日本の「孤立新幹線駅」5選",
+ "theme_slug": "isolated-shinkansen-stations-5",
+ "target_place": "日本の孤立新幹線駅5選（岐阜羽島・新尾道・東広島・安中榛名・新横浜）",
+ "last_completed_stage": "assets",
+ "updated_at": "2026-12-02T10:02:59.122922+09:00",
+ "format_type": "multi_city_list",
+ "featured_places": [
+  "岐阜県羽島市（岐阜羽島駅）",
+  "広島県尾道市（新尾道駅）",
+  "広島県東広島市（東広島駅）",
+  "群馬県安中市（安中榛名駅）",
+  "神奈川県横浜市港北区（新横浜駅）"
+ ],
+ "scene_count": 26,
+ "narration_chars": 3041,
+ "audio_backend": "aivisspeech",
+ "total_duration_sec": 586.133,
+ "image_count": 7,
+ "audio_count": 13,
+ "sources_count": 50,
+ "shorts": [
+  {
+   "short_id": "short_01",
+   "title": "新横浜36万超と269人の駅、なぜ明暗が分かれた？孤立新幹線駅5選 #Shorts",
+   "duration_sec": 50.933,
+   "out_dir": "<repo>\\runs\\20261130_isolated-shinkansen-stations-5\\out\\shorts\\short_01",
+   "rendered": false
+  },
+  {
+   "short_id": "short_02",
+   "title": "岐阜羽島は政治駅？街から約12km離れた地形と雪の理由 #Shorts",
+   "duration_sec": 44.9,
+   "out_dir": "<repo>\\runs\\20261130_isolated-shinkansen-stations-5\\out\\shorts\\short_02",
+   "rendered": false
+  }
+ ],
+ "shorts_source": "llm_agy",
+ "thumbnail_spec_file": "<repo>\\runs\\20261130_isolated-shinkansen-stations-5\\06_thumbnail.json",
+ "thumbnail_file": "<repo>\\runs\\20261130_isolated-shinkansen-stations-5\\out\\thumbnail.png",
+ "thumbnail_variants": [
+  "<repo>\\runs\\20261130_isolated-shinkansen-stations-5\\out\\thumbnail_1.png",
+  "<repo>\\runs\\20261130_isolated-shinkansen-stations-5\\out\\thumbnail_2.png",
+  "<repo>\\runs\\20261130_isolated-shinkansen-stations-5\\out\\thumbnail_3.png"
+ ],
+ "thumbnail_recommended_index": 1,
+ "thumbnail_ctr_scores": {
+  "1": 90.6,
+  "2": 92.2,
+  "3": 92.3
+ },
+ "thumbnail_size_bytes": 1410984,
+ "youtube_metadata_file": "<repo>\\runs\\20261130_isolated-shinkansen-stations-5\\out\\youtube_metadata.json"
+}

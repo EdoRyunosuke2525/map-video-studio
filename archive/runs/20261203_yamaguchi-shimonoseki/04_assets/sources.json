@@ -1,0 +1,768 @@
+{
+ "generated_at": "2026-12-03T13:07:20.244527+09:00",
+ "video_title": "なぜ県庁所在地・山口より下関が4.7万人多い？ 23.8万人と19万人を分けた海峡と線路",
+ "target_place": "山口県山口市・下関市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc01",
+    "sc02",
+    "sc03",
+    "sc04",
+    "sc05",
+    "sc06",
+    "sc07",
+    "sc08",
+    "sc09",
+    "sc10",
+    "sc11",
+    "sc12",
+    "sc13",
+    "sc14",
+    "sc15",
+    "sc16",
+    "sc17",
+    "sc18",
+    "sc19",
+    "sc20",
+    "sc21",
+    "sc22",
+    "sc23",
+    "sc24",
+    "sc25",
+    "sc26",
+    "sc27",
+    "sc28",
+    "sc29",
+    "sc30",
+    "sc31",
+    "sc32",
+    "sc33",
+    "sc34",
+    "sc35",
+    "sc36",
+    "sc37",
+    "sc38",
+    "sc39"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(34.08, 131.22), zoom=9"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "global",
+    "sc03",
+    "sc12",
+    "sc14",
+    "sc36"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z9_34_08000_131_22000.png",
+   "notes": "zoom=9, center=(34.08, 131.22)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc01",
+    "sc17",
+    "sc22",
+    "sc29",
+    "sc37",
+    "sc39"
+   ],
+   "local_path": "04_assets/maps/earth_sc01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc01",
+    "sc08",
+    "sc16",
+    "sc39"
+   ],
+   "local_path": "04_assets/maps/earth_sc01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "aerial_photo",
+   "title": "NASA VIIRS Black Marble（夜間光衛星タイル）",
+   "publisher_or_institution": "NASA EOSDIS GIBS",
+   "year": "",
+   "url": "https://earthdata.nasa.gov/gibs",
+   "license": "Public Domain (NASA EOSDIS GIBS)",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc02",
+    "sc25"
+   ],
+   "local_path": "04_assets/maps/gsi_viirs_black_marble_z8_34_12000_131_28000.png",
+   "notes": "VIIRS Black Marble mosaic"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc02",
+    "sc25"
+   ],
+   "local_path": "04_assets/maps/nightlights_sc02.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc02",
+    "sc25",
+    "sc32"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Night-light prefecture boundaries"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc03",
+    "sc07",
+    "sc13",
+    "sc23",
+    "sc26",
+    "sc30"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 山口県山口市"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc04",
+    "sc09",
+    "sc19",
+    "sc20",
+    "sc24",
+    "sc31",
+    "sc34",
+    "sc38"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z9_34_08000_131_22000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc04",
+    "sc15",
+    "sc16",
+    "sc36"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: JR山陽本線（小郡〜下関）"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc05",
+    "sc07",
+    "sc10",
+    "sc15",
+    "sc21",
+    "sc23",
+    "sc28",
+    "sc35"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z9_34_08000_131_22000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc06",
+    "sc11",
+    "sc18",
+    "sc27",
+    "sc33"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z9_34_08000_131_22000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc08",
+    "sc16"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc13",
+    "sc26",
+    "sc30"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z10_34_10000_131_32000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "modern_map",
+   "title": "国土地理院 最適化ベクトルタイル（海岸線 / experimental_bvmap coastline）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/vt.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc17"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Coastline: 下関港・関門海峡北岸"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc22",
+    "sc37"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_34_09310_131_39680.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "statistics",
+   "title": "令和7年（2025年）国勢調査 山口県人口の確定値・人口等基本集計結果",
+   "publisher_or_institution": "山口県総合企画部統計分析課",
+   "year": "2026",
+   "url": "https://www.pref.yamaguchi.lg.jp/soshiki/22/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc01",
+    "sc02",
+    "sc04",
+    "sc05",
+    "sc20",
+    "sc24",
+    "sc28",
+    "sc38",
+    "sc39"
+   ],
+   "local_path": "",
+   "notes": "2025年（令和7年）10月1日実施国勢調査の山口県公式確定値。下関市237,611人（前回比-17,440人、-6.8%）、山口市190,271人（同-3,695人、-1.9%、世帯数+3.3%）、山口県全体1,262,770人。本動画の最新の基準人口として引用。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "statistics",
+   "title": "令和2年（2020年）国勢調査 人口等基本集計および従業地・通学地による人口・就業状態等集計",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2021",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc02",
+    "sc07",
+    "sc24",
+    "sc25",
+    "sc26",
+    "sc27",
+    "sc28",
+    "sc29",
+    "sc30",
+    "sc31",
+    "sc32",
+    "sc33",
+    "sc34",
+    "sc38"
+   ],
+   "local_path": "",
+   "notes": "2020年（令和2年）国勢調査の総人口（下関255,051人、山口193,966人）、DID（山口98,987人・23.13 km²、下関133,298人・約32.67 km²）、昼夜間人口比率（山口101.5%、下関98.5%）、下関〜北九州間の通勤通学移動（下関→北九州約5,700〜5,819人、北九州→下関約3,500人）、および比較4県（福島・静岡・三重・群馬）の人口を引用。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "academic_paper",
+   "title": "都市雇用圏（Urban Employment Area: UEA）2020年国勢調査基準データ",
+   "publisher_or_institution": "東京大学空間情報科学研究センター（CSIS）",
+   "year": "2023",
+   "url": "https://www.csis.u-tokyo.ac.jp/UEA/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc02",
+    "sc04",
+    "sc25",
+    "sc26",
+    "sc27",
+    "sc30",
+    "sc31",
+    "sc39"
+   ],
+   "local_path": "",
+   "notes": "金本良嗣・徳岡一幸による都市雇用圏（UEA）の2020年国勢調査基準データ。山口都市圏307,945人（中心都市・山口市＋郊外・防府市）、下関都市圏255,051人（下関市単独）というダブル逆転の核心データとして第5章で引用。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "modern_map",
+   "title": "地理院地図（色別標高図・陰影起伏図・旧版空中写真）および全国都道府県市区町村別面積調",
+   "publisher_or_institution": "国土地理院",
+   "year": "2025",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc03",
+    "sc04",
+    "sc06",
+    "sc07",
+    "sc08",
+    "sc13",
+    "sc14",
+    "sc15",
+    "sc16",
+    "sc17",
+    "sc22",
+    "sc23",
+    "sc34",
+    "sc36",
+    "sc37"
+   ],
+   "local_path": "",
+   "notes": "山口市の面積1,023.23 km²、下関市の面積716.26 km²の公式面積値、および山口盆地・佐波山・小郡・関門海峡の標高・地形表現の基準。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "local_history",
+   "title": "山口市史 史料編 近世2（山口移鎮関係史料）",
+   "publisher_or_institution": "山口市（山口市史編さん委員会）",
+   "year": "2010",
+   "url": "https://www.city.yamaguchi.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc09",
+    "sc10",
+    "sc11",
+    "sc12",
+    "sc34",
+    "sc35",
+    "sc39"
+   ],
+   "local_path": "",
+   "notes": "1863年（文久3年）に毛利敬親が藩庁を萩から山口へ移した『山口移鎮』の一次史料群（『山口移鎮記』『尊攘日誌』等）を収録。第2章の具体的エピソードと史料検証で引用。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "statistics",
+   "title": "山口市人口ビジョン（現市域組替による国勢調査人口推移）",
+   "publisher_or_institution": "山口市",
+   "year": "2020",
+   "url": "https://www.city.yamaguchi.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc21",
+    "sc22",
+    "sc23"
+   ],
+   "local_path": "",
+   "notes": "現市域（2005年1市4町合併・2010年阿東町編入後の区域）に遡及組み替えした国勢調査人口推移（1980年173,590人、2005年197,115人、2015年197,422人、2020年193,966人）。旧山口市（2000年140,447人）との比較に引用。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "statistics",
+   "title": "下関市人口ビジョン・統計しものせき（現市域組替人口推移）",
+   "publisher_or_institution": "下関市",
+   "year": "2021",
+   "url": "https://www.city.shimonoseki.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc19",
+    "sc20",
+    "sc23",
+    "sc37"
+   ],
+   "local_path": "",
+   "notes": "現市域（2005年合併後の区域）に遡及組み替えした国勢調査人口推移（1980年ピーク325,478人、1985年324,585人、2005年290,693人、2015年268,517人、2020年255,051人）および旧下関市の人口推移（1950年193,572人、1985年269,169人）。第3・4章で引用。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "primary_document",
+   "title": "昭和17年 関門海底鉄道トンネル関係公文書および『関門隧道』（運輸省下関地方施設部編）",
+   "publisher_or_institution": "国立公文書館・国立国会図書館デジタルコレクション",
+   "year": "1949",
+   "url": "https://www.archives.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc13",
+    "sc17",
+    "sc18",
+    "sc19",
+    "sc34",
+    "sc37",
+    "sc39"
+   ],
+   "local_path": "",
+   "notes": "1942年（昭和17年）7月の貨物開通・11月の旅客開通に至った関門海底鉄道トンネルの閣議・鉄道関係公文書および施工記録。下関駅の細江から竹崎への移転背景と合わせ第3章で引用。"
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "historical_map",
+   "title": "萩城下町と毛利氏時代の藩庁資料",
+   "publisher_or_institution": "山口県史・萩藩関連史料",
+   "year": "1604年〜1863年",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc10"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "local_history",
+   "title": "山口市史 史料編 近世2（山口移鎮記・尊攘日誌）",
+   "publisher_or_institution": "山口市（山口市史編さん委員会）",
+   "year": "2010",
+   "url": "https://www.city.yamaguchi.lg.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc11"
+   ],
+   "local_path": "",
+   "notes": "近世2 山口移鎮関係史料 / 内陸盆地が「天然の要塞」として選ばれた根拠",
+   "citation_text": "山口市『山口市史 史料編 近世2』（2010）"
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "primary_document",
+   "title": "昭和17年 関門海底鉄道トンネル関係公文書および『関門隧道』",
+   "publisher_or_institution": "国立公文書館・運輸省下関地方施設部",
+   "year": "1949",
+   "url": "https://www.archives.go.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc18"
+   ],
+   "local_path": "",
+   "notes": "関門海底鉄道トンネル関係文書 / 海底トンネルが下関の都市軸を動かした転機",
+   "citation_text": "国立公文書館／運輸省『関門隧道』（1949）"
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "primary_document",
+   "title": "山口市人口ビジョン（現市域組替人口推移）",
+   "publisher_or_institution": "山口市",
+   "year": "2020年",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc21"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "statistics",
+   "title": "令和2年国勢調査 従業地・通学地による人口・就業状態等集計",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2021",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc27"
+   ],
+   "local_path": "",
+   "notes": "従業地・通学地集計 / 昼間の働き手・学生は山口側に集まる",
+   "citation_text": "総務省統計局「令和2年国勢調査」（2021）"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "archival_photo",
+   "title": "Yamaguchi City Hall Aio Branch.JPG",
+   "publisher_or_institution": "hyolee2 (Wikimedia Commons)",
+   "year": "2022",
+   "url": "https://commons.wikimedia.org/wiki/File:Yamaguchi_City_Hall_Aio_Branch.JPG",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc06"
+   ],
+   "local_path": "04_assets/images/sc06.jpg",
+   "notes": "資料・写真: hyolee2 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "archival_photo",
+   "title": "Kanmon Straits from space.jpg",
+   "publisher_or_institution": "Image Science and Analysis Laboratory, NASA-Johnson Space Center (Wikimedia Commons)",
+   "year": "1993",
+   "url": "https://commons.wikimedia.org/wiki/File:Kanmon_Straits_from_space.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc06"
+   ],
+   "local_path": "04_assets/images/sc06_secondary.jpg",
+   "notes": "資料・写真: Image Science and Analysis Laboratory, NASA-Johnson Space Center / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "archival_photo",
+   "title": "Yamaguchi's Ichinosaka river in Winter.jpg",
+   "publisher_or_institution": "Maria-Yamaguchi (Wikimedia Commons)",
+   "year": "2016",
+   "url": "https://commons.wikimedia.org/wiki/File:Yamaguchi%27s_Ichinosaka_river_in_Winter.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc09"
+   ],
+   "local_path": "04_assets/images/sc09.jpg",
+   "notes": "資料・写真: Maria-Yamaguchi / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "Ruins of Hagi Castle.jpg",
+   "publisher_or_institution": "User: (WT-shared) Onyo at wts wikivoyage (Wikimedia Commons)",
+   "year": "2008",
+   "url": "https://commons.wikimedia.org/wiki/File:Ruins_of_Hagi_Castle.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc10"
+   ],
+   "local_path": "04_assets/images/sc10.jpg",
+   "notes": "資料・写真: User: (WT-shared) Onyo at wts wikivoyage / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "ai_illustration",
+   "title": "Otonbo-mountain-view-yamaguchi-kuwano-uchihara-tachibanabay.jpg",
+   "publisher_or_institution": "AreaPhoto (Wikimedia Commons)",
+   "year": "2022",
+   "url": "https://commons.wikimedia.org/wiki/File:Otonbo-mountain-view-yamaguchi-kuwano-uchihara-tachibanabay.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc12"
+   ],
+   "local_path": "04_assets/images/sc12_illustration.png",
+   "notes": "イラスト: AreaPhoto / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "archival_photo",
+   "title": "141122 Shimonoseki City Hall Yamaguchi pref Japan01s3.jpg",
+   "publisher_or_institution": "663highland (Wikimedia Commons)",
+   "year": "2014",
+   "url": "https://commons.wikimedia.org/wiki/File:141122_Shimonoseki_City_Hall_Yamaguchi_pref_Japan01s3.jpg",
+   "license": "CC BY 2.5",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc21"
+   ],
+   "local_path": "04_assets/images/sc21.jpg",
+   "notes": "資料・写真: 663highland / Wikimedia Commons (CC BY 2.5)"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "archival_photo",
+   "title": "Shimonoseki port KARATO pier Yamaguchi,JAPAN.jpg",
+   "publisher_or_institution": "ja:User:Si-take. (Wikimedia Commons)",
+   "year": "2010",
+   "url": "https://commons.wikimedia.org/wiki/File:Shimonoseki_port_KARATO_pier_Yamaguchi,JAPAN.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc31"
+   ],
+   "local_path": "04_assets/images/sc31.jpg",
+   "notes": "資料・写真: ja:User:Si-take. / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "archival_photo",
+   "title": "140721 Moji Port Kitakyushu Japan01s4.jpg",
+   "publisher_or_institution": "663highland (Wikimedia Commons)",
+   "year": "2014",
+   "url": "https://commons.wikimedia.org/wiki/File:140721_Moji_Port_Kitakyushu_Japan01s4.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc31"
+   ],
+   "local_path": "04_assets/images/sc31_secondary.jpg",
+   "notes": "資料・写真: 663highland / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "ai_illustration",
+   "title": "Shinsyu, Suwa (2043022931).jpg",
+   "publisher_or_institution": "Yamaguchi Yoshiaki from Japan (Wikimedia Commons)",
+   "year": "2007",
+   "url": "https://commons.wikimedia.org/wiki/File:Shinsyu,_Suwa_(2043022931).jpg",
+   "license": "CC BY-SA 2.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc34"
+   ],
+   "local_path": "04_assets/images/sc34_illustration.png",
+   "notes": "イラスト: Yamaguchi Yoshiaki from Japan / Wikimedia Commons (CC BY-SA 2.0)"
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "archival_photo",
+   "title": "140720 Yamaguchi Prefectural Government Building Yamaguchi Japan02s3.jpg",
+   "publisher_or_institution": "663highland (Wikimedia Commons)",
+   "year": "2014",
+   "url": "https://commons.wikimedia.org/wiki/File:140720_Yamaguchi_Prefectural_Government_Building_Yamaguchi_Japan02s3.jpg",
+   "license": "CC BY 2.5",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc35"
+   ],
+   "local_path": "04_assets/images/sc35.jpg",
+   "notes": "資料・写真: 663highland / Wikimedia Commons (CC BY 2.5)"
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "archival_photo",
+   "title": "View of Kammon Strait near Karato Pier.jpg",
+   "publisher_or_institution": "そらみみ (Wikimedia Commons)",
+   "year": "2017",
+   "url": "https://commons.wikimedia.org/wiki/File:View_of_Kammon_Strait_near_Karato_Pier.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "sc38"
+   ],
+   "local_path": "04_assets/images/sc38.jpg",
+   "notes": "資料・写真: そらみみ / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-041",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

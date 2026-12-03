@@ -1,0 +1,5750 @@
+{
+ "featured_places": [
+  "広島県尾道市",
+  "島根県松江市",
+  "岩手県花巻市",
+  "青森県十和田市",
+  "山梨県富士河口湖町",
+  "熊本県阿蘇市",
+  "長野県松本市",
+  "新潟県湯沢町"
+ ],
+ "format_type": "multi_city_list",
+ "map_center": {
+  "lat": 36.2,
+  "lon": 137.8,
+  "zoom": 5
+ },
+ "reading_overrides": [
+  {
+   "kind": "place",
+   "reading": "えちごゆざわ",
+   "surface": "越後湯沢"
+  },
+  {
+   "kind": "place",
+   "reading": "ゆざわまち",
+   "surface": "湯沢町"
+  },
+  {
+   "kind": "place",
+   "reading": "まえばし",
+   "surface": "前橋"
+  },
+  {
+   "kind": "place",
+   "reading": "たにがわれんぽう",
+   "surface": "谷川連峰"
+  },
+  {
+   "kind": "person",
+   "reading": "かわばたやすなり",
+   "surface": "川端康成"
+  },
+  {
+   "kind": "document",
+   "reading": "ゆきぐに",
+   "surface": "雪国"
+  },
+  {
+   "kind": "place",
+   "reading": "おのみちすいどう",
+   "surface": "尾道水道"
+  },
+  {
+   "kind": "place",
+   "reading": "むかいしま",
+   "surface": "向島"
+  },
+  {
+   "kind": "place",
+   "reading": "せんこうじやま",
+   "surface": "千光寺山"
+  },
+  {
+   "kind": "term",
+   "reading": "かこうがん",
+   "surface": "花崗岩"
+  },
+  {
+   "kind": "facility",
+   "reading": "さんようてつどう",
+   "surface": "山陽鉄道"
+  },
+  {
+   "kind": "person",
+   "reading": "しがなおや",
+   "surface": "志賀直哉"
+  },
+  {
+   "kind": "place",
+   "reading": "ひがしつちどうちょう",
+   "surface": "東土堂町"
+  },
+  {
+   "kind": "term",
+   "reading": "さんげんながや",
+   "surface": "三軒長屋"
+  },
+  {
+   "kind": "document",
+   "reading": "あんやこうろ",
+   "surface": "暗夜行路"
+  },
+  {
+   "kind": "facility",
+   "reading": "おのみちこうとうじょがっこう",
+   "surface": "尾道高等女学校"
+  },
+  {
+   "kind": "person",
+   "reading": "はやしふみこ",
+   "surface": "林芙美子"
+  },
+  {
+   "kind": "document",
+   "reading": "ほうろうき",
+   "surface": "放浪記"
+  },
+  {
+   "kind": "place",
+   "reading": "いぬばさりとうげ",
+   "surface": "犬挟峠"
+  },
+  {
+   "kind": "person",
+   "reading": "こいずみやくも",
+   "surface": "小泉八雲"
+  },
+  {
+   "kind": "place",
+   "reading": "つやま",
+   "surface": "津山"
+  },
+  {
+   "kind": "place",
+   "reading": "かつやま",
+   "surface": "勝山"
+  },
+  {
+   "kind": "place",
+   "reading": "なかうみ",
+   "surface": "中海"
+  },
+  {
+   "kind": "place",
+   "reading": "おおはしがわ",
+   "surface": "大橋川"
+  },
+  {
+   "kind": "place",
+   "reading": "しんじこ",
+   "surface": "宍道湖"
+  },
+  {
+   "kind": "term",
+   "reading": "ほうしゃれいきゃく",
+   "surface": "放射冷却"
+  },
+  {
+   "kind": "term",
+   "reading": "ほうしゃぎり",
+   "surface": "放射霧"
+  },
+  {
+   "kind": "document",
+   "reading": "しられぬにほんのおもかげ",
+   "surface": "知られぬ日本の面影"
+  },
+  {
+   "kind": "place",
+   "reading": "きたかみがわ",
+   "surface": "北上川"
+  },
+  {
+   "kind": "term",
+   "reading": "でいがんそう",
+   "surface": "泥岩層"
+  },
+  {
+   "kind": "person",
+   "reading": "みやざわけんじ",
+   "surface": "宮沢賢治"
+  },
+  {
+   "kind": "document",
+   "reading": "ぎんがてつどうのよる",
+   "surface": "銀河鉄道の夜"
+  },
+  {
+   "kind": "term",
+   "reading": "だいさんきせんしんせい",
+   "surface": "第三紀鮮新世"
+  },
+  {
+   "kind": "term",
+   "reading": "だいよんきこうしんせい",
+   "surface": "第四紀更新世"
+  },
+  {
+   "kind": "term",
+   "reading": "たんすいせいそう",
+   "surface": "淡水成層"
+  },
+  {
+   "kind": "facility",
+   "reading": "はなまきのうがっこう",
+   "surface": "花巻農学校"
+  },
+  {
+   "kind": "person",
+   "reading": "はやさかいちろう",
+   "surface": "早坂一郎"
+  },
+  {
+   "kind": "place",
+   "reading": "さるがいしがわ",
+   "surface": "猿ヶ石川"
+  },
+  {
+   "kind": "facility",
+   "reading": "たせだむ",
+   "surface": "田瀬ダム"
+  },
+  {
+   "kind": "facility",
+   "reading": "しじゅうしだだむ",
+   "surface": "四十四田ダム"
+  },
+  {
+   "kind": "place",
+   "reading": "いーはとーぶのふうけいち",
+   "surface": "イーハトーブの風景地"
+  },
+  {
+   "kind": "term",
+   "reading": "けんじさい",
+   "surface": "賢治祭"
+  },
+  {
+   "kind": "place",
+   "reading": "とわだこ",
+   "surface": "十和田湖"
+  },
+  {
+   "kind": "place",
+   "reading": "おいらせけいりゅう",
+   "surface": "奥入瀬渓流"
+  },
+  {
+   "kind": "place",
+   "reading": "ねのくち",
+   "surface": "子ノ口"
+  },
+  {
+   "kind": "place",
+   "reading": "やけやま",
+   "surface": "焼山"
+  },
+  {
+   "kind": "place",
+   "reading": "ほうおくさわむら",
+   "surface": "法奥沢村"
+  },
+  {
+   "kind": "person",
+   "reading": "おがさわらこういち",
+   "surface": "小笠原耕一"
+  },
+  {
+   "kind": "term",
+   "reading": "ぐしん",
+   "surface": "具申"
+  },
+  {
+   "kind": "person",
+   "reading": "おおまちけいげつ",
+   "surface": "大町桂月"
+  },
+  {
+   "kind": "document",
+   "reading": "おうういっしゅうき",
+   "surface": "奥羽一周記"
+  },
+  {
+   "kind": "person",
+   "reading": "たけだちよさぶろう",
+   "surface": "武田千代三郎"
+  },
+  {
+   "kind": "document",
+   "reading": "とうおうにっぽう",
+   "surface": "東奥日報"
+  },
+  {
+   "kind": "document",
+   "reading": "とわだほしょうろん",
+   "surface": "十和田保勝論"
+  },
+  {
+   "kind": "term",
+   "reading": "とくべつめいしょう",
+   "surface": "特別名勝"
+  },
+  {
+   "kind": "person",
+   "reading": "たかむらこうたろう",
+   "surface": "高村光太郎"
+  },
+  {
+   "kind": "facility",
+   "reading": "おとめのぞう",
+   "surface": "乙女の像"
+  },
+  {
+   "kind": "term",
+   "reading": "さんおんじん",
+   "surface": "三恩人"
+  },
+  {
+   "kind": "place",
+   "reading": "みさかとうげ",
+   "surface": "御坂峠"
+  },
+  {
+   "kind": "facility",
+   "reading": "きゅうみさかずいどう",
+   "surface": "旧御坂隧道"
+  },
+  {
+   "kind": "place",
+   "reading": "かわぐちこ",
+   "surface": "河口湖"
+  },
+  {
+   "kind": "facility",
+   "reading": "てんかぢゃや",
+   "surface": "天下茶屋"
+  },
+  {
+   "kind": "person",
+   "reading": "だざいおさむ",
+   "surface": "太宰治"
+  },
+  {
+   "kind": "person",
+   "reading": "いぶせますじ",
+   "surface": "井伏鱒二"
+  },
+  {
+   "kind": "document",
+   "reading": "ふがくひゃっけい",
+   "surface": "富嶽百景"
+  },
+  {
+   "kind": "term",
+   "reading": "やゆ",
+   "surface": "揶揄"
+  },
+  {
+   "kind": "term",
+   "reading": "つきみそう",
+   "surface": "月見草"
+  },
+  {
+   "kind": "term",
+   "reading": "とうろくゆうけいぶんかざい",
+   "surface": "登録有形文化財"
+  },
+  {
+   "kind": "term",
+   "reading": "がいりんざん",
+   "surface": "外輪山"
+  },
+  {
+   "kind": "place",
+   "reading": "なかだけ",
+   "surface": "中岳"
+  },
+  {
+   "kind": "term",
+   "reading": "ひこうさ",
+   "surface": "比高差"
+  },
+  {
+   "kind": "facility",
+   "reading": "だいごこうとうがっこう",
+   "surface": "第五高等学校"
+  },
+  {
+   "kind": "person",
+   "reading": "なつめそうせき",
+   "surface": "夏目漱石"
+  },
+  {
+   "kind": "person",
+   "reading": "やまかわしんじろう",
+   "surface": "山川信次郎"
+  },
+  {
+   "kind": "place",
+   "reading": "うちのまきおんせん",
+   "surface": "内牧温泉"
+  },
+  {
+   "kind": "document",
+   "reading": "にひゃくとおか",
+   "surface": "二百十日"
+  },
+  {
+   "kind": "facility",
+   "reading": "たてのえき",
+   "surface": "立野駅"
+  },
+  {
+   "kind": "facility",
+   "reading": "あかみずえき",
+   "surface": "赤水駅"
+  },
+  {
+   "kind": "facility",
+   "reading": "ほうひほんせん",
+   "surface": "豊肥本線"
+  },
+  {
+   "kind": "place",
+   "reading": "あそだに",
+   "surface": "阿蘇谷"
+  },
+  {
+   "kind": "place",
+   "reading": "だいかんぼう",
+   "surface": "大観峰"
+  },
+  {
+   "kind": "place",
+   "reading": "おくほたかだけ",
+   "surface": "奥穂高岳"
+  },
+  {
+   "kind": "place",
+   "reading": "かみこうち",
+   "surface": "上高地"
+  },
+  {
+   "kind": "term",
+   "reading": "てんねんきねんぶつ",
+   "surface": "天然記念物"
+  },
+  {
+   "kind": "place",
+   "reading": "たいしょういけ",
+   "surface": "大正池"
+  },
+  {
+   "kind": "place",
+   "reading": "やけだけ",
+   "surface": "焼岳"
+  },
+  {
+   "kind": "place",
+   "reading": "あずさがわ",
+   "surface": "梓川"
+  },
+  {
+   "kind": "term",
+   "reading": "せきとめこ",
+   "surface": "堰止湖"
+  },
+  {
+   "kind": "person",
+   "reading": "あくたがわりゅうのすけ",
+   "surface": "芥川龍之介"
+  },
+  {
+   "kind": "place",
+   "reading": "とくごうとうげ",
+   "surface": "徳本峠"
+  },
+  {
+   "kind": "document",
+   "reading": "やりがたけにのぼったき",
+   "surface": "槍が岳に登った記"
+  },
+  {
+   "kind": "facility",
+   "reading": "ちくまてつどう",
+   "surface": "筑摩鉄道"
+  },
+  {
+   "kind": "facility",
+   "reading": "しましまえき",
+   "surface": "島々駅"
+  },
+  {
+   "kind": "facility",
+   "reading": "かまとんねる",
+   "surface": "釜トンネル"
+  },
+  {
+   "kind": "place",
+   "reading": "ほたかれんぽう",
+   "surface": "穂高連峰"
+  },
+  {
+   "kind": "facility",
+   "reading": "しみずとんねる",
+   "surface": "清水トンネル"
+  },
+  {
+   "kind": "facility",
+   "reading": "しんえつほんせん",
+   "surface": "信越本線"
+  },
+  {
+   "kind": "facility",
+   "reading": "たかはんりょかん",
+   "surface": "高半旅館"
+  },
+  {
+   "kind": "term",
+   "reading": "とうりゅう",
+   "surface": "逗留"
+  },
+  {
+   "kind": "document",
+   "reading": "くにざかいのながいとんねる",
+   "surface": "国境の長いトンネル"
+  }
+ ],
+ "scenes": [
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "地形の境目と近代の転機が名作を生んだ構造",
+   "chapter_title": "導入：なぜ文豪の舞台は境目に集まるのか",
+   "highlight_tokens": [
+    "1,054センチ",
+    "ほぼゼロ",
+    "1931年",
+    "9,702メートル"
+   ],
+   "narration": "川端康成『雪国』の舞台、新潟県湯沢町は平年の年間降雪が約1,054センチ、10メートルを超えます。なのに山ひとつ南の前橋は、最深積雪が平年でほぼゼロです。東京から数時間でこの別世界へ飛び込めた裏には、1931年開通の全長9,702メートルのトンネルがありました。",
+   "scene_id": "s01",
+   "story_beat": "cold_open",
+   "visual_spec": {
+    "callout_label": "湯沢町の平年年間降雪",
+    "callout_value": "1,054cm",
+    "headline": "9,702mが隔てた二つの冬",
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 18,
+     "bearing_start": -25,
+     "camera_motion": "fly_in",
+     "lat": 36.875,
+     "lon": 138.865,
+     "pitch": 52,
+     "zoom": 7
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.9358,
+      "lon": 138.8094,
+      "name": "湯沢町"
+     },
+     {
+      "kind": "city",
+      "lat": 36.3895,
+      "lon": 139.0634,
+      "name": "前橋"
+     }
+    ],
+    "source_citation": "出典: 気象庁平年値(1991-2020)／土木学会選奨土木遺産",
+    "source_ids": [
+     2,
+     5
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "過去の気象データ検索（平年値：1991〜2020年）",
+      "publisher_or_institution": "気象庁",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.data.jma.go.jp/stats/etrn/index.php"
+     },
+     {
+      "title": "土木学会選奨土木遺産（JR上越線清水トンネル関連施設群）及び土木学会新潟会資料",
+      "publisher_or_institution": "公益社団法人土木学会",
+      "year": "2017",
+      "category": "academic_paper",
+      "url": "https://committees.jsce.or.jp/heritage/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "visual_type": "earth_3d",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "川端康成『雪国』の舞台、",
+    "新潟県湯沢町は平年の年間降雪が約1,",
+    "054センチ、10メートルを超えます。",
+    "なのに山ひとつ南の前橋は、",
+    "最深積雪が平年でほぼゼロです。",
+    "東京から数時間でこの別世界へ飛び込めた裏には、",
+    "1931年開通の全長9,",
+    "702メートルのトンネルがありました。"
+   ]
+  },
+  {
+   "chapter_no": 0,
+   "chapter_title": "導入：なぜ文豪の舞台は境目に集まるのか",
+   "highlight_tokens": [
+    "景勝地8選",
+    "鉄道やトンネル",
+    "噴火や治水"
+   ],
+   "narration": "文豪は都会を離れ、手つかずの美しい秘境を偶然歩いて名作を書いたと思われがちです。でも、景勝地8選を地図に並べると、それでは説明がつきません。多くは開通したばかりの鉄道やトンネル、噴火や治水の急変点に集まっていました。最後まで見ると、8つの名作を貫く法則がはっきり見えてきます。",
+   "scene_id": "s02",
+   "story_beat": "misconception",
+   "visual_spec": {
+    "headline": "秘境ではなく境界の集中",
+    "map_style": "night_lights",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.2,
+     "lon": 137.8,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "night_lights": {
+     "comparison_stats": [
+      {
+       "accent_color": "amber",
+       "highlight": true,
+       "label": "検証対象",
+       "side": "left",
+       "subtext": "明治23年〜昭和13年",
+       "value": "全国8か所"
+      },
+      {
+       "accent_color": "cyan",
+       "highlight": true,
+       "label": "共通構造",
+       "side": "right",
+       "subtext": "鉄道・隧道・治水・噴火",
+       "value": "境界×転機"
+      }
+     ],
+     "definition_note": "地形・気候の境目 × 近代インフラの転換点",
+     "dim_non_highlighted": true,
+     "eyebrow": "LITERARY SITES & CORRIDORS",
+     "featured_cities": [
+      {
+       "highlight": true,
+       "lat": 34.405,
+       "lon": 133.1932,
+       "name": "尾道",
+       "note": "志賀直哉",
+       "population_label": "1891年鉄道",
+       "reveal_order": 0,
+       "side": "left"
+      },
+      {
+       "highlight": true,
+       "lat": 35.4638,
+       "lon": 133.0636,
+       "name": "松江",
+       "note": "小泉八雲",
+       "population_label": "1890年赴任",
+       "reveal_order": 1,
+       "side": "left"
+      },
+      {
+       "highlight": true,
+       "lat": 32.9445,
+       "lon": 131.0885,
+       "name": "阿蘇",
+       "note": "夏目漱石",
+       "population_label": "1899年登山",
+       "reveal_order": 2,
+       "side": "left"
+      },
+      {
+       "highlight": true,
+       "lat": 36.2292,
+       "lon": 137.6197,
+       "name": "上高地",
+       "note": "芥川龍之介",
+       "population_label": "1915年噴火",
+       "reveal_order": 3,
+       "side": "right"
+      },
+      {
+       "highlight": true,
+       "lat": 36.9358,
+       "lon": 138.8094,
+       "name": "湯沢",
+       "note": "川端康成",
+       "population_label": "1931年隧道",
+       "reveal_order": 4,
+       "side": "right"
+      }
+     ],
+     "highlight_prefectures": [
+      "広島県",
+      "島根県",
+      "岩手県",
+      "青森県",
+      "山梨県",
+      "熊本県",
+      "長野県",
+      "新潟県"
+     ],
+     "highlight_region_label": "文豪ゆかりの景勝地8選",
+     "imagery_disclaimer": "※ 夜景の光は人口・統計データに基づくイメージ表現です",
+     "use_viirs_backdrop": true
+    },
+    "source_citation": "出典: 国土地理院／文化庁国指定文化財等データベース",
+    "source_ids": [
+     0,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国指定文化財等データベース（イーハトーブの風景地／十和田湖及び奥入瀬渓流／旧御坂隧道）",
+      "publisher_or_institution": "文化庁",
+      "year": "2006",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00005705"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "visual_type": "map_night_lights",
+   "show_chapter_card": false,
+   "chapter_subtitle": "地形の境目と近代の転機が名作を生んだ構造",
+   "subtitle_lines": [
+    "文豪は都会を離れ、",
+    "手つかずの美しい秘境を偶然歩いて名作を",
+    "書いたと思われがちです。",
+    "でも、景勝地8選を地図に並べると、",
+    "それでは説明がつきません。",
+    "多くは開通したばかりの鉄道やトンネル、",
+    "噴火や治水の急変点に集まっていました。",
+    "最後まで見ると、",
+    "8つの名作を貫く法則がはっきり見えてきます。"
+   ]
+  },
+  {
+   "chapter_no": 0,
+   "chapter_title": "導入：なぜ文豪の舞台は境目に集まるのか",
+   "highlight_tokens": [
+    "交通の開通年",
+    "地形や積雪の数値",
+    "8か所"
+   ],
+   "narration": "この回は国の名勝などに指定された8か所を、交通の開通年、地形や積雪の数値、作品発表年の物差しで比べます。なぜ海と内陸の海岸に真逆のインフラが働いたのか。なぜ1本のトンネルが風景を一変させたのか。なぜ8か所が地形の境目に並ぶのか、海辺から豪雪の国境へたどります。",
+   "scene_id": "s03",
+   "story_beat": "clue",
+   "visual_spec": {
+    "callout_label": "交通開通×地形値×発表年",
+    "callout_value": "8か所比較",
+    "headline": "3つの手がかりと共通の物差し",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "name": "広島県尾道市",
+       "prefecture": "広島県",
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "name": "島根県松江市",
+       "prefecture": "島根県",
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "name": "岩手県花巻市",
+       "prefecture": "岩手県",
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "name": "青森県十和田市",
+       "prefecture": "青森県",
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "name": "山梨県富士河口湖町",
+       "prefecture": "山梨県",
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "name": "熊本県阿蘇市",
+       "prefecture": "熊本県",
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "name": "長野県松本市",
+       "prefecture": "長野県",
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "name": "新潟県湯沢町",
+       "prefecture": "新潟県",
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.2,
+     "lon": 137.8,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 34.405,
+      "lon": 133.1932,
+      "name": "尾道市"
+     },
+     {
+      "kind": "city",
+      "lat": 35.4638,
+      "lon": 133.0636,
+      "name": "松江市"
+     },
+     {
+      "kind": "city",
+      "lat": 39.3872,
+      "lon": 141.1375,
+      "name": "花巻市"
+     },
+     {
+      "kind": "mountain",
+      "lat": 40.464,
+      "lon": 140.883,
+      "name": "十和田市"
+     },
+     {
+      "kind": "peak",
+      "lat": 35.5554,
+      "lon": 138.7582,
+      "name": "富士河口湖町"
+     },
+     {
+      "kind": "mountain",
+      "lat": 32.9445,
+      "lon": 131.0885,
+      "name": "阿蘇市"
+     },
+     {
+      "kind": "mountain",
+      "lat": 36.2292,
+      "lon": 137.6197,
+      "name": "松本市"
+     },
+     {
+      "kind": "station",
+      "lat": 36.9358,
+      "lon": 138.8094,
+      "name": "湯沢町"
+     }
+    ],
+    "source_citation": "出典: 国土地理院／文化庁国指定文化財等データベース",
+    "source_ids": [
+     0,
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国指定文化財等データベース（イーハトーブの風景地／十和田湖及び奥入瀬渓流／旧御坂隧道）",
+      "publisher_or_institution": "文化庁",
+      "year": "2006",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00005705"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_standard",
+   "show_chapter_card": false,
+   "chapter_subtitle": "地形の境目と近代の転機が名作を生んだ構造",
+   "subtitle_lines": [
+    "この回は国の名勝などに指定された8か所を、",
+    "交通の開通年、地形や積雪の数値、",
+    "作品発表年の物差しで比べます。",
+    "なぜ海と内陸の海岸に真逆のインフラが働いたのか。",
+    "なぜ1本のトンネルが風景を一変させたのか。",
+    "なぜ8か所が地形の境目に並ぶのか、",
+    "海辺から豪雪の国境へたどります。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "200mの海峡と鉄道が押し上げた崖の上の文学空間",
+   "chapter_title": "【第1選】尾道水道・千光寺山（志賀直哉・林芙美子）",
+   "highlight_tokens": [
+    "尾道水道",
+    "約200メートル",
+    "陸上トラック1周の半分",
+    "144.2メートル"
+   ],
+   "item_index": 1,
+   "item_label": "第1選 / 尾道市",
+   "item_total": 8,
+   "narration": "本州と向島を隔てる延長約6キロの尾道水道が、最初の舞台です。最も狭い場所の幅は約200メートルしかありません。陸上トラック1周の半分ほどの隙間に、水深約10メートルの天然の良港が開けています。海からすぐ後ろには、標高144.2メートルの千光寺山が急角度で迫ります。",
+   "scene_id": "s04",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "headline": "幅200mの狭い海峡と急斜面",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "name": "広島県尾道市",
+       "prefecture": "広島県",
+       "show_label": false,
+       "style": "coral_contour"
+      }
+     ],
+     "show_coastline_highlight": true
+    },
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 34.4055,
+     "lon": 133.1985,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 34.4036,
+      "lon": 133.196,
+      "name": "尾道水道"
+     },
+     {
+      "kind": "city",
+      "lat": 34.397,
+      "lon": 133.203,
+      "name": "向島"
+     },
+     {
+      "kind": "mountain",
+      "lat": 34.4106,
+      "lon": 133.1986,
+      "name": "千光寺山"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "coastline",
+      "label": "尾道水道の海岸線",
+      "mode_label": "海岸線",
+      "waypoints": [
+       {
+        "lat": 34.4005,
+        "lon": 133.1815
+       },
+       {
+        "lat": 34.4036,
+        "lon": 133.1932
+       },
+       {
+        "lat": 34.4058,
+        "lon": 133.2015
+       },
+       {
+        "lat": 34.4072,
+        "lon": 133.2085
+       },
+       {
+        "lat": 34.4065,
+        "lon": 133.2165
+       }
+      ]
+     }
+    ],
+    "source_citation": "出典: 尾道市公式ホームページ／国土地理院地形図",
+    "source_ids": [
+     0,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "尾道市公式ホームページ（尾道水道・千光寺山・志賀直哉旧居と文学公園）",
+      "publisher_or_institution": "尾道市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.onomichi.hiroshima.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_coastline_glow",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "本州と向島を隔てる延長約6キロの尾道水道が、",
+    "最初の舞台です。",
+    "最も狭い場所の幅は約200メートルしかありません。",
+    "陸上トラック1周の半分ほどの隙間に、",
+    "水深約10メートルの天然の良港が開けています。",
+    "海からすぐ後ろには、",
+    "標高144.2メートルの千光寺山が急角度で迫ります。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "【第1選】尾道水道・千光寺山（志賀直哉・林芙美子）",
+   "highlight_tokens": [
+    "花崗岩",
+    "1891年11月3日",
+    "山陽鉄道",
+    "尾道駅"
+   ],
+   "narration": "標高断面を見ると、千光寺山の花崗岩斜面と海の間に平地がほとんどないのが分かります。そこに1891年11月3日、福山から山陽鉄道が延び、尾道駅が暫定の終着駅として開業しました。限られた海沿いの平地と埋立地を線路が占めたため、家や寺は急斜面へ密に押し上げられたのです。",
+   "scene_id": "s05",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "海と崖の隙間に通った山陽鉄道",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.406,
+     "lon": 133.1985,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "mountain",
+      "lat": 34.4106,
+      "lon": 133.1986,
+      "name": "千光寺山"
+     },
+     {
+      "kind": "station",
+      "lat": 34.405,
+      "lon": 133.1932,
+      "name": "尾道駅"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "rail",
+      "label": "千光寺山〜尾道水道断面",
+      "mode_label": "断面測線",
+      "waypoints": [
+       {
+        "lat": 34.4125,
+        "lon": 133.198
+       },
+       {
+        "lat": 34.405,
+        "lon": 133.1982
+       },
+       {
+        "lat": 34.3975,
+        "lon": 133.201
+       }
+      ]
+     }
+    ],
+    "source_citation": "出典: 国土地理院標高タイル／尾道市公式情報",
+    "source_ids": [
+     0,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "尾道市公式ホームページ（尾道水道・千光寺山・志賀直哉旧居と文学公園）",
+      "publisher_or_institution": "尾道市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.onomichi.hiroshima.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "visual_type": "terrain_profile",
+   "show_chapter_card": false,
+   "chapter_subtitle": "200mの海峡と鉄道が押し上げた崖の上の文学空間",
+   "subtitle_lines": [
+    "標高断面を見ると、千光寺山の花崗岩斜面と海の間に",
+    "平地がほとんどないのが分かります。",
+    "そこに1891年11月3日、",
+    "福山から山陽鉄道が延び、",
+    "尾道駅が暫定の終着駅として開業しました。",
+    "限られた海沿いの平地と埋立地を線路が占めたため、",
+    "家や寺は急斜面へ密に押し上げられたのです。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "【第1選】尾道水道・千光寺山（志賀直哉・林芙美子）",
+   "highlight_tokens": [
+    "石段",
+    "斜面",
+    "海と線路を上から見下ろす"
+   ],
+   "narration": "海と山に挟まれた狭さに加え、鉄道の開通が町の立体構造を決定づけました。平地が線路と港湾に割かれたことで、人々は石段を登った斜面に暮らしを築きます。この「海と線路を上から見下ろす地形」が、のちに近代文学の名作を呼ぶ舞台装置へと変わっていきました。",
+   "scene_id": "s06",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "document_meta": {
+     "document_type": "official_record",
+     "publisher": "尾道市公式情報・鉄道史資料",
+     "title": "尾道水道・山陽鉄道開通関連記録",
+     "year": "1891"
+    },
+    "headline": "鉄道が固定した坂と港の街並み",
+    "image_caption": "尾道港と山陽鉄道沿線の歴史景観（広島県尾道市）",
+    "image_query": "Onomichi harbour Hiroshima old postcard",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.405,
+     "lon": 133.1932,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "media_kind": "archive",
+    "source_citation": "出典: 尾道市公式情報／鉄道史資料",
+    "source_ids": [
+     7,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "尾道市公式ホームページ（尾道水道・千光寺山・志賀直哉旧居と文学公園）",
+      "publisher_or_institution": "尾道市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.onomichi.hiroshima.jp/"
+     },
+     {
+      "title": "国立国会図書館デジタルコレクション（『太陽』大町桂月「奥羽一周記」ほか近代文学・紀行資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1908",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "visual_type": "document_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "200mの海峡と鉄道が押し上げた崖の上の文学空間",
+   "subtitle_lines": [
+    "海と山に挟まれた狭さに加え、",
+    "鉄道の開通が町の立体構造を決定づけました。",
+    "平地が線路と港湾に割かれたことで、",
+    "人々は石段を登った斜面に暮らしを築きます。",
+    "この「海と線路を上から見下ろす地形」が、",
+    "のちに近代文学の名作を",
+    "呼ぶ舞台装置へと変わっていきました。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "【第1選】尾道水道・千光寺山（志賀直哉・林芙美子）",
+   "highlight_tokens": [
+    "1912年11月",
+    "志賀直哉",
+    "暗夜行路",
+    "林芙美子",
+    "放浪記"
+   ],
+   "narration": "駅開業から21年後の1912年11月、父と不和になった29歳の志賀直哉が東土堂町の三軒長屋の一室を借ります。崖の中腹から尾道水道の船と海岸線の汽車の音を聞き、『暗夜行路』の草稿を書きました。1922年に尾道高等女学校を出た林芙美子も、『放浪記』で汽車の窓から見た尾道を描いています。",
+   "scene_id": "s07",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "志賀直哉が聴いた船と汽車の音",
+    "image_caption": "千光寺山中腹から望む尾道水道（広島県尾道市）",
+    "image_query": "Onomichi Strait Senkoji Onomichi Hiroshima",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 34.409,
+     "lon": 133.1991,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "media_kind": "photo",
+    "source_citation": "出典: 尾道市公式ホームページ（志賀直哉旧居・文学資料）",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "尾道市公式ホームページ（尾道水道・千光寺山・志賀直哉旧居と文学公園）",
+      "publisher_or_institution": "尾道市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.onomichi.hiroshima.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "200mの海峡と鉄道が押し上げた崖の上の文学空間",
+   "subtitle_lines": [
+    "駅開業から21年後の1912年11月、",
+    "父と不和になった29歳の志賀直哉が",
+    "東土堂町の三軒長屋の一室を借ります。",
+    "崖の中腹から尾道水道の船と海岸線の汽車の音を聞き、",
+    "『暗夜行路』の草稿を書きました。",
+    "1922年に尾道高等女学校を出た林芙美子も、",
+    "『放浪記』で汽車の窓から見た尾道を描いています。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "【第1選】尾道水道・千光寺山（志賀直哉・林芙美子）",
+   "highlight_tokens": [
+    "新旧空中写真",
+    "明治23年",
+    "水と霧の街"
+   ],
+   "narration": "昭和の空中写真と現在を見比べても、線路と斜面の密集する構図はほとんど変わりません。尾道は鉄道が来たからこそ、崖の上の文学空間が生まれました。では逆に、鉄道がまだ1本も通じていなかった明治23年に、中国山地を越えて文豪が見た「水と霧の街」とはどこでしょうか。",
+   "scene_id": "s08",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "新旧写真に残る海と鉄道の境目",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.406,
+     "lon": 133.197,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 34.405,
+      "lon": 133.1932,
+      "name": "尾道駅"
+     },
+     {
+      "kind": "city",
+      "lat": 34.409,
+      "lon": 133.1991,
+      "name": "志賀直哉旧居"
+     }
+    ],
+    "source_citation": "出典: 国土地理院 空中写真新旧比較／尾道市資料",
+    "source_ids": [
+     0,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "尾道市公式ホームページ（尾道水道・千光寺山・志賀直哉旧居と文学公園）",
+      "publisher_or_institution": "尾道市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.onomichi.hiroshima.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "visual_type": "map_historical_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "200mの海峡と鉄道が押し上げた崖の上の文学空間",
+   "subtitle_lines": [
+    "昭和の空中写真と現在を見比べても、",
+    "線路と斜面の密集する構図はほとんど変わりません。",
+    "尾道は鉄道が来たからこそ、",
+    "崖の上の文学空間が生まれました。",
+    "では逆に、",
+    "鉄道がまだ1本も通じていなかった明治23年に、",
+    "中国山地を越えて文豪が",
+    "見た「水と霧の街」とはどこでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "鉄道開通18年前に記録された浅い汽水湖と朝霧の都",
+   "chapter_title": "【第2選】宍道湖・大橋川（小泉八雲）",
+   "highlight_tokens": [
+    "1890年8月",
+    "小泉八雲",
+    "犬挟峠",
+    "蒸気船"
+   ],
+   "item_index": 2,
+   "item_label": "第2選 / 松江市",
+   "item_total": 8,
+   "narration": "1890年8月、ひとりの英語教師が中国山地の犬挟峠を越えていました。小泉八雲です。尾道に鉄道が迫ったのとは真逆で、当時の山陰には鉄道が1本もありません。八雲は岡山から津山・勝山を経て人力車と徒歩で峠を抜け、米子から蒸気船で中海と大橋川を渡って松江に着きました。",
+   "scene_id": "s09",
+   "story_beat": "episode",
+   "visual_spec": {
+    "callout_label": "小泉八雲・松江着任",
+    "callout_value": "1890年",
+    "headline": "鉄道なき山陰へ犬挟峠を越える",
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 35.34,
+     "lon": 133.45,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 35.0692,
+      "lon": 134.0046,
+      "name": "津山"
+     },
+     {
+      "kind": "peak",
+      "lat": 35.3131,
+      "lon": 133.7436,
+      "name": "犬挟峠"
+     },
+     {
+      "kind": "port",
+      "lat": 35.4281,
+      "lon": 133.3309,
+      "name": "米子"
+     },
+     {
+      "kind": "city",
+      "lat": 35.4638,
+      "lon": 133.0636,
+      "name": "松江"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "road",
+      "label": "小泉八雲の松江赴任ルート",
+      "mode_label": "人力車・徒歩・汽船",
+      "waypoints": [
+       {
+        "lat": 35.0692,
+        "lon": 134.0046
+       },
+       {
+        "lat": 35.0772,
+        "lon": 133.6947
+       },
+       {
+        "lat": 35.3131,
+        "lon": 133.7436
+       },
+       {
+        "lat": 35.4281,
+        "lon": 133.3309
+       },
+       {
+        "lat": 35.4638,
+        "lon": 133.0636
+       }
+      ]
+     }
+    ],
+    "source_citation": "出典: 小泉八雲記念館・鉄道史資料／国土地理院",
+    "source_ids": [
+     0,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国立国会図書館デジタルコレクション（『太陽』大町桂月「奥羽一周記」ほか近代文学・紀行資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1908",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "visual_type": "map_route",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1890年8月、",
+    "ひとりの英語教師が中国山地の犬挟峠を越えていました。",
+    "小泉八雲です。",
+    "尾道に鉄道が迫ったのとは真逆で、",
+    "当時の山陰には鉄道が1本もありません。",
+    "八雲は岡山から津山・勝山を",
+    "経て人力車と徒歩で峠を抜け、",
+    "米子から蒸気船で中海と大橋川を",
+    "渡って松江に着きました。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "【第2選】宍道湖・大橋川（小泉八雲）",
+   "highlight_tokens": [
+    "79.25平方キロ",
+    "全国第7位",
+    "平均水深が約4.5メートル",
+    "大橋川"
+   ],
+   "narration": "水系図を見ると、松江が「水の都」になった地形の条件が浮かびます。面積約79.25平方キロと全国第7位の宍道湖は、平均水深が約4.5メートルと全体に浅く平坦です。この広い湖が延長約7.5キロの大橋川を通じて中海と日本海につながり、両岸の低い土地に市街地が開けました。",
+   "scene_id": "s10",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "浅い汽水湖と延長7.5kmの川",
+    "map_overlay": {
+     "eyebrow": "SHINJI LAKE & OHASHIGAWA",
+     "info_cards": [
+      {
+       "accent_color": "cyan",
+       "lat": 35.448,
+       "lon": 132.965,
+       "side": "left",
+       "stat_value": "79.25㎢",
+       "subtext": "平均水深4.5mの浅い湖底",
+       "title": "宍道湖（全国7位）"
+      },
+      {
+       "accent_color": "orange",
+       "lat": 35.4665,
+       "lon": 133.082,
+       "side": "right",
+       "stat_value": "延長7.5km",
+       "subtext": "中海・日本海と結ぶ水路",
+       "title": "大橋川"
+      }
+     ]
+    },
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 35.462,
+     "lon": 133.065,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 35.448,
+      "lon": 132.965,
+      "name": "宍道湖"
+     },
+     {
+      "kind": "city",
+      "lat": 35.468,
+      "lon": 133.055,
+      "name": "松江市街"
+     },
+     {
+      "kind": "port",
+      "lat": 35.475,
+      "lon": 133.185,
+      "name": "中海"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "river",
+      "label": "大橋川",
+      "mode_label": "汽水河川",
+      "osm_query_name": "大橋川",
+      "waypoints": [
+       {
+        "lat": 35.4655,
+        "lon": 133.0435
+       },
+       {
+        "lat": 35.465,
+        "lon": 133.0585
+       },
+       {
+        "lat": 35.4665,
+        "lon": 133.082
+       },
+       {
+        "lat": 35.4715,
+        "lon": 133.107
+       }
+      ]
+     }
+    ],
+    "source_citation": "出典: 国土交通省中国地方整備局／島根県資料",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "visual_type": "map_hydrology",
+   "show_chapter_card": false,
+   "chapter_subtitle": "鉄道開通18年前に記録された浅い汽水湖と朝霧の都",
+   "subtitle_lines": [
+    "水系図を見ると、",
+    "松江が「水の都」になった地形の条件が浮かびます。",
+    "面積約79.25平方キロと全国第7位の宍道湖は、",
+    "平均水深が約4.5メートルと全体に浅く平坦です。",
+    "この広い湖が延長約7.5キロの",
+    "大橋川を通じて中海と日本海につながり、",
+    "両岸の低い土地に市街地が開けました。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "【第2選】宍道湖・大橋川（小泉八雲）",
+   "highlight_tokens": [
+    "放射冷却",
+    "放射霧",
+    "知られぬ日本の面影",
+    "1908年",
+    "18年も前"
+   ],
+   "narration": "広い湖面と冷え込む低地が重なる秋から春先にかけて、松江では放射冷却による濃い放射霧が発生しやすくなります。1894年刊行の『知られぬ日本の面影』で八雲が「神々の国の首都」と讃えたのは、1908年の松江駅開業より18年も前にあった、蒸気船と朝霧が主役の水都でした。",
+   "scene_id": "s11",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "朝霧と鉄道前夜を刻んだ紀行文",
+    "literature_card": {
+     "author_or_institution": "小泉八雲（ラフカディオ・ハーン）",
+     "citation_text": "小泉八雲『知られぬ日本の面影』（1894年刊）／小泉八雲記念館・鉄道史資料",
+     "commentary_focus": "鉄道到達18年前に記録された水都の原風景",
+     "display_style": "paper_excerpt",
+     "excerpt_quote": "1890年8月から翌年11月まで松江に滞在した八雲は、鉄道開通前の水運と湖面の朝霧に包まれる街を「神々の国の首都」として世界の読者へ紹介した。",
+     "highlight_phrases": [
+      "神々の国の首都",
+      "鉄道開通前",
+      "湖面の朝霧"
+     ],
+     "key_points": [
+      "1890〜1891年 松江滞在・1894年刊行",
+      "山陰本線・松江駅開業は1908年11月8日"
+     ],
+     "page_or_section": "松江滞在記録",
+     "publication_year": "1894年",
+     "source_category": "primary_document",
+     "source_title": "知られぬ日本の面影（Glimpses of Unfamiliar Japan）",
+     "source_url": "https://dl.ndl.go.jp/"
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.4638,
+     "lon": 133.0636,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "source_citation": "出典: 気象庁資料／小泉八雲記念館・鉄道史資料",
+    "source_ids": [
+     2,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "過去の気象データ検索（平年値：1991〜2020年）",
+      "publisher_or_institution": "気象庁",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.data.jma.go.jp/stats/etrn/index.php"
+     },
+     {
+      "title": "国立国会図書館デジタルコレクション（『太陽』大町桂月「奥羽一周記」ほか近代文学・紀行資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1908",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "show_chapter_card": false,
+   "chapter_subtitle": "鉄道開通18年前に記録された浅い汽水湖と朝霧の都",
+   "subtitle_lines": [
+    "広い湖面と冷え込む低地が重なる秋から春先にかけて、",
+    "松江では放射冷却による濃い放射霧が",
+    "発生しやすくなります。",
+    "1894年刊行の『知られぬ日本の面影』で",
+    "八雲が「神々の国の首都」と讃えたのは、",
+    "1908年の松江駅開業より18年も前にあった、",
+    "蒸気船と朝霧が主役の水都でした。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "【第2選】宍道湖・大橋川（小泉八雲）",
+   "highlight_tokens": [
+    "尾道",
+    "松江",
+    "50キロ以上も離れた内陸",
+    "イギリス海岸"
+   ],
+   "narration": "尾道は鉄道が来た後の風景、松江は鉄道が来る直前の風景をそれぞれ切り取りました。ところが、続く第3の舞台はさらに奇妙です。海から直線で50キロ以上も離れた東北の内陸の川岸に、「イギリス海岸」という名の景勝地があり、しかも今は普段ほとんど姿を見せないのです。",
+   "scene_id": "s12",
+   "story_beat": "rehook",
+   "visual_spec": {
+    "headline": "鉄道の前後で分かれた二つの視線",
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.4638,
+     "lon": 133.0636,
+     "pitch": 0,
+     "zoom": 6
+    },
+    "source_citation": "出典: 鉄道史資料／小泉八雲記念館・尾道市資料",
+    "source_ids": [
+     3,
+     7
+    ],
+    "timeline_events": [
+     {
+      "detail": "鉄道未到達の水運時代",
+      "highlight": true,
+      "title": "八雲が松江着任",
+      "year": "1890年"
+     },
+     {
+      "detail": "山陽鉄道が海岸を貫通",
+      "highlight": true,
+      "title": "尾道駅が開業",
+      "year": "1891年"
+     },
+     {
+      "detail": "松江の朝霧を世界へ",
+      "highlight": false,
+      "title": "知られぬ日本の面影",
+      "year": "1894年"
+     },
+     {
+      "detail": "滞在から18年後の開通",
+      "highlight": false,
+      "title": "山陰本線松江駅",
+      "year": "1908年"
+     },
+     {
+      "detail": "坂の上から汽車を見る",
+      "highlight": true,
+      "title": "志賀直哉が尾道へ",
+      "year": "1912年"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション（『太陽』大町桂月「奥羽一周記」ほか近代文学・紀行資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1908",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "尾道市公式ホームページ（尾道水道・千光寺山・志賀直哉旧居と文学公園）",
+      "publisher_or_institution": "尾道市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.onomichi.hiroshima.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "timeline",
+   "show_chapter_card": false,
+   "chapter_subtitle": "鉄道開通18年前に記録された浅い汽水湖と朝霧の都",
+   "subtitle_lines": [
+    "尾道は鉄道が来た後の風景、",
+    "松江は鉄道が来る直前の風景をそれぞれ切り取りました。",
+    "ところが、続く第3の舞台はさらに奇妙です。",
+    "海から直線で50キロ以上も離れた東北の内陸の川岸に、",
+    "「イギリス海岸」という名の景勝地があり、",
+    "しかも今は普段ほとんど姿を見せないのです。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "海なき内陸に露出した地層とダムが隠した幻の川岸",
+   "chapter_title": "【第3選】イギリス海岸（宮沢賢治）",
+   "highlight_tokens": [
+    "50から60キロ",
+    "イギリス海岸",
+    "北上川西岸",
+    "宮沢賢治"
+   ],
+   "item_index": 3,
+   "item_label": "第3選 / 花巻市",
+   "item_total": 8,
+   "narration": "海から直線で50から60キロも離れた岩手県花巻市の内陸に、「イギリス海岸」があります。ＪＲ花巻駅から東へ約2キロの北上川西岸に現れる白い泥岩層を、1922年ごろ宮沢賢治がイギリスのドーバー海峡の白い崖に見立てて名付けました。しかし、ここは本当に太古の海だったのでしょうか。",
+   "scene_id": "s13",
+   "story_beat": "twist",
+   "visual_spec": {
+    "callout_label": "太平洋からの直線距離",
+    "callout_value": "内陸約60km",
+    "headline": "海から60km内陸の「海岸」",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 39.3872,
+     "lon": 141.38,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 39.3872,
+      "lon": 141.1375,
+      "name": "イギリス海岸"
+     },
+     {
+      "kind": "station",
+      "lat": 39.3941,
+      "lon": 141.1112,
+      "name": "花巻駅"
+     },
+     {
+      "kind": "port",
+      "lat": 39.2756,
+      "lon": 141.8856,
+      "name": "太平洋岸（釜石）"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "border",
+      "label": "海までの直線距離 約50〜60km",
+      "mode_label": "直線距離",
+      "waypoints": [
+       {
+        "lat": 39.3872,
+        "lon": 141.1375
+       },
+       {
+        "lat": 39.2756,
+        "lon": 141.8856
+       }
+      ]
+     }
+    ],
+    "source_citation": "出典: 文化庁国指定文化財等データベース／花巻市資料",
+    "source_ids": [
+     1,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国指定文化財等データベース（イーハトーブの風景地／十和田湖及び奥入瀬渓流／旧御坂隧道）",
+      "publisher_or_institution": "文化庁",
+      "year": "2006",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00005705"
+     },
+     {
+      "title": "北上川・イギリス海岸とダム放流調整に関する広報・河川資料",
+      "publisher_or_institution": "国土交通省 東北地方整備局 岩手河川国道事務所",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.thr.mlit.go.jp/iwate/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "visual_type": "map_standard",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "海から直線で50から60キロも",
+    "離れた岩手県花巻市の内陸に、",
+    "「イギリス海岸」があります。",
+    "ＪＲ花巻駅から東へ約2キロの",
+    "北上川西岸に現れる白い泥岩層を、",
+    "1922年ごろ宮沢賢治がイギリスの",
+    "ドーバー海峡の白い崖に見立てて名付けました。",
+    "しかし、ここは本当に太古の海だったのでしょうか。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "【第3選】イギリス海岸（宮沢賢治）",
+   "highlight_tokens": [
+    "銀河鉄道の夜",
+    "第三紀鮮新世",
+    "第四紀更新世",
+    "淡水成層"
+   ],
+   "narration": "賢治は『銀河鉄道の夜』の「プリオシン海岸」になぞらえ、ここを第三紀鮮新世の海岸と捉えていました。ところが近年の地質調査では、約50万から100万年前の第四紀更新世などに湖や川の底へ積もった、淡水成層や河川堆積物だと示されています。海の名を持ちながら、実は淡水の地層でした。",
+   "scene_id": "s14",
+   "story_beat": "counter_argument",
+   "visual_spec": {
+    "diagram_callouts": [
+     {
+      "detail": "第三紀鮮新世の海岸（プリオシン海岸）",
+      "highlight": false,
+      "label": "賢治の捉え方"
+     },
+     {
+      "detail": "第四紀更新世頃の淡水成層・河川堆積物",
+      "highlight": true,
+      "label": "近年の地質調査"
+     }
+    ],
+    "headline": "海の地層か、淡水の川底か",
+    "illustration_prompt": "Clean geological cross-section illustration of a calm Japanese river bank showing pale white mudstone layers exposed along the shoreline beside dark river water, with subtle ancient freshwater ripples and fallen leaves preserved in sediment, editorial textbook diagram aesthetic without any text or numbers",
+    "illustration_style": "cross_section",
+    "image_caption": "北上川西岸の白い泥岩層と淡水成層のイメージ断面",
+    "image_query": "Kitakami River mudstone outcrop Hanamaki Iwate",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 39.3872,
+     "lon": 141.1375,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "media_kind": "illustration",
+    "source_citation": "出典: 豊橋市自然史博物館・地質研究資料／花巻市",
+    "source_ids": [
+     1,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国指定文化財等データベース（イーハトーブの風景地／十和田湖及び奥入瀬渓流／旧御坂隧道）",
+      "publisher_or_institution": "文化庁",
+      "year": "2006",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00005705"
+     },
+     {
+      "title": "北上川・イギリス海岸とダム放流調整に関する広報・河川資料",
+      "publisher_or_institution": "国土交通省 東北地方整備局 岩手河川国道事務所",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.thr.mlit.go.jp/iwate/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "visual_type": "illustration_diagram",
+   "show_chapter_card": false,
+   "chapter_subtitle": "海なき内陸に露出した地層とダムが隠した幻の川岸",
+   "subtitle_lines": [
+    "賢治は『銀河鉄道の夜』の",
+    "「プリオシン海岸」になぞらえ、",
+    "ここを第三紀鮮新世の海岸と捉えていました。",
+    "ところが近年の地質調査では、",
+    "約50万から100万年前の",
+    "第四紀更新世などに湖や川の底へ積もった、",
+    "淡水成層や河川堆積物だと示されています。",
+    "海の名を持ちながら、実は淡水の地層でした。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "【第3選】イギリス海岸（宮沢賢治）",
+   "highlight_tokens": [
+    "1925年11月23日",
+    "早坂一郎",
+    "バタグルミ",
+    "足跡の化石"
+   ],
+   "narration": "地層の正体がどうあれ、この川岸が学術史にも刻まれた転機があります。1925年11月23日、花巻農学校の教諭だった賢治は、東北帝国大学の古生物学者・早坂一郎をここへ案内しました。バタグルミや足跡の化石を採集したこの調査は、翌年の論文に賢治への謝辞として残っています。",
+   "scene_id": "s15",
+   "story_beat": "episode",
+   "visual_spec": {
+    "document_meta": {
+     "document_type": "official_record",
+     "publisher": "文化庁国指定文化財等データベース",
+     "title": "イーハトーブの風景地（イギリス海岸）文化財記録",
+     "year": "2006"
+    },
+    "headline": "1925年 賢治の化石採集記録",
+    "image_caption": "花巻市・北上川西岸「イギリス海岸」の史跡と記録",
+    "image_query": "Igirisu Kaigan Kitakami River Hanamaki Iwate",
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 39.3872,
+     "lon": 141.1375,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "media_kind": "archive",
+    "source_citation": "出典: 文化庁国指定文化財等データベース／花巻市資料",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国指定文化財等データベース（イーハトーブの風景地／十和田湖及び奥入瀬渓流／旧御坂隧道）",
+      "publisher_or_institution": "文化庁",
+      "year": "2006",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00005705"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "visual_type": "document_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "海なき内陸に露出した地層とダムが隠した幻の川岸",
+   "subtitle_lines": [
+    "地層の正体がどうあれ、",
+    "この川岸が学術史にも刻まれた転機があります。",
+    "1925年11月23日、",
+    "花巻農学校の教諭だった賢治は、",
+    "東北帝国大学の古生物学者・早坂一郎を",
+    "ここへ案内しました。",
+    "バタグルミや足跡の化石を採集したこの調査は、",
+    "翌年の論文に賢治への謝辞として残っています。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "【第3選】イギリス海岸（宮沢賢治）",
+   "highlight_tokens": [
+    "1954年",
+    "田瀬ダム",
+    "1968年",
+    "四十四田ダム",
+    "水面下に隠れた"
+   ],
+   "narration": "では、なぜ今は普段この白い泥岩層が見えないのでしょうか。答えは地形変動ではなく、戦後の治水でした。北上川水系では1954年に猿ヶ石川の田瀬ダム、1968年に本川の四十四田ダムなどが完成し、川の水量が安定しました。その結果、平常時の水位が上がり、川岸が水面下に隠れたのです。",
+   "scene_id": "s16",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "上流ダムが隠した白い川岸",
+    "map_overlay": {
+     "eyebrow": "KITAKAMI RIVER BASIN",
+     "info_cards": [
+      {
+       "accent_color": "cyan",
+       "lat": 39.7575,
+       "lon": 141.1408,
+       "side": "left",
+       "stat_value": "1968年竣工",
+       "subtext": "流域の流量を安定化",
+       "title": "四十四田ダム（北上川）"
+      },
+      {
+       "accent_color": "orange",
+       "lat": 39.3389,
+       "lon": 141.3636,
+       "side": "right",
+       "stat_value": "1954年竣工",
+       "subtext": "平常時の水位を上昇",
+       "title": "田瀬ダム（猿ヶ石川）"
+      }
+     ]
+    },
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 39.54,
+     "lon": 141.19,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "factory",
+      "lat": 39.7575,
+      "lon": 141.1408,
+      "name": "四十四田ダム(1968)"
+     },
+     {
+      "kind": "factory",
+      "lat": 39.3389,
+      "lon": 141.3636,
+      "name": "田瀬ダム(1954)"
+     },
+     {
+      "kind": "city",
+      "lat": 39.3872,
+      "lon": 141.1375,
+      "name": "イギリス海岸"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "river",
+      "label": "北上川",
+      "mode_label": "一級河川",
+      "osm_query_name": "北上川",
+      "waypoints": [
+       {
+        "lat": 39.7575,
+        "lon": 141.1408
+       },
+       {
+        "lat": 39.555,
+        "lon": 141.168
+       },
+       {
+        "lat": 39.3872,
+        "lon": 141.1375
+       },
+       {
+        "lat": 39.2867,
+        "lon": 141.1235
+       }
+      ]
+     }
+    ],
+    "source_citation": "出典: 国土交通省東北地方整備局 岩手河川国道事務所",
+    "source_ids": [
+     0,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "北上川・イギリス海岸とダム放流調整に関する広報・河川資料",
+      "publisher_or_institution": "国土交通省 東北地方整備局 岩手河川国道事務所",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.thr.mlit.go.jp/iwate/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "visual_type": "map_hydrology",
+   "show_chapter_card": false,
+   "chapter_subtitle": "海なき内陸に露出した地層とダムが隠した幻の川岸",
+   "subtitle_lines": [
+    "では、",
+    "なぜ今は普段この白い泥岩層が見えないのでしょうか。",
+    "答えは地形変動ではなく、戦後の治水でした。",
+    "北上川水系では1954年に猿ヶ石川の田瀬ダム、",
+    "1968年に本川の四十四田ダムなどが完成し、",
+    "川の水量が安定しました。",
+    "その結果、平常時の水位が上がり、",
+    "川岸が水面下に隠れたのです。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "【第3選】イギリス海岸（宮沢賢治）",
+   "highlight_tokens": [
+    "2006年",
+    "イーハトーブの風景地",
+    "9月21日",
+    "放流調整",
+    "天然のダム"
+   ],
+   "narration": "2006年には国の名勝「イーハトーブの風景地」に追加され、毎年9月21日の賢治祭などに合わせて、上流ダムの放流調整で一時的に水位を下げる試みが続いています。人工のダムが風景を水中に隠した花巻に対し、次の青森では巨大な湖そのものが「天然のダム」となって絶景を守っていました。",
+   "scene_id": "s17",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "放流調整でよみがえる9月の岸辺",
+    "image_caption": "北上川西岸のイギリス海岸（岩手県花巻市）",
+    "image_query": "Igirisu-kaigan Hanamaki Iwate",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 39.3872,
+     "lon": 141.1375,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "media_kind": "photo",
+    "source_citation": "出典: 文化庁データベース／国交省岩手河川国道事務所",
+    "source_ids": [
+     1,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国指定文化財等データベース（イーハトーブの風景地／十和田湖及び奥入瀬渓流／旧御坂隧道）",
+      "publisher_or_institution": "文化庁",
+      "year": "2006",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00005705"
+     },
+     {
+      "title": "北上川・イギリス海岸とダム放流調整に関する広報・河川資料",
+      "publisher_or_institution": "国土交通省 東北地方整備局 岩手河川国道事務所",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.thr.mlit.go.jp/iwate/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "海なき内陸に露出した地層とダムが隠した幻の川岸",
+   "subtitle_lines": [
+    "2006年には国の",
+    "名勝「イーハトーブの風景地」に追加され、",
+    "毎年9月21日の賢治祭などに合わせて、",
+    "上流ダムの放流調整で一時的に",
+    "水位を下げる試みが続いています。",
+    "人工のダムが風景を水中に隠した花巻に対し、",
+    "次の青森では巨大な湖そのものが",
+    "「天然のダム」となって絶景を守っていました。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "カルデラ湖の調整機能と一本の紀行文が生んだ国立公園",
+   "chapter_title": "【第4選】十和田湖・奥入瀬渓流（大町桂月・高村光太郎）",
+   "highlight_tokens": [
+    "天然のダム",
+    "326.8メートル",
+    "日本第3位",
+    "東京タワー"
+   ],
+   "item_index": 4,
+   "item_label": "第4選 / 十和田市",
+   "item_total": 8,
+   "narration": "先ほどの北上川とは逆に、湖そのものが天然のダムになった場所へ向かいます。青森・秋田県境の十和田湖は、湖面の標高400メートル、最大水深は326.8メートルで日本第3位。高さ333メートルの東京タワーがほぼすっぽり沈む深さです。この巨大な器が、渓流の運命を変えました。",
+   "scene_id": "s18",
+   "story_beat": "payoff",
+   "visual_spec": {
+    "headline": "人工ダムと天然の調整池の対照",
+    "image_caption": "北上川水系：人工ダムによる水位調整",
+    "image_query": "Tase Dam Hanamaki Iwate",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 40.464,
+     "lon": 140.883,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "secondary_image_caption": "十和田湖：カルデラ湖の天然調整機能",
+    "secondary_image_query": "Lake Towada Oirase Towada Aomori",
+    "source_citation": "出典: 国土地理院／国土交通省資料",
+    "source_ids": [
+     0,
+     4
+    ],
+    "timeline_events": [
+     {
+      "detail": "田瀬・四十四田ダムで水没",
+      "highlight": false,
+      "title": "人工ダムで水位上昇",
+      "year": "第3選・北上川"
+     },
+     {
+      "detail": "水深326.8mが氾濫抑制",
+      "highlight": true,
+      "title": "天然調整池で水量安定",
+      "year": "第4選・十和田湖"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "北上川・イギリス海岸とダム放流調整に関する広報・河川資料",
+      "publisher_or_institution": "国土交通省 東北地方整備局 岩手河川国道事務所",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.thr.mlit.go.jp/iwate/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "comparison_split",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "先ほどの北上川とは逆に、",
+    "湖そのものが天然のダムになった場所へ向かいます。",
+    "青森・秋田県境の十和田湖は、",
+    "湖面の標高400メートル、",
+    "最大水深は326.8メートルで日本第3位。",
+    "高さ333メートルの東京タワーが",
+    "ほぼすっぽり沈む深さです。",
+    "この巨大な器が、渓流の運命を変えました。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "【第4選】十和田湖・奥入瀬渓流（大町桂月・高村光太郎）",
+   "highlight_tokens": [
+    "14キロ",
+    "標高差約200メートル",
+    "天然の調整池",
+    "溶結凝灰岩"
+   ],
+   "narration": "奥入瀬渓流は十和田湖の唯一の出口・子ノ口から焼山まで、約14キロで標高差約200メートルを下ります。急流なのに遊歩道が川べりのすぐ脇を通れるのは、周囲約46キロの十和田湖が雨や雪解け水を貯める天然の調整池だからです。支流が少なくブナ林と溶結凝灰岩の谷が水量を抑え、苔岩が保たれてきました。",
+   "scene_id": "s19",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "headline": "200m下っても荒れにくい渓流",
+    "map_overlay": {
+     "eyebrow": "TOWADA CALDERA & OIRASE",
+     "info_cards": [
+      {
+       "accent_color": "cyan",
+       "lat": 40.464,
+       "lon": 140.883,
+       "side": "left",
+       "stat_value": "水深326.8m",
+       "subtext": "湖面標高400m・周囲約46km",
+       "title": "十和田湖（二重カルデラ）"
+      },
+      {
+       "accent_color": "yellow",
+       "lat": 40.53,
+       "lon": 140.96,
+       "side": "right",
+       "stat_value": "延長約14km",
+       "subtext": "標高差約200mを緩やかに調整",
+       "title": "奥入瀬渓流"
+      }
+     ]
+    },
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 40.505,
+     "lon": 140.94,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 40.464,
+      "lon": 140.883,
+      "name": "十和田湖"
+     },
+     {
+      "kind": "port",
+      "lat": 40.4718,
+      "lon": 140.9422,
+      "name": "子ノ口"
+     },
+     {
+      "kind": "city",
+      "lat": 40.5762,
+      "lon": 140.9964,
+      "name": "焼山"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "river",
+      "label": "奥入瀬渓流",
+      "mode_label": "唯一の出力河川",
+      "osm_query_name": "奥入瀬川",
+      "waypoints": [
+       {
+        "lat": 40.4718,
+        "lon": 140.9422
+       },
+       {
+        "lat": 40.4955,
+        "lon": 140.9465
+       },
+       {
+        "lat": 40.5175,
+        "lon": 140.9555
+       },
+       {
+        "lat": 40.547,
+        "lon": 140.9685
+       },
+       {
+        "lat": 40.5762,
+        "lon": 140.9964
+       }
+      ]
+     }
+    ],
+    "source_citation": "出典: 国土交通省／青森県自然保護資料",
+    "source_ids": [
+     0,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国指定文化財等データベース（イーハトーブの風景地／十和田湖及び奥入瀬渓流／旧御坂隧道）",
+      "publisher_or_institution": "文化庁",
+      "year": "2006",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00005705"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "visual_type": "map_hydrology",
+   "show_chapter_card": false,
+   "chapter_subtitle": "カルデラ湖の調整機能と一本の紀行文が生んだ国立公園",
+   "subtitle_lines": [
+    "奥入瀬渓流は十和田湖の唯一の",
+    "出口・子ノ口から焼山まで、",
+    "約14キロで標高差約200メートルを下ります。",
+    "急流なのに遊歩道が川べりのすぐ脇を通れるのは、",
+    "周囲約46キロの十和田湖が雨や雪解け水を",
+    "貯める天然の調整池だからです。",
+    "支流が少なくブナ林と溶結凝灰岩の谷が水量を抑え、",
+    "苔岩が保たれてきました。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "【第4選】十和田湖・奥入瀬渓流（大町桂月・高村光太郎）",
+   "highlight_tokens": [
+    "1903年",
+    "小笠原耕一",
+    "1908年8月",
+    "大町桂月",
+    "奥羽一周記"
+   ],
+   "narration": "この穏やかな地形を世に出したのは、人為の仕掛けでした。1903年、法奥沢村長・小笠原耕一の具申で幅4尺、約1.2メートルの牛馬道が開かれます。その5年後の1908年8月にここを歩いた大町桂月が、10月の雑誌『太陽』に「奥羽一周記」を発表し、十和田の名が一気に全国へ広まりました。",
+   "scene_id": "s20",
+   "story_beat": "episode",
+   "visual_spec": {
+    "document_meta": {
+     "document_type": "official_record",
+     "publisher": "国立国会図書館デジタルコレクション",
+     "title": "太陽 大町桂月 奥羽一周記",
+     "year": "1908"
+    },
+    "headline": "林道と1本の紀行文が開いた秘境",
+    "image_caption": "雑誌『太陽』大町桂月「奥羽一周記」（1908年）関連資料",
+    "image_query": "Lake Towada Aomori historical",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 40.4718,
+     "lon": 140.9422,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "media_kind": "archive",
+    "source_citation": "出典: 国立国会図書館デジタルコレクション『太陽』1908年",
+    "source_ids": [
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション（『太陽』大町桂月「奥羽一周記」ほか近代文学・紀行資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1908",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "visual_type": "document_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "カルデラ湖の調整機能と一本の紀行文が生んだ国立公園",
+   "subtitle_lines": [
+    "この穏やかな地形を世に出したのは、",
+    "人為の仕掛けでした。",
+    "1903年、法奥沢村長・小笠原耕一の具申で幅4尺、",
+    "約1.2メートルの牛馬道が開かれます。",
+    "その5年後の1908年8月にここを歩いた大町桂月が、",
+    "10月の雑誌『太陽』に「奥羽一周記」を発表し、",
+    "十和田の名が一気に全国へ広まりました。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "【第4選】十和田湖・奥入瀬渓流（大町桂月・高村光太郎）",
+   "highlight_tokens": [
+    "1911年",
+    "武田千代三郎",
+    "十和田保勝論",
+    "1936年",
+    "乙女の像"
+   ],
+   "narration": "1911年、全国長官会議で皇太子から十和田湖について問われ答えられなかった青森県知事・武田千代三郎は、現地を視察し翌年元旦の東奥日報に「十和田保勝論」を寄せます。こうして1936年に国立公園、1952年に特別名勝に指定され、1953年制作・高村光太郎の「乙女の像」に三恩人の名が刻まれました。",
+   "scene_id": "s21",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "皇太子の下問から国立公園へ",
+    "image_caption": "十和田湖畔の「乙女の像」（青森県十和田市）",
+    "image_query": "Otome no Zo Statue of Maidens Lake Towada Aomori",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 40.4272,
+     "lon": 140.892,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "media_kind": "photo",
+    "source_citation": "出典: 文化庁データベース／青森県史関連資料",
+    "source_ids": [
+     1,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国指定文化財等データベース（イーハトーブの風景地／十和田湖及び奥入瀬渓流／旧御坂隧道）",
+      "publisher_or_institution": "文化庁",
+      "year": "2006",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00005705"
+     },
+     {
+      "title": "国立国会図書館デジタルコレクション（『太陽』大町桂月「奥羽一周記」ほか近代文学・紀行資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1908",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "カルデラ湖の調整機能と一本の紀行文が生んだ国立公園",
+   "subtitle_lines": [
+    "1911年、全国長官会議で皇太子から十和田湖に",
+    "ついて問われ答えられなかった",
+    "青森県知事・武田千代三郎は、",
+    "現地を視察し翌年元旦の東奥日報に",
+    "「十和田保勝論」を寄せます。",
+    "こうして1936年に国立公園、",
+    "1952年に特別名勝に指定され、",
+    "1953年制作・高村光太郎の",
+    "「乙女の像」に三恩人の名が刻まれました。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "【第4選】十和田湖・奥入瀬渓流（大町桂月・高村光太郎）",
+   "highlight_tokens": [
+    "後半4選",
+    "立ち止まって考えてみてください",
+    "396メートル",
+    "火山の窪地"
+   ],
+   "narration": "ここから後半4選では、地形のスケールが一気に跳ね上がります。ここで一度、立ち止まって考えてみてください。なぜこの先の名作は、火山や険しい山脈の境界ばかりに集中するのか。次はわずか396メートルのトンネルが富士山と湖の構図を決めた峠、さらに街ごと火山の窪地に収まる九州の盆地へ向かいます。",
+   "scene_id": "s22",
+   "story_beat": "rehook",
+   "visual_spec": {
+    "headline": "後半4選で跳ね上がる地形規模",
+    "map_overlay": {
+     "banner_text": "海・川・湖の前半4選 → 後半4選は火山と国境へ",
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "name": "山梨県富士河口湖町",
+       "prefecture": "山梨県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "name": "熊本県阿蘇市",
+       "prefecture": "熊本県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "name": "長野県松本市",
+       "prefecture": "長野県",
+       "show_label": true,
+       "style": "amber_glow"
+      },
+      {
+       "admin_level": "municipality",
+       "name": "新潟県湯沢町",
+       "prefecture": "新潟県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 35.8,
+     "lon": 136.5,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "markers": [
+     {
+      "kind": "peak",
+      "lat": 35.5554,
+      "lon": 138.7582,
+      "name": "御坂峠"
+     },
+     {
+      "kind": "mountain",
+      "lat": 32.9445,
+      "lon": 131.0885,
+      "name": "阿蘇カルデラ"
+     },
+     {
+      "kind": "mountain",
+      "lat": 36.2292,
+      "lon": 137.6197,
+      "name": "上高地"
+     },
+     {
+      "kind": "station",
+      "lat": 36.9358,
+      "lon": 138.8094,
+      "name": "越後湯沢"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "御坂峠→阿蘇",
+      "mode_label": "後半の舞台へ",
+      "waypoints": [
+       {
+        "lat": 35.5554,
+        "lon": 138.7582
+       },
+       {
+        "lat": 32.9445,
+        "lon": 131.0885
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "阿蘇→湯沢",
+      "mode_label": "山岳境界軸",
+      "waypoints": [
+       {
+        "lat": 32.9445,
+        "lon": 131.0885
+       },
+       {
+        "lat": 36.9358,
+        "lon": 138.8094
+       }
+      ]
+     }
+    ],
+    "source_citation": "出典: 国土地理院 陰影起伏図・電子国土Web",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "visual_type": "map_vector_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "カルデラ湖の調整機能と一本の紀行文が生んだ国立公園",
+   "subtitle_lines": [
+    "ここから後半4選では、",
+    "地形のスケールが一気に跳ね上がります。",
+    "ここで一度、立ち止まって考えてみてください。",
+    "なぜこの先の名作は、",
+    "火山や険しい山脈の境界ばかりに集中するのか。",
+    "次はわずか396メートルのトンネルが",
+    "富士山と湖の構図を決めた峠、",
+    "さらに街ごと火山の窪地に",
+    "収まる九州の盆地へ向かいます。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "396mの隧道が切り取った河口湖と富士山の定点観測点",
+   "chapter_title": "【第5選】御坂峠・河口湖（太宰治）",
+   "highlight_tokens": [
+    "396メートル",
+    "1,520メートル",
+    "1931年",
+    "旧御坂隧道",
+    "約470メートル"
+   ],
+   "item_index": 5,
+   "item_label": "第5選 / 富士河口湖町",
+   "item_total": 8,
+   "narration": "険しい古峠を歩いて登る時代を終わらせたのが、全長約396メートルの隧道でした。かつての御坂峠は標高1,520メートルの難所でしたが、1931年に旧御坂隧道が標高約1,300メートル付近を貫通します。これにより約470メートル下の河口湖越しに、16から17キロ先の富士山を車道から望む定点が生まれました。",
+   "scene_id": "s23",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "396mの隧道が変えた峠の高さ",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 35.48,
+     "lon": 138.745,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "peak",
+      "lat": 35.5554,
+      "lon": 138.7582,
+      "name": "旧御坂隧道"
+     },
+     {
+      "kind": "city",
+      "lat": 35.5175,
+      "lon": 138.754,
+      "name": "河口湖"
+     },
+     {
+      "kind": "peak",
+      "lat": 35.3606,
+      "lon": 138.7274,
+      "name": "富士山"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "road",
+      "label": "御坂峠〜河口湖〜富士山麓",
+      "mode_label": "地形断面",
+      "waypoints": [
+       {
+        "lat": 35.59,
+        "lon": 138.758
+       },
+       {
+        "lat": 35.5554,
+        "lon": 138.7582
+       },
+       {
+        "lat": 35.515,
+        "lon": 138.754
+       },
+       {
+        "lat": 35.42,
+        "lon": 138.74
+       }
+      ]
+     }
+    ],
+    "source_citation": "出典: 文化庁データベース／国土地理院地形図",
+    "source_ids": [
+     0,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国指定文化財等データベース（イーハトーブの風景地／十和田湖及び奥入瀬渓流／旧御坂隧道）",
+      "publisher_or_institution": "文化庁",
+      "year": "2006",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00005705"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "visual_type": "terrain_profile",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "険しい古峠を歩いて登る時代を終わらせたのが、",
+    "全長約396メートルの隧道でした。",
+    "かつての御坂峠は標高1,",
+    "520メートルの難所でしたが、",
+    "1931年に旧御坂隧道が標高約1,",
+    "300メートル付近を貫通します。",
+    "これにより約470メートル下の河口湖越しに、",
+    "16から17キロ先の富士山を",
+    "車道から望む定点が生まれました。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "【第5選】御坂峠・河口湖（太宰治）",
+   "highlight_tokens": [
+    "1934年",
+    "天下茶屋",
+    "トンネル口",
+    "展望台"
+   ],
+   "narration": "開通から3年後の1934年、河口湖側トンネル口のすぐ前に「天下茶屋」が開業します。第1選の尾道では海沿いの鉄道が崖の上の視点を作りましたが、ここ御坂峠では車道トンネルそのものが「湖と霊峰を額縁に収める展望台」を山のただ中に切り開いたのです。",
+   "scene_id": "s24",
+   "story_beat": "payoff",
+   "visual_spec": {
+    "headline": "坑口に誕生した天下茶屋という定点",
+    "image_caption": "旧御坂隧道河口湖側の天下茶屋（山梨県富士河口湖町）",
+    "image_query": "Tenka Chaya Misaka Pass Fujikawaguchiko Yamanashi",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 35.5554,
+     "lon": 138.7582,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "media_kind": "photo",
+    "source_citation": "出典: 富士河口湖町資料／天下茶屋資料",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国指定文化財等データベース（イーハトーブの風景地／十和田湖及び奥入瀬渓流／旧御坂隧道）",
+      "publisher_or_institution": "文化庁",
+      "year": "2006",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00005705"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "396mの隧道が切り取った河口湖と富士山の定点観測点",
+   "subtitle_lines": [
+    "開通から3年後の1934年、",
+    "河口湖側トンネル口のすぐ前に",
+    "「天下茶屋」が開業します。",
+    "第1選の尾道では海沿いの鉄道が",
+    "崖の上の視点を作りましたが、",
+    "ここ御坂峠では車道トンネルそのものが",
+    "「湖と霊峰を額縁に収める展望台」を",
+    "山のただ中に切り開いたのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "【第5選】御坂峠・河口湖（太宰治）",
+   "highlight_tokens": [
+    "1938年9月13日",
+    "太宰治",
+    "井伏鱒二",
+    "富嶽百景",
+    "月見草"
+   ],
+   "narration": "1938年9月13日、心身ともに疲弊していた太宰治は、先客の師・井伏鱒二を頼って天下茶屋に入ります。9月18日の見合いを転機に再起へ向かい、約2か月の滞在をもとに翌年『富嶽百景』を発表。当初は「風呂屋のペンキ画」と揶揄した富士を、「月見草がよく似合ふ」一景へと昇華させました。",
+   "scene_id": "s25",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "2か月の滞在から『富嶽百景』へ",
+    "literature_card": {
+     "author_or_institution": "太宰治",
+     "citation_text": "太宰治『富嶽百景』（1939年『文体』）／日本近代文学館・天下茶屋資料",
+     "commentary_focus": "トンネル口の茶屋が支えた再起と創作",
+     "display_style": "quote_card",
+     "excerpt_quote": "富士には月見草がよく似合ふ——1938年9月13日から約2か月、天下茶屋に逗留した太宰治は、当初「風呂屋のペンキ画」と揶揄した富士と向き合い直した。",
+     "highlight_phrases": [
+      "富士には月見草がよく似合ふ",
+      "天下茶屋",
+      "1938年"
+     ],
+     "key_points": [
+      "1938年9月13日〜11月中旬 天下茶屋2階に滞在",
+      "1939年2〜3月 雑誌『文体』に発表"
+     ],
+     "page_or_section": "初出誌・年譜",
+     "publication_year": "1939年",
+     "source_category": "primary_document",
+     "source_title": "富嶽百景（初出：雑誌『文体』）",
+     "source_url": "https://dl.ndl.go.jp/"
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.5554,
+     "lon": 138.7582,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "source_citation": "出典: 日本近代文学館／天下茶屋・太宰治年譜",
+    "source_ids": [
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション（『太陽』大町桂月「奥羽一周記」ほか近代文学・紀行資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1908",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "show_chapter_card": false,
+   "chapter_subtitle": "396mの隧道が切り取った河口湖と富士山の定点観測点",
+   "subtitle_lines": [
+    "1938年9月13日、",
+    "心身ともに疲弊していた太宰治は、",
+    "先客の師・井伏鱒二を頼って天下茶屋に入ります。",
+    "9月18日の見合いを転機に再起へ向かい、",
+    "約2か月の滞在をもとに翌年『富嶽百景』を発表。",
+    "当初は「風呂屋のペンキ画」と揶揄した富士を、",
+    "「月見草がよく似合ふ」一景へと昇華させました。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "【第5選】御坂峠・河口湖（太宰治）",
+   "highlight_tokens": [
+    "1997年",
+    "登録有形文化財",
+    "火山の外輪山の内側"
+   ],
+   "narration": "旧御坂隧道は1997年に国の登録有形文化財となり、今も河口湖と富士山を見下ろす歴史的な視点が残っています。ところで、御坂峠は「火山の外側から山を仰ぐ峠」でした。ところが次の九州・熊本では、街そのものが火山の外輪山の内側に収まる、まったく逆転した地形へ入ります。",
+   "scene_id": "s26",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "callout_label": "旧御坂隧道が登録文化財",
+    "callout_value": "1997年",
+    "headline": "外から見る火山から、中の街へ",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 35.535,
+     "lon": 138.756,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "peak",
+      "lat": 35.5554,
+      "lon": 138.7582,
+      "name": "旧御坂隧道"
+     },
+     {
+      "kind": "city",
+      "lat": 35.5175,
+      "lon": 138.754,
+      "name": "河口湖"
+     }
+    ],
+    "source_citation": "出典: 文化庁国指定文化財等データベース／国土地理院",
+    "source_ids": [
+     0,
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国指定文化財等データベース（イーハトーブの風景地／十和田湖及び奥入瀬渓流／旧御坂隧道）",
+      "publisher_or_institution": "文化庁",
+      "year": "2006",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00005705"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "visual_type": "map_aerial",
+   "show_chapter_card": false,
+   "chapter_subtitle": "396mの隧道が切り取った河口湖と富士山の定点観測点",
+   "subtitle_lines": [
+    "旧御坂隧道は1997年に国の登録有形文化財となり、",
+    "今も河口湖と富士山を",
+    "見下ろす歴史的な視点が残っています。",
+    "ところで、",
+    "御坂峠は「火山の外側から山を仰ぐ峠」でした。",
+    "ところが次の九州・熊本では、",
+    "街そのものが火山の外輪山の内側に収まる、",
+    "まったく逆転した地形へ入ります。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_subtitle": "周囲128kmの陥没盆地に5万人が暮らす逆転地形と三段スイッチバック",
+   "chapter_title": "【第6選】阿蘇カルデラ・中岳（夏目漱石）",
+   "highlight_tokens": [
+    "東京23区の6割",
+    "約380平方キロ",
+    "約5万人",
+    "山手線1周の3.7周分",
+    "中岳"
+   ],
+   "item_index": 6,
+   "item_label": "第6選 / 阿蘇市",
+   "item_total": 8,
+   "narration": "東京23区のおよそ6割にあたる約380平方キロの火山の窪地に、約5万人が暮らしています。阿蘇カルデラは東西約18キロ、南北約25キロ。外輪山の周囲128キロはＪＲ山手線1周のおよそ3.7周分に匹敵します。標高450から550メートルの谷底から、中岳は比高差約1,000メートルでそびえ立ちます。",
+   "scene_id": "s27",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "callout_label": "周囲128km・約5万人が居住",
+    "callout_value": "約380㎢",
+    "headline": "東京23区の6割が入る巨大窪地",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 32.92,
+     "lon": 131.06,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 32.9445,
+      "lon": 131.0885,
+      "name": "阿蘇谷"
+     },
+     {
+      "kind": "peak",
+      "lat": 32.9892,
+      "lon": 131.0642,
+      "name": "大観峰"
+     },
+     {
+      "kind": "peak",
+      "lat": 32.8842,
+      "lon": 131.0842,
+      "name": "中岳"
+     },
+     {
+      "kind": "peak",
+      "lat": 32.8844,
+      "lon": 131.1044,
+      "name": "高岳"
+     }
+    ],
+    "source_citation": "出典: 阿蘇市／阿蘇ジオパーク推進協議会／国土地理院",
+    "source_ids": [
+     0,
+     6
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "阿蘇カルデラの地形・火山と夏目漱石「二百十日」関連資料",
+      "publisher_or_institution": "阿蘇市／阿蘇ジオパーク推進協議会",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.aso-geopark.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "visual_type": "map_elevation",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "東京23区のおよそ6割に",
+    "あたる約380平方キロの火山の窪地に、",
+    "約5万人が暮らしています。",
+    "阿蘇カルデラは東西約18キロ、南北約25キロ。",
+    "外輪山の周囲128キロはＪＲ山手線1周の",
+    "およそ3.7周分に匹敵します。",
+    "標高450から550メートルの谷底から、",
+    "中岳は比高差約1,000メートルでそびえ立ちます。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_title": "【第6選】阿蘇カルデラ・中岳（夏目漱石）",
+   "highlight_tokens": [
+    "1899年9月",
+    "夏目漱石",
+    "内牧温泉",
+    "1906年10月",
+    "二百十日"
+   ],
+   "narration": "まだカルデラを貫く鉄道がなかった1899年9月、熊本の第五高等学校の英語教師だった夏目漱石は、同僚の山川信次郎と内牧温泉から中岳火口への登山を敢行します。外輪山の壁と噴煙を上げる火山の空気を吸い込んだ体験が、1906年10月発表の小説『二百十日』の対話劇へと結実しました。",
+   "scene_id": "s28",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "1899年 漱石の中岳登山",
+    "image_caption": "阿蘇カルデラ中央火口丘・中岳の景観（熊本県阿蘇市）",
+    "image_query": "Mount Aso Nakadake crater Aso Kumamoto",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 32.8842,
+     "lon": 131.0842,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "media_kind": "photo",
+    "source_citation": "出典: 阿蘇市文学資料／夏目漱石全集",
+    "source_ids": [
+     6,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "阿蘇カルデラの地形・火山と夏目漱石「二百十日」関連資料",
+      "publisher_or_institution": "阿蘇市／阿蘇ジオパーク推進協議会",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.aso-geopark.jp/"
+     },
+     {
+      "title": "国立国会図書館デジタルコレクション（『太陽』大町桂月「奥羽一周記」ほか近代文学・紀行資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1908",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "周囲128kmの陥没盆地に5万人が暮らす逆転地形と三段スイッチバック",
+   "subtitle_lines": [
+    "まだカルデラを貫く鉄道がなかった1899年9月、",
+    "熊本の第五高等学校の英語教師だった夏目漱石は、",
+    "同僚の山川信次郎と内牧温泉から",
+    "中岳火口への登山を敢行します。",
+    "外輪山の壁と噴煙を上げる火山の",
+    "空気を吸い込んだ体験が、",
+    "1906年10月発表の小説『二百十日』の",
+    "対話劇へと結実しました。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_title": "【第6選】阿蘇カルデラ・中岳（夏目漱石）",
+   "highlight_tokens": [
+    "立野駅",
+    "赤水駅",
+    "33パーミル",
+    "1928年12月2日",
+    "三段式スイッチバック"
+   ],
+   "narration": "やがてこの巨大な壁を鉄道がこじ開けます。カルデラ西端の切れ目、標高約277メートルの立野駅から約465メートルの赤水駅までは、標高差約188メートル、最急勾配33パーミルという難所でした。1928年12月2日、日本最大級の三段式スイッチバックで豊肥本線が全通し、阿蘇谷と外の世界が結ばれたのです。",
+   "scene_id": "s29",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "callout_label": "1928年 豊肥本線全通",
+    "callout_value": "33パーミル",
+    "headline": "外輪山越えの三段スイッチバック",
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 32.905,
+     "lon": 131.02,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 32.8781,
+      "lon": 130.9718,
+      "name": "立野駅(277m)"
+     },
+     {
+      "kind": "station",
+      "lat": 32.9114,
+      "lon": 131.0167,
+      "name": "赤水駅(465m)"
+     },
+     {
+      "kind": "peak",
+      "lat": 32.9892,
+      "lon": 131.0642,
+      "name": "大観峰(935.9m)"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "rail",
+      "label": "豊肥本線（立野〜赤水〜阿蘇）",
+      "mode_label": "三段スイッチバック",
+      "waypoints": [
+       {
+        "lat": 32.8781,
+        "lon": 130.9718
+       },
+       {
+        "lat": 32.9114,
+        "lon": 131.0167
+       },
+       {
+        "lat": 32.9367,
+        "lon": 131.0811
+       }
+      ]
+     }
+    ],
+    "source_citation": "出典: JR九州／阿蘇ジオパーク／鉄道史資料",
+    "source_ids": [
+     0,
+     6
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "阿蘇カルデラの地形・火山と夏目漱石「二百十日」関連資料",
+      "publisher_or_institution": "阿蘇市／阿蘇ジオパーク推進協議会",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.aso-geopark.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "visual_type": "map_route",
+   "show_chapter_card": false,
+   "chapter_subtitle": "周囲128kmの陥没盆地に5万人が暮らす逆転地形と三段スイッチバック",
+   "subtitle_lines": [
+    "やがてこの巨大な壁を鉄道がこじ開けます。",
+    "カルデラ西端の切れ目、",
+    "標高約277メートルの立野駅から",
+    "約465メートルの赤水駅までは、",
+    "標高差約188メートル、",
+    "最急勾配33パーミルという難所でした。",
+    "1928年12月2日、",
+    "日本最大級の三段式スイッチバックで豊肥本線が全通し、",
+    "阿蘇谷と外の世界が結ばれたのです。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_title": "【第6選】阿蘇カルデラ・中岳（夏目漱石）",
+   "highlight_tokens": [
+    "935.9メートル",
+    "1,300メートル",
+    "1,506メートル",
+    "垂直の落差"
+   ],
+   "narration": "ここまで見た火山や峠の高さを並べてみると、文学の視点が急激な標高差の境目に張り付いているのが分かります。標高約935.9メートルの大観峰、1,300メートルの御坂隧道、そして1,506メートルの中岳。単なる平地ではなく、垂直の落差が劇的な風景を生んでいたのです。",
+   "scene_id": "s30",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "footnote": "出典: 国土地理院地形図・気象庁・文化庁資料",
+     "items": [
+      {
+       "highlight": false,
+       "label": "十和田湖面（青森）",
+       "note": "最大水深326.8m",
+       "value": 400
+      },
+      {
+       "highlight": false,
+       "label": "阿蘇谷・市街（熊本）",
+       "note": "450〜550m",
+       "value": 500
+      },
+      {
+       "highlight": false,
+       "label": "河口湖面（山梨）",
+       "value": 830
+      },
+      {
+       "highlight": true,
+       "label": "阿蘇・大観峰（外輪山）",
+       "note": "カルデラの縁",
+       "value": 935.9
+      },
+      {
+       "highlight": true,
+       "label": "旧御坂隧道（山梨）",
+       "note": "1931年貫通",
+       "value": 1300
+      },
+      {
+       "highlight": true,
+       "label": "阿蘇・中岳（熊本）",
+       "note": "高岳は1,592m",
+       "value": 1506
+      }
+     ],
+     "subtitle": "平地・湖面と火山外輪山・峠の落差",
+     "title": "中盤〜後半の名勝・主要地点の標高比較",
+     "unit": "m",
+     "x_axis_label": "標高 (m)"
+    },
+    "headline": "火山・峠が作った標高差の断面",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35,
+     "lon": 136,
+     "pitch": 0,
+     "zoom": 6
+    },
+    "source_citation": "出典: 国土地理院／文化庁／阿蘇ジオパーク資料",
+    "source_ids": [
+     0,
+     1,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国指定文化財等データベース（イーハトーブの風景地／十和田湖及び奥入瀬渓流／旧御坂隧道）",
+      "publisher_or_institution": "文化庁",
+      "year": "2006",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00005705"
+     },
+     {
+      "title": "阿蘇カルデラの地形・火山と夏目漱石「二百十日」関連資料",
+      "publisher_or_institution": "阿蘇市／阿蘇ジオパーク推進協議会",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.aso-geopark.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "周囲128kmの陥没盆地に5万人が暮らす逆転地形と三段スイッチバック",
+   "subtitle_lines": [
+    "ここまで見た火山や峠の高さを並べてみると、",
+    "文学の視点が急激な標高差の境目に",
+    "張り付いているのが分かります。",
+    "標高約935.9メートルの大観峰、1,",
+    "300メートルの御坂隧道、そして1,",
+    "506メートルの中岳。",
+    "単なる平地ではなく、",
+    "垂直の落差が劇的な風景を生んでいたのです。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_title": "【第6選】阿蘇カルデラ・中岳（夏目漱石）",
+   "highlight_tokens": [
+    "最後の2選",
+    "一夜の噴火",
+    "当時東洋最長",
+    "豪雪の境界線"
+   ],
+   "narration": "いよいよ最後の2選です。ここは8つの中で最も劇的な誕生秘話を持つ舞台が並びます。ひとつは明治から大正への変わり目に、わずか「一夜の噴火」が山岳の川をせき止めて作った池。もうひとつは、当時東洋最長だった鉄道トンネルが一瞬で切り替えた、豪雪の境界線です。",
+   "scene_id": "s31",
+   "story_beat": "rehook",
+   "visual_spec": {
+    "callout_label": "噴火の池と東洋一の隧道",
+    "callout_value": "最後の2選",
+    "headline": "一夜で生まれた池と最長の国境隧道",
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 15,
+     "bearing_start": -30,
+     "camera_motion": "orbit",
+     "lat": 36.24,
+     "lon": 137.63,
+     "pitch": 54,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "mountain",
+      "lat": 36.2292,
+      "lon": 137.6197,
+      "name": "上高地・大正池"
+     },
+     {
+      "kind": "peak",
+      "lat": 36.2892,
+      "lon": 137.6481,
+      "name": "奥穂高岳"
+     }
+    ],
+    "source_citation": "出典: 国土地理院 標高タイル・地理院タイル",
+    "source_ids": [
+     0
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "visual_type": "earth_3d",
+   "show_chapter_card": false,
+   "chapter_subtitle": "周囲128kmの陥没盆地に5万人が暮らす逆転地形と三段スイッチバック",
+   "subtitle_lines": [
+    "いよいよ最後の2選です。",
+    "ここは8つの中で最も",
+    "劇的な誕生秘話を持つ舞台が並びます。",
+    "ひとつは明治から大正への変わり目に、",
+    "わずか「一夜の噴火」が山岳の川をせき止めて作った池。",
+    "もうひとつは、",
+    "当時東洋最長だった鉄道トンネルが一瞬で切り替えた、",
+    "豪雪の境界線です。"
+   ]
+  },
+  {
+   "chapter_no": 7,
+   "chapter_subtitle": "1915年の噴火が一夜で作った池と北アルプス越えの記憶",
+   "chapter_title": "【第7選】上高地・大正池（芥川龍之介）",
+   "highlight_tokens": [
+    "3,190メートル",
+    "約1,500メートル",
+    "上高地",
+    "1952年3月29日"
+   ],
+   "item_index": 7,
+   "item_label": "第7選 / 松本市",
+   "item_total": 8,
+   "narration": "標高3,190メートルの奥穂高岳など急峻な北アルプスに抱かれながら、谷底だけは標高約1,490から1,500メートルに平らな河原が開けています。長野県松本市の上高地は、1952年3月29日に国の特別名勝および特別天然記念物に指定されました。しかし玄関口の池だけは、近代に生まれました。",
+   "scene_id": "s32",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "callout_label": "急峻な穂高に囲まれた谷底",
+    "callout_value": "約1,500m",
+    "headline": "3,190m連峰の懐の平らな谷底",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.245,
+     "lon": 137.635,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.2292,
+      "lon": 137.6197,
+      "name": "大正池"
+     },
+     {
+      "kind": "city",
+      "lat": 36.2491,
+      "lon": 137.6382,
+      "name": "河童橋"
+     },
+     {
+      "kind": "peak",
+      "lat": 36.2269,
+      "lon": 137.5872,
+      "name": "焼岳"
+     },
+     {
+      "kind": "peak",
+      "lat": 36.2892,
+      "lon": 137.6481,
+      "name": "奥穂高岳(3,190m)"
+     }
+    ],
+    "source_citation": "出典: 文化庁国指定文化財等データベース／松本市",
+    "source_ids": [
+     0,
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国指定文化財等データベース（イーハトーブの風景地／十和田湖及び奥入瀬渓流／旧御坂隧道）",
+      "publisher_or_institution": "文化庁",
+      "year": "2006",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00005705"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "visual_type": "map_elevation",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "標高3,190メートルの",
+    "奥穂高岳など急峻な北アルプスに抱かれながら、",
+    "谷底だけは標高約1,490から1,",
+    "500メートルに平らな河原が開けています。",
+    "長野県松本市の上高地は、",
+    "1952年3月29日に国の",
+    "特別名勝および特別天然記念物に指定されました。",
+    "しかし玄関口の池だけは、近代に生まれました。"
+   ]
+  },
+  {
+   "chapter_no": 7,
+   "chapter_title": "【第7選】上高地・大正池（芥川龍之介）",
+   "highlight_tokens": [
+    "大正池",
+    "1915年6月6日",
+    "焼岳",
+    "梓川",
+    "堰止湖"
+   ],
+   "narration": "上高地を象徴する大正池は、太古からの湖ではありません。1915年6月6日、すぐ脇の焼岳が大噴火を起こし、流れ下った泥流が梓川を一夜でせき止めて誕生した堰止湖です。面積約0.1平方キロ、周囲約2キロの湖面に立ち枯れの木々が残る異様な光景は、近代のただ中に突如出現しました。",
+   "scene_id": "s33",
+   "story_beat": "twist",
+   "visual_spec": {
+    "diagram_callouts": [
+     {
+      "detail": "焼岳の大噴火で泥流が発生",
+      "highlight": true,
+      "label": "1915年6月6日"
+     },
+     {
+      "detail": "川が塞がれ一夜で池が形成",
+      "highlight": true,
+      "label": "梓川のせき止め"
+     },
+     {
+      "detail": "面積約0.1㎢・周囲約2km",
+      "highlight": false,
+      "label": "大正池の規模"
+     }
+    ],
+    "headline": "1915年6月6日 一夜の堰止湖",
+    "illustration_prompt": "Editorial geological diagram illustrating a volcanic mudflow descending from an active mountain peak into a steep alpine river valley, naturally damming the blue river water to form a clear pond with standing dead trees along the shoreline, framed by high jagged snow-dusted mountains, clean schematic illustration without any text or labels",
+    "illustration_style": "mechanism_map",
+    "image_caption": "焼岳噴火泥流による梓川せき止めと大正池誕生の仕組み",
+    "image_query": "Taisho Pond Mount Yakedake Kamikochi Matsumoto Nagano",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.2292,
+     "lon": 137.6197,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "media_kind": "illustration",
+    "source_citation": "出典: 気象庁／国土交通省／上高地公式資料",
+    "source_ids": [
+     0,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "過去の気象データ検索（平年値：1991〜2020年）",
+      "publisher_or_institution": "気象庁",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.data.jma.go.jp/stats/etrn/index.php"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "visual_type": "illustration_diagram",
+   "show_chapter_card": false,
+   "chapter_subtitle": "1915年の噴火が一夜で作った池と北アルプス越えの記憶",
+   "subtitle_lines": [
+    "上高地を象徴する大正池は、",
+    "太古からの湖ではありません。",
+    "1915年6月6日、",
+    "すぐ脇の焼岳が大噴火を起こし、",
+    "流れ下った泥流が梓川を一夜で",
+    "せき止めて誕生した堰止湖です。",
+    "面積約0.1平方キロ、",
+    "周囲約2キロの湖面に立ち枯れの",
+    "木々が残る異様な光景は、",
+    "近代のただ中に突如出現しました。"
+   ]
+  },
+  {
+   "chapter_no": 7,
+   "chapter_title": "【第7選】上高地・大正池（芥川龍之介）",
+   "highlight_tokens": [
+    "1909年8月",
+    "芥川龍之介",
+    "徳本峠",
+    "1922年",
+    "河童",
+    "1933年"
+   ],
+   "narration": "実は大正池が生まれる6年前の1909年8月、当時17歳の芥川龍之介は、まだ鉄道もバスもない徳本峠を徒歩で越えて上高地に入り、『槍が岳に登った記』を残しています。その後1922年に筑摩鉄道が島々駅まで開通し、1927年3月に芥川が『河童』を発表。1933年には釜トンネル経由のバスも入りました。",
+   "scene_id": "s34",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "徒歩の峠越えから『河童』の時代へ",
+    "image_caption": "上高地・大正池の立ち枯れと穂高連峰（長野県松本市）",
+    "image_query": "Taisho Pond Kamikochi Matsumoto Nagano",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.2491,
+     "lon": 137.6382,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "media_kind": "photo",
+    "source_citation": "出典: 松本市資料／アルピコ交通史／日本近代文学館",
+    "source_ids": [
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション（『太陽』大町桂月「奥羽一周記」ほか近代文学・紀行資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1908",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "1915年の噴火が一夜で作った池と北アルプス越えの記憶",
+   "subtitle_lines": [
+    "実は大正池が生まれる6年前の1909年8月、",
+    "当時17歳の芥川龍之介は、",
+    "まだ鉄道もバスもない徳本峠を",
+    "徒歩で越えて上高地に入り、",
+    "『槍が岳に登った記』を残しています。",
+    "その後1922年に筑摩鉄道が島々駅まで開通し、",
+    "1927年3月に芥川が『河童』を発表。",
+    "1933年には釜トンネル経由のバスも入りました。"
+   ]
+  },
+  {
+   "chapter_no": 7,
+   "chapter_title": "【第7選】上高地・大正池（芥川龍之介）",
+   "highlight_tokens": [
+    "空中写真",
+    "第8選",
+    "3年後",
+    "冒頭の一行"
+   ],
+   "narration": "急峻な穂高岳と大正池を空中写真で見比べると、狭い谷に噴火と道が重なった軌跡が見えてきます。山奥の秘境だった上高地は、新しい池と鉄道・バスによって一気に開かれました。そして最後の第8選は、1本のトンネルが開いたわずか3年後に日本文学でもっとも有名な冒頭の一行が生まれた場所です。",
+   "scene_id": "s35",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "噴火と開通が結びつけた秘境の像",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.235,
+     "lon": 137.625,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.2292,
+      "lon": 137.6197,
+      "name": "大正池"
+     },
+     {
+      "kind": "city",
+      "lat": 36.2491,
+      "lon": 137.6382,
+      "name": "河童橋"
+     }
+    ],
+    "source_citation": "出典: 国土地理院 空中写真新旧比較／松本市資料",
+    "source_ids": [
+     0,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国指定文化財等データベース（イーハトーブの風景地／十和田湖及び奥入瀬渓流／旧御坂隧道）",
+      "publisher_or_institution": "文化庁",
+      "year": "2006",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00005705"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "visual_type": "map_historical_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "1915年の噴火が一夜で作った池と北アルプス越えの記憶",
+   "subtitle_lines": [
+    "急峻な穂高岳と大正池を空中写真で見比べると、",
+    "狭い谷に噴火と道が重なった軌跡が見えてきます。",
+    "山奥の秘境だった上高地は、",
+    "新しい池と鉄道・バスによって一気に開かれました。",
+    "そして最後の第8選は、",
+    "1本のトンネルが開いたわずか3年後に日本文学でも",
+    "っとも有名な冒頭の一行が生まれた場所です。"
+   ]
+  },
+  {
+   "chapter_no": 8,
+   "chapter_subtitle": "9,702mのトンネルが瞬時に切り替えた豪雪地帯と『雪国』",
+   "chapter_title": "【第8選】越後湯沢・清水トンネル（川端康成）",
+   "highlight_tokens": [
+    "ほぼゼロ",
+    "1,054センチ",
+    "マンション3から4階建て",
+    "208センチ"
+   ],
+   "item_index": 8,
+   "item_label": "第8選 / 湯沢町",
+   "item_total": 8,
+   "narration": "関東の前橋では平年の最深積雪がほぼゼロなのに対し、谷川連峰を越えた新潟県湯沢町は年間降雪の深さ合計が1,054センチに達します。これはマンション3から4階建ての高さに相当し、2月の最深積雪だけでも202センチ、年間最深は208センチと成人の背丈を軽く上回る豪雪地帯です。",
+   "scene_id": "s36",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "cyan",
+       "label": "前橋 最深積雪",
+       "text": "平年でほぼ0cm"
+      },
+      {
+       "color": "yellow",
+       "label": "湯沢 年間降雪",
+       "text": "1,054cm（マンション3〜4階分）"
+      }
+     ],
+     "chart_type": "bar",
+     "footnote": "出典: 気象庁 過去の気象データ検索（1991〜2020年平年値）",
+     "items": [
+      {
+       "highlight": false,
+       "label": "前橋 最深積雪",
+       "note": "ほぼ0cm",
+       "value": 0
+      },
+      {
+       "highlight": true,
+       "label": "湯沢 2月最深積雪",
+       "note": "成人身長超",
+       "value": 202
+      },
+      {
+       "highlight": true,
+       "label": "湯沢 最深積雪",
+       "value": 208
+      },
+      {
+       "highlight": true,
+       "label": "湯沢 年間降雪合計",
+       "note": "10m超",
+       "value": 1054
+      }
+     ],
+     "subtitle": "関東平野側（前橋）と新潟県側（湯沢）の比較",
+     "title": "谷川連峰を挟む積雪・降雪平年値（1991〜2020年）",
+     "unit": "cm",
+     "y_axis_label": "積雪・降雪量 (cm)"
+    },
+    "headline": "最深積雪0cmと1,054cmの壁",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.875,
+     "lon": 138.865,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "source_citation": "出典: 気象庁 過去の気象データ検索（1991〜2020年平年値）",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "過去の気象データ検索（平年値：1991〜2020年）",
+      "publisher_or_institution": "気象庁",
+      "year": "2021",
+      "category": "statistics",
+      "url": "https://www.data.jma.go.jp/stats/etrn/index.php"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "関東の前橋では平年の最深積雪がほぼゼロなのに対し、",
+    "谷川連峰を越えた新潟県湯沢町は",
+    "年間降雪の深さ合計が1,",
+    "054センチに達します。",
+    "これはマンション3から4階建ての高さに相当し、",
+    "2月の最深積雪だけでも202センチ、",
+    "年間最深は208センチと成人の",
+    "背丈を軽く上回る豪雪地帯です。"
+   ]
+  },
+  {
+   "chapter_no": 8,
+   "chapter_title": "【第8選】越後湯沢・清水トンネル（川端康成）",
+   "highlight_tokens": [
+    "1931年9月1日",
+    "清水トンネル",
+    "9,702メートル",
+    "約98キロ",
+    "約4時間"
+   ],
+   "narration": "この気象の壁を打ち抜いたのが、1931年9月1日開通の清水トンネルです。延長9,702メートルは当時東洋一で、ＪＲ山手線1周のおよそ4分の1強、東京〜品川間の約1.4倍もの長さを地下だけで貫きました。上野〜新潟間は信越本線経由の11時間以上から距離約98キロ、時間にして約4時間も短縮されたのです。",
+   "scene_id": "s37",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "headline": "国境を貫いた9,702mの隧道",
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 36.86,
+     "lon": 138.885,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 36.818,
+      "lon": 138.9265,
+      "name": "みなかみ(南口約680m)"
+     },
+     {
+      "kind": "peak",
+      "lat": 36.8369,
+      "lon": 138.9297,
+      "name": "谷川岳"
+     },
+     {
+      "kind": "station",
+      "lat": 36.9358,
+      "lon": 138.8094,
+      "name": "越後湯沢"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "rail",
+      "label": "上越線・清水トンネル区間",
+      "mode_label": "鉄道路線",
+      "waypoints": [
+       {
+        "lat": 36.7795,
+        "lon": 138.9775
+       },
+       {
+        "lat": 36.818,
+        "lon": 138.9265
+       },
+       {
+        "lat": 36.8685,
+        "lon": 138.8592
+       },
+       {
+        "lat": 36.9358,
+        "lon": 138.8094
+       }
+      ]
+     }
+    ],
+    "source_citation": "出典: 土木学会選奨土木遺産／国土地理院標高タイル",
+    "source_ids": [
+     0,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "土木学会選奨土木遺産（JR上越線清水トンネル関連施設群）及び土木学会新潟会資料",
+      "publisher_or_institution": "公益社団法人土木学会",
+      "year": "2017",
+      "category": "academic_paper",
+      "url": "https://committees.jsce.or.jp/heritage/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "visual_type": "terrain_profile",
+   "show_chapter_card": false,
+   "chapter_subtitle": "9,702mのトンネルが瞬時に切り替えた豪雪地帯と『雪国』",
+   "subtitle_lines": [
+    "この気象の壁を打ち抜いたのが、",
+    "1931年9月1日開通の清水トンネルです。",
+    "延長9,702メートルは当時東洋一で、",
+    "ＪＲ山手線1周のおよそ4分の1強、",
+    "東京〜品川間の約1.4倍もの",
+    "長さを地下だけで貫きました。",
+    "上野〜新潟間は信越本線経由の",
+    "11時間以上から距離約98キロ、",
+    "時間にして約4時間も短縮されたのです。"
+   ]
+  },
+  {
+   "chapter_no": 8,
+   "chapter_title": "【第8選】越後湯沢・清水トンネル（川端康成）",
+   "highlight_tokens": [
+    "1934年6月13日",
+    "川端康成",
+    "高半旅館",
+    "雪国",
+    "国境の長いトンネル"
+   ],
+   "narration": "トンネル開通からわずか3年後の1934年6月13日、川端康成は列車で初めて越後湯沢に入り、高半旅館に逗留します。そして翌1935年1月に名作『雪国』の連載が始まりました。明治まで不可能だった関東から豪雪地帯への瞬間移動が、「国境の長いトンネルを抜けると雪国であった」という一文を生んだのです。",
+   "scene_id": "s38",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "開通3年後の列車が生んだ『雪国』",
+    "literature_card": {
+     "author_or_institution": "川端康成",
+     "citation_text": "川端康成『雪国』（1935年）／日本近代文学館・湯沢町資料",
+     "commentary_focus": "トンネルによる季節の瞬間切り替え",
+     "display_style": "highlight_strip",
+     "excerpt_quote": "国境の長いトンネルを抜けると雪国であった——1931年の清水トンネル開通から3年後の1934年6月13日、川端康成は列車で湯沢へ入り、高半旅館に逗留した。",
+     "highlight_phrases": [
+      "国境の長いトンネルを抜けると雪国であった",
+      "1934年6月13日"
+     ],
+     "key_points": [
+      "1931年9月 清水トンネル開通（上越線全通）",
+      "1934年6月 川端初訪問→1935年1月連載開始"
+     ],
+     "page_or_section": "冒頭一節・執筆年譜",
+     "publication_year": "1935年",
+     "source_category": "primary_document",
+     "source_title": "雪国（1935年連載開始）",
+     "source_url": "https://dl.ndl.go.jp/"
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.9358,
+     "lon": 138.8094,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "source_citation": "出典: 湯沢町資料／日本近代文学館記録",
+    "source_ids": [
+     3,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション（『太陽』大町桂月「奥羽一周記」ほか近代文学・紀行資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1908",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "土木学会選奨土木遺産（JR上越線清水トンネル関連施設群）及び土木学会新潟会資料",
+      "publisher_or_institution": "公益社団法人土木学会",
+      "year": "2017",
+      "category": "academic_paper",
+      "url": "https://committees.jsce.or.jp/heritage/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "show_chapter_card": false,
+   "chapter_subtitle": "9,702mのトンネルが瞬時に切り替えた豪雪地帯と『雪国』",
+   "subtitle_lines": [
+    "トンネル開通からわずか3年後の1934年6月13日、",
+    "川端康成は列車で初めて越後湯沢に入り、",
+    "高半旅館に逗留します。",
+    "そして翌1935年1月に",
+    "名作『雪国』の連載が始まりました。",
+    "明治まで不可能だった関東から豪雪地帯への瞬間移動が、",
+    "「国境の長いトンネルを抜けると雪国であった」と",
+    "いう一文を生んだのです。"
+   ]
+  },
+  {
+   "chapter_no": 8,
+   "chapter_title": "【第8選】越後湯沢・清水トンネル（川端康成）",
+   "highlight_tokens": [
+    "重ねてみると",
+    "極端な境界",
+    "鉄道や隧道",
+    "地形の境目と近代の転機"
+   ],
+   "narration": "8つの場所を地形図と近代インフラの年表に重ねてみると——すべてが海峡・汽水湖・カルデラ・豪雪の山脈という極端な境界にあり、しかも開通直後の鉄道や隧道、治水や噴火の転換点が人の足を呼び込んでいました。美しいだけの秘境ではなく、「地形の境目と近代の転機」が名作を生んでいたのです。",
+   "scene_id": "s39",
+   "story_beat": "aha_reveal",
+   "visual_spec": {
+    "headline": "8つの舞台を重ねて見えた共通法則",
+    "map_overlay": {
+     "banner_text": "8選の共通法則：地形・気候の境目 × 近代インフラの転機",
+     "highlight_regions": [
+      {
+       "admin_level": "prefecture",
+       "name": "広島県",
+       "show_label": false,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "name": "島根県",
+       "show_label": false,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "name": "岩手県",
+       "show_label": false,
+       "style": "amber_glow"
+      },
+      {
+       "admin_level": "prefecture",
+       "name": "青森県",
+       "show_label": false,
+       "style": "amber_glow"
+      },
+      {
+       "admin_level": "prefecture",
+       "name": "山梨県",
+       "show_label": false,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "name": "熊本県",
+       "show_label": false,
+       "style": "amber_glow"
+      },
+      {
+       "admin_level": "prefecture",
+       "name": "長野県",
+       "show_label": false,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "name": "新潟県",
+       "show_label": false,
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.2,
+     "lon": 137.8,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 34.405,
+      "lon": 133.1932,
+      "name": "尾道(1891鉄道)"
+     },
+     {
+      "kind": "port",
+      "lat": 35.4638,
+      "lon": 133.0636,
+      "name": "松江(1890赴任)"
+     },
+     {
+      "kind": "city",
+      "lat": 39.3872,
+      "lon": 141.1375,
+      "name": "花巻(ダム水没)"
+     },
+     {
+      "kind": "mountain",
+      "lat": 40.464,
+      "lon": 140.883,
+      "name": "十和田(自然調整)"
+     },
+     {
+      "kind": "peak",
+      "lat": 35.5554,
+      "lon": 138.7582,
+      "name": "御坂峠(1931隧道)"
+     },
+     {
+      "kind": "mountain",
+      "lat": 32.9445,
+      "lon": 131.0885,
+      "name": "阿蘇(1928鉄路)"
+     },
+     {
+      "kind": "mountain",
+      "lat": 36.2292,
+      "lon": 137.6197,
+      "name": "上高地(1915噴火)"
+     },
+     {
+      "kind": "station",
+      "lat": 36.9358,
+      "lon": 138.8094,
+      "name": "湯沢(1931隧道)"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "西日本〜中部・甲信越へ",
+      "mode_label": "鉄道・隧道軸",
+      "waypoints": [
+       {
+        "lat": 32.9445,
+        "lon": 131.0885
+       },
+       {
+        "lat": 34.405,
+        "lon": 133.1932
+       },
+       {
+        "lat": 35.5554,
+        "lon": 138.7582
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "中部〜東北の境界連鎖",
+      "mode_label": "地形境界軸",
+      "waypoints": [
+       {
+        "lat": 36.2292,
+        "lon": 137.6197
+       },
+       {
+        "lat": 36.9358,
+        "lon": 138.8094
+       },
+       {
+        "lat": 40.464,
+        "lon": 140.883
+       }
+      ]
+     }
+    ],
+    "source_citation": "出典: 国土地理院／文化庁／土木学会選奨土木遺産",
+    "source_ids": [
+     0,
+     1,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国指定文化財等データベース（イーハトーブの風景地／十和田湖及び奥入瀬渓流／旧御坂隧道）",
+      "publisher_or_institution": "文化庁",
+      "year": "2006",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00005705"
+     },
+     {
+      "title": "土木学会選奨土木遺産（JR上越線清水トンネル関連施設群）及び土木学会新潟会資料",
+      "publisher_or_institution": "公益社団法人土木学会",
+      "year": "2017",
+      "category": "academic_paper",
+      "url": "https://committees.jsce.or.jp/heritage/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "visual_type": "map_vector_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "9,702mのトンネルが瞬時に切り替えた豪雪地帯と『雪国』",
+   "subtitle_lines": [
+    "8つの場所を地形図と近代インフラの年表に",
+    "重ねてみると——すべてが",
+    "海峡・汽水湖・カルデラ・豪雪の",
+    "山脈という極端な境界にあり、",
+    "しかも開通直後の鉄道や隧道、",
+    "治水や噴火の転換点が人の足を呼び込んでいました。",
+    "美しいだけの秘境ではなく、",
+    "「地形の境目と近代の転機」が名作を生んでいたのです。"
+   ]
+  },
+  {
+   "chapter_no": 8,
+   "chapter_title": "【第8選】越後湯沢・清水トンネル（川端康成）",
+   "highlight_tokens": [
+    "1890年の松江",
+    "尾道",
+    "御坂峠",
+    "越後湯沢",
+    "近代交通の接点"
+   ],
+   "narration": "1890年の松江のように近代化直前の水運を刻んだ例もあれば、尾道や御坂峠、越後湯沢のように開通直後の鉄路や隧道が新たな視点を生んだ例もあります。冒頭の問いだった「なぜ8選が境界に集まるのか」は、変化の激しい日本の地形と近代交通の接点そのものに、答えがありました。",
+   "scene_id": "s40",
+   "story_beat": "payoff",
+   "visual_spec": {
+    "headline": "明治〜昭和 8道県の滞在年表",
+    "map_overlay": {
+     "choropleth_data": {
+      "items": [
+       {
+        "highlight": true,
+        "note": "八雲着任(鉄道18年前)",
+        "prefecture": "島根県",
+        "rank": 1,
+        "side": "left",
+        "value": 1890
+       },
+       {
+        "highlight": true,
+        "note": "漱石阿蘇登山(1928鉄路)",
+        "prefecture": "熊本県",
+        "rank": 2,
+        "side": "left",
+        "value": 1899
+       },
+       {
+        "highlight": true,
+        "note": "大町桂月(1903林道後)",
+        "prefecture": "青森県",
+        "rank": 3,
+        "side": "right",
+        "value": 1908
+       },
+       {
+        "highlight": true,
+        "note": "芥川訪問→1915大正池",
+        "prefecture": "長野県",
+        "rank": 4,
+        "side": "right",
+        "value": 1909
+       },
+       {
+        "highlight": true,
+        "note": "志賀滞在(1891鉄道後)",
+        "prefecture": "広島県",
+        "rank": 5,
+        "side": "left",
+        "value": 1912
+       },
+       {
+        "highlight": true,
+        "note": "賢治命名→ダムで水没",
+        "prefecture": "岩手県",
+        "rank": 6,
+        "side": "right",
+        "value": 1922
+       },
+       {
+        "highlight": true,
+        "note": "川端訪問(1931隧道後)",
+        "prefecture": "新潟県",
+        "rank": 7,
+        "side": "right",
+        "value": 1934
+       },
+       {
+        "highlight": true,
+        "note": "太宰滞在(1931隧道後)",
+        "prefecture": "山梨県",
+        "rank": 8,
+        "side": "right",
+        "value": 1938
+       }
+      ],
+      "scope": "japan",
+      "show_okinawa_inset": true,
+      "unit": "年",
+      "value_label": "文豪が現地を踏んだ主な年"
+     },
+     "eyebrow": "LITERARY CHRONOLOGY ACROSS JAPAN"
+    },
+    "map_style": "choropleth_grid",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5,
+     "lon": 137.5,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "source_citation": "出典: 文化庁／国立国会図書館／各自治体・鉄道史資料",
+    "source_ids": [
+     0,
+     1,
+     3,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国指定文化財等データベース（イーハトーブの風景地／十和田湖及び奥入瀬渓流／旧御坂隧道）",
+      "publisher_or_institution": "文化庁",
+      "year": "2006",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00005705"
+     },
+     {
+      "title": "国立国会図書館デジタルコレクション（『太陽』大町桂月「奥羽一周記」ほか近代文学・紀行資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1908",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "土木学会選奨土木遺産（JR上越線清水トンネル関連施設群）及び土木学会新潟会資料",
+      "publisher_or_institution": "公益社団法人土木学会",
+      "year": "2017",
+      "category": "academic_paper",
+      "url": "https://committees.jsce.or.jp/heritage/"
+     }
+    ],
+    "map_credit": "地図: 国土数値情報 行政区域データをもとに作成"
+   },
+   "visual_type": "map_choropleth",
+   "show_chapter_card": false,
+   "chapter_subtitle": "9,702mのトンネルが瞬時に切り替えた豪雪地帯と『雪国』",
+   "subtitle_lines": [
+    "1890年の松江のように",
+    "近代化直前の水運を刻んだ例もあれば、",
+    "尾道や御坂峠、越後湯沢のように開通直後の鉄路や隧道が",
+    "新たな視点を生んだ例もあります。",
+    "冒頭の問いだった「なぜ8選が境界に集まるのか」は、",
+    "変化の激しい日本の地形と近代交通の接点そのものに、",
+    "答えがありました。"
+   ]
+  },
+  {
+   "chapter_no": 99,
+   "chapter_subtitle": "地形の境目と近代の転機が今も現地に残る理由",
+   "chapter_title": "まとめ：地図と歩く文豪の風景",
+   "highlight_tokens": [
+    "尾道の坂道",
+    "9月21日",
+    "天下茶屋",
+    "あなたの地元や旅先"
+   ],
+   "narration": "今も尾道の坂道からは海峡と線路を見下ろせ、花巻では9月21日の賢治祭に合わせたダム放流調整の試みが続いています。御坂峠の旧隧道と天下茶屋、上高地や湯沢でも、当時の境目を実際に歩くことができます。あなたの地元や旅先で、地形の境目や鉄道・トンネルのおかげで今の姿になったと驚いた文豪ゆかりの風景はありますか。",
+   "scene_id": "s41",
+   "story_beat": "viewer_question",
+   "visual_spec": {
+    "headline": "いま現地で歩ける文学の境界",
+    "image_caption": "尾道・千光寺山の志賀直哉旧居",
+    "image_query": "Shiga Naoya Old Residence Onomichi Hiroshima",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.2,
+     "lon": 137.8,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "secondary_image_caption": "清水トンネルの先の越後湯沢",
+    "secondary_image_query": "Echigo Yuzawa Station snow Niigata",
+    "source_citation": "出典: 尾道市／岩手河川国道事務所／富士河口湖町",
+    "source_ids": [
+     1,
+     4,
+     7
+    ],
+    "timeline_events": [
+     {
+      "detail": "尾道旧居や天下茶屋が現存",
+      "highlight": true,
+      "title": "坂道・茶屋・遊歩道",
+      "year": "今も歩く"
+     },
+     {
+      "detail": "放流調整で白い岸辺が出現",
+      "highlight": true,
+      "title": "花巻・賢治祭の試み",
+      "year": "9月21日"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国指定文化財等データベース（イーハトーブの風景地／十和田湖及び奥入瀬渓流／旧御坂隧道）",
+      "publisher_or_institution": "文化庁",
+      "year": "2006",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00005705"
+     },
+     {
+      "title": "北上川・イギリス海岸とダム放流調整に関する広報・河川資料",
+      "publisher_or_institution": "国土交通省 東北地方整備局 岩手河川国道事務所",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.thr.mlit.go.jp/iwate/"
+     },
+     {
+      "title": "尾道市公式ホームページ（尾道水道・千光寺山・志賀直哉旧居と文学公園）",
+      "publisher_or_institution": "尾道市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.onomichi.hiroshima.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "comparison_split",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "今も尾道の坂道からは海峡と線路を見下ろせ、",
+    "花巻では9月21日の賢治祭に",
+    "合わせたダム放流調整の試みが続いています。",
+    "御坂峠の旧隧道と天下茶屋、上高地や湯沢でも、",
+    "当時の境目を実際に歩くことができます。",
+    "あなたの地元や旅先で、",
+    "地形の境目や鉄道・トンネルのおかげで今の姿に",
+    "なったと驚いた文豪ゆかりの風景はありますか。"
+   ]
+  },
+  {
+   "chapter_no": 99,
+   "chapter_title": "まとめ：地図と歩く文豪の風景",
+   "highlight_tokens": [
+    "地形の境目",
+    "近代の鉄道・隧道・治水",
+    "地図と一次資料"
+   ],
+   "narration": "海峡、汽水湖、カルデラ、そして豪雪の国境。文豪が愛した8つの景勝地は、ただ美しい秘境ではなく、急峻な地形の境目と近代の鉄道・隧道・治水が交わった場所でした。地図と一次資料を重ねてみると、名作の風景もまた違って見えてくるかもしれません。",
+   "scene_id": "s42",
+   "story_beat": "conclusion",
+   "visual_spec": {
+    "callout_label": "8つの景勝地を貫く法則",
+    "callout_value": "境界×転機",
+    "headline": "地形とインフラが生んだ8つの景色",
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": -20,
+     "bearing_start": 15,
+     "camera_motion": "zoom_out",
+     "lat": 36.2,
+     "lon": 137.8,
+     "pitch": 46,
+     "zoom": 5
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 34.405,
+      "lon": 133.1932,
+      "name": "尾道"
+     },
+     {
+      "kind": "city",
+      "lat": 35.4638,
+      "lon": 133.0636,
+      "name": "松江"
+     },
+     {
+      "kind": "city",
+      "lat": 39.3872,
+      "lon": 141.1375,
+      "name": "花巻"
+     },
+     {
+      "kind": "mountain",
+      "lat": 40.464,
+      "lon": 140.883,
+      "name": "十和田"
+     },
+     {
+      "kind": "peak",
+      "lat": 35.5554,
+      "lon": 138.7582,
+      "name": "御坂峠"
+     },
+     {
+      "kind": "mountain",
+      "lat": 32.9445,
+      "lon": 131.0885,
+      "name": "阿蘇"
+     },
+     {
+      "kind": "mountain",
+      "lat": 36.2292,
+      "lon": 137.6197,
+      "name": "上高地"
+     },
+     {
+      "kind": "station",
+      "lat": 36.9358,
+      "lon": 138.8094,
+      "name": "湯沢"
+     }
+    ],
+    "source_citation": "出典: 国土地理院／文化庁／気象庁／国立国会図書館",
+    "source_ids": [
+     0,
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（電子国土Web：標高タイル・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国指定文化財等データベース（イーハトーブの風景地／十和田湖及び奥入瀬渓流／旧御坂隧道）",
+      "publisher_or_institution": "文化庁",
+      "year": "2006",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/401/00005705"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "visual_type": "earth_3d",
+   "show_chapter_card": false,
+   "chapter_subtitle": "地形の境目と近代の転機が今も現地に残る理由",
+   "subtitle_lines": [
+    "海峡、汽水湖、カルデラ、そして豪雪の国境。",
+    "文豪が愛した8つの景勝地は、",
+    "ただ美しい秘境ではなく、",
+    "急峻な地形の境目と近代の",
+    "鉄道・隧道・治水が交わった場所でした。",
+    "地図と一次資料を重ねてみると、",
+    "名作の風景もまた違って見えてくるかもしれません。"
+   ]
+  }
+ ],
+ "target_place": "日本全国の文豪ゆかりの景勝地8選",
+ "theme_slug": "list-8",
+ "video_title": "なぜ文豪は絶景の秘境8選へ？ 越後湯沢・尾道ほか地図で解く共通法則"
+}

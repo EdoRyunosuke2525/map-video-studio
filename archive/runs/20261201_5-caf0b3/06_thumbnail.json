@@ -1,0 +1,244 @@
+{
+ "badge_text": "",
+ "bottom_impact": "なぜ札幌197万に",
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "color_scheme": "gold_white",
+ "concept": "hook_banner",
+ "ctr_estimate": 8,
+ "ctr_reason": "白赤2段帯の問いと197万の対比がスマホ一覧で強い",
+ "emphasis_word": "197万",
+ "illustration_elements": {
+  "highlight_region_name": "札幌市",
+  "motif": "bullseye_pins",
+  "neighbor_labels": [],
+  "pointer_arrow": false
+ },
+ "map_callout": "呉 21.5万人",
+ "question_mark_accent": true,
+ "rationale": "暗めの高コントラスト地図と白赤2段バナーで『町がなかったのに札幌197万』という逆説を強くぶつける。",
+ "selected_scene_id": "s04",
+ "text_layout": "banner",
+ "top_hook": "江戸に町がなかった5選",
+ "variant_id": "v3",
+ "visual_style": "banner_impact",
+ "ctr": {
+  "score": 96.7,
+  "breakdown": {
+   "rules": 100.0,
+   "render": 100.0,
+   "llm": 77.8
+  },
+  "notes": [
+   "白赤2段帯の問いと197万の対比がスマホ一覧で強い"
+  ]
+ },
+ "variants": [
+  {
+   "badge_text": "5選",
+   "bottom_impact": "札幌・呉など20万超",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "map_focus",
+   "ctr_estimate": 8,
+   "ctr_reason": "5都市の位置と0→20万超の落差が0.5秒で伝わる",
+   "emphasis_word": "20万超",
+   "illustration_elements": {
+    "highlight_region_name": "札幌市",
+    "motif": "bullseye_pins",
+    "neighbor_labels": [
+     "呉市",
+     "旭川市",
+     "相模原市"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "5都市 20万人超",
+   "question_mark_accent": true,
+   "rationale": "全国5都市に番号ピンを打ち、城下町も宿場も0なのに20万超へ育った『どこ？』の不思議さを地図で一目で伝える。",
+   "selected_scene_id": "s03",
+   "text_layout": "outlined",
+   "top_hook": "城も宿場も0なのになぜ",
+   "variant_id": "v1",
+   "visual_style": "illustrated_map",
+   "ctr": {
+    "score": 91.1,
+    "breakdown": {
+     "rules": 100.0,
+     "render": 86.0,
+     "llm": 77.8
+    },
+    "notes": [
+     "2 subject(s) not drawn",
+     "5都市の位置と0→20万超の落差が0.5秒で伝わる"
+    ]
+   }
+  },
+  {
+   "badge_text": "5選",
+   "bottom_impact": "21万〜197万の差",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "cyan_yellow",
+   "concept": "illustration_compare",
+   "ctr_estimate": 7,
+   "ctr_reason": "21万〜197万の人口差カードで比較の軸が一目で分かる",
+   "emphasis_word": "197万",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "skyscraper",
+      "label": "札幌市",
+      "lat": 43.0618,
+      "lon": 141.3545,
+      "position": "left",
+      "scale": "large",
+      "tag_text": "197万人"
+     },
+     {
+      "highlight": false,
+      "icon": "building",
+      "label": "旭川市",
+      "lat": 43.7706,
+      "lon": 142.365,
+      "position": "auto",
+      "scale": "medium",
+      "tag_text": "32.9万人"
+     },
+     {
+      "highlight": false,
+      "icon": "port",
+      "label": "呉市",
+      "lat": 34.2492,
+      "lon": 132.5656,
+      "position": "right",
+      "scale": "small",
+      "tag_text": "21.5万人"
+     }
+    ],
+    "highlight_region_name": "札幌市",
+    "motif": "compare_buildings",
+    "neighbor_labels": [],
+    "pointer_arrow": false
+   },
+   "map_callout": "札幌 197万人",
+   "question_mark_accent": false,
+   "rationale": "左の数字カードと右の地図で、城下町なしから21.5万人〜197万人へ育った規模差を直感的に見せる。",
+   "selected_scene_id": "s36",
+   "text_layout": "outlined",
+   "top_hook": "札幌・呉 城下町なし",
+   "variant_id": "v2",
+   "visual_style": "illustrated_compare",
+   "ctr": {
+    "score": 93.2,
+    "breakdown": {
+     "rules": 96.0,
+     "render": 100.0,
+     "llm": 66.7
+    },
+    "notes": [
+     "21万〜197万の人口差カードで比較の軸が一目で分かる"
+    ]
+   }
+  },
+  {
+   "badge_text": "",
+   "bottom_impact": "なぜ札幌197万に",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "gold_white",
+   "concept": "hook_banner",
+   "ctr_estimate": 8,
+   "ctr_reason": "白赤2段帯の問いと197万の対比がスマホ一覧で強い",
+   "emphasis_word": "197万",
+   "illustration_elements": {
+    "highlight_region_name": "札幌市",
+    "motif": "bullseye_pins",
+    "neighbor_labels": [],
+    "pointer_arrow": false
+   },
+   "map_callout": "呉 21.5万人",
+   "question_mark_accent": true,
+   "rationale": "暗めの高コントラスト地図と白赤2段バナーで『町がなかったのに札幌197万』という逆説を強くぶつける。",
+   "selected_scene_id": "s04",
+   "text_layout": "banner",
+   "top_hook": "江戸に町がなかった5選",
+   "variant_id": "v3",
+   "visual_style": "banner_impact",
+   "ctr": {
+    "score": 96.7,
+    "breakdown": {
+     "rules": 100.0,
+     "render": 100.0,
+     "llm": 77.8
+    },
+    "notes": [
+     "白赤2段帯の問いと197万の対比がスマホ一覧で強い"
+    ]
+   }
+  }
+ ],
+ "recommended_index": 2,
+ "youtube_titles": {
+  "options": [
+   {
+    "pattern": "list",
+    "rationale": "ジャンル勝ちパターンの「条件の落差＋5選」を冒頭に置き、サムネにない旭川・相模原・八幡と共通点（誕生年）で補完する。",
+    "title": "なぜ城下町もないのに大都市5選？札幌・旭川・相模原・呉と八幡の誕生年"
+   },
+   {
+    "pattern": "number_gap",
+    "rationale": "サムネにない「150年で世田谷区の2倍」という別数字を冒頭15字に置き、衝撃の成長速度で惹きつける。",
+    "title": "札幌150年で世田谷区の2倍！城下町のない新興大都市5選の共通条件"
+   },
+   {
+    "pattern": "question",
+    "rationale": "極寒の旭川や台地の相模原を冒頭に挙げ、明治の地図に残る直線区画への疑問でクリックを誘う。",
+    "title": "城下町がない旭川や相模原がなぜ大都市5選に？明治の地図に残る直線区画"
+   },
+   {
+    "pattern": "contrast",
+    "rationale": "旧来の宿場町と軍港・鉄道・工場による新興都市を対比させ、呉や八幡など別角度の視聴者にも刺す。",
+    "title": "札幌・呉と八幡は宿場がないのに急成長5選！軍港と鉄道・工場の明暗"
+   },
+   {
+    "pattern": "reveal",
+    "rationale": "動画終盤のアハ体験である「古地図の同じ直線」を種明かし予告として冒頭から提示し、視聴維持とCTRを両立する。",
+    "title": "札幌や相模原の古地図に同じ直線？城も宿もない大都市5選の共通点"
+   }
+  ],
+  "recommended_index": 0
+ },
+ "ctr_selection": {
+  "method": "rules45+render40+llm15",
+  "selected_index": 2,
+  "scores": [
+   91.1,
+   93.2,
+   96.7
+  ],
+  "reason": "variant 3 (hook_banner) scored 96.7 (rules 100.0, render 100.0, llm 77.8)"
+ }
+}

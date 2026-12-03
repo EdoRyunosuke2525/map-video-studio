@@ -1,0 +1,1404 @@
+{
+ "generated_at": "2026-12-01T18:22:40.974692+09:00",
+ "video_title": "名古屋・海部の海抜0m以下に約90万人　なぜ住み続ける？｜干拓と400年の守り",
+ "target_place": "濃尾平野の海抜ゼロメートル地帯（名古屋市南西部・海部地域・桑名市長島・海津市）",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41",
+    "s42"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(35.12, 136.75), zoom=10"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global",
+    "s04",
+    "s28"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z10_35_12000_136_75000.png",
+   "notes": "zoom=10, center=(35.12, 136.75)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s04",
+    "s24",
+    "s28",
+    "s42"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 愛知県弥富市"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s30",
+    "s31",
+    "s42"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s03",
+    "s05",
+    "s19",
+    "s37",
+    "s42"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02",
+    "s03",
+    "s06",
+    "s11",
+    "s12",
+    "s15",
+    "s16",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s29",
+    "s32",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s41"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z10_35_13000_136_75000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03",
+    "s19",
+    "s37"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 木曽川"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07",
+    "s08",
+    "s10",
+    "s13",
+    "s17",
+    "s22",
+    "s34",
+    "s40"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z9_35_20000_136_70000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z8_34_80000_136_60000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s09",
+    "s31",
+    "s33"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 伊勢湾奥の海岸線"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z11_35_09000_136_80000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s30"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z12_35_08000_136_76000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "aerial_photo",
+   "title": "NASA VIIRS Black Marble（夜間光衛星タイル）",
+   "publisher_or_institution": "NASA EOSDIS GIBS",
+   "year": "",
+   "url": "https://earthdata.nasa.gov/gibs",
+   "license": "Public Domain (NASA EOSDIS GIBS)",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s33"
+   ],
+   "local_path": "04_assets/maps/gsi_viirs_black_marble_z6_35_20000_137_40000.png",
+   "notes": "VIIRS Black Marble mosaic"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s33"
+   ],
+   "local_path": "04_assets/maps/nightlights_s33.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "modern_map",
+   "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・標高タイル）",
+   "publisher_or_institution": "国土地理院",
+   "year": "随時更新",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "標高0m未満の範囲をDEMから抽出し、色別標高図とする。海津市〜弥富市の断面図もここから作る。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "aerial_photo",
+   "title": "地図・空中写真閲覧サービス（旧版地形図・米軍撮影空中写真・伊勢湾台風後の空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "1890年代〜1960年代",
+   "url": "https://mapps.gsi.go.jp/maplibSearch.do",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "第6章の重ね合わせで使う。明治の旧版地形図の海岸線・干拓堤防線と、1940年代後半の空中写真を比べる。伊勢湾台風直後の空中写真の有無は要確認。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "modern_map",
+   "title": "治水地形分類図",
+   "publisher_or_institution": "国土地理院",
+   "year": "更新版",
+   "url": "https://www.gsi.go.jp/bousaichiri/lcmfc_index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s30"
+   ],
+   "local_path": "",
+   "notes": "旧河道・自然堤防・干拓地などの地形区分で、ゼロメートル地帯の成り立ち（第1・6章）を確認する。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "statistics",
+   "title": "災害をもたらした気象事例（昭和34年 伊勢湾台風）",
+   "publisher_or_institution": "気象庁",
+   "year": "1959",
+   "url": "https://www.data.jma.go.jp/obd/stats/data/bosai/report/1959/19590926/19590926.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s09",
+    "s10",
+    "s12"
+   ],
+   "local_path": "",
+   "notes": "上陸時の中心気圧、死者・行方不明者、高潮の記録を引用する（第2章）。; 被害の概要 / 被害の規模と、その後の制度",
+   "citation_text": "気象庁「災害をもたらした気象事例 伊勢湾台風」（要旨）"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "primary_document",
+   "title": "災害教訓の継承に関する専門調査会報告書（1959 伊勢湾台風）",
+   "publisher_or_institution": "内閣府 防災情報のページ",
+   "year": "2008",
+   "url": "https://www.bousai.go.jp/kyoiku/kyokun/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s11",
+    "s12",
+    "s27"
+   ],
+   "local_path": "",
+   "notes": "貯木場の材木による被害拡大、湛水期間、愛知県・三重県別の被害の記述を確認する（第2・5章）。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "statistics",
+   "title": "令和2年国勢調査／過去の国勢調査（町丁・字等別の人口）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "1955〜2020",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "現在の市町の範囲に組み替えた人口推移と、被災町丁の1955年・1960年・1965年の人口を比べる（第2・7・8章）。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "statistics",
+   "title": "全国の地盤沈下地域の概況",
+   "publisher_or_institution": "環境省",
+   "year": "毎年度",
+   "url": "https://www.env.go.jp/water/jiban/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s24",
+    "s25"
+   ],
+   "local_path": "",
+   "notes": "濃尾平野の累積沈下量と、地盤沈下防止等対策要綱の対象地域の記述（第5章）。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "local_history",
+   "title": "木曽三川の治水の歴史（宝暦治水・明治改修）",
+   "publisher_or_institution": "国土交通省 中部地方整備局 木曽川下流河川事務所",
+   "year": "随時",
+   "url": "https://www.cbr.mlit.go.jp/kisokaryu/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "宝暦治水・明治改修・船頭平閘門の年次と、延長・工費の記述を確認する（第3・4章）。数値は書名・頁までたどる。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "primary_document",
+   "title": "国立国会図書館デジタルコレクション（『和名類聚抄』、愛知県史・岐阜県史・海津市史ほか）",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "各資料の刊行年",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "海部郡の記載、御囲堤の築造、宝暦治水の記録を確認する。インターネット公開・保護期間満了の資料のみ取得する（第3・4章）。"
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "modern_map",
+   "title": "地理院タイル（空中写真・陰影起伏図・標高タイル）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "local_history",
+   "title": "木曽三川の治水の歴史",
+   "publisher_or_institution": "国土交通省 中部地方整備局 木曽川下流河川事務所",
+   "year": "2026",
+   "url": "https://www.cbr.mlit.go.jp/kisokaryu/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02",
+    "s16",
+    "s19",
+    "s22",
+    "s42"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "modern_map",
+   "title": "地理院タイル（陰影起伏図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03",
+    "s19"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "modern_map",
+   "title": "地理院タイル（色別標高図・標高タイル）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s04",
+    "s28"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "statistics",
+   "title": "ゼロメートル地帯の資料",
+   "publisher_or_institution": "国土交通省 水管理・国土保全局",
+   "year": "要確認",
+   "url": "https://www.mlit.go.jp/river/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s04",
+    "s08",
+    "s33",
+    "s34"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "modern_map",
+   "title": "標高タイル（DEM5A/DEM10B）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "other",
+   "title": "名古屋港の基準面と潮位",
+   "publisher_or_institution": "名古屋港管理組合",
+   "year": "2026",
+   "url": "https://www.port-of-nagoya.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06",
+    "s10"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "primary_document",
+   "title": "名古屋港の基準面",
+   "publisher_or_institution": "名古屋港管理組合",
+   "year": "現行",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "primary_document",
+   "title": "名古屋港の工事用基準面（N.P.）",
+   "publisher_or_institution": "名古屋港管理組合",
+   "year": "現行",
+   "url": "https://www.port-of-nagoya.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "",
+   "notes": "基準面の説明 / 「海抜」はどの基準面か",
+   "citation_text": "名古屋港管理組合「名古屋港の基準面」（要旨）"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "academic_paper",
+   "title": "地質図Navi・濃尾平野の地質",
+   "publisher_or_institution": "産業技術総合研究所 地質調査総合センター",
+   "year": "2026",
+   "url": "https://gbank.gsj.jp/geonavi/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "statistics",
+   "title": "全国都道府県市区町村別面積調",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "primary_document",
+   "title": "伊勢湾台風の被災写真",
+   "publisher_or_institution": "Wikimedia Commons ほか（権利確認済み資料）",
+   "year": "1959",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "primary_document",
+   "title": "災害をもたらした気象事例（伊勢湾台風）",
+   "publisher_or_institution": "気象庁",
+   "year": "1959",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "statistics",
+   "title": "国勢調査（1955〜2020）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "1955–2020",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "local_history",
+   "title": "七里の渡し跡（宮の渡し・桑名）",
+   "publisher_or_institution": "名古屋市・桑名市",
+   "year": "2026",
+   "url": "https://www.city.kuwana.lg.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "local_history",
+   "title": "七里の渡し跡",
+   "publisher_or_institution": "桑名市",
+   "year": "2026",
+   "url": "https://www.city.kuwana.lg.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-041",
+   "category": "primary_document",
+   "title": "木曽三川の治水の歴史",
+   "publisher_or_institution": "国土交通省 木曽川下流河川事務所",
+   "year": "2026",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-042",
+   "category": "local_history",
+   "title": "木曽三川の治水の歴史（御囲堤）",
+   "publisher_or_institution": "国土交通省 中部地方整備局 木曽川下流河川事務所",
+   "year": "2026",
+   "url": "https://www.cbr.mlit.go.jp/kisokaryu/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "",
+   "notes": "御囲堤 / 言えることと伝承を分ける",
+   "citation_text": "木曽川下流河川事務所「木曽三川の治水の歴史」（要旨）"
+  },
+  {
+   "source_id": "SRC-043",
+   "category": "local_history",
+   "title": "海津市歴史民俗資料館 輪中の展示資料",
+   "publisher_or_institution": "海津市",
+   "year": "2026",
+   "url": "https://www.city.kaizu.lg.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-044",
+   "category": "local_history",
+   "title": "海津市の文化財（水屋）",
+   "publisher_or_institution": "海津市",
+   "year": "2026",
+   "url": "https://www.city.kaizu.lg.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-045",
+   "category": "local_history",
+   "title": "木曽三川の治水の歴史（宝暦治水）",
+   "publisher_or_institution": "国土交通省 中部地方整備局 木曽川下流河川事務所",
+   "year": "2026",
+   "url": "https://www.cbr.mlit.go.jp/kisokaryu/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s20",
+    "s21"
+   ],
+   "local_path": "",
+   "notes": "宝暦治水 / 狙いは史料で確かめられるか",
+   "citation_text": "木曽川下流河川事務所「木曽三川の治水の歴史」（要旨）"
+  },
+  {
+   "source_id": "SRC-046",
+   "category": "primary_document",
+   "title": "宝暦治水の記念像",
+   "publisher_or_institution": "海津市",
+   "year": "現存",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-047",
+   "category": "primary_document",
+   "title": "国立国会図書館デジタルコレクション（岐阜県史ほか）",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "2026",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s21"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-048",
+   "category": "primary_document",
+   "title": "宝暦治水の記録",
+   "publisher_or_institution": "木曽川下流河川事務所",
+   "year": "2026",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s21"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-049",
+   "category": "other",
+   "title": "国指定文化財等データベース",
+   "publisher_or_institution": "文化庁",
+   "year": "2026",
+   "url": "https://kunishitei.bunka.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-050",
+   "category": "other",
+   "title": "国指定文化財等データベース（船頭平閘門）",
+   "publisher_or_institution": "文化庁",
+   "year": "2026",
+   "url": "https://kunishitei.bunka.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s23"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-051",
+   "category": "primary_document",
+   "title": "工業用水法",
+   "publisher_or_institution": "e-Gov法令検索",
+   "year": "1956",
+   "url": "https://laws.e-gov.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s25"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-052",
+   "category": "statistics",
+   "title": "全国の地盤沈下地域の概況",
+   "publisher_or_institution": "環境省 水・大気環境局",
+   "year": "2026",
+   "url": "https://www.env.go.jp/water/jiban/index.html",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s25"
+   ],
+   "local_path": "",
+   "notes": "濃尾平野 / 沈下はどこまで説明できるか",
+   "citation_text": "環境省「全国の地盤沈下地域の概況」（要旨）"
+  },
+  {
+   "source_id": "SRC-053",
+   "category": "historical_map",
+   "title": "地図・空中写真閲覧サービス（旧版地形図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "1890s",
+   "url": "https://mapps.gsi.go.jp/maplibSearch.do",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s26"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-054",
+   "category": "historical_map",
+   "title": "旧版地形図（弥富周辺）",
+   "publisher_or_institution": "国土地理院（旧 陸地測量部）",
+   "year": "明治期",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s26"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-055",
+   "category": "primary_document",
+   "title": "和名類聚抄",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "10世紀（刊本は後年）",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s29"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-056",
+   "category": "primary_document",
+   "title": "和名類聚抄",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "平安時代（10世紀）原著",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s29"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-057",
+   "category": "aerial_photo",
+   "title": "地図・空中写真閲覧サービス（旧版地形図・空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "1890s–1970s",
+   "url": "https://mapps.gsi.go.jp/maplibSearch.do",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s30"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-058",
+   "category": "aerial_photo",
+   "title": "地理院タイル（全国最新写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s31"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-059",
+   "category": "local_history",
+   "title": "名古屋港の歴史",
+   "publisher_or_institution": "名古屋港管理組合",
+   "year": "2026",
+   "url": "https://www.port-of-nagoya.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s31"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-060",
+   "category": "primary_document",
+   "title": "臨海部防災区域建築条例",
+   "publisher_or_institution": "名古屋市",
+   "year": "1961（要確認）",
+   "url": "https://www.city.nagoya.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s32"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-061",
+   "category": "primary_document",
+   "title": "名古屋市臨海部防災区域建築条例",
+   "publisher_or_institution": "名古屋市",
+   "year": "伊勢湾台風後（制定年は要確認）",
+   "url": "https://www.city.nagoya.jp/",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s32"
+   ],
+   "local_path": "",
+   "notes": "区域と建築制限 / 建て方で守る仕組み",
+   "citation_text": "名古屋市「臨海部防災区域建築条例」（要旨）"
+  },
+  {
+   "source_id": "SRC-062",
+   "category": "statistics",
+   "title": "令和2年国勢調査",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2020",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s33",
+    "s39"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-063",
+   "category": "archival_photo",
+   "title": "Wikimedia Commons",
+   "publisher_or_institution": "Wikimedia Foundation",
+   "year": "2026",
+   "url": "https://commons.wikimedia.org/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s35",
+    "s41"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-064",
+   "category": "primary_document",
+   "title": "江東5区大規模水害ハザードマップ",
+   "publisher_or_institution": "江東5区（墨田・江東・足立・葛飾・江戸川）",
+   "year": "2018",
+   "url": "https://www.city.koto.lg.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s36"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-065",
+   "category": "primary_document",
+   "title": "江東5区大規模水害ハザードマップ",
+   "publisher_or_institution": "江東5区",
+   "year": "2018（要確認）",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s36"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-066",
+   "category": "primary_document",
+   "title": "江東5区大規模水害ハザードマップ",
+   "publisher_or_institution": "江東5区大規模水害対策協議会",
+   "year": "2018",
+   "url": "https://www.city.koto.lg.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s36"
+   ],
+   "local_path": "",
+   "notes": "広域避難 / 密集した低地の逃げ方",
+   "citation_text": "江東5区「大規模水害ハザードマップ」（要旨）"
+  },
+  {
+   "source_id": "SRC-067",
+   "category": "statistics",
+   "title": "東海豪雨（平成12年9月）の記録",
+   "publisher_or_institution": "気象庁 名古屋地方気象台",
+   "year": "2000",
+   "url": "https://www.data.jma.go.jp/nagoya/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s37"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-068",
+   "category": "primary_document",
+   "title": "東海豪雨の記録",
+   "publisher_or_institution": "国土交通省 中部地方整備局",
+   "year": "2000",
+   "url": "https://www.cbr.mlit.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s37",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-069",
+   "category": "primary_document",
+   "title": "災害教訓の継承に関する専門調査会報告書",
+   "publisher_or_institution": "内閣府 防災情報のページ",
+   "year": "2008",
+   "url": "https://www.bousai.go.jp/kyoiku/kyokun/index.html",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s38"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-070",
+   "category": "other",
+   "title": "長良川河口堰",
+   "publisher_or_institution": "独立行政法人水資源機構",
+   "year": "2026",
+   "url": "https://www.water.go.jp/chubu/nagara/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s39"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-071",
+   "category": "primary_document",
+   "title": "防災情報のページ",
+   "publisher_or_institution": "内閣府",
+   "year": "2026",
+   "url": "https://www.bousai.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s40"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-072",
+   "category": "modern_map",
+   "title": "地理院タイル（空中写真・陰影起伏図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s42"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-073",
+   "category": "ai_illustration",
+   "title": "濃尾傾動運動のイメージ（断面模式図）",
+   "publisher_or_institution": "map-video-studio（模式図生成）",
+   "year": "",
+   "url": "",
+   "license": "Generated local schematic illustration",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "04_assets/images/s07_diagram.svg",
+   "notes": "模式図: ローカル図解生成 / 要約: Geological cross-section of a wide alluvial plain tilting gently to the west, a mountain range on the left edge with a fault, thick sediment"
+  },
+  {
+   "source_id": "SRC-074",
+   "category": "archival_photo",
+   "title": "1959 Typhoon Vera flood 02.jpg",
+   "publisher_or_institution": "陸上自衛隊第１０師団 (Wikimedia Commons)",
+   "year": "1959",
+   "url": "https://commons.wikimedia.org/wiki/File:1959_Typhoon_Vera_flood_02.jpg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "04_assets/images/s11.jpg",
+   "notes": "資料・写真: 陸上自衛隊第１０師団 / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-075",
+   "category": "archival_photo",
+   "title": "桑名七里の渡し跡鳥居.jpg",
+   "publisher_or_institution": "Tawashi (Wikimedia Commons)",
+   "year": "2006",
+   "url": "https://commons.wikimedia.org/wiki/File:%E6%A1%91%E5%90%8D%E4%B8%83%E9%87%8C%E3%81%AE%E6%B8%A1%E3%81%97%E8%B7%A1%E9%B3%A5%E5%B1%85.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "04_assets/images/s15.jpg",
+   "notes": "資料・写真: Tawashi / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-076",
+   "category": "ai_illustration",
+   "title": "輪中の構造のイメージ（鳥瞰図）",
+   "publisher_or_institution": "map-video-studio（模式図生成）",
+   "year": "",
+   "url": "",
+   "license": "Generated local schematic illustration",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "04_assets/images/s17_diagram.svg",
+   "notes": "模式図: ローカル図解生成 / 要約: Bird's-eye view of a traditional Japanese ring-levee village in a flat river delta, a closed embankment surrounding houses and rice paddies,"
+  },
+  {
+   "source_id": "SRC-077",
+   "category": "archival_photo",
+   "title": "Mizuya 02.jpg",
+   "publisher_or_institution": "アセルス (Wikimedia Commons)",
+   "year": "2024",
+   "url": "https://commons.wikimedia.org/wiki/File:Mizuya_02.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "04_assets/images/s18.jpg",
+   "notes": "資料・写真: アセルス / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-078",
+   "category": "archival_photo",
+   "title": "Statue of Yukie Hirata in Kaizu 03.jpg",
+   "publisher_or_institution": "アセルス (Wikimedia Commons)",
+   "year": "2024",
+   "url": "https://commons.wikimedia.org/wiki/File:Statue_of_Yukie_Hirata_in_Kaizu_03.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "04_assets/images/s20.jpg",
+   "notes": "資料・写真: アセルス / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-079",
+   "category": "archival_photo",
+   "title": "木曽川文庫01.jpg",
+   "publisher_or_institution": "Tawashi2006 (Wikimedia Commons)",
+   "year": "2006",
+   "url": "https://commons.wikimedia.org/wiki/File:%E6%9C%A8%E6%9B%BD%E5%B7%9D%E6%96%87%E5%BA%AB01.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s23"
+   ],
+   "local_path": "04_assets/images/s23.jpg",
+   "notes": "資料・写真: Tawashi2006 / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-080",
+   "category": "archival_photo",
+   "title": "Nabeta river02.jpg",
+   "publisher_or_institution": "KAMUI (Wikimedia Commons)",
+   "year": "2011",
+   "url": "https://commons.wikimedia.org/wiki/File:Nabeta_river02.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s27"
+   ],
+   "local_path": "04_assets/images/s27.jpg",
+   "notes": "資料・写真: KAMUI / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-081",
+   "category": "archival_photo",
+   "title": "BRANZ Tower Toyosu.jpg",
+   "publisher_or_institution": "Beryllium Transistor (Wikimedia Commons)",
+   "year": "2023",
+   "url": "https://commons.wikimedia.org/wiki/File:BRANZ_Tower_Toyosu.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s35"
+   ],
+   "local_path": "04_assets/images/s35.jpg",
+   "notes": "資料・写真: Beryllium Transistor / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-082",
+   "category": "archival_photo",
+   "title": "Typhoon Vera analysis 23 Sep 1959.png",
+   "publisher_or_institution": "NOAA Central Library (Wikimedia Commons)",
+   "year": "1959",
+   "url": "https://commons.wikimedia.org/wiki/File:Typhoon_Vera_analysis_23_Sep_1959.png",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s38"
+   ],
+   "local_path": "04_assets/images/s38.png",
+   "notes": "資料・写真: NOAA Central Library / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-083",
+   "category": "archival_photo",
+   "title": "東海豪雨(2).jpg",
+   "publisher_or_institution": "国土交通省 (Wikimedia Commons)",
+   "year": "2000",
+   "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%B5%B7%E8%B1%AA%E9%9B%A8(2).jpg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s38"
+   ],
+   "local_path": "04_assets/images/s38_secondary.jpg",
+   "notes": "資料・写真: 国土交通省 / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-084",
+   "category": "archival_photo",
+   "title": "Nagaragawa Estuary Barrage from Kuwana.jpg",
+   "publisher_or_institution": "Kyu3a (Wikimedia Commons)",
+   "year": "2025",
+   "url": "https://commons.wikimedia.org/wiki/File:Nagaragawa_Estuary_Barrage_from_Kuwana.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s39"
+   ],
+   "local_path": "04_assets/images/s39.jpg",
+   "notes": "資料・写真: Kyu3a / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-085",
+   "category": "ai_illustration",
+   "title": "低地を支える多層の守りのイメージ",
+   "publisher_or_institution": "map-video-studio（模式図生成）",
+   "year": "",
+   "url": "",
+   "license": "Generated local schematic illustration",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s40"
+   ],
+   "local_path": "04_assets/images/s40_diagram.svg",
+   "notes": "模式図: ローカル図解生成 / 要約: Cross-section of a low-lying Japanese delta town below sea level, a tall coastal levee and river levee on both sides, a pumping station push"
+  },
+  {
+   "source_id": "SRC-086",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

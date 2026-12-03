@@ -1,0 +1,780 @@
+{
+ "generated_at": "2026-12-01T22:55:49.561956+09:00",
+ "video_title": "長野vs松本｜なぜ50kmで県庁と商都に分かれた？二極の正体",
+ "target_place": "長野市・松本市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(36.44, 138.08), zoom=9"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global",
+    "s04",
+    "s08",
+    "s15",
+    "s22",
+    "s32",
+    "s34"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z9_36_44000_138_08000.png",
+   "notes": "zoom=9, center=(36.44, 138.08)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s08",
+    "s23",
+    "s26",
+    "s34",
+    "s38"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 長野県長野市"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s09",
+    "s11",
+    "s19",
+    "s26",
+    "s35",
+    "s36",
+    "s38"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s05",
+    "s14",
+    "s24",
+    "s36",
+    "s38"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s02",
+    "s17",
+    "s29"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z9_36_44000_138_08000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03",
+    "s07",
+    "s12",
+    "s16",
+    "s20",
+    "s23",
+    "s27",
+    "s30",
+    "s33"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z9_36_44000_138_08000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s04"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06",
+    "s10",
+    "s13",
+    "s18",
+    "s21",
+    "s25",
+    "s31",
+    "s37"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z12_36_23870_137_96890.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s17",
+    "s26",
+    "s32"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 篠ノ井線（長野方面）"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s17",
+    "s28",
+    "s29"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 長野県"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s26"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z12_36_60000_138_17000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "aerial_photo",
+   "title": "NASA VIIRS Black Marble（夜間光衛星タイル）",
+   "publisher_or_institution": "NASA EOSDIS GIBS",
+   "year": "",
+   "url": "https://earthdata.nasa.gov/gibs",
+   "license": "Public Domain (NASA EOSDIS GIBS)",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s28"
+   ],
+   "local_path": "04_assets/maps/gsi_viirs_black_marble_z8_36_35000_138_08000.png",
+   "notes": "VIIRS Black Marble mosaic"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s28"
+   ],
+   "local_path": "04_assets/maps/nightlights_s28.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "statistics",
+   "title": "令和2年国勢調査（人口等基本集計・統計でみる市区町村のすがた）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2021",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s05",
+    "s23",
+    "s26",
+    "s27",
+    "s28",
+    "s31",
+    "s33",
+    "s34",
+    "s37",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "令和2年（2020年）国勢調査確報値：長野市人口372,760人・DID人口272,005人・昼夜間人口比率約102.9%、松本市人口241,145人・DID人口149,054人・DID面積32.57km²・昼夜間人口比率約105.8%。"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "大正9年国勢調査報告（第1回国勢調査）",
+   "publisher_or_institution": "総務省統計局（旧内閣統計局）",
+   "year": "1920",
+   "url": "https://www.stat.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s03",
+    "s22",
+    "s23",
+    "s24",
+    "s27",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "第1回国勢調査（1920年10月1日現在）当時の市域人口：松本市49,999人、長野市37,308人（面積9.05km²）。当時の市域ベースで松本が長野を上回っていた根拠資料。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "modern_map",
+   "title": "地理院地図・基盤地図情報（標高タイル・陰影起伏図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2024",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s04",
+    "s36",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "長野市役所（標高約362.5m）・松本市役所（標高592.21m）の標高差および直線距離約50km、長野盆地（善光寺平）と松本盆地の地形・陰影起伏の参照。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "primary_document",
+   "title": "長野県公式情報「長野県の誕生・県政のあゆみ」",
+   "publisher_or_institution": "長野県",
+   "year": "2023",
+   "url": "https://www.pref.nagano.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s25",
+    "s37",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "1871年の廃藩置県後の長野県・筑摩県並立、1876年（明治9年）6月19日の筑摩県庁火災および8月21日の筑摩県廃止・長野県統合の公式沿革。; 県政のあゆみ / 1876年8月の府県統合と県庁一本化",
+   "citation_text": "長野県「長野県の誕生・県政のあゆみ」・太政官布告（1876年）"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "primary_document",
+   "title": "日本銀行松本支店「沿革・歴史」",
+   "publisher_or_institution": "日本銀行松本支店",
+   "year": "2024",
+   "url": "https://www.boj.or.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s13",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s30",
+    "s33",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "1914年（大正3年）7月1日に全国10番目の支店として松本市本町3丁目に開設、山梨県も管轄し製糸業金融を担った経緯、1945年7月16日の長野駐在員事務所（のち長野事務所）設置、1958年の丸の内移転。; 沿革・地域経済史 / 生糸金融の要として松本を選んだ日銀",
+   "citation_text": "日本銀行松本支店「沿革・歴史」"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "local_history",
+   "title": "長野市誌・長野市公式沿革",
+   "publisher_or_institution": "長野市／ADEACデジタルアーカイブ",
+   "year": "2000",
+   "url": "https://www.city.nagano.nagano.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06",
+    "s07",
+    "s08",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s29",
+    "s30",
+    "s31",
+    "s33",
+    "s35",
+    "s36",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "江戸期の善光寺領（慶長6年寄進1,000石・善光寺八町約4,500人〜周辺約1万人）、1871年中野騒動後の県庁移転、1888年5月1日長野駅開業、1897年4月1日市制施行（約29,285人）、1923年4町村編入、1966年10月16日の2市3町3村大合併（約17.3万人→約26.9万人）。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "local_history",
+   "title": "松本市史・松本市公式沿革",
+   "publisher_or_institution": "松本市／ADEACデジタルアーカイブ",
+   "year": "1997",
+   "url": "https://www.city.matsumoto.nagano.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s04",
+    "s06",
+    "s08",
+    "s09",
+    "s10",
+    "s12",
+    "s13",
+    "s14",
+    "s16",
+    "s17",
+    "s18",
+    "s21",
+    "s22",
+    "s27",
+    "s29",
+    "s30",
+    "s31",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "松本藩戸田家6万石・戸田光則、1876年6月19日筑摩県庁全焼、1889年松本町人口約29,319人、1890〜1891年の移庁運動・県会混乱・松本騒擾事件、1902年6月15日篠ノ井線開業、1907年5月1日市制施行（31,866人）、1908年歩兵第50連隊転営・1919年旧制松本高校設立、2020年面積978.47km²。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "statistics",
+   "title": "各駅の乗車人員 2023年度ベスト100",
+   "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+   "year": "2024",
+   "url": "https://www.jreast.co.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s28",
+    "s32",
+    "s33",
+    "s35",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "2023年度1日平均乗車人員（乗車のみ）：長野駅19,286人（定期9,869人・定期外9,416人・新幹線7,412人）、松本駅15,292人（定期8,446人・定期外6,846人）。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "primary_document",
+   "title": "松本藩・善光寺領 江戸期規模記録",
+   "publisher_or_institution": "長野市誌・松本市史（ADEAC）",
+   "year": "江戸時代",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "primary_document",
+   "title": "県庁移転ノ建議書・明治23年県会記録",
+   "publisher_or_institution": "長野県議会史・松本市史（ADEAC）",
+   "year": "1890〜1891年",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "primary_document",
+   "title": "長野県議会史・長野県公式資料",
+   "publisher_or_institution": "長野県",
+   "year": "2023",
+   "url": "https://www.pref.nagano.lg.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s25"
+   ],
+   "local_path": "",
+   "notes": "戦後分県論議 / 分県を踏みとどまらせた信州の一体感",
+   "citation_text": "長野県議会史・長野県公式資料（1948年記録）"
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "archival_photo",
+   "title": "Matsumoto Castle05s5s4592.jpg",
+   "publisher_or_institution": "663highland (Wikimedia Commons)",
+   "year": "2010",
+   "url": "https://commons.wikimedia.org/wiki/File:Matsumoto_Castle05s5s4592.jpg",
+   "license": "CC BY 2.5",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03"
+   ],
+   "local_path": "04_assets/images/s03.jpg",
+   "notes": "資料・写真: 663highland / Wikimedia Commons (CC BY 2.5)"
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "archival_photo",
+   "title": "Inui Kotenshu roof details seen from the Dai-Tenshu, Matsumoto Castle, 2016.jpg",
+   "publisher_or_institution": "DimiTalen (Wikimedia Commons)",
+   "year": "2016",
+   "url": "https://commons.wikimedia.org/wiki/File:Inui_Kotenshu_roof_details_seen_from_the_Dai-Tenshu,_Matsumoto_Castle,_2016.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s03"
+   ],
+   "local_path": "04_assets/images/s03_secondary.jpg",
+   "notes": "資料・写真: DimiTalen / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "archival_photo",
+   "title": "Matsumoto Castle Reflection - Flickr - radkuch.13.jpg",
+   "publisher_or_institution": "Radek Kucharski from Warsaw, Poland (Wikimedia Commons)",
+   "year": "2017",
+   "url": "https://commons.wikimedia.org/wiki/File:Matsumoto_Castle_Reflection_-_Flickr_-_radkuch.13.jpg",
+   "license": "CC BY 2.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "04_assets/images/s06.jpg",
+   "notes": "資料・写真: Radek Kucharski from Warsaw, Poland / Wikimedia Commons (CC BY 2.0)"
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "ai_illustration",
+   "title": "Tochigi Prefecture in the early Meiji period.png",
+   "publisher_or_institution": "うらにわ (Wikimedia Commons)",
+   "year": "2022",
+   "url": "https://commons.wikimedia.org/wiki/File:Tochigi_Prefecture_in_the_early_Meiji_period.png",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "04_assets/images/s07_illustration.png",
+   "notes": "イラスト: うらにわ / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "archival_photo",
+   "title": "130608 Matsumoto Castle Matsumoto Nagano pref Japan02bs4.jpg",
+   "publisher_or_institution": "663highland (Wikimedia Commons)",
+   "year": "2013",
+   "url": "https://commons.wikimedia.org/wiki/File:130608_Matsumoto_Castle_Matsumoto_Nagano_pref_Japan02bs4.jpg",
+   "license": "CC BY 2.5",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "04_assets/images/s09.jpg",
+   "notes": "資料・写真: 663highland / Wikimedia Commons (CC BY 2.5)"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "archival_photo",
+   "title": "Building of Nagano Prefectural Assembly.JPG",
+   "publisher_or_institution": "KishujiRapid (Wikimedia Commons)",
+   "year": "2015",
+   "url": "https://commons.wikimedia.org/wiki/File:Building_of_Nagano_Prefectural_Assembly.JPG",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "04_assets/images/s14.jpg",
+   "notes": "資料・写真: KishujiRapid / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "archival_photo",
+   "title": "Nagano Station March 2015.jpg",
+   "publisher_or_institution": "TTTNIS (Wikimedia Commons)",
+   "year": "2015",
+   "url": "https://commons.wikimedia.org/wiki/File:Nagano_Station_March_2015.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "04_assets/images/s16.jpg",
+   "notes": "資料・写真: TTTNIS / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "JR Shinonoi-Line Minami-Matsumoto Station building.jpg",
+   "publisher_or_institution": "Mister0124 This photo was taken with Sony NEX-3 (Wikimedia Commons)",
+   "year": "2021",
+   "url": "https://commons.wikimedia.org/wiki/File:JR_Shinonoi-Line_Minami-Matsumoto_Station_building.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "04_assets/images/s16_secondary.jpg",
+   "notes": "資料・写真: Mister0124 This photo was taken with Sony NEX-3 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "ai_illustration",
+   "title": "Bridge of the 240-mile long 2 ft 6 in (762 mm) gauge forestry railway network of the Japanese Ministry of Forestry and Agriculture in Japan.jpg",
+   "publisher_or_institution": "Unknown photographer (Wikimedia Commons)",
+   "year": "1950",
+   "url": "https://commons.wikimedia.org/wiki/File:Bridge_of_the_240-mile_long_2_ft_6_in_(762_mm)_gauge_forestry_railway_network_of_the_Japanese_Ministry_of_Forestry_and_Agriculture_in_Japan.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "04_assets/images/s18_illustration.png",
+   "notes": "イラスト: Unknown photographer / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "archival_photo",
+   "title": "Nagano Bank Daimyocho Branch & Matsumoto Higashi Branch & Matsumoto Ekimae Branch.jpg",
+   "publisher_or_institution": "Suikotei (Wikimedia Commons)",
+   "year": "2024",
+   "url": "https://commons.wikimedia.org/wiki/File:Nagano_Bank_Daimyocho_Branch_%26_Matsumoto_Higashi_Branch_%26_Matsumoto_Ekimae_Branch.jpg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "04_assets/images/s19.jpg",
+   "notes": "資料・写真: Suikotei / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "archival_photo",
+   "title": "Nagano City Office Bldg. 1.JPG",
+   "publisher_or_institution": "Kazakura (Wikimedia Commons)",
+   "year": "2016",
+   "url": "https://commons.wikimedia.org/wiki/File:Nagano_City_Office_Bldg._1.JPG",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s30"
+   ],
+   "local_path": "04_assets/images/s30.jpg",
+   "notes": "資料・写真: Kazakura / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "archival_photo",
+   "title": "Bank of Japan 20190223.jpg",
+   "publisher_or_institution": "Suicasmo (Wikimedia Commons)",
+   "year": "2019",
+   "url": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_20190223.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s30"
+   ],
+   "local_path": "04_assets/images/s30_secondary.jpg",
+   "notes": "資料・写真: Suicasmo / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "ai_illustration",
+   "title": "NaganoBonchi.jpg",
+   "publisher_or_institution": "BehBeh (Wikimedia Commons)",
+   "year": "2007",
+   "url": "https://commons.wikimedia.org/wiki/File:NaganoBonchi.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s33"
+   ],
+   "local_path": "04_assets/images/s33_illustration.png",
+   "notes": "イラスト: BehBeh / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "archival_photo",
+   "title": "220728 Agata-no-mori park Matsumoto Japan05bs.jpg",
+   "publisher_or_institution": "663highland (Wikimedia Commons)",
+   "year": "2022",
+   "url": "https://commons.wikimedia.org/wiki/File:220728_Agata-no-mori_park_Matsumoto_Japan05bs.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "s35"
+   ],
+   "local_path": "04_assets/images/s35.jpg",
+   "notes": "資料・写真: 663highland / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-01",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

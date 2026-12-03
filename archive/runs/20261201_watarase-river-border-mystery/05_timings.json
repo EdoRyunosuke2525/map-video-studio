@@ -1,0 +1,2839 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech->gemini_tts->edge_tts",
+ "total_duration_sec": 761.8,
+ "total_frames": 22854,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/s01.wav",
+   "audio_duration_sec": 21.895,
+   "scene_duration_sec": 23.433,
+   "start_frame": 0,
+   "duration_frames": 703,
+   "subtitle_chunks": [
+    {
+     "text": "栃木、群馬、埼玉、茨城。",
+     "start_frame": 30,
+     "end_frame": 118,
+     "highlight_tokens": [
+      "4つの県",
+      "33平方キロ",
+      "渡良瀬遊水地"
+     ]
+    },
+    {
+     "text": "4つの県の境が集まるのは、",
+     "start_frame": 118,
+     "end_frame": 191,
+     "highlight_tokens": [
+      "4つの県",
+      "33平方キロ",
+      "渡良瀬遊水地"
+     ]
+    },
+    {
+     "text": "大きな川の真ん中ではありません。",
+     "start_frame": 191,
+     "end_frame": 275,
+     "highlight_tokens": [
+      "4つの県",
+      "33平方キロ",
+      "渡良瀬遊水地"
+     ]
+    },
+    {
+     "text": "面積およそ33平方キロ、",
+     "start_frame": 275,
+     "end_frame": 342,
+     "highlight_tokens": [
+      "4つの県",
+      "33平方キロ",
+      "渡良瀬遊水地"
+     ]
+    },
+    {
+     "text": "人の手で造られた湿地、",
+     "start_frame": 342,
+     "end_frame": 409,
+     "highlight_tokens": [
+      "4つの県",
+      "33平方キロ",
+      "渡良瀬遊水地"
+     ]
+    },
+    {
+     "text": "渡良瀬遊水地とその周りです。",
+     "start_frame": 409,
+     "end_frame": 495,
+     "highlight_tokens": [
+      "4つの県",
+      "33平方キロ",
+      "渡良瀬遊水地"
+     ]
+    },
+    {
+     "text": "県境は川で決まるはずなのに、",
+     "start_frame": 495,
+     "end_frame": 565,
+     "highlight_tokens": [
+      "4つの県",
+      "33平方キロ",
+      "渡良瀬遊水地"
+     ]
+    },
+    {
+     "text": "なぜ川のない場所に、",
+     "start_frame": 565,
+     "end_frame": 612,
+     "highlight_tokens": [
+      "4つの県",
+      "33平方キロ",
+      "渡良瀬遊水地"
+     ]
+    },
+    {
+     "text": "4つの県の線が集まるのでしょうか。",
+     "start_frame": 612,
+     "end_frame": 693,
+     "highlight_tokens": [
+      "4つの県",
+      "33平方キロ",
+      "渡良瀬遊水地"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s02.wav",
+   "audio_duration_sec": 24.427,
+   "scene_duration_sec": 24.967,
+   "start_frame": 703,
+   "duration_frames": 749,
+   "subtitle_chunks": [
+    {
+     "text": "県境といえば、川の真ん中を通るもの。",
+     "start_frame": 0,
+     "end_frame": 106,
+     "highlight_tokens": [
+      "渡良瀬川",
+      "利根川",
+      "県境"
+     ]
+    },
+    {
+     "text": "そう考える方は多いと思います。",
+     "start_frame": 106,
+     "end_frame": 191,
+     "highlight_tokens": [
+      "渡良瀬川",
+      "利根川",
+      "県境"
+     ]
+    },
+    {
+     "text": "群馬と栃木の境の一部は渡良瀬川に、",
+     "start_frame": 191,
+     "end_frame": 296,
+     "highlight_tokens": [
+      "渡良瀬川",
+      "利根川",
+      "県境"
+     ]
+    },
+    {
+     "text": "群馬と埼玉の境の一部は利根川に、",
+     "start_frame": 296,
+     "end_frame": 393,
+     "highlight_tokens": [
+      "渡良瀬川",
+      "利根川",
+      "県境"
+     ]
+    },
+    {
+     "text": "沿っています。",
+     "start_frame": 393,
+     "end_frame": 439,
+     "highlight_tokens": [
+      "渡良瀬川",
+      "利根川",
+      "県境"
+     ]
+    },
+    {
+     "text": "だとすれば、川が動けば、",
+     "start_frame": 439,
+     "end_frame": 494,
+     "highlight_tokens": [
+      "渡良瀬川",
+      "利根川",
+      "県境"
+     ]
+    },
+    {
+     "text": "県境も一緒に動くはずです。",
+     "start_frame": 494,
+     "end_frame": 575,
+     "highlight_tokens": [
+      "渡良瀬川",
+      "利根川",
+      "県境"
+     ]
+    },
+    {
+     "text": "でも、地図を拡大すると、",
+     "start_frame": 575,
+     "end_frame": 642,
+     "highlight_tokens": [
+      "渡良瀬川",
+      "利根川",
+      "県境"
+     ]
+    },
+    {
+     "text": "説明がつかない場所が出てくるんです。",
+     "start_frame": 642,
+     "end_frame": 739,
+     "highlight_tokens": [
+      "渡良瀬川",
+      "利根川",
+      "県境"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s03.wav",
+   "audio_duration_sec": 24.183,
+   "scene_duration_sec": 24.733,
+   "start_frame": 1452,
+   "duration_frames": 742,
+   "subtitle_chunks": [
+    {
+     "text": "この動画では、3つの手がかりをたどります。",
+     "start_frame": 0,
+     "end_frame": 112,
+     "highlight_tokens": [
+      "3つの手がかり",
+      "利根川",
+      "明治の地図",
+      "邑楽郡"
+     ]
+    },
+    {
+     "text": "なぜ4県の境は、",
+     "start_frame": 112,
+     "end_frame": 159,
+     "highlight_tokens": [
+      "3つの手がかり",
+      "利根川",
+      "明治の地図",
+      "邑楽郡"
+     ]
+    },
+    {
+     "text": "川ではなく遊水地の中に集まるのか。",
+     "start_frame": 159,
+     "end_frame": 269,
+     "highlight_tokens": [
+      "3つの手がかり",
+      "利根川",
+      "明治の地図",
+      "邑楽郡"
+     ]
+    },
+    {
+     "text": "江戸時代に動かされた利根川に、",
+     "start_frame": 269,
+     "end_frame": 338,
+     "highlight_tokens": [
+      "3つの手がかり",
+      "利根川",
+      "明治の地図",
+      "邑楽郡"
+     ]
+    },
+    {
+     "text": "県境はどこまで付いてきたのか。",
+     "start_frame": 338,
+     "end_frame": 417,
+     "highlight_tokens": [
+      "3つの手がかり",
+      "利根川",
+      "明治の地図",
+      "邑楽郡"
+     ]
+    },
+    {
+     "text": "明治の地図に今の県境を重ねたとき、",
+     "start_frame": 417,
+     "end_frame": 529,
+     "highlight_tokens": [
+      "3つの手がかり",
+      "利根川",
+      "明治の地図",
+      "邑楽郡"
+     ]
+    },
+    {
+     "text": "線は何をなぞっているのか。",
+     "start_frame": 529,
+     "end_frame": 602,
+     "highlight_tokens": [
+      "3つの手がかり",
+      "利根川",
+      "明治の地図",
+      "邑楽郡"
+     ]
+    },
+    {
+     "text": "舞台は、2つの川に挟まれた",
+     "start_frame": 602,
+     "end_frame": 665,
+     "highlight_tokens": [
+      "3つの手がかり",
+      "利根川",
+      "明治の地図",
+      "邑楽郡"
+     ]
+    },
+    {
+     "text": "群馬県の邑楽郡です。",
+     "start_frame": 665,
+     "end_frame": 732,
+     "highlight_tokens": [
+      "3つの手がかり",
+      "利根川",
+      "明治の地図",
+      "邑楽郡"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s04.wav",
+   "audio_duration_sec": 25.042,
+   "scene_duration_sec": 28.4,
+   "start_frame": 2194,
+   "duration_frames": 852,
+   "subtitle_chunks": [
+    {
+     "text": "物差しを先に決めておきます。",
+     "start_frame": 84,
+     "end_frame": 163,
+     "highlight_tokens": [
+      "物差し",
+      "200メートル",
+      "1880年代"
+     ]
+    },
+    {
+     "text": "今の行政界と、今の川の中心線、",
+     "start_frame": 163,
+     "end_frame": 261,
+     "highlight_tokens": [
+      "物差し",
+      "200メートル",
+      "1880年代"
+     ]
+    },
+    {
+     "text": "1880年代の地図の川筋を、",
+     "start_frame": 261,
+     "end_frame": 365,
+     "highlight_tokens": [
+      "物差し",
+      "200メートル",
+      "1880年代"
+     ]
+    },
+    {
+     "text": "同じ縮尺で重ねます。",
+     "start_frame": 365,
+     "end_frame": 434,
+     "highlight_tokens": [
+      "物差し",
+      "200メートル",
+      "1880年代"
+     ]
+    },
+    {
+     "text": "県境が川の中心線から",
+     "start_frame": 434,
+     "end_frame": 491,
+     "highlight_tokens": [
+      "物差し",
+      "200メートル",
+      "1880年代"
+     ]
+    },
+    {
+     "text": "200メートル以上離れる区間を、",
+     "start_frame": 491,
+     "end_frame": 574,
+     "highlight_tokens": [
+      "物差し",
+      "200メートル",
+      "1880年代"
+     ]
+    },
+    {
+     "text": "いまの川からずれた境、と数えます。",
+     "start_frame": 574,
+     "end_frame": 673,
+     "highlight_tokens": [
+      "物差し",
+      "200メートル",
+      "1880年代"
+     ]
+    },
+    {
+     "text": "200メートルは、この動画独自の基準で、",
+     "start_frame": 673,
+     "end_frame": 767,
+     "highlight_tokens": [
+      "物差し",
+      "200メートル",
+      "1880年代"
+     ]
+    },
+    {
+     "text": "地理院地図で測れる長さです。",
+     "start_frame": 767,
+     "end_frame": 842,
+     "highlight_tokens": [
+      "物差し",
+      "200メートル",
+      "1880年代"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s05.wav",
+   "audio_duration_sec": 24.914,
+   "scene_duration_sec": 25.467,
+   "start_frame": 3046,
+   "duration_frames": 764,
+   "subtitle_chunks": [
+    {
+     "text": "邑楽郡を、北の渡良瀬川から",
+     "start_frame": 0,
+     "end_frame": 68,
+     "highlight_tokens": [
+      "15〜30メートル",
+      "低地",
+      "洪水"
+     ]
+    },
+    {
+     "text": "南の利根川まで、南北に切ってみます。",
+     "start_frame": 68,
+     "end_frame": 165,
+     "highlight_tokens": [
+      "15〜30メートル",
+      "低地",
+      "洪水"
+     ]
+    },
+    {
+     "text": "標高はおおむね15〜30メートル、",
+     "start_frame": 165,
+     "end_frame": 261,
+     "highlight_tokens": [
+      "15〜30メートル",
+      "低地",
+      "洪水"
+     ]
+    },
+    {
+     "text": "目立った起伏はありません。",
+     "start_frame": 261,
+     "end_frame": 344,
+     "highlight_tokens": [
+      "15〜30メートル",
+      "低地",
+      "洪水"
+     ]
+    },
+    {
+     "text": "山や台地が流れを押さえる",
+     "start_frame": 344,
+     "end_frame": 398,
+     "highlight_tokens": [
+      "15〜30メートル",
+      "低地",
+      "洪水"
+     ]
+    },
+    {
+     "text": "土地ではない、ということです。",
+     "start_frame": 398,
+     "end_frame": 473,
+     "highlight_tokens": [
+      "15〜30メートル",
+      "低地",
+      "洪水"
+     ]
+    },
+    {
+     "text": "平らな低地の川は、",
+     "start_frame": 473,
+     "end_frame": 528,
+     "highlight_tokens": [
+      "15〜30メートル",
+      "低地",
+      "洪水"
+     ]
+    },
+    {
+     "text": "洪水のたびに流れを変えやすい。",
+     "start_frame": 528,
+     "end_frame": 624,
+     "highlight_tokens": [
+      "15〜30メートル",
+      "低地",
+      "洪水"
+     ]
+    },
+    {
+     "text": "境の目印としては、不安定なんです。",
+     "start_frame": 624,
+     "end_frame": 754,
+     "highlight_tokens": [
+      "15〜30メートル",
+      "低地",
+      "洪水"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s06.wav",
+   "audio_duration_sec": 28.525,
+   "scene_duration_sec": 29.067,
+   "start_frame": 3810,
+   "duration_frames": 872,
+   "subtitle_chunks": [
+    {
+     "text": "北の渡良瀬川は、幹川流路延長",
+     "start_frame": 0,
+     "end_frame": 122,
+     "highlight_tokens": [
+      "107.6キロ",
+      "3.7倍",
+      "2,621平方キロ"
+     ]
+    },
+    {
+     "text": "およそ107.6キロ。",
+     "start_frame": 122,
+     "end_frame": 217,
+     "highlight_tokens": [
+      "107.6キロ",
+      "3.7倍",
+      "2,621平方キロ"
+     ]
+    },
+    {
+     "text": "東京駅〜横浜駅の約29キロの、",
+     "start_frame": 217,
+     "end_frame": 329,
+     "highlight_tokens": [
+      "107.6キロ",
+      "3.7倍",
+      "2,621平方キロ"
+     ]
+    },
+    {
+     "text": "3.7倍ほどです。",
+     "start_frame": 329,
+     "end_frame": 406,
+     "highlight_tokens": [
+      "107.6キロ",
+      "3.7倍",
+      "2,621平方キロ"
+     ]
+    },
+    {
+     "text": "流域面積は約2,621平方キロ。",
+     "start_frame": 406,
+     "end_frame": 558,
+     "highlight_tokens": [
+      "107.6キロ",
+      "3.7倍",
+      "2,621平方キロ"
+     ]
+    },
+    {
+     "text": "広い範囲の水を集める川が、",
+     "start_frame": 558,
+     "end_frame": 641,
+     "highlight_tokens": [
+      "107.6キロ",
+      "3.7倍",
+      "2,621平方キロ"
+     ]
+    },
+    {
+     "text": "平らな低地を流れてきた。",
+     "start_frame": 641,
+     "end_frame": 713,
+     "highlight_tokens": [
+      "107.6キロ",
+      "3.7倍",
+      "2,621平方キロ"
+     ]
+    },
+    {
+     "text": "境の目印になる川が、",
+     "start_frame": 713,
+     "end_frame": 776,
+     "highlight_tokens": [
+      "107.6キロ",
+      "3.7倍",
+      "2,621平方キロ"
+     ]
+    },
+    {
+     "text": "いつも同じ場所だったとは限りません。",
+     "start_frame": 776,
+     "end_frame": 862,
+     "highlight_tokens": [
+      "107.6キロ",
+      "3.7倍",
+      "2,621平方キロ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s07.wav",
+   "audio_duration_sec": 25.426,
+   "scene_duration_sec": 25.967,
+   "start_frame": 4682,
+   "duration_frames": 779,
+   "subtitle_chunks": [
+    {
+     "text": "ここで一つ、小さな出来事を。",
+     "start_frame": 0,
+     "end_frame": 109,
+     "highlight_tokens": [
+      "1954年",
+      "館林市",
+      "郡の線",
+      "県の線"
+     ]
+    },
+    {
+     "text": "1954年、館林町は周りの村と合併し、",
+     "start_frame": 109,
+     "end_frame": 236,
+     "highlight_tokens": [
+      "1954年",
+      "館林市",
+      "郡の線",
+      "県の線"
+     ]
+    },
+    {
+     "text": "館林市になって邑楽郡から外れました。",
+     "start_frame": 236,
+     "end_frame": 348,
+     "highlight_tokens": [
+      "1954年",
+      "館林市",
+      "郡の線",
+      "県の線"
+     ]
+    },
+    {
+     "text": "郡の範囲は、このとき変わりました。",
+     "start_frame": 348,
+     "end_frame": 444,
+     "highlight_tokens": [
+      "1954年",
+      "館林市",
+      "郡の線",
+      "県の線"
+     ]
+    },
+    {
+     "text": "ところが、群馬県の範囲は",
+     "start_frame": 444,
+     "end_frame": 503,
+     "highlight_tokens": [
+      "1954年",
+      "館林市",
+      "郡の線",
+      "県の線"
+     ]
+    },
+    {
+     "text": "少しも動いていません。",
+     "start_frame": 503,
+     "end_frame": 565,
+     "highlight_tokens": [
+      "1954年",
+      "館林市",
+      "郡の線",
+      "県の線"
+     ]
+    },
+    {
+     "text": "郡の線と県の線は、",
+     "start_frame": 565,
+     "end_frame": 619,
+     "highlight_tokens": [
+      "1954年",
+      "館林市",
+      "郡の線",
+      "県の線"
+     ]
+    },
+    {
+     "text": "別の仕組みで動いている。",
+     "start_frame": 619,
+     "end_frame": 686,
+     "highlight_tokens": [
+      "1954年",
+      "館林市",
+      "郡の線",
+      "県の線"
+     ]
+    },
+    {
+     "text": "この違いは、後で効いてきます。",
+     "start_frame": 686,
+     "end_frame": 769,
+     "highlight_tokens": [
+      "1954年",
+      "館林市",
+      "郡の線",
+      "県の線"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s08.wav",
+   "audio_duration_sec": 21.843,
+   "scene_duration_sec": 22.4,
+   "start_frame": 5461,
+   "duration_frames": 672,
+   "subtitle_chunks": [
+    {
+     "text": "では、川と県境は",
+     "start_frame": 0,
+     "end_frame": 43,
+     "highlight_tokens": [
+      "川を渡らずに",
+      "県境",
+      "いつから"
+     ]
+    },
+    {
+     "text": "本当に重なっているのでしょうか。",
+     "start_frame": 43,
+     "end_frame": 121,
+     "highlight_tokens": [
+      "川を渡らずに",
+      "県境",
+      "いつから"
+     ]
+    },
+    {
+     "text": "地理院地図で拡大すると、",
+     "start_frame": 133,
+     "end_frame": 203,
+     "highlight_tokens": [
+      "川を渡らずに",
+      "県境",
+      "いつから"
+     ]
+    },
+    {
+     "text": "境の線が川から離れ、",
+     "start_frame": 203,
+     "end_frame": 256,
+     "highlight_tokens": [
+      "川を渡らずに",
+      "県境",
+      "いつから"
+     ]
+    },
+    {
+     "text": "田畑や水路の間を通る区間が見えます。",
+     "start_frame": 256,
+     "end_frame": 370,
+     "highlight_tokens": [
+      "川を渡らずに",
+      "県境",
+      "いつから"
+     ]
+    },
+    {
+     "text": "川を渡らずに、",
+     "start_frame": 370,
+     "end_frame": 410,
+     "highlight_tokens": [
+      "川を渡らずに",
+      "県境",
+      "いつから"
+     ]
+    },
+    {
+     "text": "県境をまたいでしまう場所があるんです。",
+     "start_frame": 410,
+     "end_frame": 495,
+     "highlight_tokens": [
+      "川を渡らずに",
+      "県境",
+      "いつから"
+     ]
+    },
+    {
+     "text": "その川は、いつから",
+     "start_frame": 495,
+     "end_frame": 547,
+     "highlight_tokens": [
+      "川を渡らずに",
+      "県境",
+      "いつから"
+     ]
+    },
+    {
+     "text": "今の場所を流れているのでしょうか。",
+     "start_frame": 547,
+     "end_frame": 662,
+     "highlight_tokens": [
+      "川を渡らずに",
+      "県境",
+      "いつから"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s09.wav",
+   "audio_duration_sec": 22.685,
+   "scene_duration_sec": 26.033,
+   "start_frame": 6133,
+   "duration_frames": 781,
+   "subtitle_chunks": [
+    {
+     "text": "答えの一つは、江戸時代にあります。",
+     "start_frame": 84,
+     "end_frame": 179,
+     "highlight_tokens": [
+      "江戸時代",
+      "利根川東遷",
+      "銚子"
+     ]
+    },
+    {
+     "text": "かつて利根川は、ずっと南へ向かい、",
+     "start_frame": 179,
+     "end_frame": 264,
+     "highlight_tokens": [
+      "江戸時代",
+      "利根川東遷",
+      "銚子"
+     ]
+    },
+    {
+     "text": "江戸の方へ注いでいたとされます。",
+     "start_frame": 264,
+     "end_frame": 357,
+     "highlight_tokens": [
+      "江戸時代",
+      "利根川東遷",
+      "銚子"
+     ]
+    },
+    {
+     "text": "その流れを東へ、銚子の方へ。",
+     "start_frame": 357,
+     "end_frame": 453,
+     "highlight_tokens": [
+      "江戸時代",
+      "利根川東遷",
+      "銚子"
+     ]
+    },
+    {
+     "text": "利根川東遷と呼ばれる工事です。",
+     "start_frame": 453,
+     "end_frame": 571,
+     "highlight_tokens": [
+      "江戸時代",
+      "利根川東遷",
+      "銚子"
+     ]
+    },
+    {
+     "text": "昔と今の流れを並べると、",
+     "start_frame": 571,
+     "end_frame": 636,
+     "highlight_tokens": [
+      "江戸時代",
+      "利根川東遷",
+      "銚子"
+     ]
+    },
+    {
+     "text": "川そのものが人の手で",
+     "start_frame": 636,
+     "end_frame": 686,
+     "highlight_tokens": [
+      "江戸時代",
+      "利根川東遷",
+      "銚子"
+     ]
+    },
+    {
+     "text": "組み替えられたと見えてきます。",
+     "start_frame": 686,
+     "end_frame": 771,
+     "highlight_tokens": [
+      "江戸時代",
+      "利根川東遷",
+      "銚子"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s10.wav",
+   "audio_duration_sec": 24.925,
+   "scene_duration_sec": 25.467,
+   "start_frame": 6914,
+   "duration_frames": 764,
+   "subtitle_chunks": [
+    {
+     "text": "始まりは1594年、",
+     "start_frame": 0,
+     "end_frame": 73,
+     "highlight_tokens": [
+      "1594年",
+      "川俣",
+      "会の川",
+      "伊奈忠次"
+     ]
+    },
+    {
+     "text": "文禄3年とされています。",
+     "start_frame": 73,
+     "end_frame": 146,
+     "highlight_tokens": [
+      "1594年",
+      "川俣",
+      "会の川",
+      "伊奈忠次"
+     ]
+    },
+    {
+     "text": "明和町と羽生市にまたがる川俣で、",
+     "start_frame": 146,
+     "end_frame": 255,
+     "highlight_tokens": [
+      "1594年",
+      "川俣",
+      "会の川",
+      "伊奈忠次"
+     ]
+    },
+    {
+     "text": "分かれ流れの会の川が",
+     "start_frame": 255,
+     "end_frame": 306,
+     "highlight_tokens": [
+      "1594年",
+      "川俣",
+      "会の川",
+      "伊奈忠次"
+     ]
+    },
+    {
+     "text": "締め切られました。",
+     "start_frame": 306,
+     "end_frame": 371,
+     "highlight_tokens": [
+      "1594年",
+      "川俣",
+      "会の川",
+      "伊奈忠次"
+     ]
+    },
+    {
+     "text": "伊奈忠次が関わったと語られますが、",
+     "start_frame": 371,
+     "end_frame": 469,
+     "highlight_tokens": [
+      "1594年",
+      "川俣",
+      "会の川",
+      "伊奈忠次"
+     ]
+    },
+    {
+     "text": "誰がどう進めたかは、",
+     "start_frame": 469,
+     "end_frame": 523,
+     "highlight_tokens": [
+      "1594年",
+      "川俣",
+      "会の川",
+      "伊奈忠次"
+     ]
+    },
+    {
+     "text": "資料によって扱いが分かれます。",
+     "start_frame": 523,
+     "end_frame": 621,
+     "highlight_tokens": [
+      "1594年",
+      "川俣",
+      "会の川",
+      "伊奈忠次"
+     ]
+    },
+    {
+     "text": "ここでは、伝承として受け止めます。",
+     "start_frame": 621,
+     "end_frame": 754,
+     "highlight_tokens": [
+      "1594年",
+      "川俣",
+      "会の川",
+      "伊奈忠次"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s11.wav",
+   "audio_duration_sec": 29.408,
+   "scene_duration_sec": 29.967,
+   "start_frame": 7678,
+   "duration_frames": 899,
+   "subtitle_chunks": [
+    {
+     "text": "1621年、新川通と赤堀川の",
+     "start_frame": 0,
+     "end_frame": 118,
+     "highlight_tokens": [
+      "1621年",
+      "1654年",
+      "60年",
+      "370年前"
+     ]
+    },
+    {
+     "text": "開削が始まります。",
+     "start_frame": 118,
+     "end_frame": 193,
+     "highlight_tokens": [
+      "1621年",
+      "1654年",
+      "60年",
+      "370年前"
+     ]
+    },
+    {
+     "text": "1654年、赤堀川の通水で、",
+     "start_frame": 193,
+     "end_frame": 322,
+     "highlight_tokens": [
+      "1621年",
+      "1654年",
+      "60年",
+      "370年前"
+     ]
+    },
+    {
+     "text": "常陸川へ流れる形が整いました。",
+     "start_frame": 322,
+     "end_frame": 443,
+     "highlight_tokens": [
+      "1621年",
+      "1654年",
+      "60年",
+      "370年前"
+     ]
+    },
+    {
+     "text": "最初の締め切りから、およそ60年。",
+     "start_frame": 443,
+     "end_frame": 545,
+     "highlight_tokens": [
+      "1621年",
+      "1654年",
+      "60年",
+      "370年前"
+     ]
+    },
+    {
+     "text": "親子三代にわたるほどの時間です。",
+     "start_frame": 545,
+     "end_frame": 632,
+     "highlight_tokens": [
+      "1621年",
+      "1654年",
+      "60年",
+      "370年前"
+     ]
+    },
+    {
+     "text": "完成から数えると、",
+     "start_frame": 632,
+     "end_frame": 683,
+     "highlight_tokens": [
+      "1621年",
+      "1654年",
+      "60年",
+      "370年前"
+     ]
+    },
+    {
+     "text": "今からおよそ370年前。",
+     "start_frame": 683,
+     "end_frame": 770,
+     "highlight_tokens": [
+      "1621年",
+      "1654年",
+      "60年",
+      "370年前"
+     ]
+    },
+    {
+     "text": "川筋は、それだけ昔に組み替えられた。",
+     "start_frame": 770,
+     "end_frame": 889,
+     "highlight_tokens": [
+      "1621年",
+      "1654年",
+      "60年",
+      "370年前"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s12.wav",
+   "audio_duration_sec": 22.621,
+   "scene_duration_sec": 23.167,
+   "start_frame": 8577,
+   "duration_frames": 695,
+   "subtitle_chunks": [
+    {
+     "text": "川筋は、人の手で動かされました。",
+     "start_frame": 0,
+     "end_frame": 100,
+     "highlight_tokens": [
+      "村の跡",
+      "谷中村"
+     ]
+    },
+    {
+     "text": "ならば県境も、",
+     "start_frame": 100,
+     "end_frame": 142,
+     "highlight_tokens": [
+      "村の跡",
+      "谷中村"
+     ]
+    },
+    {
+     "text": "合わせて引き直されたのでしょうか。",
+     "start_frame": 142,
+     "end_frame": 221,
+     "highlight_tokens": [
+      "村の跡",
+      "谷中村"
+     ]
+    },
+    {
+     "text": "ところが、4県の境が集まる場所には、",
+     "start_frame": 233,
+     "end_frame": 361,
+     "highlight_tokens": [
+      "村の跡",
+      "谷中村"
+     ]
+    },
+    {
+     "text": "ある村の跡が眠っています。",
+     "start_frame": 361,
+     "end_frame": 459,
+     "highlight_tokens": [
+      "村の跡",
+      "谷中村"
+     ]
+    },
+    {
+     "text": "遊水地を造るために、",
+     "start_frame": 459,
+     "end_frame": 520,
+     "highlight_tokens": [
+      "村の跡",
+      "谷中村"
+     ]
+    },
+    {
+     "text": "村ごと地図から消えた場所。",
+     "start_frame": 520,
+     "end_frame": 616,
+     "highlight_tokens": [
+      "村の跡",
+      "谷中村"
+     ]
+    },
+    {
+     "text": "栃木県の谷中村です。",
+     "start_frame": 616,
+     "end_frame": 685,
+     "highlight_tokens": [
+      "村の跡",
+      "谷中村"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s13.wav",
+   "audio_duration_sec": 26.482,
+   "scene_duration_sec": 29.833,
+   "start_frame": 9272,
+   "duration_frames": 895,
+   "subtitle_chunks": [
+    {
+     "text": "渡良瀬遊水地の面積は、",
+     "start_frame": 84,
+     "end_frame": 150,
+     "highlight_tokens": [
+      "33平方キロ",
+      "700個分",
+      "ほぼ半分",
+      "2012年"
+     ]
+    },
+    {
+     "text": "およそ33平方キロ。",
+     "start_frame": 150,
+     "end_frame": 224,
+     "highlight_tokens": [
+      "33平方キロ",
+      "700個分",
+      "ほぼ半分",
+      "2012年"
+     ]
+    },
+    {
+     "text": "東京ドームの建築面積で割ると、",
+     "start_frame": 224,
+     "end_frame": 327,
+     "highlight_tokens": [
+      "33平方キロ",
+      "700個分",
+      "ほぼ半分",
+      "2012年"
+     ]
+    },
+    {
+     "text": "およそ700個分です。",
+     "start_frame": 327,
+     "end_frame": 423,
+     "highlight_tokens": [
+      "33平方キロ",
+      "700個分",
+      "ほぼ半分",
+      "2012年"
+     ]
+    },
+    {
+     "text": "山手線の内側、約63平方キロの",
+     "start_frame": 423,
+     "end_frame": 537,
+     "highlight_tokens": [
+      "33平方キロ",
+      "700個分",
+      "ほぼ半分",
+      "2012年"
+     ]
+    },
+    {
+     "text": "ほぼ半分にあたります。",
+     "start_frame": 537,
+     "end_frame": 615,
+     "highlight_tokens": [
+      "33平方キロ",
+      "700個分",
+      "ほぼ半分",
+      "2012年"
+     ]
+    },
+    {
+     "text": "2012年には、ラムサール条約の",
+     "start_frame": 615,
+     "end_frame": 696,
+     "highlight_tokens": [
+      "33平方キロ",
+      "700個分",
+      "ほぼ半分",
+      "2012年"
+     ]
+    },
+    {
+     "text": "登録湿地にもなりました。",
+     "start_frame": 696,
+     "end_frame": 767,
+     "highlight_tokens": [
+      "33平方キロ",
+      "700個分",
+      "ほぼ半分",
+      "2012年"
+     ]
+    },
+    {
+     "text": "この湿地の中を、県の線が走ります。",
+     "start_frame": 767,
+     "end_frame": 885,
+     "highlight_tokens": [
+      "33平方キロ",
+      "700個分",
+      "ほぼ半分",
+      "2012年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s14.wav",
+   "audio_duration_sec": 25.611,
+   "scene_duration_sec": 26.167,
+   "start_frame": 10167,
+   "duration_frames": 785,
+   "subtitle_chunks": [
+    {
+     "text": "渡良瀬遊水地は、",
+     "start_frame": 0,
+     "end_frame": 65,
+     "highlight_tokens": [
+      "4県6市町",
+      "板倉町",
+      "加須市",
+      "古河市"
+     ]
+    },
+    {
+     "text": "4県6市町にまたがります。",
+     "start_frame": 65,
+     "end_frame": 150,
+     "highlight_tokens": [
+      "4県6市町",
+      "板倉町",
+      "加須市",
+      "古河市"
+     ]
+    },
+    {
+     "text": "栃木市、小山市、野木町。",
+     "start_frame": 150,
+     "end_frame": 259,
+     "highlight_tokens": [
+      "4県6市町",
+      "板倉町",
+      "加須市",
+      "古河市"
+     ]
+    },
+    {
+     "text": "群馬県の板倉町。",
+     "start_frame": 259,
+     "end_frame": 320,
+     "highlight_tokens": [
+      "4県6市町",
+      "板倉町",
+      "加須市",
+      "古河市"
+     ]
+    },
+    {
+     "text": "埼玉県の加須市。茨城県の古河市。",
+     "start_frame": 320,
+     "end_frame": 455,
+     "highlight_tokens": [
+      "4県6市町",
+      "板倉町",
+      "加須市",
+      "古河市"
+     ]
+    },
+    {
+     "text": "1つの湿地に、",
+     "start_frame": 455,
+     "end_frame": 500,
+     "highlight_tokens": [
+      "4県6市町",
+      "板倉町",
+      "加須市",
+      "古河市"
+     ]
+    },
+    {
+     "text": "これだけの自治体の線が入り込む。",
+     "start_frame": 500,
+     "end_frame": 601,
+     "highlight_tokens": [
+      "4県6市町",
+      "板倉町",
+      "加須市",
+      "古河市"
+     ]
+    },
+    {
+     "text": "川の流れだけで線を引いたなら、",
+     "start_frame": 601,
+     "end_frame": 683,
+     "highlight_tokens": [
+      "4県6市町",
+      "板倉町",
+      "加須市",
+      "古河市"
+     ]
+    },
+    {
+     "text": "こうした形にはなりにくいはずです。",
+     "start_frame": 683,
+     "end_frame": 775,
+     "highlight_tokens": [
+      "4県6市町",
+      "板倉町",
+      "加須市",
+      "古河市"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s15.wav",
+   "audio_duration_sec": 32.811,
+   "scene_duration_sec": 33.367,
+   "start_frame": 10952,
+   "duration_frames": 1001,
+   "subtitle_chunks": [
+    {
+     "text": "1901年12月10日。",
+     "start_frame": 8,
+     "end_frame": 147,
+     "highlight_tokens": [
+      "1901年12月10日",
+      "田中正造",
+      "直訴",
+      "谷中村"
+     ]
+    },
+    {
+     "text": "鉱毒被害を訴えてきた田中正造が、",
+     "start_frame": 147,
+     "end_frame": 282,
+     "highlight_tokens": [
+      "1901年12月10日",
+      "田中正造",
+      "直訴",
+      "谷中村"
+     ]
+    },
+    {
+     "text": "天皇への直訴を試みました。",
+     "start_frame": 282,
+     "end_frame": 389,
+     "highlight_tokens": [
+      "1901年12月10日",
+      "田中正造",
+      "直訴",
+      "谷中村"
+     ]
+    },
+    {
+     "text": "下流の村々では、洪水が",
+     "start_frame": 389,
+     "end_frame": 477,
+     "highlight_tokens": [
+      "1901年12月10日",
+      "田中正造",
+      "直訴",
+      "谷中村"
+     ]
+    },
+    {
+     "text": "鉱毒を田畑へ運ぶことが問題でした。",
+     "start_frame": 477,
+     "end_frame": 615,
+     "highlight_tokens": [
+      "1901年12月10日",
+      "田中正造",
+      "直訴",
+      "谷中村"
+     ]
+    },
+    {
+     "text": "対策として浮かび上がったのが、",
+     "start_frame": 615,
+     "end_frame": 724,
+     "highlight_tokens": [
+      "1901年12月10日",
+      "田中正造",
+      "直訴",
+      "谷中村"
+     ]
+    },
+    {
+     "text": "洪水をためる遊水地の計画。",
+     "start_frame": 724,
+     "end_frame": 839,
+     "highlight_tokens": [
+      "1901年12月10日",
+      "田中正造",
+      "直訴",
+      "谷中村"
+     ]
+    },
+    {
+     "text": "その予定地の中心が、谷中村でした。",
+     "start_frame": 839,
+     "end_frame": 991,
+     "highlight_tokens": [
+      "1901年12月10日",
+      "田中正造",
+      "直訴",
+      "谷中村"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s16.wav",
+   "audio_duration_sec": 27.811,
+   "scene_duration_sec": 28.367,
+   "start_frame": 11953,
+   "duration_frames": 851,
+   "subtitle_chunks": [
+    {
+     "text": "谷中村は1906年、藤岡町へ合併され、",
+     "start_frame": 11,
+     "end_frame": 153,
+     "highlight_tokens": [
+      "1906年",
+      "1907年6月",
+      "藤岡町",
+      "強制的に取り壊され"
+     ]
+    },
+    {
+     "text": "村としての名前を失います。",
+     "start_frame": 153,
+     "end_frame": 234,
+     "highlight_tokens": [
+      "1906年",
+      "1907年6月",
+      "藤岡町",
+      "強制的に取り壊され"
+     ]
+    },
+    {
+     "text": "翌1907年6月、残っていた家屋が、",
+     "start_frame": 234,
+     "end_frame": 362,
+     "highlight_tokens": [
+      "1906年",
+      "1907年6月",
+      "藤岡町",
+      "強制的に取り壊され"
+     ]
+    },
+    {
+     "text": "強制的に取り壊されました。",
+     "start_frame": 362,
+     "end_frame": 440,
+     "highlight_tokens": [
+      "1906年",
+      "1907年6月",
+      "藤岡町",
+      "強制的に取り壊され"
+     ]
+    },
+    {
+     "text": "人の判断が、",
+     "start_frame": 440,
+     "end_frame": 487,
+     "highlight_tokens": [
+      "1906年",
+      "1907年6月",
+      "藤岡町",
+      "強制的に取り壊され"
+     ]
+    },
+    {
+     "text": "地図を描き変えた場面です。",
+     "start_frame": 487,
+     "end_frame": 575,
+     "highlight_tokens": [
+      "1906年",
+      "1907年6月",
+      "藤岡町",
+      "強制的に取り壊され"
+     ]
+    },
+    {
+     "text": "この村の区切りは、",
+     "start_frame": 575,
+     "end_frame": 629,
+     "highlight_tokens": [
+      "1906年",
+      "1907年6月",
+      "藤岡町",
+      "強制的に取り壊され"
+     ]
+    },
+    {
+     "text": "湿地の中の線にどう関わるのか。",
+     "start_frame": 629,
+     "end_frame": 724,
+     "highlight_tokens": [
+      "1906年",
+      "1907年6月",
+      "藤岡町",
+      "強制的に取り壊され"
+     ]
+    },
+    {
+     "text": "手がかりは、古い地図の中にあります。",
+     "start_frame": 724,
+     "end_frame": 841,
+     "highlight_tokens": [
+      "1906年",
+      "1907年6月",
+      "藤岡町",
+      "強制的に取り壊され"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s17.mp3",
+   "audio_duration_sec": 27.916,
+   "scene_duration_sec": 28.467,
+   "start_frame": 12804,
+   "duration_frames": 854,
+   "subtitle_chunks": [
+    {
+     "text": "ここで一度、",
+     "start_frame": 0,
+     "end_frame": 36,
+     "highlight_tokens": [
+      "立ち止まって",
+      "1880年代",
+      "重ねて"
+     ]
+    },
+    {
+     "text": "立ち止まって考えてみてください。",
+     "start_frame": 36,
+     "end_frame": 132,
+     "highlight_tokens": [
+      "立ち止まって",
+      "1880年代",
+      "重ねて"
+     ]
+    },
+    {
+     "text": "県境が川をなぞっているなら、",
+     "start_frame": 132,
+     "end_frame": 227,
+     "highlight_tokens": [
+      "立ち止まって",
+      "1880年代",
+      "重ねて"
+     ]
+    },
+    {
+     "text": "川が動けば、境も動くはずです。",
+     "start_frame": 227,
+     "end_frame": 359,
+     "highlight_tokens": [
+      "立ち止まって",
+      "1880年代",
+      "重ねて"
+     ]
+    },
+    {
+     "text": "動いていないなら、",
+     "start_frame": 359,
+     "end_frame": 411,
+     "highlight_tokens": [
+      "立ち止まって",
+      "1880年代",
+      "重ねて"
+     ]
+    },
+    {
+     "text": "境は何を覚えているのでしょうか。",
+     "start_frame": 411,
+     "end_frame": 515,
+     "highlight_tokens": [
+      "立ち止まって",
+      "1880年代",
+      "重ねて"
+     ]
+    },
+    {
+     "text": "1880年代の地図に、",
+     "start_frame": 526,
+     "end_frame": 615,
+     "highlight_tokens": [
+      "立ち止まって",
+      "1880年代",
+      "重ねて"
+     ]
+    },
+    {
+     "text": "今の県境を重ねてみます。",
+     "start_frame": 615,
+     "end_frame": 705,
+     "highlight_tokens": [
+      "立ち止まって",
+      "1880年代",
+      "重ねて"
+     ]
+    },
+    {
+     "text": "ただし、全区間が一致するとは限りません。",
+     "start_frame": 705,
+     "end_frame": 844,
+     "highlight_tokens": [
+      "立ち止まって",
+      "1880年代",
+      "重ねて"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s18.mp3",
+   "audio_duration_sec": 27.924,
+   "scene_duration_sec": 31.267,
+   "start_frame": 13658,
+   "duration_frames": 938,
+   "subtitle_chunks": [
+    {
+     "text": "使うのは、迅速測図という地図です。",
+     "start_frame": 84,
+     "end_frame": 216,
+     "highlight_tokens": [
+      "迅速測図",
+      "1880年",
+      "2万分の1",
+      "明治前期"
+     ]
+    },
+    {
+     "text": "1880年から1886年にかけて、",
+     "start_frame": 216,
+     "end_frame": 328,
+     "highlight_tokens": [
+      "迅速測図",
+      "1880年",
+      "2万分の1",
+      "明治前期"
+     ]
+    },
+    {
+     "text": "陸軍が関東平野で作った、",
+     "start_frame": 328,
+     "end_frame": 400,
+     "highlight_tokens": [
+      "迅速測図",
+      "1880年",
+      "2万分の1",
+      "明治前期"
+     ]
+    },
+    {
+     "text": "縮尺2万分の1の地図です。",
+     "start_frame": 400,
+     "end_frame": 491,
+     "highlight_tokens": [
+      "迅速測図",
+      "1880年",
+      "2万分の1",
+      "明治前期"
+     ]
+    },
+    {
+     "text": "今は農研機構のシステムで見られます。",
+     "start_frame": 491,
+     "end_frame": 601,
+     "highlight_tokens": [
+      "迅速測図",
+      "1880年",
+      "2万分の1",
+      "明治前期"
+     ]
+    },
+    {
+     "text": "描かれているのは、明治前期の川筋、",
+     "start_frame": 601,
+     "end_frame": 714,
+     "highlight_tokens": [
+      "迅速測図",
+      "1880年",
+      "2万分の1",
+      "明治前期"
+     ]
+    },
+    {
+     "text": "堤防、そして集落の並び。",
+     "start_frame": 714,
+     "end_frame": 813,
+     "highlight_tokens": [
+      "迅速測図",
+      "1880年",
+      "2万分の1",
+      "明治前期"
+     ]
+    },
+    {
+     "text": "今の川が整えられる前の姿です。",
+     "start_frame": 813,
+     "end_frame": 928,
+     "highlight_tokens": [
+      "迅速測図",
+      "1880年",
+      "2万分の1",
+      "明治前期"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s19.mp3",
+   "audio_duration_sec": 26.388,
+   "scene_duration_sec": 26.933,
+   "start_frame": 14596,
+   "duration_frames": 808,
+   "subtitle_chunks": [
+    {
+     "text": "もう一つ、間をつなぐ資料があります。",
+     "start_frame": 0,
+     "end_frame": 120,
+     "highlight_tokens": [
+      "空中写真",
+      "曲がりくねった水路",
+      "古い川の跡"
+     ]
+    },
+    {
+     "text": "戦後に撮られた空中写真です。",
+     "start_frame": 120,
+     "end_frame": 290,
+     "highlight_tokens": [
+      "空中写真",
+      "曲がりくねった水路",
+      "古い川の跡"
+     ]
+    },
+    {
+     "text": "今の写真と並べると、",
+     "start_frame": 290,
+     "end_frame": 354,
+     "highlight_tokens": [
+      "空中写真",
+      "曲がりくねった水路",
+      "古い川の跡"
+     ]
+    },
+    {
+     "text": "遊水地の南側では、",
+     "start_frame": 354,
+     "end_frame": 418,
+     "highlight_tokens": [
+      "空中写真",
+      "曲がりくねった水路",
+      "古い川の跡"
+     ]
+    },
+    {
+     "text": "曲がりくねった水路や田畑の区切りが、",
+     "start_frame": 418,
+     "end_frame": 527,
+     "highlight_tokens": [
+      "空中写真",
+      "曲がりくねった水路",
+      "古い川の跡"
+     ]
+    },
+    {
+     "text": "今と違う形で写っている所があります。",
+     "start_frame": 527,
+     "end_frame": 644,
+     "highlight_tokens": [
+      "空中写真",
+      "曲がりくねった水路",
+      "古い川の跡"
+     ]
+    },
+    {
+     "text": "古い川の跡は、",
+     "start_frame": 644,
+     "end_frame": 689,
+     "highlight_tokens": [
+      "空中写真",
+      "曲がりくねった水路",
+      "古い川の跡"
+     ]
+    },
+    {
+     "text": "地面の模様としても残っているのです。",
+     "start_frame": 689,
+     "end_frame": 798,
+     "highlight_tokens": [
+      "空中写真",
+      "曲がりくねった水路",
+      "古い川の跡"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s20.mp3",
+   "audio_duration_sec": 27.492,
+   "scene_duration_sec": 28.033,
+   "start_frame": 15404,
+   "duration_frames": 841,
+   "subtitle_chunks": [
+    {
+     "text": "では、重ねてみます。",
+     "start_frame": 0,
+     "end_frame": 90,
+     "highlight_tokens": [
+      "重ねてみます",
+      "昔の流れ",
+      "覚えていた"
+     ]
+    },
+    {
+     "text": "迅速測図の川筋に、今の県境を落とすと、",
+     "start_frame": 90,
+     "end_frame": 229,
+     "highlight_tokens": [
+      "重ねてみます",
+      "昔の流れ",
+      "覚えていた"
+     ]
+    },
+    {
+     "text": "境の線が、今の川ではなく、",
+     "start_frame": 229,
+     "end_frame": 314,
+     "highlight_tokens": [
+      "重ねてみます",
+      "昔の流れ",
+      "覚えていた"
+     ]
+    },
+    {
+     "text": "明治の地図の昔の流れの側に",
+     "start_frame": 314,
+     "end_frame": 403,
+     "highlight_tokens": [
+      "重ねてみます",
+      "昔の流れ",
+      "覚えていた"
+     ]
+    },
+    {
+     "text": "寄っていく区間があります。",
+     "start_frame": 403,
+     "end_frame": 494,
+     "highlight_tokens": [
+      "重ねてみます",
+      "昔の流れ",
+      "覚えていた"
+     ]
+    },
+    {
+     "text": "境は、川が動く前の位置を",
+     "start_frame": 494,
+     "end_frame": 576,
+     "highlight_tokens": [
+      "重ねてみます",
+      "昔の流れ",
+      "覚えていた"
+     ]
+    },
+    {
+     "text": "覚えていたのです。",
+     "start_frame": 576,
+     "end_frame": 640,
+     "highlight_tokens": [
+      "重ねてみます",
+      "昔の流れ",
+      "覚えていた"
+     ]
+    },
+    {
+     "text": "ただし、ずれは区間ごとに違い、",
+     "start_frame": 640,
+     "end_frame": 736,
+     "highlight_tokens": [
+      "重ねてみます",
+      "昔の流れ",
+      "覚えていた"
+     ]
+    },
+    {
+     "text": "すべてがこの形ではありません。",
+     "start_frame": 736,
+     "end_frame": 831,
+     "highlight_tokens": [
+      "重ねてみます",
+      "昔の流れ",
+      "覚えていた"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s21.mp3",
+   "audio_duration_sec": 30.496,
+   "scene_duration_sec": 31.033,
+   "start_frame": 16245,
+   "duration_frames": 931,
+   "subtitle_chunks": [
+    {
+     "text": "冒頭で見た、",
+     "start_frame": 0,
+     "end_frame": 40,
+     "highlight_tokens": [
+      "冒頭で見た",
+      "昔の川筋",
+      "村の区切り"
+     ]
+    },
+    {
+     "text": "川のない湿地に集まる4県の線。",
+     "start_frame": 40,
+     "end_frame": 148,
+     "highlight_tokens": [
+      "冒頭で見た",
+      "昔の川筋",
+      "村の区切り"
+     ]
+    },
+    {
+     "text": "その正体が見えてきます。",
+     "start_frame": 148,
+     "end_frame": 240,
+     "highlight_tokens": [
+      "冒頭で見た",
+      "昔の川筋",
+      "村の区切り"
+     ]
+    },
+    {
+     "text": "明治の地図では、村と田畑が広がり、",
+     "start_frame": 240,
+     "end_frame": 365,
+     "highlight_tokens": [
+      "冒頭で見た",
+      "昔の川筋",
+      "村の区切り"
+     ]
+    },
+    {
+     "text": "その間を昔の流れが通っていました。",
+     "start_frame": 365,
+     "end_frame": 481,
+     "highlight_tokens": [
+      "冒頭で見た",
+      "昔の川筋",
+      "村の区切り"
+     ]
+    },
+    {
+     "text": "確かめられた区間では、県の線は",
+     "start_frame": 481,
+     "end_frame": 572,
+     "highlight_tokens": [
+      "冒頭で見た",
+      "昔の川筋",
+      "村の区切り"
+     ]
+    },
+    {
+     "text": "昔の川筋や村の区切りを残したまま、",
+     "start_frame": 572,
+     "end_frame": 679,
+     "highlight_tokens": [
+      "冒頭で見た",
+      "昔の川筋",
+      "村の区切り"
+     ]
+    },
+    {
+     "text": "あとから湿地の中に入った。",
+     "start_frame": 679,
+     "end_frame": 771,
+     "highlight_tokens": [
+      "冒頭で見た",
+      "昔の川筋",
+      "村の区切り"
+     ]
+    },
+    {
+     "text": "だから、境が集まって見えるのです。",
+     "start_frame": 771,
+     "end_frame": 921,
+     "highlight_tokens": [
+      "冒頭で見た",
+      "昔の川筋",
+      "村の区切り"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s22.mp3",
+   "audio_duration_sec": 30.692,
+   "scene_duration_sec": 34.033,
+   "start_frame": 17176,
+   "duration_frames": 1021,
+   "subtitle_chunks": [
+    {
+     "text": "なぜ、境は川に付いていかなかったのか。",
+     "start_frame": 84,
+     "end_frame": 214,
+     "highlight_tokens": [
+      "地方自治法第6条",
+      "法律で定める",
+      "動きません"
+     ]
+    },
+    {
+     "text": "手がかりは法律にあります。",
+     "start_frame": 214,
+     "end_frame": 307,
+     "highlight_tokens": [
+      "地方自治法第6条",
+      "法律で定める",
+      "動きません"
+     ]
+    },
+    {
+     "text": "地方自治法第6条は、",
+     "start_frame": 307,
+     "end_frame": 386,
+     "highlight_tokens": [
+      "地方自治法第6条",
+      "法律で定める",
+      "動きません"
+     ]
+    },
+    {
+     "text": "県の境界を変えるときは、",
+     "start_frame": 386,
+     "end_frame": 456,
+     "highlight_tokens": [
+      "地方自治法第6条",
+      "法律で定める",
+      "動きません"
+     ]
+    },
+    {
+     "text": "法律で定めると決めています。",
+     "start_frame": 456,
+     "end_frame": 552,
+     "highlight_tokens": [
+      "地方自治法第6条",
+      "法律で定める",
+      "動きません"
+     ]
+    },
+    {
+     "text": "例外は、県をまたぐ",
+     "start_frame": 552,
+     "end_frame": 609,
+     "highlight_tokens": [
+      "地方自治法第6条",
+      "法律で定める",
+      "動きません"
+     ]
+    },
+    {
+     "text": "市町村の境の変更などに限られます。",
+     "start_frame": 609,
+     "end_frame": 736,
+     "highlight_tokens": [
+      "地方自治法第6条",
+      "法律で定める",
+      "動きません"
+     ]
+    },
+    {
+     "text": "川の流れが変わっただけでは、",
+     "start_frame": 736,
+     "end_frame": 885,
+     "highlight_tokens": [
+      "地方自治法第6条",
+      "法律で定める",
+      "動きません"
+     ]
+    },
+    {
+     "text": "県境は動きません。",
+     "start_frame": 885,
+     "end_frame": 1011,
+     "highlight_tokens": [
+      "地方自治法第6条",
+      "法律で定める",
+      "動きません"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s23.mp3",
+   "audio_duration_sec": 32.428,
+   "scene_duration_sec": 32.967,
+   "start_frame": 18197,
+   "duration_frames": 989,
+   "subtitle_chunks": [
+    {
+     "text": "その動きにくい線は、",
+     "start_frame": 0,
+     "end_frame": 69,
+     "highlight_tokens": [
+      "1873年",
+      "熊谷県",
+      "1876年",
+      "上野国"
+     ]
+    },
+    {
+     "text": "どこから来たのでしょうか。",
+     "start_frame": 69,
+     "end_frame": 158,
+     "highlight_tokens": [
+      "1873年",
+      "熊谷県",
+      "1876年",
+      "上野国"
+     ]
+    },
+    {
+     "text": "1873年、群馬県は入間県と合わさり、",
+     "start_frame": 169,
+     "end_frame": 302,
+     "highlight_tokens": [
+      "1873年",
+      "熊谷県",
+      "1876年",
+      "上野国"
+     ]
+    },
+    {
+     "text": "熊谷県になります。",
+     "start_frame": 302,
+     "end_frame": 369,
+     "highlight_tokens": [
+      "1873年",
+      "熊谷県",
+      "1876年",
+      "上野国"
+     ]
+    },
+    {
+     "text": "1876年、熊谷県は廃止され、",
+     "start_frame": 369,
+     "end_frame": 522,
+     "highlight_tokens": [
+      "1873年",
+      "熊谷県",
+      "1876年",
+      "上野国"
+     ]
+    },
+    {
+     "text": "旧上野国の範囲が群馬県に。",
+     "start_frame": 522,
+     "end_frame": 667,
+     "highlight_tokens": [
+      "1873年",
+      "熊谷県",
+      "1876年",
+      "上野国"
+     ]
+    },
+    {
+     "text": "邑楽郡は、旧上野国の郡です。",
+     "start_frame": 667,
+     "end_frame": 814,
+     "highlight_tokens": [
+      "1873年",
+      "熊谷県",
+      "1876年",
+      "上野国"
+     ]
+    },
+    {
+     "text": "県境の下には、",
+     "start_frame": 814,
+     "end_frame": 865,
+     "highlight_tokens": [
+      "1873年",
+      "熊谷県",
+      "1876年",
+      "上野国"
+     ]
+    },
+    {
+     "text": "もっと古い国の区切りがありました。",
+     "start_frame": 865,
+     "end_frame": 979,
+     "highlight_tokens": [
+      "1873年",
+      "熊谷県",
+      "1876年",
+      "上野国"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s24.mp3",
+   "audio_duration_sec": 30.424,
+   "scene_duration_sec": 30.967,
+   "start_frame": 19186,
+   "duration_frames": 929,
+   "subtitle_chunks": [
+    {
+     "text": "第1章で見た、",
+     "start_frame": 0,
+     "end_frame": 48,
+     "highlight_tokens": [
+      "館林市",
+      "郡の範囲",
+      "旧国の区切り",
+      "法律"
+     ]
+    },
+    {
+     "text": "1954年の館林市を思い出してください。",
+     "start_frame": 48,
+     "end_frame": 191,
+     "highlight_tokens": [
+      "館林市",
+      "郡の範囲",
+      "旧国の区切り",
+      "法律"
+     ]
+    },
+    {
+     "text": "郡の範囲は、合併のたびに動きました。",
+     "start_frame": 191,
+     "end_frame": 317,
+     "highlight_tokens": [
+      "館林市",
+      "郡の範囲",
+      "旧国の区切り",
+      "法律"
+     ]
+    },
+    {
+     "text": "一方、県の線は旧国の区切りを継ぎ、",
+     "start_frame": 317,
+     "end_frame": 444,
+     "highlight_tokens": [
+      "館林市",
+      "郡の範囲",
+      "旧国の区切り",
+      "法律"
+     ]
+    },
+    {
+     "text": "法律でしか動かない。",
+     "start_frame": 444,
+     "end_frame": 525,
+     "highlight_tokens": [
+      "館林市",
+      "郡の範囲",
+      "旧国の区切り",
+      "法律"
+     ]
+    },
+    {
+     "text": "川が付け替えられたあとも、",
+     "start_frame": 525,
+     "end_frame": 617,
+     "highlight_tokens": [
+      "館林市",
+      "郡の範囲",
+      "旧国の区切り",
+      "法律"
+     ]
+    },
+    {
+     "text": "古い区切りが県境の土台になった。",
+     "start_frame": 617,
+     "end_frame": 762,
+     "highlight_tokens": [
+      "館林市",
+      "郡の範囲",
+      "旧国の区切り",
+      "法律"
+     ]
+    },
+    {
+     "text": "そう考えると、",
+     "start_frame": 762,
+     "end_frame": 806,
+     "highlight_tokens": [
+      "館林市",
+      "郡の範囲",
+      "旧国の区切り",
+      "法律"
+     ]
+    },
+    {
+     "text": "川と境のずれに説明がつきます。",
+     "start_frame": 806,
+     "end_frame": 919,
+     "highlight_tokens": [
+      "館林市",
+      "郡の範囲",
+      "旧国の区切り",
+      "法律"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s25.mp3",
+   "audio_duration_sec": 27.612,
+   "scene_duration_sec": 28.167,
+   "start_frame": 20115,
+   "duration_frames": 845,
+   "subtitle_chunks": [
+    {
+     "text": "ただし、ここから先は",
+     "start_frame": 0,
+     "end_frame": 52,
+     "highlight_tokens": [
+      "見方が分かれる",
+      "北川辺",
+      "確かめられていません"
+     ]
+    },
+    {
+     "text": "見方が分かれるところです。",
+     "start_frame": 52,
+     "end_frame": 143,
+     "highlight_tokens": [
+      "見方が分かれる",
+      "北川辺",
+      "確かめられていません"
+     ]
+    },
+    {
+     "text": "言える側の例は、利根川の北なのに",
+     "start_frame": 143,
+     "end_frame": 247,
+     "highlight_tokens": [
+      "見方が分かれる",
+      "北川辺",
+      "確かめられていません"
+     ]
+    },
+    {
+     "text": "埼玉県に属する、加須市の北川辺。",
+     "start_frame": 247,
+     "end_frame": 385,
+     "highlight_tokens": [
+      "見方が分かれる",
+      "北川辺",
+      "確かめられていません"
+     ]
+    },
+    {
+     "text": "一方、なぜその位置に線が引かれたか、",
+     "start_frame": 385,
+     "end_frame": 491,
+     "highlight_tokens": [
+      "見方が分かれる",
+      "北川辺",
+      "確かめられていません"
+     ]
+    },
+    {
+     "text": "はっきり書いた文書は、",
+     "start_frame": 491,
+     "end_frame": 550,
+     "highlight_tokens": [
+      "見方が分かれる",
+      "北川辺",
+      "確かめられていません"
+     ]
+    },
+    {
+     "text": "この動画では確かめられていません。",
+     "start_frame": 550,
+     "end_frame": 653,
+     "highlight_tokens": [
+      "見方が分かれる",
+      "北川辺",
+      "確かめられていません"
+     ]
+    },
+    {
+     "text": "重ならない区間もあり、",
+     "start_frame": 653,
+     "end_frame": 719,
+     "highlight_tokens": [
+      "見方が分かれる",
+      "北川辺",
+      "確かめられていません"
+     ]
+    },
+    {
+     "text": "すべては川の記憶で説明できません。",
+     "start_frame": 719,
+     "end_frame": 835,
+     "highlight_tokens": [
+      "見方が分かれる",
+      "北川辺",
+      "確かめられていません"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 99,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s26.mp3",
+   "audio_duration_sec": 27.312,
+   "scene_duration_sec": 30.667,
+   "start_frame": 20960,
+   "duration_frames": 920,
+   "subtitle_chunks": [
+    {
+     "text": "県境は、そこにある川ではなく、",
+     "start_frame": 84,
+     "end_frame": 163,
+     "highlight_tokens": [
+      "記憶",
+      "県境や市境",
+      "コメント"
+     ]
+    },
+    {
+     "text": "境が決まった時代の川筋や区切りを",
+     "start_frame": 163,
+     "end_frame": 255,
+     "highlight_tokens": [
+      "記憶",
+      "県境や市境",
+      "コメント"
+     ]
+    },
+    {
+     "text": "記憶しているのかもしれません。",
+     "start_frame": 255,
+     "end_frame": 342,
+     "highlight_tokens": [
+      "記憶",
+      "県境や市境",
+      "コメント"
+     ]
+    },
+    {
+     "text": "あなたの家の近くの県境や市境は、",
+     "start_frame": 342,
+     "end_frame": 469,
+     "highlight_tokens": [
+      "記憶",
+      "県境や市境",
+      "コメント"
+     ]
+    },
+    {
+     "text": "川、道、堤防、",
+     "start_frame": 469,
+     "end_frame": 572,
+     "highlight_tokens": [
+      "記憶",
+      "県境や市境",
+      "コメント"
+     ]
+    },
+    {
+     "text": "それとも何かの跡をなぞっていますか？",
+     "start_frame": 572,
+     "end_frame": 742,
+     "highlight_tokens": [
+      "記憶",
+      "県境や市境",
+      "コメント"
+     ]
+    },
+    {
+     "text": "地図で見つけた不思議な境界を、",
+     "start_frame": 754,
+     "end_frame": 842,
+     "highlight_tokens": [
+      "記憶",
+      "県境や市境",
+      "コメント"
+     ]
+    },
+    {
+     "text": "コメントで教えてください。",
+     "start_frame": 842,
+     "end_frame": 910,
+     "highlight_tokens": [
+      "記憶",
+      "県境や市境",
+      "コメント"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s27.mp3",
+   "audio_duration_sec": 27.416,
+   "scene_duration_sec": 32.467,
+   "start_frame": 21880,
+   "duration_frames": 974,
+   "subtitle_chunks": [
+    {
+     "text": "川を渡らずに県境を越えられるのは、",
+     "start_frame": 0,
+     "end_frame": 132,
+     "highlight_tokens": [
+      "川が動き",
+      "境が動かなかった",
+      "昔の川筋"
+     ]
+    },
+    {
+     "text": "川が動き、境が動かなかったから。",
+     "start_frame": 132,
+     "end_frame": 274,
+     "highlight_tokens": [
+      "川が動き",
+      "境が動かなかった",
+      "昔の川筋"
+     ]
+    },
+    {
+     "text": "今、渡良瀬遊水地の周りを歩けば、",
+     "start_frame": 274,
+     "end_frame": 390,
+     "highlight_tokens": [
+      "川が動き",
+      "境が動かなかった",
+      "昔の川筋"
+     ]
+    },
+    {
+     "text": "堤防の上の道や田んぼの間の水路に、",
+     "start_frame": 390,
+     "end_frame": 503,
+     "highlight_tokens": [
+      "川が動き",
+      "境が動かなかった",
+      "昔の川筋"
+     ]
+    },
+    {
+     "text": "昔の川筋の名残を探せます。",
+     "start_frame": 503,
+     "end_frame": 607,
+     "highlight_tokens": [
+      "川が動き",
+      "境が動かなかった",
+      "昔の川筋"
+     ]
+    },
+    {
+     "text": "地図と歴史を重ねてみると、",
+     "start_frame": 607,
+     "end_frame": 682,
+     "highlight_tokens": [
+      "川が動き",
+      "境が動かなかった",
+      "昔の川筋"
+     ]
+    },
+    {
+     "text": "身近な境界線もまた、",
+     "start_frame": 682,
+     "end_frame": 744,
+     "highlight_tokens": [
+      "川が動き",
+      "境が動かなかった",
+      "昔の川筋"
+     ]
+    },
+    {
+     "text": "違って見えてくるかもしれません。",
+     "start_frame": 744,
+     "end_frame": 829,
+     "highlight_tokens": [
+      "川が動き",
+      "境が動かなかった",
+      "昔の川筋"
+     ]
+    }
+   ]
+  }
+ ]
+}
