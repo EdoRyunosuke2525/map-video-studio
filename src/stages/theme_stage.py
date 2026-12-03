@@ -88,6 +88,11 @@ def candidate_score(
     head = title[:28]
     if re.search(r"[0-9０-９]", head) or re.search(r"(なぜ|？|\?|のに|vs|VS)", head):
         total += 0.5
+    # Measured hit (CTR 9.5 %): a well-known status reversed by a number — 「四国の玄関口・高松より松山」.
+    from src.assets.title_optimizer import status_reversal
+
+    if status_reversal(title):
+        total += 0.75
     return round(total, 2)
 
 

@@ -43,6 +43,61 @@ GENRE_BY_FORMAT = {
 }
 # Mechanical / explanatory phrasing that reads like a generated or textbook title.
 STIFF_PHRASES = ("について", "を徹底解説", "徹底解説", "とは何か", "の歴史", "を解説", "を考察", "その理由とは", "の真相とは")
+# Interchangeable tails that fit every theme (the old fallback template won 5 runs with them).
+GENERIC_TAILS = ("標高図と古地図で解く街の謎", "標高図と古地図で解く境界の謎", "地図を重ねると見える理由", "地図で解く街の謎")
+
+# Measured hit (runs/20261128_matsuyama-vs-takamatsu-shikoku, CTR 9.5 %, browse 96.3 %):
+# 「なぜ四国の玄関口・高松より松山の方が人口が多い？」 = the status everyone knows
+# (STATUS_LABEL) + a reversal of it (REVERSAL) inside the mobile head. The thumbnail carried
+# the gap number (9.4万人), the title the paradox of status — see docs/hit_analysis.md.
+STATUS_LABEL_RE = re.compile(
+    r"(玄関口|県庁所在地|県都|日本一|全国一|県内一|県内最大|最大都市|最大の|日本最大|首位|中心都市|政令市|"
+    r"城下町|港町|宿場町|門前町|大都市|商都|学都|首都|副都心|司令塔|新幹線駅|ターミナル|始発駅|"
+    r"[0-9０-９]+万都市|第[0-9０-９一二三四五]の都市|[二三]大都市|唯一|最古|最長|最短|最多|最少)"
+)
+REVERSAL_RE = re.compile(
+    r"(より.{0,10}(の方|が多|が大き|が上|が先|を抜|に勝)|なのに|のに|を抜い|抜かれ|逆転|負け|追い越|"
+    r"じゃない|ではない|なれなかった|になれず|止まった|消えた|しかない)"
+)
+STATUS_HEAD_CHARS = 32  # the status + its reversal must both survive the feed truncation
+_QTY_RE = re.compile(r"(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?)\s*(億|万|千)?(?:\s*(\d+)\s*千)?")
+
+
+def status_reversal(text: str, head_chars: int = STATUS_HEAD_CHARS) -> bool:
+    """True when the head pairs a well-known status (玄関口・県庁所在地・日本一…) with its reversal."""
+    head = _clean(text)[:head_chars]
+    return bool(STATUS_LABEL_RE.search(head) and REVERSAL_RE.search(head))
+
+
+def parse_jp_quantities(text: str) -> list[float]:
+    """Numbers in Japanese copy/narration as plain values: 「9.4万人」「9万4千人」→ 94000.
+
+    Used to check that the thumbnail's gap number is the one the title/narration speaks
+    (the hit spoke 「約9万4千人」 within 15 s of the thumbnail promising 「9.4万人」).
+    """
+    out: list[float] = []
+    s = str(text or "").translate(str.maketrans("０１２３４５６７８９．，", "0123456789.,"))
+    for m in _QTY_RE.finditer(s):
+        try:
+            value = float(m.group(1).replace(",", ""))
+        except ValueError:
+            continue
+        unit = m.group(2)
+        if unit == "億":
+            value *= 1e8
+        elif unit == "万":
+            value = value * 1e4 + (float(m.group(3)) * 1e3 if m.group(3) else 0.0)  # 「9万4千」
+        elif unit == "千":
+            value *= 1e3
+        out.append(value)
+    return out
+
+
+def shares_quantity(a: str, b: str, rel_tol: float = 0.03) -> bool:
+    """True when copy ``a`` and text ``b`` mention the same quantity (within ``rel_tol``)."""
+    qa = [q for q in parse_jp_quantities(a) if q >= 10]
+    qb = [q for q in parse_jp_quantities(b) if q >= 10]
+    return any(abs(x - y) <= rel_tol * max(x, y) for x in qa for y in qb)
 _SYMBOL_RE = re.compile(r"[【】「」『』｜|!！?？…・〜～:：/／]")
 
 PATTERN_LABELS = {
@@ -120,6 +175,12 @@ def score_title(
     if stiff:
         score -= 6 * len(stiff)
         notes.append("説明調: " + "/".join(stiff))
+    if any(tail in t for tail in GENERIC_TAILS):
+        score -= 8
+        notes.append("どの企画にも付く汎用の締め")
+    if status_reversal(t):
+        score += 7
+        notes.append("常識の肩書き＋逆転（実測CTR9.5%の型）")
     symbols = len(_SYMBOL_RE.findall(t))
     if symbols > 4:
         score -= (symbols - 4) * 2.5
@@ -177,6 +238,13 @@ def score_title(
         if extra_nums or extra_places:
             score += 4
             notes.append("サムネに無い情報で補完")
+    # Role split of the hit: thumbnail = the gap number (「9.4万人も多い」), title = the status
+    # paradox (「四国の玄関口・高松より松山」). Leading the title with the thumbnail's own gap
+    # number spends the title's 28 visible characters on what the viewer already sees.
+    emph = [str(s.get("emphasis_word") or "") for s in (thumbnail_specs or []) if isinstance(s, dict)]
+    if any(e and shares_quantity(e, head) for e in emph):
+        score -= 4
+        notes.append("サムネの強調数字を冒頭で重複（タイトルは肩書きと逆説で補完）")
     return {
         "title": t,
         "score": round(score, 1),
@@ -187,10 +255,27 @@ def score_title(
     }
 
 
+def place_tokens(place_names: Iterable[str]) -> set[str]:
+    """「愛媛県松山市・香川県高松市」 → {愛媛県松山市, 松山市, 松山, 香川県高松市, 高松市, 高松, …}.
+
+    The prefecture prefix must be stripped: the hit title said 「高松より松山」, and the old
+    matcher (only the trailing 市 removed → 「愛媛県松山」) reported 「地名がない」 for it.
+    """
+    out: set[str] = set()
+    for raw in place_names:
+        for part in re.split(r"[・、,／/（）()\s]|と", _clean(raw)):
+            part = part.strip()
+            if not part:
+                continue
+            muni = re.sub(r"^.{2,3}?[都道府県](?=.)", "", part)
+            for tok in (part, muni, re.sub(r"[都道府県市町村区郡]$", "", muni), re.sub(r"[都道府県]$", "", part)):
+                if len(tok) >= 2:
+                    out.add(tok)
+    return out
+
+
 def _short_places(place_names: Iterable[str]) -> set[str]:
-    places = [p for p in (_clean(x) for x in place_names) if len(p) >= 2]
-    short = {re.sub(r"[都道府県市町村区郡]$", "", p) for p in places} | set(places)
-    return {p for p in short if len(p) >= 2}
+    return place_tokens(place_names)
 
 
 def _first_number(texts: Iterable[str]) -> str:
@@ -220,10 +305,15 @@ def build_deterministic_titles(plan_data: dict[str, Any] | None, script_data: di
     if base:
         out.append({"title": base, "pattern": detect_pattern(base), "rationale": "企画タイトル"})
     if paradox and place_short:
-        head = paradox if len(paradox) <= 30 else paradox[:30].rstrip("、の")
-        if place_short not in head:
-            head = f"{place_short}｜{head}"
-        out.append({"title": f"{head}？ 地図を重ねると見える理由", "pattern": "question", "rationale": "逆説を冒頭に置いた疑問型"})
+        # First sentence only, never cut mid-phrase: the old 30-char cut produced
+        # 「…集まる「四国？ 地図を重ねると見える理由」 (unbalanced bracket, broken sense).
+        first = re.split(r"(?<=[。！？!?])", paradox)[0].rstrip("。")
+        balanced = all(first.count(o) == first.count(c) for o, c in ("「」", "『』", "（）", "()"))
+        if 10 <= len(first) <= 34 and balanced:
+            head = first if place_short in first or any(p in first for p in place_tokens([place])) else f"{place_short}｜{first}"
+            if not re.search(r"[？?]$", head):
+                head += "？"
+            out.append({"title": f"{head} 地図を重ねると見える理由", "pattern": "question", "rationale": "逆説を冒頭に置いた疑問型"})
     if number and place_short:
         out.append(
             {
