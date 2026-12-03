@@ -18,6 +18,7 @@ import {
   TransitBadge,
 } from "./ThumbnailIllustrations";
 import { BoundaryLabelsLayer, BoundaryLinesLayer } from "./ThumbnailBoundaryLayer";
+import { SplitCompareBackdrops, SplitCompareOverlay } from "./ThumbnailSplitCompare";
 
 /**
  * Split bottom headline cleanly around an optional emphasis substring for dual-color SVG tspans.
@@ -375,10 +376,13 @@ const InfographicPanel: React.FC<{
     projectedNeighborCities,
     projectedPins,
     insetMap,
+    splitPanels,
     boundaryOverlay,
     targetPlace,
     assetBase,
   } = props;
+  // Distant compare pairs: two city-zoom panels replace the shared map (thumbnail_stage split_mode).
+  const isSplit = (splitPanels?.length ?? 0) === 2;
   useEnsureFontsLoaded();
 
   const style = spec.visual_style;
@@ -772,7 +776,9 @@ const InfographicPanel: React.FC<{
       }}
     >
       {/* Map Backdrop */}
-      {rawBackdrop ? (
+      {isSplit ? (
+        <SplitCompareBackdrops panels={splitPanels ?? []} assetBase={assetBase} />
+      ) : rawBackdrop ? (
         <Img
           src={staticFile(`${assetBase}/${rawBackdrop}`)}
           style={{
@@ -796,7 +802,7 @@ const InfographicPanel: React.FC<{
       ) : null}
 
       {/* Administrative boundary lines: above the map, BELOW the red fill, arrows and text */}
-      {usesBrightMap ? <BoundaryLinesLayer overlay={boundaryOverlay} width={1280} height={720} /> : null}
+      {usesBrightMap && !isSplit ? <BoundaryLinesLayer overlay={boundaryOverlay} width={1280} height={720} /> : null}
 
       {/* Land-clipped Municipality Highlight Overlays (secondary cobalt behind primary crimson) */}
       {secondaryRegionOverlayPath ? (
@@ -841,7 +847,7 @@ const InfographicPanel: React.FC<{
       />
 
       {/* Tone wash: warm paper for the infographic variant, deep navy duotone for the impact variant */}
-      {tone !== "map" ? (
+      {tone !== "map" && !isSplit ? (
         <div
           style={{
             position: "absolute",
@@ -856,7 +862,7 @@ const InfographicPanel: React.FC<{
       ) : null}
 
       {/* Subject spotlight: gently darken edges so the eye lands on the red region / pins first */}
-      {usesBrightMap ? (
+      {usesBrightMap && !isSplit ? (
         <div
           style={{
             position: "absolute",
@@ -910,7 +916,10 @@ const InfographicPanel: React.FC<{
         </div>
       ) : null}
 
+      {isSplit ? <SplitCompareOverlay panels={splitPanels ?? []} /> : null}
+
       {/* Scaled 1920x1080 GIS & Illustration Layer */}
+      {!isSplit ? (
       <svg
         width={1280}
         height={720}
@@ -1552,9 +1561,10 @@ const InfographicPanel: React.FC<{
           </>
         ) : null}
       </svg>
+      ) : null}
 
       {/* Prefecture / municipality name labels: above red fill & arrows, below the headline */}
-      {usesBrightMap ? <BoundaryLabelsLayer overlay={boundaryOverlay} width={1280} height={720} /> : null}
+      {usesBrightMap && !isSplit ? <BoundaryLabelsLayer overlay={boundaryOverlay} width={1280} height={720} /> : null}
 
       {/* Optional top-left red pill badge in outlined modes (highlights '〇選' listicle count too) */}
       {!isBannerMode && badgeText ? (
@@ -1600,7 +1610,7 @@ const InfographicPanel: React.FC<{
       )}
 
       {/* Infographic stat cards (left-bottom; the map is framed to the right of them) */}
-      {tone === "infographic" ? (
+      {tone === "infographic" && !isSplit ? (
         <InfographicPanel
           cards={
             (projectedCompareItems ?? []).length > 0

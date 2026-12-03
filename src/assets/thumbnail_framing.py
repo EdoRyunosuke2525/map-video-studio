@@ -350,3 +350,116 @@ def validate_thumbnail_geometry(props: dict[str, Any], safe: SafeBox | None = No
         if not (0 <= float(nb.get("x", -1)) <= CANVAS_W and 0 <= float(nb.get("y", -1)) <= CANVAS_H):
             issues.append(f"neighbor label '{nb.get('name')}' is outside the frame")
     return issues
+
+
+# ---- Split-screen compare (two distant subjects) -----------------------------------------------
+# Two cities 360 km apart (Osaka vs Yokohama) on one map become two tiny pins in 400 km of
+# mountains. Above `thumbnail.split_compare.min_distance_km` the compare thumbnail is drawn as two
+# panels instead: each panel is its own seamless backdrop framed on one city at city zoom, joined
+# by a slanted divider + VS badge. Keep these numbers in sync with ThumbnailSplitCompare.tsx.
+SPLIT_PANEL_W = 1000
+SPLIT_PANEL_H = 1080
+SPLIT_PANEL_X = (0, 920)  # left / right panel offsets on the 1920x1080 canvas
+SPLIT_DIVIDER = ((1000.0, 0.0), (920.0, 1080.0))  # slanted seam on the canvas (top, bottom)
+# Panel-local box that the subject's outline is fitted into (below the headline, above the tag).
+SPLIT_SUBJECT_BOX = ((70.0, 470.0, 830.0, 840.0), (170.0, 470.0, 930.0, 840.0))
+
+
+def haversine_km(a: tuple[float, float], b: tuple[float, float]) -> float:
+    r = 6371.0
+    p1, p2 = math.radians(a[0]), math.radians(b[0])
+    dp = p2 - p1
+    dl = math.radians(b[1] - a[1])
+    h = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 2 * r * math.asin(min(1.0, math.sqrt(h)))
+
+
+def should_split_compare(points: list[tuple[float, float]], *, min_distance_km: float = 200.0) -> bool:
+    """True when the first two compare subjects are too far apart to share one legible map."""
+    if len(points) < 2 or min_distance_km <= 0:
+        return False
+    return haversine_km(points[0], points[1]) >= float(min_distance_km)
+
+
+@dataclass
+class SplitFraming:
+    """Panel framing at a fractional zoom: tiles at integer `zoom`, image `scale` (≤ 1) downsized.
+
+    The backdrop is rendered at (panel_w / scale, panel_h / scale) px and shown at panel size, so
+    the city outline can fill its box instead of jumping between 50 % and 100 % at integer zooms.
+    """
+
+    lat: float
+    lon: float
+    zoom: int
+    scale: float
+    image_w: int
+    image_h: int
+    fits: bool
+    notes: list[str] = field(default_factory=list)
+
+    def project(self, lat: float, lon: float) -> tuple[float, float]:
+        """(lat, lon) → panel display px."""
+        wx, wy = latlon_to_world_pixel(lat, lon, self.zoom)
+        cx, cy = latlon_to_world_pixel(self.lat, self.lon, self.zoom)
+        return ((wx - cx) + self.image_w / 2.0) * self.scale, ((wy - cy) + self.image_h / 2.0) * self.scale
+
+
+def fit_split_panel(
+    points: list[tuple[float, float]],
+    box: tuple[float, float, float, float],
+    *,
+    panel_w: int = SPLIT_PANEL_W,
+    panel_h: int = SPLIT_PANEL_H,
+    min_zoom: float = 7.0,
+    max_zoom: float = 13.0,
+    single_point_zoom: float = 11.0,
+    pad_px: float = 24.0,
+    zoom: float | None = None,
+) -> SplitFraming:
+    """Fractional-zoom framing that makes the outline bbox `points` fill `box` (panel px).
+
+    Pass `zoom` (e.g. the smaller of both panels' fits) so the two cities share one scale and
+    their real size difference stays visible (Yokohama 438 km² vs Osaka 225 km²).
+    """
+    pts = [(float(a), float(b)) for a, b in points]
+    if not pts:
+        raise ValueError("fit_split_panel requires at least one subject point")
+    bx0, by0, bx1, by1 = box
+    min_lat, max_lat = min(p[0] for p in pts), max(p[0] for p in pts)
+    min_lon, max_lon = min(p[1] for p in pts), max(p[1] for p in pts)
+    notes: list[str] = []
+    fits = True
+    x1, y1 = latlon_to_world_pixel(max_lat, min_lon, 0)
+    x2, y2 = latlon_to_world_pixel(min_lat, max_lon, 0)
+    w0, h0 = x2 - x1, y2 - y1
+    if zoom is not None:
+        zf = float(zoom)
+    elif w0 <= 1e-9 and h0 <= 1e-9:
+        zf = float(single_point_zoom)
+    else:
+        avail_w = (bx1 - bx0) - 2 * pad_px
+        avail_h = (by1 - by0) - 2 * pad_px
+        ratio = min(avail_w / w0 if w0 > 1e-9 else float("inf"), avail_h / h0 if h0 > 1e-9 else float("inf"))
+        zf = math.log2(ratio)
+    if zf < min_zoom:
+        fits = False
+        notes.append(f"panel subject wider than its box even at zoom {min_zoom:g}")
+    zf = max(float(min_zoom), min(float(max_zoom), zf))
+    zi = int(math.ceil(zf - 1e-9))
+    k = 2.0 ** (zf - zi)  # (0.5, 1]
+    img_w, img_h = int(round(panel_w / k)), int(round(panel_h / k))
+    k = panel_w / img_w
+    bcx, bcy = (bx0 + bx1) / 2.0, (by0 + by1) / 2.0
+    wx1, wy1 = latlon_to_world_pixel(max_lat, min_lon, zi)
+    wx2, wy2 = latlon_to_world_pixel(min_lat, max_lon, zi)
+    cx = (wx1 + wx2) / 2.0 - (bcx / k - img_w / 2.0)
+    cy = (wy1 + wy2) / 2.0 - (bcy / k - img_h / 2.0)
+    lat, lon = _world_to_latlon(cx, cy, zi)
+    return SplitFraming(lat=lat, lon=lon, zoom=zi, scale=k, image_w=img_w, image_h=img_h, fits=fits, notes=notes)
+
+
+def split_panel_zoom(points: list[tuple[float, float]], box: tuple[float, float, float, float], **kw: Any) -> float:
+    """Fractional zoom at which `points` would fill `box` (see fit_split_panel)."""
+    fr = fit_split_panel(points, box, **kw)
+    return fr.zoom + math.log2(fr.scale)

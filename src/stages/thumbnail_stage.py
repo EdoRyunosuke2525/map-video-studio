@@ -27,10 +27,17 @@ from src.assets.japan_geo import (
 from src.assets.night_lights import load_japan_cities, lookup_city
 from src.assets.thumbnail_backdrop import build_seamless_backdrop, detect_backdrop_defects
 from src.assets.thumbnail_framing import (
+    SPLIT_PANEL_H,
+    SPLIT_PANEL_W,
+    SPLIT_PANEL_X,
+    SPLIT_SUBJECT_BOX,
     InsetPlan,
     plan_inset_framing,
     SafeBox,
+    fit_split_panel,
     fit_viewport,
+    split_panel_zoom,
+    should_split_compare,
     points_inside,
     subject_points_from_rings,
     validate_thumbnail_geometry,
@@ -912,6 +919,20 @@ def build_thumbnail_props(
             secondary_reg_name = cmp_names[1] if len(cmp_names) > 1 and cmp_names[1] != cmp_names[0] else ""
             focus_ll = (resolved_compare[0][1], resolved_compare[0][2])
 
+    # Distant pairs (Osaka vs Yokohama, 360 km) become a split screen: one city-zoom panel each.
+    split_cfg = thumb_cfg.get("split_compare") if isinstance(thumb_cfg.get("split_compare"), dict) else {}
+    split_mode = bool(
+        uses_bright_map
+        and motif == "compare_buildings"
+        and split_cfg.get("enabled", True)
+        and should_split_compare(
+            [(lat, lon) for _, lat, lon in resolved_compare[:2]],
+            min_distance_km=float(split_cfg.get("min_distance_km", 200)),
+        )
+    )
+    if split_mode:
+        framing_notes.append("compare subjects are far apart: split-screen panels")
+
     # Pins: multi-city list videos show every featured city (or the explicit neighbor list).
     pin_names: list[str] = []
     if motif == "bullseye_pins" or style == "banner_impact":
@@ -1285,7 +1306,7 @@ def build_thumbnail_props(
     # ---- 4b. Administrative boundary lines (drawn between backdrop and red highlight) -------
     boundary_overlay: dict[str, Any] | None = None
     boundary_spec = thumbnail_spec.get("boundary_overlay")
-    if uses_bright_map and isinstance(boundary_spec, dict) and boundary_spec.get("mode", "auto") != "off":
+    if uses_bright_map and not split_mode and isinstance(boundary_spec, dict) and boundary_spec.get("mode", "auto") != "off":
         blocked: list[tuple[float, float, float, float]] = [(0.0, 0.0, 1920.0, safe.y0 - 20.0)]  # headline band
         if inset_props is not None:
             blocked.append((inset_props["x"] - 20, inset_props["y"] - 20, inset_props["x"] + inset_props["w"] + 20, inset_props["y"] + inset_props["h"] + 20))
@@ -1357,6 +1378,49 @@ def build_thumbnail_props(
         "mapView": {"lat": round(view_lat, 6), "lon": round(view_lon, 6), "zoom": view_zoom},
     }
 
+    if split_mode:
+        panels = _build_split_panels(
+            resolved_compare[:2],
+            run_paths=run_paths,
+            gsi_cfg=gsi_cfg,
+            tile_url_tpl=tile_url_tpl,
+            tile_cache_dir=tile_cache_dir,
+            vector_cache_dir=vector_cache_dir,
+            n03_dir=n03_dir,
+            n03_url_tpl=n03_url_tpl,
+            timeout_sec=timeout_sec,
+            enable_network=enable_network,
+            notes=framing_notes,
+        )
+        if len(panels) == 2:
+            props["splitPanels"] = panels
+            # The panels replace the shared map: nothing may be drawn on the (unused) wide map.
+            props["targetRegionOverlayPath"] = ""
+            props["targetRegionPolygons"] = []
+            props.pop("targetRegionCentroid", None)
+            props["secondaryRegionOverlayPath"] = ""
+            props["secondaryRegionPolygons"] = []
+            props.pop("secondaryRegionCentroid", None)
+            props.pop("insetMap", None)
+            props.pop("boundaryOverlay", None)
+            props["projectedNeighborCities"] = []
+            props["projectedPins"] = []
+            props["projectedCompareItems"] = [
+                {**it, "x": pn["centroid"]["x"], "y": pn["centroid"]["y"], "in_inset": False}
+                for pn in panels
+                for it in projected_compare_items
+                if it.get("label") == pn["label"]
+            ]
+            winner = next(pn for pn in panels if pn["winner"])
+            props["targetFocusPoint"] = {**winner["centroid"], "lat": winner["lat"], "lon": winner["lon"]}
+            props["mapView"] = {"lat": winner["view"]["lat"], "lon": winner["view"]["lon"], "zoom": winner["view"]["zoom"]}
+            credit = "地図: 国土地理院 地理院タイル（色別標高図）を加工"
+            if any(pn.get("geometry_source") == "mlit_n03" for pn in panels):
+                credit += " / 行政区域: 国土数値情報"
+            props["resolvedBackdropCredit"] = credit
+        else:
+            framing_notes.append("split-screen panels unavailable; kept the shared map")
+
     # ---- 5. Consistency gate: never point at something that is not on the map ---------------
     issues = validate_thumbnail_geometry(props, safe) if uses_bright_map else []
     if issues:
@@ -1379,6 +1443,125 @@ def build_thumbnail_props(
         "notes": framing_notes,
     }
     return props
+
+
+def _split_winner_index(items: list[dict[str, Any]]) -> int:
+    """Which compare item gets the red/yellow emphasis: explicit `highlight`, else the larger number."""
+    flagged = [i for i, it in enumerate(items) if it.get("highlight")]
+    if len(flagged) == 1:
+        return flagged[0]
+    from src.assets.title_optimizer import parse_jp_quantities
+
+    vals = [max(parse_jp_quantities(str(it.get("tag_text") or "")) or [float("-inf")]) for it in items]
+    return max(range(len(items)), key=lambda i: vals[i]) if any(v != float("-inf") for v in vals) else 0
+
+
+def _build_split_panels(
+    resolved: list[tuple[dict[str, Any], float, float]],
+    *,
+    run_paths: RunPaths,
+    gsi_cfg: dict[str, Any],
+    tile_url_tpl: str,
+    tile_cache_dir: Path | None,
+    vector_cache_dir: Path,
+    n03_dir: Path,
+    n03_url_tpl: str,
+    timeout_sec: int,
+    enable_network: bool,
+    notes: list[str],
+) -> list[dict[str, Any]]:
+    """Two city-zoom panels (west on the left) with outline polygons on the 1920x1080 canvas."""
+    ordered = sorted(resolved, key=lambda r: r[2])  # west → east reads like the map
+    winner_idx = _split_winner_index([it for it, _, _ in ordered])
+    spec_rel = get_layer_spec(gsi_cfg, "relief")
+    resolved_rings: list[tuple[list[list[tuple[float, float]]], str]] = []
+    for item, lat, lon in ordered:
+        label = str(item.get("label") or "").strip()
+        hit = lookup_city(label) if label else None
+        rings: list[list[tuple[float, float]]] = []
+        geom_src = "none"
+        if label:
+            try:
+                rings, geom_src = resolve_region_polygons(
+                    label,
+                    canvas_bbox_latlon(lat, lon, 9, 1920, 1080, pad_px=0.0),
+                    enable_network=enable_network,
+                    cache_dir=vector_cache_dir,
+                    timeout_sec=timeout_sec,
+                    prefecture_hint=str((hit or {}).get("prefecture") or ""),
+                    n03_dir=n03_dir,
+                    n03_url_template=n03_url_tpl,
+                )
+            except Exception as exc:  # noqa: BLE001 - outline is best effort; the pin still shows
+                notes.append(f"split panel '{label}': outline lookup failed ({type(exc).__name__})")
+        # Keep only rings near the city (N03 name clashes, exclaves far away).
+        rings = [r for r in rings if r and min(abs(p[0] - lat) + abs(p[1] - lon) for p in r) < 0.6]
+        resolved_rings.append((rings, geom_src))
+
+    # One shared scale: the bigger city fills its box, the smaller one shows how much smaller it is.
+    zooms = [
+        split_panel_zoom(subject_points_from_rings(rings) or [(lat, lon)], SPLIT_SUBJECT_BOX[side])
+        for side, ((rings, _), (_, lat, lon)) in enumerate(zip(resolved_rings, ordered))
+    ]
+    shared_zoom = min(zooms)
+    panels: list[dict[str, Any]] = []
+    for side, (item, lat, lon) in enumerate(ordered):
+        label = str(item.get("label") or "").strip()
+        rings, geom_src = resolved_rings[side]
+        pts = subject_points_from_rings(rings) or [(lat, lon)]
+        fr = fit_split_panel(pts, SPLIT_SUBJECT_BOX[side], zoom=shared_zoom)
+        notes.extend(fr.notes)
+        name = (
+            f"thumb_split_{side}_z{fr.zoom}_{fr.image_w}_{fr.lat:.3f}_{fr.lon:.3f}".replace("-", "m").replace(".", "_")
+            + ".png"
+        )
+        rep = build_seamless_backdrop(
+            view_lat=fr.lat,
+            view_lon=fr.lon,
+            zoom=int(fr.zoom),
+            output_path=run_paths.maps_dir / name,
+            width=fr.image_w,
+            height=fr.image_h,
+            tile_url_template=tile_url_tpl,
+            tile_cache_dir=tile_cache_dir,
+            timeout_sec=timeout_sec,
+            ext=str(spec_rel.get("ext", "png")),
+            enable_network=enable_network,
+        )
+        off_x = float(SPLIT_PANEL_X[side])
+        polys: list[list[list[float]]] = []
+        for ring in rings:
+            xy = [fr.project(a, b) for a, b in ring]
+            simp = douglas_peucker_xy(xy, epsilon_px=1.0)
+            if len(simp) >= 4:
+                polys.append([[round(x + off_x, 2), round(y, 2)] for x, y in simp])
+        px, py = fr.project(lat, lon)
+        centroid = {"x": round(px + off_x, 2), "y": round(py, 2)}
+        if polys:
+            big = max(polys, key=len)
+            xs = [q[0] for q in big]
+            ys = [q[1] for q in big]
+            centroid = {"x": round((min(xs) + max(xs)) / 2, 2), "y": round((min(ys) + max(ys)) / 2, 2)}
+        panels.append(
+            {
+                "side": "left" if side == 0 else "right",
+                "x": off_x,
+                "w": SPLIT_PANEL_W,
+                "h": SPLIT_PANEL_H,
+                "imagePath": f"04_assets/maps/{name}",
+                "label": label,
+                "tagText": str(item.get("tag_text") or ""),
+                "winner": side == winner_idx,
+                "polygons": polys,
+                "centroid": centroid,
+                "lat": lat,
+                "lon": lon,
+                "view": {"lat": round(fr.lat, 6), "lon": round(fr.lon, 6), "zoom": int(fr.zoom), "scale": round(fr.scale, 4)},
+                "geometry_source": geom_src,
+            }
+        )
+        notes.append(f"split panel {side + 1}: {label} z{fr.zoom} ({geom_src}, backdrop {rep.get('mode')})")
+    return panels
 
 
 def _slug_ascii(text: str) -> str:

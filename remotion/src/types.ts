@@ -890,6 +890,27 @@ export interface ThumbnailInsetMap {
   zoom: number;
 }
 
+/** One half of the split-screen compare thumbnail (src/stages/thumbnail_stage._build_split_panels). */
+export interface ThumbnailSplitPanel {
+  side: "left" | "right";
+  /** Panel image box on the 1920x1080 canvas (x offset, width, height). */
+  x: number;
+  w: number;
+  h: number;
+  imagePath: string;
+  label: string;
+  tagText: string;
+  winner: boolean;
+  /** Outline rings already on the 1920x1080 canvas. */
+  polygons: [number, number][][];
+  centroid: { x: number; y: number };
+  lat: number;
+  lon: number;
+  /** Tile zoom + image downscale (fractional zoom = zoom + log2(scale)). */
+  view: { lat: number; lon: number; zoom: number; scale?: number };
+  geometry_source?: string;
+}
+
 export interface ThumbnailFramingReport {
   subjects: number;
   motif: string;
@@ -916,6 +937,7 @@ export interface ThumbnailProps {
   projectedNeighborCities?: ProjectedThumbnailNeighborCity[];
   projectedPins?: ProjectedThumbnailPin[];
   insetMap?: ThumbnailInsetMap;
+  splitPanels?: ThumbnailSplitPanel[];
   boundaryOverlay?: ThumbnailBoundaryOverlay;
   mapView?: { lat: number; lon: number; zoom: number };
   framingReport?: ThumbnailFramingReport;

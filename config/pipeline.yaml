@@ -639,6 +639,12 @@ thumbnail:
     y0: 470     # headline block (top hook + impact line + badge) ends at y≈445 on this canvas
     x1: 1780
     y1: 1000
+  # Compare thumbnails whose two places are this far apart (Osaka vs Yokohama, 360 km) are drawn
+  # as a split screen: one city-zoom panel per place + VS badge, instead of two tiny pins on a
+  # wide map (src/assets/thumbnail_framing.should_split_compare, ThumbnailSplitCompare.tsx).
+  split_compare:
+    enabled: true
+    min_distance_km: 200
 
 youtube:
   channel_name: "見えてくる地理"
