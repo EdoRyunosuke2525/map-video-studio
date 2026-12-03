@@ -77,7 +77,11 @@ def cfg(tmp_path):
 def test_cli_theme_creates_readable_run_dir(cfg, monkeypatch):
     monkeypatch.setattr(pipeline, "load_config", lambda *_a, **_k: cfg)
     assert pipeline.main(["theme", "--theme", "長野 vs 松本", "--llm-backend", "agy"]) == 0
-    assert pipeline.main(["theme", "--theme", "長野 vs 松本", "--llm-backend", "agy"]) == 0
-    assert pipeline.main(["theme", "--theme", "長野 vs 松本", "--slug", "nagano-matsumoto-rivalry", "--llm-backend", "agy"]) == 0
+    # The same explicit theme again is a complete duplicate: refused unless --allow-duplicate.
+    assert pipeline.main(["theme", "--theme", "長野 vs 松本", "--llm-backend", "agy"]) == 2
+    assert pipeline.main(["theme", "--theme", "長野 vs 松本", "--allow-duplicate", "--llm-backend", "agy"]) == 0
+    assert pipeline.main(
+        ["theme", "--theme", "長野 vs 松本", "--slug", "nagano-matsumoto-rivalry", "--allow-duplicate", "--llm-backend", "agy"]
+    ) == 0
     names = sorted(p.name.split("_", 1)[1] for p in cfg.runs_dir.iterdir() if p.is_dir() and not p.name.startswith("."))
     assert names == ["nagano-matsumoto-rivalry", "nagano-vs-matsumoto", "nagano-vs-matsumoto-2"]

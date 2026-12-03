@@ -194,10 +194,26 @@ def open_run(runs_dir: Path, run_id: str) -> RunPaths:
     return run_paths
 
 
-def list_past_runs(runs_dir: Path, exclude_run_id: str | None = None) -> list[dict[str, Any]]:
-    """Collect metadata from prior runs to avoid repeating themes."""
+def list_past_runs(
+    runs_dir: Path,
+    exclude_run_id: str | None = None,
+    archive_dir: Path | None | bool = None,
+) -> list[dict[str, Any]]:
+    """Collect metadata from prior runs to avoid repeating themes.
+
+    Archived runs (``archive/theme_index.json``, written by ``scripts/archive_runs.py``) are
+    merged in, so a theme stays known after its media — or the whole run folder — is deleted.
+    ``archive_dir=None`` uses ``<runs_dir>/../archive``; ``False`` disables the archive.
+    """
+    from src.theme_registry import default_archive_dir, load_archive_index, merge_records
+
+    if archive_dir is None:
+        archive_dir = default_archive_dir(runs_dir)
+    archived = load_archive_index(archive_dir) if archive_dir else []
+    if exclude_run_id:
+        archived = [r for r in archived if r.get("run_id") != exclude_run_id]
     if not runs_dir.exists():
-        return []
+        return merge_records([], archived)
     entries: list[dict[str, Any]] = []
     for item in sorted(runs_dir.iterdir()):
         if not item.is_dir() or item.name.startswith("."):
@@ -223,7 +239,10 @@ def list_past_runs(runs_dir: Path, exclude_run_id: str | None = None) -> list[di
                 record["target_place"] = theme.get("target_place", "")
                 record["format_type"] = theme.get("format_type", "")
                 record["region"] = theme.get("region", "")
-            except json.JSONDecodeError:
+                for key in ("featured_places", "core_question", "core_paradox", "key_question", "hook_angle"):
+                    if theme.get(key):
+                        record[key] = theme[key]
+            except (OSError, json.JSONDecodeError):
                 pass
         elif meta:
             record["title"] = meta.get("theme_title", "")
@@ -233,7 +252,7 @@ def list_past_runs(runs_dir: Path, exclude_run_id: str | None = None) -> list[di
             if not record.get(key) and meta.get(key):
                 record[key] = meta.get(key)
         entries.append(record)
-    return entries
+    return merge_records(entries, archived)
 
 
 def save_run_meta(run_paths: RunPaths, updates: dict[str, Any]) -> None:
@@ -268,21 +287,24 @@ def find_theme_conflict(
     runs_dir: Path,
     selected: dict[str, Any],
     known_run_ids: set[str] | None = None,
+    archive_dir: Path | None | bool = None,
 ) -> dict[str, Any] | None:
-    """Return a run that already claims `selected` (same slug or title), else None.
+    """Return a run (live or archived) that `selected` would completely duplicate, else None.
 
-    Runs created after `known_run_ids` was snapshotted (i.e. parallel pipeline processes) also
-    conflict when they target the same place, so concurrent runs never cover the same subject.
+    A complete duplicate is decided by :func:`src.theme_registry.duplicate_reason` (same title,
+    same readable slug, or the same places + format + story). Similar themes pass. Runs created
+    after `known_run_ids` was snapshotted (i.e. parallel pipeline processes) also conflict when
+    they target the same place, so concurrent runs never cover the same subject. The returned
+    entry carries ``duplicate_reason``.
     """
-    slug = _norm_theme_text(selected.get("theme_slug"))
-    title = _norm_theme_text(selected.get("title"))
+    from src.theme_registry import duplicate_reason
+
     place = _norm_theme_text(selected.get("target_place"))
-    for entry in list_past_runs(runs_dir):
-        if slug and _norm_theme_text(entry.get("theme_slug")) == slug:
-            return entry
-        if title and _norm_theme_text(entry.get("title")) == title:
-            return entry
+    for entry in list_past_runs(runs_dir, archive_dir=archive_dir):
+        reason = duplicate_reason(selected, entry)
+        if reason:
+            return {**entry, "duplicate_reason": reason}
         is_concurrent = known_run_ids is not None and entry["run_id"] not in known_run_ids
         if is_concurrent and place and _norm_theme_text(entry.get("target_place")) == place:
-            return entry
+            return {**entry, "duplicate_reason": "same place as a run started in parallel"}
     return None

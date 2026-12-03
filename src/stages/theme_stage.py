@@ -22,6 +22,7 @@ from src.llm_runner import BaseLLMRunner, create_llm_runner
 from src.prompt_loader import render_prompt_template
 from src.run_manager import list_past_runs, slugify_theme
 from src.theme_genres import Genre, candidate_genre_errors, genre_directive, infer_genre, load_genres
+from src.theme_registry import find_duplicate
 
 SCORE_KEYS = ("gap", "myth_bust", "map_reveal", "relatability", "verifiability", "freshness")
 # Weighted: the cold-open gap and the map "aha" carry the channel; verifiability is a hard floor.
@@ -82,6 +83,8 @@ def candidate_score(
             break
     if genre is not None and candidate_genre_errors(candidate, genre):
         total -= 50.0  # never select an off-genre candidate
+    if past_runs and find_duplicate(candidate, past_runs):
+        total -= 100.0  # complete overlap with a past / archived run: never select
     title = str(candidate.get("title") or "")
     if any(w in title for w in CLICKBAIT_WORDS):
         total -= 2.0
@@ -96,12 +99,37 @@ def candidate_score(
     return round(total, 2)
 
 
-def validate_theme_selection(result: dict[str, Any], genre: Genre | None = None) -> list[str]:
+def duplicate_candidate_errors(
+    candidates: list[dict[str, Any]], past_runs: list[dict[str, Any]] | None
+) -> list[str]:
+    """One error when NO candidate is new: every proposal completely duplicates a past run.
+
+    A few duplicates among the 5 are fine (the re-ranker drops them); a retry only when none is
+    usable, naming each overlap so the model moves to a different subject.
+    """
+    if not past_runs or not candidates:
+        return []
+    hits = [(i, find_duplicate(c, past_runs)) for i, c in enumerate(candidates)]
+    if any(hit is None for _, hit in hits):
+        return []
+    return [
+        f"candidates[{i}] completely duplicates past run {rec['run_id']} 「{rec.get('title', '')}」 ({reason}); "
+        "propose a different subject or a clearly different mystery."
+        for i, (rec, reason) in hits  # type: ignore[misc]
+    ]
+
+
+def validate_theme_selection(
+    result: dict[str, Any],
+    genre: Genre | None = None,
+    past_runs: list[dict[str, Any]] | None = None,
+) -> list[str]:
     """Hard rules only (soft preferences are handled by the re-ranker, not by retries)."""
     from src.stages.script_stage import find_forbidden_channel_phrases
 
     errors: list[str] = []
     candidates = [c for c in (result.get("candidates") or []) if isinstance(c, dict)]
+    errors.extend(duplicate_candidate_errors(candidates, past_runs))
     for i, cand in enumerate(candidates):
         for hit in find_forbidden_channel_phrases(str(cand.get("title") or "")):
             errors.append(f"candidates[{i}].title contains forbidden channel phrase '{hit}'.")
@@ -168,7 +196,8 @@ def rerank_theme_selection(
     candidates = [c for c in (result.get("candidates") or []) if isinstance(c, dict)]
     if not candidates:
         return result
-    if genre is None and not any(isinstance(c.get("scores"), dict) for c in candidates):
+    has_dup = bool(past_runs) and any(find_duplicate(c, past_runs) for c in candidates)
+    if genre is None and not has_dup and not any(isinstance(c.get("scores"), dict) for c in candidates):
         return result
     ranked = [(candidate_score(c, past_runs, genre=genre), i) for i, c in enumerate(candidates)]
     llm_idx = result.get("selected_index") if isinstance(result.get("selected_index"), int) else 0
@@ -176,11 +205,17 @@ def rerank_theme_selection(
     best_score, best_idx = max(ranked)
     llm_score = dict((i, s) for s, i in ranked)[llm_idx]
     out = dict(result)
-    out["ranking"] = [
-        {"index": i, "title": candidates[i].get("title", ""), "score": s} for s, i in sorted(ranked, reverse=True)
-    ]
+    out["ranking"] = []
+    for s, i in sorted(ranked, reverse=True):
+        row: dict[str, Any] = {"index": i, "title": candidates[i].get("title", ""), "score": s}
+        dup = find_duplicate(candidates[i], past_runs) if past_runs else None
+        if dup:
+            row["duplicate_of"] = dup[0].get("run_id")
+            row["duplicate_reason"] = dup[1]
+        out["ranking"].append(row)
+    llm_dup = bool(past_runs) and find_duplicate(candidates[llm_idx], past_runs) is not None
     llm_off_genre = genre is not None and bool(candidate_genre_errors(candidates[llm_idx], genre))
-    if best_idx != llm_idx and (best_score - llm_score >= 1.0 or llm_off_genre):
+    if best_idx != llm_idx and (best_score - llm_score >= 1.0 or llm_off_genre or llm_dup):
         out["selected_index"] = best_idx
         out["selected_theme"] = _candidate_to_selected(candidates[best_idx])
         out["rerank_note"] = (
@@ -253,7 +288,7 @@ def run_theme_stage(
         prompt_text=prompt_text,
         schema_path=cfg.resolve_path(cfg.schemas["theme"]),
         logs_dir=logs_dir,
-        extra_validator=lambda data: validate_theme_selection(data, genre),
+        extra_validator=lambda data: validate_theme_selection(data, genre, past_runs),
     )
     result = tag_candidate_genres(result, genres)
     result = rerank_theme_selection(result, past_runs, genre)

@@ -61,6 +61,11 @@ STAGES = [
     "all",
 ]
 JST = timezone(timedelta(hours=9))
+
+
+class ThemeDuplicateError(ValueError):
+    """The requested / selected theme completely duplicates a past or archived run."""
+
 THEME_SELECTION_MAX_ROUNDS = 3
 THEME_CLAIM_LOCK_TIMEOUT_SEC = 120.0
 
@@ -104,6 +109,14 @@ def build_parser() -> argparse.ArgumentParser:
         help=(
             "Optional ASCII slug for a new run (run_id = <YYYYMMDD>_<slug>), e.g. --slug nagano-vs-matsumoto. "
             "Default: derived from the theme (Japanese place names / keywords → romaji, no LLM call)."
+        ),
+    )
+    parser.add_argument(
+        "--allow-duplicate",
+        action="store_true",
+        help=(
+            "theme/plan/all: allow a theme that completely duplicates a past (or archived) run — same title, "
+            "or same places + format + story. Default: refuse (use --run-id to regenerate an existing run)."
         ),
     )
     parser.add_argument(
@@ -378,6 +391,17 @@ def _prepare_run_for_theme_and_plan(
     # several `pipeline.py all` processes can select in parallel. Only the claim — duplicate
     # check + run directory creation + run_meta — is serialized, and a theme that a parallel
     # process claimed in the meantime triggers a re-selection that sees the new run.
+    allow_duplicate = bool(getattr(args, "allow_duplicate", False))
+    if args.theme and not allow_duplicate:
+        from src.theme_registry import explicit_title_duplicate
+
+        dup = explicit_title_duplicate(args.theme.strip(), list_past_runs(cfg.runs_dir))
+        if dup is not None:
+            rec, reason = dup
+            raise ThemeDuplicateError(
+                f"--theme duplicates run {rec['run_id']} ({reason}): 「{rec.get('title', '')}」. "
+                f"Regenerate it with --run-id {rec['run_id']}, change the theme, or pass --allow-duplicate."
+            )
     max_rounds = 1 if args.theme else THEME_SELECTION_MAX_ROUNDS
     for round_no in range(1, max_rounds + 1):
         known_run_ids = {entry["run_id"] for entry in list_past_runs(cfg.runs_dir)}
@@ -393,11 +417,17 @@ def _prepare_run_for_theme_and_plan(
                 selected["theme_slug"] = slugify_theme(selected.get("title", ""), preferred_slug=args.slug)
             with file_lock(cfg.runs_dir / ".theme_select.lock", timeout_sec=THEME_CLAIM_LOCK_TIMEOUT_SEC):
                 conflict = None if args.theme else find_theme_conflict(cfg.runs_dir, selected, known_run_ids)
+                if conflict is not None and round_no == max_rounds and not allow_duplicate:
+                    raise ThemeDuplicateError(
+                        f"'{selected['title']}' still duplicates run {conflict['run_id']} "
+                        f"({conflict.get('duplicate_reason', 'overlap')}) after {max_rounds} selections. "
+                        "Pass --genre / --theme for a different subject, or --allow-duplicate."
+                    )
                 if conflict is None or round_no == max_rounds:
                     if conflict is not None:
                         print(
-                            f"[theme] warning: '{selected['title']}' overlaps run {conflict['run_id']}; "
-                            "keeping it after the last re-selection attempt.",
+                            f"[theme] warning: '{selected['title']}' overlaps run {conflict['run_id']} "
+                            f"({conflict.get('duplicate_reason', 'overlap')}); kept because of --allow-duplicate.",
                             flush=True,
                         )
                     run_paths = create_run(cfg.runs_dir, selected["theme_slug"])
@@ -423,8 +453,8 @@ def _prepare_run_for_theme_and_plan(
             if tmp_logs.exists():
                 shutil.rmtree(tmp_logs, ignore_errors=True)
         print(
-            f"[theme] '{selected['title']}' was just claimed by run {conflict['run_id']}; "
-            f"re-selecting ({round_no + 1}/{max_rounds})",
+            f"[theme] '{selected['title']}' duplicates run {conflict['run_id']} "
+            f"({conflict.get('duplicate_reason', 'overlap')}); re-selecting ({round_no + 1}/{max_rounds})",
             flush=True,
         )
     return run_paths, selected["title"], selected["theme_slug"]
@@ -469,8 +499,34 @@ def _upload(cfg, run_paths: RunPaths, args: argparse.Namespace, *, include_short
     return summary
 
 
+def _auto_archive(cfg, run_paths: RunPaths) -> None:
+    """Copy the run's lightweight data (plan / script / specs / metadata) to archive/ (git-tracked).
+
+    Never fails the pipeline: archiving is a convenience copy; `scripts/archive_runs.py` redoes it.
+    """
+    if not bool((cfg.raw.get("archive") or {}).get("auto", True)):
+        return
+    try:
+        from src.run_archive import archive_root, archive_run
+
+        record = archive_run(run_paths.root, archive_root(cfg.repo_root))
+        print(f"[archive] {run_paths.run_id}: {record.get('archived_files', 0)} files → archive/runs/", flush=True)
+    except Exception as exc:  # noqa: BLE001 - archiving must never break a finished render
+        print(f"[archive] warning: {run_paths.run_id} not archived: {exc}", flush=True)
+
+
 def _maybe_auto_upload(cfg, run_paths: RunPaths, args: argparse.Namespace, *, include_shorts: bool | None, config_default: bool) -> int:
-    """Auto-upload hook used after rendering. Returns a process exit code."""
+    """Auto-upload hook used after rendering. Returns a process exit code. Archives the run either way."""
+    try:
+        return _maybe_auto_upload_inner(cfg, run_paths, args, include_shorts=include_shorts, config_default=config_default)
+    finally:
+        if not bool(getattr(args, "dry_run", False)):
+            _auto_archive(cfg, run_paths)
+
+
+def _maybe_auto_upload_inner(
+    cfg, run_paths: RunPaths, args: argparse.Namespace, *, include_shorts: bool | None, config_default: bool
+) -> int:
     enabled = args.auto_upload if args.auto_upload is not None else config_default
     if not enabled:
         return 0
@@ -529,7 +585,11 @@ def main(argv: list[str] | None = None) -> int:
         )
 
     if stage == "theme":
-        run_paths, title, slug = _prepare_run_for_theme_and_plan(cfg, args, llm_runner)
+        try:
+            run_paths, title, slug = _prepare_run_for_theme_and_plan(cfg, args, llm_runner)
+        except ThemeDuplicateError as exc:
+            print(f"[theme] ERROR: {exc}", file=sys.stderr, flush=True)
+            return 2
         print(f"[theme] run_id={run_paths.run_id} title={title} slug={slug}", flush=True)
         return 0
 
@@ -563,6 +623,8 @@ def main(argv: list[str] | None = None) -> int:
         except (YouTubeUploadError, ValueError, TimeoutError) as exc:
             print(f"[upload] ERROR: {redact(exc)}", file=sys.stderr, flush=True)
             return 1
+        if not bool(args.dry_run):
+            _auto_archive(cfg, run_paths)
         return 0
 
     if stage == "setup-aivisspeech":
@@ -571,7 +633,11 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     if stage in {"plan", "all"}:
-        run_paths, title, slug = _prepare_run_for_theme_and_plan(cfg, args, llm_runner)
+        try:
+            run_paths, title, slug = _prepare_run_for_theme_and_plan(cfg, args, llm_runner)
+        except ThemeDuplicateError as exc:
+            print(f"[theme] ERROR: {exc}", file=sys.stderr, flush=True)
+            return 2
         print(f"[run] {run_paths.root} (llm={llm_runner.name})", flush=True)
         run_plan_stage(
             cfg,
