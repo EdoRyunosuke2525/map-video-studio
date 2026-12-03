@@ -128,12 +128,16 @@ export const MAP_THEME = {
   leaderLineStroke: "#FFFFFF",
 } as const;
 
+// Measured audience of the hit run (docs/hit_analysis.md): TV 40.9 % + phone 32.8 % of watch
+// time and 71 % with captions off — the burned-in subtitle IS the caption, and chart values /
+// credits must survive a phone screen and a 3 m TV distance. Floor 22 px (was 20), subtitle 48 px
+// (was 42). Components use these tokens instead of literal sizes.
 export const FONT_SIZES = {
-  minCaption: 20, // Minimum floor across all labels, footnotes, citations, and badges
+  minCaption: 22, // Minimum floor across all labels, footnotes, citations, chart values and badges
   label: 24,
   callout: 28,
   body: 32,
-  subtitle: 42,
+  subtitle: 48,
   headline: 44,
   heroStat: 52,
   chapterTitle: 72,
@@ -145,7 +149,7 @@ export const SAFE_AREA = {
   marginX: 56,
   topHeaderCompact: 128,
   topHeaderFull: 208,
-  bottomReserved: 222, // Clears 2-line 42px subtitle (bottom: 64) + 20px source/credit pills (bottom: 14)
+  bottomReserved: 236, // Clears 2-line 48px subtitle (bottom: 62) + 22px source/credit pills (bottom: 14)
   subtitleBottom: 62,
   creditBottom: 14,
 } as const;

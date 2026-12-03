@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { ImageCredit, LiteratureCardData, SourceEntry } from "../types";
-import { SAFE_AREA, TOCHI_THEME } from "../theme";
+import { FONT_SIZES, SAFE_AREA, TOCHI_THEME } from "../theme";
 
 export interface LiteratureCardProps {
   card?: LiteratureCardData;
@@ -154,7 +154,7 @@ export const LiteratureCard: React.FC<LiteratureCardProps> = ({
               style={{
                 backgroundColor: TOCHI_THEME.bgDeep,
                 color: TOCHI_THEME.accentYellow,
-                fontSize: 20,
+                fontSize: FONT_SIZES.minCaption,
                 fontFamily: TOCHI_THEME.displayFontFamily,
                 fontWeight: TOCHI_THEME.weightBlack,
                 padding: "4px 14px",
@@ -164,7 +164,7 @@ export const LiteratureCard: React.FC<LiteratureCardProps> = ({
               {categoryLabel}
             </span>
             {linkedSource?.source_id ? (
-              <span style={{ fontSize: 20, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.inkSecondary }}>
+              <span style={{ fontSize: FONT_SIZES.minCaption, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.inkSecondary }}>
                 {linkedSource.source_id}
               </span>
             ) : null}
@@ -182,7 +182,7 @@ export const LiteratureCard: React.FC<LiteratureCardProps> = ({
           </div>
           <div
             style={{
-              fontSize: 21,
+              fontSize: FONT_SIZES.minCaption,
               fontWeight: TOCHI_THEME.weightMedium,
               color: "#475569",
               marginTop: 4,
@@ -243,7 +243,7 @@ export const LiteratureCard: React.FC<LiteratureCardProps> = ({
                       backgroundColor: "#FDF3D7",
                       border: `1.5px solid ${TOCHI_THEME.accentYellow}`,
                       color: TOCHI_THEME.inkPrimary,
-                      fontSize: 20,
+                      fontSize: FONT_SIZES.minCaption,
                       fontFamily: TOCHI_THEME.displayFontFamily,
                       fontWeight: TOCHI_THEME.weightBlack,
                       padding: "5px 14px",
@@ -308,7 +308,7 @@ export const LiteratureCard: React.FC<LiteratureCardProps> = ({
                 style={{
                   backgroundColor: TOCHI_THEME.inkPrimary,
                   color: TOCHI_THEME.accentYellow,
-                  fontSize: 20,
+                  fontSize: FONT_SIZES.minCaption,
                   fontFamily: TOCHI_THEME.displayFontFamily,
                   fontWeight: TOCHI_THEME.weightBlack,
                   padding: "5px 14px",
@@ -327,12 +327,12 @@ export const LiteratureCard: React.FC<LiteratureCardProps> = ({
               >
                 {card.source_title}
               </span>
-              <span style={{ fontSize: 20, fontWeight: TOCHI_THEME.weightMedium, color: TOCHI_THEME.inkSecondary }}>
+              <span style={{ fontSize: FONT_SIZES.minCaption, fontWeight: TOCHI_THEME.weightMedium, color: TOCHI_THEME.inkSecondary }}>
                 {subBib}
               </span>
             </div>
             {linkedSource?.source_id ? (
-              <span style={{ fontSize: 20, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.inkMuted }}>
+              <span style={{ fontSize: FONT_SIZES.minCaption, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.inkMuted }}>
                 {linkedSource.source_id}
               </span>
             ) : null}
@@ -401,7 +401,7 @@ export const LiteratureCard: React.FC<LiteratureCardProps> = ({
                     backgroundColor: "#FDF3D7",
                     border: `1.5px solid ${TOCHI_THEME.accentYellow}`,
                     color: TOCHI_THEME.inkPrimary,
-                    fontSize: 20,
+                    fontSize: FONT_SIZES.minCaption,
                     fontWeight: TOCHI_THEME.weightBlack,
                     padding: "5px 14px",
                     borderRadius: 8,
@@ -447,7 +447,7 @@ export const LiteratureCard: React.FC<LiteratureCardProps> = ({
           style={{
             backgroundColor: TOCHI_THEME.inkPrimary,
             color: TOCHI_THEME.accentYellow,
-            fontSize: 20,
+            fontSize: FONT_SIZES.minCaption,
             fontFamily: TOCHI_THEME.displayFontFamily,
             fontWeight: TOCHI_THEME.weightBlack,
             padding: "6px 16px",
@@ -467,7 +467,7 @@ export const LiteratureCard: React.FC<LiteratureCardProps> = ({
           {card.source_title}
         </span>
         {subBib ? (
-          <span style={{ color: TOCHI_THEME.inkSecondary, fontSize: 21, fontWeight: TOCHI_THEME.weightMedium }}>
+          <span style={{ color: TOCHI_THEME.inkSecondary, fontSize: FONT_SIZES.minCaption, fontWeight: TOCHI_THEME.weightMedium }}>
             {subBib}
           </span>
         ) : null}
@@ -534,7 +534,7 @@ export const LiteratureCard: React.FC<LiteratureCardProps> = ({
                 backgroundColor: "#FDF3D7",
                 border: `1.5px solid ${TOCHI_THEME.accentYellow}`,
                 color: TOCHI_THEME.inkPrimary,
-                fontSize: 20,
+                fontSize: FONT_SIZES.minCaption,
                 fontWeight: TOCHI_THEME.weightBlack,
                 padding: "7px 18px",
                 borderRadius: 8,

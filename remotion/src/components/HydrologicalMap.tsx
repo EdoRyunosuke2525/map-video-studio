@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { MapData, ProjectedInfoCard, ProjectedSceneGeo } from "../types";
-import { MAP_THEME, SAFE_AREA, TOCHI_THEME } from "../theme";
+import { FONT_SIZES, MAP_THEME, SAFE_AREA, TOCHI_THEME } from "../theme";
 import { pointsToSmoothSvgPath } from "../utils/geoPath";
 import {
   estimateTextWidth,
@@ -447,7 +447,7 @@ export const HydrologicalMap: React.FC<HydrologicalMapProps> = ({
         <div
           style={{
             fontFamily: TOCHI_THEME.fontFamily,
-            fontSize: 20,
+            fontSize: FONT_SIZES.minCaption,
             fontWeight: TOCHI_THEME.weightBold,
             color: MAP_THEME.eyebrowGold,
             letterSpacing: "0.12em",

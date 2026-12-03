@@ -1,7 +1,7 @@
 import React from "react";
 import { Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { ImageCredit } from "../types";
-import { TOCHI_THEME } from "../theme";
+import { FONT_SIZES, TOCHI_THEME } from "../theme";
 
 interface PhotoOverlayProps {
   credit?: ImageCredit;
@@ -68,7 +68,7 @@ export const PhotoOverlay: React.FC<PhotoOverlayProps> = ({
         <div style={{ fontSize: 24, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.textWhite }}>
           {caption || credit.title}
         </div>
-        <div style={{ fontSize: 20, fontWeight: TOCHI_THEME.weightMedium, color: TOCHI_THEME.accentYellow, whiteSpace: "nowrap" }}>
+        <div style={{ fontSize: FONT_SIZES.minCaption, fontWeight: TOCHI_THEME.weightMedium, color: TOCHI_THEME.accentYellow, whiteSpace: "nowrap" }}>
           {credit.attribution_text}
         </div>
       </div>

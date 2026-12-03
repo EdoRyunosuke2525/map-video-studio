@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
 import { TimelineEvent } from "../types";
-import { SAFE_AREA, TOCHI_THEME } from "../theme";
+import { FONT_SIZES, SAFE_AREA, TOCHI_THEME } from "../theme";
 import { solveTimelineCards } from "../utils/layout";
 
 interface TimelineBandProps {
@@ -268,7 +268,7 @@ export const TimelineBand: React.FC<TimelineBandProps> = ({
             position: "absolute",
             left: SAFE_AREA.marginX,
             bottom: SAFE_AREA.bottomReserved,
-            fontSize: 20,
+            fontSize: FONT_SIZES.minCaption,
             fontWeight: TOCHI_THEME.weightMedium,
             color: TOCHI_THEME.inkSecondary,
             fontFamily: TOCHI_THEME.fontFamily,

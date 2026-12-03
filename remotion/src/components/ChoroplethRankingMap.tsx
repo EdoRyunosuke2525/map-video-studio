@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { MapData, ProjectedPrefecture, ProjectedSceneGeo } from "../types";
-import { MAP_THEME, TOCHI_THEME } from "../theme";
+import { FONT_SIZES, MAP_THEME, TOCHI_THEME } from "../theme";
 import { polygonToSvgPath } from "../utils/geoPath";
 import { estimateTextWidth } from "../utils/layout";
 
@@ -381,7 +381,7 @@ export const ChoroplethRankingMap: React.FC<ChoroplethRankingMapProps> = ({
           <span
             style={{
               fontFamily: TOCHI_THEME.fontFamily,
-              fontSize: 20,
+              fontSize: FONT_SIZES.minCaption,
               fontWeight: TOCHI_THEME.weightBold,
               color: MAP_THEME.eyebrowGold,
               letterSpacing: "0.12em",
@@ -397,7 +397,7 @@ export const ChoroplethRankingMap: React.FC<ChoroplethRankingMapProps> = ({
                 borderRadius: 6,
                 padding: "1px 10px",
                 fontFamily: TOCHI_THEME.displayFontFamily,
-                fontSize: 20,
+                fontSize: FONT_SIZES.minCaption,
                 fontWeight: TOCHI_THEME.weightBlack,
                 color: MAP_THEME.accentGoldText,
               }}
@@ -419,12 +419,12 @@ export const ChoroplethRankingMap: React.FC<ChoroplethRankingMapProps> = ({
         </div>
       </div>
 
-      {/* Top-right compact color scale legend */}
+      {/* Top-right compact color scale legend (left of the 60px channel watermark at right: 44) */}
       {choro ? (
         <div
           style={{
             position: "absolute",
-            right: 48,
+            right: 120,
             top: 32,
             backgroundColor: MAP_THEME.cardTitleBg,
             border: `1px solid ${MAP_THEME.cardBorder}`,
@@ -440,7 +440,7 @@ export const ChoroplethRankingMap: React.FC<ChoroplethRankingMapProps> = ({
           <div
             style={{
               fontFamily: TOCHI_THEME.displayFontFamily,
-              fontSize: 20,
+              fontSize: FONT_SIZES.minCaption,
               fontWeight: TOCHI_THEME.weightBold,
               color: TOCHI_THEME.textWhite,
               textAlign: "right",
@@ -452,7 +452,7 @@ export const ChoroplethRankingMap: React.FC<ChoroplethRankingMapProps> = ({
             <span
               style={{
                 fontFamily: TOCHI_THEME.fontFamily,
-                fontSize: 20,
+                fontSize: FONT_SIZES.minCaption,
                 fontWeight: TOCHI_THEME.weightBold,
                 color: TOCHI_THEME.textMuted,
               }}
@@ -467,7 +467,7 @@ export const ChoroplethRankingMap: React.FC<ChoroplethRankingMapProps> = ({
             <span
               style={{
                 fontFamily: TOCHI_THEME.fontFamily,
-                fontSize: 20,
+                fontSize: FONT_SIZES.minCaption,
                 fontWeight: TOCHI_THEME.weightBold,
                 color: MAP_THEME.accentGoldText,
               }}

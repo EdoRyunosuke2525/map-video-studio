@@ -1,5 +1,5 @@
 import React from "react";
-import { TOCHI_THEME } from "../theme";
+import { FONT_SIZES, TOCHI_THEME } from "../theme";
 
 interface ElevationLayerProps {
   visible: boolean;
@@ -57,7 +57,7 @@ export const ElevationLayer: React.FC<ElevationLayerProps> = ({ visible }) => {
             />
             <span
               style={{
-                fontSize: 21,
+                fontSize: FONT_SIZES.minCaption,
                 fontWeight: TOCHI_THEME.weightBold,
                 color: TOCHI_THEME.textWhite,
               }}

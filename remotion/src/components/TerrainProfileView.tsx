@@ -1,7 +1,7 @@
 import React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
 import { ElevationProfile } from "../types";
-import { SAFE_AREA, TOCHI_THEME } from "../theme";
+import { FONT_SIZES, SAFE_AREA, TOCHI_THEME } from "../theme";
 
 interface TerrainProfileViewProps {
   profile?: ElevationProfile | null;
@@ -72,7 +72,7 @@ export const TerrainProfileView: React.FC<TerrainProfileViewProps> = ({
         <div style={{ fontSize: 26, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.textWhite }}>
           地形断面図：{profile.start_label || "A"} ━━ {profile.end_label || "B"}（距離 {profile.total_dist_km} km）
         </div>
-        <div style={{ fontSize: 20, color: TOCHI_THEME.accentYellow, fontWeight: TOCHI_THEME.weightBold }}>
+        <div style={{ fontSize: FONT_SIZES.minCaption, color: TOCHI_THEME.accentYellow, fontWeight: TOCHI_THEME.weightBold }}>
           最高標高 {Math.round(profile.max_elevation_m)} m / 最低 {Math.round(profile.min_elevation_m)} m ・ {profile.source}
         </div>
       </div>

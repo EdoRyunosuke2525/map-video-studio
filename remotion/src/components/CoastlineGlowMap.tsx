@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { MapData, ProjectedSceneGeo } from "../types";
-import { MAP_THEME, SAFE_AREA, TOCHI_THEME } from "../theme";
+import { FONT_SIZES, MAP_THEME, SAFE_AREA, TOCHI_THEME } from "../theme";
 import { pointsToGeoSvgPath } from "../utils/geoPath";
 import { extractRouteGeometrySegments, Rect, solveMapLabels } from "../utils/layout";
 import {
@@ -303,7 +303,7 @@ export const CoastlineGlowMap: React.FC<CoastlineGlowMapProps> = ({
             <div
               style={{
                 fontFamily: TOCHI_THEME.fontFamily,
-                fontSize: 20,
+                fontSize: FONT_SIZES.minCaption,
                 fontWeight: TOCHI_THEME.weightBold,
                 color: MAP_THEME.eyebrowGold,
                 letterSpacing: "0.10em",

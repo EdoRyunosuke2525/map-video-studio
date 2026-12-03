@@ -1,7 +1,7 @@
 import React from "react";
 import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { ChartAnnotation, ChartData } from "../types";
-import { SAFE_AREA, TOCHI_THEME } from "../theme";
+import { FONT_SIZES, SAFE_AREA, TOCHI_THEME } from "../theme";
 import { fitTextToBox } from "../utils/textFit";
 import {
   estimateTextWidth,
@@ -139,7 +139,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
             </span>
           </div>
           {unit ? (
-            <span style={{ fontSize: 20, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.textMuted }}>
+            <span style={{ fontSize: FONT_SIZES.minCaption, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.textMuted }}>
               単位: {unit}
             </span>
           ) : null}
@@ -222,7 +222,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
           <div
             style={{
               marginTop: 6,
-              fontSize: 20,
+              fontSize: FONT_SIZES.minCaption,
               color: TOCHI_THEME.textMuted,
               fontWeight: TOCHI_THEME.weightMedium,
               fontFamily: TOCHI_THEME.fontFamily,
@@ -276,7 +276,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
           color: b.ann!.color,
         })),
       bounds: { left: padL, right: svgW - padR, top: 8 },
-      fontSize: 20,
+      fontSize: FONT_SIZES.minCaption,
     });
 
     return (
@@ -307,7 +307,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
             {chartData.subtitle ? (
               <div
                 style={{
-                  fontSize: 21,
+                  fontSize: FONT_SIZES.minCaption,
                   fontWeight: TOCHI_THEME.weightMedium,
                   color: TOCHI_THEME.inkSecondary,
                   marginTop: 4,
@@ -319,7 +319,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
             ) : null}
           </div>
           {unit ? (
-            <div style={{ fontSize: 21, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.inkSecondary }}>
+            <div style={{ fontSize: FONT_SIZES.minCaption, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.inkSecondary }}>
               {chartData.y_axis_label || `単位: ${unit}`}
             </div>
           ) : null}
@@ -482,7 +482,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
           <div
             style={{
-              fontSize: 20,
+              fontSize: FONT_SIZES.minCaption,
               fontWeight: TOCHI_THEME.weightMedium,
               color: TOCHI_THEME.inkSecondary,
               fontFamily: TOCHI_THEME.fontFamily,
@@ -491,7 +491,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
             {chartData.footnote || "※数値・年次出典は画面下部に記載"}
           </div>
           {chartData.x_axis_label ? (
-            <div style={{ fontSize: 20, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.inkSecondary }}>
+            <div style={{ fontSize: FONT_SIZES.minCaption, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.inkSecondary }}>
               {chartData.x_axis_label}
             </div>
           ) : null}
@@ -576,7 +576,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
             {chartData.subtitle ? (
               <div
                 style={{
-                  fontSize: 21,
+                  fontSize: FONT_SIZES.minCaption,
                   color: TOCHI_THEME.textMuted,
                   fontWeight: TOCHI_THEME.weightMedium,
                   marginTop: 2,
@@ -587,7 +587,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
               </div>
             ) : null}
           </div>
-          <div style={{ fontSize: 21, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.textMuted }}>
+          <div style={{ fontSize: FONT_SIZES.minCaption, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.textMuted }}>
             {chartData.y_axis_label || (unit ? `単位: ${unit}` : "")}
           </div>
         </div>
@@ -783,7 +783,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
         {chartData.footnote ? (
           <div
             style={{
-              fontSize: 20,
+              fontSize: FONT_SIZES.minCaption,
               fontWeight: TOCHI_THEME.weightMedium,
               color: TOCHI_THEME.textMuted,
               fontFamily: TOCHI_THEME.fontFamily,
@@ -838,7 +838,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
             border: `1.5px solid ${TOCHI_THEME.paperBorder}`,
             borderRadius: 8,
             padding: "8px 18px",
-            fontSize: 20,
+            fontSize: FONT_SIZES.minCaption,
             fontWeight: TOCHI_THEME.weightBold,
             color: TOCHI_THEME.inkSecondary,
           }}
@@ -985,7 +985,7 @@ export const MeshAndChart: React.FC<MeshAndChartProps> = ({
         <div
           style={{
             marginTop: 10,
-            fontSize: 20,
+            fontSize: FONT_SIZES.minCaption,
             fontWeight: TOCHI_THEME.weightMedium,
             color: TOCHI_THEME.inkSecondary,
             fontFamily: TOCHI_THEME.fontFamily,

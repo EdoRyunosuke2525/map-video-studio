@@ -3,6 +3,8 @@ import { useCurrentFrame } from "remotion";
 import { SubtitleChunk } from "../types";
 import { FONT_SIZES, SAFE_AREA, TOCHI_THEME } from "../theme";
 
+export const SUBTITLE_SCRIM_HEIGHT = 230;
+
 interface TelopSubtitleProps {
   chunks: SubtitleChunk[];
   sourceCitation: string;
@@ -73,6 +75,24 @@ export const TelopSubtitle: React.FC<TelopSubtitleProps> = ({
             <circle cx={22} cy={22} r={5} fill={TOCHI_THEME.accentYellow} />
           </svg>
         </div>
+      ) : null}
+
+      {/* Soft bottom scrim: keeps the burned-in subtitle and the credit pills readable on bright
+          relief maps / paper charts (TV + phone viewing, 71 % captions off) without a hard box. */}
+      {activeChunk || sourceCitation || mapCredit ? (
+        <div
+          style={{
+            position: "absolute",
+            left: 0,
+            right: 0,
+            bottom: 0,
+            height: SUBTITLE_SCRIM_HEIGHT,
+            background:
+              "linear-gradient(to top, rgba(8, 12, 20, 0.42) 0%, rgba(8, 12, 20, 0.22) 45%, rgba(8, 12, 20, 0) 100%)",
+            zIndex: 29,
+            pointerEvents: "none",
+          }}
+        />
       ) : null}
 
       {/* Bottom-center pop outlined subtitle (TV documentary style without heavy dark box) */}

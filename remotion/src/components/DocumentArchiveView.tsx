@@ -190,7 +190,7 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
               borderRadius: 8,
               padding: "6px 16px",
               fontFamily: TOCHI_THEME.displayFontFamily,
-              fontSize: 21,
+              fontSize: FONT_SIZES.minCaption,
               fontWeight: TOCHI_THEME.weightBlack,
             }}
           >
@@ -278,7 +278,7 @@ export const DocumentArchiveView: React.FC<DocumentArchiveViewProps> = ({
             >
               {docTitle}
             </div>
-            <div style={{ display: "flex", flexDirection: "column", gap: 12, fontSize: 21, fontWeight: TOCHI_THEME.weightMedium }}>
+            <div style={{ display: "flex", flexDirection: "column", gap: 12, fontSize: FONT_SIZES.minCaption, fontWeight: TOCHI_THEME.weightMedium }}>
               {docPub ? (
                 <div style={{ color: TOCHI_THEME.textMuted }}>
                   <strong style={{ color: TOCHI_THEME.accentCyan, fontWeight: TOCHI_THEME.weightBold }}>機関・著者:</strong> {docPub}

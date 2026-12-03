@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { MapData, MapStyle, ProjectedSceneGeo } from "../types";
-import { SAFE_AREA, TOCHI_THEME, MAP_THEME } from "../theme";
+import { FONT_SIZES, SAFE_AREA, TOCHI_THEME, MAP_THEME } from "../theme";
 import { curvedArrowPath, polygonToSvgPath, segIntersectsRectGeo } from "../utils/geoPath";
 import {
   extractRouteGeometrySegments,
@@ -597,7 +597,7 @@ export const MapLayer: React.FC<MapLayerProps> = ({
               border: `1.5px solid ${TOCHI_THEME.surfaceBorder}`,
               borderRadius: 999,
               padding: "6px 16px",
-              fontSize: 20,
+              fontSize: FONT_SIZES.minCaption,
               color: TOCHI_THEME.textMuted,
               fontWeight: TOCHI_THEME.weightBold,
             }}

@@ -158,7 +158,7 @@ const SplitCard: React.FC<{
                 border: `1.5px solid ${TOCHI_THEME.textWhite}`,
                 borderRadius: 6,
                 padding: "4px 14px",
-                fontSize: 20,
+                fontSize: FONT_SIZES.minCaption,
                 fontWeight: TOCHI_THEME.weightBlack,
               }}
             >
@@ -376,7 +376,7 @@ const EndCreditsOverlay: React.FC<{ sources?: SourcesData }> = ({ sources }) => 
         <div style={{ fontSize: 44, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.textWhite, marginBottom: 8 }}>
           主な出典・参考文献・図版クレジット
         </div>
-        <div style={{ fontSize: 21, fontWeight: TOCHI_THEME.weightMedium, fontFamily: TOCHI_THEME.fontFamily, color: TOCHI_THEME.textMuted, marginBottom: 24 }}>
+        <div style={{ fontSize: FONT_SIZES.minCaption, fontWeight: TOCHI_THEME.weightMedium, fontFamily: TOCHI_THEME.fontFamily, color: TOCHI_THEME.textMuted, marginBottom: 24 }}>
           詳細は動画概要欄に全件記録しています
         </div>
 
@@ -391,7 +391,7 @@ const EndCreditsOverlay: React.FC<{ sources?: SourcesData }> = ({ sources }) => 
                 padding: "14px 20px",
               }}
             >
-              <div style={{ fontSize: 21, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.accentYellow }}>
+              <div style={{ fontSize: FONT_SIZES.minCaption, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.accentYellow }}>
                 {src.publisher_or_institution} {src.year ? `(${src.year})` : ""}
               </div>
               <div style={{ fontSize: 22, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.textWhite, marginTop: 4 }}>

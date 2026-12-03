@@ -1,7 +1,7 @@
 import React, { useMemo } from "react";
 import { AbsoluteFill, Img, OffthreadVideo, staticFile, useCurrentFrame } from "remotion";
 import { MapData, ProjectedSceneGeo } from "../types";
-import { MAP_THEME, TOCHI_THEME } from "../theme";
+import { FONT_SIZES, MAP_THEME, TOCHI_THEME } from "../theme";
 import { RouteAnimation } from "./RouteAnimation";
 import { RegionHighlightOverlay } from "./RegionHighlightOverlay";
 import {
@@ -363,10 +363,10 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
             <polygon points="20,36 25,20 20,23 15,20" fill={TOCHI_THEME.textMuted} />
           </svg>
           <div>
-            <div style={{ fontSize: 20, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.accentCyan }}>
+            <div style={{ fontSize: FONT_SIZES.minCaption, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.accentCyan }}>
               3D AERIAL VIEW {highlightRegionName ? `| ${highlightRegionName}` : ""}
             </div>
-            <div style={{ fontSize: 21, color: TOCHI_THEME.textWhite, fontWeight: TOCHI_THEME.weightBold, marginTop: 2 }}>
+            <div style={{ fontSize: FONT_SIZES.minCaption, color: TOCHI_THEME.textWhite, fontWeight: TOCHI_THEME.weightBold, marginTop: 2 }}>
               {lat.toFixed(3)}°N, {lon.toFixed(3)}°E ・ ALT ~{approxAltKm}km ・ TILT {Math.round(cam.tiltDeg)}°
             </div>
           </div>
