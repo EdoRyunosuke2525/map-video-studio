@@ -1,0 +1,202 @@
+{
+  "badge_text": "県境の謎",
+  "bottom_impact": "46年ぶり大逆転",
+  "boundary_overlay": {
+    "mode": "on",
+    "level": "both",
+    "emphasize": [
+      "岐阜県",
+      "長野県"
+    ],
+    "line_style": "white_casing_red_dash",
+    "show_labels": true,
+    "label_names": [
+      "岐阜県",
+      "長野県"
+    ]
+  },
+  "color_scheme": "yellow_red",
+  "concept": "map_focus",
+  "ctr_estimate": 9,
+  "ctr_reason": "県境線と赤塗り地図で越境の不思議を0.5秒で示す",
+  "emphasis_word": "46年ぶり",
+  "illustration_elements": {
+    "highlight_region_name": "岐阜県中津川市",
+    "motif": "region_highlight",
+    "neighbor_labels": [
+      "南木曽町",
+      "恵那市"
+    ],
+    "pointer_arrow": true
+  },
+  "map_callout": "岐阜県中津川市馬籠",
+  "question_mark_accent": true,
+  "rationale": "「なぜ馬籠が中津川へ？」の場所の謎を、赤塗りの市域と強調した岐阜・長野県境線の精密地図で直感的に訴求する。",
+  "selected_scene_id": "s36",
+  "text_layout": "outlined",
+  "top_hook": "なぜ馬籠は中津川へ？",
+  "variant_id": "v1",
+  "visual_style": "illustrated_map",
+  "variants": [
+    {
+      "badge_text": "県境の謎",
+      "bottom_impact": "46年ぶり大逆転",
+      "boundary_overlay": {
+        "mode": "on",
+        "level": "both",
+        "emphasize": [
+          "岐阜県",
+          "長野県"
+        ],
+        "line_style": "white_casing_red_dash",
+        "show_labels": true,
+        "label_names": [
+          "岐阜県",
+          "長野県"
+        ]
+      },
+      "color_scheme": "yellow_red",
+      "concept": "map_focus",
+      "ctr_estimate": 9,
+      "ctr_reason": "県境線と赤塗り地図で越境の不思議を0.5秒で示す",
+      "emphasis_word": "46年ぶり",
+      "illustration_elements": {
+        "highlight_region_name": "岐阜県中津川市",
+        "motif": "region_highlight",
+        "neighbor_labels": [
+          "南木曽町",
+          "恵那市"
+        ],
+        "pointer_arrow": true
+      },
+      "map_callout": "岐阜県中津川市馬籠",
+      "question_mark_accent": true,
+      "rationale": "「なぜ馬籠が中津川へ？」の場所の謎を、赤塗りの市域と強調した岐阜・長野県境線の精密地図で直感的に訴求する。",
+      "selected_scene_id": "s36",
+      "text_layout": "outlined",
+      "top_hook": "なぜ馬籠は中津川へ？",
+      "variant_id": "v1",
+      "visual_style": "illustrated_map"
+    },
+    {
+      "badge_text": "生活圏の差",
+      "bottom_impact": "わずか9kmの差",
+      "boundary_overlay": {
+        "mode": "off",
+        "level": "prefecture",
+        "emphasize": [],
+        "line_style": "white_casing_dark_dash",
+        "show_labels": true
+      },
+      "color_scheme": "yellow_red",
+      "concept": "illustration_compare",
+      "ctr_estimate": 8,
+      "ctr_reason": "9kmと50kmの距離格差を図解カードで直感比較",
+      "emphasis_word": "9km",
+      "illustration_elements": {
+        "compare_items": [
+          {
+            "highlight": true,
+            "icon": "train",
+            "label": "中津川市",
+            "lat": 35.5015,
+            "lon": 137.503,
+            "position": "left",
+            "scale": "large",
+            "tag_text": "駅まで9km"
+          },
+          {
+            "highlight": false,
+            "icon": "building",
+            "label": "木曽町",
+            "lat": 35.847,
+            "lon": 137.693,
+            "position": "right",
+            "scale": "small",
+            "tag_text": "約50km"
+          }
+        ],
+        "highlight_region_name": "岐阜県中津川市",
+        "motif": "compare_buildings",
+        "neighbor_labels": [
+          "南木曽町"
+        ],
+        "pointer_arrow": false
+      },
+      "map_callout": "中津川駅 9km",
+      "question_mark_accent": true,
+      "rationale": "中津川駅約9kmと木曽福島約50kmという生活動線の圧倒的な差を、サイズ差のある図解カードと数値タグで対比する。",
+      "selected_scene_id": "s03",
+      "text_layout": "outlined",
+      "top_hook": "なぜ中津川を選んだ？",
+      "variant_id": "v2",
+      "visual_style": "illustrated_compare"
+    },
+    {
+      "badge_text": "平成唯一",
+      "bottom_impact": "わずか2,044人",
+      "boundary_overlay": {
+        "mode": "on",
+        "level": "prefecture",
+        "emphasize": [
+          "岐阜県",
+          "長野県"
+        ],
+        "line_style": "white_casing_red_dash",
+        "show_labels": true,
+        "label_names": [
+          "岐阜県",
+          "長野県"
+        ]
+      },
+      "color_scheme": "yellow_red",
+      "concept": "hook_banner",
+      "ctr_estimate": 8,
+      "ctr_reason": "白赤2段バナーで小村の越県という意外性を強調",
+      "emphasis_word": "2,044人",
+      "illustration_elements": {
+        "highlight_region_name": "岐阜県中津川市",
+        "motif": "bullseye_pins",
+        "neighbor_labels": [
+          "南木曽町",
+          "木曽町"
+        ],
+        "pointer_arrow": false
+      },
+      "map_callout": "旧山口村 2,044人",
+      "question_mark_accent": true,
+      "rationale": "わずか2,044人の村が平成唯一の越県合併を実現した意外性を、高コントラストの白赤2段バナーで強く打ち出す。",
+      "selected_scene_id": "s06",
+      "text_layout": "banner",
+      "top_hook": "長野の村が中津川へ？",
+      "variant_id": "v3",
+      "visual_style": "banner_impact"
+    }
+  ],
+  "recommended_index": 0,
+  "youtube_titles": {
+    "options": [
+      {
+        "pattern": "question",
+        "rationale": "「宿場町なのに中津川へ」の常識逆転と「県境」「801m」を冒頭28字に集約した本命タイトル。",
+        "title": "なぜ宿場町・馬籠なのに中津川へ？ 県境を動かした801mの峠と昭和33年"
+      },
+      {
+        "pattern": "number_gap",
+        "rationale": "91.12%という住民投票の数字と801mの馬籠峠を冒頭に置き、住民が動かした県境の規模感を示す。",
+        "title": "投票率91.12%が動かした県境！中津川と木曽を分けた801mの馬籠峠"
+      },
+      {
+        "pattern": "contrast",
+        "rationale": "「信州なのに中津川市」の矛盾と木曽福島50kmの距離差を対比し、宿場町のねじれを強調する。",
+        "title": "信州なのに中津川市？木曽福島50kmと県境を越えた宿場町・馬籠の半世紀"
+      },
+      {
+        "pattern": "reveal",
+        "rationale": "1876年の県境確定と1958年分村という一次資料の年号から、地図が示す種明かしを予告する。",
+        "title": "1876年の県境が中津川で動いた！昭和33年分村の古地図が映す馬籠の分水界"
+      }
+    ],
+    "recommended_index": 0
+  }
+}

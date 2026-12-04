@@ -1,0 +1,80 @@
+[
+  {
+    "segment": 1,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 5.382,
+    "applied_readings": []
+  },
+  {
+    "segment": 2,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 9.32,
+    "applied_readings": [
+      {
+        "surface": "馬籠",
+        "reading": "まごめ",
+        "source": "script",
+        "count": 1
+      },
+      {
+        "surface": "神坂村",
+        "reading": "みさかむら",
+        "source": "script",
+        "count": 1
+      }
+    ],
+    "tts_text": "背景には半世紀前の分断があります。1957年、まごめを含む旧みさかむらは岐阜への全村合併を決議しました。"
+  },
+  {
+    "segment": 3,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 9.041,
+    "applied_readings": [
+      {
+        "surface": "馬籠",
+        "reading": "まごめ",
+        "source": "script",
+        "count": 1
+      },
+      {
+        "surface": "湯舟沢",
+        "reading": "ゆぶねざわ",
+        "source": "script",
+        "count": 1
+      }
+    ],
+    "tts_text": "ところが対立の末、1958年10月14日にまごめなど3地区が長野へ、翌15日にゆぶねざわが岐阜へ分かれました。"
+  },
+  {
+    "segment": 4,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 7.848,
+    "applied_readings": [
+      {
+        "surface": "馬籠",
+        "reading": "まごめ",
+        "source": "script",
+        "count": 1
+      },
+      {
+        "surface": "山口村",
+        "reading": "やまぐちむら",
+        "source": "script",
+        "count": 1
+      }
+    ],
+    "tts_text": "まごめを受けたやまぐちむらは、最大出力42,000キロワットの山口発電所の税収で、長野に残り続けました。"
+  },
+  {
+    "segment": 5,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 8.76,
+    "applied_readings": []
+  },
+  {
+    "segment": 6,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 8.511,
+    "applied_readings": []
+  }
+]
