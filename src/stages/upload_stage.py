@@ -79,8 +79,9 @@ DEFAULT_UPLOAD_SETTINGS: dict[str, Any] = {
     "self_declared_made_for_kids": False,
     "contains_synthetic_media": False,
     "set_thumbnail": True,
-    "shorts_set_thumbnail": False,
+    "shorts_set_thumbnail": True,
     "thumbnail_max_bytes": 2_000_000,
+    "backfill_thumbnails": True,
     "chunk_size_mb": 16,
     "max_retries": 8,
     "lock_timeout_sec": 21600,
@@ -477,7 +478,23 @@ def run_upload_stage(
             "ledger": str(run_paths.root / "publish_ledger.json"),
         }
 
-        needs_api = not dry_run and any(force or not is_uploaded(get_entry(ledger, it["kind"])) for it in items)
+        def want_thumbnail(kind: str) -> bool:
+            return bool(settings.get("set_thumbnail", True) if kind == MAIN_KIND else settings.get("shorts_set_thumbnail", True))
+
+        def thumbnail_backfill(item: dict[str, Any], entry: dict[str, Any] | None) -> bool:
+            return bool(
+                item.get("thumbnail")
+                and entry
+                and entry.get("video_id")
+                and entry.get("thumbnail_status") != "set"
+                and want_thumbnail(item["kind"])
+                and settings.get("backfill_thumbnails", True)
+            )
+
+        needs_api = not dry_run and any(
+            force or not is_uploaded(get_entry(ledger, it["kind"])) or thumbnail_backfill(it, get_entry(ledger, it["kind"]))
+            for it in items
+        )
         relink_candidates = [
             it for it in short_items
             if is_uploaded(get_entry(ledger, it["kind"]))
@@ -507,6 +524,30 @@ def run_upload_stage(
             if not dry_run:
                 save_ledger(run_paths.root, ledger, ledger_schema)
 
+        def apply_thumbnail(item: dict[str, Any], video_id: str, record: dict[str, Any]) -> None:
+            kind = item["kind"]
+            assert client is not None
+            try:
+                thumb = prepare_thumbnail(item["thumbnail"], int(settings["thumbnail_max_bytes"]), run_paths.logs_dir)
+                client.set_thumbnail(video_id, thumb)
+                tinfo = item.get("thumbnail_info") or {}
+                update_entry(
+                    ledger,
+                    kind,
+                    thumbnail_status="set",
+                    thumbnail_error="",
+                    thumbnail_file=str(tinfo.get("file") or item["thumbnail"].name),
+                    **({"thumbnail_ctr_score": float(tinfo["ctr_score"])} if tinfo.get("ctr_score") is not None else {}),
+                )
+                record["thumbnail"] = "set"
+                if tinfo:
+                    record["thumbnail_selected"] = tinfo
+            except Exception as exc:  # noqa: BLE001
+                msg = redact(exc)
+                update_entry(ledger, kind, thumbnail_status="failed", thumbnail_error=msg)
+                record["thumbnail"] = f"failed: {msg}"
+                print(f"[upload] {kind}: thumbnail not set ({msg}); upload itself succeeded", flush=True)
+
         short_index = 0
         for item in items:
             kind = item["kind"]
@@ -520,6 +561,10 @@ def run_upload_stage(
 
             if is_uploaded(entry) and not force:
                 record.update({"action": "skipped_already_uploaded", "video_id": entry["video_id"], "publish_at": entry.get("publish_at")})
+                if not dry_run and thumbnail_backfill(item, entry):
+                    # Uploaded before Shorts thumbnails were enabled (or the set failed): set it now.
+                    apply_thumbnail(item, str(entry["video_id"]), record)
+                    save()
                 summary["items"].append(record)
                 continue
             if entry and entry.get("status") == STATUS_UPLOADING and not force:
@@ -627,27 +672,8 @@ def run_upload_stage(
             save()
 
             # Thumbnail (non-fatal)
-            want_thumb = settings.get("set_thumbnail", True) if kind == MAIN_KIND else settings.get("shorts_set_thumbnail", False)
-            if want_thumb and item.get("thumbnail"):
-                try:
-                    thumb = prepare_thumbnail(item["thumbnail"], int(settings["thumbnail_max_bytes"]), run_paths.logs_dir)
-                    client.set_thumbnail(video_id, thumb)
-                    tinfo = item.get("thumbnail_info") or {}
-                    update_entry(
-                        ledger,
-                        kind,
-                        thumbnail_status="set",
-                        **({"thumbnail_file": str(tinfo.get("file"))} if tinfo.get("file") else {}),
-                        **({"thumbnail_ctr_score": float(tinfo["ctr_score"])} if tinfo.get("ctr_score") is not None else {}),
-                    )
-                    record["thumbnail"] = "set"
-                    if tinfo:
-                        record["thumbnail_selected"] = tinfo
-                except Exception as exc:  # noqa: BLE001
-                    msg = redact(exc)
-                    update_entry(ledger, kind, thumbnail_status="failed", thumbnail_error=msg)
-                    record["thumbnail"] = f"failed: {msg}"
-                    print(f"[upload] {kind}: thumbnail not set ({msg}); upload itself succeeded", flush=True)
+            if want_thumbnail(kind) and item.get("thumbnail"):
+                apply_thumbnail(item, video_id, record)
                 save()
 
             fields = {

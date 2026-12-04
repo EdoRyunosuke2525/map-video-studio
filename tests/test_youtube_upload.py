@@ -334,7 +334,9 @@ def test_upload_main_then_two_shorts_links_main_video(cfg):
         assert f"https://www.youtube.com/watch?v={main_id}" in body["snippet"]["description"]
         assert MAIN_URL_PLACEHOLDER not in body["snippet"]["description"]
     assert ("thumbnail", main_id) in client.calls
-    assert sum(1 for c in client.calls if c[0] == "thumbnail") == 1  # Shorts thumbnails off by default
+    thumb_ids = [c[1] for c in client.calls if c[0] == "thumbnail"]
+    assert len(thumb_ids) == 3  # main + both Shorts get their own thumbnail
+    assert thumb_ids[0] == main_id
 
     ledger = load_ledger(rp.root, rp.run_id)
     assert ledger["main_video_id"] == main_id
@@ -367,6 +369,48 @@ def test_rerun_does_not_upload_twice(cfg):
     summary = run_upload_stage(cfg, rp, client=client2, now=NOW)
     assert client2.inserts() == []
     assert {i["action"] for i in summary["items"]} == {"skipped_already_uploaded"}
+    assert not [c for c in client2.calls if c[0] == "thumbnail"]  # thumbnails already set
+
+
+def test_shorts_thumbnail_status_is_recorded(cfg):
+    rp = make_run(cfg)
+    run_upload_stage(cfg, rp, client=FakeYouTubeClient(), now=NOW)
+    e = load_ledger(rp.root, rp.run_id)["entries"]
+    for kind in ("short_01", "short_02"):
+        assert e[kind]["thumbnail_status"] == "set"
+        assert e[kind]["thumbnail_file"] == "thumbnail.png"
+
+
+def test_shorts_uploaded_without_thumbnail_get_it_on_rerun(cfg):
+    rp = make_run(cfg)
+    cfg.raw["youtube_upload"]["shorts_set_thumbnail"] = False
+    first = FakeYouTubeClient()
+    run_upload_stage(cfg, rp, client=first, now=NOW)
+    assert len([c for c in first.calls if c[0] == "thumbnail"]) == 1  # main only
+    cfg.raw["youtube_upload"]["shorts_set_thumbnail"] = True
+    second = FakeYouTubeClient()
+    summary = run_upload_stage(cfg, rp, client=second, now=NOW)
+    assert second.inserts() == []
+    ledger = load_ledger(rp.root, rp.run_id)
+    short_ids = {ledger["entries"][k]["video_id"] for k in ("short_01", "short_02")}
+    assert {c[1] for c in second.calls if c[0] == "thumbnail"} == short_ids
+    assert {i.get("thumbnail") for i in summary["items"] if i["kind"] != "main"} == {"set"}
+    assert ledger["entries"]["short_01"]["thumbnail_status"] == "set"
+
+
+def test_failed_short_thumbnail_does_not_fail_upload(cfg):
+    rp = make_run(cfg, shorts=1)
+
+    class ThumbFails(FakeYouTubeClient):
+        def set_thumbnail(self, video_id, image_path):
+            if video_id != "VID00000001":
+                raise YouTubeUploadError("HTTP 403 forbidden")
+            return super().set_thumbnail(video_id, image_path)
+
+    summary = run_upload_stage(cfg, rp, client=ThumbFails(), now=NOW)
+    short = [i for i in summary["items"] if i["kind"] == "short_01"][0]
+    assert short["action"] == "uploaded" and short["thumbnail"].startswith("failed")
+    assert load_ledger(rp.root, rp.run_id)["entries"]["short_01"]["thumbnail_status"] == "failed"
 
 
 def test_api_related_field_is_used_when_api_exposes_one(cfg):
@@ -565,6 +609,7 @@ def test_config_defaults_are_safe():
     c = load_config(load_env=False)
     s = upload_settings(c)
     assert s["enabled"] is False
+    assert s["set_thumbnail"] is True and s["shorts_set_thumbnail"] is True
     sched = schedule_settings(s["schedule"])
     assert sched["main_time"] == "18:00"
     assert sched["shorts_slots"] == [{"day_offset": 0, "time": "19:00"}, {"day_offset": 1, "time": "12:00"}]

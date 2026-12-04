@@ -731,7 +731,7 @@ youtube_upload:
   # synthetic voice but nothing depicts realistic people/events, so it is off by default.
   contains_synthetic_media: false
   set_thumbnail: true          # thumbnails.set for the main video (requires a verified channel)
-  shorts_set_thumbnail: false  # YouTube ignores custom thumbnails on most Shorts; cover is in the video
+  shorts_set_thumbnail: true   # thumbnails.set for Shorts too (out/shorts/<id>/thumbnail.png); already-uploaded Shorts get it on the next upload run
   thumbnail_max_bytes: 2000000 # larger PNGs are re-encoded as JPEG before upload (API limit 2 MB)
   chunk_size_mb: 16            # resumable upload chunk size
   max_retries: 8               # retries for 5xx / network errors (exponential backoff)
