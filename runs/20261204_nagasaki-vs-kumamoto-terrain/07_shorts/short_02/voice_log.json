@@ -1,0 +1,68 @@
+[
+  {
+    "segment": 1,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 5.058,
+    "applied_readings": []
+  },
+  {
+    "segment": 2,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 7.278,
+    "applied_readings": [
+      {
+        "surface": "出島",
+        "reading": "でじま",
+        "source": "script",
+        "count": 1
+      }
+    ],
+    "tts_text": "その窓口になったでじまの広さは、約3969坪。およそ1.3ヘクタールです。"
+  },
+  {
+    "segment": 3,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 6.42,
+    "applied_readings": []
+  },
+  {
+    "segment": 4,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 6.811,
+    "applied_readings": [
+      {
+        "surface": "加藤清正",
+        "reading": "かとうきよまさ",
+        "source": "script",
+        "count": 1
+      },
+      {
+        "surface": "54万石",
+        "reading": "ごじゅうよんまんごく",
+        "source": "script",
+        "count": 1
+      }
+    ],
+    "tts_text": "同じころ熊本では、かとうきよまさが熊本城を完成させ、ごじゅうよんまんごくの城下町が続きました。"
+  },
+  {
+    "segment": 5,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 7.664,
+    "applied_readings": [
+      {
+        "surface": "54万石",
+        "reading": "ごじゅうよんまんごく",
+        "source": "script",
+        "count": 1
+      }
+    ],
+    "tts_text": "片や、塀に囲まれた1.3ヘクタールの島。片や、平野に構えたごじゅうよんまんごくの城下町です。"
+  },
+  {
+    "segment": 6,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 8.344,
+    "applied_readings": []
+  }
+]

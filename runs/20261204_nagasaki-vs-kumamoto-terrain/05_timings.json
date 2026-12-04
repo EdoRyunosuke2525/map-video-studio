@@ -1,0 +1,2434 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "audio_backend": "aivisspeech",
+  "total_duration_sec": 696.3,
+  "total_frames": 20889,
+  "intro_lead_in_sec": 1.0,
+  "intro_lead_in_frames": 30,
+  "scenes": [
+    {
+      "scene_id": "s01",
+      "chapter_no": 0,
+      "show_chapter_card": false,
+      "chapter_card_frames": 0,
+      "narration_offset_frames": 30,
+      "audio_file": "03_audio/s01.wav",
+      "audio_duration_sec": 16.039,
+      "scene_duration_sec": 17.767,
+      "start_frame": 0,
+      "duration_frames": 533,
+      "subtitle_chunks": [
+        {
+          "text": "江戸時代、海外へ開いた唯一の港、長崎。",
+          "start_frame": 30,
+          "end_frame": 176,
+          "highlight_tokens": [
+            "長崎",
+            "約41万人",
+            "熊本",
+            "約74万人",
+            "33万人"
+          ]
+        },
+        {
+          "text": "人口は約41万人です。",
+          "start_frame": 176,
+          "end_frame": 267,
+          "highlight_tokens": [
+            "長崎",
+            "約41万人",
+            "熊本",
+            "約74万人",
+            "33万人"
+          ]
+        },
+        {
+          "text": "ところが、平野の熊本は約74万人。",
+          "start_frame": 277,
+          "end_frame": 409,
+          "highlight_tokens": [
+            "長崎",
+            "約41万人",
+            "熊本",
+            "約74万人",
+            "33万人"
+          ]
+        },
+        {
+          "text": "なぜ、33万人も差がつくのでしょうか？",
+          "start_frame": 409,
+          "end_frame": 518,
+          "highlight_tokens": [
+            "長崎",
+            "約41万人",
+            "熊本",
+            "約74万人",
+            "33万人"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s02",
+      "chapter_no": 0,
+      "show_chapter_card": false,
+      "chapter_card_frames": 0,
+      "narration_offset_frames": 0,
+      "audio_file": "03_audio/s02.wav",
+      "audio_duration_sec": 9.617,
+      "scene_duration_sec": 10.167,
+      "start_frame": 533,
+      "duration_frames": 305,
+      "subtitle_chunks": [
+        {
+          "text": "港町の方が大きいはず、と思いますよね。",
+          "start_frame": 0,
+          "end_frame": 119,
+          "highlight_tokens": [
+            "港町",
+            "ほぼ同じ"
+          ]
+        },
+        {
+          "text": "でも市の広さは、ほぼ同じ。",
+          "start_frame": 119,
+          "end_frame": 206,
+          "highlight_tokens": [
+            "港町",
+            "ほぼ同じ"
+          ]
+        },
+        {
+          "text": "広さでは説明がつかないんです。",
+          "start_frame": 216,
+          "end_frame": 295,
+          "highlight_tokens": [
+            "港町",
+            "ほぼ同じ"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s03",
+      "chapter_no": 0,
+      "show_chapter_card": false,
+      "chapter_card_frames": 0,
+      "narration_offset_frames": 0,
+      "audio_file": "03_audio/s03.wav",
+      "audio_duration_sec": 12.07,
+      "scene_duration_sec": 12.9,
+      "start_frame": 838,
+      "duration_frames": 387,
+      "subtitle_chunks": [
+        {
+          "text": "しかも100年前、大小は逆でした。",
+          "start_frame": 0,
+          "end_frame": 115,
+          "highlight_tokens": [
+            "100年前",
+            "1920年",
+            "約18万人"
+          ]
+        },
+        {
+          "text": "1920年、長崎は約18万人。",
+          "start_frame": 115,
+          "end_frame": 248,
+          "highlight_tokens": [
+            "100年前",
+            "1920年",
+            "約18万人"
+          ]
+        },
+        {
+          "text": "熊本を大きく上回る都市だったんです。",
+          "start_frame": 268,
+          "end_frame": 369,
+          "highlight_tokens": [
+            "100年前",
+            "1920年",
+            "約18万人"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s04",
+      "chapter_no": 0,
+      "show_chapter_card": false,
+      "chapter_card_frames": 0,
+      "narration_offset_frames": 0,
+      "audio_file": "03_audio/s04.wav",
+      "audio_duration_sec": 13.519,
+      "scene_duration_sec": 14.067,
+      "start_frame": 1225,
+      "duration_frames": 422,
+      "subtitle_chunks": [
+        {
+          "text": "密度はなぜ倍も違う？",
+          "start_frame": 0,
+          "end_frame": 73,
+          "highlight_tokens": [
+            "密度",
+            "出島",
+            "地形"
+          ]
+        },
+        {
+          "text": "出島はどれほど狭かった？",
+          "start_frame": 88,
+          "end_frame": 161,
+          "highlight_tokens": [
+            "密度",
+            "出島",
+            "地形"
+          ]
+        },
+        {
+          "text": "そして、地形だけで決まったと言い切れるのか？",
+          "start_frame": 176,
+          "end_frame": 286,
+          "highlight_tokens": [
+            "密度",
+            "出島",
+            "地形"
+          ]
+        },
+        {
+          "text": "地図を重ねると、答えが見えてきます。",
+          "start_frame": 301,
+          "end_frame": 412,
+          "highlight_tokens": [
+            "密度",
+            "出島",
+            "地形"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s05",
+      "chapter_no": 1,
+      "show_chapter_card": true,
+      "chapter_card_frames": 84,
+      "narration_offset_frames": 84,
+      "audio_file": "03_audio/s05.wav",
+      "audio_duration_sec": 28.961,
+      "scene_duration_sec": 32.3,
+      "start_frame": 1647,
+      "duration_frames": 969,
+      "subtitle_chunks": [
+        {
+          "text": "2020年の国勢調査です。",
+          "start_frame": 84,
+          "end_frame": 172,
+          "highlight_tokens": [
+            "40万9118人",
+            "73万8865人",
+            "約1.8倍",
+            "約406平方キロ",
+            "約390平方キロ"
+          ]
+        },
+        {
+          "text": "長崎市は40万9118人。",
+          "start_frame": 182,
+          "end_frame": 290,
+          "highlight_tokens": [
+            "40万9118人",
+            "73万8865人",
+            "約1.8倍",
+            "約406平方キロ",
+            "約390平方キロ"
+          ]
+        },
+        {
+          "text": "熊本市は73万8865人。",
+          "start_frame": 301,
+          "end_frame": 420,
+          "highlight_tokens": [
+            "40万9118人",
+            "73万8865人",
+            "約1.8倍",
+            "約406平方キロ",
+            "約390平方キロ"
+          ]
+        },
+        {
+          "text": "熊本は、長崎の約1.8倍です。",
+          "start_frame": 430,
+          "end_frame": 554,
+          "highlight_tokens": [
+            "40万9118人",
+            "73万8865人",
+            "約1.8倍",
+            "約406平方キロ",
+            "約390平方キロ"
+          ]
+        },
+        {
+          "text": "では、市の面積はどうでしょう。",
+          "start_frame": 554,
+          "end_frame": 641,
+          "highlight_tokens": [
+            "40万9118人",
+            "73万8865人",
+            "約1.8倍",
+            "約406平方キロ",
+            "約390平方キロ"
+          ]
+        },
+        {
+          "text": "長崎市が約406平方キロ、熊本市が約390平方キロ。",
+          "start_frame": 641,
+          "end_frame": 837,
+          "highlight_tokens": [
+            "40万9118人",
+            "73万8865人",
+            "約1.8倍",
+            "約406平方キロ",
+            "約390平方キロ"
+          ]
+        },
+        {
+          "text": "広さは、むしろ長崎の方が少し大きいんです。",
+          "start_frame": 837,
+          "end_frame": 959,
+          "highlight_tokens": [
+            "40万9118人",
+            "73万8865人",
+            "約1.8倍",
+            "約406平方キロ",
+            "約390平方キロ"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s06",
+      "chapter_no": 1,
+      "show_chapter_card": false,
+      "chapter_card_frames": 0,
+      "narration_offset_frames": 0,
+      "audio_file": "03_audio/s06.wav",
+      "audio_duration_sec": 26.015,
+      "scene_duration_sec": 26.567,
+      "start_frame": 2616,
+      "duration_frames": 797,
+      "subtitle_chunks": [
+        {
+          "text": "差の33万人は、満員の東京ドームおよそ6杯分です。",
+          "start_frame": 0,
+          "end_frame": 168,
+          "highlight_tokens": [
+            "33万人",
+            "東京ドーム",
+            "6杯分",
+            "山手線の内側",
+            "約6倍"
+          ]
+        },
+        {
+          "text": "一方で、2つの市の広さは、",
+          "start_frame": 168,
+          "end_frame": 252,
+          "highlight_tokens": [
+            "33万人",
+            "東京ドーム",
+            "6杯分",
+            "山手線の内側",
+            "約6倍"
+          ]
+        },
+        {
+          "text": "どちらも山手線の内側の約6倍。",
+          "start_frame": 252,
+          "end_frame": 364,
+          "highlight_tokens": [
+            "33万人",
+            "東京ドーム",
+            "6杯分",
+            "山手線の内側",
+            "約6倍"
+          ]
+        },
+        {
+          "text": "同じ大きさの器に、",
+          "start_frame": 364,
+          "end_frame": 412,
+          "highlight_tokens": [
+            "33万人",
+            "東京ドーム",
+            "6杯分",
+            "山手線の内側",
+            "約6倍"
+          ]
+        },
+        {
+          "text": "熊本はドーム6杯分も多くの人を入れています。",
+          "start_frame": 412,
+          "end_frame": 544,
+          "highlight_tokens": [
+            "33万人",
+            "東京ドーム",
+            "6杯分",
+            "山手線の内側",
+            "約6倍"
+          ]
+        },
+        {
+          "text": "器の大きさが同じなら、違うのは中身。",
+          "start_frame": 544,
+          "end_frame": 665,
+          "highlight_tokens": [
+            "33万人",
+            "東京ドーム",
+            "6杯分",
+            "山手線の内側",
+            "約6倍"
+          ]
+        },
+        {
+          "text": "住める土地の形に、答えが隠れていそうです。",
+          "start_frame": 665,
+          "end_frame": 787,
+          "highlight_tokens": [
+            "33万人",
+            "東京ドーム",
+            "6杯分",
+            "山手線の内側",
+            "約6倍"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s07",
+      "chapter_no": 1,
+      "show_chapter_card": false,
+      "chapter_card_frames": 0,
+      "narration_offset_frames": 0,
+      "audio_file": "03_audio/s07.wav",
+      "audio_duration_sec": 22.832,
+      "scene_duration_sec": 23.367,
+      "start_frame": 3413,
+      "duration_frames": 701,
+      "subtitle_chunks": [
+        {
+          "text": "人口を面積で割ると、",
+          "start_frame": 0,
+          "end_frame": 53,
+          "highlight_tokens": [
+            "約1000人",
+            "約1900人",
+            "ほぼ倍"
+          ]
+        },
+        {
+          "text": "長崎市は1平方キロあたり約1000人。",
+          "start_frame": 53,
+          "end_frame": 178,
+          "highlight_tokens": [
+            "約1000人",
+            "約1900人",
+            "ほぼ倍"
+          ]
+        },
+        {
+          "text": "熊本市は約1900人です。",
+          "start_frame": 178,
+          "end_frame": 269,
+          "highlight_tokens": [
+            "約1000人",
+            "約1900人",
+            "ほぼ倍"
+          ]
+        },
+        {
+          "text": "同じ1平方キロに、熊本はほぼ倍の人が暮らしています。",
+          "start_frame": 279,
+          "end_frame": 443,
+          "highlight_tokens": [
+            "約1000人",
+            "約1900人",
+            "ほぼ倍"
+          ]
+        },
+        {
+          "text": "広さが原因でないなら、",
+          "start_frame": 443,
+          "end_frame": 502,
+          "highlight_tokens": [
+            "約1000人",
+            "約1900人",
+            "ほぼ倍"
+          ]
+        },
+        {
+          "text": "唯一の窓口だった長崎には、そもそも、",
+          "start_frame": 502,
+          "end_frame": 601,
+          "highlight_tokens": [
+            "約1000人",
+            "約1900人",
+            "ほぼ倍"
+          ]
+        },
+        {
+          "text": "どれほどの空間があったのでしょうか？",
+          "start_frame": 601,
+          "end_frame": 691,
+          "highlight_tokens": [
+            "約1000人",
+            "約1900人",
+            "ほぼ倍"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s08",
+      "chapter_no": 2,
+      "show_chapter_card": true,
+      "chapter_card_frames": 84,
+      "narration_offset_frames": 84,
+      "audio_file": "03_audio/s08.wav",
+      "audio_duration_sec": 24.298,
+      "scene_duration_sec": 27.633,
+      "start_frame": 4114,
+      "duration_frames": 829,
+      "subtitle_chunks": [
+        {
+          "text": "1641年、江戸幕府は、",
+          "start_frame": 84,
+          "end_frame": 184,
+          "highlight_tokens": [
+            "1641年",
+            "平戸",
+            "オランダ商館",
+            "出島",
+            "扇形"
+          ]
+        },
+        {
+          "text": "平戸にあったオランダ商館を、",
+          "start_frame": 184,
+          "end_frame": 250,
+          "highlight_tokens": [
+            "1641年",
+            "平戸",
+            "オランダ商館",
+            "出島",
+            "扇形"
+          ]
+        },
+        {
+          "text": "長崎の出島へ移します。",
+          "start_frame": 250,
+          "end_frame": 331,
+          "highlight_tokens": [
+            "1641年",
+            "平戸",
+            "オランダ商館",
+            "出島",
+            "扇形"
+          ]
+        },
+        {
+          "text": "ここから200年あまり、出島は、",
+          "start_frame": 331,
+          "end_frame": 413,
+          "highlight_tokens": [
+            "1641年",
+            "平戸",
+            "オランダ商館",
+            "出島",
+            "扇形"
+          ]
+        },
+        {
+          "text": "西洋との交易が許された唯一の窓口になりました。",
+          "start_frame": 413,
+          "end_frame": 554,
+          "highlight_tokens": [
+            "1641年",
+            "平戸",
+            "オランダ商館",
+            "出島",
+            "扇形"
+          ]
+        },
+        {
+          "text": "扇形をした、小さな人工島です。",
+          "start_frame": 554,
+          "end_frame": 660,
+          "highlight_tokens": [
+            "1641年",
+            "平戸",
+            "オランダ商館",
+            "出島",
+            "扇形"
+          ]
+        },
+        {
+          "text": "周りは塀で囲まれ、人の出入りは、",
+          "start_frame": 660,
+          "end_frame": 752,
+          "highlight_tokens": [
+            "1641年",
+            "平戸",
+            "オランダ商館",
+            "出島",
+            "扇形"
+          ]
+        },
+        {
+          "text": "厳しく限られていました。",
+          "start_frame": 752,
+          "end_frame": 819,
+          "highlight_tokens": [
+            "1641年",
+            "平戸",
+            "オランダ商館",
+            "出島",
+            "扇形"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s09",
+      "chapter_no": 2,
+      "show_chapter_card": false,
+      "chapter_card_frames": 0,
+      "narration_offset_frames": 0,
+      "audio_file": "03_audio/s09.wav",
+      "audio_duration_sec": 26.601,
+      "scene_duration_sec": 27.167,
+      "start_frame": 4943,
+      "duration_frames": 815,
+      "subtitle_chunks": [
+        {
+          "text": "その広さは、約3969坪。",
+          "start_frame": 0,
+          "end_frame": 127,
+          "highlight_tokens": [
+            "約3969坪",
+            "1.3ヘクタール",
+            "東京ドーム",
+            "0.3個分"
+          ]
+        },
+        {
+          "text": "およそ1.3ヘクタールです。",
+          "start_frame": 138,
+          "end_frame": 224,
+          "highlight_tokens": [
+            "約3969坪",
+            "1.3ヘクタール",
+            "東京ドーム",
+            "0.3個分"
+          ]
+        },
+        {
+          "text": "東京ドームの建築面積、",
+          "start_frame": 224,
+          "end_frame": 293,
+          "highlight_tokens": [
+            "約3969坪",
+            "1.3ヘクタール",
+            "東京ドーム",
+            "0.3個分"
+          ]
+        },
+        {
+          "text": "約4.7ヘクタールと比べると、",
+          "start_frame": 293,
+          "end_frame": 376,
+          "highlight_tokens": [
+            "約3969坪",
+            "1.3ヘクタール",
+            "東京ドーム",
+            "0.3個分"
+          ]
+        },
+        {
+          "text": "0.3個分にも届きません。",
+          "start_frame": 376,
+          "end_frame": 462,
+          "highlight_tokens": [
+            "約3969坪",
+            "1.3ヘクタール",
+            "東京ドーム",
+            "0.3個分"
+          ]
+        },
+        {
+          "text": "西洋への窓口となった場所は、",
+          "start_frame": 462,
+          "end_frame": 536,
+          "highlight_tokens": [
+            "約3969坪",
+            "1.3ヘクタール",
+            "東京ドーム",
+            "0.3個分"
+          ]
+        },
+        {
+          "text": "ドームの3分の1ほどの島でした。",
+          "start_frame": 536,
+          "end_frame": 632,
+          "highlight_tokens": [
+            "約3969坪",
+            "1.3ヘクタール",
+            "東京ドーム",
+            "0.3個分"
+          ]
+        },
+        {
+          "text": "いまは埋め立てで周りが陸になり、形だけが、",
+          "start_frame": 632,
+          "end_frame": 739,
+          "highlight_tokens": [
+            "約3969坪",
+            "1.3ヘクタール",
+            "東京ドーム",
+            "0.3個分"
+          ]
+        },
+        {
+          "text": "街の中に残っています。",
+          "start_frame": 739,
+          "end_frame": 805,
+          "highlight_tokens": [
+            "約3969坪",
+            "1.3ヘクタール",
+            "東京ドーム",
+            "0.3個分"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s10",
+      "chapter_no": 2,
+      "show_chapter_card": false,
+      "chapter_card_frames": 0,
+      "narration_offset_frames": 0,
+      "audio_file": "03_audio/s10.wav",
+      "audio_duration_sec": 24.822,
+      "scene_duration_sec": 25.367,
+      "start_frame": 5758,
+      "duration_frames": 761,
+      "subtitle_chunks": [
+        {
+          "text": "同じころ、熊本では、まったく違う街づくりが進みます。",
+          "start_frame": 0,
+          "end_frame": 160,
+          "highlight_tokens": [
+            "1607年",
+            "加藤清正",
+            "熊本城",
+            "1632年",
+            "細川忠利",
+            "54万石"
+          ]
+        },
+        {
+          "text": "1607年、加藤清正が熊本城を完成させました。",
+          "start_frame": 160,
+          "end_frame": 327,
+          "highlight_tokens": [
+            "1607年",
+            "加藤清正",
+            "熊本城",
+            "1632年",
+            "細川忠利",
+            "54万石"
+          ]
+        },
+        {
+          "text": "1632年には細川忠利が入国し、",
+          "start_frame": 327,
+          "end_frame": 439,
+          "highlight_tokens": [
+            "1607年",
+            "加藤清正",
+            "熊本城",
+            "1632年",
+            "細川忠利",
+            "54万石"
+          ]
+        },
+        {
+          "text": "54万石の城下町が受け継がれていきます。",
+          "start_frame": 439,
+          "end_frame": 578,
+          "highlight_tokens": [
+            "1607年",
+            "加藤清正",
+            "熊本城",
+            "1632年",
+            "細川忠利",
+            "54万石"
+          ]
+        },
+        {
+          "text": "城の足元には、白川がつくった平野が、",
+          "start_frame": 578,
+          "end_frame": 686,
+          "highlight_tokens": [
+            "1607年",
+            "加藤清正",
+            "熊本城",
+            "1632年",
+            "細川忠利",
+            "54万石"
+          ]
+        },
+        {
+          "text": "大きく広がっていました。",
+          "start_frame": 686,
+          "end_frame": 751,
+          "highlight_tokens": [
+            "1607年",
+            "加藤清正",
+            "熊本城",
+            "1632年",
+            "細川忠利",
+            "54万石"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s11",
+      "chapter_no": 2,
+      "show_chapter_card": false,
+      "chapter_card_frames": 0,
+      "narration_offset_frames": 0,
+      "audio_file": "03_audio/s11.wav",
+      "audio_duration_sec": 22.394,
+      "scene_duration_sec": 23.1,
+      "start_frame": 6519,
+      "duration_frames": 693,
+      "subtitle_chunks": [
+        {
+          "text": "片や、塀に囲まれた1.3ヘクタールの島。",
+          "start_frame": 0,
+          "end_frame": 141,
+          "highlight_tokens": [
+            "1.3ヘクタール",
+            "54万石",
+            "本当の理由"
+          ]
+        },
+        {
+          "text": "片や、平野に構えた54万石の城下町です。",
+          "start_frame": 141,
+          "end_frame": 279,
+          "highlight_tokens": [
+            "1.3ヘクタール",
+            "54万石",
+            "本当の理由"
+          ]
+        },
+        {
+          "text": "ただ、出島が小さくても、",
+          "start_frame": 279,
+          "end_frame": 355,
+          "highlight_tokens": [
+            "1.3ヘクタール",
+            "54万石",
+            "本当の理由"
+          ]
+        },
+        {
+          "text": "街そのものは周りへ広がれたはずです。",
+          "start_frame": 355,
+          "end_frame": 456,
+          "highlight_tokens": [
+            "1.3ヘクタール",
+            "54万石",
+            "本当の理由"
+          ]
+        },
+        {
+          "text": "では、長崎の街が広がり切れなかった本当の理由は、",
+          "start_frame": 456,
+          "end_frame": 591,
+          "highlight_tokens": [
+            "1.3ヘクタール",
+            "54万石",
+            "本当の理由"
+          ]
+        },
+        {
+          "text": "地図のどこに隠れているのでしょうか？",
+          "start_frame": 591,
+          "end_frame": 678,
+          "highlight_tokens": [
+            "1.3ヘクタール",
+            "54万石",
+            "本当の理由"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s12",
+      "chapter_no": 3,
+      "show_chapter_card": true,
+      "chapter_card_frames": 84,
+      "narration_offset_frames": 84,
+      "audio_file": "03_audio/s12.wav",
+      "audio_duration_sec": 27.308,
+      "scene_duration_sec": 30.667,
+      "start_frame": 7212,
+      "duration_frames": 920,
+      "subtitle_chunks": [
+        {
+          "text": "長崎の港を、斜め上から見てみます。",
+          "start_frame": 84,
+          "end_frame": 209,
+          "highlight_tokens": [
+            "333メートル",
+            "稲佐山",
+            "2キロ",
+            "細い谷"
+          ]
+        },
+        {
+          "text": "細長い湾の両側に、すぐ山が迫っています。",
+          "start_frame": 209,
+          "end_frame": 343,
+          "highlight_tokens": [
+            "333メートル",
+            "稲佐山",
+            "2キロ",
+            "細い谷"
+          ]
+        },
+        {
+          "text": "西には、標高333メートルの稲佐山。",
+          "start_frame": 343,
+          "end_frame": 490,
+          "highlight_tokens": [
+            "333メートル",
+            "稲佐山",
+            "2キロ",
+            "細い谷"
+          ]
+        },
+        {
+          "text": "港の岸から、わずか2キロほどで、この高さに達します。",
+          "start_frame": 490,
+          "end_frame": 646,
+          "highlight_tokens": [
+            "333メートル",
+            "稲佐山",
+            "2キロ",
+            "細い谷"
+          ]
+        },
+        {
+          "text": "平らな土地は、湾の奥と、",
+          "start_frame": 646,
+          "end_frame": 716,
+          "highlight_tokens": [
+            "333メートル",
+            "稲佐山",
+            "2キロ",
+            "細い谷"
+          ]
+        },
+        {
+          "text": "川沿いの細い谷にしかありません。",
+          "start_frame": 716,
+          "end_frame": 805,
+          "highlight_tokens": [
+            "333メートル",
+            "稲佐山",
+            "2キロ",
+            "細い谷"
+          ]
+        },
+        {
+          "text": "これが、長崎という街の器です。",
+          "start_frame": 805,
+          "end_frame": 910,
+          "highlight_tokens": [
+            "333メートル",
+            "稲佐山",
+            "2キロ",
+            "細い谷"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s13",
+      "chapter_no": 3,
+      "show_chapter_card": false,
+      "chapter_card_frames": 0,
+      "narration_offset_frames": 0,
+      "audio_file": "03_audio/s13.wav",
+      "audio_duration_sec": 26.934,
+      "scene_duration_sec": 27.5,
+      "start_frame": 8132,
+      "duration_frames": 825,
+      "subtitle_chunks": [
+        {
+          "text": "稲佐山から港を渡り、東の山まで、断面を切ってみます。",
+          "start_frame": 0,
+          "end_frame": 167,
+          "highlight_tokens": [
+            "断面",
+            "わずかな平地",
+            "急な斜面",
+            "斜面に張りついている"
+          ]
+        },
+        {
+          "text": "山、海、わずかな平地、そしてまた急な斜面。",
+          "start_frame": 167,
+          "end_frame": 328,
+          "highlight_tokens": [
+            "断面",
+            "わずかな平地",
+            "急な斜面",
+            "斜面に張りついている"
+          ]
+        },
+        {
+          "text": "平らな部分は、断面のほんの一部です。",
+          "start_frame": 328,
+          "end_frame": 446,
+          "highlight_tokens": [
+            "断面",
+            "わずかな平地",
+            "急な斜面",
+            "斜面に張りついている"
+          ]
+        },
+        {
+          "text": "港から東へ2キロもいかないうちに、",
+          "start_frame": 446,
+          "end_frame": 535,
+          "highlight_tokens": [
+            "断面",
+            "わずかな平地",
+            "急な斜面",
+            "斜面に張りついている"
+          ]
+        },
+        {
+          "text": "地面は坂と階段に変わります。",
+          "start_frame": 535,
+          "end_frame": 625,
+          "highlight_tokens": [
+            "断面",
+            "わずかな平地",
+            "急な斜面",
+            "斜面に張りついている"
+          ]
+        },
+        {
+          "text": "長崎の市街地は、この細い底と、",
+          "start_frame": 625,
+          "end_frame": 715,
+          "highlight_tokens": [
+            "断面",
+            "わずかな平地",
+            "急な斜面",
+            "斜面に張りついている"
+          ]
+        },
+        {
+          "text": "両側の斜面に張りついているんです。",
+          "start_frame": 715,
+          "end_frame": 815,
+          "highlight_tokens": [
+            "断面",
+            "わずかな平地",
+            "急な斜面",
+            "斜面に張りついている"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s14",
+      "chapter_no": 3,
+      "show_chapter_card": false,
+      "chapter_card_frames": 0,
+      "narration_offset_frames": 0,
+      "audio_file": "03_audio/s14.wav",
+      "audio_duration_sec": 22.422,
+      "scene_duration_sec": 22.967,
+      "start_frame": 8957,
+      "duration_frames": 689,
+      "subtitle_chunks": [
+        {
+          "text": "同じ縮尺、同じ色分けで、熊本を見てみます。",
+          "start_frame": 0,
+          "end_frame": 153,
+          "highlight_tokens": [
+            "同じ縮尺",
+            "金峰山",
+            "台地",
+            "広い範囲"
+          ]
+        },
+        {
+          "text": "色が、ほとんど変わりません。",
+          "start_frame": 153,
+          "end_frame": 230,
+          "highlight_tokens": [
+            "同じ縮尺",
+            "金峰山",
+            "台地",
+            "広い範囲"
+          ]
+        },
+        {
+          "text": "西の金峰山のあたりを除けば、城から東へ、",
+          "start_frame": 240,
+          "end_frame": 349,
+          "highlight_tokens": [
+            "同じ縮尺",
+            "金峰山",
+            "台地",
+            "広い範囲"
+          ]
+        },
+        {
+          "text": "低く平らな土地と台地が続いています。",
+          "start_frame": 349,
+          "end_frame": 465,
+          "highlight_tokens": [
+            "同じ縮尺",
+            "金峰山",
+            "台地",
+            "広い範囲"
+          ]
+        },
+        {
+          "text": "長崎では谷の底にしかなかった平地が、",
+          "start_frame": 465,
+          "end_frame": 556,
+          "highlight_tokens": [
+            "同じ縮尺",
+            "金峰山",
+            "台地",
+            "広い範囲"
+          ]
+        },
+        {
+          "text": "熊本では、市の広い範囲を占めているんです。",
+          "start_frame": 556,
+          "end_frame": 679,
+          "highlight_tokens": [
+            "同じ縮尺",
+            "金峰山",
+            "台地",
+            "広い範囲"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s15",
+      "chapter_no": 3,
+      "show_chapter_card": false,
+      "chapter_card_frames": 0,
+      "narration_offset_frames": 0,
+      "audio_file": "03_audio/s15.wav",
+      "audio_duration_sec": 26.505,
+      "scene_duration_sec": 27.067,
+      "start_frame": 9646,
+      "duration_frames": 812,
+      "subtitle_chunks": [
+        {
+          "text": "長崎の地形の厳しさが表れたのが、",
+          "start_frame": 0,
+          "end_frame": 94,
+          "highlight_tokens": [
+            "1982年7月23日",
+            "中島川",
+            "眼鏡橋",
+            "299人",
+            "がけ崩れ"
+          ]
+        },
+        {
+          "text": "1982年7月23日です。",
+          "start_frame": 94,
+          "end_frame": 222,
+          "highlight_tokens": [
+            "1982年7月23日",
+            "中島川",
+            "眼鏡橋",
+            "299人",
+            "がけ崩れ"
+          ]
+        },
+        {
+          "text": "記録的な豪雨が街を襲い、",
+          "start_frame": 222,
+          "end_frame": 292,
+          "highlight_tokens": [
+            "1982年7月23日",
+            "中島川",
+            "眼鏡橋",
+            "299人",
+            "がけ崩れ"
+          ]
+        },
+        {
+          "text": "谷を流れる中島川があふれました。",
+          "start_frame": 292,
+          "end_frame": 393,
+          "highlight_tokens": [
+            "1982年7月23日",
+            "中島川",
+            "眼鏡橋",
+            "299人",
+            "がけ崩れ"
+          ]
+        },
+        {
+          "text": "江戸時代から残る眼鏡橋も、一部が壊れています。",
+          "start_frame": 393,
+          "end_frame": 539,
+          "highlight_tokens": [
+            "1982年7月23日",
+            "中島川",
+            "眼鏡橋",
+            "299人",
+            "がけ崩れ"
+          ]
+        },
+        {
+          "text": "死者・行方不明者は299人。",
+          "start_frame": 539,
+          "end_frame": 666,
+          "highlight_tokens": [
+            "1982年7月23日",
+            "中島川",
+            "眼鏡橋",
+            "299人",
+            "がけ崩れ"
+          ]
+        },
+        {
+          "text": "犠牲の多くは、がけ崩れや土石流によるものでした。",
+          "start_frame": 666,
+          "end_frame": 802,
+          "highlight_tokens": [
+            "1982年7月23日",
+            "中島川",
+            "眼鏡橋",
+            "299人",
+            "がけ崩れ"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s16",
+      "chapter_no": 3,
+      "show_chapter_card": false,
+      "chapter_card_frames": 0,
+      "narration_offset_frames": 0,
+      "audio_file": "03_audio/s16.wav",
+      "audio_duration_sec": 28.247,
+      "scene_duration_sec": 28.8,
+      "start_frame": 10458,
+      "duration_frames": 864,
+      "subtitle_chunks": [
+        {
+          "text": "熊本の平野には、もう一つの強みがあります。",
+          "start_frame": 0,
+          "end_frame": 133,
+          "highlight_tokens": [
+            "すべて地下水",
+            "阿蘇",
+            "住める土地",
+            "100年前"
+          ]
+        },
+        {
+          "text": "熊本市は、水道の水源を、",
+          "start_frame": 133,
+          "end_frame": 205,
+          "highlight_tokens": [
+            "すべて地下水",
+            "阿蘇",
+            "住める土地",
+            "100年前"
+          ]
+        },
+        {
+          "text": "すべて地下水でまかなっています。",
+          "start_frame": 205,
+          "end_frame": 289,
+          "highlight_tokens": [
+            "すべて地下水",
+            "阿蘇",
+            "住める土地",
+            "100年前"
+          ]
+        },
+        {
+          "text": "阿蘇へと続く広い大地にしみこんだ雨が、",
+          "start_frame": 289,
+          "end_frame": 384,
+          "highlight_tokens": [
+            "すべて地下水",
+            "阿蘇",
+            "住める土地",
+            "100年前"
+          ]
+        },
+        {
+          "text": "平野の下に蓄えられているんです。",
+          "start_frame": 384,
+          "end_frame": 471,
+          "highlight_tokens": [
+            "すべて地下水",
+            "阿蘇",
+            "住める土地",
+            "100年前"
+          ]
+        },
+        {
+          "text": "住める土地と、水。",
+          "start_frame": 471,
+          "end_frame": 536,
+          "highlight_tokens": [
+            "すべて地下水",
+            "阿蘇",
+            "住める土地",
+            "100年前"
+          ]
+        },
+        {
+          "text": "熊本には両方がありました。",
+          "start_frame": 546,
+          "end_frame": 628,
+          "highlight_tokens": [
+            "すべて地下水",
+            "阿蘇",
+            "住める土地",
+            "100年前"
+          ]
+        },
+        {
+          "text": "では、地形で不利な長崎は、なぜ100年前、",
+          "start_frame": 638,
+          "end_frame": 761,
+          "highlight_tokens": [
+            "すべて地下水",
+            "阿蘇",
+            "住める土地",
+            "100年前"
+          ]
+        },
+        {
+          "text": "熊本を上回る街になれたのでしょうか？",
+          "start_frame": 761,
+          "end_frame": 854,
+          "highlight_tokens": [
+            "すべて地下水",
+            "阿蘇",
+            "住める土地",
+            "100年前"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s17",
+      "chapter_no": 4,
+      "show_chapter_card": true,
+      "chapter_card_frames": 84,
+      "narration_offset_frames": 84,
+      "audio_file": "03_audio/s17.wav",
+      "audio_duration_sec": 26.421,
+      "scene_duration_sec": 29.767,
+      "start_frame": 11322,
+      "duration_frames": 893,
+      "subtitle_chunks": [
+        {
+          "text": "答えの一つは、港そのものです。",
+          "start_frame": 84,
+          "end_frame": 192,
+          "highlight_tokens": [
+            "1857年",
+            "長崎造船所",
+            "1884年",
+            "岩崎弥太郎",
+            "1887年"
+          ]
+        },
+        {
+          "text": "1857年、幕府は長崎に製鉄所を設けます。",
+          "start_frame": 192,
+          "end_frame": 363,
+          "highlight_tokens": [
+            "1857年",
+            "長崎造船所",
+            "1884年",
+            "岩崎弥太郎",
+            "1887年"
+          ]
+        },
+        {
+          "text": "のちの長崎造船所の起点です。",
+          "start_frame": 363,
+          "end_frame": 459,
+          "highlight_tokens": [
+            "1857年",
+            "長崎造船所",
+            "1884年",
+            "岩崎弥太郎",
+            "1887年"
+          ]
+        },
+        {
+          "text": "1884年、岩崎弥太郎の三菱がこれを借り受け、",
+          "start_frame": 459,
+          "end_frame": 612,
+          "highlight_tokens": [
+            "1857年",
+            "長崎造船所",
+            "1884年",
+            "岩崎弥太郎",
+            "1887年"
+          ]
+        },
+        {
+          "text": "1887年には払い下げを受けました。",
+          "start_frame": 612,
+          "end_frame": 737,
+          "highlight_tokens": [
+            "1857年",
+            "長崎造船所",
+            "1884年",
+            "岩崎弥太郎",
+            "1887年"
+          ]
+        },
+        {
+          "text": "長崎は、船をつくる街として、大きくなっていきます。",
+          "start_frame": 737,
+          "end_frame": 883,
+          "highlight_tokens": [
+            "1857年",
+            "長崎造船所",
+            "1884年",
+            "岩崎弥太郎",
+            "1887年"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s18",
+      "chapter_no": 4,
+      "show_chapter_card": false,
+      "chapter_card_frames": 0,
+      "narration_offset_frames": 0,
+      "audio_file": "03_audio/s18.wav",
+      "audio_duration_sec": 22.713,
+      "scene_duration_sec": 23.267,
+      "start_frame": 12215,
+      "duration_frames": 698,
+      "subtitle_chunks": [
+        {
+          "text": "湾の形を、なぞってみます。",
+          "start_frame": 0,
+          "end_frame": 83,
+          "highlight_tokens": [
+            "細長く",
+            "深く穏やかな入り江",
+            "港と造船",
+            "有利"
+          ]
+        },
+        {
+          "text": "外海から奥へ細長く入り込み、",
+          "start_frame": 93,
+          "end_frame": 175,
+          "highlight_tokens": [
+            "細長く",
+            "深く穏やかな入り江",
+            "港と造船",
+            "有利"
+          ]
+        },
+        {
+          "text": "周りを山に守られた、深く穏やかな入り江です。",
+          "start_frame": 175,
+          "end_frame": 313,
+          "highlight_tokens": [
+            "細長く",
+            "深く穏やかな入り江",
+            "港と造船",
+            "有利"
+          ]
+        },
+        {
+          "text": "大きな船を造り、出し入れするには、格好の場所でした。",
+          "start_frame": 313,
+          "end_frame": 460,
+          "highlight_tokens": [
+            "細長く",
+            "深く穏やかな入り江",
+            "港と造船",
+            "有利"
+          ]
+        },
+        {
+          "text": "斜面が迫る地形は、住宅には不利でも、",
+          "start_frame": 460,
+          "end_frame": 566,
+          "highlight_tokens": [
+            "細長く",
+            "深く穏やかな入り江",
+            "港と造船",
+            "有利"
+          ]
+        },
+        {
+          "text": "港と造船には、むしろ有利に働いたんです。",
+          "start_frame": 566,
+          "end_frame": 688,
+          "highlight_tokens": [
+            "細長く",
+            "深く穏やかな入り江",
+            "港と造船",
+            "有利"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s19",
+      "chapter_no": 4,
+      "show_chapter_card": false,
+      "chapter_card_frames": 0,
+      "narration_offset_frames": 0,
+      "audio_file": "03_audio/s19.wav",
+      "audio_duration_sec": 25.514,
+      "scene_duration_sec": 26.067,
+      "start_frame": 12913,
+      "duration_frames": 782,
+      "subtitle_chunks": [
+        {
+          "text": "熊本は、別の道を歩みます。",
+          "start_frame": 0,
+          "end_frame": 100,
+          "highlight_tokens": [
+            "1877年",
+            "西南戦争",
+            "第五高等中学校",
+            "第六師団"
+          ]
+        },
+        {
+          "text": "1877年の西南戦争で、",
+          "start_frame": 111,
+          "end_frame": 200,
+          "highlight_tokens": [
+            "1877年",
+            "西南戦争",
+            "第五高等中学校",
+            "第六師団"
+          ]
+        },
+        {
+          "text": "熊本城の天守は焼け落ちました。",
+          "start_frame": 200,
+          "end_frame": 308,
+          "highlight_tokens": [
+            "1877年",
+            "西南戦争",
+            "第五高等中学校",
+            "第六師団"
+          ]
+        },
+        {
+          "text": "それでも、1887年には第五高等中学校が、",
+          "start_frame": 308,
+          "end_frame": 461,
+          "highlight_tokens": [
+            "1877年",
+            "西南戦争",
+            "第五高等中学校",
+            "第六師団"
+          ]
+        },
+        {
+          "text": "1888年には第六師団が置かれます。",
+          "start_frame": 461,
+          "end_frame": 595,
+          "highlight_tokens": [
+            "1877年",
+            "西南戦争",
+            "第五高等中学校",
+            "第六師団"
+          ]
+        },
+        {
+          "text": "熊本は、軍と学校の街として、",
+          "start_frame": 595,
+          "end_frame": 677,
+          "highlight_tokens": [
+            "1877年",
+            "西南戦争",
+            "第五高等中学校",
+            "第六師団"
+          ]
+        },
+        {
+          "text": "平野の上に再建されていきました。",
+          "start_frame": 677,
+          "end_frame": 772,
+          "highlight_tokens": [
+            "1877年",
+            "西南戦争",
+            "第五高等中学校",
+            "第六師団"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s20",
+      "chapter_no": 4,
+      "show_chapter_card": false,
+      "chapter_card_frames": 0,
+      "narration_offset_frames": 0,
+      "audio_file": "03_audio/s20.wav",
+      "audio_duration_sec": 32.112,
+      "scene_duration_sec": 32.833,
+      "start_frame": 13695,
+      "duration_frames": 985,
+      "subtitle_chunks": [
+        {
+          "text": "そして、1945年8月9日。",
+          "start_frame": 0,
+          "end_frame": 125,
+          "highlight_tokens": [
+            "1945年8月9日",
+            "約7万4千人",
+            "約45万人",
+            "順位"
+          ]
+        },
+        {
+          "text": "長崎に原子爆弾が投下され、その年の末までに、",
+          "start_frame": 135,
+          "end_frame": 263,
+          "highlight_tokens": [
+            "1945年8月9日",
+            "約7万4千人",
+            "約45万人",
+            "順位"
+          ]
+        },
+        {
+          "text": "約7万4千人が亡くなりました。",
+          "start_frame": 263,
+          "end_frame": 370,
+          "highlight_tokens": [
+            "1945年8月9日",
+            "約7万4千人",
+            "約45万人",
+            "順位"
+          ]
+        },
+        {
+          "text": "戦後、長崎は人口を取り戻し、",
+          "start_frame": 370,
+          "end_frame": 466,
+          "highlight_tokens": [
+            "1945年8月9日",
+            "約7万4千人",
+            "約45万人",
+            "順位"
+          ]
+        },
+        {
+          "text": "1980年代半ばには約45万人に達します。",
+          "start_frame": 466,
+          "end_frame": 623,
+          "highlight_tokens": [
+            "1945年8月9日",
+            "約7万4千人",
+            "約45万人",
+            "順位"
+          ]
+        },
+        {
+          "text": "それでも、順位はもう入れ替わっていました。",
+          "start_frame": 623,
+          "end_frame": 735,
+          "highlight_tokens": [
+            "1945年8月9日",
+            "約7万4千人",
+            "約45万人",
+            "順位"
+          ]
+        },
+        {
+          "text": "ここで一度、止めて考えてみてください。",
+          "start_frame": 735,
+          "end_frame": 839,
+          "highlight_tokens": [
+            "1945年8月9日",
+            "約7万4千人",
+            "約45万人",
+            "順位"
+          ]
+        },
+        {
+          "text": "地形は変わらないのに、なぜ順位は動いたのでしょうか？",
+          "start_frame": 839,
+          "end_frame": 970,
+          "highlight_tokens": [
+            "1945年8月9日",
+            "約7万4千人",
+            "約45万人",
+            "順位"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s21",
+      "chapter_no": 5,
+      "show_chapter_card": true,
+      "chapter_card_frames": 84,
+      "narration_offset_frames": 84,
+      "audio_file": "03_audio/s21.wav",
+      "audio_duration_sec": 24.551,
+      "scene_duration_sec": 28.3,
+      "start_frame": 14680,
+      "duration_frames": 849,
+      "subtitle_chunks": [
+        {
+          "text": "重ねてみると——。",
+          "start_frame": 84,
+          "end_frame": 138,
+          "highlight_tokens": [
+            "1970年代",
+            "斜面を登り",
+            "上へ広がる"
+          ]
+        },
+        {
+          "text": "1970年代の空中写真と、いまの長崎です。",
+          "start_frame": 150,
+          "end_frame": 312,
+          "highlight_tokens": [
+            "1970年代",
+            "斜面を登り",
+            "上へ広がる"
+          ]
+        },
+        {
+          "text": "家並みが、谷の底から斜面を登り、",
+          "start_frame": 312,
+          "end_frame": 406,
+          "highlight_tokens": [
+            "1970年代",
+            "斜面を登り",
+            "上へ広がる"
+          ]
+        },
+        {
+          "text": "尾根の近くまで届いています。",
+          "start_frame": 406,
+          "end_frame": 490,
+          "highlight_tokens": [
+            "1970年代",
+            "斜面を登り",
+            "上へ広がる"
+          ]
+        },
+        {
+          "text": "長崎は、外へではなく、上へ広がるしかなかった。",
+          "start_frame": 490,
+          "end_frame": 639,
+          "highlight_tokens": [
+            "1970年代",
+            "斜面を登り",
+            "上へ広がる"
+          ]
+        },
+        {
+          "text": "戦後に人口を取り戻した受け皿も、",
+          "start_frame": 661,
+          "end_frame": 750,
+          "highlight_tokens": [
+            "1970年代",
+            "斜面を登り",
+            "上へ広がる"
+          ]
+        },
+        {
+          "text": "この斜面の住宅地でした。",
+          "start_frame": 750,
+          "end_frame": 827,
+          "highlight_tokens": [
+            "1970年代",
+            "斜面を登り",
+            "上へ広がる"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s22",
+      "chapter_no": 5,
+      "show_chapter_card": false,
+      "chapter_card_frames": 0,
+      "narration_offset_frames": 0,
+      "audio_file": "03_audio/s22.wav",
+      "audio_duration_sec": 25.834,
+      "scene_duration_sec": 26.8,
+      "start_frame": 15529,
+      "duration_frames": 804,
+      "subtitle_chunks": [
+        {
+          "text": "同じ年代の熊本です。",
+          "start_frame": 0,
+          "end_frame": 71,
+          "highlight_tokens": [
+            "田畑",
+            "面で広がる",
+            "一段ずつ",
+            "一面に"
+          ]
+        },
+        {
+          "text": "こちらは、田畑だった平野の上に、",
+          "start_frame": 83,
+          "end_frame": 172,
+          "highlight_tokens": [
+            "田畑",
+            "面で広がる",
+            "一段ずつ",
+            "一面に"
+          ]
+        },
+        {
+          "text": "住宅地が面で広がっていきます。",
+          "start_frame": 172,
+          "end_frame": 264,
+          "highlight_tokens": [
+            "田畑",
+            "面で広がる",
+            "一段ずつ",
+            "一面に"
+          ]
+        },
+        {
+          "text": "坂を登る必要がありません。",
+          "start_frame": 264,
+          "end_frame": 342,
+          "highlight_tokens": [
+            "田畑",
+            "面で広がる",
+            "一段ずつ",
+            "一面に"
+          ]
+        },
+        {
+          "text": "同じ時代に家を増やしても、",
+          "start_frame": 354,
+          "end_frame": 420,
+          "highlight_tokens": [
+            "田畑",
+            "面で広がる",
+            "一段ずつ",
+            "一面に"
+          ]
+        },
+        {
+          "text": "長崎は斜面を一段ずつ、熊本は平野を一面に。",
+          "start_frame": 420,
+          "end_frame": 569,
+          "highlight_tokens": [
+            "田畑",
+            "面で広がる",
+            "一段ずつ",
+            "一面に"
+          ]
+        },
+        {
+          "text": "この広がり方の違いが、そのまま、",
+          "start_frame": 591,
+          "end_frame": 673,
+          "highlight_tokens": [
+            "田畑",
+            "面で広がる",
+            "一段ずつ",
+            "一面に"
+          ]
+        },
+        {
+          "text": "人を受け入れる器の違いになったんです。",
+          "start_frame": 673,
+          "end_frame": 782,
+          "highlight_tokens": [
+            "田畑",
+            "面で広がる",
+            "一段ずつ",
+            "一面に"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s23",
+      "chapter_no": 5,
+      "show_chapter_card": false,
+      "chapter_card_frames": 0,
+      "narration_offset_frames": 0,
+      "audio_file": "03_audio/s23.wav",
+      "audio_duration_sec": 25.018,
+      "scene_duration_sec": 25.567,
+      "start_frame": 16333,
+      "duration_frames": 767,
+      "subtitle_chunks": [
+        {
+          "text": "冒頭で見た、",
+          "start_frame": 0,
+          "end_frame": 37,
+          "highlight_tokens": [
+            "1.3ヘクタール",
+            "出島",
+            "街全体の形",
+            "地形だけ"
+          ]
+        },
+        {
+          "text": "1.3ヘクタールの出島を思い出してください。",
+          "start_frame": 37,
+          "end_frame": 151,
+          "highlight_tokens": [
+            "1.3ヘクタール",
+            "出島",
+            "街全体の形",
+            "地形だけ"
+          ]
+        },
+        {
+          "text": "唯一の窓口は、最初から、",
+          "start_frame": 151,
+          "end_frame": 223,
+          "highlight_tokens": [
+            "1.3ヘクタール",
+            "出島",
+            "街全体の形",
+            "地形だけ"
+          ]
+        },
+        {
+          "text": "海と急な斜面に挟まれた狭い場所に置かれていました。",
+          "start_frame": 223,
+          "end_frame": 369,
+          "highlight_tokens": [
+            "1.3ヘクタール",
+            "出島",
+            "街全体の形",
+            "地形だけ"
+          ]
+        },
+        {
+          "text": "あの窮屈さは、出島だけでなく、",
+          "start_frame": 369,
+          "end_frame": 458,
+          "highlight_tokens": [
+            "1.3ヘクタール",
+            "出島",
+            "街全体の形",
+            "地形だけ"
+          ]
+        },
+        {
+          "text": "長崎という街全体の形でもあったんです。",
+          "start_frame": 458,
+          "end_frame": 575,
+          "highlight_tokens": [
+            "1.3ヘクタール",
+            "出島",
+            "街全体の形",
+            "地形だけ"
+          ]
+        },
+        {
+          "text": "では、本当に地形だけで、",
+          "start_frame": 575,
+          "end_frame": 637,
+          "highlight_tokens": [
+            "1.3ヘクタール",
+            "出島",
+            "街全体の形",
+            "地形だけ"
+          ]
+        },
+        {
+          "text": "二つの街の大小は決まったと言い切れるでしょうか？",
+          "start_frame": 637,
+          "end_frame": 757,
+          "highlight_tokens": [
+            "1.3ヘクタール",
+            "出島",
+            "街全体の形",
+            "地形だけ"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s24",
+      "chapter_no": 6,
+      "show_chapter_card": true,
+      "chapter_card_frames": 84,
+      "narration_offset_frames": 84,
+      "audio_file": "03_audio/s24.wav",
+      "audio_duration_sec": 27.431,
+      "scene_duration_sec": 30.767,
+      "start_frame": 17100,
+      "duration_frames": 923,
+      "subtitle_chunks": [
+        {
+          "text": "答えは、いいえ、です。",
+          "start_frame": 84,
+          "end_frame": 155,
+          "highlight_tokens": [
+            "いいえ",
+            "100年前",
+            "造船と港",
+            "有利と不利"
+          ]
+        },
+        {
+          "text": "地形が同じでも、100年前は長崎の方が大きかった。",
+          "start_frame": 165,
+          "end_frame": 311,
+          "highlight_tokens": [
+            "いいえ",
+            "100年前",
+            "造船と港",
+            "有利と不利"
+          ]
+        },
+        {
+          "text": "深く穏やかな湾が、",
+          "start_frame": 311,
+          "end_frame": 364,
+          "highlight_tokens": [
+            "いいえ",
+            "100年前",
+            "造船と港",
+            "有利と不利"
+          ]
+        },
+        {
+          "text": "造船と港の仕事を呼び込んだからです。",
+          "start_frame": 364,
+          "end_frame": 470,
+          "highlight_tokens": [
+            "いいえ",
+            "100年前",
+            "造船と港",
+            "有利と不利"
+          ]
+        },
+        {
+          "text": "地形は、その街に何が向いているかを決めます。",
+          "start_frame": 470,
+          "end_frame": 600,
+          "highlight_tokens": [
+            "いいえ",
+            "100年前",
+            "造船と港",
+            "有利と不利"
+          ]
+        },
+        {
+          "text": "港に向いた坂の街と、住まいに向いた平野の街。",
+          "start_frame": 600,
+          "end_frame": 745,
+          "highlight_tokens": [
+            "いいえ",
+            "100年前",
+            "造船と港",
+            "有利と不利"
+          ]
+        },
+        {
+          "text": "物差しを時代に変えると、",
+          "start_frame": 745,
+          "end_frame": 812,
+          "highlight_tokens": [
+            "いいえ",
+            "100年前",
+            "造船と港",
+            "有利と不利"
+          ]
+        },
+        {
+          "text": "同じ地形の有利と不利が入れ替わるんです。",
+          "start_frame": 812,
+          "end_frame": 913,
+          "highlight_tokens": [
+            "いいえ",
+            "100年前",
+            "造船と港",
+            "有利と不利"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s25",
+      "chapter_no": 6,
+      "show_chapter_card": false,
+      "chapter_card_frames": 0,
+      "narration_offset_frames": 0,
+      "audio_file": "03_audio/s25.wav",
+      "audio_duration_sec": 32.142,
+      "scene_duration_sec": 32.7,
+      "start_frame": 18023,
+      "duration_frames": 981,
+      "subtitle_chunks": [
+        {
+          "text": "いまも、二つの街の差は開いています。",
+          "start_frame": 0,
+          "end_frame": 112,
+          "highlight_tokens": [
+            "2012年",
+            "政令指定都市",
+            "2024年",
+            "菊陽町",
+            "約45万人",
+            "約41万人"
+          ]
+        },
+        {
+          "text": "熊本市は2012年、",
+          "start_frame": 112,
+          "end_frame": 174,
+          "highlight_tokens": [
+            "2012年",
+            "政令指定都市",
+            "2024年",
+            "菊陽町",
+            "約45万人",
+            "約41万人"
+          ]
+        },
+        {
+          "text": "全国で20番目の政令指定都市になりました。",
+          "start_frame": 174,
+          "end_frame": 298,
+          "highlight_tokens": [
+            "2012年",
+            "政令指定都市",
+            "2024年",
+            "菊陽町",
+            "約45万人",
+            "約41万人"
+          ]
+        },
+        {
+          "text": "2024年には、隣の菊陽町で、",
+          "start_frame": 298,
+          "end_frame": 407,
+          "highlight_tokens": [
+            "2012年",
+            "政令指定都市",
+            "2024年",
+            "菊陽町",
+            "約45万人",
+            "約41万人"
+          ]
+        },
+        {
+          "text": "半導体工場が動き始めています。",
+          "start_frame": 407,
+          "end_frame": 507,
+          "highlight_tokens": [
+            "2012年",
+            "政令指定都市",
+            "2024年",
+            "菊陽町",
+            "約45万人",
+            "約41万人"
+          ]
+        },
+        {
+          "text": "一方、長崎市の人口は、",
+          "start_frame": 507,
+          "end_frame": 584,
+          "highlight_tokens": [
+            "2012年",
+            "政令指定都市",
+            "2024年",
+            "菊陽町",
+            "約45万人",
+            "約41万人"
+          ]
+        },
+        {
+          "text": "1980年代半ばの約45万人から、",
+          "start_frame": 584,
+          "end_frame": 711,
+          "highlight_tokens": [
+            "2012年",
+            "政令指定都市",
+            "2024年",
+            "菊陽町",
+            "約45万人",
+            "約41万人"
+          ]
+        },
+        {
+          "text": "2020年には約41万人へ。",
+          "start_frame": 711,
+          "end_frame": 823,
+          "highlight_tokens": [
+            "2012年",
+            "政令指定都市",
+            "2024年",
+            "菊陽町",
+            "約45万人",
+            "約41万人"
+          ]
+        },
+        {
+          "text": "平野の街と坂の街は、いまも違う道を歩いています。",
+          "start_frame": 823,
+          "end_frame": 971,
+          "highlight_tokens": [
+            "2012年",
+            "政令指定都市",
+            "2024年",
+            "菊陽町",
+            "約45万人",
+            "約41万人"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s26",
+      "chapter_no": 99,
+      "show_chapter_card": true,
+      "chapter_card_frames": 84,
+      "narration_offset_frames": 84,
+      "audio_file": "03_audio/s26.wav",
+      "audio_duration_sec": 17.483,
+      "scene_duration_sec": 21.4,
+      "start_frame": 19004,
+      "duration_frames": 642,
+      "subtitle_chunks": [
+        {
+          "text": "長崎では、いまも車の入れない階段の路地に、",
+          "start_frame": 84,
+          "end_frame": 199,
+          "highlight_tokens": [
+            "階段の路地",
+            "坂や平野",
+            "あなたの街"
+          ]
+        },
+        {
+          "text": "家々が肩を寄せ合うように並んでいます。",
+          "start_frame": 199,
+          "end_frame": 294,
+          "highlight_tokens": [
+            "階段の路地",
+            "坂や平野",
+            "あなたの街"
+          ]
+        },
+        {
+          "text": "あなたの街にも、坂や平野が、",
+          "start_frame": 304,
+          "end_frame": 376,
+          "highlight_tokens": [
+            "階段の路地",
+            "坂や平野",
+            "あなたの街"
+          ]
+        },
+        {
+          "text": "人口の広がり方を決めたと思える場所はありますか？",
+          "start_frame": 376,
+          "end_frame": 507,
+          "highlight_tokens": [
+            "階段の路地",
+            "坂や平野",
+            "あなたの街"
+          ]
+        },
+        {
+          "text": "よければ、コメントで教えてください。",
+          "start_frame": 525,
+          "end_frame": 615,
+          "highlight_tokens": [
+            "階段の路地",
+            "坂や平野",
+            "あなたの街"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "s27",
+      "chapter_no": 99,
+      "show_chapter_card": false,
+      "chapter_card_frames": 0,
+      "narration_offset_frames": 0,
+      "audio_file": "03_audio/s27.wav",
+      "audio_duration_sec": 36.002,
+      "scene_duration_sec": 41.433,
+      "start_frame": 19646,
+      "duration_frames": 1243,
+      "subtitle_chunks": [
+        {
+          "text": "長崎と熊本の33万人の差は、",
+          "start_frame": 0,
+          "end_frame": 106,
+          "highlight_tokens": [
+            "33万人",
+            "土地の形",
+            "上へ",
+            "外へ"
+          ]
+        },
+        {
+          "text": "出島の肩書きではなく、",
+          "start_frame": 106,
+          "end_frame": 163,
+          "highlight_tokens": [
+            "33万人",
+            "土地の形",
+            "上へ",
+            "外へ"
+          ]
+        },
+        {
+          "text": "土地の形から見えてきます。",
+          "start_frame": 163,
+          "end_frame": 256,
+          "highlight_tokens": [
+            "33万人",
+            "土地の形",
+            "上へ",
+            "外へ"
+          ]
+        },
+        {
+          "text": "湾と斜面に挟まれた街は、港で栄え、上へ広がりました。",
+          "start_frame": 256,
+          "end_frame": 438,
+          "highlight_tokens": [
+            "33万人",
+            "土地の形",
+            "上へ",
+            "外へ"
+          ]
+        },
+        {
+          "text": "平野と地下水を持つ城下町は、外へ面で広がりました。",
+          "start_frame": 438,
+          "end_frame": 600,
+          "highlight_tokens": [
+            "33万人",
+            "土地の形",
+            "上へ",
+            "外へ"
+          ]
+        },
+        {
+          "text": "斜面を埋める長崎の灯りと、",
+          "start_frame": 600,
+          "end_frame": 680,
+          "highlight_tokens": [
+            "33万人",
+            "土地の形",
+            "上へ",
+            "外へ"
+          ]
+        },
+        {
+          "text": "平野に続く熊本の家並みが、",
+          "start_frame": 680,
+          "end_frame": 759,
+          "highlight_tokens": [
+            "33万人",
+            "土地の形",
+            "上へ",
+            "外へ"
+          ]
+        },
+        {
+          "text": "その違いをいまも映しています。",
+          "start_frame": 759,
+          "end_frame": 850,
+          "highlight_tokens": [
+            "33万人",
+            "土地の形",
+            "上へ",
+            "外へ"
+          ]
+        },
+        {
+          "text": "ご視聴ありがとうございました。",
+          "start_frame": 850,
+          "end_frame": 928,
+          "highlight_tokens": [
+            "33万人",
+            "土地の形",
+            "上へ",
+            "外へ"
+          ]
+        },
+        {
+          "text": "この動画が役に立ったら、",
+          "start_frame": 928,
+          "end_frame": 990,
+          "highlight_tokens": [
+            "33万人",
+            "土地の形",
+            "上へ",
+            "外へ"
+          ]
+        },
+        {
+          "text": "高評価とチャンネル登録をお願いします。",
+          "start_frame": 990,
+          "end_frame": 1087,
+          "highlight_tokens": [
+            "33万人",
+            "土地の形",
+            "上へ",
+            "外へ"
+          ]
+        }
+      ]
+    }
+  ]
+}
