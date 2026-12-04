@@ -27,8 +27,32 @@ agy:
   disable_slash_commands: true
   # Hand agy a slim copy of the JSON Schema (annotations stripped, $refs inlined) under logs/.
   slim_schema: true
+  # agy is an agent with file / shell / web tools. Run from the repository it read src/, config/
+  # and past attempt logs and ran Python before answering (2026-12-04: thumbnail 28 reads + 10
+  # commands, plan 56 web searches → 7–8 min print timeouts and full retries, ~20 min per run).
+  # isolated_workspace runs it in an empty per-run/stage dir (workspace_dir, default %TEMP%) that
+  # only holds this call's prompt + schema; tool_guard is appended to every prompt.
+  isolated_workspace: true
+  workspace_dir: ""
+  tool_guard: |-
+    ## 実行ルール（厳守）
+    - 必要な情報はすべてこのプロンプト内にある。ローカルのファイル（ソースコード・設定・過去ログ）を探したり読んだりしない。
+    - コマンドやスクリプトを実行しない。Web検索もしない。
+    - 考えがまとまったら、すぐにスキーマどおりのJSONだけを出力する。
   # Optional per-stage overrides, e.g. {script: {model: "..."}} (same keys as above).
-  stage_overrides: {}
+  stage_overrides:
+    theme:
+      tool_guard: |-
+        ## 実行ルール（厳守）
+        - ローカルのファイル（ソースコード・設定・過去ログ）を探したり読んだりしない。コマンドやスクリプトを実行しない。
+        - Web検索は候補の事実確認に限り、合計6回まで。
+        - 確認が済んだら、すぐにスキーマどおりのJSONだけを出力する。
+    plan:
+      tool_guard: |-
+        ## 実行ルール（厳守）
+        - ローカルのファイル（ソースコード・設定・過去ログ）を探したり読んだりしない。コマンドやスクリプトを実行しない。
+        - Web検索は key_facts・年号・数値の裏付けに限り、合計10回まで。
+        - 確認が済んだら、すぐにスキーマどおりのJSONだけを出力する。
   extra_args: []
 
 # Claude Code CLI (`claude -p`). Prompt is sent on stdin, tools are disabled (`--tools ""`),
@@ -761,3 +785,12 @@ youtube_upload:
     scopes:
       - https://www.googleapis.com/auth/youtube.upload
       - https://www.googleapis.com/auth/youtube
+
+# Pre-render wall time (`pipeline.py all`). Measured 2026-12-04 (3 parallel runs): theme 7–12 min,
+# plan 5–15, script 6–8, voice 10–36, assets 3–7, thumbnail spec 3–10, Shorts spec 3–5.
+performance:
+  # voice (local TTS engine) and assets (GSI / Commons / NDL downloads) share no inputs; run them
+  # side by side and rewrite the YouTube description (chapter times) once both are done.
+  parallel_voice_assets: true
+  # thumbnail spec and Shorts spec are independent LLM calls (remote-render / --skip-render runs).
+  parallel_llm_specs: true

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+import threading
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -255,17 +256,21 @@ def list_past_runs(
     return merge_records(entries, archived)
 
 
+_RUN_META_LOCK = threading.RLock()
+
+
 def save_run_meta(run_paths: RunPaths, updates: dict[str, Any]) -> None:
-    """Merge metadata updates into logs/run_meta.json."""
-    existing: dict[str, Any] = {}
-    if run_paths.meta_file.exists():
-        try:
-            existing = json.loads(run_paths.meta_file.read_text(encoding="utf-8"))
-        except json.JSONDecodeError:
-            existing = {}
-    existing.update(updates)
-    existing["updated_at"] = datetime.now(JST).isoformat()
-    run_paths.meta_file.write_text(json.dumps(existing, ensure_ascii=False, indent=2), encoding="utf-8")
+    """Merge metadata updates into logs/run_meta.json (thread-safe: voice + assets run in parallel)."""
+    with _RUN_META_LOCK:
+        existing: dict[str, Any] = {}
+        if run_paths.meta_file.exists():
+            try:
+                existing = json.loads(run_paths.meta_file.read_text(encoding="utf-8"))
+            except json.JSONDecodeError:
+                existing = {}
+        existing.update(updates)
+        existing["updated_at"] = datetime.now(JST).isoformat()
+        run_paths.meta_file.write_text(json.dumps(existing, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 def load_run_meta(run_paths: RunPaths) -> dict[str, Any]:

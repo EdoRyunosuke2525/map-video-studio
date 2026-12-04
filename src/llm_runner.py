@@ -20,6 +20,8 @@ import inspect
 import json
 import re
 import subprocess
+import tempfile
+import threading
 import time
 from abc import ABC, abstractmethod
 from pathlib import Path
@@ -95,14 +97,19 @@ def extract_json_payload(stdout_text: str) -> Any:
 CommandExecutor = Callable[..., subprocess.CompletedProcess[str]]
 
 
+_USAGE_LOCK = threading.Lock()
+
+
 def _default_executor(
     cmd: list[str],
     timeout_seconds: int,
     stdin_text: str | None = None,
+    cwd: str | None = None,
 ) -> subprocess.CompletedProcess[str]:
     return subprocess.run(
         cmd,
         input=stdin_text,
+        cwd=cwd,
         capture_output=True,
         text=True,
         encoding="utf-8",
@@ -120,6 +127,14 @@ def _executor_accepts_stdin(executor: CommandExecutor) -> bool:
     if any(p.kind == inspect.Parameter.VAR_POSITIONAL for p in params):
         return True
     return len(params) >= 3
+
+
+def _executor_accepts_cwd(executor: CommandExecutor) -> bool:
+    try:
+        params = inspect.signature(executor).parameters
+    except (TypeError, ValueError):  # pragma: no cover
+        return False
+    return "cwd" in params or any(p.kind == inspect.Parameter.VAR_KEYWORD for p in params.values())
 
 
 class BaseLLMRunner(ABC):
@@ -174,10 +189,19 @@ class BaseLLMRunner(ABC):
             self._executable = self.resolve_executable()
         return self._executable
 
-    def _invoke(self, cmd: list[str], timeout: int, stdin_text: str | None) -> subprocess.CompletedProcess[str]:
+    def _invoke(
+        self, cmd: list[str], timeout: int, stdin_text: str | None, cwd: Path | None = None
+    ) -> subprocess.CompletedProcess[str]:
+        kwargs: dict[str, Any] = {}
+        if cwd is not None and _executor_accepts_cwd(self.executor):
+            kwargs["cwd"] = str(cwd)
         if stdin_text is not None and _executor_accepts_stdin(self.executor):
-            return self.executor(cmd, timeout, stdin_text)
-        return self.executor(cmd, timeout)
+            return self.executor(cmd, timeout, stdin_text, **kwargs)
+        return self.executor(cmd, timeout, **kwargs)
+
+    def working_dir(self, stage: str, logs_dir: Path) -> Path | None:
+        """Directory the CLI runs in (None = inherit the pipeline's cwd)."""
+        return None
 
     def base_timeout(self) -> int:
         return int(self.settings.get("timeout_seconds", 300))
@@ -284,7 +308,7 @@ class BaseLLMRunner(ABC):
                     logs_dir=logs_dir,
                     retry_feedback=retry_feedback,
                 )
-                proc = self._invoke(cmd, timeout_sec + 15, stdin_text)
+                proc = self._invoke(cmd, timeout_sec + 15, stdin_text, cwd=self.working_dir(stage, logs_dir))
                 returncode = proc.returncode
                 stdout = proc.stdout or ""
                 stderr = proc.stderr or ""
@@ -372,7 +396,7 @@ class BaseLLMRunner(ABC):
             "prompt_chars": prompt_chars,
             **usage,
         }
-        with (logs_dir / "llm_usage.jsonl").open("a", encoding="utf-8") as fh:
+        with _USAGE_LOCK, (logs_dir / "llm_usage.jsonl").open("a", encoding="utf-8") as fh:
             fh.write(json.dumps(ledger, ensure_ascii=False) + "\n")
 
 
@@ -403,6 +427,24 @@ class AgyRunner(BaseLLMRunner):
 
         return resolve_agy_executable(self.cfg)
 
+    def working_dir(self, stage: str, logs_dir: Path) -> Path | None:
+        """Per-run/stage directory outside the repository (``agy.isolated_workspace``).
+
+        agy is an agent: run from the repository it read src/, config/, past attempt logs and
+        even executed Python before answering (measured 2026-12-04: thumbnail 28 file reads +
+        10 commands → 7 min print timeout → full retry). The isolated workspace only holds the
+        files of this call.
+        """
+        settings = self.stage_settings(stage)
+        if not bool(settings.get("isolated_workspace", True)):
+            return None
+        root_cfg = str(settings.get("workspace_dir") or "").strip()
+        root = Path(root_cfg).expanduser() if root_cfg else Path(tempfile.gettempdir()) / "map-video-studio-agy"
+        run_id = Path(logs_dir).resolve().parent.name or "run"
+        ws = root / f"{run_id}_{stage}"
+        ws.mkdir(parents=True, exist_ok=True)
+        return ws
+
     def build_command(
         self,
         *,
@@ -415,8 +457,11 @@ class AgyRunner(BaseLLMRunner):
         retry_feedback: str = "",
     ) -> tuple[list[str], str | None]:
         agy_cfg = self.stage_settings(stage)
-        prompt_text = prompt_text + retry_feedback
+        guard = str(agy_cfg.get("tool_guard") or "").strip()
+        # The tool guard sits before the retry feedback so the feedback stays the last block.
+        prompt_text = prompt_text + (f"\n\n{guard}\n" if guard else "") + retry_feedback
         cli_prompt = prompt_text
+        workspace = self.working_dir(stage, logs_dir)
         # agy reads the schema from a file: hand it a slim copy (no annotations), UTF-8 w/o BOM.
         slim_schema_path = logs_dir / f"{stage}.schema.min.json"
         if bool(agy_cfg.get("slim_schema", True)):
@@ -424,11 +469,19 @@ class AgyRunner(BaseLLMRunner):
             schema_arg = slim_schema_path
         else:
             schema_arg = schema_path
+        if workspace is not None:
+            ws_schema = workspace / "schema.json"
+            ws_schema.write_text(Path(schema_arg).read_text(encoding="utf-8"), encoding="utf-8")
+            schema_arg = ws_schema
         if len(prompt_text) > self.inline_prompt_limit:
             prompt_file = logs_dir / f"{stage}_prompt_attempt_{attempt}.txt"
             prompt_file.write_text(prompt_text, encoding="utf-8")
+            if workspace is not None:
+                prompt_file = workspace / "prompt.txt"
+                prompt_file.write_text(prompt_text, encoding="utf-8")
             cli_prompt = (
-                "次のファイルに書かれた指示とデータに従って作業し、指定されたJSONスキーマに厳密一致するJSONのみを出力してください: "
+                "次のファイルに書かれた指示とデータに従って作業し、指定されたJSONスキーマに厳密一致するJSONのみを出力してください"
+                "（このファイル以外のファイルは読まず、コマンドも実行しないこと）: "
                 f"{prompt_file}"
             )
         cmd = [

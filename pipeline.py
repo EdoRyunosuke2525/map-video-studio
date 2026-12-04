@@ -460,6 +460,79 @@ def _prepare_run_for_theme_and_plan(
     return run_paths, selected["title"], selected["theme_slug"]
 
 
+def _performance(cfg) -> dict:
+    """`performance:` section of config/pipeline.yaml (pre-render parallelism switches)."""
+    raw = getattr(cfg, "raw", {}) or {}
+    perf = raw.get("performance") if isinstance(raw, dict) else None
+    return perf if isinstance(perf, dict) else {}
+
+
+def _run_parallel(tasks: dict) -> dict:
+    """Run named callables in threads; wait for all, then re-raise the first failure (task order)."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    with ThreadPoolExecutor(max_workers=max(1, len(tasks)), thread_name_prefix="stage") as pool:
+        futures = {name: pool.submit(fn) for name, fn in tasks.items()}
+        results: dict = {}
+        errors: list[BaseException] = []
+        for name, fut in futures.items():
+            try:
+                results[name] = fut.result()
+            except BaseException as exc:  # noqa: BLE001 - re-raised below after every task ended
+                print(f"[parallel] {name} failed: {exc}", file=sys.stderr, flush=True)
+                errors.append(exc)
+    if errors:
+        raise errors[0]
+    return results
+
+
+def _run_voice_and_assets(cfg, run_paths: RunPaths, args: argparse.Namespace) -> None:
+    """Voice (local TTS engine) and assets (GSI / Commons / NDL network fetches) in parallel.
+
+    The two stages only meet in the YouTube description (chapter times, TTS credit), so assets
+    runs without timings and the metadata is rewritten once both are done. Measured sequential
+    cost: voice 10–36 min + assets 3–7 min per run.
+    """
+    from src.assets.youtube_metadata import write_youtube_metadata_outputs
+
+    def voice() -> None:
+        run_voice_stage(
+            cfg,
+            run_paths,
+            tts_backend_override=args.tts_backend,
+            allow_fallback=not args.no_fallback_tts,
+        )
+        print(f"[voice] wrote {run_paths.timings_file}", flush=True)
+
+    def assets() -> None:
+        run_assets_stage(cfg, run_paths, enable_network_override=False if args.offline else None)
+        print(f"[assets] wrote {run_paths.credits_file}", flush=True)
+
+    print("[parallel] voice + assets", flush=True)
+    _run_parallel({"voice": voice, "assets": assets})
+    write_youtube_metadata_outputs(cfg, run_paths)  # chapters / TTS credit from the real timings
+    save_run_meta(run_paths, {"last_completed_stage": "assets"})
+
+
+def _thumbnail_and_shorts_specs(cfg, run_paths: RunPaths, args: argparse.Namespace, llm_runner: BaseLLMRunner) -> None:
+    """Thumbnail spec and Shorts spec are independent LLM calls: run them side by side.
+
+    `run_shorts_stage` later reuses 07_shorts/shorts.json, so only TTS + metadata remain.
+    """
+    if args.regenerate or args.offline or not bool(_performance(cfg).get("parallel_llm_specs", True)):
+        generate_thumbnail_spec(cfg, run_paths, offline=bool(args.offline), agy_runner=llm_runner)
+        return
+    from src.stages.shorts_stage import generate_shorts_spec
+
+    print("[parallel] thumbnail spec + shorts spec", flush=True)
+    _run_parallel(
+        {
+            "thumbnail-spec": lambda: generate_thumbnail_spec(cfg, run_paths, offline=False, agy_runner=llm_runner),
+            "shorts-spec": lambda: generate_shorts_spec(cfg, run_paths, count=args.shorts_count, agy_runner=llm_runner),
+        }
+    )
+
+
 def _run_shorts(cfg, run_paths: RunPaths, args: argparse.Namespace, llm_runner: BaseLLMRunner, *, render: bool) -> dict:
     summary = run_shorts_stage(
         cfg,
@@ -673,7 +746,10 @@ def main(argv: list[str] | None = None) -> int:
         if stage == "script":
             return 0
 
-    if stage in {"voice", "all"}:
+    parallel_voice_assets = stage == "all" and bool(_performance(cfg).get("parallel_voice_assets", True))
+    if parallel_voice_assets:
+        _run_voice_and_assets(cfg, run_paths, args)
+    elif stage in {"voice", "all"}:
         run_voice_stage(
             cfg,
             run_paths,
@@ -685,16 +761,21 @@ def main(argv: list[str] | None = None) -> int:
             return 0
 
     if stage in {"assets", "all"}:
-        run_assets_stage(
-            cfg,
-            run_paths,
-            enable_network_override=False if args.offline else None,
-        )
-        print(f"[assets] wrote {run_paths.credits_file}", flush=True)
+        if not parallel_voice_assets:
+            run_assets_stage(
+                cfg,
+                run_paths,
+                enable_network_override=False if args.offline else None,
+            )
+            print(f"[assets] wrote {run_paths.credits_file}", flush=True)
         if stage == "all":
-            generate_thumbnail_spec(cfg, run_paths, offline=bool(args.offline), agy_runner=llm_runner)
+            remote_shorts = want_shorts and (args.skip_render or args.remote_render)
+            if remote_shorts:
+                _thumbnail_and_shorts_specs(cfg, run_paths, args, llm_runner)
+            else:
+                generate_thumbnail_spec(cfg, run_paths, offline=bool(args.offline), agy_runner=llm_runner)
             print(f"[thumbnail-spec] wrote {run_paths.thumbnail_spec_file}", flush=True)
-            if want_shorts and (args.skip_render or args.remote_render):
+            if remote_shorts:
                 # Spec + narration are produced locally (LLM, local TTS); rendering happens remotely.
                 _run_shorts(cfg, run_paths, args, llm_runner, render=False)
         if stage == "assets" or (stage == "all" and args.skip_render):
