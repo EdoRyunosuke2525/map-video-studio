@@ -1,0 +1,68 @@
+[
+  {
+    "segment": 1,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 6.173,
+    "applied_readings": [
+      {
+        "surface": "伊豆大島",
+        "reading": "いずおおしま",
+        "source": "script",
+        "count": 1
+      }
+    ],
+    "tts_text": "静岡から22キロのいずおおしま。なぜ約120キロ先の東京都なのでしょう？"
+  },
+  {
+    "segment": 2,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 8.115,
+    "applied_readings": []
+  },
+  {
+    "segment": 3,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 9.586,
+    "applied_readings": [
+      {
+        "surface": "天城山系",
+        "reading": "あまぎさんけい",
+        "source": "script",
+        "count": 1
+      }
+    ],
+    "tts_text": "静岡市までは直線でも約91キロ。しかも伊豆半島の中央には、最高1,406メートルのあまぎさんけいが立ちはだかっていました。"
+  },
+  {
+    "segment": 4,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 10.696,
+    "applied_readings": [
+      {
+        "surface": "鉄砲洲",
+        "reading": "てっぽうず",
+        "source": "script",
+        "count": 1
+      },
+      {
+        "surface": "島方会所",
+        "reading": "しまかたかいしょ",
+        "source": "script",
+        "count": 1
+      }
+    ],
+    "tts_text": "一方、江戸とは海で直結していました。1796年、江戸のてっぽうずにしまかたかいしょが置かれ、島の産物は船で江戸へ運ばれていたのです。"
+  },
+  {
+    "segment": 5,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 9.344,
+    "applied_readings": []
+  },
+  {
+    "segment": 6,
+    "backend": "aivisspeech",
+    "audio_duration_sec": 6.91,
+    "applied_readings": []
+  }
+]
