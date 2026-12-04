@@ -1,0 +1,4155 @@
+{
+ "video_title": "人口2番目に少ない島根に銅剣358本、なぜ？ 鉄と銀の県から人が減った本当の時期",
+ "theme_slug": "shimane",
+ "target_place": "島根県",
+ "format_type": "single_deep_dive",
+ "featured_places": [
+  "島根県",
+  "出雲市（荒神谷遺跡）",
+  "雲南市（加茂岩倉遺跡・吉田町の菅谷たたら）",
+  "奥出雲町（日刀保たたら）",
+  "大田市（石見銀山）",
+  "松江市"
+ ],
+ "map_center": {
+  "lat": 35.25,
+  "lon": 132.75,
+  "zoom": 8
+ },
+ "reading_overrides": [
+  {
+   "surface": "宍道湖",
+   "reading": "しんじこ",
+   "kind": "place"
+  },
+  {
+   "surface": "斐伊川",
+   "reading": "ひいかわ",
+   "kind": "place"
+  },
+  {
+   "surface": "船通山",
+   "reading": "せんつうざん",
+   "kind": "place"
+  },
+  {
+   "surface": "荒神谷",
+   "reading": "こうじんだに",
+   "kind": "place"
+  },
+  {
+   "surface": "加茂岩倉遺跡",
+   "reading": "かもいわくらいせき",
+   "kind": "place"
+  },
+  {
+   "surface": "加茂岩倉",
+   "reading": "かもいわくら",
+   "kind": "place"
+  },
+  {
+   "surface": "雲南市加茂町",
+   "reading": "うんなんしかもちょう",
+   "kind": "place"
+  },
+  {
+   "surface": "斐川町",
+   "reading": "ひかわちょう",
+   "kind": "place"
+  },
+  {
+   "surface": "銅鐸",
+   "reading": "どうたく",
+   "kind": "term"
+  },
+  {
+   "surface": "銅矛",
+   "reading": "どうほこ",
+   "kind": "term"
+  },
+  {
+   "surface": "出雲国風土記",
+   "reading": "いずものくにふどき",
+   "kind": "document"
+  },
+  {
+   "surface": "天平",
+   "reading": "てんぴょう",
+   "kind": "term"
+  },
+  {
+   "surface": "仁多郡",
+   "reading": "にたぐん",
+   "kind": "place"
+  },
+  {
+   "surface": "鉄穴流し",
+   "reading": "かんなながし",
+   "kind": "term"
+  },
+  {
+   "surface": "選り分け",
+   "reading": "よりわけ",
+   "kind": "term"
+  },
+  {
+   "surface": "雲南市吉田町",
+   "reading": "うんなんしよしだちょう",
+   "kind": "place"
+  },
+  {
+   "surface": "菅谷",
+   "reading": "すがや",
+   "kind": "place"
+  },
+  {
+   "surface": "高殿",
+   "reading": "たかどの",
+   "kind": "facility"
+  },
+  {
+   "surface": "山内",
+   "reading": "さんない",
+   "kind": "term"
+  },
+  {
+   "surface": "3昼夜",
+   "reading": "さんちゅうや",
+   "kind": "term"
+  },
+  {
+   "surface": "奥出雲町",
+   "reading": "おくいずもちょう",
+   "kind": "place"
+  },
+  {
+   "surface": "奥出雲",
+   "reading": "おくいずも",
+   "kind": "place"
+  },
+  {
+   "surface": "石見銀山",
+   "reading": "いわみぎんざん",
+   "kind": "place"
+  },
+  {
+   "surface": "石見",
+   "reading": "いわみ",
+   "kind": "place"
+  },
+  {
+   "surface": "大田市大森町",
+   "reading": "おおだしおおもりちょう",
+   "kind": "place"
+  },
+  {
+   "surface": "大田市",
+   "reading": "おおだし",
+   "kind": "place"
+  },
+  {
+   "surface": "龍源寺間歩",
+   "reading": "りゅうげんじまぶ",
+   "kind": "facility"
+  },
+  {
+   "surface": "神屋寿禎",
+   "reading": "かみやじゅてい",
+   "kind": "person"
+  },
+  {
+   "surface": "灰吹法",
+   "reading": "はいふきほう",
+   "kind": "term"
+  },
+  {
+   "surface": "温泉津",
+   "reading": "ゆのつ",
+   "kind": "place"
+  },
+  {
+   "surface": "沖泊",
+   "reading": "おきどまり",
+   "kind": "place"
+  },
+  {
+   "surface": "大久保長安",
+   "reading": "おおくぼながやす",
+   "kind": "person"
+  },
+  {
+   "surface": "堀尾吉晴",
+   "reading": "ほりおよしはる",
+   "kind": "person"
+  },
+  {
+   "surface": "祈祷札",
+   "reading": "きとうふだ",
+   "kind": "term"
+  },
+  {
+   "surface": "慶長",
+   "reading": "けいちょう",
+   "kind": "term"
+  },
+  {
+   "surface": "寛永",
+   "reading": "かんえい",
+   "kind": "term"
+  },
+  {
+   "surface": "松平直政",
+   "reading": "まつだいらなおまさ",
+   "kind": "person"
+  },
+  {
+   "surface": "日刀保たたら",
+   "reading": "にっとうほたたら",
+   "kind": "facility"
+  },
+  {
+   "surface": "玉鋼",
+   "reading": "たまはがね",
+   "kind": "term"
+  },
+  {
+   "surface": "出雲大社",
+   "reading": "いずもたいしゃ",
+   "kind": "facility"
+  },
+  {
+   "surface": "大遷宮",
+   "reading": "だいせんぐう",
+   "kind": "term"
+  },
+  {
+   "surface": "過疎地域対策緊急措置法",
+   "reading": "かそちいきたいさくきんきゅうそちほう",
+   "kind": "document"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "chapter_title": "銅剣358本の県",
+   "chapter_subtitle": "人口2番目に少ない県の谷で",
+   "story_beat": "cold_open",
+   "narration": "人口67万人、全国で2番目に少ない島根県。その山あいの谷から、銅剣が358本も出てきました。なぜ、ここに？",
+   "highlight_tokens": [
+    "67万人",
+    "2番目に少ない",
+    "358本"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "谷から銅剣358本",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 35.3739,
+     "lon": 132.8578,
+     "zoom": 12,
+     "pitch": 55,
+     "bearing_start": -20,
+     "bearing_end": 15,
+     "camera_motion": "fly_in"
+    },
+    "callout_value": "358本",
+    "callout_label": "荒神谷遺跡の銅剣",
+    "markers": [
+     {
+      "name": "荒神谷遺跡",
+      "lat": 35.3739,
+      "lon": 132.8578,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "出典: 総務省統計局 令和2年国勢調査／島根県立古代出雲歴史博物館",
+    "source_ids": [
+     0,
+     6
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列・都道府県別人口 1920〜2020）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "荒神谷遺跡・加茂岩倉遺跡 発掘調査・展示解説",
+      "publisher_or_institution": "島根県立古代出雲歴史博物館／島根県教育委員会",
+      "year": "1984–1996",
+      "category": "local_history",
+      "url": "https://www.izm.ed.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "人口67万人、全国で2番目に少ない島根県。",
+    "その山あいの谷から、銅剣が358本も出てきました。",
+    "なぜ、ここに？"
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "chapter_title": "銅剣358本の県",
+   "story_beat": "misconception",
+   "narration": "昔から辺境で、鉄や銀が尽きて人が減った。そう思いますよね。でも鉄は1921年、銀は1923年に終わり、人口が最大になったのは、1955年なんです。",
+   "highlight_tokens": [
+    "1921年",
+    "1923年",
+    "1955年"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "鉄と銀の終わり",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.15,
+     "lon": 132.65,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Sugaya Tatara Takadono exterior Unnan Shimane",
+    "image_caption": "菅谷たたら山内の高殿（雲南市吉田町）",
+    "secondary_image_query": "Omori Ginzan townscape Oda Shimane",
+    "secondary_image_caption": "石見銀山の大森の町並み（大田市）",
+    "source_citation": "出典: 文化庁 文化遺産オンライン／UNESCO World Heritage Centre",
+    "source_ids": [
+     9,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国指定文化財等データベース／文化遺産オンライン（松江城天守・菅谷たたら山内ほか）",
+      "publisher_or_institution": "文化庁",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/"
+     },
+     {
+      "title": "Iwami Ginzan Silver Mine and its Cultural Landscape",
+      "publisher_or_institution": "UNESCO World Heritage Centre",
+      "year": "2007",
+      "category": "primary_document",
+      "url": "https://whc.unesco.org/en/list/1246"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口2番目に少ない県の谷で",
+   "subtitle_lines": [
+    "昔から辺境で、鉄や銀が尽きて人が減った。",
+    "そう思いますよね。",
+    "でも鉄は1921年、銀は1923年に終わり、",
+    "人口が最大になったのは、1955年なんです。"
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "chapter_title": "銅剣358本の県",
+   "story_beat": "clue",
+   "narration": "なぜ谷底に、全国の記録を塗り替える青銅が？なぜ山あいで、鉄と銀が？そして、なぜ30年以上たってから、人が減ったのか？人口の曲線に3つの時代を重ねると、その答えが見えてきます。",
+   "highlight_tokens": [
+    "青銅",
+    "鉄と銀",
+    "30年以上"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "3つの時代の跡",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.27,
+     "lon": 132.75,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "markers": [
+     {
+      "name": "荒神谷遺跡",
+      "lat": 35.3739,
+      "lon": 132.8578,
+      "kind": "city"
+     },
+     {
+      "name": "菅谷たたら",
+      "lat": 35.2007,
+      "lon": 132.8862,
+      "kind": "factory"
+     },
+     {
+      "name": "石見銀山",
+      "lat": 35.1047,
+      "lon": 132.4437,
+      "kind": "factory"
+     },
+     {
+      "name": "松江城",
+      "lat": 35.475,
+      "lon": 133.0507,
+      "kind": "castle"
+     }
+    ],
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "島根県",
+       "admin_level": "prefecture",
+       "style": "coral_contour",
+       "show_label": false
+      }
+     ]
+    },
+    "source_citation": "出典: 国土地理院 地理院タイル／国土数値情報",
+    "source_ids": [
+     2,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／地理院タイル（色別標高図・陰影起伏図・旧版地図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国土数値情報（行政区域・河川・鉄道）",
+      "publisher_or_institution": "国土交通省",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口2番目に少ない県の谷で",
+   "subtitle_lines": [
+    "なぜ谷底に、全国の記録を塗り替える青銅が？",
+    "なぜ山あいで、鉄と銀が？",
+    "そして、なぜ30年以上たってから、人が減ったのか？",
+    "人口の曲線に3つの時代を重ねると、",
+    "その答えが見えてきます。"
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "chapter_title": "山が多いから、人が少ない？",
+   "chapter_subtitle": "隣の鳥取と並べて、地形の説明を確かめる",
+   "story_beat": "yardstick",
+   "narration": "この回の物差しは、総務省の国勢調査です。いまの県の範囲にそろえて、時代をまたいで人口を比べます。2020年の島根は、67万1,126人。鳥取に次いで、全国で2番目に少ない県です。そして金属の時代の終わりは、鉄が1921年、銀が1923年。この2つの年と、人口の山がどれだけずれているかを測ります。",
+   "highlight_tokens": [
+    "国勢調査",
+    "67万1,126人",
+    "1921年",
+    "1923年"
+   ],
+   "visual_type": "map_choropleth",
+   "visual_spec": {
+    "headline": "人口が少ない県",
+    "map_style": "choropleth_grid",
+    "map_view": {
+     "lat": 36,
+     "lon": 136,
+     "zoom": 5,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "map_overlay": {
+     "choropleth_data": {
+      "scope": "japan",
+      "unit": "万人",
+      "value_label": "2020年の人口",
+      "focus_prefectures": [
+       "島根県",
+       "鳥取県"
+      ],
+      "show_okinawa_inset": false,
+      "items": [
+       {
+        "prefecture": "鳥取県",
+        "value": 55.3,
+        "rank": 1,
+        "highlight": false
+       },
+       {
+        "prefecture": "島根県",
+        "value": 67.1,
+        "rank": 2,
+        "highlight": true,
+        "note": "全国46位"
+       },
+       {
+        "prefecture": "高知県",
+        "value": 69.2,
+        "rank": 3,
+        "highlight": false
+       },
+       {
+        "prefecture": "徳島県",
+        "value": 72,
+        "rank": 4,
+        "highlight": false
+       },
+       {
+        "prefecture": "福井県",
+        "value": 76.7,
+        "rank": 5,
+        "highlight": false
+       }
+      ]
+     }
+    },
+    "source_citation": "出典: 総務省統計局 令和2年国勢調査",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列・都道府県別人口 1920〜2020）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "地図: 国土数値情報 行政区域データをもとに作成"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "この回の物差しは、総務省の国勢調査です。",
+    "いまの県の範囲にそろえて、",
+    "時代をまたいで人口を比べます。",
+    "2020年の島根は、67万1,126人。",
+    "鳥取に次いで、全国で2番目に少ない県です。",
+    "そして金属の時代の終わりは、鉄が1921年、",
+    "銀が1923年。",
+    "この2つの年と、",
+    "人口の山がどれだけずれているかを測ります。"
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "chapter_title": "山が多いから、人が少ない？",
+   "story_beat": "misconception",
+   "narration": "人口が少ないのは、山が多いから。まず浮かぶ説明です。宍道湖のほとりの松江から、南へ線を引いてみます。標高は数メートルから、奥出雲の山並みを越えて、県境の船通山、1,142メートルまで上がります。県の面積の約78%は森林です。ただ、この山の形は、70年前もまったく同じでした。",
+   "highlight_tokens": [
+    "船通山",
+    "1,142メートル",
+    "約78%",
+    "70年前"
+   ],
+   "visual_type": "terrain_profile",
+   "visual_spec": {
+    "headline": "松江から県境の山へ",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 35.31,
+     "lon": 133.1,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "松江〜船通山の断面",
+      "kind": "road",
+      "mode_label": "断面測線",
+      "waypoints": [
+       {
+        "lat": 35.475,
+        "lon": 133.0507
+       },
+       {
+        "lat": 35.3,
+        "lon": 133.08
+       },
+       {
+        "lat": 35.1803,
+        "lon": 133.0975
+       },
+       {
+        "lat": 35.1497,
+        "lon": 133.1764
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "松江城",
+      "lat": 35.475,
+      "lon": 133.0507,
+      "kind": "castle"
+     },
+     {
+      "name": "船通山",
+      "lat": 35.1497,
+      "lon": 133.1764,
+      "kind": "peak"
+     }
+    ],
+    "source_citation": "出典: 国土地理院 標高タイル／林野庁 都道府県別森林率",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／地理院タイル（色別標高図・陰影起伏図・旧版地図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "隣の鳥取と並べて、地形の説明を確かめる",
+   "subtitle_lines": [
+    "人口が少ないのは、山が多いから。",
+    "まず浮かぶ説明です。",
+    "宍道湖のほとりの松江から、南へ線を引いてみます。",
+    "標高は数メートルから、",
+    "奥出雲の山並みを越えて、県境の船通山、1,",
+    "142メートルまで上がります。",
+    "県の面積の約78%は森林です。",
+    "ただ、この山の形は、70年前もまったく同じでした。"
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "chapter_title": "山が多いから、人が少ない？",
+   "story_beat": "scale_compare",
+   "narration": "広さも確かめておきます。島根県の面積は約6,708平方キロ。東京都の約3倍です。ところが、そこに暮らすのは約67万人。東京都世田谷区の約94万人より、少ないんです。人口密度は1平方キロあたり約100人で、全国平均の約3分の1。広い県土に、人がまばらに暮らしています。",
+   "highlight_tokens": [
+    "約6,708平方キロ",
+    "約3倍",
+    "世田谷区",
+    "約100人"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "東京都の3倍の広さ",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 35.07,
+     "lon": 132.55,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "callout_value": "6,708km²",
+    "callout_label": "東京都の約3倍",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "島根県",
+       "admin_level": "prefecture",
+       "style": "coral_contour",
+       "label": "島根県",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "出典: 国土地理院 全国都道府県市区町村別面積調／国勢調査 2020",
+    "source_ids": [
+     1,
+     0
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     },
+     {
+      "title": "国勢調査（時系列・都道府県別人口 1920〜2020）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "隣の鳥取と並べて、地形の説明を確かめる",
+   "subtitle_lines": [
+    "広さも確かめておきます。",
+    "島根県の面積は約6,708平方キロ。",
+    "東京都の約3倍です。",
+    "ところが、そこに暮らすのは約67万人。",
+    "東京都世田谷区の約94万人より、少ないんです。",
+    "人口密度は1平方キロあたり約100人で、",
+    "全国平均の約3分の1。",
+    "広い県土に、人がまばらに暮らしています。"
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "chapter_title": "山が多いから、人が少ない？",
+   "story_beat": "twist",
+   "narration": "では、同じ山陰の隣県と並べてみます。1955年と2020年を比べると、島根は92万9,066人から、約26万人減りました。減少率は約28%です。隣の鳥取は約61万人から約55万人へ。減ったのは約10%でした。同じ山がちな山陰で、減り方には3倍近い差があります。地形だけでは、この差は説明できません。",
+   "highlight_tokens": [
+    "約28%",
+    "約10%",
+    "3倍近い差"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "減り方に3倍近い差",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.4,
+     "lon": 133.5,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "1955→2020年の人口減少率",
+     "subtitle": "現在の県域で比較",
+     "unit": "%",
+     "x_axis_label": "減少率",
+     "items": [
+      {
+       "label": "島根県",
+       "value": 27.8,
+       "highlight": true,
+       "note": "92.9万→67.1万人"
+      },
+      {
+       "label": "鳥取県",
+       "value": 9.9,
+       "highlight": false,
+       "note": "61.4万→55.3万人"
+      }
+     ],
+     "footnote": "総務省統計局 国勢調査（1955・2020年）から算出"
+    },
+    "source_citation": "出典: 総務省統計局 国勢調査（1955・2020年）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列・都道府県別人口 1920〜2020）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "隣の鳥取と並べて、地形の説明を確かめる",
+   "subtitle_lines": [
+    "では、同じ山陰の隣県と並べてみます。",
+    "1955年と2020年を比べると、",
+    "島根は92万9,066人から、",
+    "約26万人減りました。",
+    "減少率は約28%です。",
+    "隣の鳥取は約61万人から約55万人へ。",
+    "減ったのは約10%でした。",
+    "同じ山がちな山陰で、減り方には3倍近い差があります。",
+    "地形だけでは、この差は説明できません。"
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "chapter_title": "山が多いから、人が少ない？",
+   "story_beat": "episode",
+   "narration": "1955年の国勢調査。島根は92万9,066人で、いまの県域では、これが最大の記録です。それから65年で、全国の人口は約1.4倍に増えました。山々は動いていないのに、島根では人だけが減った。人口の少ない県が、昔から目立たない場所だったのなら、1984年に谷の斜面から現れた青銅の山は、いったい何だったのでしょうか？",
+   "highlight_tokens": [
+    "92万9,066人",
+    "約1.4倍",
+    "1984年"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "1955年、92.9万人",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 35.25,
+     "lon": 133.2,
+     "zoom": 8,
+     "pitch": 48,
+     "bearing_start": 10,
+     "bearing_end": -25,
+     "camera_motion": "zoom_out"
+    },
+    "callout_value": "92.9万人",
+    "callout_label": "1955年の最大値",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "島根県",
+       "admin_level": "prefecture",
+       "style": "amber_glow",
+       "show_label": false
+      }
+     ]
+    },
+    "source_citation": "出典: 総務省統計局 国勢調査（昭和30年・令和2年）",
+    "source_ids": [
+     0
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列・都道府県別人口 1920〜2020）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "隣の鳥取と並べて、地形の説明を確かめる",
+   "subtitle_lines": [
+    "1955年の国勢調査。",
+    "島根は92万9,066人で、いまの県域では、",
+    "これが最大の記録です。",
+    "それから65年で、",
+    "全国の人口は約1.4倍に増えました。",
+    "山々は動いていないのに、島根では人だけが減った。",
+    "人口の少ない県が、昔から目立たない場所だったのなら、",
+    "1984年に谷の斜面から現れた青銅の山は、",
+    "いったい何だったのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "chapter_title": "358本の銅剣",
+   "chapter_subtitle": "谷の斜面に、整然と並んで埋められていた青銅",
+   "story_beat": "episode",
+   "narration": "1984年、出雲市斐川町。農道の工事に先立つ調査で、島根県教育委員会の調査員たちが、谷の斜面を掘っていました。現れたのは、4列に整然と並んだ銅剣です。数えると、358本。それまで全国で見つかっていた銅剣は、約300本でした。たった1か所が、その数を上回ったのです。",
+   "highlight_tokens": [
+    "1984年",
+    "4列",
+    "358本",
+    "約300本"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "荒神谷遺跡",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.3739,
+     "lon": 132.8578,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Kojindani Site bronze swords Izumo Shimane",
+    "image_caption": "荒神谷遺跡の銅剣出土地（出雲市斐川町）",
+    "source_citation": "出典: 島根県立古代出雲歴史博物館／島根県教育委員会",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "荒神谷遺跡・加茂岩倉遺跡 発掘調査・展示解説",
+      "publisher_or_institution": "島根県立古代出雲歴史博物館／島根県教育委員会",
+      "year": "1984–1996",
+      "category": "local_history",
+      "url": "https://www.izm.ed.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1984年、出雲市斐川町。",
+    "農道の工事に先立つ調査で、",
+    "島根県教育委員会の調査員たちが、",
+    "谷の斜面を掘っていました。",
+    "現れたのは、4列に整然と並んだ銅剣です。",
+    "数えると、358本。",
+    "それまで全国で見つかっていた銅剣は、",
+    "約300本でした。",
+    "たった1か所が、その数を上回ったのです。"
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "chapter_title": "358本の銅剣",
+   "story_beat": "evidence",
+   "narration": "翌1985年には、銅剣の場所からわずか約7メートル離れた地点で、銅鐸6個と銅矛16本が出ます。さらに1996年、約3キロ離れた雲南市加茂町。加茂岩倉遺跡で、銅鐸39個が見つかりました。1か所からの銅鐸の出土としては、全国で最も多い数です。",
+   "highlight_tokens": [
+    "約7メートル",
+    "銅鐸6個",
+    "銅矛16本",
+    "銅鐸39個"
+   ],
+   "visual_type": "map_aerial",
+   "visual_spec": {
+    "headline": "3キロ離れた2つの谷",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 35.3617,
+     "lon": 132.8681,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "callout_value": "約3km",
+    "callout_label": "2つの遺跡の距離",
+    "markers": [
+     {
+      "name": "荒神谷遺跡",
+      "lat": 35.3739,
+      "lon": 132.8578,
+      "kind": "city"
+     },
+     {
+      "name": "加茂岩倉遺跡",
+      "lat": 35.3494,
+      "lon": 132.8784,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "出典: 島根県教育委員会 荒神谷遺跡・加茂岩倉遺跡発掘調査報告",
+    "source_ids": [
+     6,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "荒神谷遺跡・加茂岩倉遺跡 発掘調査・展示解説",
+      "publisher_or_institution": "島根県立古代出雲歴史博物館／島根県教育委員会",
+      "year": "1984–1996",
+      "category": "local_history",
+      "url": "https://www.izm.ed.jp/"
+     },
+     {
+      "title": "地理院地図／地理院タイル（色別標高図・陰影起伏図・旧版地図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "谷の斜面に、整然と並んで埋められていた青銅",
+   "subtitle_lines": [
+    "翌1985年には、",
+    "銅剣の場所からわずか約7メートル離れた地点で、",
+    "銅鐸6個と銅矛16本が出ます。",
+    "さらに1996年、約3キロ離れた雲南市加茂町。",
+    "加茂岩倉遺跡で、銅鐸39個が見つかりました。",
+    "1か所からの銅鐸の出土としては、",
+    "全国で最も多い数です。"
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "chapter_title": "358本の銅剣",
+   "story_beat": "evidence",
+   "narration": "グラフにすると、差は一目で分かります。発見の前に、全国で知られていた銅剣は約300本。荒神谷の358本は、それを1か所で超えました。加茂岩倉の39個も、1か所の銅鐸として最多です。いまは人口の少ない県の、山あいの2つの谷が、青銅器の数で全国の記録を塗り替えたのです。",
+   "highlight_tokens": [
+    "約300本",
+    "358本",
+    "39個"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "1か所で全国を超えた",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.3617,
+     "lon": 132.8681,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "銅剣の本数",
+     "unit": "本",
+     "items": [
+      {
+       "label": "発見前の全国合計",
+       "value": 300,
+       "highlight": false,
+       "dashed": true,
+       "note": "約300本"
+      },
+      {
+       "label": "荒神谷遺跡（1か所）",
+       "value": 358,
+       "highlight": true
+      }
+     ],
+     "annotations": [
+      {
+       "label": "加茂岩倉遺跡",
+       "text": "銅鐸39個は1か所で全国最多",
+       "color": "yellow"
+      }
+     ],
+     "footnote": "島根県立古代出雲歴史博物館の展示解説による"
+    },
+    "source_citation": "出典: 島根県立古代出雲歴史博物館",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "荒神谷遺跡・加茂岩倉遺跡 発掘調査・展示解説",
+      "publisher_or_institution": "島根県立古代出雲歴史博物館／島根県教育委員会",
+      "year": "1984–1996",
+      "category": "local_history",
+      "url": "https://www.izm.ed.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "谷の斜面に、整然と並んで埋められていた青銅",
+   "subtitle_lines": [
+    "グラフにすると、差は一目で分かります。",
+    "発見の前に、全国で知られていた銅剣は約300本。",
+    "荒神谷の358本は、それを1か所で超えました。",
+    "加茂岩倉の39個も、1か所の銅鐸として最多です。",
+    "いまは人口の少ない県の、山あいの2つの谷が、",
+    "青銅器の数で全国の記録を塗り替えたのです。"
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "chapter_title": "358本の銅剣",
+   "story_beat": "evidence",
+   "narration": "この地域の古い姿は、文字にも残っています。733年、天平5年にまとめられた出雲国風土記です。諸国の風土記のなかで、ほぼ完全な形で伝わるのは、これだけです。郡ごとに、郷の名前、山、川、産物までが書き上げられています。辺境の記録とは思えないほど、細かな台帳です。",
+   "highlight_tokens": [
+    "733年",
+    "出雲国風土記",
+    "ほぼ完全な形"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "出雲国風土記",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.4,
+     "lon": 132.85,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "archive",
+    "image_query": "Izumo no Kuni Fudoki manuscript",
+    "image_caption": "出雲国風土記（写本）",
+    "document_meta": {
+     "title": "出雲国風土記",
+     "publisher": "国立国会図書館デジタルコレクション",
+     "year": "733（写本）",
+     "document_type": "official_record"
+    },
+    "source_citation": "出典: 国立国会図書館デジタルコレクション『出雲国風土記』",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "出雲国風土記（デジタルコレクション）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "733（写本・刊本）",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "谷の斜面に、整然と並んで埋められていた青銅",
+   "subtitle_lines": [
+    "この地域の古い姿は、文字にも残っています。",
+    "733年、天平5年にまとめられた出雲国風土記です。",
+    "諸国の風土記のなかで、",
+    "ほぼ完全な形で伝わるのは、これだけです。",
+    "郡ごとに、郷の名前、山、川、",
+    "産物までが書き上げられています。",
+    "辺境の記録とは思えないほど、細かな台帳です。"
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 2,
+   "chapter_title": "358本の銅剣",
+   "story_beat": "rehook",
+   "narration": "ここで、2つの遺跡を地図に置いてみます。どちらも、斐伊川の流域の山あいです。そして、この川をさかのぼった上流には、もう一つの宝が眠っていました。青銅の次に、この地域を支えた金属。それは、山をまるごと崩し、水で選り分けて作る鉄です。機械のない時代に、どうやって山から鉄を取り出したのでしょうか？",
+   "highlight_tokens": [
+    "斐伊川",
+    "上流",
+    "鉄"
+   ],
+   "visual_type": "map_hydrology",
+   "visual_spec": {
+    "headline": "斐伊川の流域",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "lat": 35.28,
+     "lon": 132.95,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "斐伊川",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "斐伊川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.1497,
+        "lon": 133.1764
+       },
+       {
+        "lat": 35.1803,
+        "lon": 133.0975
+       },
+       {
+        "lat": 35.2047,
+        "lon": 133.0181
+       },
+       {
+        "lat": 35.289,
+        "lon": 132.901
+       },
+       {
+        "lat": 35.333,
+        "lon": 132.814
+       },
+       {
+        "lat": 35.37,
+        "lon": 132.809
+       },
+       {
+        "lat": 35.423,
+        "lon": 132.856
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "荒神谷遺跡",
+      "lat": 35.3739,
+      "lon": 132.8578,
+      "kind": "city"
+     },
+     {
+      "name": "加茂岩倉遺跡",
+      "lat": 35.3494,
+      "lon": 132.8784,
+      "kind": "city"
+     }
+    ],
+    "map_overlay": {
+     "eyebrow": "斐伊川流域",
+     "info_cards": [
+      {
+       "title": "上流",
+       "subtext": "奥出雲の山あい",
+       "lat": 35.18,
+       "lon": 133.1,
+       "accent_color": "orange"
+      }
+     ]
+    },
+    "source_citation": "出典: 国土交通省 国土数値情報（河川）／出雲河川事務所",
+    "source_ids": [
+     3,
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報（行政区域・河川・鉄道）",
+      "publisher_or_institution": "国土交通省",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     },
+     {
+      "title": "斐伊川の歴史と流路変遷",
+      "publisher_or_institution": "国土交通省 中国地方整備局 出雲河川事務所",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.cgr.mlit.go.jp/izumo/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "谷の斜面に、整然と並んで埋められていた青銅",
+   "subtitle_lines": [
+    "ここで、2つの遺跡を地図に置いてみます。",
+    "どちらも、斐伊川の流域の山あいです。",
+    "そして、この川をさかのぼった上流には、",
+    "もう一つの宝が眠っていました。",
+    "青銅の次に、この地域を支えた金属。",
+    "それは、山をまるごと崩し、水で選り分けて作る鉄です。",
+    "機械のない時代に、",
+    "どうやって山から鉄を取り出したのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "chapter_title": "山を崩して鉄をつくる",
+   "chapter_subtitle": "奥出雲のたたらと、川が運んだ砂",
+   "story_beat": "evidence",
+   "narration": "手がかりは、さきほどの出雲国風土記にあります。仁多郡の条には、このあたりの郷から出る鉄は堅く、さまざまな道具を作るのに最も向いている、と書かれています。733年の時点で、奥出雲の鉄は、すでに記録に残る産物でした。青銅の谷から川をさかのぼると、鉄の物語が始まります。",
+   "highlight_tokens": [
+    "仁多郡",
+    "鉄は堅く",
+    "733年"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "風土記が記す鉄",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.18,
+     "lon": 133.05,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "literature_card": {
+     "source_title": "出雲国風土記（仁多郡の条）",
+     "author_or_institution": "出雲国（国立国会図書館デジタルコレクション所蔵本）",
+     "publication_year": "733",
+     "source_category": "primary_document",
+     "excerpt_quote": "（仁多郡）以上の諸の郷より出す所の鉄、堅くして、尤も雑の具を造るに堪ふ。",
+     "highlight_phrases": [
+      "鉄",
+      "堅くして",
+      "雑の具"
+     ],
+     "key_points": [
+      "733年に奥出雲の鉄を記録",
+      "道具づくりに向く鉄と評価"
+     ],
+     "commentary_focus": "8世紀にすでに鉄の産地",
+     "citation_text": "『出雲国風土記』仁多郡条（733年）",
+     "source_url": "https://dl.ndl.go.jp/",
+     "page_or_section": "仁多郡",
+     "display_style": "paper_excerpt"
+    },
+    "source_citation": "出典: 国立国会図書館デジタルコレクション『出雲国風土記』",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "出雲国風土記（デジタルコレクション）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "733（写本・刊本）",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "手がかりは、さきほどの出雲国風土記にあります。",
+    "仁多郡の条には、このあたりの郷から出る鉄は堅く、",
+    "さまざまな道具を作るのに最も向いている、",
+    "と書かれています。",
+    "733年の時点で、奥出雲の鉄は、",
+    "すでに記録に残る産物でした。",
+    "青銅の谷から川をさかのぼると、鉄の物語が始まります。"
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "chapter_title": "山を崩して鉄をつくる",
+   "story_beat": "clue",
+   "narration": "その採り方が、鉄穴流しです。山の斜面を崩し、土砂を水路に流します。砂鉄は重いので底に沈み、軽い土は先へ流れていきます。この重さの差を使って、土にわずかに混じる砂鉄だけを集めました。選り分けたあとの大量の土砂は、斐伊川へと流れ下ります。山と水路と川を、まるごと道具にした仕組みでした。",
+   "highlight_tokens": [
+    "鉄穴流し",
+    "砂鉄",
+    "斐伊川"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "鉄穴流しの仕組み",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.18,
+     "lon": 133.05,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "illustration",
+    "illustration_style": "cross_section",
+    "illustration_prompt": "Cross-section of a forested Japanese mountain slope being cut away, muddy water flowing down a long wooden and stone channel with stepped settling pools where dark heavy iron sand settles at the bottom while light soil flows on toward a river valley, Edo period, muted earthy colors, no text, no numbers",
+    "diagram_callouts": [
+     {
+      "label": "山を崩す",
+      "detail": "斜面の土砂を水路へ",
+      "highlight": false
+     },
+     {
+      "label": "砂鉄が沈む",
+      "detail": "重さの差で選別",
+      "highlight": true
+     },
+     {
+      "label": "土砂は川へ",
+      "detail": "斐伊川へ流れ下る",
+      "highlight": false
+     }
+    ],
+    "image_query": "Kanna nagashi iron sand channel Okuizumo Shimane",
+    "image_caption": "鉄穴流しの模式図（イメージ）",
+    "source_citation": "出典: 文化庁 日本遺産『出雲國たたら風土記』",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "日本遺産『出雲國たたら風土記〜鉄づくり千年が生んだ物語〜』",
+      "publisher_or_institution": "文化庁",
+      "year": "2016",
+      "category": "local_history",
+      "url": "https://japan-heritage.bunka.go.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "奥出雲のたたらと、川が運んだ砂",
+   "subtitle_lines": [
+    "その採り方が、鉄穴流しです。",
+    "山の斜面を崩し、土砂を水路に流します。",
+    "砂鉄は重いので底に沈み、軽い土は先へ流れていきます。",
+    "この重さの差を使って、",
+    "土にわずかに混じる砂鉄だけを集めました。",
+    "選り分けたあとの大量の土砂は、",
+    "斐伊川へと流れ下ります。",
+    "山と水路と川を、まるごと道具にした仕組みでした。"
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "chapter_title": "山を崩して鉄をつくる",
+   "story_beat": "episode",
+   "narration": "雲南市吉田町の、菅谷たたら。製鉄炉を覆う建物、高殿が、職人たちの集落、山内に建ったまま残る、現存唯一の例です。たたらでは、砂鉄と木炭を炉に入れ続け、1回の操業に約3昼夜をかけました。この高殿で、最後の火が落とされたのは、1921年のことです。",
+   "highlight_tokens": [
+    "菅谷たたら",
+    "高殿",
+    "約3昼夜",
+    "1921年"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "菅谷たたらの高殿",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.2007,
+     "lon": 132.8862,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Sugaya Tatara furnace building interior Unnan Shimane",
+    "image_caption": "菅谷たたら山内の高殿内部（雲南市吉田町）",
+    "source_citation": "出典: 文化庁 国指定文化財等データベース／日本遺産『出雲國たたら風土記』",
+    "source_ids": [
+     9,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国指定文化財等データベース／文化遺産オンライン（松江城天守・菅谷たたら山内ほか）",
+      "publisher_or_institution": "文化庁",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/"
+     },
+     {
+      "title": "日本遺産『出雲國たたら風土記〜鉄づくり千年が生んだ物語〜』",
+      "publisher_or_institution": "文化庁",
+      "year": "2016",
+      "category": "local_history",
+      "url": "https://japan-heritage.bunka.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "奥出雲のたたらと、川が運んだ砂",
+   "subtitle_lines": [
+    "雲南市吉田町の、菅谷たたら。",
+    "製鉄炉を覆う建物、高殿が、職人たちの集落、",
+    "山内に建ったまま残る、現存唯一の例です。",
+    "たたらでは、砂鉄と木炭を炉に入れ続け、",
+    "1回の操業に約3昼夜をかけました。",
+    "この高殿で、最後の火が落とされたのは、",
+    "1921年のことです。"
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "chapter_title": "山を崩して鉄をつくる",
+   "story_beat": "twist",
+   "narration": "地図で見ると、菅谷も、いまもたたらが操業する奥出雲町の横田も、斐伊川の上流の山あいにあります。山は砂鉄を、森は炉を燃やす木炭を、川は砂鉄を選り分ける水を与えました。第1章で見た山がちな地形は、人を遠ざける条件ではなく、鉄をつくる条件そのものだったのです。",
+   "highlight_tokens": [
+    "横田",
+    "砂鉄",
+    "木炭",
+    "山がちな地形"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "山が鉄の条件だった",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 35.22,
+     "lon": 133,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "callout_value": "153km",
+    "callout_label": "斐伊川の延長",
+    "markers": [
+     {
+      "name": "菅谷たたら",
+      "lat": 35.2007,
+      "lon": 132.8862,
+      "kind": "factory"
+     },
+     {
+      "name": "奥出雲町横田",
+      "lat": 35.1803,
+      "lon": 133.0975,
+      "kind": "city"
+     },
+     {
+      "name": "船通山",
+      "lat": 35.1497,
+      "lon": 133.1764,
+      "kind": "peak"
+     }
+    ],
+    "routes": [
+     {
+      "label": "斐伊川",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "斐伊川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.1497,
+        "lon": 133.1764
+       },
+       {
+        "lat": 35.1803,
+        "lon": 133.0975
+       },
+       {
+        "lat": 35.2047,
+        "lon": 133.0181
+       },
+       {
+        "lat": 35.289,
+        "lon": 132.901
+       }
+      ]
+     }
+    ],
+    "source_citation": "出典: 国土地理院 色別標高図／国土交通省 出雲河川事務所",
+    "source_ids": [
+     2,
+     8
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／地理院タイル（色別標高図・陰影起伏図・旧版地図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "斐伊川の歴史と流路変遷",
+      "publisher_or_institution": "国土交通省 中国地方整備局 出雲河川事務所",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.cgr.mlit.go.jp/izumo/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "奥出雲のたたらと、川が運んだ砂",
+   "subtitle_lines": [
+    "地図で見ると、菅谷も、",
+    "いまもたたらが操業する奥出雲町の横田も、",
+    "斐伊川の上流の山あいにあります。",
+    "山は砂鉄を、森は炉を燃やす木炭を、",
+    "川は砂鉄を選り分ける水を与えました。",
+    "第1章で見た山がちな地形は、",
+    "人を遠ざける条件ではなく、",
+    "鉄をつくる条件そのものだったのです。"
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 3,
+   "chapter_title": "山を崩して鉄をつくる",
+   "story_beat": "clue",
+   "narration": "鉄の山あいから、西へ約60キロ。石見の山中にも、細い谷が刻まれています。ここで掘られていたのは、もう一つの金属、銀です。のちに日本海を越えて、海の向こうへ運ばれていきます。けれど、険しい山あいの小さな谷が、なぜ短いあいだに、銀の大産地へと変わったのでしょうか？",
+   "highlight_tokens": [
+    "約60キロ",
+    "石見",
+    "銀"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "西へ60キロ、石見へ",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 35.13,
+     "lon": 132.75,
+     "zoom": 9,
+     "pitch": 52,
+     "bearing_start": 30,
+     "bearing_end": -5,
+     "camera_motion": "orbit"
+    },
+    "markers": [
+     {
+      "name": "奥出雲町横田",
+      "lat": 35.1803,
+      "lon": 133.0975,
+      "kind": "city"
+     },
+     {
+      "name": "石見銀山",
+      "lat": 35.1047,
+      "lon": 132.4437,
+      "kind": "factory"
+     }
+    ],
+    "source_citation": "出典: 国土地理院 標高タイル／UNESCO World Heritage Centre",
+    "source_ids": [
+     2,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／地理院タイル（色別標高図・陰影起伏図・旧版地図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "Iwami Ginzan Silver Mine and its Cultural Landscape",
+      "publisher_or_institution": "UNESCO World Heritage Centre",
+      "year": "2007",
+      "category": "primary_document",
+      "url": "https://whc.unesco.org/en/list/1246"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "奥出雲のたたらと、川が運んだ砂",
+   "subtitle_lines": [
+    "鉄の山あいから、西へ約60キロ。",
+    "石見の山中にも、細い谷が刻まれています。",
+    "ここで掘られていたのは、もう一つの金属、銀です。",
+    "のちに日本海を越えて、海の向こうへ運ばれていきます。",
+    "けれど、険しい山あいの小さな谷が、",
+    "なぜ短いあいだに、",
+    "銀の大産地へと変わったのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "chapter_title": "谷に眠る銀",
+   "chapter_subtitle": "石見銀山と、海へ出る道",
+   "story_beat": "episode",
+   "narration": "大田市大森町。細い谷に沿って、坑道の入り口が点々と残っています。いま公開されている龍源寺間歩は、約157メートル。壁には、ノミで掘り進んだ跡が残ります。大田市の資料によれば、この山の開発が本格化したのは1526年。博多の商人、神屋寿禎らによると伝わります。",
+   "highlight_tokens": [
+    "龍源寺間歩",
+    "約157メートル",
+    "1526年",
+    "神屋寿禎"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "龍源寺間歩",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.1047,
+     "lon": 132.4437,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Ryugenji Mabu mine entrance Oda Shimane",
+    "image_caption": "石見銀山 龍源寺間歩の坑口（大田市大森町）",
+    "source_citation": "出典: 大田市 石見銀山関係資料／UNESCO World Heritage Centre",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "Iwami Ginzan Silver Mine and its Cultural Landscape",
+      "publisher_or_institution": "UNESCO World Heritage Centre",
+      "year": "2007",
+      "category": "primary_document",
+      "url": "https://whc.unesco.org/en/list/1246"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "大田市大森町。",
+    "細い谷に沿って、坑道の入り口が点々と残っています。",
+    "いま公開されている龍源寺間歩は、約157メートル。",
+    "壁には、ノミで掘り進んだ跡が残ります。",
+    "大田市の資料によれば、",
+    "この山の開発が本格化したのは1526年。",
+    "博多の商人、神屋寿禎らによると伝わります。"
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "chapter_title": "谷に眠る銀",
+   "story_beat": "evidence",
+   "narration": "転機は1533年に訪れます。朝鮮半島から伝わった灰吹法が、ここで使われ始めたのです。銀を含む鉱石を鉛と一緒に溶かし、銀を鉛に移します。それを灰の上で熱すると、鉛は灰に染みこみ、銀だけが残ります。鉱脈に技術が加わったことで、山あいの谷は、銀の大産地へ変わっていきました。",
+   "highlight_tokens": [
+    "1533年",
+    "灰吹法",
+    "銀だけが残ります"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "灰吹法の仕組み",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.1047,
+     "lon": 132.4437,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "illustration",
+    "illustration_style": "cross_section",
+    "illustration_prompt": "Cross-section of a small 16th century Japanese smelting hearth, molten lead and silver alloy heated on a bed of bone ash, the lead soaking down into the ash while a bright silver bead remains on top, charcoal fire and bellows, warm muted tones, no text, no numbers",
+    "diagram_callouts": [
+     {
+      "label": "鉛と溶かす",
+      "detail": "銀を鉛に移す",
+      "highlight": false
+     },
+     {
+      "label": "灰の上で熱する",
+      "detail": "鉛は灰に染みこむ",
+      "highlight": false
+     },
+     {
+      "label": "銀だけが残る",
+      "detail": "1533年に導入",
+      "highlight": true
+     }
+    ],
+    "image_query": "Haifuki cupellation silver Iwami Ginzan Oda Shimane",
+    "image_caption": "灰吹法の模式図（イメージ）",
+    "source_citation": "出典: 世界遺産 石見銀山遺跡 関係資料／UNESCO",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "Iwami Ginzan Silver Mine and its Cultural Landscape",
+      "publisher_or_institution": "UNESCO World Heritage Centre",
+      "year": "2007",
+      "category": "primary_document",
+      "url": "https://whc.unesco.org/en/list/1246"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "石見銀山と、海へ出る道",
+   "subtitle_lines": [
+    "転機は1533年に訪れます。",
+    "朝鮮半島から伝わった灰吹法が、",
+    "ここで使われ始めたのです。",
+    "銀を含む鉱石を鉛と一緒に溶かし、銀を鉛に移します。",
+    "それを灰の上で熱すると、鉛は灰に染みこみ、",
+    "銀だけが残ります。",
+    "鉱脈に技術が加わったことで、山あいの谷は、",
+    "銀の大産地へ変わっていきました。"
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "chapter_title": "谷に眠る銀",
+   "story_beat": "evidence",
+   "narration": "では、取り出した銀は、どこへ向かったのか？谷から海への道をたどります。大森から日本海の港、温泉津や沖泊までは、直線でおよそ10キロ。銀を運んだこの街道と港も、世界遺産の一部です。山あいの谷は、短い山道1本で、海の道とつながっていました。",
+   "highlight_tokens": [
+    "温泉津",
+    "沖泊",
+    "およそ10キロ",
+    "世界遺産"
+   ],
+   "visual_type": "map_vector_compare",
+   "visual_spec": {
+    "headline": "谷から海の道へ",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 35.1,
+     "lon": 132.39,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "markers": [
+     {
+      "name": "石見銀山（大森）",
+      "lat": 35.1103,
+      "lon": 132.4446,
+      "kind": "factory"
+     },
+     {
+      "name": "沖泊",
+      "lat": 35.1004,
+      "lon": 132.3326,
+      "kind": "port"
+     },
+     {
+      "name": "温泉津",
+      "lat": 35.0947,
+      "lon": 132.3418,
+      "kind": "port"
+     }
+    ],
+    "routes": [
+     {
+      "label": "温泉津・沖泊道",
+      "kind": "vector_arrow",
+      "mode_label": "銀の搬出路",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 35.1103,
+        "lon": 132.4446
+       },
+       {
+        "lat": 35.108,
+        "lon": 132.39
+       },
+       {
+        "lat": 35.1004,
+        "lon": 132.3326
+       }
+      ]
+     }
+    ],
+    "map_overlay": {
+     "banner_text": "銀は約10キロ先の港へ",
+     "highlight_regions": [
+      {
+       "name": "島根県大田市",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "大田市",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "出典: UNESCO World Heritage Centre／国土地理院 地理院タイル",
+    "source_ids": [
+     4,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "Iwami Ginzan Silver Mine and its Cultural Landscape",
+      "publisher_or_institution": "UNESCO World Heritage Centre",
+      "year": "2007",
+      "category": "primary_document",
+      "url": "https://whc.unesco.org/en/list/1246"
+     },
+     {
+      "title": "地理院地図／地理院タイル（色別標高図・陰影起伏図・旧版地図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "石見銀山と、海へ出る道",
+   "subtitle_lines": [
+    "では、取り出した銀は、どこへ向かったのか？",
+    "谷から海への道をたどります。",
+    "大森から日本海の港、温泉津や沖泊までは、",
+    "直線でおよそ10キロ。",
+    "銀を運んだこの街道と港も、世界遺産の一部です。",
+    "山あいの谷は、短い山道1本で、",
+    "海の道とつながっていました。"
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "chapter_title": "谷に眠る銀",
+   "story_beat": "evidence",
+   "narration": "2007年、石見銀山は、日本の鉱山遺跡として初めて世界遺産に登録されました。ユネスコの説明は、16世紀から20世紀にかけて営まれた、大規模な鉱山と精錬の跡、鉱山の集落が、深い谷の間に残る、と記しています。注目したいのは、20世紀まで、という言葉です。銀の時代は、近代まで続いていたのです。",
+   "highlight_tokens": [
+    "2007年",
+    "16世紀から20世紀",
+    "20世紀まで"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "ユネスコの記述",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.1047,
+     "lon": 132.4437,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "literature_card": {
+     "source_title": "Iwami Ginzan Silver Mine and its Cultural Landscape",
+     "author_or_institution": "UNESCO World Heritage Centre",
+     "publication_year": "2007",
+     "source_category": "official_record",
+     "excerpt_quote": "large-scale mines, smelting and refining sites and mining settlements worked between the 16th and 20th centuries",
+     "highlight_phrases": [
+      "16th and 20th centuries",
+      "mining settlements"
+     ],
+     "key_points": [
+      "鉱山・精錬跡・集落が残る",
+      "採掘は20世紀まで"
+     ],
+     "commentary_focus": "銀の時代は近代まで",
+     "citation_text": "UNESCO World Heritage Centre, Iwami Ginzan Silver Mine and its Cultural Landscape (2007)",
+     "source_url": "https://whc.unesco.org/en/list/1246",
+     "page_or_section": "Brief Synthesis",
+     "display_style": "quote_card"
+    },
+    "source_citation": "出典: UNESCO World Heritage Centre",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "Iwami Ginzan Silver Mine and its Cultural Landscape",
+      "publisher_or_institution": "UNESCO World Heritage Centre",
+      "year": "2007",
+      "category": "primary_document",
+      "url": "https://whc.unesco.org/en/list/1246"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "石見銀山と、海へ出る道",
+   "subtitle_lines": [
+    "2007年、石見銀山は、",
+    "日本の鉱山遺跡として初めて世界遺産に登録されました。",
+    "ユネスコの説明は、",
+    "16世紀から20世紀にかけて営まれた、",
+    "大規模な鉱山と精錬の跡、鉱山の集落が、",
+    "深い谷の間に残る、と記しています。",
+    "注目したいのは、20世紀まで、という言葉です。",
+    "銀の時代は、近代まで続いていたのです。"
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 4,
+   "chapter_title": "谷に眠る銀",
+   "story_beat": "episode",
+   "narration": "関ヶ原の戦いの翌年、1601年。徳川幕府は石見銀山を直轄とし、大久保長安を代官に置きます。銀は、幕府が直接押さえる資源になりました。採掘は20世紀まで続き、1923年に休山します。菅谷の最後の火から、わずか2年後です。鉄も銀も山あいで生まれたのに、県の中心が置かれたのは、なぜ湖のほとりの松江だったのでしょうか？",
+   "highlight_tokens": [
+    "1601年",
+    "大久保長安",
+    "1923年",
+    "2年後"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "石見銀山の400年",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.1047,
+     "lon": 132.4437,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "timeline_events": [
+     {
+      "year": "1526",
+      "title": "開発の本格化",
+      "detail": "神屋寿禎らと伝わる",
+      "highlight": false
+     },
+     {
+      "year": "1533",
+      "title": "灰吹法の導入",
+      "detail": "朝鮮半島から伝来",
+      "highlight": false
+     },
+     {
+      "year": "1601",
+      "title": "幕府の直轄",
+      "detail": "代官に大久保長安",
+      "highlight": true
+     },
+     {
+      "year": "1923",
+      "title": "休山",
+      "detail": "菅谷の終了の2年後",
+      "highlight": true
+     },
+     {
+      "year": "2007",
+      "title": "世界遺産登録",
+      "detail": "日本の鉱山遺跡で初",
+      "highlight": false
+     }
+    ],
+    "source_citation": "出典: 大田市 石見銀山関係資料／UNESCO World Heritage Centre",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "Iwami Ginzan Silver Mine and its Cultural Landscape",
+      "publisher_or_institution": "UNESCO World Heritage Centre",
+      "year": "2007",
+      "category": "primary_document",
+      "url": "https://whc.unesco.org/en/list/1246"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "石見銀山と、海へ出る道",
+   "subtitle_lines": [
+    "関ヶ原の戦いの翌年、1601年。",
+    "徳川幕府は石見銀山を直轄とし、",
+    "大久保長安を代官に置きます。",
+    "銀は、幕府が直接押さえる資源になりました。",
+    "採掘は20世紀まで続き、1923年に休山します。",
+    "菅谷の最後の火から、わずか2年後です。",
+    "鉄も銀も山あいで生まれたのに、",
+    "県の中心が置かれたのは、",
+    "なぜ湖のほとりの松江だったのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "chapter_title": "湖と川の城下町",
+   "chapter_subtitle": "松江城と、向きを変えた斐伊川",
+   "story_beat": "episode",
+   "narration": "1607年から1611年にかけて、堀尾吉晴が、宍道湖のほとりの丘に松江城を築きます。2012年、慶長16年、つまり1611年と記された天守の祈祷札が見つかり、築城の年が裏づけられました。そして2015年、天守は国宝に指定されます。国宝の天守としては、全国で5つ目でした。",
+   "highlight_tokens": [
+    "堀尾吉晴",
+    "1611年",
+    "祈祷札",
+    "2015年",
+    "5つ目"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "国宝・松江城天守",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.475,
+     "lon": 133.0507,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Matsue Castle keep Matsue Shimane",
+    "image_caption": "松江城天守（松江市）",
+    "source_citation": "出典: 文化庁 国指定文化財等データベース／松江市",
+    "source_ids": [
+     9
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国指定文化財等データベース／文化遺産オンライン（松江城天守・菅谷たたら山内ほか）",
+      "publisher_or_institution": "文化庁",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1607年から1611年にかけて、",
+    "堀尾吉晴が、宍道湖のほとりの丘に松江城を築きます。",
+    "2012年、慶長16年、",
+    "つまり1611年と記された天守の祈祷札が見つかり、",
+    "築城の年が裏づけられました。",
+    "そして2015年、天守は国宝に指定されます。",
+    "国宝の天守としては、全国で5つ目でした。"
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "chapter_title": "湖と川の城下町",
+   "story_beat": "payoff",
+   "narration": "第2章で見た、斐伊川の地図に戻ります。出雲河川事務所の資料によると、1635年、寛永12年の洪水で、斐伊川は宍道湖へ注ぐ流れに変わりました。上流の奥出雲では、鉄穴流しの土砂が、この川に流れ込んでいました。青銅の谷も、鉄の山も、湖のほとりの城下町も、1本の川でつながっていたのです。",
+   "highlight_tokens": [
+    "1635年",
+    "宍道湖",
+    "1本の川"
+   ],
+   "visual_type": "map_hydrology",
+   "visual_spec": {
+    "headline": "1635年、湖へ向かう川",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "lat": 35.36,
+     "lon": 132.88,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "routes": [
+     {
+      "label": "斐伊川（現在）",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "斐伊川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.289,
+        "lon": 132.901
+       },
+       {
+        "lat": 35.333,
+        "lon": 132.814
+       },
+       {
+        "lat": 35.37,
+        "lon": 132.809
+       },
+       {
+        "lat": 35.423,
+        "lon": 132.856
+       }
+      ]
+     },
+     {
+      "label": "1635年以前の西への流れ",
+      "kind": "diversion",
+      "mode_label": "かつての流れ",
+      "highlight_band": true,
+      "waypoints": [
+       {
+        "lat": 35.345,
+        "lon": 132.8
+       },
+       {
+        "lat": 35.36,
+        "lon": 132.73
+       },
+       {
+        "lat": 35.37,
+        "lon": 132.68
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "荒神谷遺跡",
+      "lat": 35.3739,
+      "lon": 132.8578,
+      "kind": "city"
+     },
+     {
+      "name": "松江城",
+      "lat": 35.475,
+      "lon": 133.0507,
+      "kind": "castle"
+     }
+    ],
+    "map_overlay": {
+     "eyebrow": "斐伊川の流路",
+     "info_cards": [
+      {
+       "title": "1635年",
+       "subtext": "宍道湖へ注ぐ流れに",
+       "stat_value": "寛永12年",
+       "lat": 35.41,
+       "lon": 132.85,
+       "accent_color": "orange"
+      }
+     ]
+    },
+    "source_citation": "出典: 国土交通省 出雲河川事務所『斐伊川の歴史』",
+    "source_ids": [
+     8,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "斐伊川の歴史と流路変遷",
+      "publisher_or_institution": "国土交通省 中国地方整備局 出雲河川事務所",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.cgr.mlit.go.jp/izumo/"
+     },
+     {
+      "title": "国土数値情報（行政区域・河川・鉄道）",
+      "publisher_or_institution": "国土交通省",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "松江城と、向きを変えた斐伊川",
+   "subtitle_lines": [
+    "第2章で見た、斐伊川の地図に戻ります。",
+    "出雲河川事務所の資料によると、1635年、",
+    "寛永12年の洪水で、",
+    "斐伊川は宍道湖へ注ぐ流れに変わりました。",
+    "上流の奥出雲では、鉄穴流しの土砂が、",
+    "この川に流れ込んでいました。",
+    "青銅の谷も、鉄の山も、湖のほとりの城下町も、",
+    "1本の川でつながっていたのです。"
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 5,
+   "chapter_title": "湖と川の城下町",
+   "story_beat": "rehook",
+   "narration": "1638年には松平直政が入り、松江藩はおよそ230年続きます。ところが、ここで年号を並べ直すと、おかしなことに気づきます。鉄の終わりは1921年、銀の終わりは1923年。それなのに、島根の人口が最大になったのは、1955年でした。金属が尽きたから人が減った。本当に、そう言い切れるでしょうか？",
+   "highlight_tokens": [
+    "1921年",
+    "1923年",
+    "1955年"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "32年のずれ",
+    "map_style": "std",
+    "map_view": {
+     "lat": 35.27,
+     "lon": 132.78,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "callout_value": "32年",
+    "callout_label": "鉄の終わり→人口最大",
+    "markers": [
+     {
+      "name": "松江城",
+      "lat": 35.475,
+      "lon": 133.0507,
+      "kind": "castle"
+     },
+     {
+      "name": "菅谷たたら",
+      "lat": 35.2007,
+      "lon": 132.8862,
+      "kind": "factory"
+     },
+     {
+      "name": "石見銀山",
+      "lat": 35.1047,
+      "lon": 132.4437,
+      "kind": "factory"
+     }
+    ],
+    "source_citation": "出典: 総務省統計局 国勢調査／文化庁 文化遺産オンライン",
+    "source_ids": [
+     0,
+     9
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列・都道府県別人口 1920〜2020）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "国指定文化財等データベース／文化遺産オンライン（松江城天守・菅谷たたら山内ほか）",
+      "publisher_or_institution": "文化庁",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "松江城と、向きを変えた斐伊川",
+   "subtitle_lines": [
+    "1638年には松平直政が入り、",
+    "松江藩はおよそ230年続きます。",
+    "ところが、ここで年号を並べ直すと、",
+    "おかしなことに気づきます。",
+    "鉄の終わりは1921年、銀の終わりは1923年。",
+    "それなのに、島根の人口が最大になったのは、",
+    "1955年でした。",
+    "金属が尽きたから人が減った。",
+    "本当に、そう言い切れるでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 6,
+   "chapter_title": "金属が尽きたから、人は減った？",
+   "chapter_subtitle": "別解の検討：人口曲線に3つの時代を重ねる",
+   "story_beat": "counter_argument",
+   "narration": "別の説明を、一度まじめに立ててみます。鉄と銀が終わり、仕事を失った人たちが県を離れた。もしそうなら、人口は1920年代から減り始めるはずです。手元には、1920年の第1回国勢調査から続く記録があります。ここで一度、止めて考えてみてください。島根の人口の曲線は、どこで下がると思いますか？",
+   "highlight_tokens": [
+    "1920年代",
+    "第1回国勢調査"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "第1回国勢調査",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.2,
+     "lon": 132.75,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "archive",
+    "image_query": "Taisho 9 national census report Japan 1920",
+    "image_caption": "大正9年 第1回国勢調査の報告",
+    "document_meta": {
+     "title": "大正九年国勢調査報告",
+     "publisher": "内閣統計局",
+     "year": "1920",
+     "document_type": "statistics_table"
+    },
+    "source_citation": "出典: 総務省統計局 国勢調査（大正9年）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列・都道府県別人口 1920〜2020）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "別の説明を、一度まじめに立ててみます。",
+    "鉄と銀が終わり、仕事を失った人たちが県を離れた。",
+    "もしそうなら、",
+    "人口は1920年代から減り始めるはずです。",
+    "手元には、",
+    "1920年の第1回国勢調査から続く記録があります。",
+    "ここで一度、止めて考えてみてください。",
+    "島根の人口の曲線は、どこで下がると思いますか？"
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 6,
+   "chapter_title": "金属が尽きたから、人は減った？",
+   "story_beat": "aha_reveal",
+   "narration": "重ねてみると——。1920年の島根は、約71万人。鉄と銀が終わったあとも、人口は減るどころか増え、1955年に92万9,066人で頂点に達します。下がるのは、その後です。1970年までの15年間で、15万5,491人の減少。2020年までに減った人数の、約6割が、この15年に集中していました。",
+   "highlight_tokens": [
+    "約71万人",
+    "92万9,066人",
+    "15万5,491人",
+    "約6割"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "減ったのは1955年から",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.2,
+     "lon": 132.75,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "line",
+     "title": "島根県の人口（現県域）",
+     "subtitle": "金属の終わりと人口の山",
+     "unit": "万人",
+     "x_axis_label": "国勢調査年",
+     "y_axis_label": "人口（万人）",
+     "items": [
+      {
+       "label": "1920",
+       "value": 71.5,
+       "highlight": false
+      },
+      {
+       "label": "1930",
+       "value": 74,
+       "highlight": false
+      },
+      {
+       "label": "1940",
+       "value": 74.1,
+       "highlight": false
+      },
+      {
+       "label": "1950",
+       "value": 91.3,
+       "highlight": false
+      },
+      {
+       "label": "1955",
+       "value": 92.9,
+       "highlight": true,
+       "note": "最大"
+      },
+      {
+       "label": "1960",
+       "value": 88.9,
+       "highlight": false
+      },
+      {
+       "label": "1965",
+       "value": 82.2,
+       "highlight": false
+      },
+      {
+       "label": "1970",
+       "value": 77.4,
+       "highlight": true
+      },
+      {
+       "label": "1980",
+       "value": 78.5,
+       "highlight": false
+      },
+      {
+       "label": "1990",
+       "value": 78.1,
+       "highlight": false
+      },
+      {
+       "label": "2000",
+       "value": 76.2,
+       "highlight": false
+      },
+      {
+       "label": "2010",
+       "value": 71.7,
+       "highlight": false
+      },
+      {
+       "label": "2020",
+       "value": 67.1,
+       "highlight": true
+      }
+     ],
+     "annotations": [
+      {
+       "label": "1921・1923",
+       "text": "鉄と銀の終わり",
+       "color": "cyan"
+      },
+      {
+       "label": "1955",
+       "text": "人口最大 92.9万人",
+       "color": "yellow"
+      },
+      {
+       "label": "1955–1970",
+       "text": "15年で15.5万人減",
+       "color": "red"
+      }
+     ],
+     "footnote": "総務省統計局 国勢調査。万人未満は四捨五入"
+    },
+    "source_citation": "出典: 総務省統計局 国勢調査（1920〜2020年）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列・都道府県別人口 1920〜2020）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "別解の検討：人口曲線に3つの時代を重ねる",
+   "subtitle_lines": [
+    "重ねてみると——。",
+    "1920年の島根は、約71万人。",
+    "鉄と銀が終わったあとも、",
+    "人口は減るどころか増え、",
+    "1955年に92万9,",
+    "066人で頂点に達します。",
+    "下がるのは、その後です。",
+    "1970年までの15年間で、15万5,",
+    "491人の減少。",
+    "2020年までに減った人数の、約6割が、",
+    "この15年に集中していました。"
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 6,
+   "chapter_title": "金属が尽きたから、人は減った？",
+   "story_beat": "scale_compare",
+   "narration": "15万5,491人を15年で割ると、1年あたり約1万人。毎年、町ひとつ分の人が、県から減り続けた計算です。1955年からの減少を通して数えると、約25万8千人。いまの出雲市の人口、約17万3千人の、約1.5倍にあたります。出雲市がまるごと1つ半、消えた規模です。",
+   "highlight_tokens": [
+    "約1万人",
+    "約25万8千人",
+    "約1.5倍"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "出雲市1.5個分",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.33,
+     "lon": 132.75,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "callout_value": "約1万人/年",
+    "callout_label": "1955〜70年の減少",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "島根県出雲市",
+       "admin_level": "municipality",
+       "style": "amber_glow",
+       "label": "出雲市 約17.3万人",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "出典: 総務省統計局 国勢調査（1955〜2020年）",
+    "source_ids": [
+     0
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列・都道府県別人口 1920〜2020）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "別解の検討：人口曲線に3つの時代を重ねる",
+   "subtitle_lines": [
+    "15万5,491人を15年で割ると、",
+    "1年あたり約1万人。",
+    "毎年、町ひとつ分の人が、県から減り続けた計算です。",
+    "1955年からの減少を通して数えると、",
+    "約25万8千人。",
+    "いまの出雲市の人口、約17万3千人の、",
+    "約1.5倍にあたります。",
+    "出雲市がまるごと1つ半、消えた規模です。"
+   ]
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 6,
+   "chapter_title": "金属が尽きたから、人は減った？",
+   "story_beat": "payoff",
+   "narration": "第1章で見た、1955年の92万9,066人。その直後の15年間、全国はどうだったのか？全国の人口は、約8,928万人から約1億467万人へ、約17%増えています。島根は約17%の減少。ほぼ同じ幅で、向きだけが逆でした。2020年の島根は、100年前の1920年の約71万人よりも、少なくなっています。",
+   "highlight_tokens": [
+    "約17%増え",
+    "約17%の減少",
+    "向きだけが逆"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "全国と逆向きの15年",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 36,
+     "lon": 136,
+     "zoom": 5,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "1955→1970年の人口増減率",
+     "unit": "%",
+     "y_axis_label": "増減率",
+     "items": [
+      {
+       "label": "全国",
+       "value": 17.2,
+       "highlight": false
+      },
+      {
+       "label": "島根県",
+       "value": -16.7,
+       "highlight": true
+      }
+     ],
+     "footnote": "総務省統計局 国勢調査（1955・1970年）から算出"
+    },
+    "source_citation": "出典: 総務省統計局 国勢調査（1955・1970年）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列・都道府県別人口 1920〜2020）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "別解の検討：人口曲線に3つの時代を重ねる",
+   "subtitle_lines": [
+    "第1章で見た、1955年の92万9,066人。",
+    "その直後の15年間、全国はどうだったのか？",
+    "全国の人口は、約8,",
+    "928万人から約1億467万人へ、",
+    "約17%増えています。",
+    "島根は約17%の減少。",
+    "ほぼ同じ幅で、向きだけが逆でした。",
+    "2020年の島根は、",
+    "100年前の1920年の約71万人よりも、",
+    "少なくなっています。"
+   ]
+  },
+  {
+   "scene_id": "s31",
+   "chapter_no": 6,
+   "chapter_title": "金属が尽きたから、人は減った？",
+   "story_beat": "episode",
+   "narration": "1970年、国は過疎地域対策緊急措置法を施行します。急激に人が減る地域に向けた、最初の過疎対策の法律です。島根の人口が15年で約17%減った、その終点の年でした。金属が終わってから30年以上、人はむしろ増えていたのです。では、人が大きく減ったいまの島根に、金属の時代の何が残り、どの町が人口を保っているのでしょうか？",
+   "highlight_tokens": [
+    "1970年",
+    "過疎地域対策緊急措置法",
+    "30年以上"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "金属の終わりと人口",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.2,
+     "lon": 132.75,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "timeline_events": [
+     {
+      "year": "1921",
+      "title": "菅谷たたら終了",
+      "detail": "最後の営業操業",
+      "highlight": false
+     },
+     {
+      "year": "1923",
+      "title": "石見銀山休山",
+      "detail": "鉄の終わりの2年後",
+      "highlight": false
+     },
+     {
+      "year": "1955",
+      "title": "人口最大",
+      "detail": "92万9,066人",
+      "highlight": true
+     },
+     {
+      "year": "1970",
+      "title": "過疎法の施行",
+      "detail": "15年で約15.5万人減",
+      "highlight": true
+     },
+     {
+      "year": "2020",
+      "title": "67万1,126人",
+      "detail": "1920年より少ない",
+      "highlight": false
+     }
+    ],
+    "source_citation": "出典: 総務省 過疎対策の変遷／総務省統計局 国勢調査",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列・都道府県別人口 1920〜2020）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "別解の検討：人口曲線に3つの時代を重ねる",
+   "subtitle_lines": [
+    "1970年、国は過疎地域対策緊急措置法を施行します。",
+    "急激に人が減る地域に向けた、",
+    "最初の過疎対策の法律です。",
+    "島根の人口が15年で約17%減った、",
+    "その終点の年でした。",
+    "金属が終わってから30年以上、",
+    "人はむしろ増えていたのです。",
+    "では、人が大きく減ったいまの島根に、",
+    "金属の時代の何が残り、",
+    "どの町が人口を保っているのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s32",
+   "chapter_no": 7,
+   "chapter_title": "いま、地図に残るもの",
+   "chapter_subtitle": "風景に残る時代の跡と、松江と出雲の差",
+   "story_beat": "episode",
+   "narration": "奥出雲町横田。冬になると、日刀保たたらの炉に火が入ります。1977年から、日本刀の原料となる玉鋼を作り続ける、国内で唯一の操業です。菅谷で最後の火が落ちてから、56年後の再開でした。山あいの鉄の技術は、形を変えて、いまも生きています。",
+   "highlight_tokens": [
+    "日刀保たたら",
+    "1977年",
+    "玉鋼",
+    "56年後"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "日刀保たたら",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.1803,
+     "lon": 133.0975,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Nittoho Tatara furnace Yokota Okuizumo Shimane",
+    "image_caption": "日刀保たたら（奥出雲町横田）",
+    "source_citation": "出典: 公益財団法人日本美術刀剣保存協会／日本遺産『出雲國たたら風土記』",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "日本遺産『出雲國たたら風土記〜鉄づくり千年が生んだ物語〜』",
+      "publisher_or_institution": "文化庁",
+      "year": "2016",
+      "category": "local_history",
+      "url": "https://japan-heritage.bunka.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "奥出雲町横田。",
+    "冬になると、日刀保たたらの炉に火が入ります。",
+    "1977年から、日本刀の原料となる玉鋼を作り続ける、",
+    "国内で唯一の操業です。",
+    "菅谷で最後の火が落ちてから、56年後の再開でした。",
+    "山あいの鉄の技術は、形を変えて、いまも生きています。"
+   ]
+  },
+  {
+   "scene_id": "s33",
+   "chapter_no": 7,
+   "chapter_title": "いま、地図に残るもの",
+   "story_beat": "evidence",
+   "narration": "松江城の周りを、昭和の空中写真と、いまの写真で重ねてみます。城を囲む堀の線は、ほぼそのままです。1611年の築城のころに形づくられた堀が、いまの地図にも残っているのです。変わったのは、その外側に広がった家並みでした。湖と川の城下町は、いまも県庁所在地として、県の中心にあります。",
+   "highlight_tokens": [
+    "昭和の空中写真",
+    "堀の線",
+    "1611年"
+   ],
+   "visual_type": "map_historical_compare",
+   "visual_spec": {
+    "headline": "堀の線は今も同じ",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "lat": 35.475,
+     "lon": 133.0507,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "markers": [
+     {
+      "name": "松江城",
+      "lat": 35.475,
+      "lon": 133.0507,
+      "kind": "castle"
+     }
+    ],
+    "source_citation": "出典: 国土地理院 空中写真（昭和期・現在）",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図／地理院タイル（色別標高図・陰影起伏図・旧版地図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "風景に残る時代の跡と、松江と出雲の差",
+   "subtitle_lines": [
+    "松江城の周りを、昭和の空中写真と、",
+    "いまの写真で重ねてみます。",
+    "城を囲む堀の線は、ほぼそのままです。",
+    "1611年の築城のころに形づくられた堀が、",
+    "いまの地図にも残っているのです。",
+    "変わったのは、その外側に広がった家並みでした。",
+    "湖と川の城下町は、いまも県庁所在地として、",
+    "県の中心にあります。"
+   ]
+  },
+  {
+   "scene_id": "s34",
+   "chapter_no": 7,
+   "chapter_title": "いま、地図に残るもの",
+   "story_beat": "evidence",
+   "narration": "いまの人の集まりを、夜の光で見てみます。2020年の松江市は、約20万3,600人。出雲市は約17万2,800人です。2つの市を合わせると、県の人口の半分を超えます。2015年と比べると、松江は減り、出雲はわずかに増えました。同じ県のなかでも、人の動きは一様ではありません。",
+   "highlight_tokens": [
+    "約20万3,600人",
+    "約17万2,800人",
+    "半分を超えます"
+   ],
+   "visual_type": "map_night_lights",
+   "visual_spec": {
+    "headline": "松江と出雲に光",
+    "map_style": "night_lights",
+    "map_view": {
+     "lat": 35.3,
+     "lon": 132.75,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "night_lights": {
+     "eyebrow": "2020年 国勢調査",
+     "highlight_prefectures": [
+      "島根県"
+     ],
+     "highlight_region_label": "島根県",
+     "use_viirs_backdrop": true,
+     "dim_non_highlighted": true,
+     "featured_cities": [
+      {
+       "name": "松江市",
+       "lat": 35.4681,
+       "lon": 133.0484,
+       "population_label": "約20.4万人",
+       "note": "2015年から減少",
+       "highlight": true,
+       "reveal_order": 1
+      },
+      {
+       "name": "出雲市",
+       "lat": 35.367,
+       "lon": 132.7547,
+       "population_label": "約17.3万人",
+       "note": "2015年から微増",
+       "highlight": true,
+       "reveal_order": 2
+      }
+     ],
+     "comparison_stats": [
+      {
+       "label": "2市の合計",
+       "value": "約37.6万人",
+       "subtext": "県人口の約56%",
+       "accent_color": "gold",
+       "highlight": true
+      }
+     ],
+     "definition_note": "人口は令和2年国勢調査",
+     "imagery_disclaimer": "人口・統計データに基づくイメージ表現"
+    },
+    "source_citation": "出典: 総務省統計局 令和2年国勢調査／NASA Black Marble",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列・都道府県別人口 1920〜2020）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "風景に残る時代の跡と、松江と出雲の差",
+   "subtitle_lines": [
+    "いまの人の集まりを、夜の光で見てみます。",
+    "2020年の松江市は、約20万3,600人。",
+    "出雲市は約17万2,800人です。",
+    "2つの市を合わせると、県の人口の半分を超えます。",
+    "2015年と比べると、松江は減り、",
+    "出雲はわずかに増えました。",
+    "同じ県のなかでも、人の動きは一様ではありません。"
+   ]
+  },
+  {
+   "scene_id": "s35",
+   "chapter_no": 7,
+   "chapter_title": "いま、地図に残るもの",
+   "story_beat": "payoff",
+   "narration": "2013年、出雲大社では、60年ぶりの平成の大遷宮が行われました。荒神谷の谷、菅谷の高殿、龍源寺間歩、そして国宝の松江城天守。青銅、鉄、銀、城下町。島根の4つの時代の跡は、人が減ったいまも、歩いて確かめられる場所に、そのまま残っています。",
+   "highlight_tokens": [
+    "2013年",
+    "60年ぶり",
+    "4つの時代"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "出雲大社",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.402,
+     "lon": 132.6855,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Izumo Taisha shrine main hall Izumo Shimane",
+    "image_caption": "出雲大社（出雲市）",
+    "source_citation": "出典: 出雲大社 公式資料／文化庁 文化遺産オンライン",
+    "source_ids": [
+     9
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国指定文化財等データベース／文化遺産オンライン（松江城天守・菅谷たたら山内ほか）",
+      "publisher_or_institution": "文化庁",
+      "year": "現行",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "風景に残る時代の跡と、松江と出雲の差",
+   "subtitle_lines": [
+    "2013年、出雲大社では、",
+    "60年ぶりの平成の大遷宮が行われました。",
+    "荒神谷の谷、菅谷の高殿、龍源寺間歩、",
+    "そして国宝の松江城天守。",
+    "青銅、鉄、銀、城下町。",
+    "島根の4つの時代の跡は、人が減ったいまも、",
+    "歩いて確かめられる場所に、",
+    "そのまま残っています。"
+   ]
+  },
+  {
+   "scene_id": "s36",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "chapter_subtitle": "変わったのは、時代の側",
+   "story_beat": "conclusion",
+   "narration": "島根の人口が少ないのは、昔から辺境だったからでも、鉄と銀が尽きたからでもありません。金属の時代が終わったあとも、人口は1955年まで増え続けました。減ったのは、全国が約17%増えた、その15年間です。宍道湖の広がりも、船通山の高さも、70年前と変わりません。変わったのは、人が暮らす場所を選ぶ、時代のほうでした。",
+   "highlight_tokens": [
+    "1955年",
+    "15年間",
+    "時代のほう"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "変わったのは時代",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 35.25,
+     "lon": 132.8,
+     "zoom": 8,
+     "pitch": 50,
+     "bearing_start": -30,
+     "bearing_end": 10,
+     "camera_motion": "orbit"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "島根県",
+       "admin_level": "prefecture",
+       "style": "amber_glow",
+       "show_label": false
+      }
+     ]
+    },
+    "source_citation": "出典: 総務省統計局 国勢調査／国土地理院 標高タイル",
+    "source_ids": [
+     0,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列・都道府県別人口 1920〜2020）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "地理院地図／地理院タイル（色別標高図・陰影起伏図・旧版地図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成／行政界: 国土数値情報"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "島根の人口が少ないのは、",
+    "昔から辺境だったからでも、",
+    "鉄と銀が尽きたからでもありません。",
+    "金属の時代が終わったあとも、",
+    "人口は1955年まで増え続けました。",
+    "減ったのは、全国が約17%増えた、その15年間です。",
+    "宍道湖の広がりも、船通山の高さも、",
+    "70年前と変わりません。",
+    "変わったのは、人が暮らす場所を選ぶ、",
+    "時代のほうでした。"
+   ]
+  },
+  {
+   "scene_id": "s37",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "story_beat": "viewer_question",
+   "narration": "あなたの故郷にも、昔は地域で一番だった産業の跡は残っていますか？人が減り始めたのは、その産業が終わった時でしたか、それとも別の時代でしたか？ぜひコメントで教えてください。ご視聴ありがとうございました。この動画が役に立ったら、高評価とチャンネル登録をお願いします。",
+   "highlight_tokens": [
+    "産業の跡",
+    "別の時代"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "あなたの故郷では？",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.455,
+     "lon": 133.03,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Lake Shinji sunset Matsue Shimane",
+    "image_caption": "宍道湖の夕景（松江市）",
+    "source_citation": "出典: 総務省統計局 国勢調査ほか（動画内の各出典）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（時系列・都道府県別人口 1920〜2020）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "変わったのは、時代の側",
+   "subtitle_lines": [
+    "あなたの故郷にも、",
+    "昔は地域で一番だった産業の跡は残っていますか？",
+    "人が減り始めたのは、",
+    "その産業が終わった時でしたか、",
+    "それとも別の時代でしたか？",
+    "ぜひコメントで教えてください。",
+    "ご視聴ありがとうございました。",
+    "この動画が役に立ったら、",
+    "高評価とチャンネル登録をお願いします。"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3493 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech",
+ "total_duration_sec": 1085.4,
+ "total_frames": 32562,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/s01.wav",
+   "audio_duration_sec": 12.642,
+   "scene_duration_sec": 14.367,
+   "start_frame": 0,
+   "duration_frames": 431,
+   "subtitle_chunks": [
+    {
+     "text": "人口67万人、全国で2番目に少ない島根県。",
+     "start_frame": 30,
+     "end_frame": 188,
+     "highlight_tokens": [
+      "67万人",
+      "2番目に少ない",
+      "358本"
+     ]
+    },
+    {
+     "text": "その山あいの谷から、銅剣が358本も出てきました。",
+     "start_frame": 188,
+     "end_frame": 363,
+     "highlight_tokens": [
+      "67万人",
+      "2番目に少ない",
+      "358本"
+     ]
+    },
+    {
+     "text": "なぜ、ここに？",
+     "start_frame": 363,
+     "end_frame": 416,
+     "highlight_tokens": [
+      "67万人",
+      "2番目に少ない",
+      "358本"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s02.wav",
+   "audio_duration_sec": 16.938,
+   "scene_duration_sec": 17.5,
+   "start_frame": 431,
+   "duration_frames": 525,
+   "subtitle_chunks": [
+    {
+     "text": "昔から辺境で、鉄や銀が尽きて人が減った。",
+     "start_frame": 0,
+     "end_frame": 143,
+     "highlight_tokens": [
+      "1921年",
+      "1923年",
+      "1955年"
+     ]
+    },
+    {
+     "text": "そう思いますよね。",
+     "start_frame": 143,
+     "end_frame": 195,
+     "highlight_tokens": [
+      "1921年",
+      "1923年",
+      "1955年"
+     ]
+    },
+    {
+     "text": "でも鉄は1921年、銀は1923年に終わり、",
+     "start_frame": 206,
+     "end_frame": 365,
+     "highlight_tokens": [
+      "1921年",
+      "1923年",
+      "1955年"
+     ]
+    },
+    {
+     "text": "人口が最大になったのは、1955年なんです。",
+     "start_frame": 365,
+     "end_frame": 515,
+     "highlight_tokens": [
+      "1921年",
+      "1923年",
+      "1955年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s03.wav",
+   "audio_duration_sec": 19.278,
+   "scene_duration_sec": 19.833,
+   "start_frame": 956,
+   "duration_frames": 595,
+   "subtitle_chunks": [
+    {
+     "text": "なぜ谷底に、全国の記録を塗り替える青銅が？",
+     "start_frame": 0,
+     "end_frame": 138,
+     "highlight_tokens": [
+      "青銅",
+      "鉄と銀",
+      "30年以上"
+     ]
+    },
+    {
+     "text": "なぜ山あいで、鉄と銀が？",
+     "start_frame": 153,
+     "end_frame": 237,
+     "highlight_tokens": [
+      "青銅",
+      "鉄と銀",
+      "30年以上"
+     ]
+    },
+    {
+     "text": "そして、なぜ30年以上たってから、人が減ったのか？",
+     "start_frame": 252,
+     "end_frame": 399,
+     "highlight_tokens": [
+      "青銅",
+      "鉄と銀",
+      "30年以上"
+     ]
+    },
+    {
+     "text": "人口の曲線に3つの時代を重ねると、",
+     "start_frame": 414,
+     "end_frame": 517,
+     "highlight_tokens": [
+      "青銅",
+      "鉄と銀",
+      "30年以上"
+     ]
+    },
+    {
+     "text": "その答えが見えてきます。",
+     "start_frame": 517,
+     "end_frame": 585,
+     "highlight_tokens": [
+      "青銅",
+      "鉄と銀",
+      "30年以上"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s04.wav",
+   "audio_duration_sec": 32.06,
+   "scene_duration_sec": 35.4,
+   "start_frame": 1551,
+   "duration_frames": 1062,
+   "subtitle_chunks": [
+    {
+     "text": "この回の物差しは、総務省の国勢調査です。",
+     "start_frame": 84,
+     "end_frame": 218,
+     "highlight_tokens": [
+      "国勢調査",
+      "67万1,126人",
+      "1921年",
+      "1923年"
+     ]
+    },
+    {
+     "text": "いまの県の範囲にそろえて、",
+     "start_frame": 218,
+     "end_frame": 284,
+     "highlight_tokens": [
+      "国勢調査",
+      "67万1,126人",
+      "1921年",
+      "1923年"
+     ]
+    },
+    {
+     "text": "時代をまたいで人口を比べます。",
+     "start_frame": 284,
+     "end_frame": 372,
+     "highlight_tokens": [
+      "国勢調査",
+      "67万1,126人",
+      "1921年",
+      "1923年"
+     ]
+    },
+    {
+     "text": "2020年の島根は、67万1,126人。",
+     "start_frame": 372,
+     "end_frame": 525,
+     "highlight_tokens": [
+      "国勢調査",
+      "67万1,126人",
+      "1921年",
+      "1923年"
+     ]
+    },
+    {
+     "text": "鳥取に次いで、全国で2番目に少ない県です。",
+     "start_frame": 525,
+     "end_frame": 662,
+     "highlight_tokens": [
+      "国勢調査",
+      "67万1,126人",
+      "1921年",
+      "1923年"
+     ]
+    },
+    {
+     "text": "そして金属の時代の終わりは、鉄が1921年、",
+     "start_frame": 662,
+     "end_frame": 806,
+     "highlight_tokens": [
+      "国勢調査",
+      "67万1,126人",
+      "1921年",
+      "1923年"
+     ]
+    },
+    {
+     "text": "銀が1923年。",
+     "start_frame": 806,
+     "end_frame": 892,
+     "highlight_tokens": [
+      "国勢調査",
+      "67万1,126人",
+      "1921年",
+      "1923年"
+     ]
+    },
+    {
+     "text": "この2つの年と、",
+     "start_frame": 892,
+     "end_frame": 939,
+     "highlight_tokens": [
+      "国勢調査",
+      "67万1,126人",
+      "1921年",
+      "1923年"
+     ]
+    },
+    {
+     "text": "人口の山がどれだけずれているかを測ります。",
+     "start_frame": 939,
+     "end_frame": 1052,
+     "highlight_tokens": [
+      "国勢調査",
+      "67万1,126人",
+      "1921年",
+      "1923年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s05.wav",
+   "audio_duration_sec": 29.572,
+   "scene_duration_sec": 30.133,
+   "start_frame": 2613,
+   "duration_frames": 904,
+   "subtitle_chunks": [
+    {
+     "text": "人口が少ないのは、山が多いから。",
+     "start_frame": 0,
+     "end_frame": 112,
+     "highlight_tokens": [
+      "船通山",
+      "1,142メートル",
+      "約78%",
+      "70年前"
+     ]
+    },
+    {
+     "text": "まず浮かぶ説明です。",
+     "start_frame": 112,
+     "end_frame": 172,
+     "highlight_tokens": [
+      "船通山",
+      "1,142メートル",
+      "約78%",
+      "70年前"
+     ]
+    },
+    {
+     "text": "宍道湖のほとりの松江から、南へ線を引いてみます。",
+     "start_frame": 183,
+     "end_frame": 330,
+     "highlight_tokens": [
+      "船通山",
+      "1,142メートル",
+      "約78%",
+      "70年前"
+     ]
+    },
+    {
+     "text": "標高は数メートルから、",
+     "start_frame": 330,
+     "end_frame": 392,
+     "highlight_tokens": [
+      "船通山",
+      "1,142メートル",
+      "約78%",
+      "70年前"
+     ]
+    },
+    {
+     "text": "奥出雲の山並みを越えて、県境の船通山、1,",
+     "start_frame": 392,
+     "end_frame": 505,
+     "highlight_tokens": [
+      "船通山",
+      "1,142メートル",
+      "約78%",
+      "70年前"
+     ]
+    },
+    {
+     "text": "142メートルまで上がります。",
+     "start_frame": 505,
+     "end_frame": 605,
+     "highlight_tokens": [
+      "船通山",
+      "1,142メートル",
+      "約78%",
+      "70年前"
+     ]
+    },
+    {
+     "text": "県の面積の約78%は森林です。",
+     "start_frame": 605,
+     "end_frame": 736,
+     "highlight_tokens": [
+      "船通山",
+      "1,142メートル",
+      "約78%",
+      "70年前"
+     ]
+    },
+    {
+     "text": "ただ、この山の形は、70年前もまったく同じでした。",
+     "start_frame": 736,
+     "end_frame": 894,
+     "highlight_tokens": [
+      "船通山",
+      "1,142メートル",
+      "約78%",
+      "70年前"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s06.wav",
+   "audio_duration_sec": 29.629,
+   "scene_duration_sec": 30.167,
+   "start_frame": 3517,
+   "duration_frames": 905,
+   "subtitle_chunks": [
+    {
+     "text": "広さも確かめておきます。",
+     "start_frame": 0,
+     "end_frame": 71,
+     "highlight_tokens": [
+      "約6,708平方キロ",
+      "約3倍",
+      "世田谷区",
+      "約100人"
+     ]
+    },
+    {
+     "text": "島根県の面積は約6,708平方キロ。",
+     "start_frame": 81,
+     "end_frame": 221,
+     "highlight_tokens": [
+      "約6,708平方キロ",
+      "約3倍",
+      "世田谷区",
+      "約100人"
+     ]
+    },
+    {
+     "text": "東京都の約3倍です。",
+     "start_frame": 221,
+     "end_frame": 292,
+     "highlight_tokens": [
+      "約6,708平方キロ",
+      "約3倍",
+      "世田谷区",
+      "約100人"
+     ]
+    },
+    {
+     "text": "ところが、そこに暮らすのは約67万人。",
+     "start_frame": 303,
+     "end_frame": 431,
+     "highlight_tokens": [
+      "約6,708平方キロ",
+      "約3倍",
+      "世田谷区",
+      "約100人"
+     ]
+    },
+    {
+     "text": "東京都世田谷区の約94万人より、少ないんです。",
+     "start_frame": 431,
+     "end_frame": 582,
+     "highlight_tokens": [
+      "約6,708平方キロ",
+      "約3倍",
+      "世田谷区",
+      "約100人"
+     ]
+    },
+    {
+     "text": "人口密度は1平方キロあたり約100人で、",
+     "start_frame": 582,
+     "end_frame": 695,
+     "highlight_tokens": [
+      "約6,708平方キロ",
+      "約3倍",
+      "世田谷区",
+      "約100人"
+     ]
+    },
+    {
+     "text": "全国平均の約3分の1。",
+     "start_frame": 695,
+     "end_frame": 784,
+     "highlight_tokens": [
+      "約6,708平方キロ",
+      "約3倍",
+      "世田谷区",
+      "約100人"
+     ]
+    },
+    {
+     "text": "広い県土に、人がまばらに暮らしています。",
+     "start_frame": 784,
+     "end_frame": 895,
+     "highlight_tokens": [
+      "約6,708平方キロ",
+      "約3倍",
+      "世田谷区",
+      "約100人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s07.wav",
+   "audio_duration_sec": 35.131,
+   "scene_duration_sec": 35.933,
+   "start_frame": 4422,
+   "duration_frames": 1078,
+   "subtitle_chunks": [
+    {
+     "text": "では、同じ山陰の隣県と並べてみます。",
+     "start_frame": 0,
+     "end_frame": 119,
+     "highlight_tokens": [
+      "約28%",
+      "約10%",
+      "3倍近い差"
+     ]
+    },
+    {
+     "text": "1955年と2020年を比べると、",
+     "start_frame": 119,
+     "end_frame": 226,
+     "highlight_tokens": [
+      "約28%",
+      "約10%",
+      "3倍近い差"
+     ]
+    },
+    {
+     "text": "島根は92万9,066人から、",
+     "start_frame": 226,
+     "end_frame": 328,
+     "highlight_tokens": [
+      "約28%",
+      "約10%",
+      "3倍近い差"
+     ]
+    },
+    {
+     "text": "約26万人減りました。",
+     "start_frame": 328,
+     "end_frame": 416,
+     "highlight_tokens": [
+      "約28%",
+      "約10%",
+      "3倍近い差"
+     ]
+    },
+    {
+     "text": "減少率は約28%です。",
+     "start_frame": 416,
+     "end_frame": 518,
+     "highlight_tokens": [
+      "約28%",
+      "約10%",
+      "3倍近い差"
+     ]
+    },
+    {
+     "text": "隣の鳥取は約61万人から約55万人へ。",
+     "start_frame": 529,
+     "end_frame": 684,
+     "highlight_tokens": [
+      "約28%",
+      "約10%",
+      "3倍近い差"
+     ]
+    },
+    {
+     "text": "減ったのは約10%でした。",
+     "start_frame": 684,
+     "end_frame": 768,
+     "highlight_tokens": [
+      "約28%",
+      "約10%",
+      "3倍近い差"
+     ]
+    },
+    {
+     "text": "同じ山がちな山陰で、減り方には3倍近い差があります。",
+     "start_frame": 780,
+     "end_frame": 930,
+     "highlight_tokens": [
+      "約28%",
+      "約10%",
+      "3倍近い差"
+     ]
+    },
+    {
+     "text": "地形だけでは、この差は説明できません。",
+     "start_frame": 951,
+     "end_frame": 1060,
+     "highlight_tokens": [
+      "約28%",
+      "約10%",
+      "3倍近い差"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s08.wav",
+   "audio_duration_sec": 32.896,
+   "scene_duration_sec": 33.433,
+   "start_frame": 5500,
+   "duration_frames": 1003,
+   "subtitle_chunks": [
+    {
+     "text": "1955年の国勢調査。",
+     "start_frame": 0,
+     "end_frame": 92,
+     "highlight_tokens": [
+      "92万9,066人",
+      "約1.4倍",
+      "1984年"
+     ]
+    },
+    {
+     "text": "島根は92万9,066人で、いまの県域では、",
+     "start_frame": 102,
+     "end_frame": 248,
+     "highlight_tokens": [
+      "92万9,066人",
+      "約1.4倍",
+      "1984年"
+     ]
+    },
+    {
+     "text": "これが最大の記録です。",
+     "start_frame": 248,
+     "end_frame": 321,
+     "highlight_tokens": [
+      "92万9,066人",
+      "約1.4倍",
+      "1984年"
+     ]
+    },
+    {
+     "text": "それから65年で、",
+     "start_frame": 321,
+     "end_frame": 375,
+     "highlight_tokens": [
+      "92万9,066人",
+      "約1.4倍",
+      "1984年"
+     ]
+    },
+    {
+     "text": "全国の人口は約1.4倍に増えました。",
+     "start_frame": 375,
+     "end_frame": 499,
+     "highlight_tokens": [
+      "92万9,066人",
+      "約1.4倍",
+      "1984年"
+     ]
+    },
+    {
+     "text": "山々は動いていないのに、島根では人だけが減った。",
+     "start_frame": 499,
+     "end_frame": 642,
+     "highlight_tokens": [
+      "92万9,066人",
+      "約1.4倍",
+      "1984年"
+     ]
+    },
+    {
+     "text": "人口の少ない県が、昔から目立たない場所だったのなら、",
+     "start_frame": 642,
+     "end_frame": 778,
+     "highlight_tokens": [
+      "92万9,066人",
+      "約1.4倍",
+      "1984年"
+     ]
+    },
+    {
+     "text": "1984年に谷の斜面から現れた青銅の山は、",
+     "start_frame": 778,
+     "end_frame": 922,
+     "highlight_tokens": [
+      "92万9,066人",
+      "約1.4倍",
+      "1984年"
+     ]
+    },
+    {
+     "text": "いったい何だったのでしょうか？",
+     "start_frame": 922,
+     "end_frame": 993,
+     "highlight_tokens": [
+      "92万9,066人",
+      "約1.4倍",
+      "1984年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s09.wav",
+   "audio_duration_sec": 29.424,
+   "scene_duration_sec": 32.767,
+   "start_frame": 6503,
+   "duration_frames": 983,
+   "subtitle_chunks": [
+    {
+     "text": "1984年、出雲市斐川町。",
+     "start_frame": 84,
+     "end_frame": 207,
+     "highlight_tokens": [
+      "1984年",
+      "4列",
+      "358本",
+      "約300本"
+     ]
+    },
+    {
+     "text": "農道の工事に先立つ調査で、",
+     "start_frame": 207,
+     "end_frame": 282,
+     "highlight_tokens": [
+      "1984年",
+      "4列",
+      "358本",
+      "約300本"
+     ]
+    },
+    {
+     "text": "島根県教育委員会の調査員たちが、",
+     "start_frame": 282,
+     "end_frame": 370,
+     "highlight_tokens": [
+      "1984年",
+      "4列",
+      "358本",
+      "約300本"
+     ]
+    },
+    {
+     "text": "谷の斜面を掘っていました。",
+     "start_frame": 370,
+     "end_frame": 448,
+     "highlight_tokens": [
+      "1984年",
+      "4列",
+      "358本",
+      "約300本"
+     ]
+    },
+    {
+     "text": "現れたのは、4列に整然と並んだ銅剣です。",
+     "start_frame": 448,
+     "end_frame": 588,
+     "highlight_tokens": [
+      "1984年",
+      "4列",
+      "358本",
+      "約300本"
+     ]
+    },
+    {
+     "text": "数えると、358本。",
+     "start_frame": 588,
+     "end_frame": 676,
+     "highlight_tokens": [
+      "1984年",
+      "4列",
+      "358本",
+      "約300本"
+     ]
+    },
+    {
+     "text": "それまで全国で見つかっていた銅剣は、",
+     "start_frame": 686,
+     "end_frame": 780,
+     "highlight_tokens": [
+      "1984年",
+      "4列",
+      "358本",
+      "約300本"
+     ]
+    },
+    {
+     "text": "約300本でした。",
+     "start_frame": 780,
+     "end_frame": 849,
+     "highlight_tokens": [
+      "1984年",
+      "4列",
+      "358本",
+      "約300本"
+     ]
+    },
+    {
+     "text": "たった1か所が、その数を上回ったのです。",
+     "start_frame": 849,
+     "end_frame": 973,
+     "highlight_tokens": [
+      "1984年",
+      "4列",
+      "358本",
+      "約300本"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s10.wav",
+   "audio_duration_sec": 25.806,
+   "scene_duration_sec": 26.367,
+   "start_frame": 7486,
+   "duration_frames": 791,
+   "subtitle_chunks": [
+    {
+     "text": "翌1985年には、",
+     "start_frame": 0,
+     "end_frame": 63,
+     "highlight_tokens": [
+      "約7メートル",
+      "銅鐸6個",
+      "銅矛16本",
+      "銅鐸39個"
+     ]
+    },
+    {
+     "text": "銅剣の場所からわずか約7メートル離れた地点で、",
+     "start_frame": 63,
+     "end_frame": 193,
+     "highlight_tokens": [
+      "約7メートル",
+      "銅鐸6個",
+      "銅矛16本",
+      "銅鐸39個"
+     ]
+    },
+    {
+     "text": "銅鐸6個と銅矛16本が出ます。",
+     "start_frame": 193,
+     "end_frame": 302,
+     "highlight_tokens": [
+      "約7メートル",
+      "銅鐸6個",
+      "銅矛16本",
+      "銅鐸39個"
+     ]
+    },
+    {
+     "text": "さらに1996年、約3キロ離れた雲南市加茂町。",
+     "start_frame": 302,
+     "end_frame": 473,
+     "highlight_tokens": [
+      "約7メートル",
+      "銅鐸6個",
+      "銅矛16本",
+      "銅鐸39個"
+     ]
+    },
+    {
+     "text": "加茂岩倉遺跡で、銅鐸39個が見つかりました。",
+     "start_frame": 473,
+     "end_frame": 617,
+     "highlight_tokens": [
+      "約7メートル",
+      "銅鐸6個",
+      "銅矛16本",
+      "銅鐸39個"
+     ]
+    },
+    {
+     "text": "1か所からの銅鐸の出土としては、",
+     "start_frame": 617,
+     "end_frame": 701,
+     "highlight_tokens": [
+      "約7メートル",
+      "銅鐸6個",
+      "銅矛16本",
+      "銅鐸39個"
+     ]
+    },
+    {
+     "text": "全国で最も多い数です。",
+     "start_frame": 701,
+     "end_frame": 781,
+     "highlight_tokens": [
+      "約7メートル",
+      "銅鐸6個",
+      "銅矛16本",
+      "銅鐸39個"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s11.wav",
+   "audio_duration_sec": 27.716,
+   "scene_duration_sec": 28.267,
+   "start_frame": 8277,
+   "duration_frames": 848,
+   "subtitle_chunks": [
+    {
+     "text": "グラフにすると、差は一目で分かります。",
+     "start_frame": 0,
+     "end_frame": 114,
+     "highlight_tokens": [
+      "約300本",
+      "358本",
+      "39個"
+     ]
+    },
+    {
+     "text": "発見の前に、全国で知られていた銅剣は約300本。",
+     "start_frame": 114,
+     "end_frame": 269,
+     "highlight_tokens": [
+      "約300本",
+      "358本",
+      "39個"
+     ]
+    },
+    {
+     "text": "荒神谷の358本は、それを1か所で超えました。",
+     "start_frame": 269,
+     "end_frame": 432,
+     "highlight_tokens": [
+      "約300本",
+      "358本",
+      "39個"
+     ]
+    },
+    {
+     "text": "加茂岩倉の39個も、1か所の銅鐸として最多です。",
+     "start_frame": 432,
+     "end_frame": 594,
+     "highlight_tokens": [
+      "約300本",
+      "358本",
+      "39個"
+     ]
+    },
+    {
+     "text": "いまは人口の少ない県の、山あいの2つの谷が、",
+     "start_frame": 594,
+     "end_frame": 708,
+     "highlight_tokens": [
+      "約300本",
+      "358本",
+      "39個"
+     ]
+    },
+    {
+     "text": "青銅器の数で全国の記録を塗り替えたのです。",
+     "start_frame": 708,
+     "end_frame": 838,
+     "highlight_tokens": [
+      "約300本",
+      "358本",
+      "39個"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s12.wav",
+   "audio_duration_sec": 26.861,
+   "scene_duration_sec": 27.4,
+   "start_frame": 9125,
+   "duration_frames": 822,
+   "subtitle_chunks": [
+    {
+     "text": "この地域の古い姿は、文字にも残っています。",
+     "start_frame": 0,
+     "end_frame": 135,
+     "highlight_tokens": [
+      "733年",
+      "出雲国風土記",
+      "ほぼ完全な形"
+     ]
+    },
+    {
+     "text": "733年、天平5年にまとめられた出雲国風土記です。",
+     "start_frame": 135,
+     "end_frame": 315,
+     "highlight_tokens": [
+      "733年",
+      "出雲国風土記",
+      "ほぼ完全な形"
+     ]
+    },
+    {
+     "text": "諸国の風土記のなかで、",
+     "start_frame": 315,
+     "end_frame": 374,
+     "highlight_tokens": [
+      "733年",
+      "出雲国風土記",
+      "ほぼ完全な形"
+     ]
+    },
+    {
+     "text": "ほぼ完全な形で伝わるのは、これだけです。",
+     "start_frame": 374,
+     "end_frame": 500,
+     "highlight_tokens": [
+      "733年",
+      "出雲国風土記",
+      "ほぼ完全な形"
+     ]
+    },
+    {
+     "text": "郡ごとに、郷の名前、山、川、",
+     "start_frame": 500,
+     "end_frame": 594,
+     "highlight_tokens": [
+      "733年",
+      "出雲国風土記",
+      "ほぼ完全な形"
+     ]
+    },
+    {
+     "text": "産物までが書き上げられています。",
+     "start_frame": 594,
+     "end_frame": 681,
+     "highlight_tokens": [
+      "733年",
+      "出雲国風土記",
+      "ほぼ完全な形"
+     ]
+    },
+    {
+     "text": "辺境の記録とは思えないほど、細かな台帳です。",
+     "start_frame": 681,
+     "end_frame": 812,
+     "highlight_tokens": [
+      "733年",
+      "出雲国風土記",
+      "ほぼ完全な形"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s13.wav",
+   "audio_duration_sec": 28.429,
+   "scene_duration_sec": 29.133,
+   "start_frame": 9947,
+   "duration_frames": 874,
+   "subtitle_chunks": [
+    {
+     "text": "ここで、2つの遺跡を地図に置いてみます。",
+     "start_frame": 0,
+     "end_frame": 112,
+     "highlight_tokens": [
+      "斐伊川",
+      "上流",
+      "鉄"
+     ]
+    },
+    {
+     "text": "どちらも、斐伊川の流域の山あいです。",
+     "start_frame": 112,
+     "end_frame": 225,
+     "highlight_tokens": [
+      "斐伊川",
+      "上流",
+      "鉄"
+     ]
+    },
+    {
+     "text": "そして、この川をさかのぼった上流には、",
+     "start_frame": 225,
+     "end_frame": 325,
+     "highlight_tokens": [
+      "斐伊川",
+      "上流",
+      "鉄"
+     ]
+    },
+    {
+     "text": "もう一つの宝が眠っていました。",
+     "start_frame": 325,
+     "end_frame": 421,
+     "highlight_tokens": [
+      "斐伊川",
+      "上流",
+      "鉄"
+     ]
+    },
+    {
+     "text": "青銅の次に、この地域を支えた金属。",
+     "start_frame": 421,
+     "end_frame": 545,
+     "highlight_tokens": [
+      "斐伊川",
+      "上流",
+      "鉄"
+     ]
+    },
+    {
+     "text": "それは、山をまるごと崩し、水で選り分けて作る鉄です。",
+     "start_frame": 545,
+     "end_frame": 710,
+     "highlight_tokens": [
+      "斐伊川",
+      "上流",
+      "鉄"
+     ]
+    },
+    {
+     "text": "機械のない時代に、",
+     "start_frame": 710,
+     "end_frame": 758,
+     "highlight_tokens": [
+      "斐伊川",
+      "上流",
+      "鉄"
+     ]
+    },
+    {
+     "text": "どうやって山から鉄を取り出したのでしょうか？",
+     "start_frame": 758,
+     "end_frame": 859,
+     "highlight_tokens": [
+      "斐伊川",
+      "上流",
+      "鉄"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s14.wav",
+   "audio_duration_sec": 26.165,
+   "scene_duration_sec": 29.5,
+   "start_frame": 10821,
+   "duration_frames": 885,
+   "subtitle_chunks": [
+    {
+     "text": "手がかりは、さきほどの出雲国風土記にあります。",
+     "start_frame": 84,
+     "end_frame": 214,
+     "highlight_tokens": [
+      "仁多郡",
+      "鉄は堅く",
+      "733年"
+     ]
+    },
+    {
+     "text": "仁多郡の条には、このあたりの郷から出る鉄は堅く、",
+     "start_frame": 214,
+     "end_frame": 340,
+     "highlight_tokens": [
+      "仁多郡",
+      "鉄は堅く",
+      "733年"
+     ]
+    },
+    {
+     "text": "さまざまな道具を作るのに最も向いている、",
+     "start_frame": 340,
+     "end_frame": 439,
+     "highlight_tokens": [
+      "仁多郡",
+      "鉄は堅く",
+      "733年"
+     ]
+    },
+    {
+     "text": "と書かれています。",
+     "start_frame": 439,
+     "end_frame": 495,
+     "highlight_tokens": [
+      "仁多郡",
+      "鉄は堅く",
+      "733年"
+     ]
+    },
+    {
+     "text": "733年の時点で、奥出雲の鉄は、",
+     "start_frame": 495,
+     "end_frame": 618,
+     "highlight_tokens": [
+      "仁多郡",
+      "鉄は堅く",
+      "733年"
+     ]
+    },
+    {
+     "text": "すでに記録に残る産物でした。",
+     "start_frame": 618,
+     "end_frame": 710,
+     "highlight_tokens": [
+      "仁多郡",
+      "鉄は堅く",
+      "733年"
+     ]
+    },
+    {
+     "text": "青銅の谷から川をさかのぼると、鉄の物語が始まります。",
+     "start_frame": 710,
+     "end_frame": 875,
+     "highlight_tokens": [
+      "仁多郡",
+      "鉄は堅く",
+      "733年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s15.wav",
+   "audio_duration_sec": 28.136,
+   "scene_duration_sec": 28.7,
+   "start_frame": 11706,
+   "duration_frames": 861,
+   "subtitle_chunks": [
+    {
+     "text": "その採り方が、鉄穴流しです。",
+     "start_frame": 0,
+     "end_frame": 99,
+     "highlight_tokens": [
+      "鉄穴流し",
+      "砂鉄",
+      "斐伊川"
+     ]
+    },
+    {
+     "text": "山の斜面を崩し、土砂を水路に流します。",
+     "start_frame": 99,
+     "end_frame": 227,
+     "highlight_tokens": [
+      "鉄穴流し",
+      "砂鉄",
+      "斐伊川"
+     ]
+    },
+    {
+     "text": "砂鉄は重いので底に沈み、軽い土は先へ流れていきます。",
+     "start_frame": 227,
+     "end_frame": 389,
+     "highlight_tokens": [
+      "鉄穴流し",
+      "砂鉄",
+      "斐伊川"
+     ]
+    },
+    {
+     "text": "この重さの差を使って、",
+     "start_frame": 389,
+     "end_frame": 450,
+     "highlight_tokens": [
+      "鉄穴流し",
+      "砂鉄",
+      "斐伊川"
+     ]
+    },
+    {
+     "text": "土にわずかに混じる砂鉄だけを集めました。",
+     "start_frame": 450,
+     "end_frame": 565,
+     "highlight_tokens": [
+      "鉄穴流し",
+      "砂鉄",
+      "斐伊川"
+     ]
+    },
+    {
+     "text": "選り分けたあとの大量の土砂は、",
+     "start_frame": 565,
+     "end_frame": 639,
+     "highlight_tokens": [
+      "鉄穴流し",
+      "砂鉄",
+      "斐伊川"
+     ]
+    },
+    {
+     "text": "斐伊川へと流れ下ります。",
+     "start_frame": 639,
+     "end_frame": 713,
+     "highlight_tokens": [
+      "鉄穴流し",
+      "砂鉄",
+      "斐伊川"
+     ]
+    },
+    {
+     "text": "山と水路と川を、まるごと道具にした仕組みでした。",
+     "start_frame": 713,
+     "end_frame": 851,
+     "highlight_tokens": [
+      "鉄穴流し",
+      "砂鉄",
+      "斐伊川"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s16.wav",
+   "audio_duration_sec": 25.769,
+   "scene_duration_sec": 26.333,
+   "start_frame": 12567,
+   "duration_frames": 790,
+   "subtitle_chunks": [
+    {
+     "text": "雲南市吉田町の、菅谷たたら。",
+     "start_frame": 0,
+     "end_frame": 98,
+     "highlight_tokens": [
+      "菅谷たたら",
+      "高殿",
+      "約3昼夜",
+      "1921年"
+     ]
+    },
+    {
+     "text": "製鉄炉を覆う建物、高殿が、職人たちの集落、",
+     "start_frame": 98,
+     "end_frame": 238,
+     "highlight_tokens": [
+      "菅谷たたら",
+      "高殿",
+      "約3昼夜",
+      "1921年"
+     ]
+    },
+    {
+     "text": "山内に建ったまま残る、現存唯一の例です。",
+     "start_frame": 238,
+     "end_frame": 371,
+     "highlight_tokens": [
+      "菅谷たたら",
+      "高殿",
+      "約3昼夜",
+      "1921年"
+     ]
+    },
+    {
+     "text": "たたらでは、砂鉄と木炭を炉に入れ続け、",
+     "start_frame": 371,
+     "end_frame": 470,
+     "highlight_tokens": [
+      "菅谷たたら",
+      "高殿",
+      "約3昼夜",
+      "1921年"
+     ]
+    },
+    {
+     "text": "1回の操業に約3昼夜をかけました。",
+     "start_frame": 470,
+     "end_frame": 580,
+     "highlight_tokens": [
+      "菅谷たたら",
+      "高殿",
+      "約3昼夜",
+      "1921年"
+     ]
+    },
+    {
+     "text": "この高殿で、最後の火が落とされたのは、",
+     "start_frame": 580,
+     "end_frame": 688,
+     "highlight_tokens": [
+      "菅谷たたら",
+      "高殿",
+      "約3昼夜",
+      "1921年"
+     ]
+    },
+    {
+     "text": "1921年のことです。",
+     "start_frame": 688,
+     "end_frame": 780,
+     "highlight_tokens": [
+      "菅谷たたら",
+      "高殿",
+      "約3昼夜",
+      "1921年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s17.wav",
+   "audio_duration_sec": 24.033,
+   "scene_duration_sec": 24.833,
+   "start_frame": 13357,
+   "duration_frames": 745,
+   "subtitle_chunks": [
+    {
+     "text": "地図で見ると、菅谷も、",
+     "start_frame": 0,
+     "end_frame": 64,
+     "highlight_tokens": [
+      "横田",
+      "砂鉄",
+      "木炭",
+      "山がちな地形"
+     ]
+    },
+    {
+     "text": "いまもたたらが操業する奥出雲町の横田も、",
+     "start_frame": 64,
+     "end_frame": 168,
+     "highlight_tokens": [
+      "横田",
+      "砂鉄",
+      "木炭",
+      "山がちな地形"
+     ]
+    },
+    {
+     "text": "斐伊川の上流の山あいにあります。",
+     "start_frame": 168,
+     "end_frame": 261,
+     "highlight_tokens": [
+      "横田",
+      "砂鉄",
+      "木炭",
+      "山がちな地形"
+     ]
+    },
+    {
+     "text": "山は砂鉄を、森は炉を燃やす木炭を、",
+     "start_frame": 261,
+     "end_frame": 368,
+     "highlight_tokens": [
+      "横田",
+      "砂鉄",
+      "木炭",
+      "山がちな地形"
+     ]
+    },
+    {
+     "text": "川は砂鉄を選り分ける水を与えました。",
+     "start_frame": 368,
+     "end_frame": 467,
+     "highlight_tokens": [
+      "横田",
+      "砂鉄",
+      "木炭",
+      "山がちな地形"
+     ]
+    },
+    {
+     "text": "第1章で見た山がちな地形は、",
+     "start_frame": 487,
+     "end_frame": 563,
+     "highlight_tokens": [
+      "横田",
+      "砂鉄",
+      "木炭",
+      "山がちな地形"
+     ]
+    },
+    {
+     "text": "人を遠ざける条件ではなく、",
+     "start_frame": 563,
+     "end_frame": 633,
+     "highlight_tokens": [
+      "横田",
+      "砂鉄",
+      "木炭",
+      "山がちな地形"
+     ]
+    },
+    {
+     "text": "鉄をつくる条件そのものだったのです。",
+     "start_frame": 633,
+     "end_frame": 727,
+     "highlight_tokens": [
+      "横田",
+      "砂鉄",
+      "木炭",
+      "山がちな地形"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s18.wav",
+   "audio_duration_sec": 25.657,
+   "scene_duration_sec": 26.2,
+   "start_frame": 14102,
+   "duration_frames": 786,
+   "subtitle_chunks": [
+    {
+     "text": "鉄の山あいから、西へ約60キロ。",
+     "start_frame": 0,
+     "end_frame": 117,
+     "highlight_tokens": [
+      "約60キロ",
+      "石見",
+      "銀"
+     ]
+    },
+    {
+     "text": "石見の山中にも、細い谷が刻まれています。",
+     "start_frame": 117,
+     "end_frame": 253,
+     "highlight_tokens": [
+      "約60キロ",
+      "石見",
+      "銀"
+     ]
+    },
+    {
+     "text": "ここで掘られていたのは、もう一つの金属、銀です。",
+     "start_frame": 253,
+     "end_frame": 396,
+     "highlight_tokens": [
+      "約60キロ",
+      "石見",
+      "銀"
+     ]
+    },
+    {
+     "text": "のちに日本海を越えて、海の向こうへ運ばれていきます。",
+     "start_frame": 396,
+     "end_frame": 539,
+     "highlight_tokens": [
+      "約60キロ",
+      "石見",
+      "銀"
+     ]
+    },
+    {
+     "text": "けれど、険しい山あいの小さな谷が、",
+     "start_frame": 539,
+     "end_frame": 630,
+     "highlight_tokens": [
+      "約60キロ",
+      "石見",
+      "銀"
+     ]
+    },
+    {
+     "text": "なぜ短いあいだに、",
+     "start_frame": 630,
+     "end_frame": 674,
+     "highlight_tokens": [
+      "約60キロ",
+      "石見",
+      "銀"
+     ]
+    },
+    {
+     "text": "銀の大産地へと変わったのでしょうか？",
+     "start_frame": 674,
+     "end_frame": 776,
+     "highlight_tokens": [
+      "約60キロ",
+      "石見",
+      "銀"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s19.wav",
+   "audio_duration_sec": 27.614,
+   "scene_duration_sec": 30.967,
+   "start_frame": 14888,
+   "duration_frames": 929,
+   "subtitle_chunks": [
+    {
+     "text": "大田市大森町。",
+     "start_frame": 84,
+     "end_frame": 139,
+     "highlight_tokens": [
+      "龍源寺間歩",
+      "約157メートル",
+      "1526年",
+      "神屋寿禎"
+     ]
+    },
+    {
+     "text": "細い谷に沿って、坑道の入り口が点々と残っています。",
+     "start_frame": 149,
+     "end_frame": 306,
+     "highlight_tokens": [
+      "龍源寺間歩",
+      "約157メートル",
+      "1526年",
+      "神屋寿禎"
+     ]
+    },
+    {
+     "text": "いま公開されている龍源寺間歩は、約157メートル。",
+     "start_frame": 306,
+     "end_frame": 470,
+     "highlight_tokens": [
+      "龍源寺間歩",
+      "約157メートル",
+      "1526年",
+      "神屋寿禎"
+     ]
+    },
+    {
+     "text": "壁には、ノミで掘り進んだ跡が残ります。",
+     "start_frame": 470,
+     "end_frame": 584,
+     "highlight_tokens": [
+      "龍源寺間歩",
+      "約157メートル",
+      "1526年",
+      "神屋寿禎"
+     ]
+    },
+    {
+     "text": "大田市の資料によれば、",
+     "start_frame": 584,
+     "end_frame": 644,
+     "highlight_tokens": [
+      "龍源寺間歩",
+      "約157メートル",
+      "1526年",
+      "神屋寿禎"
+     ]
+    },
+    {
+     "text": "この山の開発が本格化したのは1526年。",
+     "start_frame": 644,
+     "end_frame": 792,
+     "highlight_tokens": [
+      "龍源寺間歩",
+      "約157メートル",
+      "1526年",
+      "神屋寿禎"
+     ]
+    },
+    {
+     "text": "博多の商人、神屋寿禎らによると伝わります。",
+     "start_frame": 792,
+     "end_frame": 919,
+     "highlight_tokens": [
+      "龍源寺間歩",
+      "約157メートル",
+      "1526年",
+      "神屋寿禎"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s20.wav",
+   "audio_duration_sec": 28.537,
+   "scene_duration_sec": 29.1,
+   "start_frame": 15817,
+   "duration_frames": 873,
+   "subtitle_chunks": [
+    {
+     "text": "転機は1533年に訪れます。",
+     "start_frame": 0,
+     "end_frame": 118,
+     "highlight_tokens": [
+      "1533年",
+      "灰吹法",
+      "銀だけが残ります"
+     ]
+    },
+    {
+     "text": "朝鮮半島から伝わった灰吹法が、",
+     "start_frame": 118,
+     "end_frame": 212,
+     "highlight_tokens": [
+      "1533年",
+      "灰吹法",
+      "銀だけが残ります"
+     ]
+    },
+    {
+     "text": "ここで使われ始めたのです。",
+     "start_frame": 212,
+     "end_frame": 290,
+     "highlight_tokens": [
+      "1533年",
+      "灰吹法",
+      "銀だけが残ります"
+     ]
+    },
+    {
+     "text": "銀を含む鉱石を鉛と一緒に溶かし、銀を鉛に移します。",
+     "start_frame": 290,
+     "end_frame": 460,
+     "highlight_tokens": [
+      "1533年",
+      "灰吹法",
+      "銀だけが残ります"
+     ]
+    },
+    {
+     "text": "それを灰の上で熱すると、鉛は灰に染みこみ、",
+     "start_frame": 460,
+     "end_frame": 588,
+     "highlight_tokens": [
+      "1533年",
+      "灰吹法",
+      "銀だけが残ります"
+     ]
+    },
+    {
+     "text": "銀だけが残ります。",
+     "start_frame": 588,
+     "end_frame": 654,
+     "highlight_tokens": [
+      "1533年",
+      "灰吹法",
+      "銀だけが残ります"
+     ]
+    },
+    {
+     "text": "鉱脈に技術が加わったことで、山あいの谷は、",
+     "start_frame": 654,
+     "end_frame": 767,
+     "highlight_tokens": [
+      "1533年",
+      "灰吹法",
+      "銀だけが残ります"
+     ]
+    },
+    {
+     "text": "銀の大産地へ変わっていきました。",
+     "start_frame": 767,
+     "end_frame": 863,
+     "highlight_tokens": [
+      "1533年",
+      "灰吹法",
+      "銀だけが残ります"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s21.wav",
+   "audio_duration_sec": 24.879,
+   "scene_duration_sec": 25.433,
+   "start_frame": 16690,
+   "duration_frames": 763,
+   "subtitle_chunks": [
+    {
+     "text": "では、取り出した銀は、どこへ向かったのか？",
+     "start_frame": 0,
+     "end_frame": 110,
+     "highlight_tokens": [
+      "温泉津",
+      "沖泊",
+      "およそ10キロ",
+      "世界遺産"
+     ]
+    },
+    {
+     "text": "谷から海への道をたどります。",
+     "start_frame": 125,
+     "end_frame": 213,
+     "highlight_tokens": [
+      "温泉津",
+      "沖泊",
+      "およそ10キロ",
+      "世界遺産"
+     ]
+    },
+    {
+     "text": "大森から日本海の港、温泉津や沖泊までは、",
+     "start_frame": 213,
+     "end_frame": 343,
+     "highlight_tokens": [
+      "温泉津",
+      "沖泊",
+      "およそ10キロ",
+      "世界遺産"
+     ]
+    },
+    {
+     "text": "直線でおよそ10キロ。",
+     "start_frame": 343,
+     "end_frame": 418,
+     "highlight_tokens": [
+      "温泉津",
+      "沖泊",
+      "およそ10キロ",
+      "世界遺産"
+     ]
+    },
+    {
+     "text": "銀を運んだこの街道と港も、世界遺産の一部です。",
+     "start_frame": 418,
+     "end_frame": 573,
+     "highlight_tokens": [
+      "温泉津",
+      "沖泊",
+      "およそ10キロ",
+      "世界遺産"
+     ]
+    },
+    {
+     "text": "山あいの谷は、短い山道1本で、",
+     "start_frame": 573,
+     "end_frame": 677,
+     "highlight_tokens": [
+      "温泉津",
+      "沖泊",
+      "およそ10キロ",
+      "世界遺産"
+     ]
+    },
+    {
+     "text": "海の道とつながっていました。",
+     "start_frame": 677,
+     "end_frame": 753,
+     "highlight_tokens": [
+      "温泉津",
+      "沖泊",
+      "およそ10キロ",
+      "世界遺産"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s22.wav",
+   "audio_duration_sec": 28.833,
+   "scene_duration_sec": 29.367,
+   "start_frame": 17453,
+   "duration_frames": 881,
+   "subtitle_chunks": [
+    {
+     "text": "2007年、石見銀山は、",
+     "start_frame": 0,
+     "end_frame": 84,
+     "highlight_tokens": [
+      "2007年",
+      "16世紀から20世紀",
+      "20世紀まで"
+     ]
+    },
+    {
+     "text": "日本の鉱山遺跡として初めて世界遺産に登録されました。",
+     "start_frame": 84,
+     "end_frame": 241,
+     "highlight_tokens": [
+      "2007年",
+      "16世紀から20世紀",
+      "20世紀まで"
+     ]
+    },
+    {
+     "text": "ユネスコの説明は、",
+     "start_frame": 241,
+     "end_frame": 290,
+     "highlight_tokens": [
+      "2007年",
+      "16世紀から20世紀",
+      "20世紀まで"
+     ]
+    },
+    {
+     "text": "16世紀から20世紀にかけて営まれた、",
+     "start_frame": 290,
+     "end_frame": 393,
+     "highlight_tokens": [
+      "2007年",
+      "16世紀から20世紀",
+      "20世紀まで"
+     ]
+    },
+    {
+     "text": "大規模な鉱山と精錬の跡、鉱山の集落が、",
+     "start_frame": 393,
+     "end_frame": 515,
+     "highlight_tokens": [
+      "2007年",
+      "16世紀から20世紀",
+      "20世紀まで"
+     ]
+    },
+    {
+     "text": "深い谷の間に残る、と記しています。",
+     "start_frame": 515,
+     "end_frame": 629,
+     "highlight_tokens": [
+      "2007年",
+      "16世紀から20世紀",
+      "20世紀まで"
+     ]
+    },
+    {
+     "text": "注目したいのは、20世紀まで、という言葉です。",
+     "start_frame": 629,
+     "end_frame": 758,
+     "highlight_tokens": [
+      "2007年",
+      "16世紀から20世紀",
+      "20世紀まで"
+     ]
+    },
+    {
+     "text": "銀の時代は、近代まで続いていたのです。",
+     "start_frame": 758,
+     "end_frame": 871,
+     "highlight_tokens": [
+      "2007年",
+      "16世紀から20世紀",
+      "20世紀まで"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s23.wav",
+   "audio_duration_sec": 32.867,
+   "scene_duration_sec": 33.433,
+   "start_frame": 18334,
+   "duration_frames": 1003,
+   "subtitle_chunks": [
+    {
+     "text": "関ヶ原の戦いの翌年、1601年。",
+     "start_frame": 0,
+     "end_frame": 127,
+     "highlight_tokens": [
+      "1601年",
+      "大久保長安",
+      "1923年",
+      "2年後"
+     ]
+    },
+    {
+     "text": "徳川幕府は石見銀山を直轄とし、",
+     "start_frame": 127,
+     "end_frame": 223,
+     "highlight_tokens": [
+      "1601年",
+      "大久保長安",
+      "1923年",
+      "2年後"
+     ]
+    },
+    {
+     "text": "大久保長安を代官に置きます。",
+     "start_frame": 223,
+     "end_frame": 317,
+     "highlight_tokens": [
+      "1601年",
+      "大久保長安",
+      "1923年",
+      "2年後"
+     ]
+    },
+    {
+     "text": "銀は、幕府が直接押さえる資源になりました。",
+     "start_frame": 317,
+     "end_frame": 443,
+     "highlight_tokens": [
+      "1601年",
+      "大久保長安",
+      "1923年",
+      "2年後"
+     ]
+    },
+    {
+     "text": "採掘は20世紀まで続き、1923年に休山します。",
+     "start_frame": 443,
+     "end_frame": 628,
+     "highlight_tokens": [
+      "1601年",
+      "大久保長安",
+      "1923年",
+      "2年後"
+     ]
+    },
+    {
+     "text": "菅谷の最後の火から、わずか2年後です。",
+     "start_frame": 628,
+     "end_frame": 750,
+     "highlight_tokens": [
+      "1601年",
+      "大久保長安",
+      "1923年",
+      "2年後"
+     ]
+    },
+    {
+     "text": "鉄も銀も山あいで生まれたのに、",
+     "start_frame": 750,
+     "end_frame": 825,
+     "highlight_tokens": [
+      "1601年",
+      "大久保長安",
+      "1923年",
+      "2年後"
+     ]
+    },
+    {
+     "text": "県の中心が置かれたのは、",
+     "start_frame": 825,
+     "end_frame": 888,
+     "highlight_tokens": [
+      "1601年",
+      "大久保長安",
+      "1923年",
+      "2年後"
+     ]
+    },
+    {
+     "text": "なぜ湖のほとりの松江だったのでしょうか？",
+     "start_frame": 888,
+     "end_frame": 993,
+     "highlight_tokens": [
+      "1601年",
+      "大久保長安",
+      "1923年",
+      "2年後"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s24.wav",
+   "audio_duration_sec": 27.832,
+   "scene_duration_sec": 31.167,
+   "start_frame": 19337,
+   "duration_frames": 935,
+   "subtitle_chunks": [
+    {
+     "text": "1607年から1611年にかけて、",
+     "start_frame": 84,
+     "end_frame": 199,
+     "highlight_tokens": [
+      "堀尾吉晴",
+      "1611年",
+      "祈祷札",
+      "2015年",
+      "5つ目"
+     ]
+    },
+    {
+     "text": "堀尾吉晴が、宍道湖のほとりの丘に松江城を築きます。",
+     "start_frame": 199,
+     "end_frame": 358,
+     "highlight_tokens": [
+      "堀尾吉晴",
+      "1611年",
+      "祈祷札",
+      "2015年",
+      "5つ目"
+     ]
+    },
+    {
+     "text": "2012年、慶長16年、",
+     "start_frame": 358,
+     "end_frame": 445,
+     "highlight_tokens": [
+      "堀尾吉晴",
+      "1611年",
+      "祈祷札",
+      "2015年",
+      "5つ目"
+     ]
+    },
+    {
+     "text": "つまり1611年と記された天守の祈祷札が見つかり、",
+     "start_frame": 445,
+     "end_frame": 582,
+     "highlight_tokens": [
+      "堀尾吉晴",
+      "1611年",
+      "祈祷札",
+      "2015年",
+      "5つ目"
+     ]
+    },
+    {
+     "text": "築城の年が裏づけられました。",
+     "start_frame": 582,
+     "end_frame": 669,
+     "highlight_tokens": [
+      "堀尾吉晴",
+      "1611年",
+      "祈祷札",
+      "2015年",
+      "5つ目"
+     ]
+    },
+    {
+     "text": "そして2015年、天守は国宝に指定されます。",
+     "start_frame": 669,
+     "end_frame": 805,
+     "highlight_tokens": [
+      "堀尾吉晴",
+      "1611年",
+      "祈祷札",
+      "2015年",
+      "5つ目"
+     ]
+    },
+    {
+     "text": "国宝の天守としては、全国で5つ目でした。",
+     "start_frame": 805,
+     "end_frame": 925,
+     "highlight_tokens": [
+      "堀尾吉晴",
+      "1611年",
+      "祈祷札",
+      "2015年",
+      "5つ目"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s25.wav",
+   "audio_duration_sec": 28.64,
+   "scene_duration_sec": 29.2,
+   "start_frame": 20272,
+   "duration_frames": 876,
+   "subtitle_chunks": [
+    {
+     "text": "第2章で見た、斐伊川の地図に戻ります。",
+     "start_frame": 0,
+     "end_frame": 123,
+     "highlight_tokens": [
+      "1635年",
+      "宍道湖",
+      "1本の川"
+     ]
+    },
+    {
+     "text": "出雲河川事務所の資料によると、1635年、",
+     "start_frame": 123,
+     "end_frame": 257,
+     "highlight_tokens": [
+      "1635年",
+      "宍道湖",
+      "1本の川"
+     ]
+    },
+    {
+     "text": "寛永12年の洪水で、",
+     "start_frame": 257,
+     "end_frame": 322,
+     "highlight_tokens": [
+      "1635年",
+      "宍道湖",
+      "1本の川"
+     ]
+    },
+    {
+     "text": "斐伊川は宍道湖へ注ぐ流れに変わりました。",
+     "start_frame": 322,
+     "end_frame": 438,
+     "highlight_tokens": [
+      "1635年",
+      "宍道湖",
+      "1本の川"
+     ]
+    },
+    {
+     "text": "上流の奥出雲では、鉄穴流しの土砂が、",
+     "start_frame": 438,
+     "end_frame": 542,
+     "highlight_tokens": [
+      "1635年",
+      "宍道湖",
+      "1本の川"
+     ]
+    },
+    {
+     "text": "この川に流れ込んでいました。",
+     "start_frame": 542,
+     "end_frame": 623,
+     "highlight_tokens": [
+      "1635年",
+      "宍道湖",
+      "1本の川"
+     ]
+    },
+    {
+     "text": "青銅の谷も、鉄の山も、湖のほとりの城下町も、",
+     "start_frame": 623,
+     "end_frame": 768,
+     "highlight_tokens": [
+      "1635年",
+      "宍道湖",
+      "1本の川"
+     ]
+    },
+    {
+     "text": "1本の川でつながっていたのです。",
+     "start_frame": 768,
+     "end_frame": 866,
+     "highlight_tokens": [
+      "1635年",
+      "宍道湖",
+      "1本の川"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s26.wav",
+   "audio_duration_sec": 31.968,
+   "scene_duration_sec": 32.7,
+   "start_frame": 21148,
+   "duration_frames": 981,
+   "subtitle_chunks": [
+    {
+     "text": "1638年には松平直政が入り、",
+     "start_frame": 0,
+     "end_frame": 109,
+     "highlight_tokens": [
+      "1921年",
+      "1923年",
+      "1955年"
+     ]
+    },
+    {
+     "text": "松江藩はおよそ230年続きます。",
+     "start_frame": 109,
+     "end_frame": 232,
+     "highlight_tokens": [
+      "1921年",
+      "1923年",
+      "1955年"
+     ]
+    },
+    {
+     "text": "ところが、ここで年号を並べ直すと、",
+     "start_frame": 232,
+     "end_frame": 330,
+     "highlight_tokens": [
+      "1921年",
+      "1923年",
+      "1955年"
+     ]
+    },
+    {
+     "text": "おかしなことに気づきます。",
+     "start_frame": 330,
+     "end_frame": 400,
+     "highlight_tokens": [
+      "1921年",
+      "1923年",
+      "1955年"
+     ]
+    },
+    {
+     "text": "鉄の終わりは1921年、銀の終わりは1923年。",
+     "start_frame": 400,
+     "end_frame": 586,
+     "highlight_tokens": [
+      "1921年",
+      "1923年",
+      "1955年"
+     ]
+    },
+    {
+     "text": "それなのに、島根の人口が最大になったのは、",
+     "start_frame": 586,
+     "end_frame": 700,
+     "highlight_tokens": [
+      "1921年",
+      "1923年",
+      "1955年"
+     ]
+    },
+    {
+     "text": "1955年でした。",
+     "start_frame": 700,
+     "end_frame": 783,
+     "highlight_tokens": [
+      "1921年",
+      "1923年",
+      "1955年"
+     ]
+    },
+    {
+     "text": "金属が尽きたから人が減った。",
+     "start_frame": 783,
+     "end_frame": 872,
+     "highlight_tokens": [
+      "1921年",
+      "1923年",
+      "1955年"
+     ]
+    },
+    {
+     "text": "本当に、そう言い切れるでしょうか？",
+     "start_frame": 872,
+     "end_frame": 966,
+     "highlight_tokens": [
+      "1921年",
+      "1923年",
+      "1955年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 6,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s27.wav",
+   "audio_duration_sec": 29.265,
+   "scene_duration_sec": 32.6,
+   "start_frame": 22129,
+   "duration_frames": 978,
+   "subtitle_chunks": [
+    {
+     "text": "別の説明を、一度まじめに立ててみます。",
+     "start_frame": 84,
+     "end_frame": 201,
+     "highlight_tokens": [
+      "1920年代",
+      "第1回国勢調査"
+     ]
+    },
+    {
+     "text": "鉄と銀が終わり、仕事を失った人たちが県を離れた。",
+     "start_frame": 201,
+     "end_frame": 347,
+     "highlight_tokens": [
+      "1920年代",
+      "第1回国勢調査"
+     ]
+    },
+    {
+     "text": "もしそうなら、",
+     "start_frame": 347,
+     "end_frame": 386,
+     "highlight_tokens": [
+      "1920年代",
+      "第1回国勢調査"
+     ]
+    },
+    {
+     "text": "人口は1920年代から減り始めるはずです。",
+     "start_frame": 386,
+     "end_frame": 528,
+     "highlight_tokens": [
+      "1920年代",
+      "第1回国勢調査"
+     ]
+    },
+    {
+     "text": "手元には、",
+     "start_frame": 528,
+     "end_frame": 560,
+     "highlight_tokens": [
+      "1920年代",
+      "第1回国勢調査"
+     ]
+    },
+    {
+     "text": "1920年の第1回国勢調査から続く記録があります。",
+     "start_frame": 560,
+     "end_frame": 727,
+     "highlight_tokens": [
+      "1920年代",
+      "第1回国勢調査"
+     ]
+    },
+    {
+     "text": "ここで一度、止めて考えてみてください。",
+     "start_frame": 727,
+     "end_frame": 829,
+     "highlight_tokens": [
+      "1920年代",
+      "第1回国勢調査"
+     ]
+    },
+    {
+     "text": "島根の人口の曲線は、どこで下がると思いますか？",
+     "start_frame": 829,
+     "end_frame": 968,
+     "highlight_tokens": [
+      "1920年代",
+      "第1回国勢調査"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s28.wav",
+   "audio_duration_sec": 34.726,
+   "scene_duration_sec": 35.667,
+   "start_frame": 23107,
+   "duration_frames": 1070,
+   "subtitle_chunks": [
+    {
+     "text": "重ねてみると——。",
+     "start_frame": 0,
+     "end_frame": 53,
+     "highlight_tokens": [
+      "約71万人",
+      "92万9,066人",
+      "15万5,491人",
+      "約6割"
+     ]
+    },
+    {
+     "text": "1920年の島根は、約71万人。",
+     "start_frame": 65,
+     "end_frame": 211,
+     "highlight_tokens": [
+      "約71万人",
+      "92万9,066人",
+      "15万5,491人",
+      "約6割"
+     ]
+    },
+    {
+     "text": "鉄と銀が終わったあとも、",
+     "start_frame": 211,
+     "end_frame": 271,
+     "highlight_tokens": [
+      "約71万人",
+      "92万9,066人",
+      "15万5,491人",
+      "約6割"
+     ]
+    },
+    {
+     "text": "人口は減るどころか増え、",
+     "start_frame": 271,
+     "end_frame": 335,
+     "highlight_tokens": [
+      "約71万人",
+      "92万9,066人",
+      "15万5,491人",
+      "約6割"
+     ]
+    },
+    {
+     "text": "1955年に92万9,",
+     "start_frame": 335,
+     "end_frame": 420,
+     "highlight_tokens": [
+      "約71万人",
+      "92万9,066人",
+      "15万5,491人",
+      "約6割"
+     ]
+    },
+    {
+     "text": "066人で頂点に達します。",
+     "start_frame": 420,
+     "end_frame": 521,
+     "highlight_tokens": [
+      "約71万人",
+      "92万9,066人",
+      "15万5,491人",
+      "約6割"
+     ]
+    },
+    {
+     "text": "下がるのは、その後です。",
+     "start_frame": 521,
+     "end_frame": 597,
+     "highlight_tokens": [
+      "約71万人",
+      "92万9,066人",
+      "15万5,491人",
+      "約6割"
+     ]
+    },
+    {
+     "text": "1970年までの15年間で、15万5,",
+     "start_frame": 609,
+     "end_frame": 745,
+     "highlight_tokens": [
+      "約71万人",
+      "92万9,066人",
+      "15万5,491人",
+      "約6割"
+     ]
+    },
+    {
+     "text": "491人の減少。",
+     "start_frame": 745,
+     "end_frame": 815,
+     "highlight_tokens": [
+      "約71万人",
+      "92万9,066人",
+      "15万5,491人",
+      "約6割"
+     ]
+    },
+    {
+     "text": "2020年までに減った人数の、約6割が、",
+     "start_frame": 836,
+     "end_frame": 962,
+     "highlight_tokens": [
+      "約71万人",
+      "92万9,066人",
+      "15万5,491人",
+      "約6割"
+     ]
+    },
+    {
+     "text": "この15年に集中していました。",
+     "start_frame": 962,
+     "end_frame": 1048,
+     "highlight_tokens": [
+      "約71万人",
+      "92万9,066人",
+      "15万5,491人",
+      "約6割"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s29.wav",
+   "audio_duration_sec": 29.156,
+   "scene_duration_sec": 29.7,
+   "start_frame": 24177,
+   "duration_frames": 891,
+   "subtitle_chunks": [
+    {
+     "text": "15万5,491人を15年で割ると、",
+     "start_frame": 0,
+     "end_frame": 120,
+     "highlight_tokens": [
+      "約1万人",
+      "約25万8千人",
+      "約1.5倍"
+     ]
+    },
+    {
+     "text": "1年あたり約1万人。",
+     "start_frame": 120,
+     "end_frame": 197,
+     "highlight_tokens": [
+      "約1万人",
+      "約25万8千人",
+      "約1.5倍"
+     ]
+    },
+    {
+     "text": "毎年、町ひとつ分の人が、県から減り続けた計算です。",
+     "start_frame": 197,
+     "end_frame": 365,
+     "highlight_tokens": [
+      "約1万人",
+      "約25万8千人",
+      "約1.5倍"
+     ]
+    },
+    {
+     "text": "1955年からの減少を通して数えると、",
+     "start_frame": 365,
+     "end_frame": 482,
+     "highlight_tokens": [
+      "約1万人",
+      "約25万8千人",
+      "約1.5倍"
+     ]
+    },
+    {
+     "text": "約25万8千人。",
+     "start_frame": 482,
+     "end_frame": 559,
+     "highlight_tokens": [
+      "約1万人",
+      "約25万8千人",
+      "約1.5倍"
+     ]
+    },
+    {
+     "text": "いまの出雲市の人口、約17万3千人の、",
+     "start_frame": 559,
+     "end_frame": 684,
+     "highlight_tokens": [
+      "約1万人",
+      "約25万8千人",
+      "約1.5倍"
+     ]
+    },
+    {
+     "text": "約1.5倍にあたります。",
+     "start_frame": 684,
+     "end_frame": 764,
+     "highlight_tokens": [
+      "約1万人",
+      "約25万8千人",
+      "約1.5倍"
+     ]
+    },
+    {
+     "text": "出雲市がまるごと1つ半、消えた規模です。",
+     "start_frame": 764,
+     "end_frame": 881,
+     "highlight_tokens": [
+      "約1万人",
+      "約25万8千人",
+      "約1.5倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s30.wav",
+   "audio_duration_sec": 36.603,
+   "scene_duration_sec": 37.167,
+   "start_frame": 25068,
+   "duration_frames": 1115,
+   "subtitle_chunks": [
+    {
+     "text": "第1章で見た、1955年の92万9,066人。",
+     "start_frame": 0,
+     "end_frame": 180,
+     "highlight_tokens": [
+      "約17%増え",
+      "約17%の減少",
+      "向きだけが逆"
+     ]
+    },
+    {
+     "text": "その直後の15年間、全国はどうだったのか？",
+     "start_frame": 180,
+     "end_frame": 310,
+     "highlight_tokens": [
+      "約17%増え",
+      "約17%の減少",
+      "向きだけが逆"
+     ]
+    },
+    {
+     "text": "全国の人口は、約8,",
+     "start_frame": 325,
+     "end_frame": 402,
+     "highlight_tokens": [
+      "約17%増え",
+      "約17%の減少",
+      "向きだけが逆"
+     ]
+    },
+    {
+     "text": "928万人から約1億467万人へ、",
+     "start_frame": 402,
+     "end_frame": 541,
+     "highlight_tokens": [
+      "約17%増え",
+      "約17%の減少",
+      "向きだけが逆"
+     ]
+    },
+    {
+     "text": "約17%増えています。",
+     "start_frame": 541,
+     "end_frame": 631,
+     "highlight_tokens": [
+      "約17%増え",
+      "約17%の減少",
+      "向きだけが逆"
+     ]
+    },
+    {
+     "text": "島根は約17%の減少。",
+     "start_frame": 631,
+     "end_frame": 722,
+     "highlight_tokens": [
+      "約17%増え",
+      "約17%の減少",
+      "向きだけが逆"
+     ]
+    },
+    {
+     "text": "ほぼ同じ幅で、向きだけが逆でした。",
+     "start_frame": 732,
+     "end_frame": 853,
+     "highlight_tokens": [
+      "約17%増え",
+      "約17%の減少",
+      "向きだけが逆"
+     ]
+    },
+    {
+     "text": "2020年の島根は、",
+     "start_frame": 853,
+     "end_frame": 919,
+     "highlight_tokens": [
+      "約17%増え",
+      "約17%の減少",
+      "向きだけが逆"
+     ]
+    },
+    {
+     "text": "100年前の1920年の約71万人よりも、",
+     "start_frame": 919,
+     "end_frame": 1050,
+     "highlight_tokens": [
+      "約17%増え",
+      "約17%の減少",
+      "向きだけが逆"
+     ]
+    },
+    {
+     "text": "少なくなっています。",
+     "start_frame": 1050,
+     "end_frame": 1105,
+     "highlight_tokens": [
+      "約17%増え",
+      "約17%の減少",
+      "向きだけが逆"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s31",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s31.wav",
+   "audio_duration_sec": 32.395,
+   "scene_duration_sec": 32.933,
+   "start_frame": 26183,
+   "duration_frames": 988,
+   "subtitle_chunks": [
+    {
+     "text": "1970年、国は過疎地域対策緊急措置法を施行します。",
+     "start_frame": 0,
+     "end_frame": 194,
+     "highlight_tokens": [
+      "1970年",
+      "過疎地域対策緊急措置法",
+      "30年以上"
+     ]
+    },
+    {
+     "text": "急激に人が減る地域に向けた、",
+     "start_frame": 194,
+     "end_frame": 276,
+     "highlight_tokens": [
+      "1970年",
+      "過疎地域対策緊急措置法",
+      "30年以上"
+     ]
+    },
+    {
+     "text": "最初の過疎対策の法律です。",
+     "start_frame": 276,
+     "end_frame": 368,
+     "highlight_tokens": [
+      "1970年",
+      "過疎地域対策緊急措置法",
+      "30年以上"
+     ]
+    },
+    {
+     "text": "島根の人口が15年で約17%減った、",
+     "start_frame": 368,
+     "end_frame": 491,
+     "highlight_tokens": [
+      "1970年",
+      "過疎地域対策緊急措置法",
+      "30年以上"
+     ]
+    },
+    {
+     "text": "その終点の年でした。",
+     "start_frame": 491,
+     "end_frame": 566,
+     "highlight_tokens": [
+      "1970年",
+      "過疎地域対策緊急措置法",
+      "30年以上"
+     ]
+    },
+    {
+     "text": "金属が終わってから30年以上、",
+     "start_frame": 566,
+     "end_frame": 646,
+     "highlight_tokens": [
+      "1970年",
+      "過疎地域対策緊急措置法",
+      "30年以上"
+     ]
+    },
+    {
+     "text": "人はむしろ増えていたのです。",
+     "start_frame": 646,
+     "end_frame": 724,
+     "highlight_tokens": [
+      "1970年",
+      "過疎地域対策緊急措置法",
+      "30年以上"
+     ]
+    },
+    {
+     "text": "では、人が大きく減ったいまの島根に、",
+     "start_frame": 724,
+     "end_frame": 814,
+     "highlight_tokens": [
+      "1970年",
+      "過疎地域対策緊急措置法",
+      "30年以上"
+     ]
+    },
+    {
+     "text": "金属の時代の何が残り、",
+     "start_frame": 814,
+     "end_frame": 882,
+     "highlight_tokens": [
+      "1970年",
+      "過疎地域対策緊急措置法",
+      "30年以上"
+     ]
+    },
+    {
+     "text": "どの町が人口を保っているのでしょうか？",
+     "start_frame": 882,
+     "end_frame": 978,
+     "highlight_tokens": [
+      "1970年",
+      "過疎地域対策緊急措置法",
+      "30年以上"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s32",
+   "chapter_no": 7,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s32.wav",
+   "audio_duration_sec": 26.015,
+   "scene_duration_sec": 29.367,
+   "start_frame": 27171,
+   "duration_frames": 881,
+   "subtitle_chunks": [
+    {
+     "text": "奥出雲町横田。",
+     "start_frame": 84,
+     "end_frame": 146,
+     "highlight_tokens": [
+      "日刀保たたら",
+      "1977年",
+      "玉鋼",
+      "56年後"
+     ]
+    },
+    {
+     "text": "冬になると、日刀保たたらの炉に火が入ります。",
+     "start_frame": 157,
+     "end_frame": 291,
+     "highlight_tokens": [
+      "日刀保たたら",
+      "1977年",
+      "玉鋼",
+      "56年後"
+     ]
+    },
+    {
+     "text": "1977年から、日本刀の原料となる玉鋼を作り続ける、",
+     "start_frame": 291,
+     "end_frame": 474,
+     "highlight_tokens": [
+      "日刀保たたら",
+      "1977年",
+      "玉鋼",
+      "56年後"
+     ]
+    },
+    {
+     "text": "国内で唯一の操業です。",
+     "start_frame": 474,
+     "end_frame": 561,
+     "highlight_tokens": [
+      "日刀保たたら",
+      "1977年",
+      "玉鋼",
+      "56年後"
+     ]
+    },
+    {
+     "text": "菅谷で最後の火が落ちてから、56年後の再開でした。",
+     "start_frame": 561,
+     "end_frame": 714,
+     "highlight_tokens": [
+      "日刀保たたら",
+      "1977年",
+      "玉鋼",
+      "56年後"
+     ]
+    },
+    {
+     "text": "山あいの鉄の技術は、形を変えて、いまも生きています。",
+     "start_frame": 714,
+     "end_frame": 871,
+     "highlight_tokens": [
+      "日刀保たたら",
+      "1977年",
+      "玉鋼",
+      "56年後"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s33",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s33.wav",
+   "audio_duration_sec": 27.968,
+   "scene_duration_sec": 28.533,
+   "start_frame": 28052,
+   "duration_frames": 856,
+   "subtitle_chunks": [
+    {
+     "text": "松江城の周りを、昭和の空中写真と、",
+     "start_frame": 0,
+     "end_frame": 104,
+     "highlight_tokens": [
+      "昭和の空中写真",
+      "堀の線",
+      "1611年"
+     ]
+    },
+    {
+     "text": "いまの写真で重ねてみます。",
+     "start_frame": 104,
+     "end_frame": 178,
+     "highlight_tokens": [
+      "昭和の空中写真",
+      "堀の線",
+      "1611年"
+     ]
+    },
+    {
+     "text": "城を囲む堀の線は、ほぼそのままです。",
+     "start_frame": 178,
+     "end_frame": 294,
+     "highlight_tokens": [
+      "昭和の空中写真",
+      "堀の線",
+      "1611年"
+     ]
+    },
+    {
+     "text": "1611年の築城のころに形づくられた堀が、",
+     "start_frame": 294,
+     "end_frame": 426,
+     "highlight_tokens": [
+      "昭和の空中写真",
+      "堀の線",
+      "1611年"
+     ]
+    },
+    {
+     "text": "いまの地図にも残っているのです。",
+     "start_frame": 426,
+     "end_frame": 505,
+     "highlight_tokens": [
+      "昭和の空中写真",
+      "堀の線",
+      "1611年"
+     ]
+    },
+    {
+     "text": "変わったのは、その外側に広がった家並みでした。",
+     "start_frame": 517,
+     "end_frame": 650,
+     "highlight_tokens": [
+      "昭和の空中写真",
+      "堀の線",
+      "1611年"
+     ]
+    },
+    {
+     "text": "湖と川の城下町は、いまも県庁所在地として、",
+     "start_frame": 650,
+     "end_frame": 782,
+     "highlight_tokens": [
+      "昭和の空中写真",
+      "堀の線",
+      "1611年"
+     ]
+    },
+    {
+     "text": "県の中心にあります。",
+     "start_frame": 782,
+     "end_frame": 846,
+     "highlight_tokens": [
+      "昭和の空中写真",
+      "堀の線",
+      "1611年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s34",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s34.wav",
+   "audio_duration_sec": 28.496,
+   "scene_duration_sec": 29.033,
+   "start_frame": 28908,
+   "duration_frames": 871,
+   "subtitle_chunks": [
+    {
+     "text": "いまの人の集まりを、夜の光で見てみます。",
+     "start_frame": 0,
+     "end_frame": 129,
+     "highlight_tokens": [
+      "約20万3,600人",
+      "約17万2,800人",
+      "半分を超えます"
+     ]
+    },
+    {
+     "text": "2020年の松江市は、約20万3,600人。",
+     "start_frame": 129,
+     "end_frame": 282,
+     "highlight_tokens": [
+      "約20万3,600人",
+      "約17万2,800人",
+      "半分を超えます"
+     ]
+    },
+    {
+     "text": "出雲市は約17万2,800人です。",
+     "start_frame": 282,
+     "end_frame": 402,
+     "highlight_tokens": [
+      "約20万3,600人",
+      "約17万2,800人",
+      "半分を超えます"
+     ]
+    },
+    {
+     "text": "2つの市を合わせると、県の人口の半分を超えます。",
+     "start_frame": 402,
+     "end_frame": 549,
+     "highlight_tokens": [
+      "約20万3,600人",
+      "約17万2,800人",
+      "半分を超えます"
+     ]
+    },
+    {
+     "text": "2015年と比べると、松江は減り、",
+     "start_frame": 549,
+     "end_frame": 651,
+     "highlight_tokens": [
+      "約20万3,600人",
+      "約17万2,800人",
+      "半分を超えます"
+     ]
+    },
+    {
+     "text": "出雲はわずかに増えました。",
+     "start_frame": 651,
+     "end_frame": 727,
+     "highlight_tokens": [
+      "約20万3,600人",
+      "約17万2,800人",
+      "半分を超えます"
+     ]
+    },
+    {
+     "text": "同じ県のなかでも、人の動きは一様ではありません。",
+     "start_frame": 727,
+     "end_frame": 861,
+     "highlight_tokens": [
+      "約20万3,600人",
+      "約17万2,800人",
+      "半分を超えます"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s35",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s35.wav",
+   "audio_duration_sec": 25.631,
+   "scene_duration_sec": 26.167,
+   "start_frame": 29779,
+   "duration_frames": 785,
+   "subtitle_chunks": [
+    {
+     "text": "2013年、出雲大社では、",
+     "start_frame": 0,
+     "end_frame": 91,
+     "highlight_tokens": [
+      "2013年",
+      "60年ぶり",
+      "4つの時代"
+     ]
+    },
+    {
+     "text": "60年ぶりの平成の大遷宮が行われました。",
+     "start_frame": 91,
+     "end_frame": 222,
+     "highlight_tokens": [
+      "2013年",
+      "60年ぶり",
+      "4つの時代"
+     ]
+    },
+    {
+     "text": "荒神谷の谷、菅谷の高殿、龍源寺間歩、",
+     "start_frame": 222,
+     "end_frame": 340,
+     "highlight_tokens": [
+      "2013年",
+      "60年ぶり",
+      "4つの時代"
+     ]
+    },
+    {
+     "text": "そして国宝の松江城天守。",
+     "start_frame": 340,
+     "end_frame": 426,
+     "highlight_tokens": [
+      "2013年",
+      "60年ぶり",
+      "4つの時代"
+     ]
+    },
+    {
+     "text": "青銅、鉄、銀、城下町。",
+     "start_frame": 426,
+     "end_frame": 521,
+     "highlight_tokens": [
+      "2013年",
+      "60年ぶり",
+      "4つの時代"
+     ]
+    },
+    {
+     "text": "島根の4つの時代の跡は、人が減ったいまも、",
+     "start_frame": 531,
+     "end_frame": 649,
+     "highlight_tokens": [
+      "2013年",
+      "60年ぶり",
+      "4つの時代"
+     ]
+    },
+    {
+     "text": "歩いて確かめられる場所に、",
+     "start_frame": 649,
+     "end_frame": 712,
+     "highlight_tokens": [
+      "2013年",
+      "60年ぶり",
+      "4つの時代"
+     ]
+    },
+    {
+     "text": "そのまま残っています。",
+     "start_frame": 712,
+     "end_frame": 775,
+     "highlight_tokens": [
+      "2013年",
+      "60年ぶり",
+      "4つの時代"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s36",
+   "chapter_no": 99,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s36.wav",
+   "audio_duration_sec": 32.451,
+   "scene_duration_sec": 36.167,
+   "start_frame": 30564,
+   "duration_frames": 1085,
+   "subtitle_chunks": [
+    {
+     "text": "島根の人口が少ないのは、",
+     "start_frame": 84,
+     "end_frame": 156,
+     "highlight_tokens": [
+      "1955年",
+      "15年間",
+      "時代のほう"
+     ]
+    },
+    {
+     "text": "昔から辺境だったからでも、",
+     "start_frame": 156,
+     "end_frame": 226,
+     "highlight_tokens": [
+      "1955年",
+      "15年間",
+      "時代のほう"
+     ]
+    },
+    {
+     "text": "鉄と銀が尽きたからでもありません。",
+     "start_frame": 226,
+     "end_frame": 321,
+     "highlight_tokens": [
+      "1955年",
+      "15年間",
+      "時代のほう"
+     ]
+    },
+    {
+     "text": "金属の時代が終わったあとも、",
+     "start_frame": 321,
+     "end_frame": 390,
+     "highlight_tokens": [
+      "1955年",
+      "15年間",
+      "時代のほう"
+     ]
+    },
+    {
+     "text": "人口は1955年まで増え続けました。",
+     "start_frame": 390,
+     "end_frame": 526,
+     "highlight_tokens": [
+      "1955年",
+      "15年間",
+      "時代のほう"
+     ]
+    },
+    {
+     "text": "減ったのは、全国が約17%増えた、その15年間です。",
+     "start_frame": 526,
+     "end_frame": 722,
+     "highlight_tokens": [
+      "1955年",
+      "15年間",
+      "時代のほう"
+     ]
+    },
+    {
+     "text": "宍道湖の広がりも、船通山の高さも、",
+     "start_frame": 722,
+     "end_frame": 832,
+     "highlight_tokens": [
+      "1955年",
+      "15年間",
+      "時代のほう"
+     ]
+    },
+    {
+     "text": "70年前と変わりません。",
+     "start_frame": 832,
+     "end_frame": 917,
+     "highlight_tokens": [
+      "1955年",
+      "15年間",
+      "時代のほう"
+     ]
+    },
+    {
+     "text": "変わったのは、人が暮らす場所を選ぶ、",
+     "start_frame": 917,
+     "end_frame": 1010,
+     "highlight_tokens": [
+      "1955年",
+      "15年間",
+      "時代のほう"
+     ]
+    },
+    {
+     "text": "時代のほうでした。",
+     "start_frame": 1010,
+     "end_frame": 1064,
+     "highlight_tokens": [
+      "1955年",
+      "15年間",
+      "時代のほう"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s37",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s37.wav",
+   "audio_duration_sec": 24.823,
+   "scene_duration_sec": 30.433,
+   "start_frame": 31649,
+   "duration_frames": 913,
+   "subtitle_chunks": [
+    {
+     "text": "あなたの故郷にも、",
+     "start_frame": 0,
+     "end_frame": 50,
+     "highlight_tokens": [
+      "産業の跡",
+      "別の時代"
+     ]
+    },
+    {
+     "text": "昔は地域で一番だった産業の跡は残っていますか？",
+     "start_frame": 50,
+     "end_frame": 180,
+     "highlight_tokens": [
+      "産業の跡",
+      "別の時代"
+     ]
+    },
+    {
+     "text": "人が減り始めたのは、",
+     "start_frame": 198,
+     "end_frame": 258,
+     "highlight_tokens": [
+      "産業の跡",
+      "別の時代"
+     ]
+    },
+    {
+     "text": "その産業が終わった時でしたか、",
+     "start_frame": 258,
+     "end_frame": 334,
+     "highlight_tokens": [
+      "産業の跡",
+      "別の時代"
+     ]
+    },
+    {
+     "text": "それとも別の時代でしたか？",
+     "start_frame": 334,
+     "end_frame": 414,
+     "highlight_tokens": [
+      "産業の跡",
+      "別の時代"
+     ]
+    },
+    {
+     "text": "ぜひコメントで教えてください。",
+     "start_frame": 432,
+     "end_frame": 501,
+     "highlight_tokens": [
+      "産業の跡",
+      "別の時代"
+     ]
+    },
+    {
+     "text": "ご視聴ありがとうございました。",
+     "start_frame": 510,
+     "end_frame": 579,
+     "highlight_tokens": [
+      "産業の跡",
+      "別の時代"
+     ]
+    },
+    {
+     "text": "この動画が役に立ったら、",
+     "start_frame": 589,
+     "end_frame": 653,
+     "highlight_tokens": [
+      "産業の跡",
+      "別の時代"
+     ]
+    },
+    {
+     "text": "高評価とチャンネル登録をお願いします。",
+     "start_frame": 653,
+     "end_frame": 751,
+     "highlight_tokens": [
+      "産業の跡",
+      "別の時代"
+     ]
+    }
+   ]
+  }
+ ]
+}

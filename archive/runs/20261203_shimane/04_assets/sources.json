@@ -1,0 +1,697 @@
+{
+ "generated_at": "2026-12-03T18:15:21.492105+09:00",
+ "video_title": "人口2番目に少ない島根に銅剣358本、なぜ？ 鉄と銀の県から人が減った本当の時期",
+ "target_place": "島根県",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(35.25, 132.75), zoom=8"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "global",
+    "s05",
+    "s17"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z8_35_25000_132_75000.png",
+   "notes": "zoom=8, center=(35.25, 132.75)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s01",
+    "s08",
+    "s10",
+    "s18",
+    "s33",
+    "s36"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s01",
+    "s06",
+    "s08",
+    "s13",
+    "s18",
+    "s25",
+    "s36"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s02",
+    "s07",
+    "s11",
+    "s14",
+    "s16",
+    "s20",
+    "s23",
+    "s28",
+    "s30",
+    "s32",
+    "s37"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z9_35_15000_132_65000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s03",
+    "s09",
+    "s12",
+    "s13",
+    "s15",
+    "s19",
+    "s22",
+    "s24",
+    "s25",
+    "s27",
+    "s29",
+    "s31",
+    "s35"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z9_35_27000_132_75000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s03",
+    "s04",
+    "s06",
+    "s08",
+    "s34",
+    "s36"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 島根県"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s17",
+    "s25"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 斐伊川"
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s21"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z12_35_10000_132_39000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s21",
+    "s29"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 島根県大田市"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s26"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z9_35_27000_132_78000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s33"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z14_35_47500_133_05070.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s34"
+   ],
+   "local_path": "04_assets/maps/nightlights_s34.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "statistics",
+   "title": "国勢調査（時系列・都道府県別人口 1920〜2020）",
+   "publisher_or_institution": "総務省統計局（e-Stat）",
+   "year": "1920–2020",
+   "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s01",
+    "s04",
+    "s06",
+    "s07",
+    "s08",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s34",
+    "s36",
+    "s37"
+   ],
+   "local_path": "",
+   "notes": "島根・鳥取の1920/1955/1970/2020年人口、松江市・出雲市の2015/2020年人口の確認先。時系列表は現在の県域ベースで揃える。"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "全国都道府県市区町村別面積調",
+   "publisher_or_institution": "国土地理院",
+   "year": "2020",
+   "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "",
+   "notes": "島根県の面積（約6,708km²）と人口密度の算出に使用。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "modern_map",
+   "title": "地理院地図／地理院タイル（色別標高図・陰影起伏図・旧版地図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "現行",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s03",
+    "s05",
+    "s10",
+    "s17",
+    "s18",
+    "s21",
+    "s33",
+    "s36"
+   ],
+   "local_path": "",
+   "notes": "出雲平野・斐伊川・宍道湖・中海・石見の山地の標高表現、荒神谷・加茂岩倉・菅谷・大森の位置表示に使用。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "modern_map",
+   "title": "国土数値情報（行政区域・河川・鉄道）",
+   "publisher_or_institution": "国土交通省",
+   "year": "現行",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s03",
+    "s13",
+    "s25"
+   ],
+   "local_path": "",
+   "notes": "行政区域と斐伊川などの河川データ。市町村別の人口変化の階級区分図に使用。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "primary_document",
+   "title": "Iwami Ginzan Silver Mine and its Cultural Landscape",
+   "publisher_or_institution": "UNESCO World Heritage Centre",
+   "year": "2007",
+   "url": "https://whc.unesco.org/en/list/1246",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s02",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23"
+   ],
+   "local_path": "",
+   "notes": "世界遺産登録（2007年）と顕著な普遍的価値の記述を確認。灰吹法・銀の搬出路の記述を参照。; Brief Synthesis / 銀の時代は近代まで",
+   "citation_text": "UNESCO World Heritage Centre, Iwami Ginzan Silver Mine and its Cultural Landscape (2007)"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "primary_document",
+   "title": "出雲国風土記（デジタルコレクション）",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "733（写本・刊本）",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s12",
+    "s14"
+   ],
+   "local_path": "",
+   "notes": "733年成立。国引き神話や郡ごとの記述を、古代出雲の原典として引用。公開範囲・保護期間満了のもののみ使用。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "local_history",
+   "title": "荒神谷遺跡・加茂岩倉遺跡 発掘調査・展示解説",
+   "publisher_or_institution": "島根県立古代出雲歴史博物館／島根県教育委員会",
+   "year": "1984–1996",
+   "url": "https://www.izm.ed.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s01",
+    "s09",
+    "s10",
+    "s11"
+   ],
+   "local_path": "",
+   "notes": "銅剣358本・銅鐸6個・銅矛16本、銅鐸39個の出土数と発見年、遺跡間の距離を確認。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "local_history",
+   "title": "日本遺産『出雲國たたら風土記〜鉄づくり千年が生んだ物語〜』",
+   "publisher_or_institution": "文化庁",
+   "year": "2016",
+   "url": "https://japan-heritage.bunka.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s15",
+    "s16",
+    "s32"
+   ],
+   "local_path": "",
+   "notes": "鉄穴流し・たたら・高殿の説明と、近世の鉄の国内シェアの紹介値。数値は引用元を明示して使う。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "local_history",
+   "title": "斐伊川の歴史と流路変遷",
+   "publisher_or_institution": "国土交通省 中国地方整備局 出雲河川事務所",
+   "year": "現行",
+   "url": "https://www.cgr.mlit.go.jp/izumo/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s13",
+    "s17",
+    "s25"
+   ],
+   "local_path": "",
+   "notes": "斐伊川の延長（約153km）と、1635年（寛永12年）に宍道湖へ注ぐ流れになったとされる経緯を確認。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "primary_document",
+   "title": "国指定文化財等データベース／文化遺産オンライン（松江城天守・菅谷たたら山内ほか）",
+   "publisher_or_institution": "文化庁",
+   "year": "現行",
+   "url": "https://kunishitei.bunka.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s02",
+    "s16",
+    "s24",
+    "s26",
+    "s35"
+   ],
+   "local_path": "",
+   "notes": "松江城天守の国宝指定（2015年）、菅谷たたら高殿の指定情報を確認。"
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "primary_document",
+   "title": "出雲国風土記",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "733（写本）",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "primary_document",
+   "title": "出雲国風土記（仁多郡の条）",
+   "publisher_or_institution": "出雲国（国立国会図書館デジタルコレクション所蔵本）",
+   "year": "733",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "",
+   "notes": "仁多郡 / 8世紀にすでに鉄の産地",
+   "citation_text": "『出雲国風土記』仁多郡条（733年）"
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "primary_document",
+   "title": "大正九年国勢調査報告",
+   "publisher_or_institution": "内閣統計局",
+   "year": "1920",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s27"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "archival_photo",
+   "title": "180504 Omori of Iwami Ginzan Silver Mine Oda Shimane pref Japan02bs4.jpg",
+   "publisher_or_institution": "663highland (Wikimedia Commons)",
+   "year": "2018",
+   "url": "https://commons.wikimedia.org/wiki/File:180504_Omori_of_Iwami_Ginzan_Silver_Mine_Oda_Shimane_pref_Japan02bs4.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/images/s02_secondary.jpg",
+   "notes": "資料・写真: 663highland / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "archival_photo",
+   "title": "Shimane MAI IMG 20161020 122649.jpg",
+   "publisher_or_institution": "G41rn8 (Wikimedia Commons)",
+   "year": "2016",
+   "url": "https://commons.wikimedia.org/wiki/File:Shimane_MAI_IMG_20161020_122649.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "04_assets/images/s09.jpg",
+   "notes": "資料・写真: G41rn8 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "archival_photo",
+   "title": "出雲国風土記考証",
+   "publisher_or_institution": "後藤蔵四郎 著 (国立国会図書館デジタルコレクション)",
+   "year": "1926",
+   "url": "https://dl.ndl.go.jp/pid/1020570",
+   "license": "国立国会図書館デジタルコレクション（保護期間満了・インターネット公開）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "04_assets/images/s12.jpg",
+   "notes": "資料: 出雲国風土記考証（国立国会図書館デジタルコレクション）"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "ai_illustration",
+   "title": "鉄穴流しの模式図（イメージ）",
+   "publisher_or_institution": "map-video-studio（模式図生成）",
+   "year": "",
+   "url": "",
+   "license": "Generated local schematic illustration",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "04_assets/images/s15_diagram.svg",
+   "notes": "模式図: ローカル図解生成 / 要約: Cross-section of a forested Japanese mountain slope being cut away, muddy water flowing down a long wooden and stone channel with stepped se"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "archival_photo",
+   "title": "Iwami Ginzan Silver Mine, Ryugenji Mabu Mine Shaft 002.JPG",
+   "publisher_or_institution": "Wakuwaku99 (Wikimedia Commons)",
+   "year": "2024",
+   "url": "https://commons.wikimedia.org/wiki/File:Iwami_Ginzan_Silver_Mine,_Ryugenji_Mabu_Mine_Shaft_002.JPG",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "04_assets/images/s19.jpg",
+   "notes": "資料・写真: Wakuwaku99 / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "ai_illustration",
+   "title": "灰吹法の模式図（イメージ）",
+   "publisher_or_institution": "map-video-studio（模式図生成）",
+   "year": "",
+   "url": "",
+   "license": "Generated local schematic illustration",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "04_assets/images/s20_diagram.svg",
+   "notes": "模式図: ローカル図解生成 / 要約: Cross-section of a small 16th century Japanese smelting hearth, molten lead and silver alloy heated on a bed of bone ash, the lead soaking d"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "archival_photo",
+   "title": "Matsue Castle Keep Tower 20230617.jpg",
+   "publisher_or_institution": "KishujiRapid (Wikimedia Commons)",
+   "year": "2023",
+   "url": "https://commons.wikimedia.org/wiki/File:Matsue_Castle_Keep_Tower_20230617.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "04_assets/images/s24.jpg",
+   "notes": "資料・写真: KishujiRapid / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "archival_photo",
+   "title": "Kishida-Reiko-1920.jpg",
+   "publisher_or_institution": "Ryūsei Kishida (Wikimedia Commons)",
+   "year": "1920",
+   "url": "https://commons.wikimedia.org/wiki/File:Kishida-Reiko-1920.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s27"
+   ],
+   "local_path": "04_assets/images/s27.jpg",
+   "notes": "資料・写真: Ryūsei Kishida / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "archival_photo",
+   "title": "Izumo-taisha shrine, Izumo City; March 2014 (31).jpg",
+   "publisher_or_institution": "senngokujidai4434 (Wikimedia Commons)",
+   "year": "2014",
+   "url": "https://commons.wikimedia.org/wiki/File:Izumo-taisha_shrine,_Izumo_City;_March_2014_(31).jpg",
+   "license": "CC BY 2.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s35"
+   ],
+   "local_path": "04_assets/images/s35.jpg",
+   "notes": "資料・写真: senngokujidai4434 / Wikimedia Commons (CC BY 2.0)"
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "archival_photo",
+   "title": "松江 宍道湖の夕景.jpg",
+   "publisher_or_institution": "Spiegel (Wikimedia Commons)",
+   "year": "2022",
+   "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E6%B1%9F_%E5%AE%8D%E9%81%93%E6%B9%96%E3%81%AE%E5%A4%95%E6%99%AF.jpg",
+   "license": "CC BY 2.0",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "s37"
+   ],
+   "local_path": "04_assets/images/s37.jpg",
+   "notes": "資料・写真: Spiegel / Wikimedia Commons (CC BY 2.0)"
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-03",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

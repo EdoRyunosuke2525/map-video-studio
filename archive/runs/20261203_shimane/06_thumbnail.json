@@ -1,0 +1,188 @@
+{
+ "variant_id": "v1",
+ "concept": "map_focus",
+ "visual_style": "illustrated_map",
+ "color_scheme": "yellow_red",
+ "text_layout": "outlined",
+ "top_hook": "なぜ人口67万人に",
+ "bottom_impact": "銅剣が358本も",
+ "emphasis_word": "358本",
+ "badge_text": "島根の謎",
+ "question_mark_accent": true,
+ "selected_scene_id": "s01",
+ "map_callout": "出雲市 荒神谷",
+ "illustration_elements": {
+  "motif": "bullseye_pins",
+  "highlight_region_name": "出雲市",
+  "pointer_arrow": true,
+  "neighbor_labels": [
+   "雲南市",
+   "大田市",
+   "松江市"
+  ]
+ },
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "rationale": "冒頭で読まれる67万人と358本の落差を、出雲・石見の実位置ピンで見せる王道案。",
+ "ctr_estimate": 7,
+ "ctr_reason": "数字の落差と地名で謎が伝わる",
+ "variants": [
+  {
+   "variant_id": "v1",
+   "concept": "map_focus",
+   "visual_style": "illustrated_map",
+   "color_scheme": "yellow_red",
+   "text_layout": "outlined",
+   "top_hook": "なぜ人口67万人に",
+   "bottom_impact": "銅剣が358本も",
+   "emphasis_word": "358本",
+   "badge_text": "島根の謎",
+   "question_mark_accent": true,
+   "selected_scene_id": "s01",
+   "map_callout": "出雲市 荒神谷",
+   "illustration_elements": {
+    "motif": "bullseye_pins",
+    "highlight_region_name": "出雲市",
+    "pointer_arrow": true,
+    "neighbor_labels": [
+     "雲南市",
+     "大田市",
+     "松江市"
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "rationale": "冒頭で読まれる67万人と358本の落差を、出雲・石見の実位置ピンで見せる王道案。",
+   "ctr_estimate": 7,
+   "ctr_reason": "数字の落差と地名で謎が伝わる"
+  },
+  {
+   "variant_id": "v2",
+   "concept": "illustration_compare",
+   "visual_style": "illustrated_compare",
+   "color_scheme": "gold_white",
+   "text_layout": "outlined",
+   "top_hook": "島根の人口は",
+   "bottom_impact": "92.9万→67万人",
+   "emphasis_word": "67万人",
+   "badge_text": "人口激減",
+   "question_mark_accent": true,
+   "selected_scene_id": "s08",
+   "map_callout": "島根県",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "島根県",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "松江市",
+     "出雲市"
+    ],
+    "compare_items": [
+     {
+      "label": "1955年",
+      "tag_text": "92.9万人",
+      "icon": "skyscraper",
+      "scale": "large",
+      "position": "left",
+      "highlight": false
+     },
+     {
+      "label": "2020年",
+      "tag_text": "67万人",
+      "icon": "house",
+      "scale": "small",
+      "position": "right",
+      "highlight": true
+     },
+     {
+      "label": "荒神谷遺跡",
+      "tag_text": "銅剣358本",
+      "icon": "building",
+      "scale": "medium",
+      "position": "auto",
+      "highlight": false
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "rationale": "人口のピークと現在を建物の大小で対比し、構造的な差を数字で見せる案。",
+   "ctr_estimate": 6,
+   "ctr_reason": "大小の対比で差は伝わるが文字密度高め"
+  },
+  {
+   "variant_id": "v3",
+   "concept": "hook_banner",
+   "visual_style": "banner_impact",
+   "color_scheme": "yellow_red",
+   "text_layout": "banner",
+   "top_hook": "鉄と銀が尽きた？",
+   "bottom_impact": "減ったのは32年後",
+   "emphasis_word": "32年",
+   "badge_text": "時期の謎",
+   "question_mark_accent": true,
+   "selected_scene_id": "s26",
+   "map_callout": "石見銀山 大田市",
+   "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "島根県",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "大田市",
+     "奥出雲町"
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "rationale": "通説を問いで突き、32年のずれという意外性で動画の核心を打つ案。",
+   "ctr_estimate": 7,
+   "ctr_reason": "通説への問いと年数の意外性"
+  }
+ ],
+ "recommended_index": 0,
+ "youtube_titles": {
+  "options": [
+   {
+    "title": "なぜ鉄と銀の産地・島根は人口が少ない？ 減り始めた意外な年",
+    "pattern": "question",
+    "rationale": "常識の肩書きと人口の少なさの逆説を冒頭に置く。"
+   },
+   {
+    "title": "世界遺産の銀山と銅剣の島根なのに 人口が2番目に少ない理由",
+    "pattern": "contrast",
+    "rationale": "世界遺産という肩書きと人口最少級の逆転。"
+   },
+   {
+    "title": "島根の人口は1955年の92.9万人から26万人減 金属の時代は無関係？",
+    "pattern": "number_gap",
+    "rationale": "サムネに無い実数のピーク値で差を示す。"
+   },
+   {
+    "title": "鉄と銀が終わっても人は増え続けた 島根の人口が減った本当の時期",
+    "pattern": "reveal",
+    "rationale": "通説を覆す種明かしを予告する。"
+   }
+  ],
+  "recommended_index": 1
+ }
+}
