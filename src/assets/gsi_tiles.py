@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor
 import math
+import threading
 from io import BytesIO
 from pathlib import Path
 from typing import Any
@@ -13,6 +15,18 @@ from PIL import Image, ImageChops, ImageFilter, ImageOps
 from src.file_lock import atomic_write_bytes
 
 from src.assets.japan_geo import latlon_to_tile, latlon_to_world_pixel
+
+_TILE_SESSION_LOCAL = threading.local()
+
+
+def _get_session() -> requests.Session:
+    """Thread-local requests.Session for HTTP keep-alive connection reuse across tile fetches."""
+    sess = getattr(_TILE_SESSION_LOCAL, "session", None)
+    if sess is None:
+        sess = requests.Session()
+        sess.headers.update({"User-Agent": "MapVideoStudio/1.0"})
+        _TILE_SESSION_LOCAL.session = sess
+    return sess
 
 DEFAULT_GSI_LAYERS: dict[str, dict[str, Any]] = {
     "relief": {"ext": "png", "min_zoom": 5, "max_zoom": 15, "label": "色別標高図"},
@@ -85,7 +99,7 @@ def fetch_gsi_tile_cached(
 
     headers = {"User-Agent": "MapVideoStudio/1.0"}
     try:
-        resp = requests.get(url, headers=headers, timeout=timeout_sec)
+        resp = _get_session().get(url, headers=headers, timeout=timeout_sec)
         if resp.status_code != 200 or not resp.content:
             return None
         img = Image.open(BytesIO(resp.content)).convert("RGBA")
@@ -131,13 +145,19 @@ def _assemble_mosaic_rgba(
 
         n_tiles = 2**zoom
         tiles_ok = 0
+        coords = [
+            (tx, ty, tx % n_tiles)
+            for ty in range(min_ty, max_ty + 1)
+            if 0 <= ty < n_tiles
+            for tx in range(min_tx, max_tx + 1)
+        ]
 
-        for ty in range(min_ty, max_ty + 1):
-            if ty < 0 or ty >= n_tiles:
-                continue
-            for tx in range(min_tx, max_tx + 1):
-                wrapped_tx = tx % n_tiles
-                tile_img = fetch_gsi_tile_cached(
+        def _fetch_one(item: tuple[int, int, int]) -> tuple[int, int, Image.Image | None]:
+            tx, ty, wrapped_tx = item
+            return (
+                tx,
+                ty,
+                fetch_gsi_tile_cached(
                     layer=layer,
                     zoom=zoom,
                     tx=wrapped_tx,
@@ -146,12 +166,21 @@ def _assemble_mosaic_rgba(
                     tile_url_template=tile_url_template,
                     tile_cache_dir=tile_cache_dir,
                     timeout_sec=timeout_sec,
+                ),
+            )
+
+        if len(coords) > 1:
+            with ThreadPoolExecutor(max_workers=min(6, len(coords)), thread_name_prefix="tile") as pool:
+                fetched = list(pool.map(_fetch_one, coords))
+        else:
+            fetched = [_fetch_one(c) for c in coords]
+
+        for tx, ty, tile_img in fetched:
+            if tile_img is not None:
+                transparent_canvas.paste(
+                    tile_img, ((tx - min_tx) * 256, (ty - min_ty) * 256)
                 )
-                if tile_img is not None:
-                    transparent_canvas.paste(
-                        tile_img, ((tx - min_tx) * 256, (ty - min_ty) * 256)
-                    )
-                    tiles_ok += 1
+                tiles_ok += 1
 
         if tiles_ok == 0:
             return None, 0.0

@@ -10,7 +10,7 @@ from src.assets.earth_renderer import haversine_km
 from src.assets.geo_verifier import is_in_japan_bounds
 from src.config import PipelineConfig
 from src.duration_profile import DurationProfile, compute_duration_profile, resolve_target_minutes, scale_timeout
-from src.llm_context import compact_json, load_stage_style_reference
+from src.llm_context import compact_json, compact_plan_for_script, load_stage_style_reference
 from src.llm_runner import BaseLLMRunner, create_llm_runner
 from src.prompt_loader import render_prompt_template
 from src.run_manager import RunPaths, load_run_meta, save_run_meta
@@ -648,7 +648,7 @@ def run_script_stage(
 
     # primary_sources reach the model once, as a numbered catalog without URLs / notes; scenes
     # cite them by index (`source_ids`) and autofix expands the full refs from the plan.
-    plan_for_prompt = {k: v for k, v in plan_obj.items() if k != "primary_sources"}
+    plan_for_prompt = compact_plan_for_script(plan_obj)
     closing_cta = str(cfg.planning.get("closing_cta") or "")
     prompt_text = render_prompt_template(
         cfg.resolve_path(cfg.prompts["script"]),

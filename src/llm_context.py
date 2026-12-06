@@ -236,6 +236,56 @@ def summarize_plan_for_thumbnail(plan: Mapping[str, Any] | None, facts_per_chapt
     return out
 
 
+def compact_plan_for_script(plan: Mapping[str, Any] | None, max_research_chars: int = 600) -> dict[str, Any]:
+    """Token-lean 01_plan.json for the script stage.
+
+    Drops ``primary_sources`` (passed separately as ``source_catalog``) and unused
+    ``next_episode_teaser``, caps ``research_notes`` (already distilled into ``chapters[].key_facts``),
+    and strips empty fields inside chapters while keeping all facts, numbers, and narrative_arc intact.
+    """
+    if not isinstance(plan, Mapping):
+        return {}
+    out: dict[str, Any] = {}
+    for k, v in plan.items():
+        if k in {"primary_sources", "next_episode_teaser"}:
+            continue
+        if k == "research_notes":
+            if isinstance(v, str):
+                trimmed = _clip(v, max_research_chars)
+                if trimmed:
+                    out[k] = trimmed
+            elif isinstance(v, list):
+                kept: list[Any] = []
+                total_len = 0
+                for item in v:
+                    if isinstance(item, Mapping):
+                        row = {
+                            kk: _clip(item.get(kk), 120 if kk == "metric_or_quote" else 48)
+                            for kk in ("topic", "metric_or_quote", "source", "year")
+                            if item.get(kk)
+                        }
+                    else:
+                        row = _clip(item, 140)
+                    cost = len(compact_json(row))
+                    if kept and total_len + cost > max_research_chars:
+                        break
+                    kept.append(row)
+                    total_len += cost
+                if kept:
+                    out[k] = kept
+            continue
+        if k == "chapters" and isinstance(v, list):
+            clean_chapters: list[dict[str, Any]] = []
+            for ch in v:
+                if isinstance(ch, Mapping):
+                    clean_chapters.append({ck: cv for ck, cv in ch.items() if cv not in ("", [], None)})
+            out[k] = clean_chapters
+            continue
+        if v not in ("", [], None):
+            out[k] = v
+    return out
+
+
 def summarize_plan_for_shorts(plan: Mapping[str, Any] | None) -> dict[str, Any]:
     digest = summarize_plan_for_thumbnail(plan, facts_per_chapter=3)
     sources = []
@@ -247,10 +297,13 @@ def summarize_plan_for_shorts(plan: Mapping[str, Any] | None) -> dict[str, Any]:
     return digest
 
 
+_MAP_VISUAL_TYPES = {"earth_3d", "terrain_profile"}
+
+
 def summarize_script_for_shorts(
     script: Mapping[str, Any],
     map_data: Mapping[str, Any] | None = None,
-    narration_chars: int = 150,
+    narration_chars: int = 95,
 ) -> list[dict[str, Any]]:
     """One compact row per scene: id, beat, visual, headline, numbers and clipped narration."""
     geo = ((map_data or {}).get("scenes") or {}) if isinstance(map_data, Mapping) else {}
@@ -259,12 +312,13 @@ def summarize_script_for_shorts(
         if not isinstance(sc, Mapping):
             continue
         vspec = sc.get("visual_spec") or {}
+        vtype = sc.get("visual_type")
         g = geo.get(sc.get("scene_id")) or {}
         row: dict[str, Any] = {
             "id": sc.get("scene_id"),
             "ch": sc.get("chapter_no"),
-            "beat": sc.get("story_beat") or "",
-            "visual": sc.get("visual_type"),
+            **({"beat": sc["story_beat"]} if sc.get("story_beat") else {}),
+            "visual": vtype,
             "headline": _clip(vspec.get("headline"), 40),
             "narration": _clip(sc.get("narration"), narration_chars),
         }
@@ -272,7 +326,9 @@ def summarize_script_for_shorts(
             row["value"] = _clip(f"{vspec.get('callout_value')} {vspec.get('callout_label') or ''}", 30)
         if vspec.get("highlight_region_name"):
             row["region"] = _clip(vspec.get("highlight_region_name"), 24)
-        if g.get("backdrop_path") or g.get("earth_texture_path"):
+        if g.get("backdrop_path") or g.get("earth_texture_path") or (
+            not geo and (vtype in _MAP_VISUAL_TYPES or str(vtype or "").startswith("map_"))
+        ):
             row["map"] = True
         rows.append(row)
     return rows
@@ -350,6 +406,7 @@ def estimate_tokens(text: str) -> int:
 __all__ = [
     "DEFAULT_STYLE_SECTIONS",
     "compact_json",
+    "compact_plan_for_script",
     "estimate_tokens",
     "format_past_runs_compact",
     "load_stage_style_reference",

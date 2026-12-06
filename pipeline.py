@@ -486,12 +486,18 @@ def _run_parallel(tasks: dict) -> dict:
     return results
 
 
-def _run_voice_and_assets(cfg, run_paths: RunPaths, args: argparse.Namespace) -> None:
-    """Voice (local TTS engine) and assets (GSI / Commons / NDL network fetches) in parallel.
+def _run_voice_and_assets(
+    cfg,
+    run_paths: RunPaths,
+    args: argparse.Namespace,
+    *,
+    extra_tasks: dict | None = None,
+) -> None:
+    """Voice, assets, and optional independent LLM specs (thumbnail / Shorts) in parallel.
 
-    The two stages only meet in the YouTube description (chapter times, TTS credit), so assets
-    runs without timings and the metadata is rewritten once both are done. Measured sequential
-    cost: voice 10–36 min + assets 3–7 min per run.
+    None of `assets`, `thumbnail-spec`, or `shorts-spec` depend on `05_timings.json`, so
+    running all 4 concurrently after `script` removes thumbnail/Shorts LLM latency from the
+    critical path; `write_youtube_metadata_outputs` then runs once with timings + thumbnail.
     """
     from src.assets.youtube_metadata import write_youtube_metadata_outputs
 
@@ -508,9 +514,12 @@ def _run_voice_and_assets(cfg, run_paths: RunPaths, args: argparse.Namespace) ->
         run_assets_stage(cfg, run_paths, enable_network_override=False if args.offline else None)
         print(f"[assets] wrote {run_paths.credits_file}", flush=True)
 
-    print("[parallel] voice + assets", flush=True)
-    _run_parallel({"voice": voice, "assets": assets})
-    write_youtube_metadata_outputs(cfg, run_paths)  # chapters / TTS credit from the real timings
+    tasks = {"voice": voice, "assets": assets}
+    if extra_tasks:
+        tasks.update(extra_tasks)
+    print(f"[parallel] {' + '.join(tasks)}", flush=True)
+    _run_parallel(tasks)
+    write_youtube_metadata_outputs(cfg, run_paths)  # chapters / TTS credit / titles from real timings + thumbnail
     save_run_meta(run_paths, {"last_completed_stage": "assets"})
 
 
@@ -747,8 +756,21 @@ def main(argv: list[str] | None = None) -> int:
             return 0
 
     parallel_voice_assets = stage == "all" and bool(_performance(cfg).get("parallel_voice_assets", True))
+    specs_ran_in_parallel = False
     if parallel_voice_assets:
-        _run_voice_and_assets(cfg, run_paths, args)
+        extra_tasks = None
+        if not args.offline and not args.regenerate and bool(_performance(cfg).get("parallel_llm_specs", True)):
+            extra_tasks = {
+                "thumbnail-spec": lambda: generate_thumbnail_spec(cfg, run_paths, offline=False, agy_runner=llm_runner),
+            }
+            if want_shorts:
+                from src.stages.shorts_stage import generate_shorts_spec
+
+                extra_tasks["shorts-spec"] = lambda: generate_shorts_spec(
+                    cfg, run_paths, count=args.shorts_count, agy_runner=llm_runner
+                )
+            specs_ran_in_parallel = True
+        _run_voice_and_assets(cfg, run_paths, args, extra_tasks=extra_tasks)
     elif stage in {"voice", "all"}:
         run_voice_stage(
             cfg,
@@ -770,10 +792,11 @@ def main(argv: list[str] | None = None) -> int:
             print(f"[assets] wrote {run_paths.credits_file}", flush=True)
         if stage == "all":
             remote_shorts = want_shorts and (args.skip_render or args.remote_render)
-            if remote_shorts:
-                _thumbnail_and_shorts_specs(cfg, run_paths, args, llm_runner)
-            else:
-                generate_thumbnail_spec(cfg, run_paths, offline=bool(args.offline), agy_runner=llm_runner)
+            if not specs_ran_in_parallel:
+                if remote_shorts:
+                    _thumbnail_and_shorts_specs(cfg, run_paths, args, llm_runner)
+                else:
+                    generate_thumbnail_spec(cfg, run_paths, offline=bool(args.offline), agy_runner=llm_runner)
             print(f"[thumbnail-spec] wrote {run_paths.thumbnail_spec_file}", flush=True)
             if remote_shorts:
                 # Spec + narration are produced locally (LLM, local TTS); rendering happens remotely.

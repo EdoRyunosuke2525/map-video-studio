@@ -149,3 +149,120 @@ def test_voice_and_assets_overlap_and_metadata_is_rewritten(tmp_path: Path, monk
 def test_performance_switches_are_on_by_default() -> None:
     perf = pipeline._performance(load_config(load_env=False))
     assert perf["parallel_voice_assets"] is True and perf["parallel_llm_specs"] is True
+
+
+def test_agy_stage_overrides_and_compact_plan_for_script() -> None:
+    from src.llm_context import compact_json, compact_plan_for_script, summarize_script_for_shorts
+    from src.llm_runner import AgyRunner
+
+    cfg = load_config(load_env=False)
+    runner = AgyRunner(cfg, agy_executable="agy-mock")
+    assert runner.stage_settings("theme")["model"] == "gemini-4-hydrogen-medium"
+    assert runner.stage_settings("thumbnail")["model"] == "gemini-4-hydrogen-medium"
+    assert runner.stage_settings("shorts")["model"] == "gemini-4-hydrogen-medium"
+    assert runner.stage_settings("plan")["model"] == "gemini-4-hydrogen-high"
+    assert runner.stage_settings("script")["model"] == "gemini-4-hydrogen-high"
+
+    plan = {
+        "theme": {"title": "テスト"},
+        "narrative_arc": {"cold_open_mystery": "謎", "viewer_question": "問い"},
+        "chapters": [{"chapter_no": 1, "title": "章", "empty_str": "", "empty_list": []}],
+        "primary_sources": [{"title": "s1"}],
+        "next_episode_teaser": "次回予告",
+        "research_notes": [{"topic": f"t{i}", "metric_or_quote": "x" * 100, "source": "src"} for i in range(12)],
+    }
+    compacted = compact_plan_for_script(plan)
+    assert "primary_sources" not in compacted and "next_episode_teaser" not in compacted
+    assert "empty_str" not in compacted["chapters"][0] and "empty_list" not in compacted["chapters"][0]
+    assert len(compact_json(compacted["research_notes"])) <= 750
+    assert compacted["narrative_arc"]["viewer_question"] == "問い"
+
+    rows = summarize_script_for_shorts(
+        {"scenes": [{"scene_id": "s01", "chapter_no": 0, "visual_type": "map_elevation", "narration": "あ" * 140, "visual_spec": {}}]},
+        map_data=None,
+    )
+    assert len(rows[0]["narration"]) <= 95
+    assert rows[0]["map"] is True and "beat" not in rows[0]
+
+
+def test_usage_extracts_thinking_and_cache_read_tokens(tmp_path: Path) -> None:
+    from src.llm_runner import BaseLLMRunner
+    from src.llm_usage import summarize_llm_usage
+
+    agy_stdout = json.dumps(
+        {
+            "status": "SUCCESS",
+            "usage": {"input_tokens": 1000, "output_tokens": 500, "thinking_tokens": 300, "cache_read_tokens": 200},
+        }
+    )
+    usage = BaseLLMRunner.extract_usage(agy_stdout)
+    assert usage["thinking_tokens"] == 300 and usage["cache_read_input_tokens"] == 200
+
+    (tmp_path / "thumbnail_agy_attempt_1.json").write_text(
+        json.dumps({"stage": "thumbnail", "runner": "agy", "attempt": 1, "elapsed_sec": 12.5, "errors": [], "stdout": agy_stdout}),
+        encoding="utf-8",
+    )
+    summary = summarize_llm_usage(tmp_path)
+    assert summary["total"]["thinking_tokens"] == 300
+    assert summary["total"]["input_tokens"] == 1200
+    assert summary["total"]["elapsed_sec"] == 12.5
+
+
+def test_four_way_parallel_voice_assets_and_llm_specs(tmp_path: Path, monkeypatch) -> None:
+    cfg = load_config(load_env=False)
+    rp = RunPaths(run_id="r4", root=tmp_path / "r4")
+    rp.logs_dir.mkdir(parents=True)
+    four_running = threading.Barrier(4, timeout=5)
+    calls: list[str] = []
+
+    def fake_voice(cfg_, run_paths, **kw):
+        four_running.wait()
+        calls.append("voice")
+
+    def fake_assets(cfg_, run_paths, **kw):
+        four_running.wait()
+        calls.append("assets")
+
+    def fake_thumb():
+        four_running.wait()
+        calls.append("thumbnail-spec")
+
+    def fake_shorts():
+        four_running.wait()
+        calls.append("shorts-spec")
+
+    import src.assets.youtube_metadata as ym
+
+    monkeypatch.setattr(pipeline, "run_voice_stage", fake_voice)
+    monkeypatch.setattr(pipeline, "run_assets_stage", fake_assets)
+    monkeypatch.setattr(ym, "write_youtube_metadata_outputs", lambda c, r: calls.append("metadata"))
+    args = argparse.Namespace(tts_backend=None, no_fallback_tts=False, offline=False)
+    pipeline._run_voice_and_assets(cfg, rp, args, extra_tasks={"thumbnail-spec": fake_thumb, "shorts-spec": fake_shorts})
+    assert sorted(calls[:4]) == ["assets", "shorts-spec", "thumbnail-spec", "voice"]
+    assert calls[4] == "metadata"
+
+
+def test_gsi_mosaic_fetches_tiles_concurrently(monkeypatch) -> None:
+    from PIL import Image
+    from src.assets import gsi_tiles
+
+    seen_threads: set[str] = set()
+    lock = threading.Lock()
+
+    def fake_fetch(**kw):
+        with lock:
+            seen_threads.add(threading.current_thread().name)
+        return Image.new("RGBA", (256, 256), (120, 180, 100, 255))
+
+    monkeypatch.setattr(gsi_tiles, "fetch_gsi_tile_cached", fake_fetch)
+    img, cov = gsi_tiles._assemble_mosaic_rgba(
+        center_lat=35.68,
+        center_lon=139.76,
+        zoom=10,
+        layer="relief",
+        tile_url_template="https://example.invalid/{z}/{x}/{y}.{ext}",
+        width=1920,
+        height=1080,
+    )
+    assert img is not None and cov == 1.0 and img.size == (1920, 1080)
+    assert any(name.startswith("tile") for name in seen_threads)

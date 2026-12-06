@@ -241,7 +241,7 @@ class BaseLLMRunner(ABC):
 
     @staticmethod
     def extract_usage(stdout: str) -> dict[str, Any]:
-        """Token/cost usage reported by the CLI envelope (claude: usage/modelUsage/total_cost_usd)."""
+        """Token/cost usage reported by the CLI envelope (`claude` & `agy`)."""
         try:
             env = json.loads((stdout or "").strip())
         except (json.JSONDecodeError, ValueError):
@@ -254,6 +254,13 @@ class BaseLLMRunner(ABC):
             for k in ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens", "output_tokens")
             if usage.get(k) is not None
         }
+        if out.get("cache_read_input_tokens") is None and usage.get("cache_read_tokens") is not None:
+            out["cache_read_input_tokens"] = usage.get("cache_read_tokens")
+        thinking = usage.get("thinking_tokens")
+        if thinking is None and isinstance(usage.get("output_tokens_details"), dict):
+            thinking = usage["output_tokens_details"].get("thinking_tokens")
+        if thinking is not None:
+            out["thinking_tokens"] = thinking
         if isinstance(env.get("modelUsage"), dict):
             out["models"] = sorted(env["modelUsage"].keys())
         for key in ("total_cost_usd", "num_turns"):
@@ -387,9 +394,11 @@ class BaseLLMRunner(ABC):
         log_path = logs_dir / f"{stage}_{self.name}_attempt_{attempt}.json"
         log_path.write_text(json.dumps(log_record, ensure_ascii=False, indent=2), encoding="utf-8")
         # One line per CLI call so `pipeline.py llm-usage` can total calls / tokens per run.
+        stage_model = str(self.stage_settings(stage).get("model") or "")
         ledger = {
             "stage": stage,
             "runner": self.name,
+            **({"model": stage_model} if stage_model else {}),
             "attempt": attempt,
             "ok": not errors,
             "elapsed_sec": round(elapsed_sec, 1),
