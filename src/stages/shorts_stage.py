@@ -43,7 +43,12 @@ from src.prompt_loader import render_prompt_template
 from src.run_manager import RunPaths, save_run_meta
 from src.schema_validator import assert_valid_json, validate_json
 from src.stages.render_stage import _resolve_remotion_cli, stage_assets_for_remotion
-from src.stages.script_stage import GREETING_OPENERS, find_forbidden_channel_phrases, is_kana_reading
+from src.stages.script_stage import (
+    GREETING_OPENERS,
+    find_forbidden_channel_phrases,
+    is_kana_reading,
+    mark_spoken_questions,
+)
 from tts.audio_probe import measure_audio_duration
 from tts.text_utils import split_japanese_sentences
 
@@ -57,12 +62,12 @@ DEFAULT_SHORTS_SETTINGS: dict[str, Any] = {
     "fps": 30,
     "composition_id": "ShortVideo",
     "cover_composition_id": "ShortCover",
-    "min_seconds": 35,
-    "max_seconds": 55,
+    "min_seconds": 30,
+    "max_seconds": 46,
     "chars_per_second": 6.6,
     "lead_in_sec": 0.15,
-    "segment_padding_sec": 0.18,
-    "end_card_sec": 2.4,
+    "segment_padding_sec": 0.14,
+    "end_card_sec": 1.5,
     "crf": 23,
     "bgm_volume": 0.09,
     "render_timeout_sec": 1800,
@@ -105,7 +110,12 @@ def char_budget(settings: dict[str, Any]) -> tuple[int, int]:
 
 
 def _load_json(path: Path) -> Any:
-    return json.loads(path.read_text(encoding="utf-8")) if path.is_file() else None
+    if not path.is_file():
+        return None
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
 
 
 # --------------------------------------------------------------------------------------------
@@ -191,7 +201,13 @@ def autofix_shorts(payload: dict[str, Any], script_data: dict[str, Any] | None =
         if "#shorts" not in {t.lower() for t in tags}:
             tags.insert(0, "#Shorts")
         short["hashtags"] = tags[:6]
-        for seg in [s for s in short.get("segments") or [] if isinstance(s, dict)]:
+        segs = [s for s in short.get("segments") or [] if isinstance(s, dict)]
+        mark_spoken_questions(segs)
+        if not short.get("source_scene_ids"):
+            short["source_scene_ids"] = list(
+                dict.fromkeys(str(s.get("visual_scene_id")) for s in segs if s.get("visual_scene_id"))
+            )[:8]
+        for seg in segs:
             lines = [str(x).strip() for x in (seg.get("caption_lines") or []) if str(x).strip()]
             if not lines or any(len(x) > 24 for x in lines) or len(lines) > 5:
                 lines = split_caption_lines(str(seg.get("narration") or ""))[:5]
@@ -204,6 +220,9 @@ def autofix_shorts(payload: dict[str, Any], script_data: dict[str, Any] | None =
             ][:12]
         short["cta_text"] = str(short.get("cta_text") or "続きは本編で")[:18]
     return payload
+
+
+_SHORTS_OPENING_JARGON = ("DID", "人口集中地区", "都市雇用圏", "パーミル", "海抜ゼロメートル地帯")
 
 
 def validate_shorts(
@@ -230,8 +249,14 @@ def validate_shorts(
                 f"({settings['min_seconds']}-{settings['max_seconds']} s)."
             )
         first = str((segs[0] if segs else {}).get("narration") or "").strip()
-        if len(first) > 45:
-            errors.append(f"shorts[{i}].segments[0].narration is {len(first)} chars; the hook must be <= 35-45 chars.")
+        if len(first) > 40:
+            errors.append(f"shorts[{i}].segments[0].narration is {len(first)} chars; the hook must be <= 28-40 chars.")
+        jargon_hits = [w for w in _SHORTS_OPENING_JARGON if w in first]
+        if jargon_hits:
+            errors.append(
+                f"shorts[{i}].segments[0].narration uses jargon ({', '.join(jargon_hits)}) in the first 2 seconds; "
+                "open with plain Japanese + well-known place/number instead."
+            )
         if any(first.startswith(g) for g in GREETING_OPENERS):
             errors.append(f"shorts[{i}] opens with a greeting/preamble; start with the question or number.")
         for j, seg in enumerate(segs):
@@ -341,9 +366,9 @@ def build_fallback_shorts(
             used.add(str(sc.get("scene_id")))
             if total >= target:
                 break
-        if segs and len(segs[0]["narration"]) > 45:
+        if segs and len(segs[0]["narration"]) > 40:
             first = segs[0]["narration"]
-            segs[0]["narration"] = first[:44].rstrip("、") + "。" if not first[:45].endswith("。") else first[:45]
+            segs[0]["narration"] = first[:39].rstrip("、") + "。" if not first[:40].endswith("。") else first[:40]
             segs[0]["caption_lines"] = split_caption_lines(segs[0]["narration"])
         segs.append(
             {
@@ -673,6 +698,36 @@ def build_short_metadata(
     if "#shorts" not in title.lower():
         title = f"{title} #Shorts"
     out_rel = f"out/shorts/{short['short_id']}"
+
+    from src.assets.title_optimizer import place_tokens
+
+    theme = (plan_data or {}).get("theme") if isinstance(plan_data, dict) else {}
+    raw_places = [
+        *(theme.get("featured_places") or []),
+        theme.get("target_place") or script_data.get("target_place") or "",
+    ]
+    place_cands = [
+        tok for tok in sorted(place_tokens(raw_places), key=len, reverse=True)
+        if tok.endswith(("市", "町", "村", "区", "都", "道", "府", "県")) and len(tok) <= 12
+    ]
+    tag_pool = [
+        *[t.lstrip("#") for t in hashtags if t.lower() != "#shorts"],
+        *place_cands[:4],
+        "見えてくる地理",
+        "日本地理",
+        "都市地理",
+    ]
+    tags: list[str] = []
+    seen_tags: set[str] = set()
+    for t in tag_pool:
+        clean_t = " ".join(str(t or "").split()).strip()
+        if not clean_t or clean_t.lower() in seen_tags:
+            continue
+        seen_tags.add(clean_t.lower())
+        tags.append(clean_t)
+        if len(tags) >= 8:
+            break
+
     return {
         "generated_at": datetime.now(JST).isoformat(),
         "run_id": run_paths.run_id,
@@ -681,7 +736,7 @@ def build_short_metadata(
         "title": title[:100],
         "description": description,
         "hashtags": hashtags,
-        "tags": [t.lstrip("#") for t in hashtags if t.lower() != "#shorts"][:8],
+        "tags": tags,
         "category_id": str(yt_cfg.get("category_id") or "27"),
         "default_language": str(yt_cfg.get("default_language") or "ja"),
         "privacy_status": str(yt_cfg.get("privacy_status") or "private"),

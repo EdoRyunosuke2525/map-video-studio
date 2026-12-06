@@ -55,6 +55,7 @@
                 "emphasis": { "type": "array", "maxItems": 3, "items": { "type": "string", "maxLength": 12 } }
               },
               "required": ["narration", "caption_lines", "visual_scene_id"],
+              "x-llm-optional": ["caption_lines"],
               "additionalProperties": false
             }
           },
@@ -86,6 +87,7 @@
           "segments",
           "cta_text"
         ],
+        "x-llm-optional": ["source_scene_ids"],
         "additionalProperties": false
       }
     }

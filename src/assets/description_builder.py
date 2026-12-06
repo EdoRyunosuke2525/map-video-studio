@@ -466,9 +466,18 @@ def summarize_credits(
 def build_pinned_comment_memo(
     sources_data: dict[str, Any],
     credits_data: dict[str, Any] | None = None,
+    *,
+    plan_data: dict[str, Any] | None = None,
 ) -> str:
-    """Build an optional pinned-comment reference note with key URLs and CC BY/SA image attributions."""
-    lines: list[str] = []
+    """Build a pinned-comment note: topic-specific viewer debate question + optional CC attributions."""
+    sections: list[str] = []
+    arc = (plan_data or {}).get("narrative_arc") if isinstance(plan_data, dict) else None
+    viewer_question = _clean_single_line(str((arc or {}).get("viewer_question") or ""))
+    if viewer_question:
+        sections.append(
+            f"【コメントで教えてください】\n{viewer_question}\nあなたの地元や実体験、別の視点からの気づきもぜひお聞かせください！"
+        )
+
     images = (credits_data or {}).get("images", []) if isinstance(credits_data, dict) else []
     cc_images = [
         img
@@ -477,14 +486,15 @@ def build_pinned_comment_memo(
         and img.get("page_url")
     ]
     if cc_images:
-        lines.append("【動画内で使用した写真・図版の詳細クレジット】")
+        attr_lines = ["【動画内で使用した写真・図版の詳細クレジット】"]
         for img in cc_images:
             sid = img.get("scene_id", "")
             author = _clean_single_line(str(img.get("author") or "Unknown"))
             lic = _clean_single_line(str(img.get("license") or ""))
             url = _clean_single_line(str(img.get("page_url") or ""))
-            lines.append(f"・{sid}: {author} ({lic}) {url}")
-    return "\n".join(lines).strip()
+            attr_lines.append(f"・{sid}: {author} ({lic}) {url}")
+        sections.append("\n".join(attr_lines))
+    return "\n\n".join(sections).strip()
 
 
 def build_youtube_description(

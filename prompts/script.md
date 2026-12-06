@@ -39,9 +39,9 @@
 7. **`rehook`（{{retention_beats}} 回以上・必須）**: 動画の**約1/3地点と約2/3地点**に、新しい謎・予想外の数字・「答えだと思ったものが違った」展開を置き、興味を再点火する（例: 「ところが、ここで話はもう一段ややこしくなります」「実はこの数字、最初の説明と矛盾しているんです」）。
 8. **`aha_reveal`（1回以上・必須）**: 動画の60〜80%地点で、地図・古地図・空中写真・データを**重ねた瞬間に謎が解ける**場面を作る。映像は `map_historical_compare` / `map_vector_compare` / `map_hydrology` / `mesh_chart` など「重ねて見せる」テンプレートを使い、ナレーションは「重ねてみると——」の溜めのあとに短い断定文で落とす。
 9. **`payoff`**: `planted_callbacks` の伏線を回収するシーンでは、序盤の場面を一言で思い出させてから意味を明かす（「冒頭で見た、あの不思議な住宅街。その正体がこれです」）。
-10. **`viewer_question`（終盤に1回・必須）**: `narrative_arc.viewer_question` をそのまま使い、コメントしたくなる具体的な問いにする。
-11. **`conclusion`**: 核心の一文回答＋今の街の風景とのつながり（`present_day_link`）で短く締める。結びの定型文を2つ以上重ねない。
-12. **画面演出は `story_beat` から自動**: シーン遷移と見出し上の小バッジ（`aha_reveal`→「答え」等）は自動付与されるので通常は書かない。意図的に変える時だけ `visual_spec.transition`（`fade`/`push`/`slide_up`/`slide_left`/`wipe`/`flash`/`none`）や `visual_spec.beat_badge`（12字以内、`""` で非表示）を指定する。
+10. **`viewer_question`（終盤に1回・必須）**: `narrative_arc.viewer_question` を使い、地元の知識や別の比較視点（企業数・商圏・都会感など）を書き込みたくなる具体的な問いにする。
+11. **`conclusion`**: 核心の一文回答＋今の街の風景（`present_day_link`）＋`01_plan.json` に最新統計や推移傾向があれば簡潔に触れて短く締める。結びの定型文を2つ以上重ねない。
+12. **画面演出は `story_beat` から自動**: シーン遷移と見出し上の小バッジ（`aha_reveal`→「答え」等）は自動付与されるので通常は書かない。変更時のみ `visual_spec.transition`（`fade`/`push`/`slide_up`/`slide_left`/`wipe`/`flash`/`none`）や `visual_spec.beat_badge`（12字以内、`""` で非表示）を指定する。
 
 ### 避けるべき「教科書口調」
 - 「まずは地形から見ていきます」「次に歴史を見ていきましょう」「いかがでしたか」「〜について解説します」のような進行アナウンスは使わず、**問いと発見で次の話題へ移る**。
@@ -74,11 +74,9 @@
    - **`earth_3d`（導入・終盤の俯瞰に最低 2 シーン）**: 3D 地形フライイン（`camera_motion: "fly_in"`）または軌道旋回（`"orbit"`）／引き（`"zoom_out"`）。`map_style: "earth_3d"`, `map_view.pitch` は 42〜62°、`bearing_start` と `bearing_end` に角度差をつける。
    - **`terrain_profile`（地形の高低差検証に最低 1 シーン）**: 上部に測線地図、下部に実標高断面図を固定配置。`routes` に断面測線となる2点以上の `waypoints` を必ず入れ、`map_style` は `"relief"` または `"hillshade"` にする。
    - **`map_historical_compare`（土地の変貌比較に最低 1 シーン）**: 1960〜70年代空中写真と現在のワイプ比較（`map_style: "historical_aerial"`, `map_view.zoom` は `12`〜`14`、かつ `markers` に中心地点を入れる）。
-   - **`map_coastline_glow`（海岸・港湾・海運・砂丘・干拓・埋め立ての解説シーン限定）**:
-     - **使う場面**: 湾・半島・砂州・干拓地・埋め立て地・港の「岸の形」そのものが答えになるシーンだけ。内陸都市や海岸と無関係なシーンでは `routes[].kind: "coastline"` も `map_overlay.show_coastline_highlight` も使わない（省略）。
-     - **対象海岸の指定（必須）**: `map_overlay.show_coastline_highlight: true` とし、`routes` に `{"kind": "coastline", "label": "〇〇湾の海岸線", "mode_label": "海岸線", "waypoints": [...]}` を1本入れる。`waypoints` は**なぞりたい岸の始点→途中→終点の順**に、実際の汀線上（陸と海の境目）の座標を **3〜8点・間隔15km以内** で並べる（湾を一周させず、説明する区間だけ）。システムが国土地理院の高精細な海岸線データ（1/2,500相当）をこの区間に沿ってトレースし、範囲外の岸は描かない。
-     - **画角**: `map_view.zoom` は **11〜14**（湾全体なら10〜11）、中心は区間の中央。`map_style` は `aerial` / `relief` / `hillshade` / `std` のいずれか。
-     - 対象地域の枠取り（`map_overlay.highlight_regions`）は `map_elevation`, `map_standard`, `map_aerial`, `map_route`, `map_coastline_glow`, `map_vector_compare`, `map_hydrology`, `earth_3d` のいずれでも利用可能。`name` には都道府県名だけでなく市区町村名（例: `"新潟県長岡市"`, `"札幌市中央区"`, `"浜松市"`）を指定でき、配列に複数指定すれば複数自治体を自動色分け・枠取り表示できる（`prefecture`, `admin_level: "municipality"|"prefecture"`, `style`, `label`, `show_label: true`）。
+   - **`map_coastline_glow`（海岸・港湾・海運・砂丘・干拓・埋め立て限定）**:
+     - **対象海岸の指定（必須）**: `map_overlay.show_coastline_highlight: true`、かつ `routes` に `{"kind": "coastline", "label": "〇〇湾の海岸線", "mode_label": "海岸線", "waypoints": [...]}`（実際の汀線上の座標 **3〜8点・間隔15km以内**、説明する区間のみ）を入れ、内陸テーマでは使わない。`map_view.zoom` は **11〜14**、`map_style` は `aerial`/`relief`/`hillshade`/`std`。
+     - 対象地域の枠取り（`map_overlay.highlight_regions`）は地図系全般で利用可。都道府県名・市区町村名を指定でき、複数指定で自動色分けされる。
    - **`map_vector_compare`（戦略的ルート・ベクトル比較）**: 衛星背景（`map_style: "satellite_dark"`）＋対象都道府県/地域のコーラル二重縁取り（`map_overlay.highlight_regions`）＋白縁付き赤ベクトル矢印（`routes[].kind: "vector_arrow"`, `curved: true`）＋白丸拠点＋自動衝突回避ラベル＋上部濃紺バナー（`map_overlay.banner_text`）。
    - **`map_hydrology`（地形陰影＋精密水系・分水路ダイアグラム）**: 陰影起伏ベース（`map_style: "shaded_relief_hydro"`）に実河川の流路（`routes[].kind: "river"`, `osm_query_name` に正式河川名）と分水路・人工水路のオレンジ強調帯（`routes[].kind: "diversion"`, `highlight_band: true`）を描画し、`map_overlay.eyebrow` 付き濃紺タイトルカードと要所の統計カード（`map_overlay.info_cards`）を配置する。
    - **`map_choropleth`（都道府県コロプレス階級区分図＋整列コールアウト）**: 日本地図または**対象地方・地域限定**で都道府県別データを色分け表示し、整列コールアウトカード＋右上カラー凡例を表示する（`map_style: "choropleth_grid"`, `scope: "japan"|"region"|"prefectures"`, `region_name`, `focus_prefectures`, `scope_label`, `show_context_prefectures`, `show_okinawa_inset`）。
@@ -105,9 +103,7 @@
 
 ## 脚本・ナレーション・出典管理ルール
 1. **語り口**: 落ち着いた `です・ます` 調のドキュメンタリー。TTS（AivisSpeech `阿井田 茂 (Calm)` / Gemini `Charon` 等）が自然に読めるよう、1文を 20〜45文字程度に保ち、`、。` で適切に区切る。ナレーション本文は**自然な漢字表記のまま**書き、ふりがなや括弧書きの読みを本文に混ぜない（字幕にそのまま表示されるため）。
-1-2. **読み指定（`reading_overrides`・必須）**: 動画に登場する難読・誤読されやすい**地名・人名・施設名・史料名・専門用語**を、トップレベルの `reading_overrides` に `{"surface": "弘前", "reading": "ひろさき", "kind": "place"}` の形で列挙する（`reading` はひらがな/カタカナのみ、`kind` は `place` / `person` / `facility` / `document` / `term` / `other`）。音声合成の直前にだけ適用され、字幕は漢字のまま表示されます。
-   - 特に、音読み/訓読みが割れる地名（例: 弘前=ひろさき、大河津分水=おおこうづぶんすい、安積疏水=あさかそすい、直江津=なおえつ、稚内=わっかない、新宮=しんぐう、神戸=こうべ）や、同じ表記で読みが変わる地名（三重県の神戸=かんべ 等）は必ず含める。
-   - `surface` は本文に現れる表記と完全一致させ、より長い固有名（`大河津分水路`）があればそちらも登録する。該当がなければ空配列 `[]` を出力する。
+1-2. **読み指定（`reading_overrides`・必須・視聴者指摘の最重点）**: 誤読は視聴者の離脱・不満直結要因。本文中の難読・音訓が割れる**地名・人名・施設名・史料名・歴史語**は漏れなくトップレベルの `reading_overrides` に `{"surface": "弘前", "reading": "ひろさき", "kind": "place"}` 形式で列挙する（ひらがな/カタカナのみ、`kind`: `place`/`person`/`facility`/`document`/`term`/`other`）。音声合成直前にだけ適用され字幕は漢字のまま。複合語・長い固有名（`大河津分水路` 等）も登録し、該当なしのみ `[]`。
 2. **視聴者への問いかけ**: 中盤の `rehook` 付近で「ここで一度、立ち止まって考えてみてください。」等の問いかけを入れ、その答えを `aha_reveal` で回収する。
 3. **知的誠実性＝確かめた事実だけで語る**: 事実の捏造・数字の盛りは厳禁。一次資料で確認できない因果（`epistemic_caveats` の論点）は**断定もせず、言及もしない**。「確かめられていません」「見方が分かれる」をセリフにしない（複数の説そのものが面白い場合だけ、「説は2つ。Aを示す記録と、Bを示す記録」と中身のある対比として動画全体で1回まで）。
 4. **まとめの型と禁止文言（厳守）**:

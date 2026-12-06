@@ -43,6 +43,8 @@ GENRE_BY_FORMAT = {
 }
 # Mechanical / explanatory phrasing that reads like a generated or textbook title.
 STIFF_PHRASES = ("について", "を徹底解説", "徹底解説", "とは何か", "の歴史", "を解説", "を考察", "その理由とは", "の真相とは")
+# Technical or abstract jargon that underperforms on home/browse feeds compared to plain curiosity.
+JARGON_TITLE_WORDS = ("DID", "都市雇用圏", "物差しを変えると", "再逆転", "2極", "二極", "昼夜間人口")
 # Interchangeable tails that fit every theme (the old fallback template won 5 runs with them).
 GENERIC_TAILS = ("標高図と古地図で解く街の謎", "標高図と古地図で解く境界の謎", "地図を重ねると見える理由", "地図で解く街の謎")
 
@@ -178,9 +180,15 @@ def score_title(
     if any(tail in t for tail in GENERIC_TAILS):
         score -= 8
         notes.append("どの企画にも付く汎用の締め")
+    if any(j in t for j in JARGON_TITLE_WORDS):
+        score -= 4
+        notes.append("専門語・抽象語（ホーム一覧で伝わりにくい）")
     if status_reversal(t):
-        score += 7
-        notes.append("常識の肩書き＋逆転（実測CTR9.5%の型）")
+        score += 10
+        notes.append("常識の肩書き＋逆転（実測CTR6.0〜9.5%の勝ち型）")
+    if genre == "versus" and re.match(r"^[^なぜ]{1,14}(?:vs|VS|ＶＳ)", t) and not status_reversal(t) and "なぜ" not in t[:10]:
+        score -= 4
+        notes.append("冒頭が「A vs B」直置き（なぜ〔肩書き〕・AよりBの方が…が強い）")
     symbols = len(_SYMBOL_RE.findall(t))
     if symbols > 4:
         score -= (symbols - 4) * 2.5
@@ -242,6 +250,9 @@ def score_title(
     # paradox (「四国の玄関口・高松より松山」). Leading the title with the thumbnail's own gap
     # number spends the title's 28 visible characters on what the viewer already sees.
     emph = [str(s.get("emphasis_word") or "") for s in (thumbnail_specs or []) if isinstance(s, dict)]
+    if genre == "versus" and len([q for q in parse_jp_quantities(t) if q >= 10]) >= 2 and not any(e and shares_quantity(e, head) for e in emph):
+        score += 4
+        notes.append("両者の実数対比で補完")
     if any(e and shares_quantity(e, head) for e in emph):
         score -= 4
         notes.append("サムネの強調数字を冒頭で重複（タイトルは肩書きと逆説で補完）")

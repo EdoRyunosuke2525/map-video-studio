@@ -95,6 +95,17 @@ def _is_valid_core_tag(token: str) -> bool:
     return True
 
 
+def _split_compound_place(place: str) -> list[str]:
+    """Split compound target_place strings (e.g. '山口県山口市・下関市', '北九州市と福岡市') into clean places."""
+    clean = " ".join((place or "").split()).strip()
+    if not clean:
+        return []
+    parts = [p.strip() for p in re.split(r"[・、,／/]|(?<=[\u4e00-\u9fff])と(?=[\u4e00-\u9fff])", clean) if p.strip()]
+    if len(parts) >= 2 and all(len(p) >= 2 for p in parts):
+        return parts
+    return [clean]
+
+
 def generate_youtube_tags(
     plan_data: dict[str, Any] | None,
     script_data: dict[str, Any],
@@ -115,61 +126,87 @@ def generate_youtube_tags(
     ]
     region_tags = _extract_clean_region_tags(str(theme.get("region") or ""))
 
-    raw_candidates: list[str] = []
+    clean_places: list[str] = []
     if target_place and not re.search(r"[0-9０-９]+選", target_place):
-        raw_candidates.append(target_place)
-        stripped = re.sub(r"[市町村区]$", "", target_place).strip()
-        if stripped and stripped != target_place:
-            raw_candidates.append(stripped)
-        raw_candidates.append(f"{stripped or target_place} 歴史")
-        raw_candidates.append(f"{stripped or target_place} 地形")
-
+        for part in _split_compound_place(target_place):
+            if _is_valid_core_tag(part) and part not in clean_places:
+                clean_places.append(part)
     for fp in featured_places[:4]:
-        if _is_valid_core_tag(fp):
-            raw_candidates.append(fp)
+        for part in _split_compound_place(fp):
+            if _is_valid_core_tag(part) and part not in clean_places:
+                clean_places.append(part)
+
+    raw_place_candidates: list[str] = []
+    topic_suffix_tags: list[str] = []
+    for place in clean_places[:2]:
+        raw_place_candidates.append(place)
+        no_pref = re.sub(r"^.{2,3}?[都道府県](?=.)", "", place).strip()
+        if no_pref and no_pref != place and _is_valid_core_tag(no_pref):
+            raw_place_candidates.append(no_pref)
+        city_base = no_pref or place
+        if not re.search(r"[・と]", city_base):
+            topic_suffix_tags.append(f"{city_base} 地理")
+            topic_suffix_tags.append(f"{city_base} 歴史")
+    for place in clean_places[2:4]:
+        raw_place_candidates.append(place)
+    raw_place_candidates.extend(topic_suffix_tags[:2])
 
     for rtag in region_tags[:2]:
         if _is_valid_core_tag(rtag):
-            raw_candidates.append(rtag)
+            raw_place_candidates.append(rtag)
 
     # Pick up to 2 genuine geographic markers/phenomena from early scenes (avoid generic phrases)
     geo_bonus: list[str] = []
     for sc in script_data.get("scenes", [])[:8]:
         for mk in sc.get("visual_spec", {}).get("markers") or []:
             mname = re.split(r"[（(・\s]", str(mk.get("name") or ""), maxsplit=1)[0].strip()
-            if _is_valid_core_tag(mname) and mname != target_place:
+            if _is_valid_core_tag(mname) and mname not in clean_places:
                 geo_bonus.append(mname)
     for gb in list(dict.fromkeys(geo_bonus))[:2]:
-        raw_candidates.append(gb)
+        raw_place_candidates.append(gb)
 
-    channel_tags = default_tags if default_tags is not None else DEFAULT_CHANNEL_TAGS
-    for tag in channel_tags:
-        raw_candidates.append(str(tag).strip())
+    channel_tags = [str(t).strip() for t in (default_tags if default_tags is not None else DEFAULT_CHANNEL_TAGS) if str(t).strip()]
+    fallback_tags = ["日本地理", "都市地理", "日本の地形", "地理", "歴史", "地形"]
+    reserve_slots = min(3, max(2, target_max // 3))
 
-    # Safety fallback in case a custom minimal script has few place tokens
-    for extra in ("日本地理", "都市地理", "日本の地形", "地理", "歴史", "地形"):
-        raw_candidates.append(extra)
+    def _can_add(item: str, tags: list[str], seen_lower: set[str], total_chars: int) -> str | None:
+        clean = " ".join((item or "").split()).strip()
+        if not clean or len(clean) > 30:
+            return None
+        if any(tok in clean for tok in ("（", "）", "(", ")")):
+            return None
+        key = clean.lower()
+        if key in seen_lower:
+            return None
+        added_cost = len(clean) + (1 if tags else 0)
+        if total_chars + added_cost > max_total_chars:
+            return None
+        return clean
 
     tags: list[str] = []
     seen_lower: set[str] = set()
     total_chars = 0
-    for item in raw_candidates:
-        clean = " ".join((item or "").split()).strip()
-        if not clean or len(clean) > 30:
+
+    place_cap = max(1, target_max - reserve_slots)
+    for item in raw_place_candidates:
+        if len(tags) >= place_cap:
+            break
+        clean = _can_add(item, tags, seen_lower, total_chars)
+        if not clean:
             continue
-        if any(tok in clean for tok in ("（", "）", "(", ")")):
-            continue
-        key = clean.lower()
-        if key in seen_lower:
-            continue
-        added_cost = len(clean) + (1 if tags else 0)
-        if total_chars + added_cost > max_total_chars:
-            continue
-        seen_lower.add(key)
+        total_chars += len(clean) + (1 if tags else 0)
+        seen_lower.add(clean.lower())
         tags.append(clean)
-        total_chars += added_cost
+
+    for item in [*channel_tags, *fallback_tags]:
         if len(tags) >= target_max:
             break
+        clean = _can_add(item, tags, seen_lower, total_chars)
+        if not clean:
+            continue
+        total_chars += len(clean) + (1 if tags else 0)
+        seen_lower.add(clean.lower())
+        tags.append(clean)
 
     return tags
 
@@ -259,7 +296,7 @@ def build_youtube_metadata(
         voice_log_path=voice_log,
         hashtags=hashtags,
     )
-    pinned_comment = build_pinned_comment_memo(sources_data, credits_data)
+    pinned_comment = build_pinned_comment_memo(sources_data, credits_data, plan_data=plan_data)
     credit_info = summarize_credits(
         sources_data,
         credits_data,

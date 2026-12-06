@@ -7,6 +7,7 @@ time, captions off 71.1 %. These tests pin the scoring / validation rules derive
 
 from __future__ import annotations
 
+import json
 import re
 from pathlib import Path
 
@@ -304,3 +305,115 @@ def test_remotion_type_floor_for_tv_and_phone():
     assert offenders == [], f"literal font sizes below the TV/phone floor: {offenders}"
     telop = (ROOT / "remotion" / "src" / "components" / "TelopSubtitle.tsx").read_text(encoding="utf-8")
     assert "SUBTITLE_SCRIM_HEIGHT" in telop and "linear-gradient(to top" in telop
+
+
+# ------------------------------------------------------------------------------------------
+# 2026-12-06 Yamaguchi / vidIQ improvements (titles, tags, pinned comments, Shorts)
+# ------------------------------------------------------------------------------------------
+
+
+def test_versus_bare_vs_and_jargon_titles_are_penalised():
+    places = place_tokens(["山口県山口市・下関市", "山口県山口市", "山口県下関市"])
+    yamaguchi_hit = score_title(
+        "なぜ県都・山口より下関の方が人口が多い？ 23.8万人と19万人を分けた海峡と線路",
+        place_names=places,
+        thumbnail_specs=[{"top_hook": "なぜ山口より下関が", "bottom_impact": "4.7万人も多い謎", "emphasis_word": "4.7万人"}],
+        genre="versus",
+    )
+    bare_vs = score_title("山口vs下関｜DID人口と都市雇用圏で2極の謎を再逆転", place_names=places, genre="versus")
+    assert any("常識の肩書き" in n for n in yamaguchi_hit["notes"])
+    assert any("両者の実数対比" in n for n in yamaguchi_hit["notes"])
+    assert any("専門語・抽象語" in n for n in bare_vs["notes"])
+    assert any("A vs B" in n for n in bare_vs["notes"])
+    assert yamaguchi_hit["score"] > bare_vs["score"] + 15
+
+
+def test_compound_target_place_tags_split_cleanly_and_keep_channel_defaults():
+    from src.assets.youtube_metadata import generate_youtube_tags
+
+    plan = {
+        "theme": {
+            "target_place": "山口県山口市・下関市",
+            "featured_places": ["山口県山口市", "山口県下関市"],
+            "region": "中国地方（山口県）",
+        }
+    }
+    tags = generate_youtube_tags(plan, {"scenes": []}, max_tags=8)
+    assert not any("・" in t for t in tags), tags
+    assert "山口市" in tags and "下関市" in tags
+    assert "見えてくる地理" in tags and "日本地理" in tags
+    assert len(tags) <= 8
+
+
+def test_pinned_comment_includes_viewer_question_first():
+    from src.assets.description_builder import build_pinned_comment_memo
+
+    plan = {"narrative_arc": {"viewer_question": "あなたの街では県庁所在地と最大都市が一致していますか？"}}
+    credits = {"images": [{"scene_id": "s01", "status": "downloaded", "author": "A", "license": "CC0", "page_url": "https://example.org/1"}]}
+    memo = build_pinned_comment_memo({"sources": []}, credits, plan_data=plan)
+    assert "あなたの街では県庁所在地と最大都市が一致していますか？" in memo
+    assert memo.index("コメントで教えてください") < memo.index("写真・図版の詳細クレジット")
+
+
+def test_shorts_jargon_gate_compaction_and_enriched_metadata(tmp_path: Path):
+    from src.config import load_config
+    from src.llm_context import slim_schema
+    from src.run_manager import RunPaths
+    from src.schema_validator import validate_json
+    from src.stages.shorts_stage import autofix_shorts, build_short_metadata, shorts_settings, validate_shorts
+
+    cfg = load_config(load_env=False)
+    settings = shorts_settings(cfg)
+    assert settings["min_seconds"] == 30 and settings["max_seconds"] == 46 and settings["end_card_sec"] == 1.5
+
+    raw_schema = json.loads(cfg.resolve_path(cfg.schemas["shorts"]).read_text(encoding="utf-8"))
+    slim = slim_schema(raw_schema)
+    short_item = slim["properties"]["shorts"]["items"]
+    seg_item = short_item["properties"]["segments"]["items"]
+    assert "source_scene_ids" not in short_item["required"]
+    assert "caption_lines" not in seg_item["required"]
+
+    compact_payload = {
+        "shorts": [
+            {
+                "short_id": "short_01",
+                "angle": "cold_open_mystery",
+                "hook_text": "県都・山口より下関が多い謎",
+                "cover_top": "なぜ県庁より多い？",
+                "cover_bottom": "4.7万人も逆転",
+                "title": "山口より下関が4.7万人多い謎",
+                "description_lead": "山口市と下関市の人口逆転の謎を地図でたどります。",
+                "hashtags": ["#Shorts", "#山口県"],
+                "segments": [
+                    {"narration": "県都の山口市より、下関市が4万7千人も多い。なぜでしょうか。", "visual_scene_id": "sc01"},
+                    {"narration": "鍵は幕末の山口移鎮と、明治の鉄道が避けた急勾配でした。" + "あ" * 70, "visual_scene_id": "sc02"},
+                    {"narration": "さらに、通勤圏で数え直すと順位が再び入れ替わります。" + "い" * 40, "visual_scene_id": "sc03"},
+                    {"narration": "続きは本編で。", "visual_scene_id": "sc04"},
+                ],
+                "cta_text": "続きは本編で",
+            }
+        ]
+    }
+    fixed = autofix_shorts(compact_payload)
+    assert fixed["shorts"][0]["source_scene_ids"] == ["sc01", "sc02", "sc03", "sc04"]
+    assert fixed["shorts"][0]["segments"][0]["narration"].endswith("なぜでしょうか？")
+    assert all(seg["caption_lines"] for seg in fixed["shorts"][0]["segments"])
+    assert validate_json(fixed, cfg.resolve_path(cfg.schemas["shorts"])) == []
+
+    script_data = {"target_place": "山口県山口市・下関市", "scenes": [{"scene_id": "sc01"}, {"scene_id": "sc02"}, {"scene_id": "sc03"}, {"scene_id": "sc04"}]}
+    assert validate_shorts(fixed, script_data, count=1, settings=settings) == []
+
+    jargon_bad = json.loads(json.dumps(fixed))
+    jargon_bad["shorts"][0]["segments"][0]["narration"] = "松山のDID人口は高松の約2倍です。"
+    assert any("jargon" in err for err in validate_shorts(jargon_bad, script_data, count=1, settings=settings))
+
+    rp = RunPaths(run_id="20261206_test", root=tmp_path / "r")
+    rp.root.mkdir(parents=True, exist_ok=True)
+    rp.script_file.write_text(json.dumps(script_data, ensure_ascii=False), encoding="utf-8")
+    meta = build_short_metadata(
+        cfg,
+        rp,
+        fixed["shorts"][0],
+        {"total_duration_sec": 38.0},
+    )
+    assert "見えてくる地理" in meta["tags"] and "山口県" in meta["tags"] and "下関市" in meta["tags"]
