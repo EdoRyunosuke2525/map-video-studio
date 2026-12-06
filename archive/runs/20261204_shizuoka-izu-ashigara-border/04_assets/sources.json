@@ -1,0 +1,821 @@
+{
+ "generated_at": "2026-12-04T16:35:50.924182+09:00",
+ "video_title": "東京45分の熱海はなぜ静岡県？ 50Hz境界を生んだ消えた「足柄県」",
+ "target_place": "静岡県熱海市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39",
+    "s40",
+    "s41"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(35.15, 138.95), zoom=9"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "global",
+    "s06",
+    "s09",
+    "s20",
+    "s28",
+    "s37"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z9_35_15000_138_95000.png",
+   "notes": "zoom=9, center=(35.15, 138.95)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s01",
+    "s19",
+    "s23",
+    "s25",
+    "s26",
+    "s35",
+    "s41"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s01",
+    "s07",
+    "s12",
+    "s22",
+    "s31",
+    "s41"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s02",
+    "s16",
+    "s32"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z8_35_20000_139_05000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s02",
+    "s16",
+    "s32",
+    "s33",
+    "s37",
+    "s38"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 静岡県"
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s03",
+    "s05",
+    "s10",
+    "s13",
+    "s17",
+    "s24",
+    "s27",
+    "s31",
+    "s34",
+    "s39"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z10_35_18000_139_10000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s03",
+    "s10",
+    "s32",
+    "s37",
+    "s40"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 静岡県熱海市"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s04",
+    "s08",
+    "s11",
+    "s15",
+    "s18",
+    "s21",
+    "s29",
+    "s36",
+    "s40"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z8_35_10000_138_90000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s04",
+    "s08",
+    "s20",
+    "s31"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: JR東日本エリア"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "modern_map",
+   "title": "国土地理院 最適化ベクトルタイル（海岸線 / experimental_bvmap coastline）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/vt.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Coastline: 相模湾西岸の海食崖区間"
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s14",
+    "s30"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z9_35_10000_138_90000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s23",
+    "s26"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_35_10330_139_07780.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "aerial_photo",
+   "title": "NASA VIIRS Black Marble（夜間光衛星タイル）",
+   "publisher_or_institution": "NASA EOSDIS GIBS",
+   "year": "",
+   "url": "https://earthdata.nasa.gov/gibs",
+   "license": "Public Domain (NASA EOSDIS GIBS)",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s38"
+   ],
+   "local_path": "04_assets/maps/gsi_viirs_black_marble_z8_35_20000_138_95000.png",
+   "notes": "VIIRS Black Marble mosaic"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s38"
+   ],
+   "local_path": "04_assets/maps/nightlights_s38.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "primary_document",
+   "title": "明治9年太政官布告第53号（法令全書 明治9年）",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション（法令全書）",
+   "year": "1876",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s02",
+    "s03",
+    "s04",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s18",
+    "s32",
+    "s37",
+    "s40",
+    "s41"
+   ],
+   "local_path": "",
+   "notes": "1876年（明治9年）4月18日布告。足柄県を廃止し、相模国を神奈川県へ、伊豆国・伊豆諸島を静岡県へ編入した一次法令記録。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "primary_document",
+   "title": "明治11年太政官布告第1号（伊豆七島東京府管轄移管関連資料・東京府史）",
+   "publisher_or_institution": "国立国会図書館・東京都公文書館",
+   "year": "1878",
+   "url": "https://www.soumu.metro.tokyo.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s04",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18"
+   ],
+   "local_path": "",
+   "notes": "1878年（明治11年）1月11日布告（同年2月6日引継ぎ）。静岡県に編入された伊豆七島を司法・流通実態から東京府へ移管した根拠記録。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "primary_document",
+   "title": "越県合併紛争綴（熱海市と湯河原町）／熱海市泉地区問題（昭和36年）",
+   "publisher_or_institution": "国立公文書館デジタルアーカイブ・静岡県特定歴史公文書",
+   "year": "1955-1961",
+   "url": "https://www.digital.archives.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s37"
+   ],
+   "local_path": "",
+   "notes": "昭和30〜36年に発生した熱海市泉地区の神奈川県湯河原町への編入紛争に関する自治紛争調停委員会議記録および1961年4月の池田勇人内閣総理大臣「現状維持」裁定文書。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "statistics",
+   "title": "令和2年・令和7年（2025年）国勢調査 人口等基本集計・従業地通学地集計",
+   "publisher_or_institution": "総務省統計局（e-Stat）",
+   "year": "2020-2025",
+   "url": "https://www.e-stat.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s02",
+    "s09",
+    "s19",
+    "s24",
+    "s38",
+    "s39",
+    "s40"
+   ],
+   "local_path": "",
+   "notes": "2025年確定人口（熱海市31,330人・静岡市658,781人・沼津市179,139人・三島市103,044人・小田原市184,972人）および2020年調査による熱海市の昼夜間人口比率109.4%・県外通勤通学流出データ。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "modern_map",
+   "title": "地理院地図・数値標高モデル（DEM）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2025",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s02",
+    "s06",
+    "s07",
+    "s09",
+    "s17",
+    "s19",
+    "s23",
+    "s25",
+    "s26",
+    "s31",
+    "s37",
+    "s41"
+   ],
+   "local_path": "",
+   "notes": "箱根外輪山、真鶴〜熱海間の海食崖、丹那盆地、千歳川（熱海・湯河原境界）、富士川河口付近の標高・地形断面図に用いる基礎地理データ。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "local_history",
+   "title": "熱海市史・日本鉄道史（丹那トンネル・東海道本線営業キロ資料）",
+   "publisher_or_institution": "熱海市・旧鉄道省・JR東海",
+   "year": "1925-1964",
+   "url": "https://www.city.atami.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s01",
+    "s04",
+    "s05",
+    "s08",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s32",
+    "s40",
+    "s41"
+   ],
+   "local_path": "",
+   "notes": "1889年東海道本線御殿場経由全通、1925年3月25日熱海駅開業、1934年12月1日丹那トンネル（全長7,804m、短縮約11.6km、勾配25→10パーミル、犠牲者67名）開通、1964年新幹線開業の公式記録。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "other",
+   "title": "電源周波数（50Hz/60Hz）境界・電力会社供給区域・周波数変換所資料",
+   "publisher_or_institution": "電気事業連合会・東京電力PG・中部電力PG・富士宮市",
+   "year": "1895-2006",
+   "url": "https://www.chuden.co.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s04",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s40",
+    "s41"
+   ],
+   "local_path": "",
+   "notes": "1895年東京電燈浅草発電所（50Hz）、1907年駒橋発電所（55kV送電）、1910年富士水電猪之頭発電所、1925年10月1日東京電燈による富士水電合併、1951年9電力境界（富士川）、富士市・富士宮市の50Hz/60Hz混在、1965年佐久間FC（30万kW）・2006年東清水FC（30万kW）の公式データ。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "primary_document",
+   "title": "足柄県概表・地方沿革略譜",
+   "publisher_or_institution": "国立公文書館・地方沿革資料",
+   "year": "1871-1874",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "primary_document",
+   "title": "太政官布告第53号（法令全書 明治9年）",
+   "publisher_or_institution": "太政官／国立国会図書館デジタルコレクション",
+   "year": "1876",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "",
+   "notes": "明治9年4月18日 太政官布告第53号 / 小田原と伊豆を分けた明治9年の決定",
+   "citation_text": "国立国会図書館『法令全書』明治9年 太政官布告第53号（1876年4月18日）"
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "primary_document",
+   "title": "明治11年太政官布告第1号（伊豆七島移管）",
+   "publisher_or_institution": "国立国会図書館・東京都公文書館",
+   "year": "1878",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "primary_document",
+   "title": "太政官布告第1号（明治11年）／東京府史",
+   "publisher_or_institution": "太政官・東京都公文書館",
+   "year": "1878",
+   "url": "https://www.soumu.metro.tokyo.lg.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "",
+   "notes": "明治11年1月11日 太政官布告第1号 / 離島と半島を分けた政府の実務判断",
+   "citation_text": "国立国会図書館『法令全書』明治11年 太政官布告第1号／東京都公文書館『東京府史』"
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "primary_document",
+   "title": "越県合併紛争綴・熱海市泉地区問題",
+   "publisher_or_institution": "国立公文書館・静岡県特定歴史公文書",
+   "year": "1955-1961",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s27"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "primary_document",
+   "title": "電源周波数境界・電力会社供給区域資料",
+   "publisher_or_institution": "東京電力PG・中部電力PG・富士宮市",
+   "year": "1951-2006",
+   "url": "https://www.chuden.co.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s34"
+   ],
+   "local_path": "",
+   "notes": "供給区域（50Hz/60Hz境界） / 市境を越えて残る大正期送電網の痕跡",
+   "citation_text": "電気事業連合会・東京電力PG・中部電力PG・富士宮市資料"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "archival_photo",
+   "title": "Odawara Castle - 2022 May 2 360 panorama various.jpeg",
+   "publisher_or_institution": "Nesnad (Wikimedia Commons)",
+   "year": "2022",
+   "url": "https://commons.wikimedia.org/wiki/File:Odawara_Castle_-_2022_May_2_360_panorama_various.jpeg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "04_assets/images/s11.jpeg",
+   "notes": "資料・写真: Nesnad / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "archival_photo",
+   "title": "Egawa-tei 20120927 h.jpg",
+   "publisher_or_institution": "Batholith (Wikimedia Commons)",
+   "year": "2012",
+   "url": "https://commons.wikimedia.org/wiki/File:Egawa-tei_20120927_h.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "04_assets/images/s12.jpg",
+   "notes": "資料・写真: Batholith / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "archival_photo",
+   "title": "Izu Ōshima Relief Map, SRTM-1.jpg",
+   "publisher_or_institution": "Batholith (Wikimedia Commons)",
+   "year": "2016",
+   "url": "https://commons.wikimedia.org/wiki/File:Izu_%C5%8Cshima_Relief_Map,_SRTM-1.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "04_assets/images/s15.jpg",
+   "notes": "資料・写真: Batholith / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "View from the Motomachi Port, Izu Oshima, Tokyo, Japan.JPG",
+   "publisher_or_institution": "(WT-shared) Shoestring at wts.wikivoyage (Wikimedia Commons)",
+   "year": "2011",
+   "url": "https://commons.wikimedia.org/wiki/File:View_from_the_Motomachi_Port,_Izu_Oshima,_Tokyo,_Japan.JPG",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "04_assets/images/s17.jpg",
+   "notes": "資料・写真: (WT-shared) Shoestring at wts.wikivoyage / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "archival_photo",
+   "title": "Tagata Plain Relief Map, SRTM-1.jpg",
+   "publisher_or_institution": "Batholith (Wikimedia Commons)",
+   "year": "2016",
+   "url": "https://commons.wikimedia.org/wiki/File:Tagata_Plain_Relief_Map,_SRTM-1.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "04_assets/images/s17_secondary.jpg",
+   "notes": "資料・写真: Batholith / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "archival_photo",
+   "title": "函南駅より丹那トンネル坑口をのぞむ.JPG",
+   "publisher_or_institution": "Akatsuki-3rd (Wikimedia Commons)",
+   "year": "2011",
+   "url": "https://commons.wikimedia.org/wiki/File:%E5%87%BD%E5%8D%97%E9%A7%85%E3%82%88%E3%82%8A%E4%B8%B9%E9%82%A3%E3%83%88%E3%83%B3%E3%83%8D%E3%83%AB%E5%9D%91%E5%8F%A3%E3%82%92%E3%81%AE%E3%81%9E%E3%82%80.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s21"
+   ],
+   "local_path": "04_assets/images/s21.jpg",
+   "notes": "資料・写真: Akatsuki-3rd / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "ai_illustration",
+   "title": "Tanna tunnel martyr's cenotaph 02.jpg",
+   "publisher_or_institution": "Dr.yellow (Wikimedia Commons)",
+   "year": "2017",
+   "url": "https://commons.wikimedia.org/wiki/File:Tanna_tunnel_martyr%27s_cenotaph_02.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "04_assets/images/s22_illustration.png",
+   "notes": "イラスト: Dr.yellow / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "archival_photo",
+   "title": "Fujiki river - Yugawara onsen 02.jpg",
+   "publisher_or_institution": "Quercus acuta (Wikimedia Commons)",
+   "year": "2017",
+   "url": "https://commons.wikimedia.org/wiki/File:Fujiki_river_-_Yugawara_onsen_02.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s25"
+   ],
+   "local_path": "04_assets/images/s25.jpg",
+   "notes": "資料・写真: Quercus acuta / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "archival_photo",
+   "title": "Hayato Ikeda Cabinet 19600719.jpg",
+   "publisher_or_institution": "Unknown authorUnknown author (Wikimedia Commons)",
+   "year": "1960",
+   "url": "https://commons.wikimedia.org/wiki/File:Hayato_Ikeda_Cabinet_19600719.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s27"
+   ],
+   "local_path": "04_assets/images/s27.jpg",
+   "notes": "資料・写真: Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "archival_photo",
+   "title": "Izumi, Atami, Shizuoka Prefecture 413-0001, Japan - panoramio.jpg",
+   "publisher_or_institution": "運転太郎 (Wikimedia Commons)",
+   "year": "2013",
+   "url": "https://commons.wikimedia.org/wiki/File:Izumi,_Atami,_Shizuoka_Prefecture_413-0001,_Japan_-_panoramio.jpg",
+   "license": "CC BY 3.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s28"
+   ],
+   "local_path": "04_assets/images/s28.jpg",
+   "notes": "資料・写真: 運転太郎 / Wikimedia Commons (CC BY 3.0)"
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "archival_photo",
+   "title": "Mount Fuji with Fuji River and Fuijigawa Suigan Bridge 2022-01-21.jpg",
+   "publisher_or_institution": "m-louis .® (Wikimedia Commons)",
+   "year": "2022",
+   "url": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_with_Fuji_River_and_Fuijigawa_Suigan_Bridge_2022-01-21.jpg",
+   "license": "CC BY-SA 2.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s28"
+   ],
+   "local_path": "04_assets/images/s28_secondary.jpg",
+   "notes": "資料・写真: m-louis .® / Wikimedia Commons (CC BY-SA 2.0)"
+  },
+  {
+   "source_id": "SRC-041",
+   "category": "ai_illustration",
+   "title": "Japan National Route 6 -03.jpg",
+   "publisher_or_institution": "Aimaimyi (Wikimedia Commons)",
+   "year": "2011",
+   "url": "https://commons.wikimedia.org/wiki/File:Japan_National_Route_6_-03.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s29"
+   ],
+   "local_path": "04_assets/images/s29_illustration.png",
+   "notes": "イラスト: Aimaimyi / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-042",
+   "category": "archival_photo",
+   "title": "J-POWER SAKUMA frequency converter station.jpg",
+   "publisher_or_institution": "Jihara19 (Wikimedia Commons)",
+   "year": "2021",
+   "url": "https://commons.wikimedia.org/wiki/File:J-POWER_SAKUMA_frequency_converter_station.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s35"
+   ],
+   "local_path": "04_assets/images/s35.jpg",
+   "notes": "資料・写真: Jihara19 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-043",
+   "category": "ai_illustration",
+   "title": "20040905 jpower sakuma 02.jpg",
+   "publisher_or_institution": "NARITA Masahiro (Wikimedia Commons)",
+   "year": "2004",
+   "url": "https://commons.wikimedia.org/wiki/File:20040905_jpower_sakuma_02.jpg",
+   "license": "CC BY 2.1 jp",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s36"
+   ],
+   "local_path": "04_assets/images/s36_illustration.png",
+   "notes": "イラスト: NARITA Masahiro / Wikimedia Commons (CC BY 2.1 jp)"
+  },
+  {
+   "source_id": "SRC-044",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

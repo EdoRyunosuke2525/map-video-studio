@@ -1,0 +1,218 @@
+{
+ "mode": "auto_agy",
+ "candidates": [
+  {
+   "core_paradox": "伊豆大島は静岡県伊豆半島から最短約22km（伊東港から約36km）で晴天時には肉眼でも見える距離にありながら、東京・竹芝からは約120km離れた「東京都大島町」であり、明治9年（1876年）には一度静岡県に編入されたにもかかわらずわずか2年後の明治11年（1878年）に東京府へ移管された。",
+   "featured_places": [
+    "東京都大島町",
+    "静岡県伊東市"
+   ],
+   "format_type": "boundary_mystery",
+   "genre": "border_mystery",
+   "hook_angle": "unnatural_border",
+   "hypothesis_hook": "「江戸時代からずっと江戸幕府・東京府の直轄で、伊豆半島とは別支配だったから」と考えられがちだが、実際には幕末まで伊豆半島と同じ韮山代官所が管轄し、明治9年（1876年）には伊豆半島とともに静岡県へ統合されていた。にもかかわらず1878年に東京府へ移管された決め手は、箱根や天城を越える陸路より東京湾の海運が近かった流通網と、東京裁判所管轄・小笠原諸島と結ぶ海上統治の都合だった。",
+   "key_question": "なぜ静岡県から最短約22kmの伊豆大島は、一度静岡県に編入されたにもかかわらず約120km離れた東京都になったのか？",
+   "novelty_reason": "直近6本に1本もないboundary_mystery・unnatural_border・border_mysteryであり、地域も直近の山陽・山陰・大阪/神奈川と重複しない。相模湾の地図上で「22km vs 120km」の距離逆転が0.5秒で伝わり、1876年静岡県編入→1878年東京府移管という太政官布告等の一次資料と、1986年三原山噴火時に約1万3,000人が近隣の稲取・伊東など静岡県側へ島外避難した現代の地理的現実まで二重に回収できる。",
+   "primary_sources_hint": "太政官布告（明治11年1月11日・伊豆七島東京府管轄替）、東京都公文書館・東京都統計年鑑、大島町史、静岡県史（足柄県廃止と明治9年編入）、国土地理院地理院タイル・電子国土基本図（都県境）、気象庁・国土交通省（1986年三原山噴火・全島避難記録）",
+   "region": "伊豆諸島・伊豆半島（東京都・静岡県）",
+   "reveal_layers": [
+    "boundary",
+    "old_map",
+    "elevation"
+   ],
+   "scores": {
+    "freshness": 5,
+    "gap": 5,
+    "map_reveal": 5,
+    "myth_bust": 5,
+    "relatability": 4,
+    "verifiability": 5
+   },
+   "target_place": "東京都大島町（伊豆大島）",
+   "theme_slug": "izu-oshima-tokyo-border-mystery",
+   "thumbnail_hook": "22km先なのに東京？",
+   "title": "なぜ静岡の目の前・伊豆大島は東京都？ 距離22kmと120kmを逆転させた海と船の境界線"
+  },
+  {
+   "core_paradox": "頻繁に噴火を繰り返す活火山・桜島から海上わずか約4kmの対岸に、南九州最大の約58万人（令和7年国勢調査で約58.1万人）が暮らす県庁所在地・鹿児島市が築かれている。",
+   "featured_places": [
+    "鹿児島県鹿児島市",
+    "桜島"
+   ],
+   "format_type": "single_deep_dive",
+   "genre": "why_paradox",
+   "hook_angle": "extreme_site_big_city",
+   "hypothesis_hook": "「広い平地があったから大都市になった」と思われがちだが、市街地のすぐ背後は急崖のシラス台地が迫り平地は狭い。実は約3万年前の姶良カルデラ巨大噴火が生んだ深い天然の良港・錦江湾と、甲突川河口の埋立による城下町・港湾整備こそが都市集積の原動力だった。",
+   "key_question": "なぜ活火山・桜島の目の前わずか4kmで平地も乏しい立地に、南九州最大の58万都市・鹿児島市が栄えたのか？",
+   "novelty_reason": "過去作で未着手の南九州を舞台に、活火山直下の大都市という強烈なextreme_site_big_cityを描く。標高図で一目瞭然の姶良カルデラの輪郭とシラス台地の急崖、旧版地形図で追える沿岸埋立の拡大が一次資料と強く結びつく。",
+   "primary_sources_hint": "総務省令和7年（2025年）国勢調査・鹿児島県統計年鑑、国土地理院色別標高図・治水地形分類図・旧版地形図・空中写真（姶良カルデラと鹿児島湾沿岸埋立）、鹿児島市史、気象庁桜島火山観測資料",
+   "region": "南九州（鹿児島県）",
+   "reveal_layers": [
+    "elevation",
+    "aerial_old_new",
+    "old_map"
+   ],
+   "scores": {
+    "freshness": 4,
+    "gap": 5,
+    "map_reveal": 5,
+    "myth_bust": 4,
+    "relatability": 4,
+    "verifiability": 5
+   },
+   "target_place": "鹿児島県鹿児島市",
+   "theme_slug": "kagoshima-sakurajima-caldera-city",
+   "thumbnail_hook": "活火山4kmに58万人",
+   "title": "なぜ活火山・桜島からわずか4kmに58万人？ シラス台地とカルデラが築いた鹿児島市の秘密"
+  },
+  {
+   "core_paradox": "現在の御殿場線・中央本線辰野支線・旧北陸本線（木ノ芽峠）・旧信越本線碓氷峠・肥薩線は、いずれも支線化や廃止の運命を辿ったが、明治〜大正の開業当初は東海道・中央・北陸・信越・鹿児島の「本線（大動脈）」そのものだった。",
+   "featured_places": [
+    "静岡県御殿場市（御殿場線）",
+    "長野県辰野町（中央本線旧線）",
+    "福井県敦賀市（旧北陸本線・木ノ芽峠）",
+    "群馬県安中市（旧信越本線・碓氷峠）",
+    "熊本県人吉市（肥薩線・旧鹿児島本線）"
+   ],
+   "format_type": "multi_city_list",
+   "genre": "ranking_list",
+   "hook_angle": "infrastructure_fork",
+   "hypothesis_hook": "「最初から脇道だった」「沿線人口が少なかったから切り捨てられた」と考えられがちだが、明治期の掘削技術と蒸気機関車の勾配限界によって選ばれた大動脈が、丹那トンネル（1934年）・北陸トンネル（1962年）・塩嶺トンネル（1983年）や海岸新線の開通で一気に主役の座を奪われた分岐点だった。",
+   "key_question": "なぜかつての日本の鉄道大動脈は険しい峠へ迂回し、長大トンネルや新線の開通によってどの街の明暗が分かれたのか？",
+   "novelty_reason": "直近にないinfrastructure_fork切り口で、新旧2本の線路を標高図に重ねた瞬間に「なぜ迂回し、なぜ短絡したか」が視覚的に解ける。全国5地域に散らばり、国鉄百年史や地形図で客観的に検証できる。",
+   "primary_sources_hint": "国土地理院地形図・色別標高図（箱根・塩嶺・木ノ芽峠・碓氷峠・矢岳）、国土数値情報鉄道データ、日本国有鉄道百年史・鉄道省年報（1927年肥薩線分離、1934年丹那トンネル、1962年北陸トンネル、1983年塩嶺トンネル、1997年横川〜軽井沢廃止）",
+   "region": "全国（静岡・長野・福井・群馬・熊本）",
+   "reveal_layers": [
+    "transport",
+    "elevation",
+    "old_map"
+   ],
+   "scores": {
+    "freshness": 4,
+    "gap": 4,
+    "map_reveal": 5,
+    "myth_bust": 5,
+    "relatability": 4,
+    "verifiability": 5
+   },
+   "target_place": "日本の鉄道「旧本線」5区間",
+   "theme_slug": "japan-old-mainline-tunnel-forks-5",
+   "thumbnail_hook": "本線から外れた5つの峠",
+   "title": "なぜ日本の大動脈はここで山を越えた？ トンネルで運命が分かれた鉄道「旧本線」5選"
+  },
+  {
+   "core_paradox": "県庁と新幹線ひかり停車駅を抱える静岡市（令和7年国勢調査約65.9万人）を、西の浜松市（同約76.5万人）が約10.6万人も上回り、人口減少率でも静岡市（4.99%減）より浜松市（3.2%減）の方が踏みとどまっている。",
+   "featured_places": [
+    "静岡県静岡市",
+    "静岡県浜松市"
+   ],
+   "format_type": "versus_compare",
+   "genre": "versus",
+   "hook_angle": "counterintuitive_stat",
+   "hypothesis_hook": "「平成の大合併で広い山間部を取り込んだだけの差」と見られがちだが、山と海に挟まれた静岡平野に対し、浜松は天竜川が築いた広大な遠州平野を控え、織機から楽器・輸送機器へ連なる製造業集積を育てた。一方で政令市移行（2005年 vs 2007年）や中心街の商業密度・行政集積では静岡が先行する二重逆転がある。",
+   "key_question": "なぜ県庁所在地・静岡市より浜松市の方が約10.6万人も人口が多く、平野と産業の構造にどんな差が生まれたのか？",
+   "novelty_reason": "静岡・浜松の単独対比は未実施で、最新令和7年国勢調査の確定値で差が拡大した事実も強いが、直近本が同じ「県庁所在地より大きい非県都」対比（山口vs下関）でありversus_compareが過密なため新鮮味では抑えた評価とする。",
+   "primary_sources_hint": "総務省令和2年・令和7年国勢調査（静岡県・静岡市・浜松市確定値）、国土地理院色別標高図（静岡平野・遠州平野）、工業統計調査、静岡県市町合併史",
+   "region": "東海地方（静岡県）",
+   "reveal_layers": [
+    "elevation",
+    "statistics",
+    "transport"
+   ],
+   "scores": {
+    "freshness": 2,
+    "gap": 5,
+    "map_reveal": 4,
+    "myth_bust": 4,
+    "relatability": 4,
+    "verifiability": 5
+   },
+   "target_place": "静岡県静岡市・浜松市",
+   "theme_slug": "shizuoka-vs-hamamatsu-population",
+   "thumbnail_hook": "県庁より10.6万人多い",
+   "title": "なぜ県庁所在地・静岡市より浜松市の方が人口が多い？ 76万人と65万人を分けた平野と工業"
+  },
+  {
+   "core_paradox": "滋賀県草津市の中心部では、2002年に放水路へ付け替えられるまでJR東海道本線や旧中山道が「川の下をトンネルでくぐる」構造になっており、川床は周囲の市街地より約5〜6m（堤防を含め約9〜11m）も高い位置を流れていた。",
+   "featured_places": [
+    "滋賀県草津市",
+    "田上山"
+   ],
+   "format_type": "single_deep_dive",
+   "genre": "why_paradox",
+   "hook_angle": "hidden_terrain_trap",
+   "hypothesis_hook": "「もともと周囲より高い場所を川が選んで流れていた」わけではなく、上流の田上山地（花崗岩）の森林伐採と荒廃で大量の土砂が流れ出し、江戸時代から堤防を高く積み上げ続けた人為の連鎖が、街の屋根より高い「天井川」を生んだ。",
+   "key_question": "なぜ草津の市街地では川が街の屋根より高い位置を流れ、鉄道や街道がその下をトンネルでくぐることになったのか？",
+   "novelty_reason": "身近な街の下や頭上に潜む地形の罠（hidden_terrain_trap）を1本の明確な構造で解く。標高図の断面と旧版地形図を重ねた瞬間に川底が街より高い事実が視覚化でき、2002年の廃川と公園化という現代の変化も一次資料で跡付けられる。",
+   "primary_sources_hint": "草津市「草津川・天井川のなりたち」資料・草津市史、国土地理院色別標高図・陰影起伏図・新旧空中写真（2002年草津川放水路通水前後）、国土交通省琵琶湖河川事務所資料、旧版地形図（草津川隧道位置）",
+   "region": "近畿地方（滋賀県草津市）",
+   "reveal_layers": [
+    "elevation",
+    "hydrology",
+    "old_map",
+    "aerial_old_new"
+   ],
+   "scores": {
+    "freshness": 4,
+    "gap": 4,
+    "map_reveal": 5,
+    "myth_bust": 5,
+    "relatability": 4,
+    "verifiability": 5
+   },
+   "target_place": "滋賀県草津市（旧草津川）",
+   "theme_slug": "kusatsu-raised-bed-river-tunnel",
+   "thumbnail_hook": "屋根より高い川の下を走る",
+   "title": "なぜ電車も道路も「川の底の下」を潜っていた？ 街の屋根より高い草津川・天井川の謎"
+  }
+ ],
+ "selected_index": 0,
+ "selected_theme": {
+  "title": "なぜ静岡の目の前・伊豆大島は東京都？ 距離22kmと120kmを逆転させた海と船の境界線",
+  "theme_slug": "izu-oshima-tokyo-border-mystery",
+  "region": "伊豆諸島・伊豆半島（東京都・静岡県）",
+  "target_place": "東京都大島町（伊豆大島）",
+  "core_paradox": "伊豆大島は静岡県伊豆半島から最短約22km（伊東港から約36km）で晴天時には肉眼でも見える距離にありながら、東京・竹芝からは約120km離れた「東京都大島町」であり、明治9年（1876年）には一度静岡県に編入されたにもかかわらずわずか2年後の明治11年（1878年）に東京府へ移管された。",
+  "key_question": "なぜ静岡県から最短約22kmの伊豆大島は、一度静岡県に編入されたにもかかわらず約120km離れた東京都になったのか？",
+  "format_type": "boundary_mystery",
+  "hook_angle": "unnatural_border",
+  "genre": "border_mystery",
+  "reveal_layers": [
+   "boundary",
+   "old_map",
+   "elevation"
+  ],
+  "featured_places": [
+   "東京都大島町",
+   "静岡県伊東市"
+  ],
+  "thumbnail_hook": "22km先なのに東京？"
+ },
+ "ranking": [
+  {
+   "index": 0,
+   "title": "なぜ静岡の目の前・伊豆大島は東京都？ 距離22kmと120kmを逆転させた海と船の境界線",
+   "score": 32.6
+  },
+  {
+   "index": 2,
+   "title": "なぜ日本の大動脈はここで山を越えた？ トンネルで運命が分かれた鉄道「旧本線」5選",
+   "score": 30.2
+  },
+  {
+   "index": 1,
+   "title": "なぜ活火山・桜島からわずか4kmに58万人？ シラス台地とカルデラが築いた鹿児島市の秘密",
+   "score": 29.1
+  },
+  {
+   "index": 4,
+   "title": "なぜ電車も道路も「川の底の下」を潜っていた？ 街の屋根より高い草津川・天井川の謎",
+   "score": 28.7
+  },
+  {
+   "index": 3,
+   "title": "なぜ県庁所在地・静岡市より浜松市の方が人口が多い？ 76万人と65万人を分けた平野と工業",
+   "score": 24.3
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "badge_text": "県境の謎",
+ "bottom_impact": "電気50Hzも関東側",
+ "boundary_overlay": {
+  "mode": "on",
+  "level": "prefecture",
+  "emphasize": [
+   "静岡県",
+   "神奈川県"
+  ],
+  "line_style": "white_casing_red_dash",
+  "show_labels": true,
+  "label_names": [
+   "静岡県",
+   "神奈川県"
+  ]
+ },
+ "color_scheme": "yellow_red",
+ "concept": "map_focus",
+ "ctr_estimate": 8,
+ "ctr_reason": "境界線と赤塗りで熱海の地理的矛盾が一目で伝わる",
+ "emphasis_word": "50Hz",
+ "illustration_elements": {
+  "highlight_region_name": "熱海市",
+  "motif": "region_highlight",
+  "neighbor_labels": [
+   "小田原市",
+   "三島市",
+   "沼津市"
+  ],
+  "pointer_arrow": true
+ },
+ "map_callout": "熱海市 50Hz",
+ "question_mark_accent": true,
+ "rationale": "県境がテーマの核であり、明るい標高図上の静岡・神奈川境界と熱海市の赤塗りで場所の特殊さが瞬時に伝わるため。",
+ "selected_scene_id": "s04",
+ "text_layout": "outlined",
+ "top_hook": "なぜ静岡の熱海なのに",
+ "variant_id": "v1",
+ "visual_style": "illustrated_map",
+ "variants": [
+  {
+   "badge_text": "県境の謎",
+   "bottom_impact": "電気50Hzも関東側",
+   "boundary_overlay": {
+    "mode": "on",
+    "level": "prefecture",
+    "emphasize": [
+     "静岡県",
+     "神奈川県"
+    ],
+    "line_style": "white_casing_red_dash",
+    "show_labels": true,
+    "label_names": [
+     "静岡県",
+     "神奈川県"
+    ]
+   },
+   "color_scheme": "yellow_red",
+   "concept": "map_focus",
+   "ctr_estimate": 8,
+   "ctr_reason": "境界線と赤塗りで熱海の地理的矛盾が一目で伝わる",
+   "emphasis_word": "50Hz",
+   "illustration_elements": {
+    "highlight_region_name": "熱海市",
+    "motif": "region_highlight",
+    "neighbor_labels": [
+     "小田原市",
+     "三島市",
+     "沼津市"
+    ],
+    "pointer_arrow": true
+   },
+   "map_callout": "熱海市 50Hz",
+   "question_mark_accent": true,
+   "rationale": "県境がテーマの核であり、明るい標高図上の静岡・神奈川境界と熱海市の赤塗りで場所の特殊さが瞬時に伝わるため。",
+   "selected_scene_id": "s04",
+   "text_layout": "outlined",
+   "top_hook": "なぜ静岡の熱海なのに",
+   "variant_id": "v1",
+   "visual_style": "illustrated_map"
+  },
+  {
+   "badge_text": "境界逆転",
+   "bottom_impact": "差0.2kmで静岡県",
+   "boundary_overlay": {
+    "mode": "on",
+    "level": "prefecture",
+    "emphasize": [
+     "静岡県",
+     "神奈川県"
+    ],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": false
+   },
+   "color_scheme": "gold_white",
+   "concept": "illustration_compare",
+   "ctr_estimate": 8,
+   "ctr_reason": "0.2km差と距離カードの対比がスマホで直感的",
+   "emphasis_word": "0.2km",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "train",
+      "label": "熱海市",
+      "lat": 35.0962,
+      "lon": 139.0717,
+      "position": "left",
+      "scale": "large",
+      "tag_text": "東京45分"
+     },
+     {
+      "highlight": false,
+      "icon": "building",
+      "label": "静岡市",
+      "lat": 34.9756,
+      "lon": 138.3828,
+      "position": "right",
+      "scale": "medium",
+      "tag_text": "距離差0.2km"
+     },
+     {
+      "highlight": false,
+      "icon": "skyscraper",
+      "label": "横浜市",
+      "lat": 35.4437,
+      "lon": 139.638,
+      "position": "right",
+      "scale": "medium",
+      "tag_text": "同じ50Hz"
+     }
+    ],
+    "highlight_region_name": "熱海市",
+    "motif": "compare_buildings",
+    "neighbor_labels": [
+     "小田原市",
+     "三島市"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "熱海市 差0.2km",
+   "question_mark_accent": true,
+   "rationale": "熱海・静岡・横浜の距離差0.2kmと50Hzという構造ギャップを左側のインフォグラフィックカードで明確に比較するため。",
+   "selected_scene_id": "s09",
+   "text_layout": "outlined",
+   "top_hook": "熱海は横浜と同距離？",
+   "variant_id": "v2",
+   "visual_style": "illustrated_compare"
+  },
+  {
+   "badge_text": "消えた県",
+   "bottom_impact": "45分でも静岡側？",
+   "boundary_overlay": {
+    "mode": "on",
+    "level": "prefecture",
+    "emphasize": [
+     "静岡県",
+     "神奈川県"
+    ],
+    "line_style": "white_casing_red_dash",
+    "show_labels": true,
+    "label_names": [
+     "静岡県",
+     "神奈川県"
+    ]
+   },
+   "color_scheme": "yellow_red",
+   "concept": "hook_banner",
+   "ctr_estimate": 7,
+   "ctr_reason": "白赤バナーと45分の数字が目を引くが地図情報少なめ",
+   "emphasis_word": "45分",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "train",
+      "label": "熱海市",
+      "lat": 35.0962,
+      "lon": 139.0717,
+      "position": "auto",
+      "scale": "large",
+      "tag_text": "50Hz圏"
+     },
+     {
+      "highlight": false,
+      "icon": "building",
+      "label": "小田原市",
+      "lat": 35.2646,
+      "lon": 139.1522,
+      "position": "auto",
+      "scale": "medium",
+      "tag_text": "旧足柄県"
+     },
+     {
+      "highlight": false,
+      "icon": "train",
+      "label": "東京駅",
+      "lat": 35.6812,
+      "lon": 139.7671,
+      "position": "auto",
+      "scale": "medium",
+      "tag_text": "45分直結"
+     }
+    ],
+    "highlight_region_name": "熱海市",
+    "motif": "bullseye_pins",
+    "neighbor_labels": [
+     "横浜市",
+     "三島市"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "熱海市 45分",
+   "question_mark_accent": true,
+   "rationale": "東京から45分という直感的な数字と「消えた県」バッジを白赤2段バナーで強調し、相模湾沿いの境界線を際立たせるため。",
+   "selected_scene_id": "s10",
+   "text_layout": "banner",
+   "top_hook": "なぜ熱海は東京まで",
+   "variant_id": "v3",
+   "visual_style": "banner_impact"
+  }
+ ],
+ "recommended_index": 0,
+ "youtube_titles": {
+  "options": [
+   {
+    "pattern": "question",
+    "rationale": "「伊豆の玄関口」という常識と「なのに静岡県」の逆転を冒頭22字に置き、サムネにない実距離と消えた足柄県で補完。",
+    "title": "なぜ伊豆の玄関口・熱海は東京圏なのに静岡県？ 75.6km対75.8km・消えた足柄県と三重境界"
+   },
+   {
+    "pattern": "number_gap",
+    "rationale": "両駅の実距離75.6km対75.8kmの僅差を冒頭に出し、サムネが触れない4年5か月の足柄県で興味を引く。",
+    "title": "静岡75.6km対横浜75.8kmでなぜ静岡県？ 小田原と熱海を結んだ4年5か月の足柄県"
+   },
+   {
+    "pattern": "contrast",
+    "rationale": "同じ「伊豆」でも伊豆諸島は東京・熱海は静岡という意外な対比を冒頭18字に置き、三重の境界へ誘う。",
+    "title": "なぜ伊豆諸島は東京で熱海は静岡県？ 明治の足柄県廃止と富士川をまたぐ三重の境界"
+   },
+   {
+    "pattern": "reveal",
+    "rationale": "新幹線駅でありながら県と電力が食い違う構造を冒頭21字で提示し、富士川と丹那トンネルの真相を予告。",
+    "title": "新幹線駅・熱海はなぜ静岡県なのに電気は関東？ 富士川・丹那トンネルと消えた足柄県"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

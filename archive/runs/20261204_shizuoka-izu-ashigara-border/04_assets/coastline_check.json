@@ -1,0 +1,27 @@
+{
+ "scenes": [
+  {
+   "scope": {
+    "vertices": 201,
+    "outside_canvas_ratio": 0.0,
+    "overreach_ratio": 0.0
+   },
+   "alignment": {
+    "samples": 96,
+    "median_offset_px": 3.0,
+    "aligned_ratio": 0.365,
+    "mean_shift_px": 2.37,
+    "mean_side_contrast": 79.2
+   },
+   "warnings": [
+    "coastline is shifted 2.37px against the backdrop (projection/registration)",
+    "coastline does not follow the backdrop's shore (median offset 3.0px, aligned 36%); at wide zooms the map tiles are generalised — zoom in (11-14)"
+   ],
+   "ok": false,
+   "scene_id": "s07",
+   "label": "相模湾西岸の海食崖区間",
+   "geometry_source": "gsi_coastline",
+   "effective_zoom": 12
+  }
+ ]
+}

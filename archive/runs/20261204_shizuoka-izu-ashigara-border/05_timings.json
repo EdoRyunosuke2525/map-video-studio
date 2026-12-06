@@ -1,0 +1,3498 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech",
+ "total_duration_sec": 1045.1,
+ "total_frames": 31353,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/s01.wav",
+   "audio_duration_sec": 12.413,
+   "scene_duration_sec": 14.133,
+   "start_frame": 0,
+   "duration_frames": 424,
+   "subtitle_chunks": [
+    {
+     "text": "東京から45分の熱海。",
+     "start_frame": 30,
+     "end_frame": 110,
+     "highlight_tokens": [
+      "45分",
+      "0.2km",
+      "静岡県",
+      "50Hz"
+     ]
+    },
+    {
+     "text": "静岡と横浜への鉄道距離差は",
+     "start_frame": 120,
+     "end_frame": 199,
+     "highlight_tokens": [
+      "45分",
+      "0.2km",
+      "静岡県",
+      "50Hz"
+     ]
+    },
+    {
+     "text": "わずか0.2kmなのに静岡県で、",
+     "start_frame": 199,
+     "end_frame": 291,
+     "highlight_tokens": [
+      "45分",
+      "0.2km",
+      "静岡県",
+      "50Hz"
+     ]
+    },
+    {
+     "text": "電気は関東と同じ50Hzなのはなぜでしょうか？",
+     "start_frame": 291,
+     "end_frame": 409,
+     "highlight_tokens": [
+      "45分",
+      "0.2km",
+      "静岡県",
+      "50Hz"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s02.wav",
+   "audio_duration_sec": 10.637,
+   "scene_duration_sec": 11.2,
+   "start_frame": 424,
+   "duration_frames": 336,
+   "subtitle_chunks": [
+    {
+     "text": "物差しを鉄道や電気に変えると、主役が逆転します。",
+     "start_frame": 0,
+     "end_frame": 155,
+     "highlight_tokens": [
+      "物差し",
+      "逆転",
+      "4指標"
+     ]
+    },
+    {
+     "text": "距離・人口・史料・電力網の",
+     "start_frame": 155,
+     "end_frame": 225,
+     "highlight_tokens": [
+      "物差し",
+      "逆転",
+      "4指標"
+     ]
+    },
+    {
+     "text": "4指標で境界の正体を追います。",
+     "start_frame": 225,
+     "end_frame": 326,
+     "highlight_tokens": [
+      "物差し",
+      "逆転",
+      "4指標"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s03.wav",
+   "audio_duration_sec": 8.424,
+   "scene_duration_sec": 8.967,
+   "start_frame": 760,
+   "duration_frames": 269,
+   "subtitle_chunks": [
+    {
+     "text": "箱根の険しい山が壁だからと思われがちですが、",
+     "start_frame": 0,
+     "end_frame": 116,
+     "highlight_tokens": [
+      "箱根",
+      "足柄県",
+      "小田原"
+     ]
+    },
+    {
+     "text": "明治の初め、熱海と小田原は同じ「足柄県」でした。",
+     "start_frame": 116,
+     "end_frame": 259,
+     "highlight_tokens": [
+      "箱根",
+      "足柄県",
+      "小田原"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s04.wav",
+   "audio_duration_sec": 8.036,
+   "scene_duration_sec": 8.6,
+   "start_frame": 1029,
+   "duration_frames": 258,
+   "subtitle_chunks": [
+    {
+     "text": "なぜ伊豆諸島だけ東京へ移り、",
+     "start_frame": 0,
+     "end_frame": 78,
+     "highlight_tokens": [
+      "伊豆諸島",
+      "箱根",
+      "静岡の奥"
+     ]
+    },
+    {
+     "text": "なぜ鉄道と電気だけが箱根を越えて静岡の",
+     "start_frame": 78,
+     "end_frame": 179,
+     "highlight_tokens": [
+      "伊豆諸島",
+      "箱根",
+      "静岡の奥"
+     ]
+    },
+    {
+     "text": "奥まで広がったのでしょうか？",
+     "start_frame": 179,
+     "end_frame": 248,
+     "highlight_tokens": [
+      "伊豆諸島",
+      "箱根",
+      "静岡の奥"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s05.wav",
+   "audio_duration_sec": 28.431,
+   "scene_duration_sec": 31.767,
+   "start_frame": 1287,
+   "duration_frames": 953,
+   "subtitle_chunks": [
+    {
+     "text": "まず駅間の距離を確かめます。",
+     "start_frame": 84,
+     "end_frame": 174,
+     "highlight_tokens": [
+      "75.8km",
+      "75.6km",
+      "0.2km",
+      "104.6km"
+     ]
+    },
+    {
+     "text": "JR東海道本線の営業キロは、",
+     "start_frame": 174,
+     "end_frame": 263,
+     "highlight_tokens": [
+      "75.8km",
+      "75.6km",
+      "0.2km",
+      "104.6km"
+     ]
+    },
+    {
+     "text": "熱海から横浜までが75.8km、",
+     "start_frame": 263,
+     "end_frame": 379,
+     "highlight_tokens": [
+      "75.8km",
+      "75.6km",
+      "0.2km",
+      "104.6km"
+     ]
+    },
+    {
+     "text": "静岡までが75.6kmです。",
+     "start_frame": 379,
+     "end_frame": 496,
+     "highlight_tokens": [
+      "75.8km",
+      "75.6km",
+      "0.2km",
+      "104.6km"
+     ]
+    },
+    {
+     "text": "その差はわずか0.2kmで、",
+     "start_frame": 496,
+     "end_frame": 582,
+     "highlight_tokens": [
+      "75.8km",
+      "75.6km",
+      "0.2km",
+      "104.6km"
+     ]
+    },
+    {
+     "text": "東京からも104.6kmしか離れていません。",
+     "start_frame": 582,
+     "end_frame": 719,
+     "highlight_tokens": [
+      "75.8km",
+      "75.6km",
+      "0.2km",
+      "104.6km"
+     ]
+    },
+    {
+     "text": "一方、お隣の小田原までは20.7km、",
+     "start_frame": 719,
+     "end_frame": 844,
+     "highlight_tokens": [
+      "75.8km",
+      "75.6km",
+      "0.2km",
+      "104.6km"
+     ]
+    },
+    {
+     "text": "新幹線では約19kmです。",
+     "start_frame": 844,
+     "end_frame": 943,
+     "highlight_tokens": [
+      "75.8km",
+      "75.6km",
+      "0.2km",
+      "104.6km"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s06.wav",
+   "audio_duration_sec": 21.674,
+   "scene_duration_sec": 22.233,
+   "start_frame": 2240,
+   "duration_frames": 667,
+   "subtitle_chunks": [
+    {
+     "text": "ではなぜ熱海は静岡側なのでしょうか？",
+     "start_frame": 0,
+     "end_frame": 103,
+     "highlight_tokens": [
+      "箱根外輪山",
+      "700から800m",
+      "箱根峠"
+     ]
+    },
+    {
+     "text": "国土地理院の標高データを見ると、",
+     "start_frame": 118,
+     "end_frame": 200,
+     "highlight_tokens": [
+      "箱根外輪山",
+      "700から800m",
+      "箱根峠"
+     ]
+    },
+    {
+     "text": "小田原と三島の間には箱根外輪山が立ちはだかります。",
+     "start_frame": 200,
+     "end_frame": 354,
+     "highlight_tokens": [
+      "箱根外輪山",
+      "700から800m",
+      "箱根峠"
+     ]
+    },
+    {
+     "text": "最も低い鞍部でも標高は700から800mを超え、",
+     "start_frame": 354,
+     "end_frame": 491,
+     "highlight_tokens": [
+      "箱根外輪山",
+      "700から800m",
+      "箱根峠"
+     ]
+    },
+    {
+     "text": "江戸時代の東海道も熱海では",
+     "start_frame": 491,
+     "end_frame": 566,
+     "highlight_tokens": [
+      "箱根外輪山",
+      "700から800m",
+      "箱根峠"
+     ]
+    },
+    {
+     "text": "なく険しい箱根峠を越えていました。",
+     "start_frame": 566,
+     "end_frame": 657,
+     "highlight_tokens": [
+      "箱根外輪山",
+      "700から800m",
+      "箱根峠"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s07.wav",
+   "audio_duration_sec": 20.589,
+   "scene_duration_sec": 21.133,
+   "start_frame": 2907,
+   "duration_frames": 634,
+   "subtitle_chunks": [
+    {
+     "text": "山を避けて海沿いを行く道も、",
+     "start_frame": 0,
+     "end_frame": 74,
+     "highlight_tokens": [
+      "真鶴",
+      "相模湾",
+      "海食崖"
+     ]
+    },
+    {
+     "text": "容易ではありませんでした。",
+     "start_frame": 74,
+     "end_frame": 145,
+     "highlight_tokens": [
+      "真鶴",
+      "相模湾",
+      "海食崖"
+     ]
+    },
+    {
+     "text": "真鶴から熱海へ続く相模湾の沿岸には、",
+     "start_frame": 145,
+     "end_frame": 253,
+     "highlight_tokens": [
+      "真鶴",
+      "相模湾",
+      "海食崖"
+     ]
+    },
+    {
+     "text": "波に削られた急峻な海食崖が連なっています。",
+     "start_frame": 253,
+     "end_frame": 384,
+     "highlight_tokens": [
+      "真鶴",
+      "相模湾",
+      "海食崖"
+     ]
+    },
+    {
+     "text": "海と山が迫り合うこの地形は、",
+     "start_frame": 384,
+     "end_frame": 465,
+     "highlight_tokens": [
+      "真鶴",
+      "相模湾",
+      "海食崖"
+     ]
+    },
+    {
+     "text": "近代に入るまで関東から熱海へ",
+     "start_frame": 465,
+     "end_frame": 541,
+     "highlight_tokens": [
+      "真鶴",
+      "相模湾",
+      "海食崖"
+     ]
+    },
+    {
+     "text": "の直進を阻み続けてきました。",
+     "start_frame": 541,
+     "end_frame": 624,
+     "highlight_tokens": [
+      "真鶴",
+      "相模湾",
+      "海食崖"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s08.wav",
+   "audio_duration_sec": 22.228,
+   "scene_duration_sec": 22.767,
+   "start_frame": 3541,
+   "duration_frames": 683,
+   "subtitle_chunks": [
+    {
+     "text": "その壁が鉄道ルートを決めたのが1889年です。",
+     "start_frame": 0,
+     "end_frame": 158,
+     "highlight_tokens": [
+      "1889年",
+      "25パーミル",
+      "御殿場"
+     ]
+    },
+    {
+     "text": "東海道本線が国府津から静岡まで全通した際、",
+     "start_frame": 158,
+     "end_frame": 277,
+     "highlight_tokens": [
+      "1889年",
+      "25パーミル",
+      "御殿場"
+     ]
+    },
+    {
+     "text": "鉄道局は海食崖と脆い火山地質を避けました。",
+     "start_frame": 277,
+     "end_frame": 414,
+     "highlight_tokens": [
+      "1889年",
+      "25パーミル",
+      "御殿場"
+     ]
+    },
+    {
+     "text": "最急勾配25パーミルという急坂を",
+     "start_frame": 414,
+     "end_frame": 500,
+     "highlight_tokens": [
+      "1889年",
+      "25パーミル",
+      "御殿場"
+     ]
+    },
+    {
+     "text": "登って御殿場へ大きく迂回し、",
+     "start_frame": 500,
+     "end_frame": 574,
+     "highlight_tokens": [
+      "1889年",
+      "25パーミル",
+      "御殿場"
+     ]
+    },
+    {
+     "text": "熱海は幹線から取り残されたのです。",
+     "start_frame": 574,
+     "end_frame": 673,
+     "highlight_tokens": [
+      "1889年",
+      "25パーミル",
+      "御殿場"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s09.wav",
+   "audio_duration_sec": 28.908,
+   "scene_duration_sec": 29.467,
+   "start_frame": 4224,
+   "duration_frames": 884,
+   "subtitle_chunks": [
+    {
+     "text": "2025年の国勢調査で熱海市は31,330人。",
+     "start_frame": 0,
+     "end_frame": 173,
+     "highlight_tokens": [
+      "31,330人",
+      "21分の1",
+      "6分の1",
+      "同じひとつの県"
+     ]
+    },
+    {
+     "text": "県庁所在地の静岡市658,",
+     "start_frame": 173,
+     "end_frame": 272,
+     "highlight_tokens": [
+      "31,330人",
+      "21分の1",
+      "6分の1",
+      "同じひとつの県"
+     ]
+    },
+    {
+     "text": "781人のおよそ21分の1、",
+     "start_frame": 272,
+     "end_frame": 366,
+     "highlight_tokens": [
+      "31,330人",
+      "21分の1",
+      "6分の1",
+      "同じひとつの県"
+     ]
+    },
+    {
+     "text": "隣接する小田原市184,",
+     "start_frame": 366,
+     "end_frame": 453,
+     "highlight_tokens": [
+      "31,330人",
+      "21分の1",
+      "6分の1",
+      "同じひとつの県"
+     ]
+    },
+    {
+     "text": "972人の約6分の1です。",
+     "start_frame": 453,
+     "end_frame": 560,
+     "highlight_tokens": [
+      "31,330人",
+      "21分の1",
+      "6分の1",
+      "同じひとつの県"
+     ]
+    },
+    {
+     "text": "確かに箱根の地形は険しい壁でしたが、",
+     "start_frame": 560,
+     "end_frame": 654,
+     "highlight_tokens": [
+      "31,330人",
+      "21分の1",
+      "6分の1",
+      "同じひとつの県"
+     ]
+    },
+    {
+     "text": "なぜ明治政府は一度その壁をまたいで熱海と小田原を",
+     "start_frame": 654,
+     "end_frame": 784,
+     "highlight_tokens": [
+      "31,330人",
+      "21分の1",
+      "6分の1",
+      "同じひとつの県"
+     ]
+    },
+    {
+     "text": "「同じひとつの県」にまとめたのでしょうか？",
+     "start_frame": 784,
+     "end_frame": 874,
+     "highlight_tokens": [
+      "31,330人",
+      "21分の1",
+      "6分の1",
+      "同じひとつの県"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s10.wav",
+   "audio_duration_sec": 27.511,
+   "scene_duration_sec": 31.133,
+   "start_frame": 5108,
+   "duration_frames": 934,
+   "subtitle_chunks": [
+    {
+     "text": "実は明治の初め、箱根の壁は県境ではありませんでした。",
+     "start_frame": 84,
+     "end_frame": 249,
+     "highlight_tokens": [
+      "1871年11月14日",
+      "小田原城二の丸",
+      "足柄県"
+     ]
+    },
+    {
+     "text": "1871年11月14日、第1次府県統合で",
+     "start_frame": 249,
+     "end_frame": 405,
+     "highlight_tokens": [
+      "1871年11月14日",
+      "小田原城二の丸",
+      "足柄県"
+     ]
+    },
+    {
+     "text": "小田原県・荻野山中県・韮山県が統合され、",
+     "start_frame": 405,
+     "end_frame": 533,
+     "highlight_tokens": [
+      "1871年11月14日",
+      "小田原城二の丸",
+      "足柄県"
+     ]
+    },
+    {
+     "text": "小田原城二の丸に県庁を置く「足柄県」が誕生します。",
+     "start_frame": 533,
+     "end_frame": 690,
+     "highlight_tokens": [
+      "1871年11月14日",
+      "小田原城二の丸",
+      "足柄県"
+     ]
+    },
+    {
+     "text": "管轄は相模国西部6郡と伊豆国4郡、",
+     "start_frame": 711,
+     "end_frame": 835,
+     "highlight_tokens": [
+      "1871年11月14日",
+      "小田原城二の丸",
+      "足柄県"
+     ]
+    },
+    {
+     "text": "さらに伊豆諸島に及びました。",
+     "start_frame": 835,
+     "end_frame": 916,
+     "highlight_tokens": [
+      "1871年11月14日",
+      "小田原城二の丸",
+      "足柄県"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s11.wav",
+   "audio_duration_sec": 29.388,
+   "scene_duration_sec": 29.933,
+   "start_frame": 6042,
+   "duration_frames": 898,
+   "subtitle_chunks": [
+    {
+     "text": "『足柄県概表』などの記録を見ると、",
+     "start_frame": 0,
+     "end_frame": 84,
+     "highlight_tokens": [
+      "33万9,582人",
+      "34万4,369人",
+      "実務的な統合"
+     ]
+    },
+    {
+     "text": "置県直後の人口は約6万8,640戸、",
+     "start_frame": 84,
+     "end_frame": 224,
+     "highlight_tokens": [
+      "33万9,582人",
+      "34万4,369人",
+      "実務的な統合"
+     ]
+    },
+    {
+     "text": "33万9,582人でした。",
+     "start_frame": 224,
+     "end_frame": 335,
+     "highlight_tokens": [
+      "33万9,582人",
+      "34万4,369人",
+      "実務的な統合"
+     ]
+    },
+    {
+     "text": "1874年頃には約7万908戸、34万4,",
+     "start_frame": 335,
+     "end_frame": 505,
+     "highlight_tokens": [
+      "33万9,582人",
+      "34万4,369人",
+      "実務的な統合"
+     ]
+    },
+    {
+     "text": "369人へと増えています。",
+     "start_frame": 505,
+     "end_frame": 603,
+     "highlight_tokens": [
+      "33万9,582人",
+      "34万4,369人",
+      "実務的な統合"
+     ]
+    },
+    {
+     "text": "明治初期の政府は地形の隔たりより",
+     "start_frame": 603,
+     "end_frame": 693,
+     "highlight_tokens": [
+      "33万9,582人",
+      "34万4,369人",
+      "実務的な統合"
+     ]
+    },
+    {
+     "text": "も実務的な統合を優先し、",
+     "start_frame": 693,
+     "end_frame": 762,
+     "highlight_tokens": [
+      "33万9,582人",
+      "34万4,369人",
+      "実務的な統合"
+     ]
+    },
+    {
+     "text": "箱根の両側をひとつの県として動かしていたのです。",
+     "start_frame": 762,
+     "end_frame": 888,
+     "highlight_tokens": [
+      "33万9,582人",
+      "34万4,369人",
+      "実務的な統合"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s12.wav",
+   "audio_duration_sec": 27.24,
+   "scene_duration_sec": 27.8,
+   "start_frame": 6940,
+   "duration_frames": 834,
+   "subtitle_chunks": [
+    {
+     "text": "この足柄県を率いたのが柏木忠俊です。",
+     "start_frame": 0,
+     "end_frame": 128,
+     "highlight_tokens": [
+      "柏木忠俊",
+      "江川英龍",
+      "1873年",
+      "韮山高校"
+     ]
+    },
+    {
+     "text": "幕末に韮山代官・江川英龍の",
+     "start_frame": 128,
+     "end_frame": 212,
+     "highlight_tokens": [
+      "柏木忠俊",
+      "江川英龍",
+      "1873年",
+      "韮山高校"
+     ]
+    },
+    {
+     "text": "手代として近代化事業を支え、",
+     "start_frame": 212,
+     "end_frame": 294,
+     "highlight_tokens": [
+      "柏木忠俊",
+      "江川英龍",
+      "1873年",
+      "韮山高校"
+     ]
+    },
+    {
+     "text": "韮山県大参事を経て足柄県の",
+     "start_frame": 294,
+     "end_frame": 388,
+     "highlight_tokens": [
+      "柏木忠俊",
+      "江川英龍",
+      "1873年",
+      "韮山高校"
+     ]
+    },
+    {
+     "text": "参事・権令・県令を歴任しました。",
+     "start_frame": 388,
+     "end_frame": 493,
+     "highlight_tokens": [
+      "柏木忠俊",
+      "江川英龍",
+      "1873年",
+      "韮山高校"
+     ]
+    },
+    {
+     "text": "小田原の本庁と韮山の支庁を行き来し、",
+     "start_frame": 493,
+     "end_frame": 601,
+     "highlight_tokens": [
+      "柏木忠俊",
+      "江川英龍",
+      "1873年",
+      "韮山高校"
+     ]
+    },
+    {
+     "text": "1873年には現在の静岡県立韮山高校に",
+     "start_frame": 601,
+     "end_frame": 725,
+     "highlight_tokens": [
+      "柏木忠俊",
+      "江川英龍",
+      "1873年",
+      "韮山高校"
+     ]
+    },
+    {
+     "text": "つながる教員養成所を開いています。",
+     "start_frame": 725,
+     "end_frame": 824,
+     "highlight_tokens": [
+      "柏木忠俊",
+      "江川英龍",
+      "1873年",
+      "韮山高校"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s13.wav",
+   "audio_duration_sec": 29.019,
+   "scene_duration_sec": 29.567,
+   "start_frame": 7774,
+   "duration_frames": 887,
+   "subtitle_chunks": [
+    {
+     "text": "しかし、わずか4年5か月で転機が訪れます。",
+     "start_frame": 0,
+     "end_frame": 134,
+     "highlight_tokens": [
+      "1876年4月18日",
+      "太政官布告第53号",
+      "伊豆諸島",
+      "8月21日"
+     ]
+    },
+    {
+     "text": "1876年4月18日の太政官布告第53号により、",
+     "start_frame": 134,
+     "end_frame": 301,
+     "highlight_tokens": [
+      "1876年4月18日",
+      "太政官布告第53号",
+      "伊豆諸島",
+      "8月21日"
+     ]
+    },
+    {
+     "text": "足柄県は廃止され分割されました。",
+     "start_frame": 301,
+     "end_frame": 408,
+     "highlight_tokens": [
+      "1876年4月18日",
+      "太政官布告第53号",
+      "伊豆諸島",
+      "8月21日"
+     ]
+    },
+    {
+     "text": "相模国は神奈川県へ、",
+     "start_frame": 408,
+     "end_frame": 475,
+     "highlight_tokens": [
+      "1876年4月18日",
+      "太政官布告第53号",
+      "伊豆諸島",
+      "8月21日"
+     ]
+    },
+    {
+     "text": "伊豆国は伊豆諸島とともに静岡県へ編入されます。",
+     "start_frame": 475,
+     "end_frame": 613,
+     "highlight_tokens": [
+      "1876年4月18日",
+      "太政官布告第53号",
+      "伊豆諸島",
+      "8月21日"
+     ]
+    },
+    {
+     "text": "さらに8月21日には浜松県が静岡県へ合併し、",
+     "start_frame": 613,
+     "end_frame": 764,
+     "highlight_tokens": [
+      "1876年4月18日",
+      "太政官布告第53号",
+      "伊豆諸島",
+      "8月21日"
+     ]
+    },
+    {
+     "text": "伊豆・駿河・遠江の3国がそろいました。",
+     "start_frame": 764,
+     "end_frame": 877,
+     "highlight_tokens": [
+      "1876年4月18日",
+      "太政官布告第53号",
+      "伊豆諸島",
+      "8月21日"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s14.wav",
+   "audio_duration_sec": 22.514,
+   "scene_duration_sec": 23.233,
+   "start_frame": 8661,
+   "duration_frames": 697,
+   "subtitle_chunks": [
+    {
+     "text": "こうして1876年、",
+     "start_frame": 0,
+     "end_frame": 68,
+     "highlight_tokens": [
+      "わずか2年後",
+      "ある地域",
+      "東京へ移管"
+     ]
+    },
+    {
+     "text": "現在の静岡県の枠組みが完成しました。",
+     "start_frame": 68,
+     "end_frame": 199,
+     "highlight_tokens": [
+      "わずか2年後",
+      "ある地域",
+      "東京へ移管"
+     ]
+    },
+    {
+     "text": "ところがこの分割からわずか2年後、",
+     "start_frame": 199,
+     "end_frame": 289,
+     "highlight_tokens": [
+      "わずか2年後",
+      "ある地域",
+      "東京へ移管"
+     ]
+    },
+    {
+     "text": "同じ足柄県から静岡県に編入されたはずの",
+     "start_frame": 289,
+     "end_frame": 391,
+     "highlight_tokens": [
+      "わずか2年後",
+      "ある地域",
+      "東京へ移管"
+     ]
+    },
+    {
+     "text": "「ある地域」だけが静岡から切り離され、",
+     "start_frame": 391,
+     "end_frame": 486,
+     "highlight_tokens": [
+      "わずか2年後",
+      "ある地域",
+      "東京へ移管"
+     ]
+    },
+    {
+     "text": "東京へ移管されます。",
+     "start_frame": 486,
+     "end_frame": 554,
+     "highlight_tokens": [
+      "わずか2年後",
+      "ある地域",
+      "東京へ移管"
+     ]
+    },
+    {
+     "text": "陸続きの熱海・伊豆とは何が違ったのでしょうか？",
+     "start_frame": 554,
+     "end_frame": 682,
+     "highlight_tokens": [
+      "わずか2年後",
+      "ある地域",
+      "東京へ移管"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s15.wav",
+   "audio_duration_sec": 27.235,
+   "scene_duration_sec": 30.6,
+   "start_frame": 9358,
+   "duration_frames": 918,
+   "subtitle_chunks": [
+    {
+     "text": "答えを示すのが、",
+     "start_frame": 84,
+     "end_frame": 130,
+     "highlight_tokens": [
+      "1878年1月11日",
+      "太政官布告第1号",
+      "大久保利通",
+      "1年9か月"
+     ]
+    },
+    {
+     "text": "1878年1月11日に出された太政官布告第1号です。",
+     "start_frame": 130,
+     "end_frame": 326,
+     "highlight_tokens": [
+      "1878年1月11日",
+      "太政官布告第1号",
+      "大久保利通",
+      "1年9か月"
+     ]
+    },
+    {
+     "text": "内務卿・大久保利通らの上申を受け、",
+     "start_frame": 326,
+     "end_frame": 430,
+     "highlight_tokens": [
+      "1878年1月11日",
+      "太政官布告第1号",
+      "大久保利通",
+      "1年9か月"
+     ]
+    },
+    {
+     "text": "静岡県に編入されていた伊豆七島、",
+     "start_frame": 430,
+     "end_frame": 517,
+     "highlight_tokens": [
+      "1878年1月11日",
+      "太政官布告第1号",
+      "大久保利通",
+      "1年9か月"
+     ]
+    },
+    {
+     "text": "すなわち伊豆諸島が東京府へ移管され、",
+     "start_frame": 517,
+     "end_frame": 614,
+     "highlight_tokens": [
+      "1878年1月11日",
+      "太政官布告第1号",
+      "大久保利通",
+      "1年9か月"
+     ]
+    },
+    {
+     "text": "2月6日に引き継がれました。",
+     "start_frame": 614,
+     "end_frame": 699,
+     "highlight_tokens": [
+      "1878年1月11日",
+      "太政官布告第1号",
+      "大久保利通",
+      "1年9か月"
+     ]
+    },
+    {
+     "text": "熱海・伊豆と同じ足柄県から移ったのに、",
+     "start_frame": 699,
+     "end_frame": 797,
+     "highlight_tokens": [
+      "1878年1月11日",
+      "太政官布告第1号",
+      "大久保利通",
+      "1年9か月"
+     ]
+    },
+    {
+     "text": "わずか1年9か月で向きが変わったのです。",
+     "start_frame": 797,
+     "end_frame": 908,
+     "highlight_tokens": [
+      "1878年1月11日",
+      "太政官布告第1号",
+      "大久保利通",
+      "1年9か月"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s16.wav",
+   "audio_duration_sec": 21.445,
+   "scene_duration_sec": 22.0,
+   "start_frame": 10276,
+   "duration_frames": 660,
+   "subtitle_chunks": [
+    {
+     "text": "なぜ離島だけが東京へ戻ったのか？",
+     "start_frame": 0,
+     "end_frame": 89,
+     "highlight_tokens": [
+      "島方会所",
+      "海路",
+      "東京裁判所"
+     ]
+    },
+    {
+     "text": "江戸時代、天領だった伊豆諸島は江戸の島方会所と",
+     "start_frame": 104,
+     "end_frame": 236,
+     "highlight_tokens": [
+      "島方会所",
+      "海路",
+      "東京裁判所"
+     ]
+    },
+    {
+     "text": "海路の流通・金融で直結していました。",
+     "start_frame": 236,
+     "end_frame": 340,
+     "highlight_tokens": [
+      "島方会所",
+      "海路",
+      "東京裁判所"
+     ]
+    },
+    {
+     "text": "静岡編入後も司法の管轄は東京裁判所に残っており、",
+     "start_frame": 340,
+     "end_frame": 484,
+     "highlight_tokens": [
+      "島方会所",
+      "海路",
+      "東京裁判所"
+     ]
+    },
+    {
+     "text": "遠い静岡県庁を通す行政には",
+     "start_frame": 484,
+     "end_frame": 555,
+     "highlight_tokens": [
+      "島方会所",
+      "海路",
+      "東京裁判所"
+     ]
+    },
+    {
+     "text": "実務上の矛盾が生じていたのです。",
+     "start_frame": 555,
+     "end_frame": 650,
+     "highlight_tokens": [
+      "島方会所",
+      "海路",
+      "東京裁判所"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s17.wav",
+   "audio_duration_sec": 22.484,
+   "scene_duration_sec": 23.033,
+   "start_frame": 10936,
+   "duration_frames": 691,
+   "subtitle_chunks": [
+    {
+     "text": "一方、",
+     "start_frame": 0,
+     "end_frame": 29,
+     "highlight_tokens": [
+      "田方平野",
+      "陸路",
+      "駿河東部"
+     ]
+    },
+    {
+     "text": "熱海を含む伊豆半島は海を隔てた離島ではありません。",
+     "start_frame": 29,
+     "end_frame": 175,
+     "highlight_tokens": [
+      "田方平野",
+      "陸路",
+      "駿河東部"
+     ]
+    },
+    {
+     "text": "西側の田方平野を通じて、",
+     "start_frame": 175,
+     "end_frame": 253,
+     "highlight_tokens": [
+      "田方平野",
+      "陸路",
+      "駿河東部"
+     ]
+    },
+    {
+     "text": "三島や沼津など駿河東部と陸路で",
+     "start_frame": 253,
+     "end_frame": 335,
+     "highlight_tokens": [
+      "田方平野",
+      "陸路",
+      "駿河東部"
+     ]
+    },
+    {
+     "text": "ひと続きにつながっていました。",
+     "start_frame": 335,
+     "end_frame": 411,
+     "highlight_tokens": [
+      "田方平野",
+      "陸路",
+      "駿河東部"
+     ]
+    },
+    {
+     "text": "海路で東京に直結していた伊豆諸島と違い、",
+     "start_frame": 411,
+     "end_frame": 508,
+     "highlight_tokens": [
+      "田方平野",
+      "陸路",
+      "駿河東部"
+     ]
+    },
+    {
+     "text": "伊豆半島には静岡県側から陸路で",
+     "start_frame": 508,
+     "end_frame": 599,
+     "highlight_tokens": [
+      "田方平野",
+      "陸路",
+      "駿河東部"
+     ]
+    },
+    {
+     "text": "行政を届ける基盤があったのです。",
+     "start_frame": 599,
+     "end_frame": 681,
+     "highlight_tokens": [
+      "田方平野",
+      "陸路",
+      "駿河東部"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s18.wav",
+   "audio_duration_sec": 20.996,
+   "scene_duration_sec": 21.533,
+   "start_frame": 11627,
+   "duration_frames": 646,
+   "subtitle_chunks": [
+    {
+     "text": "明治9年の第2次府県統合で政府が採ったのは、",
+     "start_frame": 0,
+     "end_frame": 114,
+     "highlight_tokens": [
+      "旧令制国",
+      "大県主義",
+      "千歳川"
+     ]
+    },
+    {
+     "text": "かつての国境である旧令制国を",
+     "start_frame": 114,
+     "end_frame": 186,
+     "highlight_tokens": [
+      "旧令制国",
+      "大県主義",
+      "千歳川"
+     ]
+    },
+    {
+     "text": "基準とする大県主義でした。",
+     "start_frame": 186,
+     "end_frame": 268,
+     "highlight_tokens": [
+      "旧令制国",
+      "大県主義",
+      "千歳川"
+     ]
+    },
+    {
+     "text": "そのため足柄県が消えた際、",
+     "start_frame": 268,
+     "end_frame": 341,
+     "highlight_tokens": [
+      "旧令制国",
+      "大県主義",
+      "千歳川"
+     ]
+    },
+    {
+     "text": "相模国に属した小田原は神奈川県へ、",
+     "start_frame": 341,
+     "end_frame": 440,
+     "highlight_tokens": [
+      "旧令制国",
+      "大県主義",
+      "千歳川"
+     ]
+    },
+    {
+     "text": "伊豆国4郡は箱根峠と千歳川を境に",
+     "start_frame": 440,
+     "end_frame": 539,
+     "highlight_tokens": [
+      "旧令制国",
+      "大県主義",
+      "千歳川"
+     ]
+    },
+    {
+     "text": "そのまま静岡県へ組み込まれたのです。",
+     "start_frame": 539,
+     "end_frame": 636,
+     "highlight_tokens": [
+      "旧令制国",
+      "大県主義",
+      "千歳川"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s19.wav",
+   "audio_duration_sec": 30.557,
+   "scene_duration_sec": 31.1,
+   "start_frame": 12273,
+   "duration_frames": 933,
+   "subtitle_chunks": [
+    {
+     "text": "県庁を失った旧足柄県の拠点・小田原市は、",
+     "start_frame": 0,
+     "end_frame": 126,
+     "highlight_tokens": [
+      "184,972人",
+      "179,139人",
+      "103,044人",
+      "大工事"
+     ]
+    },
+    {
+     "text": "2025年国勢調査で184,972人となり、",
+     "start_frame": 126,
+     "end_frame": 271,
+     "highlight_tokens": [
+      "184,972人",
+      "179,139人",
+      "103,044人",
+      "大工事"
+     ]
+    },
+    {
+     "text": "県境の西にある沼津市179,",
+     "start_frame": 271,
+     "end_frame": 360,
+     "highlight_tokens": [
+      "184,972人",
+      "179,139人",
+      "103,044人",
+      "大工事"
+     ]
+    },
+    {
+     "text": "139人や三島市103,",
+     "start_frame": 360,
+     "end_frame": 448,
+     "highlight_tokens": [
+      "184,972人",
+      "179,139人",
+      "103,044人",
+      "大工事"
+     ]
+    },
+    {
+     "text": "044人と並ぶ規模を保っています。",
+     "start_frame": 448,
+     "end_frame": 561,
+     "highlight_tokens": [
+      "184,972人",
+      "179,139人",
+      "103,044人",
+      "大工事"
+     ]
+    },
+    {
+     "text": "こうして行政の県境は旧国境の",
+     "start_frame": 561,
+     "end_frame": 635,
+     "highlight_tokens": [
+      "184,972人",
+      "179,139人",
+      "103,044人",
+      "大工事"
+     ]
+    },
+    {
+     "text": "まま静岡県側に固定されましたが、",
+     "start_frame": 635,
+     "end_frame": 716,
+     "highlight_tokens": [
+      "184,972人",
+      "179,139人",
+      "103,044人",
+      "大工事"
+     ]
+    },
+    {
+     "text": "半世紀後に箱根の地下を貫いた大工事は、",
+     "start_frame": 716,
+     "end_frame": 832,
+     "highlight_tokens": [
+      "184,972人",
+      "179,139人",
+      "103,044人",
+      "大工事"
+     ]
+    },
+    {
+     "text": "熱海の運命をどう変えたのでしょうか？",
+     "start_frame": 832,
+     "end_frame": 923,
+     "highlight_tokens": [
+      "184,972人",
+      "179,139人",
+      "103,044人",
+      "大工事"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s20.wav",
+   "audio_duration_sec": 25.926,
+   "scene_duration_sec": 29.267,
+   "start_frame": 13206,
+   "duration_frames": 878,
+   "subtitle_chunks": [
+    {
+     "text": "転換の始まりは1925年3月25日でした。",
+     "start_frame": 84,
+     "end_frame": 253,
+     "highlight_tokens": [
+      "1925年3月25日",
+      "熱海線",
+      "熱海駅が開業"
+     ]
+    },
+    {
+     "text": "熱海線の小田原から熱海までが全通し、",
+     "start_frame": 253,
+     "end_frame": 352,
+     "highlight_tokens": [
+      "1925年3月25日",
+      "熱海線",
+      "熱海駅が開業"
+     ]
+    },
+    {
+     "text": "ついに熱海駅が開業します。",
+     "start_frame": 352,
+     "end_frame": 439,
+     "highlight_tokens": [
+      "1925年3月25日",
+      "熱海線",
+      "熱海駅が開業"
+     ]
+    },
+    {
+     "text": "これまで御殿場回りの本線から外れていた温泉町が、",
+     "start_frame": 439,
+     "end_frame": 566,
+     "highlight_tokens": [
+      "1925年3月25日",
+      "熱海線",
+      "熱海駅が開業"
+     ]
+    },
+    {
+     "text": "小田原や横浜と鉄路で直結した瞬間でした。",
+     "start_frame": 566,
+     "end_frame": 693,
+     "highlight_tokens": [
+      "1925年3月25日",
+      "熱海線",
+      "熱海駅が開業"
+     ]
+    },
+    {
+     "text": "しかし本当の衝撃は、",
+     "start_frame": 693,
+     "end_frame": 755,
+     "highlight_tokens": [
+      "1925年3月25日",
+      "熱海線",
+      "熱海駅が開業"
+     ]
+    },
+    {
+     "text": "西の山を貫く工事の完了で訪れます。",
+     "start_frame": 755,
+     "end_frame": 868,
+     "highlight_tokens": [
+      "1925年3月25日",
+      "熱海線",
+      "熱海駅が開業"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s21.wav",
+   "audio_duration_sec": 25.035,
+   "scene_duration_sec": 25.6,
+   "start_frame": 14084,
+   "duration_frames": 768,
+   "subtitle_chunks": [
+    {
+     "text": "1918年に着工した東海道本線の丹那トンネルです。",
+     "start_frame": 0,
+     "end_frame": 174,
+     "highlight_tokens": [
+      "1918年",
+      "丹那トンネル",
+      "67名",
+      "1934年12月1日"
+     ]
+    },
+    {
+     "text": "断層帯からの大量湧水や温泉余土、",
+     "start_frame": 174,
+     "end_frame": 271,
+     "highlight_tokens": [
+      "1918年",
+      "丹那トンネル",
+      "67名",
+      "1934年12月1日"
+     ]
+    },
+    {
+     "text": "さらに1930年の北伊豆地震にも見舞われ、",
+     "start_frame": 271,
+     "end_frame": 392,
+     "highlight_tokens": [
+      "1918年",
+      "丹那トンネル",
+      "67名",
+      "1934年12月1日"
+     ]
+    },
+    {
+     "text": "67名の犠牲者を出しながら約16年の",
+     "start_frame": 392,
+     "end_frame": 499,
+     "highlight_tokens": [
+      "1918年",
+      "丹那トンネル",
+      "67名",
+      "1934年12月1日"
+     ]
+    },
+    {
+     "text": "歳月をかけて掘られました。",
+     "start_frame": 499,
+     "end_frame": 576,
+     "highlight_tokens": [
+      "1918年",
+      "丹那トンネル",
+      "67名",
+      "1934年12月1日"
+     ]
+    },
+    {
+     "text": "そして1934年12月1日、",
+     "start_frame": 576,
+     "end_frame": 682,
+     "highlight_tokens": [
+      "1918年",
+      "丹那トンネル",
+      "67名",
+      "1934年12月1日"
+     ]
+    },
+    {
+     "text": "ついに貫通の日を迎えます。",
+     "start_frame": 682,
+     "end_frame": 758,
+     "highlight_tokens": [
+      "1918年",
+      "丹那トンネル",
+      "67名",
+      "1934年12月1日"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s22.wav",
+   "audio_duration_sec": 25.59,
+   "scene_duration_sec": 26.133,
+   "start_frame": 14852,
+   "duration_frames": 784,
+   "subtitle_chunks": [
+    {
+     "text": "トンネルの延長は7,804m。",
+     "start_frame": 0,
+     "end_frame": 119,
+     "highlight_tokens": [
+      "7,804m",
+      "約4分の1弱",
+      "11.6km短く",
+      "10パーミル"
+     ]
+    },
+    {
+     "text": "JR山手線1周の約4分の1弱、",
+     "start_frame": 119,
+     "end_frame": 218,
+     "highlight_tokens": [
+      "7,804m",
+      "約4分の1弱",
+      "11.6km短く",
+      "10パーミル"
+     ]
+    },
+    {
+     "text": "東京駅から品川駅までの営業キロより",
+     "start_frame": 218,
+     "end_frame": 310,
+     "highlight_tokens": [
+      "7,804m",
+      "約4分の1弱",
+      "11.6km短く",
+      "10パーミル"
+     ]
+    },
+    {
+     "text": "約1km長い距離をすべて地下で掘り抜きました。",
+     "start_frame": 310,
+     "end_frame": 455,
+     "highlight_tokens": [
+      "7,804m",
+      "約4分の1弱",
+      "11.6km短く",
+      "10パーミル"
+     ]
+    },
+    {
+     "text": "これにより国府津と沼津の間は約11.6km短くなり、",
+     "start_frame": 455,
+     "end_frame": 614,
+     "highlight_tokens": [
+      "7,804m",
+      "約4分の1弱",
+      "11.6km短く",
+      "10パーミル"
+     ]
+    },
+    {
+     "text": "最急勾配も25パーミルから",
+     "start_frame": 614,
+     "end_frame": 679,
+     "highlight_tokens": [
+      "7,804m",
+      "約4分の1弱",
+      "11.6km短く",
+      "10パーミル"
+     ]
+    },
+    {
+     "text": "10パーミルへ緩やかになったのです。",
+     "start_frame": 679,
+     "end_frame": 774,
+     "highlight_tokens": [
+      "7,804m",
+      "約4分の1弱",
+      "11.6km短く",
+      "10パーミル"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s23.wav",
+   "audio_duration_sec": 28.581,
+   "scene_duration_sec": 29.133,
+   "start_frame": 15636,
+   "duration_frames": 874,
+   "subtitle_chunks": [
+    {
+     "text": "御殿場回りから熱海回りへ本線が変わったことで、",
+     "start_frame": 0,
+     "end_frame": 118,
+     "highlight_tokens": [
+      "1964年10月1日",
+      "約45分圏",
+      "JR東日本とJR東海の境界駅"
+     ]
+    },
+    {
+     "text": "かつて地形に阻まれていたルートが",
+     "start_frame": 118,
+     "end_frame": 186,
+     "highlight_tokens": [
+      "1964年10月1日",
+      "約45分圏",
+      "JR東日本とJR東海の境界駅"
+     ]
+    },
+    {
+     "text": "首都圏直結の大動脈へ一変しました。",
+     "start_frame": 186,
+     "end_frame": 302,
+     "highlight_tokens": [
+      "1964年10月1日",
+      "約45分圏",
+      "JR東日本とJR東海の境界駅"
+     ]
+    },
+    {
+     "text": "さらに1964年10月1日には",
+     "start_frame": 302,
+     "end_frame": 401,
+     "highlight_tokens": [
+      "1964年10月1日",
+      "約45分圏",
+      "JR東日本とJR東海の境界駅"
+     ]
+    },
+    {
+     "text": "東海道新幹線も熱海に停車し、",
+     "start_frame": 401,
+     "end_frame": 492,
+     "highlight_tokens": [
+      "1964年10月1日",
+      "約45分圏",
+      "JR東日本とJR東海の境界駅"
+     ]
+    },
+    {
+     "text": "東京から約45分圏となります。",
+     "start_frame": 492,
+     "end_frame": 599,
+     "highlight_tokens": [
+      "1964年10月1日",
+      "約45分圏",
+      "JR東日本とJR東海の境界駅"
+     ]
+    },
+    {
+     "text": "1987年の分割民営化後は熱海駅が",
+     "start_frame": 599,
+     "end_frame": 727,
+     "highlight_tokens": [
+      "1964年10月1日",
+      "約45分圏",
+      "JR東日本とJR東海の境界駅"
+     ]
+    },
+    {
+     "text": "JR東日本とJR東海の境界駅となりました。",
+     "start_frame": 727,
+     "end_frame": 864,
+     "highlight_tokens": [
+      "1964年10月1日",
+      "約45分圏",
+      "JR東日本とJR東海の境界駅"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s24.wav",
+   "audio_duration_sec": 27.222,
+   "scene_duration_sec": 28.033,
+   "start_frame": 16510,
+   "duration_frames": 841,
+   "subtitle_chunks": [
+    {
+     "text": "JR東日本は県境を越え、",
+     "start_frame": 0,
+     "end_frame": 70,
+     "highlight_tokens": [
+      "109.4%",
+      "千人規模",
+      "総理大臣の裁定"
+     ]
+    },
+    {
+     "text": "静岡県内の熱海駅まで路線を延ばしました。",
+     "start_frame": 70,
+     "end_frame": 201,
+     "highlight_tokens": [
+      "109.4%",
+      "千人規模",
+      "総理大臣の裁定"
+     ]
+    },
+    {
+     "text": "2020年国勢調査で熱海市の",
+     "start_frame": 201,
+     "end_frame": 292,
+     "highlight_tokens": [
+      "109.4%",
+      "千人規模",
+      "総理大臣の裁定"
+     ]
+    },
+    {
+     "text": "昼夜間人口比率は109.4%、",
+     "start_frame": 292,
+     "end_frame": 393,
+     "highlight_tokens": [
+      "109.4%",
+      "千人規模",
+      "総理大臣の裁定"
+     ]
+    },
+    {
+     "text": "神奈川方面へ千人規模が日々通っています。",
+     "start_frame": 393,
+     "end_frame": 502,
+     "highlight_tokens": [
+      "109.4%",
+      "千人規模",
+      "総理大臣の裁定"
+     ]
+    },
+    {
+     "text": "昭和30年代には神奈川県への編入を求める住民の",
+     "start_frame": 523,
+     "end_frame": 653,
+     "highlight_tokens": [
+      "109.4%",
+      "千人規模",
+      "総理大臣の裁定"
+     ]
+    },
+    {
+     "text": "訴えが総理大臣の裁定にまで持ち込まれますが、",
+     "start_frame": 653,
+     "end_frame": 757,
+     "highlight_tokens": [
+      "109.4%",
+      "千人規模",
+      "総理大臣の裁定"
+     ]
+    },
+    {
+     "text": "何が起きたのでしょうか？",
+     "start_frame": 757,
+     "end_frame": 823,
+     "highlight_tokens": [
+      "109.4%",
+      "千人規模",
+      "総理大臣の裁定"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s25.wav",
+   "audio_duration_sec": 23.647,
+   "scene_duration_sec": 27.0,
+   "start_frame": 17351,
+   "duration_frames": 810,
+   "subtitle_chunks": [
+    {
+     "text": "舞台は熱海市北部の泉地区です。",
+     "start_frame": 84,
+     "end_frame": 184,
+     "highlight_tokens": [
+      "泉地区",
+      "千歳川",
+      "湯河原町"
+     ]
+    },
+    {
+     "text": "熱海市の中心街とは山々で隔てられ、",
+     "start_frame": 184,
+     "end_frame": 277,
+     "highlight_tokens": [
+      "泉地区",
+      "千歳川",
+      "湯河原町"
+     ]
+    },
+    {
+     "text": "千歳川を挟んで神奈川県湯河原町と",
+     "start_frame": 277,
+     "end_frame": 376,
+     "highlight_tokens": [
+      "泉地区",
+      "千歳川",
+      "湯河原町"
+     ]
+    },
+    {
+     "text": "温泉街がひと続きになっています。",
+     "start_frame": 376,
+     "end_frame": 466,
+     "highlight_tokens": [
+      "泉地区",
+      "千歳川",
+      "湯河原町"
+     ]
+    },
+    {
+     "text": "左岸が静岡県の伊豆湯河原温泉、",
+     "start_frame": 466,
+     "end_frame": 554,
+     "highlight_tokens": [
+      "泉地区",
+      "千歳川",
+      "湯河原町"
+     ]
+    },
+    {
+     "text": "右岸が神奈川県の湯河原温泉で、",
+     "start_frame": 554,
+     "end_frame": 641,
+     "highlight_tokens": [
+      "泉地区",
+      "千歳川",
+      "湯河原町"
+     ]
+    },
+    {
+     "text": "住民は橋と生活道路で行き来しなが",
+     "start_frame": 641,
+     "end_frame": 729,
+     "highlight_tokens": [
+      "泉地区",
+      "千歳川",
+      "湯河原町"
+     ]
+    },
+    {
+     "text": "ら暮らしを共有してきました。",
+     "start_frame": 729,
+     "end_frame": 800,
+     "highlight_tokens": [
+      "泉地区",
+      "千歳川",
+      "湯河原町"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s26.wav",
+   "audio_duration_sec": 20.445,
+   "scene_duration_sec": 21.0,
+   "start_frame": 18161,
+   "duration_frames": 630,
+   "subtitle_chunks": [
+    {
+     "text": "上空写真を見ても、千歳川の両岸に広がる街並みはひと",
+     "start_frame": 0,
+     "end_frame": 140,
+     "highlight_tokens": [
+      "1955年頃",
+      "越県合併"
+     ]
+    },
+    {
+     "text": "つの温泉街として連続しています。",
+     "start_frame": 140,
+     "end_frame": 237,
+     "highlight_tokens": [
+      "1955年頃",
+      "越県合併"
+     ]
+    },
+    {
+     "text": "鉄道が通じた昭和戦後期、",
+     "start_frame": 237,
+     "end_frame": 309,
+     "highlight_tokens": [
+      "1955年頃",
+      "越県合併"
+     ]
+    },
+    {
+     "text": "日常生活の結びつきが深まった泉地区では、",
+     "start_frame": 309,
+     "end_frame": 419,
+     "highlight_tokens": [
+      "1955年頃",
+      "越県合併"
+     ]
+    },
+    {
+     "text": "1955年頃から湯河原町への",
+     "start_frame": 419,
+     "end_frame": 507,
+     "highlight_tokens": [
+      "1955年頃",
+      "越県合併"
+     ]
+    },
+    {
+     "text": "越県合併を求める運動が激化しました。",
+     "start_frame": 507,
+     "end_frame": 620,
+     "highlight_tokens": [
+      "1955年頃",
+      "越県合併"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s27.wav",
+   "audio_duration_sec": 29.956,
+   "scene_duration_sec": 30.5,
+   "start_frame": 18791,
+   "duration_frames": 915,
+   "subtitle_chunks": [
+    {
+     "text": "生活圏が隣県と一体なら、県境も動かせそうに見えます。",
+     "start_frame": 0,
+     "end_frame": 164,
+     "highlight_tokens": [
+      "1961年4月",
+      "池田勇人",
+      "現状維持"
+     ]
+    },
+    {
+     "text": "しかし日本の地方自治制度では、",
+     "start_frame": 164,
+     "end_frame": 242,
+     "highlight_tokens": [
+      "1961年4月",
+      "池田勇人",
+      "現状維持"
+     ]
+    },
+    {
+     "text": "都道府県の境界変更は極めて高い壁でした。",
+     "start_frame": 242,
+     "end_frame": 376,
+     "highlight_tokens": [
+      "1961年4月",
+      "池田勇人",
+      "現状維持"
+     ]
+    },
+    {
+     "text": "国立公文書館の",
+     "start_frame": 376,
+     "end_frame": 422,
+     "highlight_tokens": [
+      "1961年4月",
+      "池田勇人",
+      "現状維持"
+     ]
+    },
+    {
+     "text": "『越県合併紛争綴』や静岡県公文書に残る通り、",
+     "start_frame": 422,
+     "end_frame": 556,
+     "highlight_tokens": [
+      "1961年4月",
+      "池田勇人",
+      "現状維持"
+     ]
+    },
+    {
+     "text": "自治紛争調停委員の審理を経て、",
+     "start_frame": 556,
+     "end_frame": 638,
+     "highlight_tokens": [
+      "1961年4月",
+      "池田勇人",
+      "現状維持"
+     ]
+    },
+    {
+     "text": "1961年4月に池田勇人内閣総理大臣が",
+     "start_frame": 638,
+     "end_frame": 776,
+     "highlight_tokens": [
+      "1961年4月",
+      "池田勇人",
+      "現状維持"
+     ]
+    },
+    {
+     "text": "「合併不成立・現状維持」の裁定を下したのです。",
+     "start_frame": 776,
+     "end_frame": 905,
+     "highlight_tokens": [
+      "1961年4月",
+      "池田勇人",
+      "現状維持"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s28.wav",
+   "audio_duration_sec": 23.145,
+   "scene_duration_sec": 23.967,
+   "start_frame": 19706,
+   "duration_frames": 719,
+   "subtitle_chunks": [
+    {
+     "text": "千歳川一本の越県合併さえ認められず、",
+     "start_frame": 0,
+     "end_frame": 108,
+     "highlight_tokens": [
+      "50Hzと60Hz",
+      "箱根も千歳川も飛び越えて"
+     ]
+    },
+    {
+     "text": "明治9年の県境は微動だにしませんでした。",
+     "start_frame": 108,
+     "end_frame": 230,
+     "highlight_tokens": [
+      "50Hzと60Hz",
+      "箱根も千歳川も飛び越えて"
+     ]
+    },
+    {
+     "text": "ところがその西側には、",
+     "start_frame": 230,
+     "end_frame": 280,
+     "highlight_tokens": [
+      "50Hzと60Hz",
+      "箱根も千歳川も飛び越えて"
+     ]
+    },
+    {
+     "text": "箱根も千歳川も飛び越えて静岡県東部の",
+     "start_frame": 280,
+     "end_frame": 388,
+     "highlight_tokens": [
+      "50Hzと60Hz",
+      "箱根も千歳川も飛び越えて"
+     ]
+    },
+    {
+     "text": "半分近くを東京側へ取り込んだ境界線があります。",
+     "start_frame": 388,
+     "end_frame": 524,
+     "highlight_tokens": [
+      "50Hzと60Hz",
+      "箱根も千歳川も飛び越えて"
+     ]
+    },
+    {
+     "text": "日本の東西を分ける50Hzと60Hzの電力網です。",
+     "start_frame": 545,
+     "end_frame": 701,
+     "highlight_tokens": [
+      "50Hzと60Hz",
+      "箱根も千歳川も飛び越えて"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s29.wav",
+   "audio_duration_sec": 34.124,
+   "scene_duration_sec": 34.667,
+   "start_frame": 20425,
+   "duration_frames": 1040,
+   "subtitle_chunks": [
+    {
+     "text": "なぜ静岡県の東側まで50Hzになったのか？",
+     "start_frame": 0,
+     "end_frame": 130,
+     "highlight_tokens": [
+      "1895年",
+      "50Hz",
+      "60Hz",
+      "1907年",
+      "76km"
+     ]
+    },
+    {
+     "text": "起原は1895年、",
+     "start_frame": 145,
+     "end_frame": 220,
+     "highlight_tokens": [
+      "1895年",
+      "50Hz",
+      "60Hz",
+      "1907年",
+      "76km"
+     ]
+    },
+    {
+     "text": "東京電燈が浅草発電所でドイツAEG社製の",
+     "start_frame": 220,
+     "end_frame": 331,
+     "highlight_tokens": [
+      "1895年",
+      "50Hz",
+      "60Hz",
+      "1907年",
+      "76km"
+     ]
+    },
+    {
+     "text": "50Hz発電機を採用し、",
+     "start_frame": 331,
+     "end_frame": 406,
+     "highlight_tokens": [
+      "1895年",
+      "50Hz",
+      "60Hz",
+      "1907年",
+      "76km"
+     ]
+    },
+    {
+     "text": "大阪電燈が1897年頃にアメリカGE社製の",
+     "start_frame": 406,
+     "end_frame": 538,
+     "highlight_tokens": [
+      "1895年",
+      "50Hz",
+      "60Hz",
+      "1907年",
+      "76km"
+     ]
+    },
+    {
+     "text": "60Hzを導入したことにあります。",
+     "start_frame": 538,
+     "end_frame": 642,
+     "highlight_tokens": [
+      "1895年",
+      "50Hz",
+      "60Hz",
+      "1907年",
+      "76km"
+     ]
+    },
+    {
+     "text": "1907年に東京電燈が山梨県駒橋から",
+     "start_frame": 642,
+     "end_frame": 762,
+     "highlight_tokens": [
+      "1895年",
+      "50Hz",
+      "60Hz",
+      "1907年",
+      "76km"
+     ]
+    },
+    {
+     "text": "東京へ76kmの長距離送電に成功すると、",
+     "start_frame": 762,
+     "end_frame": 886,
+     "highlight_tokens": [
+      "1895年",
+      "50Hz",
+      "60Hz",
+      "1907年",
+      "76km"
+     ]
+    },
+    {
+     "text": "富士山麓の電源も東京網へ取り込まれていきました。",
+     "start_frame": 886,
+     "end_frame": 1030,
+     "highlight_tokens": [
+      "1895年",
+      "50Hz",
+      "60Hz",
+      "1907年",
+      "76km"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s30.wav",
+   "audio_duration_sec": 28.378,
+   "scene_duration_sec": 29.1,
+   "start_frame": 21465,
+   "duration_frames": 873,
+   "subtitle_chunks": [
+    {
+     "text": "決定打は富士川水系の芝川でした。",
+     "start_frame": 0,
+     "end_frame": 109,
+     "highlight_tokens": [
+      "富士水電",
+      "1925年10月1日",
+      "東京電燈へ合併",
+      "富士川まで広がった"
+     ]
+    },
+    {
+     "text": "富士製紙を背景に1907年に設立された富士水電は",
+     "start_frame": 109,
+     "end_frame": 251,
+     "highlight_tokens": [
+      "富士水電",
+      "1925年10月1日",
+      "東京電燈へ合併",
+      "富士川まで広がった"
+     ]
+    },
+    {
+     "text": "1910年10月に猪之頭発電所を稼働させますが、",
+     "start_frame": 251,
+     "end_frame": 395,
+     "highlight_tokens": [
+      "富士水電",
+      "1925年10月1日",
+      "東京電燈へ合併",
+      "富士川まで広がった"
+     ]
+    },
+    {
+     "text": "1925年10月1日に東京電燈へ合併されます。",
+     "start_frame": 395,
+     "end_frame": 552,
+     "highlight_tokens": [
+      "富士水電",
+      "1925年10月1日",
+      "東京電燈へ合併",
+      "富士川まで広がった"
+     ]
+    },
+    {
+     "text": "ここで一度、立ち止まって考えてみてください。",
+     "start_frame": 552,
+     "end_frame": 670,
+     "highlight_tokens": [
+      "富士水電",
+      "1925年10月1日",
+      "東京電燈へ合併",
+      "富士川まで広がった"
+     ]
+    },
+    {
+     "text": "県境すら動かなかったのに、",
+     "start_frame": 670,
+     "end_frame": 735,
+     "highlight_tokens": [
+      "富士水電",
+      "1925年10月1日",
+      "東京電燈へ合併",
+      "富士川まで広がった"
+     ]
+    },
+    {
+     "text": "なぜ電気の線だけは富士川まで広がったのでしょうか？",
+     "start_frame": 735,
+     "end_frame": 858,
+     "highlight_tokens": [
+      "富士水電",
+      "1925年10月1日",
+      "東京電燈へ合併",
+      "富士川まで広がった"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s31",
+   "chapter_no": 6,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s31.wav",
+   "audio_duration_sec": 27.751,
+   "scene_duration_sec": 31.1,
+   "start_frame": 22338,
+   "duration_frames": 933,
+   "subtitle_chunks": [
+    {
+     "text": "1951年の電気事業再編で9電力体制が発足した際、",
+     "start_frame": 84,
+     "end_frame": 251,
+     "highlight_tokens": [
+      "1951年",
+      "9電力体制",
+      "富士川",
+      "東京電力",
+      "中部電力"
+     ]
+    },
+    {
+     "text": "この送電網の履歴がそのまま境界になりました。",
+     "start_frame": 251,
+     "end_frame": 379,
+     "highlight_tokens": [
+      "1951年",
+      "9電力体制",
+      "富士川",
+      "東京電力",
+      "中部電力"
+     ]
+    },
+    {
+     "text": "東京から水力電源を求めて西へ",
+     "start_frame": 379,
+     "end_frame": 459,
+     "highlight_tokens": [
+      "1951年",
+      "9電力体制",
+      "富士川",
+      "東京電力",
+      "中部電力"
+     ]
+    },
+    {
+     "text": "延びていた東京電燈の系譜を受け継ぎ、",
+     "start_frame": 459,
+     "end_frame": 560,
+     "highlight_tokens": [
+      "1951年",
+      "9電力体制",
+      "富士川",
+      "東京電力",
+      "中部電力"
+     ]
+    },
+    {
+     "text": "富士川を大きな境として東側の",
+     "start_frame": 560,
+     "end_frame": 637,
+     "highlight_tokens": [
+      "1951年",
+      "9電力体制",
+      "富士川",
+      "東京電力",
+      "中部電力"
+     ]
+    },
+    {
+     "text": "熱海・三島・沼津は50Hzの東京電力、",
+     "start_frame": 637,
+     "end_frame": 744,
+     "highlight_tokens": [
+      "1951年",
+      "9電力体制",
+      "富士川",
+      "東京電力",
+      "中部電力"
+     ]
+    },
+    {
+     "text": "西側の静岡市・浜松市は60Hzの",
+     "start_frame": 744,
+     "end_frame": 842,
+     "highlight_tokens": [
+      "1951年",
+      "9電力体制",
+      "富士川",
+      "東京電力",
+      "中部電力"
+     ]
+    },
+    {
+     "text": "中部電力に分かれたのです。",
+     "start_frame": 842,
+     "end_frame": 923,
+     "highlight_tokens": [
+      "1951年",
+      "9電力体制",
+      "富士川",
+      "東京電力",
+      "中部電力"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s32",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s32.wav",
+   "audio_duration_sec": 29.506,
+   "scene_duration_sec": 30.467,
+   "start_frame": 23271,
+   "duration_frames": 914,
+   "subtitle_chunks": [
+    {
+     "text": "ここで明治の県境、鉄道の境界、",
+     "start_frame": 0,
+     "end_frame": 101,
+     "highlight_tokens": [
+      "重ねてみると",
+      "箱根・千歳川",
+      "熱海駅",
+      "富士川"
+     ]
+    },
+    {
+     "text": "電力の境界の3つを1枚の地図に重ねてみます。",
+     "start_frame": 101,
+     "end_frame": 234,
+     "highlight_tokens": [
+      "重ねてみると",
+      "箱根・千歳川",
+      "熱海駅",
+      "富士川"
+     ]
+    },
+    {
+     "text": "重ねてみると——行政の県境は1876年の",
+     "start_frame": 255,
+     "end_frame": 370,
+     "highlight_tokens": [
+      "重ねてみると",
+      "箱根・千歳川",
+      "熱海駅",
+      "富士川"
+     ]
+    },
+    {
+     "text": "箱根・千歳川に固定されたまま、",
+     "start_frame": 370,
+     "end_frame": 457,
+     "highlight_tokens": [
+      "重ねてみると",
+      "箱根・千歳川",
+      "熱海駅",
+      "富士川"
+     ]
+    },
+    {
+     "text": "在来線JR東日本の境界は",
+     "start_frame": 457,
+     "end_frame": 538,
+     "highlight_tokens": [
+      "重ねてみると",
+      "箱根・千歳川",
+      "熱海駅",
+      "富士川"
+     ]
+    },
+    {
+     "text": "丹那トンネルを越えて熱海駅へ、",
+     "start_frame": 538,
+     "end_frame": 626,
+     "highlight_tokens": [
+      "重ねてみると",
+      "箱根・千歳川",
+      "熱海駅",
+      "富士川"
+     ]
+    },
+    {
+     "text": "さらに50Hz電力の境界は約60km西の",
+     "start_frame": 626,
+     "end_frame": 755,
+     "highlight_tokens": [
+      "重ねてみると",
+      "箱根・千歳川",
+      "熱海駅",
+      "富士川"
+     ]
+    },
+    {
+     "text": "富士川まで西進していたことが一目でわかります。",
+     "start_frame": 755,
+     "end_frame": 892,
+     "highlight_tokens": [
+      "重ねてみると",
+      "箱根・千歳川",
+      "熱海駅",
+      "富士川"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s33",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s33.wav",
+   "audio_duration_sec": 21.409,
+   "scene_duration_sec": 21.967,
+   "start_frame": 24185,
+   "duration_frames": 659,
+   "subtitle_chunks": [
+    {
+     "text": "関東から東海への周波数分布図で見ると、",
+     "start_frame": 0,
+     "end_frame": 108,
+     "highlight_tokens": [
+      "静岡県",
+      "50Hzと60Hzに分断"
+     ]
+    },
+    {
+     "text": "その特異さが際立ちます。",
+     "start_frame": 108,
+     "end_frame": 188,
+     "highlight_tokens": [
+      "静岡県",
+      "50Hzと60Hzに分断"
+     ]
+    },
+    {
+     "text": "東京・神奈川・山梨が50Hz、",
+     "start_frame": 188,
+     "end_frame": 279,
+     "highlight_tokens": [
+      "静岡県",
+      "50Hzと60Hzに分断"
+     ]
+    },
+    {
+     "text": "愛知が60Hzでまとまるなか、",
+     "start_frame": 279,
+     "end_frame": 360,
+     "highlight_tokens": [
+      "静岡県",
+      "50Hzと60Hzに分断"
+     ]
+    },
+    {
+     "text": "静岡県だけが県内で東西に二分されているのです。",
+     "start_frame": 360,
+     "end_frame": 506,
+     "highlight_tokens": [
+      "静岡県",
+      "50Hzと60Hzに分断"
+     ]
+    },
+    {
+     "text": "ではなぜ、",
+     "start_frame": 506,
+     "end_frame": 529,
+     "highlight_tokens": [
+      "静岡県",
+      "50Hzと60Hzに分断"
+     ]
+    },
+    {
+     "text": "同じ市の中にまで混在が生まれたのでしょうか？",
+     "start_frame": 529,
+     "end_frame": 649,
+     "highlight_tokens": [
+      "静岡県",
+      "50Hzと60Hzに分断"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s34",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s34.wav",
+   "audio_duration_sec": 19.438,
+   "scene_duration_sec": 20.0,
+   "start_frame": 24844,
+   "duration_frames": 600,
+   "subtitle_chunks": [
+    {
+     "text": "旧富士川町を編入した富士市や、",
+     "start_frame": 0,
+     "end_frame": 81,
+     "highlight_tokens": [
+      "富士市",
+      "富士宮市",
+      "内房地区",
+      "50Hzと60Hzが混在"
+     ]
+    },
+    {
+     "text": "内房地区を抱える富士宮市では、",
+     "start_frame": 81,
+     "end_frame": 161,
+     "highlight_tokens": [
+      "富士市",
+      "富士宮市",
+      "内房地区",
+      "50Hzと60Hzが混在"
+     ]
+    },
+    {
+     "text": "富士川右岸の供給区域と平成の",
+     "start_frame": 161,
+     "end_frame": 249,
+     "highlight_tokens": [
+      "富士市",
+      "富士宮市",
+      "内房地区",
+      "50Hzと60Hzが混在"
+     ]
+    },
+    {
+     "text": "市町村合併などの歴史が重なりました。",
+     "start_frame": 249,
+     "end_frame": 354,
+     "highlight_tokens": [
+      "富士市",
+      "富士宮市",
+      "内房地区",
+      "50Hzと60Hzが混在"
+     ]
+    },
+    {
+     "text": "その結果、現在も同じ市内でありながら50Hzの",
+     "start_frame": 354,
+     "end_frame": 471,
+     "highlight_tokens": [
+      "富士市",
+      "富士宮市",
+      "内房地区",
+      "50Hzと60Hzが混在"
+     ]
+    },
+    {
+     "text": "地区と60Hzの地区が混在しているのです。",
+     "start_frame": 471,
+     "end_frame": 590,
+     "highlight_tokens": [
+      "富士市",
+      "富士宮市",
+      "内房地区",
+      "50Hzと60Hzが混在"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s35",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s35.wav",
+   "audio_duration_sec": 22.296,
+   "scene_duration_sec": 22.833,
+   "start_frame": 25444,
+   "duration_frames": 685,
+   "subtitle_chunks": [
+    {
+     "text": "ひとつの県が電気で分断されたため、",
+     "start_frame": 0,
+     "end_frame": 88,
+     "highlight_tokens": [
+      "1965年",
+      "佐久間周波数変換所",
+      "2006年",
+      "東清水変電所"
+     ]
+    },
+    {
+     "text": "東西をつなぐ特殊な施設も同じ静岡県内に築かれました。",
+     "start_frame": 88,
+     "end_frame": 243,
+     "highlight_tokens": [
+      "1965年",
+      "佐久間周波数変換所",
+      "2006年",
+      "東清水変電所"
+     ]
+    },
+    {
+     "text": "1965年に浜松市天竜区で世界初の",
+     "start_frame": 243,
+     "end_frame": 350,
+     "highlight_tokens": [
+      "1965年",
+      "佐久間周波数変換所",
+      "2006年",
+      "東清水変電所"
+     ]
+    },
+    {
+     "text": "商用設備として稼働した佐久間周波数変換所、",
+     "start_frame": 350,
+     "end_frame": 479,
+     "highlight_tokens": [
+      "1965年",
+      "佐久間周波数変換所",
+      "2006年",
+      "東清水変電所"
+     ]
+    },
+    {
+     "text": "そして2006年に静岡市清水区で",
+     "start_frame": 479,
+     "end_frame": 567,
+     "highlight_tokens": [
+      "1965年",
+      "佐久間周波数変換所",
+      "2006年",
+      "東清水変電所"
+     ]
+    },
+    {
+     "text": "本格運用を始めた東清水変電所です。",
+     "start_frame": 567,
+     "end_frame": 675,
+     "highlight_tokens": [
+      "1965年",
+      "佐久間周波数変換所",
+      "2006年",
+      "東清水変電所"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s36",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s36.wav",
+   "audio_duration_sec": 28.598,
+   "scene_duration_sec": 29.133,
+   "start_frame": 26129,
+   "duration_frames": 874,
+   "subtitle_chunks": [
+    {
+     "text": "佐久間と東清水の定格容量は各30万kW、",
+     "start_frame": 0,
+     "end_frame": 129,
+     "highlight_tokens": [
+      "各30万kW",
+      "合計60万kW",
+      "全国4拠点"
+     ]
+    },
+    {
+     "text": "合計60万kWは大規模火力発電所1基分に",
+     "start_frame": 129,
+     "end_frame": 262,
+     "highlight_tokens": [
+      "各30万kW",
+      "合計60万kW",
+      "全国4拠点"
+     ]
+    },
+    {
+     "text": "も満たない規模です。",
+     "start_frame": 262,
+     "end_frame": 330,
+     "highlight_tokens": [
+      "各30万kW",
+      "合計60万kW",
+      "全国4拠点"
+     ]
+    },
+    {
+     "text": "日本全体の周波数統一は莫大な費用から見送られ、",
+     "start_frame": 330,
+     "end_frame": 463,
+     "highlight_tokens": [
+      "各30万kW",
+      "合計60万kW",
+      "全国4拠点"
+     ]
+    },
+    {
+     "text": "新信濃や飛騨信濃を含む全国4拠点で",
+     "start_frame": 463,
+     "end_frame": 566,
+     "highlight_tokens": [
+      "各30万kW",
+      "合計60万kW",
+      "全国4拠点"
+     ]
+    },
+    {
+     "text": "直流を介した変換を続けています。",
+     "start_frame": 566,
+     "end_frame": 663,
+     "highlight_tokens": [
+      "各30万kW",
+      "合計60万kW",
+      "全国4拠点"
+     ]
+    },
+    {
+     "text": "では、この「境界のねじれ」は熱海や伊豆の街に",
+     "start_frame": 663,
+     "end_frame": 770,
+     "highlight_tokens": [
+      "各30万kW",
+      "合計60万kW",
+      "全国4拠点"
+     ]
+    },
+    {
+     "text": "どんな風景を残しているのでしょうか？",
+     "start_frame": 770,
+     "end_frame": 864,
+     "highlight_tokens": [
+      "各30万kW",
+      "合計60万kW",
+      "全国4拠点"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s37",
+   "chapter_no": 7,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s37.wav",
+   "audio_duration_sec": 24.036,
+   "scene_duration_sec": 27.4,
+   "start_frame": 27003,
+   "duration_frames": 822,
+   "subtitle_chunks": [
+    {
+     "text": "冒頭で投げかけた「距離の差0.2kmなのに静岡県、",
+     "start_frame": 84,
+     "end_frame": 230,
+     "highlight_tokens": [
+      "1876年",
+      "約150年",
+      "1961年"
+     ]
+    },
+    {
+     "text": "電気は50Hz」という謎の答えが見えてきました。",
+     "start_frame": 230,
+     "end_frame": 359,
+     "highlight_tokens": [
+      "1876年",
+      "約150年",
+      "1961年"
+     ]
+    },
+    {
+     "text": "静岡県の行政範囲は1876年の確定から約150年、",
+     "start_frame": 359,
+     "end_frame": 536,
+     "highlight_tokens": [
+      "1876年",
+      "約150年",
+      "1961年"
+     ]
+    },
+    {
+     "text": "1961年の首相裁定でも動かず維持される一方、",
+     "start_frame": 536,
+     "end_frame": 683,
+     "highlight_tokens": [
+      "1876年",
+      "約150年",
+      "1961年"
+     ]
+    },
+    {
+     "text": "インフラの境界だけが後から西へ重なってきたのです。",
+     "start_frame": 683,
+     "end_frame": 812,
+     "highlight_tokens": [
+      "1876年",
+      "約150年",
+      "1961年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s38",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s38.wav",
+   "audio_duration_sec": 20.248,
+   "scene_duration_sec": 20.8,
+   "start_frame": 27825,
+   "duration_frames": 624,
+   "subtitle_chunks": [
+    {
+     "text": "都市の光と鉄道網を重ねると、",
+     "start_frame": 0,
+     "end_frame": 76,
+     "highlight_tokens": [
+      "新幹線で約45分",
+      "二拠点居住",
+      "境界回廊"
+     ]
+    },
+    {
+     "text": "東京から小田原を経て箱根を越え、",
+     "start_frame": 76,
+     "end_frame": 170,
+     "highlight_tokens": [
+      "新幹線で約45分",
+      "二拠点居住",
+      "境界回廊"
+     ]
+    },
+    {
+     "text": "熱海・三島・沼津へと連なる都市の帯が浮かびます。",
+     "start_frame": 170,
+     "end_frame": 301,
+     "highlight_tokens": [
+      "新幹線で約45分",
+      "二拠点居住",
+      "境界回廊"
+     ]
+    },
+    {
+     "text": "新幹線で約45分の立地から",
+     "start_frame": 301,
+     "end_frame": 380,
+     "highlight_tokens": [
+      "新幹線で約45分",
+      "二拠点居住",
+      "境界回廊"
+     ]
+    },
+    {
+     "text": "テレワーク移住や二拠点居住の舞台にもなり、",
+     "start_frame": 380,
+     "end_frame": 488,
+     "highlight_tokens": [
+      "新幹線で約45分",
+      "二拠点居住",
+      "境界回廊"
+     ]
+    },
+    {
+     "text": "行政の枠を越えた境界回廊を形づくっています。",
+     "start_frame": 488,
+     "end_frame": 614,
+     "highlight_tokens": [
+      "新幹線で約45分",
+      "二拠点居住",
+      "境界回廊"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s39",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s39.wav",
+   "audio_duration_sec": 31.281,
+   "scene_duration_sec": 31.833,
+   "start_frame": 28449,
+   "duration_frames": 955,
+   "subtitle_chunks": [
+    {
+     "text": "2025年国勢調査の確定人口で見ると、",
+     "start_frame": 0,
+     "end_frame": 114,
+     "highlight_tokens": [
+      "658,781人",
+      "179,139人",
+      "103,044人",
+      "31,330人",
+      "184,972人"
+     ]
+    },
+    {
+     "text": "県庁の静岡市658,781人に対し、",
+     "start_frame": 114,
+     "end_frame": 242,
+     "highlight_tokens": [
+      "658,781人",
+      "179,139人",
+      "103,044人",
+      "31,330人",
+      "184,972人"
+     ]
+    },
+    {
+     "text": "沼津市179,139人、三島市103,",
+     "start_frame": 242,
+     "end_frame": 381,
+     "highlight_tokens": [
+      "658,781人",
+      "179,139人",
+      "103,044人",
+      "31,330人",
+      "184,972人"
+     ]
+    },
+    {
+     "text": "044人、熱海市31,330人。",
+     "start_frame": 381,
+     "end_frame": 516,
+     "highlight_tokens": [
+      "658,781人",
+      "179,139人",
+      "103,044人",
+      "31,330人",
+      "184,972人"
+     ]
+    },
+    {
+     "text": "隣の神奈川県小田原市は184,972人です。",
+     "start_frame": 516,
+     "end_frame": 694,
+     "highlight_tokens": [
+      "658,781人",
+      "179,139人",
+      "103,044人",
+      "31,330人",
+      "184,972人"
+     ]
+    },
+    {
+     "text": "なぜ150年前の県境と現代のインフラ境界は、",
+     "start_frame": 694,
+     "end_frame": 821,
+     "highlight_tokens": [
+      "658,781人",
+      "179,139人",
+      "103,044人",
+      "31,330人",
+      "184,972人"
+     ]
+    },
+    {
+     "text": "同じ線に戻らずズレたまま共存しているのでしょうか？",
+     "start_frame": 821,
+     "end_frame": 945,
+     "highlight_tokens": [
+      "658,781人",
+      "179,139人",
+      "103,044人",
+      "31,330人",
+      "184,972人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s40",
+   "chapter_no": 99,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s40.wav",
+   "audio_duration_sec": 26.803,
+   "scene_duration_sec": 30.733,
+   "start_frame": 29404,
+   "duration_frames": 922,
+   "subtitle_chunks": [
+    {
+     "text": "行政の県境は歴史の枠組みで固定され、",
+     "start_frame": 84,
+     "end_frame": 185,
+     "highlight_tokens": [
+      "行政の県境",
+      "鉄道と電力",
+      "不思議な境目"
+     ]
+    },
+    {
+     "text": "鉄道と電力は経済合理性に沿って広がったため、",
+     "start_frame": 185,
+     "end_frame": 306,
+     "highlight_tokens": [
+      "行政の県境",
+      "鉄道と電力",
+      "不思議な境目"
+     ]
+    },
+    {
+     "text": "静岡県東部は異なる境界が重なる街となりました。",
+     "start_frame": 306,
+     "end_frame": 449,
+     "highlight_tokens": [
+      "行政の県境",
+      "鉄道と電力",
+      "不思議な境目"
+     ]
+    },
+    {
+     "text": "あなたの街や身近な地域にも、",
+     "start_frame": 459,
+     "end_frame": 536,
+     "highlight_tokens": [
+      "行政の県境",
+      "鉄道と電力",
+      "不思議な境目"
+     ]
+    },
+    {
+     "text": "地図の県境・市境と、",
+     "start_frame": 536,
+     "end_frame": 589,
+     "highlight_tokens": [
+      "行政の県境",
+      "鉄道と電力",
+      "不思議な境目"
+     ]
+    },
+    {
+     "text": "電車や買い物・電気などの生活感覚が",
+     "start_frame": 589,
+     "end_frame": 684,
+     "highlight_tokens": [
+      "行政の県境",
+      "鉄道と電力",
+      "不思議な境目"
+     ]
+    },
+    {
+     "text": "食い違っている「不思議な境目」はありますか？",
+     "start_frame": 684,
+     "end_frame": 793,
+     "highlight_tokens": [
+      "行政の県境",
+      "鉄道と電力",
+      "不思議な境目"
+     ]
+    },
+    {
+     "text": "ぜひコメント欄で教えてください。",
+     "start_frame": 811,
+     "end_frame": 895,
+     "highlight_tokens": [
+      "行政の県境",
+      "鉄道と電力",
+      "不思議な境目"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s41",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s41.wav",
+   "audio_duration_sec": 28.821,
+   "scene_duration_sec": 34.233,
+   "start_frame": 30326,
+   "duration_frames": 1027,
+   "subtitle_chunks": [
+    {
+     "text": "今も熱海駅のホームではJR東日本とJR東海が交差し、",
+     "start_frame": 0,
+     "end_frame": 146,
+     "highlight_tokens": [
+      "熱海駅",
+      "千歳川",
+      "50Hzの電気"
+     ]
+    },
+    {
+     "text": "千歳川では橋一本で温泉街の県境を越え、",
+     "start_frame": 146,
+     "end_frame": 266,
+     "highlight_tokens": [
+      "熱海駅",
+      "千歳川",
+      "50Hzの電気"
+     ]
+    },
+    {
+     "text": "富士川の東岸には50Hzの電気が流れています。",
+     "start_frame": 266,
+     "end_frame": 416,
+     "highlight_tokens": [
+      "熱海駅",
+      "千歳川",
+      "50Hzの電気"
+     ]
+    },
+    {
+     "text": "150年前の線と暮らしの線が重なる風景が、",
+     "start_frame": 416,
+     "end_frame": 537,
+     "highlight_tokens": [
+      "熱海駅",
+      "千歳川",
+      "50Hzの電気"
+     ]
+    },
+    {
+     "text": "この街の今を形づくっています。",
+     "start_frame": 537,
+     "end_frame": 634,
+     "highlight_tokens": [
+      "熱海駅",
+      "千歳川",
+      "50Hzの電気"
+     ]
+    },
+    {
+     "text": "ご視聴ありがとうございました。",
+     "start_frame": 634,
+     "end_frame": 709,
+     "highlight_tokens": [
+      "熱海駅",
+      "千歳川",
+      "50Hzの電気"
+     ]
+    },
+    {
+     "text": "この動画が役に立ったら、",
+     "start_frame": 709,
+     "end_frame": 773,
+     "highlight_tokens": [
+      "熱海駅",
+      "千歳川",
+      "50Hzの電気"
+     ]
+    },
+    {
+     "text": "高評価とチャンネル登録をお願いします。",
+     "start_frame": 773,
+     "end_frame": 871,
+     "highlight_tokens": [
+      "熱海駅",
+      "千歳川",
+      "50Hzの電気"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "mode": "auto_claude",
+ "candidates": [
+  {
+   "title": "なぜ東北の玄関口・仙台より盛岡の方が…ではなく、北陸の県庁所在地・富山より高岡が？ 隣り合う2市を分けた北陸線と新幹線",
+   "theme_slug": "toyama-vs-kanazawa-hokuriku",
+   "region": "北陸（富山県・石川県）",
+   "target_place": "富山市・金沢市",
+   "core_paradox": "北陸新幹線で両市とも停車駅なのに、人口・商業集積は金沢が富山を大きく上回る",
+   "hypothesis_hook": "加賀百万石の城下町規模と北陸線・新幹線の結節点の差が集積を分けた",
+   "primary_sources_hint": "国勢調査、国土数値情報（鉄道・行政区域）、国土地理院標高タイル、迅速測図",
+   "novelty_reason": "北陸は過去テーマに未登場。同条件の県庁所在地2市の明暗を扱う。",
+   "format_type": "versus_compare",
+   "hook_angle": "counterintuitive_stat",
+   "genre": "versus",
+   "featured_places": [
+    "富山市",
+    "金沢市"
+   ],
+   "reveal_layers": [
+    "statistics",
+    "transport",
+    "old_map"
+   ],
+   "scores": {
+    "gap": 3,
+    "myth_bust": 3,
+    "map_reveal": 3,
+    "relatability": 3,
+    "verifiability": 4,
+    "freshness": 4
+   },
+   "thumbnail_hook": "北陸の明暗",
+   "key_question": "同じ新幹線駅を持つ富山と金沢の差はどこで生まれたのか。"
+  },
+  {
+   "title": "なぜ県庁所在地・津より四日市の方が人口が多い？ 28万人と31万人を分けた港と鉄道の差",
+   "theme_slug": "tsu-vs-yokkaichi",
+   "region": "東海（三重県）",
+   "target_place": "津市・四日市市",
+   "core_paradox": "県庁所在地の津市より、港湾工業都市の四日市市の方が人口が多い",
+   "hypothesis_hook": "県庁の位置より、港・鉄道・コンビナートの立地が人口を決めた",
+   "primary_sources_hint": "国勢調査、国土数値情報、旧版地形図、四日市港史",
+   "novelty_reason": "高崎・四日市は過去の5選で扱ったが津との2者対比は未登場。鉄道と港の分岐点を軸にする別の謎。",
+   "format_type": "versus_compare",
+   "hook_angle": "fallen_number_one",
+   "genre": "versus",
+   "featured_places": [
+    "津市",
+    "四日市市"
+   ],
+   "reveal_layers": [
+    "statistics",
+    "transport",
+    "aerial_old_new"
+   ],
+   "scores": {
+    "gap": 4,
+    "myth_bust": 3,
+    "map_reveal": 3,
+    "relatability": 3,
+    "verifiability": 4,
+    "freshness": 2
+   },
+   "thumbnail_hook": "県庁より多い"
+  },
+  {
+   "title": "なぜ四国の城下町・高知は伸びたのに徳島は止まった？ 2つの県庁所在地を分けた川と空港の差",
+   "theme_slug": "kochi-vs-tokushima",
+   "region": "四国（高知県・徳島県）",
+   "target_place": "高知市・徳島市",
+   "core_paradox": "橋と鉄道で本州に近い徳島より、孤立した高知の方が人口減が緩やか",
+   "hypothesis_hook": "淡路経由の鳴門ルートが通過点化し、都市機能が集まりにくかった",
+   "primary_sources_hint": "国勢調査、国土数値情報、国土地理院標高タイル",
+   "novelty_reason": "松山vs高松と同じ四国だが別組合せ。",
+   "format_type": "versus_compare",
+   "hook_angle": "infrastructure_fork",
+   "genre": "versus",
+   "featured_places": [
+    "高知市",
+    "徳島市"
+   ],
+   "reveal_layers": [
+    "transport",
+    "statistics",
+    "elevation"
+   ],
+   "scores": {
+    "gap": 3,
+    "myth_bust": 3,
+    "map_reveal": 3,
+    "relatability": 3,
+    "verifiability": 3,
+    "freshness": 3
+   },
+   "thumbnail_hook": "孤立の逆転"
+  },
+  {
+   "title": "なぜ県庁所在地・長崎より佐世保が…ではなく、九州の港町・長崎より熊本の方が大きい？ 坂の街が伸びなかった地形の差",
+   "theme_slug": "nagasaki-vs-kumamoto-slopes",
+   "region": "九州（長崎県・熊本県）",
+   "target_place": "長崎市・熊本市",
+   "core_paradox": "江戸期に唯一の貿易港だった長崎が、平野の熊本に人口で大差をつけられた",
+   "hypothesis_hook": "急斜面で市街地が広げられず、鉄道の終点にもなった",
+   "primary_sources_hint": "国勢調査、国土地理院標高タイル、迅速測図、長崎市史",
+   "novelty_reason": "熊本は過去に単独扱いだが長崎との対比は未登場。急斜面と平野という地形の対比が明確。",
+   "format_type": "versus_compare",
+   "hook_angle": "extreme_site_big_city",
+   "genre": "versus",
+   "featured_places": [
+    "長崎市",
+    "熊本市"
+   ],
+   "reveal_layers": [
+    "elevation",
+    "statistics",
+    "transport"
+   ],
+   "scores": {
+    "gap": 4,
+    "myth_bust": 3,
+    "map_reveal": 5,
+    "relatability": 3,
+    "verifiability": 4,
+    "freshness": 3
+   },
+   "thumbnail_hook": "坂が止めた街"
+  },
+  {
+   "title": "なぜ日本唯一の貿易港だった長崎より、平野の熊本の方が人口が多い？ 41万人と74万人を分けた坂と平野の差",
+   "theme_slug": "nagasaki-vs-kumamoto-terrain",
+   "region": "九州（長崎県・熊本県）",
+   "target_place": "長崎市・熊本市",
+   "core_paradox": "江戸時代に唯一の海外窓口だった長崎が、今は熊本の約半分の人口になっている",
+   "hypothesis_hook": "急斜面の谷と港に挟まれた長崎は市街地を広げられず、鉄道の終点にもなった一方、熊本は平野と交通結節で集積した",
+   "primary_sources_hint": "国勢調査（市域を揃えた人口推移）、国土地理院標高タイル・陰影起伏図、迅速測図、JR九州路線網（国土数値情報）",
+   "novelty_reason": "「日本唯一の貿易港」という肩書きが数字で裏切られる勝ち筋型。九州・坂の街は過去に未登場。熊本は水道の単独テーマのみで別の謎。",
+   "format_type": "versus_compare",
+   "hook_angle": "fallen_number_one",
+   "genre": "versus",
+   "featured_places": [
+    "長崎市",
+    "熊本市"
+   ],
+   "reveal_layers": [
+    "elevation",
+    "statistics",
+    "transport",
+    "old_map"
+   ],
+   "scores": {
+    "gap": 5,
+    "myth_bust": 4,
+    "map_reveal": 5,
+    "relatability": 4,
+    "verifiability": 4,
+    "freshness": 4
+   },
+   "thumbnail_hook": "唯一の港が半分"
+  }
+ ],
+ "selected_index": 4,
+ "selected_theme": {
+  "title": "なぜ日本唯一の貿易港だった長崎より、平野の熊本の方が人口が多い？ 41万人と74万人を分けた坂と平野の差",
+  "theme_slug": "nagasaki-vs-kumamoto-terrain",
+  "region": "九州（長崎県・熊本県）",
+  "target_place": "長崎市・熊本市",
+  "core_paradox": "江戸時代に唯一の海外窓口だった長崎が、今は熊本の約半分の人口になっている",
+  "key_question": "急斜面の港町・長崎と平野の熊本の人口差は、地形と交通のどの分岐点で生まれたのか。",
+  "format_type": "versus_compare",
+  "hook_angle": "fallen_number_one",
+  "genre": "versus",
+  "reveal_layers": [
+   "elevation",
+   "statistics",
+   "transport",
+   "old_map"
+  ],
+  "featured_places": [
+   "長崎市",
+   "熊本市"
+  ],
+  "thumbnail_hook": "唯一の港が半分"
+ },
+ "ranking": [
+  {
+   "index": 4,
+   "title": "なぜ日本唯一の貿易港だった長崎より、平野の熊本の方が人口が多い？ 41万人と74万人を分けた坂と平野の差",
+   "score": 30.35
+  },
+  {
+   "index": 3,
+   "title": "なぜ県庁所在地・長崎より佐世保が…ではなく、九州の港町・長崎より熊本の方が大きい？ 坂の街が伸びなかった地形の差",
+   "score": 25.3
+  },
+  {
+   "index": 0,
+   "title": "なぜ東北の玄関口・仙台より盛岡の方が…ではなく、北陸の県庁所在地・富山より高岡が？ 隣り合う2市を分けた北陸線と新幹線",
+   "score": 23.05
+  },
+  {
+   "index": 1,
+   "title": "なぜ県庁所在地・津より四日市の方が人口が多い？ 28万人と31万人を分けた港と鉄道の差",
+   "score": 22.45
+  },
+  {
+   "index": 2,
+   "title": "なぜ四国の城下町・高知は伸びたのに徳島は止まった？ 2つの県庁所在地を分けた川と空港の差",
+   "score": 21.05
+  }
+ ],
+ "genre": "versus"
+}

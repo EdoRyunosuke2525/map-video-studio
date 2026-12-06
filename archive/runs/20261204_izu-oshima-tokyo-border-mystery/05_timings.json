@@ -1,0 +1,2875 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech",
+ "total_duration_sec": 763.567,
+ "total_frames": 22907,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "sc01_cold_open",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/sc01_cold_open.wav",
+   "audio_duration_sec": 12.021,
+   "scene_duration_sec": 13.733,
+   "start_frame": 0,
+   "duration_frames": 412,
+   "subtitle_chunks": [
+    {
+     "text": "静岡から最短わずか22キロに浮かぶ伊豆大島。",
+     "start_frame": 30,
+     "end_frame": 171,
+     "highlight_tokens": [
+      "22キロ",
+      "約98キロ",
+      "120キロ",
+      "東京都"
+     ]
+    },
+    {
+     "text": "なのに約98キロも遠い120キロ先の東京都なんです。",
+     "start_frame": 171,
+     "end_frame": 341,
+     "highlight_tokens": [
+      "22キロ",
+      "約98キロ",
+      "120キロ",
+      "東京都"
+     ]
+    },
+    {
+     "text": "なぜなのでしょうか？",
+     "start_frame": 341,
+     "end_frame": 397,
+     "highlight_tokens": [
+      "22キロ",
+      "約98キロ",
+      "120キロ",
+      "東京都"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc02_meiji_twist",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc02_meiji_twist.wav",
+   "audio_duration_sec": 10.944,
+   "scene_duration_sec": 11.5,
+   "start_frame": 412,
+   "duration_frames": 345,
+   "subtitle_chunks": [
+    {
+     "text": "名前に「伊豆」と付き、",
+     "start_frame": 0,
+     "end_frame": 54,
+     "highlight_tokens": [
+      "伊豆",
+      "明治9年",
+      "静岡県",
+      "2年"
+     ]
+    },
+    {
+     "text": "晴れた日は対岸から見えますよね。",
+     "start_frame": 54,
+     "end_frame": 150,
+     "highlight_tokens": [
+      "伊豆",
+      "明治9年",
+      "静岡県",
+      "2年"
+     ]
+    },
+    {
+     "text": "実は明治9年に一度は静岡県となり、",
+     "start_frame": 150,
+     "end_frame": 254,
+     "highlight_tokens": [
+      "伊豆",
+      "明治9年",
+      "静岡県",
+      "2年"
+     ]
+    },
+    {
+     "text": "2年で東京へ移されたんです。",
+     "start_frame": 254,
+     "end_frame": 335,
+     "highlight_tokens": [
+      "伊豆",
+      "明治9年",
+      "静岡県",
+      "2年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc03_yardstick",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc03_yardstick.wav",
+   "audio_duration_sec": 9.914,
+   "scene_duration_sec": 10.467,
+   "start_frame": 757,
+   "duration_frames": 314,
+   "subtitle_chunks": [
+    {
+     "text": "距離・地形・船の物差しで境界を追います。",
+     "start_frame": 0,
+     "end_frame": 128,
+     "highlight_tokens": [
+      "距離",
+      "地形",
+      "船の物差し",
+      "ひっくり返る"
+     ]
+    },
+    {
+     "text": "実は現代の物差しを当てると、",
+     "start_frame": 128,
+     "end_frame": 208,
+     "highlight_tokens": [
+      "距離",
+      "地形",
+      "船の物差し",
+      "ひっくり返る"
+     ]
+    },
+    {
+     "text": "この答えはもう一度ひっくり返るんです。",
+     "start_frame": 208,
+     "end_frame": 304,
+     "highlight_tokens": [
+      "距離",
+      "地形",
+      "船の物差し",
+      "ひっくり返る"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc04_clues",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc04_clues.wav",
+   "audio_duration_sec": 8.667,
+   "scene_duration_sec": 9.2,
+   "start_frame": 1071,
+   "duration_frames": 276,
+   "subtitle_chunks": [
+    {
+     "text": "阻んだ山の壁とは何か？",
+     "start_frame": 0,
+     "end_frame": 82,
+     "highlight_tokens": [
+      "山の壁",
+      "江戸へ通じた航路",
+      "3つの手がかり"
+     ]
+    },
+    {
+     "text": "江戸へ通じた航路とは？",
+     "start_frame": 97,
+     "end_frame": 164,
+     "highlight_tokens": [
+      "山の壁",
+      "江戸へ通じた航路",
+      "3つの手がかり"
+     ]
+    },
+    {
+     "text": "3つの手がかりを地図で追います。",
+     "start_frame": 179,
+     "end_frame": 266,
+     "highlight_tokens": [
+      "山の壁",
+      "江戸へ通じた航路",
+      "3つの手がかり"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc05_island_scale",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/sc05_island_scale.wav",
+   "audio_duration_sec": 28.725,
+   "scene_duration_sec": 32.067,
+   "start_frame": 1347,
+   "duration_frames": 962,
+   "subtitle_chunks": [
+    {
+     "text": "海の上に浮かぶ伊豆大島。",
+     "start_frame": 84,
+     "end_frame": 160,
+     "highlight_tokens": [
+      "90.76平方キロ",
+      "山手線の内側",
+      "約1.4倍",
+      "三原山",
+      "7,102人"
+     ]
+    },
+    {
+     "text": "面積は90.76平方キロで、",
+     "start_frame": 160,
+     "end_frame": 254,
+     "highlight_tokens": [
+      "90.76平方キロ",
+      "山手線の内側",
+      "約1.4倍",
+      "三原山",
+      "7,102人"
+     ]
+    },
+    {
+     "text": "伊豆諸島では最大の島です。",
+     "start_frame": 254,
+     "end_frame": 339,
+     "highlight_tokens": [
+      "90.76平方キロ",
+      "山手線の内側",
+      "約1.4倍",
+      "三原山",
+      "7,102人"
+     ]
+    },
+    {
+     "text": "東京の山手線の内側、",
+     "start_frame": 339,
+     "end_frame": 414,
+     "highlight_tokens": [
+      "90.76平方キロ",
+      "山手線の内側",
+      "約1.4倍",
+      "三原山",
+      "7,102人"
+     ]
+    },
+    {
+     "text": "およそ63平方キロの約1.4倍にあたり、",
+     "start_frame": 414,
+     "end_frame": 526,
+     "highlight_tokens": [
+      "90.76平方キロ",
+      "山手線の内側",
+      "約1.4倍",
+      "三原山",
+      "7,102人"
+     ]
+    },
+    {
+     "text": "東京23区で最も広い大田区をも上回ります。",
+     "start_frame": 526,
+     "end_frame": 677,
+     "highlight_tokens": [
+      "90.76平方キロ",
+      "山手線の内側",
+      "約1.4倍",
+      "三原山",
+      "7,102人"
+     ]
+    },
+    {
+     "text": "中央に標高758メートルの三原山がそびえ、",
+     "start_frame": 677,
+     "end_frame": 790,
+     "highlight_tokens": [
+      "90.76平方キロ",
+      "山手線の内側",
+      "約1.4倍",
+      "三原山",
+      "7,102人"
+     ]
+    },
+    {
+     "text": "令和2年の国勢調査では7,",
+     "start_frame": 790,
+     "end_frame": 872,
+     "highlight_tokens": [
+      "90.76平方キロ",
+      "山手線の内側",
+      "約1.4倍",
+      "三原山",
+      "7,102人"
+     ]
+    },
+    {
+     "text": "102人が暮らしています。",
+     "start_frame": 872,
+     "end_frame": 952,
+     "highlight_tokens": [
+      "90.76平方キロ",
+      "山手線の内側",
+      "約1.4倍",
+      "三原山",
+      "7,102人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc06_distance_gap",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc06_distance_gap.wav",
+   "audio_duration_sec": 27.241,
+   "scene_duration_sec": 27.8,
+   "start_frame": 2309,
+   "duration_frames": 834,
+   "subtitle_chunks": [
+    {
+     "text": "その大きな島と本土との距離を比べます。",
+     "start_frame": 0,
+     "end_frame": 113,
+     "highlight_tokens": [
+      "約22キロ",
+      "約36キロ",
+      "約28キロ",
+      "約120キロ"
+     ]
+    },
+    {
+     "text": "伊豆半島の東岸から最短で約22キロ、",
+     "start_frame": 113,
+     "end_frame": 222,
+     "highlight_tokens": [
+      "約22キロ",
+      "約36キロ",
+      "約28キロ",
+      "約120キロ"
+     ]
+    },
+    {
+     "text": "伊東港からも約36キロです。",
+     "start_frame": 222,
+     "end_frame": 321,
+     "highlight_tokens": [
+      "約22キロ",
+      "約36キロ",
+      "約28キロ",
+      "約120キロ"
+     ]
+    },
+    {
+     "text": "22キロは東京駅から横浜駅の間、",
+     "start_frame": 321,
+     "end_frame": 428,
+     "highlight_tokens": [
+      "約22キロ",
+      "約36キロ",
+      "約28キロ",
+      "約120キロ"
+     ]
+    },
+    {
+     "text": "約28キロより近いのです。",
+     "start_frame": 428,
+     "end_frame": 522,
+     "highlight_tokens": [
+      "約22キロ",
+      "約36キロ",
+      "約28キロ",
+      "約120キロ"
+     ]
+    },
+    {
+     "text": "対して、",
+     "start_frame": 522,
+     "end_frame": 549,
+     "highlight_tokens": [
+      "約22キロ",
+      "約36キロ",
+      "約28キロ",
+      "約120キロ"
+     ]
+    },
+    {
+     "text": "東京・竹芝桟橋からの航路は約120キロに及び、",
+     "start_frame": 549,
+     "end_frame": 677,
+     "highlight_tokens": [
+      "約22キロ",
+      "約36キロ",
+      "約28キロ",
+      "約120キロ"
+     ]
+    },
+    {
+     "text": "東京から熱海や宇都宮までの距離を上回る遠さです。",
+     "start_frame": 677,
+     "end_frame": 824,
+     "highlight_tokens": [
+      "約22キロ",
+      "約36キロ",
+      "約28キロ",
+      "約120キロ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc07_amagi_wall",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc07_amagi_wall.wav",
+   "audio_duration_sec": 28.474,
+   "scene_duration_sec": 29.3,
+   "start_frame": 3143,
+   "duration_frames": 879,
+   "subtitle_chunks": [
+    {
+     "text": "では、なぜ22キロ先の静岡側と",
+     "start_frame": 0,
+     "end_frame": 82,
+     "highlight_tokens": [
+      "静岡市",
+      "約91キロ",
+      "万三郎岳",
+      "1,406メートル",
+      "天城山系"
+     ]
+    },
+    {
+     "text": "一体化しなかったのでしょうか？",
+     "start_frame": 82,
+     "end_frame": 158,
+     "highlight_tokens": [
+      "静岡市",
+      "約91キロ",
+      "万三郎岳",
+      "1,406メートル",
+      "天城山系"
+     ]
+    },
+    {
+     "text": "標高図と静岡県庁までのルートを重ねると、",
+     "start_frame": 175,
+     "end_frame": 284,
+     "highlight_tokens": [
+      "静岡市",
+      "約91キロ",
+      "万三郎岳",
+      "1,406メートル",
+      "天城山系"
+     ]
+    },
+    {
+     "text": "理由が浮かびます。",
+     "start_frame": 284,
+     "end_frame": 347,
+     "highlight_tokens": [
+      "静岡市",
+      "約91キロ",
+      "万三郎岳",
+      "1,406メートル",
+      "天城山系"
+     ]
+    },
+    {
+     "text": "大島から県庁のある静岡市までは、",
+     "start_frame": 347,
+     "end_frame": 440,
+     "highlight_tokens": [
+      "静岡市",
+      "約91キロ",
+      "万三郎岳",
+      "1,406メートル",
+      "天城山系"
+     ]
+    },
+    {
+     "text": "直線でも約91キロ離れています。",
+     "start_frame": 440,
+     "end_frame": 544,
+     "highlight_tokens": [
+      "静岡市",
+      "約91キロ",
+      "万三郎岳",
+      "1,406メートル",
+      "天城山系"
+     ]
+    },
+    {
+     "text": "しかも対岸の伊豆半島中央部には、",
+     "start_frame": 565,
+     "end_frame": 651,
+     "highlight_tokens": [
+      "静岡市",
+      "約91キロ",
+      "万三郎岳",
+      "1,406メートル",
+      "天城山系"
+     ]
+    },
+    {
+     "text": "最高峰の万三郎岳が1,",
+     "start_frame": 651,
+     "end_frame": 723,
+     "highlight_tokens": [
+      "静岡市",
+      "約91キロ",
+      "万三郎岳",
+      "1,406メートル",
+      "天城山系"
+     ]
+    },
+    {
+     "text": "406メートルに達する天城山系が",
+     "start_frame": 723,
+     "end_frame": 806,
+     "highlight_tokens": [
+      "静岡市",
+      "約91キロ",
+      "万三郎岳",
+      "1,406メートル",
+      "天城山系"
+     ]
+    },
+    {
+     "text": "横たわっているのです。",
+     "start_frame": 806,
+     "end_frame": 861,
+     "highlight_tokens": [
+      "静岡市",
+      "約91キロ",
+      "万三郎岳",
+      "1,406メートル",
+      "天城山系"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc08_izu_east_coast_photo",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc08_izu_east_coast_photo.wav",
+   "audio_duration_sec": 27.084,
+   "scene_duration_sec": 27.633,
+   "start_frame": 4022,
+   "duration_frames": 829,
+   "subtitle_chunks": [
+    {
+     "text": "伊豆半島の東岸に上陸しても、",
+     "start_frame": 0,
+     "end_frame": 79,
+     "highlight_tokens": [
+      "山越えの陸路",
+      "肉眼で見える近さ",
+      "約120キロ先"
+     ]
+    },
+    {
+     "text": "静岡県中心部へ抜けるには",
+     "start_frame": 79,
+     "end_frame": 141,
+     "highlight_tokens": [
+      "山越えの陸路",
+      "肉眼で見える近さ",
+      "約120キロ先"
+     ]
+    },
+    {
+     "text": "険しい山越えの陸路を強いられました。",
+     "start_frame": 141,
+     "end_frame": 243,
+     "highlight_tokens": [
+      "山越えの陸路",
+      "肉眼で見える近さ",
+      "約120キロ先"
+     ]
+    },
+    {
+     "text": "晴れた日には海を隔てて島影が",
+     "start_frame": 243,
+     "end_frame": 317,
+     "highlight_tokens": [
+      "山越えの陸路",
+      "肉眼で見える近さ",
+      "約120キロ先"
+     ]
+    },
+    {
+     "text": "肉眼で見える近さでありながら、",
+     "start_frame": 317,
+     "end_frame": 387,
+     "highlight_tokens": [
+      "山越えの陸路",
+      "肉眼で見える近さ",
+      "約120キロ先"
+     ]
+    },
+    {
+     "text": "島と県庁の間を山脈が分断していたのです。",
+     "start_frame": 387,
+     "end_frame": 515,
+     "highlight_tokens": [
+      "山越えの陸路",
+      "肉眼で見える近さ",
+      "約120キロ先"
+     ]
+    },
+    {
+     "text": "陸の壁が静岡側への往来を難しくしていたとしても、",
+     "start_frame": 515,
+     "end_frame": 642,
+     "highlight_tokens": [
+      "山越えの陸路",
+      "肉眼で見える近さ",
+      "約120キロ先"
+     ]
+    },
+    {
+     "text": "それだけで約120キロ先の江戸や東京と",
+     "start_frame": 642,
+     "end_frame": 737,
+     "highlight_tokens": [
+      "山越えの陸路",
+      "肉眼で見える近さ",
+      "約120キロ先"
+     ]
+    },
+    {
+     "text": "結ばれる理由になるのでしょうか？",
+     "start_frame": 737,
+     "end_frame": 819,
+     "highlight_tokens": [
+      "山越えの陸路",
+      "肉眼で見える近さ",
+      "約120キロ先"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc09_nirayama_tenryo",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/sc09_nirayama_tenryo.wav",
+   "audio_duration_sec": 22.015,
+   "scene_duration_sec": 25.367,
+   "start_frame": 4851,
+   "duration_frames": 761,
+   "subtitle_chunks": [
+    {
+     "text": "時計を江戸時代へ戻してみましょう。",
+     "start_frame": 84,
+     "end_frame": 176,
+     "highlight_tokens": [
+      "天領",
+      "伊豆国",
+      "韮山",
+      "江川家"
+     ]
+    },
+    {
+     "text": "当時の伊豆諸島は幕府の直轄領、つまり天領でした。",
+     "start_frame": 176,
+     "end_frame": 332,
+     "highlight_tokens": [
+      "天領",
+      "伊豆国",
+      "韮山",
+      "江川家"
+     ]
+    },
+    {
+     "text": "民政や海防などの地方統治を担ったのは、",
+     "start_frame": 332,
+     "end_frame": 436,
+     "highlight_tokens": [
+      "天領",
+      "伊豆国",
+      "韮山",
+      "江川家"
+     ]
+    },
+    {
+     "text": "伊豆国の韮山に役所を構えた代官、江川家です。",
+     "start_frame": 436,
+     "end_frame": 580,
+     "highlight_tokens": [
+      "天領",
+      "伊豆国",
+      "韮山",
+      "江川家"
+     ]
+    },
+    {
+     "text": "領地としての支配窓口は、",
+     "start_frame": 580,
+     "end_frame": 648,
+     "highlight_tokens": [
+      "天領",
+      "伊豆国",
+      "韮山",
+      "江川家"
+     ]
+    },
+    {
+     "text": "海を渡ってすぐの伊豆側に置かれていました。",
+     "start_frame": 648,
+     "end_frame": 751,
+     "highlight_tokens": [
+      "天領",
+      "伊豆国",
+      "韮山",
+      "江川家"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc10_teppozu_episode",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc10_teppozu_episode.wav",
+   "audio_duration_sec": 27.034,
+   "scene_duration_sec": 27.6,
+   "start_frame": 5612,
+   "duration_frames": 828,
+   "subtitle_chunks": [
+    {
+     "text": "ところが、",
+     "start_frame": 0,
+     "end_frame": 30,
+     "highlight_tokens": [
+      "寛政8年",
+      "1796年",
+      "鉄砲洲",
+      "島方会所",
+      "霊岸島"
+     ]
+    },
+    {
+     "text": "島の経済を動かした窓口は別の場所にありました。",
+     "start_frame": 30,
+     "end_frame": 166,
+     "highlight_tokens": [
+      "寛政8年",
+      "1796年",
+      "鉄砲洲",
+      "島方会所",
+      "霊岸島"
+     ]
+    },
+    {
+     "text": "寛政8年、1796年、",
+     "start_frame": 166,
+     "end_frame": 249,
+     "highlight_tokens": [
+      "寛政8年",
+      "1796年",
+      "鉄砲洲",
+      "島方会所",
+      "霊岸島"
+     ]
+    },
+    {
+     "text": "江戸幕府は勘定奉行のもと、",
+     "start_frame": 249,
+     "end_frame": 328,
+     "highlight_tokens": [
+      "寛政8年",
+      "1796年",
+      "鉄砲洲",
+      "島方会所",
+      "霊岸島"
+     ]
+    },
+    {
+     "text": "江戸の水運拠点である鉄砲洲の",
+     "start_frame": 328,
+     "end_frame": 411,
+     "highlight_tokens": [
+      "寛政8年",
+      "1796年",
+      "鉄砲洲",
+      "島方会所",
+      "霊岸島"
+     ]
+    },
+    {
+     "text": "十軒町に「島方会所」を設置します。",
+     "start_frame": 411,
+     "end_frame": 518,
+     "highlight_tokens": [
+      "寛政8年",
+      "1796年",
+      "鉄砲洲",
+      "島方会所",
+      "霊岸島"
+     ]
+    },
+    {
+     "text": "霊岸島のすぐ隣に設けられたこの会所で、",
+     "start_frame": 518,
+     "end_frame": 621,
+     "highlight_tokens": [
+      "寛政8年",
+      "1796年",
+      "鉄砲洲",
+      "島方会所",
+      "霊岸島"
+     ]
+    },
+    {
+     "text": "大島など伊豆七島から船で届く産物を、",
+     "start_frame": 621,
+     "end_frame": 722,
+     "highlight_tokens": [
+      "寛政8年",
+      "1796年",
+      "鉄砲洲",
+      "島方会所",
+      "霊岸島"
+     ]
+    },
+    {
+     "text": "江戸商人に一括入札させたのです。",
+     "start_frame": 722,
+     "end_frame": 818,
+     "highlight_tokens": [
+      "寛政8年",
+      "1796年",
+      "鉄砲洲",
+      "島方会所",
+      "霊岸島"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc11_edo_economy_diagram",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc11_edo_economy_diagram.wav",
+   "audio_duration_sec": 29.313,
+   "scene_duration_sec": 29.867,
+   "start_frame": 6440,
+   "duration_frames": 896,
+   "subtitle_chunks": [
+    {
+     "text": "なぜ江戸へ運ばれたのか？",
+     "start_frame": 0,
+     "end_frame": 70,
+     "highlight_tokens": [
+      "薪",
+      "椿油",
+      "相模灘",
+      "下田",
+      "江戸湊"
+     ]
+    },
+    {
+     "text": "大島は火山島で水田の稲作に向かず、",
+     "start_frame": 85,
+     "end_frame": 188,
+     "highlight_tokens": [
+      "薪",
+      "椿油",
+      "相模灘",
+      "下田",
+      "江戸湊"
+     ]
+    },
+    {
+     "text": "江戸市中で燃やす薪や、",
+     "start_frame": 188,
+     "end_frame": 246,
+     "highlight_tokens": [
+      "薪",
+      "椿油",
+      "相模灘",
+      "下田",
+      "江戸湊"
+     ]
+    },
+    {
+     "text": "灯火と髪油に使う椿油を送り、",
+     "start_frame": 246,
+     "end_frame": 326,
+     "highlight_tokens": [
+      "薪",
+      "椿油",
+      "相模灘",
+      "下田",
+      "江戸湊"
+     ]
+    },
+    {
+     "text": "見返りに米や日用品を江戸から買い入れていました。",
+     "start_frame": 326,
+     "end_frame": 467,
+     "highlight_tokens": [
+      "薪",
+      "椿油",
+      "相模灘",
+      "下田",
+      "江戸湊"
+     ]
+    },
+    {
+     "text": "相模灘から浦賀を経て江戸湊へ入る航路は、",
+     "start_frame": 467,
+     "end_frame": 578,
+     "highlight_tokens": [
+      "薪",
+      "椿油",
+      "相模灘",
+      "下田",
+      "江戸湊"
+     ]
+    },
+    {
+     "text": "峠越えのない水上ルートです。",
+     "start_frame": 578,
+     "end_frame": 663,
+     "highlight_tokens": [
+      "薪",
+      "椿油",
+      "相模灘",
+      "下田",
+      "江戸湊"
+     ]
+    },
+    {
+     "text": "廻船が風待ちや船改めのために下田へ寄っても、",
+     "start_frame": 663,
+     "end_frame": 781,
+     "highlight_tokens": [
+      "薪",
+      "椿油",
+      "相模灘",
+      "下田",
+      "江戸湊"
+     ]
+    },
+    {
+     "text": "最終的な需要は常に江戸にありました。",
+     "start_frame": 781,
+     "end_frame": 886,
+     "highlight_tokens": [
+      "薪",
+      "椿油",
+      "相模灘",
+      "下田",
+      "江戸湊"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc12_edo_night_lights_rehook",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc12_edo_night_lights_rehook.wav",
+   "audio_duration_sec": 27.85,
+   "scene_duration_sec": 28.567,
+   "start_frame": 7336,
+   "duration_frames": 857,
+   "subtitle_chunks": [
+    {
+     "text": "つまり江戸時代の大島は、",
+     "start_frame": 0,
+     "end_frame": 63,
+     "highlight_tokens": [
+      "二重構造",
+      "明治9年",
+      "静岡県",
+      "わずか2年"
+     ]
+    },
+    {
+     "text": "役所は伊豆の韮山でも、",
+     "start_frame": 63,
+     "end_frame": 127,
+     "highlight_tokens": [
+      "二重構造",
+      "明治9年",
+      "静岡県",
+      "わずか2年"
+     ]
+    },
+    {
+     "text": "商売と船は120キロ先の江戸へ",
+     "start_frame": 127,
+     "end_frame": 216,
+     "highlight_tokens": [
+      "二重構造",
+      "明治9年",
+      "静岡県",
+      "わずか2年"
+     ]
+    },
+    {
+     "text": "直結する二重構造にありました。",
+     "start_frame": 216,
+     "end_frame": 310,
+     "highlight_tokens": [
+      "二重構造",
+      "明治9年",
+      "静岡県",
+      "わずか2年"
+     ]
+    },
+    {
+     "text": "ここで最初の大きな謎が生まれます。",
+     "start_frame": 310,
+     "end_frame": 403,
+     "highlight_tokens": [
+      "二重構造",
+      "明治9年",
+      "静岡県",
+      "わずか2年"
+     ]
+    },
+    {
+     "text": "江戸との結びつきがそこまで強かったのに、",
+     "start_frame": 403,
+     "end_frame": 495,
+     "highlight_tokens": [
+      "二重構造",
+      "明治9年",
+      "静岡県",
+      "わずか2年"
+     ]
+    },
+    {
+     "text": "明治政府はなぜ明治9年に一度わざわざ大島を",
+     "start_frame": 495,
+     "end_frame": 601,
+     "highlight_tokens": [
+      "二重構造",
+      "明治9年",
+      "静岡県",
+      "わずか2年"
+     ]
+    },
+    {
+     "text": "「静岡県」へ編入したのでしょうか？",
+     "start_frame": 601,
+     "end_frame": 679,
+     "highlight_tokens": [
+      "二重構造",
+      "明治9年",
+      "静岡県",
+      "わずか2年"
+     ]
+    },
+    {
+     "text": "そしてなぜ、",
+     "start_frame": 694,
+     "end_frame": 722,
+     "highlight_tokens": [
+      "二重構造",
+      "明治9年",
+      "静岡県",
+      "わずか2年"
+     ]
+    },
+    {
+     "text": "わずか2年で結論がひっくり返ったのでしょうか？",
+     "start_frame": 722,
+     "end_frame": 842,
+     "highlight_tokens": [
+      "二重構造",
+      "明治9年",
+      "静岡県",
+      "わずか2年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc13_meiji_timeline",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/sc13_meiji_timeline.wav",
+   "audio_duration_sec": 28.275,
+   "scene_duration_sec": 31.633,
+   "start_frame": 8193,
+   "duration_frames": 949,
+   "subtitle_chunks": [
+    {
+     "text": "明治維新のあと、大島の管轄は目まぐるしく動きます。",
+     "start_frame": 84,
+     "end_frame": 231,
+     "highlight_tokens": [
+      "1868年",
+      "韮山県",
+      "足柄県",
+      "1876年4月18日",
+      "静岡県"
+     ]
+    },
+    {
+     "text": "明治元年、1868年に旧幕府の代官領は韮山県となり、",
+     "start_frame": 231,
+     "end_frame": 397,
+     "highlight_tokens": [
+      "1868年",
+      "韮山県",
+      "足柄県",
+      "1876年4月18日",
+      "静岡県"
+     ]
+    },
+    {
+     "text": "明治4年11月の府県統合で伊豆国と",
+     "start_frame": 397,
+     "end_frame": 510,
+     "highlight_tokens": [
+      "1868年",
+      "韮山県",
+      "足柄県",
+      "1876年4月18日",
+      "静岡県"
+     ]
+    },
+    {
+     "text": "伊豆諸島は足柄県へ入ります。",
+     "start_frame": 510,
+     "end_frame": 610,
+     "highlight_tokens": [
+      "1868年",
+      "韮山県",
+      "足柄県",
+      "1876年4月18日",
+      "静岡県"
+     ]
+    },
+    {
+     "text": "そして明治9年、1876年4月18日、",
+     "start_frame": 610,
+     "end_frame": 756,
+     "highlight_tokens": [
+      "1868年",
+      "韮山県",
+      "足柄県",
+      "1876年4月18日",
+      "静岡県"
+     ]
+    },
+    {
+     "text": "足柄県の廃止に伴って伊豆国とと",
+     "start_frame": 756,
+     "end_frame": 844,
+     "highlight_tokens": [
+      "1868年",
+      "韮山県",
+      "足柄県",
+      "1876年4月18日",
+      "静岡県"
+     ]
+    },
+    {
+     "text": "もに静岡県へ編入されたのです。",
+     "start_frame": 844,
+     "end_frame": 939,
+     "highlight_tokens": [
+      "1868年",
+      "韮山県",
+      "足柄県",
+      "1876年4月18日",
+      "静岡県"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc14_kaisho_abolition_quote",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc14_kaisho_abolition_quote.wav",
+   "audio_duration_sec": 25.873,
+   "scene_duration_sec": 26.433,
+   "start_frame": 9142,
+   "duration_frames": 793,
+   "subtitle_chunks": [
+    {
+     "text": "しかし現場では、明治4年、",
+     "start_frame": 0,
+     "end_frame": 72,
+     "highlight_tokens": [
+      "明治4年",
+      "1871年",
+      "島方会所",
+      "支障"
+     ]
+    },
+    {
+     "text": "1871年に江戸以来の「島方会所」が",
+     "start_frame": 72,
+     "end_frame": 185,
+     "highlight_tokens": [
+      "明治4年",
+      "1871年",
+      "島方会所",
+      "支障"
+     ]
+    },
+    {
+     "text": "廃止された影響がくすぶっていました。",
+     "start_frame": 185,
+     "end_frame": 284,
+     "highlight_tokens": [
+      "明治4年",
+      "1871年",
+      "島方会所",
+      "支障"
+     ]
+    },
+    {
+     "text": "公文書館の資料によると、",
+     "start_frame": 284,
+     "end_frame": 357,
+     "highlight_tokens": [
+      "明治4年",
+      "1871年",
+      "島方会所",
+      "支障"
+     ]
+    },
+    {
+     "text": "会所の廃止によって島々の特産物の販売や、",
+     "start_frame": 357,
+     "end_frame": 466,
+     "highlight_tokens": [
+      "明治4年",
+      "1871年",
+      "島方会所",
+      "支障"
+     ]
+    },
+    {
+     "text": "東京での営業・取引手続きに",
+     "start_frame": 466,
+     "end_frame": 539,
+     "highlight_tokens": [
+      "明治4年",
+      "1871年",
+      "島方会所",
+      "支障"
+     ]
+    },
+    {
+     "text": "多くの支障が生じていたのです。",
+     "start_frame": 539,
+     "end_frame": 630,
+     "highlight_tokens": [
+      "明治4年",
+      "1871年",
+      "島方会所",
+      "支障"
+     ]
+    },
+    {
+     "text": "長年の海の流通網が制度の切り替えに",
+     "start_frame": 630,
+     "end_frame": 721,
+     "highlight_tokens": [
+      "明治4年",
+      "1871年",
+      "島方会所",
+      "支障"
+     ]
+    },
+    {
+     "text": "追いついていませんでした。",
+     "start_frame": 721,
+     "end_frame": 783,
+     "highlight_tokens": [
+      "明治4年",
+      "1871年",
+      "島方会所",
+      "支障"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc15_admin_vs_court_split",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc15_admin_vs_court_split.wav",
+   "audio_duration_sec": 26.758,
+   "scene_duration_sec": 27.567,
+   "start_frame": 9935,
+   "duration_frames": 827,
+   "subtitle_chunks": [
+    {
+     "text": "さらに決定的なねじれが起きます。",
+     "start_frame": 0,
+     "end_frame": 92,
+     "highlight_tokens": [
+      "ねじれ",
+      "東京裁判所",
+      "行政は静岡県",
+      "海路連絡"
+     ]
+    },
+    {
+     "text": "明治9年に静岡県へ編入されたあとも、",
+     "start_frame": 92,
+     "end_frame": 191,
+     "highlight_tokens": [
+      "ねじれ",
+      "東京裁判所",
+      "行政は静岡県",
+      "海路連絡"
+     ]
+    },
+    {
+     "text": "伊豆諸島の司法・裁判事務は「東京裁判所」の",
+     "start_frame": 191,
+     "end_frame": 315,
+     "highlight_tokens": [
+      "ねじれ",
+      "東京裁判所",
+      "行政は静岡県",
+      "海路連絡"
+     ]
+    },
+    {
+     "text": "管轄に留まったままだったのです。",
+     "start_frame": 315,
+     "end_frame": 394,
+     "highlight_tokens": [
+      "ねじれ",
+      "東京裁判所",
+      "行政は静岡県",
+      "海路連絡"
+     ]
+    },
+    {
+     "text": "行政は静岡県、裁判は東京という二重の窓口を抱え、",
+     "start_frame": 415,
+     "end_frame": 560,
+     "highlight_tokens": [
+      "ねじれ",
+      "東京裁判所",
+      "行政は静岡県",
+      "海路連絡"
+     ]
+    },
+    {
+     "text": "実務では静岡の陸路や港を経由するより、",
+     "start_frame": 560,
+     "end_frame": 666,
+     "highlight_tokens": [
+      "ねじれ",
+      "東京裁判所",
+      "行政は静岡県",
+      "海路連絡"
+     ]
+    },
+    {
+     "text": "東京との海路連絡の方がはるかに平易な状態でした。",
+     "start_frame": 666,
+     "end_frame": 809,
+     "highlight_tokens": [
+      "ねじれ",
+      "東京裁判所",
+      "行政は静岡県",
+      "海路連絡"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc16_viewer_pause",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc16_viewer_pause.wav",
+   "audio_duration_sec": 18.713,
+   "scene_duration_sec": 19.267,
+   "start_frame": 10762,
+   "duration_frames": 578,
+   "subtitle_chunks": [
+    {
+     "text": "ここで一度、立ち止まって考えてみてください。",
+     "start_frame": 0,
+     "end_frame": 115,
+     "highlight_tokens": [
+      "立ち止まって考えてみて",
+      "現場のねじれ",
+      "東京府"
+     ]
+    },
+    {
+     "text": "山を越えて行く行政の静岡県と、",
+     "start_frame": 115,
+     "end_frame": 201,
+     "highlight_tokens": [
+      "立ち止まって考えてみて",
+      "現場のねじれ",
+      "東京府"
+     ]
+    },
+    {
+     "text": "船一本で裁判や取引が繋がる東京。",
+     "start_frame": 201,
+     "end_frame": 323,
+     "highlight_tokens": [
+      "立ち止まって考えてみて",
+      "現場のねじれ",
+      "東京府"
+     ]
+    },
+    {
+     "text": "現場のねじれを抱えたまま、",
+     "start_frame": 323,
+     "end_frame": 386,
+     "highlight_tokens": [
+      "立ち止まって考えてみて",
+      "現場のねじれ",
+      "東京府"
+     ]
+    },
+    {
+     "text": "明治政府はどのような公的判断を下して",
+     "start_frame": 386,
+     "end_frame": 475,
+     "highlight_tokens": [
+      "立ち止まって考えてみて",
+      "現場のねじれ",
+      "東京府"
+     ]
+    },
+    {
+     "text": "大島を東京府へ移したのでしょうか？",
+     "start_frame": 475,
+     "end_frame": 568,
+     "highlight_tokens": [
+      "立ち止まって考えてみて",
+      "現場のねじれ",
+      "東京府"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc17_dajokan_quote",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/sc17_dajokan_quote.wav",
+   "audio_duration_sec": 30.261,
+   "scene_duration_sec": 33.6,
+   "start_frame": 11340,
+   "duration_frames": 1008,
+   "subtitle_chunks": [
+    {
+     "text": "その答えを記した公文書が残っています。",
+     "start_frame": 84,
+     "end_frame": 197,
+     "highlight_tokens": [
+      "明治11年",
+      "1878年1月11日",
+      "太政官布告第1号",
+      "東京府管轄"
+     ]
+    },
+    {
+     "text": "明治11年、",
+     "start_frame": 197,
+     "end_frame": 242,
+     "highlight_tokens": [
+      "明治11年",
+      "1878年1月11日",
+      "太政官布告第1号",
+      "東京府管轄"
+     ]
+    },
+    {
+     "text": "1878年1月11日発令の太政官布告第1号です。",
+     "start_frame": 242,
+     "end_frame": 441,
+     "highlight_tokens": [
+      "明治11年",
+      "1878年1月11日",
+      "太政官布告第1号",
+      "東京府管轄"
+     ]
+    },
+    {
+     "text": "法令全書には「静岡県管下伊豆国八丈島始七島自今",
+     "start_frame": 441,
+     "end_frame": 599,
+     "highlight_tokens": [
+      "明治11年",
+      "1878年1月11日",
+      "太政官布告第1号",
+      "東京府管轄"
+     ]
+    },
+    {
+     "text": "東京府管轄被仰付候條此旨布告候事」と",
+     "start_frame": 599,
+     "end_frame": 724,
+     "highlight_tokens": [
+      "明治11年",
+      "1878年1月11日",
+      "太政官布告第1号",
+      "東京府管轄"
+     ]
+    },
+    {
+     "text": "刻まれています。",
+     "start_frame": 724,
+     "end_frame": 779,
+     "highlight_tokens": [
+      "明治11年",
+      "1878年1月11日",
+      "太政官布告第1号",
+      "東京府管轄"
+     ]
+    },
+    {
+     "text": "この一通の布告によって、",
+     "start_frame": 779,
+     "end_frame": 844,
+     "highlight_tokens": [
+      "明治11年",
+      "1878年1月11日",
+      "太政官布告第1号",
+      "東京府管轄"
+     ]
+    },
+    {
+     "text": "伊豆大島を含む伊豆七島は",
+     "start_frame": 844,
+     "end_frame": 910,
+     "highlight_tokens": [
+      "明治11年",
+      "1878年1月11日",
+      "太政官布告第1号",
+      "東京府管轄"
+     ]
+    },
+    {
+     "text": "正式に東京府へと移されました。",
+     "start_frame": 910,
+     "end_frame": 998,
+     "highlight_tokens": [
+      "明治11年",
+      "1878年1月11日",
+      "太政官布告第1号",
+      "東京府管轄"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc18_okubo_osako_episode",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc18_okubo_osako_episode.wav",
+   "audio_duration_sec": 30.403,
+   "scene_duration_sec": 30.967,
+   "start_frame": 12348,
+   "duration_frames": 929,
+   "subtitle_chunks": [
+    {
+     "text": "決定の背景には明確な実務判断がありました。",
+     "start_frame": 0,
+     "end_frame": 133,
+     "highlight_tokens": [
+      "大久保利通",
+      "三条実美",
+      "2月6日",
+      "大迫貞清",
+      "楠本正隆",
+      "310冊余り"
+     ]
+    },
+    {
+     "text": "内務卿・大久保利通らは三条実美宛ての上申で、",
+     "start_frame": 133,
+     "end_frame": 264,
+     "highlight_tokens": [
+      "大久保利通",
+      "三条実美",
+      "2月6日",
+      "大迫貞清",
+      "楠本正隆",
+      "310冊余り"
+     ]
+    },
+    {
+     "text": "東京裁判所への帰属、",
+     "start_frame": 264,
+     "end_frame": 326,
+     "highlight_tokens": [
+      "大久保利通",
+      "三条実美",
+      "2月6日",
+      "大迫貞清",
+      "楠本正隆",
+      "310冊余り"
+     ]
+    },
+    {
+     "text": "旧島方会所以来の流通問題、",
+     "start_frame": 326,
+     "end_frame": 407,
+     "highlight_tokens": [
+      "大久保利通",
+      "三条実美",
+      "2月6日",
+      "大迫貞清",
+      "楠本正隆",
+      "310冊余り"
+     ]
+    },
+    {
+     "text": "東京航路の平易さを挙げます。",
+     "start_frame": 407,
+     "end_frame": 493,
+     "highlight_tokens": [
+      "大久保利通",
+      "三条実美",
+      "2月6日",
+      "大迫貞清",
+      "楠本正隆",
+      "310冊余り"
+     ]
+    },
+    {
+     "text": "同年2月6日、",
+     "start_frame": 493,
+     "end_frame": 543,
+     "highlight_tokens": [
+      "大久保利通",
+      "三条実美",
+      "2月6日",
+      "大迫貞清",
+      "楠本正隆",
+      "310冊余り"
+     ]
+    },
+    {
+     "text": "静岡県令・大迫貞清から東京府知事・楠本正隆へ",
+     "start_frame": 543,
+     "end_frame": 678,
+     "highlight_tokens": [
+      "大久保利通",
+      "三条実美",
+      "2月6日",
+      "大迫貞清",
+      "楠本正隆",
+      "310冊余り"
+     ]
+    },
+    {
+     "text": "「事務引渡之条件演説書」や戸籍帳、",
+     "start_frame": 678,
+     "end_frame": 782,
+     "highlight_tokens": [
+      "大久保利通",
+      "三条実美",
+      "2月6日",
+      "大迫貞清",
+      "楠本正隆",
+      "310冊余り"
+     ]
+    },
+    {
+     "text": "各島絵図など310冊余りが引き継がれました。",
+     "start_frame": 782,
+     "end_frame": 919,
+     "highlight_tokens": [
+      "大久保利通",
+      "三条実美",
+      "2月6日",
+      "大迫貞清",
+      "楠本正隆",
+      "310冊余り"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc19_aha_overlay",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc19_aha_overlay.wav",
+   "audio_duration_sec": 27.938,
+   "scene_duration_sec": 28.9,
+   "start_frame": 13277,
+   "duration_frames": 867,
+   "subtitle_chunks": [
+    {
+     "text": "明治初期の県域図の上に、",
+     "start_frame": 0,
+     "end_frame": 78,
+     "highlight_tokens": [
+      "重ねてみると",
+      "天城山系",
+      "海路が実利で勝っていた",
+      "小笠原諸島"
+     ]
+    },
+    {
+     "text": "標高図と江戸・東京の海運・裁判管轄を",
+     "start_frame": 78,
+     "end_frame": 186,
+     "highlight_tokens": [
+      "重ねてみると",
+      "天城山系",
+      "海路が実利で勝っていた",
+      "小笠原諸島"
+     ]
+    },
+    {
+     "text": "重ねてみると——答えは一目瞭然です。",
+     "start_frame": 186,
+     "end_frame": 292,
+     "highlight_tokens": [
+      "重ねてみると",
+      "天城山系",
+      "海路が実利で勝っていた",
+      "小笠原諸島"
+     ]
+    },
+    {
+     "text": "22キロ先の静岡を阻む1,",
+     "start_frame": 292,
+     "end_frame": 369,
+     "highlight_tokens": [
+      "重ねてみると",
+      "天城山系",
+      "海路が実利で勝っていた",
+      "小笠原諸島"
+     ]
+    },
+    {
+     "text": "406メートルの天城山系に対し、",
+     "start_frame": 369,
+     "end_frame": 466,
+     "highlight_tokens": [
+      "重ねてみると",
+      "天城山系",
+      "海路が実利で勝っていた",
+      "小笠原諸島"
+     ]
+    },
+    {
+     "text": "障害なき相模灘の海路が実利で勝っていたのです。",
+     "start_frame": 466,
+     "end_frame": 593,
+     "highlight_tokens": [
+      "重ねてみると",
+      "天城山系",
+      "海路が実利で勝っていた",
+      "小笠原諸島"
+     ]
+    },
+    {
+     "text": "明治13年には小笠原諸島も東京府へ移り、",
+     "start_frame": 614,
+     "end_frame": 732,
+     "highlight_tokens": [
+      "重ねてみると",
+      "天城山系",
+      "海路が実利で勝っていた",
+      "小笠原諸島"
+     ]
+    },
+    {
+     "text": "首都から南へ延びる海上網が固まりました。",
+     "start_frame": 732,
+     "end_frame": 845,
+     "highlight_tokens": [
+      "重ねてみると",
+      "天城山系",
+      "海路が実利で勝っていた",
+      "小笠原諸島"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc20_rehook_modern_shift",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc20_rehook_modern_shift.wav",
+   "audio_duration_sec": 25.395,
+   "scene_duration_sec": 26.1,
+   "start_frame": 14144,
+   "duration_frames": 783,
+   "subtitle_chunks": [
+    {
+     "text": "明治11年の太政官布告によって、",
+     "start_frame": 0,
+     "end_frame": 93,
+     "highlight_tokens": [
+      "もう一つの逆転",
+      "所要時間",
+      "災害避難の動線",
+      "ひっくり返ります"
+     ]
+    },
+    {
+     "text": "大島は東京府になりました。",
+     "start_frame": 93,
+     "end_frame": 179,
+     "highlight_tokens": [
+      "もう一つの逆転",
+      "所要時間",
+      "災害避難の動線",
+      "ひっくり返ります"
+     ]
+    },
+    {
+     "text": "ところが、冒頭でお話しした「もう一つの逆転」を",
+     "start_frame": 179,
+     "end_frame": 283,
+     "highlight_tokens": [
+      "もう一つの逆転",
+      "所要時間",
+      "災害避難の動線",
+      "ひっくり返ります"
+     ]
+    },
+    {
+     "text": "覚えているでしょうか？",
+     "start_frame": 283,
+     "end_frame": 339,
+     "highlight_tokens": [
+      "もう一つの逆転",
+      "所要時間",
+      "災害避難の動線",
+      "ひっくり返ります"
+     ]
+    },
+    {
+     "text": "現代の蒸気船や高速船の「所要時間」と",
+     "start_frame": 354,
+     "end_frame": 450,
+     "highlight_tokens": [
+      "もう一つの逆転",
+      "所要時間",
+      "災害避難の動線",
+      "ひっくり返ります"
+     ]
+    },
+    {
+     "text": "「災害避難の動線」という別の物差しを当てると、",
+     "start_frame": 450,
+     "end_frame": 558,
+     "highlight_tokens": [
+      "もう一つの逆転",
+      "所要時間",
+      "災害避難の動線",
+      "ひっくり返ります"
+     ]
+    },
+    {
+     "text": "この地図の力関係はもう一度ひっくり返ります。",
+     "start_frame": 558,
+     "end_frame": 683,
+     "highlight_tokens": [
+      "もう一つの逆転",
+      "所要時間",
+      "災害避難の動線",
+      "ひっくり返ります"
+     ]
+    },
+    {
+     "text": "現代では何が起きたのでしょうか？",
+     "start_frame": 683,
+     "end_frame": 768,
+     "highlight_tokens": [
+      "もう一つの逆転",
+      "所要時間",
+      "災害避難の動線",
+      "ひっくり返ります"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc21_tokai_kisen_episode",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/sc21_tokai_kisen_episode.wav",
+   "audio_duration_sec": 31.743,
+   "scene_duration_sec": 35.1,
+   "start_frame": 14927,
+   "duration_frames": 1053,
+   "subtitle_chunks": [
+    {
+     "text": "時計の針を明治中頃へ進めます。",
+     "start_frame": 84,
+     "end_frame": 190,
+     "highlight_tokens": [
+      "1889年",
+      "渋沢栄一",
+      "東京湾汽船",
+      "命令航路契約",
+      "1万2,854人"
+     ]
+    },
+    {
+     "text": "明治22年、1889年に渋沢栄一らの発案で、",
+     "start_frame": 190,
+     "end_frame": 342,
+     "highlight_tokens": [
+      "1889年",
+      "渋沢栄一",
+      "東京湾汽船",
+      "命令航路契約",
+      "1万2,854人"
+     ]
+    },
+    {
+     "text": "かつての鉄砲洲隣りの霊岸島を拠点に東京湾汽船、",
+     "start_frame": 342,
+     "end_frame": 486,
+     "highlight_tokens": [
+      "1889年",
+      "渋沢栄一",
+      "東京湾汽船",
+      "命令航路契約",
+      "1万2,854人"
+     ]
+    },
+    {
+     "text": "今の東海汽船が設立されました。",
+     "start_frame": 486,
+     "end_frame": 586,
+     "highlight_tokens": [
+      "1889年",
+      "渋沢栄一",
+      "東京湾汽船",
+      "命令航路契約",
+      "1万2,854人"
+     ]
+    },
+    {
+     "text": "明治40年には東京府との命令航路契約で定期網が整い、",
+     "start_frame": 586,
+     "end_frame": 744,
+     "highlight_tokens": [
+      "1889年",
+      "渋沢栄一",
+      "東京湾汽船",
+      "命令航路契約",
+      "1万2,854人"
+     ]
+    },
+    {
+     "text": "昭和30年4月1日には島内6つの",
+     "start_frame": 744,
+     "end_frame": 845,
+     "highlight_tokens": [
+      "1889年",
+      "渋沢栄一",
+      "東京湾汽船",
+      "命令航路契約",
+      "1万2,854人"
+     ]
+    },
+    {
+     "text": "村が合併して人口1万2,",
+     "start_frame": 845,
+     "end_frame": 920,
+     "highlight_tokens": [
+      "1889年",
+      "渋沢栄一",
+      "東京湾汽船",
+      "命令航路契約",
+      "1万2,854人"
+     ]
+    },
+    {
+     "text": "854人の東京都大島町が誕生します。",
+     "start_frame": 920,
+     "end_frame": 1043,
+     "highlight_tokens": [
+      "1889年",
+      "渋沢栄一",
+      "東京湾汽船",
+      "命令航路契約",
+      "1万2,854人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc22_ferry_time_chart",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc22_ferry_time_chart.wav",
+   "audio_duration_sec": 30.983,
+   "scene_duration_sec": 31.533,
+   "start_frame": 15980,
+   "duration_frames": 946,
+   "subtitle_chunks": [
+    {
+     "text": "ところが現代の船に物差しを変えると、",
+     "start_frame": 0,
+     "end_frame": 91,
+     "highlight_tokens": [
+      "約1時間45分",
+      "約45分",
+      "約35分前後",
+      "圧倒的最短"
+     ]
+    },
+    {
+     "text": "風景が逆転します。",
+     "start_frame": 91,
+     "end_frame": 159,
+     "highlight_tokens": [
+      "約1時間45分",
+      "約45分",
+      "約35分前後",
+      "圧倒的最短"
+     ]
+    },
+    {
+     "text": "高速ジェット船の所要時間は、",
+     "start_frame": 159,
+     "end_frame": 230,
+     "highlight_tokens": [
+      "約1時間45分",
+      "約45分",
+      "約35分前後",
+      "圧倒的最短"
+     ]
+    },
+    {
+     "text": "東京の竹芝から約1時間45分、",
+     "start_frame": 230,
+     "end_frame": 331,
+     "highlight_tokens": [
+      "約1時間45分",
+      "約45分",
+      "約35分前後",
+      "圧倒的最短"
+     ]
+    },
+    {
+     "text": "大型客船なら約6時間から8時間かかります。",
+     "start_frame": 331,
+     "end_frame": 464,
+     "highlight_tokens": [
+      "約1時間45分",
+      "約45分",
+      "約35分前後",
+      "圧倒的最短"
+     ]
+    },
+    {
+     "text": "一方、静岡県の熱海港からは最短約45分、",
+     "start_frame": 464,
+     "end_frame": 604,
+     "highlight_tokens": [
+      "約1時間45分",
+      "約45分",
+      "約35分前後",
+      "圧倒的最短"
+     ]
+    },
+    {
+     "text": "季節や臨時運航の伊東港・稲取港から",
+     "start_frame": 604,
+     "end_frame": 704,
+     "highlight_tokens": [
+      "約1時間45分",
+      "約45分",
+      "約35分前後",
+      "圧倒的最短"
+     ]
+    },
+    {
+     "text": "は約35分前後です。",
+     "start_frame": 704,
+     "end_frame": 786,
+     "highlight_tokens": [
+      "約1時間45分",
+      "約45分",
+      "約35分前後",
+      "圧倒的最短"
+     ]
+    },
+    {
+     "text": "移動の速さでは静岡側が圧倒的最短に返り咲いたのです。",
+     "start_frame": 786,
+     "end_frame": 936,
+     "highlight_tokens": [
+      "約1時間45分",
+      "約45分",
+      "約35分前後",
+      "圧倒的最短"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc23_1986_eruption_compare",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc23_1986_eruption_compare.wav",
+   "audio_duration_sec": 28.437,
+   "scene_duration_sec": 29.0,
+   "start_frame": 16926,
+   "duration_frames": 870,
+   "subtitle_chunks": [
+    {
+     "text": "その構造が現実の危機で試されたのが、",
+     "start_frame": 0,
+     "end_frame": 95,
+     "highlight_tokens": [
+      "1986年",
+      "11月21日",
+      "三原山",
+      "全島避難指示"
+     ]
+    },
+    {
+     "text": "1986年、昭和61年11月21日の出来事でした。",
+     "start_frame": 95,
+     "end_frame": 309,
+     "highlight_tokens": [
+      "1986年",
+      "11月21日",
+      "三原山",
+      "全島避難指示"
+     ]
+    },
+    {
+     "text": "島の中央にそびえる三原山で山腹割れ目噴火が起き、",
+     "start_frame": 309,
+     "end_frame": 440,
+     "highlight_tokens": [
+      "1986年",
+      "11月21日",
+      "三原山",
+      "全島避難指示"
+     ]
+    },
+    {
+     "text": "島内全域に避難指示が出されたのです。",
+     "start_frame": 440,
+     "end_frame": 544,
+     "highlight_tokens": [
+      "1986年",
+      "11月21日",
+      "三原山",
+      "全島避難指示"
+     ]
+    },
+    {
+     "text": "1970年代の空中写真と現在の航空写真を比べると、",
+     "start_frame": 544,
+     "end_frame": 709,
+     "highlight_tokens": [
+      "1986年",
+      "11月21日",
+      "三原山",
+      "全島避難指示"
+     ]
+    },
+    {
+     "text": "火山島ならではの地形と港の配置が",
+     "start_frame": 709,
+     "end_frame": 788,
+     "highlight_tokens": [
+      "1986年",
+      "11月21日",
+      "三原山",
+      "全島避難指示"
+     ]
+    },
+    {
+     "text": "はっきりと浮かび上がります。",
+     "start_frame": 788,
+     "end_frame": 860,
+     "highlight_tokens": [
+      "1986年",
+      "11月21日",
+      "三原山",
+      "全島避難指示"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc24_1986_evacuation_scale",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc24_1986_evacuation_scale.wav",
+   "audio_duration_sec": 26.92,
+   "scene_duration_sec": 27.467,
+   "start_frame": 17796,
+   "duration_frames": 824,
+   "subtitle_chunks": [
+    {
+     "text": "一晩で島外へ避難したのは、",
+     "start_frame": 0,
+     "end_frame": 63,
+     "highlight_tokens": [
+      "東京ドーム",
+      "約1万1,000人余り",
+      "人的被害はゼロ",
+      "初動の静岡",
+      "支えの東京"
+     ]
+    },
+    {
+     "text": "東京ドーム収容人数の約5分の1にあたる約1万1,",
+     "start_frame": 63,
+     "end_frame": 189,
+     "highlight_tokens": [
+      "東京ドーム",
+      "約1万1,000人余り",
+      "人的被害はゼロ",
+      "初動の静岡",
+      "支えの東京"
+     ]
+    },
+    {
+     "text": "000人余り、人的被害はゼロでした。",
+     "start_frame": 189,
+     "end_frame": 299,
+     "highlight_tokens": [
+      "東京ドーム",
+      "約1万1,000人余り",
+      "人的被害はゼロ",
+      "初動の静岡",
+      "支えの東京"
+     ]
+    },
+    {
+     "text": "第1陣は最短の伊東・熱海・稲取へ着岸し、",
+     "start_frame": 299,
+     "end_frame": 412,
+     "highlight_tokens": [
+      "東京ドーム",
+      "約1万1,000人余り",
+      "人的被害はゼロ",
+      "初動の静岡",
+      "支えの東京"
+     ]
+    },
+    {
+     "text": "その後は東京都特別区で長期滞在して",
+     "start_frame": 412,
+     "end_frame": 511,
+     "highlight_tokens": [
+      "東京ドーム",
+      "約1万1,000人余り",
+      "人的被害はゼロ",
+      "初動の静岡",
+      "支えの東京"
+     ]
+    },
+    {
+     "text": "12月に帰島したのです。",
+     "start_frame": 511,
+     "end_frame": 593,
+     "highlight_tokens": [
+      "東京ドーム",
+      "約1万1,000人余り",
+      "人的被害はゼロ",
+      "初動の静岡",
+      "支えの東京"
+     ]
+    },
+    {
+     "text": "初動の静岡と支えの東京という構造は、",
+     "start_frame": 593,
+     "end_frame": 700,
+     "highlight_tokens": [
+      "東京ドーム",
+      "約1万1,000人余り",
+      "人的被害はゼロ",
+      "初動の静岡",
+      "支えの東京"
+     ]
+    },
+    {
+     "text": "いま島にどんな風景として残っているのでしょうか？",
+     "start_frame": 700,
+     "end_frame": 814,
+     "highlight_tokens": [
+      "東京ドーム",
+      "約1万1,000人余り",
+      "人的被害はゼロ",
+      "初動の静岡",
+      "支えの東京"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc25_shinagawa_plate_episode",
+   "chapter_no": 6,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/sc25_shinagawa_plate_episode.wav",
+   "audio_duration_sec": 24.421,
+   "scene_duration_sec": 27.767,
+   "start_frame": 18620,
+   "duration_frames": 833,
+   "subtitle_chunks": [
+    {
+     "text": "いま伊豆大島を歩くと、",
+     "start_frame": 84,
+     "end_frame": 142,
+     "highlight_tokens": [
+      "品川ナンバー",
+      "46.6キロ",
+      "東京都道208号大島循環線",
+      "東京都大島支庁"
+     ]
+    },
+    {
+     "text": "東京と静岡の顔が同じ島に同居しています。",
+     "start_frame": 142,
+     "end_frame": 261,
+     "highlight_tokens": [
+      "品川ナンバー",
+      "46.6キロ",
+      "東京都道208号大島循環線",
+      "東京都大島支庁"
+     ]
+    },
+    {
+     "text": "島内で登録される車のナンバープレートは、",
+     "start_frame": 261,
+     "end_frame": 363,
+     "highlight_tokens": [
+      "品川ナンバー",
+      "46.6キロ",
+      "東京都道208号大島循環線",
+      "東京都大島支庁"
+     ]
+    },
+    {
+     "text": "都心と同じ「品川ナンバー」です。",
+     "start_frame": 363,
+     "end_frame": 453,
+     "highlight_tokens": [
+      "品川ナンバー",
+      "46.6キロ",
+      "東京都道208号大島循環線",
+      "東京都大島支庁"
+     ]
+    },
+    {
+     "text": "延長約46.6キロの島内一周道路は",
+     "start_frame": 453,
+     "end_frame": 554,
+     "highlight_tokens": [
+      "品川ナンバー",
+      "46.6キロ",
+      "東京都道208号大島循環線",
+      "東京都大島支庁"
+     ]
+    },
+    {
+     "text": "「東京都道208号大島循環線」として整備され、",
+     "start_frame": 554,
+     "end_frame": 683,
+     "highlight_tokens": [
+      "品川ナンバー",
+      "46.6キロ",
+      "東京都道208号大島循環線",
+      "東京都大島支庁"
+     ]
+    },
+    {
+     "text": "広域の都政事務は東京都大島支庁が担っています。",
+     "start_frame": 683,
+     "end_frame": 823,
+     "highlight_tokens": [
+      "品川ナンバー",
+      "46.6キロ",
+      "東京都道208号大島循環線",
+      "東京都大島支庁"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc26_port_medical_split",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc26_port_medical_split.wav",
+   "audio_duration_sec": 25.15,
+   "scene_duration_sec": 25.7,
+   "start_frame": 19453,
+   "duration_frames": 771,
+   "subtitle_chunks": [
+    {
+     "text": "一方で港の発着場へ目を向けると、",
+     "start_frame": 0,
+     "end_frame": 92,
+     "highlight_tokens": [
+      "竹芝行き",
+      "熱海行き",
+      "都立大島病院",
+      "防災ヘリ"
+     ]
+    },
+    {
+     "text": "東京・竹芝行きの便と並んで、",
+     "start_frame": 92,
+     "end_frame": 169,
+     "highlight_tokens": [
+      "竹芝行き",
+      "熱海行き",
+      "都立大島病院",
+      "防災ヘリ"
+     ]
+    },
+    {
+     "text": "約45分で結ぶ静岡県熱海行きの",
+     "start_frame": 169,
+     "end_frame": 260,
+     "highlight_tokens": [
+      "竹芝行き",
+      "熱海行き",
+      "都立大島病院",
+      "防災ヘリ"
+     ]
+    },
+    {
+     "text": "高速船が案内されています。",
+     "start_frame": 260,
+     "end_frame": 346,
+     "highlight_tokens": [
+      "竹芝行き",
+      "熱海行き",
+      "都立大島病院",
+      "防災ヘリ"
+     ]
+    },
+    {
+     "text": "島内の医療は都立大島病院などが支えつつ、",
+     "start_frame": 346,
+     "end_frame": 456,
+     "highlight_tokens": [
+      "竹芝行き",
+      "熱海行き",
+      "都立大島病院",
+      "防災ヘリ"
+     ]
+    },
+    {
+     "text": "緊急の島外搬送では防災ヘリや船で東京側だけでなく、",
+     "start_frame": 456,
+     "end_frame": 583,
+     "highlight_tokens": [
+      "竹芝行き",
+      "熱海行き",
+      "都立大島病院",
+      "防災ヘリ"
+     ]
+    },
+    {
+     "text": "近接する熱海や伊東の医療機関へも",
+     "start_frame": 583,
+     "end_frame": 671,
+     "highlight_tokens": [
+      "竹芝行き",
+      "熱海行き",
+      "都立大島病院",
+      "防災ヘリ"
+     ]
+    },
+    {
+     "text": "運ばれる動線が機能しているのです。",
+     "start_frame": 671,
+     "end_frame": 761,
+     "highlight_tokens": [
+      "竹芝行き",
+      "熱海行き",
+      "都立大島病院",
+      "防災ヘリ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc27_population_chart",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc27_population_chart.wav",
+   "audio_duration_sec": 29.851,
+   "scene_duration_sec": 30.4,
+   "start_frame": 20224,
+   "duration_frames": 912,
+   "subtitle_chunks": [
+    {
+     "text": "人口推移を見ると、1955年の1万2,",
+     "start_frame": 0,
+     "end_frame": 126,
+     "highlight_tokens": [
+      "1万2,854人",
+      "7,884人",
+      "7,102人",
+      "離島振興"
+     ]
+    },
+    {
+     "text": "854人から2015年は7,884人、",
+     "start_frame": 126,
+     "end_frame": 258,
+     "highlight_tokens": [
+      "1万2,854人",
+      "7,884人",
+      "7,102人",
+      "離島振興"
+     ]
+    },
+    {
+     "text": "2020年は7,102人へと変わってきました。",
+     "start_frame": 258,
+     "end_frame": 408,
+     "highlight_tokens": [
+      "1万2,854人",
+      "7,884人",
+      "7,102人",
+      "離島振興"
+     ]
+    },
+    {
+     "text": "その島の暮らしを、東京都の離島振興と、",
+     "start_frame": 408,
+     "end_frame": 519,
+     "highlight_tokens": [
+      "1万2,854人",
+      "7,884人",
+      "7,102人",
+      "離島振興"
+     ]
+    },
+    {
+     "text": "静岡東岸との短時間航路が両輪で支えているのです。",
+     "start_frame": 519,
+     "end_frame": 666,
+     "highlight_tokens": [
+      "1万2,854人",
+      "7,884人",
+      "7,102人",
+      "離島振興"
+     ]
+    },
+    {
+     "text": "では、なぜ伊豆大島が東京都になったのか、",
+     "start_frame": 666,
+     "end_frame": 769,
+     "highlight_tokens": [
+      "1万2,854人",
+      "7,884人",
+      "7,102人",
+      "離島振興"
+     ]
+    },
+    {
+     "text": "地図と歴史から一言でまとめると",
+     "start_frame": 769,
+     "end_frame": 837,
+     "highlight_tokens": [
+      "1万2,854人",
+      "7,884人",
+      "7,102人",
+      "離島振興"
+     ]
+    },
+    {
+     "text": "どう言い表せるでしょうか？",
+     "start_frame": 837,
+     "end_frame": 902,
+     "highlight_tokens": [
+      "1万2,854人",
+      "7,884人",
+      "7,102人",
+      "離島振興"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc28_conclusion",
+   "chapter_no": 99,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/sc28_conclusion.wav",
+   "audio_duration_sec": 26.749,
+   "scene_duration_sec": 30.467,
+   "start_frame": 21136,
+   "duration_frames": 914,
+   "subtitle_chunks": [
+    {
+     "text": "伊豆大島が静岡県ではなく東京都になったのは、",
+     "start_frame": 84,
+     "end_frame": 197,
+     "highlight_tokens": [
+      "天城山系",
+      "海路一本",
+      "品川ナンバー",
+      "熱海行き",
+      "1878年"
+     ]
+    },
+    {
+     "text": "険しい天城山系に阻まれた静岡への陸路より、",
+     "start_frame": 197,
+     "end_frame": 313,
+     "highlight_tokens": [
+      "天城山系",
+      "海路一本",
+      "品川ナンバー",
+      "熱海行き",
+      "1878年"
+     ]
+    },
+    {
+     "text": "障害のない海路一本で商いと裁判が直結して",
+     "start_frame": 313,
+     "end_frame": 425,
+     "highlight_tokens": [
+      "天城山系",
+      "海路一本",
+      "品川ナンバー",
+      "熱海行き",
+      "1878年"
+     ]
+    },
+    {
+     "text": "いた江戸・東京の実利が勝ったためでした。",
+     "start_frame": 425,
+     "end_frame": 538,
+     "highlight_tokens": [
+      "天城山系",
+      "海路一本",
+      "品川ナンバー",
+      "熱海行き",
+      "1878年"
+     ]
+    },
+    {
+     "text": "そして現在も、",
+     "start_frame": 538,
+     "end_frame": 579,
+     "highlight_tokens": [
+      "天城山系",
+      "海路一本",
+      "品川ナンバー",
+      "熱海行き",
+      "1878年"
+     ]
+    },
+    {
+     "text": "品川ナンバーの走る島に熱海行きの高速船が発着し、",
+     "start_frame": 579,
+     "end_frame": 718,
+     "highlight_tokens": [
+      "天城山系",
+      "海路一本",
+      "品川ナンバー",
+      "熱海行き",
+      "1878年"
+     ]
+    },
+    {
+     "text": "1878年の境界線が暮らしの",
+     "start_frame": 718,
+     "end_frame": 814,
+     "highlight_tokens": [
+      "天城山系",
+      "海路一本",
+      "品川ナンバー",
+      "熱海行き",
+      "1878年"
+     ]
+    },
+    {
+     "text": "風景として息づいています。",
+     "start_frame": 814,
+     "end_frame": 893,
+     "highlight_tokens": [
+      "天城山系",
+      "海路一本",
+      "品川ナンバー",
+      "熱海行き",
+      "1878年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "sc29_viewer_question",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/sc29_viewer_question.wav",
+   "audio_duration_sec": 22.943,
+   "scene_duration_sec": 28.567,
+   "start_frame": 22050,
+   "duration_frames": 857,
+   "subtitle_chunks": [
+    {
+     "text": "あなたの身近にも",
+     "start_frame": 0,
+     "end_frame": 37,
+     "highlight_tokens": [
+      "別の都道府県",
+      "生活圏がねじれている地域",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "「隣の県のすぐ目の前にあるのに別の都道府県に",
+     "start_frame": 37,
+     "end_frame": 148,
+     "highlight_tokens": [
+      "別の都道府県",
+      "生活圏がねじれている地域",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "属している場所」や「地図上の近さと",
+     "start_frame": 148,
+     "end_frame": 229,
+     "highlight_tokens": [
+      "別の都道府県",
+      "生活圏がねじれている地域",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "実際の生活圏がねじれている地域」は",
+     "start_frame": 229,
+     "end_frame": 314,
+     "highlight_tokens": [
+      "別の都道府県",
+      "生活圏がねじれている地域",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "ありますか？",
+     "start_frame": 314,
+     "end_frame": 349,
+     "highlight_tokens": [
+      "別の都道府県",
+      "生活圏がねじれている地域",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "ぜひコメント欄で教えてください。",
+     "start_frame": 367,
+     "end_frame": 450,
+     "highlight_tokens": [
+      "別の都道府県",
+      "生活圏がねじれている地域",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "ご視聴ありがとうございました。",
+     "start_frame": 460,
+     "end_frame": 526,
+     "highlight_tokens": [
+      "別の都道府県",
+      "生活圏がねじれている地域",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "この動画が役に立ったら、",
+     "start_frame": 535,
+     "end_frame": 599,
+     "highlight_tokens": [
+      "別の都道府県",
+      "生活圏がねじれている地域",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "高評価とチャンネル登録をお願いします。",
+     "start_frame": 599,
+     "end_frame": 695,
+     "highlight_tokens": [
+      "別の都道府県",
+      "生活圏がねじれている地域",
+      "コメント欄"
+     ]
+    }
+   ]
+  }
+ ]
+}

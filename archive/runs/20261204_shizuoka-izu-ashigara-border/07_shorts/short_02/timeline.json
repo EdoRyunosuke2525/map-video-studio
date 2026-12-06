@@ -1,0 +1,285 @@
+{
+ "short_id": "short_02",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "total_frames": 1629,
+ "total_duration_sec": 54.3,
+ "segments": [
+  {
+   "index": 0,
+   "start_frame": 4,
+   "duration_frames": 160,
+   "audio_file": "07_shorts/short_02/audio/seg_01.wav",
+   "audio_duration_sec": 5.157,
+   "visual_scene_id": "s32",
+   "on_screen_text": "約60kmのズレ",
+   "credit_line": "地図: 国土地理院",
+   "subtitle_chunks": [
+    {
+     "text": "なぜ静岡県の県境と電気の境は、",
+     "start_frame": 0,
+     "end_frame": 81,
+     "highlight_tokens": [
+      "静岡県",
+      "約60km"
+     ]
+    },
+    {
+     "text": "約60kmもズレているのか？",
+     "start_frame": 81,
+     "end_frame": 160,
+     "highlight_tokens": [
+      "静岡県",
+      "約60km"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "start_frame": 164,
+   "duration_frames": 271,
+   "audio_file": "07_shorts/short_02/audio/seg_02.wav",
+   "audio_duration_sec": 8.851,
+   "visual_scene_id": "s27",
+   "on_screen_text": "1961年 首相裁定",
+   "credit_line": "地図: 国土地理院 / 資料: Wikimedia Commons（Public domain）",
+   "subtitle_chunks": [
+    {
+     "text": "1961年には熱海市泉地区の",
+     "start_frame": 0,
+     "end_frame": 81,
+     "highlight_tokens": [
+      "1961年",
+      "越県合併",
+      "1876年"
+     ]
+    },
+    {
+     "text": "越県合併が首相裁定で不成立となり、",
+     "start_frame": 81,
+     "end_frame": 166,
+     "highlight_tokens": [
+      "1961年",
+      "越県合併",
+      "1876年"
+     ]
+    },
+    {
+     "text": "1876年の県境は維持されました。",
+     "start_frame": 166,
+     "end_frame": 271,
+     "highlight_tokens": [
+      "1961年",
+      "越県合併",
+      "1876年"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "start_frame": 435,
+   "duration_frames": 245,
+   "audio_file": "07_shorts/short_02/audio/seg_03.wav",
+   "audio_duration_sec": 7.971,
+   "visual_scene_id": "s20",
+   "on_screen_text": "JR境界は熱海駅",
+   "credit_line": "地図: 国土地理院",
+   "subtitle_chunks": [
+    {
+     "text": "一方、鉄道は1934年の",
+     "start_frame": 0,
+     "end_frame": 73,
+     "highlight_tokens": [
+      "1934年",
+      "丹那トンネル",
+      "熱海駅"
+     ]
+    },
+    {
+     "text": "丹那トンネル貫通で箱根を越え、",
+     "start_frame": 73,
+     "end_frame": 143,
+     "highlight_tokens": [
+      "1934年",
+      "丹那トンネル",
+      "熱海駅"
+     ]
+    },
+    {
+     "text": "JR東日本の境は熱海駅まで延びます。",
+     "start_frame": 143,
+     "end_frame": 245,
+     "highlight_tokens": [
+      "1934年",
+      "丹那トンネル",
+      "熱海駅"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "start_frame": 680,
+   "duration_frames": 246,
+   "audio_file": "07_shorts/short_02/audio/seg_04.wav",
+   "audio_duration_sec": 8.028,
+   "visual_scene_id": "s31",
+   "on_screen_text": "富士川が50Hz境",
+   "credit_line": "地図: 国土地理院",
+   "subtitle_chunks": [
+    {
+     "text": "さらに1951年の再編で、",
+     "start_frame": 0,
+     "end_frame": 69,
+     "highlight_tokens": [
+      "1951年",
+      "50Hz",
+      "富士川"
+     ]
+    },
+    {
+     "text": "50Hzの東京電力と60Hzの",
+     "start_frame": 69,
+     "end_frame": 147,
+     "highlight_tokens": [
+      "1951年",
+      "50Hz",
+      "富士川"
+     ]
+    },
+    {
+     "text": "中部電力の境が富士川に引かれました。",
+     "start_frame": 147,
+     "end_frame": 246,
+     "highlight_tokens": [
+      "1951年",
+      "50Hz",
+      "富士川"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "start_frame": 926,
+   "duration_frames": 204,
+   "audio_file": "07_shorts/short_02/audio/seg_05.wav",
+   "audio_duration_sec": 6.626,
+   "visual_scene_id": "s34",
+   "on_screen_text": "同一市内で混在",
+   "credit_line": "地図: 国土地理院",
+   "subtitle_chunks": [
+    {
+     "text": "そのため、同じ富士市内や",
+     "start_frame": 0,
+     "end_frame": 52,
+     "highlight_tokens": [
+      "富士市",
+      "50Hz",
+      "60Hz"
+     ]
+    },
+    {
+     "text": "富士宮市内にも50Hzの地区と",
+     "start_frame": 52,
+     "end_frame": 125,
+     "highlight_tokens": [
+      "富士市",
+      "50Hz",
+      "60Hz"
+     ]
+    },
+    {
+     "text": "60Hzの地区が混在しています。",
+     "start_frame": 125,
+     "end_frame": 204,
+     "highlight_tokens": [
+      "富士市",
+      "50Hz",
+      "60Hz"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "start_frame": 1130,
+   "duration_frames": 157,
+   "audio_file": "07_shorts/short_02/audio/seg_06.wav",
+   "audio_duration_sec": 5.037,
+   "visual_scene_id": "s35",
+   "on_screen_text": "変換所は県内2か所",
+   "credit_line": "地図: 国土地理院 / 資料: Wikimedia Commons（CC BY-SA 4.0）",
+   "subtitle_chunks": [
+    {
+     "text": "県内には佐久間と東清水、",
+     "start_frame": 0,
+     "end_frame": 68,
+     "highlight_tokens": [
+      "佐久間",
+      "東清水",
+      "2か所"
+     ]
+    },
+    {
+     "text": "2か所の周波数変換所も築かれました。",
+     "start_frame": 68,
+     "end_frame": 157,
+     "highlight_tokens": [
+      "佐久間",
+      "東清水",
+      "2か所"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "start_frame": 1287,
+   "duration_frames": 270,
+   "audio_file": "07_shorts/short_02/audio/seg_07.wav",
+   "audio_duration_sec": 8.814,
+   "visual_scene_id": "s30",
+   "on_screen_text": "1907年の電力網",
+   "credit_line": "地図: 国土地理院",
+   "subtitle_chunks": [
+    {
+     "text": "なぜ電気の線だけ富士川まで",
+     "start_frame": 0,
+     "end_frame": 89,
+     "highlight_tokens": [
+      "富士川",
+      "1907年",
+      "本編"
+     ]
+    },
+    {
+     "text": "延びたのか？鍵は1907年の",
+     "start_frame": 104,
+     "end_frame": 218,
+     "highlight_tokens": [
+      "富士川",
+      "1907年",
+      "本編"
+     ]
+    },
+    {
+     "text": "電力開発にありました。続きは本編で。",
+     "start_frame": 218,
+     "end_frame": 270,
+     "highlight_tokens": [
+      "富士川",
+      "1907年",
+      "本編"
+     ]
+    }
+   ]
+  }
+ ],
+ "end_card_start_frame": 1557,
+ "end_card_frames": 72,
+ "audio_backend": "aivisspeech"
+}

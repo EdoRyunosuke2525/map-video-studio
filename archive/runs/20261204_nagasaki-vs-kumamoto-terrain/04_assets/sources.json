@@ -1,0 +1,779 @@
+{
+ "generated_at": "2026-12-04T16:30:03.771908+09:00",
+ "video_title": "長崎41万人、熊本74万人。唯一の貿易港はなぜ平野の城下町に抜かれた？ 坂と平野の差",
+ "target_place": "長崎市 vs 熊本市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(32.78, 130.29), zoom=8"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "global",
+    "s13",
+    "s14"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z8_32_78000_130_29000.png",
+   "notes": "zoom=8, center=(32.78, 130.29)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s01",
+    "s06",
+    "s14",
+    "s25",
+    "s27"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 長崎県長崎市"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s01",
+    "s09",
+    "s12",
+    "s18",
+    "s21",
+    "s22",
+    "s27"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s01",
+    "s12",
+    "s15",
+    "s27"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s02",
+    "s03",
+    "s05",
+    "s07",
+    "s08",
+    "s10",
+    "s11",
+    "s15",
+    "s16",
+    "s17",
+    "s19",
+    "s20",
+    "s23",
+    "s24",
+    "s26"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z8_32_78000_130_29000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "aerial_photo",
+   "title": "NASA VIIRS Black Marble（夜間光衛星タイル）",
+   "publisher_or_institution": "NASA EOSDIS GIBS",
+   "year": "",
+   "url": "https://earthdata.nasa.gov/gibs",
+   "license": "Public Domain (NASA EOSDIS GIBS)",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s04"
+   ],
+   "local_path": "04_assets/maps/gsi_viirs_black_marble_z8_32_78000_130_29000.png",
+   "notes": "VIIRS Black Marble mosaic"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s04"
+   ],
+   "local_path": "04_assets/maps/nightlights_s04.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s04"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Night-light prefecture boundaries"
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z9_32_78000_130_29000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 中島川"
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "modern_map",
+   "title": "国土地理院 最適化ベクトルタイル（海岸線 / experimental_bvmap coastline）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/vt.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Coastline: 長崎港西岸の海岸線"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s21",
+    "s22"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_32_76000_129_88000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s25"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z10_32_84000_130_76000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "国勢調査 時系列データ・令和2年国勢調査（人口等基本集計）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "1920–2020",
+   "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s01",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s20",
+    "s25",
+    "s27"
+   ],
+   "local_path": "",
+   "notes": "長崎市409,118人・熊本市738,865人（2020年）、1920年の人口、長崎市のピーク（1980年代半ば）を現市域ベースで並べる。逆転年はここから確定する。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "statistics",
+   "title": "地域メッシュ統計（500mメッシュ人口）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2020",
+   "url": "https://www.e-stat.go.jp/gis",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [],
+   "local_path": "",
+   "notes": "標高タイルと重ねて『標高別・傾斜別の人口』を算出する（第3・5章のアハ場面）。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "modern_map",
+   "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・標高タイル）",
+   "publisher_or_institution": "国土地理院",
+   "year": "現在",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s05",
+    "s06",
+    "s07",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s18",
+    "s21",
+    "s22",
+    "s24",
+    "s27"
+   ],
+   "local_path": "",
+   "notes": "長崎・熊本を同じ縮尺・同じ色分けで並べる標高図。稲佐山333mなどの標高の確認。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "aerial_photo",
+   "title": "地図・空中写真閲覧サービス（旧版空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "1960年代〜現在",
+   "url": "https://mapps.gsi.go.jp/maplibSearch.do",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s09",
+    "s18",
+    "s21",
+    "s22"
+   ],
+   "local_path": "",
+   "notes": "1960〜70年代と現在の空中写真を重ね、市街地の広がり方（斜面への拡大／平野への拡大）を比べる。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "statistics",
+   "title": "国土数値情報（行政区域・土地利用細分メッシュ）",
+   "publisher_or_institution": "国土交通省",
+   "year": "最新",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s06",
+    "s14"
+   ],
+   "local_path": "",
+   "notes": "現市域の範囲と、可住地面積あたりの人口密度の算出に使う。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "primary_document",
+   "title": "国指定文化財等データベース（史跡 出島和蘭商館跡）",
+   "publisher_or_institution": "文化庁",
+   "year": "現在",
+   "url": "https://kunishitei.bunka.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s08",
+    "s09",
+    "s11",
+    "s23"
+   ],
+   "local_path": "",
+   "notes": "出島の面積（約3,969坪・約1.3ha）と、1641年のオランダ商館移転の記述を確認する。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "local_history",
+   "title": "長崎市（原爆被害の概要・出島・長崎市史関連資料）",
+   "publisher_or_institution": "長崎市",
+   "year": "現在",
+   "url": "https://www.city.nagasaki.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s09",
+    "s11",
+    "s15",
+    "s17",
+    "s20",
+    "s23",
+    "s24",
+    "s26"
+   ],
+   "local_path": "",
+   "notes": "1571年の開港、1945年の原爆被害（死者 約7万4千人）の記述を確認する。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "local_history",
+   "title": "熊本市（熊本城・上下水道・政令指定都市移行）",
+   "publisher_or_institution": "熊本市",
+   "year": "現在",
+   "url": "https://www.city.kumamoto.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s10",
+    "s11",
+    "s16",
+    "s19",
+    "s24",
+    "s25"
+   ],
+   "local_path": "",
+   "notes": "熊本城の築城（1607年）と細川氏の入国（1632年）、水道水源がすべて地下水であること、2012年の政令指定都市移行を確認する。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "historical_map",
+   "title": "国立国会図書館デジタルコレクション（長崎・熊本の古地図、市史・統計書）",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "江戸〜昭和",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s03",
+    "s08",
+    "s19"
+   ],
+   "local_path": "",
+   "notes": "インターネット公開・保護期間満了のものに限り、出島・長崎港・熊本城下の古地図を取得して章の図版に使う。"
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "statistics",
+   "title": "昭和57年7月豪雨（長崎豪雨）災害資料",
+   "publisher_or_institution": "気象庁",
+   "year": "1982",
+   "url": "https://www.data.jma.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "",
+   "notes": "1982年7月23日の長崎大水害（死者・行方不明者299人）の記述を確認する。"
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "primary_document",
+   "title": "大正九年 国勢調査報告",
+   "publisher_or_institution": "内閣統計局",
+   "year": "1920",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s03"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "statistics",
+   "title": "令和2年国勢調査 人口等基本集計",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2021",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "",
+   "notes": "市区町村別人口 / 広さは同じ、人口は1.8倍",
+   "citation_text": "総務省統計局『令和2年国勢調査 人口等基本集計』2021年"
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "historical_map",
+   "title": "出島図",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "江戸時代",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "local_history",
+   "title": "長崎造船所 沿革",
+   "publisher_or_institution": "三菱重工業",
+   "year": "現在",
+   "url": "https://www.mhi.com/jp/company/location/nagasakiw/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "historical_map",
+   "title": "熊本市街図",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "明治期",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "primary_document",
+   "title": "JASM 熊本工場 開所に関する公表資料",
+   "publisher_or_institution": "熊本県",
+   "year": "2024",
+   "url": "https://www.pref.kumamoto.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s25"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "archival_photo",
+   "title": "20190202 Nagasaki harbor-1.jpg",
+   "publisher_or_institution": "Balon Greyjoy (Wikimedia Commons)",
+   "year": "2019",
+   "url": "https://commons.wikimedia.org/wiki/File:20190202_Nagasaki_harbor-1.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/images/s02.jpg",
+   "notes": "資料・写真: Balon Greyjoy / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "Urban area of Kumamoto City from Kumamoto Castle 3.JPG",
+   "publisher_or_institution": "そらみみ (Wikimedia Commons)",
+   "year": "2014",
+   "url": "https://commons.wikimedia.org/wiki/File:Urban_area_of_Kumamoto_City_from_Kumamoto_Castle_3.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/images/s02_secondary.jpg",
+   "notes": "資料・写真: そらみみ / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "archival_photo",
+   "title": "国勢調査報告",
+   "publisher_or_institution": "総理府統計局 (国立国会図書館デジタルコレクション)",
+   "year": "1953",
+   "url": "https://dl.ndl.go.jp/pid/9528382",
+   "license": "国立国会図書館デジタルコレクション（保護期間満了・インターネット公開）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s03"
+   ],
+   "local_path": "04_assets/images/s03.jpg",
+   "notes": "資料: 国勢調査報告（国立国会図書館デジタルコレクション）"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "archival_photo",
+   "title": "Dejima arnoldus montanus 1669.jpg",
+   "publisher_or_institution": "After Arnoldus Montanus / Jacob van Meurs (Wikimedia Commons)",
+   "year": "1669",
+   "url": "https://commons.wikimedia.org/wiki/File:Dejima_arnoldus_montanus_1669.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "04_assets/images/s08.jpg",
+   "notes": "資料・写真: After Arnoldus Montanus / Jacob van Meurs / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "archival_photo",
+   "title": "2016 Kumamoto earthquake Kumamoto Castle Uto Turret-Boan Slope-Main Castle Tower.JPG",
+   "publisher_or_institution": "hyolee2 (Wikimedia Commons)",
+   "year": "2016",
+   "url": "https://commons.wikimedia.org/wiki/File:2016_Kumamoto_earthquake_Kumamoto_Castle_Uto_Turret-Boan_Slope-Main_Castle_Tower.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s10"
+   ],
+   "local_path": "04_assets/images/s10.jpg",
+   "notes": "資料・写真: hyolee2 / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "ai_illustration",
+   "title": "熊本平野の地下水のしくみ（イメージ）",
+   "publisher_or_institution": "map-video-studio（模式図生成）",
+   "year": "",
+   "url": "",
+   "license": "Generated local schematic illustration",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "04_assets/images/s16_diagram.svg",
+   "notes": "模式図: ローカル図解生成 / 要約: Cross-section of a wide flat plain with a city on the surface, layers of porous volcanic ground below holding groundwater, rain soaking into"
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "archival_photo",
+   "title": "Mitsubishi Nagasaki Giant Cantilever Crane at Night.jpg",
+   "publisher_or_institution": "Marine-Blue (Wikimedia Commons)",
+   "year": "2023",
+   "url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Nagasaki_Giant_Cantilever_Crane_at_Night.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "04_assets/images/s17.jpg",
+   "notes": "資料・写真: Marine-Blue / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "archival_photo",
+   "title": "Kumamoto city tram.jpg",
+   "publisher_or_institution": "Pakawut kenta (Wikimedia Commons)",
+   "year": "2025",
+   "url": "https://commons.wikimedia.org/wiki/File:Kumamoto_city_tram.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "04_assets/images/s19.jpg",
+   "notes": "資料・写真: Pakawut kenta / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "archival_photo",
+   "title": "Post-WW II Atomic Bomb Casing Almost Identical to the Fatman Bomb Casing Used Over Nagasaki.jpg",
+   "publisher_or_institution": "Thomas Farley (Wikimedia Commons)",
+   "year": "2018",
+   "url": "https://commons.wikimedia.org/wiki/File:Post-WW_II_Atomic_Bomb_Casing_Almost_Identical_to_the_Fatman_Bomb_Casing_Used_Over_Nagasaki.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "04_assets/images/s20.jpg",
+   "notes": "資料・写真: Thomas Farley / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-041",
+   "category": "archival_photo",
+   "title": "Edo-era Dejima within modern Nagasaki.jpg",
+   "publisher_or_institution": "Keith Finch (Wikimedia Commons)",
+   "year": "2004",
+   "url": "https://commons.wikimedia.org/wiki/File:Edo-era_Dejima_within_modern_Nagasaki.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s23"
+   ],
+   "local_path": "04_assets/images/s23.jpg",
+   "notes": "資料・写真: Keith Finch / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-042",
+   "category": "archival_photo",
+   "title": "Shirakawa-river from shin-yotsugi-bridge 1.jpg",
+   "publisher_or_institution": "MK Products (Wikimedia Commons)",
+   "year": "",
+   "url": "https://commons.wikimedia.org/wiki/File:Shirakawa-river_from_shin-yotsugi-bridge_1.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s23"
+   ],
+   "local_path": "04_assets/images/s23_secondary.jpg",
+   "notes": "資料・写真: MK Products / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-043",
+   "category": "ai_illustration",
+   "title": "Steam turbine rotor 1970.jpg",
+   "publisher_or_institution": "Ka23 13 (Wikimedia Commons)",
+   "year": "2017",
+   "url": "https://commons.wikimedia.org/wiki/File:Steam_turbine_rotor_1970.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "04_assets/images/s24_illustration.png",
+   "notes": "イラスト: Ka23 13 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-044",
+   "category": "archival_photo",
+   "title": "Stone dust provides a durable foundation for the granite steps. (24afed0d-5380-452b-b112-45f22be8522e).JPG",
+   "publisher_or_institution": "NPS (Wikimedia Commons)",
+   "year": "2008",
+   "url": "https://commons.wikimedia.org/wiki/File:Stone_dust_provides_a_durable_foundation_for_the_granite_steps._(24afed0d-5380-452b-b112-45f22be8522e).JPG",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "s26"
+   ],
+   "local_path": "04_assets/images/s26.jpg",
+   "notes": "資料・写真: NPS / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-045",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

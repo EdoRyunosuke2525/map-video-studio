@@ -1,0 +1,2996 @@
+{
+ "video_title": "長崎41万人、熊本74万人。唯一の貿易港はなぜ平野の城下町に抜かれた？ 坂と平野の差",
+ "theme_slug": "nagasaki-vs-kumamoto-terrain",
+ "target_place": "長崎市 vs 熊本市",
+ "format_type": "versus_compare",
+ "featured_places": [
+  "長崎県長崎市",
+  "熊本県熊本市"
+ ],
+ "map_center": {
+  "lat": 32.78,
+  "lon": 130.29,
+  "zoom": 8
+ },
+ "reading_overrides": [
+  {
+   "surface": "出島",
+   "reading": "でじま",
+   "kind": "place"
+  },
+  {
+   "surface": "稲佐山",
+   "reading": "いなさやま",
+   "kind": "place"
+  },
+  {
+   "surface": "平戸",
+   "reading": "ひらど",
+   "kind": "place"
+  },
+  {
+   "surface": "加藤清正",
+   "reading": "かとうきよまさ",
+   "kind": "person"
+  },
+  {
+   "surface": "細川忠利",
+   "reading": "ほそかわただとし",
+   "kind": "person"
+  },
+  {
+   "surface": "岩崎弥太郎",
+   "reading": "いわさきやたろう",
+   "kind": "person"
+  },
+  {
+   "surface": "54万石",
+   "reading": "ごじゅうよんまんごく",
+   "kind": "term"
+  },
+  {
+   "surface": "中島川",
+   "reading": "なかしまがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "眼鏡橋",
+   "reading": "めがねばし",
+   "kind": "facility"
+  },
+  {
+   "surface": "金峰山",
+   "reading": "きんぽうざん",
+   "kind": "place"
+  },
+  {
+   "surface": "白川",
+   "reading": "しらかわ",
+   "kind": "place"
+  },
+  {
+   "surface": "阿蘇",
+   "reading": "あそ",
+   "kind": "place"
+  },
+  {
+   "surface": "菊陽町",
+   "reading": "きくようまち",
+   "kind": "place"
+  },
+  {
+   "surface": "第五高等中学校",
+   "reading": "だいごこうとうちゅうがっこう",
+   "kind": "facility"
+  },
+  {
+   "surface": "第六師団",
+   "reading": "だいろくしだん",
+   "kind": "term"
+  },
+  {
+   "surface": "西南戦争",
+   "reading": "せいなんせんそう",
+   "kind": "term"
+  },
+  {
+   "surface": "天守",
+   "reading": "てんしゅ",
+   "kind": "term"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "chapter_title": "坂の港町と平野の城下町",
+   "chapter_subtitle": "唯一の貿易港は、なぜ小さいのか",
+   "story_beat": "cold_open",
+   "narration": "江戸時代、海外へ開いた唯一の港、長崎。人口は約41万人です。ところが、平野の熊本は約74万人。なぜ、33万人も差がつくのでしょうか？",
+   "highlight_tokens": [
+    "長崎",
+    "約41万人",
+    "熊本",
+    "約74万人",
+    "33万人"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "人口差は33万人",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 32.78,
+     "lon": 130.29,
+     "zoom": 8,
+     "pitch": 50,
+     "bearing_start": -20,
+     "bearing_end": 15,
+     "camera_motion": "fly_in"
+    },
+    "callout_value": "33万人",
+    "callout_label": "2020年の人口差",
+    "markers": [
+     {
+      "name": "長崎市",
+      "lat": 32.7503,
+      "lon": 129.8777,
+      "kind": "city"
+     },
+     {
+      "name": "熊本市",
+      "lat": 32.8032,
+      "lon": 130.7079,
+      "kind": "city"
+     }
+    ],
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "長崎県長崎市",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "長崎市 約41万人",
+       "show_label": true
+      },
+      {
+       "name": "熊本県熊本市",
+       "admin_level": "municipality",
+       "style": "amber_glow",
+       "label": "熊本市 約74万人",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "総務省統計局 令和2年国勢調査／国土地理院",
+    "source_ids": [
+     0,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査 時系列データ・令和2年国勢調査（人口等基本集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521"
+     },
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・標高タイル）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "江戸時代、海外へ開いた唯一の港、長崎。",
+    "人口は約41万人です。",
+    "ところが、平野の熊本は約74万人。",
+    "なぜ、33万人も差がつくのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "chapter_title": "坂の港町と平野の城下町",
+   "story_beat": "misconception",
+   "narration": "港町の方が大きいはず、と思いますよね。でも市の広さは、ほぼ同じ。広さでは説明がつかないんです。",
+   "highlight_tokens": [
+    "港町",
+    "ほぼ同じ"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "広さはほぼ同じ",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 32.78,
+     "lon": 130.29,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Nagasaki harbor view from Mount Inasa Nagasaki",
+    "image_caption": "稲佐山から見た長崎港と市街地",
+    "secondary_image_query": "Kumamoto city view from Kumamoto Castle Kumamoto",
+    "secondary_image_caption": "熊本城から見た熊本市街地",
+    "source_citation": "写真: Wikimedia Commons／面積: 国土地理院",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・標高タイル）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "唯一の貿易港は、なぜ小さいのか",
+   "subtitle_lines": [
+    "港町の方が大きいはず、と思いますよね。",
+    "でも市の広さは、ほぼ同じ。",
+    "広さでは説明がつかないんです。"
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "chapter_title": "坂の港町と平野の城下町",
+   "story_beat": "twist",
+   "narration": "しかも100年前、大小は逆でした。1920年、長崎は約18万人。熊本を大きく上回る都市だったんです。",
+   "highlight_tokens": [
+    "100年前",
+    "1920年",
+    "約18万人"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "1920年は長崎が上",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 32.7503,
+     "lon": 129.8777,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "archive",
+    "image_query": "Taisho 1920 census Japan population report",
+    "image_caption": "大正9年 第1回国勢調査の報告書",
+    "document_meta": {
+     "title": "大正九年 国勢調査報告",
+     "publisher": "内閣統計局",
+     "year": "1920",
+     "document_type": "statistics_table"
+    },
+    "source_citation": "総務省統計局 国勢調査 時系列データ／国立国会図書館",
+    "source_ids": [
+     0,
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査 時系列データ・令和2年国勢調査（人口等基本集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521"
+     },
+     {
+      "title": "国立国会図書館デジタルコレクション（長崎・熊本の古地図、市史・統計書）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "江戸〜昭和",
+      "category": "historical_map",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "唯一の貿易港は、なぜ小さいのか",
+   "subtitle_lines": [
+    "しかも100年前、大小は逆でした。",
+    "1920年、長崎は約18万人。",
+    "熊本を大きく上回る都市だったんです。"
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 0,
+   "chapter_title": "坂の港町と平野の城下町",
+   "story_beat": "clue",
+   "narration": "密度はなぜ倍も違う？ 出島はどれほど狭かった？ そして、地形だけで決まったと言い切れるのか？ 地図を重ねると、答えが見えてきます。",
+   "highlight_tokens": [
+    "密度",
+    "出島",
+    "地形"
+   ],
+   "visual_type": "map_night_lights",
+   "visual_spec": {
+    "headline": "3つの手がかり",
+    "map_style": "night_lights",
+    "map_view": {
+     "lat": 32.78,
+     "lon": 130.29,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "night_lights": {
+     "eyebrow": "九州西部の街の光",
+     "use_viirs_backdrop": true,
+     "dim_non_highlighted": true,
+     "highlight_prefectures": [
+      "長崎県",
+      "熊本県"
+     ],
+     "featured_cities": [
+      {
+       "name": "長崎市",
+       "lat": 32.7503,
+       "lon": 129.8777,
+       "population_label": "約41万人",
+       "highlight": true,
+       "reveal_order": 1,
+       "side": "left"
+      },
+      {
+       "name": "熊本市",
+       "lat": 32.8032,
+       "lon": 130.7079,
+       "population_label": "約74万人",
+       "highlight": true,
+       "reveal_order": 2,
+       "side": "right"
+      }
+     ],
+     "comparison_stats": [
+      {
+       "label": "長崎市",
+       "value": "約41万人",
+       "accent_color": "cyan",
+       "side": "left"
+      },
+      {
+       "label": "熊本市",
+       "value": "約74万人",
+       "accent_color": "amber",
+       "highlight": true,
+       "side": "right"
+      }
+     ],
+     "definition_note": "2020年国勢調査・現在の市域",
+     "imagery_disclaimer": "人口・統計データに基づくイメージ表現"
+    },
+    "source_citation": "総務省統計局 令和2年国勢調査／NASA VIIRS（取得時）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査 時系列データ・令和2年国勢調査（人口等基本集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "唯一の貿易港は、なぜ小さいのか",
+   "subtitle_lines": [
+    "密度はなぜ倍も違う？",
+    "出島はどれほど狭かった？",
+    "そして、地形だけで決まったと言い切れるのか？",
+    "地図を重ねると、答えが見えてきます。"
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "chapter_title": "同じ広さなのに、人口は1.8倍",
+   "chapter_subtitle": "「港町の方が大きいはず」を、面積で確かめる",
+   "story_beat": "evidence",
+   "narration": "2020年の国勢調査です。長崎市は40万9118人。熊本市は73万8865人。熊本は、長崎の約1.8倍です。では、市の面積はどうでしょう。長崎市が約406平方キロ、熊本市が約390平方キロ。広さは、むしろ長崎の方が少し大きいんです。",
+   "highlight_tokens": [
+    "40万9118人",
+    "73万8865人",
+    "約1.8倍",
+    "約406平方キロ",
+    "約390平方キロ"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "熊本は約1.8倍",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 32.78,
+     "lon": 130.29,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "literature_card": {
+     "source_title": "令和2年国勢調査 人口等基本集計",
+     "author_or_institution": "総務省統計局",
+     "publication_year": "2021",
+     "source_category": "statistics",
+     "excerpt_quote": "長崎市 409,118人／熊本市 738,865人（令和2年10月1日現在）",
+     "highlight_phrases": [
+      "409,118人",
+      "738,865人"
+     ],
+     "key_points": [
+      "面積 長崎市 約406km²",
+      "面積 熊本市 約390km²"
+     ],
+     "commentary_focus": "広さは同じ、人口は1.8倍",
+     "citation_text": "総務省統計局『令和2年国勢調査 人口等基本集計』2021年",
+     "source_url": "https://www.stat.go.jp/data/kokusei/2020/",
+     "page_or_section": "市区町村別人口",
+     "display_style": "highlight_strip"
+    },
+    "source_citation": "総務省統計局 令和2年国勢調査／国土地理院 全国都道府県市区町村別面積調",
+    "source_ids": [
+     0,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査 時系列データ・令和2年国勢調査（人口等基本集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521"
+     },
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・標高タイル）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "2020年の国勢調査です。",
+    "長崎市は40万9118人。",
+    "熊本市は73万8865人。",
+    "熊本は、長崎の約1.8倍です。",
+    "では、市の面積はどうでしょう。",
+    "長崎市が約406平方キロ、熊本市が約390平方キロ。",
+    "広さは、むしろ長崎の方が少し大きいんです。"
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "chapter_title": "同じ広さなのに、人口は1.8倍",
+   "story_beat": "scale_compare",
+   "narration": "差の33万人は、満員の東京ドームおよそ6杯分です。一方で、2つの市の広さは、どちらも山手線の内側の約6倍。同じ大きさの器に、熊本はドーム6杯分も多くの人を入れています。器の大きさが同じなら、違うのは中身。住める土地の形に、答えが隠れていそうです。",
+   "highlight_tokens": [
+    "33万人",
+    "東京ドーム",
+    "6杯分",
+    "山手線の内側",
+    "約6倍"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "同じ大きさの器",
+    "map_style": "std",
+    "map_view": {
+     "lat": 32.78,
+     "lon": 130.29,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "callout_value": "約6倍",
+    "callout_label": "山手線の内側と比べて",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "長崎県長崎市",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "長崎市 約406km²",
+       "show_label": true
+      },
+      {
+       "name": "熊本県熊本市",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "label": "熊本市 約390km²",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "国土地理院 全国都道府県市区町村別面積調／国勢調査から算出",
+    "source_ids": [
+     2,
+     0,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・標高タイル）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     },
+     {
+      "title": "国勢調査 時系列データ・令和2年国勢調査（人口等基本集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521"
+     },
+     {
+      "title": "国土数値情報（行政区域・土地利用細分メッシュ）",
+      "publisher_or_institution": "国土交通省",
+      "year": "最新",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "「港町の方が大きいはず」を、面積で確かめる",
+   "subtitle_lines": [
+    "差の33万人は、満員の東京ドームおよそ6杯分です。",
+    "一方で、2つの市の広さは、",
+    "どちらも山手線の内側の約6倍。",
+    "同じ大きさの器に、",
+    "熊本はドーム6杯分も多くの人を入れています。",
+    "器の大きさが同じなら、違うのは中身。",
+    "住める土地の形に、答えが隠れていそうです。"
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "chapter_title": "同じ広さなのに、人口は1.8倍",
+   "story_beat": "evidence",
+   "narration": "人口を面積で割ると、長崎市は1平方キロあたり約1000人。熊本市は約1900人です。同じ1平方キロに、熊本はほぼ倍の人が暮らしています。広さが原因でないなら、唯一の窓口だった長崎には、そもそも、どれほどの空間があったのでしょうか？",
+   "highlight_tokens": [
+    "約1000人",
+    "約1900人",
+    "ほぼ倍"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "人口密度はほぼ倍",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 32.78,
+     "lon": 130.29,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "人口密度（2020年）",
+     "subtitle": "人口÷市域面積",
+     "unit": "人/km²",
+     "y_axis_label": "人/km²",
+     "x_axis_label": "市",
+     "items": [
+      {
+       "label": "長崎市",
+       "value": 1008,
+       "highlight": false,
+       "note": "409,118人÷405.9km²"
+      },
+      {
+       "label": "熊本市",
+       "value": 1893,
+       "highlight": true,
+       "note": "738,865人÷390.3km²"
+      }
+     ],
+     "footnote": "国勢調査人口と国土地理院面積から算出",
+     "annotations": [
+      {
+       "label": "熊本市",
+       "text": "長崎のほぼ2倍",
+       "color": "yellow"
+      }
+     ]
+    },
+    "source_citation": "総務省統計局 令和2年国勢調査／国土地理院 面積調から算出",
+    "source_ids": [
+     0,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査 時系列データ・令和2年国勢調査（人口等基本集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521"
+     },
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・標高タイル）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "「港町の方が大きいはず」を、面積で確かめる",
+   "subtitle_lines": [
+    "人口を面積で割ると、",
+    "長崎市は1平方キロあたり約1000人。",
+    "熊本市は約1900人です。",
+    "同じ1平方キロに、熊本はほぼ倍の人が暮らしています。",
+    "広さが原因でないなら、",
+    "唯一の窓口だった長崎には、そもそも、",
+    "どれほどの空間があったのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 2,
+   "chapter_title": "唯一の窓口は、東京ドーム0.3個分",
+   "chapter_subtitle": "出島と熊本城下町、最初の場所の大きさ",
+   "story_beat": "episode",
+   "narration": "1641年、江戸幕府は、平戸にあったオランダ商館を、長崎の出島へ移します。ここから200年あまり、出島は、西洋との交易が許された唯一の窓口になりました。扇形をした、小さな人工島です。周りは塀で囲まれ、人の出入りは、厳しく限られていました。",
+   "highlight_tokens": [
+    "1641年",
+    "平戸",
+    "オランダ商館",
+    "出島",
+    "扇形"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "扇形の人工島",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 32.7437,
+     "lon": 129.873,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "archive",
+    "image_query": "Dejima Nagasaki old map Edo period",
+    "image_caption": "江戸時代に描かれた長崎・出島の図",
+    "document_meta": {
+     "title": "出島図",
+     "publisher": "国立国会図書館デジタルコレクション",
+     "year": "江戸時代",
+     "document_type": "old_map"
+    },
+    "source_citation": "文化庁 国指定文化財等データベース（史跡 出島和蘭商館跡）／国立国会図書館",
+    "source_ids": [
+     5,
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国指定文化財等データベース（史跡 出島和蘭商館跡）",
+      "publisher_or_institution": "文化庁",
+      "year": "現在",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/"
+     },
+     {
+      "title": "国立国会図書館デジタルコレクション（長崎・熊本の古地図、市史・統計書）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "江戸〜昭和",
+      "category": "historical_map",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1641年、江戸幕府は、",
+    "平戸にあったオランダ商館を、",
+    "長崎の出島へ移します。",
+    "ここから200年あまり、出島は、",
+    "西洋との交易が許された唯一の窓口になりました。",
+    "扇形をした、小さな人工島です。",
+    "周りは塀で囲まれ、人の出入りは、",
+    "厳しく限られていました。"
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "chapter_title": "唯一の窓口は、東京ドーム0.3個分",
+   "story_beat": "scale_compare",
+   "narration": "その広さは、約3969坪。およそ1.3ヘクタールです。東京ドームの建築面積、約4.7ヘクタールと比べると、0.3個分にも届きません。西洋への窓口となった場所は、ドームの3分の1ほどの島でした。いまは埋め立てで周りが陸になり、形だけが、街の中に残っています。",
+   "highlight_tokens": [
+    "約3969坪",
+    "1.3ヘクタール",
+    "東京ドーム",
+    "0.3個分"
+   ],
+   "visual_type": "map_aerial",
+   "visual_spec": {
+    "headline": "出島は約1.3ha",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 32.7437,
+     "lon": 129.873,
+     "zoom": 16,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "callout_value": "1.3ha",
+    "callout_label": "東京ドーム0.3個分",
+    "markers": [
+     {
+      "name": "出島",
+      "lat": 32.7437,
+      "lon": 129.873,
+      "kind": "port"
+     }
+    ],
+    "source_citation": "文化庁 国指定文化財等データベース／長崎市 出島関連資料／国土地理院 空中写真",
+    "source_ids": [
+     5,
+     6,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国指定文化財等データベース（史跡 出島和蘭商館跡）",
+      "publisher_or_institution": "文化庁",
+      "year": "現在",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/"
+     },
+     {
+      "title": "長崎市（原爆被害の概要・出島・長崎市史関連資料）",
+      "publisher_or_institution": "長崎市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.city.nagasaki.lg.jp/"
+     },
+     {
+      "title": "地図・空中写真閲覧サービス（旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1960年代〜現在",
+      "category": "aerial_photo",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "出島と熊本城下町、最初の場所の大きさ",
+   "subtitle_lines": [
+    "その広さは、約3969坪。",
+    "およそ1.3ヘクタールです。",
+    "東京ドームの建築面積、",
+    "約4.7ヘクタールと比べると、",
+    "0.3個分にも届きません。",
+    "西洋への窓口となった場所は、",
+    "ドームの3分の1ほどの島でした。",
+    "いまは埋め立てで周りが陸になり、形だけが、",
+    "街の中に残っています。"
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "chapter_title": "唯一の窓口は、東京ドーム0.3個分",
+   "story_beat": "episode",
+   "narration": "同じころ、熊本では、まったく違う街づくりが進みます。1607年、加藤清正が熊本城を完成させました。1632年には細川忠利が入国し、54万石の城下町が受け継がれていきます。城の足元には、白川がつくった平野が、大きく広がっていました。",
+   "highlight_tokens": [
+    "1607年",
+    "加藤清正",
+    "熊本城",
+    "1632年",
+    "細川忠利",
+    "54万石"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "54万石の城下町",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 32.8063,
+     "lon": 130.7058,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Kumamoto Castle main keep Kumamoto",
+    "image_caption": "熊本城の天守",
+    "source_citation": "熊本市 熊本城関連資料／写真: Wikimedia Commons",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "熊本市（熊本城・上下水道・政令指定都市移行）",
+      "publisher_or_institution": "熊本市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.city.kumamoto.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "出島と熊本城下町、最初の場所の大きさ",
+   "subtitle_lines": [
+    "同じころ、熊本では、まったく違う街づくりが進みます。",
+    "1607年、加藤清正が熊本城を完成させました。",
+    "1632年には細川忠利が入国し、",
+    "54万石の城下町が受け継がれていきます。",
+    "城の足元には、白川がつくった平野が、",
+    "大きく広がっていました。"
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "chapter_title": "唯一の窓口は、東京ドーム0.3個分",
+   "story_beat": "rehook",
+   "narration": "片や、塀に囲まれた1.3ヘクタールの島。片や、平野に構えた54万石の城下町です。ただ、出島が小さくても、街そのものは周りへ広がれたはずです。では、長崎の街が広がり切れなかった本当の理由は、地図のどこに隠れているのでしょうか？",
+   "highlight_tokens": [
+    "1.3ヘクタール",
+    "54万石",
+    "本当の理由"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "2つの街の出発点",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 32.78,
+     "lon": 130.29,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "timeline_events": [
+     {
+      "year": "1571",
+      "title": "長崎開港",
+      "detail": "ポルトガル船が入港",
+      "highlight": false
+     },
+     {
+      "year": "1607",
+      "title": "熊本城完成",
+      "detail": "加藤清正が築く",
+      "highlight": false
+     },
+     {
+      "year": "1632",
+      "title": "細川氏入国",
+      "detail": "54万石の城下町",
+      "highlight": false
+     },
+     {
+      "year": "1636",
+      "title": "出島完成",
+      "detail": "扇形の人工島",
+      "highlight": false
+     },
+     {
+      "year": "1641",
+      "title": "商館を出島へ",
+      "detail": "平戸から移転",
+      "highlight": true
+     }
+    ],
+    "source_citation": "長崎市 長崎市史関連資料／熊本市 熊本城関連資料／文化庁",
+    "source_ids": [
+     6,
+     7,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "長崎市（原爆被害の概要・出島・長崎市史関連資料）",
+      "publisher_or_institution": "長崎市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.city.nagasaki.lg.jp/"
+     },
+     {
+      "title": "熊本市（熊本城・上下水道・政令指定都市移行）",
+      "publisher_or_institution": "熊本市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.city.kumamoto.jp/"
+     },
+     {
+      "title": "国指定文化財等データベース（史跡 出島和蘭商館跡）",
+      "publisher_or_institution": "文化庁",
+      "year": "現在",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "出島と熊本城下町、最初の場所の大きさ",
+   "subtitle_lines": [
+    "片や、塀に囲まれた1.3ヘクタールの島。",
+    "片や、平野に構えた54万石の城下町です。",
+    "ただ、出島が小さくても、",
+    "街そのものは周りへ広がれたはずです。",
+    "では、長崎の街が広がり切れなかった本当の理由は、",
+    "地図のどこに隠れているのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 3,
+   "chapter_title": "標高を重ねると、住める土地が見えてくる",
+   "chapter_subtitle": "長崎の坂と熊本の平野を、同じ縮尺で並べる",
+   "story_beat": "evidence",
+   "narration": "長崎の港を、斜め上から見てみます。細長い湾の両側に、すぐ山が迫っています。西には、標高333メートルの稲佐山。港の岸から、わずか2キロほどで、この高さに達します。平らな土地は、湾の奥と、川沿いの細い谷にしかありません。これが、長崎という街の器です。",
+   "highlight_tokens": [
+    "333メートル",
+    "稲佐山",
+    "2キロ",
+    "細い谷"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "港のすぐ背後に山",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 32.748,
+     "lon": 129.866,
+     "zoom": 12,
+     "pitch": 55,
+     "bearing_start": -30,
+     "bearing_end": 10,
+     "camera_motion": "orbit"
+    },
+    "callout_value": "333m",
+    "callout_label": "稲佐山の標高",
+    "markers": [
+     {
+      "name": "稲佐山",
+      "lat": 32.7536,
+      "lon": 129.8486,
+      "kind": "peak"
+     },
+     {
+      "name": "長崎駅",
+      "lat": 32.7522,
+      "lon": 129.8697,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 地理院タイル（標高タイル）",
+    "source_ids": [
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・標高タイル）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "長崎の港を、斜め上から見てみます。",
+    "細長い湾の両側に、すぐ山が迫っています。",
+    "西には、標高333メートルの稲佐山。",
+    "港の岸から、わずか2キロほどで、この高さに達します。",
+    "平らな土地は、湾の奥と、",
+    "川沿いの細い谷にしかありません。",
+    "これが、長崎という街の器です。"
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 3,
+   "chapter_title": "標高を重ねると、住める土地が見えてくる",
+   "story_beat": "evidence",
+   "narration": "稲佐山から港を渡り、東の山まで、断面を切ってみます。山、海、わずかな平地、そしてまた急な斜面。平らな部分は、断面のほんの一部です。港から東へ2キロもいかないうちに、地面は坂と階段に変わります。長崎の市街地は、この細い底と、両側の斜面に張りついているんです。",
+   "highlight_tokens": [
+    "断面",
+    "わずかな平地",
+    "急な斜面",
+    "斜面に張りついている"
+   ],
+   "visual_type": "terrain_profile",
+   "visual_spec": {
+    "headline": "平地は断面のわずか",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 32.747,
+     "lon": 129.867,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "routes": [
+     {
+      "label": "稲佐山〜風頭の断面",
+      "kind": "road",
+      "mode_label": "断面測線",
+      "waypoints": [
+       {
+        "lat": 32.7536,
+        "lon": 129.8486
+       },
+       {
+        "lat": 32.747,
+        "lon": 129.87
+       },
+       {
+        "lat": 32.7404,
+        "lon": 129.8862
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "稲佐山",
+      "lat": 32.7536,
+      "lon": 129.8486,
+      "kind": "peak"
+     },
+     {
+      "name": "風頭山",
+      "lat": 32.7404,
+      "lon": 129.8862,
+      "kind": "mountain"
+     }
+    ],
+    "source_citation": "国土地理院 標高タイル（断面図）",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・標高タイル）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "長崎の坂と熊本の平野を、同じ縮尺で並べる",
+   "subtitle_lines": [
+    "稲佐山から港を渡り、東の山まで、断面を切ってみます。",
+    "山、海、わずかな平地、そしてまた急な斜面。",
+    "平らな部分は、断面のほんの一部です。",
+    "港から東へ2キロもいかないうちに、",
+    "地面は坂と階段に変わります。",
+    "長崎の市街地は、この細い底と、",
+    "両側の斜面に張りついているんです。"
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "chapter_title": "標高を重ねると、住める土地が見えてくる",
+   "story_beat": "scale_compare",
+   "narration": "同じ縮尺、同じ色分けで、熊本を見てみます。色が、ほとんど変わりません。西の金峰山のあたりを除けば、城から東へ、低く平らな土地と台地が続いています。長崎では谷の底にしかなかった平地が、熊本では、市の広い範囲を占めているんです。",
+   "highlight_tokens": [
+    "同じ縮尺",
+    "金峰山",
+    "台地",
+    "広い範囲"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "熊本は平野が続く",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 32.8,
+     "lon": 130.71,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "callout_value": "平野",
+    "callout_label": "城から東へ続く",
+    "markers": [
+     {
+      "name": "熊本城",
+      "lat": 32.8063,
+      "lon": 130.7058,
+      "kind": "castle"
+     },
+     {
+      "name": "金峰山",
+      "lat": 32.815,
+      "lon": 130.637,
+      "kind": "peak"
+     }
+    ],
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "熊本県熊本市",
+       "admin_level": "municipality",
+       "style": "dashed_outline",
+       "label": "熊本市",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "国土地理院 地理院タイル（色別標高図）",
+    "source_ids": [
+     2,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・標高タイル）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     },
+     {
+      "title": "国土数値情報（行政区域・土地利用細分メッシュ）",
+      "publisher_or_institution": "国土交通省",
+      "year": "最新",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "長崎の坂と熊本の平野を、同じ縮尺で並べる",
+   "subtitle_lines": [
+    "同じ縮尺、同じ色分けで、熊本を見てみます。",
+    "色が、ほとんど変わりません。",
+    "西の金峰山のあたりを除けば、城から東へ、",
+    "低く平らな土地と台地が続いています。",
+    "長崎では谷の底にしかなかった平地が、",
+    "熊本では、市の広い範囲を占めているんです。"
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "chapter_title": "標高を重ねると、住める土地が見えてくる",
+   "story_beat": "episode",
+   "narration": "長崎の地形の厳しさが表れたのが、1982年7月23日です。記録的な豪雨が街を襲い、谷を流れる中島川があふれました。江戸時代から残る眼鏡橋も、一部が壊れています。死者・行方不明者は299人。犠牲の多くは、がけ崩れや土石流によるものでした。",
+   "highlight_tokens": [
+    "1982年7月23日",
+    "中島川",
+    "眼鏡橋",
+    "299人",
+    "がけ崩れ"
+   ],
+   "visual_type": "map_hydrology",
+   "visual_spec": {
+    "headline": "谷を流れる中島川",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "lat": 32.752,
+     "lon": 129.882,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "routes": [
+     {
+      "label": "中島川",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "中島川",
+      "waypoints": [
+       {
+        "lat": 32.764,
+        "lon": 129.8955
+       },
+       {
+        "lat": 32.7477,
+        "lon": 129.8806
+       },
+       {
+        "lat": 32.7445,
+        "lon": 129.8725
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "眼鏡橋",
+      "lat": 32.7477,
+      "lon": 129.8806,
+      "kind": "city"
+     }
+    ],
+    "map_overlay": {
+     "eyebrow": "1982年 長崎豪雨",
+     "info_cards": [
+      {
+       "title": "死者・行方不明者",
+       "stat_value": "299人",
+       "subtext": "1982年7月23日",
+       "accent_color": "red",
+       "lat": 32.7477,
+       "lon": 129.8806,
+       "side": "right"
+      }
+     ]
+    },
+    "source_citation": "気象庁 昭和57年7月豪雨災害資料／長崎市",
+    "source_ids": [
+     9,
+     6,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "昭和57年7月豪雨（長崎豪雨）災害資料",
+      "publisher_or_institution": "気象庁",
+      "year": "1982",
+      "category": "statistics",
+      "url": "https://www.data.jma.go.jp/"
+     },
+     {
+      "title": "長崎市（原爆被害の概要・出島・長崎市史関連資料）",
+      "publisher_or_institution": "長崎市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.city.nagasaki.lg.jp/"
+     },
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・標高タイル）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "長崎の坂と熊本の平野を、同じ縮尺で並べる",
+   "subtitle_lines": [
+    "長崎の地形の厳しさが表れたのが、",
+    "1982年7月23日です。",
+    "記録的な豪雨が街を襲い、",
+    "谷を流れる中島川があふれました。",
+    "江戸時代から残る眼鏡橋も、一部が壊れています。",
+    "死者・行方不明者は299人。",
+    "犠牲の多くは、がけ崩れや土石流によるものでした。"
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "chapter_title": "標高を重ねると、住める土地が見えてくる",
+   "story_beat": "episode",
+   "narration": "熊本の平野には、もう一つの強みがあります。熊本市は、水道の水源を、すべて地下水でまかなっています。阿蘇へと続く広い大地にしみこんだ雨が、平野の下に蓄えられているんです。住める土地と、水。熊本には両方がありました。では、地形で不利な長崎は、なぜ100年前、熊本を上回る街になれたのでしょうか？",
+   "highlight_tokens": [
+    "すべて地下水",
+    "阿蘇",
+    "住める土地",
+    "100年前"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "水源は地下水100%",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 32.8,
+     "lon": 130.75,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "illustration",
+    "illustration_style": "cross_section",
+    "illustration_prompt": "Cross-section of a wide flat plain with a city on the surface, layers of porous volcanic ground below holding groundwater, rain soaking into gently rising uplands toward a distant volcano on the right, wells drawing water up to the city, muted natural colors, no text, no numbers",
+    "diagram_callouts": [
+     {
+      "label": "阿蘇側の大地",
+      "detail": "雨がしみこむ",
+      "highlight": false
+     },
+     {
+      "label": "平野の地下",
+      "detail": "地下水を蓄える",
+      "highlight": true
+     },
+     {
+      "label": "熊本市の水道",
+      "detail": "水源は地下水のみ",
+      "highlight": false
+     }
+    ],
+    "image_query": "Kumamoto groundwater aquifer plain Kumamoto",
+    "image_caption": "熊本平野の地下水のしくみ（イメージ）",
+    "source_citation": "熊本市 上下水道局",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "熊本市（熊本城・上下水道・政令指定都市移行）",
+      "publisher_or_institution": "熊本市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.city.kumamoto.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "長崎の坂と熊本の平野を、同じ縮尺で並べる",
+   "subtitle_lines": [
+    "熊本の平野には、もう一つの強みがあります。",
+    "熊本市は、水道の水源を、",
+    "すべて地下水でまかなっています。",
+    "阿蘇へと続く広い大地にしみこんだ雨が、",
+    "平野の下に蓄えられているんです。",
+    "住める土地と、水。",
+    "熊本には両方がありました。",
+    "では、地形で不利な長崎は、なぜ100年前、",
+    "熊本を上回る街になれたのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 4,
+   "chapter_title": "1920年の長崎は、熊本を上回っていた",
+   "chapter_subtitle": "造船と港の長崎、軍と学校の熊本",
+   "story_beat": "episode",
+   "narration": "答えの一つは、港そのものです。1857年、幕府は長崎に製鉄所を設けます。のちの長崎造船所の起点です。1884年、岩崎弥太郎の三菱がこれを借り受け、1887年には払い下げを受けました。長崎は、船をつくる街として、大きくなっていきます。",
+   "highlight_tokens": [
+    "1857年",
+    "長崎造船所",
+    "1884年",
+    "岩崎弥太郎",
+    "1887年"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "造船の街・長崎",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 32.74,
+     "lon": 129.862,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Giant Cantilever Crane Mitsubishi Nagasaki Shipyard Nagasaki",
+    "image_caption": "三菱重工長崎造船所のジャイアント・カンチレバークレーン",
+    "source_citation": "三菱重工 長崎造船所 沿革／長崎市／写真: Wikimedia Commons",
+    "source_ids": [
+     6
+    ],
+    "source_refs": [
+     {
+      "title": "長崎造船所 沿革",
+      "publisher_or_institution": "三菱重工業",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.mhi.com/jp/company/location/nagasakiw/"
+     },
+     {
+      "title": "長崎市（原爆被害の概要・出島・長崎市史関連資料）",
+      "publisher_or_institution": "長崎市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.city.nagasaki.lg.jp/"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "答えの一つは、港そのものです。",
+    "1857年、幕府は長崎に製鉄所を設けます。",
+    "のちの長崎造船所の起点です。",
+    "1884年、岩崎弥太郎の三菱がこれを借り受け、",
+    "1887年には払い下げを受けました。",
+    "長崎は、船をつくる街として、大きくなっていきます。"
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 4,
+   "chapter_title": "1920年の長崎は、熊本を上回っていた",
+   "story_beat": "evidence",
+   "narration": "湾の形を、なぞってみます。外海から奥へ細長く入り込み、周りを山に守られた、深く穏やかな入り江です。大きな船を造り、出し入れするには、格好の場所でした。斜面が迫る地形は、住宅には不利でも、港と造船には、むしろ有利に働いたんです。",
+   "highlight_tokens": [
+    "細長く",
+    "深く穏やかな入り江",
+    "港と造船",
+    "有利"
+   ],
+   "visual_type": "map_coastline_glow",
+   "visual_spec": {
+    "headline": "船に向いた細長い湾",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 32.738,
+     "lon": 129.858,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "長崎港西岸の海岸線",
+      "kind": "coastline",
+      "mode_label": "海岸線",
+      "waypoints": [
+       {
+        "lat": 32.7215,
+        "lon": 129.8475
+       },
+       {
+        "lat": 32.7325,
+        "lon": 129.856
+       },
+       {
+        "lat": 32.7405,
+        "lon": 129.8625
+       },
+       {
+        "lat": 32.7505,
+        "lon": 129.8655
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "長崎造船所",
+      "lat": 32.74,
+      "lon": 129.862,
+      "kind": "factory"
+     },
+     {
+      "name": "出島",
+      "lat": 32.7437,
+      "lon": 129.873,
+      "kind": "port"
+     }
+    ],
+    "map_overlay": {
+     "show_coastline_highlight": true
+    },
+    "source_citation": "国土地理院 地理院タイル（海岸線・空中写真）",
+    "source_ids": [
+     2,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・標高タイル）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     },
+     {
+      "title": "地図・空中写真閲覧サービス（旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1960年代〜現在",
+      "category": "aerial_photo",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "造船と港の長崎、軍と学校の熊本",
+   "subtitle_lines": [
+    "湾の形を、なぞってみます。",
+    "外海から奥へ細長く入り込み、",
+    "周りを山に守られた、深く穏やかな入り江です。",
+    "大きな船を造り、出し入れするには、格好の場所でした。",
+    "斜面が迫る地形は、住宅には不利でも、",
+    "港と造船には、むしろ有利に働いたんです。"
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "chapter_title": "1920年の長崎は、熊本を上回っていた",
+   "story_beat": "episode",
+   "narration": "熊本は、別の道を歩みます。1877年の西南戦争で、熊本城の天守は焼け落ちました。それでも、1887年には第五高等中学校が、1888年には第六師団が置かれます。熊本は、軍と学校の街として、平野の上に再建されていきました。",
+   "highlight_tokens": [
+    "1877年",
+    "西南戦争",
+    "第五高等中学校",
+    "第六師団"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "軍と学校の街",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 32.8032,
+     "lon": 130.7079,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "archive",
+    "image_query": "Kumamoto city old map Meiji era Kumamoto",
+    "image_caption": "明治期の熊本市街図",
+    "document_meta": {
+     "title": "熊本市街図",
+     "publisher": "国立国会図書館デジタルコレクション",
+     "year": "明治期",
+     "document_type": "old_map"
+    },
+    "source_citation": "熊本市 熊本城関連資料／国立国会図書館",
+    "source_ids": [
+     7,
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "熊本市（熊本城・上下水道・政令指定都市移行）",
+      "publisher_or_institution": "熊本市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.city.kumamoto.jp/"
+     },
+     {
+      "title": "国立国会図書館デジタルコレクション（長崎・熊本の古地図、市史・統計書）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "江戸〜昭和",
+      "category": "historical_map",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "造船と港の長崎、軍と学校の熊本",
+   "subtitle_lines": [
+    "熊本は、別の道を歩みます。",
+    "1877年の西南戦争で、",
+    "熊本城の天守は焼け落ちました。",
+    "それでも、1887年には第五高等中学校が、",
+    "1888年には第六師団が置かれます。",
+    "熊本は、軍と学校の街として、",
+    "平野の上に再建されていきました。"
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "chapter_title": "1920年の長崎は、熊本を上回っていた",
+   "story_beat": "rehook",
+   "narration": "そして、1945年8月9日。長崎に原子爆弾が投下され、その年の末までに、約7万4千人が亡くなりました。戦後、長崎は人口を取り戻し、1980年代半ばには約45万人に達します。それでも、順位はもう入れ替わっていました。ここで一度、止めて考えてみてください。地形は変わらないのに、なぜ順位は動いたのでしょうか？",
+   "highlight_tokens": [
+    "1945年8月9日",
+    "約7万4千人",
+    "約45万人",
+    "順位"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "1945年8月9日",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 32.7737,
+     "lon": 129.8633,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "archive",
+    "image_query": "Nagasaki atomic bomb aftermath Urakami 1945 Nagasaki",
+    "image_caption": "1945年、原爆投下後の長崎・浦上",
+    "source_citation": "長崎市 原爆被害の概要／総務省統計局 国勢調査",
+    "source_ids": [
+     6,
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "長崎市（原爆被害の概要・出島・長崎市史関連資料）",
+      "publisher_or_institution": "長崎市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.city.nagasaki.lg.jp/"
+     },
+     {
+      "title": "国勢調査 時系列データ・令和2年国勢調査（人口等基本集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "造船と港の長崎、軍と学校の熊本",
+   "subtitle_lines": [
+    "そして、1945年8月9日。",
+    "長崎に原子爆弾が投下され、その年の末までに、",
+    "約7万4千人が亡くなりました。",
+    "戦後、長崎は人口を取り戻し、",
+    "1980年代半ばには約45万人に達します。",
+    "それでも、順位はもう入れ替わっていました。",
+    "ここで一度、止めて考えてみてください。",
+    "地形は変わらないのに、なぜ順位は動いたのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 5,
+   "chapter_title": "空中写真を重ねると、広がり方が違う",
+   "chapter_subtitle": "斜面を登る長崎、平野に広がる熊本",
+   "story_beat": "aha_reveal",
+   "narration": "重ねてみると——。1970年代の空中写真と、いまの長崎です。家並みが、谷の底から斜面を登り、尾根の近くまで届いています。長崎は、外へではなく、上へ広がるしかなかった。戦後に人口を取り戻した受け皿も、この斜面の住宅地でした。",
+   "highlight_tokens": [
+    "1970年代",
+    "斜面を登り",
+    "上へ広がる"
+   ],
+   "visual_type": "map_historical_compare",
+   "visual_spec": {
+    "headline": "長崎は上へ広がった",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "lat": 32.76,
+     "lon": 129.88,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "markers": [
+     {
+      "name": "長崎市中心部",
+      "lat": 32.7503,
+      "lon": 129.8777,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土地理院 地図・空中写真閲覧サービス（1970年代・現在）",
+    "source_ids": [
+     3,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1960年代〜現在",
+      "category": "aerial_photo",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     },
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・標高タイル）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "重ねてみると——。",
+    "1970年代の空中写真と、いまの長崎です。",
+    "家並みが、谷の底から斜面を登り、",
+    "尾根の近くまで届いています。",
+    "長崎は、外へではなく、上へ広がるしかなかった。",
+    "戦後に人口を取り戻した受け皿も、",
+    "この斜面の住宅地でした。"
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 5,
+   "chapter_title": "空中写真を重ねると、広がり方が違う",
+   "story_beat": "aha_reveal",
+   "narration": "同じ年代の熊本です。こちらは、田畑だった平野の上に、住宅地が面で広がっていきます。坂を登る必要がありません。同じ時代に家を増やしても、長崎は斜面を一段ずつ、熊本は平野を一面に。この広がり方の違いが、そのまま、人を受け入れる器の違いになったんです。",
+   "highlight_tokens": [
+    "田畑",
+    "面で広がる",
+    "一段ずつ",
+    "一面に"
+   ],
+   "visual_type": "map_historical_compare",
+   "visual_spec": {
+    "headline": "熊本は外へ広がった",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "lat": 32.795,
+     "lon": 130.76,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "markers": [
+     {
+      "name": "熊本市東部",
+      "lat": 32.795,
+      "lon": 130.76,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土地理院 地図・空中写真閲覧サービス（1970年代・現在）",
+    "source_ids": [
+     3,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1960年代〜現在",
+      "category": "aerial_photo",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     },
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・標高タイル）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "斜面を登る長崎、平野に広がる熊本",
+   "subtitle_lines": [
+    "同じ年代の熊本です。",
+    "こちらは、田畑だった平野の上に、",
+    "住宅地が面で広がっていきます。",
+    "坂を登る必要がありません。",
+    "同じ時代に家を増やしても、",
+    "長崎は斜面を一段ずつ、熊本は平野を一面に。",
+    "この広がり方の違いが、そのまま、",
+    "人を受け入れる器の違いになったんです。"
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 5,
+   "chapter_title": "空中写真を重ねると、広がり方が違う",
+   "story_beat": "payoff",
+   "narration": "冒頭で見た、1.3ヘクタールの出島を思い出してください。唯一の窓口は、最初から、海と急な斜面に挟まれた狭い場所に置かれていました。あの窮屈さは、出島だけでなく、長崎という街全体の形でもあったんです。では、本当に地形だけで、二つの街の大小は決まったと言い切れるでしょうか？",
+   "highlight_tokens": [
+    "1.3ヘクタール",
+    "出島",
+    "街全体の形",
+    "地形だけ"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "坂の街と平野の街",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 32.78,
+     "lon": 130.29,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Dejima restored warehouses Nagasaki",
+    "image_caption": "復元が進む長崎・出島の街並み",
+    "secondary_image_query": "Shirakawa river Kumamoto city Kumamoto",
+    "secondary_image_caption": "白川と熊本市街地",
+    "source_citation": "長崎市 出島関連資料／写真: Wikimedia Commons",
+    "source_ids": [
+     6,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "長崎市（原爆被害の概要・出島・長崎市史関連資料）",
+      "publisher_or_institution": "長崎市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.city.nagasaki.lg.jp/"
+     },
+     {
+      "title": "国指定文化財等データベース（史跡 出島和蘭商館跡）",
+      "publisher_or_institution": "文化庁",
+      "year": "現在",
+      "category": "primary_document",
+      "url": "https://kunishitei.bunka.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "斜面を登る長崎、平野に広がる熊本",
+   "subtitle_lines": [
+    "冒頭で見た、",
+    "1.3ヘクタールの出島を思い出してください。",
+    "唯一の窓口は、最初から、",
+    "海と急な斜面に挟まれた狭い場所に置かれていました。",
+    "あの窮屈さは、出島だけでなく、",
+    "長崎という街全体の形でもあったんです。",
+    "では、本当に地形だけで、",
+    "二つの街の大小は決まったと言い切れるでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 6,
+   "chapter_title": "物差しを変えると、見え方が変わる",
+   "chapter_subtitle": "地形だけで言い切れるのか",
+   "story_beat": "counter_argument",
+   "narration": "答えは、いいえ、です。地形が同じでも、100年前は長崎の方が大きかった。深く穏やかな湾が、造船と港の仕事を呼び込んだからです。地形は、その街に何が向いているかを決めます。港に向いた坂の街と、住まいに向いた平野の街。物差しを時代に変えると、同じ地形の有利と不利が入れ替わるんです。",
+   "highlight_tokens": [
+    "いいえ",
+    "100年前",
+    "造船と港",
+    "有利と不利"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "地形は向き不向きを決める",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 32.78,
+     "lon": 130.29,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "illustration",
+    "illustration_style": "mechanism_map",
+    "illustration_prompt": "Two contrasting towns side by side: on the left a narrow deep bay with a shipyard and large ships, houses climbing steep green hillsides; on the right a wide flat plain with a castle and low-rise neighborhoods spreading outward over former fields, soft daylight, no text, no numbers",
+    "diagram_callouts": [
+     {
+      "label": "深い湾",
+      "detail": "造船・港に有利",
+      "highlight": false
+     },
+     {
+      "label": "急な斜面",
+      "detail": "住宅は広げにくい",
+      "highlight": false
+     },
+     {
+      "label": "広い平野",
+      "detail": "住宅を面で広げる",
+      "highlight": true
+     }
+    ],
+    "image_query": "Nagasaki bay shipyard hillside houses Nagasaki",
+    "image_caption": "湾の街と平野の街のしくみ（イメージ）",
+    "source_citation": "国土地理院 地理院タイル／三菱重工 長崎造船所 沿革／熊本市",
+    "source_ids": [
+     2,
+     6,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・標高タイル）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     },
+     {
+      "title": "長崎市（原爆被害の概要・出島・長崎市史関連資料）",
+      "publisher_or_institution": "長崎市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.city.nagasaki.lg.jp/"
+     },
+     {
+      "title": "熊本市（熊本城・上下水道・政令指定都市移行）",
+      "publisher_or_institution": "熊本市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.city.kumamoto.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "答えは、いいえ、です。",
+    "地形が同じでも、100年前は長崎の方が大きかった。",
+    "深く穏やかな湾が、",
+    "造船と港の仕事を呼び込んだからです。",
+    "地形は、その街に何が向いているかを決めます。",
+    "港に向いた坂の街と、住まいに向いた平野の街。",
+    "物差しを時代に変えると、",
+    "同じ地形の有利と不利が入れ替わるんです。"
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 6,
+   "chapter_title": "物差しを変えると、見え方が変わる",
+   "story_beat": "evidence",
+   "narration": "いまも、二つの街の差は開いています。熊本市は2012年、全国で20番目の政令指定都市になりました。2024年には、隣の菊陽町で、半導体工場が動き始めています。一方、長崎市の人口は、1980年代半ばの約45万人から、2020年には約41万人へ。平野の街と坂の街は、いまも違う道を歩いています。",
+   "highlight_tokens": [
+    "2012年",
+    "政令指定都市",
+    "2024年",
+    "菊陽町",
+    "約45万人",
+    "約41万人"
+   ],
+   "visual_type": "map_vector_compare",
+   "visual_spec": {
+    "headline": "平野の外へ広がる熊本",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 32.84,
+     "lon": 130.76,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "routes": [
+     {
+      "label": "菊陽町へ",
+      "kind": "vector_arrow",
+      "mode_label": "市街地の広がり",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 32.8032,
+        "lon": 130.7079
+       },
+       {
+        "lat": 32.86,
+        "lon": 130.79
+       },
+       {
+        "lat": 32.89,
+        "lon": 130.835
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "熊本市役所",
+      "lat": 32.8032,
+      "lon": 130.7079,
+      "kind": "city"
+     },
+     {
+      "name": "菊陽町",
+      "lat": 32.8625,
+      "lon": 130.8283,
+      "kind": "city"
+     }
+    ],
+    "map_overlay": {
+     "banner_text": "2012年 政令市／2024年 菊陽町に半導体工場",
+     "highlight_regions": [
+      {
+       "name": "熊本県熊本市",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "熊本市",
+       "show_label": true
+      },
+      {
+       "name": "熊本県菊陽町",
+       "admin_level": "municipality",
+       "style": "amber_glow",
+       "label": "菊陽町",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "熊本市 政令指定都市移行資料／熊本県・菊陽町 公表資料／総務省統計局 国勢調査",
+    "source_ids": [
+     7,
+     0
+    ],
+    "source_refs": [
+     {
+      "title": "JASM 熊本工場 開所に関する公表資料",
+      "publisher_or_institution": "熊本県",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.pref.kumamoto.jp/"
+     },
+     {
+      "title": "熊本市（熊本城・上下水道・政令指定都市移行）",
+      "publisher_or_institution": "熊本市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.city.kumamoto.jp/"
+     },
+     {
+      "title": "国勢調査 時系列データ・令和2年国勢調査（人口等基本集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "地形だけで言い切れるのか",
+   "subtitle_lines": [
+    "いまも、二つの街の差は開いています。",
+    "熊本市は2012年、",
+    "全国で20番目の政令指定都市になりました。",
+    "2024年には、隣の菊陽町で、",
+    "半導体工場が動き始めています。",
+    "一方、長崎市の人口は、",
+    "1980年代半ばの約45万人から、",
+    "2020年には約41万人へ。",
+    "平野の街と坂の街は、いまも違う道を歩いています。"
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 99,
+   "chapter_title": "坂と平野が描いた二つの街",
+   "chapter_subtitle": "いま、現地で見られる風景",
+   "story_beat": "viewer_question",
+   "narration": "長崎では、いまも車の入れない階段の路地に、家々が肩を寄せ合うように並んでいます。あなたの街にも、坂や平野が、人口の広がり方を決めたと思える場所はありますか？ よければ、コメントで教えてください。",
+   "highlight_tokens": [
+    "階段の路地",
+    "坂や平野",
+    "あなたの街"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "坂と階段の街",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 32.7404,
+     "lon": 129.8862,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "stone steps hillside residential area Nagasaki city Nagasaki",
+    "image_caption": "長崎市の斜面に続く階段と住宅",
+    "source_citation": "写真: Wikimedia Commons",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "長崎市（原爆被害の概要・出島・長崎市史関連資料）",
+      "publisher_or_institution": "長崎市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.city.nagasaki.lg.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "長崎では、いまも車の入れない階段の路地に、",
+    "家々が肩を寄せ合うように並んでいます。",
+    "あなたの街にも、坂や平野が、",
+    "人口の広がり方を決めたと思える場所はありますか？",
+    "よければ、コメントで教えてください。"
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 99,
+   "chapter_title": "坂と平野が描いた二つの街",
+   "story_beat": "conclusion",
+   "narration": "長崎と熊本の33万人の差は、出島の肩書きではなく、土地の形から見えてきます。湾と斜面に挟まれた街は、港で栄え、上へ広がりました。平野と地下水を持つ城下町は、外へ面で広がりました。斜面を埋める長崎の灯りと、平野に続く熊本の家並みが、その違いをいまも映しています。ご視聴ありがとうございました。この動画が役に立ったら、高評価とチャンネル登録をお願いします。",
+   "highlight_tokens": [
+    "33万人",
+    "土地の形",
+    "上へ",
+    "外へ"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "上へ、そして外へ",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 32.78,
+     "lon": 130.29,
+     "zoom": 8,
+     "pitch": 45,
+     "bearing_start": 20,
+     "bearing_end": -15,
+     "camera_motion": "zoom_out"
+    },
+    "callout_value": "33万人",
+    "callout_label": "土地の形が生んだ差",
+    "markers": [
+     {
+      "name": "長崎市",
+      "lat": 32.7503,
+      "lon": 129.8777,
+      "kind": "city"
+     },
+     {
+      "name": "熊本市",
+      "lat": 32.8032,
+      "lon": 130.7079,
+      "kind": "city"
+     }
+    ],
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "長崎県長崎市",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "長崎市",
+       "show_label": true
+      },
+      {
+       "name": "熊本県熊本市",
+       "admin_level": "municipality",
+       "style": "amber_glow",
+       "label": "熊本市",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "国土地理院 地理院タイル／総務省統計局 令和2年国勢調査",
+    "source_ids": [
+     2,
+     0
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・標高タイル）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     },
+     {
+      "title": "国勢調査 時系列データ・令和2年国勢調査（人口等基本集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920–2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "いま、現地で見られる風景",
+   "subtitle_lines": [
+    "長崎と熊本の33万人の差は、",
+    "出島の肩書きではなく、",
+    "土地の形から見えてきます。",
+    "湾と斜面に挟まれた街は、港で栄え、上へ広がりました。",
+    "平野と地下水を持つ城下町は、外へ面で広がりました。",
+    "斜面を埋める長崎の灯りと、",
+    "平野に続く熊本の家並みが、",
+    "その違いをいまも映しています。",
+    "ご視聴ありがとうございました。",
+    "この動画が役に立ったら、",
+    "高評価とチャンネル登録をお願いします。"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "badge_text": "都県境の謎",
+ "bottom_impact": "98kmも遠い東京に",
+ "boundary_overlay": {
+  "mode": "on",
+  "level": "prefecture",
+  "emphasize": [
+   "東京都",
+   "静岡県"
+  ],
+  "line_style": "white_casing_red_dash",
+  "show_labels": true,
+  "label_names": [
+   "東京都",
+   "静岡県"
+  ]
+ },
+ "color_scheme": "yellow_red",
+ "concept": "map_focus",
+ "ctr_estimate": 9,
+ "ctr_reason": "赤塗りの大島と98km差の問いが一目で伝わる",
+ "emphasis_word": "98km",
+ "illustration_elements": {
+  "highlight_region_name": "東京都大島町",
+  "motif": "region_highlight",
+  "neighbor_labels": [
+   "伊東市",
+   "下田市",
+   "熱海市"
+  ],
+  "pointer_arrow": true
+ },
+ "map_callout": "伊豆大島（東京都）",
+ "question_mark_accent": true,
+ "rationale": "伊豆大島と伊豆半島の対岸距離と都県境の境界線を明るい色別標高図と赤塗りで直感的に示す王道案。",
+ "selected_scene_id": "sc09_nirayama_tenryo",
+ "text_layout": "outlined",
+ "top_hook": "なぜ静岡沖・大島が",
+ "variant_id": "v1",
+ "visual_style": "illustrated_map",
+ "variants": [
+  {
+   "badge_text": "都県境の謎",
+   "bottom_impact": "98kmも遠い東京に",
+   "boundary_overlay": {
+    "mode": "on",
+    "level": "prefecture",
+    "emphasize": [
+     "東京都",
+     "静岡県"
+    ],
+    "line_style": "white_casing_red_dash",
+    "show_labels": true,
+    "label_names": [
+     "東京都",
+     "静岡県"
+    ]
+   },
+   "color_scheme": "yellow_red",
+   "concept": "map_focus",
+   "ctr_estimate": 9,
+   "ctr_reason": "赤塗りの大島と98km差の問いが一目で伝わる",
+   "emphasis_word": "98km",
+   "illustration_elements": {
+    "highlight_region_name": "東京都大島町",
+    "motif": "region_highlight",
+    "neighbor_labels": [
+     "伊東市",
+     "下田市",
+     "熱海市"
+    ],
+    "pointer_arrow": true
+   },
+   "map_callout": "伊豆大島（東京都）",
+   "question_mark_accent": true,
+   "rationale": "伊豆大島と伊豆半島の対岸距離と都県境の境界線を明るい色別標高図と赤塗りで直感的に示す王道案。",
+   "selected_scene_id": "sc09_nirayama_tenryo",
+   "text_layout": "outlined",
+   "top_hook": "なぜ静岡沖・大島が",
+   "variant_id": "v1",
+   "visual_style": "illustrated_map"
+  },
+  {
+   "badge_text": "距離逆転",
+   "bottom_impact": "120kmも先の東京",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "cyan_yellow",
+   "concept": "illustration_compare",
+   "ctr_estimate": 8,
+   "ctr_reason": "120kmと36kmの数字対比で異常な距離差が即理解",
+   "emphasis_word": "120km",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "port",
+      "label": "東京都大島町",
+      "lat": 34.749,
+      "lon": 139.357,
+      "position": "right",
+      "scale": "large",
+      "tag_text": "約120km"
+     },
+     {
+      "highlight": false,
+      "icon": "building",
+      "label": "静岡県伊東市",
+      "lat": 34.967,
+      "lon": 139.102,
+      "position": "left",
+      "scale": "small",
+      "tag_text": "約36km"
+     }
+    ],
+    "highlight_region_name": "東京都大島町",
+    "motif": "compare_buildings",
+    "neighbor_labels": [],
+    "pointer_arrow": false
+   },
+   "map_callout": "98km差の離島",
+   "question_mark_accent": true,
+   "rationale": "伊東港約36kmと東京航路約120kmの距離ギャップを左の数字カードと右の地図ピンで対比する案。",
+   "selected_scene_id": "sc10_teppozu_episode",
+   "text_layout": "outlined",
+   "top_hook": "伊東沖の大島なのに",
+   "variant_id": "v2",
+   "visual_style": "illustrated_compare"
+  },
+  {
+   "badge_text": "境界の謎",
+   "bottom_impact": "なぜ5倍遠い東京に",
+   "boundary_overlay": {
+    "mode": "on",
+    "level": "prefecture",
+    "emphasize": [
+     "東京都",
+     "静岡県"
+    ],
+    "line_style": "white_casing_red_dash",
+    "show_labels": false
+   },
+   "color_scheme": "gold_white",
+   "concept": "hook_banner",
+   "ctr_estimate": 8,
+   "ctr_reason": "一度は静岡だった意外性と赤帯5倍のコントラスト",
+   "emphasis_word": "5倍",
+   "illustration_elements": {
+    "highlight_region_name": "東京都大島町",
+    "motif": "region_highlight",
+    "neighbor_labels": [],
+    "pointer_arrow": false
+   },
+   "map_callout": "明治11年に東京へ",
+   "question_mark_accent": true,
+   "rationale": "明治9年に一度静岡県に入りながら約5倍遠い東京府へ移管された逆説を2段バナーで強く訴求する案。",
+   "selected_scene_id": "sc02_meiji_twist",
+   "text_layout": "banner",
+   "top_hook": "一度は静岡の大島が",
+   "variant_id": "v3",
+   "visual_style": "banner_impact"
+  }
+ ],
+ "recommended_index": 0,
+ "youtube_titles": {
+  "options": [
+   {
+    "pattern": "question",
+    "rationale": "最短22kmの常識と都県境の逆説を冒頭に置き、2年の静岡県時代で引き込む",
+    "title": "なぜ静岡から最短22kmなのに東京？ 伊豆大島の境界と2年の静岡県時代"
+   },
+   {
+    "pattern": "contrast",
+    "rationale": "静岡22kmと東京の対比・逆転を冒頭28字に凝縮し、歴史と海路の背景へ誘導する",
+    "title": "伊豆大島の境界が逆転！ 最短22kmの静岡より東京と結ばれた海路と2年の経緯"
+   },
+   {
+    "pattern": "number_gap",
+    "rationale": "わずか2年の編入劇と1406mの地形障壁という具体数でサムネにない歴史情報を補完",
+    "title": "2年で静岡から東京へ移った伊豆大島の県境 天城山1406mと海路がつないだ構造"
+   },
+   {
+    "pattern": "reveal",
+    "rationale": "明治11年の太政官布告と標高図の種明かしを予告し、知的好奇心層に訴求する",
+    "title": "伊豆大島の境界線が東京へ移った日 明治11年の布告と標高図が解く海と山の構造"
+   },
+   {
+    "pattern": "question",
+    "rationale": "現代の高速船所要時間という別軸の数字ギャップから二重の逆転を問いかける",
+    "title": "伊東35分・東京1時間45分、なぜ伊豆大島の境界はいまも東京都のまま？"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

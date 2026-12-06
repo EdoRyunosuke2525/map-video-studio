@@ -1,0 +1,217 @@
+{
+ "variant_id": "v1",
+ "concept": "map_focus",
+ "top_hook": "なぜ長崎より熊本が",
+ "bottom_impact": "33万人も多い謎",
+ "emphasis_word": "33万人",
+ "badge_text": "人口逆転",
+ "question_mark_accent": true,
+ "selected_scene_id": "s01",
+ "visual_style": "illustrated_map",
+ "color_scheme": "yellow_red",
+ "text_layout": "outlined",
+ "map_callout": "長崎市 41万人",
+ "illustration_elements": {
+  "motif": "compare_buildings",
+  "highlight_region_name": "熊本市",
+  "pointer_arrow": false,
+  "neighbor_labels": [],
+  "compare_items": [
+   {
+    "label": "長崎市",
+    "tag_text": "41万人",
+    "icon": "port",
+    "scale": "small",
+    "position": "left",
+    "lat": 32.7503,
+    "lon": 129.8777,
+    "highlight": false
+   },
+   {
+    "label": "熊本市",
+    "tag_text": "74万人",
+    "icon": "skyscraper",
+    "scale": "large",
+    "position": "right",
+    "lat": 32.8031,
+    "lon": 130.7079,
+    "highlight": true
+   }
+  ]
+ },
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "ctr_estimate": 8,
+ "ctr_reason": "松山vs高松の勝ち型。両市建物と数字差",
+ "rationale": "2都市の実座標に大小の建物と人口タグを置く実測の勝ち構図で、差33万人は冒頭で回収される。",
+ "variants": [
+  {
+   "variant_id": "v1",
+   "concept": "map_focus",
+   "top_hook": "なぜ長崎より熊本が",
+   "bottom_impact": "33万人も多い謎",
+   "emphasis_word": "33万人",
+   "badge_text": "人口逆転",
+   "question_mark_accent": true,
+   "selected_scene_id": "s01",
+   "visual_style": "illustrated_map",
+   "color_scheme": "yellow_red",
+   "text_layout": "outlined",
+   "map_callout": "長崎市 41万人",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "熊本市",
+    "pointer_arrow": false,
+    "neighbor_labels": [],
+    "compare_items": [
+     {
+      "label": "長崎市",
+      "tag_text": "41万人",
+      "icon": "port",
+      "scale": "small",
+      "position": "left",
+      "lat": 32.7503,
+      "lon": 129.8777,
+      "highlight": false
+     },
+     {
+      "label": "熊本市",
+      "tag_text": "74万人",
+      "icon": "skyscraper",
+      "scale": "large",
+      "position": "right",
+      "lat": 32.8031,
+      "lon": 130.7079,
+      "highlight": true
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 8,
+   "ctr_reason": "松山vs高松の勝ち型。両市建物と数字差",
+   "rationale": "2都市の実座標に大小の建物と人口タグを置く実測の勝ち構図で、差33万人は冒頭で回収される。"
+  },
+  {
+   "variant_id": "v2",
+   "concept": "illustration_compare",
+   "top_hook": "同じ広さなのに",
+   "bottom_impact": "33万人もの差がつく",
+   "emphasis_word": "33万人",
+   "badge_text": "坂と平野",
+   "question_mark_accent": true,
+   "selected_scene_id": "s23",
+   "visual_style": "illustrated_compare",
+   "color_scheme": "gold_white",
+   "text_layout": "outlined",
+   "map_callout": "長崎市 vs 熊本市",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "長崎市",
+    "pointer_arrow": false,
+    "neighbor_labels": [],
+    "compare_items": [
+     {
+      "label": "長崎市",
+      "tag_text": "41万人",
+      "icon": "house",
+      "scale": "small",
+      "position": "left",
+      "lat": 32.7503,
+      "lon": 129.8777,
+      "highlight": true
+     },
+     {
+      "label": "熊本市",
+      "tag_text": "74万人",
+      "icon": "building",
+      "scale": "large",
+      "position": "right",
+      "lat": 32.8031,
+      "lon": 130.7079,
+      "highlight": false
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 7,
+   "ctr_reason": "面積同じという前提で差が際立つ",
+   "rationale": "市域がほぼ同じ広さという構造の前提と人口の数字カードで、2者の差を訴求する。"
+  },
+  {
+   "variant_id": "v3",
+   "concept": "hook_banner",
+   "top_hook": "日本唯一の開港地が",
+   "bottom_impact": "41万人しかない",
+   "emphasis_word": "41万人",
+   "badge_text": "出島の街",
+   "question_mark_accent": true,
+   "selected_scene_id": "s12",
+   "visual_style": "banner_impact",
+   "color_scheme": "cyan_yellow",
+   "text_layout": "banner",
+   "map_callout": "長崎港",
+   "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "長崎市",
+    "pointer_arrow": true,
+    "neighbor_labels": [
+     "熊本市"
+    ],
+    "compare_items": []
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 6,
+   "ctr_reason": "肩書きと意外な少なさの落差",
+   "rationale": "唯一の開港地という肩書きと41万人の少なさをぶつける意外性型で、比較の核は弱め。"
+  }
+ ],
+ "recommended_index": 0,
+ "youtube_titles": {
+  "options": [
+   {
+    "title": "なぜ日本唯一の開港地・長崎より、熊本の方が人口が多い？ 41万人と74万人を分けた坂の差",
+    "pattern": "contrast",
+    "rationale": "実測の勝ち構文：肩書きとその逆転を冒頭に置き、両者の実数で補完する。"
+   },
+   {
+    "title": "長崎vs熊本 同じ広さなのに人口が1.8倍も違うのはなぜ？坂と平野の分かれ道",
+    "pattern": "question",
+    "rationale": "versus型の冒頭にA vs Bを置き、面積同じという前提で疑問を作る。"
+   },
+   {
+    "title": "1920年は長崎が熊本の1.8倍だった 今は74万人対41万人に逆転した理由",
+    "pattern": "number_gap",
+    "rationale": "サムネに無い1920年の逆転事実を冒頭に置く。"
+   },
+   {
+    "title": "出島の街・長崎が熊本に抜かれた理由 標高と人口メッシュを重ねると見える坂の限界",
+    "pattern": "reveal",
+    "rationale": "標高と人口メッシュという種明かしを予告する。"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

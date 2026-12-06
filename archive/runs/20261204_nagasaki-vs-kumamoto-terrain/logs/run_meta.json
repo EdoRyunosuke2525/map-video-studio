@@ -1,0 +1,73 @@
+{
+ "theme_title": "なぜ日本唯一の貿易港だった長崎より、平野の熊本の方が人口が多い？ 41万人と74万人を分けた坂と平野の差",
+ "theme_slug": "nagasaki-vs-kumamoto-terrain",
+ "target_place": "長崎市 vs 熊本市",
+ "format_type": "versus_compare",
+ "hook_angle": "fallen_number_one",
+ "genre": "versus",
+ "region": "九州（長崎県長崎市・熊本県熊本市）",
+ "last_completed_stage": "assets",
+ "updated_at": "2026-12-04T16:16:43.617169+09:00",
+ "featured_places": [
+  "長崎県長崎市",
+  "熊本県熊本市"
+ ],
+ "target_duration_minutes": 12.0,
+ "duration_tier": "standard",
+ "llm_backend": "claude",
+ "scene_count": 27,
+ "narration_chars": 3099,
+ "estimated_duration_minutes": 10.3,
+ "script_warnings": [],
+ "opening_timing": {
+  "cold_open_sec": 17.8,
+  "intro_sec": 54.9,
+  "intro_scenes": 4,
+  "chapter1_start_sec": 55.9,
+  "warnings": [
+   "Rendered cold open is 17.8 s (budget 16 s)."
+  ]
+ },
+ "audio_backend": "aivisspeech",
+ "total_duration_sec": 696.3,
+ "pronunciation_entries": 295,
+ "pronunciation_applied": [
+  "54万石",
+  "中島川",
+  "出島",
+  "加藤清正",
+  "天守",
+  "岩崎弥太郎",
+  "平戸",
+  "白川",
+  "眼鏡橋",
+  "稲佐山",
+  "第五高等中学校",
+  "第六師団",
+  "細川忠利",
+  "菊陽町",
+  "西南戦争",
+  "金峰山",
+  "阿蘇"
+ ],
+ "image_count": 13,
+ "audio_count": 13,
+ "sources_count": 45,
+ "shorts": [
+  {
+   "short_id": "short_01",
+   "title": "長崎41万人と熊本74万人、33万人差の理由は？ #Shorts",
+   "duration_sec": 48.033,
+   "out_dir": "<repo>\\runs\\20261204_nagasaki-vs-kumamoto-terrain\\out\\shorts\\short_01",
+   "rendered": false
+  },
+  {
+   "short_id": "short_02",
+   "title": "出島は東京ドーム0.3個分？日本唯一の窓口の小ささ #Shorts",
+   "duration_sec": 45.2,
+   "out_dir": "<repo>\\runs\\20261204_nagasaki-vs-kumamoto-terrain\\out\\shorts\\short_02",
+   "rendered": false
+  }
+ ],
+ "shorts_source": "llm_claude"
+}

@@ -1,0 +1,591 @@
+{
+ "generated_at": "2026-12-04T16:15:18.374340+09:00",
+ "video_title": "なぜ静岡から22kmの伊豆大島は東京都？ 120km先を選んだ海と山の境界線",
+ "target_place": "東京都大島町",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc01_cold_open",
+    "sc02_meiji_twist",
+    "sc03_yardstick",
+    "sc04_clues",
+    "sc05_island_scale",
+    "sc06_distance_gap",
+    "sc07_amagi_wall",
+    "sc08_izu_east_coast_photo",
+    "sc09_nirayama_tenryo",
+    "sc10_teppozu_episode",
+    "sc11_edo_economy_diagram",
+    "sc12_edo_night_lights_rehook",
+    "sc13_meiji_timeline",
+    "sc14_kaisho_abolition_quote",
+    "sc15_admin_vs_court_split",
+    "sc16_viewer_pause",
+    "sc17_dajokan_quote",
+    "sc18_okubo_osako_episode",
+    "sc19_aha_overlay",
+    "sc20_rehook_modern_shift",
+    "sc21_tokai_kisen_episode",
+    "sc22_ferry_time_chart",
+    "sc23_1986_eruption_compare",
+    "sc24_1986_evacuation_scale",
+    "sc25_shinagawa_plate_episode",
+    "sc26_port_medical_split",
+    "sc27_population_chart",
+    "sc28_conclusion",
+    "sc29_viewer_question"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(35.15, 139.25), zoom=8"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "global",
+    "sc09_nirayama_tenryo",
+    "sc24_1986_evacuation_scale"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z8_35_15000_139_25000.png",
+   "notes": "zoom=8, center=(35.15, 139.25)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc01_cold_open",
+    "sc02_meiji_twist"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 東京都大島町"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc01_cold_open",
+    "sc05_island_scale",
+    "sc15_admin_vs_court_split",
+    "sc23_1986_eruption_compare",
+    "sc26_port_medical_split",
+    "sc28_conclusion"
+   ],
+   "local_path": "04_assets/maps/earth_sc01_cold_open.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc01_cold_open",
+    "sc07_amagi_wall",
+    "sc28_conclusion"
+   ],
+   "local_path": "04_assets/maps/earth_sc01_cold_open.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc02_meiji_twist",
+    "sc06_distance_gap",
+    "sc11_edo_economy_diagram",
+    "sc13_meiji_timeline",
+    "sc18_okubo_osako_episode",
+    "sc22_ferry_time_chart",
+    "sc27_population_chart"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z10_34_86000_139_23000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc02_meiji_twist",
+    "sc03_yardstick",
+    "sc12_edo_night_lights_rehook",
+    "sc16_viewer_pause",
+    "sc19_aha_overlay",
+    "sc20_rehook_modern_shift"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 静岡県"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc03_yardstick",
+    "sc19_aha_overlay"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z9_35_15000_139_20000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc04_clues",
+    "sc08_izu_east_coast_photo",
+    "sc10_teppozu_episode",
+    "sc14_kaisho_abolition_quote",
+    "sc17_dajokan_quote",
+    "sc21_tokai_kisen_episode",
+    "sc25_shinagawa_plate_episode",
+    "sc29_viewer_question"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z10_35_68120_139_76710.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc07_amagi_wall"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc12_edo_night_lights_rehook"
+   ],
+   "local_path": "04_assets/maps/nightlights_sc12_edo_night_lights_rehook.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc16_viewer_pause"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z9_35_18000_139_10000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc23_1986_eruption_compare"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_34_73600_139_37500.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "primary_document",
+   "title": "法令全書 明治十一年 太政官布告第1号",
+   "publisher_or_institution": "国立公文書館（デジタルアーカイブ）",
+   "year": "1878",
+   "url": "https://www.digital.archives.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc02_meiji_twist",
+    "sc04_clues",
+    "sc13_meiji_timeline",
+    "sc16_viewer_pause",
+    "sc17_dajokan_quote",
+    "sc19_aha_overlay",
+    "sc28_conclusion"
+   ],
+   "local_path": "",
+   "notes": "明治11年（1878年）1月11日発令。「静岡県管下伊豆国八丈島始七島自今東京府管轄被仰付候條此旨布告候事」の条文により、伊豆大島を含む伊豆七島の東京府移管が決定した直接の法的根拠。"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "primary_document",
+   "title": "伊豆七島移管関係文書・東京都公文書館資料叢書第1巻『明治初年の伊豆諸島』",
+   "publisher_or_institution": "東京都公文書館",
+   "year": "1878",
+   "url": "https://www.archives.metro.tokyo.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc02_meiji_twist",
+    "sc04_clues",
+    "sc09_nirayama_tenryo",
+    "sc10_teppozu_episode",
+    "sc11_edo_economy_diagram",
+    "sc12_edo_night_lights_rehook",
+    "sc13_meiji_timeline",
+    "sc14_kaisho_abolition_quote",
+    "sc15_admin_vs_court_split",
+    "sc16_viewer_pause",
+    "sc18_okubo_osako_episode",
+    "sc19_aha_overlay",
+    "sc28_conclusion"
+   ],
+   "local_path": "",
+   "notes": "内務卿・大久保利通の上申要旨（東京裁判所への裁判事務帰属、明治4年島方会所廃止後の支障解消、静岡経由より東京航路が平易である点）、および明治11年2月6日付で静岡県令大迫貞清が東京府知事楠本正隆へ提出した「事務引渡之条件演説書」・七島戸籍帳・各島絵図等310冊余りの引継記録を収録。"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "modern_map",
+   "title": "地理院地図（電子国土Web）・色別標高図・地形図",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc01_cold_open",
+    "sc03_yardstick",
+    "sc05_island_scale",
+    "sc06_distance_gap",
+    "sc07_amagi_wall",
+    "sc08_izu_east_coast_photo",
+    "sc19_aha_overlay",
+    "sc23_1986_eruption_compare",
+    "sc26_port_medical_split",
+    "sc28_conclusion",
+    "sc29_viewer_question"
+   ],
+   "local_path": "",
+   "notes": "伊豆半島東岸〜伊豆大島の最短約22km（伊東港約36km）、東京・竹芝までの航路・直線距離、静岡市までの直線約91kmと天城山系（最高1,406m）・三原山（758m）の標高断面を同一尺度で検証するための基礎地図データ。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "statistics",
+   "title": "大島町町勢要覧（資料編）および令和2年国勢調査",
+   "publisher_or_institution": "東京都大島町・総務省統計局",
+   "year": "2020",
+   "url": "https://www.town.oshima.tokyo.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc05_island_scale",
+    "sc08_izu_east_coast_photo",
+    "sc12_edo_night_lights_rehook",
+    "sc20_rehook_modern_shift",
+    "sc21_tokai_kisen_episode",
+    "sc25_shinagawa_plate_episode",
+    "sc27_population_chart"
+   ],
+   "local_path": "",
+   "notes": "伊豆大島（大島町）の面積90.76平方km、昭和30年（1955年）4月1日の6村合併発足時の人口12,854人（3,286世帯）、平成27年（2015年）7,884人、令和2年（2020年）国勢調査7,102人の人口推移および行政沿革を参照。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "primary_document",
+   "title": "昭和61年(1986年)伊豆大島噴火 災害時火山現象調査報告",
+   "publisher_or_institution": "気象庁",
+   "year": "1987",
+   "url": "https://www.jma.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc23_1986_eruption_compare",
+    "sc24_1986_evacuation_scale"
+   ],
+   "local_path": "",
+   "notes": "1986年（昭和61年）11月15日の山頂噴火および11月21日の山腹割れ目噴火、島民・観光客約1万1,000人余りの全島避難（人的被害ゼロ、熱海・伊東・稲取方面および東京都特別区への避難）、12月19〜22日の帰島記録を詳報。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "local_history",
+   "title": "東海汽船航路沿革・運航時刻および東京都島しょ概況資料",
+   "publisher_or_institution": "東海汽船株式会社・東京都総務局",
+   "year": "2026",
+   "url": "https://www.tokaikisen.co.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc01_cold_open",
+    "sc03_yardstick",
+    "sc06_distance_gap",
+    "sc20_rehook_modern_shift",
+    "sc21_tokai_kisen_episode",
+    "sc22_ferry_time_chart",
+    "sc24_1986_evacuation_scale",
+    "sc25_shinagawa_plate_episode",
+    "sc26_port_medical_split",
+    "sc27_population_chart",
+    "sc28_conclusion"
+   ],
+   "local_path": "",
+   "notes": "明治22年（1889年）東京湾汽船（現・東海汽船）の霊岸島拠点設立、明治40年（1907年）東京府命令航路契約、および現代の竹芝航路（約120km・ジェット船約1時間45分）、熱海航路（約45分）、伊東・稲取季節運航（約35分前後）の距離・所要時間を参照。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "primary_document",
+   "title": "法令全書 明治11年 太政官布告第1号",
+   "publisher_or_institution": "国立公文書館",
+   "year": "1878",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc04_clues"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "primary_document",
+   "title": "伊豆七島移管関係文書・東京都総務局「公文書館の書庫から」",
+   "publisher_or_institution": "東京都公文書館",
+   "year": "1878",
+   "url": "https://www.archives.metro.tokyo.lg.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc14_kaisho_abolition_quote"
+   ],
+   "local_path": "",
+   "notes": "明治初年の伊豆諸島 解説 / 行政と司法・商流のねじれが露呈",
+   "citation_text": "東京都公文書館『伊豆七島移管関係文書』・東京都総務局資料"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "primary_document",
+   "title": "法令全書 明治十一年 太政官布告第1号",
+   "publisher_or_institution": "国立公文書館（太政官）",
+   "year": "1878",
+   "url": "https://www.digital.archives.go.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc17_dajokan_quote"
+   ],
+   "local_path": "",
+   "notes": "明治十一年 一月十一日 布告第一号 / 一通の布告が海の県境を塗り替えた",
+   "citation_text": "国立公文書館『法令全書』明治11年太政官布告第1号"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "primary_document",
+   "title": "東京湾汽船設立・命令航路史料",
+   "publisher_or_institution": "東海汽船・東京都公文書館",
+   "year": "1889〜1907",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc21_tokai_kisen_episode"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "archival_photo",
+   "title": "太政官布告第五十五号 : 御服制・御馬具制之図",
+   "publisher_or_institution": "[ ] (国立国会図書館デジタルコレクション)",
+   "year": "1880",
+   "url": "https://dl.ndl.go.jp/pid/789515",
+   "license": "国立国会図書館デジタルコレクション（保護期間満了・インターネット公開）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc04_clues"
+   ],
+   "local_path": "04_assets/images/sc04_clues.jpg",
+   "notes": "資料: 太政官布告第五十五号 : 御服制・御馬具制之図（国立国会図書館デジタルコレクション）"
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "archival_photo",
+   "title": "Hatsushima and Izu Oshima seen from a distance 2025 Feb 24 04-29PM.jpeg",
+   "publisher_or_institution": "Nesnad (Wikimedia Commons)",
+   "year": "2025",
+   "url": "https://commons.wikimedia.org/wiki/File:Hatsushima_and_Izu_Oshima_seen_from_a_distance_2025_Feb_24_04-29PM.jpeg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc08_izu_east_coast_photo"
+   ],
+   "local_path": "04_assets/images/sc08_izu_east_coast_photo.jpeg",
+   "notes": "資料・写真: Nesnad / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "ai_illustration",
+   "title": "Wooden human skeleton.jpg",
+   "publisher_or_institution": "Momotarou2012 (Wikimedia Commons)",
+   "year": "2013",
+   "url": "https://commons.wikimedia.org/wiki/File:Wooden_human_skeleton.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc11_edo_economy_diagram"
+   ],
+   "local_path": "04_assets/images/sc11_edo_economy_diagram_illustration.png",
+   "notes": "イラスト: Momotarou2012 / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "archival_photo",
+   "title": "Shizuoka Prefectural Government Office Main Building 201910.jpg",
+   "publisher_or_institution": "Suikotei (Wikimedia Commons)",
+   "year": "2019",
+   "url": "https://commons.wikimedia.org/wiki/File:Shizuoka_Prefectural_Government_Office_Main_Building_201910.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc15_admin_vs_court_split"
+   ],
+   "local_path": "04_assets/images/sc15_admin_vs_court_split.jpg",
+   "notes": "資料・写真: Suikotei / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "archival_photo",
+   "title": "Edificio antiguo del Ministerio de Justicia de Japón - 2026 - 01.jpg",
+   "publisher_or_institution": "ProtoplasmaKid (Wikimedia Commons)",
+   "year": "2026",
+   "url": "https://commons.wikimedia.org/wiki/File:Edificio_antiguo_del_Ministerio_de_Justicia_de_Jap%C3%B3n_-_2026_-_01.jpg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc15_admin_vs_court_split"
+   ],
+   "local_path": "04_assets/images/sc15_admin_vs_court_split_secondary.jpg",
+   "notes": "資料・写真: ProtoplasmaKid / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "archival_photo",
+   "title": "Iwakura mission.jpg",
+   "publisher_or_institution": "Unknown authorUnknown author (Wikimedia Commons)",
+   "year": "1872",
+   "url": "https://commons.wikimedia.org/wiki/File:Iwakura_mission.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc18_okubo_osako_episode"
+   ],
+   "local_path": "04_assets/images/sc18_okubo_osako_episode.jpg",
+   "notes": "資料・写真: Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "archival_photo",
+   "title": "Eiichi Shibusawa in his final days.jpg",
+   "publisher_or_institution": "Bungeishunjū (Wikimedia Commons)",
+   "year": "1931",
+   "url": "https://commons.wikimedia.org/wiki/File:Eiichi_Shibusawa_in_his_final_days.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc21_tokai_kisen_episode"
+   ],
+   "local_path": "04_assets/images/sc21_tokai_kisen_episode.jpg",
+   "notes": "資料・写真: Bungeishunjū / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "archival_photo",
+   "title": "View from the Motomachi Port, Izu Oshima, Tokyo, Japan.JPG",
+   "publisher_or_institution": "(WT-shared) Shoestring at wts.wikivoyage (Wikimedia Commons)",
+   "year": "2011",
+   "url": "https://commons.wikimedia.org/wiki/File:View_from_the_Motomachi_Port,_Izu_Oshima,_Tokyo,_Japan.JPG",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "sc25_shinagawa_plate_episode"
+   ],
+   "local_path": "04_assets/images/sc25_shinagawa_plate_episode.jpg",
+   "notes": "資料・写真: (WT-shared) Shoestring at wts.wikivoyage / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-04",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}
