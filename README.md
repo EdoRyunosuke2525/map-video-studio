@@ -8,6 +8,7 @@ YouTube チャンネル **「見えてくる地理」** 向けの地理・土地
 - `docs/style_reference.md`: `@tochinoriyuu` チャンネルの構成・ビジュアル・出典表記リファレンス
 - `docs/research_and_upgrade_design.md`: 調査レポート・TTS比較・設計方針
 - `docs/google_earth_workflow.md`: Google Earth 風 3D カメラワーク（Remotion 3D + KML 連携）および DEM 地形断面図ガイド
+- `docs/youtube_studio_workflow.md` / `.agents/skills/youtube-studio-ops/SKILL.md`: YouTube Studio ブラウザ運用（6:00/18:00 予約最適化・Shorts 関連動画・終了画面・情報カード）ガイド & スキル
 - `config/pronunciation_dict.yaml`: TTS 読み辞書（字幕は漢字のまま、音声合成にだけ正しい読みを適用。個人追加は `config/pronunciation_dict.local.yaml`）
 - `prompts/`: 外部化されたプロンプト（`theme.md`, `plan.md`, `script.md`, `thumbnail.md`, `shorts.md`）
 - `schemas/`: JSON Schema 定義（`theme`, `plan`, `script`, `timings`, `credits`, `sources`, `thumbnail(_variants)`, `youtube_metadata`, `shorts`, `short_metadata`）
