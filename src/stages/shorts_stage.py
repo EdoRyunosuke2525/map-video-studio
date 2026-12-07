@@ -73,6 +73,21 @@ DEFAULT_SHORTS_SETTINGS: dict[str, Any] = {
     "render_timeout_sec": 1800,
     "default_hashtags": ["#Shorts", "#地理", "#見えてくる地理"],
     "tts_overrides": {},
+    "quality": {},
+}
+
+# Stayed-to-watch guards (docs/hit_analysis.md §9, 24 Shorts measured 2026-12-07). Overridable in
+# config/pipeline.yaml → shorts.quality.
+DEFAULT_SHORTS_QUALITY: dict[str, Any] = {
+    # The first 2 seconds: words that made viewers swipe (DID 29.9 %, ゼロメートル 24.3 %, 暗渠 27.7 %).
+    "opening_jargon": ["DID", "人口集中地区", "都市雇用圏", "パーミル", "ゼロメートル", "暗渠", "盛土", "密度"],
+    # Segments 0-1: area units / criteria definitions (4 Shorts, mean stayed-to-watch 35 % vs 52 %).
+    "early_heavy_terms": ["平方キロ", "平方メートル", "㎡", "㎢", "ヘクタール", "基準は", "とされます"],
+    "early_segments": 2,
+    # myth_bust lost to its sibling Short in 5/5 runs (mean stayed-to-watch 41.6 % vs 56.2 %).
+    "discouraged_angles": ["myth_bust"],
+    # Hooks without a concrete number: 45.3 % vs 51.3 %; one number in segments 0-1: 42.7 %.
+    "require_number_in_hook": True,
 }
 
 ANGLE_ORDER = ("cold_open_mystery", "aha_reveal", "surprising_number", "comparison", "myth_bust")
@@ -222,7 +237,13 @@ def autofix_shorts(payload: dict[str, Any], script_data: dict[str, Any] | None =
     return payload
 
 
-_SHORTS_OPENING_JARGON = ("DID", "人口集中地区", "都市雇用圏", "パーミル", "海抜ゼロメートル地帯")
+_HOOK_NUMBER_RE = re.compile(r"[0-9０-９]|[一二三四五六七八九十百千]+(?:万|倍|割|年|人|か所|県|市|駅|本|分の)")
+
+
+def shorts_quality(settings: dict[str, Any]) -> dict[str, Any]:
+    merged = copy.deepcopy(DEFAULT_SHORTS_QUALITY)
+    merged.update({k: v for k, v in (settings.get("quality") or {}).items() if v is not None})
+    return merged
 
 
 def validate_shorts(
@@ -238,6 +259,9 @@ def validate_shorts(
         errors.append(f"Return exactly {count} short(s) in 'shorts' (got {len(shorts)}).")
     scene_ids = {sc.get("scene_id") for sc in script_data.get("scenes") or []}
     lo, hi = char_budget(settings)
+    quality = shorts_quality(settings)
+    discouraged = set(quality.get("discouraged_angles") or [])
+    early_n = max(1, int(quality.get("early_segments") or 2))
     angles: list[str] = []
     scene_sets: list[set[str]] = []
     for i, short in enumerate(shorts):
@@ -251,11 +275,28 @@ def validate_shorts(
         first = str((segs[0] if segs else {}).get("narration") or "").strip()
         if len(first) > 40:
             errors.append(f"shorts[{i}].segments[0].narration is {len(first)} chars; the hook must be <= 28-40 chars.")
-        jargon_hits = [w for w in _SHORTS_OPENING_JARGON if w in first]
+        jargon_hits = [w for w in quality.get("opening_jargon") or [] if w in first]
         if jargon_hits:
             errors.append(
                 f"shorts[{i}].segments[0].narration uses jargon ({', '.join(jargon_hits)}) in the first 2 seconds; "
                 "open with plain Japanese + well-known place/number instead."
+            )
+        if quality.get("require_number_in_hook") and first and not _HOOK_NUMBER_RE.search(first):
+            errors.append(
+                f"shorts[{i}].segments[0].narration has no concrete number; open with a gap the viewer can see "
+                "(e.g. 「高松より松山の方が、9万4千人も人口が多い。なぜ？」)."
+            )
+        early = "".join(str(s.get("narration") or "") for s in segs[:early_n])
+        heavy = [w for w in quality.get("early_heavy_terms") or [] if w in early]
+        if heavy:
+            errors.append(
+                f"shorts[{i}] segments 1-{early_n} use area units / definitions ({', '.join(heavy)}); "
+                "keep the first 5 seconds on the contrast between two places and one rounded number."
+            )
+        if str(short.get("angle") or "") in discouraged:
+            errors.append(
+                f"shorts[{i}].angle '{short.get('angle')}' loses viewers (denying a premise they never held); "
+                "use cold_open_mystery / comparison / surprising_number with two well-known places and a number gap."
             )
         if any(first.startswith(g) for g in GREETING_OPENERS):
             errors.append(f"shorts[{i}] opens with a greeting/preamble; start with the question or number.")

@@ -731,6 +731,15 @@ shorts:
   bgm_volume: 0.09
   render_timeout_sec: 1800
   default_hashtags: ["#Shorts", "#地理", "#見えてくる地理"]
+  # Stayed-to-watch gates (validate_shorts; docs/hit_analysis.md §9). Stayed-to-watch explains views
+  # (r = 0.78 on 24 Shorts); length does not (r = -0.03). Backtest: passing Shorts 812 views / 56.0 %,
+  # rejected 450 views / 41.8 %.
+  quality:
+    opening_jargon: ["DID", "人口集中地区", "都市雇用圏", "パーミル", "ゼロメートル", "暗渠", "盛土", "密度"]
+    early_heavy_terms: ["平方キロ", "平方メートル", "㎡", "㎢", "ヘクタール", "基準は", "とされます"]
+    early_segments: 2
+    discouraged_angles: ["myth_bust"]
+    require_number_in_hook: true
   # Slightly brisker delivery than the long-form narration (merged into tts.<backend>)
   tts_overrides:
     aivisspeech:

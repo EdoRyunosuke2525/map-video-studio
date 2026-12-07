@@ -407,6 +407,28 @@ def test_shorts_jargon_gate_compaction_and_enriched_metadata(tmp_path: Path):
     jargon_bad["shorts"][0]["segments"][0]["narration"] = "松山のDID人口は高松の約2倍です。"
     assert any("jargon" in err for err in validate_shorts(jargon_bad, script_data, count=1, settings=settings))
 
+    # Measured 2026-12-07 (docs/hit_analysis.md §9): number-less hooks, early area units/definitions
+    # and myth_bust openings were the low stayed-to-watch Shorts.
+    def errs_for(mutate):
+        spec = json.loads(json.dumps(fixed))
+        mutate(spec["shorts"][0])
+        return "\n".join(validate_shorts(spec, script_data, count=1, settings=settings))
+
+    no_number = errs_for(lambda s: s["segments"][0].update(narration="湖が消えたのは、水位が下がったから？"))
+    assert "no concrete number" in no_number
+    kanji_number = errs_for(lambda s: s["segments"][0].update(narration="高松より松山の方が、九万人も多い。なぜ？"))
+    assert "no concrete number" not in kanji_number
+    area = errs_for(lambda s: s["segments"][1].update(narration="面積48.20平方キロメートル、人口404人の村です。" + "あ" * 60))
+    assert "area units" in area
+    late_area = errs_for(lambda s: s["segments"][3].update(narration="面積は48平方キロ。続きは本編で。"))
+    assert "area units" not in late_area
+    assert "myth_bust" in errs_for(lambda s: s.update(angle="myth_bust"))
+    relaxed = dict(settings, quality={"discouraged_angles": [], "require_number_in_hook": False})
+    spec = json.loads(json.dumps(fixed))
+    spec["shorts"][0]["angle"] = "myth_bust"
+    spec["shorts"][0]["segments"][0]["narration"] = "湖が消えたのは、水位が下がったから？"
+    assert validate_shorts(spec, script_data, count=1, settings=relaxed) == []
+
     rp = RunPaths(run_id="20261206_test", root=tmp_path / "r")
     rp.root.mkdir(parents=True, exist_ok=True)
     rp.script_file.write_text(json.dumps(script_data, ensure_ascii=False), encoding="utf-8")
