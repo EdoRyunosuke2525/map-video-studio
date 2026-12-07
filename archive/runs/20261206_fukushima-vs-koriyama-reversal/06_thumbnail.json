@@ -1,0 +1,231 @@
+{
+ "variant_id": "v1",
+ "concept": "map_focus",
+ "top_hook": "なぜ福島より郡山が",
+ "bottom_impact": "4.5万人も多い謎",
+ "emphasis_word": "4.5万人",
+ "badge_text": "人口逆転",
+ "question_mark_accent": true,
+ "selected_scene_id": "s01",
+ "visual_style": "illustrated_map",
+ "color_scheme": "yellow_red",
+ "text_layout": "outlined",
+ "map_callout": "県庁は福島市",
+ "illustration_elements": {
+  "motif": "compare_buildings",
+  "highlight_region_name": "郡山市",
+  "pointer_arrow": false,
+  "neighbor_labels": [
+   "福島市",
+   "郡山市"
+  ],
+  "compare_items": [
+   {
+    "label": "郡山市",
+    "tag_text": "33万人",
+    "scale": "large",
+    "icon": "skyscraper",
+    "position": "auto",
+    "highlight": true,
+    "lat": 37.4005,
+    "lon": 140.3597
+   },
+   {
+    "label": "福島市",
+    "tag_text": "28万人",
+    "scale": "small",
+    "icon": "building",
+    "position": "auto",
+    "highlight": false,
+    "lat": 37.7608,
+    "lon": 140.4747
+   }
+  ]
+ },
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "ctr_estimate": 8,
+ "ctr_reason": "実測の勝ち構図：2都市の建物差と逆転",
+ "rationale": "県庁所在地を郡山が抜く逆転を実座標の建物サイズ差で見せる王道案。",
+ "variants": [
+  {
+   "variant_id": "v1",
+   "concept": "map_focus",
+   "top_hook": "なぜ福島より郡山が",
+   "bottom_impact": "4.5万人も多い謎",
+   "emphasis_word": "4.5万人",
+   "badge_text": "人口逆転",
+   "question_mark_accent": true,
+   "selected_scene_id": "s01",
+   "visual_style": "illustrated_map",
+   "color_scheme": "yellow_red",
+   "text_layout": "outlined",
+   "map_callout": "県庁は福島市",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "郡山市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "福島市",
+     "郡山市"
+    ],
+    "compare_items": [
+     {
+      "label": "郡山市",
+      "tag_text": "33万人",
+      "scale": "large",
+      "icon": "skyscraper",
+      "position": "auto",
+      "highlight": true,
+      "lat": 37.4005,
+      "lon": 140.3597
+     },
+     {
+      "label": "福島市",
+      "tag_text": "28万人",
+      "scale": "small",
+      "icon": "building",
+      "position": "auto",
+      "highlight": false,
+      "lat": 37.7608,
+      "lon": 140.4747
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 8,
+   "ctr_reason": "実測の勝ち構図：2都市の建物差と逆転",
+   "rationale": "県庁所在地を郡山が抜く逆転を実座標の建物サイズ差で見せる王道案。"
+  },
+  {
+   "variant_id": "v2",
+   "concept": "illustration_compare",
+   "top_hook": "広さ同じなのに",
+   "bottom_impact": "4.5万人も差がつく",
+   "emphasis_word": "4.5万人",
+   "badge_text": "面積同じ",
+   "question_mark_accent": true,
+   "selected_scene_id": "s02",
+   "visual_style": "illustrated_compare",
+   "color_scheme": "gold_white",
+   "text_layout": "outlined",
+   "map_callout": "福島市と郡山市",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "郡山市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "福島市",
+     "郡山市"
+    ],
+    "compare_items": [
+     {
+      "label": "福島市",
+      "tag_text": "757km²",
+      "scale": "medium",
+      "icon": "building",
+      "position": "left",
+      "highlight": false,
+      "lat": 37.7608,
+      "lon": 140.4747
+     },
+     {
+      "label": "郡山市",
+      "tag_text": "768km²",
+      "scale": "medium",
+      "icon": "skyscraper",
+      "position": "right",
+      "highlight": true,
+      "lat": 37.4005,
+      "lon": 140.3597
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 7,
+   "ctr_reason": "面積同じという構造の謎を数字で提示",
+   "rationale": "面積がほぼ同じという数字カードで構造の差を見せる対比案。"
+  },
+  {
+   "variant_id": "v3",
+   "concept": "hook_banner",
+   "top_hook": "県庁ゼロの郡山が",
+   "bottom_impact": "4.5万人も上回る？",
+   "emphasis_word": "4.5万人",
+   "badge_text": "県都敗北",
+   "question_mark_accent": true,
+   "selected_scene_id": "s24",
+   "visual_style": "banner_impact",
+   "color_scheme": "cyan_yellow",
+   "text_layout": "banner",
+   "map_callout": "福島市 vs 郡山市",
+   "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "郡山市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "福島市",
+     "郡山市"
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 7,
+   "ctr_reason": "暗地図と2段バナーで意外性を強調",
+   "rationale": "県庁がない街が上回る意外性を高コントラストの問いでぶつける案。"
+  }
+ ],
+ "recommended_index": 0,
+ "youtube_titles": {
+  "options": [
+   {
+    "title": "なぜ県都・福島より郡山の方が人口が多い？ 33万人と28万人を分けた水路と鉄道の差",
+    "pattern": "contrast",
+    "rationale": "実測の勝ち構文「常識の肩書き＋逆転」に両市の実数を添えた本命。"
+   },
+   {
+    "title": "県庁がないのに福島市を抜いた郡山 33万人と28万人、分かれ道は猪苗代湖の水",
+    "pattern": "reveal",
+    "rationale": "肩書きの逆転に猪苗代湖の水という種明かしを予告する。"
+   },
+   {
+    "title": "なぜ県庁所在地の福島市が郡山市に抜かれた？ 面積はほぼ同じ757km²と768km²",
+    "pattern": "question",
+    "rationale": "面積が同じという第二の違和感で疑問を深める。"
+   },
+   {
+    "title": "県都・福島市が28万人、郡山市は33万人 人口を逆転させた疏水と線路の話",
+    "pattern": "number_gap",
+    "rationale": "両市の実数を先頭に置き逆転の事実を端的に示す。"
+   },
+   {
+    "title": "水のない原野が県内屈指の都市になった理由 県都・福島を超えた郡山の地図",
+    "pattern": "reveal",
+    "rationale": "原野から都市へという歴史の意外性で興味を引く。"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

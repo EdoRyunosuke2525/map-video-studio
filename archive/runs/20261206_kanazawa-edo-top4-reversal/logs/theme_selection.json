@@ -1,0 +1,219 @@
+{
+ "mode": "auto_agy",
+ "candidates": [
+  {
+   "core_paradox": "江戸時代中期（1750年頃）には推定人口約12.8万人と江戸・大坂・京に次ぐ日本第4位の大都市で、広島（約7.8万人）や仙台（約6万人）の約2倍の規模を誇った金沢が、現代では46.3万人にとどまり、仙台（109万人）や広島（120万人）に大きく逆転されている。",
+   "featured_places": [
+    "石川県金沢市",
+    "宮城県仙台市",
+    "広島県広島市"
+   ],
+   "format_type": "single_deep_dive",
+   "genre": "rise_and_fall",
+   "hook_angle": "fallen_number_one",
+   "hypothesis_hook": "「日本海側の豪雪地帯だから発展が遅れた」と思われがちだが、金沢は江戸時代から雪国でありながら日本4位の大都市だった。逆転の決定的要因は、犀川・浅野川に挟まれた狭小な扇状地と背後の山地に阻まれた都市拡張の限界、そして明治以降の幹線鉄道網（太平洋ベルト・東北本線・山陽本線）と広域都市圏形成の差にある。",
+   "key_question": "なぜ江戸時代は日本第4位の大都市だった金沢が、現代では46万人にとどまり仙台や広島に大きく抜かれたのか？",
+   "novelty_reason": "過去32本で未開拓の北陸地方を舞台に、「江戸時代4位→現代46万人」という誰もが知る歴史常識と現代統計の強烈な落差（gap=5）を、色別標高図と鉄道網・人口推移の重ね合わせ（map_reveal=5）で鮮やかに解き明かす。直近で続いたboundary_mysteryやversus_compareとも形式・切り口・地域がすべて異なりfreshness=5。",
+   "primary_sources_hint": "総務省国勢調査（1920年〜2020年）、江戸時代都市人口推計史料、国土地理院（色別標高図・治水地形分類図・旧版地形図）、国土数値情報（鉄道・行政区域）、金沢市史・石川県統計書",
+   "region": "北陸（石川県）",
+   "reveal_layers": [
+    "elevation",
+    "transport",
+    "statistics"
+   ],
+   "scores": {
+    "freshness": 5,
+    "gap": 5,
+    "map_reveal": 5,
+    "myth_bust": 5,
+    "relatability": 4,
+    "verifiability": 5
+   },
+   "target_place": "石川県金沢市",
+   "theme_slug": "kanazawa-edo-top4-reversal",
+   "thumbnail_hook": "江戸4位がなぜ46万人？",
+   "title": "なぜ江戸時代4位の大都市・金沢は46万人に？ 仙台・広島に抜かれた地形と鉄道の壁"
+  },
+  {
+   "core_paradox": "江戸時代は「城下町・駿府」で明治以降は県庁所在地である静岡市（約68万人）より、県庁所在地ではない浜松市（約78万人）の方が約10万人人口が多い。しかも2000年国勢調査までは静岡市の方が多かったのに、2005年に逆転した。",
+   "featured_places": [
+    "静岡県浜松市",
+    "静岡県静岡市"
+   ],
+   "format_type": "versus_compare",
+   "genre": "versus",
+   "hook_angle": "counterintuitive_stat",
+   "hypothesis_hook": "「平成の大合併で浜松が広い市域を合併したから」だけで片付けられがちだが、色別標高図を見ると静岡平野は駿河湾と山地に挟まれて可住地が狭く、浜松は天竜川扇状地と三方原台地の広大な平地を基盤に繊維・楽器・輸送機器の工業集積を築いた地形差が根本にある。",
+   "key_question": "なぜ県庁所在地・静岡市より浜松市の方が約10万人も人口が多く、2005年に両市の規模が逆転したのか？",
+   "novelty_reason": "「県庁所在地なのに隣に抜かれた」という実測ヒット型（肩書き＋数字の逆転）の典型。2005年合併による逆転と地形・産業基盤の差という2段階の納得感がある。直近のversus_compareや静岡県東部テーマと少し重なるためfreshnessは3点。",
+   "primary_sources_hint": "総務省国勢調査（1920年〜2020年・2005年逆転データ）、国土地理院（色別標高図・陰影起伏図）、国土数値情報（行政区域・可住地面積）、静岡市史・浜松市史",
+   "region": "東海（静岡県中部・西部）",
+   "reveal_layers": [
+    "elevation",
+    "boundary",
+    "statistics"
+   ],
+   "scores": {
+    "freshness": 3,
+    "gap": 5,
+    "map_reveal": 5,
+    "myth_bust": 4,
+    "relatability": 5,
+    "verifiability": 5
+   },
+   "target_place": "静岡県浜松市・静岡市",
+   "theme_slug": "shizuoka-vs-hamamatsu-reversal",
+   "thumbnail_hook": "県都より10万人多い謎",
+   "title": "なぜ県庁所在地・静岡より浜松の方が人口が多い？ 78万人と68万人を分けた地形と合併"
+  },
+  {
+   "core_paradox": "明治の廃藩置県で各地の伝統的な大城下町が県庁所在地になれず、港町や小規模な宿場町に県の中心を奪われて人口・規模でも逆転された都市が全国に点在する。",
+   "featured_places": [
+    "青森県弘前市",
+    "福島県会津若松市",
+    "兵庫県姫路市",
+    "神奈川県小田原市",
+    "新潟県長岡市"
+   ],
+   "format_type": "multi_city_list",
+   "genre": "ranking_list",
+   "hook_angle": "infrastructure_fork",
+   "hypothesis_hook": "「政治的な力関係だけで決まった」と思われがちだが、地図に開港場と明治の幹線鉄道網を重ねると、防衛重視の内陸城下町から「海運・鉄道・中央との距離」を優先する近代国家のインフラ基準へ価値観が切り替わった明確な法則が浮かび上がる。",
+   "key_question": "なぜ江戸時代まで地域の主役だった大城下町は明治に県庁を逃し、新興の港町や宿場町に逆転されたのか？",
+   "novelty_reason": "最近出番のないmulti_city_listかつinfrastructure_forkの組み合わせでfreshness=5。歴史・鉄道ファンに刺さる5都市比較で、最後に近代日本のインフラ転換という共通法則を回収できる。",
+   "primary_sources_hint": "国立公文書館（廃藩置県・県庁位置関連史料）、総務省国勢調査、国土地理院（地形図・旧版地形図）、国土数値情報（鉄道ネットワーク）、各市史",
+   "region": "全国（東北・関東・北陸・近畿）",
+   "reveal_layers": [
+    "transport",
+    "elevation",
+    "old_map"
+   ],
+   "scores": {
+    "freshness": 5,
+    "gap": 4,
+    "map_reveal": 4,
+    "myth_bust": 4,
+    "relatability": 5,
+    "verifiability": 5
+   },
+   "target_place": "全国5つの旧城下町（弘前・会津若松・姫路・小田原・長岡）",
+   "theme_slug": "castle-towns-lost-prefectural-capital",
+   "thumbnail_hook": "城下町が負けた法則",
+   "title": "なぜ城下町なのに県庁になれなかった？ 明治に逆転された「旧・地域の主役」5選"
+  },
+  {
+   "core_paradox": "活火山・桜島の火口から海を挟んでわずか約4kmという世界的にも極めて稀な至近距離にあり、背後は水を通しにくいシラス台地の急崖に囲まれているにもかかわらず、なぜ約59.3万人もの人々が鹿児島市に集中しているのか。",
+   "featured_places": [
+    "鹿児島県鹿児島市",
+    "桜島"
+   ],
+   "format_type": "single_deep_dive",
+   "genre": "why_paradox",
+   "hook_angle": "extreme_site_big_city",
+   "hypothesis_hook": "「城下町だったからそのまま残った」と片付けられがちだが、標高図と旧版地形図を重ねると、姶良カルデラが生んだ錦江湾の天然の良港・甲突川河口の沖積低地、そしてシラス台地を切り開いた近代の埋立・交通網という必然の立地構造が見えてくる。",
+   "key_question": "なぜ活火山・桜島からわずか4km、背後はシラス台地という過酷な立地に約59万人の鹿児島市が築かれたのか？",
+   "novelty_reason": "極限立地大都市の王道テーマで、桜島・錦江湾・シラス台地という標高図・火山地形図の視覚的インパクト（map_reveal=5）が極めて強い。南九州は過去未出。",
+   "primary_sources_hint": "国土地理院（色別標高図・火山基本図・旧版地形図）、総務省国勢調査（2020年）、気象庁桜島火山観測データ、鹿児島市史",
+   "region": "九州（鹿児島県）",
+   "reveal_layers": [
+    "elevation",
+    "old_map",
+    "statistics"
+   ],
+   "scores": {
+    "freshness": 4,
+    "gap": 4,
+    "map_reveal": 5,
+    "myth_bust": 4,
+    "relatability": 4,
+    "verifiability": 5
+   },
+   "target_place": "鹿児島県鹿児島市",
+   "theme_slug": "kagoshima-sakurajima-4km-city",
+   "thumbnail_hook": "活火山4kmに59万人",
+   "title": "なぜ活火山から約4kmに59万人？ 灰とシラス台地に築かれた南九州の巨城・鹿児島"
+  },
+  {
+   "core_paradox": "日本最大の総貯水容量（6億6,000万立方メートル）を誇る徳山ダムの建設により、かつて466世帯・約1,500人以上が暮らしていた岐阜県旧徳山村の8集落が1987年に全村廃村となり、地図から丸ごと姿を消した。",
+   "featured_places": [
+    "岐阜県揖斐川町（旧徳山村）",
+    "濃尾平野"
+   ],
+   "format_type": "single_deep_dive",
+   "genre": "rise_and_fall",
+   "hook_angle": "vanished_place",
+   "hypothesis_hook": "「限界集落だから沈んだ」のではなく、林業や養蚕で栄えた山間の一大集落だった。なぜ1,500人規模の村を丸ごと水没させてまで日本一の巨大な水がめを揖斐川最上流に造る必要があったのか、下流の濃尾平野・海抜ゼロメートル地帯の水系図と標高図が答えを示す。",
+   "key_question": "なぜ約1,500人が暮らした岐阜県・旧徳山村は、日本最大のダム湖の底に丸ごと消えることになったのか？",
+   "novelty_reason": "新旧空中写真で水没前後の村を直接対比でき、さらに下流の濃尾平野の治水・利水と繋がるスケールの大きな「消えた村」企画。岐阜県は直近で馬籠が出ているためfreshness=4。",
+   "primary_sources_hint": "国土地理院（新旧空中写真・旧版地形図・標高図）、総務省国勢調査（1970年旧徳山村）、水資源機構徳山ダム諸元資料、岐阜県・徳山村史",
+   "region": "中部（岐阜県西濃）",
+   "reveal_layers": [
+    "aerial_old_new",
+    "hydrology",
+    "elevation"
+   ],
+   "scores": {
+    "freshness": 4,
+    "gap": 4,
+    "map_reveal": 5,
+    "myth_bust": 4,
+    "relatability": 4,
+    "verifiability": 5
+   },
+   "target_place": "岐阜県揖斐川町（旧徳山村）",
+   "theme_slug": "tokuyama-village-submerged-dam",
+   "thumbnail_hook": "1つの村が丸ごと消滅",
+   "title": "なぜ日本最大のダム湖に1つの村が丸ごと沈んだ？ 地図から消えた岐阜・旧徳山村の謎"
+  }
+ ],
+ "selected_index": 0,
+ "selected_theme": {
+  "title": "なぜ江戸時代4位の大都市・金沢は46万人に？ 仙台・広島に抜かれた地形と鉄道の壁",
+  "theme_slug": "kanazawa-edo-top4-reversal",
+  "region": "北陸（石川県）",
+  "target_place": "石川県金沢市",
+  "core_paradox": "江戸時代中期（1750年頃）には推定人口約12.8万人と江戸・大坂・京に次ぐ日本第4位の大都市で、広島（約7.8万人）や仙台（約6万人）の約2倍の規模を誇った金沢が、現代では46.3万人にとどまり、仙台（109万人）や広島（120万人）に大きく逆転されている。",
+  "key_question": "なぜ江戸時代は日本第4位の大都市だった金沢が、現代では46万人にとどまり仙台や広島に大きく抜かれたのか？",
+  "format_type": "single_deep_dive",
+  "hook_angle": "fallen_number_one",
+  "genre": "rise_and_fall",
+  "reveal_layers": [
+   "elevation",
+   "transport",
+   "statistics"
+  ],
+  "featured_places": [
+   "石川県金沢市",
+   "宮城県仙台市",
+   "広島県広島市"
+  ],
+  "thumbnail_hook": "江戸4位がなぜ46万人？"
+ },
+ "ranking": [
+  {
+   "index": 0,
+   "title": "なぜ江戸時代4位の大都市・金沢は46万人に？ 仙台・広島に抜かれた地形と鉄道の壁",
+   "score": 31.85
+  },
+  {
+   "index": 2,
+   "title": "なぜ城下町なのに県庁になれなかった？ 明治に逆転された「旧・地域の主役」5選",
+   "score": 30.55
+  },
+  {
+   "index": 1,
+   "title": "なぜ県庁所在地・静岡より浜松の方が人口が多い？ 78万人と68万人を分けた地形と合併",
+   "score": 28.75
+  },
+  {
+   "index": 4,
+   "title": "なぜ日本最大のダム湖に1つの村が丸ごと沈んだ？ 地図から消えた岐阜・旧徳山村の謎",
+   "score": 28.45
+  },
+  {
+   "index": 3,
+   "title": "なぜ活火山から約4kmに59万人？ 灰とシラス台地に築かれた南九州の巨城・鹿児島",
+   "score": 27.7
+  }
+ ]
+}

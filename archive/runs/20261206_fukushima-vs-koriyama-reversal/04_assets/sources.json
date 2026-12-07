@@ -1,0 +1,653 @@
+{
+ "generated_at": "2026-12-06T15:52:36.824582+09:00",
+ "video_title": "県都・福島より郡山が4.5万人多いのはなぜ？ 水路と線路が分けた2つの街",
+ "target_place": "福島県福島市・郡山市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(37.58, 140.42), zoom=9"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "global",
+    "s07",
+    "s19"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z9_37_58000_140_42000.png",
+   "notes": "zoom=9, center=(37.58, 140.42)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s18",
+    "s29"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s04",
+    "s11",
+    "s29"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02",
+    "s08",
+    "s10",
+    "s11",
+    "s13",
+    "s17",
+    "s21",
+    "s26",
+    "s28"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z9_37_58000_140_38000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02",
+    "s06",
+    "s15",
+    "s21",
+    "s23",
+    "s26"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 福島市"
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03",
+    "s05",
+    "s09",
+    "s12",
+    "s16",
+    "s20",
+    "s22",
+    "s25",
+    "s27"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z9_37_45000_140_25000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s06",
+    "s14",
+    "s23"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z9_37_57600_140_42000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 東北線"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z8_37_50000_140_40000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_37_39900_140_37200.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "aerial_photo",
+   "title": "NASA VIIRS Black Marble（夜間光衛星タイル）",
+   "publisher_or_institution": "NASA EOSDIS GIBS",
+   "year": "",
+   "url": "https://earthdata.nasa.gov/gibs",
+   "license": "Public Domain (NASA EOSDIS GIBS)",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "04_assets/maps/gsi_viirs_black_marble_z8_37_40000_140_55000.png",
+   "notes": "VIIRS Black Marble mosaic"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "04_assets/maps/nightlights_s24.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Night-light prefecture boundaries"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "令和2年国勢調査 人口等基本集計（市区町村別人口・2010年・2015年の時系列）",
+   "publisher_or_institution": "総務省統計局（e-Stat）",
+   "year": "2020",
+   "url": "https://www.e-stat.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s05",
+    "s06",
+    "s22",
+    "s24",
+    "s25",
+    "s27",
+    "s29"
+   ],
+   "local_path": "",
+   "notes": "郡山市327,692人・福島市282,693人・いわき市332,931人。2010・2015年の市別値は同サイトの時系列表で再確認し、現市域に揃える。URLはポータルのトップで、該当表は台本化時に特定する。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "statistics",
+   "title": "全国都道府県市区町村別面積調",
+   "publisher_or_institution": "国土地理院",
+   "year": "2020",
+   "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02",
+    "s06",
+    "s23",
+    "s24"
+   ],
+   "local_path": "",
+   "notes": "福島市767.72km²・郡山市757.20km²・いわき市約1,232km²。人口密度の算出に使う。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "historical_map",
+   "title": "地理院地図（標高・旧版地図・空中写真1947〜48年）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2026",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03",
+    "s04",
+    "s06",
+    "s07",
+    "s11",
+    "s18",
+    "s19",
+    "s29"
+   ],
+   "local_path": "",
+   "notes": "駅付近の標高、明治期の旧版地図、米軍撮影空中写真に安積疏水の水路網を重ねる素材。ch1・ch4で使用。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "local_history",
+   "title": "日本遺産ストーリー「未来を拓いた『一本の水路』―大久保利通“最後の夢”と開拓者の軌跡―」",
+   "publisher_or_institution": "文化庁（日本遺産ポータルサイト）",
+   "year": "2016",
+   "url": "https://japan-heritage.bunka.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s28"
+   ],
+   "local_path": "",
+   "notes": "安積疏水と開拓の経緯（開成社、国営開墾、着工・通水年）の整理に使う。該当ページは台本化時に特定する。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "primary_document",
+   "title": "安積開拓・安積疏水関係公文書（内務省・開拓事業関連）",
+   "publisher_or_institution": "国立公文書館アジア歴史資料センター",
+   "year": "1878〜1882",
+   "url": "https://www.jacar.archives.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s10"
+   ],
+   "local_path": "",
+   "notes": "1878年の国営開墾決定、ファン・ドールンの現地調査、着工・通水の記録を検索して直接確認する。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "primary_document",
+   "title": "日本鉄道史・岩越鉄道／磐越東線の開業記録",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "1921",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s13",
+    "s14",
+    "s15",
+    "s17"
+   ],
+   "local_path": "",
+   "notes": "郡山駅・福島駅の開業日（1887年）、磐越西線・磐越東線・奥羽本線の開通年を一次資料で確認する。インターネット公開・保護期間満了分のみ使用。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "local_history",
+   "title": "郡山市史／福島市史（開成社、市制施行、行政区域変遷）",
+   "publisher_or_institution": "郡山市・福島市",
+   "year": "各年",
+   "url": "https://www.city.koriyama.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s09",
+    "s17",
+    "s26",
+    "s28"
+   ],
+   "local_path": "",
+   "notes": "開成社設立（1873年）、士族入植の藩数・戸数、市制施行年（福島1907年・郡山1924年）、2004年・2008年の編入を市史で確定する。福島市側は https://www.city.fukushima.fukushima.jp/ 。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ",
+   "publisher_or_institution": "国土交通省",
+   "year": "2024",
+   "url": "https://nlftp.mlit.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02",
+    "s14",
+    "s21",
+    "s23",
+    "s26"
+   ],
+   "local_path": "",
+   "notes": "2市とその周辺市町村の境界を地図に描く。人口時系列を現市域に揃える際の補助に使う。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "local_history",
+   "title": "日本遺産ストーリー",
+   "publisher_or_institution": "文化庁",
+   "year": "2016",
+   "url": "https://japan-heritage.bunka.go.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "",
+   "notes": "ストーリー概要 / 水路が街の出発点",
+   "citation_text": "文化庁 日本遺産ポータルサイト（2016年認定）"
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "primary_document",
+   "title": "日本鉄道史",
+   "publisher_or_institution": "鉄道省",
+   "year": "1921",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "other",
+   "title": "JR東日本 会社沿革",
+   "publisher_or_institution": "東日本旅客鉄道",
+   "year": "2026",
+   "url": "https://www.jreast.co.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "primary_document",
+   "title": "新産業都市建設促進法 関連資料",
+   "publisher_or_institution": "国立公文書館",
+   "year": "1964",
+   "url": "https://www.digital.archives.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "archival_photo",
+   "title": "Lake Inawashiro 02.jpg",
+   "publisher_or_institution": "Σ64 (Wikimedia Commons)",
+   "year": "2018",
+   "url": "https://commons.wikimedia.org/wiki/File:Lake_Inawashiro_02.jpg",
+   "license": "CC BY 3.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03"
+   ],
+   "local_path": "04_assets/images/s03.jpg",
+   "notes": "資料・写真: Σ64 / Wikimedia Commons (CC BY 3.0)"
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "archival_photo",
+   "title": "JR East Kōriyama Station Platform 3 in Koriyama City, Fukushima Pref 20250224.jpg",
+   "publisher_or_institution": "Mister0124 (Wikimedia Commons)",
+   "year": "2025",
+   "url": "https://commons.wikimedia.org/wiki/File:JR_East_K%C5%8Driyama_Station_Platform_3_in_Koriyama_City,_Fukushima_Pref_20250224.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03"
+   ],
+   "local_path": "04_assets/images/s03_secondary.jpg",
+   "notes": "資料・写真: Mister0124 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "archival_photo",
+   "title": "AsakaSosuiAtami.jpg",
+   "publisher_or_institution": "BehBeh (Wikimedia Commons)",
+   "year": "",
+   "url": "https://commons.wikimedia.org/wiki/File:AsakaSosuiAtami.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "04_assets/images/s08.jpg",
+   "notes": "資料・写真: BehBeh / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "ai_illustration",
+   "title": "JGSDF Rikkun Land Asaka City.JPG",
+   "publisher_or_institution": "STRONGlk7 (Wikimedia Commons)",
+   "year": "2012",
+   "url": "https://commons.wikimedia.org/wiki/File:JGSDF_Rikkun_Land_Asaka_City.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s10"
+   ],
+   "local_path": "04_assets/images/s10_illustration.png",
+   "notes": "イラスト: STRONGlk7 / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "archival_photo",
+   "title": "日本鉄道史",
+   "publisher_or_institution": "鉄道省 編 (国立国会図書館デジタルコレクション)",
+   "year": "1921",
+   "url": "https://dl.ndl.go.jp/pid/2127152",
+   "license": "国立国会図書館デジタルコレクション（保護期間満了・インターネット公開）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "04_assets/images/s13.jpg",
+   "notes": "資料: 日本鉄道史（国立国会図書館デジタルコレクション）"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "Yamagata Shinkansen line at Fukushima Station.jpg",
+   "publisher_or_institution": "山形新幹線 (Wikimedia Commons)",
+   "year": "2012",
+   "url": "https://commons.wikimedia.org/wiki/File:Yamagata_Shinkansen_line_at_Fukushima_Station.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "04_assets/images/s16.jpg",
+   "notes": "資料・写真: 山形新幹線 / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "archival_photo",
+   "title": "郡山駅前2016年末の夜景.jpg",
+   "publisher_or_institution": "Sugikats (Wikimedia Commons)",
+   "year": "2016",
+   "url": "https://commons.wikimedia.org/wiki/File:%E9%83%A1%E5%B1%B1%E9%A7%85%E5%89%8D2016%E5%B9%B4%E6%9C%AB%E3%81%AE%E5%A4%9C%E6%99%AF.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "04_assets/images/s20.jpg",
+   "notes": "資料・写真: Sugikats / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "archival_photo",
+   "title": "20110908 Prime Minister Visits Fukushima Prefecture 05.jpg",
+   "publisher_or_institution": "内閣官房内閣広報室 (Wikimedia Commons)",
+   "year": "2011",
+   "url": "https://commons.wikimedia.org/wiki/File:20110908_Prime_Minister_Visits_Fukushima_Prefecture_05.jpg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s27"
+   ],
+   "local_path": "04_assets/images/s27.jpg",
+   "notes": "資料・写真: 内閣官房内閣広報室 / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "archival_photo",
+   "title": "安積疏水麓山の飛瀑 - panoramio.jpg",
+   "publisher_or_institution": "Duff Figgy (Wikimedia Commons)",
+   "year": "2010",
+   "url": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E7%A9%8D%E7%96%8F%E6%B0%B4%E9%BA%93%E5%B1%B1%E3%81%AE%E9%A3%9B%E7%80%91_-_panoramio.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s28"
+   ],
+   "local_path": "04_assets/images/s28.jpg",
+   "notes": "資料・写真: Duff Figgy / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

@@ -1,0 +1,4586 @@
+{
+ "video_title": "なぜ40万人の県都・宮崎に新幹線がない？ 福島より大きい「新幹線空白の県都」5選",
+ "theme_slug": "shinkansen-less-capitals-5",
+ "target_place": "三重県津市・和歌山県和歌山市・鳥取県鳥取市・島根県松江市・宮崎県宮崎市",
+ "format_type": "multi_city_list",
+ "featured_places": [
+  "三重県津市",
+  "和歌山県和歌山市",
+  "鳥取県鳥取市",
+  "島根県松江市",
+  "宮崎県宮崎市"
+ ],
+ "map_center": {
+  "lat": 34.5,
+  "lon": 134.5,
+  "zoom": 5
+ },
+ "reading_overrides": [
+  {
+   "surface": "津市",
+   "reading": "つし",
+   "kind": "place"
+  },
+  {
+   "surface": "津",
+   "reading": "つ",
+   "kind": "place",
+   "note": "三重県津市。単独表記"
+  },
+  {
+   "surface": "四日市市",
+   "reading": "よっかいちし",
+   "kind": "place"
+  },
+  {
+   "surface": "岐阜羽島",
+   "reading": "ぎふはしま",
+   "kind": "place"
+  },
+  {
+   "surface": "米原",
+   "reading": "まいばら",
+   "kind": "place"
+  },
+  {
+   "surface": "鈴鹿山脈",
+   "reading": "すずかさんみゃく",
+   "kind": "place"
+  },
+  {
+   "surface": "伊勢湾台風",
+   "reading": "いせわんたいふう",
+   "kind": "term"
+  },
+  {
+   "surface": "阪和電気鉄道",
+   "reading": "はんわでんきてつどう",
+   "kind": "facility"
+  },
+  {
+   "surface": "阪和電鉄",
+   "reading": "はんわでんてつ",
+   "kind": "facility"
+  },
+  {
+   "surface": "阪和",
+   "reading": "はんわ",
+   "kind": "facility"
+  },
+  {
+   "surface": "天王寺",
+   "reading": "てんのうじ",
+   "kind": "place"
+  },
+  {
+   "surface": "東和歌山駅",
+   "reading": "ひがしわかやまえき",
+   "kind": "facility"
+  },
+  {
+   "surface": "東和歌山",
+   "reading": "ひがしわかやま",
+   "kind": "place"
+  },
+  {
+   "surface": "南海鉄道",
+   "reading": "なんかいてつどう",
+   "kind": "facility"
+  },
+  {
+   "surface": "新大阪",
+   "reading": "しんおおさか",
+   "kind": "place"
+  },
+  {
+   "surface": "県都",
+   "reading": "けんと",
+   "kind": "term"
+  },
+  {
+   "surface": "鳥取大火",
+   "reading": "とっとりたいか",
+   "kind": "term"
+  },
+  {
+   "surface": "智頭急行",
+   "reading": "ちずきゅうこう",
+   "kind": "facility"
+  },
+  {
+   "surface": "智頭",
+   "reading": "ちず",
+   "kind": "place"
+  },
+  {
+   "surface": "上郡",
+   "reading": "かみごおり",
+   "kind": "place"
+  },
+  {
+   "surface": "姫路",
+   "reading": "ひめじ",
+   "kind": "place"
+  },
+  {
+   "surface": "宍道湖",
+   "reading": "しんじこ",
+   "kind": "place"
+  },
+  {
+   "surface": "伯備線",
+   "reading": "はくびせん",
+   "kind": "facility"
+  },
+  {
+   "surface": "振り子式",
+   "reading": "ふりこしき",
+   "kind": "term"
+  },
+  {
+   "surface": "並行在来線",
+   "reading": "へいこうざいらいせん",
+   "kind": "term"
+  },
+  {
+   "surface": "沿線自治体",
+   "reading": "えんせんじちたい",
+   "kind": "term"
+  },
+  {
+   "surface": "岩切章太郎",
+   "reading": "いわきりしょうたろう",
+   "kind": "person"
+  },
+  {
+   "surface": "日南海岸",
+   "reading": "にちなんかいがん",
+   "kind": "place"
+  },
+  {
+   "surface": "鹿児島中央",
+   "reading": "かごしまちゅうおう",
+   "kind": "place"
+  },
+  {
+   "surface": "盛岡",
+   "reading": "もりおか",
+   "kind": "place"
+  },
+  {
+   "surface": "甲府",
+   "reading": "こうふ",
+   "kind": "place"
+  },
+  {
+   "surface": "付近",
+   "reading": "ふきん",
+   "kind": "term"
+  },
+  {
+   "surface": "第三セクター",
+   "reading": "だいさんセクター",
+   "kind": "term"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "s00_01",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "chapter_subtitle": "人口40万人の県都に、新幹線がない",
+   "story_beat": "cold_open",
+   "narration": "宮崎市の人口は約40万人。新幹線が来ている福島市より、約12万人も多いんです。それなのに、宮崎県には新幹線の駅が1つもありません。なぜでしょうか？",
+   "highlight_tokens": [
+    "約40万人",
+    "福島市",
+    "約12万人",
+    "1つもありません"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "40万人の県都に駅ゼロ",
+    "callout_value": "40.1万人",
+    "callout_label": "宮崎市の人口",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 31.9156,
+     "lon": 131.432,
+     "zoom": 10,
+     "pitch": 55,
+     "bearing_start": -20,
+     "bearing_end": 15,
+     "camera_motion": "fly_in"
+    },
+    "markers": [
+     {
+      "name": "宮崎駅",
+      "lat": 31.9156,
+      "lon": 131.432,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "総務省統計局 国勢調査（2020年）／国土地理院 地理院タイル",
+    "source_ids": [
+     0,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020（2025年確定値が公表済みなら優先して差し替え）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "地理院地図（標準地図・色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "宮崎市の人口は約40万人。",
+    "新幹線が来ている福島市より、約12万人も多いんです。",
+    "それなのに、宮崎県には新幹線の駅が1つもありません。",
+    "なぜでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s00_02",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "misconception",
+   "narration": "県内に新幹線の駅がない県都は、本州と九州に5つあります。人口が少ないから、と思いますよね。",
+   "highlight_tokens": [
+    "5つ",
+    "人口が少ないから"
+   ],
+   "visual_type": "map_night_lights",
+   "visual_spec": {
+    "headline": "新幹線空白の県都5つ",
+    "map_style": "night_lights",
+    "map_view": {
+     "lat": 34.2,
+     "lon": 134.3,
+     "zoom": 5,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "night_lights": {
+     "eyebrow": "県内に新幹線駅なし",
+     "use_viirs_backdrop": true,
+     "dim_non_highlighted": true,
+     "definition_note": "本州・九州の県庁所在地で、県内に営業中・建設中の新幹線駅がない市",
+     "featured_cities": [
+      {
+       "name": "津市",
+       "lat": 34.7187,
+       "lon": 136.5056,
+       "population_label": "27.5万人",
+       "highlight": true,
+       "reveal_order": 1
+      },
+      {
+       "name": "和歌山市",
+       "lat": 34.2304,
+       "lon": 135.1708,
+       "population_label": "35.7万人",
+       "highlight": true,
+       "reveal_order": 2
+      },
+      {
+       "name": "鳥取市",
+       "lat": 35.5011,
+       "lon": 134.2351,
+       "population_label": "18.8万人",
+       "highlight": true,
+       "reveal_order": 3
+      },
+      {
+       "name": "松江市",
+       "lat": 35.4681,
+       "lon": 133.0484,
+       "population_label": "20.4万人",
+       "highlight": true,
+       "reveal_order": 4
+      },
+      {
+       "name": "宮崎市",
+       "lat": 31.9077,
+       "lon": 131.4202,
+       "population_label": "40.1万人",
+       "highlight": true,
+       "reveal_order": 5
+      }
+     ],
+     "imagery_disclaimer": "人口・統計データに基づくイメージ表現"
+    },
+    "source_citation": "総務省統計局 国勢調査（2020年）／NASA Black Marble",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020（2025年確定値が公表済みなら優先して差し替え）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口40万人の県都に、新幹線がない",
+   "subtitle_lines": [
+    "県内に新幹線の駅がない県都は、",
+    "本州と九州に5つあります。",
+    "人口が少ないから、と思いますよね。"
+   ]
+  },
+  {
+   "scene_id": "s00_03",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "twist",
+   "narration": "でも和歌山市は約36万人。駅のある福井市より、9万人以上多いんです。",
+   "highlight_tokens": [
+    "約36万人",
+    "福井市",
+    "9万人以上"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "和歌山36万 vs 福井26万",
+    "image_query": "Wakayama Station building Wakayama",
+    "image_caption": "和歌山駅（新幹線駅なし・人口35.7万人）",
+    "secondary_image_query": "Fukui Station Hokuriku Shinkansen Fukui",
+    "secondary_image_caption": "福井駅（北陸新幹線・人口26.2万人）",
+    "media_kind": "photo",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.1,
+     "lon": 135.7,
+     "zoom": 7,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局 国勢調査（2020年）／Wikimedia Commons",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020（2025年確定値が公表済みなら優先して差し替え）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口40万人の県都に、新幹線がない",
+   "subtitle_lines": [
+    "でも和歌山市は約36万人。",
+    "駅のある福井市より、9万人以上多いんです。"
+   ]
+  },
+  {
+   "scene_id": "s00_04",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "clue",
+   "narration": "駅は、人口の順に置かれたのか？1973年に引かれた線は、なぜ動かないのか？5つの県都をたどると、駅を分けた本当の線が見えてきます。",
+   "highlight_tokens": [
+    "人口の順",
+    "1973年",
+    "本当の線"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "駅を分けた線は？",
+    "callout_value": "1973年",
+    "callout_label": "国が線を引いた年",
+    "map_style": "std",
+    "map_view": {
+     "lat": 34,
+     "lon": 134,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "markers": [
+     {
+      "name": "津",
+      "lat": 34.7342,
+      "lon": 136.5106,
+      "kind": "city"
+     },
+     {
+      "name": "和歌山",
+      "lat": 34.2324,
+      "lon": 135.1916,
+      "kind": "city"
+     },
+     {
+      "name": "鳥取",
+      "lat": 35.4942,
+      "lon": 134.2253,
+      "kind": "city"
+     },
+     {
+      "name": "松江",
+      "lat": 35.4644,
+      "lon": 133.0628,
+      "kind": "city"
+     },
+     {
+      "name": "宮崎",
+      "lat": 31.9156,
+      "lon": 131.432,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土交通省 全国新幹線鉄道網の基本計画・整備計画／国土地理院 地理院地図",
+    "source_ids": [
+     2,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国新幹線鉄道網の基本計画・整備計画（路線・経由地一覧）",
+      "publisher_or_institution": "国土交通省 鉄道局",
+      "year": "1973（告示）／現行資料",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/tetudo/index.html"
+     },
+     {
+      "title": "地理院地図（標準地図・色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口40万人の県都に、新幹線がない",
+   "subtitle_lines": [
+    "駅は、人口の順に置かれたのか？",
+    "1973年に引かれた線は、なぜ動かないのか？",
+    "5つの県都をたどると、",
+    "駅を分けた本当の線が見えてきます。"
+   ]
+  },
+  {
+   "scene_id": "s01_01",
+   "chapter_no": 1,
+   "chapter_title": "津市｜県都より大きな街が、すぐ隣にある",
+   "chapter_subtitle": "名古屋まで約60km。近鉄が先に結んだ県都",
+   "item_index": 1,
+   "item_total": 5,
+   "item_label": "第1選 / 津市",
+   "story_beat": "yardstick",
+   "narration": "物差しを決めておきます。県内に新幹線の駅がなく、建設中の駅もない、本州と九州の県都。リニアの整備計画に名前がある甲府と奈良は外します。人口は、2020年の国勢調査です。三重県の津市は、約27万5千人。駅のある福井市より、1万2千人多い県都です。",
+   "highlight_tokens": [
+    "建設中の駅もない",
+    "甲府と奈良",
+    "2020年",
+    "約27万5千人",
+    "1万2千人"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "人口と新幹線駅",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35,
+     "lon": 136,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "県庁所在地の人口（2020年）",
+     "subtitle": "赤＝県内に新幹線駅なし",
+     "unit": "万人",
+     "x_axis_label": "人口（万人）",
+     "y_axis_label": "県庁所在地",
+     "items": [
+      {
+       "label": "宮崎市",
+       "value": 40.1,
+       "highlight": true,
+       "note": "駅なし"
+      },
+      {
+       "label": "和歌山市",
+       "value": 35.7,
+       "highlight": true,
+       "note": "駅なし"
+      },
+      {
+       "label": "盛岡市",
+       "value": 28.9,
+       "highlight": false,
+       "note": "東北新幹線"
+      },
+      {
+       "label": "福島市",
+       "value": 28.3,
+       "highlight": false,
+       "note": "東北新幹線"
+      },
+      {
+       "label": "津市",
+       "value": 27.5,
+       "highlight": true,
+       "note": "駅なし"
+      },
+      {
+       "label": "福井市",
+       "value": 26.2,
+       "highlight": false,
+       "note": "北陸新幹線"
+      },
+      {
+       "label": "松江市",
+       "value": 20.4,
+       "highlight": true,
+       "note": "駅なし"
+      },
+      {
+       "label": "鳥取市",
+       "value": 18.8,
+       "highlight": true,
+       "note": "駅なし"
+      }
+     ],
+     "footnote": "いまの市域の国勢調査人口",
+     "annotations": [
+      {
+       "label": "津市",
+       "text": "福井市より約1.2万人多い",
+       "color": "yellow"
+      }
+     ]
+    },
+    "source_citation": "総務省統計局 国勢調査（2020年）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020（2025年確定値が公表済みなら優先して差し替え）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "物差しを決めておきます。",
+    "県内に新幹線の駅がなく、建設中の駅もない、",
+    "本州と九州の県都。",
+    "リニアの整備計画に名前がある甲府と奈良は外します。",
+    "人口は、2020年の国勢調査です。",
+    "三重県の津市は、約27万5千人。",
+    "駅のある福井市より、1万2千人多い県都です。"
+   ]
+  },
+  {
+   "scene_id": "s01_02",
+   "chapter_no": 1,
+   "chapter_title": "津市｜県都より大きな街が、すぐ隣にある",
+   "story_beat": "evidence",
+   "narration": "ところが、三重県で一番人口が多い街は、津ではありません。北へ約28キロの四日市市で、約31万1千人。県都が、県内で最大の街ではないんです。ほかの4つの県都は、どれも県内で最大の街。県都より大きな街がすぐ隣にあっても、県内に新幹線の駅は1つもありません。",
+   "highlight_tokens": [
+    "四日市市",
+    "約28キロ",
+    "約31万1千人",
+    "県内で最大"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "県都より大きな隣町",
+    "callout_value": "31.1万人",
+    "callout_label": "四日市市の人口",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.86,
+     "lon": 136.56,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "markers": [
+     {
+      "name": "津駅",
+      "lat": 34.7342,
+      "lon": 136.5106,
+      "kind": "station"
+     },
+     {
+      "name": "近鉄四日市駅",
+      "lat": 34.9662,
+      "lon": 136.6186,
+      "kind": "station"
+     }
+    ],
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "津市",
+       "prefecture": "三重県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "show_label": true
+      },
+      {
+       "name": "四日市市",
+       "prefecture": "三重県",
+       "admin_level": "municipality",
+       "style": "amber_glow",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "総務省統計局 国勢調査（2020年）／国土地理院 地理院地図",
+    "source_ids": [
+     0,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020（2025年確定値が公表済みなら優先して差し替え）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "地理院地図（標準地図・色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "名古屋まで約60km。近鉄が先に結んだ県都",
+   "subtitle_lines": [
+    "ところが、三重県で一番人口が多い街は、",
+    "津ではありません。",
+    "北へ約28キロの四日市市で、約31万1千人。",
+    "県都が、県内で最大の街ではないんです。",
+    "ほかの4つの県都は、どれも県内で最大の街。",
+    "県都より大きな街がすぐ隣にあっても、",
+    "県内に新幹線の駅は1つもありません。"
+   ]
+  },
+  {
+   "scene_id": "s01_03",
+   "chapter_no": 1,
+   "chapter_title": "津市｜県都より大きな街が、すぐ隣にある",
+   "story_beat": "evidence",
+   "narration": "東海道新幹線の線をなぞってみます。名古屋を出ると、岐阜羽島、米原、そして京都へ。線は鈴鹿山脈の北を回り、三重県には一度も入りません。1964年の開業から今まで、三重県内の新幹線の駅は0です。三重の県都は、その線から南へ大きく外れた場所にあります。",
+   "highlight_tokens": [
+    "岐阜羽島",
+    "米原",
+    "鈴鹿山脈の北",
+    "1964年",
+    "0"
+   ],
+   "visual_type": "map_vector_compare",
+   "visual_spec": {
+    "headline": "三重を通らない新幹線",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 35,
+     "lon": 136.3,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "map_overlay": {
+     "banner_text": "東海道新幹線は鈴鹿山脈の北を通る",
+     "highlight_regions": [
+      {
+       "name": "三重県",
+       "admin_level": "prefecture",
+       "style": "coral_contour",
+       "show_label": true
+      }
+     ]
+    },
+    "routes": [
+     {
+      "label": "東海道新幹線",
+      "kind": "rail",
+      "mode_label": "新幹線",
+      "waypoints": [
+       {
+        "lat": 35.1709,
+        "lon": 136.8815
+       },
+       {
+        "lat": 35.3159,
+        "lon": 136.6857
+       },
+       {
+        "lat": 35.3143,
+        "lon": 136.2902
+       },
+       {
+        "lat": 34.9858,
+        "lon": 135.7588
+       }
+      ]
+     },
+     {
+      "label": "近鉄 名古屋〜津",
+      "kind": "vector_arrow",
+      "mode_label": "近鉄",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 35.1709,
+        "lon": 136.8815
+       },
+       {
+        "lat": 34.9662,
+        "lon": 136.6186
+       },
+       {
+        "lat": 34.7342,
+        "lon": 136.5106
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "名古屋",
+      "lat": 35.1709,
+      "lon": 136.8815,
+      "kind": "station"
+     },
+     {
+      "name": "岐阜羽島",
+      "lat": 35.3159,
+      "lon": 136.6857,
+      "kind": "station"
+     },
+     {
+      "name": "米原",
+      "lat": 35.3143,
+      "lon": 136.2902,
+      "kind": "station"
+     },
+     {
+      "name": "京都",
+      "lat": 34.9858,
+      "lon": 135.7588,
+      "kind": "station"
+     },
+     {
+      "name": "津",
+      "lat": 34.7342,
+      "lon": 136.5106,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土数値情報 鉄道データ（N02）／JR東海 駅一覧",
+    "source_ids": [
+     4,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報 鉄道データ（N02）",
+      "publisher_or_institution": "国土交通省 国土政策局",
+      "year": "現行",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     },
+     {
+      "title": "地理院地図（標準地図・色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "名古屋まで約60km。近鉄が先に結んだ県都",
+   "subtitle_lines": [
+    "東海道新幹線の線をなぞってみます。",
+    "名古屋を出ると、岐阜羽島、米原、そして京都へ。",
+    "線は鈴鹿山脈の北を回り、三重県には一度も入りません。",
+    "1964年の開業から今まで、",
+    "三重県内の新幹線の駅は0です。",
+    "三重の県都は、",
+    "その線から南へ大きく外れた場所にあります。"
+   ]
+  },
+  {
+   "scene_id": "s01_04",
+   "chapter_no": 1,
+   "chapter_title": "津市｜県都より大きな街が、すぐ隣にある",
+   "story_beat": "episode",
+   "narration": "1959年9月26日、伊勢湾台風が東海地方を襲います。近鉄名古屋線も、大きな被害を受けました。近鉄は復旧工事にあわせて、線路の幅を1435ミリに広げます。新幹線と同じ幅です。同じ年の12月、名古屋と大阪を乗り換えなしで結ぶ特急が走り始めました。",
+   "highlight_tokens": [
+    "1959年9月26日",
+    "伊勢湾台風",
+    "1435ミリ",
+    "新幹線と同じ幅",
+    "12月"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "台風と線路の幅",
+    "media_kind": "archive",
+    "image_query": "Isewan Typhoon 1959 flood damage Nagoya Aichi",
+    "image_caption": "伊勢湾台風の被害（1959年）",
+    "map_style": "std",
+    "map_view": {
+     "lat": 35,
+     "lon": 136.7,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "近畿日本鉄道 沿革・社史／Wikimedia Commons",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "近畿日本鉄道 沿革・社史",
+      "publisher_or_institution": "近畿日本鉄道株式会社",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.kintetsu.co.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "名古屋まで約60km。近鉄が先に結んだ県都",
+   "subtitle_lines": [
+    "1959年9月26日、",
+    "伊勢湾台風が東海地方を襲います。",
+    "近鉄名古屋線も、大きな被害を受けました。",
+    "近鉄は復旧工事にあわせて、",
+    "線路の幅を1435ミリに広げます。",
+    "新幹線と同じ幅です。",
+    "同じ年の12月、名古屋と大阪を乗り換えなしで",
+    "結ぶ特急が走り始めました。"
+   ]
+  },
+  {
+   "scene_id": "s01_05",
+   "chapter_no": 1,
+   "chapter_title": "津市｜県都より大きな街が、すぐ隣にある",
+   "story_beat": "scale_compare",
+   "narration": "津から名古屋までは、直線で約60キロ。東京駅から横浜駅の、およそ2倍です。津は、新幹線と同じ幅の線路で、大都市と結ばれた県都でした。それでも、新幹線の駅はありません。では、大阪のすぐ南にある和歌山には、なぜ新幹線の駅が生まれなかったのでしょうか？",
+   "highlight_tokens": [
+    "約60キロ",
+    "およそ2倍",
+    "同じ幅の線路",
+    "和歌山"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "名古屋まで約60km",
+    "callout_value": "約60km",
+    "callout_label": "津駅〜名古屋駅",
+    "map_style": "std",
+    "map_view": {
+     "lat": 34.95,
+     "lon": 136.7,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "近鉄名古屋線",
+      "kind": "rail",
+      "mode_label": "近鉄",
+      "waypoints": [
+       {
+        "lat": 35.1709,
+        "lon": 136.8815
+       },
+       {
+        "lat": 35.0653,
+        "lon": 136.6928
+       },
+       {
+        "lat": 34.9662,
+        "lon": 136.6186
+       },
+       {
+        "lat": 34.8336,
+        "lon": 136.5858
+       },
+       {
+        "lat": 34.7342,
+        "lon": 136.5106
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "名古屋駅",
+      "lat": 35.1709,
+      "lon": 136.8815,
+      "kind": "station"
+     },
+     {
+      "name": "津駅",
+      "lat": 34.7342,
+      "lon": 136.5106,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 地理院地図で計測／国土数値情報 鉄道データ",
+    "source_ids": [
+     3,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標準地図・色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国土数値情報 鉄道データ（N02）",
+      "publisher_or_institution": "国土交通省 国土政策局",
+      "year": "現行",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "名古屋まで約60km。近鉄が先に結んだ県都",
+   "subtitle_lines": [
+    "津から名古屋までは、直線で約60キロ。",
+    "東京駅から横浜駅の、およそ2倍です。",
+    "津は、新幹線と同じ幅の線路で、",
+    "大都市と結ばれた県都でした。",
+    "それでも、新幹線の駅はありません。",
+    "では、大阪のすぐ南にある和歌山には、",
+    "なぜ新幹線の駅が生まれなかったのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s02_01",
+   "chapter_no": 2,
+   "chapter_title": "和歌山市｜大阪に近すぎた35万人",
+   "chapter_subtitle": "1930年代の私鉄競争と、新幹線の計画",
+   "item_index": 2,
+   "item_total": 5,
+   "item_label": "第2選 / 和歌山市",
+   "story_beat": "evidence",
+   "narration": "和歌山駅の発車案内には、新大阪行きの特急くろしおが並びます。和歌山市の人口は、約35万7千人。1985年には、約40万人が暮らしていました。新大阪駅までは、直線で約63キロ。津と名古屋の距離と、ほぼ同じです。違うのは、人口が津より8万人以上多いことでした。",
+   "highlight_tokens": [
+    "くろしお",
+    "約35万7千人",
+    "1985年",
+    "約63キロ",
+    "8万人以上"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "新大阪へ特急で",
+    "media_kind": "photo",
+    "image_query": "Kuroshio limited express Wakayama Station Wakayama",
+    "image_caption": "和歌山駅の特急くろしお",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.2324,
+     "lon": 135.1916,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局 国勢調査（1985・2020年）／国土地理院 地理院地図で計測",
+    "source_ids": [
+     0,
+     3,
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020（2025年確定値が公表済みなら優先して差し替え）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "地理院地図（標準地図・色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "阪和線・紀勢本線・伯備線の沿革と時刻表",
+      "publisher_or_institution": "JR西日本",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.westjr.co.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "和歌山駅の発車案内には、",
+    "新大阪行きの特急くろしおが並びます。",
+    "和歌山市の人口は、約35万7千人。",
+    "1985年には、約40万人が暮らしていました。",
+    "新大阪駅までは、直線で約63キロ。",
+    "津と名古屋の距離と、ほぼ同じです。",
+    "違うのは、人口が津より8万人以上多いことでした。"
+   ]
+  },
+  {
+   "scene_id": "s02_02",
+   "chapter_no": 2,
+   "chapter_title": "和歌山市｜大阪に近すぎた35万人",
+   "story_beat": "episode",
+   "narration": "この街と大阪の近さには、昭和の初めからの歴史があります。1930年、阪和電気鉄道が、天王寺と和歌山を結ぶ線を全通させました。並行して走る南海鉄道と、乗客を奪い合う競争の始まりです。阪和の終点だった東和歌山駅は、いまのJR和歌山駅です。",
+   "highlight_tokens": [
+    "1930年",
+    "阪和電気鉄道",
+    "南海鉄道",
+    "東和歌山駅"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "2本の線が競った道",
+    "callout_value": "1930年",
+    "callout_label": "阪和電鉄が全通",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 34.45,
+     "lon": 135.35,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "阪和電鉄（現JR阪和線）",
+      "kind": "rail",
+      "mode_label": "阪和",
+      "waypoints": [
+       {
+        "lat": 34.6466,
+        "lon": 135.5139
+       },
+       {
+        "lat": 34.5703,
+        "lon": 135.4886
+       },
+       {
+        "lat": 34.5317,
+        "lon": 135.4596
+       },
+       {
+        "lat": 34.4818,
+        "lon": 135.4337
+       },
+       {
+        "lat": 34.4006,
+        "lon": 135.351
+       },
+       {
+        "lat": 34.2324,
+        "lon": 135.1916
+       }
+      ]
+     },
+     {
+      "label": "南海本線",
+      "kind": "rail",
+      "mode_label": "南海",
+      "waypoints": [
+       {
+        "lat": 34.6625,
+        "lon": 135.5017
+       },
+       {
+        "lat": 34.5814,
+        "lon": 135.4708
+       },
+       {
+        "lat": 34.461,
+        "lon": 135.3712
+       },
+       {
+        "lat": 34.3606,
+        "lon": 135.241
+       },
+       {
+        "lat": 34.2337,
+        "lon": 135.1675
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "天王寺",
+      "lat": 34.6466,
+      "lon": 135.5139,
+      "kind": "station"
+     },
+     {
+      "name": "東和歌山（現和歌山）",
+      "lat": 34.2324,
+      "lon": 135.1916,
+      "kind": "station"
+     },
+     {
+      "name": "和歌山市駅",
+      "lat": 34.2337,
+      "lon": 135.1675,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "JR西日本 阪和線の沿革／国土数値情報 鉄道データ",
+    "source_ids": [
+     8,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "阪和線・紀勢本線・伯備線の沿革と時刻表",
+      "publisher_or_institution": "JR西日本",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.westjr.co.jp/"
+     },
+     {
+      "title": "国土数値情報 鉄道データ（N02）",
+      "publisher_or_institution": "国土交通省 国土政策局",
+      "year": "現行",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1930年代の私鉄競争と、新幹線の計画",
+   "subtitle_lines": [
+    "この街と大阪の近さには、",
+    "昭和の初めからの歴史があります。",
+    "1930年、阪和電気鉄道が、",
+    "天王寺と和歌山を結ぶ線を全通させました。",
+    "並行して走る南海鉄道と、",
+    "乗客を奪い合う競争の始まりです。",
+    "阪和の終点だった東和歌山駅は、",
+    "いまのJR和歌山駅です。"
+   ]
+  },
+  {
+   "scene_id": "s02_03",
+   "chapter_no": 2,
+   "chapter_title": "和歌山市｜大阪に近すぎた35万人",
+   "story_beat": "episode",
+   "narration": "1933年、阪和電鉄は超特急を走らせます。天王寺から東和歌山まで、わずか45分。東海道新幹線が開業する、30年以上も前のことです。和歌山は、新幹線の計画が動き出すずっと前から、大阪との速さを競う線路の終点でした。",
+   "highlight_tokens": [
+    "1933年",
+    "超特急",
+    "45分",
+    "30年以上も前"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "天王寺から45分",
+    "media_kind": "archive",
+    "image_query": "Hanwa Electric Railway 1930s route map Osaka",
+    "image_caption": "阪和電気鉄道の路線図・時刻表（1930年代）",
+    "document_meta": {
+     "title": "阪和電気鉄道 路線案内・時刻表",
+     "publisher": "阪和電気鉄道",
+     "year": "1933",
+     "document_type": "official_record"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.45,
+     "lon": 135.35,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "国立国会図書館デジタルコレクション／JR西日本 阪和線の沿革",
+    "source_ids": [
+     5,
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション（官報・鉄道史資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1973ほか",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "阪和線・紀勢本線・伯備線の沿革と時刻表",
+      "publisher_or_institution": "JR西日本",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.westjr.co.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1930年代の私鉄競争と、新幹線の計画",
+   "subtitle_lines": [
+    "1933年、阪和電鉄は超特急を走らせます。",
+    "天王寺から東和歌山まで、わずか45分。",
+    "東海道新幹線が開業する、30年以上も前のことです。",
+    "和歌山は、新幹線の計画が動き出すずっと前から、",
+    "大阪との速さを競う線路の終点でした。"
+   ]
+  },
+  {
+   "scene_id": "s02_04",
+   "chapter_no": 2,
+   "chapter_title": "和歌山市｜大阪に近すぎた35万人",
+   "story_beat": "evidence",
+   "narration": "では、国が新幹線を全国へ広げようとしたとき、和歌山はどう扱われたのか？1970年の全国新幹線鉄道整備法は、目的に、全国的な鉄道網の整備を掲げました。この法律にもとづいて、1973年に基本計画の線が決まります。その経由地の一覧に、和歌山市の名前はありません。",
+   "highlight_tokens": [
+    "1970年",
+    "全国新幹線鉄道整備法",
+    "1973年",
+    "基本計画",
+    "名前はありません"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "全国に線を引く法律",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.2324,
+     "lon": 135.1916,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "literature_card": {
+     "source_title": "全国新幹線鉄道整備法（昭和45年法律第71号）",
+     "author_or_institution": "e-Gov法令検索（デジタル庁）",
+     "publication_year": "1970",
+     "source_category": "primary_document",
+     "excerpt_quote": "この法律は、高速輸送体系の形成が国土の総合的かつ普遍的な開発に果たす役割の重要性にかんがみ、新幹線鉄道による全国的な鉄道網の整備を図り、もつて国民経済の発展及び国民生活領域の拡大並びに地域の振興に資することを目的とする。",
+     "highlight_phrases": [
+      "全国的な鉄道網の整備",
+      "地域の振興"
+     ],
+     "key_points": [
+      "1973年に基本計画の線が決定",
+      "経由地に和歌山市の名はない"
+     ],
+     "commentary_focus": "全国に広げる目的と和歌山",
+     "citation_text": "全国新幹線鉄道整備法 第1条（e-Gov法令検索）",
+     "source_url": "https://laws.e-gov.go.jp/",
+     "page_or_section": "第1条（目的）",
+     "display_style": "paper_excerpt"
+    },
+    "source_citation": "全国新幹線鉄道整備法 第1条／国土交通省 基本計画",
+    "source_ids": [
+     1,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国新幹線鉄道整備法（昭和45年法律第71号）",
+      "publisher_or_institution": "e-Gov法令検索（デジタル庁）",
+      "year": "1970",
+      "category": "primary_document",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=345AC0000000071"
+     },
+     {
+      "title": "全国新幹線鉄道網の基本計画・整備計画（路線・経由地一覧）",
+      "publisher_or_institution": "国土交通省 鉄道局",
+      "year": "1973（告示）／現行資料",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/tetudo/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1930年代の私鉄競争と、新幹線の計画",
+   "subtitle_lines": [
+    "では、国が新幹線を全国へ広げようとしたとき、",
+    "和歌山はどう扱われたのか？",
+    "1970年の全国新幹線鉄道整備法は、目的に、",
+    "全国的な鉄道網の整備を掲げました。",
+    "この法律にもとづいて、",
+    "1973年に基本計画の線が決まります。",
+    "その経由地の一覧に、和歌山市の名前はありません。"
+   ]
+  },
+  {
+   "scene_id": "s02_05",
+   "chapter_no": 2,
+   "chapter_title": "和歌山市｜大阪に近すぎた35万人",
+   "story_beat": "rehook",
+   "narration": "ここまでの2つの県都は、名古屋と大阪のすぐそばにあり、国の新幹線の計画にも名前がない街でした。ところが次の鳥取と松江は、50年以上前の計画に、名前がはっきり書かれています。ここで一度、立ち止まって考えてみてください。計画に名前がある街に、なぜ駅がないのでしょうか？",
+   "highlight_tokens": [
+    "名前がない",
+    "鳥取と松江",
+    "50年以上前",
+    "名前がある"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "計画に名がある山陰へ",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 35.4,
+     "lon": 133.7,
+     "zoom": 8,
+     "pitch": 50,
+     "bearing_start": -25,
+     "bearing_end": 15,
+     "camera_motion": "orbit"
+    },
+    "markers": [
+     {
+      "name": "鳥取",
+      "lat": 35.4942,
+      "lon": 134.2253,
+      "kind": "city"
+     },
+     {
+      "name": "松江",
+      "lat": 35.4644,
+      "lon": 133.0628,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土地理院 地理院タイル／国土交通省 基本計画",
+    "source_ids": [
+     3,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標準地図・色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "全国新幹線鉄道網の基本計画・整備計画（路線・経由地一覧）",
+      "publisher_or_institution": "国土交通省 鉄道局",
+      "year": "1973（告示）／現行資料",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/tetudo/index.html"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1930年代の私鉄競争と、新幹線の計画",
+   "subtitle_lines": [
+    "ここまでの2つの県都は、",
+    "名古屋と大阪のすぐそばにあり、",
+    "国の新幹線の計画にも名前がない街でした。",
+    "ところが次の鳥取と松江は、",
+    "50年以上前の計画に、",
+    "名前がはっきり書かれています。",
+    "ここで一度、立ち止まって考えてみてください。",
+    "計画に名前がある街に、なぜ駅がないのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s03_01",
+   "chapter_no": 3,
+   "chapter_title": "鳥取市｜全国最少の県の県都に引かれた線",
+   "chapter_subtitle": "地震・大火から立ち直った街と、智頭急行",
+   "item_index": 3,
+   "item_total": 5,
+   "item_label": "第3選 / 鳥取市",
+   "story_beat": "misconception",
+   "narration": "日本海に面した鳥取市。人口は約18万8千人で、5つの中で最も小さな県都です。鳥取県の人口も約55万3千人と、47都道府県で最も少ない数字です。ここまで聞くと、駅がないのは当然だと思えるかもしれません。でも、この街には、それだけでは片づかない記録が残っています。",
+   "highlight_tokens": [
+    "約18万8千人",
+    "最も小さな県都",
+    "約55万3千人",
+    "最も少ない"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "最少の県の県都",
+    "callout_value": "18.8万人",
+    "callout_label": "鳥取市の人口",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 35.42,
+     "lon": 134.25,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "markers": [
+     {
+      "name": "鳥取駅",
+      "lat": 35.4942,
+      "lon": 134.2253,
+      "kind": "station"
+     },
+     {
+      "name": "鳥取城跡",
+      "lat": 35.5075,
+      "lon": 134.2408,
+      "kind": "castle"
+     }
+    ],
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "鳥取市",
+       "prefecture": "鳥取県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "総務省統計局 国勢調査（2020年）／国土地理院 陰影起伏図",
+    "source_ids": [
+     0,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020（2025年確定値が公表済みなら優先して差し替え）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "地理院地図（標準地図・色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "日本海に面した鳥取市。",
+    "人口は約18万8千人で、",
+    "5つの中で最も小さな県都です。",
+    "鳥取県の人口も約55万3千人と、",
+    "47都道府県で最も少ない数字です。",
+    "ここまで聞くと、",
+    "駅がないのは当然だと思えるかもしれません。",
+    "でも、この街には、",
+    "それだけでは片づかない記録が残っています。"
+   ]
+  },
+  {
+   "scene_id": "s03_02",
+   "chapter_no": 3,
+   "chapter_title": "鳥取市｜全国最少の県の県都に引かれた線",
+   "story_beat": "twist",
+   "narration": "1973年11月の告示を見ると、話が変わります。山陰新幹線。大阪市を起点に、鳥取市付近、松江市付近を経て、下関市へ向かう線です。ただし、これは基本計画。法律の手順では、調査を経て整備計画に入り、そこで初めて建設の指示に進みます。山陰新幹線は、50年以上、最初の段階のままです。",
+   "highlight_tokens": [
+    "1973年11月",
+    "山陰新幹線",
+    "鳥取市付近",
+    "基本計画",
+    "整備計画"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "告示に載る鳥取の名",
+    "media_kind": "archive",
+    "image_query": "Kanpo 1973 Shinkansen basic plan notice Japan",
+    "image_caption": "官報（全国新幹線鉄道網の基本計画）1973年",
+    "document_meta": {
+     "title": "官報（新幹線鉄道の基本計画 告示）",
+     "publisher": "運輸省",
+     "year": "1973",
+     "document_type": "official_record"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.4942,
+     "lon": 134.2253,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "国立国会図書館デジタルコレクション（官報 1973年）／全国新幹線鉄道整備法",
+    "source_ids": [
+     5,
+     2,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション（官報・鉄道史資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1973ほか",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "全国新幹線鉄道網の基本計画・整備計画（路線・経由地一覧）",
+      "publisher_or_institution": "国土交通省 鉄道局",
+      "year": "1973（告示）／現行資料",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/tetudo/index.html"
+     },
+     {
+      "title": "全国新幹線鉄道整備法（昭和45年法律第71号）",
+      "publisher_or_institution": "e-Gov法令検索（デジタル庁）",
+      "year": "1970",
+      "category": "primary_document",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=345AC0000000071"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "地震・大火から立ち直った街と、智頭急行",
+   "subtitle_lines": [
+    "1973年11月の告示を見ると、話が変わります。",
+    "山陰新幹線。",
+    "大阪市を起点に、鳥取市付近、",
+    "松江市付近を経て、下関市へ向かう線です。",
+    "ただし、これは基本計画。",
+    "法律の手順では、調査を経て整備計画に入り、",
+    "そこで初めて建設の指示に進みます。",
+    "山陰新幹線は、50年以上、最初の段階のままです。"
+   ]
+  },
+  {
+   "scene_id": "s03_03",
+   "chapter_no": 3,
+   "chapter_title": "鳥取市｜全国最少の県の県都に引かれた線",
+   "story_beat": "episode",
+   "narration": "この街は、二度大きく壊れています。1943年9月10日の鳥取地震は、マグニチュード7.2、死者は1083人。さらに1952年4月17日、鳥取大火が起き、市街の広い範囲が焼けました。山陰新幹線の線が告示に書かれるのは、その21年後のことです。",
+   "highlight_tokens": [
+    "1943年9月10日",
+    "マグニチュード7.2",
+    "1083人",
+    "1952年4月17日",
+    "鳥取大火"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "地震と大火の街",
+    "media_kind": "archive",
+    "image_query": "Tottori earthquake 1943 damage Tottori",
+    "image_caption": "鳥取地震の被害（1943年）",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.5011,
+     "lon": 134.2351,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "内閣府 防災情報 災害教訓の継承（1943年鳥取地震）",
+    "source_ids": [
+     9
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "災害教訓の継承（1943年鳥取地震）",
+      "publisher_or_institution": "内閣府 防災情報",
+      "year": "現行",
+      "category": "other",
+      "url": "https://www.bousai.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "地震・大火から立ち直った街と、智頭急行",
+   "subtitle_lines": [
+    "この街は、二度大きく壊れています。",
+    "1943年9月10日の鳥取地震は、",
+    "マグニチュード7.2、死者は1083人。",
+    "さらに1952年4月17日、鳥取大火が起き、",
+    "市街の広い範囲が焼けました。",
+    "山陰新幹線の線が告示に書かれるのは、",
+    "その21年後のことです。"
+   ]
+  },
+  {
+   "scene_id": "s03_04",
+   "chapter_no": 3,
+   "chapter_title": "鳥取市｜全国最少の県の県都に引かれた線",
+   "story_beat": "episode",
+   "narration": "鳥取と関西のあいだには、中国山地が横たわります。断面を描くと、鳥取から智頭へ上り、山を越えて上郡へ下る形が見えます。1994年12月3日、この山を貫く智頭急行が開業しました。鳥取県や兵庫県、岡山県などが出資した鉄道です。同じ日、京阪神と鳥取を結ぶ特急、スーパーはくとが走り始めます。",
+   "highlight_tokens": [
+    "中国山地",
+    "智頭",
+    "上郡",
+    "1994年12月3日",
+    "スーパーはくと"
+   ],
+   "visual_type": "terrain_profile",
+   "visual_spec": {
+    "headline": "中国山地を貫く線",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 35.18,
+     "lon": 134.3,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "routes": [
+     {
+      "label": "鳥取〜智頭〜上郡 断面測線",
+      "kind": "rail",
+      "mode_label": "断面",
+      "waypoints": [
+       {
+        "lat": 35.4942,
+        "lon": 134.2253
+       },
+       {
+        "lat": 35.2653,
+        "lon": 134.2264
+       },
+       {
+        "lat": 35.1211,
+        "lon": 134.3384
+       },
+       {
+        "lat": 35.0035,
+        "lon": 134.3594
+       },
+       {
+        "lat": 34.8714,
+        "lon": 134.3564
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "鳥取",
+      "lat": 35.4942,
+      "lon": 134.2253,
+      "kind": "station"
+     },
+     {
+      "name": "智頭",
+      "lat": 35.2653,
+      "lon": 134.2264,
+      "kind": "station"
+     },
+     {
+      "name": "上郡",
+      "lat": 34.8714,
+      "lon": 134.3564,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 標高タイル／智頭急行 会社概要・沿革",
+    "source_ids": [
+     3,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標準地図・色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "智頭急行 会社概要・沿革",
+      "publisher_or_institution": "智頭急行株式会社",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.chizukyu.co.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "地震・大火から立ち直った街と、智頭急行",
+   "subtitle_lines": [
+    "鳥取と関西のあいだには、中国山地が横たわります。",
+    "断面を描くと、鳥取から智頭へ上り、",
+    "山を越えて上郡へ下る形が見えます。",
+    "1994年12月3日、",
+    "この山を貫く智頭急行が開業しました。",
+    "鳥取県や兵庫県、岡山県などが出資した鉄道です。",
+    "同じ日、京阪神と鳥取を結ぶ特急、",
+    "スーパーはくとが走り始めます。"
+   ]
+  },
+  {
+   "scene_id": "s03_05",
+   "chapter_no": 3,
+   "chapter_title": "鳥取市｜全国最少の県の県都に引かれた線",
+   "story_beat": "scale_compare",
+   "narration": "それでも鳥取駅から、山陽新幹線の姫路駅までは、直線で約85キロ。東京駅から横浜駅の、3倍を超える距離です。計画に名前はあるのに、駅は来ない。では、同じ山陰新幹線の計画に載り、人口が鳥取より多い松江は、なぜ50年たっても計画のままなのでしょうか？",
+   "highlight_tokens": [
+    "姫路駅",
+    "約85キロ",
+    "3倍を超える",
+    "松江"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "姫路まで約85km",
+    "callout_value": "約85km",
+    "callout_label": "鳥取駅〜姫路駅",
+    "map_style": "std",
+    "map_view": {
+     "lat": 35.16,
+     "lon": 134.46,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "routes": [
+     {
+      "label": "直線約85km",
+      "kind": "road",
+      "mode_label": "直線距離",
+      "waypoints": [
+       {
+        "lat": 35.4942,
+        "lon": 134.2253
+       },
+       {
+        "lat": 34.8269,
+        "lon": 134.6906
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "鳥取駅",
+      "lat": 35.4942,
+      "lon": 134.2253,
+      "kind": "station"
+     },
+     {
+      "name": "姫路駅",
+      "lat": 34.8269,
+      "lon": 134.6906,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 地理院地図で計測",
+    "source_ids": [
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標準地図・色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "地震・大火から立ち直った街と、智頭急行",
+   "subtitle_lines": [
+    "それでも鳥取駅から、",
+    "山陽新幹線の姫路駅までは、直線で約85キロ。",
+    "東京駅から横浜駅の、3倍を超える距離です。",
+    "計画に名前はあるのに、駅は来ない。",
+    "では、同じ山陰新幹線の計画に載り、",
+    "人口が鳥取より多い松江は、",
+    "なぜ50年たっても計画のままなのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s04_01",
+   "chapter_no": 4,
+   "chapter_title": "松江市｜新幹線の『着工条件』という壁",
+   "chapter_subtitle": "2本の計画が交わる県都と、整備計画の壁",
+   "item_index": 4,
+   "item_total": 5,
+   "item_label": "第4選 / 松江市",
+   "story_beat": "clue",
+   "narration": "宍道湖のほとりに広がる松江市。人口は約20万4千人で、鳥取市より約1万5千人多い県都です。この街には、全国でも珍しい特徴があります。東西に走る山陰新幹線と、岡山市から北へ向かう中国横断新幹線。2本の基本計画に、名前が載っているんです。",
+   "highlight_tokens": [
+    "宍道湖",
+    "約20万4千人",
+    "山陰新幹線",
+    "中国横断新幹線",
+    "2本"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "2本の計画が交わる街",
+    "media_kind": "photo",
+    "image_query": "Matsue Castle Lake Shinji Matsue Shimane",
+    "image_caption": "松江城と宍道湖（島根県松江市）",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.4681,
+     "lon": 133.0484,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局 国勢調査（2020年）／国土交通省 基本計画／Wikimedia Commons",
+    "source_ids": [
+     0,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020（2025年確定値が公表済みなら優先して差し替え）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "全国新幹線鉄道網の基本計画・整備計画（路線・経由地一覧）",
+      "publisher_or_institution": "国土交通省 鉄道局",
+      "year": "1973（告示）／現行資料",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/tetudo/index.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "宍道湖のほとりに広がる松江市。",
+    "人口は約20万4千人で、",
+    "鳥取市より約1万5千人多い県都です。",
+    "この街には、全国でも珍しい特徴があります。",
+    "東西に走る山陰新幹線と、",
+    "岡山市から北へ向かう中国横断新幹線。",
+    "2本の基本計画に、名前が載っているんです。"
+   ]
+  },
+  {
+   "scene_id": "s04_02",
+   "chapter_no": 4,
+   "chapter_title": "松江市｜新幹線の『着工条件』という壁",
+   "story_beat": "episode",
+   "narration": "中国横断新幹線の線をたどると、岡山から中国山地を越えて松江へ。直線で約120キロ、東京駅から横浜駅の4倍を超えます。この山越えを速くしたのは、在来線でした。1982年7月、伯備線が電化され、カーブでも速度を落としにくい振り子式の特急、やくもが走り始めます。",
+   "highlight_tokens": [
+    "約120キロ",
+    "4倍",
+    "1982年7月",
+    "伯備線",
+    "やくも"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "岡山まで約120km",
+    "callout_value": "約120km",
+    "callout_label": "松江駅〜岡山駅",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 35.07,
+     "lon": 133.5,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "伯備線・山陰本線（やくも）",
+      "kind": "rail",
+      "mode_label": "やくも",
+      "waypoints": [
+       {
+        "lat": 34.6664,
+        "lon": 133.918
+       },
+       {
+        "lat": 34.6015,
+        "lon": 133.7665
+       },
+       {
+        "lat": 34.792,
+        "lon": 133.6185
+       },
+       {
+        "lat": 34.9796,
+        "lon": 133.4703
+       },
+       {
+        "lat": 35.4246,
+        "lon": 133.3377
+       },
+       {
+        "lat": 35.4644,
+        "lon": 133.0628
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "岡山駅",
+      "lat": 34.6664,
+      "lon": 133.918,
+      "kind": "station"
+     },
+     {
+      "name": "新見",
+      "lat": 34.9796,
+      "lon": 133.4703,
+      "kind": "station"
+     },
+     {
+      "name": "松江駅",
+      "lat": 35.4644,
+      "lon": 133.0628,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 陰影起伏図・地理院地図で計測／JR西日本 伯備線の沿革",
+    "source_ids": [
+     3,
+     8
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標準地図・色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "阪和線・紀勢本線・伯備線の沿革と時刻表",
+      "publisher_or_institution": "JR西日本",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.westjr.co.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "2本の計画が交わる県都と、整備計画の壁",
+   "subtitle_lines": [
+    "中国横断新幹線の線をたどると、",
+    "岡山から中国山地を越えて松江へ。",
+    "直線で約120キロ、",
+    "東京駅から横浜駅の4倍を超えます。",
+    "この山越えを速くしたのは、在来線でした。",
+    "1982年7月、伯備線が電化され、",
+    "カーブでも速度を落としにくい振り子式の特急、",
+    "やくもが走り始めます。"
+   ]
+  },
+  {
+   "scene_id": "s04_03",
+   "chapter_no": 4,
+   "chapter_title": "松江市｜新幹線の『着工条件』という壁",
+   "story_beat": "evidence",
+   "narration": "では、なぜ線は進まないのか？国土交通省は、整備計画に入った線でさえ、着工の前に5つの条件を確かめるとしています。安定した財源、収支の採算、投資の効果、JRの同意、そして並行在来線を切り離すことへの、沿線自治体の同意。基本計画の松江の線は、その入り口にも立っていません。",
+   "highlight_tokens": [
+    "5つの条件",
+    "財源",
+    "JRの同意",
+    "並行在来線",
+    "入り口"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "着工前の5条件",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35.4644,
+     "lon": 133.0628,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "literature_card": {
+     "source_title": "整備新幹線の着工条件",
+     "author_or_institution": "国土交通省 鉄道局",
+     "publication_year": "現行",
+     "source_category": "official_record",
+     "excerpt_quote": "安定的な財源見通しの確保、収支採算性、投資効果、営業主体としてのJRの同意、並行在来線の経営分離についての沿線自治体の同意",
+     "highlight_phrases": [
+      "並行在来線の経営分離",
+      "JRの同意"
+     ],
+     "key_points": [
+      "整備計画に入った線が対象",
+      "基本計画の線は手前の段階"
+     ],
+     "commentary_focus": "整備計画の線でも5条件",
+     "citation_text": "国土交通省 鉄道局「整備新幹線について」",
+     "source_url": "https://www.mlit.go.jp/tetudo/",
+     "page_or_section": "着工条件",
+     "display_style": "highlight_strip"
+    },
+    "source_citation": "国土交通省 鉄道局 整備新幹線の説明",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国新幹線鉄道網の基本計画・整備計画（路線・経由地一覧）",
+      "publisher_or_institution": "国土交通省 鉄道局",
+      "year": "1973（告示）／現行資料",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/tetudo/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "2本の計画が交わる県都と、整備計画の壁",
+   "subtitle_lines": [
+    "では、なぜ線は進まないのか？",
+    "国土交通省は、整備計画に入った線でさえ、",
+    "着工の前に5つの条件を確かめるとしています。",
+    "安定した財源、収支の採算、投資の効果、",
+    "JRの同意、そして並行在来線を切り離すことへの、",
+    "沿線自治体の同意。",
+    "基本計画の松江の線は、その入り口にも立っていません。"
+   ]
+  },
+  {
+   "scene_id": "s04_04",
+   "chapter_no": 4,
+   "chapter_title": "松江市｜新幹線の『着工条件』という壁",
+   "story_beat": "counter_argument",
+   "narration": "人口が少ないから来ない、という説明を、ここで確かめます。福井市の人口は約26万2千人。宮崎市や和歌山市より少ない県都です。その福井駅に、2024年3月16日、北陸新幹線が開業しました。空中写真を比べると、駅の姿は大きく変わっています。北陸新幹線は、1973年に整備計画に入った線でした。",
+   "highlight_tokens": [
+    "約26万2千人",
+    "2024年3月16日",
+    "北陸新幹線",
+    "1973年",
+    "整備計画"
+   ],
+   "visual_type": "map_historical_compare",
+   "visual_spec": {
+    "headline": "26万人の福井に駅",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "lat": 36.0621,
+     "lon": 136.2232,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "markers": [
+     {
+      "name": "福井駅",
+      "lat": 36.0621,
+      "lon": 136.2232,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 空中写真（1970年代）・現行写真／総務省統計局 国勢調査（2020年）",
+    "source_ids": [
+     3,
+     0,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標準地図・色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国勢調査（人口等基本集計・時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020（2025年確定値が公表済みなら優先して差し替え）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "全国新幹線鉄道網の基本計画・整備計画（路線・経由地一覧）",
+      "publisher_or_institution": "国土交通省 鉄道局",
+      "year": "1973（告示）／現行資料",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/tetudo/index.html"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "2本の計画が交わる県都と、整備計画の壁",
+   "subtitle_lines": [
+    "人口が少ないから来ない、という説明を、",
+    "ここで確かめます。",
+    "福井市の人口は約26万2千人。",
+    "宮崎市や和歌山市より少ない県都です。",
+    "その福井駅に、2024年3月16日、",
+    "北陸新幹線が開業しました。",
+    "空中写真を比べると、駅の姿は大きく変わっています。",
+    "北陸新幹線は、1973年に整備計画に入った線でした。"
+   ]
+  },
+  {
+   "scene_id": "s04_05",
+   "chapter_no": 4,
+   "chapter_title": "松江市｜新幹線の『着工条件』という壁",
+   "story_beat": "rehook",
+   "narration": "ここで、冒頭の数字に戻ります。宮崎市40万人は、福島市28万人の約1.4倍。和歌山市も、盛岡市や福井市より大きな県都です。人口の順位と、新幹線の駅は一致していません。それでも、駅がないのは人口が少ないからだと、本当に言い切れるでしょうか？",
+   "highlight_tokens": [
+    "40万人",
+    "28万人",
+    "約1.4倍",
+    "一致していません",
+    "言い切れる"
+   ],
+   "visual_type": "map_choropleth",
+   "visual_spec": {
+    "headline": "人口と駅は一致しない",
+    "map_style": "choropleth_grid",
+    "map_view": {
+     "lat": 36,
+     "lon": 136,
+     "zoom": 5,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "map_overlay": {
+     "choropleth_data": {
+      "scope": "japan",
+      "scope_label": "県庁所在地の人口（2020年）",
+      "unit": "万人",
+      "value_label": "県庁所在地の人口",
+      "show_context_prefectures": true,
+      "show_okinawa_inset": false,
+      "focus_prefectures": [
+       "宮崎県",
+       "和歌山県",
+       "三重県",
+       "島根県",
+       "鳥取県",
+       "福島県",
+       "岩手県",
+       "福井県"
+      ],
+      "items": [
+       {
+        "prefecture": "宮崎県",
+        "value": 40.1,
+        "highlight": true,
+        "note": "宮崎市・駅なし",
+        "rank": 1
+       },
+       {
+        "prefecture": "和歌山県",
+        "value": 35.7,
+        "highlight": true,
+        "note": "和歌山市・駅なし",
+        "rank": 2
+       },
+       {
+        "prefecture": "岩手県",
+        "value": 28.9,
+        "highlight": false,
+        "note": "盛岡市・駅あり",
+        "rank": 3
+       },
+       {
+        "prefecture": "福島県",
+        "value": 28.3,
+        "highlight": false,
+        "note": "福島市・駅あり",
+        "rank": 4
+       },
+       {
+        "prefecture": "三重県",
+        "value": 27.5,
+        "highlight": true,
+        "note": "津市・駅なし",
+        "rank": 5
+       },
+       {
+        "prefecture": "福井県",
+        "value": 26.2,
+        "highlight": false,
+        "note": "福井市・駅あり",
+        "rank": 6
+       },
+       {
+        "prefecture": "島根県",
+        "value": 20.4,
+        "highlight": true,
+        "note": "松江市・駅なし",
+        "rank": 7
+       },
+       {
+        "prefecture": "鳥取県",
+        "value": 18.8,
+        "highlight": true,
+        "note": "鳥取市・駅なし",
+        "rank": 8
+       }
+      ]
+     }
+    },
+    "source_citation": "総務省統計局 国勢調査（2020年）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020（2025年確定値が公表済みなら優先して差し替え）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "地図: 国土数値情報 行政区域データをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "2本の計画が交わる県都と、整備計画の壁",
+   "subtitle_lines": [
+    "ここで、冒頭の数字に戻ります。",
+    "宮崎市40万人は、福島市28万人の約1.4倍。",
+    "和歌山市も、盛岡市や福井市より大きな県都です。",
+    "人口の順位と、新幹線の駅は一致していません。",
+    "それでも、駅がないのは人口が少ないからだと、",
+    "本当に言い切れるでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s05_01",
+   "chapter_no": 5,
+   "chapter_title": "宮崎市｜40万人の最大の空白",
+   "chapter_subtitle": "福島より大きい県都と、通り過ぎた九州新幹線",
+   "item_index": 5,
+   "item_total": 5,
+   "item_label": "第5選 / 宮崎市",
+   "story_beat": "scale_compare",
+   "narration": "40万1千人。空白の5つの県都で、最も大きな数字です。東京ドームの、およそ7杯分。5つを合わせた人口の、3割近くをこの街が占めます。福島市より約12万人多いこの街が、冒頭で見た、最大の空白です。それでも、宮崎県には新幹線の駅が1つもありません。",
+   "highlight_tokens": [
+    "40万1千人",
+    "東京ドーム",
+    "7杯分",
+    "3割近く",
+    "約12万人"
+   ],
+   "visual_type": "map_aerial",
+   "visual_spec": {
+    "headline": "最大の空白・宮崎",
+    "callout_value": "40.1万人",
+    "callout_label": "東京ドーム約7杯分",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 31.9116,
+     "lon": 131.427,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "宮崎駅",
+      "lat": 31.9156,
+      "lon": 131.432,
+      "kind": "station"
+     },
+     {
+      "name": "宮崎市役所",
+      "lat": 31.9077,
+      "lon": 131.4202,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "総務省統計局 国勢調査（2020年）／国土地理院 空中写真",
+    "source_ids": [
+     0,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020（2025年確定値が公表済みなら優先して差し替え）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "地理院地図（標準地図・色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "40万1千人。",
+    "空白の5つの県都で、最も大きな数字です。",
+    "東京ドームの、およそ7杯分。",
+    "5つを合わせた人口の、3割近くをこの街が占めます。",
+    "福島市より約12万人多いこの街が、",
+    "冒頭で見た、最大の空白です。",
+    "それでも、宮崎県には新幹線の駅が1つもありません。"
+   ]
+  },
+  {
+   "scene_id": "s05_02",
+   "chapter_no": 5,
+   "chapter_title": "宮崎市｜40万人の最大の空白",
+   "story_beat": "evidence",
+   "narration": "2011年3月12日、九州新幹線が、博多から鹿児島中央まで全線開業します。ところが線は、九州の西側を南へ下りました。宮崎駅から最寄りの鹿児島中央駅までは、直線で約90キロ。東京駅から横浜駅の、3倍を超える距離です。九州新幹線は、1973年に整備計画に入った線でした。",
+   "highlight_tokens": [
+    "2011年3月12日",
+    "九州新幹線",
+    "西側",
+    "約90キロ",
+    "整備計画"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "西を通った九州新幹線",
+    "callout_value": "約90km",
+    "callout_label": "宮崎駅〜鹿児島中央駅",
+    "map_style": "std",
+    "map_view": {
+     "lat": 32.6,
+     "lon": 130.9,
+     "zoom": 7,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "九州新幹線",
+      "kind": "rail",
+      "mode_label": "新幹線",
+      "waypoints": [
+       {
+        "lat": 33.5897,
+        "lon": 130.4207
+       },
+       {
+        "lat": 32.7899,
+        "lon": 130.6886
+       },
+       {
+        "lat": 31.5838,
+        "lon": 130.5413
+       }
+      ]
+     },
+     {
+      "label": "直線約90km",
+      "kind": "road",
+      "mode_label": "直線距離",
+      "waypoints": [
+       {
+        "lat": 31.9156,
+        "lon": 131.432
+       },
+       {
+        "lat": 31.5838,
+        "lon": 130.5413
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "博多",
+      "lat": 33.5897,
+      "lon": 130.4207,
+      "kind": "station"
+     },
+     {
+      "name": "鹿児島中央",
+      "lat": 31.5838,
+      "lon": 130.5413,
+      "kind": "station"
+     },
+     {
+      "name": "宮崎",
+      "lat": 31.9156,
+      "lon": 131.432,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土交通省 整備計画／国土地理院 地理院地図で計測",
+    "source_ids": [
+     2,
+     3,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国新幹線鉄道網の基本計画・整備計画（路線・経由地一覧）",
+      "publisher_or_institution": "国土交通省 鉄道局",
+      "year": "1973（告示）／現行資料",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/tetudo/index.html"
+     },
+     {
+      "title": "地理院地図（標準地図・色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国土数値情報 鉄道データ（N02）",
+      "publisher_or_institution": "国土交通省 国土政策局",
+      "year": "現行",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "福島より大きい県都と、通り過ぎた九州新幹線",
+   "subtitle_lines": [
+    "2011年3月12日、九州新幹線が、",
+    "博多から鹿児島中央まで全線開業します。",
+    "ところが線は、九州の西側を南へ下りました。",
+    "宮崎駅から最寄りの鹿児島中央駅までは、",
+    "直線で約90キロ。",
+    "東京駅から横浜駅の、3倍を超える距離です。",
+    "九州新幹線は、1973年に整備計画に入った線でした。"
+   ]
+  },
+  {
+   "scene_id": "s05_03",
+   "chapter_no": 5,
+   "chapter_title": "宮崎市｜40万人の最大の空白",
+   "story_beat": "episode",
+   "narration": "宮崎を遠くの人とつないだのは、別の道でした。宮崎交通を率いた岩切章太郎は、日南海岸の沿道にフェニックスを植え、観光地を育てていきます。海沿いの道とバス、そして空の便。宮崎は、線路とは別の道で、全国から人を迎える街になりました。",
+   "highlight_tokens": [
+    "宮崎交通",
+    "岩切章太郎",
+    "日南海岸",
+    "フェニックス"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "線路とは別の道",
+    "media_kind": "photo",
+    "image_query": "Nichinan Coast phoenix palm road Miyazaki",
+    "image_caption": "日南海岸のフェニックス並木（宮崎県）",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 31.8133,
+     "lon": 131.4695,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "宮崎交通 会社情報・沿革／Wikimedia Commons",
+    "source_ids": [
+     10
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "宮崎交通 会社情報・沿革",
+      "publisher_or_institution": "宮崎交通株式会社",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.miyakou.co.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "福島より大きい県都と、通り過ぎた九州新幹線",
+   "subtitle_lines": [
+    "宮崎を遠くの人とつないだのは、別の道でした。",
+    "宮崎交通を率いた岩切章太郎は、",
+    "日南海岸の沿道にフェニックスを植え、",
+    "観光地を育てていきます。",
+    "海沿いの道とバス、そして空の便。",
+    "宮崎は、線路とは別の道で、",
+    "全国から人を迎える街になりました。"
+   ]
+  },
+  {
+   "scene_id": "s05_04",
+   "chapter_no": 5,
+   "chapter_title": "宮崎市｜40万人の最大の空白",
+   "story_beat": "clue",
+   "narration": "宮崎にも、計画の線はあります。1973年の基本計画、東九州新幹線。福岡市から大分市付近、宮崎市付近を経て、鹿児島市へ向かう線です。鳥取や松江と同じく、名前は書かれていても、整備計画には進んでいません。基本計画と整備計画。この2つの段階の違いが、最後の鍵になります。",
+   "highlight_tokens": [
+    "東九州新幹線",
+    "宮崎市付近",
+    "基本計画",
+    "整備計画",
+    "最後の鍵"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "計画には段階がある",
+    "media_kind": "illustration",
+    "illustration_style": "editorial_diagram",
+    "illustration_prompt": "Editorial diagram of three ascending stone steps over a calm Japanese countryside, a faint dotted railway line on the lowest step, a surveyed line on the middle step, and a solid elevated high-speed rail viaduct on the top step, muted navy and amber palette, no text, no numbers",
+    "image_query": "Shinkansen viaduct construction Japan",
+    "image_caption": "新幹線の計画段階（イメージ）",
+    "diagram_callouts": [
+     {
+      "label": "基本計画",
+      "detail": "山陰・東九州など",
+      "highlight": true
+     },
+     {
+      "label": "整備計画",
+      "detail": "北陸・九州など",
+      "highlight": false
+     },
+     {
+      "label": "建設の指示",
+      "detail": "ここで工事へ",
+      "highlight": false
+     }
+    ],
+    "map_style": "blank",
+    "map_view": {
+     "lat": 32.5,
+     "lon": 131.4,
+     "zoom": 7,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "全国新幹線鉄道整備法／国土交通省 基本計画・整備計画",
+    "source_ids": [
+     1,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国新幹線鉄道整備法（昭和45年法律第71号）",
+      "publisher_or_institution": "e-Gov法令検索（デジタル庁）",
+      "year": "1970",
+      "category": "primary_document",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=345AC0000000071"
+     },
+     {
+      "title": "全国新幹線鉄道網の基本計画・整備計画（路線・経由地一覧）",
+      "publisher_or_institution": "国土交通省 鉄道局",
+      "year": "1973（告示）／現行資料",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/tetudo/index.html"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "福島より大きい県都と、通り過ぎた九州新幹線",
+   "subtitle_lines": [
+    "宮崎にも、計画の線はあります。",
+    "1973年の基本計画、東九州新幹線。",
+    "福岡市から大分市付近、宮崎市付近を経て、",
+    "鹿児島市へ向かう線です。",
+    "鳥取や松江と同じく、名前は書かれていても、",
+    "整備計画には進んでいません。",
+    "基本計画と整備計画。",
+    "この2つの段階の違いが、最後の鍵になります。"
+   ]
+  },
+  {
+   "scene_id": "s05_05",
+   "chapter_no": 5,
+   "chapter_title": "宮崎市｜40万人の最大の空白",
+   "story_beat": "aha_reveal",
+   "narration": "5つの県都を、1枚の地図に重ねます。営業中と建設中の新幹線を、太い線で。1973年の基本計画の線を、点線で。重ねてみると——。5つの県都は、どれも太い線の外側です。鳥取、松江、宮崎は、点線の上。津と和歌山は、どの線にも名前がない、名古屋と大阪のすぐそば。駅を分けていたのは、人口ではなく、整備計画の線でした。",
+   "highlight_tokens": [
+    "1枚の地図",
+    "太い線の外側",
+    "点線の上",
+    "整備計画の線"
+   ],
+   "visual_type": "map_vector_compare",
+   "visual_spec": {
+    "headline": "重ねると見える境界",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 35,
+     "lon": 135.5,
+     "zoom": 5,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "map_overlay": {
+     "banner_text": "整備計画の線（実線）と基本計画の線（点線）",
+     "highlight_regions": [
+      {
+       "name": "三重県",
+       "admin_level": "prefecture",
+       "style": "coral_contour"
+      },
+      {
+       "name": "和歌山県",
+       "admin_level": "prefecture",
+       "style": "coral_contour"
+      },
+      {
+       "name": "鳥取県",
+       "admin_level": "prefecture",
+       "style": "coral_contour"
+      },
+      {
+       "name": "島根県",
+       "admin_level": "prefecture",
+       "style": "coral_contour"
+      },
+      {
+       "name": "宮崎県",
+       "admin_level": "prefecture",
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "routes": [
+     {
+      "label": "東海道・山陽新幹線",
+      "kind": "rail",
+      "mode_label": "営業中",
+      "waypoints": [
+       {
+        "lat": 35.6812,
+        "lon": 139.7671
+       },
+       {
+        "lat": 35.1709,
+        "lon": 136.8815
+       },
+       {
+        "lat": 34.7334,
+        "lon": 135.5002
+       },
+       {
+        "lat": 34.6664,
+        "lon": 133.918
+       },
+       {
+        "lat": 34.3976,
+        "lon": 132.4754
+       },
+       {
+        "lat": 33.5897,
+        "lon": 130.4207
+       }
+      ]
+     },
+     {
+      "label": "東北新幹線",
+      "kind": "rail",
+      "mode_label": "営業中",
+      "waypoints": [
+       {
+        "lat": 35.6812,
+        "lon": 139.7671
+       },
+       {
+        "lat": 37.7544,
+        "lon": 140.4597
+       },
+       {
+        "lat": 38.2601,
+        "lon": 140.8822
+       },
+       {
+        "lat": 39.7015,
+        "lon": 141.1365
+       },
+       {
+        "lat": 40.827,
+        "lon": 140.6935
+       }
+      ]
+     },
+     {
+      "label": "北陸新幹線",
+      "kind": "rail",
+      "mode_label": "営業中",
+      "waypoints": [
+       {
+        "lat": 36.3228,
+        "lon": 139.0127
+       },
+       {
+        "lat": 36.6431,
+        "lon": 138.1886
+       },
+       {
+        "lat": 36.7012,
+        "lon": 137.2131
+       },
+       {
+        "lat": 36.5781,
+        "lon": 136.6478
+       },
+       {
+        "lat": 36.0621,
+        "lon": 136.2232
+       },
+       {
+        "lat": 35.645,
+        "lon": 136.0756
+       }
+      ]
+     },
+     {
+      "label": "九州新幹線",
+      "kind": "rail",
+      "mode_label": "営業中",
+      "waypoints": [
+       {
+        "lat": 33.5897,
+        "lon": 130.4207
+       },
+       {
+        "lat": 32.7899,
+        "lon": 130.6886
+       },
+       {
+        "lat": 31.5838,
+        "lon": 130.5413
+       }
+      ]
+     },
+     {
+      "label": "山陰新幹線（基本計画）",
+      "kind": "border",
+      "mode_label": "基本計画",
+      "waypoints": [
+       {
+        "lat": 34.7334,
+        "lon": 135.5002
+       },
+       {
+        "lat": 35.4942,
+        "lon": 134.2253
+       },
+       {
+        "lat": 35.4644,
+        "lon": 133.0628
+       },
+       {
+        "lat": 33.9496,
+        "lon": 130.9213
+       }
+      ]
+     },
+     {
+      "label": "中国横断新幹線（基本計画）",
+      "kind": "border",
+      "mode_label": "基本計画",
+      "waypoints": [
+       {
+        "lat": 34.6664,
+        "lon": 133.918
+       },
+       {
+        "lat": 35.4644,
+        "lon": 133.0628
+       }
+      ]
+     },
+     {
+      "label": "東九州新幹線（基本計画）",
+      "kind": "border",
+      "mode_label": "基本計画",
+      "waypoints": [
+       {
+        "lat": 33.5897,
+        "lon": 130.4207
+       },
+       {
+        "lat": 33.8868,
+        "lon": 130.8826
+       },
+       {
+        "lat": 33.2333,
+        "lon": 131.6066
+       },
+       {
+        "lat": 31.9156,
+        "lon": 131.432
+       },
+       {
+        "lat": 31.5838,
+        "lon": 130.5413
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "津",
+      "lat": 34.7342,
+      "lon": 136.5106,
+      "kind": "city"
+     },
+     {
+      "name": "和歌山",
+      "lat": 34.2324,
+      "lon": 135.1916,
+      "kind": "city"
+     },
+     {
+      "name": "鳥取",
+      "lat": 35.4942,
+      "lon": 134.2253,
+      "kind": "city"
+     },
+     {
+      "name": "松江",
+      "lat": 35.4644,
+      "lon": 133.0628,
+      "kind": "city"
+     },
+     {
+      "name": "宮崎",
+      "lat": 31.9156,
+      "lon": 131.432,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土交通省 全国新幹線鉄道網の基本計画・整備計画／国土数値情報 鉄道データ（N02）",
+    "source_ids": [
+     2,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国新幹線鉄道網の基本計画・整備計画（路線・経由地一覧）",
+      "publisher_or_institution": "国土交通省 鉄道局",
+      "year": "1973（告示）／現行資料",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/tetudo/index.html"
+     },
+     {
+      "title": "国土数値情報 鉄道データ（N02）",
+      "publisher_or_institution": "国土交通省 国土政策局",
+      "year": "現行",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "福島より大きい県都と、通り過ぎた九州新幹線",
+   "subtitle_lines": [
+    "5つの県都を、1枚の地図に重ねます。",
+    "営業中と建設中の新幹線を、太い線で。",
+    "1973年の基本計画の線を、点線で。",
+    "重ねてみると——。",
+    "5つの県都は、どれも太い線の外側です。",
+    "鳥取、松江、宮崎は、点線の上。",
+    "津と和歌山は、どの線にも名前がない、",
+    "名古屋と大阪のすぐそば。",
+    "駅を分けていたのは、人口ではなく、",
+    "整備計画の線でした。"
+   ]
+  },
+  {
+   "scene_id": "s05_06",
+   "chapter_no": 5,
+   "chapter_title": "宮崎市｜40万人の最大の空白",
+   "story_beat": "payoff",
+   "narration": "冒頭の数字を、もう一度思い出してください。宮崎市40万人と、福島市28万人。福島市と盛岡市は、1971年に整備計画に入った東北新幹線の上にあり、1982年に駅が開業しました。宮崎市は、基本計画の点線の上。人口の差より、計画の段階の差が、駅の有無を分けていたんです。",
+   "highlight_tokens": [
+    "40万人",
+    "28万人",
+    "1971年",
+    "1982年",
+    "計画の段階の差"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "宮崎40万 vs 福島28万",
+    "media_kind": "photo",
+    "image_query": "Miyazaki Station building Miyazaki",
+    "image_caption": "宮崎駅（基本計画のまま）",
+    "secondary_image_query": "Fukushima Station Tohoku Shinkansen Fukushima",
+    "secondary_image_caption": "福島駅（東北新幹線・1982年開業）",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.8,
+     "lon": 136,
+     "zoom": 5,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局 国勢調査（2020年）／国土交通省 整備計画／Wikimedia Commons",
+    "source_ids": [
+     0,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020（2025年確定値が公表済みなら優先して差し替え）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "全国新幹線鉄道網の基本計画・整備計画（路線・経由地一覧）",
+      "publisher_or_institution": "国土交通省 鉄道局",
+      "year": "1973（告示）／現行資料",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/tetudo/index.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "福島より大きい県都と、通り過ぎた九州新幹線",
+   "subtitle_lines": [
+    "冒頭の数字を、もう一度思い出してください。",
+    "宮崎市40万人と、福島市28万人。",
+    "福島市と盛岡市は、",
+    "1971年に整備計画に入った東北新幹線の上にあり、",
+    "1982年に駅が開業しました。",
+    "宮崎市は、基本計画の点線の上。",
+    "人口の差より、計画の段階の差が、",
+    "駅の有無を分けていたんです。"
+   ]
+  },
+  {
+   "scene_id": "s05_07",
+   "chapter_no": 5,
+   "chapter_title": "宮崎市｜40万人の最大の空白",
+   "story_beat": "payoff",
+   "narration": "津の章で見た、近鉄の線路も思い出してください。1959年に広げた幅は、新幹線と同じ1435ミリでした。線路の幅が同じでも、新幹線の駅は生まれていません。駅を呼ぶのは、線路の幅ではなく、国の計画の中で、どの段階に入ったかでした。",
+   "highlight_tokens": [
+    "1959年",
+    "1435ミリ",
+    "線路の幅",
+    "どの段階"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "同じ幅、違う運命",
+    "media_kind": "illustration",
+    "illustration_style": "cross_section",
+    "illustration_prompt": "Cross-section illustration of two railway tracks side by side on ballast, one narrower gauge track and one wider standard gauge track carrying a modern express train silhouette, clean technical style, muted colors, no text, no numbers",
+    "image_query": "Kintetsu Nagoya Line standard gauge track Mie",
+    "image_caption": "在来線と標準軌の線路幅（イメージ）",
+    "diagram_callouts": [
+     {
+      "label": "1067mm",
+      "detail": "JRの在来線",
+      "highlight": false
+     },
+     {
+      "label": "1435mm",
+      "detail": "近鉄・新幹線",
+      "highlight": true
+     },
+     {
+      "label": "分けたもの",
+      "detail": "計画の段階",
+      "highlight": true
+     }
+    ],
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.7342,
+     "lon": 136.5106,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "近畿日本鉄道 沿革・社史／全国新幹線鉄道整備法",
+    "source_ids": [
+     7,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "近畿日本鉄道 沿革・社史",
+      "publisher_or_institution": "近畿日本鉄道株式会社",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.kintetsu.co.jp/"
+     },
+     {
+      "title": "全国新幹線鉄道整備法（昭和45年法律第71号）",
+      "publisher_or_institution": "e-Gov法令検索（デジタル庁）",
+      "year": "1970",
+      "category": "primary_document",
+      "url": "https://elaws.e-gov.go.jp/document?lawid=345AC0000000071"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "福島より大きい県都と、通り過ぎた九州新幹線",
+   "subtitle_lines": [
+    "津の章で見た、近鉄の線路も思い出してください。",
+    "1959年に広げた幅は、",
+    "新幹線と同じ1435ミリでした。",
+    "線路の幅が同じでも、新幹線の駅は生まれていません。",
+    "駅を呼ぶのは、線路の幅ではなく、",
+    "国の計画の中で、どの段階に入ったかでした。"
+   ]
+  },
+  {
+   "scene_id": "s05_08",
+   "chapter_no": 5,
+   "chapter_title": "宮崎市｜40万人の最大の空白",
+   "story_beat": "counter_argument",
+   "narration": "もう1つの説明も確かめておきます。5つの県都の人口を合わせると、約142万人。福岡市1つの、約88%です。需要が小さいから、と言いたくなる数字です。でも、比べる相手は同じ規模の県都。26万人の福井、29万人の盛岡には駅があり、40万人の宮崎にはない。需要の大きさだけでは、この並びを説明できません。",
+   "highlight_tokens": [
+    "約142万人",
+    "福岡市",
+    "約88%",
+    "26万人",
+    "29万人",
+    "40万人"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "5市を足しても福岡未満",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 33.59,
+     "lon": 130.42,
+     "zoom": 6,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "人口の比較（2020年）",
+     "subtitle": "5市合計と、同規模の県都",
+     "unit": "万人",
+     "y_axis_label": "人口（万人）",
+     "x_axis_label": "都市",
+     "items": [
+      {
+       "label": "福岡市",
+       "value": 161.2,
+       "highlight": false,
+       "note": "山陽新幹線"
+      },
+      {
+       "label": "空白5市の合計",
+       "value": 142.5,
+       "highlight": true,
+       "note": "福岡市の約88%"
+      },
+      {
+       "label": "宮崎市",
+       "value": 40.1,
+       "highlight": true,
+       "note": "駅なし"
+      },
+      {
+       "label": "盛岡市",
+       "value": 28.9,
+       "highlight": false,
+       "note": "駅あり"
+      },
+      {
+       "label": "福井市",
+       "value": 26.2,
+       "highlight": false,
+       "note": "駅あり"
+      }
+     ],
+     "footnote": "いまの市域の国勢調査人口",
+     "annotations": [
+      {
+       "label": "宮崎市",
+       "text": "福井・盛岡より多いのに駅なし",
+       "color": "red"
+      }
+     ]
+    },
+    "source_citation": "総務省統計局 国勢調査（2020年）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020（2025年確定値が公表済みなら優先して差し替え）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "福島より大きい県都と、通り過ぎた九州新幹線",
+   "subtitle_lines": [
+    "もう1つの説明も確かめておきます。",
+    "5つの県都の人口を合わせると、約142万人。",
+    "福岡市1つの、約88%です。",
+    "需要が小さいから、と言いたくなる数字です。",
+    "でも、比べる相手は同じ規模の県都。",
+    "26万人の福井、29万人の盛岡には駅があり、",
+    "40万人の宮崎にはない。",
+    "需要の大きさだけでは、この並びを説明できません。"
+   ]
+  },
+  {
+   "scene_id": "s05_09",
+   "chapter_no": 5,
+   "chapter_title": "宮崎市｜40万人の最大の空白",
+   "story_beat": "evidence",
+   "narration": "最初の物差しで外した、甲府と奈良も、同じ線引きの上にあります。2011年、リニア中央新幹線の整備計画が決まり、経由地に甲府市付近と奈良市付近が書かれました。甲府では、山梨県駅の工事が進んでいます。整備計画に名前があるかどうか。ここでも、同じ線が引かれています。",
+   "highlight_tokens": [
+    "甲府と奈良",
+    "2011年",
+    "リニア中央新幹線",
+    "山梨県駅",
+    "整備計画"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "甲府と奈良も同じ線引き",
+    "callout_value": "2011年",
+    "callout_label": "リニア整備計画",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.1,
+     "lon": 137.6,
+     "zoom": 7,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "リニア中央新幹線（整備計画）",
+      "kind": "rail",
+      "mode_label": "整備計画",
+      "waypoints": [
+       {
+        "lat": 35.6285,
+        "lon": 139.7387
+       },
+       {
+        "lat": 35.623,
+        "lon": 138.599
+       },
+       {
+        "lat": 35.1709,
+        "lon": 136.8815
+       },
+       {
+        "lat": 34.6851,
+        "lon": 135.8048
+       },
+       {
+        "lat": 34.7334,
+        "lon": 135.5002
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "甲府",
+      "lat": 35.6623,
+      "lon": 138.5683,
+      "kind": "city"
+     },
+     {
+      "name": "名古屋",
+      "lat": 35.1709,
+      "lon": 136.8815,
+      "kind": "station"
+     },
+     {
+      "name": "奈良",
+      "lat": 34.6851,
+      "lon": 135.8048,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土交通省 中央新幹線 整備計画（2011年）",
+    "source_ids": [
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国新幹線鉄道網の基本計画・整備計画（路線・経由地一覧）",
+      "publisher_or_institution": "国土交通省 鉄道局",
+      "year": "1973（告示）／現行資料",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/tetudo/index.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "福島より大きい県都と、通り過ぎた九州新幹線",
+   "subtitle_lines": [
+    "最初の物差しで外した、甲府と奈良も、",
+    "同じ線引きの上にあります。",
+    "2011年、リニア中央新幹線の整備計画が決まり、",
+    "経由地に甲府市付近と奈良市付近が書かれました。",
+    "甲府では、山梨県駅の工事が進んでいます。",
+    "整備計画に名前があるかどうか。",
+    "ここでも、同じ線が引かれています。"
+   ]
+  },
+  {
+   "scene_id": "s05_10",
+   "chapter_no": 5,
+   "chapter_title": "宮崎市｜40万人の最大の空白",
+   "story_beat": "evidence",
+   "narration": "年表に並べると、順番がはっきりします。1971年と73年に整備計画に入った線が、1982年に福島と盛岡へ、2011年に鹿児島へ、2024年に福井へ届きました。一方、山陰、中国横断、東九州の3本は、同じ50年のあいだ、一度も整備計画へ進んでいません。",
+   "highlight_tokens": [
+    "1971年",
+    "1982年",
+    "2011年",
+    "2024年",
+    "一度も"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "整備計画が先、駅は後",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 35,
+     "lon": 135.5,
+     "zoom": 5,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "timeline_events": [
+     {
+      "year": "1964",
+      "title": "東海道新幹線",
+      "detail": "三重県は通らず",
+      "highlight": false
+     },
+     {
+      "year": "1971",
+      "title": "東北が整備計画",
+      "detail": "東京〜盛岡",
+      "highlight": false
+     },
+     {
+      "year": "1973",
+      "title": "整備・基本計画",
+      "detail": "山陰・東九州は基本",
+      "highlight": true
+     },
+     {
+      "year": "1982",
+      "title": "福島・盛岡に駅",
+      "detail": "東北新幹線開業",
+      "highlight": false
+     },
+     {
+      "year": "2011",
+      "title": "九州新幹線全通",
+      "detail": "宮崎は通らず",
+      "highlight": false
+     },
+     {
+      "year": "2024",
+      "title": "福井駅開業",
+      "detail": "北陸新幹線延伸",
+      "highlight": true
+     }
+    ],
+    "source_citation": "国土交通省 全国新幹線鉄道網の基本計画・整備計画",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国新幹線鉄道網の基本計画・整備計画（路線・経由地一覧）",
+      "publisher_or_institution": "国土交通省 鉄道局",
+      "year": "1973（告示）／現行資料",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/tetudo/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "福島より大きい県都と、通り過ぎた九州新幹線",
+   "subtitle_lines": [
+    "年表に並べると、順番がはっきりします。",
+    "1971年と73年に整備計画に入った線が、",
+    "1982年に福島と盛岡へ、",
+    "2011年に鹿児島へ、",
+    "2024年に福井へ届きました。",
+    "一方、山陰、中国横断、東九州の3本は、",
+    "同じ50年のあいだ、",
+    "一度も整備計画へ進んでいません。"
+   ]
+  },
+  {
+   "scene_id": "s99_01",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "chapter_subtitle": "肩書きでも人口でもなく",
+   "story_beat": "viewer_question",
+   "narration": "いま和歌山駅には新大阪へのくろしお、鳥取駅には京阪神へのスーパーはくと、松江駅には岡山へのやくもが入ります。新幹線のない県都では、代わりの特急が、街と大都市を結んでいます。あなたの街から最寄りの新幹線駅までは、何分かかりますか？代わりに街を速くつなぐ線路や空の便があれば、コメントで教えてください。",
+   "highlight_tokens": [
+    "くろしお",
+    "スーパーはくと",
+    "やくも",
+    "何分"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "新幹線の代わりの特急",
+    "media_kind": "photo",
+    "image_query": "Super Hakuto limited express Tottori Station Tottori",
+    "image_caption": "鳥取駅の特急スーパーはくと",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 35.4942,
+     "lon": 134.2253,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "JR西日本 時刻表／智頭急行 会社概要／Wikimedia Commons",
+    "source_ids": [
+     8,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "阪和線・紀勢本線・伯備線の沿革と時刻表",
+      "publisher_or_institution": "JR西日本",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.westjr.co.jp/"
+     },
+     {
+      "title": "智頭急行 会社概要・沿革",
+      "publisher_or_institution": "智頭急行株式会社",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.chizukyu.co.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "いま和歌山駅には新大阪へのくろしお、",
+    "鳥取駅には京阪神へのスーパーはくと、",
+    "松江駅には岡山へのやくもが入ります。",
+    "新幹線のない県都では、代わりの特急が、",
+    "街と大都市を結んでいます。",
+    "あなたの街から最寄りの新幹線駅までは、",
+    "何分かかりますか？",
+    "代わりに街を速くつなぐ線路や空の便があれば、",
+    "コメントで教えてください。"
+   ]
+  },
+  {
+   "scene_id": "s99_02",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "story_beat": "conclusion",
+   "narration": "県庁所在地という肩書きも、40万人という人口も、新幹線の駅を約束しませんでした。駅を分けたのは、整備計画の線に入れたかどうか。宮崎の駅前に新幹線のホームがない理由は、50年前の地図の、点線の中に残っています。ご視聴ありがとうございました。この動画が役に立ったら、高評価とチャンネル登録をお願いします。",
+   "highlight_tokens": [
+    "肩書き",
+    "40万人",
+    "整備計画の線",
+    "点線"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "駅を分けた見えない線",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 34.6,
+     "lon": 134,
+     "zoom": 6,
+     "pitch": 48,
+     "bearing_start": -30,
+     "bearing_end": 10,
+     "camera_motion": "orbit"
+    },
+    "markers": [
+     {
+      "name": "津",
+      "lat": 34.7342,
+      "lon": 136.5106,
+      "kind": "city"
+     },
+     {
+      "name": "和歌山",
+      "lat": 34.2324,
+      "lon": 135.1916,
+      "kind": "city"
+     },
+     {
+      "name": "鳥取",
+      "lat": 35.4942,
+      "lon": 134.2253,
+      "kind": "city"
+     },
+     {
+      "name": "松江",
+      "lat": 35.4644,
+      "lon": 133.0628,
+      "kind": "city"
+     },
+     {
+      "name": "宮崎",
+      "lat": 31.9156,
+      "lon": 131.432,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土交通省 基本計画・整備計画／総務省統計局 国勢調査（2020年）／国土地理院",
+    "source_ids": [
+     2,
+     0,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国新幹線鉄道網の基本計画・整備計画（路線・経由地一覧）",
+      "publisher_or_institution": "国土交通省 鉄道局",
+      "year": "1973（告示）／現行資料",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/tetudo/index.html"
+     },
+     {
+      "title": "国勢調査（人口等基本集計・時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020（2025年確定値が公表済みなら優先して差し替え）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "地理院地図（標準地図・色別標高図・陰影起伏図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "肩書きでも人口でもなく",
+   "subtitle_lines": [
+    "県庁所在地という肩書きも、",
+    "40万人という人口も、",
+    "新幹線の駅を約束しませんでした。",
+    "駅を分けたのは、整備計画の線に入れたかどうか。",
+    "宮崎の駅前に新幹線のホームがない理由は、",
+    "50年前の地図の、点線の中に残っています。",
+    "ご視聴ありがとうございました。",
+    "この動画が役に立ったら、",
+    "高評価とチャンネル登録をお願いします。"
+   ]
+  }
+ ]
+}

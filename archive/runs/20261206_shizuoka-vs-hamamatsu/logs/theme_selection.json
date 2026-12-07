@@ -1,0 +1,220 @@
+{
+ "mode": "auto_claude",
+ "candidates": [
+  {
+   "title": "なぜ県都・静岡より浜松の方が人口が多い？ 80万人と69万人を分けた合併と東海道の差",
+   "theme_slug": "shizuoka-vs-hamamatsu",
+   "region": "東海（静岡県）",
+   "target_place": "静岡県静岡市・浜松市",
+   "core_paradox": "県庁所在地の静岡市より、県庁のない浜松市の方が約11万人多い。しかも2003年の清水合併で静岡が一度は並び、2005年の広域合併で浜松が再び突き放した。",
+   "hypothesis_hook": "「工業都市だから浜松が大きい」という答えは、旧市域の人口推移と合併年表を重ねると半分しか当たらない。",
+   "primary_sources_hint": "国勢調査（旧市域換算の人口推移）、国土数値情報（行政区域の変遷）、国土地理院標高タイル・陰影起伏図、静岡市史・浜松市史、東海道本線・新幹線の駅位置",
+   "novelty_reason": "静岡vs浜松は過去の versus に未登場（浜松は県内最大都市5選で言及のみ）。肩書き×逆転に合併による2回目の逆転があり、東海地方でマンネリ地域とも離れる。",
+   "format_type": "versus_compare",
+   "hook_angle": "fallen_number_one",
+   "genre": "versus",
+   "reveal_layers": [
+    "statistics",
+    "boundary",
+    "transport",
+    "elevation"
+   ],
+   "featured_places": [
+    "静岡県静岡市",
+    "静岡県浜松市"
+   ],
+   "key_question": "県庁のある静岡市より、なぜ浜松市の方が人口が多いのか。合併と地形・交通のどちらが差を生んだのか。",
+   "thumbnail_hook": "県都より浜松が11万人も多い？",
+   "scores": {
+    "gap": 5,
+    "myth_bust": 4,
+    "map_reveal": 4,
+    "relatability": 5,
+    "verifiability": 5,
+    "freshness": 5
+   }
+  },
+  {
+   "title": "なぜ県都・福島より郡山の方が人口が多い？ 33万人と27万人を分けた疏水と鉄道の差",
+   "theme_slug": "fukushima-vs-koriyama",
+   "region": "東北（福島県）",
+   "target_place": "福島県福島市・郡山市",
+   "core_paradox": "県庁所在地の福島市より、県庁のない郡山市の方が約5万人多い。県庁を持つ側が人口で負けている。",
+   "hypothesis_hook": "安積疏水による開拓と東北本線・磐越線の分岐が、県庁の行政力を上回った可能性を人口推移と路線図で検証する。",
+   "primary_sources_hint": "国勢調査、安積疏水の公的資料、国土地理院標高図（福島盆地と郡山盆地）、国土数値情報（鉄道）、迅速測図",
+   "novelty_reason": "福島・郡山は未使用。仙台回で名前が出た程度で、東北の県都逆転は直近地域と異なる。",
+   "format_type": "versus_compare",
+   "hook_angle": "counterintuitive_stat",
+   "genre": "versus",
+   "reveal_layers": [
+    "elevation",
+    "statistics",
+    "transport",
+    "old_map"
+   ],
+   "featured_places": [
+    "福島県福島市",
+    "福島県郡山市"
+   ],
+   "key_question": "県庁所在地の福島市を、なぜ郡山市が上回ったのか。",
+   "thumbnail_hook": "県庁なのに郡山に負けた？",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 4,
+    "map_reveal": 4,
+    "relatability": 4,
+    "verifiability": 4,
+    "freshness": 4
+   }
+  },
+  {
+   "title": "なぜ県都・前橋より高崎の方が人口が多い？ 37万人と33万人を分けた鉄道の分岐点",
+   "theme_slug": "maebashi-vs-takasaki",
+   "region": "北関東（群馬県）",
+   "target_place": "群馬県前橋市・高崎市",
+   "core_paradox": "県庁所在地の前橋市より、県庁のない高崎市の方が人口が多い。県庁は前橋にあるのに新幹線は高崎に停まる。",
+   "hypothesis_hook": "上越・北陸新幹線と信越線の分岐点が高崎に集まった一方、前橋は利根川沿いの城下町として止まった、という仮説を地図で重ねる。",
+   "primary_sources_hint": "国勢調査、国土数値情報（鉄道・行政区域）、国土地理院標高図・旧版地形図、群馬県庁移転に関する県史",
+   "novelty_reason": "高崎は5選に登場済みだが、前橋との2者対比は未制作。インフラ分岐点という切り口で直近と異なる。",
+   "format_type": "versus_compare",
+   "hook_angle": "infrastructure_fork",
+   "genre": "versus",
+   "reveal_layers": [
+    "transport",
+    "hydrology",
+    "statistics",
+    "old_map"
+   ],
+   "featured_places": [
+    "群馬県前橋市",
+    "群馬県高崎市"
+   ],
+   "key_question": "県庁を持つ前橋市を、鉄道の分岐点にあたる高崎市はどう追い抜いたのか。",
+   "thumbnail_hook": "県庁より新幹線？",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 3,
+    "map_reveal": 4,
+    "relatability": 4,
+    "verifiability": 4,
+    "freshness": 3
+   }
+  },
+  {
+   "title": "なぜ豪雪の秋田と山形は新幹線の姿が違う？ 同じミニ新幹線なのに人口が分かれた差",
+   "theme_slug": "akita-vs-yamagata-mini-shinkansen",
+   "region": "東北（秋田県・山形県）",
+   "target_place": "秋田県秋田市・山形県山形市",
+   "core_paradox": "同じ在来線直通のミニ新幹線を持つ県都なのに、秋田は人口減少が急で山形は踏みとどまっている。",
+   "hypothesis_hook": "奥羽本線の標準軌化と盆地・平野の地形、新幹線の到達時間差を重ねると見えてくる。",
+   "primary_sources_hint": "国勢調査、気象庁積雪観測値、国土数値情報（鉄道）、国土地理院標高図、JR時刻表",
+   "novelty_reason": "秋田・山形は未使用。豪雪地帯の県都対比で、直近の関西・九州・瀬戸内と地域が離れる。",
+   "format_type": "versus_compare",
+   "hook_angle": "infrastructure_fork",
+   "genre": "versus",
+   "reveal_layers": [
+    "transport",
+    "elevation",
+    "statistics"
+   ],
+   "featured_places": [
+    "秋田県秋田市",
+    "山形県山形市"
+   ],
+   "key_question": "同じミニ新幹線の県都で、なぜ秋田と山形の人口の動きが分かれたのか。",
+   "thumbnail_hook": "同じ新幹線で明暗？",
+   "scores": {
+    "gap": 3,
+    "myth_bust": 3,
+    "map_reveal": 3,
+    "relatability": 3,
+    "verifiability": 3,
+    "freshness": 4
+   }
+  },
+  {
+   "title": "なぜ県都・佐賀より福岡県の久留米の方が人口が多い？ 30万人と23万人を分けた筑後川と県境",
+   "theme_slug": "saga-vs-kurume",
+   "region": "北部九州（佐賀県・福岡県）",
+   "target_place": "佐賀県佐賀市・福岡県久留米市",
+   "core_paradox": "県庁所在地の佐賀市より、隣県の久留米市の方が約7万人多い。県境が都市圏を二つに割っている。",
+   "hypothesis_hook": "筑後川を挟んだ県境と鳥栖の鉄道結節点が、二つの都市の成長を分けた可能性を検証する。",
+   "primary_sources_hint": "国勢調査、国土数値情報（行政区域・鉄道）、国土地理院標高図・迅速測図、佐賀・久留米の市史",
+   "novelty_reason": "佐賀・久留米は未使用。県境をまたぐ対比で、福岡・熊本・長崎回とは別の視点を出せる。",
+   "format_type": "versus_compare",
+   "hook_angle": "counterintuitive_stat",
+   "genre": "versus",
+   "reveal_layers": [
+    "boundary",
+    "hydrology",
+    "transport",
+    "statistics"
+   ],
+   "featured_places": [
+    "佐賀県佐賀市",
+    "福岡県久留米市"
+   ],
+   "key_question": "県境を挟んで、なぜ佐賀市より久留米市が大きくなったのか。",
+   "thumbnail_hook": "県都が隣県に負けた？",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 3,
+    "map_reveal": 4,
+    "relatability": 3,
+    "verifiability": 4,
+    "freshness": 4
+   }
+  }
+ ],
+ "selected_index": 0,
+ "selected_theme": {
+  "title": "なぜ県都・静岡より浜松の方が人口が多い？ 80万人と69万人を分けた合併と東海道の差",
+  "theme_slug": "shizuoka-vs-hamamatsu",
+  "region": "東海（静岡県）",
+  "target_place": "静岡県静岡市・浜松市",
+  "core_paradox": "県庁所在地の静岡市より、県庁のない浜松市の方が約11万人多い。しかも2003年の清水合併で静岡が一度は並び、2005年の広域合併で浜松が再び突き放した。",
+  "key_question": "県庁のある静岡市より、なぜ浜松市の方が人口が多いのか。合併と地形・交通のどちらが差を生んだのか。",
+  "format_type": "versus_compare",
+  "hook_angle": "fallen_number_one",
+  "genre": "versus",
+  "reveal_layers": [
+   "statistics",
+   "boundary",
+   "transport",
+   "elevation"
+  ],
+  "featured_places": [
+   "静岡県静岡市",
+   "静岡県浜松市"
+  ],
+  "thumbnail_hook": "県都より浜松が11万人も多い？"
+ },
+ "ranking": [
+  {
+   "index": 0,
+   "title": "なぜ県都・静岡より浜松の方が人口が多い？ 80万人と69万人を分けた合併と東海道の差",
+   "score": 31.95
+  },
+  {
+   "index": 1,
+   "title": "なぜ県都・福島より郡山の方が人口が多い？ 33万人と27万人を分けた疏水と鉄道の差",
+   "score": 27.65
+  },
+  {
+   "index": 4,
+   "title": "なぜ県都・佐賀より福岡県の久留米の方が人口が多い？ 30万人と23万人を分けた筑後川と県境",
+   "score": 25.75
+  },
+  {
+   "index": 2,
+   "title": "なぜ県都・前橋より高崎の方が人口が多い？ 37万人と33万人を分けた鉄道の分岐点",
+   "score": 24.9
+  },
+  {
+   "index": 3,
+   "title": "なぜ豪雪の秋田と山形は新幹線の姿が違う？ 同じミニ新幹線なのに人口が分かれた差",
+   "score": 20.55
+  }
+ ],
+ "genre": "versus"
+}

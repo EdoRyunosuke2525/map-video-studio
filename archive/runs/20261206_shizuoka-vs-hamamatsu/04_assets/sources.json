@@ -1,0 +1,732 @@
+{
+ "generated_at": "2026-12-06T15:53:12.009459+09:00",
+ "video_title": "県庁のない浜松が県都・静岡より9.7万人多いのはなぜ？ 二度の合併と江戸からの逆転",
+ "target_place": "静岡県静岡市・浜松市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(34.85, 138.06), zoom=9"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "global",
+    "s07",
+    "s22"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z9_34_85000_138_06000.png",
+   "notes": "zoom=9, center=(34.85, 138.06)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s05",
+    "s07",
+    "s16",
+    "s21"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 浜松市"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s14",
+    "s32",
+    "s34",
+    "s38"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s14",
+    "s23",
+    "s38"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02",
+    "s05",
+    "s10",
+    "s12",
+    "s16",
+    "s18",
+    "s28",
+    "s33",
+    "s37"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z9_34_85000_138_05000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03",
+    "s09",
+    "s19",
+    "s20",
+    "s24",
+    "s29",
+    "s36"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z9_34_84000_138_06000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03",
+    "s20"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 東海道線"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s04",
+    "s06",
+    "s08",
+    "s11",
+    "s13",
+    "s15",
+    "s17",
+    "s25",
+    "s27",
+    "s30",
+    "s35"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z9_34_85000_138_05000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s16",
+    "s31"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 静岡県"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s21",
+    "s26"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z9_34_86000_138_06000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "modern_map",
+   "title": "OpenStreetMap Nominatim 行政区域ポリゴン",
+   "publisher_or_institution": "OpenStreetMap contributors",
+   "year": "",
+   "url": "https://www.openstreetmap.org/copyright",
+   "license": "ODbL (© OpenStreetMap contributors)",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s26"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 旧浜松市"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s31"
+   ],
+   "local_path": "04_assets/maps/nightlights_s31.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s34"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z12_34_78000_137_72000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "国勢調査（人口等基本集計・人口集中地区・外国人人口）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2005〜2020（2025年調査の公表値は要確認）",
+   "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s04",
+    "s05",
+    "s08",
+    "s24",
+    "s27",
+    "s28",
+    "s30",
+    "s31",
+    "s33",
+    "s35",
+    "s36",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "浜松790,718人・静岡693,389人（2020年）。2005・2010・2015年の現市域人口と、DID表・外国人人口表を脚本前に引く。2025年国勢調査の公表値が出ていれば差の拡大・縮小を確認して差し替える。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "statistics",
+   "title": "全国都道府県市区町村別面積調",
+   "publisher_or_institution": "国土地理院",
+   "year": "2020年前後",
+   "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s05",
+    "s06",
+    "s07",
+    "s08"
+   ],
+   "local_path": "",
+   "notes": "浜松約1,558km²、静岡約1,412km²。区別面積（天竜区・葵区）も確認する。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "modern_map",
+   "title": "地理院タイル（色別標高図・陰影起伏図・標高タイル・空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "現行",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s03",
+    "s07",
+    "s14",
+    "s22",
+    "s23",
+    "s32",
+    "s34",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "静岡平野と三方原台地の標高断面、両市の市街地の広がりを見せる。標高の数値は脚本前にタイルで計測する。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（N03）・鉄道データ",
+   "publisher_or_institution": "国土交通省",
+   "year": "現行",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03",
+    "s05",
+    "s16",
+    "s20",
+    "s21",
+    "s26"
+   ],
+   "local_path": "",
+   "notes": "2003・2005年の合併前の旧市町村境界の重ね合わせと、東海道線・新幹線の位置関係に使う。合併前境界は旧年版または自治体資料で補う。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "primary_document",
+   "title": "『東海道宿村大概帳』（府中宿・浜松宿の人口・家数）",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "天保14年（1843年）",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s11",
+    "s12",
+    "s13",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "府中宿14,071人・浜松宿5,964人。公開・保護期間満了の版を検索して該当頁を確認し、literature_quote で引用する。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "primary_document",
+   "title": "廃藩置県・浜松県の設置と廃止に関する公文書",
+   "publisher_or_institution": "国立公文書館 デジタルアーカイブ／アジア歴史資料センター",
+   "year": "1871〜1876",
+   "url": "https://www.digital.archives.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s15",
+    "s16"
+   ],
+   "local_path": "",
+   "notes": "1871年の浜松県設置と1876年8月の静岡県への合併を示す記述を探す。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "primary_document",
+   "title": "市町村合併資料集（静岡市・清水市、浜松市12市町村）",
+   "publisher_or_institution": "総務省",
+   "year": "2003〜2008",
+   "url": "https://www.soumu.go.jp/gapei/gapei.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02",
+    "s24",
+    "s25",
+    "s26",
+    "s27"
+   ],
+   "local_path": "",
+   "notes": "合併期日と構成市町村。指定都市の移行日（静岡2005年・浜松2007年）は総務省の指定都市一覧で確認する。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "local_history",
+   "title": "静岡市・浜松市の市勢要覧・沿革・統計書",
+   "publisher_or_institution": "静岡市／浜松市",
+   "year": "現行",
+   "url": "https://www.city.hamamatsu.shizuoka.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s09",
+    "s10",
+    "s13",
+    "s19",
+    "s25",
+    "s29",
+    "s30",
+    "s37"
+   ],
+   "local_path": "",
+   "notes": "合併の経緯、蒲原・由比編入、浜松の2024年区再編。静岡市は https://www.city.shizuoka.lg.jp/。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "academic_paper",
+   "title": "『日本国有鉄道百年史』（東海道線の開業日）",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "1969–1974",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s20",
+    "s21"
+   ],
+   "local_path": "",
+   "notes": "浜松駅（1888年）・静岡駅（1889年）の開業日、東海道線全通の記述を確認する。新幹線・東名・新東名はJR東海・NEXCO中日本の沿革で補う。"
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "other",
+   "title": "ヤマハ・スズキ・本田技研工業の企業史",
+   "publisher_or_institution": "各社",
+   "year": "現行",
+   "url": "https://www.yamaha.com/ja/about/history/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s17",
+    "s18"
+   ],
+   "local_path": "",
+   "notes": "山葉寅楠のオルガン修理（1887年）、鈴木式織機（1909年）、本田技研工業の設立（1948年）。社史の記述の範囲で語る。"
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "primary_document",
+   "title": "東海道宿村大概帳",
+   "publisher_or_institution": "道中奉行",
+   "year": "1843",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s11",
+    "s12"
+   ],
+   "local_path": "",
+   "notes": "府中宿・浜松宿 / 江戸の序列は静岡が上",
+   "citation_text": "道中奉行『東海道宿村大概帳』天保14年"
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "primary_document",
+   "title": "府県の廃置に関する公文書（太政類典）",
+   "publisher_or_institution": "国立公文書館",
+   "year": "1876",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "statistics",
+   "title": "国勢調査 用語の解説（人口集中地区）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2020",
+   "url": "",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s33"
+   ],
+   "local_path": "",
+   "notes": "人口集中地区 / 密集して住む人だけを数える",
+   "citation_text": "総務省統計局「令和2年国勢調査 用語の解説」"
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "archival_photo",
+   "title": "Aoba Symbol Road 02.jpg",
+   "publisher_or_institution": "Akahito Yamabe (Wikimedia Commons)",
+   "year": "2021",
+   "url": "https://commons.wikimedia.org/wiki/File:Aoba_Symbol_Road_02.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/images/s02.jpg",
+   "notes": "資料・写真: Akahito Yamabe / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "archival_photo",
+   "title": "Hamamatsu City Hall 1.jpg",
+   "publisher_or_institution": "Lombroso (Wikimedia Commons)",
+   "year": "2006",
+   "url": "https://commons.wikimedia.org/wiki/File:Hamamatsu_City_Hall_1.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/images/s02_secondary.jpg",
+   "notes": "資料・写真: Lombroso / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "archival_photo",
+   "title": "Hamamatsu montage.jpg",
+   "publisher_or_institution": "File:ActCityHamamatsu.jpg by User:Ichitaro File:Akiba jinja 16.jpg by User:takami torao File:Enshu Railway Line 2001.JPG by User:まも File:Hamamatsu castle.jpg by User:Texugo on Wikitravel File:Hamana Ōhasi 001.JPG by User:天然ガス Composition by User:Fjkelfeimvvn (Wikimedia Commons)",
+   "year": "2011",
+   "url": "https://commons.wikimedia.org/wiki/File:Hamamatsu_montage.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "04_assets/images/s09.jpg",
+   "notes": "資料・写真: File:ActCityHamamatsu.jpg by User:Ichitaro File:Akiba jinja 16.jpg by User:takami torao File:Enshu Railway Line 2001.JPG by User:まも File:Hamamatsu castle.jpg by User:Texugo on Wikitravel File:Hamana Ōhasi 001.JPG by User:天然ガス Composition by User:Fjkelfeimvvn / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "archival_photo",
+   "title": "Hamamatsu Castle, enkei-3.jpg",
+   "publisher_or_institution": "Saigen Jiro (Wikimedia Commons)",
+   "year": "2020",
+   "url": "https://commons.wikimedia.org/wiki/File:Hamamatsu_Castle,_enkei-3.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s10"
+   ],
+   "local_path": "04_assets/images/s10.jpg",
+   "notes": "資料・写真: Saigen Jiro / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "Hamamatsu (71108).jpg",
+   "publisher_or_institution": "Syced (Wikimedia Commons)",
+   "year": "2025",
+   "url": "https://commons.wikimedia.org/wiki/File:Hamamatsu_(71108).jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "04_assets/images/s15.jpg",
+   "notes": "資料・写真: Syced / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "ai_illustration",
+   "title": "山葉寅楠とオルガン（イメージ）",
+   "publisher_or_institution": "map-video-studio（模式図生成）",
+   "year": "",
+   "url": "",
+   "license": "Generated local schematic illustration",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "04_assets/images/s17_diagram.svg",
+   "notes": "模式図: ローカル図解生成 / 要約: Meiji-era Japanese elementary school classroom with wooden floor, a craftsman in kimono kneeling beside an imported reed organ with its back"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "archival_photo",
+   "title": "Shimizu-kō and Mt. Fuji.jpg",
+   "publisher_or_institution": "オーイシ (Wikimedia Commons)",
+   "year": "2010",
+   "url": "https://commons.wikimedia.org/wiki/File:Shimizu-k%C5%8D_and_Mt._Fuji.jpg",
+   "license": "CC BY 2.1 jp",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "04_assets/images/s19.jpg",
+   "notes": "資料・写真: オーイシ / Wikimedia Commons (CC BY 2.1 jp)"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "archival_photo",
+   "title": "Hamamatsu station north exit - Nov 21, 2025.jpg",
+   "publisher_or_institution": "Ryo FUKAsawa (Wikimedia Commons)",
+   "year": "2025",
+   "url": "https://commons.wikimedia.org/wiki/File:Hamamatsu_station_north_exit_-_Nov_21,_2025.jpg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s29"
+   ],
+   "local_path": "04_assets/images/s29.jpg",
+   "notes": "資料・写真: Ryo FUKAsawa / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "archival_photo",
+   "title": "Gofukucho-dori at night (Gofukucho shopping street).jpg",
+   "publisher_or_institution": "Akahito Yamabe (Wikimedia Commons)",
+   "year": "2021",
+   "url": "https://commons.wikimedia.org/wiki/File:Gofukucho-dori_at_night_(Gofukucho_shopping_street).jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s36"
+   ],
+   "local_path": "04_assets/images/s36.jpg",
+   "notes": "資料・写真: Akahito Yamabe / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "archival_photo",
+   "title": "Night view of Hamamatsu city.jpg",
+   "publisher_or_institution": "Akahito Yamabe (Wikimedia Commons)",
+   "year": "2021",
+   "url": "https://commons.wikimedia.org/wiki/File:Night_view_of_Hamamatsu_city.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s36"
+   ],
+   "local_path": "04_assets/images/s36_secondary.jpg",
+   "notes": "資料・写真: Akahito Yamabe / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "archival_photo",
+   "title": "Otemachi (Miyukicho Dori) and Sunpu Castle Sotobori（1）.jpg",
+   "publisher_or_institution": "Akahito Yamabe (Wikimedia Commons)",
+   "year": "2021",
+   "url": "https://commons.wikimedia.org/wiki/File:Otemachi_(Miyukicho_Dori)_and_Sunpu_Castle_Sotobori%EF%BC%881%EF%BC%89.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s37"
+   ],
+   "local_path": "04_assets/images/s37.jpg",
+   "notes": "資料・写真: Akahito Yamabe / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

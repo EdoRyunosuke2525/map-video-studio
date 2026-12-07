@@ -1,0 +1,4179 @@
+{
+ "video_title": "県庁のない浜松が県都・静岡より9.7万人多いのはなぜ？ 二度の合併と江戸からの逆転",
+ "theme_slug": "shizuoka-vs-hamamatsu",
+ "target_place": "静岡県静岡市・浜松市",
+ "format_type": "versus_compare",
+ "featured_places": [
+  "静岡県静岡市",
+  "静岡県浜松市"
+ ],
+ "map_center": {
+  "lat": 34.85,
+  "lon": 138.06,
+  "zoom": 9
+ },
+ "reading_overrides": [
+  {
+   "surface": "府中宿",
+   "reading": "ふちゅうしゅく",
+   "kind": "place"
+  },
+  {
+   "surface": "駿府城",
+   "reading": "すんぷじょう",
+   "kind": "facility"
+  },
+  {
+   "surface": "駿府",
+   "reading": "すんぷ",
+   "kind": "place"
+  },
+  {
+   "surface": "遠江",
+   "reading": "とおとうみ",
+   "kind": "place"
+  },
+  {
+   "surface": "天竜区",
+   "reading": "てんりゅうく",
+   "kind": "place"
+  },
+  {
+   "surface": "天竜",
+   "reading": "てんりゅう",
+   "kind": "place"
+  },
+  {
+   "surface": "葵区",
+   "reading": "あおいく",
+   "kind": "place"
+  },
+  {
+   "surface": "浜北",
+   "reading": "はまきた",
+   "kind": "place"
+  },
+  {
+   "surface": "舞阪",
+   "reading": "まいさか",
+   "kind": "place"
+  },
+  {
+   "surface": "雄踏",
+   "reading": "ゆうとう",
+   "kind": "place"
+  },
+  {
+   "surface": "細江",
+   "reading": "ほそえ",
+   "kind": "place"
+  },
+  {
+   "surface": "引佐",
+   "reading": "いなさ",
+   "kind": "place"
+  },
+  {
+   "surface": "三ヶ日",
+   "reading": "みっかび",
+   "kind": "place"
+  },
+  {
+   "surface": "春野",
+   "reading": "はるの",
+   "kind": "place"
+  },
+  {
+   "surface": "佐久間",
+   "reading": "さくま",
+   "kind": "place"
+  },
+  {
+   "surface": "水窪",
+   "reading": "みさくぼ",
+   "kind": "place"
+  },
+  {
+   "surface": "龍山",
+   "reading": "たつやま",
+   "kind": "place"
+  },
+  {
+   "surface": "三方原",
+   "reading": "みかたはら",
+   "kind": "place"
+  },
+  {
+   "surface": "安倍川",
+   "reading": "あべかわ",
+   "kind": "place"
+  },
+  {
+   "surface": "賤機山",
+   "reading": "しずはたやま",
+   "kind": "place"
+  },
+  {
+   "surface": "有度山",
+   "reading": "うどやま",
+   "kind": "place"
+  },
+  {
+   "surface": "山葉寅楠",
+   "reading": "やまはとらくす",
+   "kind": "person"
+  },
+  {
+   "surface": "寅楠",
+   "reading": "とらくす",
+   "kind": "person"
+  },
+  {
+   "surface": "本田宗一郎",
+   "reading": "ほんだそういちろう",
+   "kind": "person"
+  },
+  {
+   "surface": "東海道宿村大概帳",
+   "reading": "とうかいどうしゅくそんたいがいちょう",
+   "kind": "document"
+  },
+  {
+   "surface": "道中奉行",
+   "reading": "どうちゅうぶぎょう",
+   "kind": "term"
+  },
+  {
+   "surface": "大御所",
+   "reading": "おおごしょ",
+   "kind": "term"
+  },
+  {
+   "surface": "伝馬",
+   "reading": "てんま",
+   "kind": "term"
+  },
+  {
+   "surface": "日本楽器製造",
+   "reading": "にっぽんがっきせいぞう",
+   "kind": "facility"
+  },
+  {
+   "surface": "鈴木式織機製作所",
+   "reading": "すずきしきしょっきせいさくじょ",
+   "kind": "facility"
+  },
+  {
+   "surface": "本田技研工業",
+   "reading": "ほんだぎけんこうぎょう",
+   "kind": "facility"
+  },
+  {
+   "surface": "浜松尋常小学校",
+   "reading": "はままつじんじょうしょうがっこう",
+   "kind": "facility"
+  },
+  {
+   "surface": "県都",
+   "reading": "けんと",
+   "kind": "term"
+  },
+  {
+   "surface": "新東名",
+   "reading": "しんとうめい",
+   "kind": "facility"
+  },
+  {
+   "surface": "人口集中地区",
+   "reading": "じんこうしゅうちゅうちく",
+   "kind": "term"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "cold_open",
+   "narration": "静岡県の県都、静岡市は69万人。ところが、県庁のない浜松市は79万人。9.7万人も多いんです。なぜでしょうか？",
+   "highlight_tokens": [
+    "69万人",
+    "79万人",
+    "9.7万人"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "県都より9.7万人多い街",
+    "callout_value": "9.7万人",
+    "callout_label": "浜松と静岡の人口差",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 138.05,
+     "zoom": 8,
+     "pitch": 55,
+     "bearing_start": -20,
+     "bearing_end": 15,
+     "camera_motion": "fly_in"
+    },
+    "markers": [
+     {
+      "name": "静岡駅",
+      "lat": 34.9715,
+      "lon": 138.389,
+      "kind": "city"
+     },
+     {
+      "name": "浜松駅",
+      "lat": 34.7038,
+      "lon": 137.7348,
+      "kind": "city"
+     }
+    ],
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "浜松市",
+       "prefecture": "静岡県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "show_label": true
+      },
+      {
+       "name": "静岡市",
+       "prefecture": "静岡県",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "総務省統計局 令和2年国勢調査／国土地理院 地理院タイル",
+    "source_ids": [
+     0,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・人口集中地区・外国人人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2005〜2020（2025年調査の公表値は要確認）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "地理院タイル（色別標高図・陰影起伏図・標高タイル・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "",
+   "subtitle_lines": [
+    "静岡県の県都、静岡市は69万人。",
+    "ところが、県庁のない浜松市は79万人。",
+    "9.7万人も多いんです。",
+    "なぜでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "misconception",
+   "narration": "県庁があるのだから、静岡の方が大きいはず。そう思いますよね。でも2003年には、実際に静岡が上でした。",
+   "highlight_tokens": [
+    "県庁",
+    "2003年"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "県庁の街と、ない街",
+    "media_kind": "photo",
+    "image_query": "Shizuoka Prefectural Office building Aoi-ku Shizuoka",
+    "image_caption": "静岡県庁本館（静岡市葵区）",
+    "secondary_image_query": "Hamamatsu City Hall building Hamamatsu Shizuoka",
+    "secondary_image_caption": "浜松市役所（浜松市中央区）",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 138.05,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "Wikimedia Commons／総務省 市町村合併資料",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "市町村合併資料集（静岡市・清水市、浜松市12市町村）",
+      "publisher_or_institution": "総務省",
+      "year": "2003〜2008",
+      "category": "primary_document",
+      "url": "https://www.soumu.go.jp/gapei/gapei.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "",
+   "subtitle_lines": [
+    "県庁があるのだから、静岡の方が大きいはず。",
+    "そう思いますよね。",
+    "でも2003年には、実際に静岡が上でした。"
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "clue",
+   "narration": "江戸時代に2.4倍の町だった静岡は、なぜ抜かれた？同じ線路で、何が違った？順位はなぜ二度入れ替わった？",
+   "highlight_tokens": [
+    "2.4倍",
+    "同じ線路",
+    "二度"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "3つの問い",
+    "map_style": "std",
+    "map_view": {
+     "lat": 34.84,
+     "lon": 138.06,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "markers": [
+     {
+      "name": "静岡駅",
+      "lat": 34.9715,
+      "lon": 138.389,
+      "kind": "station"
+     },
+     {
+      "name": "浜松駅",
+      "lat": 34.7038,
+      "lon": 137.7348,
+      "kind": "station"
+     }
+    ],
+    "routes": [
+     {
+      "label": "東海道線",
+      "kind": "rail",
+      "mode_label": "鉄道",
+      "osm_query_name": "東海道線",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 34.9715,
+        "lon": 138.389
+       },
+       {
+        "lat": 34.867,
+        "lon": 138.323
+       },
+       {
+        "lat": 34.769,
+        "lon": 138.014
+       },
+       {
+        "lat": 34.7038,
+        "lon": 137.7348
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土数値情報 鉄道データ／地理院タイル",
+    "source_ids": [
+     3,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報 行政区域データ（N03）・鉄道データ",
+      "publisher_or_institution": "国土交通省",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     },
+     {
+      "title": "地理院タイル（色別標高図・陰影起伏図・標高タイル・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "",
+   "subtitle_lines": [
+    "江戸時代に2.4倍の町だった静岡は、なぜ抜かれた？",
+    "同じ線路で、何が違った？",
+    "順位はなぜ二度入れ替わった？"
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "yardstick",
+   "narration": "物差しは国勢調査と、今の市の範囲。ただし数え方を変えると、大小はもう一度ひっくり返ります。",
+   "highlight_tokens": [
+    "国勢調査",
+    "今の市の範囲",
+    "ひっくり返ります"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "物差しは今の市域",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 138.05,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "2020年の人口",
+     "unit": "万人",
+     "items": [
+      {
+       "label": "浜松市",
+       "value": 79.1,
+       "highlight": true
+      },
+      {
+       "label": "静岡市",
+       "value": 69.3,
+       "highlight": false
+      }
+     ],
+     "footnote": "令和2年国勢調査（現在の市域）",
+     "y_axis_label": "人口（万人）"
+    },
+    "source_citation": "総務省統計局 令和2年国勢調査",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・人口集中地区・外国人人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2005〜2020（2025年調査の公表値は要確認）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "",
+   "subtitle_lines": [
+    "物差しは国勢調査と、今の市の範囲。",
+    "ただし数え方を変えると、",
+    "大小はもう一度ひっくり返ります。"
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "chapter_title": "面積が広いだけ？",
+   "chapter_subtitle": "人口差14％に対して面積差は10％",
+   "story_beat": "evidence",
+   "narration": "浜松市の面積は、1,558平方キロ。静岡市は、1,412平方キロです。たしかに、浜松の方が広い。では、この広さだけで、人口の差は説明できるのでしょうか？面積の比は、約1.10倍。人口の比は、約1.14倍です。わずかですが、ここにずれがあります。",
+   "highlight_tokens": [
+    "1,558平方キロ",
+    "1,412平方キロ",
+    "1.10倍",
+    "1.14倍"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "面積は浜松が約1割広い",
+    "callout_value": "1.10倍",
+    "callout_label": "浜松÷静岡の面積比",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.95,
+     "lon": 138.02,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "浜松市",
+       "prefecture": "静岡県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "show_label": true
+      },
+      {
+       "name": "静岡市",
+       "prefecture": "静岡県",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "国土地理院 全国都道府県市区町村別面積調／国勢調査",
+    "source_ids": [
+     1,
+     0,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020年前後",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     },
+     {
+      "title": "国勢調査（人口等基本集計・人口集中地区・外国人人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2005〜2020（2025年調査の公表値は要確認）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "国土数値情報 行政区域データ（N03）・鉄道データ",
+      "publisher_or_institution": "国土交通省",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "浜松市の面積は、1,558平方キロ。",
+    "静岡市は、1,412平方キロです。",
+    "たしかに、浜松の方が広い。",
+    "では、この広さだけで、",
+    "人口の差は説明できるのでしょうか？",
+    "面積の比は、約1.10倍。",
+    "人口の比は、約1.14倍です。",
+    "わずかですが、ここにずれがあります。"
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "chapter_title": "面積が広いだけ？",
+   "story_beat": "scale_compare",
+   "narration": "浜松市の広さは、東京23区の約2.5倍。静岡市の葵区だけでも、23区の約1.7倍あります。政令指定都市の面積で比べると、浜松が1位、静岡が2位。日本でいちばん広い政令市と、2番目に広い政令市です。そして、その広さの大半は、人の少ない山なんです。",
+   "highlight_tokens": [
+    "約2.5倍",
+    "約1.7倍",
+    "1位",
+    "2位"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "23区の約2.5倍",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 138.05,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "面積の比較",
+     "unit": "km²",
+     "items": [
+      {
+       "label": "浜松市",
+       "value": 1558,
+       "highlight": true
+      },
+      {
+       "label": "静岡市",
+       "value": 1412,
+       "highlight": false
+      },
+      {
+       "label": "静岡市葵区",
+       "value": 1074,
+       "highlight": false
+      },
+      {
+       "label": "東京23区",
+       "value": 627,
+       "highlight": false,
+       "dashed": true
+      }
+     ],
+     "footnote": "国土地理院 面積調（概数）"
+    },
+    "source_citation": "国土地理院 全国都道府県市区町村別面積調",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020年前後",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口差14％に対して面積差は10％",
+   "subtitle_lines": [
+    "浜松市の広さは、東京23区の約2.5倍。",
+    "静岡市の葵区だけでも、23区の約1.7倍あります。",
+    "政令指定都市の面積で比べると、浜松が1位、",
+    "静岡が2位。",
+    "日本でいちばん広い政令市と、2番目に広い政令市です。",
+    "そして、その広さの大半は、人の少ない山なんです。"
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "chapter_title": "面積が広いだけ？",
+   "story_beat": "clue",
+   "narration": "色別標高図で見ると、2つの市の北側は、一面の山です。浜松の天竜区は、市の面積の約6割。静岡の葵区は、市域の約76％を占め、その大部分が山あいです。人が集まって住むのは、南側の平地と台地だけ。この山の広さは、最後にもう一度、効いてきます。",
+   "highlight_tokens": [
+    "天竜区",
+    "約6割",
+    "葵区",
+    "約76％"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "市域の大半は山",
+    "callout_value": "約6割",
+    "callout_label": "天竜区が占める市域",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 35,
+     "lon": 138,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "浜松市天竜区",
+       "prefecture": "静岡県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "show_label": true
+      },
+      {
+       "name": "静岡市葵区",
+       "prefecture": "静岡県",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "国土地理院 色別標高図・面積調",
+    "source_ids": [
+     2,
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院タイル（色別標高図・陰影起伏図・標高タイル・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     },
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020年前後",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口差14％に対して面積差は10％",
+   "subtitle_lines": [
+    "色別標高図で見ると、2つの市の北側は、一面の山です。",
+    "浜松の天竜区は、市の面積の約6割。",
+    "静岡の葵区は、市域の約76％を占め、",
+    "その大部分が山あいです。",
+    "人が集まって住むのは、南側の平地と台地だけ。",
+    "この山の広さは、最後にもう一度、効いてきます。"
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "chapter_title": "面積が広いだけ？",
+   "story_beat": "twist",
+   "narration": "人口を面積で割ると、浜松は1平方キロあたり約507人。静岡は約491人です。密度は、ほぼ同じ。広さの差が効いているのは確かです。でも、面積の差は約10％、人口の差は約14％。広さだけでは割り切れない、4ポイントが残ります。",
+   "highlight_tokens": [
+    "約507人",
+    "約491人",
+    "4ポイント"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "密度はほぼ同じ",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 138.05,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "人口密度（2020年）",
+     "subtitle": "面積比1.10倍・人口比1.14倍",
+     "unit": "人/km²",
+     "items": [
+      {
+       "label": "浜松市",
+       "value": 507,
+       "highlight": true
+      },
+      {
+       "label": "静岡市",
+       "value": 491,
+       "highlight": false
+      }
+     ],
+     "footnote": "国勢調査÷面積調の計算値"
+    },
+    "source_citation": "総務省統計局 国勢調査／国土地理院 面積調（計算値）",
+    "source_ids": [
+     0,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・人口集中地区・外国人人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2005〜2020（2025年調査の公表値は要確認）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020年前後",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口差14％に対して面積差は10％",
+   "subtitle_lines": [
+    "人口を面積で割ると、",
+    "浜松は1平方キロあたり約507人。",
+    "静岡は約491人です。",
+    "密度は、ほぼ同じ。",
+    "広さの差が効いているのは確かです。",
+    "でも、面積の差は約10％、人口の差は約14％。",
+    "広さだけでは割り切れない、4ポイントが残ります。"
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 1,
+   "chapter_title": "面積が広いだけ？",
+   "story_beat": "rehook",
+   "narration": "つまり、浜松の多さは、広さだけでは説明しきれません。では、この差は昔からあったのでしょうか？2つの町の大きさを、合併も鉄道もない時代までさかのぼると、意外な数字が出てきます。150年以上前、どちらの町が、どれほど大きかったのでしょうか？",
+   "highlight_tokens": [
+    "広さだけでは",
+    "150年以上前"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "広さだけでは届かない",
+    "media_kind": "photo",
+    "image_query": "Act City Hamamatsu tower Hamamatsu Shizuoka",
+    "image_caption": "アクトシティ浜松（浜松市中央区）",
+    "map_style": "std",
+    "map_view": {
+     "lat": 34.7038,
+     "lon": 137.7348,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "Wikimedia Commons",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "静岡市・浜松市の市勢要覧・沿革・統計書",
+      "publisher_or_institution": "静岡市／浜松市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口差14％に対して面積差は10％",
+   "subtitle_lines": [
+    "つまり、浜松の多さは、広さだけでは説明しきれません。",
+    "では、この差は昔からあったのでしょうか？",
+    "2つの町の大きさを、",
+    "合併も鉄道もない時代までさかのぼると、",
+    "意外な数字が出てきます。",
+    "150年以上前、どちらの町が、",
+    "どれほど大きかったのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "chapter_title": "江戸時代は静岡が圧勝",
+   "chapter_subtitle": "府中宿14,071人と浜松宿5,964人",
+   "story_beat": "episode",
+   "narration": "1570年、徳川家康は浜松城に入ります。ここで約17年を過ごし、1586年に駿府へ移りました。そして1607年、将軍職を譲った家康は、再び駿府に入り、大御所として政治を動かします。同じ人物が拠点にした2つの町。その後の姿は、大きく分かれました。",
+   "highlight_tokens": [
+    "1570年",
+    "浜松城",
+    "1607年",
+    "駿府"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "家康が17年いた城",
+    "media_kind": "photo",
+    "image_query": "Hamamatsu Castle main keep Hamamatsu Shizuoka",
+    "image_caption": "浜松城（浜松市中央区）",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.7115,
+     "lon": 137.7253,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "浜松市・静岡市 公式歴史解説／Wikimedia Commons",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "静岡市・浜松市の市勢要覧・沿革・統計書",
+      "publisher_or_institution": "静岡市／浜松市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1570年、徳川家康は浜松城に入ります。",
+    "ここで約17年を過ごし、",
+    "1586年に駿府へ移りました。",
+    "そして1607年、将軍職を譲った家康は、",
+    "再び駿府に入り、大御所として政治を動かします。",
+    "同じ人物が拠点にした2つの町。",
+    "その後の姿は、大きく分かれました。"
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "chapter_title": "江戸時代は静岡が圧勝",
+   "story_beat": "evidence",
+   "narration": "その差を、数字で残した資料があります。幕府の道中奉行がまとめた、『東海道宿村大概帳』です。街道の宿場を一つずつ調べ、1843年ごろの人口と家の数を書き上げた記録です。府中宿、つまり今の静岡の中心部と、浜松宿。2つのページを並べてみます。",
+   "highlight_tokens": [
+    "東海道宿村大概帳",
+    "1843年",
+    "府中宿",
+    "浜松宿"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "宿場の人口を記す帳面",
+    "media_kind": "archive",
+    "image_query": "Tokaido Shukuson Taigaicho Edo period document",
+    "image_caption": "東海道宿村大概帳",
+    "document_meta": {
+     "title": "東海道宿村大概帳",
+     "publisher": "道中奉行",
+     "year": "1843",
+     "document_type": "official_record"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 138.05,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "『東海道宿村大概帳』（国立国会図書館デジタルコレクション）",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "『東海道宿村大概帳』（府中宿・浜松宿の人口・家数）",
+      "publisher_or_institution": "国立国会図書館デジタルコレクション",
+      "year": "天保14年（1843年）",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "府中宿14,071人と浜松宿5,964人",
+   "subtitle_lines": [
+    "その差を、数字で残した資料があります。",
+    "幕府の道中奉行がまとめた、『東海道宿村大概帳』です。",
+    "街道の宿場を一つずつ調べ、",
+    "1843年ごろの人口と家の数を書き上げた記録です。",
+    "府中宿、つまり今の静岡の中心部と、浜松宿。",
+    "2つのページを並べてみます。"
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "chapter_title": "江戸時代は静岡が圧勝",
+   "story_beat": "evidence",
+   "narration": "府中宿は、人口1万4071人、家の数3,673軒。浜松宿は、5,964人、1,622軒です。府中宿は、浜松宿の約2.4倍。家の数でも、2倍を超えています。東海道の宿場の中でも、群を抜く人口です。今とは、順位がまったく逆だったんです。",
+   "highlight_tokens": [
+    "1万4071人",
+    "5,964人",
+    "約2.4倍"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "府中宿は約2.4倍",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 138.05,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "literature_card": {
+     "source_title": "東海道宿村大概帳",
+     "author_or_institution": "道中奉行",
+     "publication_year": "1843",
+     "source_category": "primary_document",
+     "excerpt_quote": "府中宿：宿内人別 14,071人・家数 3,673軒／浜松宿：宿内人別 5,964人・家数 1,622軒（天保14年の書上げ記載値）",
+     "highlight_phrases": [
+      "14,071人",
+      "5,964人"
+     ],
+     "key_points": [
+      "府中宿は浜松宿の約2.4倍",
+      "家数でも2倍超"
+     ],
+     "commentary_focus": "江戸の序列は静岡が上",
+     "citation_text": "道中奉行『東海道宿村大概帳』天保14年",
+     "page_or_section": "府中宿・浜松宿"
+    },
+    "source_citation": "『東海道宿村大概帳』（国立国会図書館デジタルコレクション）",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "『東海道宿村大概帳』（府中宿・浜松宿の人口・家数）",
+      "publisher_or_institution": "国立国会図書館デジタルコレクション",
+      "year": "天保14年（1843年）",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "府中宿14,071人と浜松宿5,964人",
+   "subtitle_lines": [
+    "府中宿は、人口1万4071人、家の数3,673軒。",
+    "浜松宿は、5,964人、1,622軒です。",
+    "府中宿は、浜松宿の約2.4倍。",
+    "家の数でも、2倍を超えています。",
+    "東海道の宿場の中でも、群を抜く人口です。",
+    "今とは、順位がまったく逆だったんです。"
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 2,
+   "chapter_title": "江戸時代は静岡が圧勝",
+   "story_beat": "clue",
+   "narration": "年表に並べると、駿府の重みが見えてきます。1601年、東海道に宿場と伝馬の制度が整います。その6年後、家康は駿府に入りました。府中宿は、大御所の城下町を抱えた宿場です。そして1869年、駿府は『静岡』と名前を改め、新しい時代の県の中心へと進んでいきます。",
+   "highlight_tokens": [
+    "1601年",
+    "伝馬",
+    "1869年",
+    "静岡"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "駿府が重みを増す",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 138.05,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "timeline_events": [
+     {
+      "year": "1570",
+      "title": "家康が浜松城へ",
+      "detail": "約17年在城",
+      "highlight": false
+     },
+     {
+      "year": "1601",
+      "title": "宿駅伝馬制",
+      "detail": "東海道の宿場整備",
+      "highlight": false
+     },
+     {
+      "year": "1607",
+      "title": "駿府で大御所",
+      "detail": "家康が駿府に入る",
+      "highlight": true
+     },
+     {
+      "year": "1843",
+      "title": "宿村大概帳",
+      "detail": "府中宿1.4万人",
+      "highlight": false
+     },
+     {
+      "year": "1869",
+      "title": "駿府→静岡",
+      "detail": "地名を改称",
+      "highlight": true
+     }
+    ],
+    "source_citation": "静岡市史・浜松市の公式歴史解説",
+    "source_ids": [
+     7,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "静岡市・浜松市の市勢要覧・沿革・統計書",
+      "publisher_or_institution": "静岡市／浜松市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/"
+     },
+     {
+      "title": "『東海道宿村大概帳』（府中宿・浜松宿の人口・家数）",
+      "publisher_or_institution": "国立国会図書館デジタルコレクション",
+      "year": "天保14年（1843年）",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "府中宿14,071人と浜松宿5,964人",
+   "subtitle_lines": [
+    "年表に並べると、駿府の重みが見えてきます。",
+    "1601年、東海道に宿場と伝馬の制度が整います。",
+    "その6年後、家康は駿府に入りました。",
+    "府中宿は、大御所の城下町を抱えた宿場です。",
+    "そして1869年、駿府は『静岡』と名前を改め、",
+    "新しい時代の県の中心へと進んでいきます。"
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 2,
+   "chapter_title": "江戸時代は静岡が圧勝",
+   "story_beat": "rehook",
+   "narration": "江戸時代は、静岡が浜松の2.4倍の町でした。しかも明治になると、県庁まで静岡に置かれます。ここで一度、立ち止まって考えてみてください。これだけ有利だった静岡が、なぜ抜かれたのでしょうか？鍵は、1876年に地図から消えた、一つの県にあります。県庁を失った町は、どこへ向かったのでしょうか？",
+   "highlight_tokens": [
+    "2.4倍",
+    "県庁",
+    "1876年"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "なぜ抜かれたのか",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 34.95,
+     "lon": 138.2,
+     "zoom": 8,
+     "pitch": 50,
+     "bearing_start": 10,
+     "bearing_end": -25,
+     "camera_motion": "orbit"
+    },
+    "markers": [
+     {
+      "name": "静岡",
+      "lat": 34.9715,
+      "lon": 138.389,
+      "kind": "city"
+     },
+     {
+      "name": "浜松",
+      "lat": 34.7038,
+      "lon": 137.7348,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土地理院 地理院タイル",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院タイル（色別標高図・陰影起伏図・標高タイル・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "府中宿14,071人と浜松宿5,964人",
+   "subtitle_lines": [
+    "江戸時代は、静岡が浜松の2.4倍の町でした。",
+    "しかも明治になると、県庁まで静岡に置かれます。",
+    "ここで一度、立ち止まって考えてみてください。",
+    "これだけ有利だった静岡が、なぜ抜かれたのでしょうか？",
+    "鍵は、1876年に地図から消えた、",
+    "一つの県にあります。",
+    "県庁を失った町は、どこへ向かったのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "chapter_title": "県庁を失った浜松",
+   "chapter_subtitle": "浜松県は5年で消えた",
+   "story_beat": "evidence",
+   "narration": "1871年の廃藩置県のあと、遠江の国には浜松県が置かれました。県庁は浜松です。ところが1876年8月、浜松県は廃止され、静岡県に合わさります。浜松が県庁の町だったのは、わずか5年ほど。県の中心は、静岡に一本化されました。",
+   "highlight_tokens": [
+    "浜松県",
+    "1876年8月",
+    "5年ほど"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "浜松県、5年で消滅",
+    "media_kind": "archive",
+    "image_query": "Hamamatsu Prefecture Meiji abolition official record",
+    "image_caption": "浜松県の廃止に関する公文書",
+    "document_meta": {
+     "title": "府県の廃置に関する公文書（太政類典）",
+     "publisher": "国立公文書館",
+     "year": "1876",
+     "document_type": "official_record"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 138.05,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "国立公文書館 デジタルアーカイブ／静岡県史",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "廃藩置県・浜松県の設置と廃止に関する公文書",
+      "publisher_or_institution": "国立公文書館 デジタルアーカイブ／アジア歴史資料センター",
+      "year": "1871〜1876",
+      "category": "primary_document",
+      "url": "https://www.digital.archives.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1871年の廃藩置県のあと、",
+    "遠江の国には浜松県が置かれました。",
+    "県庁は浜松です。",
+    "ところが1876年8月、浜松県は廃止され、",
+    "静岡県に合わさります。",
+    "浜松が県庁の町だったのは、わずか5年ほど。",
+    "県の中心は、静岡に一本化されました。"
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "chapter_title": "県庁を失った浜松",
+   "story_beat": "misconception",
+   "narration": "県庁を得た町が伸び、失った町は沈む。そう考えるのが自然です。実際、明治の静岡は、県の政治の中心になりました。けれども浜松は、ここから別の道を歩み始めます。役所ではなく、工場です。その最初の一歩は、小学校の壊れたオルガンでした。",
+   "highlight_tokens": [
+    "県庁",
+    "工場",
+    "オルガン"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "県庁は静岡へ一本化",
+    "callout_value": "1876年",
+    "callout_label": "浜松県の廃止",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.92,
+     "lon": 138.1,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "markers": [
+     {
+      "name": "静岡県庁",
+      "lat": 34.977,
+      "lon": 138.3832,
+      "kind": "castle"
+     },
+     {
+      "name": "浜松",
+      "lat": 34.7038,
+      "lon": 137.7348,
+      "kind": "city"
+     }
+    ],
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "静岡県",
+       "admin_level": "prefecture",
+       "style": "dashed_outline",
+       "show_label": false
+      },
+      {
+       "name": "浜松市",
+       "prefecture": "静岡県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "国土数値情報 行政区域データ／静岡県史",
+    "source_ids": [
+     3,
+     5
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報 行政区域データ（N03）・鉄道データ",
+      "publisher_or_institution": "国土交通省",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     },
+     {
+      "title": "廃藩置県・浜松県の設置と廃止に関する公文書",
+      "publisher_or_institution": "国立公文書館 デジタルアーカイブ／アジア歴史資料センター",
+      "year": "1871〜1876",
+      "category": "primary_document",
+      "url": "https://www.digital.archives.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "浜松県は5年で消えた",
+   "subtitle_lines": [
+    "県庁を得た町が伸び、失った町は沈む。",
+    "そう考えるのが自然です。",
+    "実際、明治の静岡は、県の政治の中心になりました。",
+    "けれども浜松は、ここから別の道を歩み始めます。",
+    "役所ではなく、工場です。",
+    "その最初の一歩は、小学校の壊れたオルガンでした。"
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "chapter_title": "県庁を失った浜松",
+   "story_beat": "episode",
+   "narration": "1887年、浜松尋常小学校の輸入オルガンが故障します。修理を頼まれたのは、医療機械の修理をしていた山葉寅楠でした。仕組みを確かめた寅楠は、国産のオルガンづくりに挑みます。そして1897年、日本楽器製造、今のヤマハが設立されます。",
+   "highlight_tokens": [
+    "1887年",
+    "山葉寅楠",
+    "1897年",
+    "ヤマハ"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "壊れたオルガンから",
+    "media_kind": "illustration",
+    "illustration_style": "historical_scene",
+    "illustration_prompt": "Meiji-era Japanese elementary school classroom with wooden floor, a craftsman in kimono kneeling beside an imported reed organ with its back panel open, small tools laid on a cloth, warm afternoon window light, documentary painting style, no text, no numbers",
+    "diagram_callouts": [
+     {
+      "label": "1887年",
+      "detail": "輸入オルガンの修理",
+      "highlight": true
+     },
+     {
+      "label": "1897年",
+      "detail": "日本楽器製造を設立",
+      "highlight": false
+     }
+    ],
+    "image_query": "Yamaha Torakusu reed organ Hamamatsu Shizuoka",
+    "image_caption": "山葉寅楠とオルガン（イメージ）",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.7038,
+     "lon": 137.7348,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "ヤマハ株式会社 企業史",
+    "source_ids": [
+     9
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "ヤマハ・スズキ・本田技研工業の企業史",
+      "publisher_or_institution": "各社",
+      "year": "現行",
+      "category": "other",
+      "url": "https://www.yamaha.com/ja/about/history/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "浜松県は5年で消えた",
+   "subtitle_lines": [
+    "1887年、",
+    "浜松尋常小学校の輸入オルガンが故障します。",
+    "修理を頼まれたのは、",
+    "医療機械の修理をしていた山葉寅楠でした。",
+    "仕組みを確かめた寅楠は、",
+    "国産のオルガンづくりに挑みます。",
+    "そして1897年、日本楽器製造、",
+    "今のヤマハが設立されます。"
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 3,
+   "chapter_title": "県庁を失った浜松",
+   "story_beat": "evidence",
+   "narration": "その後も、浜松には作る会社が続きます。1909年、鈴木式織機製作所。今のスズキの源流です。1948年には、本田宗一郎が、本田技研工業を浜松で設立します。楽器、織機、オートバイ。県庁を失った町に、作る仕事が積み重なっていきました。",
+   "highlight_tokens": [
+    "1909年",
+    "スズキ",
+    "1948年",
+    "本田技研工業"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "作る町への積み重ね",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.7038,
+     "lon": 137.7348,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "timeline_events": [
+     {
+      "year": "1876",
+      "title": "浜松県廃止",
+      "detail": "県庁は静岡へ",
+      "highlight": false
+     },
+     {
+      "year": "1887",
+      "title": "オルガン修理",
+      "detail": "山葉寅楠",
+      "highlight": false
+     },
+     {
+      "year": "1897",
+      "title": "日本楽器製造",
+      "detail": "今のヤマハ",
+      "highlight": true
+     },
+     {
+      "year": "1909",
+      "title": "鈴木式織機",
+      "detail": "今のスズキの源流",
+      "highlight": false
+     },
+     {
+      "year": "1948",
+      "title": "本田技研工業",
+      "detail": "浜松で設立",
+      "highlight": true
+     }
+    ],
+    "source_citation": "ヤマハ・スズキ・本田技研工業 企業史",
+    "source_ids": [
+     9
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "ヤマハ・スズキ・本田技研工業の企業史",
+      "publisher_or_institution": "各社",
+      "year": "現行",
+      "category": "other",
+      "url": "https://www.yamaha.com/ja/about/history/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "浜松県は5年で消えた",
+   "subtitle_lines": [
+    "その後も、浜松には作る会社が続きます。",
+    "1909年、鈴木式織機製作所。",
+    "今のスズキの源流です。",
+    "1948年には、本田宗一郎が、",
+    "本田技研工業を浜松で設立します。",
+    "楽器、織機、オートバイ。",
+    "県庁を失った町に、作る仕事が積み重なっていきました。"
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 3,
+   "chapter_title": "県庁を失った浜松",
+   "story_beat": "rehook",
+   "narration": "一方、静岡の周りでは、茶が清水の港から、海外へ積み出されていきました。県庁と港と工場。2つの町は、それぞれ別の強みを育てたわけです。県庁の有無だけでは、9.7万人の差は説明しきれません。では、同じ東海道線の上に並ぶ2つの町に、交通の差はあったのでしょうか？",
+   "highlight_tokens": [
+    "清水",
+    "茶",
+    "9.7万人"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "茶と港の静岡",
+    "media_kind": "photo",
+    "image_query": "Shimizu Port Mount Fuji Shimizu-ku Shizuoka",
+    "image_caption": "清水港と富士山（静岡市清水区）",
+    "map_style": "std",
+    "map_view": {
+     "lat": 35.017,
+     "lon": 138.501,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "静岡市 沿革／Wikimedia Commons",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "静岡市・浜松市の市勢要覧・沿革・統計書",
+      "publisher_or_institution": "静岡市／浜松市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "浜松県は5年で消えた",
+   "subtitle_lines": [
+    "一方、静岡の周りでは、茶が清水の港から、",
+    "海外へ積み出されていきました。",
+    "県庁と港と工場。",
+    "2つの町は、それぞれ別の強みを育てたわけです。",
+    "県庁の有無だけでは、",
+    "9.7万人の差は説明しきれません。",
+    "では、同じ東海道線の上に並ぶ2つの町に、",
+    "交通の差はあったのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "chapter_title": "同じ線路の上なのに？",
+   "chapter_subtitle": "東海道線・新幹線・東名と、平らな土地",
+   "story_beat": "evidence",
+   "narration": "東海道線は、1888年に浜松駅、翌1889年に静岡駅が開業します。開業の差は、わずか半年ほど。1889年には新橋から神戸までがつながり、2つの町は同じ幹線の上に並びました。両駅の距離は、線路で約77キロ。東京駅から小田原駅までより、少し短い距離です。",
+   "highlight_tokens": [
+    "1888年",
+    "1889年",
+    "約77キロ"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "開業は半年違い",
+    "callout_value": "約77km",
+    "callout_label": "静岡〜浜松の営業キロ",
+    "map_style": "std",
+    "map_view": {
+     "lat": 34.84,
+     "lon": 138.06,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "markers": [
+     {
+      "name": "静岡駅",
+      "lat": 34.9715,
+      "lon": 138.389,
+      "kind": "station"
+     },
+     {
+      "name": "浜松駅",
+      "lat": 34.7038,
+      "lon": 137.7348,
+      "kind": "station"
+     }
+    ],
+    "routes": [
+     {
+      "label": "東海道線",
+      "kind": "rail",
+      "mode_label": "鉄道",
+      "osm_query_name": "東海道線",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 34.9715,
+        "lon": 138.389
+       },
+       {
+        "lat": 34.867,
+        "lon": 138.323
+       },
+       {
+        "lat": 34.769,
+        "lon": 138.014
+       },
+       {
+        "lat": 34.7038,
+        "lon": 137.7348
+       }
+      ]
+     }
+    ],
+    "source_citation": "『日本国有鉄道百年史』／国土数値情報 鉄道データ",
+    "source_ids": [
+     8,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "『日本国有鉄道百年史』（東海道線の開業日）",
+      "publisher_or_institution": "国立国会図書館デジタルコレクション",
+      "year": "1969–1974",
+      "category": "academic_paper",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "国土数値情報 行政区域データ（N03）・鉄道データ",
+      "publisher_or_institution": "国土交通省",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "東海道線は、1888年に浜松駅、",
+    "翌1889年に静岡駅が開業します。",
+    "開業の差は、わずか半年ほど。",
+    "1889年には新橋から神戸までがつながり、",
+    "2つの町は同じ幹線の上に並びました。",
+    "両駅の距離は、線路で約77キロ。",
+    "東京駅から小田原駅までより、少し短い距離です。"
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "chapter_title": "同じ線路の上なのに？",
+   "story_beat": "evidence",
+   "narration": "その後の高速交通も、ほぼ同じ条件です。1964年に開業した東海道新幹線は、最初の日から、静岡駅にも浜松駅にも停まりました。1969年に全線開通した東名高速も、2012年に開通した新東名も、2つの市を通ります。線路と道路は、2つの町をほぼ同じように結んできたんです。",
+   "highlight_tokens": [
+    "1964年",
+    "1969年",
+    "2012年",
+    "新東名"
+   ],
+   "visual_type": "map_vector_compare",
+   "visual_spec": {
+    "headline": "高速交通も同じ条件",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 34.86,
+     "lon": 138.06,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "markers": [
+     {
+      "name": "静岡",
+      "lat": 34.9715,
+      "lon": 138.389,
+      "kind": "city"
+     },
+     {
+      "name": "浜松",
+      "lat": 34.7038,
+      "lon": 137.7348,
+      "kind": "city"
+     }
+    ],
+    "routes": [
+     {
+      "label": "東海道新幹線",
+      "kind": "vector_arrow",
+      "mode_label": "新幹線",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 34.9715,
+        "lon": 138.389
+       },
+       {
+        "lat": 34.769,
+        "lon": 138.014
+       },
+       {
+        "lat": 34.7038,
+        "lon": 137.7348
+       }
+      ]
+     },
+     {
+      "label": "新東名",
+      "kind": "vector_arrow",
+      "mode_label": "高速道路",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 35.009,
+        "lon": 138.356
+       },
+       {
+        "lat": 34.874,
+        "lon": 137.67
+       }
+      ]
+     }
+    ],
+    "map_overlay": {
+     "banner_text": "新幹線も東名も新東名も、両市を通る",
+     "highlight_regions": [
+      {
+       "name": "浜松市",
+       "prefecture": "静岡県",
+       "admin_level": "municipality",
+       "style": "coral_contour"
+      },
+      {
+       "name": "静岡市",
+       "prefecture": "静岡県",
+       "admin_level": "municipality",
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "source_citation": "JR東海・NEXCO中日本 沿革／国土数値情報",
+    "source_ids": [
+     8,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "『日本国有鉄道百年史』（東海道線の開業日）",
+      "publisher_or_institution": "国立国会図書館デジタルコレクション",
+      "year": "1969–1974",
+      "category": "academic_paper",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "国土数値情報 行政区域データ（N03）・鉄道データ",
+      "publisher_or_institution": "国土交通省",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "東海道線・新幹線・東名と、平らな土地",
+   "subtitle_lines": [
+    "その後の高速交通も、ほぼ同じ条件です。",
+    "1964年に開業した東海道新幹線は、",
+    "最初の日から、静岡駅にも浜松駅にも停まりました。",
+    "1969年に全線開通した東名高速も、",
+    "2012年に開通した新東名も、",
+    "2つの市を通ります。",
+    "線路と道路は、",
+    "2つの町をほぼ同じように結んできたんです。"
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "chapter_title": "同じ線路の上なのに？",
+   "story_beat": "clue",
+   "narration": "では、地形はどうでしょうか？浜松駅の北で、東西に断面を切ってみます。浜名湖の岸から天竜川までのあいだには、三方原の台地と低地が、切れ目なく続いています。高さは、ほとんどが100メートルに届きません。平らな土地が、東西に大きく広がっているんです。",
+   "highlight_tokens": [
+    "三方原",
+    "天竜川",
+    "100メートル"
+   ],
+   "visual_type": "terrain_profile",
+   "visual_spec": {
+    "headline": "浜松の平らな台地",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 34.77,
+     "lon": 137.7,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "routes": [
+     {
+      "label": "浜名湖〜天竜川の断面",
+      "kind": "road",
+      "mode_label": "断面測線",
+      "waypoints": [
+       {
+        "lat": 34.765,
+        "lon": 137.595
+       },
+       {
+        "lat": 34.775,
+        "lon": 137.7
+       },
+       {
+        "lat": 34.77,
+        "lon": 137.805
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "浜松駅",
+      "lat": 34.7038,
+      "lon": 137.7348,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 標高タイル・色別標高図",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院タイル（色別標高図・陰影起伏図・標高タイル・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "東海道線・新幹線・東名と、平らな土地",
+   "subtitle_lines": [
+    "では、地形はどうでしょうか？",
+    "浜松駅の北で、東西に断面を切ってみます。",
+    "浜名湖の岸から天竜川までのあいだには、",
+    "三方原の台地と低地が、",
+    "切れ目なく続いています。",
+    "高さは、ほとんどが100メートルに届きません。",
+    "平らな土地が、東西に大きく広がっているんです。"
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 4,
+   "chapter_title": "同じ線路の上なのに？",
+   "story_beat": "rehook",
+   "narration": "静岡の中心部は違います。安倍川がつくった平野に、北から山が迫っています。駿府城の跡のすぐ北には、賤機山の尾根が伸び、東には有度山。平らな土地は、山と駿河湾に囲まれています。線路の条件が同じなら、平らな土地の広さの違いは、街の広がり方をどう変えたのでしょうか？",
+   "highlight_tokens": [
+    "安倍川",
+    "賤機山",
+    "有度山"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "山が迫る静岡の平野",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 34.975,
+     "lon": 138.41,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "markers": [
+     {
+      "name": "駿府城跡",
+      "lat": 34.9806,
+      "lon": 138.3827,
+      "kind": "castle"
+     },
+     {
+      "name": "賤機山",
+      "lat": 34.99,
+      "lon": 138.374,
+      "kind": "mountain"
+     },
+     {
+      "name": "有度山（日本平）",
+      "lat": 34.971,
+      "lon": 138.465,
+      "kind": "peak"
+     }
+    ],
+    "source_citation": "国土地理院 陰影起伏図",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院タイル（色別標高図・陰影起伏図・標高タイル・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "東海道線・新幹線・東名と、平らな土地",
+   "subtitle_lines": [
+    "静岡の中心部は違います。",
+    "安倍川がつくった平野に、北から山が迫っています。",
+    "駿府城の跡のすぐ北には、賤機山の尾根が伸び、",
+    "東には有度山。",
+    "平らな土地は、山と駿河湾に囲まれています。",
+    "線路の条件が同じなら、",
+    "平らな土地の広さの違いは、",
+    "街の広がり方をどう変えたのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "chapter_title": "合併のカレンダーを重ねる",
+   "chapter_subtitle": "2003年・2005年・2007年の境界線",
+   "story_beat": "rehook",
+   "narration": "ここで、冒頭の数字を思い出してください。2003年には、静岡の方が浜松より大きかったんです。でも、さらに前へさかのぼると、話は逆になります。2000年の国勢調査で、旧浜松市は約58万人。旧静岡市は約47万人。合併の前は、浜松の方が大きな町でした。順位は、いつ、どうやって入れ替わったのでしょうか？",
+   "highlight_tokens": [
+    "2003年",
+    "約58万人",
+    "約47万人"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "合併前は浜松が上",
+    "callout_value": "約58万人",
+    "callout_label": "2000年の旧浜松市",
+    "map_style": "std",
+    "map_view": {
+     "lat": 34.86,
+     "lon": 138.06,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "旧静岡市",
+      "lat": 34.9756,
+      "lon": 138.3828,
+      "kind": "city"
+     },
+     {
+      "name": "旧浜松市",
+      "lat": 34.7108,
+      "lon": 137.7261,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "総務省統計局 平成12年国勢調査",
+    "source_ids": [
+     0,
+     6
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・人口集中地区・外国人人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2005〜2020（2025年調査の公表値は要確認）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "市町村合併資料集（静岡市・清水市、浜松市12市町村）",
+      "publisher_or_institution": "総務省",
+      "year": "2003〜2008",
+      "category": "primary_document",
+      "url": "https://www.soumu.go.jp/gapei/gapei.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "ここで、冒頭の数字を思い出してください。",
+    "2003年には、静岡の方が浜松より大きかったんです。",
+    "でも、さらに前へさかのぼると、話は逆になります。",
+    "2000年の国勢調査で、旧浜松市は約58万人。",
+    "旧静岡市は約47万人。",
+    "合併の前は、浜松の方が大きな町でした。",
+    "順位は、いつ、どうやって入れ替わったのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "chapter_title": "合併のカレンダーを重ねる",
+   "story_beat": "episode",
+   "narration": "2003年4月1日、静岡市は隣の清水市と合併します。約47万人の町に、港町の清水が加わり、新しい静岡市は約70万人になりました。ここで静岡は、旧浜松市を10万人ほど上回ります。2005年4月には、全国で14番目の政令指定都市に。県都が、人口でも県の1番に立った瞬間です。",
+   "highlight_tokens": [
+    "2003年4月1日",
+    "清水市",
+    "約70万人",
+    "14番目"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "合併のカレンダー",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 138.05,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "timeline_events": [
+     {
+      "year": "2003",
+      "title": "静岡＋清水",
+      "detail": "静岡が約70万人に",
+      "highlight": true
+     },
+     {
+      "year": "2005.4",
+      "title": "静岡が政令市",
+      "detail": "14番目",
+      "highlight": false
+     },
+     {
+      "year": "2005.7",
+      "title": "浜松12市町村",
+      "detail": "80万人超に",
+      "highlight": true
+     },
+     {
+      "year": "2007",
+      "title": "浜松が政令市",
+      "detail": "17番目",
+      "highlight": false
+     },
+     {
+      "year": "2008",
+      "title": "静岡が由比編入",
+      "detail": "蒲原は2006年",
+      "highlight": false
+     }
+    ],
+    "source_citation": "総務省 市町村合併資料集／指定都市一覧",
+    "source_ids": [
+     6,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "市町村合併資料集（静岡市・清水市、浜松市12市町村）",
+      "publisher_or_institution": "総務省",
+      "year": "2003〜2008",
+      "category": "primary_document",
+      "url": "https://www.soumu.go.jp/gapei/gapei.html"
+     },
+     {
+      "title": "静岡市・浜松市の市勢要覧・沿革・統計書",
+      "publisher_or_institution": "静岡市／浜松市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "2003年・2005年・2007年の境界線",
+   "subtitle_lines": [
+    "2003年4月1日、静岡市は隣の清水市と合併します。",
+    "約47万人の町に、港町の清水が加わり、",
+    "新しい静岡市は約70万人になりました。",
+    "ここで静岡は、旧浜松市を10万人ほど上回ります。",
+    "2005年4月には、全国で14番目の政令指定都市に。",
+    "県都が、人口でも県の1番に立った瞬間です。"
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 5,
+   "chapter_title": "合併のカレンダーを重ねる",
+   "story_beat": "aha_reveal",
+   "narration": "そして、2005年7月1日。浜松市と周りの11の市町村が、一つの浜松市になります。浜北、天竜、舞阪、雄踏、細江、引佐、三ヶ日、春野、佐久間、水窪、龍山。境界を重ねてみると——。約60万人の旧浜松市を、周りの町が一気に囲みます。合併後の人口は80万人超。静岡を抜き返しました。",
+   "highlight_tokens": [
+    "2005年7月1日",
+    "11の市町村",
+    "80万人超"
+   ],
+   "visual_type": "map_vector_compare",
+   "visual_spec": {
+    "headline": "境界を重ねると逆転",
+    "transition": "flash",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 34.9,
+     "lon": 137.78,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "map_overlay": {
+     "banner_text": "2005年7月1日 12市町村が一つの浜松市に",
+     "highlight_regions": [
+      {
+       "name": "旧浜松市",
+       "lat": 34.72,
+       "lon": 137.73,
+       "fallback_radius_km": 9,
+       "style": "coral_contour",
+       "show_label": true
+      },
+      {
+       "name": "浜北市",
+       "lat": 34.793,
+       "lon": 137.784,
+       "fallback_radius_km": 5,
+       "style": "amber_glow",
+       "show_label": true
+      },
+      {
+       "name": "天竜市",
+       "lat": 34.864,
+       "lon": 137.815,
+       "fallback_radius_km": 8,
+       "style": "amber_glow",
+       "show_label": true
+      },
+      {
+       "name": "三ヶ日町",
+       "lat": 34.802,
+       "lon": 137.555,
+       "fallback_radius_km": 5,
+       "style": "amber_glow",
+       "show_label": true
+      },
+      {
+       "name": "引佐町",
+       "lat": 34.86,
+       "lon": 137.67,
+       "fallback_radius_km": 5,
+       "style": "amber_glow",
+       "show_label": false
+      },
+      {
+       "name": "細江町",
+       "lat": 34.8,
+       "lon": 137.63,
+       "fallback_radius_km": 4,
+       "style": "amber_glow",
+       "show_label": false
+      },
+      {
+       "name": "舞阪町",
+       "lat": 34.684,
+       "lon": 137.61,
+       "fallback_radius_km": 2,
+       "style": "amber_glow",
+       "show_label": false
+      },
+      {
+       "name": "雄踏町",
+       "lat": 34.7,
+       "lon": 137.64,
+       "fallback_radius_km": 2,
+       "style": "amber_glow",
+       "show_label": false
+      },
+      {
+       "name": "春野町",
+       "lat": 34.97,
+       "lon": 137.92,
+       "fallback_radius_km": 8,
+       "style": "amber_glow",
+       "show_label": false
+      },
+      {
+       "name": "龍山村",
+       "lat": 34.97,
+       "lon": 137.83,
+       "fallback_radius_km": 4,
+       "style": "amber_glow",
+       "show_label": false
+      },
+      {
+       "name": "佐久間町",
+       "lat": 35.082,
+       "lon": 137.804,
+       "fallback_radius_km": 8,
+       "style": "amber_glow",
+       "show_label": false
+      },
+      {
+       "name": "水窪町",
+       "lat": 35.079,
+       "lon": 137.873,
+       "fallback_radius_km": 8,
+       "style": "amber_glow",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "総務省 市町村合併資料集／国土数値情報 行政区域データ",
+    "source_ids": [
+     6,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "市町村合併資料集（静岡市・清水市、浜松市12市町村）",
+      "publisher_or_institution": "総務省",
+      "year": "2003〜2008",
+      "category": "primary_document",
+      "url": "https://www.soumu.go.jp/gapei/gapei.html"
+     },
+     {
+      "title": "国土数値情報 行政区域データ（N03）・鉄道データ",
+      "publisher_or_institution": "国土交通省",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "2003年・2005年・2007年の境界線",
+   "subtitle_lines": [
+    "そして、2005年7月1日。",
+    "浜松市と周りの11の市町村が、",
+    "一つの浜松市になります。",
+    "浜北、天竜、舞阪、雄踏、細江、引佐、三ヶ日、",
+    "春野、佐久間、水窪、龍山。",
+    "境界を重ねてみると——。",
+    "約60万人の旧浜松市を、周りの町が一気に囲みます。",
+    "合併後の人口は80万人超。",
+    "静岡を抜き返しました。"
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 5,
+   "chapter_title": "合併のカレンダーを重ねる",
+   "story_beat": "payoff",
+   "narration": "当時の市の範囲で、数字を並べてみます。合併の前は、浜松が上。清水と合わさった静岡が上。そして2005年、12市町村の合併で、浜松が再び上へ。どちらの入れ替わりも、境界線が動いた日に起きています。順位を決めた最大の出来事は、合併という行政の決定だったんです。",
+   "highlight_tokens": [
+    "2005年",
+    "12市町村",
+    "境界線"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "境界が動いた日に逆転",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 138.05,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "当時の市域で見た人口",
+     "unit": "万人",
+     "items": [
+      {
+       "label": "旧浜松市 2000年",
+       "value": 58.2,
+       "highlight": false
+      },
+      {
+       "label": "旧静岡市 2000年",
+       "value": 47,
+       "highlight": false
+      },
+      {
+       "label": "静岡市 清水合併後",
+       "value": 70,
+       "highlight": false,
+       "note": "概数"
+      },
+      {
+       "label": "浜松市 2005年合併後",
+       "value": 80.4,
+       "highlight": true
+      }
+     ],
+     "footnote": "国勢調査（2000・2005年）。清水合併後は旧2市の2000年合計（概数）"
+    },
+    "source_citation": "総務省統計局 国勢調査／総務省 市町村合併資料集",
+    "source_ids": [
+     0,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・人口集中地区・外国人人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2005〜2020（2025年調査の公表値は要確認）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "市町村合併資料集（静岡市・清水市、浜松市12市町村）",
+      "publisher_or_institution": "総務省",
+      "year": "2003〜2008",
+      "category": "primary_document",
+      "url": "https://www.soumu.go.jp/gapei/gapei.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "2003年・2005年・2007年の境界線",
+   "subtitle_lines": [
+    "当時の市の範囲で、数字を並べてみます。",
+    "合併の前は、浜松が上。",
+    "清水と合わさった静岡が上。",
+    "そして2005年、12市町村の合併で、",
+    "浜松が再び上へ。",
+    "どちらの入れ替わりも、",
+    "境界線が動いた日に起きています。",
+    "順位を決めた最大の出来事は、",
+    "合併という行政の決定だったんです。"
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 5,
+   "chapter_title": "合併のカレンダーを重ねる",
+   "story_beat": "rehook",
+   "narration": "ところが、話はここで終わりません。合併は、一度きりの出来事です。今の市の範囲で比べると、2005年の差は約8.1万人でした。それが2020年には、約9.7万人に開いています。合併でついた差なら、その後は縮まってもおかしくないはず。なぜ、差はかえって開いたのでしょうか？",
+   "highlight_tokens": [
+    "約8.1万人",
+    "約9.7万人",
+    "開いた"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "差は開き続けた",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 138.05,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "line",
+     "title": "浜松と静岡の人口差",
+     "unit": "万人",
+     "items": [
+      {
+       "label": "2005",
+       "value": 8.1,
+       "highlight": false
+      },
+      {
+       "label": "2010",
+       "value": 8.5,
+       "highlight": false
+      },
+      {
+       "label": "2015",
+       "value": 9.3,
+       "highlight": false
+      },
+      {
+       "label": "2020",
+       "value": 9.7,
+       "highlight": true
+      }
+     ],
+     "x_axis_label": "国勢調査年",
+     "y_axis_label": "差（万人）",
+     "footnote": "現在の市域に組み替えた国勢調査人口"
+    },
+    "source_citation": "総務省統計局 国勢調査（e-Stat）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・人口集中地区・外国人人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2005〜2020（2025年調査の公表値は要確認）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "2003年・2005年・2007年の境界線",
+   "subtitle_lines": [
+    "ところが、話はここで終わりません。",
+    "合併は、一度きりの出来事です。",
+    "今の市の範囲で比べると、",
+    "2005年の差は約8.1万人でした。",
+    "それが2020年には、約9.7万人に開いています。",
+    "合併でついた差なら、",
+    "その後は縮まってもおかしくないはず。",
+    "なぜ、差はかえって開いたのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 6,
+   "chapter_title": "合併だけでは終わらない",
+   "chapter_subtitle": "別の説明を立てて、データで確かめる",
+   "story_beat": "counter_argument",
+   "narration": "ここで、別の説明も立ててみます。浜松では、1990年の出入国管理法の改正のあと、日系ブラジル人をはじめ、外国人の住民が大きく増えました。もし、9.7万人の差の多くがここにあるなら、話は変わります。合併でも減り方でもなく、外国から来た人の数の差だった、ということになるからです。",
+   "highlight_tokens": [
+    "1990年",
+    "日系ブラジル人",
+    "外国人の住民"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "外国人住民の差？",
+    "media_kind": "photo",
+    "image_query": "Hamamatsu Station north exit Hamamatsu Shizuoka",
+    "image_caption": "浜松駅北口（浜松市中央区）",
+    "map_style": "std",
+    "map_view": {
+     "lat": 34.7038,
+     "lon": 137.7348,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "出入国在留管理庁／Wikimedia Commons",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "静岡市・浜松市の市勢要覧・沿革・統計書",
+      "publisher_or_institution": "静岡市／浜松市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "ここで、別の説明も立ててみます。",
+    "浜松では、1990年の出入国管理法の改正のあと、",
+    "日系ブラジル人をはじめ、",
+    "外国人の住民が大きく増えました。",
+    "もし、9.7万人の差の多くがここにあるなら、",
+    "話は変わります。",
+    "合併でも減り方でもなく、",
+    "外国から来た人の数の差だった、",
+    "ということになるからです。"
+   ]
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 6,
+   "chapter_title": "合併だけでは終わらない",
+   "story_beat": "evidence",
+   "narration": "確かめてみます。浜松の外国人住民は、2万人台。静岡との差は、多く見積もっても2万人に届きません。仮に、その差を丸ごと引いても、浜松の方が7万人以上多いままです。外国人住民の多さは、差の一部にすぎません。別の説明は、ここで外れます。",
+   "highlight_tokens": [
+    "2万人台",
+    "2万人",
+    "7万人以上"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "外国人を除いても7万人超",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 138.05,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "人口差の内訳（2020年）",
+     "unit": "万人",
+     "items": [
+      {
+       "label": "浜松と静岡の人口差",
+       "value": 9.7,
+       "highlight": false
+      },
+      {
+       "label": "外国人住民の差（最大）",
+       "value": 2,
+       "highlight": false,
+       "dashed": true
+      },
+      {
+       "label": "それを除いた差",
+       "value": 7.7,
+       "highlight": true
+      }
+     ],
+     "footnote": "国勢調査・各市住民基本台帳（概数）"
+    },
+    "source_citation": "総務省統計局 国勢調査／静岡市・浜松市 統計書",
+    "source_ids": [
+     0,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・人口集中地区・外国人人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2005〜2020（2025年調査の公表値は要確認）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "静岡市・浜松市の市勢要覧・沿革・統計書",
+      "publisher_or_institution": "静岡市／浜松市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "別の説明を立てて、データで確かめる",
+   "subtitle_lines": [
+    "確かめてみます。",
+    "浜松の外国人住民は、2万人台。",
+    "静岡との差は、多く見積もっても2万人に届きません。",
+    "仮に、その差を丸ごと引いても、",
+    "浜松の方が7万人以上多いままです。",
+    "外国人住民の多さは、差の一部にすぎません。",
+    "別の説明は、ここで外れます。"
+   ]
+  },
+  {
+   "scene_id": "s31",
+   "chapter_no": 6,
+   "chapter_title": "合併だけでは終わらない",
+   "story_beat": "evidence",
+   "narration": "では、開いた差はどこから来たのか？国勢調査で、2005年から2020年の人口の減り方を比べます。浜松は約1万3千人減り、減少率は約1.7％。静岡は約3万人減り、約4.1％です。どちらも減っています。ただ、静岡の方が、2倍以上の速さで減ったんです。",
+   "highlight_tokens": [
+    "約1.7％",
+    "約4.1％",
+    "2倍以上"
+   ],
+   "visual_type": "map_night_lights",
+   "visual_spec": {
+    "headline": "減り方の差",
+    "map_style": "night_lights",
+    "map_view": {
+     "lat": 34.86,
+     "lon": 138.06,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "night_lights": {
+     "eyebrow": "2005→2020年",
+     "highlight_prefectures": [
+      "静岡県"
+     ],
+     "highlight_region_label": "静岡県",
+     "dim_non_highlighted": true,
+     "use_viirs_backdrop": true,
+     "featured_cities": [
+      {
+       "name": "浜松市",
+       "lat": 34.7108,
+       "lon": 137.7261,
+       "population_label": "79.1万人",
+       "highlight": true,
+       "reveal_order": 1
+      },
+      {
+       "name": "静岡市",
+       "lat": 34.9756,
+       "lon": 138.3828,
+       "population_label": "69.3万人",
+       "highlight": true,
+       "reveal_order": 2
+      }
+     ],
+     "comparison_stats": [
+      {
+       "label": "浜松市の減少率",
+       "value": "約1.7%",
+       "accent_color": "gold",
+       "highlight": true
+      },
+      {
+       "label": "静岡市の減少率",
+       "value": "約4.1%",
+       "accent_color": "coral",
+       "highlight": true
+      }
+     ],
+     "definition_note": "現在の市域に組み替えた国勢調査人口",
+     "imagery_disclaimer": "人口・統計データに基づくイメージ表現"
+    },
+    "source_citation": "総務省統計局 国勢調査（e-Stat）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・人口集中地区・外国人人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2005〜2020（2025年調査の公表値は要確認）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "別の説明を立てて、データで確かめる",
+   "subtitle_lines": [
+    "では、開いた差はどこから来たのか？",
+    "国勢調査で、",
+    "2005年から2020年の人口の減り方を比べます。",
+    "浜松は約1万3千人減り、減少率は約1.7％。",
+    "静岡は約3万人減り、約4.1％です。",
+    "どちらも減っています。",
+    "ただ、静岡の方が、2倍以上の速さで減ったんです。"
+   ]
+  },
+  {
+   "scene_id": "s32",
+   "chapter_no": 6,
+   "chapter_title": "合併だけでは終わらない",
+   "story_beat": "rehook",
+   "narration": "合併で逆転し、減り方の差で開いた。市の人口で比べる限り、浜松の方が多い。これは確かです。でも、市の人口は、山あいの集落まで含めた数です。冒頭でお約束した、もう一つの逆転を思い出してください。人が多い街は浜松だと、本当に言い切れるでしょうか？",
+   "highlight_tokens": [
+    "山あい",
+    "もう一つの逆転",
+    "本当に"
+   ],
+   "visual_type": "map_aerial",
+   "visual_spec": {
+    "headline": "人が多い街はどっち？",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 34.975,
+     "lon": 138.385,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "markers": [
+     {
+      "name": "静岡駅",
+      "lat": 34.9715,
+      "lon": 138.389,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 空中写真",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院タイル（色別標高図・陰影起伏図・標高タイル・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "別の説明を立てて、データで確かめる",
+   "subtitle_lines": [
+    "合併で逆転し、減り方の差で開いた。",
+    "市の人口で比べる限り、浜松の方が多い。",
+    "これは確かです。",
+    "でも、市の人口は、山あいの集落まで含めた数です。",
+    "冒頭でお約束した、",
+    "もう一つの逆転を思い出してください。",
+    "人が多い街は浜松だと、本当に言い切れるでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s33",
+   "chapter_no": 7,
+   "chapter_title": "物差しを変えると裏返る",
+   "chapter_subtitle": "人口集中地区で数え直す",
+   "story_beat": "yardstick",
+   "narration": "物差しを変えます。使うのは、国勢調査の人口集中地区です。1平方キロあたり4,000人以上の地区が隣り合い、合わせて5,000人以上になる範囲。山も畑も除いて、人が実際に密集して暮らす街の部分だけを、切り出して数える物差しです。",
+   "highlight_tokens": [
+    "人口集中地区",
+    "4,000人",
+    "5,000人"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "人口集中地区とは",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 138.05,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "literature_card": {
+     "source_title": "国勢調査 用語の解説（人口集中地区）",
+     "author_or_institution": "総務省統計局",
+     "publication_year": "2020",
+     "source_category": "statistics",
+     "excerpt_quote": "人口密度が1平方キロメートル当たり4,000人以上の基本単位区等が市区町村の境域内で互いに隣接して、それらの隣接した地域の人口が5,000人以上を有する地域",
+     "highlight_phrases": [
+      "4,000人以上",
+      "5,000人以上"
+     ],
+     "key_points": [
+      "山・畑を除いた街の部分",
+      "市域の広さに左右されない"
+     ],
+     "commentary_focus": "密集して住む人だけを数える",
+     "citation_text": "総務省統計局「令和2年国勢調査 用語の解説」",
+     "page_or_section": "人口集中地区"
+    },
+    "source_citation": "総務省統計局 令和2年国勢調査 用語の解説",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・人口集中地区・外国人人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2005〜2020（2025年調査の公表値は要確認）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "物差しを変えます。",
+    "使うのは、国勢調査の人口集中地区です。",
+    "1平方キロあたり4,",
+    "000人以上の地区が隣り合い、合わせて5,",
+    "000人以上になる範囲。",
+    "山も畑も除いて、",
+    "人が実際に密集して暮らす街の部分だけを、",
+    "切り出して数える物差しです。"
+   ]
+  },
+  {
+   "scene_id": "s34",
+   "chapter_no": 7,
+   "chapter_title": "物差しを変えると裏返る",
+   "story_beat": "evidence",
+   "narration": "ここで、第1章の山の数字が効いてきます。2つの市とも、市域の大半は山でした。違うのは、山の外側の住み方です。1970年代の空中写真と今を重ねると、浜松では台地の畑の間に、住宅が広く散らばるように増えていったのが分かります。",
+   "highlight_tokens": [
+    "第1章",
+    "1970年代",
+    "台地"
+   ],
+   "visual_type": "map_historical_compare",
+   "visual_spec": {
+    "headline": "台地に広がった住宅",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "lat": 34.78,
+     "lon": 137.72,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "markers": [
+     {
+      "name": "三方原",
+      "lat": 34.775,
+      "lon": 137.705,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土地理院 空中写真（1970年代・現在）",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院タイル（色別標高図・陰影起伏図・標高タイル・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口集中地区で数え直す",
+   "subtitle_lines": [
+    "ここで、第1章の山の数字が効いてきます。",
+    "2つの市とも、市域の大半は山でした。",
+    "違うのは、山の外側の住み方です。",
+    "1970年代の空中写真と今を重ねると、",
+    "浜松では台地の畑の間に、",
+    "住宅が広く散らばるように増えていったのが分かります。"
+   ]
+  },
+  {
+   "scene_id": "s35",
+   "chapter_no": 7,
+   "chapter_title": "物差しを変えると裏返る",
+   "story_beat": "payoff",
+   "narration": "人口集中地区で数え直すと——。順位は裏返ります。静岡では、市の人口の8割以上が、この密集した範囲に住んでいます。浜松は6割ほど。市全体では9.7万人少ない静岡が、密集した街に住む人の数では、浜松を上回るんです。",
+   "highlight_tokens": [
+    "8割以上",
+    "6割ほど",
+    "上回る"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "密集地では静岡が上",
+    "transition": "flash",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 138.05,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "人口集中地区に住む割合",
+     "unit": "%",
+     "items": [
+      {
+       "label": "静岡市",
+       "value": 84,
+       "highlight": true,
+       "note": "約"
+      },
+      {
+       "label": "浜松市",
+       "value": 60,
+       "highlight": false,
+       "note": "約"
+      }
+     ],
+     "footnote": "令和2年国勢調査 人口集中地区（概数）"
+    },
+    "source_citation": "総務省統計局 令和2年国勢調査 人口集中地区",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・人口集中地区・外国人人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2005〜2020（2025年調査の公表値は要確認）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口集中地区で数え直す",
+   "subtitle_lines": [
+    "人口集中地区で数え直すと——。",
+    "順位は裏返ります。",
+    "静岡では、市の人口の8割以上が、",
+    "この密集した範囲に住んでいます。",
+    "浜松は6割ほど。",
+    "市全体では9.7万人少ない静岡が、",
+    "密集した街に住む人の数では、",
+    "浜松を上回るんです。"
+   ]
+  },
+  {
+   "scene_id": "s36",
+   "chapter_no": 7,
+   "chapter_title": "物差しを変えると裏返る",
+   "story_beat": "scale_compare",
+   "narration": "市の人口の差、約9.7万人は、東京ドームの満員の観客の約1.8杯分です。それほどの差がありながら、物差しを変えると大小は入れ替わる。浜松は、広い台地に大きく広がった街。静岡は、山と海に挟まれた平野に、ぎゅっと詰まった街。同じ政令市でも、街の形がまるで違うんです。",
+   "highlight_tokens": [
+    "約9.7万人",
+    "東京ドーム",
+    "約1.8杯分"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "詰まった街と広がった街",
+    "media_kind": "photo",
+    "image_query": "Gofukucho street Aoi-ku Shizuoka city center",
+    "image_caption": "静岡市中心街・呉服町通り（静岡市葵区）",
+    "secondary_image_query": "Hamamatsu city view from Act Tower Shizuoka",
+    "secondary_image_caption": "アクトタワーから見た浜松市街",
+    "map_style": "std",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 138.05,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局 国勢調査（計算値）／Wikimedia Commons",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・人口集中地区・外国人人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2005〜2020（2025年調査の公表値は要確認）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口集中地区で数え直す",
+   "subtitle_lines": [
+    "市の人口の差、約9.7万人は、",
+    "東京ドームの満員の観客の約1.8杯分です。",
+    "それほどの差がありながら、",
+    "物差しを変えると大小は入れ替わる。",
+    "浜松は、広い台地に大きく広がった街。",
+    "静岡は、山と海に挟まれた平野に、ぎゅっと詰まった街。",
+    "同じ政令市でも、街の形がまるで違うんです。"
+   ]
+  },
+  {
+   "scene_id": "s37",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "chapter_subtitle": "境界線が決めた順位",
+   "story_beat": "viewer_question",
+   "narration": "あなたの街にも、県庁所在地より人が多い隣町はありませんか？ 人口ではなく、駅前のにぎわいや、会社の数、都会らしさで比べると、順位は逆になりませんか？ 地元ならではの物差しを、ぜひコメントで教えてください。",
+   "highlight_tokens": [
+    "県庁所在地",
+    "駅前のにぎわい",
+    "コメント"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "あなたの街の物差しは？",
+    "media_kind": "photo",
+    "image_query": "Sunpu Castle moat Aoi-ku Shizuoka",
+    "image_caption": "駿府城の堀（静岡市葵区）",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.9806,
+     "lon": 138.3827,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "Wikimedia Commons",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "静岡市・浜松市の市勢要覧・沿革・統計書",
+      "publisher_or_institution": "静岡市／浜松市",
+      "year": "現行",
+      "category": "local_history",
+      "url": "https://www.city.hamamatsu.shizuoka.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "あなたの街にも、",
+    "県庁所在地より人が多い隣町はありませんか？",
+    "人口ではなく、駅前のにぎわいや、会社の数、",
+    "都会らしさで比べると、",
+    "順位は逆になりませんか？",
+    "地元ならではの物差しを、",
+    "ぜひコメントで教えてください。"
+   ]
+  },
+  {
+   "scene_id": "s38",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "story_beat": "conclusion",
+   "narration": "江戸時代、浜松宿の2.4倍だった府中の町。約160年後、市の人口の順位を裏返したのは、2005年の合併でした。その後の減り方の差が、差を9.7万人まで広げます。今も、静岡駅の北には駿府城の堀が残り、浜松駅のそばには楽器博物館が建っています。境界線が動いた日に、2つの町の順位は入れ替わったんです。ご視聴ありがとうございました。この動画が役に立ったら、高評価とチャンネル登録をお願いします。",
+   "highlight_tokens": [
+    "2.4倍",
+    "2005年",
+    "9.7万人"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "境界線が決めた順位",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 138.05,
+     "zoom": 9,
+     "pitch": 50,
+     "bearing_start": 20,
+     "bearing_end": -15,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "駿府城跡",
+      "lat": 34.9806,
+      "lon": 138.3827,
+      "kind": "castle"
+     },
+     {
+      "name": "浜松駅",
+      "lat": 34.7038,
+      "lon": 137.7348,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "総務省統計局 国勢調査／『東海道宿村大概帳』／地理院タイル",
+    "source_ids": [
+     0,
+     4,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（人口等基本集計・人口集中地区・外国人人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2005〜2020（2025年調査の公表値は要確認）",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "『東海道宿村大概帳』（府中宿・浜松宿の人口・家数）",
+      "publisher_or_institution": "国立国会図書館デジタルコレクション",
+      "year": "天保14年（1843年）",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "地理院タイル（色別標高図・陰影起伏図・標高タイル・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現行",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "境界線が決めた順位",
+   "subtitle_lines": [
+    "江戸時代、浜松宿の2.4倍だった府中の町。",
+    "約160年後、市の人口の順位を裏返したのは、",
+    "2005年の合併でした。",
+    "その後の減り方の差が、差を9.7万人まで広げます。",
+    "今も、静岡駅の北には駿府城の堀が残り、",
+    "浜松駅のそばには楽器博物館が建っています。",
+    "境界線が動いた日に、",
+    "2つの町の順位は入れ替わったんです。",
+    "ご視聴ありがとうございました。",
+    "この動画が役に立ったら、",
+    "高評価とチャンネル登録をお願いします。"
+   ]
+  }
+ ]
+}

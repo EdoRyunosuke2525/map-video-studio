@@ -1,0 +1,196 @@
+{
+ "variant_id": "v2",
+ "concept": "illustration_compare",
+ "top_hook": "川が街より高い？",
+ "bottom_impact": "電車が下を3回",
+ "emphasis_word": "3回",
+ "badge_text": "高低差",
+ "question_mark_accent": true,
+ "selected_scene_id": "s15",
+ "visual_style": "illustrated_compare",
+ "color_scheme": "yellow_red",
+ "text_layout": "outlined",
+ "map_callout": "芦屋川",
+ "illustration_elements": {
+  "motif": "compare_buildings",
+  "highlight_region_name": "芦屋市",
+  "pointer_arrow": false,
+  "compare_items": [
+   {
+    "label": "芦屋市",
+    "tag_text": "川が上",
+    "icon": "train",
+    "lat": 34.729,
+    "lon": 135.303,
+    "scale": "large",
+    "highlight": true,
+    "position": "left"
+   },
+   {
+    "label": "草津市",
+    "tag_text": "川が下",
+    "icon": "house",
+    "lat": 35.0165,
+    "lon": 135.96,
+    "scale": "small",
+    "highlight": false,
+    "position": "right"
+   }
+  ]
+ },
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "ctr_estimate": 7,
+ "ctr_reason": "川と街の高低が一目で伝わる構造の差",
+ "rationale": "川床と街の高低差という構造のギャップを数値タグで見せる対比案。",
+ "variants": [
+  {
+   "variant_id": "v1",
+   "concept": "map_focus",
+   "top_hook": "芦屋から草津まで",
+   "bottom_impact": "川の下を3回くぐる",
+   "emphasis_word": "3回",
+   "badge_text": "5選",
+   "question_mark_accent": true,
+   "selected_scene_id": "s03",
+   "visual_style": "illustrated_map",
+   "color_scheme": "yellow_red",
+   "text_layout": "outlined",
+   "map_callout": "芦屋川",
+   "illustration_elements": {
+    "motif": "bullseye_pins",
+    "highlight_region_name": "芦屋市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "神戸市",
+     "草津市"
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 6,
+   "ctr_reason": "5本のピンで場所と数字を示すが地味",
+   "rationale": "阪神から湖南へ散らばる5本をピンで見せる、どこ？型の王道案。"
+  },
+  {
+   "variant_id": "v2",
+   "concept": "illustration_compare",
+   "top_hook": "川が街より高い？",
+   "bottom_impact": "電車が下を3回",
+   "emphasis_word": "3回",
+   "badge_text": "高低差",
+   "question_mark_accent": true,
+   "selected_scene_id": "s15",
+   "visual_style": "illustrated_compare",
+   "color_scheme": "yellow_red",
+   "text_layout": "outlined",
+   "map_callout": "芦屋川",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "芦屋市",
+    "pointer_arrow": false,
+    "compare_items": [
+     {
+      "label": "芦屋市",
+      "tag_text": "川が上",
+      "icon": "train",
+      "lat": 34.729,
+      "lon": 135.303,
+      "scale": "large",
+      "highlight": true,
+      "position": "left"
+     },
+     {
+      "label": "草津市",
+      "tag_text": "川が下",
+      "icon": "house",
+      "lat": 35.0165,
+      "lon": 135.96,
+      "scale": "small",
+      "highlight": false,
+      "position": "right"
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 7,
+   "ctr_reason": "川と街の高低が一目で伝わる構造の差",
+   "rationale": "川床と街の高低差という構造のギャップを数値タグで見せる対比案。"
+  },
+  {
+   "variant_id": "v3",
+   "concept": "hook_banner",
+   "top_hook": "沈んだのは街か川か",
+   "bottom_impact": "川の底を3回通過",
+   "emphasis_word": "3回",
+   "badge_text": "川が上",
+   "question_mark_accent": true,
+   "selected_scene_id": "s01",
+   "visual_style": "banner_impact",
+   "color_scheme": "yellow_red",
+   "text_layout": "banner",
+   "map_callout": "大阪〜神戸",
+   "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "芦屋市",
+    "pointer_arrow": true,
+    "neighbor_labels": [
+     "大阪市",
+     "神戸市"
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 7,
+   "ctr_reason": "街が沈んだのか川が上がったのかの問い",
+   "rationale": "常識を揺さぶる二択の問いと冒頭の数字をぶつける意外性型。"
+  }
+ ],
+ "recommended_index": 1,
+ "youtube_titles": {
+  "options": [
+   {
+    "title": "なぜ街より高い川がある？ 電車が川の底をくぐる芦屋川から旧草津川まで天井川5選",
+    "pattern": "question",
+    "rationale": "違和感の問いを冒頭に置き、5選で広がりを示す。"
+   },
+   {
+    "title": "川の下を走る電車の謎 日本初の川底トンネル石屋川と1874年の鉄道",
+    "pattern": "reveal",
+    "rationale": "日本初・1874年というサムネにない事実で補完する。"
+   },
+   {
+    "title": "住宅街より高い天井川5選 動いたのは街ではなく川だった理由",
+    "pattern": "list",
+    "rationale": "〇選と逆転の種明かしを予告する。"
+   },
+   {
+    "title": "なぜ阪神間の川は街より高い？ 六甲から近江へ約80km続く天井川の法則",
+    "pattern": "contrast",
+    "rationale": "80kmという別の数字で地域の広がりを示す。"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

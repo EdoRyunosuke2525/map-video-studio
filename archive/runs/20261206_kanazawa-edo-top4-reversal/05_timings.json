@@ -1,0 +1,3900 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech",
+ "total_duration_sec": 1067.667,
+ "total_frames": 32030,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/s01.wav",
+   "audio_duration_sec": 14.85,
+   "scene_duration_sec": 16.567,
+   "start_frame": 0,
+   "duration_frames": 497,
+   "subtitle_chunks": [
+    {
+     "text": "江戸時代、日本4位の金沢は仙台の約2倍でした。",
+     "start_frame": 30,
+     "end_frame": 189,
+     "highlight_tokens": [
+      "江戸時代",
+      "4位",
+      "金沢",
+      "46万人",
+      "63万人以上"
+     ]
+    },
+    {
+     "text": "今は46万人で、",
+     "start_frame": 189,
+     "end_frame": 244,
+     "highlight_tokens": [
+      "江戸時代",
+      "4位",
+      "金沢",
+      "46万人",
+      "63万人以上"
+     ]
+    },
+    {
+     "text": "仙台と広島に63万人以上抜かれています。",
+     "start_frame": 244,
+     "end_frame": 386,
+     "highlight_tokens": [
+      "江戸時代",
+      "4位",
+      "金沢",
+      "46万人",
+      "63万人以上"
+     ]
+    },
+    {
+     "text": "なぜここまで逆転されたのでしょうか？",
+     "start_frame": 386,
+     "end_frame": 482,
+     "highlight_tokens": [
+      "江戸時代",
+      "4位",
+      "金沢",
+      "46万人",
+      "63万人以上"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s02.wav",
+   "audio_duration_sec": 13.933,
+   "scene_duration_sec": 14.467,
+   "start_frame": 497,
+   "duration_frames": 434,
+   "subtitle_chunks": [
+    {
+     "text": "明治で急に抜かれたと思われがちですが、",
+     "start_frame": 0,
+     "end_frame": 94,
+     "highlight_tokens": [
+      "1920年",
+      "仙台より上",
+      "逆転の時期"
+     ]
+    },
+    {
+     "text": "実は1920年の時点でも金沢は仙台より上でした。",
+     "start_frame": 94,
+     "end_frame": 258,
+     "highlight_tokens": [
+      "1920年",
+      "仙台より上",
+      "逆転の時期"
+     ]
+    },
+    {
+     "text": "市域の数字を揃えて比べると、",
+     "start_frame": 258,
+     "end_frame": 336,
+     "highlight_tokens": [
+      "1920年",
+      "仙台より上",
+      "逆転の時期"
+     ]
+    },
+    {
+     "text": "意外な逆転の時期が見えてきます。",
+     "start_frame": 336,
+     "end_frame": 424,
+     "highlight_tokens": [
+      "1920年",
+      "仙台より上",
+      "逆転の時期"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s03.wav",
+   "audio_duration_sec": 10.75,
+   "scene_duration_sec": 11.3,
+   "start_frame": 931,
+   "duration_frames": 339,
+   "subtitle_chunks": [
+    {
+     "text": "なぜ雪深い金沢が仙台の2倍を抱え、",
+     "start_frame": 0,
+     "end_frame": 105,
+     "highlight_tokens": [
+      "雪深い金沢",
+      "明治を耐えた",
+      "戦後にだけ引き離された"
+     ]
+    },
+    {
+     "text": "明治を耐えたのに、",
+     "start_frame": 105,
+     "end_frame": 148,
+     "highlight_tokens": [
+      "雪深い金沢",
+      "明治を耐えた",
+      "戦後にだけ引き離された"
+     ]
+    },
+    {
+     "text": "戦後にだけ引き離されたのでしょうか？",
+     "start_frame": 148,
+     "end_frame": 234,
+     "highlight_tokens": [
+      "雪深い金沢",
+      "明治を耐えた",
+      "戦後にだけ引き離された"
+     ]
+    },
+    {
+     "text": "3つの手がかりをたどります。",
+     "start_frame": 249,
+     "end_frame": 329,
+     "highlight_tokens": [
+      "雪深い金沢",
+      "明治を耐えた",
+      "戦後にだけ引き離された"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s04.wav",
+   "audio_duration_sec": 25.728,
+   "scene_duration_sec": 29.067,
+   "start_frame": 1270,
+   "duration_frames": 872,
+   "subtitle_chunks": [
+    {
+     "text": "金沢が仙台や広島に抜かれた理由として、",
+     "start_frame": 84,
+     "end_frame": 190,
+     "highlight_tokens": [
+      "46万3,254人",
+      "109万7千人",
+      "120万1千人",
+      "半分以下"
+     ]
+    },
+    {
+     "text": "日本海側の豪雪と険しい山に",
+     "start_frame": 190,
+     "end_frame": 267,
+     "highlight_tokens": [
+      "46万3,254人",
+      "109万7千人",
+      "120万1千人",
+      "半分以下"
+     ]
+    },
+    {
+     "text": "囲まれた立地がよく挙げられます。",
+     "start_frame": 267,
+     "end_frame": 362,
+     "highlight_tokens": [
+      "46万3,254人",
+      "109万7千人",
+      "120万1千人",
+      "半分以下"
+     ]
+    },
+    {
+     "text": "確かに2020年の",
+     "start_frame": 362,
+     "end_frame": 414,
+     "highlight_tokens": [
+      "46万3,254人",
+      "109万7千人",
+      "120万1千人",
+      "半分以下"
+     ]
+    },
+    {
+     "text": "国勢調査確定値では金沢市は46万3,",
+     "start_frame": 414,
+     "end_frame": 524,
+     "highlight_tokens": [
+      "46万3,254人",
+      "109万7千人",
+      "120万1千人",
+      "半分以下"
+     ]
+    },
+    {
+     "text": "254人にとどまり、",
+     "start_frame": 524,
+     "end_frame": 575,
+     "highlight_tokens": [
+      "46万3,254人",
+      "109万7千人",
+      "120万1千人",
+      "半分以下"
+     ]
+    },
+    {
+     "text": "太平洋側の仙台市約109万7千人や瀬戸内海側の",
+     "start_frame": 575,
+     "end_frame": 719,
+     "highlight_tokens": [
+      "46万3,254人",
+      "109万7千人",
+      "120万1千人",
+      "半分以下"
+     ]
+    },
+    {
+     "text": "広島市約120万1千人の半分以下となっています。",
+     "start_frame": 719,
+     "end_frame": 862,
+     "highlight_tokens": [
+      "46万3,254人",
+      "109万7千人",
+      "120万1千人",
+      "半分以下"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s05.wav",
+   "audio_duration_sec": 23.204,
+   "scene_duration_sec": 23.767,
+   "start_frame": 2142,
+   "duration_frames": 713,
+   "subtitle_chunks": [
+    {
+     "text": "地形図で確かめると、",
+     "start_frame": 0,
+     "end_frame": 55,
+     "highlight_tokens": [
+      "白山山系",
+      "医王山",
+      "扇状地と河岸段丘",
+      "内灘砂丘",
+      "河北潟"
+     ]
+    },
+    {
+     "text": "金沢市街は白山山系や医王山などに源を発する犀川と",
+     "start_frame": 55,
+     "end_frame": 188,
+     "highlight_tokens": [
+      "白山山系",
+      "医王山",
+      "扇状地と河岸段丘",
+      "内灘砂丘",
+      "河北潟"
+     ]
+    },
+    {
+     "text": "浅野川が山地から平野へ流れ出る扇状地と",
+     "start_frame": 188,
+     "end_frame": 295,
+     "highlight_tokens": [
+      "白山山系",
+      "医王山",
+      "扇状地と河岸段丘",
+      "内灘砂丘",
+      "河北潟"
+     ]
+    },
+    {
+     "text": "河岸段丘の上に築かれています。",
+     "start_frame": 295,
+     "end_frame": 389,
+     "highlight_tokens": [
+      "白山山系",
+      "医王山",
+      "扇状地と河岸段丘",
+      "内灘砂丘",
+      "河北潟"
+     ]
+    },
+    {
+     "text": "一方、海側には手取川などの土砂と沿岸流が",
+     "start_frame": 389,
+     "end_frame": 502,
+     "highlight_tokens": [
+      "白山山系",
+      "医王山",
+      "扇状地と河岸段丘",
+      "内灘砂丘",
+      "河北潟"
+     ]
+    },
+    {
+     "text": "生んだ内灘砂丘と河北潟が連なり、",
+     "start_frame": 502,
+     "end_frame": 593,
+     "highlight_tokens": [
+      "白山山系",
+      "医王山",
+      "扇状地と河岸段丘",
+      "内灘砂丘",
+      "河北潟"
+     ]
+    },
+    {
+     "text": "天然の深い入り江に乏しい海岸線でした。",
+     "start_frame": 593,
+     "end_frame": 703,
+     "highlight_tokens": [
+      "白山山系",
+      "医王山",
+      "扇状地と河岸段丘",
+      "内灘砂丘",
+      "河北潟"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s06.wav",
+   "audio_duration_sec": 21.999,
+   "scene_duration_sec": 22.533,
+   "start_frame": 2855,
+   "duration_frames": 676,
+   "subtitle_chunks": [
+    {
+     "text": "街を潤す犀川と浅野川が平野へ",
+     "start_frame": 0,
+     "end_frame": 81,
+     "highlight_tokens": [
+      "犀川",
+      "浅野川",
+      "大野港",
+      "金石港",
+      "河口港"
+     ]
+    },
+    {
+     "text": "出た場所に城下町が形成されましたが、",
+     "start_frame": 81,
+     "end_frame": 172,
+     "highlight_tokens": [
+      "犀川",
+      "浅野川",
+      "大野港",
+      "金石港",
+      "河口港"
+     ]
+    },
+    {
+     "text": "河口は砂丘海岸の長い浜に阻まれていました。",
+     "start_frame": 172,
+     "end_frame": 303,
+     "highlight_tokens": [
+      "犀川",
+      "浅野川",
+      "大野港",
+      "金石港",
+      "河口港"
+     ]
+    },
+    {
+     "text": "かつて外港だった大野港や金石港も",
+     "start_frame": 303,
+     "end_frame": 386,
+     "highlight_tokens": [
+      "犀川",
+      "浅野川",
+      "大野港",
+      "金石港",
+      "河口港"
+     ]
+    },
+    {
+     "text": "砂丘海岸の浅い河口港にとどまり、",
+     "start_frame": 386,
+     "end_frame": 473,
+     "highlight_tokens": [
+      "犀川",
+      "浅野川",
+      "大野港",
+      "金石港",
+      "河口港"
+     ]
+    },
+    {
+     "text": "現代の大型船がそのまま接岸できる良港とは",
+     "start_frame": 473,
+     "end_frame": 576,
+     "highlight_tokens": [
+      "犀川",
+      "浅野川",
+      "大野港",
+      "金石港",
+      "河口港"
+     ]
+    },
+    {
+     "text": "地形の成り立ちが違っていたのです。",
+     "start_frame": 576,
+     "end_frame": 666,
+     "highlight_tokens": [
+      "犀川",
+      "浅野川",
+      "大野港",
+      "金石港",
+      "河口港"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s07.wav",
+   "audio_duration_sec": 26.16,
+   "scene_duration_sec": 26.7,
+   "start_frame": 3531,
+   "duration_frames": 801,
+   "subtitle_chunks": [
+    {
+     "text": "冬の雪の厳しさも公式資料に刻まれています。",
+     "start_frame": 0,
+     "end_frame": 137,
+     "highlight_tokens": [
+      "1963年1月",
+      "三八豪雪",
+      "北陸本線",
+      "陸の孤島"
+     ]
+    },
+    {
+     "text": "シベリア寒気が日本海で水蒸気を蓄え、",
+     "start_frame": 137,
+     "end_frame": 240,
+     "highlight_tokens": [
+      "1963年1月",
+      "三八豪雪",
+      "北陸本線",
+      "陸の孤島"
+     ]
+    },
+    {
+     "text": "白山山系や木ノ芽峠などに",
+     "start_frame": 240,
+     "end_frame": 303,
+     "highlight_tokens": [
+      "1963年1月",
+      "三八豪雪",
+      "北陸本線",
+      "陸の孤島"
+     ]
+    },
+    {
+     "text": "ぶつかるため世界有数の豪雪地帯となりました。",
+     "start_frame": 303,
+     "end_frame": 431,
+     "highlight_tokens": [
+      "1963年1月",
+      "三八豪雪",
+      "北陸本線",
+      "陸の孤島"
+     ]
+    },
+    {
+     "text": "1963年1月の三八豪雪では",
+     "start_frame": 431,
+     "end_frame": 531,
+     "highlight_tokens": [
+      "1963年1月",
+      "三八豪雪",
+      "北陸本線",
+      "陸の孤島"
+     ]
+    },
+    {
+     "text": "北陸本線や道路網が雪で寸断され、",
+     "start_frame": 531,
+     "end_frame": 640,
+     "highlight_tokens": [
+      "1963年1月",
+      "三八豪雪",
+      "北陸本線",
+      "陸の孤島"
+     ]
+    },
+    {
+     "text": "金沢を含む北陸の街が一時、",
+     "start_frame": 640,
+     "end_frame": 724,
+     "highlight_tokens": [
+      "1963年1月",
+      "三八豪雪",
+      "北陸本線",
+      "陸の孤島"
+     ]
+    },
+    {
+     "text": "陸の孤島となったのです。",
+     "start_frame": 724,
+     "end_frame": 791,
+     "highlight_tokens": [
+      "1963年1月",
+      "三八豪雪",
+      "北陸本線",
+      "陸の孤島"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s08.wav",
+   "audio_duration_sec": 24.713,
+   "scene_duration_sec": 25.533,
+   "start_frame": 4332,
+   "duration_frames": 766,
+   "subtitle_chunks": [
+    {
+     "text": "ここまでの地形と気候だけを見れば、",
+     "start_frame": 0,
+     "end_frame": 79,
+     "highlight_tokens": [
+      "江戸時代",
+      "10万から12万人",
+      "日本第4位",
+      "仙台の約2倍"
+     ]
+    },
+    {
+     "text": "金沢は最初から大都市になれない土地に映ります。",
+     "start_frame": 79,
+     "end_frame": 207,
+     "highlight_tokens": [
+      "江戸時代",
+      "10万から12万人",
+      "日本第4位",
+      "仙台の約2倍"
+     ]
+    },
+    {
+     "text": "しかし江戸時代の記録を開くと、",
+     "start_frame": 207,
+     "end_frame": 285,
+     "highlight_tokens": [
+      "江戸時代",
+      "10万から12万人",
+      "日本第4位",
+      "仙台の約2倍"
+     ]
+    },
+    {
+     "text": "当時の金沢は人口10万から12万人を",
+     "start_frame": 285,
+     "end_frame": 386,
+     "highlight_tokens": [
+      "江戸時代",
+      "10万から12万人",
+      "日本第4位",
+      "仙台の約2倍"
+     ]
+    },
+    {
+     "text": "超える日本第4位クラスの巨大都市でした。",
+     "start_frame": 386,
+     "end_frame": 496,
+     "highlight_tokens": [
+      "江戸時代",
+      "10万から12万人",
+      "日本第4位",
+      "仙台の約2倍"
+     ]
+    },
+    {
+     "text": "なぜ雪深く天然の良港に乏しい土地に、",
+     "start_frame": 517,
+     "end_frame": 622,
+     "highlight_tokens": [
+      "江戸時代",
+      "10万から12万人",
+      "日本第4位",
+      "仙台の約2倍"
+     ]
+    },
+    {
+     "text": "当時の仙台の約2倍もの人が集まれたのでしょうか？",
+     "start_frame": 622,
+     "end_frame": 748,
+     "highlight_tokens": [
+      "江戸時代",
+      "10万から12万人",
+      "日本第4位",
+      "仙台の約2倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s09.wav",
+   "audio_duration_sec": 28.986,
+   "scene_duration_sec": 32.333,
+   "start_frame": 5098,
+   "duration_frames": 970,
+   "subtitle_chunks": [
+    {
+     "text": "18世紀中頃、",
+     "start_frame": 84,
+     "end_frame": 139,
+     "highlight_tokens": [
+      "1750年頃",
+      "約12万8千人",
+      "三都に次ぐ",
+      "7万から8万人",
+      "約6万人前後"
+     ]
+    },
+    {
+     "text": "1750年頃の金沢城下町は推定約12万8千人に達し、",
+     "start_frame": 139,
+     "end_frame": 318,
+     "highlight_tokens": [
+      "1750年頃",
+      "約12万8千人",
+      "三都に次ぐ",
+      "7万から8万人",
+      "約6万人前後"
+     ]
+    },
+    {
+     "text": "江戸・大坂・京の三都に",
+     "start_frame": 318,
+     "end_frame": 373,
+     "highlight_tokens": [
+      "1750年頃",
+      "約12万8千人",
+      "三都に次ぐ",
+      "7万から8万人",
+      "約6万人前後"
+     ]
+    },
+    {
+     "text": "次ぐ日本第4位クラスの規模を誇りました。",
+     "start_frame": 373,
+     "end_frame": 500,
+     "highlight_tokens": [
+      "1750年頃",
+      "約12万8千人",
+      "三都に次ぐ",
+      "7万から8万人",
+      "約6万人前後"
+     ]
+    },
+    {
+     "text": "同時代の有力な城下町である浅野家の",
+     "start_frame": 500,
+     "end_frame": 601,
+     "highlight_tokens": [
+      "1750年頃",
+      "約12万8千人",
+      "三都に次ぐ",
+      "7万から8万人",
+      "約6万人前後"
+     ]
+    },
+    {
+     "text": "広島約42万石が7万から8万人、",
+     "start_frame": 601,
+     "end_frame": 710,
+     "highlight_tokens": [
+      "1750年頃",
+      "約12万8千人",
+      "三都に次ぐ",
+      "7万から8万人",
+      "約6万人前後"
+     ]
+    },
+    {
+     "text": "伊達藩の仙台約62万石が約6万人前後だったのに比べ、",
+     "start_frame": 710,
+     "end_frame": 868,
+     "highlight_tokens": [
+      "1750年頃",
+      "約12万8千人",
+      "三都に次ぐ",
+      "7万から8万人",
+      "約6万人前後"
+     ]
+    },
+    {
+     "text": "金沢は仙台の約2倍でした。",
+     "start_frame": 868,
+     "end_frame": 960,
+     "highlight_tokens": [
+      "1750年頃",
+      "約12万8千人",
+      "三都に次ぐ",
+      "7万から8万人",
+      "約6万人前後"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s10.wav",
+   "audio_duration_sec": 22.281,
+   "scene_duration_sec": 22.833,
+   "start_frame": 6068,
+   "duration_frames": 685,
+   "subtitle_chunks": [
+    {
+     "text": "良港に頼らずこれほどの人口を抱えられた正体は、",
+     "start_frame": 0,
+     "end_frame": 114,
+     "highlight_tokens": [
+      "加賀百万石",
+      "巨大な消費都市",
+      "武家層"
+     ]
+    },
+    {
+     "text": "加賀百万石の城下町が",
+     "start_frame": 114,
+     "end_frame": 177,
+     "highlight_tokens": [
+      "加賀百万石",
+      "巨大な消費都市",
+      "武家層"
+     ]
+    },
+    {
+     "text": "巨大な消費都市だった点にあります。",
+     "start_frame": 177,
+     "end_frame": 281,
+     "highlight_tokens": [
+      "加賀百万石",
+      "巨大な消費都市",
+      "武家層"
+     ]
+    },
+    {
+     "text": "石高に応じた大規模な家臣団が城下に集住し、",
+     "start_frame": 281,
+     "end_frame": 401,
+     "highlight_tokens": [
+      "加賀百万石",
+      "巨大な消費都市",
+      "武家層"
+     ]
+    },
+    {
+     "text": "その暮らしを支える職人や商人が集積したことで、",
+     "start_frame": 401,
+     "end_frame": 508,
+     "highlight_tokens": [
+      "加賀百万石",
+      "巨大な消費都市",
+      "武家層"
+     ]
+    },
+    {
+     "text": "日本海側の平野に江戸時代屈指の",
+     "start_frame": 508,
+     "end_frame": 599,
+     "highlight_tokens": [
+      "加賀百万石",
+      "巨大な消費都市",
+      "武家層"
+     ]
+    },
+    {
+     "text": "都市空間が生まれたのです。",
+     "start_frame": 599,
+     "end_frame": 675,
+     "highlight_tokens": [
+      "加賀百万石",
+      "巨大な消費都市",
+      "武家層"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s11.wav",
+   "audio_duration_sec": 29.285,
+   "scene_duration_sec": 29.833,
+   "start_frame": 6753,
+   "duration_frames": 895,
+   "subtitle_chunks": [
+    {
+     "text": "『金沢市統計書』と『稿本金沢市史』に",
+     "start_frame": 0,
+     "end_frame": 89,
+     "highlight_tokens": [
+      "1871年",
+      "12万3,363人",
+      "約6万1千人",
+      "約半分"
+     ]
+    },
+    {
+     "text": "その実態を示す数値が残っています。",
+     "start_frame": 89,
+     "end_frame": 187,
+     "highlight_tokens": [
+      "1871年",
+      "12万3,363人",
+      "約6万1千人",
+      "約半分"
+     ]
+    },
+    {
+     "text": "1871年、明治4年の記録によると、",
+     "start_frame": 187,
+     "end_frame": 314,
+     "highlight_tokens": [
+      "1871年",
+      "12万3,363人",
+      "約6万1千人",
+      "約半分"
+     ]
+    },
+    {
+     "text": "金沢の総人口12万3,",
+     "start_frame": 314,
+     "end_frame": 388,
+     "highlight_tokens": [
+      "1871年",
+      "12万3,363人",
+      "約6万1千人",
+      "約半分"
+     ]
+    },
+    {
+     "text": "363人のうち士族が約2万6,028人、",
+     "start_frame": 388,
+     "end_frame": 524,
+     "highlight_tokens": [
+      "1871年",
+      "12万3,363人",
+      "約6万1千人",
+      "約半分"
+     ]
+    },
+    {
+     "text": "卒族が約2万6,888人。",
+     "start_frame": 524,
+     "end_frame": 646,
+     "highlight_tokens": [
+      "1871年",
+      "12万3,363人",
+      "約6万1千人",
+      "約半分"
+     ]
+    },
+    {
+     "text": "家族を含めた武家人口全体では約6万1千人に達し、",
+     "start_frame": 646,
+     "end_frame": 783,
+     "highlight_tokens": [
+      "1871年",
+      "12万3,363人",
+      "約6万1千人",
+      "約半分"
+     ]
+    },
+    {
+     "text": "街の約半分を武家層が占めていました。",
+     "start_frame": 783,
+     "end_frame": 885,
+     "highlight_tokens": [
+      "1871年",
+      "12万3,363人",
+      "約6万1千人",
+      "約半分"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s12.wav",
+   "audio_duration_sec": 28.617,
+   "scene_duration_sec": 29.167,
+   "start_frame": 7648,
+   "duration_frames": 875,
+   "subtitle_chunks": [
+    {
+     "text": "ところが1871年の廃藩置県で加賀藩が消滅し、",
+     "start_frame": 0,
+     "end_frame": 137,
+     "highlight_tokens": [
+      "廃藩置県",
+      "美川",
+      "秩禄処分",
+      "1889年",
+      "9万4,209人"
+     ]
+    },
+    {
+     "text": "さらに明治4年秋から約1年間、",
+     "start_frame": 137,
+     "end_frame": 236,
+     "highlight_tokens": [
+      "廃藩置県",
+      "美川",
+      "秩禄処分",
+      "1889年",
+      "9万4,209人"
+     ]
+    },
+    {
+     "text": "石川県庁が一時的に美川へ移転します。",
+     "start_frame": 236,
+     "end_frame": 351,
+     "highlight_tokens": [
+      "廃藩置県",
+      "美川",
+      "秩禄処分",
+      "1889年",
+      "9万4,209人"
+     ]
+    },
+    {
+     "text": "そこへ禄制廃止と秩禄処分が重なり、",
+     "start_frame": 351,
+     "end_frame": 447,
+     "highlight_tokens": [
+      "廃藩置県",
+      "美川",
+      "秩禄処分",
+      "1889年",
+      "9万4,209人"
+     ]
+    },
+    {
+     "text": "職と収入を失った旧士族たちが",
+     "start_frame": 447,
+     "end_frame": 520,
+     "highlight_tokens": [
+      "廃藩置県",
+      "美川",
+      "秩禄処分",
+      "1889年",
+      "9万4,209人"
+     ]
+    },
+    {
+     "text": "東京移住や北海道開拓へ相次いで流出しました。",
+     "start_frame": 520,
+     "end_frame": 666,
+     "highlight_tokens": [
+      "廃藩置県",
+      "美川",
+      "秩禄処分",
+      "1889年",
+      "9万4,209人"
+     ]
+    },
+    {
+     "text": "1889年の市制施行時には9万4,",
+     "start_frame": 666,
+     "end_frame": 778,
+     "highlight_tokens": [
+      "廃藩置県",
+      "美川",
+      "秩禄処分",
+      "1889年",
+      "9万4,209人"
+     ]
+    },
+    {
+     "text": "209人まで減少したのです。",
+     "start_frame": 778,
+     "end_frame": 865,
+     "highlight_tokens": [
+      "廃藩置県",
+      "美川",
+      "秩禄処分",
+      "1889年",
+      "9万4,209人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s13.wav",
+   "audio_duration_sec": 21.696,
+   "scene_duration_sec": 22.5,
+   "start_frame": 8523,
+   "duration_frames": 675,
+   "subtitle_chunks": [
+    {
+     "text": "わずか18年の間に約3万人もの人口が街から消えた、",
+     "start_frame": 0,
+     "end_frame": 141,
+     "highlight_tokens": [
+      "約3万人",
+      "武士",
+      "明治維新"
+     ]
+    },
+    {
+     "text": "衝撃的な落ち込みでした。",
+     "start_frame": 141,
+     "end_frame": 211,
+     "highlight_tokens": [
+      "約3万人",
+      "武士",
+      "明治維新"
+     ]
+    },
+    {
+     "text": "人口の半分を占めていた武士という最大の支えを失い、",
+     "start_frame": 232,
+     "end_frame": 355,
+     "highlight_tokens": [
+      "約3万人",
+      "武士",
+      "明治維新"
+     ]
+    },
+    {
+     "text": "県庁の移転まで経験した金沢は、",
+     "start_frame": 355,
+     "end_frame": 440,
+     "highlight_tokens": [
+      "約3万人",
+      "武士",
+      "明治維新"
+     ]
+    },
+    {
+     "text": "この明治維新の混乱のなかで仙台や広島に追い抜かれ、",
+     "start_frame": 440,
+     "end_frame": 570,
+     "highlight_tokens": [
+      "約3万人",
+      "武士",
+      "明治維新"
+     ]
+    },
+    {
+     "text": "そのまま衰退へ向かったのでしょうか？",
+     "start_frame": 570,
+     "end_frame": 657,
+     "highlight_tokens": [
+      "約3万人",
+      "武士",
+      "明治維新"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s14.wav",
+   "audio_duration_sec": 26.971,
+   "scene_duration_sec": 30.5,
+   "start_frame": 9198,
+   "duration_frames": 915,
+   "subtitle_chunks": [
+    {
+     "text": "ところが、",
+     "start_frame": 84,
+     "end_frame": 108,
+     "highlight_tokens": [
+      "1889年",
+      "全国第7位",
+      "9万4,209人",
+      "約8万6千人",
+      "8万3,387人"
+     ]
+    },
+    {
+     "text": "1889年の市制施行時の公式統計を並べてみると、",
+     "start_frame": 108,
+     "end_frame": 252,
+     "highlight_tokens": [
+      "1889年",
+      "全国第7位",
+      "9万4,209人",
+      "約8万6千人",
+      "8万3,387人"
+     ]
+    },
+    {
+     "text": "意外な順位が浮かび上がります。",
+     "start_frame": 252,
+     "end_frame": 348,
+     "highlight_tokens": [
+      "1889年",
+      "全国第7位",
+      "9万4,209人",
+      "約8万6千人",
+      "8万3,387人"
+     ]
+    },
+    {
+     "text": "明治初期に約3万人も人口を減らしたとはいえ、",
+     "start_frame": 348,
+     "end_frame": 460,
+     "highlight_tokens": [
+      "1889年",
+      "全国第7位",
+      "9万4,209人",
+      "約8万6千人",
+      "8万3,387人"
+     ]
+    },
+    {
+     "text": "金沢市の9万4,209人は当時で全国第7位。",
+     "start_frame": 460,
+     "end_frame": 616,
+     "highlight_tokens": [
+      "1889年",
+      "全国第7位",
+      "9万4,209人",
+      "約8万6千人",
+      "8万3,387人"
+     ]
+    },
+    {
+     "text": "同じ年の仙台市の約8万6千人や、",
+     "start_frame": 616,
+     "end_frame": 722,
+     "highlight_tokens": [
+      "1889年",
+      "全国第7位",
+      "9万4,209人",
+      "約8万6千人",
+      "8万3,387人"
+     ]
+    },
+    {
+     "text": "広島市の8万3,",
+     "start_frame": 722,
+     "end_frame": 783,
+     "highlight_tokens": [
+      "1889年",
+      "全国第7位",
+      "9万4,209人",
+      "約8万6千人",
+      "8万3,387人"
+     ]
+    },
+    {
+     "text": "387人をまだしっかり上回っていたのです。",
+     "start_frame": 783,
+     "end_frame": 900,
+     "highlight_tokens": [
+      "1889年",
+      "全国第7位",
+      "9万4,209人",
+      "約8万6千人",
+      "8万3,387人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s15.wav",
+   "audio_duration_sec": 29.337,
+   "scene_duration_sec": 29.9,
+   "start_frame": 10113,
+   "duration_frames": 897,
+   "subtitle_chunks": [
+    {
+     "text": "明治後半に入ると、",
+     "start_frame": 0,
+     "end_frame": 59,
+     "highlight_tokens": [
+      "1887年",
+      "第四高等学校",
+      "1898年4月",
+      "北陸本線",
+      "第9師団"
+     ]
+    },
+    {
+     "text": "金沢は近代的な中枢都市の条件も整えていきます。",
+     "start_frame": 59,
+     "end_frame": 203,
+     "highlight_tokens": [
+      "1887年",
+      "第四高等学校",
+      "1898年4月",
+      "北陸本線",
+      "第9師団"
+     ]
+    },
+    {
+     "text": "1887年には金沢大学の前身の",
+     "start_frame": 203,
+     "end_frame": 311,
+     "highlight_tokens": [
+      "1887年",
+      "第四高等学校",
+      "1898年4月",
+      "北陸本線",
+      "第9師団"
+     ]
+    },
+    {
+     "text": "一つとなる第四高等学校が開校し、",
+     "start_frame": 311,
+     "end_frame": 416,
+     "highlight_tokens": [
+      "1887年",
+      "第四高等学校",
+      "1898年4月",
+      "北陸本線",
+      "第9師団"
+     ]
+    },
+    {
+     "text": "1898年4月には北陸本線が金沢まで到達しました。",
+     "start_frame": 416,
+     "end_frame": 603,
+     "highlight_tokens": [
+      "1887年",
+      "第四高等学校",
+      "1898年4月",
+      "北陸本線",
+      "第9師団"
+     ]
+    },
+    {
+     "text": "さらに同じ年の秋には陸軍第9師団も置かれ、",
+     "start_frame": 603,
+     "end_frame": 727,
+     "highlight_tokens": [
+      "1887年",
+      "第四高等学校",
+      "1898年4月",
+      "北陸本線",
+      "第9師団"
+     ]
+    },
+    {
+     "text": "仙台や広島と共通する「軍都・学都」の",
+     "start_frame": 727,
+     "end_frame": 823,
+     "highlight_tokens": [
+      "1887年",
+      "第四高等学校",
+      "1898年4月",
+      "北陸本線",
+      "第9師団"
+     ]
+    },
+    {
+     "text": "骨格が揃ったのです。",
+     "start_frame": 823,
+     "end_frame": 887,
+     "highlight_tokens": [
+      "1887年",
+      "第四高等学校",
+      "1898年4月",
+      "北陸本線",
+      "第9師団"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s16.wav",
+   "audio_duration_sec": 24.327,
+   "scene_duration_sec": 24.867,
+   "start_frame": 11010,
+   "duration_frames": 746,
+   "subtitle_chunks": [
+    {
+     "text": "都市の経済構造も、",
+     "start_frame": 0,
+     "end_frame": 51,
+     "highlight_tokens": [
+      "1890年代以降",
+      "羽二重",
+      "繊維産業",
+      "機械工業"
+     ]
+    },
+    {
+     "text": "武士の消費から近代産業へと組み替えられていきました。",
+     "start_frame": 51,
+     "end_frame": 187,
+     "highlight_tokens": [
+      "1890年代以降",
+      "羽二重",
+      "繊維産業",
+      "機械工業"
+     ]
+    },
+    {
+     "text": "1890年代以降、輸出向けの羽二重を中心と",
+     "start_frame": 187,
+     "end_frame": 313,
+     "highlight_tokens": [
+      "1890年代以降",
+      "羽二重",
+      "繊維産業",
+      "機械工業"
+     ]
+    },
+    {
+     "text": "する繊維産業や機械工業が発展したことで、",
+     "start_frame": 313,
+     "end_frame": 416,
+     "highlight_tokens": [
+      "1890年代以降",
+      "羽二重",
+      "繊維産業",
+      "機械工業"
+     ]
+    },
+    {
+     "text": "加賀藩の消滅で冷え込んだ街が息を吹き返します。",
+     "start_frame": 416,
+     "end_frame": 543,
+     "highlight_tokens": [
+      "1890年代以降",
+      "羽二重",
+      "繊維産業",
+      "機械工業"
+     ]
+    },
+    {
+     "text": "その結果、金沢の人口は再び明治初期の",
+     "start_frame": 543,
+     "end_frame": 654,
+     "highlight_tokens": [
+      "1890年代以降",
+      "羽二重",
+      "繊維産業",
+      "機械工業"
+     ]
+    },
+    {
+     "text": "水準へと回復していきました。",
+     "start_frame": 654,
+     "end_frame": 736,
+     "highlight_tokens": [
+      "1890年代以降",
+      "羽二重",
+      "繊維産業",
+      "機械工業"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s17.wav",
+   "audio_duration_sec": 27.27,
+   "scene_duration_sec": 27.833,
+   "start_frame": 11756,
+   "duration_frames": 835,
+   "subtitle_chunks": [
+    {
+     "text": "決定的だったのが、",
+     "start_frame": 0,
+     "end_frame": 49,
+     "highlight_tokens": [
+      "1920年",
+      "第1回国勢調査",
+      "16万510人",
+      "約12万9千人",
+      "11万8,984人"
+     ]
+    },
+    {
+     "text": "1920年に行われた第1回国勢調査の数字です。",
+     "start_frame": 49,
+     "end_frame": 217,
+     "highlight_tokens": [
+      "1920年",
+      "第1回国勢調査",
+      "16万510人",
+      "約12万9千人",
+      "11万8,984人"
+     ]
+    },
+    {
+     "text": "当時の市域で比べると、",
+     "start_frame": 217,
+     "end_frame": 279,
+     "highlight_tokens": [
+      "1920年",
+      "第1回国勢調査",
+      "16万510人",
+      "約12万9千人",
+      "11万8,984人"
+     ]
+    },
+    {
+     "text": "広島市は16万510人で一歩抜け出していたものの、",
+     "start_frame": 279,
+     "end_frame": 420,
+     "highlight_tokens": [
+      "1920年",
+      "第1回国勢調査",
+      "16万510人",
+      "約12万9千人",
+      "11万8,984人"
+     ]
+    },
+    {
+     "text": "金沢市は約12万9千人まで回復し、",
+     "start_frame": 420,
+     "end_frame": 521,
+     "highlight_tokens": [
+      "1920年",
+      "第1回国勢調査",
+      "16万510人",
+      "約12万9千人",
+      "11万8,984人"
+     ]
+    },
+    {
+     "text": "仙台市の11万8,",
+     "start_frame": 521,
+     "end_frame": 589,
+     "highlight_tokens": [
+      "1920年",
+      "第1回国勢調査",
+      "16万510人",
+      "約12万9千人",
+      "11万8,984人"
+     ]
+    },
+    {
+     "text": "984人をなお約1万人上回っていました。",
+     "start_frame": 589,
+     "end_frame": 717,
+     "highlight_tokens": [
+      "1920年",
+      "第1回国勢調査",
+      "16万510人",
+      "約12万9千人",
+      "11万8,984人"
+     ]
+    },
+    {
+     "text": "金沢は明治で終わったわけではなかったのです。",
+     "start_frame": 717,
+     "end_frame": 825,
+     "highlight_tokens": [
+      "1920年",
+      "第1回国勢調査",
+      "16万510人",
+      "約12万9千人",
+      "11万8,984人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s18.wav",
+   "audio_duration_sec": 25.702,
+   "scene_duration_sec": 26.533,
+   "start_frame": 12591,
+   "duration_frames": 796,
+   "subtitle_chunks": [
+    {
+     "text": "城下町から発展し、旧制高校があり、",
+     "start_frame": 0,
+     "end_frame": 113,
+     "highlight_tokens": [
+      "1920年時点",
+      "広島が真っ先に抜け出し",
+      "仙台にも引き離されていった"
+     ]
+    },
+    {
+     "text": "陸軍の師団も置かれていた3つの街。",
+     "start_frame": 113,
+     "end_frame": 219,
+     "highlight_tokens": [
+      "1920年時点",
+      "広島が真っ先に抜け出し",
+      "仙台にも引き離されていった"
+     ]
+    },
+    {
+     "text": "1920年の時点ではまだ金沢が仙台より大きく、",
+     "start_frame": 219,
+     "end_frame": 361,
+     "highlight_tokens": [
+      "1920年時点",
+      "広島が真っ先に抜け出し",
+      "仙台にも引き離されていった"
+     ]
+    },
+    {
+     "text": "広島とも同じ地方中枢の舞台に立っていました。",
+     "start_frame": 361,
+     "end_frame": 482,
+     "highlight_tokens": [
+      "1920年時点",
+      "広島が真っ先に抜け出し",
+      "仙台にも引き離されていった"
+     ]
+    },
+    {
+     "text": "条件がここまで揃っていたはずなのに、",
+     "start_frame": 503,
+     "end_frame": 583,
+     "highlight_tokens": [
+      "1920年時点",
+      "広島が真っ先に抜け出し",
+      "仙台にも引き離されていった"
+     ]
+    },
+    {
+     "text": "なぜ広島が真っ先に抜け出し、",
+     "start_frame": 583,
+     "end_frame": 667,
+     "highlight_tokens": [
+      "1920年時点",
+      "広島が真っ先に抜け出し",
+      "仙台にも引き離されていった"
+     ]
+    },
+    {
+     "text": "金沢は仙台にも引き離されていったのでしょうか？",
+     "start_frame": 667,
+     "end_frame": 778,
+     "highlight_tokens": [
+      "1920年時点",
+      "広島が真っ先に抜け出し",
+      "仙台にも引き離されていった"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s19.wav",
+   "audio_duration_sec": 30.15,
+   "scene_duration_sec": 33.5,
+   "start_frame": 13387,
+   "duration_frames": 1005,
+   "subtitle_chunks": [
+    {
+     "text": "3都市の近代化の歩みを公式記録で重ねると、",
+     "start_frame": 84,
+     "end_frame": 207,
+     "highlight_tokens": [
+      "1887年12月",
+      "1894年6月",
+      "1898年4月",
+      "11年も遅れて"
+     ]
+    },
+    {
+     "text": "最初の分岐点が浮かびます。",
+     "start_frame": 207,
+     "end_frame": 289,
+     "highlight_tokens": [
+      "1887年12月",
+      "1894年6月",
+      "1898年4月",
+      "11年も遅れて"
+     ]
+    },
+    {
+     "text": "幹線鉄道の到達年を比べると、",
+     "start_frame": 289,
+     "end_frame": 374,
+     "highlight_tokens": [
+      "1887年12月",
+      "1894年6月",
+      "1898年4月",
+      "11年も遅れて"
+     ]
+    },
+    {
+     "text": "東北本線の仙台駅は1887年12月、",
+     "start_frame": 374,
+     "end_frame": 515,
+     "highlight_tokens": [
+      "1887年12月",
+      "1894年6月",
+      "1898年4月",
+      "11年も遅れて"
+     ]
+    },
+    {
+     "text": "山陽本線の広島駅は1894年6月に開業したのに対し、",
+     "start_frame": 515,
+     "end_frame": 690,
+     "highlight_tokens": [
+      "1887年12月",
+      "1894年6月",
+      "1898年4月",
+      "11年も遅れて"
+     ]
+    },
+    {
+     "text": "北陸本線の金沢駅は1898年4月でした。",
+     "start_frame": 690,
+     "end_frame": 850,
+     "highlight_tokens": [
+      "1887年12月",
+      "1894年6月",
+      "1898年4月",
+      "11年も遅れて"
+     ]
+    },
+    {
+     "text": "仙台より実に11年も遅れて線路が繋がったのです。",
+     "start_frame": 850,
+     "end_frame": 995,
+     "highlight_tokens": [
+      "1887年12月",
+      "1894年6月",
+      "1898年4月",
+      "11年も遅れて"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s20.wav",
+   "audio_duration_sec": 28.762,
+   "scene_duration_sec": 29.3,
+   "start_frame": 14392,
+   "duration_frames": 879,
+   "subtitle_chunks": [
+    {
+     "text": "鉄道と並んで決定的な差を生んだのが、",
+     "start_frame": 0,
+     "end_frame": 96,
+     "highlight_tokens": [
+      "千田貞暁",
+      "1889年",
+      "宇品港",
+      "広島港",
+      "瀬戸内海"
+     ]
+    },
+    {
+     "text": "港の地形と築港でした。",
+     "start_frame": 96,
+     "end_frame": 175,
+     "highlight_tokens": [
+      "千田貞暁",
+      "1889年",
+      "宇品港",
+      "広島港",
+      "瀬戸内海"
+     ]
+    },
+    {
+     "text": "広島では明治初期に県令の千田貞暁が",
+     "start_frame": 175,
+     "end_frame": 280,
+     "highlight_tokens": [
+      "千田貞暁",
+      "1889年",
+      "宇品港",
+      "広島港",
+      "瀬戸内海"
+     ]
+    },
+    {
+     "text": "私財や官民の力を投じて遠浅の海を埋め立て、",
+     "start_frame": 280,
+     "end_frame": 400,
+     "highlight_tokens": [
+      "千田貞暁",
+      "1889年",
+      "宇品港",
+      "広島港",
+      "瀬戸内海"
+     ]
+    },
+    {
+     "text": "1889年に宇品港、",
+     "start_frame": 400,
+     "end_frame": 471,
+     "highlight_tokens": [
+      "千田貞暁",
+      "1889年",
+      "宇品港",
+      "広島港",
+      "瀬戸内海"
+     ]
+    },
+    {
+     "text": "現在の広島港を完成させます。",
+     "start_frame": 471,
+     "end_frame": 569,
+     "highlight_tokens": [
+      "千田貞暁",
+      "1889年",
+      "宇品港",
+      "広島港",
+      "瀬戸内海"
+     ]
+    },
+    {
+     "text": "5年後に山陽鉄道の広島駅が開業すると、",
+     "start_frame": 569,
+     "end_frame": 684,
+     "highlight_tokens": [
+      "千田貞暁",
+      "1889年",
+      "宇品港",
+      "広島港",
+      "瀬戸内海"
+     ]
+    },
+    {
+     "text": "瀬戸内海の穏やかな海運と",
+     "start_frame": 684,
+     "end_frame": 756,
+     "highlight_tokens": [
+      "千田貞暁",
+      "1889年",
+      "宇品港",
+      "広島港",
+      "瀬戸内海"
+     ]
+    },
+    {
+     "text": "直結した軍港・工業港が動き出しました。",
+     "start_frame": 756,
+     "end_frame": 869,
+     "highlight_tokens": [
+      "千田貞暁",
+      "1889年",
+      "宇品港",
+      "広島港",
+      "瀬戸内海"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s21.wav",
+   "audio_duration_sec": 26.054,
+   "scene_duration_sec": 26.6,
+   "start_frame": 15271,
+   "duration_frames": 798,
+   "subtitle_chunks": [
+    {
+     "text": "東北の仙台にも、海に大きな強みがありました。",
+     "start_frame": 0,
+     "end_frame": 140,
+     "highlight_tokens": [
+      "伊達政宗",
+      "塩釜港",
+      "仙台塩釜港",
+      "松島湾",
+      "1887年"
+     ]
+    },
+    {
+     "text": "伊達政宗の時代から外港として栄えた塩釜港、",
+     "start_frame": 140,
+     "end_frame": 259,
+     "highlight_tokens": [
+      "伊達政宗",
+      "塩釜港",
+      "仙台塩釜港",
+      "松島湾",
+      "1887年"
+     ]
+    },
+    {
+     "text": "現在の仙台塩釜港が松島湾側の地形に控えていたのです。",
+     "start_frame": 259,
+     "end_frame": 420,
+     "highlight_tokens": [
+      "伊達政宗",
+      "塩釜港",
+      "仙台塩釜港",
+      "松島湾",
+      "1887年"
+     ]
+    },
+    {
+     "text": "1887年に早くも開通した東北本線と",
+     "start_frame": 420,
+     "end_frame": 535,
+     "highlight_tokens": [
+      "伊達政宗",
+      "塩釜港",
+      "仙台塩釜港",
+      "松島湾",
+      "1887年"
+     ]
+    },
+    {
+     "text": "塩釜港が結びついたことで、",
+     "start_frame": 535,
+     "end_frame": 603,
+     "highlight_tokens": [
+      "伊達政宗",
+      "塩釜港",
+      "仙台塩釜港",
+      "松島湾",
+      "1887年"
+     ]
+    },
+    {
+     "text": "仙台は東北地方の物資と人が",
+     "start_frame": 603,
+     "end_frame": 685,
+     "highlight_tokens": [
+      "伊達政宗",
+      "塩釜港",
+      "仙台塩釜港",
+      "松島湾",
+      "1887年"
+     ]
+    },
+    {
+     "text": "集まる物流拠点へと育っていきました。",
+     "start_frame": 685,
+     "end_frame": 788,
+     "highlight_tokens": [
+      "伊達政宗",
+      "塩釜港",
+      "仙台塩釜港",
+      "松島湾",
+      "1887年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s22.wav",
+   "audio_duration_sec": 27.91,
+   "scene_duration_sec": 28.467,
+   "start_frame": 16069,
+   "duration_frames": 854,
+   "subtitle_chunks": [
+    {
+     "text": "一方の金沢は、外港だった金石港や大野港が",
+     "start_frame": 0,
+     "end_frame": 117,
+     "highlight_tokens": [
+      "金石港",
+      "大野港",
+      "1970年",
+      "81年の遅れ"
+     ]
+    },
+    {
+     "text": "砂丘海岸の河口港で水深が浅く、",
+     "start_frame": 117,
+     "end_frame": 218,
+     "highlight_tokens": [
+      "金石港",
+      "大野港",
+      "1970年",
+      "81年の遅れ"
+     ]
+    },
+    {
+     "text": "近代の大型船が接岸する拠点にはなりませんでした。",
+     "start_frame": 218,
+     "end_frame": 353,
+     "highlight_tokens": [
+      "金石港",
+      "大野港",
+      "1970年",
+      "81年の遅れ"
+     ]
+    },
+    {
+     "text": "昭和に入ってからも港湾の制約は続き、",
+     "start_frame": 353,
+     "end_frame": 457,
+     "highlight_tokens": [
+      "金石港",
+      "大野港",
+      "1970年",
+      "81年の遅れ"
+     ]
+    },
+    {
+     "text": "本格的な近代港湾である金沢港の開港は1970年、",
+     "start_frame": 457,
+     "end_frame": 624,
+     "highlight_tokens": [
+      "金石港",
+      "大野港",
+      "1970年",
+      "81年の遅れ"
+     ]
+    },
+    {
+     "text": "昭和45年まで待たねばならなかったのです。",
+     "start_frame": 624,
+     "end_frame": 742,
+     "highlight_tokens": [
+      "金石港",
+      "大野港",
+      "1970年",
+      "81年の遅れ"
+     ]
+    },
+    {
+     "text": "宇品港から81年の遅れでした。",
+     "start_frame": 742,
+     "end_frame": 844,
+     "highlight_tokens": [
+      "金石港",
+      "大野港",
+      "1970年",
+      "81年の遅れ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s23.wav",
+   "audio_duration_sec": 32.643,
+   "scene_duration_sec": 33.367,
+   "start_frame": 16923,
+   "duration_frames": 1001,
+   "subtitle_chunks": [
+    {
+     "text": "しかし、ここで歴史は大きな転機を迎えます。",
+     "start_frame": 0,
+     "end_frame": 127,
+     "highlight_tokens": [
+      "1945年",
+      "原爆投下",
+      "空襲",
+      "戦災を免れ",
+      "約26万6千人"
+     ]
+    },
+    {
+     "text": "1945年、広島は原爆投下、",
+     "start_frame": 127,
+     "end_frame": 229,
+     "highlight_tokens": [
+      "1945年",
+      "原爆投下",
+      "空襲",
+      "戦災を免れ",
+      "約26万6千人"
+     ]
+    },
+    {
+     "text": "仙台は7月の空襲によって中心市街地が",
+     "start_frame": 229,
+     "end_frame": 334,
+     "highlight_tokens": [
+      "1945年",
+      "原爆投下",
+      "空襲",
+      "戦災を免れ",
+      "約26万6千人"
+     ]
+    },
+    {
+     "text": "壊滅的な被害を受けました。",
+     "start_frame": 334,
+     "end_frame": 425,
+     "highlight_tokens": [
+      "1945年",
+      "原爆投下",
+      "空襲",
+      "戦災を免れ",
+      "約26万6千人"
+     ]
+    },
+    {
+     "text": "対して金沢は大規模な空襲を免れ、",
+     "start_frame": 425,
+     "end_frame": 520,
+     "highlight_tokens": [
+      "1945年",
+      "原爆投下",
+      "空襲",
+      "戦災を免れ",
+      "約26万6千人"
+     ]
+    },
+    {
+     "text": "1947年時点でも現市域組替で約26万6千人の",
+     "start_frame": 520,
+     "end_frame": 686,
+     "highlight_tokens": [
+      "1945年",
+      "原爆投下",
+      "空襲",
+      "戦災を免れ",
+      "約26万6千人"
+     ]
+    },
+    {
+     "text": "人口と旧城下町の街並みを保ちます。",
+     "start_frame": 686,
+     "end_frame": 804,
+     "highlight_tokens": [
+      "1945年",
+      "原爆投下",
+      "空襲",
+      "戦災を免れ",
+      "約26万6千人"
+     ]
+    },
+    {
+     "text": "なぜ街が残った金沢の方が、",
+     "start_frame": 804,
+     "end_frame": 873,
+     "highlight_tokens": [
+      "1945年",
+      "原爆投下",
+      "空襲",
+      "戦災を免れ",
+      "約26万6千人"
+     ]
+    },
+    {
+     "text": "戦後に2倍以上も離されたのでしょうか？",
+     "start_frame": 873,
+     "end_frame": 986,
+     "highlight_tokens": [
+      "1945年",
+      "原爆投下",
+      "空襲",
+      "戦災を免れ",
+      "約26万6千人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s24.wav",
+   "audio_duration_sec": 31.203,
+   "scene_duration_sec": 34.567,
+   "start_frame": 17924,
+   "duration_frames": 1037,
+   "subtitle_chunks": [
+    {
+     "text": "戦後の国勢調査を見ると、",
+     "start_frame": 84,
+     "end_frame": 155,
+     "highlight_tokens": [
+      "1950年",
+      "25万2,574人",
+      "34万1,685人",
+      "28万5,712人",
+      "逆転"
+     ]
+    },
+    {
+     "text": "焼け野原になったはずの2都市が",
+     "start_frame": 155,
+     "end_frame": 227,
+     "highlight_tokens": [
+      "1950年",
+      "25万2,574人",
+      "34万1,685人",
+      "28万5,712人",
+      "逆転"
+     ]
+    },
+    {
+     "text": "驚くべき速さで金沢を抜いています。",
+     "start_frame": 227,
+     "end_frame": 326,
+     "highlight_tokens": [
+      "1950年",
+      "25万2,574人",
+      "34万1,685人",
+      "28万5,712人",
+      "逆転"
+     ]
+    },
+    {
+     "text": "1950年、昭和25年の国勢調査では、",
+     "start_frame": 326,
+     "end_frame": 456,
+     "highlight_tokens": [
+      "1950年",
+      "25万2,574人",
+      "34万1,685人",
+      "28万5,712人",
+      "逆転"
+     ]
+    },
+    {
+     "text": "当時の市域で金沢市25万2,574人に対し、",
+     "start_frame": 456,
+     "end_frame": 600,
+     "highlight_tokens": [
+      "1950年",
+      "25万2,574人",
+      "34万1,685人",
+      "28万5,712人",
+      "逆転"
+     ]
+    },
+    {
+     "text": "仙台市は34万1,685人、",
+     "start_frame": 600,
+     "end_frame": 708,
+     "highlight_tokens": [
+      "1950年",
+      "25万2,574人",
+      "34万1,685人",
+      "28万5,712人",
+      "逆転"
+     ]
+    },
+    {
+     "text": "広島市も28万5,712人へ急回復しました。",
+     "start_frame": 708,
+     "end_frame": 870,
+     "highlight_tokens": [
+      "1950年",
+      "25万2,574人",
+      "34万1,685人",
+      "28万5,712人",
+      "逆転"
+     ]
+    },
+    {
+     "text": "戦後復興の始まりとともに、",
+     "start_frame": 870,
+     "end_frame": 941,
+     "highlight_tokens": [
+      "1950年",
+      "25万2,574人",
+      "34万1,685人",
+      "28万5,712人",
+      "逆転"
+     ]
+    },
+    {
+     "text": "明確な逆転が起きていたのです。",
+     "start_frame": 941,
+     "end_frame": 1027,
+     "highlight_tokens": [
+      "1950年",
+      "25万2,574人",
+      "34万1,685人",
+      "28万5,712人",
+      "逆転"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s25.wav",
+   "audio_duration_sec": 31.69,
+   "scene_duration_sec": 32.233,
+   "start_frame": 18961,
+   "duration_frames": 967,
+   "subtitle_chunks": [
+    {
+     "text": "高度経済成長期に入ると、",
+     "start_frame": 0,
+     "end_frame": 70,
+     "highlight_tokens": [
+      "1970年",
+      "54万5,065人",
+      "54万6,729人",
+      "1985年",
+      "1989年",
+      "100万人を突破",
+      "札仙広福"
+     ]
+    },
+    {
+     "text": "その差はもはや追いつけない規模へ広がります。",
+     "start_frame": 70,
+     "end_frame": 184,
+     "highlight_tokens": [
+      "1970年",
+      "54万5,065人",
+      "54万6,729人",
+      "1985年",
+      "1989年",
+      "100万人を突破",
+      "札仙広福"
+     ]
+    },
+    {
+     "text": "1970年の国勢調査では当時市域で仙台が54万5,",
+     "start_frame": 184,
+     "end_frame": 354,
+     "highlight_tokens": [
+      "1970年",
+      "54万5,065人",
+      "54万6,729人",
+      "1985年",
+      "1989年",
+      "100万人を突破",
+      "札仙広福"
+     ]
+    },
+    {
+     "text": "065人、広島が54万6,",
+     "start_frame": 354,
+     "end_frame": 450,
+     "highlight_tokens": [
+      "1970年",
+      "54万5,065人",
+      "54万6,729人",
+      "1985年",
+      "1989年",
+      "100万人を突破",
+      "札仙広福"
+     ]
+    },
+    {
+     "text": "729人へと倍増級に拡大。",
+     "start_frame": 450,
+     "end_frame": 554,
+     "highlight_tokens": [
+      "1970年",
+      "54万5,065人",
+      "54万6,729人",
+      "1985年",
+      "1989年",
+      "100万人を突破",
+      "札仙広福"
+     ]
+    },
+    {
+     "text": "さらに広島は1985年、",
+     "start_frame": 554,
+     "end_frame": 628,
+     "highlight_tokens": [
+      "1970年",
+      "54万5,065人",
+      "54万6,729人",
+      "1985年",
+      "1989年",
+      "100万人を突破",
+      "札仙広福"
+     ]
+    },
+    {
+     "text": "仙台も1989年の政令指定都市移行と",
+     "start_frame": 628,
+     "end_frame": 747,
+     "highlight_tokens": [
+      "1970年",
+      "54万5,065人",
+      "54万6,729人",
+      "1985年",
+      "1989年",
+      "100万人を突破",
+      "札仙広福"
+     ]
+    },
+    {
+     "text": "ともに100万人を突破し、",
+     "start_frame": 747,
+     "end_frame": 830,
+     "highlight_tokens": [
+      "1970年",
+      "54万5,065人",
+      "54万6,729人",
+      "1985年",
+      "1989年",
+      "100万人を突破",
+      "札仙広福"
+     ]
+    },
+    {
+     "text": "「札仙広福」と呼ばれる地方中枢都市になりました。",
+     "start_frame": 830,
+     "end_frame": 957,
+     "highlight_tokens": [
+      "1970年",
+      "54万5,065人",
+      "54万6,729人",
+      "1985年",
+      "1989年",
+      "100万人を突破",
+      "札仙広福"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s26.wav",
+   "audio_duration_sec": 33.861,
+   "scene_duration_sec": 34.8,
+   "start_frame": 19928,
+   "duration_frames": 1044,
+   "subtitle_chunks": [
+    {
+     "text": "戦後の発展図に高速鉄道網の開通年を重ねてみると——、",
+     "start_frame": 0,
+     "end_frame": 149,
+     "highlight_tokens": [
+      "山陽新幹線",
+      "1975年",
+      "東北新幹線",
+      "1982年",
+      "北陸新幹線",
+      "2015年3月14日",
+      "33年から40年もの差"
+     ]
+    },
+    {
+     "text": "逆転を決定づけた構造が一目で見えてきます。",
+     "start_frame": 149,
+     "end_frame": 281,
+     "highlight_tokens": [
+      "山陽新幹線",
+      "1975年",
+      "東北新幹線",
+      "1982年",
+      "北陸新幹線",
+      "2015年3月14日",
+      "33年から40年もの差"
+     ]
+    },
+    {
+     "text": "山陽新幹線が広島まで通じたのは1975年、",
+     "start_frame": 281,
+     "end_frame": 428,
+     "highlight_tokens": [
+      "山陽新幹線",
+      "1975年",
+      "東北新幹線",
+      "1982年",
+      "北陸新幹線",
+      "2015年3月14日",
+      "33年から40年もの差"
+     ]
+    },
+    {
+     "text": "東北新幹線が仙台まで通じたのは1982年でした。",
+     "start_frame": 428,
+     "end_frame": 603,
+     "highlight_tokens": [
+      "山陽新幹線",
+      "1975年",
+      "東北新幹線",
+      "1982年",
+      "北陸新幹線",
+      "2015年3月14日",
+      "33年から40年もの差"
+     ]
+    },
+    {
+     "text": "それに対し、北陸新幹線の長野から金沢間の",
+     "start_frame": 603,
+     "end_frame": 724,
+     "highlight_tokens": [
+      "山陽新幹線",
+      "1975年",
+      "東北新幹線",
+      "1982年",
+      "北陸新幹線",
+      "2015年3月14日",
+      "33年から40年もの差"
+     ]
+    },
+    {
+     "text": "開業は2015年3月14日。",
+     "start_frame": 724,
+     "end_frame": 839,
+     "highlight_tokens": [
+      "山陽新幹線",
+      "1975年",
+      "東北新幹線",
+      "1982年",
+      "北陸新幹線",
+      "2015年3月14日",
+      "33年から40年もの差"
+     ]
+    },
+    {
+     "text": "新幹線網の整備に33年から",
+     "start_frame": 861,
+     "end_frame": 941,
+     "highlight_tokens": [
+      "山陽新幹線",
+      "1975年",
+      "東北新幹線",
+      "1982年",
+      "北陸新幹線",
+      "2015年3月14日",
+      "33年から40年もの差"
+     ]
+    },
+    {
+     "text": "40年もの差がついたのです。",
+     "start_frame": 941,
+     "end_frame": 1022,
+     "highlight_tokens": [
+      "山陽新幹線",
+      "1975年",
+      "東北新幹線",
+      "1982年",
+      "北陸新幹線",
+      "2015年3月14日",
+      "33年から40年もの差"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s27.wav",
+   "audio_duration_sec": 29.694,
+   "scene_duration_sec": 30.233,
+   "start_frame": 20972,
+   "duration_frames": 907,
+   "subtitle_chunks": [
+    {
+     "text": "ここで第1章でお伝えした、",
+     "start_frame": 0,
+     "end_frame": 70,
+     "highlight_tokens": [
+      "1963年",
+      "三八豪雪",
+      "1970年",
+      "金沢港が開港"
+     ]
+    },
+    {
+     "text": "砂丘海岸と豪雪の伏線が回収されます。",
+     "start_frame": 70,
+     "end_frame": 194,
+     "highlight_tokens": [
+      "1963年",
+      "三八豪雪",
+      "1970年",
+      "金沢港が開港"
+     ]
+    },
+    {
+     "text": "1963年の三八豪雪で北陸の",
+     "start_frame": 194,
+     "end_frame": 290,
+     "highlight_tokens": [
+      "1963年",
+      "三八豪雪",
+      "1970年",
+      "金沢港が開港"
+     ]
+    },
+    {
+     "text": "陸路が雪に閉ざされた危機を受け、",
+     "start_frame": 290,
+     "end_frame": 380,
+     "highlight_tokens": [
+      "1963年",
+      "三八豪雪",
+      "1970年",
+      "金沢港が開港"
+     ]
+    },
+    {
+     "text": "従来の大野港と金石港を統合・拡張して、",
+     "start_frame": 380,
+     "end_frame": 492,
+     "highlight_tokens": [
+      "1963年",
+      "三八豪雪",
+      "1970年",
+      "金沢港が開港"
+     ]
+    },
+    {
+     "text": "1970年に近代的な金沢港が開港しました。",
+     "start_frame": 492,
+     "end_frame": 643,
+     "highlight_tokens": [
+      "1963年",
+      "三八豪雪",
+      "1970年",
+      "金沢港が開港"
+     ]
+    },
+    {
+     "text": "冬の陸上交通の弱さを海で補う転換でしたが、",
+     "start_frame": 643,
+     "end_frame": 768,
+     "highlight_tokens": [
+      "1963年",
+      "三八豪雪",
+      "1970年",
+      "金沢港が開港"
+     ]
+    },
+    {
+     "text": "太平洋側との時差はすでに大きく開いていたのです。",
+     "start_frame": 768,
+     "end_frame": 897,
+     "highlight_tokens": [
+      "1963年",
+      "三八豪雪",
+      "1970年",
+      "金沢港が開港"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s28.wav",
+   "audio_duration_sec": 31.63,
+   "scene_duration_sec": 32.167,
+   "start_frame": 21879,
+   "duration_frames": 965,
+   "subtitle_chunks": [
+    {
+     "text": "2020年の国勢調査確定値で生まれた差を、",
+     "start_frame": 0,
+     "end_frame": 116,
+     "highlight_tokens": [
+      "約63万3千人",
+      "約17万人を足した人数",
+      "約73万8千人",
+      "東京ドーム実に13杯分以上"
+     ]
+    },
+    {
+     "text": "身近な尺度に置き換えてみましょう。",
+     "start_frame": 116,
+     "end_frame": 206,
+     "highlight_tokens": [
+      "約63万3千人",
+      "約17万人を足した人数",
+      "約73万8千人",
+      "東京ドーム実に13杯分以上"
+     ]
+    },
+    {
+     "text": "仙台市109万6,704人と金沢市46万3,",
+     "start_frame": 206,
+     "end_frame": 361,
+     "highlight_tokens": [
+      "約63万3千人",
+      "約17万人を足した人数",
+      "約73万8千人",
+      "東京ドーム実に13杯分以上"
+     ]
+    },
+    {
+     "text": "254人の差、約63万3千人は、",
+     "start_frame": 361,
+     "end_frame": 468,
+     "highlight_tokens": [
+      "約63万3千人",
+      "約17万人を足した人数",
+      "約73万8千人",
+      "東京ドーム実に13杯分以上"
+     ]
+    },
+    {
+     "text": "今の金沢市まるごと1つ分にさらに",
+     "start_frame": 468,
+     "end_frame": 547,
+     "highlight_tokens": [
+      "約63万3千人",
+      "約17万人を足した人数",
+      "約73万8千人",
+      "東京ドーム実に13杯分以上"
+     ]
+    },
+    {
+     "text": "約17万人を足した人数です。",
+     "start_frame": 547,
+     "end_frame": 645,
+     "highlight_tokens": [
+      "約63万3千人",
+      "約17万人を足した人数",
+      "約73万8千人",
+      "東京ドーム実に13杯分以上"
+     ]
+    },
+    {
+     "text": "広島市120万754人との差、",
+     "start_frame": 645,
+     "end_frame": 758,
+     "highlight_tokens": [
+      "約63万3千人",
+      "約17万人を足した人数",
+      "約73万8千人",
+      "東京ドーム実に13杯分以上"
+     ]
+    },
+    {
+     "text": "約73万8千人は、",
+     "start_frame": 758,
+     "end_frame": 820,
+     "highlight_tokens": [
+      "約63万3千人",
+      "約17万人を足した人数",
+      "約73万8千人",
+      "東京ドーム実に13杯分以上"
+     ]
+    },
+    {
+     "text": "東京ドーム実に13杯分以上の開きになります。",
+     "start_frame": 820,
+     "end_frame": 955,
+     "highlight_tokens": [
+      "約63万3千人",
+      "約17万人を足した人数",
+      "約73万8千人",
+      "東京ドーム実に13杯分以上"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s29.wav",
+   "audio_duration_sec": 24.663,
+   "scene_duration_sec": 25.467,
+   "start_frame": 22844,
+   "duration_frames": 764,
+   "subtitle_chunks": [
+    {
+     "text": "新幹線の33年から40年の時間差、",
+     "start_frame": 0,
+     "end_frame": 118,
+     "highlight_tokens": [
+      "33年から40年の時間差",
+      "81年という遅れ",
+      "100万都市になれたのでしょうか"
+     ]
+    },
+    {
+     "text": "そして近代港湾の81年という遅れ。",
+     "start_frame": 118,
+     "end_frame": 242,
+     "highlight_tokens": [
+      "33年から40年の時間差",
+      "81年という遅れ",
+      "100万都市になれたのでしょうか"
+     ]
+    },
+    {
+     "text": "ここで一度、立ち止まって考えてみてください。",
+     "start_frame": 242,
+     "end_frame": 348,
+     "highlight_tokens": [
+      "33年から40年の時間差",
+      "81年という遅れ",
+      "100万都市になれたのでしょうか"
+     ]
+    },
+    {
+     "text": "もし金沢にもっと早く新幹線が通り、",
+     "start_frame": 369,
+     "end_frame": 451,
+     "highlight_tokens": [
+      "33年から40年の時間差",
+      "81年という遅れ",
+      "100万都市になれたのでしょうか"
+     ]
+    },
+    {
+     "text": "近代的な大型港湾も明治のうちに完成していたとしたら、",
+     "start_frame": 451,
+     "end_frame": 578,
+     "highlight_tokens": [
+      "33年から40年の時間差",
+      "81年という遅れ",
+      "100万都市になれたのでしょうか"
+     ]
+    },
+    {
+     "text": "金沢も本当に仙台や広島の",
+     "start_frame": 578,
+     "end_frame": 644,
+     "highlight_tokens": [
+      "33年から40年の時間差",
+      "81年という遅れ",
+      "100万都市になれたのでしょうか"
+     ]
+    },
+    {
+     "text": "ような100万都市になれたのでしょうか？",
+     "start_frame": 644,
+     "end_frame": 746,
+     "highlight_tokens": [
+      "33年から40年の時間差",
+      "81年という遅れ",
+      "100万都市になれたのでしょうか"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 6,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s30.wav",
+   "audio_duration_sec": 26.772,
+   "scene_duration_sec": 30.133,
+   "start_frame": 23608,
+   "duration_frames": 904,
+   "subtitle_chunks": [
+    {
+     "text": "この仮説を地図で確かめると、",
+     "start_frame": 84,
+     "end_frame": 160,
+     "highlight_tokens": [
+      "東北6県",
+      "瀬戸内海沿岸",
+      "巨大な背後圏"
+     ]
+    },
+    {
+     "text": "新幹線や港の遅れだけでは",
+     "start_frame": 160,
+     "end_frame": 218,
+     "highlight_tokens": [
+      "東北6県",
+      "瀬戸内海沿岸",
+      "巨大な背後圏"
+     ]
+    },
+    {
+     "text": "語れない地理的条件が浮かびます。",
+     "start_frame": 218,
+     "end_frame": 321,
+     "highlight_tokens": [
+      "東北6県",
+      "瀬戸内海沿岸",
+      "巨大な背後圏"
+     ]
+    },
+    {
+     "text": "仙台は東北6県を縦貫する大動脈の",
+     "start_frame": 321,
+     "end_frame": 419,
+     "highlight_tokens": [
+      "東北6県",
+      "瀬戸内海沿岸",
+      "巨大な背後圏"
+     ]
+    },
+    {
+     "text": "結節点かつ太平洋側の中枢、",
+     "start_frame": 419,
+     "end_frame": 503,
+     "highlight_tokens": [
+      "東北6県",
+      "瀬戸内海沿岸",
+      "巨大な背後圏"
+     ]
+    },
+    {
+     "text": "広島は瀬戸内海沿岸の臨海工業地帯と",
+     "start_frame": 503,
+     "end_frame": 613,
+     "highlight_tokens": [
+      "東北6県",
+      "瀬戸内海沿岸",
+      "巨大な背後圏"
+     ]
+    },
+    {
+     "text": "中国地方の要衝でした。",
+     "start_frame": 613,
+     "end_frame": 695,
+     "highlight_tokens": [
+      "東北6県",
+      "瀬戸内海沿岸",
+      "巨大な背後圏"
+     ]
+    },
+    {
+     "text": "両市には周辺諸県から人と資本が",
+     "start_frame": 695,
+     "end_frame": 782,
+     "highlight_tokens": [
+      "東北6県",
+      "瀬戸内海沿岸",
+      "巨大な背後圏"
+     ]
+    },
+    {
+     "text": "集まる巨大な背後圏が広がっていたのです。",
+     "start_frame": 782,
+     "end_frame": 894,
+     "highlight_tokens": [
+      "東北6県",
+      "瀬戸内海沿岸",
+      "巨大な背後圏"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s31",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s31.wav",
+   "audio_duration_sec": 27.206,
+   "scene_duration_sec": 27.767,
+   "start_frame": 24512,
+   "duration_frames": 833,
+   "subtitle_chunks": [
+    {
+     "text": "対する日本海側の北陸地域は、",
+     "start_frame": 0,
+     "end_frame": 87,
+     "highlight_tokens": [
+      "木ノ芽峠",
+      "新潟",
+      "伏木富山港",
+      "敦賀港",
+      "一極集中を阻んで"
+     ]
+    },
+    {
+     "text": "急峻な山脈や木ノ芽峠などに",
+     "start_frame": 87,
+     "end_frame": 164,
+     "highlight_tokens": [
+      "木ノ芽峠",
+      "新潟",
+      "伏木富山港",
+      "敦賀港",
+      "一極集中を阻んで"
+     ]
+    },
+    {
+     "text": "遮られて平野が県ごとに分断されています。",
+     "start_frame": 164,
+     "end_frame": 284,
+     "highlight_tokens": [
+      "木ノ芽峠",
+      "新潟",
+      "伏木富山港",
+      "敦賀港",
+      "一極集中を阻んで"
+     ]
+    },
+    {
+     "text": "港湾機能を見ても、金沢港のほかに新潟、",
+     "start_frame": 284,
+     "end_frame": 399,
+     "highlight_tokens": [
+      "木ノ芽峠",
+      "新潟",
+      "伏木富山港",
+      "敦賀港",
+      "一極集中を阻んで"
+     ]
+    },
+    {
+     "text": "富山の伏木富山港、福井の敦賀港がそれぞれの地域に",
+     "start_frame": 399,
+     "end_frame": 529,
+     "highlight_tokens": [
+      "木ノ芽峠",
+      "新潟",
+      "伏木富山港",
+      "敦賀港",
+      "一極集中を阻んで"
+     ]
+    },
+    {
+     "text": "分散して存在してきました。",
+     "start_frame": 529,
+     "end_frame": 610,
+     "highlight_tokens": [
+      "木ノ芽峠",
+      "新潟",
+      "伏木富山港",
+      "敦賀港",
+      "一極集中を阻んで"
+     ]
+    },
+    {
+     "text": "北陸の地形と雪そのものが、",
+     "start_frame": 610,
+     "end_frame": 682,
+     "highlight_tokens": [
+      "木ノ芽峠",
+      "新潟",
+      "伏木富山港",
+      "敦賀港",
+      "一極集中を阻んで"
+     ]
+    },
+    {
+     "text": "特定の1都市への極端な一極集中を阻んでいたのです。",
+     "start_frame": 682,
+     "end_frame": 823,
+     "highlight_tokens": [
+      "木ノ芽峠",
+      "新潟",
+      "伏木富山港",
+      "敦賀港",
+      "一極集中を阻んで"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s32",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s32.wav",
+   "audio_duration_sec": 33.74,
+   "scene_duration_sec": 34.3,
+   "start_frame": 25345,
+   "duration_frames": 1029,
+   "subtitle_chunks": [
+    {
+     "text": "総務省統計局の2020年国勢調査が示す通り、",
+     "start_frame": 0,
+     "end_frame": 154,
+     "highlight_tokens": [
+      "120万754人",
+      "109万6,704人",
+      "46万3,254人",
+      "約38%から42%",
+      "太平洋ベルト地帯"
+     ]
+    },
+    {
+     "text": "広島市120万754人・仙台市109万6,",
+     "start_frame": 154,
+     "end_frame": 313,
+     "highlight_tokens": [
+      "120万754人",
+      "109万6,704人",
+      "46万3,254人",
+      "約38%から42%",
+      "太平洋ベルト地帯"
+     ]
+    },
+    {
+     "text": "704人に対し、金沢市は46万3,",
+     "start_frame": 313,
+     "end_frame": 435,
+     "highlight_tokens": [
+      "120万754人",
+      "109万6,704人",
+      "46万3,254人",
+      "約38%から42%",
+      "太平洋ベルト地帯"
+     ]
+    },
+    {
+     "text": "254人と両市の約38%から",
+     "start_frame": 435,
+     "end_frame": 526,
+     "highlight_tokens": [
+      "120万754人",
+      "109万6,704人",
+      "46万3,254人",
+      "約38%から42%",
+      "太平洋ベルト地帯"
+     ]
+    },
+    {
+     "text": "42%の規模にとどまります。",
+     "start_frame": 526,
+     "end_frame": 617,
+     "highlight_tokens": [
+      "120万754人",
+      "109万6,704人",
+      "46万3,254人",
+      "約38%から42%",
+      "太平洋ベルト地帯"
+     ]
+    },
+    {
+     "text": "1970年代以降の",
+     "start_frame": 617,
+     "end_frame": 680,
+     "highlight_tokens": [
+      "120万754人",
+      "109万6,704人",
+      "46万3,254人",
+      "約38%から42%",
+      "太平洋ベルト地帯"
+     ]
+    },
+    {
+     "text": "太平洋ベルト地帯への産業集中の中で、",
+     "start_frame": 680,
+     "end_frame": 782,
+     "highlight_tokens": [
+      "120万754人",
+      "109万6,704人",
+      "46万3,254人",
+      "約38%から42%",
+      "太平洋ベルト地帯"
+     ]
+    },
+    {
+     "text": "金沢は重化学工業ではなく伝統産業や行政、",
+     "start_frame": 782,
+     "end_frame": 901,
+     "highlight_tokens": [
+      "120万754人",
+      "109万6,704人",
+      "46万3,254人",
+      "約38%から42%",
+      "太平洋ベルト地帯"
+     ]
+    },
+    {
+     "text": "商業、観光を中心とする街へと進みました。",
+     "start_frame": 901,
+     "end_frame": 1019,
+     "highlight_tokens": [
+      "120万754人",
+      "109万6,704人",
+      "46万3,254人",
+      "約38%から42%",
+      "太平洋ベルト地帯"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s33",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s33.wav",
+   "audio_duration_sec": 20.489,
+   "scene_duration_sec": 21.3,
+   "start_frame": 26374,
+   "duration_frames": 639,
+   "subtitle_chunks": [
+    {
+     "text": "北陸の地形と国土の構造が生んだ、",
+     "start_frame": 0,
+     "end_frame": 91,
+     "highlight_tokens": [
+      "約4割",
+      "江戸4位からの大きな後退",
+      "衰退を待つだけ"
+     ]
+    },
+    {
+     "text": "仙台や広島の約4割という人口規模。",
+     "start_frame": 91,
+     "end_frame": 211,
+     "highlight_tokens": [
+      "約4割",
+      "江戸4位からの大きな後退",
+      "衰退を待つだけ"
+     ]
+    },
+    {
+     "text": "数字の順位だけを追えば江戸4位から",
+     "start_frame": 232,
+     "end_frame": 323,
+     "highlight_tokens": [
+      "約4割",
+      "江戸4位からの大きな後退",
+      "衰退を待つだけ"
+     ]
+    },
+    {
+     "text": "の大きな後退に見えますが、では現代の金沢は、",
+     "start_frame": 323,
+     "end_frame": 431,
+     "highlight_tokens": [
+      "約4割",
+      "江戸4位からの大きな後退",
+      "衰退を待つだけ"
+     ]
+    },
+    {
+     "text": "ただ規模の差をつけられたまま、",
+     "start_frame": 431,
+     "end_frame": 497,
+     "highlight_tokens": [
+      "約4割",
+      "江戸4位からの大きな後退",
+      "衰退を待つだけ"
+     ]
+    },
+    {
+     "text": "静かに衰退を待つだけの街に",
+     "start_frame": 497,
+     "end_frame": 563,
+     "highlight_tokens": [
+      "約4割",
+      "江戸4位からの大きな後退",
+      "衰退を待つだけ"
+     ]
+    },
+    {
+     "text": "なってしまったのでしょうか？",
+     "start_frame": 563,
+     "end_frame": 621,
+     "highlight_tokens": [
+      "約4割",
+      "江戸4位からの大きな後退",
+      "衰退を待つだけ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s34",
+   "chapter_no": 7,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s34.wav",
+   "audio_duration_sec": 32.165,
+   "scene_duration_sec": 35.5,
+   "start_frame": 27013,
+   "duration_frames": 1065,
+   "subtitle_chunks": [
+    {
+     "text": "最新の2025年国勢調査の統計資料を見ると、",
+     "start_frame": 84,
+     "end_frame": 212,
+     "highlight_tokens": [
+      "2025年",
+      "117万1,915人",
+      "2万8,839人減少",
+      "109万6,146人",
+      "約45万4千人",
+      "2050年",
+      "約40万4千人"
+     ]
+    },
+    {
+     "text": "人口減少の波は100万都市に",
+     "start_frame": 212,
+     "end_frame": 288,
+     "highlight_tokens": [
+      "2025年",
+      "117万1,915人",
+      "2万8,839人減少",
+      "109万6,146人",
+      "約45万4千人",
+      "2050年",
+      "約40万4千人"
+     ]
+    },
+    {
+     "text": "も及んでいることが分かります。",
+     "start_frame": 288,
+     "end_frame": 362,
+     "highlight_tokens": [
+      "2025年",
+      "117万1,915人",
+      "2万8,839人減少",
+      "109万6,146人",
+      "約45万4千人",
+      "2050年",
+      "約40万4千人"
+     ]
+    },
+    {
+     "text": "広島市は117万1,",
+     "start_frame": 362,
+     "end_frame": 431,
+     "highlight_tokens": [
+      "2025年",
+      "117万1,915人",
+      "2万8,839人減少",
+      "109万6,146人",
+      "約45万4千人",
+      "2050年",
+      "約40万4千人"
+     ]
+    },
+    {
+     "text": "915人と2020年より2万8,",
+     "start_frame": 431,
+     "end_frame": 541,
+     "highlight_tokens": [
+      "2025年",
+      "117万1,915人",
+      "2万8,839人減少",
+      "109万6,146人",
+      "約45万4千人",
+      "2050年",
+      "約40万4千人"
+     ]
+    },
+    {
+     "text": "839人減少し、仙台市も109万6,",
+     "start_frame": 541,
+     "end_frame": 665,
+     "highlight_tokens": [
+      "2025年",
+      "117万1,915人",
+      "2万8,839人減少",
+      "109万6,146人",
+      "約45万4千人",
+      "2050年",
+      "約40万4千人"
+     ]
+    },
+    {
+     "text": "146人でほぼ横ばいとなりました。",
+     "start_frame": 665,
+     "end_frame": 767,
+     "highlight_tokens": [
+      "2025年",
+      "117万1,915人",
+      "2万8,839人減少",
+      "109万6,146人",
+      "約45万4千人",
+      "2050年",
+      "約40万4千人"
+     ]
+    },
+    {
+     "text": "金沢市も約45万4千人と緩やかな減少に入り、",
+     "start_frame": 767,
+     "end_frame": 900,
+     "highlight_tokens": [
+      "2025年",
+      "117万1,915人",
+      "2万8,839人減少",
+      "109万6,146人",
+      "約45万4千人",
+      "2050年",
+      "約40万4千人"
+     ]
+    },
+    {
+     "text": "2050年には約40万4千人と推計されています。",
+     "start_frame": 900,
+     "end_frame": 1055,
+     "highlight_tokens": [
+      "2025年",
+      "117万1,915人",
+      "2万8,839人減少",
+      "109万6,146人",
+      "約45万4千人",
+      "2050年",
+      "約40万4千人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s35",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s35.wav",
+   "audio_duration_sec": 27.483,
+   "scene_duration_sec": 28.033,
+   "start_frame": 28078,
+   "duration_frames": 841,
+   "subtitle_chunks": [
+    {
+     "text": "その一方で、金沢には2015年3月14日に",
+     "start_frame": 0,
+     "end_frame": 133,
+     "highlight_tokens": [
+      "2015年3月14日",
+      "北陸新幹線",
+      "最速2時間28分"
+     ]
+    },
+    {
+     "text": "大きな転機が訪れました。",
+     "start_frame": 133,
+     "end_frame": 211,
+     "highlight_tokens": [
+      "2015年3月14日",
+      "北陸新幹線",
+      "最速2時間28分"
+     ]
+    },
+    {
+     "text": "北陸新幹線の長野から金沢間の開業によって、",
+     "start_frame": 211,
+     "end_frame": 338,
+     "highlight_tokens": [
+      "2015年3月14日",
+      "北陸新幹線",
+      "最速2時間28分"
+     ]
+    },
+    {
+     "text": "東京から金沢までの所要時間が",
+     "start_frame": 338,
+     "end_frame": 410,
+     "highlight_tokens": [
+      "2015年3月14日",
+      "北陸新幹線",
+      "最速2時間28分"
+     ]
+    },
+    {
+     "text": "最速2時間28分へと短縮されたのです。",
+     "start_frame": 410,
+     "end_frame": 537,
+     "highlight_tokens": [
+      "2015年3月14日",
+      "北陸新幹線",
+      "最速2時間28分"
+     ]
+    },
+    {
+     "text": "長年抱えていた首都圏との",
+     "start_frame": 537,
+     "end_frame": 598,
+     "highlight_tokens": [
+      "2015年3月14日",
+      "北陸新幹線",
+      "最速2時間28分"
+     ]
+    },
+    {
+     "text": "時間差が一気に縮まったことで、",
+     "start_frame": 598,
+     "end_frame": 669,
+     "highlight_tokens": [
+      "2015年3月14日",
+      "北陸新幹線",
+      "最速2時間28分"
+     ]
+    },
+    {
+     "text": "全国の観光や交流の目的地として",
+     "start_frame": 669,
+     "end_frame": 752,
+     "highlight_tokens": [
+      "2015年3月14日",
+      "北陸新幹線",
+      "最速2時間28分"
+     ]
+    },
+    {
+     "text": "の価値が急速に高まりました。",
+     "start_frame": 752,
+     "end_frame": 831,
+     "highlight_tokens": [
+      "2015年3月14日",
+      "北陸新幹線",
+      "最速2時間28分"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s36",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s36.wav",
+   "audio_duration_sec": 27.062,
+   "scene_duration_sec": 27.6,
+   "start_frame": 28919,
+   "duration_frames": 828,
+   "subtitle_chunks": [
+    {
+     "text": "そこで最大の強みとして生きたのが、",
+     "start_frame": 0,
+     "end_frame": 82,
+     "highlight_tokens": [
+      "大規模な戦災を免れた",
+      "長町武家屋敷跡",
+      "用水網",
+      "歴史空間"
+     ]
+    },
+    {
+     "text": "1945年の大規模な戦災を免れたという歴史でした。",
+     "start_frame": 82,
+     "end_frame": 248,
+     "highlight_tokens": [
+      "大規模な戦災を免れた",
+      "長町武家屋敷跡",
+      "用水網",
+      "歴史空間"
+     ]
+    },
+    {
+     "text": "金沢の中心部には、江戸時代の城下町の街路や用水網、",
+     "start_frame": 248,
+     "end_frame": 396,
+     "highlight_tokens": [
+      "大規模な戦災を免れた",
+      "長町武家屋敷跡",
+      "用水網",
+      "歴史空間"
+     ]
+    },
+    {
+     "text": "武家屋敷の街並みが壊されずに残っています。",
+     "start_frame": 396,
+     "end_frame": 514,
+     "highlight_tokens": [
+      "大規模な戦災を免れた",
+      "長町武家屋敷跡",
+      "用水網",
+      "歴史空間"
+     ]
+    },
+    {
+     "text": "高度成長期に100万都市へ",
+     "start_frame": 514,
+     "end_frame": 595,
+     "highlight_tokens": [
+      "大規模な戦災を免れた",
+      "長町武家屋敷跡",
+      "用水網",
+      "歴史空間"
+     ]
+    },
+    {
+     "text": "造り替えられなかったからこそ守られた空間が、",
+     "start_frame": 595,
+     "end_frame": 679,
+     "highlight_tokens": [
+      "大規模な戦災を免れた",
+      "長町武家屋敷跡",
+      "用水網",
+      "歴史空間"
+     ]
+    },
+    {
+     "text": "現代の文化・観光都市としての土台を支えているのです。",
+     "start_frame": 679,
+     "end_frame": 818,
+     "highlight_tokens": [
+      "大規模な戦災を免れた",
+      "長町武家屋敷跡",
+      "用水網",
+      "歴史空間"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s37",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s37.wav",
+   "audio_duration_sec": 20.601,
+   "scene_duration_sec": 21.733,
+   "start_frame": 29747,
+   "duration_frames": 652,
+   "subtitle_chunks": [
+    {
+     "text": "皆さんの街や出身地にも、",
+     "start_frame": 0,
+     "end_frame": 71,
+     "highlight_tokens": [
+      "新幹線や幹線道路の開通順",
+      "古い街並み",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "昔は地域の中心だったのに新幹線や幹線道路の",
+     "start_frame": 71,
+     "end_frame": 181,
+     "highlight_tokens": [
+      "新幹線や幹線道路の開通順",
+      "古い街並み",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "開通順で周囲の街に追い抜かれた場所や、",
+     "start_frame": 181,
+     "end_frame": 286,
+     "highlight_tokens": [
+      "新幹線や幹線道路の開通順",
+      "古い街並み",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "逆に大きな開発を免れたことで",
+     "start_frame": 286,
+     "end_frame": 358,
+     "highlight_tokens": [
+      "新幹線や幹線道路の開通順",
+      "古い街並み",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "古い街並みが残っている場所はありますか？",
+     "start_frame": 358,
+     "end_frame": 463,
+     "highlight_tokens": [
+      "新幹線や幹線道路の開通順",
+      "古い街並み",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "地元の視点や実感を、ぜひコメント欄で教えてください。",
+     "start_frame": 481,
+     "end_frame": 625,
+     "highlight_tokens": [
+      "新幹線や幹線道路の開通順",
+      "古い街並み",
+      "コメント欄"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s38",
+   "chapter_no": 99,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s38.wav",
+   "audio_duration_sec": 20.942,
+   "scene_duration_sec": 24.3,
+   "start_frame": 30399,
+   "duration_frames": 729,
+   "subtitle_chunks": [
+    {
+     "text": "江戸4位の金沢が仙台や広島の",
+     "start_frame": 84,
+     "end_frame": 167,
+     "highlight_tokens": [
+      "1970年まで遅れた",
+      "鉄道の11年遅れ",
+      "新幹線33〜40年先行",
+      "国土構造の差"
+     ]
+    },
+    {
+     "text": "半分以下に抜かれた理由は、",
+     "start_frame": 167,
+     "end_frame": 240,
+     "highlight_tokens": [
+      "1970年まで遅れた",
+      "鉄道の11年遅れ",
+      "新幹線33〜40年先行",
+      "国土構造の差"
+     ]
+    },
+    {
+     "text": "砂丘海岸で港の整備が1970年まで遅れた地形条件、",
+     "start_frame": 240,
+     "end_frame": 389,
+     "highlight_tokens": [
+      "1970年まで遅れた",
+      "鉄道の11年遅れ",
+      "新幹線33〜40年先行",
+      "国土構造の差"
+     ]
+    },
+    {
+     "text": "鉄道の11年遅れ、",
+     "start_frame": 389,
+     "end_frame": 449,
+     "highlight_tokens": [
+      "1970年まで遅れた",
+      "鉄道の11年遅れ",
+      "新幹線33〜40年先行",
+      "国土構造の差"
+     ]
+    },
+    {
+     "text": "そして戦災復興と新幹線33〜40年先行で地方全体を",
+     "start_frame": 449,
+     "end_frame": 599,
+     "highlight_tokens": [
+      "1970年まで遅れた",
+      "鉄道の11年遅れ",
+      "新幹線33〜40年先行",
+      "国土構造の差"
+     ]
+    },
+    {
+     "text": "まとめた2都市との国土構造の差にありました。",
+     "start_frame": 599,
+     "end_frame": 719,
+     "highlight_tokens": [
+      "1970年まで遅れた",
+      "鉄道の11年遅れ",
+      "新幹線33〜40年先行",
+      "国土構造の差"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s39",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s39.wav",
+   "audio_duration_sec": 24.647,
+   "scene_duration_sec": 30.067,
+   "start_frame": 31128,
+   "duration_frames": 902,
+   "subtitle_chunks": [
+    {
+     "text": "今、金沢の駅前を",
+     "start_frame": 0,
+     "end_frame": 49,
+     "highlight_tokens": [
+      "青葉通",
+      "平和大通り",
+      "兼六園",
+      "長町武家屋敷跡",
+      "江戸の細い道と用水"
+     ]
+    },
+    {
+     "text": "一歩抜けて兼六園や長町武家屋敷跡を歩けば、",
+     "start_frame": 49,
+     "end_frame": 171,
+     "highlight_tokens": [
+      "青葉通",
+      "平和大通り",
+      "兼六園",
+      "長町武家屋敷跡",
+      "江戸の細い道と用水"
+     ]
+    },
+    {
+     "text": "仙台の青葉通や広島の平和大通りの",
+     "start_frame": 171,
+     "end_frame": 273,
+     "highlight_tokens": [
+      "青葉通",
+      "平和大通り",
+      "兼六園",
+      "長町武家屋敷跡",
+      "江戸の細い道と用水"
+     ]
+    },
+    {
+     "text": "広大な骨格とは対照的な、",
+     "start_frame": 273,
+     "end_frame": 347,
+     "highlight_tokens": [
+      "青葉通",
+      "平和大通り",
+      "兼六園",
+      "長町武家屋敷跡",
+      "江戸の細い道と用水"
+     ]
+    },
+    {
+     "text": "江戸の細い道と用水の輪郭をその",
+     "start_frame": 347,
+     "end_frame": 426,
+     "highlight_tokens": [
+      "青葉通",
+      "平和大通り",
+      "兼六園",
+      "長町武家屋敷跡",
+      "江戸の細い道と用水"
+     ]
+    },
+    {
+     "text": "まま見分けることができます。",
+     "start_frame": 426,
+     "end_frame": 505,
+     "highlight_tokens": [
+      "青葉通",
+      "平和大通り",
+      "兼六園",
+      "長町武家屋敷跡",
+      "江戸の細い道と用水"
+     ]
+    },
+    {
+     "text": "ご視聴ありがとうございました。",
+     "start_frame": 505,
+     "end_frame": 584,
+     "highlight_tokens": [
+      "青葉通",
+      "平和大通り",
+      "兼六園",
+      "長町武家屋敷跡",
+      "江戸の細い道と用水"
+     ]
+    },
+    {
+     "text": "この動画が役に立ったら、",
+     "start_frame": 584,
+     "end_frame": 650,
+     "highlight_tokens": [
+      "青葉通",
+      "平和大通り",
+      "兼六園",
+      "長町武家屋敷跡",
+      "江戸の細い道と用水"
+     ]
+    },
+    {
+     "text": "高評価とチャンネル登録をお願いします。",
+     "start_frame": 650,
+     "end_frame": 746,
+     "highlight_tokens": [
+      "青葉通",
+      "平和大通り",
+      "兼六園",
+      "長町武家屋敷跡",
+      "江戸の細い道と用水"
+     ]
+    }
+   ]
+  }
+ ]
+}

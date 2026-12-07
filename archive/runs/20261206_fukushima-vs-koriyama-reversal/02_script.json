@@ -1,0 +1,3366 @@
+{
+ "video_title": "県都・福島より郡山が4.5万人多いのはなぜ？ 水路と線路が分けた2つの街",
+ "theme_slug": "fukushima-vs-koriyama-reversal",
+ "target_place": "福島県福島市・郡山市",
+ "format_type": "versus_compare",
+ "featured_places": [
+  "福島県福島市",
+  "福島県郡山市"
+ ],
+ "map_center": {
+  "lat": 37.58,
+  "lon": 140.42,
+  "zoom": 9
+ },
+ "reading_overrides": [
+  {
+   "surface": "郡山",
+   "reading": "こおりやま",
+   "kind": "place"
+  },
+  {
+   "surface": "安積疏水",
+   "reading": "あさかそすい",
+   "kind": "facility"
+  },
+  {
+   "surface": "安積野",
+   "reading": "あさかの",
+   "kind": "place"
+  },
+  {
+   "surface": "安積",
+   "reading": "あさか",
+   "kind": "place"
+  },
+  {
+   "surface": "疏水",
+   "reading": "そすい",
+   "kind": "term"
+  },
+  {
+   "surface": "猪苗代湖",
+   "reading": "いなわしろこ",
+   "kind": "place"
+  },
+  {
+   "surface": "開成社",
+   "reading": "かいせいしゃ",
+   "kind": "other"
+  },
+  {
+   "surface": "開成山",
+   "reading": "かいせいざん",
+   "kind": "place"
+  },
+  {
+   "surface": "中條政恒",
+   "reading": "なかじょうまさつね",
+   "kind": "person"
+  },
+  {
+   "surface": "大久保利通",
+   "reading": "おおくぼとしみち",
+   "kind": "person"
+  },
+  {
+   "surface": "内務卿",
+   "reading": "ないむきょう",
+   "kind": "term"
+  },
+  {
+   "surface": "士族",
+   "reading": "しぞく",
+   "kind": "term"
+  },
+  {
+   "surface": "岩越鉄道",
+   "reading": "がんえつてつどう",
+   "kind": "facility"
+  },
+  {
+   "surface": "磐越西線",
+   "reading": "ばんえつさいせん",
+   "kind": "facility"
+  },
+  {
+   "surface": "磐越東線",
+   "reading": "ばんえつとうせん",
+   "kind": "facility"
+  },
+  {
+   "surface": "奥羽本線",
+   "reading": "おううほんせん",
+   "kind": "facility"
+  },
+  {
+   "surface": "奥羽山脈",
+   "reading": "おううさんみゃく",
+   "kind": "place"
+  },
+  {
+   "surface": "米沢",
+   "reading": "よねざわ",
+   "kind": "place"
+  },
+  {
+   "surface": "会津若松",
+   "reading": "あいづわかまつ",
+   "kind": "place"
+  },
+  {
+   "surface": "浜通りの平",
+   "reading": "はまどおりのたいら",
+   "kind": "place"
+  },
+  {
+   "surface": "浜通り",
+   "reading": "はまどおり",
+   "kind": "place"
+  },
+  {
+   "surface": "常磐",
+   "reading": "じょうばん",
+   "kind": "place"
+  },
+  {
+   "surface": "飯野町",
+   "reading": "いいのまち",
+   "kind": "place"
+  },
+  {
+   "surface": "麓山の飛瀑",
+   "reading": "はやまのひばく",
+   "kind": "facility"
+  },
+  {
+   "surface": "麓山公園",
+   "reading": "はやまこうえん",
+   "kind": "facility"
+  },
+  {
+   "surface": "日本鉄道史",
+   "reading": "にほんてつどうし",
+   "kind": "document"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "chapter_subtitle": "県庁のない街の方が大きい",
+   "story_beat": "cold_open",
+   "narration": "福島県の県庁は、福島市にあります。ところが人口は、県庁のない郡山市の方が4万5千人も多いんです。なぜでしょうか？",
+   "highlight_tokens": [
+    "県庁",
+    "郡山市",
+    "4万5千人"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "県都より大きい郡山",
+    "callout_value": "4.5万人",
+    "callout_label": "郡山が多い人口差",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 37.58,
+     "lon": 140.42,
+     "zoom": 9,
+     "pitch": 55,
+     "bearing_start": -20,
+     "bearing_end": 15,
+     "camera_motion": "fly_in"
+    },
+    "markers": [
+     {
+      "name": "福島市",
+      "lat": 37.7544,
+      "lon": 140.4597,
+      "kind": "city"
+     },
+     {
+      "name": "郡山市",
+      "lat": 37.3983,
+      "lon": 140.3881,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "総務省統計局 令和2年国勢調査",
+    "source_ids": [
+     0
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計（市区町村別人口・2010年・2015年の時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "福島県の県庁は、福島市にあります。",
+    "ところが人口は、",
+    "県庁のない郡山市の方が4万5千人も多いんです。",
+    "なぜでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "misconception",
+   "narration": "県庁があれば、人も仕事も集まる。そう考えますよね。でも面積は、ほぼ同じ。広さでは説明がつかないんです。",
+   "highlight_tokens": [
+    "県庁",
+    "面積",
+    "ほぼ同じ"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "広さはほぼ同じ",
+    "callout_value": "差1.4%",
+    "callout_label": "2市の面積の差",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 37.58,
+     "lon": 140.38,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "福島市",
+       "prefecture": "福島県",
+       "admin_level": "municipality",
+       "label": "福島市 767km²",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "name": "郡山市",
+       "prefecture": "福島県",
+       "admin_level": "municipality",
+       "label": "郡山市 757km²",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ]
+    },
+    "source_citation": "国土地理院 全国都道府県市区町村別面積調（2020年）",
+    "source_ids": [
+     1,
+     7
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     },
+     {
+      "title": "国土数値情報 行政区域データ",
+      "publisher_or_institution": "国土交通省",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "県庁のない街の方が大きい",
+   "subtitle_lines": [
+    "県庁があれば、人も仕事も集まる。",
+    "そう考えますよね。",
+    "でも面積は、ほぼ同じ。",
+    "広さでは説明がつかないんです。"
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "clue",
+   "narration": "手がかりは2つ。標高247メートルの乾いた原野に、誰が水を引いたのか？同じ1887年にできた2つの駅は、どこで差がついたのか？",
+   "highlight_tokens": [
+    "247メートル",
+    "水",
+    "1887年",
+    "駅"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "水路と駅、2つの謎",
+    "media_kind": "photo",
+    "image_query": "Lake Inawashiro Inawashiro Fukushima",
+    "image_caption": "猪苗代湖",
+    "secondary_image_query": "Koriyama Station platform Koriyama Fukushima",
+    "secondary_image_caption": "郡山駅",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 37.45,
+     "lon": 140.25,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "Wikimedia Commons／国土地理院 地理院地図",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標高・旧版地図・空中写真1947〜48年）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "historical_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "県庁のない街の方が大きい",
+   "subtitle_lines": [
+    "手がかりは2つ。",
+    "標高247メートルの乾いた原野に、",
+    "誰が水を引いたのか？",
+    "同じ1887年にできた2つの駅は、",
+    "どこで差がついたのか？"
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "rehook",
+   "narration": "しかも数え方を変えると、勝者はもう一度入れ替わります。答えは、水路と線路の地図にあります。",
+   "highlight_tokens": [
+    "数え方",
+    "勝者",
+    "水路と線路"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "勝者はまた入れ替わる",
+    "callout_value": "3市",
+    "callout_label": "福島・郡山・いわき",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 37.4,
+     "lon": 140.5,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "福島市",
+      "lat": 37.7544,
+      "lon": 140.4597,
+      "kind": "city"
+     },
+     {
+      "name": "郡山市",
+      "lat": 37.3983,
+      "lon": 140.3881,
+      "kind": "city"
+     },
+     {
+      "name": "いわき市",
+      "lat": 37.0581,
+      "lon": 140.8929,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土地理院 陰影起伏図",
+    "source_ids": [
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標高・旧版地図・空中写真1947〜48年）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "historical_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "県庁のない街の方が大きい",
+   "subtitle_lines": [
+    "しかも数え方を変えると、",
+    "勝者はもう一度入れ替わります。",
+    "答えは、水路と線路の地図にあります。"
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "chapter_title": "県庁があるのに小さい？",
+   "chapter_subtitle": "面積では説明できない差",
+   "story_beat": "scale_compare",
+   "narration": "2020年の国勢調査です。郡山市は32万7692人、福島市は28万2693人。差は4万4999人です。東京ドームを野球の観客で埋めて、ちょうど1杯分。それだけの人が、県庁のない郡山の方に多く暮らしています。",
+   "highlight_tokens": [
+    "2020年",
+    "32万7692人",
+    "28万2693人",
+    "4万4999人",
+    "東京ドーム"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "差は東京ドーム1杯分",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 37.58,
+     "lon": 140.42,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "2020年の人口",
+     "subtitle": "国勢調査・現市域",
+     "unit": "人",
+     "items": [
+      {
+       "label": "郡山市",
+       "value": 327692,
+       "highlight": true,
+       "note": "県庁なし"
+      },
+      {
+       "label": "福島市",
+       "value": 282693,
+       "highlight": false,
+       "note": "県庁所在地"
+      }
+     ],
+     "x_axis_label": "人口",
+     "annotations": [
+      {
+       "label": "差",
+       "text": "44,999人",
+       "color": "yellow"
+      }
+     ],
+     "footnote": "出典：令和2年国勢調査"
+    },
+    "source_citation": "総務省統計局 令和2年国勢調査（e-Stat）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計（市区町村別人口・2010年・2015年の時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "2020年の国勢調査です。",
+    "郡山市は32万7692人、福島市は28万2693人。",
+    "差は4万4999人です。",
+    "東京ドームを野球の観客で埋めて、ちょうど1杯分。",
+    "それだけの人が、",
+    "県庁のない郡山の方に多く暮らしています。"
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "chapter_title": "県庁があるのに小さい？",
+   "story_beat": "twist",
+   "narration": "2つの市の中心は、直線で約40キロ。東京駅から横浜駅の、約1.4倍の近さです。面積は福島市が767平方キロ、郡山市が757平方キロ。差はわずか1.4パーセントです。人口を面積で割ると、郡山は1平方キロに約433人、福島は約368人。同じ広さに、郡山の方が多く住んでいるんです。",
+   "highlight_tokens": [
+    "約40キロ",
+    "767平方キロ",
+    "757平方キロ",
+    "約433人",
+    "約368人"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "同じ広さ、違う密度",
+    "callout_value": "約40km",
+    "callout_label": "2市の中心間距離",
+    "map_style": "std",
+    "map_view": {
+     "lat": 37.576,
+     "lon": 140.42,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "markers": [
+     {
+      "name": "福島駅",
+      "lat": 37.7544,
+      "lon": 140.4597,
+      "kind": "station"
+     },
+     {
+      "name": "郡山駅",
+      "lat": 37.3983,
+      "lon": 140.3881,
+      "kind": "station"
+     }
+    ],
+    "routes": [
+     {
+      "label": "直線 約40km",
+      "kind": "road",
+      "mode_label": "直線距離",
+      "waypoints": [
+       {
+        "lat": 37.7544,
+        "lon": 140.4597
+       },
+       {
+        "lat": 37.3983,
+        "lon": 140.3881
+       }
+      ]
+     }
+    ],
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "福島市",
+       "prefecture": "福島県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "約368人/km²",
+       "show_label": true
+      },
+      {
+       "name": "郡山市",
+       "prefecture": "福島県",
+       "admin_level": "municipality",
+       "style": "amber_glow",
+       "label": "約433人/km²",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "国土地理院 面積調／令和2年国勢調査から算出",
+    "source_ids": [
+     0,
+     1,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計（市区町村別人口・2010年・2015年の時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/"
+     },
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     },
+     {
+      "title": "地理院地図（標高・旧版地図・空中写真1947〜48年）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "historical_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "面積では説明できない差",
+   "subtitle_lines": [
+    "2つの市の中心は、直線で約40キロ。",
+    "東京駅から横浜駅の、約1.4倍の近さです。",
+    "面積は福島市が767平方キロ、",
+    "郡山市が757平方キロ。",
+    "差はわずか1.4パーセントです。",
+    "人口を面積で割ると、",
+    "郡山は1平方キロに約433人、",
+    "福島は約368人。",
+    "同じ広さに、郡山の方が多く住んでいるんです。"
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "chapter_title": "県庁があるのに小さい？",
+   "story_beat": "clue",
+   "narration": "では、土地の条件はどうでしょうか？断面を見てください。福島駅の標高は約67メートル。郡山駅は約247メートル。郡山は、福島より180メートルも高い台地の上にあります。高い台地には、低いところを流れる川の水が届きにくい。では、人が住みにくかったこの台地を、何が変えたのでしょうか？",
+   "highlight_tokens": [
+    "約67メートル",
+    "約247メートル",
+    "180メートル",
+    "台地"
+   ],
+   "visual_type": "terrain_profile",
+   "visual_spec": {
+    "headline": "郡山は180m高い台地",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 37.576,
+     "lon": 140.42,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "markers": [
+     {
+      "name": "福島駅 約67m",
+      "lat": 37.7544,
+      "lon": 140.4597,
+      "kind": "station"
+     },
+     {
+      "name": "郡山駅 約247m",
+      "lat": 37.3983,
+      "lon": 140.3881,
+      "kind": "station"
+     }
+    ],
+    "routes": [
+     {
+      "label": "福島駅→郡山駅 断面",
+      "kind": "road",
+      "mode_label": "断面測線",
+      "waypoints": [
+       {
+        "lat": 37.7544,
+        "lon": 140.4597
+       },
+       {
+        "lat": 37.6,
+        "lon": 140.43
+       },
+       {
+        "lat": 37.5,
+        "lon": 140.41
+       },
+       {
+        "lat": 37.3983,
+        "lon": 140.3881
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院 標高タイル（地理院地図）",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標高・旧版地図・空中写真1947〜48年）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "historical_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "面積では説明できない差",
+   "subtitle_lines": [
+    "では、土地の条件はどうでしょうか？",
+    "断面を見てください。",
+    "福島駅の標高は約67メートル。",
+    "郡山駅は約247メートル。",
+    "郡山は、",
+    "福島より180メートルも高い台地の上にあります。",
+    "高い台地には、低いところを流れる川の水が届きにくい。",
+    "では、人が住みにくかったこの台地を、",
+    "何が変えたのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 2,
+   "chapter_title": "水のない原野に、湖の水が来た",
+   "chapter_subtitle": "起点の章：安積開拓と安積疏水",
+   "story_beat": "evidence",
+   "narration": "明治の初め、郡山の西に広がる安積野は、水に乏しい原野でした。すぐ西には、大きな水がめがあります。猪苗代湖です。ところが湖と安積野の間には、奥羽山脈が立ちはだかっていました。水を引くには、山を抜けるしかなかったんです。",
+   "highlight_tokens": [
+    "安積野",
+    "猪苗代湖",
+    "奥羽山脈"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "山の向こうの水がめ",
+    "media_kind": "photo",
+    "image_query": "Asaka Canal waterway Koriyama Fukushima",
+    "image_caption": "安積疏水の水路（郡山市）",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 37.45,
+     "lon": 140.25,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "文化庁 日本遺産ポータルサイト／Wikimedia Commons",
+    "source_ids": [
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "日本遺産ストーリー「未来を拓いた『一本の水路』―大久保利通“最後の夢”と開拓者の軌跡―」",
+      "publisher_or_institution": "文化庁（日本遺産ポータルサイト）",
+      "year": "2016",
+      "category": "local_history",
+      "url": "https://japan-heritage.bunka.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "明治の初め、郡山の西に広がる安積野は、",
+    "水に乏しい原野でした。",
+    "すぐ西には、大きな水がめがあります。",
+    "猪苗代湖です。",
+    "ところが湖と安積野の間には、",
+    "奥羽山脈が立ちはだかっていました。",
+    "水を引くには、山を抜けるしかなかったんです。"
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "chapter_title": "水のない原野に、湖の水が来た",
+   "story_beat": "episode",
+   "narration": "1873年、郡山の有力者たちが開成社という組織をつくり、開成山の開墾を始めます。後押ししたのは、福島県の役人、中條政恒でした。そして1878年、開拓は国の事業になります。1879年に工事が始まり、1882年、ついに猪苗代湖の水が届きました。",
+   "highlight_tokens": [
+    "1873年",
+    "開成社",
+    "中條政恒",
+    "1878年",
+    "1882年"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "原野に水が届くまで",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 37.4,
+     "lon": 140.36,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "timeline_events": [
+     {
+      "year": "1873",
+      "title": "開成社の設立",
+      "detail": "開成山の開墾開始",
+      "highlight": false
+     },
+     {
+      "year": "1878",
+      "title": "国の事業に",
+      "detail": "安積開拓が決定",
+      "highlight": true
+     },
+     {
+      "year": "1879",
+      "title": "疏水の着工",
+      "detail": "猪苗代湖から",
+      "highlight": false
+     },
+     {
+      "year": "1882",
+      "title": "通水",
+      "detail": "安積野に水",
+      "highlight": true
+     }
+    ],
+    "source_citation": "郡山市史／日本遺産ストーリー",
+    "source_ids": [
+     6,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "郡山市史／福島市史（開成社、市制施行、行政区域変遷）",
+      "publisher_or_institution": "郡山市・福島市",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://www.city.koriyama.lg.jp/"
+     },
+     {
+      "title": "日本遺産ストーリー「未来を拓いた『一本の水路』―大久保利通“最後の夢”と開拓者の軌跡―」",
+      "publisher_or_institution": "文化庁（日本遺産ポータルサイト）",
+      "year": "2016",
+      "category": "local_history",
+      "url": "https://japan-heritage.bunka.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "起点の章：安積開拓と安積疏水",
+   "subtitle_lines": [
+    "1873年、",
+    "郡山の有力者たちが開成社という組織をつくり、",
+    "開成山の開墾を始めます。",
+    "後押ししたのは、福島県の役人、中條政恒でした。",
+    "そして1878年、開拓は国の事業になります。",
+    "1879年に工事が始まり、1882年、",
+    "ついに猪苗代湖の水が届きました。"
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "chapter_title": "水のない原野に、湖の水が来た",
+   "story_beat": "episode",
+   "narration": "国の事業に押し上げたのは、内務卿の大久保利通です。仕事を失った各地の士族に、土地を開かせる。その舞台に安積が選ばれました。しかし大久保は、同じ1878年の5月に暗殺されます。計画にはオランダ人技師、ファン・ドールンの現地調査が加わり、翌年、工事は始まりました。",
+   "highlight_tokens": [
+    "大久保利通",
+    "士族",
+    "1878年",
+    "ファン・ドールン"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "大久保の最後の構想",
+    "media_kind": "illustration",
+    "illustration_style": "historical_scene",
+    "illustration_prompt": "Meiji era Japanese surveyors and former samurai settlers standing on a dry grassy plateau, distant mountain range on the horizon, a Dutch engineer in western clothes pointing toward the mountains, muted documentary painting style, no text, no numbers",
+    "image_query": "Asaka land reclamation Meiji Koriyama Fukushima",
+    "image_caption": "安積開拓のイメージ",
+    "diagram_callouts": [
+     {
+      "label": "1878年",
+      "detail": "国の開墾事業に",
+      "highlight": true
+     },
+     {
+      "label": "大久保利通",
+      "detail": "同年5月に暗殺",
+      "highlight": false
+     },
+     {
+      "label": "ファン・ドールン",
+      "detail": "現地を調査",
+      "highlight": false
+     }
+    ],
+    "map_style": "pale",
+    "map_view": {
+     "lat": 37.42,
+     "lon": 140.3,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "国立公文書館アジア歴史資料センター／日本遺産ストーリー",
+    "source_ids": [
+     4,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "安積開拓・安積疏水関係公文書（内務省・開拓事業関連）",
+      "publisher_or_institution": "国立公文書館アジア歴史資料センター",
+      "year": "1878〜1882",
+      "category": "primary_document",
+      "url": "https://www.jacar.archives.go.jp/"
+     },
+     {
+      "title": "日本遺産ストーリー「未来を拓いた『一本の水路』―大久保利通“最後の夢”と開拓者の軌跡―」",
+      "publisher_or_institution": "文化庁（日本遺産ポータルサイト）",
+      "year": "2016",
+      "category": "local_history",
+      "url": "https://japan-heritage.bunka.go.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "起点の章：安積開拓と安積疏水",
+   "subtitle_lines": [
+    "国の事業に押し上げたのは、内務卿の大久保利通です。",
+    "仕事を失った各地の士族に、土地を開かせる。",
+    "その舞台に安積が選ばれました。",
+    "しかし大久保は、同じ1878年の5月に暗殺されます。",
+    "計画にはオランダ人技師、",
+    "ファン・ドールンの現地調査が加わり、翌年、",
+    "工事は始まりました。"
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "chapter_title": "水のない原野に、湖の水が来た",
+   "story_beat": "scale_compare",
+   "narration": "地図で、水の道をたどります。猪苗代湖の東岸で取り入れた水は、山をトンネルで抜け、安積野へ下ってきます。幹線は約52キロ。分水路を合わせた総延長は約130キロ、山手線をおよそ3.8周する長さです。この水が、乾いた台地を田畑に変えていきました。",
+   "highlight_tokens": [
+    "猪苗代湖",
+    "約52キロ",
+    "約130キロ",
+    "山手線",
+    "3.8周"
+   ],
+   "visual_type": "map_hydrology",
+   "visual_spec": {
+    "headline": "山を抜けた130km",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "lat": 37.45,
+     "lon": 140.26,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "markers": [
+     {
+      "name": "猪苗代湖",
+      "lat": 37.48,
+      "lon": 140.09,
+      "kind": "city"
+     },
+     {
+      "name": "郡山駅",
+      "lat": 37.3983,
+      "lon": 140.3881,
+      "kind": "station"
+     }
+    ],
+    "routes": [
+     {
+      "label": "安積疏水（幹線）",
+      "kind": "diversion",
+      "mode_label": "人工水路",
+      "highlight_band": true,
+      "waypoints": [
+       {
+        "lat": 37.494,
+        "lon": 140.168
+       },
+       {
+        "lat": 37.478,
+        "lon": 140.23
+       },
+       {
+        "lat": 37.445,
+        "lon": 140.29
+       },
+       {
+        "lat": 37.42,
+        "lon": 140.33
+       },
+       {
+        "lat": 37.4,
+        "lon": 140.357
+       }
+      ]
+     },
+     {
+      "label": "阿武隈川",
+      "kind": "river",
+      "mode_label": "河川",
+      "osm_query_name": "阿武隈川",
+      "waypoints": [
+       {
+        "lat": 37.33,
+        "lon": 140.4
+       },
+       {
+        "lat": 37.4,
+        "lon": 140.405
+       },
+       {
+        "lat": 37.5,
+        "lon": 140.43
+       }
+      ]
+     }
+    ],
+    "map_overlay": {
+     "eyebrow": "安積疏水",
+     "banner_text": "猪苗代湖から安積野へ",
+     "info_cards": [
+      {
+       "title": "総延長",
+       "stat_value": "約130km",
+       "subtext": "山手線 約3.8周",
+       "accent_color": "orange",
+       "lat": 37.45,
+       "lon": 140.29
+      },
+      {
+       "title": "通水",
+       "stat_value": "1882年",
+       "subtext": "着工から3年",
+       "accent_color": "cyan",
+       "lat": 37.494,
+       "lon": 140.168
+      }
+     ]
+    },
+    "source_citation": "国土地理院 陰影起伏図／日本遺産ストーリー",
+    "source_ids": [
+     2,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標高・旧版地図・空中写真1947〜48年）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "historical_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "日本遺産ストーリー「未来を拓いた『一本の水路』―大久保利通“最後の夢”と開拓者の軌跡―」",
+      "publisher_or_institution": "文化庁（日本遺産ポータルサイト）",
+      "year": "2016",
+      "category": "local_history",
+      "url": "https://japan-heritage.bunka.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "起点の章：安積開拓と安積疏水",
+   "subtitle_lines": [
+    "地図で、水の道をたどります。",
+    "猪苗代湖の東岸で取り入れた水は、",
+    "山をトンネルで抜け、安積野へ下ってきます。",
+    "幹線は約52キロ。",
+    "分水路を合わせた総延長は約130キロ、",
+    "山手線をおよそ3.8周する長さです。",
+    "この水が、乾いた台地を田畑に変えていきました。"
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "chapter_title": "水のない原野に、湖の水が来た",
+   "story_beat": "rehook",
+   "narration": "文化庁の日本遺産は、この水路の物語を「未来を拓いた一本の水路」と名づけています。水は来ました。でも、水を引いた町は全国にあります。それだけで、県都を超えるほど大きくなれるでしょうか？同じ1887年に駅ができた2つの町、線路は何本つながったのでしょうか？",
+   "highlight_tokens": [
+    "日本遺産",
+    "一本の水路",
+    "1887年"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "一本の水路の物語",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 37.4,
+     "lon": 140.36,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "literature_card": {
+     "source_title": "日本遺産ストーリー",
+     "author_or_institution": "文化庁",
+     "publication_year": "2016",
+     "source_category": "local_history",
+     "excerpt_quote": "未来を拓いた『一本の水路』―大久保利通“最後の夢”と開拓者の軌跡―（2016年に日本遺産に認定されたストーリーの題名）",
+     "highlight_phrases": [
+      "一本の水路",
+      "最後の夢"
+     ],
+     "key_points": [
+      "安積疏水と開拓の物語",
+      "2016年 日本遺産に認定"
+     ],
+     "commentary_focus": "水路が街の出発点",
+     "citation_text": "文化庁 日本遺産ポータルサイト（2016年認定）",
+     "source_url": "https://japan-heritage.bunka.go.jp/",
+     "page_or_section": "ストーリー概要"
+    },
+    "source_citation": "文化庁 日本遺産ポータルサイト",
+    "source_ids": [
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "日本遺産ストーリー「未来を拓いた『一本の水路』―大久保利通“最後の夢”と開拓者の軌跡―」",
+      "publisher_or_institution": "文化庁（日本遺産ポータルサイト）",
+      "year": "2016",
+      "category": "local_history",
+      "url": "https://japan-heritage.bunka.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "起点の章：安積開拓と安積疏水",
+   "subtitle_lines": [
+    "文化庁の日本遺産は、この水路の物語を",
+    "「未来を拓いた一本の水路」と名づけています。",
+    "水は来ました。",
+    "でも、水を引いた町は全国にあります。",
+    "それだけで、県都を超えるほど大きくなれるでしょうか？",
+    "同じ1887年に駅ができた2つの町、",
+    "線路は何本つながったのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 3,
+   "chapter_title": "同じ年に駅ができた2つの町",
+   "chapter_subtitle": "分岐点の章：鉄道網と新幹線",
+   "story_beat": "episode",
+   "narration": "1887年、日本鉄道の東北線が北へ延びてきます。7月に郡山駅、12月に福島駅が開業しました。開業の差は、わずか5か月。ここまでは、2つの町はほぼ同じスタートラインに立っています。違いが出るのは、その先でした。",
+   "highlight_tokens": [
+    "1887年",
+    "東北線",
+    "7月",
+    "12月",
+    "5か月"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "開業の差は5か月",
+    "media_kind": "archive",
+    "image_query": "Nippon Railway history Tohoku line document",
+    "image_caption": "日本鉄道史",
+    "document_meta": {
+     "title": "日本鉄道史",
+     "publisher": "鉄道省",
+     "year": "1921",
+     "document_type": "official_record"
+    },
+    "map_style": "pale",
+    "map_view": {
+     "lat": 37.576,
+     "lon": 140.42,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "鉄道省『日本鉄道史』（国立国会図書館デジタルコレクション）",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "日本鉄道史・岩越鉄道／磐越東線の開業記録",
+      "publisher_or_institution": "国立国会図書館デジタルコレクション",
+      "year": "1921",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1887年、日本鉄道の東北線が北へ延びてきます。",
+    "7月に郡山駅、12月に福島駅が開業しました。",
+    "開業の差は、わずか5か月。",
+    "ここまでは、",
+    "2つの町はほぼ同じスタートラインに立っています。",
+    "違いが出るのは、その先でした。"
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "chapter_title": "同じ年に駅ができた2つの町",
+   "story_beat": "evidence",
+   "narration": "1899年、郡山から西へ、会津若松まで岩越鉄道が全通します。今の磐越西線です。1917年には東へ、浜通りの平まで磐越東線がつながりました。南北の東北線に、東西の線が交わる。郡山は、4方向へ線路が延びる十字路になったんです。",
+   "highlight_tokens": [
+    "1899年",
+    "岩越鉄道",
+    "磐越西線",
+    "1917年",
+    "磐越東線",
+    "十字路"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "郡山は線路の十字路",
+    "callout_value": "4方向",
+    "callout_label": "郡山から延びる線路",
+    "map_style": "std",
+    "map_view": {
+     "lat": 37.35,
+     "lon": 140.4,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "郡山駅",
+      "lat": 37.3983,
+      "lon": 140.3881,
+      "kind": "station"
+     },
+     {
+      "name": "会津若松駅",
+      "lat": 37.5076,
+      "lon": 139.9327,
+      "kind": "station"
+     },
+     {
+      "name": "いわき駅（旧平）",
+      "lat": 37.0581,
+      "lon": 140.8929,
+      "kind": "station"
+     }
+    ],
+    "routes": [
+     {
+      "label": "東北線",
+      "kind": "rail",
+      "mode_label": "1887年",
+      "waypoints": [
+       {
+        "lat": 37.6,
+        "lon": 140.43
+       },
+       {
+        "lat": 37.3983,
+        "lon": 140.3881
+       },
+       {
+        "lat": 37.2,
+        "lon": 140.34
+       }
+      ]
+     },
+     {
+      "label": "磐越西線",
+      "kind": "rail",
+      "mode_label": "1899年",
+      "waypoints": [
+       {
+        "lat": 37.3983,
+        "lon": 140.3881
+       },
+       {
+        "lat": 37.48,
+        "lon": 140.2
+       },
+       {
+        "lat": 37.5076,
+        "lon": 139.9327
+       }
+      ]
+     },
+     {
+      "label": "磐越東線",
+      "kind": "rail",
+      "mode_label": "1917年",
+      "waypoints": [
+       {
+        "lat": 37.3983,
+        "lon": 140.3881
+       },
+       {
+        "lat": 37.35,
+        "lon": 140.6
+       },
+       {
+        "lat": 37.0581,
+        "lon": 140.8929
+       }
+      ]
+     }
+    ],
+    "source_citation": "鉄道省『日本鉄道史』／国土数値情報",
+    "source_ids": [
+     5,
+     7
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "日本鉄道史・岩越鉄道／磐越東線の開業記録",
+      "publisher_or_institution": "国立国会図書館デジタルコレクション",
+      "year": "1921",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "国土数値情報 行政区域データ",
+      "publisher_or_institution": "国土交通省",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "分岐点の章：鉄道網と新幹線",
+   "subtitle_lines": [
+    "1899年、郡山から西へ、",
+    "会津若松まで岩越鉄道が全通します。",
+    "今の磐越西線です。",
+    "1917年には東へ、",
+    "浜通りの平まで磐越東線がつながりました。",
+    "南北の東北線に、東西の線が交わる。",
+    "郡山は、4方向へ線路が延びる十字路になったんです。"
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "chapter_title": "同じ年に駅ができた2つの町",
+   "story_beat": "clue",
+   "narration": "福島はどうだったでしょうか？同じ1899年、福島から西へ、米沢に向かう奥羽本線が開業します。行き先は、県の外の山形方面です。一方、郡山から分かれた線は、会津と浜通り。福島県の西と東、その両方につながりました。",
+   "highlight_tokens": [
+    "1899年",
+    "奥羽本線",
+    "米沢",
+    "会津",
+    "浜通り"
+   ],
+   "visual_type": "map_vector_compare",
+   "visual_spec": {
+    "headline": "県外へか、県の東西へか",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 37.5,
+     "lon": 140.4,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "markers": [
+     {
+      "name": "福島",
+      "lat": 37.7544,
+      "lon": 140.4597,
+      "kind": "station"
+     },
+     {
+      "name": "郡山",
+      "lat": 37.3983,
+      "lon": 140.3881,
+      "kind": "station"
+     },
+     {
+      "name": "米沢",
+      "lat": 37.9083,
+      "lon": 140.1308,
+      "kind": "station"
+     },
+     {
+      "name": "会津若松",
+      "lat": 37.5076,
+      "lon": 139.9327,
+      "kind": "station"
+     },
+     {
+      "name": "いわき",
+      "lat": 37.0581,
+      "lon": 140.8929,
+      "kind": "station"
+     }
+    ],
+    "routes": [
+     {
+      "label": "福島→米沢",
+      "kind": "vector_arrow",
+      "mode_label": "奥羽本線",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 37.7544,
+        "lon": 140.4597
+       },
+       {
+        "lat": 37.9083,
+        "lon": 140.1308
+       }
+      ]
+     },
+     {
+      "label": "郡山→会津",
+      "kind": "vector_arrow",
+      "mode_label": "磐越西線",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 37.3983,
+        "lon": 140.3881
+       },
+       {
+        "lat": 37.5076,
+        "lon": 139.9327
+       }
+      ]
+     },
+     {
+      "label": "郡山→浜通り",
+      "kind": "vector_arrow",
+      "mode_label": "磐越東線",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 37.3983,
+        "lon": 140.3881
+       },
+       {
+        "lat": 37.0581,
+        "lon": 140.8929
+       }
+      ]
+     }
+    ],
+    "map_overlay": {
+     "banner_text": "線路が向かった先の違い",
+     "highlight_regions": [
+      {
+       "name": "福島市",
+       "prefecture": "福島県",
+       "admin_level": "municipality",
+       "style": "coral_contour"
+      },
+      {
+       "name": "郡山市",
+       "prefecture": "福島県",
+       "admin_level": "municipality",
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "source_citation": "鉄道省『日本鉄道史』",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "日本鉄道史・岩越鉄道／磐越東線の開業記録",
+      "publisher_or_institution": "国立国会図書館デジタルコレクション",
+      "year": "1921",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "分岐点の章：鉄道網と新幹線",
+   "subtitle_lines": [
+    "福島はどうだったでしょうか？",
+    "同じ1899年、福島から西へ、",
+    "米沢に向かう奥羽本線が開業します。",
+    "行き先は、県の外の山形方面です。",
+    "一方、郡山から分かれた線は、会津と浜通り。",
+    "福島県の西と東、その両方につながりました。"
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "chapter_title": "同じ年に駅ができた2つの町",
+   "story_beat": "payoff",
+   "narration": "1982年、東北新幹線が開業し、両方の駅に停まります。1992年には、福島駅から山形新幹線が分かれました。同じ1887年に出発した2つの駅。福島は山形への分かれ道に、郡山は県の東西を結ぶ交差点になりました。では、水路と線路は、地図の上で街の形をどう分けたのでしょうか？",
+   "highlight_tokens": [
+    "1982年",
+    "東北新幹線",
+    "1992年",
+    "山形新幹線",
+    "交差点"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "分かれ道と交差点",
+    "media_kind": "photo",
+    "image_query": "Fukushima Station Yamagata Shinkansen Fukushima",
+    "image_caption": "福島駅の山形新幹線",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 37.7544,
+     "lon": 140.4597,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "JR東日本 沿革／Wikimedia Commons",
+    "source_refs": [
+     {
+      "title": "JR東日本 会社沿革",
+      "publisher_or_institution": "東日本旅客鉄道",
+      "year": "2026",
+      "category": "other",
+      "url": "https://www.jreast.co.jp/"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "分岐点の章：鉄道網と新幹線",
+   "subtitle_lines": [
+    "1982年、東北新幹線が開業し、",
+    "両方の駅に停まります。",
+    "1992年には、福島駅から山形新幹線が分かれました。",
+    "同じ1887年に出発した2つの駅。",
+    "福島は山形への分かれ道に、",
+    "郡山は県の東西を結ぶ交差点になりました。",
+    "では、水路と線路は、",
+    "地図の上で街の形をどう分けたのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 4,
+   "chapter_title": "地図を重ねた瞬間",
+   "chapter_subtitle": "変貌の章：空中写真と市街地",
+   "story_beat": "clue",
+   "narration": "実は、市になったのは福島の方が先です。福島市は1907年、郡山市は1924年。17年も遅れて市になった郡山が、なぜ前に出たのか？年表に並べると、疏水の通水が1882年、東北線が1887年、会津へは1899年、浜通りへは1917年。市になる前に、水と線路はそろっていたんです。",
+   "highlight_tokens": [
+    "1907年",
+    "1924年",
+    "17年",
+    "1882年",
+    "1917年"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "市制より先に水と線路",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 37.576,
+     "lon": 140.42,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "timeline_events": [
+     {
+      "year": "1882",
+      "title": "疏水が通水",
+      "detail": "安積野に水",
+      "highlight": true
+     },
+     {
+      "year": "1887",
+      "title": "東北線開業",
+      "detail": "郡山・福島に駅",
+      "highlight": false
+     },
+     {
+      "year": "1899",
+      "title": "会津へ全通",
+      "detail": "岩越鉄道",
+      "highlight": false
+     },
+     {
+      "year": "1907",
+      "title": "福島が市に",
+      "detail": "市制施行",
+      "highlight": false
+     },
+     {
+      "year": "1917",
+      "title": "浜通りへ全通",
+      "detail": "磐越東線",
+      "highlight": false
+     },
+     {
+      "year": "1924",
+      "title": "郡山が市に",
+      "detail": "17年遅れ",
+      "highlight": true
+     }
+    ],
+    "source_citation": "郡山市史・福島市史／鉄道省『日本鉄道史』",
+    "source_ids": [
+     6,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "郡山市史／福島市史（開成社、市制施行、行政区域変遷）",
+      "publisher_or_institution": "郡山市・福島市",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://www.city.koriyama.lg.jp/"
+     },
+     {
+      "title": "日本鉄道史・岩越鉄道／磐越東線の開業記録",
+      "publisher_or_institution": "国立国会図書館デジタルコレクション",
+      "year": "1921",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "実は、市になったのは福島の方が先です。",
+    "福島市は1907年、郡山市は1924年。",
+    "17年も遅れて市になった郡山が、なぜ前に出たのか？",
+    "年表に並べると、疏水の通水が1882年、",
+    "東北線が1887年、会津へは1899年、",
+    "浜通りへは1917年。",
+    "市になる前に、水と線路はそろっていたんです。"
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 4,
+   "chapter_title": "地図を重ねた瞬間",
+   "story_beat": "aha_reveal",
+   "narration": "1947年から48年に撮られた空中写真と、今の郡山を重ねてみると。開拓の出発点だった開成山が、今は市役所のすぐ隣、街の真ん中にあります。原野を切り開いた場所が、そのまま市の中心になった。水が、街の骨組みを決めた跡です。",
+   "highlight_tokens": [
+    "1947年",
+    "空中写真",
+    "開成山",
+    "市役所",
+    "街の真ん中"
+   ],
+   "visual_type": "map_historical_compare",
+   "visual_spec": {
+    "headline": "開拓地が街の中心に",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "lat": 37.399,
+     "lon": 140.372,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "markers": [
+     {
+      "name": "開成山公園",
+      "lat": 37.3995,
+      "lon": 140.357,
+      "kind": "city"
+     },
+     {
+      "name": "郡山駅",
+      "lat": 37.3983,
+      "lon": 140.3881,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 空中写真（1947〜48年米軍撮影）・地理院地図",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標高・旧版地図・空中写真1947〜48年）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "historical_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "変貌の章：空中写真と市街地",
+   "subtitle_lines": [
+    "1947年から48年に撮られた空中写真と、",
+    "今の郡山を重ねてみると。",
+    "開拓の出発点だった開成山が、",
+    "今は市役所のすぐ隣、街の真ん中にあります。",
+    "原野を切り開いた場所が、そのまま市の中心になった。",
+    "水が、街の骨組みを決めた跡です。"
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "chapter_title": "地図を重ねた瞬間",
+   "story_beat": "payoff",
+   "narration": "冒頭で見た、180メートルの標高差を思い出してください。高い台地の郡山には、川の水が届かなかった。だからこそ、山の向こうの湖から水を引く必要がありました。不利だった台地が、水路によって、人の住める土地に変わったんです。",
+   "highlight_tokens": [
+    "180メートル",
+    "台地",
+    "湖",
+    "水路"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "高さを変えた水路",
+    "callout_value": "約247m",
+    "callout_label": "郡山駅の標高",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 37.44,
+     "lon": 140.3,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "猪苗代湖",
+      "lat": 37.48,
+      "lon": 140.09,
+      "kind": "city"
+     },
+     {
+      "name": "郡山駅",
+      "lat": 37.3983,
+      "lon": 140.3881,
+      "kind": "station"
+     }
+    ],
+    "routes": [
+     {
+      "label": "安積疏水",
+      "kind": "diversion",
+      "mode_label": "人工水路",
+      "highlight_band": true,
+      "waypoints": [
+       {
+        "lat": 37.494,
+        "lon": 140.168
+       },
+       {
+        "lat": 37.478,
+        "lon": 140.23
+       },
+       {
+        "lat": 37.445,
+        "lon": 140.29
+       },
+       {
+        "lat": 37.42,
+        "lon": 140.33
+       },
+       {
+        "lat": 37.4,
+        "lon": 140.357
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院 色別標高図",
+    "source_ids": [
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標高・旧版地図・空中写真1947〜48年）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "historical_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "変貌の章：空中写真と市街地",
+   "subtitle_lines": [
+    "冒頭で見た、",
+    "180メートルの標高差を思い出してください。",
+    "高い台地の郡山には、川の水が届かなかった。",
+    "だからこそ、",
+    "山の向こうの湖から水を引く必要がありました。",
+    "不利だった台地が、水路によって、",
+    "人の住める土地に変わったんです。"
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "chapter_title": "地図を重ねた瞬間",
+   "story_beat": "evidence",
+   "narration": "1964年、郡山を含む一帯は、常磐・郡山地区として新産業都市に指定されます。水と線路で整った土地に、国の工業の計画が重なりました。今も郡山駅では、東北新幹線と、磐越西線・磐越東線が交わっています。",
+   "highlight_tokens": [
+    "1964年",
+    "常磐・郡山地区",
+    "新産業都市"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "1964年 新産業都市",
+    "media_kind": "photo",
+    "image_query": "Big-i Koriyama station skyline Koriyama Fukushima",
+    "image_caption": "郡山駅前のビッグアイ",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 37.3983,
+     "lon": 140.3881,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "新産業都市建設促進法関連資料（国立公文書館）／Wikimedia Commons",
+    "source_refs": [
+     {
+      "title": "新産業都市建設促進法 関連資料",
+      "publisher_or_institution": "国立公文書館",
+      "year": "1964",
+      "category": "primary_document",
+      "url": "https://www.digital.archives.go.jp/"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "変貌の章：空中写真と市街地",
+   "subtitle_lines": [
+    "1964年、郡山を含む一帯は、",
+    "常磐・郡山地区として新産業都市に指定されます。",
+    "水と線路で整った土地に、",
+    "国の工業の計画が重なりました。",
+    "今も郡山駅では、東北新幹線と、",
+    "磐越西線・磐越東線が交わっています。"
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "chapter_title": "地図を重ねた瞬間",
+   "story_beat": "rehook",
+   "narration": "ここまで見ると、郡山の圧勝です。でも、ここで一度、立ち止まって考えてみてください。郡山は本当に、福島県で一番人口の多い市なのか。物差しを一つ変えたら、勝者は本当に郡山のままでしょうか？",
+   "highlight_tokens": [
+    "圧勝",
+    "一番人口の多い市",
+    "物差し"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "県内1位は郡山？",
+    "callout_value": "？",
+    "callout_label": "県内人口1位の市",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 37.4,
+     "lon": 140.5,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "福島市",
+       "prefecture": "福島県",
+       "admin_level": "municipality",
+       "style": "coral_contour"
+      },
+      {
+       "name": "郡山市",
+       "prefecture": "福島県",
+       "admin_level": "municipality",
+       "style": "amber_glow"
+      },
+      {
+       "name": "いわき市",
+       "prefecture": "福島県",
+       "admin_level": "municipality",
+       "style": "dashed_outline"
+      }
+     ]
+    },
+    "source_citation": "国土数値情報 行政区域データ",
+    "source_ids": [
+     7
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報 行政区域データ",
+      "publisher_or_institution": "国土交通省",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "変貌の章：空中写真と市街地",
+   "subtitle_lines": [
+    "ここまで見ると、郡山の圧勝です。",
+    "でも、ここで一度、立ち止まって考えてみてください。",
+    "郡山は本当に、福島県で一番人口の多い市なのか。",
+    "物差しを一つ変えたら、",
+    "勝者は本当に郡山のままでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 5,
+   "chapter_title": "物差しを変えると、勝者が入れ替わる",
+   "chapter_subtitle": "県内ランキングと人口密度",
+   "story_beat": "twist",
+   "narration": "県内の1位は、いわき市です。2020年、いわき市は33万2931人。郡山を5千人あまり上回っています。2位が郡山、3位が福島。県庁のある福島市は、この3つの市の中で一番少ないんです。",
+   "highlight_tokens": [
+    "いわき市",
+    "33万2931人",
+    "5千人",
+    "3位"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "県内1位はいわき市",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 37.4,
+     "lon": 140.5,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "2020年 県内上位3市",
+     "subtitle": "国勢調査",
+     "unit": "人",
+     "items": [
+      {
+       "label": "いわき市",
+       "value": 332931,
+       "highlight": true
+      },
+      {
+       "label": "郡山市",
+       "value": 327692,
+       "highlight": false
+      },
+      {
+       "label": "福島市",
+       "value": 282693,
+       "highlight": false,
+       "note": "県庁所在地"
+      }
+     ],
+     "y_axis_label": "人口",
+     "footnote": "出典：令和2年国勢調査"
+    },
+    "source_citation": "総務省統計局 令和2年国勢調査（e-Stat）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計（市区町村別人口・2010年・2015年の時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "県内の1位は、いわき市です。",
+    "2020年、いわき市は33万2931人。",
+    "郡山を5千人あまり上回っています。",
+    "2位が郡山、3位が福島。",
+    "県庁のある福島市は、",
+    "この3つの市の中で一番少ないんです。"
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 5,
+   "chapter_title": "物差しを変えると、勝者が入れ替わる",
+   "story_beat": "scale_compare",
+   "narration": "ただし、いわき市の面積は約1232平方キロ。郡山の約1.6倍、東京23区のおよそ2倍もあります。1966年に14の市町村が合併してできた、広い市です。では、同じ広さあたりで比べたら、順位はどうなるでしょうか？",
+   "highlight_tokens": [
+    "約1232平方キロ",
+    "1.6倍",
+    "東京23区",
+    "2倍",
+    "14の市町村"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "いわきは郡山の1.6倍",
+    "callout_value": "1,232km²",
+    "callout_label": "いわき市の面積",
+    "map_style": "std",
+    "map_view": {
+     "lat": 37.2,
+     "lon": 140.65,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "いわき市",
+       "prefecture": "福島県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "約1,232km²",
+       "show_label": true
+      },
+      {
+       "name": "郡山市",
+       "prefecture": "福島県",
+       "admin_level": "municipality",
+       "style": "amber_glow",
+       "label": "757km²",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "国土地理院 全国都道府県市区町村別面積調",
+    "source_ids": [
+     1,
+     7
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     },
+     {
+      "title": "国土数値情報 行政区域データ",
+      "publisher_or_institution": "国土交通省",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "県内ランキングと人口密度",
+   "subtitle_lines": [
+    "ただし、いわき市の面積は約1232平方キロ。",
+    "郡山の約1.6倍、東京23区のおよそ2倍もあります。",
+    "1966年に14の市町村が合併してできた、",
+    "広い市です。",
+    "では、同じ広さあたりで比べたら、",
+    "順位はどうなるでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "chapter_title": "物差しを変えると、勝者が入れ替わる",
+   "story_beat": "payoff",
+   "narration": "人口を面積で割ってみます。郡山は1平方キロに約433人、福島は約368人、いわき市は約270人。密度で並べると、郡山が1位、いわき市は3位に下がります。総数で見るか、密度で見るか。冒頭で予告した、勝者の入れ替わりがこれです。",
+   "highlight_tokens": [
+    "約433人",
+    "約368人",
+    "約270人",
+    "密度",
+    "入れ替わり"
+   ],
+   "visual_type": "map_night_lights",
+   "visual_spec": {
+    "headline": "密度では郡山が1位",
+    "map_style": "night_lights",
+    "map_view": {
+     "lat": 37.4,
+     "lon": 140.55,
+     "zoom": 8,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "night_lights": {
+     "eyebrow": "人口密度で比べる",
+     "definition_note": "人口÷面積（2020年）",
+     "use_viirs_backdrop": true,
+     "dim_non_highlighted": true,
+     "highlight_prefectures": [
+      "福島県"
+     ],
+     "featured_cities": [
+      {
+       "name": "郡山市",
+       "lat": 37.3983,
+       "lon": 140.3881,
+       "population_label": "約433人/km²",
+       "highlight": true,
+       "reveal_order": 1
+      },
+      {
+       "name": "福島市",
+       "lat": 37.7544,
+       "lon": 140.4597,
+       "population_label": "約368人/km²",
+       "highlight": false,
+       "reveal_order": 2
+      },
+      {
+       "name": "いわき市",
+       "lat": 37.0581,
+       "lon": 140.8929,
+       "population_label": "約270人/km²",
+       "highlight": false,
+       "reveal_order": 3
+      }
+     ],
+     "comparison_stats": [
+      {
+       "label": "総数1位",
+       "value": "いわき市",
+       "accent_color": "cyan"
+      },
+      {
+       "label": "密度1位",
+       "value": "郡山市",
+       "accent_color": "gold",
+       "highlight": true
+      }
+     ],
+     "imagery_disclaimer": "人口・統計データに基づくイメージ表現"
+    },
+    "source_citation": "令和2年国勢調査・国土地理院面積調から算出",
+    "source_ids": [
+     0,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計（市区町村別人口・2010年・2015年の時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/"
+     },
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "県内ランキングと人口密度",
+   "subtitle_lines": [
+    "人口を面積で割ってみます。",
+    "郡山は1平方キロに約433人、",
+    "福島は約368人、いわき市は約270人。",
+    "密度で並べると、郡山が1位、",
+    "いわき市は3位に下がります。",
+    "総数で見るか、密度で見るか。",
+    "冒頭で予告した、勝者の入れ替わりがこれです。"
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 6,
+   "chapter_title": "3回の国勢調査で確かめる",
+   "chapter_subtitle": "決着の章：差は本物か",
+   "story_beat": "evidence",
+   "narration": "では、郡山と福島の差は、たまたまの年の揺れなのでしょうか？国勢調査を3回並べます。2010年の差は4万6244人。2015年は4万1197人。2020年は4万4999人。どの回も、4万1千人から4万6千人の間です。2015年からの5年では、郡山が約2.3パーセント、福島が約3.9パーセント減りました。",
+   "highlight_tokens": [
+    "2010年",
+    "4万6244人",
+    "4万1197人",
+    "4万4999人",
+    "2.3パーセント",
+    "3.9パーセント"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "差は3回とも4万人超",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 37.576,
+     "lon": 140.42,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "line",
+     "title": "郡山と福島の人口差",
+     "subtitle": "国勢調査・郡山−福島",
+     "unit": "人",
+     "items": [
+      {
+       "label": "2010年",
+       "value": 46244,
+       "highlight": false
+      },
+      {
+       "label": "2015年",
+       "value": 41197,
+       "highlight": false
+      },
+      {
+       "label": "2020年",
+       "value": 44999,
+       "highlight": true
+      }
+     ],
+     "x_axis_label": "調査年",
+     "y_axis_label": "人口差",
+     "footnote": "出典：平成22年・27年・令和2年国勢調査"
+    },
+    "source_citation": "総務省統計局 国勢調査（2010・2015・2020年）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計（市区町村別人口・2010年・2015年の時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "では、郡山と福島の差は、",
+    "たまたまの年の揺れなのでしょうか？",
+    "国勢調査を3回並べます。",
+    "2010年の差は4万6244人。",
+    "2015年は4万1197人。",
+    "2020年は4万4999人。",
+    "どの回も、4万1千人から4万6千人の間です。",
+    "2015年からの5年では、",
+    "郡山が約2.3パーセント、",
+    "福島が約3.9パーセント減りました。"
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 6,
+   "chapter_title": "3回の国勢調査で確かめる",
+   "story_beat": "counter_argument",
+   "narration": "合併で市が広がった影響は、ないのでしょうか？福島市が飯野町を編入したのは2008年。2010年の調査より前です。この3回は、どちらの市も今と同じ市域で数えた数字です。差は、一時の揺れではありませんでした。",
+   "highlight_tokens": [
+    "飯野町",
+    "2008年",
+    "同じ市域"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "3回とも同じ市域",
+    "callout_value": "2008年",
+    "callout_label": "飯野町を編入",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 37.7,
+     "lon": 140.5,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "福島市",
+       "prefecture": "福島県",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "label": "福島市",
+       "show_label": true
+      }
+     ]
+    },
+    "markers": [
+     {
+      "name": "旧飯野町",
+      "lat": 37.6665,
+      "lon": 140.5636,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土数値情報 行政区域データ／福島市史",
+    "source_ids": [
+     7,
+     6
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報 行政区域データ",
+      "publisher_or_institution": "国土交通省",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/"
+     },
+     {
+      "title": "郡山市史／福島市史（開成社、市制施行、行政区域変遷）",
+      "publisher_or_institution": "郡山市・福島市",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://www.city.koriyama.lg.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "決着の章：差は本物か",
+   "subtitle_lines": [
+    "合併で市が広がった影響は、ないのでしょうか？",
+    "福島市が飯野町を編入したのは2008年。",
+    "2010年の調査より前です。",
+    "この3回は、",
+    "どちらの市も今と同じ市域で数えた数字です。",
+    "差は、一時の揺れではありませんでした。"
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 6,
+   "chapter_title": "3回の国勢調査で確かめる",
+   "story_beat": "payoff",
+   "narration": "県庁は、今も福島市にあります。それでも3回の国勢調査は、毎回、郡山の方が4万人以上多いことを示しました。差の大きさは、毎回、東京ドーム1杯分前後。県庁の有無よりも、明治に引かれた水路と線路の地図の方が、今の2つの街の大きさとよく重なっています。",
+   "highlight_tokens": [
+    "県庁",
+    "4万人以上",
+    "東京ドーム",
+    "水路と線路"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "県庁は今も福島市",
+    "media_kind": "photo",
+    "image_query": "Fukushima Prefectural Government Office Fukushima city",
+    "image_caption": "福島県庁（福島市）",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 37.7503,
+     "lon": 140.4675,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "総務省統計局 国勢調査／Wikimedia Commons",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査 人口等基本集計（市区町村別人口・2010年・2015年の時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "決着の章：差は本物か",
+   "subtitle_lines": [
+    "県庁は、今も福島市にあります。",
+    "それでも3回の国勢調査は、毎回、",
+    "郡山の方が4万人以上多いことを示しました。",
+    "差の大きさは、毎回、東京ドーム1杯分前後。",
+    "県庁の有無よりも、",
+    "明治に引かれた水路と線路の地図の方が、",
+    "今の2つの街の大きさとよく重なっています。"
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "chapter_subtitle": "水と線路が残した街",
+   "story_beat": "conclusion",
+   "narration": "県都の福島より、郡山が大きい理由。答えは、水と線路でした。標高247メートルの乾いた台地に猪苗代湖の水が届き、東西南北へ線路が延びました。郡山の中心部、麓山公園には今も、疏水の水を落とす麓山の飛瀑が残っています。開成山は、市役所の隣の公園になりました。",
+   "highlight_tokens": [
+    "水と線路",
+    "247メートル",
+    "麓山の飛瀑",
+    "開成山"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "今も残る疏水の滝",
+    "media_kind": "photo",
+    "image_query": "Hayama waterfall Asaka Canal Koriyama Fukushima",
+    "image_caption": "麓山の飛瀑（郡山市・麓山公園）",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 37.3965,
+     "lon": 140.3745,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "日本遺産ストーリー／Wikimedia Commons",
+    "source_ids": [
+     3,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "日本遺産ストーリー「未来を拓いた『一本の水路』―大久保利通“最後の夢”と開拓者の軌跡―」",
+      "publisher_or_institution": "文化庁（日本遺産ポータルサイト）",
+      "year": "2016",
+      "category": "local_history",
+      "url": "https://japan-heritage.bunka.go.jp/"
+     },
+     {
+      "title": "郡山市史／福島市史（開成社、市制施行、行政区域変遷）",
+      "publisher_or_institution": "郡山市・福島市",
+      "year": "各年",
+      "category": "local_history",
+      "url": "https://www.city.koriyama.lg.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "県都の福島より、郡山が大きい理由。",
+    "答えは、水と線路でした。",
+    "標高247メートルの乾いた台地に猪苗代湖の水が届き、",
+    "東西南北へ線路が延びました。",
+    "郡山の中心部、麓山公園には今も、",
+    "疏水の水を落とす麓山の飛瀑が残っています。",
+    "開成山は、市役所の隣の公園になりました。"
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "story_beat": "viewer_question",
+   "narration": "あなたの街の隣にも、水路や線路のつながり方で、人口の順位が入れ替わった町はありますか？商業や仕事の集まり方など、別の物差しで比べたら、福島と郡山の順位は変わりそうでしょうか？ぜひコメントで教えてください。ご視聴ありがとうございました。この動画が役に立ったら、高評価とチャンネル登録をお願いします。",
+   "highlight_tokens": [
+    "水路",
+    "線路",
+    "別の物差し",
+    "コメント"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "あなたの街では？",
+    "callout_value": "4.5万人",
+    "callout_label": "水と線路が分けた差",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 37.42,
+     "lon": 140.3,
+     "zoom": 10,
+     "pitch": 52,
+     "bearing_start": 10,
+     "bearing_end": -25,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "郡山駅",
+      "lat": 37.3983,
+      "lon": 140.3881,
+      "kind": "station"
+     },
+     {
+      "name": "猪苗代湖",
+      "lat": 37.48,
+      "lon": 140.09,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土地理院 地理院地図／令和2年国勢調査",
+    "source_ids": [
+     2,
+     0
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標高・旧版地図・空中写真1947〜48年）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2026",
+      "category": "historical_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "令和2年国勢調査 人口等基本集計（市区町村別人口・2010年・2015年の時系列）",
+      "publisher_or_institution": "総務省統計局（e-Stat）",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "水と線路が残した街",
+   "subtitle_lines": [
+    "あなたの街の隣にも、",
+    "水路や線路のつながり方で、",
+    "人口の順位が入れ替わった町はありますか？",
+    "商業や仕事の集まり方など、",
+    "別の物差しで比べたら、",
+    "福島と郡山の順位は変わりそうでしょうか？",
+    "ぜひコメントで教えてください。",
+    "ご視聴ありがとうございました。",
+    "この動画が役に立ったら、",
+    "高評価とチャンネル登録をお願いします。"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "mode": "auto_agy",
+ "candidates": [
+  {
+   "core_paradox": "最盛期約2万人の炭鉱都市や約2,800人が暮らした東京の村まで、街路も駅も丸ごとダム湖の底に沈み、現在の地図から消えている。",
+   "featured_places": [
+    "大夕張・鹿島地区（北海道夕張市）",
+    "小河内村（東京都奥多摩町）",
+    "徳山村（岐阜県揖斐川町）",
+    "川原湯地区（群馬県長野原町）",
+    "田子倉地区（福島県只見町）"
+   ],
+   "format_type": "multi_city_list",
+   "genre": "ranking_list",
+   "hook_angle": "vanished_place",
+   "hypothesis_hook": "山奥の小村だから沈んだのではなく、大都市の水・電力・治水を支える「深い谷と広い盆地が連続する地形」に重なったため、数千人〜2万人規模の街ごと湖底へ移された。",
+   "key_question": "なぜ山奥の小さな集落だけでなく数千人〜2万人規模の街までが選ばれ、地図から姿を消すことになったのか。",
+   "novelty_reason": "直近6本で一度も使われていないmulti_city_list形式かつvanished_place切り口で鮮度が最高。国土地理院の新旧空中写真（1940〜70年代と現在）を重ねるだけで街路や駅が湖底に重なる視覚的インパクトが抜群で、国勢調査・ダム事業誌・自治体史で全地点の数値が検証可能。",
+   "primary_sources_hint": "国土地理院「地図・空中写真閲覧サービス（1940〜70年代旧版空中写真・最新空中写真・色別標高図）」、総務省国勢調査（旧小河内村1950年2,803人・旧徳山村1985年632人等）、国土交通省・水資源機構ダム事業誌・各自治体史",
+   "region": "日本全国（北海道・東北・関東・中部）",
+   "reveal_layers": [
+    "aerial_old_new",
+    "elevation",
+    "hydrology"
+   ],
+   "scores": {
+    "freshness": 5,
+    "gap": 5,
+    "map_reveal": 5,
+    "myth_bust": 4,
+    "relatability": 4,
+    "verifiability": 5
+   },
+   "target_place": "日本のダム湖に水没した旧集落・市街地5選",
+   "theme_slug": "submerged-towns-dam-aerial-5",
+   "thumbnail_hook": "2万人の街が湖底へ",
+   "title": "なぜ2万人の街が地図から消えた？ 新旧航空写真で辿る日本の「ダムに沈んだ街」5選"
+  },
+  {
+   "core_paradox": "江戸時代は宿場町で現在の県庁所在地でもある福島市（約28万人）より、明治まで荒れた原野だった郡山市（約32万人）の方が人口が多く、2025年国勢調査ではいわき市も抜いて県内1位になった。",
+   "featured_places": [
+    "福島県郡山市",
+    "福島県福島市",
+    "猪苗代湖・安積疏水"
+   ],
+   "format_type": "versus_compare",
+   "genre": "infrastructure_fork",
+   "hook_angle": "infrastructure_fork",
+   "hypothesis_hook": "狭い盆地の県都・福島に対し、郡山は広い安積原野へ猪苗代湖から安積疏水で水を引いたことで農業と水力発電が拓け、さらに東北本線・磐越東西線・水郡線が交差する「陸の港」となって人口が逆転した。",
+   "key_question": "水不足の不毛地帯だった郡山が、なぜ県都・福島市を逆転し東北有数の交通・経済拠点へ成長できたのか。",
+   "novelty_reason": "直近の地域にない東北・福島県が舞台で、実測ヒット型「県庁所在地が数字で裏切られる逆転」に合致。2025年国勢調査で郡山市がいわき市も抜き県内1位になった最新トピックと、安積疏水・鉄道網の地図重ね合わせが明快。",
+   "primary_sources_hint": "総務省国勢調査（2020年・2025年）、国土地理院色別標高図・水系データ、農林水産省・郡山市「安積疏水」史料、鉄道省・JR東日本路線開通史",
+   "region": "東北（福島県中通り）",
+   "reveal_layers": [
+    "elevation",
+    "hydrology",
+    "transport"
+   ],
+   "scores": {
+    "freshness": 4,
+    "gap": 5,
+    "map_reveal": 4,
+    "myth_bust": 5,
+    "relatability": 4,
+    "verifiability": 5
+   },
+   "target_place": "福島県郡山市・福島市",
+   "theme_slug": "koriyama-vs-fukushima-canal-rail",
+   "thumbnail_hook": "県都を抜いた原野の街",
+   "title": "なぜ県庁所在地・福島より郡山の方が人口が多い？ 32万人と28万人を分けた疏水と線路の差"
+  },
+  {
+   "core_paradox": "日常的に噴火と降灰が起きる活火山・桜島から海を挟んでわずか約4kmの至近距離に、約58万人もの大都市の市街地が密集している。",
+   "featured_places": [
+    "鹿児島県鹿児島市",
+    "桜島",
+    "錦江湾（鹿児島湾）"
+   ],
+   "format_type": "single_deep_dive",
+   "genre": "why_paradox",
+   "hook_angle": "extreme_site_big_city",
+   "hypothesis_hook": "シラス台地が海に迫る狭い海岸低地と、桜島が天然の防波堤となって波を遮る錦江湾の良港、そして南九州の海上交通の要衝という立地条件が、火山リスクを上回る都市集積を生んだ。",
+   "key_question": "なぜ鹿児島の中心市街地は、火山灰と噴火のリスクを抱えながらこの狭い海辺の平地に築かれ、発展し続けたのか。",
+   "novelty_reason": "直近6本にないextreme_site_big_city切り口で、約4kmと約58万人という一目で伝わる強烈なギャップを持つ。色別標高図でシラス台地の崖・狭い市街地・桜島のカルデラ地形を見せると視覚的納得感が非常に高い。",
+   "primary_sources_hint": "令和7年（2025年）国勢調査（鹿児島市580,549人）、国土地理院色別標高図・治水地形分類図、気象庁「桜島」噴火観測記録、鹿児島市史",
+   "region": "九州南部（鹿児島県）",
+   "reveal_layers": [
+    "elevation",
+    "hydrology",
+    "old_map"
+   ],
+   "scores": {
+    "freshness": 4,
+    "gap": 5,
+    "map_reveal": 5,
+    "myth_bust": 4,
+    "relatability": 4,
+    "verifiability": 5
+   },
+   "target_place": "鹿児島県鹿児島市",
+   "theme_slug": "kagoshima-sakurajima-active-volcano-city",
+   "thumbnail_hook": "活火山4kmに58万人",
+   "title": "なぜ活火山の噴火口から約4kmに58万人？ 桜島と向き合う鹿児島市の異常な立地"
+  },
+  {
+   "core_paradox": "東京の隣で広大な関東平野を抱え県人口約280万人を擁しながら、茨城県には人口50万人以上の政令指定都市が1つもなく、県都・水戸市とつくば市が約26〜27万人台で並んでいる。",
+   "featured_places": [
+    "茨城県水戸市",
+    "茨城県つくば市",
+    "茨城県日立市",
+    "霞ヶ浦"
+   ],
+   "format_type": "single_deep_dive",
+   "genre": "why_paradox",
+   "hook_angle": "counterintuitive_stat",
+   "hypothesis_hook": "県央の城下町・水戸、県北の鉱工業都市・日立、県南の研究学園都市かつTXで東京に直結するつくばへと、地形と産業・鉄道網が県内の拠点を三極分散させたため一極集中が起きなかった。",
+   "key_question": "なぜ広大な平地を持つ茨城県では1つの巨大都市に人口が集まらず、水戸・つくば・日立へと都市機能が分散したのか。",
+   "novelty_reason": "直近で扱われていない北関東エリアかつcounterintuitive_stat切り口。政令市ゼロと県都・水戸をつくばが抜いた人口逆転の二重構造があり、首都圏在住者の視聴者にも自分事として刺さりやすい。",
+   "primary_sources_hint": "総務省国勢調査（茨城県約280万人、水戸市・つくば市人口推移）、国土地理院地形図・国土数値情報（鉄道網）、地方自治法（政令指定都市要件）",
+   "region": "北関東（茨城県）",
+   "reveal_layers": [
+    "elevation",
+    "statistics",
+    "transport"
+   ],
+   "scores": {
+    "freshness": 5,
+    "gap": 4,
+    "map_reveal": 4,
+    "myth_bust": 4,
+    "relatability": 5,
+    "verifiability": 4
+   },
+   "target_place": "茨城県（水戸市・つくば市・日立市）",
+   "theme_slug": "ibaraki-no-designated-city-mito-tsukuba",
+   "thumbnail_hook": "280万人の県に政令市0",
+   "title": "なぜ関東最大の平地・茨城に政令市がゼロ？ 水戸とつくば約27万人に割れた地図の謎"
+  },
+  {
+   "core_paradox": "本州を日本海側と太平洋・瀬戸内海側に分ける「中央分水界」は通常1,000m級の山脈を通るのに、兵庫県丹波市では標高わずか約95mの平坦な住宅地と田畑の中を通り抜けている。",
+   "featured_places": [
+    "兵庫県丹波市氷上町",
+    "加古川水系",
+    "由良川水系"
+   ],
+   "format_type": "boundary_mystery",
+   "genre": "",
+   "hook_angle": "hidden_terrain_trap",
+   "hypothesis_hook": "古来の河川争奪と扇状地の堆積によって谷底が平らなまま残り、本州で最も低い中央分水界が形成されたことで、山越えなしに日本海側と瀬戸内海側を結ぶ交通の要衝となった。",
+   "key_question": "なぜ険しい山脈ではなく標高100m未満の平地で川の流れが南北に逆転し、古来より本州横断の要衝となったのか。",
+   "novelty_reason": "直近にない近畿地方の地形ミステリーで、色別標高図と水系データを重ねると「山のない平地で川が逆方向に流れ出す」驚きの1枚絵が完成する。ただし単一地点の知名度面で全国区リスト型より一歩譲る。",
+   "primary_sources_hint": "国土地理院色別標高図・電子国土基本図（氷上町石生・標高95.4m）、国土数値情報河川データ、丹波市「水分れ」関連資料・地質調査報告",
+   "region": "近畿（兵庫県丹波市）",
+   "reveal_layers": [
+    "elevation",
+    "hydrology",
+    "transport"
+   ],
+   "scores": {
+    "freshness": 4,
+    "gap": 4,
+    "map_reveal": 5,
+    "myth_bust": 5,
+    "relatability": 3,
+    "verifiability": 5
+   },
+   "target_place": "兵庫県丹波市氷上町（水分れ公園周辺）",
+   "theme_slug": "tanba-lowest-watershed-divide-95m",
+   "thumbnail_hook": "標高95mで海が分かれる",
+   "title": "なぜ標高95mの平地で日本海と瀬戸内海が分かれる？ 兵庫「日本一低い分水界」の謎"
+  }
+ ],
+ "selected_index": 0,
+ "selected_theme": {
+  "title": "なぜ2万人の街が地図から消えた？ 新旧航空写真で辿る日本の「ダムに沈んだ街」5選",
+  "theme_slug": "submerged-towns-dam-aerial-5",
+  "region": "日本全国（北海道・東北・関東・中部）",
+  "target_place": "日本のダム湖に水没した旧集落・市街地5選",
+  "core_paradox": "最盛期約2万人の炭鉱都市や約2,800人が暮らした東京の村まで、街路も駅も丸ごとダム湖の底に沈み、現在の地図から消えている。",
+  "key_question": "なぜ山奥の小さな集落だけでなく数千人〜2万人規模の街までが選ばれ、地図から姿を消すことになったのか。",
+  "format_type": "multi_city_list",
+  "hook_angle": "vanished_place",
+  "genre": "ranking_list",
+  "reveal_layers": [
+   "aerial_old_new",
+   "elevation",
+   "hydrology"
+  ],
+  "featured_places": [
+   "大夕張・鹿島地区（北海道夕張市）",
+   "小河内村（東京都奥多摩町）",
+   "徳山村（岐阜県揖斐川町）",
+   "川原湯地区（群馬県長野原町）",
+   "田子倉地区（福島県只見町）"
+  ],
+  "thumbnail_hook": "2万人の街が湖底へ"
+ },
+ "ranking": [
+  {
+   "index": 0,
+   "title": "なぜ2万人の街が地図から消えた？ 新旧航空写真で辿る日本の「ダムに沈んだ街」5選",
+   "score": 31.6
+  },
+  {
+   "index": 1,
+   "title": "なぜ県庁所在地・福島より郡山の方が人口が多い？ 32万人と28万人を分けた疏水と線路の差",
+   "score": 29.55
+  },
+  {
+   "index": 4,
+   "title": "なぜ標高95mの平地で日本海と瀬戸内海が分かれる？ 兵庫「日本一低い分水界」の謎",
+   "score": 29.3
+  },
+  {
+   "index": 2,
+   "title": "なぜ活火山の噴火口から約4kmに58万人？ 桜島と向き合う鹿児島市の異常な立地",
+   "score": 28.35
+  },
+  {
+   "index": 3,
+   "title": "なぜ関東最大の平地・茨城に政令市がゼロ？ 水戸とつくば約27万人に割れた地図の謎",
+   "score": 26.55
+  }
+ ]
+}

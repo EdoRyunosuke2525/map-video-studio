@@ -1,0 +1,3862 @@
+{
+ "featured_places": [
+  "広島県広島市",
+  "広島県福山市",
+  "岡山県笠岡市"
+ ],
+ "format_type": "versus_compare",
+ "map_center": {
+  "lat": 34.44,
+  "lon": 132.92,
+  "zoom": 8
+ },
+ "reading_overrides": [
+  {
+   "kind": "place",
+   "reading": "ひろしまし",
+   "surface": "広島市"
+  },
+  {
+   "kind": "place",
+   "reading": "ふくやまし",
+   "surface": "福山市"
+  },
+  {
+   "kind": "place",
+   "reading": "たかまつし",
+   "surface": "高松市"
+  },
+  {
+   "kind": "place",
+   "reading": "おかやまし",
+   "surface": "岡山市"
+  },
+  {
+   "kind": "place",
+   "reading": "かさおかし",
+   "surface": "笠岡市"
+  },
+  {
+   "kind": "place",
+   "reading": "いばらし",
+   "surface": "井原市"
+  },
+  {
+   "kind": "place",
+   "reading": "まつながし",
+   "surface": "松永市"
+  },
+  {
+   "kind": "place",
+   "reading": "いつかいちちょう",
+   "surface": "五日市町"
+  },
+  {
+   "kind": "place",
+   "reading": "ひきのちょう",
+   "surface": "引野町"
+  },
+  {
+   "kind": "place",
+   "reading": "ふかやすぐん",
+   "surface": "深安郡"
+  },
+  {
+   "kind": "place",
+   "reading": "おおたがわ",
+   "surface": "太田川"
+  },
+  {
+   "kind": "place",
+   "reading": "あしだがわ",
+   "surface": "芦田川"
+  },
+  {
+   "kind": "place",
+   "reading": "せとないかい",
+   "surface": "瀬戸内海"
+  },
+  {
+   "kind": "place",
+   "reading": "せとうち",
+   "surface": "瀬戸内"
+  },
+  {
+   "kind": "place",
+   "reading": "ちゅうしこく",
+   "surface": "中四国"
+  },
+  {
+   "kind": "place",
+   "reading": "ちゅうごくさんち",
+   "surface": "中国山地"
+  },
+  {
+   "kind": "place",
+   "reading": "じょうこうじやま",
+   "surface": "常興寺山"
+  },
+  {
+   "kind": "place",
+   "reading": "びんご",
+   "surface": "備後"
+  },
+  {
+   "kind": "place",
+   "reading": "びっちゅう",
+   "surface": "備中"
+  },
+  {
+   "kind": "place",
+   "reading": "びんごけんいき",
+   "surface": "備後圏域"
+  },
+  {
+   "kind": "place",
+   "reading": "ふかつけん",
+   "surface": "深津県"
+  },
+  {
+   "kind": "place",
+   "reading": "おだけん",
+   "surface": "小田県"
+  },
+  {
+   "kind": "place",
+   "reading": "なかく",
+   "surface": "中区"
+  },
+  {
+   "kind": "person",
+   "reading": "もうりてるもと",
+   "surface": "毛利輝元"
+  },
+  {
+   "kind": "person",
+   "reading": "みずのかつなり",
+   "surface": "水野勝成"
+  },
+  {
+   "kind": "person",
+   "reading": "せんださだあき",
+   "surface": "千田貞暁"
+  },
+  {
+   "kind": "facility",
+   "reading": "ひろしまじょう",
+   "surface": "広島城"
+  },
+  {
+   "kind": "facility",
+   "reading": "ふくやまじょう",
+   "surface": "福山城"
+  },
+  {
+   "kind": "facility",
+   "reading": "うじなこう",
+   "surface": "宇品港"
+  },
+  {
+   "kind": "facility",
+   "reading": "うじなせん",
+   "surface": "宇品線"
+  },
+  {
+   "kind": "facility",
+   "reading": "さんようてつどう",
+   "surface": "山陽鉄道"
+  },
+  {
+   "kind": "facility",
+   "reading": "ひろしまだいほんえい",
+   "surface": "広島大本営"
+  },
+  {
+   "kind": "facility",
+   "reading": "ていこくぎかい",
+   "surface": "帝国議会"
+  },
+  {
+   "kind": "term",
+   "reading": "にほんこうかん",
+   "surface": "日本鋼管"
+  },
+  {
+   "kind": "term",
+   "reading": "こくせいちょうさ",
+   "surface": "国勢調査"
+  },
+  {
+   "kind": "term",
+   "reading": "せいぞうひんしゅっかがくとう",
+   "surface": "製造品出荷額等"
+  },
+  {
+   "kind": "term",
+   "reading": "ちゅうやかんじんこうひりつ",
+   "surface": "昼夜間人口比率"
+  },
+  {
+   "kind": "term",
+   "reading": "はいはんちけん",
+   "surface": "廃藩置県"
+  },
+  {
+   "kind": "term",
+   "reading": "ふけんとうごう",
+   "surface": "府県統合"
+  },
+  {
+   "kind": "term",
+   "reading": "さんかくす",
+   "surface": "三角州"
+  },
+  {
+   "kind": "term",
+   "reading": "かんたく",
+   "surface": "干拓"
+  },
+  {
+   "kind": "term",
+   "reading": "ひがた",
+   "surface": "干潟"
+  },
+  {
+   "kind": "term",
+   "reading": "とおあさ",
+   "surface": "遠浅"
+  },
+  {
+   "kind": "term",
+   "reading": "そこう",
+   "surface": "粗鋼"
+  },
+  {
+   "kind": "term",
+   "reading": "せいれいしていとし",
+   "surface": "政令指定都市"
+  },
+  {
+   "kind": "term",
+   "reading": "りんかいこうぎょうとし",
+   "surface": "臨海工業都市"
+  },
+  {
+   "kind": "term",
+   "reading": "こういきちゅうしんとし",
+   "surface": "広域中心都市"
+  },
+  {
+   "kind": "term",
+   "reading": "てっと",
+   "surface": "鉄都"
+  },
+  {
+   "kind": "term",
+   "reading": "えっきょう",
+   "surface": "越境"
+  },
+  {
+   "kind": "term",
+   "reading": "にゅうほう",
+   "surface": "入封"
+  },
+  {
+   "kind": "term",
+   "reading": "ちっこう",
+   "surface": "築港"
+  },
+  {
+   "kind": "term",
+   "reading": "ふせつ",
+   "surface": "敷設"
+  },
+  {
+   "kind": "term",
+   "reading": "とっかんこうじ",
+   "surface": "突貫工事"
+  },
+  {
+   "kind": "term",
+   "reading": "ちゅうすう",
+   "surface": "中枢"
+  },
+  {
+   "kind": "term",
+   "reading": "せつがん",
+   "surface": "接岸"
+  },
+  {
+   "kind": "term",
+   "reading": "きかん",
+   "surface": "帰還"
+  },
+  {
+   "kind": "term",
+   "reading": "こうぎょうとうけい",
+   "surface": "工業統計"
+  },
+  {
+   "kind": "term",
+   "reading": "じぎょうしょすう",
+   "surface": "事業所数"
+  }
+ ],
+ "scenes": [
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "なぜ同じ広島県で73万人もの差がついたのか",
+   "chapter_title": "導入",
+   "highlight_tokens": [
+    "117万人",
+    "44万人",
+    "73万差"
+   ],
+   "narration": "同じ広島県で広島市は117万人、福山市は44万人。実は福山、ある物差しで広島を上回るんです。なぜ73万差がついたのでしょうか？",
+   "scene_id": "s01",
+   "story_beat": "cold_open",
+   "visual_spec": {
+    "callout_label": "2025年国勢調査の人口差",
+    "callout_value": "73.1万人差",
+    "headline": "広島と福山 73万人差の謎",
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 15,
+     "bearing_start": -20,
+     "camera_motion": "fly_in",
+     "lat": 34.44,
+     "lon": 132.92,
+     "pitch": 52,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 34.3853,
+      "lon": 132.4553,
+      "name": "広島市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.4892,
+      "lon": 133.3614,
+      "name": "福山市"
+     }
+    ],
+    "source_citation": "総務省統計局「令和7年国勢調査」",
+    "source_ids": [
+     0
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和7年（2025年）国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2025/index.html"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "visual_type": "earth_3d",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "同じ広島県で広島市は117万人、福山市は44万人。",
+    "実は福山、ある物差しで広島を上回るんです。",
+    "なぜ73万差がついたのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "highlight_tokens": [
+    "2025年国勢調査",
+    "出荷額",
+    "逆転"
+   ],
+   "narration": "2025年国勢調査と工場の出荷額を物差しに、2市の差をたどります。数え方を変えると、大小が逆転します。",
+   "scene_id": "s02",
+   "story_beat": "yardstick",
+   "visual_spec": {
+    "headline": "3つの軸で2都市を比べる",
+    "map_style": "night_lights",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.35,
+     "lon": 133.15,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "night_lights": {
+     "comparison_stats": [
+      {
+       "accent_color": "gold",
+       "highlight": true,
+       "label": "広島市（2025年）",
+       "side": "left",
+       "subtext": "中四国第1位",
+       "value": "117.2万人"
+      },
+      {
+       "accent_color": "cyan",
+       "highlight": true,
+       "label": "福山市（2025年）",
+       "side": "right",
+       "subtext": "中四国第5位",
+       "value": "44.0万人"
+      }
+     ],
+     "definition_note": "物差し：2025年国勢調査人口・1人あたり出荷額・履歴",
+     "dim_non_highlighted": true,
+     "eyebrow": "瀬戸内海沿岸の都市集積",
+     "featured_cities": [
+      {
+       "highlight": true,
+       "lat": 34.3853,
+       "lon": 132.4553,
+       "name": "広島市",
+       "note": "県庁所在地・政令指定都市",
+       "population_label": "117.2万人",
+       "reveal_order": 1,
+       "side": "left"
+      },
+      {
+       "highlight": true,
+       "lat": 34.4892,
+       "lon": 133.3614,
+       "name": "福山市",
+       "note": "ものづくり拠点",
+       "population_label": "44.0万人",
+       "reveal_order": 2,
+       "side": "right"
+      },
+      {
+       "highlight": false,
+       "lat": 34.6551,
+       "lon": 133.9195,
+       "name": "岡山市",
+       "population_label": "70.7万人",
+       "reveal_order": 3,
+       "side": "auto"
+      },
+      {
+       "highlight": false,
+       "lat": 34.3428,
+       "lon": 134.0466,
+       "name": "高松市",
+       "population_label": "40.7万人",
+       "reveal_order": 4,
+       "side": "auto"
+      }
+     ],
+     "highlight_prefectures": [
+      "広島県"
+     ],
+     "highlight_region_label": "広島県",
+     "imagery_disclaimer": "人口・統計データに基づくイメージ表現",
+     "use_viirs_backdrop": true
+    },
+    "source_citation": "総務省統計局「令和7年国勢調査」",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和7年（2025年）国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2025/index.html"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "visual_type": "map_night_lights",
+   "show_chapter_card": false,
+   "chapter_subtitle": "なぜ同じ広島県で73万人もの差がついたのか",
+   "subtitle_lines": [
+    "2025年国勢調査と工場の出荷額を物差しに、",
+    "2市の差をたどります。",
+    "数え方を変えると、大小が逆転します。"
+   ]
+  },
+  {
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "highlight_tokens": [
+    "1920年",
+    "5.4倍"
+   ],
+   "narration": "実は1920年の時点で、すでに広島16万人、福山3万人と、5.4倍の大差がついていました。",
+   "scene_id": "s03",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "chart_data": {
+     "chart_type": "bar",
+     "footnote": "大正9年（1920年）第1回国勢調査時点の比較",
+     "items": [
+      {
+       "highlight": true,
+       "label": "広島市",
+       "note": "全国8位",
+       "value": 16.1
+      },
+      {
+       "highlight": false,
+       "label": "福山市",
+       "note": "約3.0万人",
+       "value": 3
+      }
+     ],
+     "subtitle": "第1回国勢調査における両市の人口規模",
+     "title": "1920年時点の人口比較",
+     "unit": "万人",
+     "y_axis_label": "人口（万人）"
+    },
+    "headline": "1920年にすでに5.4倍差",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.44,
+     "lon": 132.92,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "source_citation": "総務省統計局「大正9年国勢調査」／広島市・福山市統計",
+    "source_ids": [
+     3,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "広島市統計書・市域の変遷と合併の歩み・工業統計調査結果",
+      "publisher_or_institution": "広島市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "福山市統計書・市政のあゆみ・工業統計調査結果",
+      "publisher_or_institution": "福山市",
+      "year": "2025",
+      "category": "local_history",
+      "url": "https://www.city.fukuyama.hiroshima.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "なぜ同じ広島県で73万人もの差がついたのか",
+   "subtitle_lines": [
+    "実は1920年の時点で、すでに広島16万人、",
+    "福山3万人と、5.4倍の大差がついていました。"
+   ]
+  },
+  {
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "highlight_tokens": [
+    "岡山県",
+    "県境をまたぐ工場"
+   ],
+   "narration": "なぜ明治に大差がつき、なぜ福山は一時岡山県に入り、県境をまたぐ工場を持ったのでしょうか？",
+   "scene_id": "s04",
+   "story_beat": "clue",
+   "visual_spec": {
+    "headline": "港と県境と鉄が分けた道",
+    "map_overlay": {
+     "banner_text": "広島湾・明治の県境・備後臨海部をつなぐ3つの謎",
+     "highlight_regions": [
+      {
+       "admin_level": "prefecture",
+       "name": "広島県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "name": "岡山県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 34.44,
+     "lon": 132.95,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 34.3517,
+      "lon": 132.4631,
+      "name": "宇品港"
+     },
+     {
+      "kind": "factory",
+      "lat": 34.455,
+      "lon": 133.435,
+      "name": "福山臨海工業地帯"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "2市の対比軸",
+      "mode_label": "瀬戸内軸",
+      "waypoints": [
+       {
+        "lat": 34.3853,
+        "lon": 132.4553
+       },
+       {
+        "lat": 34.4892,
+        "lon": 133.3614
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院／広島市史／福山市史",
+    "source_ids": [
+     2,
+     3,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "historical_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "広島市統計書・市域の変遷と合併の歩み・工業統計調査結果",
+      "publisher_or_institution": "広島市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "福山市統計書・市政のあゆみ・工業統計調査結果",
+      "publisher_or_institution": "福山市",
+      "year": "2025",
+      "category": "local_history",
+      "url": "https://www.city.fukuyama.hiroshima.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "visual_type": "map_vector_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "なぜ同じ広島県で73万人もの差がついたのか",
+   "subtitle_lines": [
+    "なぜ明治に大差がつき、",
+    "なぜ福山は一時岡山県に入り、",
+    "県境をまたぐ工場を持ったのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "県都ではないのに44万人、でも広島とは73万人差",
+   "chapter_title": "通説の検証",
+   "highlight_tokens": [
+    "県庁所在地",
+    "117万1,915人",
+    "44万0,422人"
+   ],
+   "narration": "広島が大きいのは県庁所在地だからで、福山は地方の城下町だから小さい。そう思われがちですよね。2025年国勢調査の確定値では、広島市が117万1,915人、福山市が44万0,422人です。しかし地図と順位表を並べてみると、その常識はすぐ崩れます。",
+   "scene_id": "s05",
+   "story_beat": "misconception",
+   "visual_spec": {
+    "callout_label": "広島市と福山市の人口比",
+    "callout_value": "約2.66倍",
+    "headline": "県庁所在地だから大きい？",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "name": "広島市",
+       "prefecture": "広島県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "name": "福山市",
+       "prefecture": "広島県",
+       "show_label": true,
+       "style": "blue_contour"
+      }
+     ]
+    },
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 34.44,
+     "lon": 132.92,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 34.3853,
+      "lon": 132.4553,
+      "name": "広島市（117.2万人）"
+     },
+     {
+      "kind": "city",
+      "lat": 34.4892,
+      "lon": 133.3614,
+      "name": "福山市（44.0万人）"
+     }
+    ],
+    "source_citation": "総務省統計局「令和7年国勢調査」／国土地理院",
+    "source_ids": [
+     0,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和7年（2025年）国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2025/index.html"
+     },
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "historical_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_standard",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "広島が大きいのは県庁所在地だからで、",
+    "福山は地方の城下町だから小さい。",
+    "そう思われがちですよね。",
+    "2025年国勢調査の確定値では、",
+    "広島市が117万1,915人、",
+    "福山市が44万0,422人です。",
+    "しかし地図と順位表を並べてみると、",
+    "その常識はすぐ崩れます。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "通説の検証",
+   "highlight_tokens": [
+    "第5位",
+    "高松市",
+    "40万6,893人"
+   ],
+   "narration": "中四国の都市ランキングを見ると、福山市は堂々の第5位です。四国の玄関口で県庁所在地でもある香川県高松市の40万6,893人を、約3万3千人も上回っています。つまり福山市は、県庁所在地ではないのに、一つの県都をしのぐ大都市へと育っているのです。",
+   "scene_id": "s06",
+   "story_beat": "twist",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "cyan",
+       "label": "福山市",
+       "text": "県都・高松市より約3.3万人多い"
+      }
+     ],
+     "chart_type": "horizontal_bar",
+     "footnote": "総務省統計局「令和7年国勢調査」確定値",
+     "items": [
+      {
+       "highlight": true,
+       "label": "1位 広島市",
+       "value": 117.2
+      },
+      {
+       "highlight": false,
+       "label": "2位 岡山市",
+       "value": 70.7
+      },
+      {
+       "highlight": false,
+       "label": "3位 松山市",
+       "value": 49.7
+      },
+      {
+       "highlight": false,
+       "label": "4位 倉敷市",
+       "value": 46.2
+      },
+      {
+       "highlight": true,
+       "label": "5位 福山市",
+       "note": "非県都で5位",
+       "value": 44
+      },
+      {
+       "highlight": false,
+       "label": "6位 高松市",
+       "note": "香川県庁所在地",
+       "value": 40.7
+      }
+     ],
+     "subtitle": "2025年国勢調査確定値による中四国主要都市の人口",
+     "title": "中国・四国地方 主要都市人口ランキング",
+     "unit": "万人",
+     "x_axis_label": "人口（万人）"
+    },
+    "headline": "中四国5位、県都・高松超え",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.35,
+     "lon": 133.35,
+     "pitch": 0,
+     "zoom": 7
+    },
+    "source_citation": "総務省統計局「令和7年国勢調査」",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和7年（2025年）国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2025/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "県都ではないのに44万人、でも広島とは73万人差",
+   "subtitle_lines": [
+    "中四国の都市ランキングを見ると、",
+    "福山市は堂々の第5位です。",
+    "四国の玄関口で県庁所在地でも",
+    "ある香川県高松市の40万6,893人を、",
+    "約3万3千人も上回っています。",
+    "つまり福山市は、県庁所在地ではないのに、",
+    "一つの県都をしのぐ大都市へと育っているのです。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "通説の検証",
+   "highlight_tokens": [
+    "73万1,493人",
+    "岡山市",
+    "4.4パーセント減"
+   ],
+   "narration": "一方で広島市との差は、73万1,493人に達します。これは中四国2位の政令指定都市、岡山市の人口約70万7千人が、まるごと1つ以上すっぽり収まる規模です。さらに2020年からの5年間で、広島は2.4パーセント減、福山は4.4パーセント減と差が開きました。",
+   "scene_id": "s07",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "headline": "73万人差は岡山市1つ分超",
+    "literature_card": {
+     "author_or_institution": "総務省統計局",
+     "citation_text": "総務省統計局「令和7年国勢調査 人口等基本集計結果」（2025年）",
+     "commentary_focus": "人口差と直近5年の増減率比較",
+     "display_style": "paper_excerpt",
+     "excerpt_quote": "令和7年国勢調査確定値：広島市1,171,915人（2020年比約2.4%減）、福山市440,422人（同4.4%減）。両市の人口差は731,493人。",
+     "highlight_phrases": [
+      "1,171,915人",
+      "440,422人",
+      "731,493人"
+     ],
+     "key_points": [
+      "人口差73.1万人は岡山市（70.7万人）1市分以上",
+      "直近5年の減少率は福山市（-4.4%）の方が大きい"
+     ],
+     "page_or_section": "人口等基本集計結果",
+     "publication_year": "2025年",
+     "source_category": "statistics",
+     "source_title": "令和7年（2025年）国勢調査 人口等基本集計結果"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.44,
+     "lon": 132.92,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "source_citation": "総務省統計局「令和2年・令和7年国勢調査」",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和7年（2025年）国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2025/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "show_chapter_card": false,
+   "chapter_subtitle": "県都ではないのに44万人、でも広島とは73万人差",
+   "subtitle_lines": [
+    "一方で広島市との差は、73万1,493人に達します。",
+    "これは中四国2位の政令指定都市、",
+    "岡山市の人口約70万7千人が、",
+    "まるごと1つ以上すっぽり収まる規模です。",
+    "さらに2020年からの5年間で、",
+    "広島は2.4パーセント減、",
+    "福山は4.4パーセント減と差が開きました。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "通説の検証",
+   "highlight_tokens": [
+    "昼夜間人口比率",
+    "168.6パーセント",
+    "99.1パーセント"
+   ],
+   "narration": "2020年の国勢調査では、昼夜間人口比率にも違いが出ます。広島市は101.0パーセント、中心の中区は168.6パーセントに達する昼間流入型です。対する福山市は99.1パーセントと均衡しています。なぜ同じ瀬戸内の城下町から、これほど違う構造が生まれたのでしょうか？",
+   "scene_id": "s08",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "昼に膨らむ広島、均衡の福山",
+    "image_caption": "広島市中区・紙屋町周辺の都心部（広島県広島市）",
+    "image_query": "Kamiyacho Naka-ku downtown Hiroshima",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 34.395,
+     "lon": 132.457,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "media_kind": "photo",
+    "source_citation": "総務省統計局「令和2年国勢調査」",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年（2020年）国勢調査 従業地・通学地による人口・産業等集計",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "県都ではないのに44万人、でも広島とは73万人差",
+   "subtitle_lines": [
+    "2020年の国勢調査では、",
+    "昼夜間人口比率にも違いが出ます。",
+    "広島市は101.0パーセント、",
+    "中心の中区は168.6パーセントに",
+    "達する昼間流入型です。",
+    "対する福山市は99.1パーセントと均衡しています。",
+    "なぜ同じ瀬戸内の城下町から、",
+    "これほど違う構造が生まれたのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "似た干拓城下町から、明治の「岡山県」時代へ",
+   "chapter_title": "起点の章",
+   "highlight_tokens": [
+    "太田川",
+    "芦田川",
+    "干拓"
+   ],
+   "narration": "時計の針を江戸時代へ戻しましょう。広島は太田川の河口に広がる三角州に、福山は芦田川の河口に開けた城下町です。どちらも海と川が運んだ土砂を干拓して街を広げた点では、よく似た条件でした。しかし地形図を比べると、背後の平野と水路の広がりに違いが見えてきます。",
+   "scene_id": "s09",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "2つの川が作った干拓城下町",
+    "map_overlay": {
+     "eyebrow": "河川地形と城下町の基盤",
+     "info_cards": [
+      {
+       "accent_color": "cyan",
+       "lat": 34.3853,
+       "lon": 132.4553,
+       "side": "left",
+       "stat_value": "太田川デルタ",
+       "subtext": "6本の分流が作る低平地",
+       "title": "広島の基盤"
+      },
+      {
+       "accent_color": "orange",
+       "lat": 34.4892,
+       "lon": 133.3614,
+       "side": "right",
+       "stat_value": "芦田川河口",
+       "subtext": "干潟と湿地を干拓した新田",
+       "title": "福山の基盤"
+      }
+     ]
+    },
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 34.44,
+     "lon": 132.92,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "routes": [
+     {
+      "kind": "river",
+      "label": "太田川水系",
+      "mode_label": "一級河川",
+      "osm_query_name": "太田川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 34.51,
+        "lon": 132.51
+       },
+       {
+        "lat": 34.43,
+        "lon": 132.47
+       },
+       {
+        "lat": 34.37,
+        "lon": 132.45
+       }
+      ]
+     },
+     {
+      "kind": "river",
+      "label": "芦田川水系",
+      "mode_label": "一級河川",
+      "osm_query_name": "芦田川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 34.55,
+        "lon": 133.24
+       },
+       {
+        "lat": 34.49,
+        "lon": 133.34
+       },
+       {
+        "lat": 34.44,
+        "lon": 133.38
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院／広島城公式資料／福山市史",
+    "source_ids": [
+     2,
+     3,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "historical_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "広島市統計書・市域の変遷と合併の歩み・工業統計調査結果",
+      "publisher_or_institution": "広島市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "福山市統計書・市政のあゆみ・工業統計調査結果",
+      "publisher_or_institution": "福山市",
+      "year": "2025",
+      "category": "local_history",
+      "url": "https://www.city.fukuyama.hiroshima.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "visual_type": "map_hydrology",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "時計の針を江戸時代へ戻しましょう。",
+    "広島は太田川の河口に広がる三角州に、",
+    "福山は芦田川の河口に開けた城下町です。",
+    "どちらも海と川が運んだ土砂を",
+    "干拓して街を広げた点では、",
+    "よく似た条件でした。",
+    "しかし地形図を比べると、",
+    "背後の平野と水路の広がりに違いが見えてきます。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "起点の章",
+   "highlight_tokens": [
+    "1589年",
+    "毛利輝元",
+    "広島城"
+   ],
+   "narration": "太田川下流の断面図を見ると、標高数メートルの平らな三角州を、急峻な中国山地がぐるりと囲んでいます。1589年に毛利輝元が広島城を築いて以来、歴代藩主が治水と干拓を重ねて市街地を広げました。この広大な低地が、のちに百万都市の器になっていくのです。",
+   "scene_id": "s10",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "太田川デルタと背後の山地",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.42,
+     "lon": 132.46,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 34.4026,
+      "lon": 132.4591,
+      "name": "広島城"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "road",
+      "label": "山地〜デルタ断面測線",
+      "mode_label": "標高断面",
+      "waypoints": [
+       {
+        "lat": 34.49,
+        "lon": 132.41
+       },
+       {
+        "lat": 34.4026,
+        "lon": 132.4591
+       },
+       {
+        "lat": 34.345,
+        "lon": 132.47
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院（色別標高図）／広島城公式資料",
+    "source_ids": [
+     2,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "historical_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "広島市統計書・市域の変遷と合併の歩み・工業統計調査結果",
+      "publisher_or_institution": "広島市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "visual_type": "terrain_profile",
+   "show_chapter_card": false,
+   "chapter_subtitle": "似た干拓城下町から、明治の「岡山県」時代へ",
+   "subtitle_lines": [
+    "太田川下流の断面図を見ると、",
+    "標高数メートルの平らな三角州を、",
+    "急峻な中国山地がぐるりと囲んでいます。",
+    "1589年に毛利輝元が広島城を築いて以来、",
+    "歴代藩主が治水と干拓を重ねて市街地を広げました。",
+    "この広大な低地が、",
+    "のちに百万都市の器になっていくのです。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "起点の章",
+   "highlight_tokens": [
+    "1619年",
+    "水野勝成",
+    "福山城"
+   ],
+   "narration": "一方の福山も負けてはいません。1619年、徳川家康の従兄弟である水野勝成が備後10万石で入封します。勝成は常興寺山に福山城を築くと同時に、芦田川河口周辺の干潟や湿地帯の干拓を推し進めました。こうして城下町と新田が整い、備後地方の中核が誕生します。",
+   "scene_id": "s11",
+   "story_beat": "episode",
+   "visual_spec": {
+    "document_meta": {
+     "document_type": "architecture",
+     "publisher": "福山城博物館・福山市史",
+     "title": "福山城築城と城下町・干拓図関連資料",
+     "year": "1619年〜"
+    },
+    "headline": "1619年 水野勝成の築城",
+    "image_caption": "水野勝成が築いた福山城天守（広島県福山市）",
+    "image_query": "Fukuyama Castle keep Fukuyama Hiroshima",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.4909,
+     "lon": 133.3611,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "media_kind": "archive",
+    "source_citation": "福山城博物館／福山市史",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "福山市統計書・市政のあゆみ・工業統計調査結果",
+      "publisher_or_institution": "福山市",
+      "year": "2025",
+      "category": "local_history",
+      "url": "https://www.city.fukuyama.hiroshima.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "visual_type": "document_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "似た干拓城下町から、明治の「岡山県」時代へ",
+   "subtitle_lines": [
+    "一方の福山も負けてはいません。",
+    "1619年、徳川家康の従兄弟である水野勝成が",
+    "備後10万石で入封します。",
+    "勝成は常興寺山に福山城を築くと同時に、",
+    "芦田川河口周辺の干潟や湿地帯の干拓を推し進めました。",
+    "こうして城下町と新田が整い、",
+    "備後地方の中核が誕生します。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "起点の章",
+   "highlight_tokens": [
+    "廃藩置県",
+    "深津県",
+    "岡山県"
+   ],
+   "narration": "ところが明治の廃藩置県で、福山は予想外の道をたどります。1871年に福山県が置かれた後、備中と統合されて深津県、のちの小田県となり、県庁は今の岡山県笠岡市に置かれました。さらに1875年には、小田県全域がいったん岡山県へ統合されたのです。",
+   "scene_id": "s12",
+   "story_beat": "twist",
+   "visual_spec": {
+    "headline": "明治初期、福山は岡山県だった",
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.48,
+     "lon": 133.42,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "source_citation": "福山市史／広島県史／明治九年太政官布告",
+    "source_ids": [
+     3,
+     4
+    ],
+    "timeline_events": [
+     {
+      "detail": "毛利輝元が太田川河口に築城",
+      "highlight": false,
+      "title": "広島城築城",
+      "year": "1589年"
+     },
+     {
+      "detail": "水野勝成が入封し干拓推進",
+      "highlight": true,
+      "title": "福山城築城",
+      "year": "1619年"
+     },
+     {
+      "detail": "福山県から深津・小田県へ",
+      "highlight": true,
+      "title": "県庁は笠岡に",
+      "year": "1871年"
+     },
+     {
+      "detail": "小田県全域が岡山県へ統合",
+      "highlight": true,
+      "title": "岡山県へ編入",
+      "year": "1875年"
+     },
+     {
+      "detail": "旧備後地域が広島県へ移管",
+      "highlight": true,
+      "title": "広島県へ移管",
+      "year": "1876年"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "広島市統計書・市域の変遷と合併の歩み・工業統計調査結果",
+      "publisher_or_institution": "広島市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "福山市統計書・市政のあゆみ・工業統計調査結果",
+      "publisher_or_institution": "福山市",
+      "year": "2025",
+      "category": "local_history",
+      "url": "https://www.city.fukuyama.hiroshima.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "timeline",
+   "show_chapter_card": false,
+   "chapter_subtitle": "似た干拓城下町から、明治の「岡山県」時代へ",
+   "subtitle_lines": [
+    "ところが明治の廃藩置県で、",
+    "福山は予想外の道をたどります。",
+    "1871年に福山県が置かれた後、",
+    "備中と統合されて深津県、のちの小田県となり、",
+    "県庁は今の岡山県笠岡市に置かれました。",
+    "さらに1875年には、",
+    "小田県全域がいったん岡山県へ統合されたのです。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "起点の章",
+   "highlight_tokens": [
+    "1876年",
+    "1920年",
+    "5.4倍差"
+   ],
+   "narration": "1876年4月の第2次府県統合で、旧備後国は岡山県から切り離され、広島県へ移管されました。こうして同じ県に落ち着きますが、1920年の時点で人口は16.1万人対3.0万人、すでに5.4倍差です。明治の広島だけを別格へ押し上げた転換点は何だったのでしょうか？",
+   "scene_id": "s13",
+   "story_beat": "rehook",
+   "visual_spec": {
+    "headline": "1876年移管、そして5.4倍差",
+    "map_overlay": {
+     "banner_text": "1875〜1876年 旧備後国の行政管轄の変遷",
+     "highlight_regions": [
+      {
+       "admin_level": "prefecture",
+       "name": "広島県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "name": "岡山県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 34.48,
+     "lon": 133.3,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 34.505,
+      "lon": 133.5067,
+      "name": "笠岡（旧小田県庁）"
+     },
+     {
+      "kind": "city",
+      "lat": 34.4892,
+      "lon": 133.3614,
+      "name": "福山"
+     },
+     {
+      "kind": "city",
+      "lat": 34.3853,
+      "lon": 132.4553,
+      "name": "広島"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "1876年 旧備後を広島県へ移管",
+      "mode_label": "行政移管",
+      "waypoints": [
+       {
+        "lat": 34.505,
+        "lon": 133.5067
+       },
+       {
+        "lat": 34.4892,
+        "lon": 133.3614
+       },
+       {
+        "lat": 34.3853,
+        "lon": 132.4553
+       }
+      ]
+     }
+    ],
+    "source_citation": "広島県史・明治九年太政官布告／総務省国勢調査",
+    "source_ids": [
+     3,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "広島市統計書・市域の変遷と合併の歩み・工業統計調査結果",
+      "publisher_or_institution": "広島市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "福山市統計書・市政のあゆみ・工業統計調査結果",
+      "publisher_or_institution": "福山市",
+      "year": "2025",
+      "category": "local_history",
+      "url": "https://www.city.fukuyama.hiroshima.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "visual_type": "map_vector_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "似た干拓城下町から、明治の「岡山県」時代へ",
+   "subtitle_lines": [
+    "1876年4月の第2次府県統合で、",
+    "旧備後国は岡山県から切り離され、",
+    "広島県へ移管されました。",
+    "こうして同じ県に落ち着きますが、",
+    "1920年の時点で人口は16.1万人対3.0万人、",
+    "すでに5.4倍差です。",
+    "明治の広島だけを別格へ",
+    "押し上げた転換点は何だったのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "宇品港・山陽鉄道・大本営、そして戦後の大合併",
+   "chapter_title": "分岐点の章",
+   "highlight_tokens": [
+    "千田貞暁",
+    "宇品港",
+    "1889年"
+   ],
+   "narration": "鍵は、広島が海の玄関口を自力で造り替えたことにあります。遠浅で大型船が近づけなかった広島湾で、県令の千田貞暁が1884年に宇品港の築港へ踏み切り、1889年に完成させました。この港の誕生が、のちの国家的な投資を広島へ呼び込む受け皿になります。",
+   "scene_id": "s14",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "1889年 千田貞暁の宇品築港",
+    "map_overlay": {
+     "eyebrow": "近代広島を拓いた人工港湾",
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "name": "広島市",
+       "prefecture": "広島県",
+       "show_label": false,
+       "style": "blue_contour"
+      }
+     ],
+     "show_coastline_highlight": true
+    },
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 34.355,
+     "lon": 132.462,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 34.3517,
+      "lon": 132.4631,
+      "name": "宇品港（現・広島港）"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "coastline",
+      "label": "宇品・広島湾岸の築港ライン",
+      "mode_label": "海岸線",
+      "waypoints": [
+       {
+        "lat": 34.369,
+        "lon": 132.435
+       },
+       {
+        "lat": 34.361,
+        "lon": 132.452
+       },
+       {
+        "lat": 34.3517,
+        "lon": 132.4631
+       },
+       {
+        "lat": 34.355,
+        "lon": 132.478
+       },
+       {
+        "lat": 34.365,
+        "lon": 132.495
+       }
+      ]
+     }
+    ],
+    "source_citation": "広島市公文書館／広島市史／国土地理院",
+    "source_ids": [
+     2,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "historical_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "広島市統計書・市域の変遷と合併の歩み・工業統計調査結果",
+      "publisher_or_institution": "広島市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_coastline_glow",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "鍵は、",
+    "広島が海の玄関口を自力で造り替えたことにあります。",
+    "遠浅で大型船が近づけなかった広島湾で、",
+    "県令の千田貞暁が1884年に宇品港の築港へ踏み切り、",
+    "1889年に完成させました。",
+    "この港の誕生が、",
+    "のちの国家的な投資を広島へ呼び込む受け皿になります。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "分岐点の章",
+   "highlight_tokens": [
+    "1894年6月",
+    "山陽鉄道",
+    "宇品線"
+   ],
+   "narration": "1894年6月、ついに山陽鉄道が広島駅まで開通します。直後に日清戦争が勃発すると、軍は広島駅から宇品港までを結ぶ宇品線を、わずか2週間余りの突貫工事で敷設しました。鉄道と大型港湾が直結したことで、広島は国内屈指の輸送拠点へと変貌したのです。",
+   "scene_id": "s15",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "callout_label": "宇品線突貫工事の期間",
+    "callout_value": "2週間余り",
+    "headline": "山陽鉄道と宇品線の直結",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 34.375,
+     "lon": 132.47,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 34.3977,
+      "lon": 132.4754,
+      "name": "広島駅"
+     },
+     {
+      "kind": "port",
+      "lat": 34.3517,
+      "lon": 132.4631,
+      "name": "宇品港"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "rail",
+      "label": "山陽鉄道（1894年開通）",
+      "mode_label": "幹線鉄道",
+      "waypoints": [
+       {
+        "lat": 34.43,
+        "lon": 132.68
+       },
+       {
+        "lat": 34.3977,
+        "lon": 132.4754
+       }
+      ]
+     },
+     {
+      "kind": "rail",
+      "label": "宇品線（1894年敷設）",
+      "mode_label": "港湾直結線",
+      "waypoints": [
+       {
+        "lat": 34.3977,
+        "lon": 132.4754
+       },
+       {
+        "lat": 34.382,
+        "lon": 132.475
+       },
+       {
+        "lat": 34.3517,
+        "lon": 132.4631
+       }
+      ]
+     }
+    ],
+    "source_citation": "広島市公文書館／広島市史／国土地理院",
+    "source_ids": [
+     2,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "historical_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "広島市統計書・市域の変遷と合併の歩み・工業統計調査結果",
+      "publisher_or_institution": "広島市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "visual_type": "map_route",
+   "show_chapter_card": false,
+   "chapter_subtitle": "宇品港・山陽鉄道・大本営、そして戦後の大合併",
+   "subtitle_lines": [
+    "1894年6月、",
+    "ついに山陽鉄道が広島駅まで開通します。",
+    "直後に日清戦争が勃発すると、",
+    "軍は広島駅から宇品港までを結ぶ宇品線を、",
+    "わずか2週間余りの突貫工事で敷設しました。",
+    "鉄道と大型港湾が直結したことで、",
+    "広島は国内屈指の輸送拠点へと変貌したのです。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "分岐点の章",
+   "highlight_tokens": [
+    "広島大本営",
+    "帝国議会",
+    "臨時首都"
+   ],
+   "narration": "そして1894年9月、広島城内に広島大本営が移され、10月には第7回帝国議会も開かれました。つまり広島は、一時的に日本の首都機能が置かれる臨時首都となったのです。この国家の中枢としての経験とインフラ集積が、1920年の5.4倍差を決定づけました。",
+   "scene_id": "s16",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "1894年 臨時首都・広島大本営",
+    "literature_card": {
+     "author_or_institution": "国立公文書館アジア歴史資料センター・広島市史",
+     "citation_text": "国立公文書館アジア歴史資料センター「明治二十七八年戦役・広島大本営関係資料」（1894年）",
+     "commentary_focus": "1894年の大本営移転と臨時帝国議会開催",
+     "display_style": "quote_card",
+     "excerpt_quote": "1894年（明治27年）9月、広島大本営を広島城内に設置。翌10月には第7回帝国議会が広島で開かれ、輸送・軍事・政治の中枢機能が集中した。",
+     "highlight_phrases": [
+      "広島大本営",
+      "第7回帝国議会",
+      "中枢機能"
+     ],
+     "key_points": [
+      "宇品築港と山陽鉄道開通直後の国家投資集中",
+      "1920年第1回国勢調査で全国8位（160,510人）へ到達"
+     ],
+     "page_or_section": "明治二十七八年戦役関係資料",
+     "publication_year": "1894年",
+     "source_category": "primary_document",
+     "source_title": "明治二十七八年戦役・広島大本営関係資料"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.4026,
+     "lon": 132.4591,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "source_citation": "国立公文書館アジア歴史資料センター／広島市史",
+    "source_ids": [
+     3,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "広島市統計書・市域の変遷と合併の歩み・工業統計調査結果",
+      "publisher_or_institution": "広島市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "明治二十七八年戦役・広島大本営関係資料",
+      "publisher_or_institution": "国立公文書館アジア歴史資料センター",
+      "year": "1894",
+      "category": "primary_document",
+      "url": "https://www.jacar.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "show_chapter_card": false,
+   "chapter_subtitle": "宇品港・山陽鉄道・大本営、そして戦後の大合併",
+   "subtitle_lines": [
+    "そして1894年9月、",
+    "広島城内に広島大本営が移され、",
+    "10月には第7回帝国議会も開かれました。",
+    "つまり広島は、一時的に日本の首都機能が",
+    "置かれる臨時首都となったのです。",
+    "この国家の中枢としての経験とインフラ集積が、",
+    "1920年の5.4倍差を決定づけました。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "分岐点の章",
+   "highlight_tokens": [
+    "13万7,197人",
+    "1955年",
+    "政令指定都市"
+   ],
+   "narration": "1945年8月の原爆投下で、広島市の人口は戦前ピークの約42万人から、同年11月には13万7,197人へと激減します。しかし復興と帰還により1955年には約35万7千人へ回復しました。さらに1970年代の大合併を経て、1980年に中四国初の政令指定都市へ移行します。",
+   "scene_id": "s17",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "red",
+       "label": "1945年11月",
+       "text": "原爆投下後に13.7万人へ激減"
+      },
+      {
+       "color": "yellow",
+       "label": "1985年",
+       "text": "五日市町合併で100万人突破"
+      }
+     ],
+     "chart_type": "line",
+     "footnote": "広島市（当時市域〜合併後現市域）・福山市統計の確定値をプロット",
+     "items": [
+      {
+       "highlight": false,
+       "label": "1920年 広島",
+       "value": 16.1
+      },
+      {
+       "highlight": false,
+       "label": "1945年11月 広島",
+       "value": 13.7
+      },
+      {
+       "highlight": false,
+       "label": "1955年 広島",
+       "value": 35.7
+      },
+      {
+       "highlight": true,
+       "label": "1985年 広島",
+       "note": "100万人突破",
+       "value": 102.4
+      },
+      {
+       "highlight": true,
+       "label": "2025年 広島",
+       "value": 117.2
+      }
+     ],
+     "subtitle": "1920年〜2025年 広島市の主要時点における人口推移",
+     "title": "広島市の人口回復と100万都市への跳躍",
+     "unit": "万人",
+     "y_axis_label": "人口（万人）"
+    },
+    "headline": "原爆からの復興と100万人突破",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.3853,
+     "lon": 132.4553,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "source_citation": "広島市原爆戦災誌／広島市統計／総務省国勢調査",
+    "source_ids": [
+     0,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和7年（2025年）国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2025/index.html"
+     },
+     {
+      "title": "広島市統計書・市域の変遷と合併の歩み・工業統計調査結果",
+      "publisher_or_institution": "広島市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "宇品港・山陽鉄道・大本営、そして戦後の大合併",
+   "subtitle_lines": [
+    "1945年8月の原爆投下で、",
+    "広島市の人口は戦前ピークの約42万人から、",
+    "同年11月には13万7,",
+    "197人へと激減します。",
+    "しかし復興と帰還により1955年には",
+    "約35万7千人へ回復しました。",
+    "さらに1970年代の大合併を経て、",
+    "1980年に中四国初の政令指定都市へ移行します。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "分岐点の章",
+   "highlight_tokens": [
+    "100万人",
+    "14万0,603人",
+    "25万5,086人"
+   ],
+   "narration": "1985年の五日市町合併で、広島市は人口100万人を突破しました。一方、1960年時点の福山市はまだ14万0,603人にとどまっていました。それがわずか10年間で1.8倍の25万5,086人へと急増し、指折りの工業都市へ化けた理由はどこにあるのでしょうか？",
+   "scene_id": "s18",
+   "story_beat": "clue",
+   "visual_spec": {
+    "callout_label": "1985年の広島市人口",
+    "callout_value": "100万人超",
+    "headline": "85年100万突破、そして福山は",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "name": "広島市",
+       "prefecture": "広島県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "name": "福山市",
+       "prefecture": "広島県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ]
+    },
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 34.46,
+     "lon": 133.05,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 34.365,
+      "lon": 132.365,
+      "name": "五日市（1985年合併）"
+     },
+     {
+      "kind": "city",
+      "lat": 34.4892,
+      "lon": 133.3614,
+      "name": "福山市（1960年 14.1万人）"
+     }
+    ],
+    "source_citation": "広島市統計／福山市統計／総務省国勢調査",
+    "source_ids": [
+     3,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "広島市統計書・市域の変遷と合併の歩み・工業統計調査結果",
+      "publisher_or_institution": "広島市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "福山市統計書・市政のあゆみ・工業統計調査結果",
+      "publisher_or_institution": "福山市",
+      "year": "2025",
+      "category": "local_history",
+      "url": "https://www.city.fukuyama.hiroshima.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_elevation",
+   "show_chapter_card": false,
+   "chapter_subtitle": "宇品港・山陽鉄道・大本営、そして戦後の大合併",
+   "subtitle_lines": [
+    "1985年の五日市町合併で、",
+    "広島市は人口100万人を突破しました。",
+    "一方、1960年時点の福山市はまだ14万0,",
+    "603人にとどまっていました。",
+    "それがわずか10年間で1.8倍の25万5,",
+    "086人へと急増し、",
+    "指折りの工業都市へ化けた理由は",
+    "どこにあるのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "726万㎡の海面埋立と日本最大の製鉄所が生んだ急膨張",
+   "chapter_title": "変貌の章",
+   "highlight_tokens": [
+    "1961年10月",
+    "日本鋼管",
+    "芦田川"
+   ],
+   "narration": "転機は1961年10月に訪れます。福山市が日本鋼管、現在のJFEスチールの福山製鉄所を誘致する協定を結んだのです。決め手は2つありました。1つは、引野町や深安郡沖に広がる遠浅の海、もう1つは、一級河川の芦田川から安定して取れる豊富な工業用水です。",
+   "scene_id": "s19",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "1961年 巨大製鉄所の誘致",
+    "image_caption": "芦田川河口周辺と福山市の市街地（広島県福山市）",
+    "image_query": "Ashida River estuary Fukuyama Hiroshima",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 34.455,
+     "lon": 133.395,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "media_kind": "photo",
+    "source_citation": "福山市史／福山市工業用水資料",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "福山市統計書・市政のあゆみ・工業統計調査結果",
+      "publisher_or_institution": "福山市",
+      "year": "2025",
+      "category": "local_history",
+      "url": "https://www.city.fukuyama.hiroshima.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "転機は1961年10月に訪れます。",
+    "福山市が日本鋼管、現在のJFEスチールの福山製鉄所を",
+    "誘致する協定を結んだのです。",
+    "決め手は2つありました。",
+    "1つは、引野町や深安郡沖に広がる遠浅の海、",
+    "もう1つは、一級河川の芦田川から安定して",
+    "取れる豊富な工業用水です。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "変貌の章",
+   "highlight_tokens": [
+    "726万平方メートル",
+    "155個分",
+    "11万4千人"
+   ],
+   "narration": "埋め立て計画が決まった遠浅の海は、約726万平方メートル。東京ドーム約155個分に匹敵する広大な浅瀬が、大型船を直接横付けできる港湾用地へ生まれ変わりました。1965年の操業開始と翌年の松永市合併も重なり、10年間で人口は県都1つ分近い約11万4千人も増えたのです。",
+   "scene_id": "s20",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "headline": "海を726万㎡埋め立てた街",
+    "map_overlay": {
+     "eyebrow": "引野町・深安郡沖の海面埋立エリア",
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "name": "福山市",
+       "prefecture": "広島県",
+       "show_label": false,
+       "style": "amber_glow"
+      }
+     ],
+     "show_coastline_highlight": true
+    },
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 34.455,
+     "lon": 133.42,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "factory",
+      "lat": 34.455,
+      "lon": 133.435,
+      "name": "埋立用地（約726万㎡）"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "coastline",
+      "label": "引野・深安沖の臨海埋立岸線",
+      "mode_label": "海岸線",
+      "waypoints": [
+       {
+        "lat": 34.458,
+        "lon": 133.392
+       },
+       {
+        "lat": 34.452,
+        "lon": 133.412
+       },
+       {
+        "lat": 34.447,
+        "lon": 133.432
+       },
+       {
+        "lat": 34.45,
+        "lon": 133.455
+       },
+       {
+        "lat": 34.462,
+        "lon": 133.475
+       }
+      ]
+     }
+    ],
+    "source_citation": "福山市史／国土地理院／総務省国勢調査",
+    "source_ids": [
+     2,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "historical_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "福山市統計書・市政のあゆみ・工業統計調査結果",
+      "publisher_or_institution": "福山市",
+      "year": "2025",
+      "category": "local_history",
+      "url": "https://www.city.fukuyama.hiroshima.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_coastline_glow",
+   "show_chapter_card": false,
+   "chapter_subtitle": "726万㎡の海面埋立と日本最大の製鉄所が生んだ急膨張",
+   "subtitle_lines": [
+    "埋め立て計画が決まった遠浅の海は、",
+    "約726万平方メートル。",
+    "東京ドーム約155個分に匹敵する広大な浅瀬が、",
+    "大型船を直接横付けで",
+    "きる港湾用地へ生まれ変わりました。",
+    "1965年の操業開始と翌年の松永市合併も重なり、",
+    "10年間で人口は",
+    "県都1つ分近い約11万4千人も増えたのです。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "変貌の章",
+   "highlight_tokens": [
+    "大型船",
+    "芦田川",
+    "1,300万トン"
+   ],
+   "narration": "鉄づくりには、鉄鉱石を運ぶ大型船が接岸できる深い港と、炉を冷やす大量の真水が欠かせません。遠浅の海を掘り下げて土砂で埋め立てた用地と、すぐ西を流れる芦田川の水系が見事に噛み合いました。こうして福山は、年間約1,300万トンの粗鋼生産能力を誇る拠点となったのです。",
+   "scene_id": "s21",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "diagram_callouts": [
+     {
+      "detail": "726万㎡の遠浅海面を掘削・埋立し大型船が接岸",
+      "highlight": true,
+      "label": "深水港湾用地"
+     },
+     {
+      "detail": "一級河川・芦田川から冷却水を安定供給",
+      "highlight": true,
+      "label": "豊富な工業用水"
+     },
+     {
+      "detail": "福山地区単体で年間約1,300万トンの粗鋼能力",
+      "highlight": false,
+      "label": "製鉄所の生産規模"
+     }
+    ],
+    "headline": "水と深水港が支える製鉄拠点",
+    "illustration_prompt": "Editorial cross-section diagram of a coastal Japanese steelworks built on reclaimed land beside a wide river estuary, large ore carrier docked at a deep-water berth next to blast furnaces and cooling water intake pipes from a calm river, clean flat vector architectural illustration on soft neutral background, strictly no text, no labels, no numbers",
+    "illustration_style": "mechanism_map",
+    "image_caption": "臨海埋立製鉄所の立地メカニズム概念図",
+    "image_query": "coastal steelworks port river reclamation diagram",
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.455,
+     "lon": 133.42,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "media_kind": "illustration",
+    "source_citation": "福山市工業用水資料／JFEスチール西日本製鉄所概要",
+    "source_ids": [
+     4,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "福山市統計書・市政のあゆみ・工業統計調査結果",
+      "publisher_or_institution": "福山市",
+      "year": "2025",
+      "category": "local_history",
+      "url": "https://www.city.fukuyama.hiroshima.jp/"
+     },
+     {
+      "title": "西日本製鉄所（福山地区）概要",
+      "publisher_or_institution": "JFEスチール株式会社",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.jfe-steel.co.jp/company/works/west.html"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "visual_type": "illustration_diagram",
+   "show_chapter_card": false,
+   "chapter_subtitle": "726万㎡の海面埋立と日本最大の製鉄所が生んだ急膨張",
+   "subtitle_lines": [
+    "鉄づくりには、",
+    "鉄鉱石を運ぶ大型船が接岸できる深い港と、",
+    "炉を冷やす大量の真水が欠かせません。",
+    "遠浅の海を掘り下げて土砂で埋め立てた用地と、",
+    "すぐ西を流れる芦田川の水系が見事に噛み合いました。",
+    "こうして福山は、年間約1,",
+    "300万トンの粗鋼生産能力を誇る拠点となったのです。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "変貌の章",
+   "highlight_tokens": [
+    "73万人",
+    "1人あたり",
+    "ものづくり力"
+   ],
+   "narration": "こうして福山は高松を抜く44万都市へ育ちましたが、それでも広島の117万人とは73万人もの差があります。ここで一度、立ち止まって考えてみてください。物差しを市民1人あたりのものづくり力と工場の地図に変えると、本当に広島が上と言い切れるでしょうか？",
+   "scene_id": "s22",
+   "story_beat": "rehook",
+   "visual_spec": {
+    "callout_label": "人口規模で見る両市の差",
+    "callout_value": "73万人差",
+    "headline": "人口では大差、しかし物差しは",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 34.455,
+     "lon": 133.435,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "factory",
+      "lat": 34.455,
+      "lon": 133.435,
+      "name": "福山臨海工業地帯"
+     },
+     {
+      "kind": "city",
+      "lat": 34.4892,
+      "lon": 133.3614,
+      "name": "福山市中心部"
+     }
+    ],
+    "source_citation": "総務省統計局「令和7年国勢調査」／国土地理院",
+    "source_ids": [
+     0,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和7年（2025年）国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2025/index.html"
+     },
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "historical_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "visual_type": "map_aerial",
+   "show_chapter_card": false,
+   "chapter_subtitle": "726万㎡の海面埋立と日本最大の製鉄所が生んだ急膨張",
+   "subtitle_lines": [
+    "こうして福山は高松を抜く44万都市へ育ちましたが、",
+    "それでも広島の117万人とは",
+    "73万人もの差があります。",
+    "ここで一度、立ち止まって考えてみてください。",
+    "物差しを市民1人あたりのもの",
+    "づくり力と工場の地図に変えると、",
+    "本当に広島が上と言い切れるでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "変貌の章",
+   "highlight_tokens": [
+    "1,420万平方メートル",
+    "300個分",
+    "県境をまたいで"
+   ],
+   "narration": "1960年代の航空写真に現在を重ねてみると——。東京ドーム約300個分、日本一の広さを誇る約1,420万平方メートルの製鉄所が、実は広島県と岡山県の県境をまたいで広がっています。では、市民1人あたりの生産力では何が起きているのでしょうか？",
+   "scene_id": "s23",
+   "story_beat": "aha_reveal",
+   "visual_spec": {
+    "headline": "県境をまたぐ日本一の製鉄所",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "prefecture",
+       "name": "広島県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "name": "岡山県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ]
+    },
+    "map_style": "historical_aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.455,
+     "lon": 133.455,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "factory",
+      "lat": 34.455,
+      "lon": 133.455,
+      "name": "JFEスチール福山地区（県境横断）"
+     }
+    ],
+    "source_citation": "国土地理院空中写真（1960年代・現在）／JFEスチール資料",
+    "source_ids": [
+     2,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "historical_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "西日本製鉄所（福山地区）概要",
+      "publisher_or_institution": "JFEスチール株式会社",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.jfe-steel.co.jp/company/works/west.html"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_historical_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "726万㎡の海面埋立と日本最大の製鉄所が生んだ急膨張",
+   "subtitle_lines": [
+    "1960年代の航空写真に現在を重ねてみると——。",
+    "東京ドーム約300個分、",
+    "日本一の広さを誇る約1,",
+    "420万平方メートルの製鉄所が、",
+    "実は広島県と岡山県の県境をまたいで広がっています。",
+    "では、市民1人あたりの生産力では",
+    "何が起きているのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "1人あたり生産力の逆転と「県境をまたぐ工場」の正体",
+   "chapter_title": "決着の章",
+   "highlight_tokens": [
+    "2兆8,049億円",
+    "1兆7,163億円",
+    "県内1位"
+   ],
+   "narration": "工業統計の製造品出荷額等では、広島市が約2兆8,049億円で県内1位、福山市が約1兆7,163億円で2位です。事業所数も広島が約2,393カ所、福山が約1,106カ所と、総額で見れば広島市が1.6倍ほど上回っています。",
+   "scene_id": "s24",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "出荷額の総額は広島が1位",
+    "image_caption": "JFEスチール西日本製鉄所（福山地区）の臨海工場群（広島県福山市・岡山県笠岡市）",
+    "image_query": "JFE Steel Fukuyama Works aerial Fukuyama Hiroshima",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 34.455,
+     "lon": 133.435,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "media_kind": "photo",
+    "source_citation": "広島市・福山市 工業統計調査結果",
+    "source_ids": [
+     3,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "広島市統計書・市域の変遷と合併の歩み・工業統計調査結果",
+      "publisher_or_institution": "広島市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "福山市統計書・市政のあゆみ・工業統計調査結果",
+      "publisher_or_institution": "福山市",
+      "year": "2025",
+      "category": "local_history",
+      "url": "https://www.city.fukuyama.hiroshima.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "工業統計の製造品出荷額等では、",
+    "広島市が約2兆8,049億円で県内1位、",
+    "福山市が約1兆7,163億円で2位です。",
+    "事業所数も広島が約2,393カ所、",
+    "福山が約1,106カ所と、",
+    "総額で見れば広島市が1.6倍ほど上回っています。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "決着の章",
+   "highlight_tokens": [
+    "約239万円",
+    "約390万円",
+    "約1.6倍に逆転"
+   ],
+   "narration": "ところが冒頭で予告した通り、この出荷額を2025年国勢調査の人口で割ると景色が一変します。調査年は異なるものの規模感として比べると、広島の1人あたり約239万円に対し、福山は約390万円です。ここで福山が約1.6倍に逆転します。",
+   "scene_id": "s25",
+   "story_beat": "payoff",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "cyan",
+       "label": "順位逆転",
+       "text": "1人あたりでは福山市が広島市の約1.6倍"
+      }
+     ],
+     "chart_type": "horizontal_bar",
+     "footnote": "工業統計の製造品出荷額等を2025年国勢調査人口で除した規模感比較",
+     "items": [
+      {
+       "highlight": true,
+       "label": "福山市（1人あたり）",
+       "note": "1兆7,163億円÷440,422人",
+       "value": 390
+      },
+      {
+       "highlight": false,
+       "label": "広島市（1人あたり）",
+       "note": "2兆8,049億円÷1,171,915人",
+       "value": 239
+      }
+     ],
+     "subtitle": "2025年国勢調査人口をベースとした1人あたり製造品出荷額等の規模比較",
+     "title": "1人あたり製造品出荷額等の逆転",
+     "unit": "万円",
+     "x_axis_label": "1人あたり金額（万円）"
+    },
+    "headline": "1人あたり出荷額で福山が逆転",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.44,
+     "lon": 132.92,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "source_citation": "総務省統計局「令和7年国勢調査」／広島市・福山市 工業統計調査結果",
+    "source_ids": [
+     0,
+     3,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和7年（2025年）国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2025/index.html"
+     },
+     {
+      "title": "広島市統計書・市域の変遷と合併の歩み・工業統計調査結果",
+      "publisher_or_institution": "広島市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "福山市統計書・市政のあゆみ・工業統計調査結果",
+      "publisher_or_institution": "福山市",
+      "year": "2025",
+      "category": "local_history",
+      "url": "https://www.city.fukuyama.hiroshima.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "1人あたり生産力の逆転と「県境をまたぐ工場」の正体",
+   "subtitle_lines": [
+    "ところが冒頭で予告した通り、",
+    "この出荷額を2025年国勢調査の",
+    "人口で割ると景色が一変します。",
+    "調査年は異なるものの規模感として比べると、",
+    "広島の1人あたり約239万円に対し、",
+    "福山は約390万円です。",
+    "ここで福山が約1.6倍に逆転します。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "決着の章",
+   "highlight_tokens": [
+    "旧小田県",
+    "笠岡市",
+    "井原市"
+   ],
+   "narration": "さらに第2章で見た、明治の旧小田県時代の名残も地図に残っています。県境をまたぐ日本一の製鉄所だけでなく、福山への通勤・通学圏も岡山県側の笠岡市や井原市と深く結びついています。福山は広島県にとどまらない備後圏域の要なのです。",
+   "scene_id": "s26",
+   "story_beat": "payoff",
+   "visual_spec": {
+    "headline": "旧小田県とつながる備後圏域",
+    "map_overlay": {
+     "banner_text": "広島県・岡山県をまたぐ備後圏域の通勤・産業結合",
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "name": "福山市",
+       "prefecture": "広島県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "name": "笠岡市",
+       "prefecture": "岡山県",
+       "show_label": true,
+       "style": "amber_glow"
+      },
+      {
+       "admin_level": "municipality",
+       "name": "井原市",
+       "prefecture": "岡山県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 34.51,
+     "lon": 133.43,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 34.4892,
+      "lon": 133.3614,
+      "name": "福山市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.505,
+      "lon": 133.5067,
+      "name": "笠岡市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.5978,
+      "lon": 133.4639,
+      "name": "井原市"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "岡山県側からの通勤・通学流入",
+      "mode_label": "越境圏域",
+      "waypoints": [
+       {
+        "lat": 34.5978,
+        "lon": 133.4639
+       },
+       {
+        "lat": 34.4892,
+        "lon": 133.3614
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "笠岡市・福山市の一体臨海軸",
+      "mode_label": "越境圏域",
+      "waypoints": [
+       {
+        "lat": 34.505,
+        "lon": 133.5067
+       },
+       {
+        "lat": 34.455,
+        "lon": 133.435
+       }
+      ]
+     }
+    ],
+    "source_citation": "総務省統計局「令和2年国勢調査」／備後圏域資料",
+    "source_ids": [
+     1,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年（2020年）国勢調査 従業地・通学地による人口・産業等集計",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "福山市統計書・市政のあゆみ・工業統計調査結果",
+      "publisher_or_institution": "福山市",
+      "year": "2025",
+      "category": "local_history",
+      "url": "https://www.city.fukuyama.hiroshima.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "visual_type": "map_vector_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "1人あたり生産力の逆転と「県境をまたぐ工場」の正体",
+   "subtitle_lines": [
+    "さらに第2章で見た、",
+    "明治の旧小田県時代の名残も地図に残っています。",
+    "県境をまたぐ日本一の製鉄所だけでなく、",
+    "福山への通勤・通学圏も岡山県側の",
+    "笠岡市や井原市と深く結びついています。",
+    "福山は広島県にとどまらない備後圏域の要なのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "決着の章",
+   "highlight_tokens": [
+    "168.6パーセント",
+    "99.1パーセント",
+    "広域中心都市"
+   ],
+   "narration": "つまり2つの都市は優劣ではなく、役割がまったく違います。広島市は中区の昼夜間人口比率168.6パーセントが示す通り、商業と行政が集積した広域中心都市です。対する福山市は99.1パーセントと均衡しつつ、鉄と水で稼ぐ臨海工業都市なのです。",
+   "scene_id": "s27",
+   "story_beat": "counter_argument",
+   "visual_spec": {
+    "headline": "中枢の広島、ものづくりの福山",
+    "image_caption": "広域中心都市・広島市の都心部（昼夜間人口比率 広島市中区168.6%）",
+    "image_query": "Hiroshima city skyline Ota River delta Hiroshima",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.44,
+     "lon": 132.92,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "secondary_image_caption": "ものづくり拠点・福山市の臨海工業地帯（昼夜間人口比率99.1%）",
+    "secondary_image_query": "Fukuyama port industrial area Fukuyama Hiroshima",
+    "source_citation": "総務省統計局「令和2年国勢調査」／広島市・福山市統計",
+    "source_ids": [
+     1,
+     3,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年（2020年）国勢調査 従業地・通学地による人口・産業等集計",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "広島市統計書・市域の変遷と合併の歩み・工業統計調査結果",
+      "publisher_or_institution": "広島市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "福山市統計書・市政のあゆみ・工業統計調査結果",
+      "publisher_or_institution": "福山市",
+      "year": "2025",
+      "category": "local_history",
+      "url": "https://www.city.fukuyama.hiroshima.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "comparison_split",
+   "show_chapter_card": false,
+   "chapter_subtitle": "1人あたり生産力の逆転と「県境をまたぐ工場」の正体",
+   "subtitle_lines": [
+    "つまり2つの都市は優劣ではなく、",
+    "役割がまったく違います。",
+    "広島市は中区の",
+    "昼夜間人口比率168.6パーセントが示す通り、",
+    "商業と行政が集積した広域中心都市です。",
+    "対する福山市は99.1パーセントと均衡しつつ、",
+    "鉄と水で稼ぐ臨海工業都市なのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "決着の章",
+   "highlight_tokens": [
+    "広島駅",
+    "福山駅",
+    "福山城の石垣"
+   ],
+   "narration": "その歴史の分岐点は、今の駅前の風景にも刻まれています。新幹線のぞみが停まる広島駅からは太田川デルタの商業街が広がり、福山駅では北口の目の前に水野勝成が築いた福山城の石垣がそびえ、南の海辺には巨大な製鉄所が広がっているのです。",
+   "scene_id": "s28",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "駅前に刻まれた2極の風景",
+    "image_caption": "JR福山駅北口すぐ前にそびえる福山城の石垣と天守（広島県福山市）",
+    "image_query": "Fukuyama Station Fukuyama Castle Hiroshima",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 34.4892,
+     "lon": 133.3614,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "media_kind": "photo",
+    "source_citation": "福山市資料／国土地理院",
+    "source_ids": [
+     2,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "historical_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "福山市統計書・市政のあゆみ・工業統計調査結果",
+      "publisher_or_institution": "福山市",
+      "year": "2025",
+      "category": "local_history",
+      "url": "https://www.city.fukuyama.hiroshima.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "1人あたり生産力の逆転と「県境をまたぐ工場」の正体",
+   "subtitle_lines": [
+    "その歴史の分岐点は、",
+    "今の駅前の風景にも刻まれています。",
+    "新幹線のぞみが停まる広島駅から",
+    "は太田川デルタの商業街が広がり、",
+    "福山駅では北口の目の前に水野勝成が",
+    "築いた福山城の石垣がそびえ、",
+    "南の海辺には巨大な製鉄所が広がっているのです。"
+   ]
+  },
+  {
+   "chapter_no": 99,
+   "chapter_subtitle": "港と鉄と県境が描いた二極の現在地",
+   "chapter_title": "まとめ",
+   "highlight_tokens": [
+    "逆転する隣町",
+    "コメント欄"
+   ],
+   "narration": "同じ広島県にありながら、別の顔を持つ2つの大都市。あなたの街や地元でも、同じ県内なのに歴史や経済圏がまったく違う都市や、人口以外の物差しで比べると逆転する隣町はありますか？ぜひコメント欄で教えてください。",
+   "scene_id": "s29",
+   "story_beat": "viewer_question",
+   "visual_spec": {
+    "headline": "あなたの街の「逆転の物差し」",
+    "map_style": "night_lights",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 34.44,
+     "lon": 133.05,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "night_lights": {
+     "comparison_stats": [
+      {
+       "accent_color": "gold",
+       "highlight": true,
+       "label": "広島市（中枢型）",
+       "side": "left",
+       "subtext": "人口117.2万人／中区168.6%",
+       "value": "1人あたり239万円"
+      },
+      {
+       "accent_color": "cyan",
+       "highlight": true,
+       "label": "福山市（工業型）",
+       "side": "right",
+       "subtext": "人口44.0万人／敷地日本一",
+       "value": "1人あたり390万円"
+      }
+     ],
+     "definition_note": "瀬戸内を分かつ2つの成長モデル",
+     "dim_non_highlighted": false,
+     "eyebrow": "あなたの地元にも「逆転する隣町」は？",
+     "featured_cities": [
+      {
+       "highlight": true,
+       "lat": 34.3853,
+       "lon": 132.4553,
+       "name": "広島市",
+       "population_label": "117.2万人",
+       "reveal_order": 1,
+       "side": "left"
+      },
+      {
+       "highlight": true,
+       "lat": 34.4892,
+       "lon": 133.3614,
+       "name": "福山市",
+       "population_label": "44.0万人",
+       "reveal_order": 2,
+       "side": "right"
+      }
+     ],
+     "highlight_prefectures": [
+      "広島県",
+      "岡山県"
+     ],
+     "highlight_region_label": "広島県・岡山県",
+     "imagery_disclaimer": "人口・統計データに基づくイメージ表現",
+     "use_viirs_backdrop": true
+    },
+    "source_citation": "総務省統計局「令和7年国勢調査」／工業統計調査結果",
+    "source_ids": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和7年（2025年）国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2025/index.html"
+     },
+     {
+      "title": "令和2年（2020年）国勢調査 従業地・通学地による人口・産業等集計",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "広島市統計書・市域の変遷と合併の歩み・工業統計調査結果",
+      "publisher_or_institution": "広島市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "福山市統計書・市政のあゆみ・工業統計調査結果",
+      "publisher_or_institution": "福山市",
+      "year": "2025",
+      "category": "local_history",
+      "url": "https://www.city.fukuyama.hiroshima.jp/"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "visual_type": "map_night_lights",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "同じ広島県にありながら、別の顔を持つ2つの大都市。",
+    "あなたの街や地元でも、",
+    "同じ県内なのに歴史や経済圏がまったく違う都市や、",
+    "人口以外の物差しで比べると逆転する隣町はありますか？",
+    "ぜひコメント欄で教えてください。"
+   ]
+  },
+  {
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "highlight_tokens": [
+    "117万都市",
+    "44万の鉄都",
+    "ご視聴ありがとうございました"
+   ],
+   "narration": "宇品港と鉄道、大合併で117万都市となった広島と、旧小田県の圏域と芦田川の水、埋立製鉄所で44万の鉄都となった福山。直近5年で人口減少は続くものの、駅前に残るデルタと城と工場が今も2極の姿を映しています。ご視聴ありがとうございました。役に立ったら、高評価とチャンネル登録をお願いします。",
+   "scene_id": "s30",
+   "story_beat": "conclusion",
+   "visual_spec": {
+    "callout_label": "2市が築いた別の強み",
+    "callout_value": "117万・44万",
+    "headline": "太田川の都と芦田川の鉄都",
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 25,
+     "bearing_start": -15,
+     "camera_motion": "zoom_out",
+     "lat": 34.44,
+     "lon": 132.92,
+     "pitch": 48,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 34.3853,
+      "lon": 132.4553,
+      "name": "広島市"
+     },
+     {
+      "kind": "city",
+      "lat": 34.4892,
+      "lon": 133.3614,
+      "name": "福山市"
+     }
+    ],
+    "source_citation": "総務省統計局／国土地理院／広島市／福山市／JFEスチール",
+    "source_ids": [
+     0,
+     2,
+     3,
+     4,
+     5
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和7年（2025年）国勢調査 人口等基本集計結果",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2025/index.html"
+     },
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "historical_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "広島市統計書・市域の変遷と合併の歩み・工業統計調査結果",
+      "publisher_or_institution": "広島市",
+      "year": "2024",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "福山市統計書・市政のあゆみ・工業統計調査結果",
+      "publisher_or_institution": "福山市",
+      "year": "2025",
+      "category": "local_history",
+      "url": "https://www.city.fukuyama.hiroshima.jp/"
+     },
+     {
+      "title": "西日本製鉄所（福山地区）概要",
+      "publisher_or_institution": "JFEスチール株式会社",
+      "year": "2024",
+      "category": "primary_document",
+      "url": "https://www.jfe-steel.co.jp/company/works/west.html"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "visual_type": "earth_3d",
+   "show_chapter_card": false,
+   "chapter_subtitle": "港と鉄と県境が描いた二極の現在地",
+   "subtitle_lines": [
+    "宇品港と鉄道、大合併で117万都市となった広島と、",
+    "旧小田県の圏域と芦田川の水、",
+    "埋立製鉄所で44万の鉄都となった福山。",
+    "直近5年で人口減少は続くものの、",
+    "駅前に残るデルタと城と工場が",
+    "今も2極の姿を映しています。",
+    "ご視聴ありがとうございました。",
+    "役に立ったら、高評価とチャンネル登録をお願いします。"
+   ]
+  }
+ ],
+ "target_place": "広島市・福山市",
+ "theme_slug": "hiroshima-fukuyama",
+ "video_title": "広島117万・福山44万、なぜ73万差？ 2市を分けた港と鉄と県境"
+}

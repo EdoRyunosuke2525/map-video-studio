@@ -1,0 +1,44 @@
+{
+ "scenes": [
+  {
+   "scope": {
+    "vertices": 56,
+    "outside_canvas_ratio": 0.0,
+    "overreach_ratio": 0.0
+   },
+   "alignment": {
+    "samples": 44,
+    "median_offset_px": 1.0,
+    "aligned_ratio": 0.864,
+    "mean_shift_px": 0.63,
+    "mean_side_contrast": 128.7
+   },
+   "warnings": [],
+   "ok": true,
+   "scene_id": "s14",
+   "label": "宇品・広島湾岸の築港ライン",
+   "geometry_source": "gsi_coastline",
+   "effective_zoom": 12
+  },
+  {
+   "scope": {
+    "vertices": 45,
+    "outside_canvas_ratio": 0.0,
+    "overreach_ratio": 0.0
+   },
+   "alignment": {
+    "samples": 44,
+    "median_offset_px": 1.0,
+    "aligned_ratio": 0.727,
+    "mean_shift_px": 0.72,
+    "mean_side_contrast": 33.3
+   },
+   "warnings": [],
+   "ok": true,
+   "scene_id": "s20",
+   "label": "引野・深安沖の臨海埋立岸線",
+   "geometry_source": "gsi_coastline",
+   "effective_zoom": 12
+  }
+ ]
+}

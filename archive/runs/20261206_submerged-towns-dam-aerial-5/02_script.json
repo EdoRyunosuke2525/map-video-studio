@@ -1,0 +1,4585 @@
+{
+ "featured_places": [
+  "福島県只見町 田子倉地区",
+  "東京都奥多摩町 旧小河内村",
+  "群馬県長野原町 川原湯地区",
+  "岐阜県揖斐川町 旧徳山村",
+  "北海道夕張市 大夕張・鹿島地区"
+ ],
+ "format_type": "multi_city_list",
+ "map_center": {
+  "lat": 37.5,
+  "lon": 139,
+  "zoom": 5
+ },
+ "reading_overrides": [
+  {
+   "kind": "place",
+   "reading": "たごくら",
+   "surface": "田子倉"
+  },
+  {
+   "kind": "place",
+   "reading": "ただみまち",
+   "surface": "只見町"
+  },
+  {
+   "kind": "place",
+   "reading": "ただみがわ",
+   "surface": "只見川"
+  },
+  {
+   "kind": "facility",
+   "reading": "でんげんかいはつ",
+   "surface": "電源開発"
+  },
+  {
+   "kind": "term",
+   "reading": "たごくらだむほしょうじけん",
+   "surface": "田子倉ダム補償事件"
+  },
+  {
+   "kind": "term",
+   "reading": "とうげんきょう",
+   "surface": "桃源郷"
+  },
+  {
+   "kind": "place",
+   "reading": "おごうち",
+   "surface": "小河内"
+  },
+  {
+   "kind": "place",
+   "reading": "おごうちむら",
+   "surface": "小河内村"
+  },
+  {
+   "kind": "facility",
+   "reading": "おごうちだむ",
+   "surface": "小河内ダム"
+  },
+  {
+   "kind": "place",
+   "reading": "にしたまぐん",
+   "surface": "西多摩郡"
+  },
+  {
+   "kind": "place",
+   "reading": "おくたままち",
+   "surface": "奥多摩町"
+  },
+  {
+   "kind": "place",
+   "reading": "おくたまこ",
+   "surface": "奥多摩湖"
+  },
+  {
+   "kind": "place",
+   "reading": "たまがわ",
+   "surface": "多摩川"
+  },
+  {
+   "kind": "term",
+   "reading": "ていこう",
+   "surface": "堤高"
+  },
+  {
+   "kind": "term",
+   "reading": "ていちょうちょう",
+   "surface": "堤頂長"
+  },
+  {
+   "kind": "term",
+   "reading": "そうちょすいようりょう",
+   "surface": "総貯水容量"
+  },
+  {
+   "kind": "term",
+   "reading": "たんすいめんせき",
+   "surface": "湛水面積"
+  },
+  {
+   "kind": "place",
+   "reading": "ながのはらまち",
+   "surface": "長野原町"
+  },
+  {
+   "kind": "place",
+   "reading": "かわらゆ",
+   "surface": "川原湯"
+  },
+  {
+   "kind": "place",
+   "reading": "かわらゆおんせん",
+   "surface": "川原湯温泉"
+  },
+  {
+   "kind": "facility",
+   "reading": "かわらゆおんせんえき",
+   "surface": "川原湯温泉駅"
+  },
+  {
+   "kind": "place",
+   "reading": "やんば",
+   "surface": "八ッ場"
+  },
+  {
+   "kind": "facility",
+   "reading": "やんばだむ",
+   "surface": "八ッ場ダム"
+  },
+  {
+   "kind": "place",
+   "reading": "やんばあがつまこ",
+   "surface": "八ッ場あがつま湖"
+  },
+  {
+   "kind": "place",
+   "reading": "あがつまがわ",
+   "surface": "吾妻川"
+  },
+  {
+   "kind": "facility",
+   "reading": "あがつません",
+   "surface": "吾妻線"
+  },
+  {
+   "kind": "place",
+   "reading": "あがつまけいこく",
+   "surface": "吾妻渓谷"
+  },
+  {
+   "kind": "term",
+   "reading": "ゆかけまつり",
+   "surface": "湯かけ祭り"
+  },
+  {
+   "kind": "term",
+   "reading": "かすりーんたいふう",
+   "surface": "カスリーン台風"
+  },
+  {
+   "kind": "place",
+   "reading": "いびがわちょう",
+   "surface": "揖斐川町"
+  },
+  {
+   "kind": "place",
+   "reading": "いびがわ",
+   "surface": "揖斐川"
+  },
+  {
+   "kind": "place",
+   "reading": "とくやまむら",
+   "surface": "徳山村"
+  },
+  {
+   "kind": "facility",
+   "reading": "とくやまだむ",
+   "surface": "徳山ダム"
+  },
+  {
+   "kind": "place",
+   "reading": "とくやまこ",
+   "surface": "徳山湖"
+  },
+  {
+   "kind": "place",
+   "reading": "ふじはしむら",
+   "surface": "藤橋村"
+  },
+  {
+   "kind": "term",
+   "reading": "はいそん",
+   "surface": "廃村"
+  },
+  {
+   "kind": "place",
+   "reading": "ゆうばりし",
+   "surface": "夕張市"
+  },
+  {
+   "kind": "place",
+   "reading": "おおゆうばり",
+   "surface": "大夕張"
+  },
+  {
+   "kind": "place",
+   "reading": "かしま",
+   "surface": "鹿島"
+  },
+  {
+   "kind": "facility",
+   "reading": "ゆうばりしゅーぱろだむ",
+   "surface": "夕張シューパロダム"
+  },
+  {
+   "kind": "place",
+   "reading": "しゅーぱろこ",
+   "surface": "シューパロ湖"
+  },
+  {
+   "kind": "facility",
+   "reading": "みつびしおおゆうばりたんこう",
+   "surface": "三菱大夕張炭鉱"
+  },
+  {
+   "kind": "facility",
+   "reading": "にっぽんぶどうかん",
+   "surface": "日本武道館"
+  },
+  {
+   "kind": "term",
+   "reading": "ぶいじだに",
+   "surface": "V字谷"
+  },
+  {
+   "kind": "term",
+   "reading": "きょうさくぶ",
+   "surface": "狭窄部"
+  },
+  {
+   "kind": "term",
+   "reading": "ゆうせつすい",
+   "surface": "融雪水"
+  },
+  {
+   "kind": "term",
+   "reading": "すいぼつ",
+   "surface": "水没"
+  },
+  {
+   "kind": "term",
+   "reading": "じゅうりょくしきこんくりーとだむ",
+   "surface": "重力式コンクリートダム"
+  },
+  {
+   "kind": "term",
+   "reading": "ろっくふぃるだむ",
+   "surface": "ロックフィルダム"
+  },
+  {
+   "kind": "facility",
+   "reading": "こくどちりいん",
+   "surface": "国土地理院"
+  },
+  {
+   "kind": "facility",
+   "reading": "みずしげんきこう",
+   "surface": "水資源機構"
+  },
+  {
+   "kind": "term",
+   "reading": "いんえいきふくず",
+   "surface": "陰影起伏図"
+  },
+  {
+   "kind": "term",
+   "reading": "むじゅうか",
+   "surface": "無住化"
+  },
+  {
+   "kind": "term",
+   "reading": "へんにゅう",
+   "surface": "編入"
+  },
+  {
+   "kind": "term",
+   "reading": "しゅんこう",
+   "surface": "竣工"
+  },
+  {
+   "kind": "term",
+   "reading": "ちゃっこう",
+   "surface": "着工"
+  },
+  {
+   "kind": "term",
+   "reading": "つけかえ",
+   "surface": "付け替え"
+  },
+  {
+   "kind": "term",
+   "reading": "こてい",
+   "surface": "湖底"
+  }
+ ],
+ "scenes": [
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "地図と航空写真が映す5つの湖底の街",
+   "chapter_title": "導入・湖底に沈んだ都市と村",
+   "highlight_tokens": [
+    "東京都内",
+    "約2,800人",
+    "2万5千人以上"
+   ],
+   "narration": "東京都内にも、約2,800人が暮らした村が湖底へ沈みました。さらに北海道には、最盛期2万5千人以上の街が眠っています。なぜ消えたのでしょうか？",
+   "scene_id": "s01_cold_open",
+   "story_beat": "cold_open",
+   "visual_spec": {
+    "callout_label": "大夕張の最盛期人口",
+    "callout_value": "25,516人",
+    "headline": "2万5千人の街が湖底へ",
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 15,
+     "bearing_start": -25,
+     "camera_motion": "fly_in",
+     "lat": 35.7867,
+     "lon": 139.0053,
+     "pitch": 52,
+     "zoom": 11
+    },
+    "source_citation": "総務省統計局「国勢調査」、東京都水道局資料、夕張市史",
+    "source_ids": [
+     1,
+     2,
+     5
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査報告",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1950年〜2020年",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/index.html"
+     },
+     {
+      "title": "小河内ダム・小河内貯水池（奥多摩湖）事業概要および水道史資料",
+      "publisher_or_institution": "東京都水道局",
+      "year": "1957年〜現在",
+      "category": "primary_document",
+      "url": "https://www.waterworks.metro.tokyo.lg.jp/"
+     },
+     {
+      "title": "夕張市史・大夕張（鹿島）地区記録",
+      "publisher_or_institution": "夕張市",
+      "year": "1960年〜2015年",
+      "category": "local_history",
+      "url": "https://www.city.yubari.lg.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "visual_type": "earth_3d",
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "東京都内にも、約2,",
+    "800人が暮らした村が湖底へ沈みました。",
+    "さらに北海道には、",
+    "最盛期2万5千人以上の街が眠っています。",
+    "なぜ消えたのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 0,
+   "chapter_title": "導入・湖底に沈んだ都市と村",
+   "highlight_tokens": [
+    "古い航空写真",
+    "商店街や駅"
+   ],
+   "narration": "ダムに沈むのは、人の少ない山奥だけと思われがちです。でも古い航空写真には、商店街や駅が並んだ大きな街が、確かに写っているんです。",
+   "scene_id": "s02_misconception",
+   "story_beat": "misconception",
+   "visual_spec": {
+    "headline": "過疎の山村だけではない",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 43.0958,
+     "lon": 142.1114,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 43.0958,
+      "lon": 142.1114,
+      "name": "大夕張（鹿島）地区"
+     }
+    ],
+    "source_citation": "国土地理院「地図・空中写真閲覧サービス」、夕張市史",
+    "source_ids": [
+     0,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜2024年",
+      "category": "aerial_photo",
+      "url": "https://www.gsi.go.jp/"
+     },
+     {
+      "title": "夕張市史・大夕張（鹿島）地区記録",
+      "publisher_or_institution": "夕張市",
+      "year": "1960年〜2015年",
+      "category": "local_history",
+      "url": "https://www.city.yubari.lg.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "visual_type": "map_historical_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "地図と航空写真が映す5つの湖底の街",
+   "subtitle_lines": [
+    "ダムに沈むのは、人の少ない山奥だけと思われがちです。",
+    "でも古い航空写真には、",
+    "商店街や駅が並んだ大きな街が、",
+    "確かに写っているんです。"
+   ]
+  },
+  {
+   "chapter_no": 0,
+   "chapter_title": "導入・湖底に沈んだ都市と村",
+   "highlight_tokens": [
+    "6年",
+    "68年",
+    "大夕張",
+    "5つの街"
+   ],
+   "narration": "なぜ都内の村や温泉街が選ばれ、6年で沈む街と68年揺れた街に分かれたのか？そして大夕張の真実とは。5つの街を空から辿ります。",
+   "scene_id": "s03_clues",
+   "story_beat": "clue",
+   "visual_spec": {
+    "headline": "湖底に消えた5つの街",
+    "map_overlay": {
+     "choropleth_data": {
+      "focus_prefectures": [
+       "福島県",
+       "東京都",
+       "群馬県",
+       "岐阜県",
+       "北海道"
+      ],
+      "items": [
+       {
+        "highlight": true,
+        "note": "徳山ダム（日本第1位）",
+        "prefecture": "岐阜県",
+        "rank": 1,
+        "side": "auto",
+        "value": 660
+       },
+       {
+        "highlight": true,
+        "note": "田子倉ダム",
+        "prefecture": "福島県",
+        "rank": 2,
+        "side": "auto",
+        "value": 494
+       },
+       {
+        "highlight": true,
+        "note": "夕張シューパロダム",
+        "prefecture": "北海道",
+        "rank": 3,
+        "side": "auto",
+        "value": 427
+       },
+       {
+        "highlight": true,
+        "note": "小河内ダム",
+        "prefecture": "東京都",
+        "rank": 4,
+        "side": "auto",
+        "value": 189.1
+       },
+       {
+        "highlight": true,
+        "note": "八ッ場ダム",
+        "prefecture": "群馬県",
+        "rank": 5,
+        "side": "auto",
+        "value": 107.5
+       }
+      ],
+      "region_name": "全国5地域",
+      "scope": "japan",
+      "scope_label": "対象5道県のダム総貯水容量",
+      "show_context_prefectures": true,
+      "show_okinawa_inset": true,
+      "unit": "百万m³",
+      "value_label": "総貯水容量"
+     }
+    },
+    "map_style": "choropleth_grid",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 38.5,
+     "lon": 138.8,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "source_citation": "国土交通省・水資源機構・東京都水道局・電源開発 資料",
+    "source_ids": [
+     2,
+     3,
+     4,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "小河内ダム・小河内貯水池（奥多摩湖）事業概要および水道史資料",
+      "publisher_or_institution": "東京都水道局",
+      "year": "1957年〜現在",
+      "category": "primary_document",
+      "url": "https://www.waterworks.metro.tokyo.lg.jp/"
+     },
+     {
+      "title": "夕張シューパロダム・八ッ場ダム事業概要およびダム諸元資料",
+      "publisher_or_institution": "国土交通省",
+      "year": "1952年〜2020年",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/"
+     },
+     {
+      "title": "徳山ダム管理所・建設事業記録",
+      "publisher_or_institution": "独立行政法人水資源機構",
+      "year": "2008年〜現在",
+      "category": "primary_document",
+      "url": "https://www.water.go.jp/"
+     },
+     {
+      "title": "田子倉発電所・只見川電源開発記録",
+      "publisher_or_institution": "電源開発株式会社（J-POWER）",
+      "year": "1959年〜現在",
+      "category": "primary_document",
+      "url": "https://www.jpower.co.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土数値情報 行政区域データをもとに作成"
+   },
+   "visual_type": "map_choropleth",
+   "show_chapter_card": false,
+   "chapter_subtitle": "地図と航空写真が映す5つの湖底の街",
+   "subtitle_lines": [
+    "なぜ都内の村や温泉街が選ばれ、",
+    "6年で沈む街と68年揺れた街に分かれたのか？",
+    "そして大夕張の真実とは。",
+    "5つの街を空から辿ります。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "電力国策と「桃源郷」が沈んだ6年間",
+   "chapter_title": "第1選・福島県只見町 田子倉地区",
+   "highlight_tokens": [
+    "桃源郷",
+    "福島県只見町",
+    "田子倉地区",
+    "約50戸",
+    "約290人"
+   ],
+   "item_index": 1,
+   "item_label": "第1選 / 只見町 田子倉",
+   "item_total": 5,
+   "narration": "豊かな山林と川魚に恵まれ、かつて桃源郷とも呼ばれた集落が、福島県只見町の田子倉地区です。今回は国土地理院の旧版空中写真や地形図に街や集落が写る5地域を、水没規模、ダムの諸元、着工から水没までの年数という物差しで辿ります。田子倉の規模は約50戸、約290人でした。",
+   "scene_id": "s04_ch1_yardstick",
+   "story_beat": "yardstick",
+   "visual_spec": {
+    "callout_label": "田子倉の水没規模",
+    "callout_value": "約50戸",
+    "headline": "田子倉と5地域の物差し",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "fly_in",
+     "lat": 37.2917,
+     "lon": 139.2614,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 37.2917,
+      "lon": 139.2614,
+      "name": "田子倉集落跡（湖底）"
+     },
+     {
+      "kind": "factory",
+      "lat": 37.3119,
+      "lon": 139.2869,
+      "name": "田子倉ダム"
+     }
+    ],
+    "source_citation": "国土地理院「地図・空中写真閲覧サービス」、只見町資料",
+    "source_ids": [
+     0,
+     6
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜2024年",
+      "category": "aerial_photo",
+      "url": "https://www.gsi.go.jp/"
+     },
+     {
+      "title": "田子倉発電所・只見川電源開発記録",
+      "publisher_or_institution": "電源開発株式会社（J-POWER）",
+      "year": "1959年〜現在",
+      "category": "primary_document",
+      "url": "https://www.jpower.co.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "visual_type": "map_elevation",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "豊かな山林と川魚に恵まれ、",
+    "かつて桃源郷とも呼ばれた集落が、",
+    "福島県只見町の田子倉地区です。",
+    "今回は国土地理院の旧版空中写真や地形図に",
+    "街や集落が写る5地域を、水没規模、",
+    "ダムの諸元、",
+    "着工から水没までの年数という物差しで辿ります。",
+    "田子倉の規模は約50戸、約290人でした。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "第1選・福島県只見町 田子倉地区",
+   "highlight_tokens": [
+    "6年ほど",
+    "只見川",
+    "融雪水"
+   ],
+   "narration": "なぜ豪雪地帯の山奥にありながら、わずか6年ほどで巨大な湖の底へ沈むことになったのでしょうか？地形断面図を見ると、答えの輪郭が浮かびます。只見川を挟む急峻な峡谷と、豪雪が育む豊富な融雪水。この地形と水量の組み合わせが、大規模な水力発電の適地だったのです。",
+   "scene_id": "s05_ch1_terrain",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "豪雪と急峻な只見川の谷",
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 37.3119,
+     "lon": 139.2869,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "routes": [
+     {
+      "kind": "border",
+      "label": "田子倉峡谷断面測線",
+      "mode_label": "標高断面測線",
+      "waypoints": [
+       {
+        "lat": 37.33,
+        "lon": 139.26
+       },
+       {
+        "lat": 37.3119,
+        "lon": 139.2869
+       },
+       {
+        "lat": 37.29,
+        "lon": 139.31
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院「標高タイル・陰影起伏図」、只見町資料",
+    "source_ids": [
+     0,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜2024年",
+      "category": "aerial_photo",
+      "url": "https://www.gsi.go.jp/"
+     },
+     {
+      "title": "田子倉発電所・只見川電源開発記録",
+      "publisher_or_institution": "電源開発株式会社（J-POWER）",
+      "year": "1959年〜現在",
+      "category": "primary_document",
+      "url": "https://www.jpower.co.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "visual_type": "terrain_profile",
+   "show_chapter_card": false,
+   "chapter_subtitle": "電力国策と「桃源郷」が沈んだ6年間",
+   "subtitle_lines": [
+    "なぜ豪雪地帯の山奥にありながら、",
+    "わずか6年ほどで巨大な湖の底へ",
+    "沈むことになったのでしょうか？",
+    "地形断面図を見ると、答えの輪郭が浮かびます。",
+    "只見川を挟む急峻な峡谷と、豪雪が育む豊富な融雪水。",
+    "この地形と水量の組み合わせが、",
+    "大規模な水力発電の適地だったのです。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "第1選・福島県只見町 田子倉地区",
+   "highlight_tokens": [
+    "1953年",
+    "1959年",
+    "145メートル",
+    "40階建て",
+    "4億9,400万立方メートル"
+   ],
+   "narration": "電源開発により1953年に着工された田子倉ダムは、1959年に完成し運転を始めました。堤の高さ、つまり堤高は145メートルに達します。これはおよそ40階建ての超高層ビルに匹敵するコンクリートの壁です。総貯水容量は4億9,400万立方メートルにのぼりました。",
+   "scene_id": "s06_ch1_photo",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "headline": "堤高145mの巨大な壁",
+    "image_caption": "田子倉ダム（福島県只見町）",
+    "image_query": "Tagokura Dam Tadami Fukushima",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 37.3119,
+     "lon": 139.2869,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "media_kind": "photo",
+    "source_citation": "電源開発株式会社（J-POWER）資料、国土交通省統計",
+    "source_ids": [
+     3,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "夕張シューパロダム・八ッ場ダム事業概要およびダム諸元資料",
+      "publisher_or_institution": "国土交通省",
+      "year": "1952年〜2020年",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/"
+     },
+     {
+      "title": "田子倉発電所・只見川電源開発記録",
+      "publisher_or_institution": "電源開発株式会社（J-POWER）",
+      "year": "1959年〜現在",
+      "category": "primary_document",
+      "url": "https://www.jpower.co.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "電力国策と「桃源郷」が沈んだ6年間",
+   "subtitle_lines": [
+    "電源開発により1953年に着工された田子倉ダムは、",
+    "1959年に完成し運転を始めました。",
+    "堤の高さ、つまり堤高は145メートルに達します。",
+    "これはおよそ40階建ての超高層ビルに",
+    "匹敵するコンクリートの壁です。",
+    "総貯水容量は4億9,",
+    "400万立方メートルにのぼりました。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "第1選・福島県只見町 田子倉地区",
+   "highlight_tokens": [
+    "1953年",
+    "電源開発",
+    "田子倉ダム補償事件"
+   ],
+   "narration": "わずか6年の工事の裏では、集落の暮らしをめぐる激しい交渉がありました。1953年の着工に際し、生活基盤の喪失に直面した住民と電源開発の間で、田子倉ダム補償事件と呼ばれる交渉が繰り広げられたのです。桃源郷と呼ばれた山村の記録は、重い決断を今に伝えています。",
+   "scene_id": "s07_ch1_episode",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "田子倉ダム補償事件の交渉",
+    "literature_card": {
+     "author_or_institution": "電源開発株式会社（J-POWER）・只見町記録",
+     "citation_text": "電源開発（J-POWER）「田子倉発電所・只見川電源開発記録」および只見町史・田子倉地域記録",
+     "commentary_focus": "約50戸の補償交渉と6年間の工期",
+     "display_style": "paper_excerpt",
+     "excerpt_quote": "豊かな山林と川魚の恵みから「桃源郷」とも呼ばれた田子倉集落（約50戸・約290人）は、1953年の着工に際し生活基盤の喪失をめぐる補償交渉を経て、1959年に湖底へ沈んだ。",
+     "highlight_phrases": [
+      "桃源郷",
+      "約50戸・約290人",
+      "補償交渉"
+     ],
+     "key_points": [
+      "1953年着工、1959年完成・一部運転開始",
+      "堤高145.0m・総貯水容量4億9,400万m³"
+     ],
+     "page_or_section": "只見川電源開発記録・田子倉地域記録",
+     "publication_year": "1959年〜現在",
+     "source_category": "primary_document",
+     "source_title": "田子倉発電所・只見川電源開発記録",
+     "source_url": "https://www.jpower.co.jp/"
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 37.3119,
+     "lon": 139.2869,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "電源開発株式会社（J-POWER）記録、只見町史",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "田子倉発電所・只見川電源開発記録",
+      "publisher_or_institution": "電源開発株式会社（J-POWER）",
+      "year": "1959年〜現在",
+      "category": "primary_document",
+      "url": "https://www.jpower.co.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "show_chapter_card": false,
+   "chapter_subtitle": "電力国策と「桃源郷」が沈んだ6年間",
+   "subtitle_lines": [
+    "わずか6年の工事の裏では、",
+    "集落の暮らしをめぐる激しい交渉がありました。",
+    "1953年の着工に際し、",
+    "生活基盤の喪失に直面した住民と電源開発の間で、",
+    "田子倉ダム補償事件と呼ばれる交渉が",
+    "繰り広げられたのです。",
+    "桃源郷と呼ばれた山村の記録は、",
+    "重い決断を今に伝えています。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "第1選・福島県只見町 田子倉地区",
+   "highlight_tokens": [
+    "戦後復興期",
+    "首都圏",
+    "国策"
+   ],
+   "narration": "ここで最初の常識が崩れます。田子倉が沈んだのは、ただ過疎の小さな集落だったからではありません。戦後復興期の首都圏へ巨大な電力を送るという国策と、狭く深い谷に豊かな水が流れる地形条件が、この場所でピタリと重なった結果だったのです。",
+   "scene_id": "s08_ch1_vector",
+   "story_beat": "twist",
+   "visual_spec": {
+    "headline": "首都圏へ電力を送る国策",
+    "map_overlay": {
+     "banner_text": "戦後復興期の電力供給ルート",
+     "highlight_regions": [
+      {
+       "admin_level": "prefecture",
+       "label": "福島県",
+       "name": "福島県",
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "label": "東京都",
+       "name": "東京都",
+       "style": "amber_glow"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 36.5,
+     "lon": 139.5,
+     "pitch": 0,
+     "zoom": 7
+    },
+    "markers": [
+     {
+      "kind": "factory",
+      "lat": 37.3119,
+      "lon": 139.2869,
+      "name": "田子倉発電所・ダム"
+     },
+     {
+      "kind": "city",
+      "lat": 35.6812,
+      "lon": 139.7671,
+      "name": "首都圏（東京）"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "首都圏への電力供給",
+      "mode_label": "電源開発送電方向",
+      "waypoints": [
+       {
+        "lat": 37.3119,
+        "lon": 139.2869
+       },
+       {
+        "lat": 35.6812,
+        "lon": 139.7671
+       }
+      ]
+     }
+    ],
+    "source_citation": "電源開発株式会社（J-POWER）公式資料、国土地理院",
+    "source_ids": [
+     0,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜2024年",
+      "category": "aerial_photo",
+      "url": "https://www.gsi.go.jp/"
+     },
+     {
+      "title": "田子倉発電所・只見川電源開発記録",
+      "publisher_or_institution": "電源開発株式会社（J-POWER）",
+      "year": "1959年〜現在",
+      "category": "primary_document",
+      "url": "https://www.jpower.co.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "visual_type": "map_vector_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "電力国策と「桃源郷」が沈んだ6年間",
+   "subtitle_lines": [
+    "ここで最初の常識が崩れます。",
+    "田子倉が沈んだのは、",
+    "ただ過疎の小さな集落だったからではありません。",
+    "戦後復興期の首都圏へ巨大な電力を送るという国策と、",
+    "狭く深い谷に豊かな水が流れる地形条件が、",
+    "この場所でピタリと重なった結果だったのです。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "第1選・福島県只見町 田子倉地区",
+   "highlight_tokens": [
+    "約50戸",
+    "東京都内の村"
+   ],
+   "narration": "只見川の渓谷を堰き止めた田子倉ダムは、大都市の電力を支えるために生まれました。しかし、約50戸の小さな集落ですらこれほど大きな補償問題になったのです。ではなぜ、さらに規模の大きい「東京都内の村」までが湖底に沈むことになったのでしょうか？",
+   "scene_id": "s09_ch1_bridge",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "なぜ都内の村まで沈んだか",
+    "map_overlay": {
+     "eyebrow": "只見川水系の電源開発",
+     "info_cards": [
+      {
+       "accent_color": "cyan",
+       "lat": 37.3119,
+       "lon": 139.2869,
+       "prefecture": "福島県",
+       "side": "right",
+       "stat_value": "4億9,400万m³",
+       "subtext": "堤高145.0m・工期約6年",
+       "title": "田子倉ダム諸元"
+      }
+     ]
+    },
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 37.3119,
+     "lon": 139.2869,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "routes": [
+     {
+      "kind": "river",
+      "label": "只見川",
+      "mode_label": "河川流路",
+      "osm_query_name": "只見川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 37.24,
+        "lon": 139.22
+       },
+       {
+        "lat": 37.3119,
+        "lon": 139.2869
+       },
+       {
+        "lat": 37.42,
+        "lon": 139.42
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院、国土交通省統計、電源開発（J-POWER）資料",
+    "source_ids": [
+     0,
+     3,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜2024年",
+      "category": "aerial_photo",
+      "url": "https://www.gsi.go.jp/"
+     },
+     {
+      "title": "夕張シューパロダム・八ッ場ダム事業概要およびダム諸元資料",
+      "publisher_or_institution": "国土交通省",
+      "year": "1952年〜2020年",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/"
+     },
+     {
+      "title": "田子倉発電所・只見川電源開発記録",
+      "publisher_or_institution": "電源開発株式会社（J-POWER）",
+      "year": "1959年〜現在",
+      "category": "primary_document",
+      "url": "https://www.jpower.co.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "visual_type": "map_hydrology",
+   "show_chapter_card": false,
+   "chapter_subtitle": "電力国策と「桃源郷」が沈んだ6年間",
+   "subtitle_lines": [
+    "只見川の渓谷を堰き止めた田子倉ダムは、",
+    "大都市の電力を支えるために生まれました。",
+    "しかし、約50戸の小さな集落で",
+    "すらこれほど大きな補償問題になったのです。",
+    "ではなぜ、さらに規模の大きい「東京都内の村」まで",
+    "が湖底に沈むことになったのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "東京の水道が選んだ「都内の村」の水没",
+   "chapter_title": "第2選・東京都奥多摩町 旧小河内村",
+   "highlight_tokens": [
+    "奥多摩町",
+    "旧小河内村",
+    "約2,800人",
+    "10倍",
+    "945世帯"
+   ],
+   "item_index": 2,
+   "item_label": "第2選 / 奥多摩町 旧小河内村",
+   "item_total": 5,
+   "narration": "福島の山奥だけではありません。実は東京の西、奥多摩町にも、丸ごと湖底へ沈んだ旧小河内村が存在します。1950年の国勢調査で村の人口は約2,800人。先ほどの田子倉の約10倍にあたる規模です。山梨県の隣接村の一部も含めると、移転対象は計945世帯にのぼりました。",
+   "scene_id": "s10_ch2_aerial",
+   "story_beat": "twist",
+   "visual_spec": {
+    "callout_label": "小河内ダム移転世帯",
+    "callout_value": "945世帯",
+    "headline": "奥多摩湖に眠る旧小河内村",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "fly_in",
+     "lat": 35.7867,
+     "lon": 139.0053,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 35.7867,
+      "lon": 139.0053,
+      "name": "旧小河内村中心部（奥多摩湖）"
+     },
+     {
+      "kind": "factory",
+      "lat": 35.7928,
+      "lon": 139.0489,
+      "name": "小河内ダム"
+     }
+    ],
+    "source_citation": "国土地理院、総務省統計局「国勢調査」、東京都水道局資料",
+    "source_ids": [
+     0,
+     1,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜2024年",
+      "category": "aerial_photo",
+      "url": "https://www.gsi.go.jp/"
+     },
+     {
+      "title": "国勢調査報告",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1950年〜2020年",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/index.html"
+     },
+     {
+      "title": "小河内ダム・小河内貯水池（奥多摩湖）事業概要および水道史資料",
+      "publisher_or_institution": "東京都水道局",
+      "year": "1957年〜現在",
+      "category": "primary_document",
+      "url": "https://www.waterworks.metro.tokyo.lg.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "visual_type": "map_aerial",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "福島の山奥だけではありません。",
+    "実は東京の西、奥多摩町にも、",
+    "丸ごと湖底へ沈んだ旧小河内村が存在します。",
+    "1950年の国勢調査で村の人口は約2,800人。",
+    "先ほどの田子倉の約10倍にあたる規模です。",
+    "山梨県の隣接村の一部も含めると、",
+    "移転対象は計945世帯にのぼりました。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "第2選・東京都奥多摩町 旧小河内村",
+   "highlight_tokens": [
+    "東京市",
+    "水不足",
+    "巨大な水がめ"
+   ],
+   "narration": "なぜ東京という大都市の圏内にありながら、村の主要部ごと貯水池にする道が選ばれたのでしょうか？夜の光を思わせる都市の広がりを見ても、都心部の急激な膨張は明らかです。当時の東京市は深刻な水不足に直面しており、新たな巨大な水がめが切実に求められていました。",
+   "scene_id": "s11_ch2_nightlights",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "急膨張する東京と水不足",
+    "map_style": "night_lights",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 35.72,
+     "lon": 139.42,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "night_lights": {
+     "comparison_stats": [
+      {
+       "accent_color": "amber",
+       "highlight": true,
+       "label": "ダム移転対象世帯",
+       "side": "left",
+       "subtext": "山梨県隣接村含む計",
+       "value": "945世帯"
+      },
+      {
+       "accent_color": "cyan",
+       "highlight": false,
+       "label": "旧小河内村人口",
+       "side": "right",
+       "subtext": "1950年国勢調査",
+       "value": "約2,800人"
+      }
+     ],
+     "definition_note": "人口・統計データに基づくイメージ表現",
+     "dim_non_highlighted": true,
+     "eyebrow": "大都市東京の水需要と上流村",
+     "featured_cities": [
+      {
+       "highlight": true,
+       "lat": 35.6812,
+       "lon": 139.7671,
+       "name": "東京都区部",
+       "note": "水需要が急増した都心部",
+       "population_label": "首都東京の中心",
+       "reveal_order": 1,
+       "side": "right"
+      },
+      {
+       "highlight": true,
+       "lat": 35.7867,
+       "lon": 139.0053,
+       "name": "旧小河内村",
+       "note": "多摩川上流の貯水池予定地",
+       "population_label": "約2,800人(1950年)",
+       "reveal_order": 2,
+       "side": "left"
+      }
+     ],
+     "highlight_prefectures": [
+      "東京都"
+     ],
+     "highlight_region_label": "東京都・多摩川水系",
+     "use_viirs_backdrop": true
+    },
+    "source_citation": "総務省統計局「国勢調査」、東京都水道局資料",
+    "source_ids": [
+     1,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査報告",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1950年〜2020年",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/index.html"
+     },
+     {
+      "title": "小河内ダム・小河内貯水池（奥多摩湖）事業概要および水道史資料",
+      "publisher_or_institution": "東京都水道局",
+      "year": "1957年〜現在",
+      "category": "primary_document",
+      "url": "https://www.waterworks.metro.tokyo.lg.jp/"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "visual_type": "map_night_lights",
+   "show_chapter_card": false,
+   "chapter_subtitle": "東京の水道が選んだ「都内の村」の水没",
+   "subtitle_lines": [
+    "なぜ東京という大都市の圏内にありながら、",
+    "村の主要部ごと貯水池にする道が選ばれたのでしょうか？",
+    "夜の光を思わせる都市の広がりを見ても、",
+    "都心部の急激な膨張は明らかです。",
+    "当時の東京市は深刻な水不足に直面しており、",
+    "新たな巨大な水がめが切実に求められていました。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "第2選・東京都奥多摩町 旧小河内村",
+   "highlight_tokens": [
+    "多摩川上流",
+    "V字谷"
+   ],
+   "narration": "そこで白羽の矢が立ったのが、多摩川上流の小河内でした。標高断面図で谷の形を確かめると、両岸が急角度で迫る深いV字谷になっています。都心から水を送れる距離にあり、しかも狭い谷を塞げば大量の水を蓄えられる。その地形条件が、村の運命を決めたのです。",
+   "scene_id": "s12_ch2_terrain",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "多摩川上流の深いV字谷",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.7928,
+     "lon": 139.0489,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "routes": [
+     {
+      "kind": "border",
+      "label": "小河内V字谷断面測線",
+      "mode_label": "標高断面測線",
+      "waypoints": [
+       {
+        "lat": 35.805,
+        "lon": 139.035
+       },
+       {
+        "lat": 35.7928,
+        "lon": 139.0489
+       },
+       {
+        "lat": 35.78,
+        "lon": 139.06
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院「標高タイル」、東京都水道局資料",
+    "source_ids": [
+     0,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜2024年",
+      "category": "aerial_photo",
+      "url": "https://www.gsi.go.jp/"
+     },
+     {
+      "title": "小河内ダム・小河内貯水池（奥多摩湖）事業概要および水道史資料",
+      "publisher_or_institution": "東京都水道局",
+      "year": "1957年〜現在",
+      "category": "primary_document",
+      "url": "https://www.waterworks.metro.tokyo.lg.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "visual_type": "terrain_profile",
+   "show_chapter_card": false,
+   "chapter_subtitle": "東京の水道が選んだ「都内の村」の水没",
+   "subtitle_lines": [
+    "そこで白羽の矢が立ったのが、",
+    "多摩川上流の小河内でした。",
+    "標高断面図で谷の形を確かめると、",
+    "両岸が急角度で迫る深いV字谷になっています。",
+    "都心から水を送れる距離にあり、",
+    "しかも狭い谷を塞げば大量の水を蓄えられる。",
+    "その地形条件が、村の運命を決めたのです。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "第2選・東京都奥多摩町 旧小河内村",
+   "highlight_tokens": [
+    "1938年",
+    "第二次世界大戦",
+    "1955年",
+    "1957年11月"
+   ],
+   "narration": "東京都水道局の記録には、長く険しい工事の歩みが刻まれています。1938年に工事が始まった小河内ダムは、第二次世界大戦による中断を余儀なくされました。さらに1955年の町村合併で小河内村が奥多摩町の一部となって消滅した後、1957年11月にようやく完成を迎えたのです。",
+   "scene_id": "s13_ch2_doc",
+   "story_beat": "episode",
+   "visual_spec": {
+    "document_meta": {
+     "document_type": "official_record",
+     "publisher": "東京都水道局",
+     "title": "小河内ダム建設・小河内貯水池記録",
+     "year": "1957年"
+    },
+    "headline": "着工から19年余の歳月",
+    "image_caption": "小河内ダム（東京都奥多摩町）",
+    "image_query": "Ogouchi Dam Okutama Tokyo",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.7928,
+     "lon": 139.0489,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "media_kind": "archive",
+    "source_citation": "東京都水道局「小河内ダム・小河内貯水池事業概要」",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "小河内ダム・小河内貯水池（奥多摩湖）事業概要および水道史資料",
+      "publisher_or_institution": "東京都水道局",
+      "year": "1957年〜現在",
+      "category": "primary_document",
+      "url": "https://www.waterworks.metro.tokyo.lg.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "visual_type": "document_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "東京の水道が選んだ「都内の村」の水没",
+   "subtitle_lines": [
+    "東京都水道局の記録には、",
+    "長く険しい工事の歩みが刻まれています。",
+    "1938年に工事が始まった小河内ダムは、",
+    "第二次世界大戦による中断を余儀なくされました。",
+    "さらに1955年の町村合併で小河内村が",
+    "奥多摩町の一部となって消滅した後、",
+    "1957年11月にようやく完成を迎えたのです。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "第2選・東京都奥多摩町 旧小河内村",
+   "highlight_tokens": [
+    "重力式コンクリートダム",
+    "堤高149メートル",
+    "353メートル",
+    "約1億8,910万立方メートル"
+   ],
+   "narration": "田子倉ダムと小河内ダムを並べると、工期の長さだけでなく規模の迫力も見えてきます。重力式コンクリートダムである小河内ダムは、堤高149メートル、堤頂の長さ353メートル。総貯水容量は約1億8,910万立方メートルに達し、今も奥多摩湖として首都の水を支えています。",
+   "scene_id": "s14_ch2_compare",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "headline": "田子倉と小河内の規模比較",
+    "image_caption": "田子倉ダム（福島県只見町）",
+    "image_query": "Tagokura Dam Tadami River Fukushima",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5,
+     "lon": 139.1,
+     "pitch": 0,
+     "zoom": 7
+    },
+    "secondary_image_caption": "小河内ダム・奥多摩湖（東京都奥多摩町）",
+    "secondary_image_query": "Lake Okutama Ogouchi Dam Tokyo",
+    "source_citation": "電源開発株式会社資料、東京都水道局・国土交通省資料",
+    "source_ids": [
+     2,
+     3,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "小河内ダム・小河内貯水池（奥多摩湖）事業概要および水道史資料",
+      "publisher_or_institution": "東京都水道局",
+      "year": "1957年〜現在",
+      "category": "primary_document",
+      "url": "https://www.waterworks.metro.tokyo.lg.jp/"
+     },
+     {
+      "title": "夕張シューパロダム・八ッ場ダム事業概要およびダム諸元資料",
+      "publisher_or_institution": "国土交通省",
+      "year": "1952年〜2020年",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/"
+     },
+     {
+      "title": "田子倉発電所・只見川電源開発記録",
+      "publisher_or_institution": "電源開発株式会社（J-POWER）",
+      "year": "1959年〜現在",
+      "category": "primary_document",
+      "url": "https://www.jpower.co.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "comparison_split",
+   "show_chapter_card": false,
+   "chapter_subtitle": "東京の水道が選んだ「都内の村」の水没",
+   "subtitle_lines": [
+    "田子倉ダムと小河内ダムを並べると、",
+    "工期の長さだけでなく規模の迫力も見えてきます。",
+    "重力式コンクリートダムである小河内ダムは、",
+    "堤高149メートル、",
+    "堤頂の長さ353メートル。",
+    "総貯水容量は約1億8,",
+    "910万立方メートルに達し、",
+    "今も奥多摩湖として首都の水を支えています。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "第2選・東京都奥多摩町 旧小河内村",
+   "highlight_tokens": [
+    "約6年",
+    "19年余り",
+    "68年",
+    "温泉街"
+   ],
+   "narration": "電力と上水道という、大都市の暮らしのために沈んだ2つの地域。田子倉は約6年、小河内は戦時中断を挟み19年余りで竣工しました。ところが次に現れるのは、計画発表から完成まで実に68年も揺れ続けた温泉街です。なぜ、そこだけが半世紀以上も止まらなかったのでしょうか？",
+   "scene_id": "s15_ch2_rehook",
+   "story_beat": "rehook",
+   "visual_spec": {
+    "headline": "68年揺れ続けた次の谷",
+    "map_overlay": {
+     "eyebrow": "多摩川水系と奥多摩湖",
+     "info_cards": [
+      {
+       "accent_color": "orange",
+       "lat": 35.7928,
+       "lon": 139.0489,
+       "prefecture": "東京都",
+       "side": "left",
+       "stat_value": "19年余(1938-57)",
+       "subtext": "総貯水容量約1億8,910万m³",
+       "title": "小河内ダム完成まで"
+      }
+     ]
+    },
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 35.7928,
+     "lon": 139.0489,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "routes": [
+     {
+      "kind": "river",
+      "label": "多摩川",
+      "mode_label": "河川流路",
+      "osm_query_name": "多摩川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 35.7867,
+        "lon": 139.0053
+       },
+       {
+        "lat": 35.7928,
+        "lon": 139.0489
+       },
+       {
+        "lat": 35.8094,
+        "lon": 139.0964
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院、東京都水道局資料",
+    "source_ids": [
+     0,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜2024年",
+      "category": "aerial_photo",
+      "url": "https://www.gsi.go.jp/"
+     },
+     {
+      "title": "小河内ダム・小河内貯水池（奥多摩湖）事業概要および水道史資料",
+      "publisher_or_institution": "東京都水道局",
+      "year": "1957年〜現在",
+      "category": "primary_document",
+      "url": "https://www.waterworks.metro.tokyo.lg.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "visual_type": "map_hydrology",
+   "show_chapter_card": false,
+   "chapter_subtitle": "東京の水道が選んだ「都内の村」の水没",
+   "subtitle_lines": [
+    "電力と上水道という、",
+    "大都市の暮らしのために沈んだ2つの地域。",
+    "田子倉は約6年、",
+    "小河内は戦時中断を挟み19年余りで竣工しました。",
+    "ところが次に現れるのは、",
+    "計画発表から完成まで実に",
+    "68年も揺れ続けた温泉街です。",
+    "なぜ、",
+    "そこだけが半世紀以上も止まらなかったのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "なぜ「無人の上流」ではダメだったのか？ 68年揺れた温泉街",
+   "chapter_title": "第3選・群馬県長野原町 川原湯地区",
+   "highlight_tokens": [
+    "1952年",
+    "カスリーン台風",
+    "群馬県長野原町",
+    "川原湯地区",
+    "約201世帯"
+   ],
+   "item_index": 3,
+   "item_label": "第3選 / 長野原町 川原湯",
+   "item_total": 5,
+   "narration": "1952年、カスリーン台風などの水害をきっかけに、利根川水系の治水と利水のため、八ッ場ダムの予備調査が始まりました。舞台は群馬県長野原町の川原湯地区です。1979年の群馬県の調査では、計画地周辺に約201世帯が暮らし、名湯の温泉街を築いていました。",
+   "scene_id": "s16_ch3_timeline",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "1952年からの68年史",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5489,
+     "lon": 138.6989,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "source_citation": "国土交通省関東地方整備局「八ッ場ダム事業概要」、群馬県調査記録",
+    "source_ids": [
+     3
+    ],
+    "timeline_events": [
+     {
+      "detail": "治水・利水計画で着手",
+      "highlight": true,
+      "title": "予備調査の開始",
+      "year": "1952年"
+     },
+     {
+      "detail": "周辺約201世帯を確認",
+      "highlight": false,
+      "title": "群馬県の地域調査",
+      "year": "1979年"
+     },
+     {
+      "detail": "政権交代に伴う措置",
+      "highlight": true,
+      "title": "建設の一時凍結",
+      "year": "2009年"
+     },
+     {
+      "detail": "約70m高台へ移転開業",
+      "highlight": false,
+      "title": "新・川原湯温泉駅",
+      "year": "2014年10月"
+     },
+     {
+      "detail": "予備調査から68年後",
+      "highlight": true,
+      "title": "八ッ場ダム完成",
+      "year": "2020年"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "夕張シューパロダム・八ッ場ダム事業概要およびダム諸元資料",
+      "publisher_or_institution": "国土交通省",
+      "year": "1952年〜2020年",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "timeline",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1952年、カスリーン台風などの水害をきっかけに、",
+    "利根川水系の治水と利水のため、",
+    "八ッ場ダムの予備調査が始まりました。",
+    "舞台は群馬県長野原町の川原湯地区です。",
+    "1979年の群馬県の調査では、",
+    "計画地周辺に約201世帯が暮らし、",
+    "名湯の温泉街を築いていました。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "第3選・群馬県長野原町 川原湯地区",
+   "highlight_tokens": [
+    "温泉街",
+    "68年"
+   ],
+   "narration": "ここが小河内と大きく違うのは、旅館や商店が立ち並ぶ歴史ある温泉街だった点です。小河内村は村ごと合併で姿を消しましたが、川原湯の人々は地域の暮らしと温泉文化をどう残すかで長く揺れ動きました。その結果、予備調査から完成まで68年もの歳月を要したのです。",
+   "scene_id": "s17_ch3_photo",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "旅館と商店が並んだ温泉街",
+    "image_caption": "八ッ場ダム（群馬県長野原町）",
+    "image_query": "Yamba Dam Naganohara Gunma",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5489,
+     "lon": 138.6989,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "media_kind": "photo",
+    "source_citation": "国土交通省関東地方整備局 八ッ場ダム資料",
+    "source_ids": [
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "夕張シューパロダム・八ッ場ダム事業概要およびダム諸元資料",
+      "publisher_or_institution": "国土交通省",
+      "year": "1952年〜2020年",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "なぜ「無人の上流」ではダメだったのか？ 68年揺れた温泉街",
+   "subtitle_lines": [
+    "ここが小河内と大きく違うのは、",
+    "旅館や商店が立ち並ぶ歴史ある温泉街だった点です。",
+    "小河内村は村ごと合併で姿を消しましたが、",
+    "川原湯の人々は地域の暮らしと温泉文化を",
+    "どう残すかで長く揺れ動きました。",
+    "その結果、",
+    "予備調査から完成まで68年もの歳月を要したのです。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "第3選・群馬県長野原町 川原湯地区",
+   "highlight_tokens": [
+    "無人の上流",
+    "吾妻川",
+    "吾妻渓谷",
+    "狭窄部"
+   ],
+   "narration": "ここで疑問が湧きます。住民がいないもっと上流の渓谷に、ダムをずらすことはできなかったのでしょうか？陰影起伏図で吾妻川の上流を辿ると、答えが見えてきます。下流の吾妻渓谷という極端な狭窄部を使わなければ、首都圏を守るだけの治水容量を確保できなかったのです。",
+   "scene_id": "s18_ch3_counter",
+   "story_beat": "counter_argument",
+   "visual_spec": {
+    "callout_label": "調査から完成までの歳月",
+    "callout_value": "68年間",
+    "headline": "無人の上流へ移せたのか？",
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 36.55,
+     "lon": 138.695,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "factory",
+      "lat": 36.5489,
+      "lon": 138.6989,
+      "name": "八ッ場ダム（吾妻渓谷入口）"
+     },
+     {
+      "kind": "city",
+      "lat": 36.5494,
+      "lon": 138.6789,
+      "name": "旧川原湯温泉地区"
+     }
+    ],
+    "source_citation": "国土地理院「陰影起伏図」、国土交通省 八ッ場ダム資料",
+    "source_ids": [
+     0,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜2024年",
+      "category": "aerial_photo",
+      "url": "https://www.gsi.go.jp/"
+     },
+     {
+      "title": "夕張シューパロダム・八ッ場ダム事業概要およびダム諸元資料",
+      "publisher_or_institution": "国土交通省",
+      "year": "1952年〜2020年",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "visual_type": "map_elevation",
+   "show_chapter_card": false,
+   "chapter_subtitle": "なぜ「無人の上流」ではダメだったのか？ 68年揺れた温泉街",
+   "subtitle_lines": [
+    "ここで疑問が湧きます。",
+    "住民がいないもっと上流の渓谷に、",
+    "ダムをずらすことはできなかったのでしょうか？",
+    "陰影起伏図で吾妻川の上流を辿ると、",
+    "答えが見えてきます。",
+    "下流の吾妻渓谷という極端な狭窄部を使わなければ、",
+    "首都圏を守るだけの治水容量を確保できなかったのです。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "第3選・群馬県長野原町 川原湯地区",
+   "highlight_tokens": [
+    "2009年",
+    "JR吾妻線",
+    "旧川原湯温泉駅",
+    "2014年10月"
+   ],
+   "narration": "新旧の航空写真を重ねると、川原湯が選んだ道がはっきり分かります。2009年の政権交代による一時凍結を経ながらも、線路と道路の付け替えが進みました。かつての木造駅舎で親しまれたJR吾妻線の旧川原湯温泉駅は湖底へ沈み、2014年10月に高台の新駅が開業したのです。",
+   "scene_id": "s19_ch3_hist",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "70m高台へ移された新駅",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.547,
+     "lon": 138.676,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 36.5494,
+      "lon": 138.6789,
+      "name": "旧・川原湯温泉駅跡"
+     },
+     {
+      "kind": "station",
+      "lat": 36.5442,
+      "lon": 138.6728,
+      "name": "新・川原湯温泉駅（高台）"
+     }
+    ],
+    "source_citation": "国土地理院「地図・空中写真閲覧サービス」、JR吾妻線付替記録",
+    "source_ids": [
+     0,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜2024年",
+      "category": "aerial_photo",
+      "url": "https://www.gsi.go.jp/"
+     },
+     {
+      "title": "夕張シューパロダム・八ッ場ダム事業概要およびダム諸元資料",
+      "publisher_or_institution": "国土交通省",
+      "year": "1952年〜2020年",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "visual_type": "map_historical_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "なぜ「無人の上流」ではダメだったのか？ 68年揺れた温泉街",
+   "subtitle_lines": [
+    "新旧の航空写真を重ねると、",
+    "川原湯が選んだ道がはっきり分かります。",
+    "2009年の政権交代による一時凍結を経ながらも、",
+    "線路と道路の付け替えが進みました。",
+    "かつての木造駅舎で親しまれたJR吾妻線の",
+    "旧川原湯温泉駅は湖底へ沈み、",
+    "2014年10月に高台の新駅が開業したのです。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "第3選・群馬県長野原町 川原湯地区",
+   "highlight_tokens": [
+    "70メートル",
+    "20階建てのビル",
+    "湯かけ祭り",
+    "116メートル",
+    "2020年"
+   ],
+   "narration": "移転先の高台は、もとの温泉街よりおよそ70メートルも高い場所です。20階建てのビルをそのまま上へ持ち上げたような高低差でした。こうして住民は湯かけ祭りなどの文化を高台へつなぎ、堤高116メートルの八ッ場ダムは2020年、ついに完成を迎えました。",
+   "scene_id": "s20_ch3_diagram",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "diagram_callouts": [
+     {
+      "detail": "旧温泉街・旧駅が水没した谷底",
+      "highlight": false,
+      "label": "水没した旧谷底"
+     },
+     {
+      "detail": "線路・街区を高台へ大規模移設",
+      "highlight": true,
+      "label": "約70m上の高台移転地"
+     },
+     {
+      "detail": "堤高116.0mで吾妻渓谷を締切",
+      "highlight": true,
+      "label": "八ッ場ダム堤体"
+     }
+    ],
+    "headline": "高低差70mの鉄道付け替え",
+    "illustration_prompt": "Clean editorial geological cross-section illustration of a steep river valley in Gunma mountains, showing a concrete gravity dam wall blocking a narrow gorge on the right, a submerged former riverside hot-spring village and wooden railway station at the bottom of the reservoir lake, and a relocated modern railway station and hot-spring town built on a flat mountain terrace 70 meters higher on the left slope, calm documentary infographic style, muted slate blue water, warm terracotta earth layers, crisp clean lines, no text, no numbers, no labels",
+    "illustration_style": "cross_section",
+    "image_caption": "川原湯地区の高台移転断面図イメージ",
+    "image_query": "Yamba Dam Agatsuma Gorge Naganohara Gunma",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5489,
+     "lon": 138.6989,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "media_kind": "illustration",
+    "source_citation": "国土交通省 八ッ場ダム諸元・付替工事記録",
+    "source_ids": [
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "夕張シューパロダム・八ッ場ダム事業概要およびダム諸元資料",
+      "publisher_or_institution": "国土交通省",
+      "year": "1952年〜2020年",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "visual_type": "illustration_diagram",
+   "show_chapter_card": false,
+   "chapter_subtitle": "なぜ「無人の上流」ではダメだったのか？ 68年揺れた温泉街",
+   "subtitle_lines": [
+    "移転先の高台は、",
+    "もとの温泉街よりおよそ70メートルも高い場所です。",
+    "20階建てのビルをそのまま上へ",
+    "持ち上げたような高低差でした。",
+    "こうして住民は湯かけ祭りなどの文化を高台へつなぎ、",
+    "堤高116メートルの八ッ場ダムは2020年、",
+    "ついに完成を迎えました。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "第3選・群馬県長野原町 川原湯地区",
+   "highlight_tokens": [
+    "1億750万立方メートル",
+    "八ッ場あがつま湖",
+    "自治体そのもの"
+   ],
+   "narration": "総貯水容量1億750万立方メートルの八ッ場あがつま湖は、200世帯規模の温泉街と鉄道を高台へ移して造られました。しかし次の街では、町や村を別の場所へ移すことさえ叶わず、自治体そのものが地図から消えます。その規模とは、一体どれほどだったのでしょうか？",
+   "scene_id": "s21_ch3_bridge",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "自治体ごと消えた次の村",
+    "map_overlay": {
+     "eyebrow": "吾妻川水系と八ッ場ダム",
+     "info_cards": [
+      {
+       "accent_color": "yellow",
+       "lat": 36.5489,
+       "lon": 138.6989,
+       "prefecture": "群馬県",
+       "side": "right",
+       "stat_value": "1億750万m³",
+       "subtext": "堤高116.0m・2020年完成",
+       "title": "八ッ場ダム諸元"
+      }
+     ]
+    },
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 36.5489,
+     "lon": 138.6989,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "routes": [
+     {
+      "kind": "river",
+      "label": "吾妻川",
+      "mode_label": "河川流路",
+      "osm_query_name": "吾妻川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.548,
+        "lon": 138.63
+       },
+       {
+        "lat": 36.5489,
+        "lon": 138.6989
+       },
+       {
+        "lat": 36.555,
+        "lon": 138.79
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院、国土交通省 八ッ場ダム諸元資料",
+    "source_ids": [
+     0,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜2024年",
+      "category": "aerial_photo",
+      "url": "https://www.gsi.go.jp/"
+     },
+     {
+      "title": "夕張シューパロダム・八ッ場ダム事業概要およびダム諸元資料",
+      "publisher_or_institution": "国土交通省",
+      "year": "1952年〜2020年",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "visual_type": "map_hydrology",
+   "show_chapter_card": false,
+   "chapter_subtitle": "なぜ「無人の上流」ではダメだったのか？ 68年揺れた温泉街",
+   "subtitle_lines": [
+    "総貯水容量1億750万立方メートルの",
+    "八ッ場あがつま湖は、",
+    "200世帯規模の温泉街と鉄道を",
+    "高台へ移して造られました。",
+    "しかし次の街では、",
+    "町や村を別の場所へ移すことさえ叶わず、",
+    "自治体そのものが地図から消えます。",
+    "その規模とは、一体どれほどだったのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "日本最大の貯水池が呑み込んだ「全村」の地形",
+   "chapter_title": "第4選・岐阜県揖斐川町 旧徳山村",
+   "highlight_tokens": [
+    "旧徳山村",
+    "揖斐川町",
+    "全8集落",
+    "466戸",
+    "およそ1,500人"
+   ],
+   "item_index": 4,
+   "item_label": "第4選 / 揖斐川町 旧徳山村",
+   "item_total": 5,
+   "narration": "高台へ街を再建した川原湯に対し、全村が故郷を離れることになったのが、岐阜県旧徳山村、現在の揖斐川町です。揖斐川の上流に点在していた全8集落、466戸、移転当時の住民およそ1,500人が水没補償に伴い村外へ集団移転し、村のすべてが湖の下へと移りました。",
+   "scene_id": "s22_ch4_standard",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "callout_label": "日本一の総貯水容量",
+    "callout_value": "6.6億m³",
+    "headline": "全8集落が沈んだ旧徳山村",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "fly_in",
+     "lat": 35.6919,
+     "lon": 136.4803,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 35.6919,
+      "lon": 136.4803,
+      "name": "旧徳山村中心部（本郷）"
+     },
+     {
+      "kind": "factory",
+      "lat": 35.6564,
+      "lon": 136.5039,
+      "name": "徳山ダム"
+     }
+    ],
+    "source_citation": "国土地理院、独立行政法人水資源機構 徳山ダム資料",
+    "source_ids": [
+     0,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜2024年",
+      "category": "aerial_photo",
+      "url": "https://www.gsi.go.jp/"
+     },
+     {
+      "title": "徳山ダム管理所・建設事業記録",
+      "publisher_or_institution": "独立行政法人水資源機構",
+      "year": "2008年〜現在",
+      "category": "primary_document",
+      "url": "https://www.water.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "visual_type": "map_standard",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "高台へ街を再建した川原湯に対し、",
+    "全村が故郷を離れることになったのが、",
+    "岐阜県旧徳山村、現在の揖斐川町です。",
+    "揖斐川の上流に点在していた全8集落、",
+    "466戸、移転当時の住民およそ1,",
+    "500人が水没補償に伴い村外へ集団移転し、",
+    "村のすべてが湖の下へと移りました。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "第4選・岐阜県揖斐川町 旧徳山村",
+   "highlight_tokens": [
+    "水資源機構",
+    "1987年4月1日",
+    "藤橋村",
+    "廃村",
+    "2008年"
+   ],
+   "narration": "村の消滅は、ダムに水が溜まるよりもずっと前に訪れました。水資源機構や岐阜県の記録によると、旧徳山村はダムの完成を待たず、1987年4月1日に隣接する藤橋村へ編入され、自治体として廃村となったのです。2008年の完成に先立ち、村の名前は地図から消えました。",
+   "scene_id": "s23_ch4_episode",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "完成を待たず1987年廃村",
+    "literature_card": {
+     "author_or_institution": "独立行政法人水資源機構・岐阜県市町村合併記録",
+     "citation_text": "独立行政法人水資源機構「徳山ダム建設事業記録」および岐阜県市町村合併記録",
+     "commentary_focus": "ダム完成21年前の自治体消滅",
+     "display_style": "quote_card",
+     "excerpt_quote": "全8集落・466戸・住民約1,500人が集団移転した旧徳山村は、2008年のダム完成を待たず1987年4月1日に藤橋村へ編入され、自治体として廃村となった。",
+     "highlight_phrases": [
+      "全8集落・466戸",
+      "1987年4月1日",
+      "廃村"
+     ],
+     "key_points": [
+      "全住民が村外へ集団移転",
+      "ダム完成（2008年）の21年前に編入消滅"
+     ],
+     "page_or_section": "徳山ダム建設事業記録",
+     "publication_year": "2008年〜現在",
+     "source_category": "official_record",
+     "source_title": "徳山ダム管理所・建設事業記録",
+     "source_url": "https://www.water.go.jp/"
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.6919,
+     "lon": 136.4803,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "独立行政法人水資源機構、岐阜県市町村合併記録",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "徳山ダム管理所・建設事業記録",
+      "publisher_or_institution": "独立行政法人水資源機構",
+      "year": "2008年〜現在",
+      "category": "primary_document",
+      "url": "https://www.water.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "show_chapter_card": false,
+   "chapter_subtitle": "日本最大の貯水池が呑み込んだ「全村」の地形",
+   "subtitle_lines": [
+    "村の消滅は、",
+    "ダムに水が溜まるよりもずっと前に訪れました。",
+    "水資源機構や岐阜県の記録によると、",
+    "旧徳山村はダムの完成を待たず、",
+    "1987年4月1日に隣接する藤橋村へ編入され、",
+    "自治体として廃村となったのです。",
+    "2008年の完成に先立ち、",
+    "村の名前は地図から消えました。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "第4選・岐阜県揖斐川町 旧徳山村",
+   "highlight_tokens": [
+    "ロックフィルダム",
+    "堤高161メートル",
+    "6億6,000万立方メートル",
+    "日本第1位",
+    "約532杯分"
+   ],
+   "narration": "2008年に完成した徳山ダムは、岩石を積み上げた堤高161メートルのロックフィルダムです。そして総貯水容量は6億6,000万立方メートル。日本の多目的ダムとして第1位の規模を誇ります。東京ドームに換算すると、実に約532杯分もの水がここに蓄えられるのです。",
+   "scene_id": "s24_ch4_photo",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "headline": "東京ドーム532杯分の水",
+    "image_caption": "徳山ダム（岐阜県揖斐川町）",
+    "image_query": "Tokuyama Dam Ibigawa Gifu",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.6564,
+     "lon": 136.5039,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "media_kind": "photo",
+    "source_citation": "独立行政法人水資源機構 徳山ダム諸元、国土交通省統計",
+    "source_ids": [
+     3,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "夕張シューパロダム・八ッ場ダム事業概要およびダム諸元資料",
+      "publisher_or_institution": "国土交通省",
+      "year": "1952年〜2020年",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/"
+     },
+     {
+      "title": "徳山ダム管理所・建設事業記録",
+      "publisher_or_institution": "独立行政法人水資源機構",
+      "year": "2008年〜現在",
+      "category": "primary_document",
+      "url": "https://www.water.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "日本最大の貯水池が呑み込んだ「全村」の地形",
+   "subtitle_lines": [
+    "2008年に完成した徳山ダムは、",
+    "岩石を積み上げた堤高161メートルの",
+    "ロックフィルダムです。",
+    "そして総貯水容量は6億6,000万立方メートル。",
+    "日本の多目的ダムとして第1位の規模を誇ります。",
+    "東京ドームに換算すると、",
+    "実に約532杯分もの水がここに蓄えられるのです。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "第4選・岐阜県揖斐川町 旧徳山村",
+   "highlight_tokens": [
+    "徳山",
+    "6億6,000万立方メートル",
+    "田子倉",
+    "4億9,400万立方メートル"
+   ],
+   "narration": "今回取り上げる5つのダムの総貯水容量をグラフで比べると、徳山ダムの圧倒的な大きさが際立ちます。日本の第1位である徳山は6億6,000万立方メートル、続く田子倉が4億9,400万立方メートル。なぜ揖斐川の山奥に、これほど桁違いの器ができたのでしょうか？",
+   "scene_id": "s25_ch4_chart",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "yellow",
+       "label": "日本第1位",
+       "text": "多目的ダム最大の総貯水容量"
+      }
+     ],
+     "chart_type": "horizontal_bar",
+     "footnote": "出典: 国土交通省・水資源機構・東京都水道局・電源開発 各ダム諸元資料",
+     "items": [
+      {
+       "highlight": true,
+       "label": "徳山ダム（岐阜）",
+       "note": "日本第1位",
+       "value": 660
+      },
+      {
+       "highlight": false,
+       "label": "田子倉ダム（福島）",
+       "note": "1959年完成",
+       "value": 494
+      },
+      {
+       "highlight": false,
+       "label": "夕張シューパロダム（北海道）",
+       "note": "日本第4位",
+       "value": 427
+      },
+      {
+       "highlight": false,
+       "label": "小河内ダム（東京）",
+       "note": "1957年完成",
+       "value": 189.1
+      },
+      {
+       "highlight": false,
+       "label": "八ッ場ダム（群馬）",
+       "note": "2020年完成",
+       "value": 107.5
+      }
+     ],
+     "subtitle": "対象5ダムの規模比較",
+     "title": "5つのダム総貯水容量比較",
+     "unit": "百万m³",
+     "x_axis_label": "総貯水容量（百万m³）",
+     "y_axis_label": "ダム名"
+    },
+    "headline": "5つのダム総貯水容量を比較",
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 35.6564,
+     "lon": 136.5039,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "国土交通省、独立行政法人水資源機構、東京都水道局、電源開発 資料",
+    "source_ids": [
+     2,
+     3,
+     4,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "小河内ダム・小河内貯水池（奥多摩湖）事業概要および水道史資料",
+      "publisher_or_institution": "東京都水道局",
+      "year": "1957年〜現在",
+      "category": "primary_document",
+      "url": "https://www.waterworks.metro.tokyo.lg.jp/"
+     },
+     {
+      "title": "夕張シューパロダム・八ッ場ダム事業概要およびダム諸元資料",
+      "publisher_or_institution": "国土交通省",
+      "year": "1952年〜2020年",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/"
+     },
+     {
+      "title": "徳山ダム管理所・建設事業記録",
+      "publisher_or_institution": "独立行政法人水資源機構",
+      "year": "2008年〜現在",
+      "category": "primary_document",
+      "url": "https://www.water.go.jp/"
+     },
+     {
+      "title": "田子倉発電所・只見川電源開発記録",
+      "publisher_or_institution": "電源開発株式会社（J-POWER）",
+      "year": "1959年〜現在",
+      "category": "primary_document",
+      "url": "https://www.jpower.co.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "日本最大の貯水池が呑み込んだ「全村」の地形",
+   "subtitle_lines": [
+    "今回取り上げる5つのダムの",
+    "総貯水容量をグラフで比べると、",
+    "徳山ダムの圧倒的な大きさが際立ちます。",
+    "日本の第1位である徳山は6億6,",
+    "000万立方メートル、続く田子倉が4億9,",
+    "400万立方メートル。",
+    "なぜ揖斐川の山奥に、",
+    "これほど桁違いの器ができたのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "第4選・岐阜県揖斐川町 旧徳山村",
+   "highlight_tokens": [
+    "古い航空写真",
+    "8つもの集落",
+    "天然の器"
+   ],
+   "narration": "古い航空写真と現在の地形を重ねてみると——、驚くべき一致が見えてきます。ダムのある出口は極端に狭いのに、その奥には8つもの集落を並べられるほど広い平地が開けていました。人が暮らせた豊かな谷底の盆地こそ、日本一の貯水池を生む天然の器だったのです。",
+   "scene_id": "s26_ch4_aha",
+   "story_beat": "aha_reveal",
+   "visual_spec": {
+    "headline": "重ねて見えた地形の一致",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 35.685,
+     "lon": 136.485,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 35.6919,
+      "lon": 136.4803,
+      "name": "旧徳山村中心部（本郷付近）"
+     },
+     {
+      "kind": "factory",
+      "lat": 35.6564,
+      "lon": 136.5039,
+      "name": "徳山ダム狭窄部"
+     }
+    ],
+    "source_citation": "国土地理院「地図・空中写真閲覧サービス」、水資源機構資料",
+    "source_ids": [
+     0,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜2024年",
+      "category": "aerial_photo",
+      "url": "https://www.gsi.go.jp/"
+     },
+     {
+      "title": "徳山ダム管理所・建設事業記録",
+      "publisher_or_institution": "独立行政法人水資源機構",
+      "year": "2008年〜現在",
+      "category": "primary_document",
+      "url": "https://www.water.go.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "visual_type": "map_historical_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "日本最大の貯水池が呑み込んだ「全村」の地形",
+   "subtitle_lines": [
+    "古い航空写真と現在の地形を重ねてみると——、",
+    "驚くべき一致が見えてきます。",
+    "ダムのある出口は極端に狭いのに、",
+    "その奥には8つもの集落を",
+    "並べられるほど広い平地が開けていました。",
+    "人が暮らせた豊かな谷底の盆地こそ、",
+    "日本一の貯水池を生む天然の器だったのです。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "第4選・岐阜県揖斐川町 旧徳山村",
+   "highlight_tokens": [
+    "466戸・約1,500人",
+    "最盛期2万5千人以上",
+    "順番が真逆"
+   ],
+   "narration": "日本最大の徳山ダムでさえ、沈んだのは466戸、約1,500人の山村でした。では冒頭でお伝えした「最盛期2万5千人以上の都市」は、なぜダムに沈んだのでしょうか？ ここで一度、立ち止まって考えてみてください。実は5つ目の街は、これまでと順番が真逆だったのです。",
+   "scene_id": "s27_ch4_rehook",
+   "story_beat": "rehook",
+   "visual_spec": {
+    "headline": "順番が逆だった2万人の街",
+    "map_overlay": {
+     "banner_text": "舞台は岐阜から北海道・夕張へ",
+     "highlight_regions": [
+      {
+       "admin_level": "prefecture",
+       "label": "岐阜県",
+       "name": "岐阜県",
+       "style": "blue_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "label": "北海道",
+       "name": "北海道",
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 39.5,
+     "lon": 139.5,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 35.6919,
+      "lon": 136.4803,
+      "name": "旧徳山村"
+     },
+     {
+      "kind": "city",
+      "lat": 43.0958,
+      "lon": 142.1114,
+      "name": "大夕張（鹿島）地区"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "北海道・大夕張へ北上",
+      "mode_label": "比較視点の移動",
+      "waypoints": [
+       {
+        "lat": 35.6919,
+        "lon": 136.4803
+       },
+       {
+        "lat": 43.0958,
+        "lon": 142.1114
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院、独立行政法人水資源機構、夕張市史",
+    "source_ids": [
+     0,
+     4,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜2024年",
+      "category": "aerial_photo",
+      "url": "https://www.gsi.go.jp/"
+     },
+     {
+      "title": "徳山ダム管理所・建設事業記録",
+      "publisher_or_institution": "独立行政法人水資源機構",
+      "year": "2008年〜現在",
+      "category": "primary_document",
+      "url": "https://www.water.go.jp/"
+     },
+     {
+      "title": "夕張市史・大夕張（鹿島）地区記録",
+      "publisher_or_institution": "夕張市",
+      "year": "1960年〜2015年",
+      "category": "local_history",
+      "url": "https://www.city.yubari.lg.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "visual_type": "map_vector_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "日本最大の貯水池が呑み込んだ「全村」の地形",
+   "subtitle_lines": [
+    "日本最大の徳山ダムでさえ、",
+    "沈んだのは466戸、約1,",
+    "500人の山村でした。",
+    "では冒頭でお伝えした「最盛",
+    "期2万5千人以上の都市」は、",
+    "なぜダムに沈んだのでしょうか？",
+    "ここで一度、立ち止まって考えてみてください。",
+    "実は5つ目の街は、これまでと順番が真逆だったのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "「2万5,000人の街」はダムに追われたわけではなかった？",
+   "chapter_title": "第5選・北海道夕張市 大夕張・鹿島地区",
+   "highlight_tokens": [
+    "北海道夕張市",
+    "大夕張",
+    "鹿島地区",
+    "1960年3月末",
+    "25,516人"
+   ],
+   "item_index": 5,
+   "item_label": "第5選 / 夕張市 大夕張",
+   "item_total": 5,
+   "narration": "徳山村から北へ大きく飛び、最後の舞台は北海道夕張市の大夕張、鹿島地区です。1960年3月末の住民登録統計を見ると、この鹿島地区だけで実に25,516人が暮らしていました。1,500人の徳山村とは桁が違う、学校も商店街も揃った一大炭鉱都市だったのです。",
+   "scene_id": "s28_ch5_aerial",
+   "story_beat": "twist",
+   "visual_spec": {
+    "callout_label": "1960年3月末の人口",
+    "callout_value": "25,516人",
+    "headline": "2万5千人が暮らした大夕張",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "fly_in",
+     "lat": 43.0958,
+     "lon": 142.1114,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 43.0958,
+      "lon": 142.1114,
+      "name": "大夕張（鹿島）旧市街"
+     },
+     {
+      "kind": "factory",
+      "lat": 43.0764,
+      "lon": 142.0853,
+      "name": "夕張シューパロダム"
+     }
+    ],
+    "source_citation": "国土地理院、夕張市史・住民登録統計",
+    "source_ids": [
+     0,
+     5
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜2024年",
+      "category": "aerial_photo",
+      "url": "https://www.gsi.go.jp/"
+     },
+     {
+      "title": "夕張市史・大夕張（鹿島）地区記録",
+      "publisher_or_institution": "夕張市",
+      "year": "1960年〜2015年",
+      "category": "local_history",
+      "url": "https://www.city.yubari.lg.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "visual_type": "map_aerial",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "徳山村から北へ大きく飛び、",
+    "最後の舞台は北海道夕張市の大夕張、",
+    "鹿島地区です。",
+    "1960年3月末の住民登録統計を見ると、",
+    "この鹿島地区だけで実に25,",
+    "516人が暮らしていました。",
+    "1,500人の徳山村とは桁が違う、",
+    "学校も商店街も揃った一大炭鉱都市だったのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "第5選・北海道夕張市 大夕張・鹿島地区",
+   "highlight_tokens": [
+    "25,516人",
+    "1万4,000人",
+    "日本武道館"
+   ],
+   "narration": "25,516人という人口は、収容人数およそ1万4,000人の日本武道館が満員になっても、さらに1万人以上があふれる規模です。これほど大きな街が湖底に沈んだと聞けば、巨大なダム建設によって住民が強制的に追い出されたのだ、と誰もが想像してしまいますよね。",
+   "scene_id": "s29_ch5_scale",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "document_meta": {
+     "document_type": "statistics_table",
+     "publisher": "夕張市",
+     "title": "夕張市史・鹿島（大夕張）地区住民統計",
+     "year": "1960年"
+    },
+    "headline": "日本武道館が満員で溢れる規模",
+    "image_caption": "夕張市大夕張（鹿島）地区の記録写真",
+    "image_query": "Oyubari Yubari Hokkaido coal town",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 43.0958,
+     "lon": 142.1114,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "media_kind": "archive",
+    "source_citation": "夕張市「夕張市史・大夕張（鹿島）地区記録」",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "夕張市史・大夕張（鹿島）地区記録",
+      "publisher_or_institution": "夕張市",
+      "year": "1960年〜2015年",
+      "category": "local_history",
+      "url": "https://www.city.yubari.lg.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "visual_type": "document_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "「2万5,000人の街」はダムに追われたわけではなかった？",
+   "subtitle_lines": [
+    "25,516人という人口は、",
+    "収容人数およそ1万4,",
+    "000人の日本武道館が満員になっても、",
+    "さらに1万人以上があふれる規模です。",
+    "これほど大きな街が湖底に沈んだと聞けば、",
+    "巨大なダム建設によって住民が",
+    "強制的に追い出されたのだ、",
+    "と誰もが想像してしまいますよね。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "第5選・北海道夕張市 大夕張・鹿島地区",
+   "highlight_tokens": [
+    "1962年",
+    "1973年",
+    "三菱大夕張炭鉱閉山",
+    "1987年7月",
+    "無住化"
+   ],
+   "narration": "ところが冒頭で予告した「見方を変えた別の真実」が、年表で明らかになります。1962年に旧大夕張ダムが完成した時、街は沈んでいませんでした。先に1973年の三菱大夕張炭鉱閉山と1987年7月の鉄道全線廃止が起き、街は急速に無住化へ向かっていたのです。",
+   "scene_id": "s30_ch5_timeline",
+   "story_beat": "payoff",
+   "visual_spec": {
+    "headline": "ダムより先に街が動いた年表",
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 43.0958,
+     "lon": 142.1114,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "source_citation": "夕張市史・鉄道廃止記録、国土交通省北海道開発局資料",
+    "source_ids": [
+     3,
+     5
+    ],
+    "timeline_events": [
+     {
+      "detail": "鹿島地区25,516人を記録",
+      "highlight": true,
+      "title": "大夕張の最盛期",
+      "year": "1960年3月"
+     },
+     {
+      "detail": "堤高67.5m・街は水没せず",
+      "highlight": false,
+      "title": "旧大夕張ダム完成",
+      "year": "1962年"
+     },
+     {
+      "detail": "産業基盤の喪失が始まる",
+      "highlight": true,
+      "title": "三菱大夕張炭鉱閉山",
+      "year": "1973年"
+     },
+     {
+      "detail": "三菱大夕張鉄道が全線廃止",
+      "highlight": false,
+      "title": "鉄道の全線廃止",
+      "year": "1987年7月"
+     },
+     {
+      "detail": "最後の全戸が移転し無住化",
+      "highlight": true,
+      "title": "鹿島地区の無住化",
+      "year": "1998年"
+     },
+     {
+      "detail": "旧ダムごと街跡が水没",
+      "highlight": true,
+      "title": "夕張シューパロダム",
+      "year": "2015年度"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "夕張シューパロダム・八ッ場ダム事業概要およびダム諸元資料",
+      "publisher_or_institution": "国土交通省",
+      "year": "1952年〜2020年",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/"
+     },
+     {
+      "title": "夕張市史・大夕張（鹿島）地区記録",
+      "publisher_or_institution": "夕張市",
+      "year": "1960年〜2015年",
+      "category": "local_history",
+      "url": "https://www.city.yubari.lg.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "timeline",
+   "show_chapter_card": false,
+   "chapter_subtitle": "「2万5,000人の街」はダムに追われたわけではなかった？",
+   "subtitle_lines": [
+    "ところが冒頭で予告した「見方を変えた別の真実」が、",
+    "年表で明らかになります。",
+    "1962年に旧大夕張ダムが完成した時、",
+    "街は沈んでいませんでした。",
+    "先に1973年の三菱大夕張炭鉱閉山と",
+    "1987年7月の鉄道全線廃止が起き、",
+    "街は急速に無住化へ向かっていたのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "第5選・北海道夕張市 大夕張・鹿島地区",
+   "highlight_tokens": [
+    "夕張シューパロダム",
+    "1998年",
+    "155メートル下流",
+    "旧ダム"
+   ],
+   "narration": "新しい夕張シューパロダムの建設に伴い、1998年に最後の全戸が移転して鹿島地区は無住の地となりました。新旧の航空写真を比べると、旧ダムの約155メートル下流に巨大な新ダムが築かれたことで、1962年の旧ダムも、かつての街路や鉄道跡もろとも水没したのです。",
+   "scene_id": "s31_ch5_hist",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "旧ダムごと沈んだ155m下流",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 43.085,
+     "lon": 142.098,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "factory",
+      "lat": 43.0764,
+      "lon": 142.0853,
+      "name": "夕張シューパロダム"
+     },
+     {
+      "kind": "factory",
+      "lat": 43.0772,
+      "lon": 142.0872,
+      "name": "旧大夕張ダム（水没）"
+     },
+     {
+      "kind": "city",
+      "lat": 43.0958,
+      "lon": 142.1114,
+      "name": "大夕張（鹿島）旧市街"
+     }
+    ],
+    "source_citation": "国土地理院「地図・空中写真閲覧サービス」、国土交通省北海道開発局資料",
+    "source_ids": [
+     0,
+     3,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜2024年",
+      "category": "aerial_photo",
+      "url": "https://www.gsi.go.jp/"
+     },
+     {
+      "title": "夕張シューパロダム・八ッ場ダム事業概要およびダム諸元資料",
+      "publisher_or_institution": "国土交通省",
+      "year": "1952年〜2020年",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/"
+     },
+     {
+      "title": "夕張市史・大夕張（鹿島）地区記録",
+      "publisher_or_institution": "夕張市",
+      "year": "1960年〜2015年",
+      "category": "local_history",
+      "url": "https://www.city.yubari.lg.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "visual_type": "map_historical_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "「2万5,000人の街」はダムに追われたわけではなかった？",
+   "subtitle_lines": [
+    "新しい夕張シューパロダムの建設に伴い、",
+    "1998年に最後の全戸が移転して",
+    "鹿島地区は無住の地となりました。",
+    "新旧の航空写真を比べると、",
+    "旧ダムの約155メートル下流に",
+    "巨大な新ダムが築かれたことで、",
+    "1962年の旧ダムも、",
+    "かつての街路や鉄道跡もろとも水没したのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "第5選・北海道夕張市 大夕張・鹿島地区",
+   "highlight_tokens": [
+    "2015年度",
+    "110.6メートル",
+    "約4億2,700万立方メートル",
+    "日本第4位",
+    "日本第2位"
+   ],
+   "narration": "2015年度に本格運用を始めた夕張シューパロダムは、堤高110.6メートル、総貯水容量は約4億2,700万立方メートルで日本第4位、湛水面積は日本第2位という巨湖です。大夕張はダムに追われて消えたのではなく、閉山後の無住化を経て湖底に眠る街となったのです。",
+   "scene_id": "s32_ch5_photo",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "湛水面積日本第2位の巨湖",
+    "image_caption": "夕張シューパロダム（北海道夕張市）",
+    "image_query": "Yubari Shuparo Dam Yubari Hokkaido",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 43.0764,
+     "lon": 142.0853,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "media_kind": "photo",
+    "source_citation": "国土交通省北海道開発局「夕張シューパロダム諸元」",
+    "source_ids": [
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "夕張シューパロダム・八ッ場ダム事業概要およびダム諸元資料",
+      "publisher_or_institution": "国土交通省",
+      "year": "1952年〜2020年",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "「2万5,000人の街」はダムに追われたわけではなかった？",
+   "subtitle_lines": [
+    "2015年度に本格運用を始めた夕張シューパロダムは、",
+    "堤高110.6メートル、",
+    "総貯水容量は約4億2,",
+    "700万立方メートルで日本第4位、",
+    "湛水面積は日本第2位という巨湖です。",
+    "大夕張はダムに追われて消えたのではなく、",
+    "閉山後の無住化を経て湖底に眠る街となったのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "第5選・北海道夕張市 大夕張・鹿島地区",
+   "highlight_tokens": [
+    "50戸",
+    "945世帯",
+    "約201世帯",
+    "466戸",
+    "無住化"
+   ],
+   "narration": "ここで5地域の移転規模を並べると、それぞれの街が辿った道の違いがくっきり見えます。50戸の田子倉、945世帯の小河内、約201世帯の川原湯、全村466戸の徳山、そして閉山後に無住化した大夕張。時代も規模も違う5つの街に、共通する法則はないのでしょうか？",
+   "scene_id": "s33_ch5_chart",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "cyan",
+       "label": "都内最大規模",
+       "text": "隣接村含む計945世帯が移転"
+      }
+     ],
+     "chart_type": "bar",
+     "footnote": "※大夕張は1960年人口25,516人、閉山・廃線後の1998年に全戸移転し無住化",
+     "items": [
+      {
+       "highlight": true,
+       "label": "小河内（東京）",
+       "note": "隣接村含む計",
+       "value": 945
+      },
+      {
+       "highlight": false,
+       "label": "徳山（岐阜）",
+       "note": "全8集落・約1,500人",
+       "value": 466
+      },
+      {
+       "highlight": false,
+       "label": "川原湯（群馬）",
+       "note": "1979年群馬県調査",
+       "value": 201
+      },
+      {
+       "highlight": false,
+       "label": "田子倉（福島）",
+       "note": "約290人",
+       "value": 50
+      }
+     ],
+     "subtitle": "移転対象となった世帯・戸数の比較（大夕張除く4地域）",
+     "title": "ダム建設に伴う移転世帯・戸数比較",
+     "unit": "世帯・戸",
+     "x_axis_label": "対象地域",
+     "y_axis_label": "移転世帯・戸数"
+    },
+    "headline": "5地域の水没世帯・規模を比較",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 38.5,
+     "lon": 138.8,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "source_citation": "東京都水道局、水資源機構、群馬県調査、只見町資料、夕張市史",
+    "source_ids": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "小河内ダム・小河内貯水池（奥多摩湖）事業概要および水道史資料",
+      "publisher_or_institution": "東京都水道局",
+      "year": "1957年〜現在",
+      "category": "primary_document",
+      "url": "https://www.waterworks.metro.tokyo.lg.jp/"
+     },
+     {
+      "title": "夕張シューパロダム・八ッ場ダム事業概要およびダム諸元資料",
+      "publisher_or_institution": "国土交通省",
+      "year": "1952年〜2020年",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/"
+     },
+     {
+      "title": "徳山ダム管理所・建設事業記録",
+      "publisher_or_institution": "独立行政法人水資源機構",
+      "year": "2008年〜現在",
+      "category": "primary_document",
+      "url": "https://www.water.go.jp/"
+     },
+     {
+      "title": "夕張市史・大夕張（鹿島）地区記録",
+      "publisher_or_institution": "夕張市",
+      "year": "1960年〜2015年",
+      "category": "local_history",
+      "url": "https://www.city.yubari.lg.jp/"
+     },
+     {
+      "title": "田子倉発電所・只見川電源開発記録",
+      "publisher_or_institution": "電源開発株式会社（J-POWER）",
+      "year": "1959年〜現在",
+      "category": "primary_document",
+      "url": "https://www.jpower.co.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "「2万5,000人の街」はダムに追われたわけではなかった？",
+   "subtitle_lines": [
+    "ここで5地域の移転規模を並べると、",
+    "それぞれの街が辿った道の違いがくっきり見えます。",
+    "50戸の田子倉、945世帯の小河内、",
+    "約201世帯の川原湯、全村466戸の徳山、",
+    "そして閉山後に無住化した大夕張。",
+    "時代も規模も違う5つの街に、",
+    "共通する法則はないのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "第5選・北海道夕張市 大夕張・鹿島地区",
+   "highlight_tokens": [
+    "重ねてみると",
+    "川沿いの限られた平地",
+    "天然のダム適地"
+   ],
+   "narration": "5地域すべての地図と地形図を重ねてみると——、ひとつの明快な法則が浮かびます。山が国土の多くを占める日本では、人が集落や温泉街を築ける川沿いの限られた平地と、出口を塞いで巨大な水を蓄えられる天然のダム適地が、地理的にまったく同じ場所だったのです。",
+   "scene_id": "s34_ch5_diagram",
+   "story_beat": "aha_reveal",
+   "visual_spec": {
+    "diagram_callouts": [
+     {
+      "detail": "生活・鉄道・温泉街が育った狭い平地",
+      "highlight": false,
+      "label": "川沿いの平地・段丘"
+     },
+     {
+      "detail": "少数の堤体で水を止められる谷の出口",
+      "highlight": true,
+      "label": "極端に狭い峡谷の出口"
+     },
+     {
+      "detail": "生活適地とダム適地が同じ谷で重なる",
+      "highlight": true,
+      "label": "地形上の宿命的な一致"
+     }
+    ],
+    "headline": "狭い出口と奥の平地の法則",
+    "illustration_prompt": "Clean editorial topographic bird-eye illustration of a Japanese mountain valley mechanism, showing a flat river terrace basin upstream where small traditional houses and a railway line sit along a meandering blue river, suddenly narrowing into a steep V-shaped rocky gorge bottleneck downstream where a dam sits, illustrating how human settlement flatland and ideal water reservoir basin occupy the exact same valley geometry, refined documentary graphic style, no text, no numbers, no letters",
+    "illustration_style": "mechanism_map",
+    "image_caption": "日本の山間部における集落適地とダム適地の重なりイメージ",
+    "image_query": "Japanese mountain valley river terrace dam gorge",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5,
+     "lon": 138.5,
+     "pitch": 0,
+     "zoom": 6
+    },
+    "media_kind": "illustration",
+    "source_citation": "国土地理院地形図に基づく地形構造図解",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜2024年",
+      "category": "aerial_photo",
+      "url": "https://www.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "visual_type": "illustration_diagram",
+   "show_chapter_card": false,
+   "chapter_subtitle": "「2万5,000人の街」はダムに追われたわけではなかった？",
+   "subtitle_lines": [
+    "5地域すべての地図と地形図を重ねてみると——、",
+    "ひとつの明快な法則が浮かびます。",
+    "山が国土の多くを占める日本では、",
+    "人が集落や温泉街を築ける川沿いの限られた平地と、",
+    "出口を塞いで巨大な水を蓄えられる天然のダム適地が、",
+    "地理的にまったく同じ場所だったのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "第5選・北海道夕張市 大夕張・鹿島地区",
+   "highlight_tokens": [
+    "高度成長期",
+    "都市からの要請",
+    "産業の空洞化"
+   ],
+   "narration": "東京から川原湯、只見、徳山、そして大夕張まで、地図の上で1つに結ばれます。限られた谷の平地という地形の上に、高度成長期の電力・水道・治水という都市からの要請と、大夕張のような産業の空洞化が重なった時、数千人から2万人超の街さえ姿を消すことになったのです。",
+   "scene_id": "s35_ch5_vector",
+   "story_beat": "payoff",
+   "visual_spec": {
+    "headline": "5つの街を貫く地理の共通点",
+    "map_overlay": {
+     "banner_text": "5地域と大都市圏を結ぶ構造",
+     "highlight_regions": [
+      {
+       "admin_level": "prefecture",
+       "label": "福島県",
+       "name": "福島県",
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "label": "東京都",
+       "name": "東京都",
+       "style": "amber_glow"
+      },
+      {
+       "admin_level": "prefecture",
+       "label": "群馬県",
+       "name": "群馬県",
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "label": "岐阜県",
+       "name": "岐阜県",
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "label": "北海道",
+       "name": "北海道",
+       "style": "blue_contour"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 38.5,
+     "lon": 138.8,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 37.2917,
+      "lon": 139.2614,
+      "name": "田子倉（福島）"
+     },
+     {
+      "kind": "city",
+      "lat": 35.7867,
+      "lon": 139.0053,
+      "name": "旧小河内村（東京）"
+     },
+     {
+      "kind": "city",
+      "lat": 36.5494,
+      "lon": 138.6789,
+      "name": "川原湯（群馬）"
+     },
+     {
+      "kind": "city",
+      "lat": 35.6919,
+      "lon": 136.4803,
+      "name": "旧徳山村（岐阜）"
+     },
+     {
+      "kind": "city",
+      "lat": 43.0958,
+      "lon": 142.1114,
+      "name": "大夕張（北海道）"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "田子倉から首都圏へ電力供給",
+      "mode_label": "電力供給",
+      "waypoints": [
+       {
+        "lat": 37.3119,
+        "lon": 139.2869
+       },
+       {
+        "lat": 35.6812,
+        "lon": 139.7671
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "小河内から都心へ水道供給",
+      "mode_label": "上水道供給",
+      "waypoints": [
+       {
+        "lat": 35.7928,
+        "lon": 139.0489
+       },
+       {
+        "lat": 35.6812,
+        "lon": 139.7671
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "八ッ場から利根川下流治水",
+      "mode_label": "首都圏治水",
+      "waypoints": [
+       {
+        "lat": 36.5489,
+        "lon": 138.6989
+       },
+       {
+        "lat": 35.6812,
+        "lon": 139.7671
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院、国土交通省、水資源機構、東京都水道局、夕張市史、電源開発 資料",
+    "source_ids": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜2024年",
+      "category": "aerial_photo",
+      "url": "https://www.gsi.go.jp/"
+     },
+     {
+      "title": "小河内ダム・小河内貯水池（奥多摩湖）事業概要および水道史資料",
+      "publisher_or_institution": "東京都水道局",
+      "year": "1957年〜現在",
+      "category": "primary_document",
+      "url": "https://www.waterworks.metro.tokyo.lg.jp/"
+     },
+     {
+      "title": "夕張シューパロダム・八ッ場ダム事業概要およびダム諸元資料",
+      "publisher_or_institution": "国土交通省",
+      "year": "1952年〜2020年",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/"
+     },
+     {
+      "title": "徳山ダム管理所・建設事業記録",
+      "publisher_or_institution": "独立行政法人水資源機構",
+      "year": "2008年〜現在",
+      "category": "primary_document",
+      "url": "https://www.water.go.jp/"
+     },
+     {
+      "title": "夕張市史・大夕張（鹿島）地区記録",
+      "publisher_or_institution": "夕張市",
+      "year": "1960年〜2015年",
+      "category": "local_history",
+      "url": "https://www.city.yubari.lg.jp/"
+     },
+     {
+      "title": "田子倉発電所・只見川電源開発記録",
+      "publisher_or_institution": "電源開発株式会社（J-POWER）",
+      "year": "1959年〜現在",
+      "category": "primary_document",
+      "url": "https://www.jpower.co.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "visual_type": "map_vector_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "「2万5,000人の街」はダムに追われたわけではなかった？",
+   "subtitle_lines": [
+    "東京から川原湯、只見、徳山、",
+    "そして大夕張まで、地図の上で1つに結ばれます。",
+    "限られた谷の平地という地形の上に、",
+    "高度成長期の電力・水道・治水という都市からの要請と、",
+    "大夕張のような産業の空洞化が重なった時、",
+    "数千人から2万人超の街さえ姿を",
+    "消すことになったのです。"
+   ]
+  },
+  {
+   "chapter_no": 99,
+   "chapter_subtitle": "地図と旧航空写真が伝える風景",
+   "chapter_title": "まとめ・湖底に眠る街の現在地",
+   "highlight_tokens": [
+    "奥多摩湖",
+    "八ッ場あがつま湖",
+    "徳山湖",
+    "シューパロ湖",
+    "旧道や集落の記憶"
+   ],
+   "narration": "今も奥多摩湖や八ッ場あがつま湖、徳山湖、シューパロ湖のほとりに立てば、地図と旧航空写真を頼りに、高台へ移った駅や水面下に眠るかつての町並みの地形を辿ることができます。あなたの街や地元の近くにも、ダム湖の下に旧道や集落の記憶が残る場所はありますか？ ぜひコメントで教えてください。",
+   "scene_id": "s36_viewer_question",
+   "story_beat": "viewer_question",
+   "visual_spec": {
+    "headline": "あなたの街の記憶に残る湖",
+    "image_caption": "奥多摩湖・小河内ダム（東京都奥多摩町）",
+    "image_query": "Lake Okutama Ogouchi Dam Tokyo",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.1,
+     "lon": 138.8,
+     "pitch": 0,
+     "zoom": 7
+    },
+    "secondary_image_caption": "高台の新・川原湯温泉駅（群馬県長野原町）",
+    "secondary_image_query": "Kawarayu Onsen Station Naganohara Gunma",
+    "source_citation": "国土地理院、東京都水道局、国土交通省 資料",
+    "source_ids": [
+     0,
+     2,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜2024年",
+      "category": "aerial_photo",
+      "url": "https://www.gsi.go.jp/"
+     },
+     {
+      "title": "小河内ダム・小河内貯水池（奥多摩湖）事業概要および水道史資料",
+      "publisher_or_institution": "東京都水道局",
+      "year": "1957年〜現在",
+      "category": "primary_document",
+      "url": "https://www.waterworks.metro.tokyo.lg.jp/"
+     },
+     {
+      "title": "夕張シューパロダム・八ッ場ダム事業概要およびダム諸元資料",
+      "publisher_or_institution": "国土交通省",
+      "year": "1952年〜2020年",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "comparison_split",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "今も奥多摩湖や八ッ場あがつま湖、徳山湖、",
+    "シューパロ湖のほとりに立てば、",
+    "地図と旧航空写真を頼りに、",
+    "高台へ移った駅や水面下に眠るかつての",
+    "町並みの地形を辿ることができます。",
+    "あなたの街や地元の近くにも、",
+    "ダム湖の下に旧道や集落の記憶が残る場所はありますか？",
+    "ぜひコメントで教えてください。"
+   ]
+  },
+  {
+   "chapter_no": 99,
+   "chapter_title": "まとめ・湖底に眠る街の現在地",
+   "highlight_tokens": [
+    "川沿いの狭い平地",
+    "巨大な水がめ",
+    "高評価とチャンネル登録"
+   ],
+   "narration": "人の暮らしを育んだ川沿いの狭い平地と、大都市が求めた巨大な水がめの適地が同じ場所を取り合ったこと。それが、東京の村や2万5千人の街まで湖底へ沈んだ地理の背景でした。ご視聴ありがとうございました。この動画が参考になったら、高評価とチャンネル登録をお願いします。",
+   "scene_id": "s37_conclusion",
+   "story_beat": "conclusion",
+   "visual_spec": {
+    "callout_label": "地形が選んだ水没の舞台",
+    "callout_value": "5つの湖",
+    "headline": "地形と地図が語る湖底の街",
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": -15,
+     "bearing_start": 20,
+     "camera_motion": "zoom_out",
+     "lat": 37.5,
+     "lon": 138.8,
+     "pitch": 48,
+     "zoom": 5
+    },
+    "source_citation": "国土地理院、総務省、国土交通省、水資源機構、東京都水道局、夕張市、電源開発",
+    "source_ids": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947〜2024年",
+      "category": "aerial_photo",
+      "url": "https://www.gsi.go.jp/"
+     },
+     {
+      "title": "国勢調査報告",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1950年〜2020年",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/index.html"
+     },
+     {
+      "title": "小河内ダム・小河内貯水池（奥多摩湖）事業概要および水道史資料",
+      "publisher_or_institution": "東京都水道局",
+      "year": "1957年〜現在",
+      "category": "primary_document",
+      "url": "https://www.waterworks.metro.tokyo.lg.jp/"
+     },
+     {
+      "title": "夕張シューパロダム・八ッ場ダム事業概要およびダム諸元資料",
+      "publisher_or_institution": "国土交通省",
+      "year": "1952年〜2020年",
+      "category": "primary_document",
+      "url": "https://www.mlit.go.jp/"
+     },
+     {
+      "title": "徳山ダム管理所・建設事業記録",
+      "publisher_or_institution": "独立行政法人水資源機構",
+      "year": "2008年〜現在",
+      "category": "primary_document",
+      "url": "https://www.water.go.jp/"
+     },
+     {
+      "title": "夕張市史・大夕張（鹿島）地区記録",
+      "publisher_or_institution": "夕張市",
+      "year": "1960年〜2015年",
+      "category": "local_history",
+      "url": "https://www.city.yubari.lg.jp/"
+     },
+     {
+      "title": "田子倉発電所・只見川電源開発記録",
+      "publisher_or_institution": "電源開発株式会社（J-POWER）",
+      "year": "1959年〜現在",
+      "category": "primary_document",
+      "url": "https://www.jpower.co.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "visual_type": "earth_3d",
+   "show_chapter_card": false,
+   "chapter_subtitle": "地図と旧航空写真が伝える風景",
+   "subtitle_lines": [
+    "人の暮らしを育んだ川沿いの狭い平地と、",
+    "大都市が求めた巨大な水がめの",
+    "適地が同じ場所を取り合ったこと。",
+    "それが、東京の村や2万5千人の街まで",
+    "湖底へ沈んだ地理の背景でした。",
+    "ご視聴ありがとうございました。",
+    "この動画が参考になったら、",
+    "高評価とチャンネル登録をお願いします。"
+   ]
+  }
+ ],
+ "target_place": "日本のダムに沈んだ街5選（田子倉・小河内・川原湯・徳山・大夕張）",
+ "theme_slug": "submerged-towns-dam-aerial-5",
+ "video_title": "なぜ東京の村や2万5千人の街まで湖底へ？ 新旧航空写真で辿る「ダムに沈んだ日本の街」5選"
+}

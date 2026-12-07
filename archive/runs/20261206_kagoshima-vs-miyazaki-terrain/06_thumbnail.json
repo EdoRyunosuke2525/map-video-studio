@@ -1,0 +1,249 @@
+{
+ "badge_text": "立地の謎",
+ "bottom_impact": "19万人も人が多い謎",
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "color_scheme": "yellow_red",
+ "concept": "map_focus",
+ "ctr_estimate": 9,
+ "ctr_reason": "2都市対比の王道構図と19万人差の疑問が0.5秒で伝わる",
+ "emphasis_word": "19万人",
+ "illustration_elements": {
+  "compare_items": [
+   {
+    "highlight": true,
+    "icon": "skyscraper",
+    "label": "鹿児島市",
+    "lat": 31.5966,
+    "lon": 130.5571,
+    "position": "auto",
+    "scale": "large",
+    "tag_text": "58万人"
+   },
+   {
+    "highlight": false,
+    "icon": "building",
+    "label": "宮崎市",
+    "lat": 31.9077,
+    "lon": 131.4202,
+    "position": "auto",
+    "scale": "small",
+    "tag_text": "39万人"
+   }
+  ],
+  "highlight_region_name": "鹿児島市",
+  "motif": "compare_buildings",
+  "neighbor_labels": [
+   "桜島",
+   "宮崎平野"
+  ],
+  "pointer_arrow": false
+ },
+ "map_callout": "桜島目の前",
+ "question_mark_accent": true,
+ "rationale": "明るい色別標高図の上で両市の実座標にサイズ差のある建物と人口タグを対置し、地理的常識との逆転を最も明快に見せるため。",
+ "selected_scene_id": "s06",
+ "text_layout": "outlined",
+ "top_hook": "なぜ宮崎より鹿児島が",
+ "variant_id": "v1",
+ "visual_style": "illustrated_map",
+ "variants": [
+  {
+   "badge_text": "立地の謎",
+   "bottom_impact": "19万人も人が多い謎",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "map_focus",
+   "ctr_estimate": 9,
+   "ctr_reason": "2都市対比の王道構図と19万人差の疑問が0.5秒で伝わる",
+   "emphasis_word": "19万人",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "skyscraper",
+      "label": "鹿児島市",
+      "lat": 31.5966,
+      "lon": 130.5571,
+      "position": "auto",
+      "scale": "large",
+      "tag_text": "58万人"
+     },
+     {
+      "highlight": false,
+      "icon": "building",
+      "label": "宮崎市",
+      "lat": 31.9077,
+      "lon": 131.4202,
+      "position": "auto",
+      "scale": "small",
+      "tag_text": "39万人"
+     }
+    ],
+    "highlight_region_name": "鹿児島市",
+    "motif": "compare_buildings",
+    "neighbor_labels": [
+     "桜島",
+     "宮崎平野"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "桜島目の前",
+   "question_mark_accent": true,
+   "rationale": "明るい色別標高図の上で両市の実座標にサイズ差のある建物と人口タグを対置し、地理的常識との逆転を最も明快に見せるため。",
+   "selected_scene_id": "s06",
+   "text_layout": "outlined",
+   "top_hook": "なぜ宮崎より鹿児島が",
+   "variant_id": "v1",
+   "visual_style": "illustrated_map"
+  },
+  {
+   "badge_text": "31年差",
+   "bottom_impact": "19万人差がつく訳",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "illustration_compare",
+   "ctr_estimate": 8,
+   "ctr_reason": "港と平野の対比カードで構造差と19万人差が直感的に読める",
+   "emphasis_word": "19万人",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "port",
+      "label": "鹿児島市",
+      "lat": 31.5966,
+      "lon": 130.5571,
+      "position": "left",
+      "scale": "large",
+      "tag_text": "58万人/港"
+     },
+     {
+      "highlight": false,
+      "icon": "building",
+      "label": "宮崎市",
+      "lat": 31.9077,
+      "lon": 131.4202,
+      "position": "left",
+      "scale": "small",
+      "tag_text": "39万人/平野"
+     }
+    ],
+    "highlight_region_name": "鹿児島市",
+    "motif": "compare_buildings",
+    "neighbor_labels": [
+     "錦江湾",
+     "宮崎平野"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "約19.1万人差",
+   "question_mark_accent": true,
+   "rationale": "左側の数字カードで「港vs平野」の条件差と人口規模を対比させ、鉄道31年差バッジで歴史的要因を補強する構成のため。",
+   "selected_scene_id": "s07",
+   "text_layout": "outlined",
+   "top_hook": "平地が狭い鹿児島が",
+   "variant_id": "v2",
+   "visual_style": "illustrated_compare"
+  },
+  {
+   "badge_text": "桜島直下",
+   "bottom_impact": "宮崎より19万人多い",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "hook_banner",
+   "ctr_estimate": 7,
+   "ctr_reason": "活火山の目の前という逆説と赤白バナーの視認性が強い",
+   "emphasis_word": "19万人",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "skyscraper",
+      "label": "鹿児島市",
+      "lat": 31.5966,
+      "lon": 130.5571,
+      "position": "auto",
+      "scale": "large",
+      "tag_text": "58万人"
+     },
+     {
+      "highlight": false,
+      "icon": "building",
+      "label": "宮崎市",
+      "lat": 31.9077,
+      "lon": 131.4202,
+      "position": "auto",
+      "scale": "small",
+      "tag_text": "39万人"
+     }
+    ],
+    "highlight_region_name": "鹿児島市",
+    "motif": "region_highlight",
+    "neighbor_labels": [
+     "鹿児島市",
+     "宮崎市",
+     "桜島"
+    ],
+    "pointer_arrow": true
+   },
+   "map_callout": "鹿児島vs宮崎",
+   "question_mark_accent": true,
+   "rationale": "暗色地図上の高コントラスト2段バナーで「活火山の目の前なのに人口が多い」という最大のパラドックスを正面からぶつけるため。",
+   "selected_scene_id": "s03",
+   "text_layout": "banner",
+   "top_hook": "活火山の目の前なのに",
+   "variant_id": "v3",
+   "visual_style": "banner_impact"
+  }
+ ],
+ "recommended_index": 0,
+ "youtube_titles": {
+  "options": [
+   {
+    "pattern": "question",
+    "rationale": "常識の肩書き（広大な宮崎平野）と逆転事実（活火山の鹿児島）を冒頭に置き、後半で両市の比較実数を補完する実測の勝ち構文。",
+    "title": "なぜ広大な宮崎平野より活火山の鹿児島の方が人口が多い？ 58万人と39万人を分けた港と鉄道"
+   },
+   {
+    "pattern": "number_gap",
+    "rationale": "可住地面積の広さと人口実数のギャップを冒頭に提示し、鉄道開通31年遅れと港湾地形という具体因で引きつける。",
+    "title": "平地は宮崎市が広いのに鹿児島市が58万人対39万人で圧倒？ 線路31年遅れと天然港の差"
+   },
+   {
+    "pattern": "contrast",
+    "rationale": "活火山の直下という悪条件と58万人の規模を対比させ、宮崎市との明暗を分けた歴史と交通網への興味を喚起する。",
+    "title": "活火山・桜島の目の前なのに58万人 広い平野の宮崎市39万人と明暗を分けた歴史と交通網"
+   },
+   {
+    "pattern": "reveal",
+    "rationale": "素朴な疑問から入り、城下町の初期集積や九州新幹線・錦江湾といった動画後半の種明かし要素を予告する。",
+    "title": "なぜ鹿児島市は宮崎市より人口が多いのか？ 江戸の城下町と九州新幹線・錦江湾が示す構造差"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

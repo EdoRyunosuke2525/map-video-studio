@@ -1,0 +1,256 @@
+{
+ "badge_text": "人口逆転",
+ "bottom_impact": "今は63万人差の謎",
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "color_scheme": "yellow_red",
+ "concept": "map_focus",
+ "ctr_estimate": 8,
+ "ctr_reason": "3都市の地図配置と63万人差の対比が0.5秒で伝わるため",
+ "emphasis_word": "63万人",
+ "illustration_elements": {
+  "compare_items": [
+   {
+    "highlight": true,
+    "icon": "building",
+    "label": "金沢市",
+    "lat": 36.5613,
+    "lon": 136.6562,
+    "position": "auto",
+    "scale": "small",
+    "tag_text": "46万人"
+   },
+   {
+    "highlight": false,
+    "icon": "skyscraper",
+    "label": "仙台市",
+    "lat": 38.2682,
+    "lon": 140.8694,
+    "position": "auto",
+    "scale": "large",
+    "tag_text": "110万人"
+   },
+   {
+    "highlight": false,
+    "icon": "skyscraper",
+    "label": "広島市",
+    "lat": 34.3853,
+    "lon": 132.4553,
+    "position": "auto",
+    "scale": "large",
+    "tag_text": "120万人"
+   }
+  ],
+  "highlight_region_name": "金沢市",
+  "motif": "compare_buildings",
+  "neighbor_labels": [
+   "仙台市",
+   "広島市"
+  ],
+  "pointer_arrow": false
+ },
+ "map_callout": "金沢市 46万人",
+ "question_mark_accent": true,
+ "rationale": "明るい色別標高図上の実座標にサイズ差のある建物と人口タグを置き、かつて2倍だった金沢が63万人差で逆転された構図を直感的に見せる王道案。",
+ "selected_scene_id": "s04",
+ "text_layout": "outlined",
+ "top_hook": "江戸は仙台の2倍の金沢",
+ "variant_id": "v1",
+ "visual_style": "illustrated_map",
+ "variants": [
+  {
+   "badge_text": "人口逆転",
+   "bottom_impact": "今は63万人差の謎",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "map_focus",
+   "ctr_estimate": 8,
+   "ctr_reason": "3都市の地図配置と63万人差の対比が0.5秒で伝わるため",
+   "emphasis_word": "63万人",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "building",
+      "label": "金沢市",
+      "lat": 36.5613,
+      "lon": 136.6562,
+      "position": "auto",
+      "scale": "small",
+      "tag_text": "46万人"
+     },
+     {
+      "highlight": false,
+      "icon": "skyscraper",
+      "label": "仙台市",
+      "lat": 38.2682,
+      "lon": 140.8694,
+      "position": "auto",
+      "scale": "large",
+      "tag_text": "110万人"
+     },
+     {
+      "highlight": false,
+      "icon": "skyscraper",
+      "label": "広島市",
+      "lat": 34.3853,
+      "lon": 132.4553,
+      "position": "auto",
+      "scale": "large",
+      "tag_text": "120万人"
+     }
+    ],
+    "highlight_region_name": "金沢市",
+    "motif": "compare_buildings",
+    "neighbor_labels": [
+     "仙台市",
+     "広島市"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "金沢市 46万人",
+   "question_mark_accent": true,
+   "rationale": "明るい色別標高図上の実座標にサイズ差のある建物と人口タグを置き、かつて2倍だった金沢が63万人差で逆転された構図を直感的に見せる王道案。",
+   "selected_scene_id": "s04",
+   "text_layout": "outlined",
+   "top_hook": "江戸は仙台の2倍の金沢",
+   "variant_id": "v1",
+   "visual_style": "illustrated_map"
+  },
+  {
+   "badge_text": "戦後の明暗",
+   "bottom_impact": "なぜ2倍以上も大逆転",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "illustration_compare",
+   "ctr_estimate": 7,
+   "ctr_reason": "江戸と現代の数値ギャップがカードで直感的に分かるため",
+   "emphasis_word": "2倍",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "building",
+      "label": "金沢市",
+      "lat": 36.5613,
+      "lon": 136.6562,
+      "position": "left",
+      "scale": "small",
+      "tag_text": "46.3万人"
+     },
+     {
+      "highlight": false,
+      "icon": "skyscraper",
+      "label": "仙台市",
+      "lat": 38.2682,
+      "lon": 140.8694,
+      "position": "right",
+      "scale": "large",
+      "tag_text": "109.7万人"
+     },
+     {
+      "highlight": false,
+      "icon": "skyscraper",
+      "label": "広島市",
+      "lat": 34.3853,
+      "lon": 132.4553,
+      "position": "right",
+      "scale": "large",
+      "tag_text": "120.1万人"
+     }
+    ],
+    "highlight_region_name": "金沢市",
+    "motif": "compare_buildings",
+    "neighbor_labels": [
+     "仙台市",
+     "広島市"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "金沢 46.3万人",
+   "question_mark_accent": true,
+   "rationale": "左側の数値カードで3都市の最新人口差（46.3万人 vs 109.7万人・120.1万人）を明確に対比させ、構造的な逆転を訴求するインフォグラフィック案。",
+   "selected_scene_id": "s26",
+   "text_layout": "outlined",
+   "top_hook": "同じ城下町だったのに",
+   "variant_id": "v2",
+   "visual_style": "illustrated_compare"
+  },
+  {
+   "badge_text": "大逆転劇",
+   "bottom_impact": "63万人以上も抜かれた謎",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "hook_banner",
+   "ctr_estimate": 7,
+   "ctr_reason": "白赤バナーで63万人差の衝撃が強く目を引くため",
+   "emphasis_word": "63万人",
+   "illustration_elements": {
+    "highlight_region_name": "金沢市",
+    "motif": "region_highlight",
+    "neighbor_labels": [
+     "仙台市",
+     "広島市"
+    ],
+    "pointer_arrow": true
+   },
+   "map_callout": "金沢市",
+   "question_mark_accent": true,
+   "rationale": "白帯と赤帯の2段バナーで「仙台の2倍だった金沢」と「63万人以上も抜かれた謎」を強く対比させ、視覚的な引きを最大化する高コントラスト案。",
+   "selected_scene_id": "s01",
+   "text_layout": "banner",
+   "top_hook": "仙台の2倍だった金沢",
+   "variant_id": "v3",
+   "visual_style": "banner_impact"
+  }
+ ],
+ "recommended_index": 0,
+ "youtube_titles": {
+  "options": [
+   {
+    "pattern": "question",
+    "rationale": "「江戸4位の大都市」という常識の肩書きを冒頭に置き、仙台・広島に抜かれた逆転と両者の実数・要因を後半で補完する王道構文のため。",
+    "title": "なぜ江戸4位の大都市・金沢は仙台と広島に抜かれた？ 46万人と110万人超を分けた地形と鉄道"
+   },
+   {
+    "pattern": "contrast",
+    "rationale": "「加賀百万石」の知名度から100万都市になれなかった落差を問いかけ、仙台・広島の人口実数を並べて対比を際立たせるため。",
+    "title": "加賀百万石・金沢はなぜ100万都市になれなかったのか 仙台110万人・広島120万人との決定的な差"
+   },
+   {
+    "pattern": "number_gap",
+    "rationale": "サムネイルにない「明治まで上だった」「新幹線40年差」という具体的な歴史・交通の数字ギャップを提示して興味を引くため。",
+    "title": "明治まで仙台より上だった金沢がなぜ46万人で止まった？ 新幹線40年差と港湾地形が分けた明暗"
+   },
+   {
+    "pattern": "reveal",
+    "rationale": "戦災の有無と港湾・新幹線という種明かしの構図を予告し、歴史好き・地理好きの視聴意欲を刺激するため。",
+    "title": "戦災を免れた金沢と臨海・新幹線を得た仙台・広島 城下町3都市の人口を逆転させた地図の正体"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

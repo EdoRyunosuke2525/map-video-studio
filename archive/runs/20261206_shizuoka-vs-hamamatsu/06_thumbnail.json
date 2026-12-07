@@ -1,0 +1,233 @@
+{
+ "variant_id": "v1",
+ "concept": "map_focus",
+ "top_hook": "なぜ静岡より浜松が",
+ "bottom_impact": "9.7万人も多い謎",
+ "emphasis_word": "9.7万人",
+ "badge_text": "人口逆転",
+ "question_mark_accent": true,
+ "selected_scene_id": "s01",
+ "visual_style": "illustrated_map",
+ "color_scheme": "yellow_red",
+ "text_layout": "outlined",
+ "map_callout": "県庁のない浜松市",
+ "illustration_elements": {
+  "motif": "compare_buildings",
+  "highlight_region_name": "浜松市",
+  "pointer_arrow": false,
+  "neighbor_labels": [
+   "静岡市",
+   "浜松市"
+  ],
+  "compare_items": [
+   {
+    "label": "浜松市",
+    "tag_text": "79万人",
+    "lat": 34.7108,
+    "lon": 137.7261,
+    "scale": "large",
+    "icon": "skyscraper",
+    "position": "left",
+    "highlight": true
+   },
+   {
+    "label": "静岡市",
+    "tag_text": "69万人",
+    "lat": 34.9756,
+    "lon": 138.3828,
+    "scale": "medium",
+    "icon": "building",
+    "position": "right",
+    "highlight": false
+   }
+  ]
+ },
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "ctr_estimate": 8,
+ "ctr_reason": "実測の勝ち構図：2都市の建物差＋差の数字",
+ "rationale": "2者の差が核心だが、実測で勝った王道の実座標建物＋差の数字を最有力とする。",
+ "variants": [
+  {
+   "variant_id": "v1",
+   "concept": "map_focus",
+   "top_hook": "なぜ静岡より浜松が",
+   "bottom_impact": "9.7万人も多い謎",
+   "emphasis_word": "9.7万人",
+   "badge_text": "人口逆転",
+   "question_mark_accent": true,
+   "selected_scene_id": "s01",
+   "visual_style": "illustrated_map",
+   "color_scheme": "yellow_red",
+   "text_layout": "outlined",
+   "map_callout": "県庁のない浜松市",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "浜松市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "静岡市",
+     "浜松市"
+    ],
+    "compare_items": [
+     {
+      "label": "浜松市",
+      "tag_text": "79万人",
+      "lat": 34.7108,
+      "lon": 137.7261,
+      "scale": "large",
+      "icon": "skyscraper",
+      "position": "left",
+      "highlight": true
+     },
+     {
+      "label": "静岡市",
+      "tag_text": "69万人",
+      "lat": 34.9756,
+      "lon": 138.3828,
+      "scale": "medium",
+      "icon": "building",
+      "position": "right",
+      "highlight": false
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 8,
+   "ctr_reason": "実測の勝ち構図：2都市の建物差＋差の数字",
+   "rationale": "2者の差が核心だが、実測で勝った王道の実座標建物＋差の数字を最有力とする。"
+  },
+  {
+   "variant_id": "v2",
+   "concept": "illustration_compare",
+   "top_hook": "県都より多い街",
+   "bottom_impact": "79万人vs69万人",
+   "emphasis_word": "79万人",
+   "badge_text": "人口差",
+   "question_mark_accent": true,
+   "selected_scene_id": "s02",
+   "visual_style": "illustrated_compare",
+   "color_scheme": "gold_white",
+   "text_layout": "outlined",
+   "map_callout": "浜松市 vs 静岡市",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "浜松市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "静岡市",
+     "浜松市"
+    ],
+    "compare_items": [
+     {
+      "label": "浜松市",
+      "tag_text": "79万人",
+      "lat": 34.7108,
+      "lon": 137.7261,
+      "scale": "large",
+      "icon": "skyscraper",
+      "position": "left",
+      "highlight": true
+     },
+     {
+      "label": "静岡市",
+      "tag_text": "69万人",
+      "lat": 34.9756,
+      "lon": 138.3828,
+      "scale": "medium",
+      "icon": "building",
+      "position": "right",
+      "highlight": false
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 7,
+   "ctr_reason": "両市の人口を並べ構造の差が一目で伝わる",
+   "rationale": "数字カードで両者の実数を並べ、構造の差を訴求する。"
+  },
+  {
+   "variant_id": "v3",
+   "concept": "hook_banner",
+   "top_hook": "県庁ないのに？",
+   "bottom_impact": "浜松が9.7万人上",
+   "emphasis_word": "9.7万人",
+   "badge_text": "県庁ゼロ",
+   "question_mark_accent": true,
+   "selected_scene_id": "s26",
+   "visual_style": "banner_impact",
+   "color_scheme": "cyan_yellow",
+   "text_layout": "banner",
+   "map_callout": "浜松市",
+   "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "浜松市",
+    "pointer_arrow": true,
+    "neighbor_labels": [
+     "静岡市"
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "on",
+    "level": "municipality",
+    "emphasize": [
+     "浜松市",
+     "静岡市"
+    ],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 6,
+   "ctr_reason": "問いと数字の衝突で意外性は強いが地名が弱い",
+   "rationale": "意外性重視の高コントラスト案で、境界線で合併の伏線も示す。"
+  }
+ ],
+ "recommended_index": 0,
+ "youtube_titles": {
+  "options": [
+   {
+    "title": "なぜ県都・静岡より浜松の方が人口が多い？ 79万人と69万人を分けた合併と東海道の差",
+    "pattern": "contrast",
+    "rationale": "常識の肩書き＋逆転の実測勝ち構文で、両市の実数を後半に置く。"
+   },
+   {
+    "title": "県庁のない浜松が県都・静岡を抜いた理由 江戸時代は府中宿が2.4倍の大差だった",
+    "pattern": "reveal",
+    "rationale": "江戸時代の逆の落差という第2の事実で意外性を出す。"
+   },
+   {
+    "title": "2003年は静岡が上だったのに 12市町村合併で浜松が抜き返した人口の逆転劇",
+    "pattern": "number_gap",
+    "rationale": "年号の落差で合併による逆転の輪郭を見せる。"
+   },
+   {
+    "title": "なぜ県庁所在地の静岡は浜松に抜かれた？ 1876年に県庁を失った街と手にした街",
+    "pattern": "question",
+    "rationale": "県庁所在地という肩書きと1876年の分岐点で問いを立てる。"
+   },
+   {
+    "title": "静岡と浜松、同じ東海道なのに差がついた 山と台地で分かれた街の広がり方",
+    "pattern": "reveal",
+    "rationale": "地形の差という種明かしを予告し、地名を冒頭に置く。"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

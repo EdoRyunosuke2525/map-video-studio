@@ -1,0 +1,224 @@
+{
+ "variant_id": "v1",
+ "concept": "map_focus",
+ "top_hook": "100年前は函館が上",
+ "bottom_impact": "今は172万人の差",
+ "emphasis_word": "172万人",
+ "badge_text": "人口逆転",
+ "question_mark_accent": true,
+ "selected_scene_id": "s17",
+ "visual_style": "illustrated_map",
+ "color_scheme": "yellow_red",
+ "text_layout": "outlined",
+ "map_callout": "函館市",
+ "illustration_elements": {
+  "motif": "compare_buildings",
+  "highlight_region_name": "函館市",
+  "pointer_arrow": false,
+  "neighbor_labels": [
+   "小樽市"
+  ],
+  "compare_items": [
+   {
+    "label": "函館市",
+    "tag_text": "25万人",
+    "scale": "small",
+    "icon": "port",
+    "position": "left",
+    "highlight": true,
+    "lat": 41.7687,
+    "lon": 140.729
+   },
+   {
+    "label": "札幌市",
+    "tag_text": "197万人",
+    "scale": "large",
+    "icon": "skyscraper",
+    "position": "right",
+    "highlight": false,
+    "lat": 43.0618,
+    "lon": 141.3545
+   }
+  ]
+ },
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "rationale": "逆転型の王道構図：両市の実座標に大小の建物を置き人口逆転を見せる。",
+ "ctr_estimate": 8,
+ "ctr_reason": "逆転バッジと差の数字、建物の大小差が明快",
+ "variants": [
+  {
+   "variant_id": "v1",
+   "concept": "map_focus",
+   "top_hook": "100年前は函館が上",
+   "bottom_impact": "今は172万人の差",
+   "emphasis_word": "172万人",
+   "badge_text": "人口逆転",
+   "question_mark_accent": true,
+   "selected_scene_id": "s17",
+   "visual_style": "illustrated_map",
+   "color_scheme": "yellow_red",
+   "text_layout": "outlined",
+   "map_callout": "函館市",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "函館市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "小樽市"
+    ],
+    "compare_items": [
+     {
+      "label": "函館市",
+      "tag_text": "25万人",
+      "scale": "small",
+      "icon": "port",
+      "position": "left",
+      "highlight": true,
+      "lat": 41.7687,
+      "lon": 140.729
+     },
+     {
+      "label": "札幌市",
+      "tag_text": "197万人",
+      "scale": "large",
+      "icon": "skyscraper",
+      "position": "right",
+      "highlight": false,
+      "lat": 43.0618,
+      "lon": 141.3545
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "rationale": "逆転型の王道構図：両市の実座標に大小の建物を置き人口逆転を見せる。",
+   "ctr_estimate": 8,
+   "ctr_reason": "逆転バッジと差の数字、建物の大小差が明快"
+  },
+  {
+   "variant_id": "v2",
+   "concept": "illustration_compare",
+   "top_hook": "玄関口の函館は",
+   "bottom_impact": "25万人と197万人",
+   "emphasis_word": "197万人",
+   "badge_text": "玄関口の謎",
+   "question_mark_accent": true,
+   "selected_scene_id": "s22",
+   "visual_style": "illustrated_compare",
+   "color_scheme": "gold_white",
+   "text_layout": "outlined",
+   "map_callout": "函館〜札幌",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "札幌市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "函館市",
+     "札幌市"
+    ],
+    "compare_items": [
+     {
+      "label": "函館市",
+      "tag_text": "25万人",
+      "scale": "small",
+      "icon": "port",
+      "position": "left",
+      "highlight": false,
+      "lat": 41.7687,
+      "lon": 140.729
+     },
+     {
+      "label": "札幌市",
+      "tag_text": "197万人",
+      "scale": "large",
+      "icon": "skyscraper",
+      "position": "right",
+      "highlight": true,
+      "lat": 43.0618,
+      "lon": 141.3545
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "rationale": "数字カードで人口の構造差を直接見せる対比型。",
+   "ctr_estimate": 7,
+   "ctr_reason": "2つの人口を並べ差が一目で分かる"
+  },
+  {
+   "variant_id": "v3",
+   "concept": "hook_banner",
+   "top_hook": "新幹線は函館が先",
+   "bottom_impact": "25万人しかない",
+   "emphasis_word": "25万人",
+   "badge_text": "先着の謎",
+   "question_mark_accent": true,
+   "selected_scene_id": "s23",
+   "visual_style": "banner_impact",
+   "color_scheme": "cyan_yellow",
+   "text_layout": "banner",
+   "map_callout": "函館市",
+   "illustration_elements": {
+    "motif": "bullseye_pins",
+    "highlight_region_name": "函館市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "札幌市",
+     "小樽市"
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "rationale": "新幹線先着と人口の少なさのギャップで意外性を打ち出す。",
+   "ctr_estimate": 6,
+   "ctr_reason": "意外性は強いが逆転の核心がやや間接的"
+  }
+ ],
+ "recommended_index": 0,
+ "youtube_titles": {
+  "options": [
+   {
+    "title": "なぜ北海道の玄関口・函館は札幌に抜かれた？ 1920年の首位を分けた地形と鉄道",
+    "pattern": "contrast",
+    "rationale": "肩書きと逆転を冒頭に置く実測の勝ち構文で、1920年の首位を補う。"
+   },
+   {
+    "title": "なぜ北海道の玄関口・函館より札幌の方が大きい？ 14.5万人と10.3万人から始まった逆転",
+    "pattern": "question",
+    "rationale": "1920年の両市人口を提示し逆転の起点を示す。"
+   },
+   {
+    "title": "函館は1920年に道内最大だった 港と線路が決めた札幌との分かれ道",
+    "pattern": "reveal",
+    "rationale": "道内最大だった意外な過去で興味を引く。"
+   },
+   {
+    "title": "函館は札幌の約8分の1 開拓使の本府と鉄道が変えた北海道の地図",
+    "pattern": "number_gap",
+    "rationale": "倍率の数字で落差を示し歴史要因を予告する。"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

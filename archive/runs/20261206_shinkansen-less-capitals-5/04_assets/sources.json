@@ -1,0 +1,783 @@
+{
+ "generated_at": "2026-12-06T15:47:06.361694+09:00",
+ "video_title": "なぜ40万人の県都・宮崎に新幹線がない？ 福島より大きい「新幹線空白の県都」5選",
+ "target_place": "三重県津市・和歌山県和歌山市・鳥取県鳥取市・島根県松江市・宮崎県宮崎市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s00_01",
+    "s00_02",
+    "s00_03",
+    "s00_04",
+    "s01_01",
+    "s01_02",
+    "s01_03",
+    "s01_04",
+    "s01_05",
+    "s02_01",
+    "s02_02",
+    "s02_03",
+    "s02_04",
+    "s02_05",
+    "s03_01",
+    "s03_02",
+    "s03_03",
+    "s03_04",
+    "s03_05",
+    "s04_01",
+    "s04_02",
+    "s04_03",
+    "s04_04",
+    "s04_05",
+    "s05_01",
+    "s05_02",
+    "s05_03",
+    "s05_04",
+    "s05_05",
+    "s05_06",
+    "s05_07",
+    "s05_08",
+    "s05_09",
+    "s05_10",
+    "s99_01",
+    "s99_02"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(34.5, 134.5), zoom=5"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "global",
+    "s02_02",
+    "s03_04"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z5_34_50000_134_50000.png",
+   "notes": "zoom=5, center=(34.5, 134.5)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s00_01",
+    "s02_05",
+    "s04_04",
+    "s05_01",
+    "s99_02"
+   ],
+   "local_path": "04_assets/maps/earth_s00_01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s00_01",
+    "s02_05",
+    "s03_01",
+    "s04_02"
+   ],
+   "local_path": "04_assets/maps/earth_s00_01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "aerial_photo",
+   "title": "NASA VIIRS Black Marble（夜間光衛星タイル）",
+   "publisher_or_institution": "NASA EOSDIS GIBS",
+   "year": "",
+   "url": "https://earthdata.nasa.gov/gibs",
+   "license": "Public Domain (NASA EOSDIS GIBS)",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s00_02"
+   ],
+   "local_path": "04_assets/maps/gsi_viirs_black_marble_z5_34_20000_134_30000.png",
+   "notes": "VIIRS Black Marble mosaic"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s00_02"
+   ],
+   "local_path": "04_assets/maps/nightlights_s00_02.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s00_02",
+    "s01_03",
+    "s04_05",
+    "s05_05"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Night-light prefecture boundaries"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s00_03",
+    "s01_02",
+    "s02_01",
+    "s02_04",
+    "s03_03",
+    "s04_01",
+    "s05_03",
+    "s05_06",
+    "s05_09",
+    "s99_01"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z7_35_10000_135_70000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s00_04",
+    "s01_04",
+    "s01_05",
+    "s03_05",
+    "s05_02"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z6_34_00000_134_00000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01_01",
+    "s02_03",
+    "s03_02",
+    "s04_03",
+    "s05_04",
+    "s05_07",
+    "s05_08",
+    "s05_10"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z6_35_00000_136_00000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01_02",
+    "s03_01"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 津市"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01_03",
+    "s05_05"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z8_35_00000_136_30000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01_03",
+    "s01_05",
+    "s02_02",
+    "s03_04",
+    "s04_02",
+    "s05_02",
+    "s05_05"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 東海道新幹線"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03_04"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s04_04"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z14_36_06210_136_22320.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "国勢調査（人口等基本集計・時系列）",
+   "publisher_or_institution": "総務省統計局（e-Stat）",
+   "year": "2020（2025年確定値が公表済みなら優先して差し替え）",
+   "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s00_01",
+    "s00_02",
+    "s00_03",
+    "s01_01",
+    "s01_02",
+    "s02_01",
+    "s03_01",
+    "s04_01",
+    "s04_04",
+    "s04_05",
+    "s05_01",
+    "s05_06",
+    "s05_08",
+    "s99_02"
+   ],
+   "local_path": "",
+   "notes": "津・和歌山・鳥取・松江・宮崎と、比較用の福島・盛岡・福井・四日市・福岡の市別人口。和歌山市の1985年ピークも時系列表で確認する。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "primary_document",
+   "title": "全国新幹線鉄道整備法（昭和45年法律第71号）",
+   "publisher_or_institution": "e-Gov法令検索（デジタル庁）",
+   "year": "1970",
+   "url": "https://elaws.e-gov.go.jp/document?lawid=345AC0000000071",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02_04",
+    "s03_02",
+    "s05_04",
+    "s05_07"
+   ],
+   "local_path": "",
+   "notes": "第2条の『主たる区間を列車が時速200km以上で走行できる幹線鉄道』という定義と、基本計画・整備計画の手続きの条文。; 第1条（目的） / 全国に広げる目的と和歌山",
+   "citation_text": "全国新幹線鉄道整備法 第1条（e-Gov法令検索）"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "primary_document",
+   "title": "全国新幹線鉄道網の基本計画・整備計画（路線・経由地一覧）",
+   "publisher_or_institution": "国土交通省 鉄道局",
+   "year": "1973（告示）／現行資料",
+   "url": "https://www.mlit.go.jp/tetudo/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s00_04",
+    "s02_04",
+    "s02_05",
+    "s03_02",
+    "s04_01",
+    "s04_03",
+    "s04_04",
+    "s05_02",
+    "s05_04",
+    "s05_05",
+    "s05_06",
+    "s05_09",
+    "s05_10",
+    "s99_02"
+   ],
+   "local_path": "",
+   "notes": "山陰・中国横断・東九州の基本計画の経由地、整備計画5線の一覧。個別ページのURLは、台本作成時に『整備新幹線』『基本計画線』で検索して確定する。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "modern_map",
+   "title": "地理院地図（標準地図・色別標高図・陰影起伏図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "現行",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s00_01",
+    "s00_04",
+    "s01_02",
+    "s01_03",
+    "s01_05",
+    "s02_01",
+    "s02_05",
+    "s03_01",
+    "s03_04",
+    "s03_05",
+    "s04_02",
+    "s04_04",
+    "s05_01",
+    "s05_02",
+    "s99_02"
+   ],
+   "local_path": "",
+   "notes": "各県都の駅から最寄りの新幹線駅までの直線距離の計測と、全国地図に基本計画線を重ねる際の背景地図。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "statistics",
+   "title": "国土数値情報 鉄道データ（N02）",
+   "publisher_or_institution": "国土交通省 国土政策局",
+   "year": "現行",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01_03",
+    "s01_05",
+    "s02_02",
+    "s05_02",
+    "s05_05"
+   ],
+   "local_path": "",
+   "notes": "新幹線・在来線・私鉄の路線と駅の位置。5市と新幹線駅の位置関係を描くために使う。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "primary_document",
+   "title": "国立国会図書館デジタルコレクション（官報・鉄道史資料）",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "1973ほか",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02_03",
+    "s03_02"
+   ],
+   "local_path": "",
+   "notes": "1973年11月の基本計画・整備計画決定の官報告示。インターネット公開かつ保護期間満了の資料のみ画像として使う。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "local_history",
+   "title": "智頭急行 会社概要・沿革",
+   "publisher_or_institution": "智頭急行株式会社",
+   "year": "現行",
+   "url": "https://www.chizukyu.co.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03_04",
+    "s99_01"
+   ],
+   "local_path": "",
+   "notes": "智頭線の開業日（1994年12月3日）と出資者、スーパーはくとの運行開始。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "local_history",
+   "title": "近畿日本鉄道 沿革・社史",
+   "publisher_or_institution": "近畿日本鉄道株式会社",
+   "year": "現行",
+   "url": "https://www.kintetsu.co.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01_04",
+    "s05_07"
+   ],
+   "local_path": "",
+   "notes": "1959年の伊勢湾台風後の名古屋線改軌と名阪直通特急の開始時期。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "local_history",
+   "title": "阪和線・紀勢本線・伯備線の沿革と時刻表",
+   "publisher_or_institution": "JR西日本",
+   "year": "現行",
+   "url": "https://www.westjr.co.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02_01",
+    "s02_02",
+    "s02_03",
+    "s04_02",
+    "s99_01"
+   ],
+   "local_path": "",
+   "notes": "阪和電鉄の超特急45分、紀勢本線全通、伯備線電化と381系やくも、特急くろしおの所要時間。"
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "other",
+   "title": "災害教訓の継承（1943年鳥取地震）",
+   "publisher_or_institution": "内閣府 防災情報",
+   "year": "現行",
+   "url": "https://www.bousai.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03_03"
+   ],
+   "local_path": "",
+   "notes": "鳥取地震の日付・規模・死者数。個別報告書のURLは台本作成時に確定する。"
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "local_history",
+   "title": "宮崎交通 会社情報・沿革",
+   "publisher_or_institution": "宮崎交通株式会社",
+   "year": "現行",
+   "url": "https://www.miyakou.co.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s05_03"
+   ],
+   "local_path": "",
+   "notes": "創業者的人物・岩切章太郎の観光開発（日南海岸）の記述。年と事実は社史で確認してから使う。"
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "primary_document",
+   "title": "阪和電気鉄道 路線案内・時刻表",
+   "publisher_or_institution": "阪和電気鉄道",
+   "year": "1933",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02_03"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "primary_document",
+   "title": "官報（新幹線鉄道の基本計画 告示）",
+   "publisher_or_institution": "運輸省",
+   "year": "1973",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03_02"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "primary_document",
+   "title": "整備新幹線の着工条件",
+   "publisher_or_institution": "国土交通省 鉄道局",
+   "year": "現行",
+   "url": "https://www.mlit.go.jp/tetudo/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s04_03"
+   ],
+   "local_path": "",
+   "notes": "着工条件 / 整備計画の線でも5条件",
+   "citation_text": "国土交通省 鉄道局「整備新幹線について」"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "archival_photo",
+   "title": "Shingū Station building, Wakayama Pref.jpg",
+   "publisher_or_institution": "Mister0124 (Wikimedia Commons)",
+   "year": "2023",
+   "url": "https://commons.wikimedia.org/wiki/File:Shing%C5%AB_Station_building,_Wakayama_Pref.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s00_03"
+   ],
+   "local_path": "04_assets/images/s00_03.jpg",
+   "notes": "資料・写真: Mister0124 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "archival_photo",
+   "title": "Construction of Hokuriku Shinkansen Fukui Station.jpg",
+   "publisher_or_institution": "Indiana jo (Wikimedia Commons)",
+   "year": "2021",
+   "url": "https://commons.wikimedia.org/wiki/File:Construction_of_Hokuriku_Shinkansen_Fukui_Station.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s00_03"
+   ],
+   "local_path": "04_assets/images/s00_03_secondary.jpg",
+   "notes": "資料・写真: Indiana jo / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "archival_photo",
+   "title": "1959 Typhoon Vera flood 02.jpg",
+   "publisher_or_institution": "陸上自衛隊第１０師団 (Wikimedia Commons)",
+   "year": "1959",
+   "url": "https://commons.wikimedia.org/wiki/File:1959_Typhoon_Vera_flood_02.jpg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01_04"
+   ],
+   "local_path": "04_assets/images/s01_04.jpg",
+   "notes": "資料・写真: 陸上自衛隊第１０師団 / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "JRW 381 HD332 20070721.jpg",
+   "publisher_or_institution": "Rsa (Wikimedia Commons)",
+   "year": "2007",
+   "url": "https://commons.wikimedia.org/wiki/File:JRW_381_HD332_20070721.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02_01"
+   ],
+   "local_path": "04_assets/images/s02_01.jpg",
+   "notes": "資料・写真: Rsa / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "archival_photo",
+   "title": "Hanwa Tennoji Hanwa Platform.jpg",
+   "publisher_or_institution": "Unknown authorUnknown author (Wikimedia Commons)",
+   "year": "1938",
+   "url": "https://commons.wikimedia.org/wiki/File:Hanwa_Tennoji_Hanwa_Platform.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02_03"
+   ],
+   "local_path": "04_assets/images/s02_03.jpg",
+   "notes": "資料・写真: Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "archival_photo",
+   "title": "鳥取地震概報",
+   "publisher_or_institution": "中央気象台 (国立国会図書館デジタルコレクション)",
+   "year": "1943",
+   "url": "https://dl.ndl.go.jp/pid/1063951",
+   "license": "国立国会図書館デジタルコレクション（保護期間満了・インターネット公開）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03_03"
+   ],
+   "local_path": "04_assets/images/s03_03.jpg",
+   "notes": "資料: 鳥取地震概報（国立国会図書館デジタルコレクション）"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "archival_photo",
+   "title": "Matsue Castle - view from the watchtower on Lake Shinji.JPG",
+   "publisher_or_institution": "Mister99 (Wikimedia Commons)",
+   "year": "2011",
+   "url": "https://commons.wikimedia.org/wiki/File:Matsue_Castle_-_view_from_the_watchtower_on_Lake_Shinji.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s04_01"
+   ],
+   "local_path": "04_assets/images/s04_01.jpg",
+   "notes": "資料・写真: Mister99 / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "archival_photo",
+   "title": "NichinanKaigan.JPG",
+   "publisher_or_institution": "Ippukucho (Wikimedia Commons)",
+   "year": "2015",
+   "url": "https://commons.wikimedia.org/wiki/File:NichinanKaigan.JPG",
+   "license": "CC BY 3.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s05_03"
+   ],
+   "local_path": "04_assets/images/s05_03.jpg",
+   "notes": "資料・写真: Ippukucho / Wikimedia Commons (CC BY 3.0)"
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "ai_illustration",
+   "title": "Takefu IC.jpg",
+   "publisher_or_institution": "SONIC BLOOMING (Wikimedia Commons)",
+   "year": "2020",
+   "url": "https://commons.wikimedia.org/wiki/File:Takefu_IC.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s05_04"
+   ],
+   "local_path": "04_assets/images/s05_04_illustration.png",
+   "notes": "イラスト: SONIC BLOOMING / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "archival_photo",
+   "title": "Miyazaki Kita Police station Miyazaki Ekimae Koban.jpg",
+   "publisher_or_institution": "Suikotei (Wikimedia Commons)",
+   "year": "2025",
+   "url": "https://commons.wikimedia.org/wiki/File:Miyazaki_Kita_Police_station_Miyazaki_Ekimae_Koban.jpg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s05_06"
+   ],
+   "local_path": "04_assets/images/s05_06.jpg",
+   "notes": "資料・写真: Suikotei / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "archival_photo",
+   "title": "Yamagata Shinkansen separating from the Tohoku Shinkansen at Fukushima Station Fukushima.jpg",
+   "publisher_or_institution": "Purplepumpkins (Wikimedia Commons)",
+   "year": "2011",
+   "url": "https://commons.wikimedia.org/wiki/File:Yamagata_Shinkansen_separating_from_the_Tohoku_Shinkansen_at_Fukushima_Station_Fukushima.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s05_06"
+   ],
+   "local_path": "04_assets/images/s05_06_secondary.jpg",
+   "notes": "資料・写真: Purplepumpkins / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-041",
+   "category": "ai_illustration",
+   "title": "Kuwana-sansen-fumikiri.jpg",
+   "publisher_or_institution": "Shinkansen (Wikimedia Commons)",
+   "year": "2005",
+   "url": "https://commons.wikimedia.org/wiki/File:Kuwana-sansen-fumikiri.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s05_07"
+   ],
+   "local_path": "04_assets/images/s05_07_illustration.png",
+   "notes": "イラスト: Shinkansen / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-042",
+   "category": "archival_photo",
+   "title": "Super Hakuto Train in Kyoto Station.jpg",
+   "publisher_or_institution": "Yankun Li (Wikimedia Commons)",
+   "year": "2023",
+   "url": "https://commons.wikimedia.org/wiki/File:Super_Hakuto_Train_in_Kyoto_Station.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s99_01"
+   ],
+   "local_path": "04_assets/images/s99_01.jpg",
+   "notes": "資料・写真: Yankun Li / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-043",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

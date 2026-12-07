@@ -1,0 +1,47 @@
+{
+ "scenes": [
+  {
+   "scope": {
+    "vertices": 71,
+    "outside_canvas_ratio": 0.0,
+    "overreach_ratio": 0.0
+   },
+   "alignment": {
+    "samples": 69,
+    "median_offset_px": 3,
+    "aligned_ratio": 0.435,
+    "mean_shift_px": 2.54,
+    "mean_side_contrast": 49.9
+   },
+   "warnings": [
+    "coastline is shifted 2.54px against the backdrop (projection/registration)",
+    "coastline does not follow the backdrop's shore (median offset 3px, aligned 44%); at wide zooms the map tiles are generalised — zoom in (11-14)"
+   ],
+   "ok": false,
+   "scene_id": "s07",
+   "label": "金沢〜内灘の砂丘海岸線",
+   "geometry_source": "gsi_coastline",
+   "effective_zoom": 12
+  },
+  {
+   "scope": {
+    "vertices": 58,
+    "outside_canvas_ratio": 0.0,
+    "overreach_ratio": 0.0
+   },
+   "alignment": {
+    "samples": 43,
+    "median_offset_px": 1,
+    "aligned_ratio": 0.814,
+    "mean_shift_px": 0.27,
+    "mean_side_contrast": 110.7
+   },
+   "warnings": [],
+   "ok": true,
+   "scene_id": "s20",
+   "label": "広島湾・宇品港周辺の海岸線",
+   "geometry_source": "gsi_coastline",
+   "effective_zoom": 12
+  }
+ ]
+}

@@ -1,0 +1,2392 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech",
+ "total_duration_sec": 724.267,
+ "total_frames": 21728,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/s01.wav",
+   "audio_duration_sec": 14.492,
+   "scene_duration_sec": 16.2,
+   "start_frame": 0,
+   "duration_frames": 486,
+   "subtitle_chunks": [
+    {
+     "text": "同じ広島県で広島市は117万人、福山市は44万人。",
+     "start_frame": 30,
+     "end_frame": 228,
+     "highlight_tokens": [
+      "117万人",
+      "44万人",
+      "73万差"
+     ]
+    },
+    {
+     "text": "実は福山、ある物差しで広島を上回るんです。",
+     "start_frame": 228,
+     "end_frame": 371,
+     "highlight_tokens": [
+      "117万人",
+      "44万人",
+      "73万差"
+     ]
+    },
+    {
+     "text": "なぜ73万差がついたのでしょうか？",
+     "start_frame": 371,
+     "end_frame": 471,
+     "highlight_tokens": [
+      "117万人",
+      "44万人",
+      "73万差"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s02.wav",
+   "audio_duration_sec": 10.522,
+   "scene_duration_sec": 11.067,
+   "start_frame": 486,
+   "duration_frames": 332,
+   "subtitle_chunks": [
+    {
+     "text": "2025年国勢調査と工場の出荷額を物差しに、",
+     "start_frame": 0,
+     "end_frame": 140,
+     "highlight_tokens": [
+      "2025年国勢調査",
+      "出荷額",
+      "逆転"
+     ]
+    },
+    {
+     "text": "2市の差をたどります。",
+     "start_frame": 140,
+     "end_frame": 208,
+     "highlight_tokens": [
+      "2025年国勢調査",
+      "出荷額",
+      "逆転"
+     ]
+    },
+    {
+     "text": "数え方を変えると、大小が逆転します。",
+     "start_frame": 208,
+     "end_frame": 322,
+     "highlight_tokens": [
+      "2025年国勢調査",
+      "出荷額",
+      "逆転"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s03.wav",
+   "audio_duration_sec": 9.468,
+   "scene_duration_sec": 10.033,
+   "start_frame": 818,
+   "duration_frames": 301,
+   "subtitle_chunks": [
+    {
+     "text": "実は1920年の時点で、すでに広島16万人、",
+     "start_frame": 0,
+     "end_frame": 147,
+     "highlight_tokens": [
+      "1920年",
+      "5.4倍"
+     ]
+    },
+    {
+     "text": "福山3万人と、5.4倍の大差がついていました。",
+     "start_frame": 147,
+     "end_frame": 291,
+     "highlight_tokens": [
+      "1920年",
+      "5.4倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s04.wav",
+   "audio_duration_sec": 8.117,
+   "scene_duration_sec": 8.667,
+   "start_frame": 1119,
+   "duration_frames": 260,
+   "subtitle_chunks": [
+    {
+     "text": "なぜ明治に大差がつき、",
+     "start_frame": 0,
+     "end_frame": 66,
+     "highlight_tokens": [
+      "岡山県",
+      "県境をまたぐ工場"
+     ]
+    },
+    {
+     "text": "なぜ福山は一時岡山県に入り、",
+     "start_frame": 66,
+     "end_frame": 156,
+     "highlight_tokens": [
+      "岡山県",
+      "県境をまたぐ工場"
+     ]
+    },
+    {
+     "text": "県境をまたぐ工場を持ったのでしょうか？",
+     "start_frame": 156,
+     "end_frame": 250,
+     "highlight_tokens": [
+      "岡山県",
+      "県境をまたぐ工場"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s05.wav",
+   "audio_duration_sec": 24.895,
+   "scene_duration_sec": 28.233,
+   "start_frame": 1379,
+   "duration_frames": 847,
+   "subtitle_chunks": [
+    {
+     "text": "広島が大きいのは県庁所在地だからで、",
+     "start_frame": 84,
+     "end_frame": 183,
+     "highlight_tokens": [
+      "県庁所在地",
+      "117万1,915人",
+      "44万0,422人"
+     ]
+    },
+    {
+     "text": "福山は地方の城下町だから小さい。",
+     "start_frame": 183,
+     "end_frame": 284,
+     "highlight_tokens": [
+      "県庁所在地",
+      "117万1,915人",
+      "44万0,422人"
+     ]
+    },
+    {
+     "text": "そう思われがちですよね。",
+     "start_frame": 284,
+     "end_frame": 351,
+     "highlight_tokens": [
+      "県庁所在地",
+      "117万1,915人",
+      "44万0,422人"
+     ]
+    },
+    {
+     "text": "2025年国勢調査の確定値では、",
+     "start_frame": 362,
+     "end_frame": 463,
+     "highlight_tokens": [
+      "県庁所在地",
+      "117万1,915人",
+      "44万0,422人"
+     ]
+    },
+    {
+     "text": "広島市が117万1,915人、",
+     "start_frame": 463,
+     "end_frame": 560,
+     "highlight_tokens": [
+      "県庁所在地",
+      "117万1,915人",
+      "44万0,422人"
+     ]
+    },
+    {
+     "text": "福山市が44万0,422人です。",
+     "start_frame": 560,
+     "end_frame": 678,
+     "highlight_tokens": [
+      "県庁所在地",
+      "117万1,915人",
+      "44万0,422人"
+     ]
+    },
+    {
+     "text": "しかし地図と順位表を並べてみると、",
+     "start_frame": 678,
+     "end_frame": 761,
+     "highlight_tokens": [
+      "県庁所在地",
+      "117万1,915人",
+      "44万0,422人"
+     ]
+    },
+    {
+     "text": "その常識はすぐ崩れます。",
+     "start_frame": 761,
+     "end_frame": 837,
+     "highlight_tokens": [
+      "県庁所在地",
+      "117万1,915人",
+      "44万0,422人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s06.wav",
+   "audio_duration_sec": 23.54,
+   "scene_duration_sec": 24.367,
+   "start_frame": 2226,
+   "duration_frames": 731,
+   "subtitle_chunks": [
+    {
+     "text": "中四国の都市ランキングを見ると、",
+     "start_frame": 0,
+     "end_frame": 70,
+     "highlight_tokens": [
+      "第5位",
+      "高松市",
+      "40万6,893人"
+     ]
+    },
+    {
+     "text": "福山市は堂々の第5位です。",
+     "start_frame": 70,
+     "end_frame": 158,
+     "highlight_tokens": [
+      "第5位",
+      "高松市",
+      "40万6,893人"
+     ]
+    },
+    {
+     "text": "四国の玄関口で県庁所在地でも",
+     "start_frame": 158,
+     "end_frame": 244,
+     "highlight_tokens": [
+      "第5位",
+      "高松市",
+      "40万6,893人"
+     ]
+    },
+    {
+     "text": "ある香川県高松市の40万6,893人を、",
+     "start_frame": 244,
+     "end_frame": 379,
+     "highlight_tokens": [
+      "第5位",
+      "高松市",
+      "40万6,893人"
+     ]
+    },
+    {
+     "text": "約3万3千人も上回っています。",
+     "start_frame": 379,
+     "end_frame": 471,
+     "highlight_tokens": [
+      "第5位",
+      "高松市",
+      "40万6,893人"
+     ]
+    },
+    {
+     "text": "つまり福山市は、県庁所在地ではないのに、",
+     "start_frame": 492,
+     "end_frame": 597,
+     "highlight_tokens": [
+      "第5位",
+      "高松市",
+      "40万6,893人"
+     ]
+    },
+    {
+     "text": "一つの県都をしのぐ大都市へと育っているのです。",
+     "start_frame": 597,
+     "end_frame": 713,
+     "highlight_tokens": [
+      "第5位",
+      "高松市",
+      "40万6,893人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s07.wav",
+   "audio_duration_sec": 25.587,
+   "scene_duration_sec": 26.133,
+   "start_frame": 2957,
+   "duration_frames": 784,
+   "subtitle_chunks": [
+    {
+     "text": "一方で広島市との差は、73万1,493人に達します。",
+     "start_frame": 0,
+     "end_frame": 193,
+     "highlight_tokens": [
+      "73万1,493人",
+      "岡山市",
+      "4.4パーセント減"
+     ]
+    },
+    {
+     "text": "これは中四国2位の政令指定都市、",
+     "start_frame": 193,
+     "end_frame": 277,
+     "highlight_tokens": [
+      "73万1,493人",
+      "岡山市",
+      "4.4パーセント減"
+     ]
+    },
+    {
+     "text": "岡山市の人口約70万7千人が、",
+     "start_frame": 277,
+     "end_frame": 378,
+     "highlight_tokens": [
+      "73万1,493人",
+      "岡山市",
+      "4.4パーセント減"
+     ]
+    },
+    {
+     "text": "まるごと1つ以上すっぽり収まる規模です。",
+     "start_frame": 378,
+     "end_frame": 484,
+     "highlight_tokens": [
+      "73万1,493人",
+      "岡山市",
+      "4.4パーセント減"
+     ]
+    },
+    {
+     "text": "さらに2020年からの5年間で、",
+     "start_frame": 484,
+     "end_frame": 574,
+     "highlight_tokens": [
+      "73万1,493人",
+      "岡山市",
+      "4.4パーセント減"
+     ]
+    },
+    {
+     "text": "広島は2.4パーセント減、",
+     "start_frame": 574,
+     "end_frame": 650,
+     "highlight_tokens": [
+      "73万1,493人",
+      "岡山市",
+      "4.4パーセント減"
+     ]
+    },
+    {
+     "text": "福山は4.4パーセント減と差が開きました。",
+     "start_frame": 650,
+     "end_frame": 774,
+     "highlight_tokens": [
+      "73万1,493人",
+      "岡山市",
+      "4.4パーセント減"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s08.wav",
+   "audio_duration_sec": 26.097,
+   "scene_duration_sec": 26.633,
+   "start_frame": 3741,
+   "duration_frames": 799,
+   "subtitle_chunks": [
+    {
+     "text": "2020年の国勢調査では、",
+     "start_frame": 0,
+     "end_frame": 78,
+     "highlight_tokens": [
+      "昼夜間人口比率",
+      "168.6パーセント",
+      "99.1パーセント"
+     ]
+    },
+    {
+     "text": "昼夜間人口比率にも違いが出ます。",
+     "start_frame": 78,
+     "end_frame": 181,
+     "highlight_tokens": [
+      "昼夜間人口比率",
+      "168.6パーセント",
+      "99.1パーセント"
+     ]
+    },
+    {
+     "text": "広島市は101.0パーセント、",
+     "start_frame": 181,
+     "end_frame": 269,
+     "highlight_tokens": [
+      "昼夜間人口比率",
+      "168.6パーセント",
+      "99.1パーセント"
+     ]
+    },
+    {
+     "text": "中心の中区は168.6パーセントに",
+     "start_frame": 269,
+     "end_frame": 368,
+     "highlight_tokens": [
+      "昼夜間人口比率",
+      "168.6パーセント",
+      "99.1パーセント"
+     ]
+    },
+    {
+     "text": "達する昼間流入型です。",
+     "start_frame": 368,
+     "end_frame": 455,
+     "highlight_tokens": [
+      "昼夜間人口比率",
+      "168.6パーセント",
+      "99.1パーセント"
+     ]
+    },
+    {
+     "text": "対する福山市は99.1パーセントと均衡しています。",
+     "start_frame": 455,
+     "end_frame": 611,
+     "highlight_tokens": [
+      "昼夜間人口比率",
+      "168.6パーセント",
+      "99.1パーセント"
+     ]
+    },
+    {
+     "text": "なぜ同じ瀬戸内の城下町から、",
+     "start_frame": 611,
+     "end_frame": 692,
+     "highlight_tokens": [
+      "昼夜間人口比率",
+      "168.6パーセント",
+      "99.1パーセント"
+     ]
+    },
+    {
+     "text": "これほど違う構造が生まれたのでしょうか？",
+     "start_frame": 692,
+     "end_frame": 789,
+     "highlight_tokens": [
+      "昼夜間人口比率",
+      "168.6パーセント",
+      "99.1パーセント"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s09.wav",
+   "audio_duration_sec": 24.166,
+   "scene_duration_sec": 27.5,
+   "start_frame": 4540,
+   "duration_frames": 825,
+   "subtitle_chunks": [
+    {
+     "text": "時計の針を江戸時代へ戻しましょう。",
+     "start_frame": 84,
+     "end_frame": 180,
+     "highlight_tokens": [
+      "太田川",
+      "芦田川",
+      "干拓"
+     ]
+    },
+    {
+     "text": "広島は太田川の河口に広がる三角州に、",
+     "start_frame": 180,
+     "end_frame": 285,
+     "highlight_tokens": [
+      "太田川",
+      "芦田川",
+      "干拓"
+     ]
+    },
+    {
+     "text": "福山は芦田川の河口に開けた城下町です。",
+     "start_frame": 285,
+     "end_frame": 416,
+     "highlight_tokens": [
+      "太田川",
+      "芦田川",
+      "干拓"
+     ]
+    },
+    {
+     "text": "どちらも海と川が運んだ土砂を",
+     "start_frame": 416,
+     "end_frame": 487,
+     "highlight_tokens": [
+      "太田川",
+      "芦田川",
+      "干拓"
+     ]
+    },
+    {
+     "text": "干拓して街を広げた点では、",
+     "start_frame": 487,
+     "end_frame": 560,
+     "highlight_tokens": [
+      "太田川",
+      "芦田川",
+      "干拓"
+     ]
+    },
+    {
+     "text": "よく似た条件でした。",
+     "start_frame": 560,
+     "end_frame": 629,
+     "highlight_tokens": [
+      "太田川",
+      "芦田川",
+      "干拓"
+     ]
+    },
+    {
+     "text": "しかし地形図を比べると、",
+     "start_frame": 629,
+     "end_frame": 690,
+     "highlight_tokens": [
+      "太田川",
+      "芦田川",
+      "干拓"
+     ]
+    },
+    {
+     "text": "背後の平野と水路の広がりに違いが見えてきます。",
+     "start_frame": 690,
+     "end_frame": 815,
+     "highlight_tokens": [
+      "太田川",
+      "芦田川",
+      "干拓"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s10.wav",
+   "audio_duration_sec": 24.055,
+   "scene_duration_sec": 24.6,
+   "start_frame": 5365,
+   "duration_frames": 738,
+   "subtitle_chunks": [
+    {
+     "text": "太田川下流の断面図を見ると、",
+     "start_frame": 0,
+     "end_frame": 79,
+     "highlight_tokens": [
+      "1589年",
+      "毛利輝元",
+      "広島城"
+     ]
+    },
+    {
+     "text": "標高数メートルの平らな三角州を、",
+     "start_frame": 79,
+     "end_frame": 165,
+     "highlight_tokens": [
+      "1589年",
+      "毛利輝元",
+      "広島城"
+     ]
+    },
+    {
+     "text": "急峻な中国山地がぐるりと囲んでいます。",
+     "start_frame": 165,
+     "end_frame": 280,
+     "highlight_tokens": [
+      "1589年",
+      "毛利輝元",
+      "広島城"
+     ]
+    },
+    {
+     "text": "1589年に毛利輝元が広島城を築いて以来、",
+     "start_frame": 280,
+     "end_frame": 419,
+     "highlight_tokens": [
+      "1589年",
+      "毛利輝元",
+      "広島城"
+     ]
+    },
+    {
+     "text": "歴代藩主が治水と干拓を重ねて市街地を広げました。",
+     "start_frame": 419,
+     "end_frame": 572,
+     "highlight_tokens": [
+      "1589年",
+      "毛利輝元",
+      "広島城"
+     ]
+    },
+    {
+     "text": "この広大な低地が、",
+     "start_frame": 572,
+     "end_frame": 625,
+     "highlight_tokens": [
+      "1589年",
+      "毛利輝元",
+      "広島城"
+     ]
+    },
+    {
+     "text": "のちに百万都市の器になっていくのです。",
+     "start_frame": 625,
+     "end_frame": 728,
+     "highlight_tokens": [
+      "1589年",
+      "毛利輝元",
+      "広島城"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s11.wav",
+   "audio_duration_sec": 25.414,
+   "scene_duration_sec": 25.967,
+   "start_frame": 6103,
+   "duration_frames": 779,
+   "subtitle_chunks": [
+    {
+     "text": "一方の福山も負けてはいません。",
+     "start_frame": 0,
+     "end_frame": 94,
+     "highlight_tokens": [
+      "1619年",
+      "水野勝成",
+      "福山城"
+     ]
+    },
+    {
+     "text": "1619年、徳川家康の従兄弟である水野勝成が",
+     "start_frame": 94,
+     "end_frame": 235,
+     "highlight_tokens": [
+      "1619年",
+      "水野勝成",
+      "福山城"
+     ]
+    },
+    {
+     "text": "備後10万石で入封します。",
+     "start_frame": 235,
+     "end_frame": 332,
+     "highlight_tokens": [
+      "1619年",
+      "水野勝成",
+      "福山城"
+     ]
+    },
+    {
+     "text": "勝成は常興寺山に福山城を築くと同時に、",
+     "start_frame": 332,
+     "end_frame": 445,
+     "highlight_tokens": [
+      "1619年",
+      "水野勝成",
+      "福山城"
+     ]
+    },
+    {
+     "text": "芦田川河口周辺の干潟や湿地帯の干拓を推し進めました。",
+     "start_frame": 445,
+     "end_frame": 601,
+     "highlight_tokens": [
+      "1619年",
+      "水野勝成",
+      "福山城"
+     ]
+    },
+    {
+     "text": "こうして城下町と新田が整い、",
+     "start_frame": 601,
+     "end_frame": 678,
+     "highlight_tokens": [
+      "1619年",
+      "水野勝成",
+      "福山城"
+     ]
+    },
+    {
+     "text": "備後地方の中核が誕生します。",
+     "start_frame": 678,
+     "end_frame": 769,
+     "highlight_tokens": [
+      "1619年",
+      "水野勝成",
+      "福山城"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s12.wav",
+   "audio_duration_sec": 24.97,
+   "scene_duration_sec": 25.8,
+   "start_frame": 6882,
+   "duration_frames": 774,
+   "subtitle_chunks": [
+    {
+     "text": "ところが明治の廃藩置県で、",
+     "start_frame": 0,
+     "end_frame": 68,
+     "highlight_tokens": [
+      "廃藩置県",
+      "深津県",
+      "岡山県"
+     ]
+    },
+    {
+     "text": "福山は予想外の道をたどります。",
+     "start_frame": 68,
+     "end_frame": 166,
+     "highlight_tokens": [
+      "廃藩置県",
+      "深津県",
+      "岡山県"
+     ]
+    },
+    {
+     "text": "1871年に福山県が置かれた後、",
+     "start_frame": 166,
+     "end_frame": 271,
+     "highlight_tokens": [
+      "廃藩置県",
+      "深津県",
+      "岡山県"
+     ]
+    },
+    {
+     "text": "備中と統合されて深津県、のちの小田県となり、",
+     "start_frame": 271,
+     "end_frame": 406,
+     "highlight_tokens": [
+      "廃藩置県",
+      "深津県",
+      "岡山県"
+     ]
+    },
+    {
+     "text": "県庁は今の岡山県笠岡市に置かれました。",
+     "start_frame": 406,
+     "end_frame": 523,
+     "highlight_tokens": [
+      "廃藩置県",
+      "深津県",
+      "岡山県"
+     ]
+    },
+    {
+     "text": "さらに1875年には、",
+     "start_frame": 544,
+     "end_frame": 613,
+     "highlight_tokens": [
+      "廃藩置県",
+      "深津県",
+      "岡山県"
+     ]
+    },
+    {
+     "text": "小田県全域がいったん岡山県へ統合されたのです。",
+     "start_frame": 613,
+     "end_frame": 756,
+     "highlight_tokens": [
+      "廃藩置県",
+      "深津県",
+      "岡山県"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s13.wav",
+   "audio_duration_sec": 25.822,
+   "scene_duration_sec": 26.533,
+   "start_frame": 7656,
+   "duration_frames": 796,
+   "subtitle_chunks": [
+    {
+     "text": "1876年4月の第2次府県統合で、",
+     "start_frame": 0,
+     "end_frame": 126,
+     "highlight_tokens": [
+      "1876年",
+      "1920年",
+      "5.4倍差"
+     ]
+    },
+    {
+     "text": "旧備後国は岡山県から切り離され、",
+     "start_frame": 126,
+     "end_frame": 223,
+     "highlight_tokens": [
+      "1876年",
+      "1920年",
+      "5.4倍差"
+     ]
+    },
+    {
+     "text": "広島県へ移管されました。",
+     "start_frame": 223,
+     "end_frame": 303,
+     "highlight_tokens": [
+      "1876年",
+      "1920年",
+      "5.4倍差"
+     ]
+    },
+    {
+     "text": "こうして同じ県に落ち着きますが、",
+     "start_frame": 303,
+     "end_frame": 381,
+     "highlight_tokens": [
+      "1876年",
+      "1920年",
+      "5.4倍差"
+     ]
+    },
+    {
+     "text": "1920年の時点で人口は16.1万人対3.0万人、",
+     "start_frame": 381,
+     "end_frame": 535,
+     "highlight_tokens": [
+      "1876年",
+      "1920年",
+      "5.4倍差"
+     ]
+    },
+    {
+     "text": "すでに5.4倍差です。",
+     "start_frame": 535,
+     "end_frame": 616,
+     "highlight_tokens": [
+      "1876年",
+      "1920年",
+      "5.4倍差"
+     ]
+    },
+    {
+     "text": "明治の広島だけを別格へ",
+     "start_frame": 616,
+     "end_frame": 677,
+     "highlight_tokens": [
+      "1876年",
+      "1920年",
+      "5.4倍差"
+     ]
+    },
+    {
+     "text": "押し上げた転換点は何だったのでしょうか？",
+     "start_frame": 677,
+     "end_frame": 781,
+     "highlight_tokens": [
+      "1876年",
+      "1920年",
+      "5.4倍差"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s14.wav",
+   "audio_duration_sec": 24.621,
+   "scene_duration_sec": 27.967,
+   "start_frame": 8452,
+   "duration_frames": 839,
+   "subtitle_chunks": [
+    {
+     "text": "鍵は、",
+     "start_frame": 84,
+     "end_frame": 107,
+     "highlight_tokens": [
+      "千田貞暁",
+      "宇品港",
+      "1889年"
+     ]
+    },
+    {
+     "text": "広島が海の玄関口を自力で造り替えたことにあります。",
+     "start_frame": 107,
+     "end_frame": 250,
+     "highlight_tokens": [
+      "千田貞暁",
+      "宇品港",
+      "1889年"
+     ]
+    },
+    {
+     "text": "遠浅で大型船が近づけなかった広島湾で、",
+     "start_frame": 250,
+     "end_frame": 360,
+     "highlight_tokens": [
+      "千田貞暁",
+      "宇品港",
+      "1889年"
+     ]
+    },
+    {
+     "text": "県令の千田貞暁が1884年に宇品港の築港へ踏み切り、",
+     "start_frame": 360,
+     "end_frame": 530,
+     "highlight_tokens": [
+      "千田貞暁",
+      "宇品港",
+      "1889年"
+     ]
+    },
+    {
+     "text": "1889年に完成させました。",
+     "start_frame": 530,
+     "end_frame": 634,
+     "highlight_tokens": [
+      "千田貞暁",
+      "宇品港",
+      "1889年"
+     ]
+    },
+    {
+     "text": "この港の誕生が、",
+     "start_frame": 634,
+     "end_frame": 678,
+     "highlight_tokens": [
+      "千田貞暁",
+      "宇品港",
+      "1889年"
+     ]
+    },
+    {
+     "text": "のちの国家的な投資を広島へ呼び込む受け皿になります。",
+     "start_frame": 678,
+     "end_frame": 829,
+     "highlight_tokens": [
+      "千田貞暁",
+      "宇品港",
+      "1889年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s15.wav",
+   "audio_duration_sec": 25.031,
+   "scene_duration_sec": 25.567,
+   "start_frame": 9291,
+   "duration_frames": 767,
+   "subtitle_chunks": [
+    {
+     "text": "1894年6月、",
+     "start_frame": 0,
+     "end_frame": 77,
+     "highlight_tokens": [
+      "1894年6月",
+      "山陽鉄道",
+      "宇品線"
+     ]
+    },
+    {
+     "text": "ついに山陽鉄道が広島駅まで開通します。",
+     "start_frame": 77,
+     "end_frame": 204,
+     "highlight_tokens": [
+      "1894年6月",
+      "山陽鉄道",
+      "宇品線"
+     ]
+    },
+    {
+     "text": "直後に日清戦争が勃発すると、",
+     "start_frame": 204,
+     "end_frame": 286,
+     "highlight_tokens": [
+      "1894年6月",
+      "山陽鉄道",
+      "宇品線"
+     ]
+    },
+    {
+     "text": "軍は広島駅から宇品港までを結ぶ宇品線を、",
+     "start_frame": 286,
+     "end_frame": 406,
+     "highlight_tokens": [
+      "1894年6月",
+      "山陽鉄道",
+      "宇品線"
+     ]
+    },
+    {
+     "text": "わずか2週間余りの突貫工事で敷設しました。",
+     "start_frame": 406,
+     "end_frame": 530,
+     "highlight_tokens": [
+      "1894年6月",
+      "山陽鉄道",
+      "宇品線"
+     ]
+    },
+    {
+     "text": "鉄道と大型港湾が直結したことで、",
+     "start_frame": 530,
+     "end_frame": 624,
+     "highlight_tokens": [
+      "1894年6月",
+      "山陽鉄道",
+      "宇品線"
+     ]
+    },
+    {
+     "text": "広島は国内屈指の輸送拠点へと変貌したのです。",
+     "start_frame": 624,
+     "end_frame": 757,
+     "highlight_tokens": [
+      "1894年6月",
+      "山陽鉄道",
+      "宇品線"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s16.wav",
+   "audio_duration_sec": 24.94,
+   "scene_duration_sec": 25.5,
+   "start_frame": 10058,
+   "duration_frames": 765,
+   "subtitle_chunks": [
+    {
+     "text": "そして1894年9月、",
+     "start_frame": 0,
+     "end_frame": 73,
+     "highlight_tokens": [
+      "広島大本営",
+      "帝国議会",
+      "臨時首都"
+     ]
+    },
+    {
+     "text": "広島城内に広島大本営が移され、",
+     "start_frame": 73,
+     "end_frame": 168,
+     "highlight_tokens": [
+      "広島大本営",
+      "帝国議会",
+      "臨時首都"
+     ]
+    },
+    {
+     "text": "10月には第7回帝国議会も開かれました。",
+     "start_frame": 168,
+     "end_frame": 306,
+     "highlight_tokens": [
+      "広島大本営",
+      "帝国議会",
+      "臨時首都"
+     ]
+    },
+    {
+     "text": "つまり広島は、一時的に日本の首都機能が",
+     "start_frame": 306,
+     "end_frame": 410,
+     "highlight_tokens": [
+      "広島大本営",
+      "帝国議会",
+      "臨時首都"
+     ]
+    },
+    {
+     "text": "置かれる臨時首都となったのです。",
+     "start_frame": 410,
+     "end_frame": 500,
+     "highlight_tokens": [
+      "広島大本営",
+      "帝国議会",
+      "臨時首都"
+     ]
+    },
+    {
+     "text": "この国家の中枢としての経験とインフラ集積が、",
+     "start_frame": 500,
+     "end_frame": 618,
+     "highlight_tokens": [
+      "広島大本営",
+      "帝国議会",
+      "臨時首都"
+     ]
+    },
+    {
+     "text": "1920年の5.4倍差を決定づけました。",
+     "start_frame": 618,
+     "end_frame": 755,
+     "highlight_tokens": [
+      "広島大本営",
+      "帝国議会",
+      "臨時首都"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s17.wav",
+   "audio_duration_sec": 30.225,
+   "scene_duration_sec": 30.767,
+   "start_frame": 10823,
+   "duration_frames": 923,
+   "subtitle_chunks": [
+    {
+     "text": "1945年8月の原爆投下で、",
+     "start_frame": 0,
+     "end_frame": 105,
+     "highlight_tokens": [
+      "13万7,197人",
+      "1955年",
+      "政令指定都市"
+     ]
+    },
+    {
+     "text": "広島市の人口は戦前ピークの約42万人から、",
+     "start_frame": 105,
+     "end_frame": 239,
+     "highlight_tokens": [
+      "13万7,197人",
+      "1955年",
+      "政令指定都市"
+     ]
+    },
+    {
+     "text": "同年11月には13万7,",
+     "start_frame": 239,
+     "end_frame": 328,
+     "highlight_tokens": [
+      "13万7,197人",
+      "1955年",
+      "政令指定都市"
+     ]
+    },
+    {
+     "text": "197人へと激減します。",
+     "start_frame": 328,
+     "end_frame": 423,
+     "highlight_tokens": [
+      "13万7,197人",
+      "1955年",
+      "政令指定都市"
+     ]
+    },
+    {
+     "text": "しかし復興と帰還により1955年には",
+     "start_frame": 423,
+     "end_frame": 527,
+     "highlight_tokens": [
+      "13万7,197人",
+      "1955年",
+      "政令指定都市"
+     ]
+    },
+    {
+     "text": "約35万7千人へ回復しました。",
+     "start_frame": 527,
+     "end_frame": 642,
+     "highlight_tokens": [
+      "13万7,197人",
+      "1955年",
+      "政令指定都市"
+     ]
+    },
+    {
+     "text": "さらに1970年代の大合併を経て、",
+     "start_frame": 642,
+     "end_frame": 753,
+     "highlight_tokens": [
+      "13万7,197人",
+      "1955年",
+      "政令指定都市"
+     ]
+    },
+    {
+     "text": "1980年に中四国初の政令指定都市へ移行します。",
+     "start_frame": 753,
+     "end_frame": 913,
+     "highlight_tokens": [
+      "13万7,197人",
+      "1955年",
+      "政令指定都市"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s18.wav",
+   "audio_duration_sec": 25.838,
+   "scene_duration_sec": 26.4,
+   "start_frame": 11746,
+   "duration_frames": 792,
+   "subtitle_chunks": [
+    {
+     "text": "1985年の五日市町合併で、",
+     "start_frame": 0,
+     "end_frame": 93,
+     "highlight_tokens": [
+      "100万人",
+      "14万0,603人",
+      "25万5,086人"
+     ]
+    },
+    {
+     "text": "広島市は人口100万人を突破しました。",
+     "start_frame": 93,
+     "end_frame": 224,
+     "highlight_tokens": [
+      "100万人",
+      "14万0,603人",
+      "25万5,086人"
+     ]
+    },
+    {
+     "text": "一方、1960年時点の福山市はまだ14万0,",
+     "start_frame": 224,
+     "end_frame": 377,
+     "highlight_tokens": [
+      "100万人",
+      "14万0,603人",
+      "25万5,086人"
+     ]
+    },
+    {
+     "text": "603人にとどまっていました。",
+     "start_frame": 377,
+     "end_frame": 470,
+     "highlight_tokens": [
+      "100万人",
+      "14万0,603人",
+      "25万5,086人"
+     ]
+    },
+    {
+     "text": "それがわずか10年間で1.8倍の25万5,",
+     "start_frame": 470,
+     "end_frame": 587,
+     "highlight_tokens": [
+      "100万人",
+      "14万0,603人",
+      "25万5,086人"
+     ]
+    },
+    {
+     "text": "086人へと急増し、",
+     "start_frame": 587,
+     "end_frame": 650,
+     "highlight_tokens": [
+      "100万人",
+      "14万0,603人",
+      "25万5,086人"
+     ]
+    },
+    {
+     "text": "指折りの工業都市へ化けた理由は",
+     "start_frame": 650,
+     "end_frame": 728,
+     "highlight_tokens": [
+      "100万人",
+      "14万0,603人",
+      "25万5,086人"
+     ]
+    },
+    {
+     "text": "どこにあるのでしょうか？",
+     "start_frame": 728,
+     "end_frame": 782,
+     "highlight_tokens": [
+      "100万人",
+      "14万0,603人",
+      "25万5,086人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s19.wav",
+   "audio_duration_sec": 25.682,
+   "scene_duration_sec": 29.033,
+   "start_frame": 12538,
+   "duration_frames": 871,
+   "subtitle_chunks": [
+    {
+     "text": "転機は1961年10月に訪れます。",
+     "start_frame": 84,
+     "end_frame": 219,
+     "highlight_tokens": [
+      "1961年10月",
+      "日本鋼管",
+      "芦田川"
+     ]
+    },
+    {
+     "text": "福山市が日本鋼管、現在のJFEスチールの福山製鉄所を",
+     "start_frame": 219,
+     "end_frame": 371,
+     "highlight_tokens": [
+      "1961年10月",
+      "日本鋼管",
+      "芦田川"
+     ]
+    },
+    {
+     "text": "誘致する協定を結んだのです。",
+     "start_frame": 371,
+     "end_frame": 461,
+     "highlight_tokens": [
+      "1961年10月",
+      "日本鋼管",
+      "芦田川"
+     ]
+    },
+    {
+     "text": "決め手は2つありました。",
+     "start_frame": 461,
+     "end_frame": 527,
+     "highlight_tokens": [
+      "1961年10月",
+      "日本鋼管",
+      "芦田川"
+     ]
+    },
+    {
+     "text": "1つは、引野町や深安郡沖に広がる遠浅の海、",
+     "start_frame": 537,
+     "end_frame": 669,
+     "highlight_tokens": [
+      "1961年10月",
+      "日本鋼管",
+      "芦田川"
+     ]
+    },
+    {
+     "text": "もう1つは、一級河川の芦田川から安定して",
+     "start_frame": 669,
+     "end_frame": 774,
+     "highlight_tokens": [
+      "1961年10月",
+      "日本鋼管",
+      "芦田川"
+     ]
+    },
+    {
+     "text": "取れる豊富な工業用水です。",
+     "start_frame": 774,
+     "end_frame": 861,
+     "highlight_tokens": [
+      "1961年10月",
+      "日本鋼管",
+      "芦田川"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s20.wav",
+   "audio_duration_sec": 27.327,
+   "scene_duration_sec": 27.867,
+   "start_frame": 13409,
+   "duration_frames": 836,
+   "subtitle_chunks": [
+    {
+     "text": "埋め立て計画が決まった遠浅の海は、",
+     "start_frame": 0,
+     "end_frame": 97,
+     "highlight_tokens": [
+      "726万平方メートル",
+      "155個分",
+      "11万4千人"
+     ]
+    },
+    {
+     "text": "約726万平方メートル。",
+     "start_frame": 97,
+     "end_frame": 193,
+     "highlight_tokens": [
+      "726万平方メートル",
+      "155個分",
+      "11万4千人"
+     ]
+    },
+    {
+     "text": "東京ドーム約155個分に匹敵する広大な浅瀬が、",
+     "start_frame": 193,
+     "end_frame": 330,
+     "highlight_tokens": [
+      "726万平方メートル",
+      "155個分",
+      "11万4千人"
+     ]
+    },
+    {
+     "text": "大型船を直接横付けで",
+     "start_frame": 330,
+     "end_frame": 384,
+     "highlight_tokens": [
+      "726万平方メートル",
+      "155個分",
+      "11万4千人"
+     ]
+    },
+    {
+     "text": "きる港湾用地へ生まれ変わりました。",
+     "start_frame": 384,
+     "end_frame": 485,
+     "highlight_tokens": [
+      "726万平方メートル",
+      "155個分",
+      "11万4千人"
+     ]
+    },
+    {
+     "text": "1965年の操業開始と翌年の松永市合併も重なり、",
+     "start_frame": 485,
+     "end_frame": 634,
+     "highlight_tokens": [
+      "726万平方メートル",
+      "155個分",
+      "11万4千人"
+     ]
+    },
+    {
+     "text": "10年間で人口は",
+     "start_frame": 634,
+     "end_frame": 685,
+     "highlight_tokens": [
+      "726万平方メートル",
+      "155個分",
+      "11万4千人"
+     ]
+    },
+    {
+     "text": "県都1つ分近い約11万4千人も増えたのです。",
+     "start_frame": 685,
+     "end_frame": 826,
+     "highlight_tokens": [
+      "726万平方メートル",
+      "155個分",
+      "11万4千人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s21.wav",
+   "audio_duration_sec": 24.516,
+   "scene_duration_sec": 25.067,
+   "start_frame": 14245,
+   "duration_frames": 752,
+   "subtitle_chunks": [
+    {
+     "text": "鉄づくりには、",
+     "start_frame": 0,
+     "end_frame": 37,
+     "highlight_tokens": [
+      "大型船",
+      "芦田川",
+      "1,300万トン"
+     ]
+    },
+    {
+     "text": "鉄鉱石を運ぶ大型船が接岸できる深い港と、",
+     "start_frame": 37,
+     "end_frame": 152,
+     "highlight_tokens": [
+      "大型船",
+      "芦田川",
+      "1,300万トン"
+     ]
+    },
+    {
+     "text": "炉を冷やす大量の真水が欠かせません。",
+     "start_frame": 152,
+     "end_frame": 266,
+     "highlight_tokens": [
+      "大型船",
+      "芦田川",
+      "1,300万トン"
+     ]
+    },
+    {
+     "text": "遠浅の海を掘り下げて土砂で埋め立てた用地と、",
+     "start_frame": 266,
+     "end_frame": 376,
+     "highlight_tokens": [
+      "大型船",
+      "芦田川",
+      "1,300万トン"
+     ]
+    },
+    {
+     "text": "すぐ西を流れる芦田川の水系が見事に噛み合いました。",
+     "start_frame": 376,
+     "end_frame": 518,
+     "highlight_tokens": [
+      "大型船",
+      "芦田川",
+      "1,300万トン"
+     ]
+    },
+    {
+     "text": "こうして福山は、年間約1,",
+     "start_frame": 518,
+     "end_frame": 591,
+     "highlight_tokens": [
+      "大型船",
+      "芦田川",
+      "1,300万トン"
+     ]
+    },
+    {
+     "text": "300万トンの粗鋼生産能力を誇る拠点となったのです。",
+     "start_frame": 591,
+     "end_frame": 742,
+     "highlight_tokens": [
+      "大型船",
+      "芦田川",
+      "1,300万トン"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s22.wav",
+   "audio_duration_sec": 21.919,
+   "scene_duration_sec": 22.633,
+   "start_frame": 14997,
+   "duration_frames": 679,
+   "subtitle_chunks": [
+    {
+     "text": "こうして福山は高松を抜く44万都市へ育ちましたが、",
+     "start_frame": 0,
+     "end_frame": 144,
+     "highlight_tokens": [
+      "73万人",
+      "1人あたり",
+      "ものづくり力"
+     ]
+    },
+    {
+     "text": "それでも広島の117万人とは",
+     "start_frame": 144,
+     "end_frame": 221,
+     "highlight_tokens": [
+      "73万人",
+      "1人あたり",
+      "ものづくり力"
+     ]
+    },
+    {
+     "text": "73万人もの差があります。",
+     "start_frame": 221,
+     "end_frame": 312,
+     "highlight_tokens": [
+      "73万人",
+      "1人あたり",
+      "ものづくり力"
+     ]
+    },
+    {
+     "text": "ここで一度、立ち止まって考えてみてください。",
+     "start_frame": 312,
+     "end_frame": 425,
+     "highlight_tokens": [
+      "73万人",
+      "1人あたり",
+      "ものづくり力"
+     ]
+    },
+    {
+     "text": "物差しを市民1人あたりのもの",
+     "start_frame": 425,
+     "end_frame": 491,
+     "highlight_tokens": [
+      "73万人",
+      "1人あたり",
+      "ものづくり力"
+     ]
+    },
+    {
+     "text": "づくり力と工場の地図に変えると、",
+     "start_frame": 491,
+     "end_frame": 568,
+     "highlight_tokens": [
+      "73万人",
+      "1人あたり",
+      "ものづくり力"
+     ]
+    },
+    {
+     "text": "本当に広島が上と言い切れるでしょうか？",
+     "start_frame": 568,
+     "end_frame": 664,
+     "highlight_tokens": [
+      "73万人",
+      "1人あたり",
+      "ものづくり力"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s23.wav",
+   "audio_duration_sec": 23.662,
+   "scene_duration_sec": 24.6,
+   "start_frame": 15676,
+   "duration_frames": 738,
+   "subtitle_chunks": [
+    {
+     "text": "1960年代の航空写真に現在を重ねてみると——。",
+     "start_frame": 0,
+     "end_frame": 157,
+     "highlight_tokens": [
+      "1,420万平方メートル",
+      "300個分",
+      "県境をまたいで"
+     ]
+    },
+    {
+     "text": "東京ドーム約300個分、",
+     "start_frame": 157,
+     "end_frame": 228,
+     "highlight_tokens": [
+      "1,420万平方メートル",
+      "300個分",
+      "県境をまたいで"
+     ]
+    },
+    {
+     "text": "日本一の広さを誇る約1,",
+     "start_frame": 228,
+     "end_frame": 307,
+     "highlight_tokens": [
+      "1,420万平方メートル",
+      "300個分",
+      "県境をまたいで"
+     ]
+    },
+    {
+     "text": "420万平方メートルの製鉄所が、",
+     "start_frame": 307,
+     "end_frame": 398,
+     "highlight_tokens": [
+      "1,420万平方メートル",
+      "300個分",
+      "県境をまたいで"
+     ]
+    },
+    {
+     "text": "実は広島県と岡山県の県境をまたいで広がっています。",
+     "start_frame": 398,
+     "end_frame": 542,
+     "highlight_tokens": [
+      "1,420万平方メートル",
+      "300個分",
+      "県境をまたいで"
+     ]
+    },
+    {
+     "text": "では、市民1人あたりの生産力では",
+     "start_frame": 563,
+     "end_frame": 647,
+     "highlight_tokens": [
+      "1,420万平方メートル",
+      "300個分",
+      "県境をまたいで"
+     ]
+    },
+    {
+     "text": "何が起きているのでしょうか？",
+     "start_frame": 647,
+     "end_frame": 716,
+     "highlight_tokens": [
+      "1,420万平方メートル",
+      "300個分",
+      "県境をまたいで"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s24.wav",
+   "audio_duration_sec": 22.802,
+   "scene_duration_sec": 26.167,
+   "start_frame": 16414,
+   "duration_frames": 785,
+   "subtitle_chunks": [
+    {
+     "text": "工業統計の製造品出荷額等では、",
+     "start_frame": 84,
+     "end_frame": 173,
+     "highlight_tokens": [
+      "2兆8,049億円",
+      "1兆7,163億円",
+      "県内1位"
+     ]
+    },
+    {
+     "text": "広島市が約2兆8,049億円で県内1位、",
+     "start_frame": 173,
+     "end_frame": 299,
+     "highlight_tokens": [
+      "2兆8,049億円",
+      "1兆7,163億円",
+      "県内1位"
+     ]
+    },
+    {
+     "text": "福山市が約1兆7,163億円で2位です。",
+     "start_frame": 299,
+     "end_frame": 439,
+     "highlight_tokens": [
+      "2兆8,049億円",
+      "1兆7,163億円",
+      "県内1位"
+     ]
+    },
+    {
+     "text": "事業所数も広島が約2,393カ所、",
+     "start_frame": 439,
+     "end_frame": 551,
+     "highlight_tokens": [
+      "2兆8,049億円",
+      "1兆7,163億円",
+      "県内1位"
+     ]
+    },
+    {
+     "text": "福山が約1,106カ所と、",
+     "start_frame": 551,
+     "end_frame": 637,
+     "highlight_tokens": [
+      "2兆8,049億円",
+      "1兆7,163億円",
+      "県内1位"
+     ]
+    },
+    {
+     "text": "総額で見れば広島市が1.6倍ほど上回っています。",
+     "start_frame": 637,
+     "end_frame": 775,
+     "highlight_tokens": [
+      "2兆8,049億円",
+      "1兆7,163億円",
+      "県内1位"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s25.wav",
+   "audio_duration_sec": 23.714,
+   "scene_duration_sec": 24.267,
+   "start_frame": 17199,
+   "duration_frames": 728,
+   "subtitle_chunks": [
+    {
+     "text": "ところが冒頭で予告した通り、",
+     "start_frame": 0,
+     "end_frame": 69,
+     "highlight_tokens": [
+      "約239万円",
+      "約390万円",
+      "約1.6倍に逆転"
+     ]
+    },
+    {
+     "text": "この出荷額を2025年国勢調査の",
+     "start_frame": 69,
+     "end_frame": 171,
+     "highlight_tokens": [
+      "約239万円",
+      "約390万円",
+      "約1.6倍に逆転"
+     ]
+    },
+    {
+     "text": "人口で割ると景色が一変します。",
+     "start_frame": 171,
+     "end_frame": 269,
+     "highlight_tokens": [
+      "約239万円",
+      "約390万円",
+      "約1.6倍に逆転"
+     ]
+    },
+    {
+     "text": "調査年は異なるものの規模感として比べると、",
+     "start_frame": 269,
+     "end_frame": 379,
+     "highlight_tokens": [
+      "約239万円",
+      "約390万円",
+      "約1.6倍に逆転"
+     ]
+    },
+    {
+     "text": "広島の1人あたり約239万円に対し、",
+     "start_frame": 379,
+     "end_frame": 495,
+     "highlight_tokens": [
+      "約239万円",
+      "約390万円",
+      "約1.6倍に逆転"
+     ]
+    },
+    {
+     "text": "福山は約390万円です。",
+     "start_frame": 495,
+     "end_frame": 595,
+     "highlight_tokens": [
+      "約239万円",
+      "約390万円",
+      "約1.6倍に逆転"
+     ]
+    },
+    {
+     "text": "ここで福山が約1.6倍に逆転します。",
+     "start_frame": 595,
+     "end_frame": 718,
+     "highlight_tokens": [
+      "約239万円",
+      "約390万円",
+      "約1.6倍に逆転"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s26.wav",
+   "audio_duration_sec": 21.904,
+   "scene_duration_sec": 22.467,
+   "start_frame": 17927,
+   "duration_frames": 674,
+   "subtitle_chunks": [
+    {
+     "text": "さらに第2章で見た、",
+     "start_frame": 0,
+     "end_frame": 56,
+     "highlight_tokens": [
+      "旧小田県",
+      "笠岡市",
+      "井原市"
+     ]
+    },
+    {
+     "text": "明治の旧小田県時代の名残も地図に残っています。",
+     "start_frame": 56,
+     "end_frame": 188,
+     "highlight_tokens": [
+      "旧小田県",
+      "笠岡市",
+      "井原市"
+     ]
+    },
+    {
+     "text": "県境をまたぐ日本一の製鉄所だけでなく、",
+     "start_frame": 188,
+     "end_frame": 294,
+     "highlight_tokens": [
+      "旧小田県",
+      "笠岡市",
+      "井原市"
+     ]
+    },
+    {
+     "text": "福山への通勤・通学圏も岡山県側の",
+     "start_frame": 294,
+     "end_frame": 389,
+     "highlight_tokens": [
+      "旧小田県",
+      "笠岡市",
+      "井原市"
+     ]
+    },
+    {
+     "text": "笠岡市や井原市と深く結びついています。",
+     "start_frame": 389,
+     "end_frame": 512,
+     "highlight_tokens": [
+      "旧小田県",
+      "笠岡市",
+      "井原市"
+     ]
+    },
+    {
+     "text": "福山は広島県にとどまらない備後圏域の要なのです。",
+     "start_frame": 512,
+     "end_frame": 664,
+     "highlight_tokens": [
+      "旧小田県",
+      "笠岡市",
+      "井原市"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s27.wav",
+   "audio_duration_sec": 23.92,
+   "scene_duration_sec": 24.467,
+   "start_frame": 18601,
+   "duration_frames": 734,
+   "subtitle_chunks": [
+    {
+     "text": "つまり2つの都市は優劣ではなく、",
+     "start_frame": 0,
+     "end_frame": 89,
+     "highlight_tokens": [
+      "168.6パーセント",
+      "99.1パーセント",
+      "広域中心都市"
+     ]
+    },
+    {
+     "text": "役割がまったく違います。",
+     "start_frame": 89,
+     "end_frame": 170,
+     "highlight_tokens": [
+      "168.6パーセント",
+      "99.1パーセント",
+      "広域中心都市"
+     ]
+    },
+    {
+     "text": "広島市は中区の",
+     "start_frame": 170,
+     "end_frame": 213,
+     "highlight_tokens": [
+      "168.6パーセント",
+      "99.1パーセント",
+      "広域中心都市"
+     ]
+    },
+    {
+     "text": "昼夜間人口比率168.6パーセントが示す通り、",
+     "start_frame": 213,
+     "end_frame": 353,
+     "highlight_tokens": [
+      "168.6パーセント",
+      "99.1パーセント",
+      "広域中心都市"
+     ]
+    },
+    {
+     "text": "商業と行政が集積した広域中心都市です。",
+     "start_frame": 353,
+     "end_frame": 479,
+     "highlight_tokens": [
+      "168.6パーセント",
+      "99.1パーセント",
+      "広域中心都市"
+     ]
+    },
+    {
+     "text": "対する福山市は99.1パーセントと均衡しつつ、",
+     "start_frame": 479,
+     "end_frame": 608,
+     "highlight_tokens": [
+      "168.6パーセント",
+      "99.1パーセント",
+      "広域中心都市"
+     ]
+    },
+    {
+     "text": "鉄と水で稼ぐ臨海工業都市なのです。",
+     "start_frame": 608,
+     "end_frame": 724,
+     "highlight_tokens": [
+      "168.6パーセント",
+      "99.1パーセント",
+      "広域中心都市"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s28.wav",
+   "audio_duration_sec": 21.091,
+   "scene_duration_sec": 21.633,
+   "start_frame": 19335,
+   "duration_frames": 649,
+   "subtitle_chunks": [
+    {
+     "text": "その歴史の分岐点は、",
+     "start_frame": 0,
+     "end_frame": 56,
+     "highlight_tokens": [
+      "広島駅",
+      "福山駅",
+      "福山城の石垣"
+     ]
+    },
+    {
+     "text": "今の駅前の風景にも刻まれています。",
+     "start_frame": 56,
+     "end_frame": 162,
+     "highlight_tokens": [
+      "広島駅",
+      "福山駅",
+      "福山城の石垣"
+     ]
+    },
+    {
+     "text": "新幹線のぞみが停まる広島駅から",
+     "start_frame": 162,
+     "end_frame": 242,
+     "highlight_tokens": [
+      "広島駅",
+      "福山駅",
+      "福山城の石垣"
+     ]
+    },
+    {
+     "text": "は太田川デルタの商業街が広がり、",
+     "start_frame": 242,
+     "end_frame": 328,
+     "highlight_tokens": [
+      "広島駅",
+      "福山駅",
+      "福山城の石垣"
+     ]
+    },
+    {
+     "text": "福山駅では北口の目の前に水野勝成が",
+     "start_frame": 328,
+     "end_frame": 432,
+     "highlight_tokens": [
+      "広島駅",
+      "福山駅",
+      "福山城の石垣"
+     ]
+    },
+    {
+     "text": "築いた福山城の石垣がそびえ、",
+     "start_frame": 432,
+     "end_frame": 508,
+     "highlight_tokens": [
+      "広島駅",
+      "福山駅",
+      "福山城の石垣"
+     ]
+    },
+    {
+     "text": "南の海辺には巨大な製鉄所が広がっているのです。",
+     "start_frame": 508,
+     "end_frame": 639,
+     "highlight_tokens": [
+      "広島駅",
+      "福山駅",
+      "福山城の石垣"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 99,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s29.wav",
+   "audio_duration_sec": 19.585,
+   "scene_duration_sec": 23.5,
+   "start_frame": 19984,
+   "duration_frames": 705,
+   "subtitle_chunks": [
+    {
+     "text": "同じ広島県にありながら、別の顔を持つ2つの大都市。",
+     "start_frame": 84,
+     "end_frame": 237,
+     "highlight_tokens": [
+      "逆転する隣町",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "あなたの街や地元でも、",
+     "start_frame": 247,
+     "end_frame": 307,
+     "highlight_tokens": [
+      "逆転する隣町",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "同じ県内なのに歴史や経済圏がまったく違う都市や、",
+     "start_frame": 307,
+     "end_frame": 429,
+     "highlight_tokens": [
+      "逆転する隣町",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "人口以外の物差しで比べると逆転する隣町はありますか？",
+     "start_frame": 429,
+     "end_frame": 576,
+     "highlight_tokens": [
+      "逆転する隣町",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "ぜひコメント欄で教えてください。",
+     "start_frame": 594,
+     "end_frame": 678,
+     "highlight_tokens": [
+      "逆転する隣町",
+      "コメント欄"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s30.wav",
+   "audio_duration_sec": 29.217,
+   "scene_duration_sec": 34.633,
+   "start_frame": 20689,
+   "duration_frames": 1039,
+   "subtitle_chunks": [
+    {
+     "text": "宇品港と鉄道、大合併で117万都市となった広島と、",
+     "start_frame": 0,
+     "end_frame": 163,
+     "highlight_tokens": [
+      "117万都市",
+      "44万の鉄都",
+      "ご視聴ありがとうございました"
+     ]
+    },
+    {
+     "text": "旧小田県の圏域と芦田川の水、",
+     "start_frame": 163,
+     "end_frame": 250,
+     "highlight_tokens": [
+      "117万都市",
+      "44万の鉄都",
+      "ご視聴ありがとうございました"
+     ]
+    },
+    {
+     "text": "埋立製鉄所で44万の鉄都となった福山。",
+     "start_frame": 250,
+     "end_frame": 390,
+     "highlight_tokens": [
+      "117万都市",
+      "44万の鉄都",
+      "ご視聴ありがとうございました"
+     ]
+    },
+    {
+     "text": "直近5年で人口減少は続くものの、",
+     "start_frame": 390,
+     "end_frame": 492,
+     "highlight_tokens": [
+      "117万都市",
+      "44万の鉄都",
+      "ご視聴ありがとうございました"
+     ]
+    },
+    {
+     "text": "駅前に残るデルタと城と工場が",
+     "start_frame": 492,
+     "end_frame": 570,
+     "highlight_tokens": [
+      "117万都市",
+      "44万の鉄都",
+      "ご視聴ありがとうございました"
+     ]
+    },
+    {
+     "text": "今も2極の姿を映しています。",
+     "start_frame": 570,
+     "end_frame": 668,
+     "highlight_tokens": [
+      "117万都市",
+      "44万の鉄都",
+      "ご視聴ありがとうございました"
+     ]
+    },
+    {
+     "text": "ご視聴ありがとうございました。",
+     "start_frame": 668,
+     "end_frame": 746,
+     "highlight_tokens": [
+      "117万都市",
+      "44万の鉄都",
+      "ご視聴ありがとうございました"
+     ]
+    },
+    {
+     "text": "役に立ったら、高評価とチャンネル登録をお願いします。",
+     "start_frame": 746,
+     "end_frame": 883,
+     "highlight_tokens": [
+      "117万都市",
+      "44万の鉄都",
+      "ご視聴ありがとうございました"
+     ]
+    }
+   ]
+  }
+ ]
+}

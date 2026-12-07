@@ -1,0 +1,4911 @@
+{
+ "featured_places": [
+  "石川県金沢市",
+  "宮城県仙台市",
+  "広島県広島市"
+ ],
+ "format_type": "single_deep_dive",
+ "map_center": {
+  "lat": 36.5613,
+  "lon": 136.6562,
+  "zoom": 11
+ },
+ "reading_overrides": [
+  {
+   "kind": "place",
+   "reading": "かなざわ",
+   "surface": "金沢"
+  },
+  {
+   "kind": "place",
+   "reading": "かなざわし",
+   "surface": "金沢市"
+  },
+  {
+   "kind": "facility",
+   "reading": "かなざわこう",
+   "surface": "金沢港"
+  },
+  {
+   "kind": "facility",
+   "reading": "かなざわえき",
+   "surface": "金沢駅"
+  },
+  {
+   "kind": "place",
+   "reading": "いしかわけん",
+   "surface": "石川県"
+  },
+  {
+   "kind": "term",
+   "reading": "かがひゃくまんごく",
+   "surface": "加賀百万石"
+  },
+  {
+   "kind": "term",
+   "reading": "かがはん",
+   "surface": "加賀藩"
+  },
+  {
+   "kind": "place",
+   "reading": "みかわ",
+   "surface": "美川"
+  },
+  {
+   "kind": "place",
+   "reading": "さいがわ",
+   "surface": "犀川"
+  },
+  {
+   "kind": "place",
+   "reading": "あさのがわ",
+   "surface": "浅野川"
+  },
+  {
+   "kind": "place",
+   "reading": "てどりがわ",
+   "surface": "手取川"
+  },
+  {
+   "kind": "place",
+   "reading": "いおうぜん",
+   "surface": "医王山"
+  },
+  {
+   "kind": "place",
+   "reading": "はくさん",
+   "surface": "白山"
+  },
+  {
+   "kind": "place",
+   "reading": "きのめとうげ",
+   "surface": "木ノ芽峠"
+  },
+  {
+   "kind": "place",
+   "reading": "うちなださきゅう",
+   "surface": "内灘砂丘"
+  },
+  {
+   "kind": "place",
+   "reading": "かほくがた",
+   "surface": "河北潟"
+  },
+  {
+   "kind": "facility",
+   "reading": "かないわこう",
+   "surface": "金石港"
+  },
+  {
+   "kind": "facility",
+   "reading": "おおのこう",
+   "surface": "大野港"
+  },
+  {
+   "kind": "facility",
+   "reading": "けんろくえん",
+   "surface": "兼六園"
+  },
+  {
+   "kind": "place",
+   "reading": "ながまち",
+   "surface": "長町"
+  },
+  {
+   "kind": "place",
+   "reading": "せんだい",
+   "surface": "仙台"
+  },
+  {
+   "kind": "place",
+   "reading": "せんだいし",
+   "surface": "仙台市"
+  },
+  {
+   "kind": "facility",
+   "reading": "せんだいしおがまこう",
+   "surface": "仙台塩釜港"
+  },
+  {
+   "kind": "facility",
+   "reading": "しおがまこう",
+   "surface": "塩釜港"
+  },
+  {
+   "kind": "place",
+   "reading": "まつしまわん",
+   "surface": "松島湾"
+  },
+  {
+   "kind": "place",
+   "reading": "あおばどおり",
+   "surface": "青葉通"
+  },
+  {
+   "kind": "person",
+   "reading": "だてまさむね",
+   "surface": "伊達政宗"
+  },
+  {
+   "kind": "term",
+   "reading": "だてはん",
+   "surface": "伊達藩"
+  },
+  {
+   "kind": "place",
+   "reading": "ひろしま",
+   "surface": "広島"
+  },
+  {
+   "kind": "place",
+   "reading": "ひろしまし",
+   "surface": "広島市"
+  },
+  {
+   "kind": "facility",
+   "reading": "うじなこう",
+   "surface": "宇品港"
+  },
+  {
+   "kind": "facility",
+   "reading": "ひろしまこう",
+   "surface": "広島港"
+  },
+  {
+   "kind": "person",
+   "reading": "せんださだあき",
+   "surface": "千田貞暁"
+  },
+  {
+   "kind": "term",
+   "reading": "あさのけ",
+   "surface": "浅野家"
+  },
+  {
+   "kind": "place",
+   "reading": "へいわおおどおり",
+   "surface": "平和大通り"
+  },
+  {
+   "kind": "place",
+   "reading": "せとないかい",
+   "surface": "瀬戸内海"
+  },
+  {
+   "kind": "term",
+   "reading": "さんぱちごうせつ",
+   "surface": "三八豪雪"
+  },
+  {
+   "kind": "term",
+   "reading": "はいはんちけん",
+   "surface": "廃藩置県"
+  },
+  {
+   "kind": "term",
+   "reading": "ちつろくしょぶん",
+   "surface": "秩禄処分"
+  },
+  {
+   "kind": "term",
+   "reading": "しぞく",
+   "surface": "士族"
+  },
+  {
+   "kind": "term",
+   "reading": "そつぞく",
+   "surface": "卒族"
+  },
+  {
+   "kind": "facility",
+   "reading": "だいよんこうとうがっこう",
+   "surface": "第四高等学校"
+  },
+  {
+   "kind": "term",
+   "reading": "だいきゅうしだん",
+   "surface": "第9師団"
+  },
+  {
+   "kind": "term",
+   "reading": "はぶたえ",
+   "surface": "羽二重"
+  },
+  {
+   "kind": "facility",
+   "reading": "ふしきとやまこう",
+   "surface": "伏木富山港"
+  },
+  {
+   "kind": "facility",
+   "reading": "つるがこう",
+   "surface": "敦賀港"
+  },
+  {
+   "kind": "place",
+   "reading": "にいがた",
+   "surface": "新潟"
+  },
+  {
+   "kind": "term",
+   "reading": "さつせんひろふく",
+   "surface": "札仙広福"
+  },
+  {
+   "kind": "document",
+   "reading": "こうほんかなざわしし",
+   "surface": "稿本金沢市史"
+  },
+  {
+   "kind": "document",
+   "reading": "かなざわしとうけいしょ",
+   "surface": "金沢市統計書"
+  },
+  {
+   "kind": "term",
+   "reading": "しせいしこう",
+   "surface": "市制施行"
+  },
+  {
+   "kind": "place",
+   "reading": "おおさか",
+   "surface": "大坂"
+  },
+  {
+   "kind": "term",
+   "reading": "さんと",
+   "surface": "三都"
+  },
+  {
+   "kind": "facility",
+   "reading": "ほくりくほんせん",
+   "surface": "北陸本線"
+  },
+  {
+   "kind": "facility",
+   "reading": "ほくりくしんかんせん",
+   "surface": "北陸新幹線"
+  },
+  {
+   "kind": "facility",
+   "reading": "とうほくほんせん",
+   "surface": "東北本線"
+  },
+  {
+   "kind": "facility",
+   "reading": "とうほくしんかんせん",
+   "surface": "東北新幹線"
+  },
+  {
+   "kind": "facility",
+   "reading": "さんようほんせん",
+   "surface": "山陽本線"
+  },
+  {
+   "kind": "facility",
+   "reading": "さんようしんかんせん",
+   "surface": "山陽新幹線"
+  },
+  {
+   "kind": "facility",
+   "reading": "さんようてつどう",
+   "surface": "山陽鉄道"
+  },
+  {
+   "kind": "term",
+   "reading": "じょうかまち",
+   "surface": "城下町"
+  },
+  {
+   "kind": "term",
+   "reading": "かがんだんきゅう",
+   "surface": "河岸段丘"
+  },
+  {
+   "kind": "term",
+   "reading": "せんじょうち",
+   "surface": "扇状地"
+  },
+  {
+   "kind": "term",
+   "reading": "せいれいしていとし",
+   "surface": "政令指定都市"
+  }
+ ],
+ "scenes": [
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "江戸4位からなぜ半分以下に抜かれたのか",
+   "chapter_title": "導入",
+   "highlight_tokens": [
+    "江戸時代",
+    "4位",
+    "金沢",
+    "46万人",
+    "63万人以上"
+   ],
+   "narration": "江戸時代、日本4位の金沢は仙台の約2倍でした。今は46万人で、仙台と広島に63万人以上抜かれています。なぜここまで逆転されたのでしょうか？",
+   "scene_id": "s01",
+   "show_chapter_card": false,
+   "story_beat": "cold_open",
+   "visual_spec": {
+    "callout_label": "仙台との人口比の変化",
+    "callout_value": "約2倍→4割",
+    "headline": "江戸4位の金沢はなぜ46万人に？",
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 15,
+     "bearing_start": -25,
+     "camera_motion": "fly_in",
+     "lat": 36.5613,
+     "lon": 136.6562,
+     "pitch": 52,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.5613,
+      "lon": 136.6562,
+      "name": "金沢市"
+     }
+    ],
+    "source_citation": "総務省統計局「国勢調査」・金沢市歴史資料",
+    "source_ids": [
+     0,
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査報告（1920年〜2025年）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920-2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/index.html"
+     },
+     {
+      "title": "金沢市統計書・稿本金沢市史 市街編",
+      "publisher_or_institution": "金沢市（国立国会図書館デジタルコレクション公開資料）",
+      "year": "1871-1920",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "visual_type": "earth_3d",
+   "subtitle_lines": [
+    "江戸時代、日本4位の金沢は仙台の約2倍でした。",
+    "今は46万人で、",
+    "仙台と広島に63万人以上抜かれています。",
+    "なぜここまで逆転されたのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "highlight_tokens": [
+    "1920年",
+    "仙台より上",
+    "逆転の時期"
+   ],
+   "narration": "明治で急に抜かれたと思われがちですが、実は1920年の時点でも金沢は仙台より上でした。市域の数字を揃えて比べると、意外な逆転の時期が見えてきます。",
+   "scene_id": "s02",
+   "show_chapter_card": false,
+   "story_beat": "yardstick",
+   "visual_spec": {
+    "headline": "1920年も金沢は仙台より上",
+    "map_style": "night_lights",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.2,
+     "lon": 136.8,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "night_lights": {
+     "comparison_stats": [
+      {
+       "accent_color": "gold",
+       "highlight": true,
+       "label": "金沢市（2020年）",
+       "side": "left",
+       "subtext": "江戸時代は仙台の約2倍",
+       "value": "46.3万人"
+      },
+      {
+       "accent_color": "cyan",
+       "highlight": false,
+       "label": "仙台市（2020年）",
+       "side": "right",
+       "subtext": "1920年は金沢が上回る",
+       "value": "109.7万人"
+      },
+      {
+       "accent_color": "coral",
+       "highlight": false,
+       "label": "広島市（2020年）",
+       "side": "right",
+       "subtext": "江戸時代は7〜8万人規模",
+       "value": "120.1万人"
+      }
+     ],
+     "definition_note": "人口は2020年国勢調査確定値に基づく比較イメージ",
+     "dim_non_highlighted": true,
+     "eyebrow": "3都市の現在人口と逆転の物差し",
+     "featured_cities": [
+      {
+       "highlight": true,
+       "lat": 36.5613,
+       "lon": 136.6562,
+       "name": "金沢市",
+       "note": "江戸4位級から46.3万人へ",
+       "population_label": "463,254人",
+       "reveal_order": 1,
+       "side": "left"
+      },
+      {
+       "highlight": false,
+       "lat": 38.2601,
+       "lon": 140.8824,
+       "name": "仙台市",
+       "note": "1920年以降に逆転",
+       "population_label": "1,096,704人",
+       "reveal_order": 2,
+       "side": "right"
+      },
+      {
+       "highlight": false,
+       "lat": 34.3977,
+       "lon": 132.4754,
+       "name": "広島市",
+       "note": "瀬戸内の臨海拠点へ成長",
+       "population_label": "1,200,754人",
+       "reveal_order": 3,
+       "side": "right"
+      }
+     ],
+     "highlight_prefectures": [
+      "石川県",
+      "宮城県",
+      "広島県"
+     ],
+     "highlight_region_label": "金沢・仙台・広島の3都市比較",
+     "use_viirs_backdrop": true
+    },
+    "source_citation": "総務省統計局「国勢調査」・各市統計資料",
+    "source_ids": [
+     0,
+     4,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査報告（1920年〜2025年）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920-2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/index.html"
+     },
+     {
+      "title": "広島市統計書・広島市の歴史統計資料",
+      "publisher_or_institution": "広島市",
+      "year": "1889-2025",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "仙台市統計書・仙台市の人口統計資料",
+      "publisher_or_institution": "仙台市",
+      "year": "1887-2025",
+      "category": "local_history",
+      "url": "https://www.city.sendai.jp/"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "visual_type": "map_night_lights",
+   "chapter_subtitle": "江戸4位からなぜ半分以下に抜かれたのか",
+   "subtitle_lines": [
+    "明治で急に抜かれたと思われがちですが、",
+    "実は1920年の時点でも金沢は仙台より上でした。",
+    "市域の数字を揃えて比べると、",
+    "意外な逆転の時期が見えてきます。"
+   ]
+  },
+  {
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "highlight_tokens": [
+    "雪深い金沢",
+    "明治を耐えた",
+    "戦後にだけ引き離された"
+   ],
+   "narration": "なぜ雪深い金沢が仙台の2倍を抱え、明治を耐えたのに、戦後にだけ引き離されたのでしょうか？3つの手がかりをたどります。",
+   "scene_id": "s03",
+   "show_chapter_card": false,
+   "story_beat": "clue",
+   "visual_spec": {
+    "headline": "3つの地図が示す逆転の正体",
+    "map_overlay": {
+     "banner_text": "江戸4位・金沢と仙台・広島の逆転構図",
+     "highlight_regions": [
+      {
+       "admin_level": "prefecture",
+       "name": "石川県",
+       "prefecture": "石川県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "name": "宮城県",
+       "prefecture": "宮城県",
+       "show_label": true,
+       "style": "blue_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "name": "広島県",
+       "prefecture": "広島県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 36.4,
+     "lon": 137,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "仙台へ東北新幹線1982年",
+      "mode_label": "1982年",
+      "waypoints": [
+       {
+        "lat": 35.6812,
+        "lon": 139.7671
+       },
+       {
+        "lat": 38.2601,
+        "lon": 140.8824
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "広島へ山陽新幹線1975年",
+      "mode_label": "1975年",
+      "waypoints": [
+       {
+        "lat": 34.6937,
+        "lon": 135.5023
+       },
+       {
+        "lat": 34.3977,
+        "lon": 132.4754
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "金沢へ北陸新幹線2015年",
+      "mode_label": "2015年",
+      "waypoints": [
+       {
+        "lat": 35.6812,
+        "lon": 139.7671
+       },
+       {
+        "lat": 36.5781,
+        "lon": 136.6478
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院・JR各社公式資料",
+    "source_ids": [
+     0,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査報告（1920年〜2025年）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920-2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/index.html"
+     },
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "visual_type": "map_vector_compare",
+   "chapter_subtitle": "江戸4位からなぜ半分以下に抜かれたのか",
+   "subtitle_lines": [
+    "なぜ雪深い金沢が仙台の2倍を抱え、",
+    "明治を耐えたのに、",
+    "戦後にだけ引き離されたのでしょうか？",
+    "3つの手がかりをたどります。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "雪と山と砂丘海岸は本当に「最初から不利」だったのか",
+   "chapter_title": "通説を地形図で確かめる",
+   "highlight_tokens": [
+    "46万3,254人",
+    "109万7千人",
+    "120万1千人",
+    "半分以下"
+   ],
+   "narration": "金沢が仙台や広島に抜かれた理由として、日本海側の豪雪と険しい山に囲まれた立地がよく挙げられます。確かに2020年の国勢調査確定値では金沢市は46万3,254人にとどまり、太平洋側の仙台市約109万7千人や瀬戸内海側の広島市約120万1千人の半分以下となっています。",
+   "scene_id": "s04",
+   "show_chapter_card": true,
+   "story_beat": "misconception",
+   "visual_spec": {
+    "callout_label": "2020年金沢市人口",
+    "callout_value": "46.3万人",
+    "headline": "日本海側の雪と地形の通説",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "name": "金沢市",
+       "prefecture": "石川県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.55,
+     "lon": 136.68,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.5613,
+      "lon": 136.6562,
+      "name": "金沢市中心部"
+     },
+     {
+      "kind": "peak",
+      "lat": 36.5267,
+      "lon": 136.7875,
+      "name": "医王山"
+     }
+    ],
+    "source_citation": "総務省統計局「国勢調査」・国土地理院地理院地図",
+    "source_ids": [
+     0,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査報告（1920年〜2025年）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920-2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/index.html"
+     },
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_elevation",
+   "subtitle_lines": [
+    "金沢が仙台や広島に抜かれた理由として、",
+    "日本海側の豪雪と険しい山に",
+    "囲まれた立地がよく挙げられます。",
+    "確かに2020年の",
+    "国勢調査確定値では金沢市は46万3,",
+    "254人にとどまり、",
+    "太平洋側の仙台市約109万7千人や瀬戸内海側の",
+    "広島市約120万1千人の半分以下となっています。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "通説を地形図で確かめる",
+   "highlight_tokens": [
+    "白山山系",
+    "医王山",
+    "扇状地と河岸段丘",
+    "内灘砂丘",
+    "河北潟"
+   ],
+   "narration": "地形図で確かめると、金沢市街は白山山系や医王山などに源を発する犀川と浅野川が山地から平野へ流れ出る扇状地と河岸段丘の上に築かれています。一方、海側には手取川などの土砂と沿岸流が生んだ内灘砂丘と河北潟が連なり、天然の深い入り江に乏しい海岸線でした。",
+   "scene_id": "s05",
+   "show_chapter_card": false,
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "扇状地と砂丘に挟まれた街",
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.58,
+     "lon": 136.68,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "peak",
+      "lat": 36.5267,
+      "lon": 136.7875,
+      "name": "医王山"
+     },
+     {
+      "kind": "castle",
+      "lat": 36.5647,
+      "lon": 136.6594,
+      "name": "金沢城・中心市街"
+     },
+     {
+      "kind": "port",
+      "lat": 36.652,
+      "lon": 136.627,
+      "name": "内灘砂丘海岸"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "border",
+      "label": "医王山〜金沢市街〜日本海 標高断面測線",
+      "mode_label": "測線",
+      "waypoints": [
+       {
+        "lat": 36.5267,
+        "lon": 136.7875
+       },
+       {
+        "lat": 36.5647,
+        "lon": 136.6594
+       },
+       {
+        "lat": 36.652,
+        "lon": 136.627
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院 数値標高モデル・地理院地図",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "visual_type": "terrain_profile",
+   "chapter_subtitle": "雪と山と砂丘海岸は本当に「最初から不利」だったのか",
+   "subtitle_lines": [
+    "地形図で確かめると、",
+    "金沢市街は白山山系や医王山などに源を発する犀川と",
+    "浅野川が山地から平野へ流れ出る扇状地と",
+    "河岸段丘の上に築かれています。",
+    "一方、海側には手取川などの土砂と沿岸流が",
+    "生んだ内灘砂丘と河北潟が連なり、",
+    "天然の深い入り江に乏しい海岸線でした。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "通説を地形図で確かめる",
+   "highlight_tokens": [
+    "犀川",
+    "浅野川",
+    "大野港",
+    "金石港",
+    "河口港"
+   ],
+   "narration": "街を潤す犀川と浅野川が平野へ出た場所に城下町が形成されましたが、河口は砂丘海岸の長い浜に阻まれていました。かつて外港だった大野港や金石港も砂丘海岸の浅い河口港にとどまり、現代の大型船がそのまま接岸できる良港とは地形の成り立ちが違っていたのです。",
+   "scene_id": "s06",
+   "show_chapter_card": false,
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "二本の川と砂丘が作った海岸",
+    "map_overlay": {
+     "eyebrow": "金沢市街を貫く二本の河川と河口港",
+     "info_cards": [
+      {
+       "accent_color": "cyan",
+       "lat": 36.555,
+       "lon": 136.645,
+       "side": "left",
+       "stat_value": "犀川・浅野川",
+       "subtext": "扇状地と河岸段丘を形成",
+       "title": "市街地を挟む二大河川"
+      },
+      {
+       "accent_color": "orange",
+       "lat": 36.61,
+       "lon": 136.598,
+       "side": "right",
+       "stat_value": "大野・金石港",
+       "subtext": "砂丘海岸の浅い河口港",
+       "title": "近世以来の伝統的外港"
+      }
+     ]
+    },
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.58,
+     "lon": 136.63,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 36.602,
+      "lon": 136.592,
+      "name": "金石港"
+     },
+     {
+      "kind": "port",
+      "lat": 36.6185,
+      "lon": 136.6095,
+      "name": "大野港"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "river",
+      "label": "犀川",
+      "mode_label": "河川",
+      "osm_query_name": "犀川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.51,
+        "lon": 136.69
+       },
+       {
+        "lat": 36.554,
+        "lon": 136.652
+       },
+       {
+        "lat": 36.602,
+        "lon": 136.592
+       }
+      ]
+     },
+     {
+      "kind": "river",
+      "label": "浅野川",
+      "mode_label": "河川",
+      "osm_query_name": "浅野川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.54,
+        "lon": 136.715
+       },
+       {
+        "lat": 36.572,
+        "lon": 136.663
+       },
+       {
+        "lat": 36.6185,
+        "lon": 136.6095
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院 陰影起伏図・国土交通省河川資料",
+    "source_ids": [
+     2,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "金沢港の概要・石川県港湾統計資料",
+      "publisher_or_institution": "国土交通省北陸地方整備局・石川県",
+      "year": "1970-2024",
+      "category": "local_history",
+      "url": "https://www.pref.ishikawa.lg.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "visual_type": "map_hydrology",
+   "chapter_subtitle": "雪と山と砂丘海岸は本当に「最初から不利」だったのか",
+   "subtitle_lines": [
+    "街を潤す犀川と浅野川が平野へ",
+    "出た場所に城下町が形成されましたが、",
+    "河口は砂丘海岸の長い浜に阻まれていました。",
+    "かつて外港だった大野港や金石港も",
+    "砂丘海岸の浅い河口港にとどまり、",
+    "現代の大型船がそのまま接岸できる良港とは",
+    "地形の成り立ちが違っていたのです。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "通説を地形図で確かめる",
+   "highlight_tokens": [
+    "1963年1月",
+    "三八豪雪",
+    "北陸本線",
+    "陸の孤島"
+   ],
+   "narration": "冬の雪の厳しさも公式資料に刻まれています。シベリア寒気が日本海で水蒸気を蓄え、白山山系や木ノ芽峠などにぶつかるため世界有数の豪雪地帯となりました。1963年1月の三八豪雪では北陸本線や道路網が雪で寸断され、金沢を含む北陸の街が一時、陸の孤島となったのです。",
+   "scene_id": "s07",
+   "show_chapter_card": false,
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "1963年豪雪と冬の交通遮断",
+    "map_overlay": {
+     "eyebrow": "内灘砂丘と外海に面した海岸線",
+     "show_coastline_highlight": true
+    },
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 36.635,
+     "lon": 136.625,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 36.602,
+      "lon": 136.592,
+      "name": "金石港"
+     },
+     {
+      "kind": "port",
+      "lat": 36.652,
+      "lon": 136.627,
+      "name": "内灘砂丘"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "coastline",
+      "label": "金沢〜内灘の砂丘海岸線",
+      "mode_label": "海岸線",
+      "waypoints": [
+       {
+        "lat": 36.582,
+        "lon": 136.578
+       },
+       {
+        "lat": 36.6015,
+        "lon": 136.591
+       },
+       {
+        "lat": 36.62,
+        "lon": 136.606
+       },
+       {
+        "lat": 36.652,
+        "lon": 136.627
+       },
+       {
+        "lat": 36.685,
+        "lon": 136.652
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土交通省北陸地方整備局・石川県地理資料",
+    "source_ids": [
+     2,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "金沢港の概要・石川県港湾統計資料",
+      "publisher_or_institution": "国土交通省北陸地方整備局・石川県",
+      "year": "1970-2024",
+      "category": "local_history",
+      "url": "https://www.pref.ishikawa.lg.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "visual_type": "map_coastline_glow",
+   "chapter_subtitle": "雪と山と砂丘海岸は本当に「最初から不利」だったのか",
+   "subtitle_lines": [
+    "冬の雪の厳しさも公式資料に刻まれています。",
+    "シベリア寒気が日本海で水蒸気を蓄え、",
+    "白山山系や木ノ芽峠などに",
+    "ぶつかるため世界有数の豪雪地帯となりました。",
+    "1963年1月の三八豪雪では",
+    "北陸本線や道路網が雪で寸断され、",
+    "金沢を含む北陸の街が一時、",
+    "陸の孤島となったのです。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "通説を地形図で確かめる",
+   "highlight_tokens": [
+    "江戸時代",
+    "10万から12万人",
+    "日本第4位",
+    "仙台の約2倍"
+   ],
+   "narration": "ここまでの地形と気候だけを見れば、金沢は最初から大都市になれない土地に映ります。しかし江戸時代の記録を開くと、当時の金沢は人口10万から12万人を超える日本第4位クラスの巨大都市でした。なぜ雪深く天然の良港に乏しい土地に、当時の仙台の約2倍もの人が集まれたのでしょうか？",
+   "scene_id": "s08",
+   "show_chapter_card": false,
+   "story_beat": "twist",
+   "visual_spec": {
+    "document_meta": {
+     "document_type": "old_map",
+     "publisher": "金沢市歴史資料",
+     "title": "金沢城下町絵図・近世都市人口推計",
+     "year": "18世紀中頃〜幕末"
+    },
+    "headline": "江戸時代の金沢は仙台の約2倍",
+    "image_caption": "金沢城下町の街割りと近世の都市構造（石川県金沢市）",
+    "image_query": "Kanazawa Castle old map Ishikawa",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5647,
+     "lon": 136.6594,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "media_kind": "archive",
+    "source_citation": "金沢市歴史資料・都市人口推計研究",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "金沢市統計書・稿本金沢市史 市街編",
+      "publisher_or_institution": "金沢市（国立国会図書館デジタルコレクション公開資料）",
+      "year": "1871-1920",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "visual_type": "document_archive",
+   "chapter_subtitle": "雪と山と砂丘海岸は本当に「最初から不利」だったのか",
+   "subtitle_lines": [
+    "ここまでの地形と気候だけを見れば、",
+    "金沢は最初から大都市になれない土地に映ります。",
+    "しかし江戸時代の記録を開くと、",
+    "当時の金沢は人口10万から12万人を",
+    "超える日本第4位クラスの巨大都市でした。",
+    "なぜ雪深く天然の良港に乏しい土地に、",
+    "当時の仙台の約2倍もの人が集まれたのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "人口の半分が武士だった「巨大消費都市」の崩壊",
+   "chapter_title": "江戸4位の正体と明治4年の衝撃",
+   "highlight_tokens": [
+    "1750年頃",
+    "約12万8千人",
+    "三都に次ぐ",
+    "7万から8万人",
+    "約6万人前後"
+   ],
+   "narration": "18世紀中頃、1750年頃の金沢城下町は推定約12万8千人に達し、江戸・大坂・京の三都に次ぐ日本第4位クラスの規模を誇りました。同時代の有力な城下町である浅野家の広島約42万石が7万から8万人、伊達藩の仙台約62万石が約6万人前後だったのに比べ、金沢は仙台の約2倍でした。",
+   "scene_id": "s09",
+   "show_chapter_card": true,
+   "story_beat": "clue",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "yellow",
+       "label": "金沢 12.8万人",
+       "text": "仙台の約2倍の規模"
+      }
+     ],
+     "chart_type": "bar",
+     "footnote": "出典：金沢市歴史資料・歴史都市人口研究・各市史データ（推定値）",
+     "items": [
+      {
+       "highlight": true,
+       "label": "金沢（加賀藩）",
+       "note": "1750年頃推定約12.8万人",
+       "value": 12.8
+      },
+      {
+       "highlight": false,
+       "label": "広島（浅野家）",
+       "note": "推定約7〜8万人の中央値",
+       "value": 7.5
+      },
+      {
+       "highlight": false,
+       "label": "仙台（伊達藩）",
+       "note": "推定約6万人前後",
+       "value": 6
+      }
+     ],
+     "subtitle": "江戸時代中・後期の推定城下町人口（三都を除く有力城下町）",
+     "title": "江戸時代の城下町人口比較",
+     "unit": "万人",
+     "x_axis_label": "都市（藩）",
+     "y_axis_label": "推定人口（万人）"
+    },
+    "headline": "江戸・三都に次ぐ4位級の規模",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5613,
+     "lon": 136.6562,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "金沢市歴史資料・各市史データ",
+    "source_ids": [
+     1,
+     4,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "金沢市統計書・稿本金沢市史 市街編",
+      "publisher_or_institution": "金沢市（国立国会図書館デジタルコレクション公開資料）",
+      "year": "1871-1920",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "広島市統計書・広島市の歴史統計資料",
+      "publisher_or_institution": "広島市",
+      "year": "1889-2025",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "仙台市統計書・仙台市の人口統計資料",
+      "publisher_or_institution": "仙台市",
+      "year": "1887-2025",
+      "category": "local_history",
+      "url": "https://www.city.sendai.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "subtitle_lines": [
+    "18世紀中頃、",
+    "1750年頃の金沢城下町は推定約12万8千人に達し、",
+    "江戸・大坂・京の三都に",
+    "次ぐ日本第4位クラスの規模を誇りました。",
+    "同時代の有力な城下町である浅野家の",
+    "広島約42万石が7万から8万人、",
+    "伊達藩の仙台約62万石が約6万人前後だったのに比べ、",
+    "金沢は仙台の約2倍でした。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "江戸4位の正体と明治4年の衝撃",
+   "highlight_tokens": [
+    "加賀百万石",
+    "巨大な消費都市",
+    "武家層"
+   ],
+   "narration": "良港に頼らずこれほどの人口を抱えられた正体は、加賀百万石の城下町が巨大な消費都市だった点にあります。石高に応じた大規模な家臣団が城下に集住し、その暮らしを支える職人や商人が集積したことで、日本海側の平野に江戸時代屈指の都市空間が生まれたのです。",
+   "scene_id": "s10",
+   "show_chapter_card": false,
+   "story_beat": "evidence",
+   "visual_spec": {
+    "diagram_callouts": [
+     {
+      "detail": "大規模な家臣団と家族が城下に集住",
+      "highlight": true,
+      "label": "百万石の武家集積"
+     },
+     {
+      "detail": "武家の需要を支える商工業が発達",
+      "highlight": false,
+      "label": "職人・町人町の広がり"
+     },
+     {
+      "detail": "港湾交易よりも藩内経済が中核",
+      "highlight": false,
+      "label": "消費型の巨大城下町"
+     }
+    ],
+    "headline": "人口の約半分が武家層という構造",
+    "illustration_prompt": "Japanese Edo-period castle town bird-eye architectural scene showing a grand feudal stone-walled castle surrounded by dense samurai residences with earthen walls, canals, and bustling merchant districts on an alluvial plain with snowy mountains in the distance, clean editorial book illustration style, no text, no numbers",
+    "illustration_style": "historical_scene",
+    "image_caption": "加賀百万石の城下町における武家屋敷と町人町の構造イメージ",
+    "image_query": "Kanazawa castle town Edo samurai district Ishikawa",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5647,
+     "lon": 136.6594,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "media_kind": "illustration",
+    "source_citation": "『稿本金沢市史』・金沢市歴史資料",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "金沢市統計書・稿本金沢市史 市街編",
+      "publisher_or_institution": "金沢市（国立国会図書館デジタルコレクション公開資料）",
+      "year": "1871-1920",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "visual_type": "illustration_diagram",
+   "chapter_subtitle": "人口の半分が武士だった「巨大消費都市」の崩壊",
+   "subtitle_lines": [
+    "良港に頼らずこれほどの人口を抱えられた正体は、",
+    "加賀百万石の城下町が",
+    "巨大な消費都市だった点にあります。",
+    "石高に応じた大規模な家臣団が城下に集住し、",
+    "その暮らしを支える職人や商人が集積したことで、",
+    "日本海側の平野に江戸時代屈指の",
+    "都市空間が生まれたのです。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "江戸4位の正体と明治4年の衝撃",
+   "highlight_tokens": [
+    "1871年",
+    "12万3,363人",
+    "約6万1千人",
+    "約半分"
+   ],
+   "narration": "『金沢市統計書』と『稿本金沢市史』にその実態を示す数値が残っています。1871年、明治4年の記録によると、金沢の総人口12万3,363人のうち士族が約2万6,028人、卒族が約2万6,888人。家族を含めた武家人口全体では約6万1千人に達し、街の約半分を武家層が占めていました。",
+   "scene_id": "s11",
+   "show_chapter_card": false,
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "明治4年・武家人口約半数の記録",
+    "literature_card": {
+     "author_or_institution": "金沢市（国立国会図書館デジタルコレクション公開資料）",
+     "citation_text": "金沢市『金沢市統計書』『稿本金沢市史 市街編』（1871年記録）",
+     "commentary_focus": "武家が街の約半数を占めた構造",
+     "display_style": "paper_excerpt",
+     "excerpt_quote": "1871年（明治4年）の記録によると、金沢の総人口123,363人のうち士族約26,028人・卒族約26,888人、家族を含めた武家人口全体では約6.1万人に達し、人口の約半分を占めていた。",
+     "highlight_phrases": [
+      "123,363人",
+      "武家人口全体では約6.1万人",
+      "約半分"
+     ],
+     "key_points": [
+      "士族約2.6万人・卒族約2.7万人が城下に集中",
+      "藩の消滅がそのまま人口半数の生活基盤に直結"
+     ],
+     "page_or_section": "1871年（明治4年）人口記録",
+     "publication_year": "1871-1920",
+     "source_category": "primary_document",
+     "source_title": "金沢市統計書・稿本金沢市史 市街編"
+    },
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5613,
+     "lon": 136.6562,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "source_citation": "金沢市『金沢市統計書』『稿本金沢市史』",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "金沢市統計書・稿本金沢市史 市街編",
+      "publisher_or_institution": "金沢市（国立国会図書館デジタルコレクション公開資料）",
+      "year": "1871-1920",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "chapter_subtitle": "人口の半分が武士だった「巨大消費都市」の崩壊",
+   "subtitle_lines": [
+    "『金沢市統計書』と『稿本金沢市史』に",
+    "その実態を示す数値が残っています。",
+    "1871年、明治4年の記録によると、",
+    "金沢の総人口12万3,",
+    "363人のうち士族が約2万6,028人、",
+    "卒族が約2万6,888人。",
+    "家族を含めた武家人口全体では約6万1千人に達し、",
+    "街の約半分を武家層が占めていました。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "江戸4位の正体と明治4年の衝撃",
+   "highlight_tokens": [
+    "廃藩置県",
+    "美川",
+    "秩禄処分",
+    "1889年",
+    "9万4,209人"
+   ],
+   "narration": "ところが1871年の廃藩置県で加賀藩が消滅し、さらに明治4年秋から約1年間、石川県庁が一時的に美川へ移転します。そこへ禄制廃止と秩禄処分が重なり、職と収入を失った旧士族たちが東京移住や北海道開拓へ相次いで流出しました。1889年の市制施行時には9万4,209人まで減少したのです。",
+   "scene_id": "s12",
+   "show_chapter_card": false,
+   "story_beat": "episode",
+   "visual_spec": {
+    "callout_label": "1889年市制時の人口",
+    "callout_value": "94,209人",
+    "headline": "廃藩置県と県庁移転で3万人減",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 36.52,
+     "lon": 136.58,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.5613,
+      "lon": 136.6562,
+      "name": "金沢"
+     },
+     {
+      "kind": "city",
+      "lat": 36.4847,
+      "lon": 136.4944,
+      "name": "美川（明治4年一時県庁所在地）"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "road",
+      "label": "明治4年・県庁の一時的な美川移転",
+      "mode_label": "一時移転",
+      "waypoints": [
+       {
+        "lat": 36.5613,
+        "lon": 136.6562
+       },
+       {
+        "lat": 36.4847,
+        "lon": 136.4944
+       }
+      ]
+     }
+    ],
+    "source_citation": "『金沢市統計書』・金沢市公式統計",
+    "source_ids": [
+     1,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "金沢市統計書・稿本金沢市史 市街編",
+      "publisher_or_institution": "金沢市（国立国会図書館デジタルコレクション公開資料）",
+      "year": "1871-1920",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "visual_type": "map_route",
+   "chapter_subtitle": "人口の半分が武士だった「巨大消費都市」の崩壊",
+   "subtitle_lines": [
+    "ところが1871年の廃藩置県で加賀藩が消滅し、",
+    "さらに明治4年秋から約1年間、",
+    "石川県庁が一時的に美川へ移転します。",
+    "そこへ禄制廃止と秩禄処分が重なり、",
+    "職と収入を失った旧士族たちが",
+    "東京移住や北海道開拓へ相次いで流出しました。",
+    "1889年の市制施行時には9万4,",
+    "209人まで減少したのです。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "江戸4位の正体と明治4年の衝撃",
+   "highlight_tokens": [
+    "約3万人",
+    "武士",
+    "明治維新"
+   ],
+   "narration": "わずか18年の間に約3万人もの人口が街から消えた、衝撃的な落ち込みでした。人口の半分を占めていた武士という最大の支えを失い、県庁の移転まで経験した金沢は、この明治維新の混乱のなかで仙台や広島に追い抜かれ、そのまま衰退へ向かったのでしょうか？",
+   "scene_id": "s13",
+   "show_chapter_card": false,
+   "story_beat": "twist",
+   "visual_spec": {
+    "callout_label": "明治4年から22年の減少",
+    "callout_value": "約3万人減",
+    "headline": "明治維新で逆転は起きたのか",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 36.5613,
+     "lon": 136.6562,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.5613,
+      "lon": 136.6562,
+      "name": "金沢市（1889年 94,209人）"
+     }
+    ],
+    "source_citation": "『金沢市統計書』・金沢市公式統計",
+    "source_ids": [
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "金沢市統計書・稿本金沢市史 市街編",
+      "publisher_or_institution": "金沢市（国立国会図書館デジタルコレクション公開資料）",
+      "year": "1871-1920",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "visual_type": "map_standard",
+   "chapter_subtitle": "人口の半分が武士だった「巨大消費都市」の崩壊",
+   "subtitle_lines": [
+    "わずか18年の間に約3万人もの人口が街から消えた、",
+    "衝撃的な落ち込みでした。",
+    "人口の半分を占めていた武士という最大の支えを失い、",
+    "県庁の移転まで経験した金沢は、",
+    "この明治維新の混乱のなかで仙台や広島に追い抜かれ、",
+    "そのまま衰退へ向かったのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "1920年の国勢調査で判明する「もう一つの事実」",
+   "chapter_title": "明治で終わったわけではなかった",
+   "highlight_tokens": [
+    "1889年",
+    "全国第7位",
+    "9万4,209人",
+    "約8万6千人",
+    "8万3,387人"
+   ],
+   "narration": "ところが、1889年の市制施行時の公式統計を並べてみると、意外な順位が浮かび上がります。明治初期に約3万人も人口を減らしたとはいえ、金沢市の9万4,209人は当時で全国第7位。同じ年の仙台市の約8万6千人や、広島市の8万3,387人をまだしっかり上回っていたのです。",
+   "scene_id": "s14",
+   "show_chapter_card": true,
+   "story_beat": "rehook",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "yellow",
+       "label": "金沢 全国7位",
+       "text": "明治の減少後も仙台・広島より上位"
+      }
+     ],
+     "chart_type": "bar",
+     "footnote": "出典：金沢市・仙台市・広島市 市制統計資料（1889年・当時市域）",
+     "items": [
+      {
+       "highlight": true,
+       "label": "金沢市",
+       "note": "94,209人（全国第7位）",
+       "value": 94209
+      },
+      {
+       "highlight": false,
+       "label": "仙台市",
+       "note": "約86,000人",
+       "value": 86000
+      },
+      {
+       "highlight": false,
+       "label": "広島市",
+       "note": "83,387人",
+       "value": 83387
+      }
+     ],
+     "subtitle": "1889年（明治22年）市制施行時の人口比較（当時市域）",
+     "title": "市制施行時の3都市人口（1889年）",
+     "unit": "人",
+     "x_axis_label": "都市",
+     "y_axis_label": "人口（人）"
+    },
+    "headline": "1889年・金沢は全国第7位",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5613,
+     "lon": 136.6562,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "金沢市・仙台市・広島市 市制統計資料",
+    "source_ids": [
+     1,
+     4,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "金沢市統計書・稿本金沢市史 市街編",
+      "publisher_or_institution": "金沢市（国立国会図書館デジタルコレクション公開資料）",
+      "year": "1871-1920",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "広島市統計書・広島市の歴史統計資料",
+      "publisher_or_institution": "広島市",
+      "year": "1889-2025",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "仙台市統計書・仙台市の人口統計資料",
+      "publisher_or_institution": "仙台市",
+      "year": "1887-2025",
+      "category": "local_history",
+      "url": "https://www.city.sendai.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "subtitle_lines": [
+    "ところが、",
+    "1889年の市制施行時の公式統計を並べてみると、",
+    "意外な順位が浮かび上がります。",
+    "明治初期に約3万人も人口を減らしたとはいえ、",
+    "金沢市の9万4,209人は当時で全国第7位。",
+    "同じ年の仙台市の約8万6千人や、",
+    "広島市の8万3,",
+    "387人をまだしっかり上回っていたのです。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "明治で終わったわけではなかった",
+   "highlight_tokens": [
+    "1887年",
+    "第四高等学校",
+    "1898年4月",
+    "北陸本線",
+    "第9師団"
+   ],
+   "narration": "明治後半に入ると、金沢は近代的な中枢都市の条件も整えていきます。1887年には金沢大学の前身の一つとなる第四高等学校が開校し、1898年4月には北陸本線が金沢まで到達しました。さらに同じ年の秋には陸軍第9師団も置かれ、仙台や広島と共通する「軍都・学都」の骨格が揃ったのです。",
+   "scene_id": "s15",
+   "show_chapter_card": false,
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "1887年四高・1898年師団設置",
+    "image_caption": "第四高等学校本館（現・四高記念文化交流館、石川県金沢市）",
+    "image_query": "Fourth High School Museum Kanazawa Ishikawa",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5616,
+     "lon": 136.6568,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "media_kind": "photo",
+    "source_citation": "金沢市歴史資料・官設機関記録",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "金沢市統計書・稿本金沢市史 市街編",
+      "publisher_or_institution": "金沢市（国立国会図書館デジタルコレクション公開資料）",
+      "year": "1871-1920",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "chapter_subtitle": "1920年の国勢調査で判明する「もう一つの事実」",
+   "subtitle_lines": [
+    "明治後半に入ると、",
+    "金沢は近代的な中枢都市の条件も整えていきます。",
+    "1887年には金沢大学の前身の",
+    "一つとなる第四高等学校が開校し、",
+    "1898年4月には北陸本線が金沢まで到達しました。",
+    "さらに同じ年の秋には陸軍第9師団も置かれ、",
+    "仙台や広島と共通する「軍都・学都」の",
+    "骨格が揃ったのです。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "明治で終わったわけではなかった",
+   "highlight_tokens": [
+    "1890年代以降",
+    "羽二重",
+    "繊維産業",
+    "機械工業"
+   ],
+   "narration": "都市の経済構造も、武士の消費から近代産業へと組み替えられていきました。1890年代以降、輸出向けの羽二重を中心とする繊維産業や機械工業が発展したことで、加賀藩の消滅で冷え込んだ街が息を吹き返します。その結果、金沢の人口は再び明治初期の水準へと回復していきました。",
+   "scene_id": "s16",
+   "show_chapter_card": false,
+   "story_beat": "evidence",
+   "visual_spec": {
+    "document_meta": {
+     "document_type": "historic_photo",
+     "publisher": "金沢市歴史資料",
+     "title": "明治・大正期の金沢市街と近代産業の発展",
+     "year": "1890年代〜1920年"
+    },
+    "headline": "繊維と機械工業で人口がV字回復",
+    "image_caption": "明治期以降の金沢市街の記録写真（石川県金沢市）",
+    "image_query": "Kanazawa Meiji era street Ishikawa",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.566,
+     "lon": 136.654,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "media_kind": "archive",
+    "source_citation": "金沢市歴史資料・金沢市統計書",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "金沢市統計書・稿本金沢市史 市街編",
+      "publisher_or_institution": "金沢市（国立国会図書館デジタルコレクション公開資料）",
+      "year": "1871-1920",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "visual_type": "document_archive",
+   "chapter_subtitle": "1920年の国勢調査で判明する「もう一つの事実」",
+   "subtitle_lines": [
+    "都市の経済構造も、",
+    "武士の消費から近代産業へと組み替えられていきました。",
+    "1890年代以降、輸出向けの羽二重を中心と",
+    "する繊維産業や機械工業が発展したことで、",
+    "加賀藩の消滅で冷え込んだ街が息を吹き返します。",
+    "その結果、金沢の人口は再び明治初期の",
+    "水準へと回復していきました。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "明治で終わったわけではなかった",
+   "highlight_tokens": [
+    "1920年",
+    "第1回国勢調査",
+    "16万510人",
+    "約12万9千人",
+    "11万8,984人"
+   ],
+   "narration": "決定的だったのが、1920年に行われた第1回国勢調査の数字です。当時の市域で比べると、広島市は16万510人で一歩抜け出していたものの、金沢市は約12万9千人まで回復し、仙台市の11万8,984人をなお約1万人上回っていました。金沢は明治で終わったわけではなかったのです。",
+   "scene_id": "s17",
+   "show_chapter_card": false,
+   "story_beat": "evidence",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "cyan",
+       "label": "金沢 12.9万人",
+       "text": "1920年時点も仙台を上回る"
+      }
+     ],
+     "chart_type": "horizontal_bar",
+     "footnote": "出典：総務省統計局「第1回国勢調査」（1920年・当時市域基準）",
+     "items": [
+      {
+       "highlight": false,
+       "label": "広島市",
+       "note": "160,510人（当時市域）",
+       "value": 160510
+      },
+      {
+       "highlight": true,
+       "label": "金沢市",
+       "note": "約129,000人（当時市域）",
+       "value": 129000
+      },
+      {
+       "highlight": false,
+       "label": "仙台市",
+       "note": "118,984人（当時市域）",
+       "value": 118984
+      }
+     ],
+     "subtitle": "1920年（大正9年）第1回国勢調査・当時市域での比較",
+     "title": "第1回国勢調査の3都市人口（1920年）",
+     "unit": "人",
+     "x_axis_label": "人口（人）",
+     "y_axis_label": "都市"
+    },
+    "headline": "1920年国勢調査でも仙台より上",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5613,
+     "lon": 136.6562,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "総務省統計局「第1回国勢調査」（1920年）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査報告（1920年〜2025年）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920-2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "chapter_subtitle": "1920年の国勢調査で判明する「もう一つの事実」",
+   "subtitle_lines": [
+    "決定的だったのが、",
+    "1920年に行われた第1回国勢調査の数字です。",
+    "当時の市域で比べると、",
+    "広島市は16万510人で一歩抜け出していたものの、",
+    "金沢市は約12万9千人まで回復し、",
+    "仙台市の11万8,",
+    "984人をなお約1万人上回っていました。",
+    "金沢は明治で終わったわけではなかったのです。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "明治で終わったわけではなかった",
+   "highlight_tokens": [
+    "1920年時点",
+    "広島が真っ先に抜け出し",
+    "仙台にも引き離されていった"
+   ],
+   "narration": "城下町から発展し、旧制高校があり、陸軍の師団も置かれていた3つの街。1920年の時点ではまだ金沢が仙台より大きく、広島とも同じ地方中枢の舞台に立っていました。条件がここまで揃っていたはずなのに、なぜ広島が真っ先に抜け出し、金沢は仙台にも引き離されていったのでしょうか？",
+   "scene_id": "s18",
+   "show_chapter_card": false,
+   "story_beat": "twist",
+   "visual_spec": {
+    "headline": "3都市が同じ条件だったのに…",
+    "map_overlay": {
+     "banner_text": "1920年まで互角に近かった城下町・軍都・学都の3都市",
+     "highlight_regions": [
+      {
+       "admin_level": "prefecture",
+       "name": "広島県",
+       "prefecture": "広島県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "name": "石川県",
+       "prefecture": "石川県",
+       "show_label": true,
+       "style": "amber_glow"
+      },
+      {
+       "admin_level": "prefecture",
+       "name": "宮城県",
+       "prefecture": "宮城県",
+       "show_label": true,
+       "style": "blue_contour"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 36.2,
+     "lon": 136.8,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "広島が1920年に16万人へ先行",
+      "mode_label": "先行",
+      "waypoints": [
+       {
+        "lat": 36.5613,
+        "lon": 136.6562
+       },
+       {
+        "lat": 34.3977,
+        "lon": 132.4754
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "仙台もその後急追",
+      "mode_label": "急追",
+      "waypoints": [
+       {
+        "lat": 36.5613,
+        "lon": 136.6562
+       },
+       {
+        "lat": 38.2601,
+        "lon": 140.8824
+       }
+      ]
+     }
+    ],
+    "source_citation": "総務省統計局「第1回国勢調査」・各市歴史資料",
+    "source_ids": [
+     0,
+     1,
+     4,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査報告（1920年〜2025年）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920-2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/index.html"
+     },
+     {
+      "title": "金沢市統計書・稿本金沢市史 市街編",
+      "publisher_or_institution": "金沢市（国立国会図書館デジタルコレクション公開資料）",
+      "year": "1871-1920",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "広島市統計書・広島市の歴史統計資料",
+      "publisher_or_institution": "広島市",
+      "year": "1889-2025",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "仙台市統計書・仙台市の人口統計資料",
+      "publisher_or_institution": "仙台市",
+      "year": "1887-2025",
+      "category": "local_history",
+      "url": "https://www.city.sendai.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "visual_type": "map_vector_compare",
+   "chapter_subtitle": "1920年の国勢調査で判明する「もう一つの事実」",
+   "subtitle_lines": [
+    "城下町から発展し、旧制高校があり、",
+    "陸軍の師団も置かれていた3つの街。",
+    "1920年の時点ではまだ金沢が仙台より大きく、",
+    "広島とも同じ地方中枢の舞台に立っていました。",
+    "条件がここまで揃っていたはずなのに、",
+    "なぜ広島が真っ先に抜け出し、",
+    "金沢は仙台にも引き離されていったのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "仙台1887年・広島1894年・金沢1898年の鉄道と港の差",
+   "chapter_title": "線路と海が分けた最初の分岐点",
+   "highlight_tokens": [
+    "1887年12月",
+    "1894年6月",
+    "1898年4月",
+    "11年も遅れて"
+   ],
+   "narration": "3都市の近代化の歩みを公式記録で重ねると、最初の分岐点が浮かびます。幹線鉄道の到達年を比べると、東北本線の仙台駅は1887年12月、山陽本線の広島駅は1894年6月に開業したのに対し、北陸本線の金沢駅は1898年4月でした。仙台より実に11年も遅れて線路が繋がったのです。",
+   "scene_id": "s19",
+   "show_chapter_card": true,
+   "story_beat": "clue",
+   "visual_spec": {
+    "headline": "幹線鉄道11年遅れと港のタイムラグ",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5781,
+     "lon": 136.6478,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "source_citation": "鉄道史・各駅開業公式記録・港湾史資料",
+    "source_ids": [
+     3,
+     4,
+     5
+    ],
+    "timeline_events": [
+     {
+      "detail": "3都市で最も早い鉄道到達",
+      "highlight": false,
+      "title": "東北本線・仙台駅開業",
+      "year": "1887年12月"
+     },
+     {
+      "detail": "千田貞暁が遠浅の海を築港",
+      "highlight": false,
+      "title": "広島・宇品港が竣工",
+      "year": "1889年"
+     },
+     {
+      "detail": "宇品港と線路が直結する",
+      "highlight": false,
+      "title": "山陽本線・広島駅開業",
+      "year": "1894年6月"
+     },
+     {
+      "detail": "仙台より11年遅れて到達",
+      "highlight": true,
+      "title": "北陸本線・金沢駅開業",
+      "year": "1898年4月"
+     },
+     {
+      "detail": "宇品港から81年後の開港",
+      "highlight": true,
+      "title": "近代的な金沢港が開港",
+      "year": "1970年"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "金沢港の概要・石川県港湾統計資料",
+      "publisher_or_institution": "国土交通省北陸地方整備局・石川県",
+      "year": "1970-2024",
+      "category": "local_history",
+      "url": "https://www.pref.ishikawa.lg.jp/"
+     },
+     {
+      "title": "広島市統計書・広島市の歴史統計資料",
+      "publisher_or_institution": "広島市",
+      "year": "1889-2025",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "仙台市統計書・仙台市の人口統計資料",
+      "publisher_or_institution": "仙台市",
+      "year": "1887-2025",
+      "category": "local_history",
+      "url": "https://www.city.sendai.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "timeline",
+   "subtitle_lines": [
+    "3都市の近代化の歩みを公式記録で重ねると、",
+    "最初の分岐点が浮かびます。",
+    "幹線鉄道の到達年を比べると、",
+    "東北本線の仙台駅は1887年12月、",
+    "山陽本線の広島駅は1894年6月に開業したのに対し、",
+    "北陸本線の金沢駅は1898年4月でした。",
+    "仙台より実に11年も遅れて線路が繋がったのです。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "線路と海が分けた最初の分岐点",
+   "highlight_tokens": [
+    "千田貞暁",
+    "1889年",
+    "宇品港",
+    "広島港",
+    "瀬戸内海"
+   ],
+   "narration": "鉄道と並んで決定的な差を生んだのが、港の地形と築港でした。広島では明治初期に県令の千田貞暁が私財や官民の力を投じて遠浅の海を埋め立て、1889年に宇品港、現在の広島港を完成させます。5年後に山陽鉄道の広島駅が開業すると、瀬戸内海の穏やかな海運と直結した軍港・工業港が動き出しました。",
+   "scene_id": "s20",
+   "show_chapter_card": false,
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "広島・宇品港を築いた明治の決断",
+    "map_overlay": {
+     "eyebrow": "穏やかな広島湾と宇品港（1889年築港）",
+     "show_coastline_highlight": true
+    },
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 34.358,
+     "lon": 132.456,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 34.3517,
+      "lon": 132.4567,
+      "name": "宇品港（現・広島港）"
+     },
+     {
+      "kind": "station",
+      "lat": 34.3977,
+      "lon": 132.4754,
+      "name": "広島駅（1894年開業）"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "coastline",
+      "label": "広島湾・宇品港周辺の海岸線",
+      "mode_label": "海岸線",
+      "waypoints": [
+       {
+        "lat": 34.371,
+        "lon": 132.412
+       },
+       {
+        "lat": 34.364,
+        "lon": 132.435
+       },
+       {
+        "lat": 34.3505,
+        "lon": 132.4565
+       },
+       {
+        "lat": 34.361,
+        "lon": 132.474
+       },
+       {
+        "lat": 34.365,
+        "lon": 132.502
+       }
+      ]
+     }
+    ],
+    "source_citation": "広島市・港湾史資料・国土地理院",
+    "source_ids": [
+     2,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "広島市統計書・広島市の歴史統計資料",
+      "publisher_or_institution": "広島市",
+      "year": "1889-2025",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "visual_type": "map_coastline_glow",
+   "chapter_subtitle": "仙台1887年・広島1894年・金沢1898年の鉄道と港の差",
+   "subtitle_lines": [
+    "鉄道と並んで決定的な差を生んだのが、",
+    "港の地形と築港でした。",
+    "広島では明治初期に県令の千田貞暁が",
+    "私財や官民の力を投じて遠浅の海を埋め立て、",
+    "1889年に宇品港、",
+    "現在の広島港を完成させます。",
+    "5年後に山陽鉄道の広島駅が開業すると、",
+    "瀬戸内海の穏やかな海運と",
+    "直結した軍港・工業港が動き出しました。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "線路と海が分けた最初の分岐点",
+   "highlight_tokens": [
+    "伊達政宗",
+    "塩釜港",
+    "仙台塩釜港",
+    "松島湾",
+    "1887年"
+   ],
+   "narration": "東北の仙台にも、海に大きな強みがありました。伊達政宗の時代から外港として栄えた塩釜港、現在の仙台塩釜港が松島湾側の地形に控えていたのです。1887年に早くも開通した東北本線と塩釜港が結びついたことで、仙台は東北地方の物資と人が集まる物流拠点へと育っていきました。",
+   "scene_id": "s21",
+   "show_chapter_card": false,
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "仙台を支えた松島湾・塩釜港",
+    "image_caption": "松島湾側に控える仙台の外港・塩釜港周辺（宮城県）",
+    "image_query": "Matsushima Bay Shiogama Port Miyagi",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 38.3167,
+     "lon": 141.0333,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "media_kind": "photo",
+    "source_citation": "宮城県・仙台塩釜港資料",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "仙台市統計書・仙台市の人口統計資料",
+      "publisher_or_institution": "仙台市",
+      "year": "1887-2025",
+      "category": "local_history",
+      "url": "https://www.city.sendai.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "chapter_subtitle": "仙台1887年・広島1894年・金沢1898年の鉄道と港の差",
+   "subtitle_lines": [
+    "東北の仙台にも、海に大きな強みがありました。",
+    "伊達政宗の時代から外港として栄えた塩釜港、",
+    "現在の仙台塩釜港が松島湾側の地形に控えていたのです。",
+    "1887年に早くも開通した東北本線と",
+    "塩釜港が結びついたことで、",
+    "仙台は東北地方の物資と人が",
+    "集まる物流拠点へと育っていきました。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "線路と海が分けた最初の分岐点",
+   "highlight_tokens": [
+    "金石港",
+    "大野港",
+    "1970年",
+    "81年の遅れ"
+   ],
+   "narration": "一方の金沢は、外港だった金石港や大野港が砂丘海岸の河口港で水深が浅く、近代の大型船が接岸する拠点にはなりませんでした。昭和に入ってからも港湾の制約は続き、本格的な近代港湾である金沢港の開港は1970年、昭和45年まで待たねばならなかったのです。宇品港から81年の遅れでした。",
+   "scene_id": "s22",
+   "show_chapter_card": false,
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "砂丘海岸と金沢港1970年開港",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.613,
+     "lon": 136.6095,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 36.613,
+      "lon": 136.6095,
+      "name": "金沢港（1970年開港）"
+     },
+     {
+      "kind": "port",
+      "lat": 36.602,
+      "lon": 136.592,
+      "name": "金石港"
+     }
+    ],
+    "source_citation": "国土地理院 旧版・最新空中写真・石川県港湾資料",
+    "source_ids": [
+     2,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "金沢港の概要・石川県港湾統計資料",
+      "publisher_or_institution": "国土交通省北陸地方整備局・石川県",
+      "year": "1970-2024",
+      "category": "local_history",
+      "url": "https://www.pref.ishikawa.lg.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "visual_type": "map_historical_compare",
+   "chapter_subtitle": "仙台1887年・広島1894年・金沢1898年の鉄道と港の差",
+   "subtitle_lines": [
+    "一方の金沢は、外港だった金石港や大野港が",
+    "砂丘海岸の河口港で水深が浅く、",
+    "近代の大型船が接岸する拠点にはなりませんでした。",
+    "昭和に入ってからも港湾の制約は続き、",
+    "本格的な近代港湾である金沢港の開港は1970年、",
+    "昭和45年まで待たねばならなかったのです。",
+    "宇品港から81年の遅れでした。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "線路と海が分けた最初の分岐点",
+   "highlight_tokens": [
+    "1945年",
+    "原爆投下",
+    "空襲",
+    "戦災を免れ",
+    "約26万6千人"
+   ],
+   "narration": "しかし、ここで歴史は大きな転機を迎えます。1945年、広島は原爆投下、仙台は7月の空襲によって中心市街地が壊滅的な被害を受けました。対して金沢は大規模な空襲を免れ、1947年時点でも現市域組替で約26万6千人の人口と旧城下町の街並みを保ちます。なぜ街が残った金沢の方が、戦後に2倍以上も離されたのでしょうか？",
+   "scene_id": "s23",
+   "show_chapter_card": false,
+   "story_beat": "rehook",
+   "visual_spec": {
+    "headline": "1945年・戦災を免れた街の逆説",
+    "image_caption": "戦災を免れて残った金沢城周辺の歴史空間（石川県金沢市）",
+    "image_query": "Kanazawa Castle Park Ishikawa",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5647,
+     "lon": 136.6594,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "secondary_image_caption": "1945年の原爆被害から復興を遂げた広島中心部（広島県広島市）",
+    "secondary_image_query": "Hiroshima Peace Memorial Park Hiroshima",
+    "source_citation": "金沢市・広島市・仙台市公式資料",
+    "source_ids": [
+     0,
+     4,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査報告（1920年〜2025年）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920-2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/index.html"
+     },
+     {
+      "title": "広島市統計書・広島市の歴史統計資料",
+      "publisher_or_institution": "広島市",
+      "year": "1889-2025",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "仙台市統計書・仙台市の人口統計資料",
+      "publisher_or_institution": "仙台市",
+      "year": "1887-2025",
+      "category": "local_history",
+      "url": "https://www.city.sendai.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "comparison_split",
+   "chapter_subtitle": "仙台1887年・広島1894年・金沢1898年の鉄道と港の差",
+   "subtitle_lines": [
+    "しかし、ここで歴史は大きな転機を迎えます。",
+    "1945年、広島は原爆投下、",
+    "仙台は7月の空襲によって中心市街地が",
+    "壊滅的な被害を受けました。",
+    "対して金沢は大規模な空襲を免れ、",
+    "1947年時点でも現市域組替で約26万6千人の",
+    "人口と旧城下町の街並みを保ちます。",
+    "なぜ街が残った金沢の方が、",
+    "戦後に2倍以上も離されたのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "「戦災を免れた街」と「新幹線が40年早く着いた街」の逆説",
+   "chapter_title": "地図を重ねて見える戦後の逆転劇",
+   "highlight_tokens": [
+    "1950年",
+    "25万2,574人",
+    "34万1,685人",
+    "28万5,712人",
+    "逆転"
+   ],
+   "narration": "戦後の国勢調査を見ると、焼け野原になったはずの2都市が驚くべき速さで金沢を抜いています。1950年、昭和25年の国勢調査では、当時の市域で金沢市25万2,574人に対し、仙台市は34万1,685人、広島市も28万5,712人へ急回復しました。戦後復興の始まりとともに、明確な逆転が起きていたのです。",
+   "scene_id": "s24",
+   "show_chapter_card": true,
+   "story_beat": "clue",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "red",
+       "label": "戦後1950年の逆転",
+       "text": "仙台・広島が当時市域でも金沢を逆転"
+      }
+     ],
+     "chart_type": "bar",
+     "footnote": "出典：総務省統計局「昭和25年国勢調査」（当時市域基準。現市域では仙台約38万・広島約45万）",
+     "items": [
+      {
+       "highlight": false,
+       "label": "仙台市",
+       "note": "341,685人（当時市域）",
+       "value": 341685
+      },
+      {
+       "highlight": false,
+       "label": "広島市",
+       "note": "285,712人（当時市域）",
+       "value": 285712
+      },
+      {
+       "highlight": true,
+       "label": "金沢市",
+       "note": "252,574人（当時市域）",
+       "value": 252574
+      }
+     ],
+     "subtitle": "1950年（昭和25年）国勢調査・当時市域での比較",
+     "title": "戦後復興期の人口逆転（1950年）",
+     "unit": "人",
+     "x_axis_label": "都市",
+     "y_axis_label": "人口（人）"
+    },
+    "headline": "1950年・戦後すぐ始まった逆転",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5613,
+     "lon": 136.6562,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "総務省統計局「昭和25年国勢調査」",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査報告（1920年〜2025年）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920-2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "subtitle_lines": [
+    "戦後の国勢調査を見ると、",
+    "焼け野原になったはずの2都市が",
+    "驚くべき速さで金沢を抜いています。",
+    "1950年、昭和25年の国勢調査では、",
+    "当時の市域で金沢市25万2,574人に対し、",
+    "仙台市は34万1,685人、",
+    "広島市も28万5,712人へ急回復しました。",
+    "戦後復興の始まりとともに、",
+    "明確な逆転が起きていたのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "地図を重ねて見える戦後の逆転劇",
+   "highlight_tokens": [
+    "1970年",
+    "54万5,065人",
+    "54万6,729人",
+    "1985年",
+    "1989年",
+    "100万人を突破",
+    "札仙広福"
+   ],
+   "narration": "高度経済成長期に入ると、その差はもはや追いつけない規模へ広がります。1970年の国勢調査では当時市域で仙台が54万5,065人、広島が54万6,729人へと倍増級に拡大。さらに広島は1985年、仙台も1989年の政令指定都市移行とともに100万人を突破し、「札仙広福」と呼ばれる地方中枢都市になりました。",
+   "scene_id": "s25",
+   "show_chapter_card": false,
+   "story_beat": "evidence",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "cyan",
+       "label": "1985・89年 100万都市化",
+       "text": "仙台・広島が2020年は110〜120万人へ"
+      }
+     ],
+     "chart_type": "horizontal_bar",
+     "footnote": "出典：総務省統計局「国勢調査」（1970年は当時市域、2020年は現市域確定値）",
+     "items": [
+      {
+       "highlight": false,
+       "label": "1970年 仙台（当時）",
+       "note": "545,065人",
+       "value": 54.5
+      },
+      {
+       "highlight": false,
+       "label": "1970年 広島（当時）",
+       "note": "546,729人",
+       "value": 54.7
+      },
+      {
+       "highlight": false,
+       "label": "2020年 仙台（現市域）",
+       "note": "1,096,704人",
+       "value": 109.7
+      },
+      {
+       "highlight": false,
+       "label": "2020年 広島（現市域）",
+       "note": "1,200,754人",
+       "value": 120.1
+      },
+      {
+       "highlight": true,
+       "label": "2020年 金沢（現市域）",
+       "note": "463,254人",
+       "value": 46.3
+      }
+     ],
+     "subtitle": "1970年（当時市域）から2020年（現市域）への規模拡大比較",
+     "title": "高度成長期以降の都市規模拡大",
+     "unit": "万人",
+     "x_axis_label": "人口（万人）",
+     "y_axis_label": "調査年・都市"
+    },
+    "headline": "1970年代から100万都市へ",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5613,
+     "lon": 136.6562,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "総務省統計局「国勢調査」・仙台市・広島市公式統計",
+    "source_ids": [
+     0,
+     4,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査報告（1920年〜2025年）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920-2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/index.html"
+     },
+     {
+      "title": "広島市統計書・広島市の歴史統計資料",
+      "publisher_or_institution": "広島市",
+      "year": "1889-2025",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "仙台市統計書・仙台市の人口統計資料",
+      "publisher_or_institution": "仙台市",
+      "year": "1887-2025",
+      "category": "local_history",
+      "url": "https://www.city.sendai.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "chapter_subtitle": "「戦災を免れた街」と「新幹線が40年早く着いた街」の逆説",
+   "subtitle_lines": [
+    "高度経済成長期に入ると、",
+    "その差はもはや追いつけない規模へ広がります。",
+    "1970年の国勢調査では当時市域で仙台が54万5,",
+    "065人、広島が54万6,",
+    "729人へと倍増級に拡大。",
+    "さらに広島は1985年、",
+    "仙台も1989年の政令指定都市移行と",
+    "ともに100万人を突破し、",
+    "「札仙広福」と呼ばれる地方中枢都市になりました。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "地図を重ねて見える戦後の逆転劇",
+   "highlight_tokens": [
+    "山陽新幹線",
+    "1975年",
+    "東北新幹線",
+    "1982年",
+    "北陸新幹線",
+    "2015年3月14日",
+    "33年から40年もの差"
+   ],
+   "narration": "戦後の発展図に高速鉄道網の開通年を重ねてみると——、逆転を決定づけた構造が一目で見えてきます。山陽新幹線が広島まで通じたのは1975年、東北新幹線が仙台まで通じたのは1982年でした。それに対し、北陸新幹線の長野から金沢間の開業は2015年3月14日。新幹線網の整備に33年から40年もの差がついたのです。",
+   "scene_id": "s26",
+   "show_chapter_card": false,
+   "story_beat": "aha_reveal",
+   "visual_spec": {
+    "headline": "新幹線40年差が生んだ逆転",
+    "map_overlay": {
+     "banner_text": "山陽1975年・東北1982年 vs 北陸2015年（33〜40年の差）",
+     "highlight_regions": [
+      {
+       "admin_level": "prefecture",
+       "name": "広島県",
+       "prefecture": "広島県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "name": "宮城県",
+       "prefecture": "宮城県",
+       "show_label": true,
+       "style": "blue_contour"
+      },
+      {
+       "admin_level": "prefecture",
+       "name": "石川県",
+       "prefecture": "石川県",
+       "show_label": true,
+       "style": "amber_glow"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 36.3,
+     "lon": 137.2,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "山陽新幹線・広島1975年開業",
+      "mode_label": "1975年",
+      "waypoints": [
+       {
+        "lat": 34.6659,
+        "lon": 133.9186
+       },
+       {
+        "lat": 34.3977,
+        "lon": 132.4754
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "東北新幹線・仙台1982年開業",
+      "mode_label": "1982年",
+      "waypoints": [
+       {
+        "lat": 35.9063,
+        "lon": 139.6239
+       },
+       {
+        "lat": 38.2601,
+        "lon": 140.8824
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "北陸新幹線・金沢2015年開業",
+      "mode_label": "2015年",
+      "waypoints": [
+       {
+        "lat": 36.6431,
+        "lon": 138.1887
+       },
+       {
+        "lat": 36.5781,
+        "lon": 136.6478
+       }
+      ]
+     }
+    ],
+    "source_citation": "JR西日本・JR東日本公式発表資料・国土地理院",
+    "source_ids": [
+     2,
+     4,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "広島市統計書・広島市の歴史統計資料",
+      "publisher_or_institution": "広島市",
+      "year": "1889-2025",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "仙台市統計書・仙台市の人口統計資料",
+      "publisher_or_institution": "仙台市",
+      "year": "1887-2025",
+      "category": "local_history",
+      "url": "https://www.city.sendai.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "visual_type": "map_vector_compare",
+   "chapter_subtitle": "「戦災を免れた街」と「新幹線が40年早く着いた街」の逆説",
+   "subtitle_lines": [
+    "戦後の発展図に高速鉄道網の開通年を重ねてみると——、",
+    "逆転を決定づけた構造が一目で見えてきます。",
+    "山陽新幹線が広島まで通じたのは1975年、",
+    "東北新幹線が仙台まで通じたのは1982年でした。",
+    "それに対し、北陸新幹線の長野から金沢間の",
+    "開業は2015年3月14日。",
+    "新幹線網の整備に33年から",
+    "40年もの差がついたのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "地図を重ねて見える戦後の逆転劇",
+   "highlight_tokens": [
+    "1963年",
+    "三八豪雪",
+    "1970年",
+    "金沢港が開港"
+   ],
+   "narration": "ここで第1章でお伝えした、砂丘海岸と豪雪の伏線が回収されます。1963年の三八豪雪で北陸の陸路が雪に閉ざされた危機を受け、従来の大野港と金石港を統合・拡張して、1970年に近代的な金沢港が開港しました。冬の陸上交通の弱さを海で補う転換でしたが、太平洋側との時差はすでに大きく開いていたのです。",
+   "scene_id": "s27",
+   "show_chapter_card": false,
+   "story_beat": "payoff",
+   "visual_spec": {
+    "callout_label": "豪雪の教訓で完成",
+    "callout_value": "1970年開港",
+    "headline": "三八豪雪が促した金沢港1970年",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.613,
+     "lon": 136.6095,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "markers": [
+     {
+      "kind": "port",
+      "lat": 36.613,
+      "lon": 136.6095,
+      "name": "金沢港（1970年開港）"
+     },
+     {
+      "kind": "port",
+      "lat": 36.6185,
+      "lon": 136.6095,
+      "name": "旧・大野港エリア"
+     },
+     {
+      "kind": "port",
+      "lat": 36.602,
+      "lon": 136.592,
+      "name": "旧・金石港エリア"
+     }
+    ],
+    "source_citation": "石川県・国土交通省北陸地方整備局「金沢港の概要」",
+    "source_ids": [
+     2,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "金沢港の概要・石川県港湾統計資料",
+      "publisher_or_institution": "国土交通省北陸地方整備局・石川県",
+      "year": "1970-2024",
+      "category": "local_history",
+      "url": "https://www.pref.ishikawa.lg.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "visual_type": "map_aerial",
+   "chapter_subtitle": "「戦災を免れた街」と「新幹線が40年早く着いた街」の逆説",
+   "subtitle_lines": [
+    "ここで第1章でお伝えした、",
+    "砂丘海岸と豪雪の伏線が回収されます。",
+    "1963年の三八豪雪で北陸の",
+    "陸路が雪に閉ざされた危機を受け、",
+    "従来の大野港と金石港を統合・拡張して、",
+    "1970年に近代的な金沢港が開港しました。",
+    "冬の陸上交通の弱さを海で補う転換でしたが、",
+    "太平洋側との時差はすでに大きく開いていたのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "地図を重ねて見える戦後の逆転劇",
+   "highlight_tokens": [
+    "約63万3千人",
+    "約17万人を足した人数",
+    "約73万8千人",
+    "東京ドーム実に13杯分以上"
+   ],
+   "narration": "2020年の国勢調査確定値で生まれた差を、身近な尺度に置き換えてみましょう。仙台市109万6,704人と金沢市46万3,254人の差、約63万3千人は、今の金沢市まるごと1つ分にさらに約17万人を足した人数です。広島市120万754人との差、約73万8千人は、東京ドーム実に13杯分以上の開きになります。",
+   "scene_id": "s28",
+   "show_chapter_card": false,
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "headline": "63万人差と東京ドーム13杯の開き",
+    "map_style": "night_lights",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.2,
+     "lon": 136.8,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "night_lights": {
+     "comparison_stats": [
+      {
+       "accent_color": "cyan",
+       "highlight": true,
+       "label": "仙台との人口差",
+       "side": "left",
+       "subtext": "現・金沢市＋約17万人分",
+       "value": "約63.3万人"
+      },
+      {
+       "accent_color": "coral",
+       "highlight": true,
+       "label": "広島との人口差",
+       "side": "right",
+       "subtext": "東京ドーム約13杯分以上",
+       "value": "約73.8万人"
+      }
+     ],
+     "definition_note": "2020年国勢調査確定値による3都市の人口差比較イメージ",
+     "dim_non_highlighted": true,
+     "eyebrow": "身近な尺度で見る3都市の人口差",
+     "featured_cities": [
+      {
+       "highlight": true,
+       "lat": 36.5613,
+       "lon": 136.6562,
+       "name": "金沢市",
+       "note": "463,254人",
+       "population_label": "46.3万人",
+       "reveal_order": 1,
+       "side": "left"
+      },
+      {
+       "highlight": false,
+       "lat": 38.2601,
+       "lon": 140.8824,
+       "name": "仙台市",
+       "note": "1,096,704人（+63.3万人）",
+       "population_label": "109.7万人",
+       "reveal_order": 2,
+       "side": "right"
+      },
+      {
+       "highlight": false,
+       "lat": 34.3977,
+       "lon": 132.4754,
+       "name": "広島市",
+       "note": "1,200,754人（+73.8万人）",
+       "population_label": "120.1万人",
+       "reveal_order": 3,
+       "side": "right"
+      }
+     ],
+     "highlight_prefectures": [
+      "石川県",
+      "宮城県",
+      "広島県"
+     ],
+     "highlight_region_label": "2020年国勢調査の都市規模差",
+     "use_viirs_backdrop": true
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査」",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査報告（1920年〜2025年）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920-2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/index.html"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "visual_type": "map_night_lights",
+   "chapter_subtitle": "「戦災を免れた街」と「新幹線が40年早く着いた街」の逆説",
+   "subtitle_lines": [
+    "2020年の国勢調査確定値で生まれた差を、",
+    "身近な尺度に置き換えてみましょう。",
+    "仙台市109万6,704人と金沢市46万3,",
+    "254人の差、約63万3千人は、",
+    "今の金沢市まるごと1つ分にさらに",
+    "約17万人を足した人数です。",
+    "広島市120万754人との差、",
+    "約73万8千人は、",
+    "東京ドーム実に13杯分以上の開きになります。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "地図を重ねて見える戦後の逆転劇",
+   "highlight_tokens": [
+    "33年から40年の時間差",
+    "81年という遅れ",
+    "100万都市になれたのでしょうか"
+   ],
+   "narration": "新幹線の33年から40年の時間差、そして近代港湾の81年という遅れ。ここで一度、立ち止まって考えてみてください。もし金沢にもっと早く新幹線が通り、近代的な大型港湾も明治のうちに完成していたとしたら、金沢も本当に仙台や広島のような100万都市になれたのでしょうか？",
+   "scene_id": "s29",
+   "show_chapter_card": false,
+   "story_beat": "twist",
+   "visual_spec": {
+    "callout_label": "新幹線開業の時期差",
+    "callout_value": "33〜40年",
+    "headline": "では港と新幹線が早ければ？",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 36.5613,
+     "lon": 136.6562,
+     "pitch": 0,
+     "zoom": 8
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.5613,
+      "lon": 136.6562,
+      "name": "金沢市"
+     }
+    ],
+    "source_citation": "総務省統計局「国勢調査」・JR各社資料",
+    "source_ids": [
+     0,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査報告（1920年〜2025年）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920-2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/index.html"
+     },
+     {
+      "title": "金沢港の概要・石川県港湾統計資料",
+      "publisher_or_institution": "国土交通省北陸地方整備局・石川県",
+      "year": "1970-2024",
+      "category": "local_history",
+      "url": "https://www.pref.ishikawa.lg.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "visual_type": "map_standard",
+   "chapter_subtitle": "「戦災を免れた街」と「新幹線が40年早く着いた街」の逆説",
+   "subtitle_lines": [
+    "新幹線の33年から40年の時間差、",
+    "そして近代港湾の81年という遅れ。",
+    "ここで一度、立ち止まって考えてみてください。",
+    "もし金沢にもっと早く新幹線が通り、",
+    "近代的な大型港湾も明治のうちに完成していたとしたら、",
+    "金沢も本当に仙台や広島の",
+    "ような100万都市になれたのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_subtitle": "北陸の地形と「地方ブロック首都」の条件",
+   "chapter_title": "なぜ金沢は100万都市になれなかったのか",
+   "highlight_tokens": [
+    "東北6県",
+    "瀬戸内海沿岸",
+    "巨大な背後圏"
+   ],
+   "narration": "この仮説を地図で確かめると、新幹線や港の遅れだけでは語れない地理的条件が浮かびます。仙台は東北6県を縦貫する大動脈の結節点かつ太平洋側の中枢、広島は瀬戸内海沿岸の臨海工業地帯と中国地方の要衝でした。両市には周辺諸県から人と資本が集まる巨大な背後圏が広がっていたのです。",
+   "scene_id": "s30",
+   "show_chapter_card": true,
+   "story_beat": "counter_argument",
+   "visual_spec": {
+    "headline": "東北・中国と北陸の背後圏の差",
+    "map_overlay": {
+     "choropleth_data": {
+      "focus_prefectures": [
+       "石川県",
+       "宮城県",
+       "広島県"
+      ],
+      "items": [
+       {
+        "highlight": false,
+        "note": "広島市 1,200,754人",
+        "prefecture": "広島県",
+        "rank": 1,
+        "side": "left",
+        "value": 120.1
+       },
+       {
+        "highlight": false,
+        "note": "仙台市 1,096,704人",
+        "prefecture": "宮城県",
+        "rank": 2,
+        "side": "right",
+        "value": 109.7
+       },
+       {
+        "highlight": true,
+        "note": "金沢市 463,254人",
+        "prefecture": "石川県",
+        "rank": 3,
+        "side": "left",
+        "value": 46.3
+       }
+      ],
+      "scope": "japan",
+      "scope_label": "2020年・3県庁所在都市の人口規模",
+      "show_context_prefectures": true,
+      "show_okinawa_inset": true,
+      "unit": "万人",
+      "value_label": "県庁所在都市人口（2020年）"
+     }
+    },
+    "map_style": "choropleth_grid",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.4,
+     "lon": 137,
+     "pitch": 0,
+     "zoom": 5
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査」・国土交通省資料",
+    "source_ids": [
+     0,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査報告（1920年〜2025年）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920-2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/index.html"
+     },
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土数値情報 行政区域データをもとに作成"
+   },
+   "visual_type": "map_choropleth",
+   "subtitle_lines": [
+    "この仮説を地図で確かめると、",
+    "新幹線や港の遅れだけでは",
+    "語れない地理的条件が浮かびます。",
+    "仙台は東北6県を縦貫する大動脈の",
+    "結節点かつ太平洋側の中枢、",
+    "広島は瀬戸内海沿岸の臨海工業地帯と",
+    "中国地方の要衝でした。",
+    "両市には周辺諸県から人と資本が",
+    "集まる巨大な背後圏が広がっていたのです。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_title": "なぜ金沢は100万都市になれなかったのか",
+   "highlight_tokens": [
+    "木ノ芽峠",
+    "新潟",
+    "伏木富山港",
+    "敦賀港",
+    "一極集中を阻んで"
+   ],
+   "narration": "対する日本海側の北陸地域は、急峻な山脈や木ノ芽峠などに遮られて平野が県ごとに分断されています。港湾機能を見ても、金沢港のほかに新潟、富山の伏木富山港、福井の敦賀港がそれぞれの地域に分散して存在してきました。北陸の地形と雪そのものが、特定の1都市への極端な一極集中を阻んでいたのです。",
+   "scene_id": "s31",
+   "show_chapter_card": false,
+   "story_beat": "evidence",
+   "visual_spec": {
+    "diagram_callouts": [
+     {
+      "detail": "山脈と木ノ芽峠などが各県の平野を分断",
+      "highlight": true,
+      "label": "分断された北陸の平野"
+     },
+     {
+      "detail": "新潟・伏木富山・金沢・敦賀へ分散",
+      "highlight": false,
+      "label": "多極型の港湾配置"
+     },
+     {
+      "detail": "東北・瀬戸内の広域中枢とは異なる構造",
+      "highlight": false,
+      "label": "一極集中しにくい地形"
+     }
+    ],
+    "headline": "山と峠に分断された北陸の多極構造",
+    "illustration_prompt": "Topographic editorial mechanism diagram of the Sea of Japan coast in Hokuriku region showing coastal plains separated by steep mountain ranges and mountain passes, with multiple independent river-mouth ports spaced along the coastline, clean minimal cartographic illustration style, no text, no numbers",
+    "illustration_style": "mechanism_map",
+    "image_caption": "山脈と峠に隔てられた北陸の平野と分散型港湾の構図イメージ",
+    "image_query": "Hokuriku coast mountain topography Ishikawa Toyama Fukui",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.6,
+     "lon": 136.8,
+     "pitch": 0,
+     "zoom": 7
+    },
+    "media_kind": "illustration",
+    "source_citation": "財務省税関・国土交通省・国土地理院地図データ",
+    "source_ids": [
+     2,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "金沢港の概要・石川県港湾統計資料",
+      "publisher_or_institution": "国土交通省北陸地方整備局・石川県",
+      "year": "1970-2024",
+      "category": "local_history",
+      "url": "https://www.pref.ishikawa.lg.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "visual_type": "illustration_diagram",
+   "chapter_subtitle": "北陸の地形と「地方ブロック首都」の条件",
+   "subtitle_lines": [
+    "対する日本海側の北陸地域は、",
+    "急峻な山脈や木ノ芽峠などに",
+    "遮られて平野が県ごとに分断されています。",
+    "港湾機能を見ても、金沢港のほかに新潟、",
+    "富山の伏木富山港、福井の敦賀港がそれぞれの地域に",
+    "分散して存在してきました。",
+    "北陸の地形と雪そのものが、",
+    "特定の1都市への極端な一極集中を阻んでいたのです。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_title": "なぜ金沢は100万都市になれなかったのか",
+   "highlight_tokens": [
+    "120万754人",
+    "109万6,704人",
+    "46万3,254人",
+    "約38%から42%",
+    "太平洋ベルト地帯"
+   ],
+   "narration": "総務省統計局の2020年国勢調査が示す通り、広島市120万754人・仙台市109万6,704人に対し、金沢市は46万3,254人と両市の約38%から42%の規模にとどまります。1970年代以降の太平洋ベルト地帯への産業集中の中で、金沢は重化学工業ではなく伝統産業や行政、商業、観光を中心とする街へと進みました。",
+   "scene_id": "s32",
+   "show_chapter_card": false,
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "太平洋ベルト集中と都市の役割",
+    "literature_card": {
+     "author_or_institution": "総務省統計局",
+     "citation_text": "総務省統計局「令和2年国勢調査」（2020年確定値）",
+     "commentary_focus": "仙台・広島の約4割という人口規模",
+     "display_style": "highlight_strip",
+     "excerpt_quote": "2020年国勢調査確定値では、広島市1,200,754人・仙台市1,096,704人に対し、金沢市は463,254人と、両市の約38〜42%の人口規模となっている。",
+     "highlight_phrases": [
+      "1,200,754人",
+      "1,096,704人",
+      "463,254人"
+     ],
+     "key_points": [
+      "太平洋ベルトの重化学・広域中枢化との対照",
+      "金沢は伝統産業・行政・商業・観光が中心に"
+     ],
+     "page_or_section": "令和2年国勢調査確定値",
+     "publication_year": "2020年",
+     "source_category": "statistics",
+     "source_title": "令和2年国勢調査 確定値報告"
+    },
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5613,
+     "lon": 136.6562,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査」・金沢市統計資料",
+    "source_ids": [
+     0,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査報告（1920年〜2025年）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920-2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/index.html"
+     },
+     {
+      "title": "金沢市統計書・稿本金沢市史 市街編",
+      "publisher_or_institution": "金沢市（国立国会図書館デジタルコレクション公開資料）",
+      "year": "1871-1920",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "chapter_subtitle": "北陸の地形と「地方ブロック首都」の条件",
+   "subtitle_lines": [
+    "総務省統計局の2020年国勢調査が示す通り、",
+    "広島市120万754人・仙台市109万6,",
+    "704人に対し、金沢市は46万3,",
+    "254人と両市の約38%から",
+    "42%の規模にとどまります。",
+    "1970年代以降の",
+    "太平洋ベルト地帯への産業集中の中で、",
+    "金沢は重化学工業ではなく伝統産業や行政、",
+    "商業、観光を中心とする街へと進みました。"
+   ]
+  },
+  {
+   "chapter_no": 6,
+   "chapter_title": "なぜ金沢は100万都市になれなかったのか",
+   "highlight_tokens": [
+    "約4割",
+    "江戸4位からの大きな後退",
+    "衰退を待つだけ"
+   ],
+   "narration": "北陸の地形と国土の構造が生んだ、仙台や広島の約4割という人口規模。数字の順位だけを追えば江戸4位からの大きな後退に見えますが、では現代の金沢は、ただ規模の差をつけられたまま、静かに衰退を待つだけの街になってしまったのでしょうか？",
+   "scene_id": "s33",
+   "show_chapter_card": false,
+   "story_beat": "twist",
+   "visual_spec": {
+    "callout_label": "仙台・広島との規模比",
+    "callout_value": "約4割",
+    "headline": "46万人の街は衰退だけなのか",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.5613,
+     "lon": 136.6562,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.5613,
+      "lon": 136.6562,
+      "name": "金沢市（463,254人）"
+     }
+    ],
+    "source_citation": "総務省統計局「令和2年国勢調査」・国土地理院",
+    "source_ids": [
+     0,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査報告（1920年〜2025年）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920-2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/index.html"
+     },
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "visual_type": "map_elevation",
+   "chapter_subtitle": "北陸の地形と「地方ブロック首都」の条件",
+   "subtitle_lines": [
+    "北陸の地形と国土の構造が生んだ、",
+    "仙台や広島の約4割という人口規模。",
+    "数字の順位だけを追えば江戸4位から",
+    "の大きな後退に見えますが、では現代の金沢は、",
+    "ただ規模の差をつけられたまま、",
+    "静かに衰退を待つだけの街に",
+    "なってしまったのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 7,
+   "chapter_subtitle": "2025年国勢調査と、戦災を免れた城下町の現在地",
+   "chapter_title": "人口の逆転が残した「もう一つの資産」",
+   "highlight_tokens": [
+    "2025年",
+    "117万1,915人",
+    "2万8,839人減少",
+    "109万6,146人",
+    "約45万4千人",
+    "2050年",
+    "約40万4千人"
+   ],
+   "narration": "最新の2025年国勢調査の統計資料を見ると、人口減少の波は100万都市にも及んでいることが分かります。広島市は117万1,915人と2020年より2万8,839人減少し、仙台市も109万6,146人でほぼ横ばいとなりました。金沢市も約45万4千人と緩やかな減少に入り、2050年には約40万4千人と推計されています。",
+   "scene_id": "s34",
+   "show_chapter_card": true,
+   "story_beat": "evidence",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "yellow",
+       "label": "広島も約2.9万人減へ",
+       "text": "2025年は100万都市も減少・横ばい局面"
+      }
+     ],
+     "chart_type": "horizontal_bar",
+     "footnote": "出典：2025年国勢調査公表資料（2050年金沢市推計は約404,449人・国立社会保障・人口問題研究所推計）",
+     "items": [
+      {
+       "highlight": false,
+       "label": "広島市（2025年）",
+       "note": "1,171,915人（2020年比28,839人減）",
+       "value": 117.2
+      },
+      {
+       "highlight": false,
+       "label": "仙台市（2025年）",
+       "note": "1,096,146人（ほぼ横ばい）",
+       "value": 109.6
+      },
+      {
+       "highlight": true,
+       "label": "金沢市（2025年）",
+       "note": "約453,605人水準",
+       "value": 45.4
+      },
+      {
+       "highlight": true,
+       "label": "金沢市（2050年推計）",
+       "note": "約404,449人（2020年比約12.7%減）",
+       "value": 40.4
+      }
+     ],
+     "subtitle": "2025年国勢調査動向と金沢市の将来推計人口",
+     "title": "2025年最新の人口水準と将来推計",
+     "unit": "万人",
+     "x_axis_label": "人口（万人）",
+     "y_axis_label": "都市・時点"
+    },
+    "headline": "2025年国勢調査が示す最新動向",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5613,
+     "lon": 136.6562,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "総務省・自治体公表2025年国勢調査資料・社人研推計",
+    "source_ids": [
+     0,
+     4,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査報告（1920年〜2025年）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920-2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/index.html"
+     },
+     {
+      "title": "広島市統計書・広島市の歴史統計資料",
+      "publisher_or_institution": "広島市",
+      "year": "1889-2025",
+      "category": "local_history",
+      "url": "https://www.city.hiroshima.lg.jp/"
+     },
+     {
+      "title": "仙台市統計書・仙台市の人口統計資料",
+      "publisher_or_institution": "仙台市",
+      "year": "1887-2025",
+      "category": "local_history",
+      "url": "https://www.city.sendai.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "subtitle_lines": [
+    "最新の2025年国勢調査の統計資料を見ると、",
+    "人口減少の波は100万都市に",
+    "も及んでいることが分かります。",
+    "広島市は117万1,",
+    "915人と2020年より2万8,",
+    "839人減少し、仙台市も109万6,",
+    "146人でほぼ横ばいとなりました。",
+    "金沢市も約45万4千人と緩やかな減少に入り、",
+    "2050年には約40万4千人と推計されています。"
+   ]
+  },
+  {
+   "chapter_no": 7,
+   "chapter_title": "人口の逆転が残した「もう一つの資産」",
+   "highlight_tokens": [
+    "2015年3月14日",
+    "北陸新幹線",
+    "最速2時間28分"
+   ],
+   "narration": "その一方で、金沢には2015年3月14日に大きな転機が訪れました。北陸新幹線の長野から金沢間の開業によって、東京から金沢までの所要時間が最速2時間28分へと短縮されたのです。長年抱えていた首都圏との時間差が一気に縮まったことで、全国の観光や交流の目的地としての価値が急速に高まりました。",
+   "scene_id": "s35",
+   "show_chapter_card": false,
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "2015年北陸新幹線・2時間28分",
+    "image_caption": "北陸新幹線開業後の玄関口・金沢駅鼓門（石川県金沢市）",
+    "image_query": "Kanazawa Station Tsuzumimon Gate Ishikawa",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5781,
+     "lon": 136.6478,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "media_kind": "photo",
+    "source_citation": "JR東日本・JR西日本公式資料・金沢市観光資料",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "金沢市統計書・稿本金沢市史 市街編",
+      "publisher_or_institution": "金沢市（国立国会図書館デジタルコレクション公開資料）",
+      "year": "1871-1920",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "chapter_subtitle": "2025年国勢調査と、戦災を免れた城下町の現在地",
+   "subtitle_lines": [
+    "その一方で、金沢には2015年3月14日に",
+    "大きな転機が訪れました。",
+    "北陸新幹線の長野から金沢間の開業によって、",
+    "東京から金沢までの所要時間が",
+    "最速2時間28分へと短縮されたのです。",
+    "長年抱えていた首都圏との",
+    "時間差が一気に縮まったことで、",
+    "全国の観光や交流の目的地として",
+    "の価値が急速に高まりました。"
+   ]
+  },
+  {
+   "chapter_no": 7,
+   "chapter_title": "人口の逆転が残した「もう一つの資産」",
+   "highlight_tokens": [
+    "大規模な戦災を免れた",
+    "長町武家屋敷跡",
+    "用水網",
+    "歴史空間"
+   ],
+   "narration": "そこで最大の強みとして生きたのが、1945年の大規模な戦災を免れたという歴史でした。金沢の中心部には、江戸時代の城下町の街路や用水網、武家屋敷の街並みが壊されずに残っています。高度成長期に100万都市へ造り替えられなかったからこそ守られた空間が、現代の文化・観光都市としての土台を支えているのです。",
+   "scene_id": "s36",
+   "show_chapter_card": false,
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "非戦災が残した江戸の城下町空間",
+    "image_caption": "江戸の街路と土塀が残る長町武家屋敷跡（石川県金沢市）",
+    "image_query": "Nagamachi Samurai District Kanazawa Ishikawa",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5637,
+     "lon": 136.6508,
+     "pitch": 0,
+     "zoom": 15
+    },
+    "media_kind": "photo",
+    "source_citation": "金沢市公式観光・都市計画資料",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "金沢市統計書・稿本金沢市史 市街編",
+      "publisher_or_institution": "金沢市（国立国会図書館デジタルコレクション公開資料）",
+      "year": "1871-1920",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "chapter_subtitle": "2025年国勢調査と、戦災を免れた城下町の現在地",
+   "subtitle_lines": [
+    "そこで最大の強みとして生きたのが、",
+    "1945年の大規模な戦災を免れたという歴史でした。",
+    "金沢の中心部には、江戸時代の城下町の街路や用水網、",
+    "武家屋敷の街並みが壊されずに残っています。",
+    "高度成長期に100万都市へ",
+    "造り替えられなかったからこそ守られた空間が、",
+    "現代の文化・観光都市としての土台を支えているのです。"
+   ]
+  },
+  {
+   "chapter_no": 7,
+   "chapter_title": "人口の逆転が残した「もう一つの資産」",
+   "highlight_tokens": [
+    "新幹線や幹線道路の開通順",
+    "古い街並み",
+    "コメント欄"
+   ],
+   "narration": "皆さんの街や出身地にも、昔は地域の中心だったのに新幹線や幹線道路の開通順で周囲の街に追い抜かれた場所や、逆に大きな開発を免れたことで古い街並みが残っている場所はありますか？地元の視点や実感を、ぜひコメント欄で教えてください。",
+   "scene_id": "s37",
+   "show_chapter_card": false,
+   "story_beat": "viewer_question",
+   "visual_spec": {
+    "headline": "戦災復興の大通りと古い街路",
+    "image_caption": "戦災復興で整備された仙台市青葉通（宮城県仙台市）",
+    "image_query": "Sendai Aoba dori Miyagi",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.5621,
+     "lon": 136.6626,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "secondary_image_caption": "江戸の大名庭園と城下町の骨格を残す兼六園周辺（石川県金沢市）",
+    "secondary_image_query": "Kenrokuen Garden Kanazawa Ishikawa",
+    "source_citation": "金沢市・仙台市都市計画資料",
+    "source_ids": [
+     1,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "金沢市統計書・稿本金沢市史 市街編",
+      "publisher_or_institution": "金沢市（国立国会図書館デジタルコレクション公開資料）",
+      "year": "1871-1920",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "仙台市統計書・仙台市の人口統計資料",
+      "publisher_or_institution": "仙台市",
+      "year": "1887-2025",
+      "category": "local_history",
+      "url": "https://www.city.sendai.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "comparison_split",
+   "chapter_subtitle": "2025年国勢調査と、戦災を免れた城下町の現在地",
+   "subtitle_lines": [
+    "皆さんの街や出身地にも、",
+    "昔は地域の中心だったのに新幹線や幹線道路の",
+    "開通順で周囲の街に追い抜かれた場所や、",
+    "逆に大きな開発を免れたことで",
+    "古い街並みが残っている場所はありますか？",
+    "地元の視点や実感を、ぜひコメント欄で教えてください。"
+   ]
+  },
+  {
+   "chapter_no": 99,
+   "chapter_subtitle": "地形と鉄道が生んだ逆転と、金沢に残った風景",
+   "chapter_title": "まとめ",
+   "highlight_tokens": [
+    "1970年まで遅れた",
+    "鉄道の11年遅れ",
+    "新幹線33〜40年先行",
+    "国土構造の差"
+   ],
+   "narration": "江戸4位の金沢が仙台や広島の半分以下に抜かれた理由は、砂丘海岸で港の整備が1970年まで遅れた地形条件、鉄道の11年遅れ、そして戦災復興と新幹線33〜40年先行で地方全体をまとめた2都市との国土構造の差にありました。",
+   "scene_id": "s38",
+   "show_chapter_card": true,
+   "story_beat": "payoff",
+   "visual_spec": {
+    "callout_label": "2020年金沢市人口",
+    "callout_value": "46.3万人",
+    "headline": "二段階の構造差が生んだ逆転",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 36.5647,
+     "lon": 136.6594,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 36.5647,
+      "lon": 136.6594,
+      "name": "金沢城・兼六園周辺"
+     },
+     {
+      "kind": "port",
+      "lat": 36.613,
+      "lon": 136.6095,
+      "name": "金沢港"
+     }
+    ],
+    "source_citation": "総務省統計局「国勢調査」・国土地理院・各市統計資料",
+    "source_ids": [
+     0,
+     2,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査報告（1920年〜2025年）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920-2025",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/index.html"
+     },
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "金沢港の概要・石川県港湾統計資料",
+      "publisher_or_institution": "国土交通省北陸地方整備局・石川県",
+      "year": "1970-2024",
+      "category": "local_history",
+      "url": "https://www.pref.ishikawa.lg.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "visual_type": "map_aerial",
+   "subtitle_lines": [
+    "江戸4位の金沢が仙台や広島の",
+    "半分以下に抜かれた理由は、",
+    "砂丘海岸で港の整備が1970年まで遅れた地形条件、",
+    "鉄道の11年遅れ、",
+    "そして戦災復興と新幹線33〜40年先行で地方全体を",
+    "まとめた2都市との国土構造の差にありました。"
+   ]
+  },
+  {
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "highlight_tokens": [
+    "青葉通",
+    "平和大通り",
+    "兼六園",
+    "長町武家屋敷跡",
+    "江戸の細い道と用水"
+   ],
+   "narration": "今、金沢の駅前を一歩抜けて兼六園や長町武家屋敷跡を歩けば、仙台の青葉通や広島の平和大通りの広大な骨格とは対照的な、江戸の細い道と用水の輪郭をそのまま見分けることができます。ご視聴ありがとうございました。この動画が役に立ったら、高評価とチャンネル登録をお願いします。",
+   "scene_id": "s39",
+   "show_chapter_card": false,
+   "story_beat": "conclusion",
+   "visual_spec": {
+    "headline": "今も見分けられる城下町の輪郭",
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 40,
+     "bearing_start": 0,
+     "camera_motion": "orbit",
+     "lat": 36.5613,
+     "lon": 136.6562,
+     "pitch": 48,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 36.5647,
+      "lon": 136.6594,
+      "name": "兼六園・金沢城公園"
+     },
+     {
+      "kind": "city",
+      "lat": 36.5637,
+      "lon": 136.6508,
+      "name": "長町武家屋敷跡"
+     }
+    ],
+    "source_citation": "国土地理院 3D地形・金沢市公式都市計画資料",
+    "source_ids": [
+     1,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "金沢市統計書・稿本金沢市史 市街編",
+      "publisher_or_institution": "金沢市（国立国会図書館デジタルコレクション公開資料）",
+      "year": "1871-1920",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2024",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "visual_type": "earth_3d",
+   "chapter_subtitle": "地形と鉄道が生んだ逆転と、金沢に残った風景",
+   "subtitle_lines": [
+    "今、金沢の駅前を",
+    "一歩抜けて兼六園や長町武家屋敷跡を歩けば、",
+    "仙台の青葉通や広島の平和大通りの",
+    "広大な骨格とは対照的な、",
+    "江戸の細い道と用水の輪郭をその",
+    "まま見分けることができます。",
+    "ご視聴ありがとうございました。",
+    "この動画が役に立ったら、",
+    "高評価とチャンネル登録をお願いします。"
+   ]
+  }
+ ],
+ "target_place": "石川県金沢市",
+ "theme_slug": "kanazawa-edo-top4-reversal",
+ "video_title": "なぜ江戸4位の大都市・金沢は46万人に？ 110万人仙台と120万人広島に抜かれた地形と鉄道"
+}

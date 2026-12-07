@@ -1,0 +1,2615 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech",
+ "total_duration_sec": 718.967,
+ "total_frames": 21569,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/s01.wav",
+   "audio_duration_sec": 15.575,
+   "scene_duration_sec": 17.3,
+   "start_frame": 0,
+   "duration_frames": 519,
+   "subtitle_chunks": [
+    {
+     "text": "1874年に開業した、大阪と神戸を結ぶ鉄道。",
+     "start_frame": 30,
+     "end_frame": 202,
+     "highlight_tokens": [
+      "1874年",
+      "約33キロ",
+      "3回",
+      "川の底"
+     ]
+    },
+    {
+     "text": "約33キロの間に、川の下を3回くぐりました。",
+     "start_frame": 202,
+     "end_frame": 354,
+     "highlight_tokens": [
+      "1874年",
+      "約33キロ",
+      "3回",
+      "川の底"
+     ]
+    },
+    {
+     "text": "山ではなく、川の底です。",
+     "start_frame": 354,
+     "end_frame": 443,
+     "highlight_tokens": [
+      "1874年",
+      "約33キロ",
+      "3回",
+      "川の底"
+     ]
+    },
+    {
+     "text": "なぜでしょうか？",
+     "start_frame": 453,
+     "end_frame": 504,
+     "highlight_tokens": [
+      "1874年",
+      "約33キロ",
+      "3回",
+      "川の底"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s02.wav",
+   "audio_duration_sec": 16.265,
+   "scene_duration_sec": 16.8,
+   "start_frame": 519,
+   "duration_frames": 504,
+   "subtitle_chunks": [
+    {
+     "text": "川は、街のいちばん低い所を流れる。",
+     "start_frame": 0,
+     "end_frame": 121,
+     "highlight_tokens": [
+      "川床",
+      "住宅地より高い",
+      "川の方"
+     ]
+    },
+    {
+     "text": "そう思いますよね。",
+     "start_frame": 121,
+     "end_frame": 176,
+     "highlight_tokens": [
+      "川床",
+      "住宅地より高い",
+      "川の方"
+     ]
+    },
+    {
+     "text": "ところがこの川は、堤防の内側の川床が、",
+     "start_frame": 186,
+     "end_frame": 292,
+     "highlight_tokens": [
+      "川床",
+      "住宅地より高い",
+      "川の方"
+     ]
+    },
+    {
+     "text": "外の住宅地より高いんです。",
+     "start_frame": 292,
+     "end_frame": 382,
+     "highlight_tokens": [
+      "川床",
+      "住宅地より高い",
+      "川の方"
+     ]
+    },
+    {
+     "text": "動いたのは線路ではなく、川の方でした。",
+     "start_frame": 382,
+     "end_frame": 494,
+     "highlight_tokens": [
+      "川床",
+      "住宅地より高い",
+      "川の方"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s03.wav",
+   "audio_duration_sec": 15.409,
+   "scene_duration_sec": 15.967,
+   "start_frame": 1023,
+   "duration_frames": 479,
+   "subtitle_chunks": [
+    {
+     "text": "なぜ短い川ほど高いのか？",
+     "start_frame": 0,
+     "end_frame": 82,
+     "highlight_tokens": [
+      "日本初の鉄道トンネル",
+      "5本",
+      "同じ物差し"
+     ]
+    },
+    {
+     "text": "なぜ日本初の鉄道トンネルは川の下に？",
+     "start_frame": 97,
+     "end_frame": 214,
+     "highlight_tokens": [
+      "日本初の鉄道トンネル",
+      "5本",
+      "同じ物差し"
+     ]
+    },
+    {
+     "text": "高くなった川は、下ろせるのか？",
+     "start_frame": 229,
+     "end_frame": 319,
+     "highlight_tokens": [
+      "日本初の鉄道トンネル",
+      "5本",
+      "同じ物差し"
+     ]
+    },
+    {
+     "text": "5本を同じ物差しで重ねると、答えが見えます。",
+     "start_frame": 334,
+     "end_frame": 469,
+     "highlight_tokens": [
+      "日本初の鉄道トンネル",
+      "5本",
+      "同じ物差し"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s04.wav",
+   "audio_duration_sec": 27.43,
+   "scene_duration_sec": 30.767,
+   "start_frame": 1502,
+   "duration_frames": 923,
+   "subtitle_chunks": [
+    {
+     "text": "標高931メートル。",
+     "start_frame": 84,
+     "end_frame": 170,
+     "highlight_tokens": [
+      "931メートル",
+      "1.5倍",
+      "10キロもありません",
+      "芦屋川"
+     ]
+    },
+    {
+     "text": "六甲山の最高峰です。",
+     "start_frame": 181,
+     "end_frame": 258,
+     "highlight_tokens": [
+      "931メートル",
+      "1.5倍",
+      "10キロもありません",
+      "芦屋川"
+     ]
+    },
+    {
+     "text": "東京スカイツリーの、およそ1.5倍の高さです。",
+     "start_frame": 268,
+     "end_frame": 405,
+     "highlight_tokens": [
+      "931メートル",
+      "1.5倍",
+      "10キロもありません",
+      "芦屋川"
+     ]
+    },
+    {
+     "text": "その山頂から大阪湾までは、",
+     "start_frame": 405,
+     "end_frame": 476,
+     "highlight_tokens": [
+      "931メートル",
+      "1.5倍",
+      "10キロもありません",
+      "芦屋川"
+     ]
+    },
+    {
+     "text": "水平に10キロもありません。",
+     "start_frame": 476,
+     "end_frame": 556,
+     "highlight_tokens": [
+      "931メートル",
+      "1.5倍",
+      "10キロもありません",
+      "芦屋川"
+     ]
+    },
+    {
+     "text": "その急な斜面を、芦屋川のような短い川が、",
+     "start_frame": 556,
+     "end_frame": 671,
+     "highlight_tokens": [
+      "931メートル",
+      "1.5倍",
+      "10キロもありません",
+      "芦屋川"
+     ]
+    },
+    {
+     "text": "一気に駆け下ります。",
+     "start_frame": 671,
+     "end_frame": 746,
+     "highlight_tokens": [
+      "931メートル",
+      "1.5倍",
+      "10キロもありません",
+      "芦屋川"
+     ]
+    },
+    {
+     "text": "坂が急なほど、水は山の砂を運び出す力を強めます。",
+     "start_frame": 746,
+     "end_frame": 913,
+     "highlight_tokens": [
+      "931メートル",
+      "1.5倍",
+      "10キロもありません",
+      "芦屋川"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s05.wav",
+   "audio_duration_sec": 24.378,
+   "scene_duration_sec": 24.933,
+   "start_frame": 2425,
+   "duration_frames": 748,
+   "subtitle_chunks": [
+    {
+     "text": "六甲山地には、花崗岩が広く分布しています。",
+     "start_frame": 0,
+     "end_frame": 135,
+     "highlight_tokens": [
+      "花崗岩",
+      "まさ土",
+      "堤防",
+      "川の中にだけ"
+     ]
+    },
+    {
+     "text": "花崗岩は風化すると、",
+     "start_frame": 135,
+     "end_frame": 195,
+     "highlight_tokens": [
+      "花崗岩",
+      "まさ土",
+      "堤防",
+      "川の中にだけ"
+     ]
+    },
+    {
+     "text": "まさ土と呼ばれる砂になり、",
+     "start_frame": 195,
+     "end_frame": 254,
+     "highlight_tokens": [
+      "花崗岩",
+      "まさ土",
+      "堤防",
+      "川の中にだけ"
+     ]
+    },
+    {
+     "text": "崩れやすくなります。",
+     "start_frame": 254,
+     "end_frame": 318,
+     "highlight_tokens": [
+      "花崗岩",
+      "まさ土",
+      "堤防",
+      "川の中にだけ"
+     ]
+    },
+    {
+     "text": "雨のたびに流れ出した砂は、",
+     "start_frame": 318,
+     "end_frame": 388,
+     "highlight_tokens": [
+      "花崗岩",
+      "まさ土",
+      "堤防",
+      "川の中にだけ"
+     ]
+    },
+    {
+     "text": "山を出たところで勢いを失い、",
+     "start_frame": 388,
+     "end_frame": 460,
+     "highlight_tokens": [
+      "花崗岩",
+      "まさ土",
+      "堤防",
+      "川の中にだけ"
+     ]
+    },
+    {
+     "text": "川床に積もります。",
+     "start_frame": 460,
+     "end_frame": 527,
+     "highlight_tokens": [
+      "花崗岩",
+      "まさ土",
+      "堤防",
+      "川の中にだけ"
+     ]
+    },
+    {
+     "text": "川が堤防に囲まれていると、砂は外へ広がらず、",
+     "start_frame": 527,
+     "end_frame": 657,
+     "highlight_tokens": [
+      "花崗岩",
+      "まさ土",
+      "堤防",
+      "川の中にだけ"
+     ]
+    },
+    {
+     "text": "川の中にだけ溜まっていくんです。",
+     "start_frame": 657,
+     "end_frame": 738,
+     "highlight_tokens": [
+      "花崗岩",
+      "まさ土",
+      "堤防",
+      "川の中にだけ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s06.wav",
+   "audio_duration_sec": 26.718,
+   "scene_duration_sec": 27.267,
+   "start_frame": 3173,
+   "duration_frames": 818,
+   "subtitle_chunks": [
+    {
+     "text": "この動画では、物差しを1つに決めます。",
+     "start_frame": 0,
+     "end_frame": 123,
+     "highlight_tokens": [
+      "物差し",
+      "天井川",
+      "川床",
+      "地面の高さのまま"
+     ]
+    },
+    {
+     "text": "堤防の内側の川床が、",
+     "start_frame": 123,
+     "end_frame": 191,
+     "highlight_tokens": [
+      "物差し",
+      "天井川",
+      "川床",
+      "地面の高さのまま"
+     ]
+    },
+    {
+     "text": "外の住宅地の地盤より高く、",
+     "start_frame": 191,
+     "end_frame": 267,
+     "highlight_tokens": [
+      "物差し",
+      "天井川",
+      "川床",
+      "地面の高さのまま"
+     ]
+    },
+    {
+     "text": "その下を鉄道か道路がくぐる川。",
+     "start_frame": 267,
+     "end_frame": 369,
+     "highlight_tokens": [
+      "物差し",
+      "天井川",
+      "川床",
+      "地面の高さのまま"
+     ]
+    },
+    {
+     "text": "これを天井川と呼びます。",
+     "start_frame": 369,
+     "end_frame": 450,
+     "highlight_tokens": [
+      "物差し",
+      "天井川",
+      "川床",
+      "地面の高さのまま"
+     ]
+    },
+    {
+     "text": "芦屋川を横に切った断面を見てください。",
+     "start_frame": 450,
+     "end_frame": 559,
+     "highlight_tokens": [
+      "物差し",
+      "天井川",
+      "川床",
+      "地面の高さのまま"
+     ]
+    },
+    {
+     "text": "真ん中の川床が、両側の家並みより持ち上がっています。",
+     "start_frame": 559,
+     "end_frame": 713,
+     "highlight_tokens": [
+      "物差し",
+      "天井川",
+      "川床",
+      "地面の高さのまま"
+     ]
+    },
+    {
+     "text": "線路は、地面の高さのままです。",
+     "start_frame": 713,
+     "end_frame": 808,
+     "highlight_tokens": [
+      "物差し",
+      "天井川",
+      "川床",
+      "地面の高さのまま"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s07.wav",
+   "audio_duration_sec": 33.787,
+   "scene_duration_sec": 34.333,
+   "start_frame": 3991,
+   "duration_frames": 1030,
+   "subtitle_chunks": [
+    {
+     "text": "1874年5月、",
+     "start_frame": 0,
+     "end_frame": 72,
+     "highlight_tokens": [
+      "1874年5月",
+      "約32.7キロ",
+      "日本鉄道史",
+      "トンネル"
+     ]
+    },
+    {
+     "text": "大阪と神戸の間に官設鉄道が開業します。",
+     "start_frame": 72,
+     "end_frame": 206,
+     "highlight_tokens": [
+      "1874年5月",
+      "約32.7キロ",
+      "日本鉄道史",
+      "トンネル"
+     ]
+    },
+    {
+     "text": "営業距離は約32.7キロ。",
+     "start_frame": 206,
+     "end_frame": 306,
+     "highlight_tokens": [
+      "1874年5月",
+      "約32.7キロ",
+      "日本鉄道史",
+      "トンネル"
+     ]
+    },
+    {
+     "text": "鉄道省の『日本鉄道史』が、",
+     "start_frame": 316,
+     "end_frame": 390,
+     "highlight_tokens": [
+      "1874年5月",
+      "約32.7キロ",
+      "日本鉄道史",
+      "トンネル"
+     ]
+    },
+    {
+     "text": "その建設の記録を残しています。",
+     "start_frame": 390,
+     "end_frame": 483,
+     "highlight_tokens": [
+      "1874年5月",
+      "約32.7キロ",
+      "日本鉄道史",
+      "トンネル"
+     ]
+    },
+    {
+     "text": "お雇い外国人技術者の指導で敷かれた線路は、",
+     "start_frame": 483,
+     "end_frame": 594,
+     "highlight_tokens": [
+      "1874年5月",
+      "約32.7キロ",
+      "日本鉄道史",
+      "トンネル"
+     ]
+    },
+    {
+     "text": "芦屋川の下を、トンネルで抜けました。",
+     "start_frame": 594,
+     "end_frame": 698,
+     "highlight_tokens": [
+      "1874年5月",
+      "約32.7キロ",
+      "日本鉄道史",
+      "トンネル"
+     ]
+    },
+    {
+     "text": "川の方が、線路より高かったからです。",
+     "start_frame": 698,
+     "end_frame": 810,
+     "highlight_tokens": [
+      "1874年5月",
+      "約32.7キロ",
+      "日本鉄道史",
+      "トンネル"
+     ]
+    },
+    {
+     "text": "1938年、ほぼ同じ条件の隣の川で、",
+     "start_frame": 810,
+     "end_frame": 944,
+     "highlight_tokens": [
+      "1874年5月",
+      "約32.7キロ",
+      "日本鉄道史",
+      "トンネル"
+     ]
+    },
+    {
+     "text": "何が起きたのでしょうか？",
+     "start_frame": 944,
+     "end_frame": 1020,
+     "highlight_tokens": [
+      "1874年5月",
+      "約32.7キロ",
+      "日本鉄道史",
+      "トンネル"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s08.wav",
+   "audio_duration_sec": 25.153,
+   "scene_duration_sec": 28.5,
+   "start_frame": 5021,
+   "duration_frames": 855,
+   "subtitle_chunks": [
+    {
+     "text": "住吉川のほとりに、",
+     "start_frame": 84,
+     "end_frame": 141,
+     "highlight_tokens": [
+      "谷崎潤一郎",
+      "倚松庵",
+      "細雪",
+      "1938年"
+     ]
+    },
+    {
+     "text": "作家の谷崎潤一郎が暮らした家が残っています。",
+     "start_frame": 141,
+     "end_frame": 274,
+     "highlight_tokens": [
+      "谷崎潤一郎",
+      "倚松庵",
+      "細雪",
+      "1938年"
+     ]
+    },
+    {
+     "text": "倚松庵です。",
+     "start_frame": 274,
+     "end_frame": 316,
+     "highlight_tokens": [
+      "谷崎潤一郎",
+      "倚松庵",
+      "細雪",
+      "1938年"
+     ]
+    },
+    {
+     "text": "谷崎は小説『細雪』の中で、",
+     "start_frame": 326,
+     "end_frame": 413,
+     "highlight_tokens": [
+      "谷崎潤一郎",
+      "倚松庵",
+      "細雪",
+      "1938年"
+     ]
+    },
+    {
+     "text": "1938年の水害を描きました。",
+     "start_frame": 413,
+     "end_frame": 535,
+     "highlight_tokens": [
+      "谷崎潤一郎",
+      "倚松庵",
+      "細雪",
+      "1938年"
+     ]
+    },
+    {
+     "text": "穏やかな川沿いの住宅地が、",
+     "start_frame": 535,
+     "end_frame": 609,
+     "highlight_tokens": [
+      "谷崎潤一郎",
+      "倚松庵",
+      "細雪",
+      "1938年"
+     ]
+    },
+    {
+     "text": "濁流と土砂に呑まれていく場面です。",
+     "start_frame": 609,
+     "end_frame": 706,
+     "highlight_tokens": [
+      "谷崎潤一郎",
+      "倚松庵",
+      "細雪",
+      "1938年"
+     ]
+    },
+    {
+     "text": "物語の舞台は、まさにこの六甲のふもとでした。",
+     "start_frame": 706,
+     "end_frame": 845,
+     "highlight_tokens": [
+      "谷崎潤一郎",
+      "倚松庵",
+      "細雪",
+      "1938年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s09.wav",
+   "audio_duration_sec": 26.734,
+   "scene_duration_sec": 27.3,
+   "start_frame": 5876,
+   "duration_frames": 819,
+   "subtitle_chunks": [
+    {
+     "text": "1938年7月3日から5日。",
+     "start_frame": 0,
+     "end_frame": 127,
+     "highlight_tokens": [
+      "1938年7月3日から5日",
+      "阪神大水害",
+      "土石流",
+      "低い住宅地"
+     ]
+    },
+    {
+     "text": "六甲山系に降り続いた雨で、",
+     "start_frame": 127,
+     "end_frame": 204,
+     "highlight_tokens": [
+      "1938年7月3日から5日",
+      "阪神大水害",
+      "土石流",
+      "低い住宅地"
+     ]
+    },
+    {
+     "text": "土石流と川の氾濫が、",
+     "start_frame": 204,
+     "end_frame": 265,
+     "highlight_tokens": [
+      "1938年7月3日から5日",
+      "阪神大水害",
+      "土石流",
+      "低い住宅地"
+     ]
+    },
+    {
+     "text": "神戸から阪神間を襲いました。",
+     "start_frame": 265,
+     "end_frame": 350,
+     "highlight_tokens": [
+      "1938年7月3日から5日",
+      "阪神大水害",
+      "土石流",
+      "低い住宅地"
+     ]
+    },
+    {
+     "text": "阪神大水害です。",
+     "start_frame": 350,
+     "end_frame": 413,
+     "highlight_tokens": [
+      "1938年7月3日から5日",
+      "阪神大水害",
+      "土石流",
+      "低い住宅地"
+     ]
+    },
+    {
+     "text": "天井川があふれると、水は低い住宅地の側へ、",
+     "start_frame": 423,
+     "end_frame": 549,
+     "highlight_tokens": [
+      "1938年7月3日から5日",
+      "阪神大水害",
+      "土石流",
+      "低い住宅地"
+     ]
+    },
+    {
+     "text": "坂を下るように流れ込みます。",
+     "start_frame": 549,
+     "end_frame": 635,
+     "highlight_tokens": [
+      "1938年7月3日から5日",
+      "阪神大水害",
+      "土石流",
+      "低い住宅地"
+     ]
+    },
+    {
+     "text": "川が街より高いことが、",
+     "start_frame": 635,
+     "end_frame": 699,
+     "highlight_tokens": [
+      "1938年7月3日から5日",
+      "阪神大水害",
+      "土石流",
+      "低い住宅地"
+     ]
+    },
+    {
+     "text": "ここでは被害を大きくする向きに働きました。",
+     "start_frame": 699,
+     "end_frame": 809,
+     "highlight_tokens": [
+      "1938年7月3日から5日",
+      "阪神大水害",
+      "土石流",
+      "低い住宅地"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s10.wav",
+   "audio_duration_sec": 28.597,
+   "scene_duration_sec": 29.133,
+   "start_frame": 6695,
+   "duration_frames": 874,
+   "subtitle_chunks": [
+    {
+     "text": "兵庫県の死者・行方不明者は、",
+     "start_frame": 0,
+     "end_frame": 81,
+     "highlight_tokens": [
+      "約700人",
+      "23クラス分",
+      "直轄事業",
+      "砂防"
+     ]
+    },
+    {
+     "text": "六甲砂防事務所の資料などで約700人。",
+     "start_frame": 81,
+     "end_frame": 216,
+     "highlight_tokens": [
+      "約700人",
+      "23クラス分",
+      "直轄事業",
+      "砂防"
+     ]
+    },
+    {
+     "text": "30人学級なら、およそ23クラス分です。",
+     "start_frame": 216,
+     "end_frame": 349,
+     "highlight_tokens": [
+      "約700人",
+      "23クラス分",
+      "直轄事業",
+      "砂防"
+     ]
+    },
+    {
+     "text": "この水害をきっかけに、国の直轄事業として、",
+     "start_frame": 349,
+     "end_frame": 463,
+     "highlight_tokens": [
+      "約700人",
+      "23クラス分",
+      "直轄事業",
+      "砂防"
+     ]
+    },
+    {
+     "text": "六甲山の砂防が本格化しました。",
+     "start_frame": 463,
+     "end_frame": 560,
+     "highlight_tokens": [
+      "約700人",
+      "23クラス分",
+      "直轄事業",
+      "砂防"
+     ]
+    },
+    {
+     "text": "山から出る砂そのものを、減らそうとしたわけです。",
+     "start_frame": 560,
+     "end_frame": 690,
+     "highlight_tokens": [
+      "約700人",
+      "23クラス分",
+      "直轄事業",
+      "砂防"
+     ]
+    },
+    {
+     "text": "天井川の根っこが山の砂にあることを、",
+     "start_frame": 690,
+     "end_frame": 786,
+     "highlight_tokens": [
+      "約700人",
+      "23クラス分",
+      "直轄事業",
+      "砂防"
+     ]
+    },
+    {
+     "text": "水害が突きつけた形でした。",
+     "start_frame": 786,
+     "end_frame": 864,
+     "highlight_tokens": [
+      "約700人",
+      "23クラス分",
+      "直轄事業",
+      "砂防"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s11.wav",
+   "audio_duration_sec": 24.242,
+   "scene_duration_sec": 24.967,
+   "start_frame": 7569,
+   "duration_frames": 749,
+   "subtitle_chunks": [
+    {
+     "text": "ここまでの2本は、どちらも六甲山の川です。",
+     "start_frame": 0,
+     "end_frame": 135,
+     "highlight_tokens": [
+      "六甲山の川",
+      "立ち止まって",
+      "日本で最初の鉄道トンネル"
+     ]
+    },
+    {
+     "text": "花崗岩の山だから、で話が済むなら、",
+     "start_frame": 135,
+     "end_frame": 231,
+     "highlight_tokens": [
+      "六甲山の川",
+      "立ち止まって",
+      "日本で最初の鉄道トンネル"
+     ]
+    },
+    {
+     "text": "天井川は六甲の名物で終わるはずです。",
+     "start_frame": 231,
+     "end_frame": 343,
+     "highlight_tokens": [
+      "六甲山の川",
+      "立ち止まって",
+      "日本で最初の鉄道トンネル"
+     ]
+    },
+    {
+     "text": "ここで一度、立ち止まって考えてみてください。",
+     "start_frame": 343,
+     "end_frame": 456,
+     "highlight_tokens": [
+      "六甲山の川",
+      "立ち止まって",
+      "日本で最初の鉄道トンネル"
+     ]
+    },
+    {
+     "text": "トンネルといえば、ふつうは山を掘るものです。",
+     "start_frame": 456,
+     "end_frame": 569,
+     "highlight_tokens": [
+      "六甲山の川",
+      "立ち止まって",
+      "日本で最初の鉄道トンネル"
+     ]
+    },
+    {
+     "text": "では、日本で最初の鉄道トンネルは、",
+     "start_frame": 569,
+     "end_frame": 658,
+     "highlight_tokens": [
+      "六甲山の川",
+      "立ち止まって",
+      "日本で最初の鉄道トンネル"
+     ]
+    },
+    {
+     "text": "どの川の下にあるのでしょうか？",
+     "start_frame": 658,
+     "end_frame": 734,
+     "highlight_tokens": [
+      "六甲山の川",
+      "立ち止まって",
+      "日本で最初の鉄道トンネル"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s12.wav",
+   "audio_duration_sec": 26.602,
+   "scene_duration_sec": 29.967,
+   "start_frame": 8318,
+   "duration_frames": 899,
+   "subtitle_chunks": [
+    {
+     "text": "明治の地形図を開くと、六甲のふもとに、",
+     "start_frame": 84,
+     "end_frame": 192,
+     "highlight_tokens": [
+      "明治の地形図",
+      "石屋川",
+      "日本で最初の鉄道トンネル"
+     ]
+    },
+    {
+     "text": "堤防の記号に挟まれた川が何本も描かれています。",
+     "start_frame": 192,
+     "end_frame": 324,
+     "highlight_tokens": [
+      "明治の地形図",
+      "石屋川",
+      "日本で最初の鉄道トンネル"
+     ]
+    },
+    {
+     "text": "その1本が、灘区と東灘区の境を流れる石屋川です。",
+     "start_frame": 324,
+     "end_frame": 489,
+     "highlight_tokens": [
+      "明治の地形図",
+      "石屋川",
+      "日本で最初の鉄道トンネル"
+     ]
+    },
+    {
+     "text": "ここには、日本で最初の鉄道トンネルとされる、",
+     "start_frame": 489,
+     "end_frame": 606,
+     "highlight_tokens": [
+      "明治の地形図",
+      "石屋川",
+      "日本で最初の鉄道トンネル"
+     ]
+    },
+    {
+     "text": "石屋川のトンネルが築かれました。",
+     "start_frame": 606,
+     "end_frame": 699,
+     "highlight_tokens": [
+      "明治の地形図",
+      "石屋川",
+      "日本で最初の鉄道トンネル"
+     ]
+    },
+    {
+     "text": "1874年の開業より前に完成した、",
+     "start_frame": 699,
+     "end_frame": 818,
+     "highlight_tokens": [
+      "明治の地形図",
+      "石屋川",
+      "日本で最初の鉄道トンネル"
+     ]
+    },
+    {
+     "text": "川の下の通り道です。",
+     "start_frame": 818,
+     "end_frame": 889,
+     "highlight_tokens": [
+      "明治の地形図",
+      "石屋川",
+      "日本で最初の鉄道トンネル"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s13.wav",
+   "audio_duration_sec": 23.693,
+   "scene_duration_sec": 24.233,
+   "start_frame": 9217,
+   "duration_frames": 727,
+   "subtitle_chunks": [
+    {
+     "text": "1960年代の空中写真と、いまの地図を重ねます。",
+     "start_frame": 0,
+     "end_frame": 166,
+     "highlight_tokens": [
+      "1960年代",
+      "堤防",
+      "一直線",
+      "固定"
+     ]
+    },
+    {
+     "text": "家並みの中を、石屋川の堤防が帯のように、",
+     "start_frame": 166,
+     "end_frame": 279,
+     "highlight_tokens": [
+      "1960年代",
+      "堤防",
+      "一直線",
+      "固定"
+     ]
+    },
+    {
+     "text": "山から海へ一直線に貫いています。",
+     "start_frame": 279,
+     "end_frame": 385,
+     "highlight_tokens": [
+      "1960年代",
+      "堤防",
+      "一直線",
+      "固定"
+     ]
+    },
+    {
+     "text": "半世紀以上たっても、",
+     "start_frame": 385,
+     "end_frame": 443,
+     "highlight_tokens": [
+      "1960年代",
+      "堤防",
+      "一直線",
+      "固定"
+     ]
+    },
+    {
+     "text": "この帯の位置はほとんど変わっていません。",
+     "start_frame": 443,
+     "end_frame": 544,
+     "highlight_tokens": [
+      "1960年代",
+      "堤防",
+      "一直線",
+      "固定"
+     ]
+    },
+    {
+     "text": "周りの街が建て替わっても、",
+     "start_frame": 544,
+     "end_frame": 615,
+     "highlight_tokens": [
+      "1960年代",
+      "堤防",
+      "一直線",
+      "固定"
+     ]
+    },
+    {
+     "text": "川筋は堤防に固定されたままなんです。",
+     "start_frame": 615,
+     "end_frame": 717,
+     "highlight_tokens": [
+      "1960年代",
+      "堤防",
+      "一直線",
+      "固定"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s14.wav",
+   "audio_duration_sec": 25.579,
+   "scene_duration_sec": 26.133,
+   "start_frame": 9944,
+   "duration_frames": 784,
+   "subtitle_chunks": [
+    {
+     "text": "開業に向けた工事は、",
+     "start_frame": 0,
+     "end_frame": 58,
+     "highlight_tokens": [
+      "技術者",
+      "川床の下",
+      "鉄道トンネル第1号"
+     ]
+    },
+    {
+     "text": "海外から招かれた技術者たちの指導で進みました。",
+     "start_frame": 58,
+     "end_frame": 187,
+     "highlight_tokens": [
+      "技術者",
+      "川床の下",
+      "鉄道トンネル第1号"
+     ]
+    },
+    {
+     "text": "彼らが石屋川の前で選んだのは、",
+     "start_frame": 187,
+     "end_frame": 268,
+     "highlight_tokens": [
+      "技術者",
+      "川床の下",
+      "鉄道トンネル第1号"
+     ]
+    },
+    {
+     "text": "川を越える橋ではなく、",
+     "start_frame": 268,
+     "end_frame": 327,
+     "highlight_tokens": [
+      "技術者",
+      "川床の下",
+      "鉄道トンネル第1号"
+     ]
+    },
+    {
+     "text": "川床の下に線路を通す道でした。",
+     "start_frame": 327,
+     "end_frame": 426,
+     "highlight_tokens": [
+      "技術者",
+      "川床の下",
+      "鉄道トンネル第1号"
+     ]
+    },
+    {
+     "text": "そのとき、すでに川床は、",
+     "start_frame": 426,
+     "end_frame": 484,
+     "highlight_tokens": [
+      "技術者",
+      "川床の下",
+      "鉄道トンネル第1号"
+     ]
+    },
+    {
+     "text": "線路を敷く地面より高い位置にありました。",
+     "start_frame": 484,
+     "end_frame": 606,
+     "highlight_tokens": [
+      "技術者",
+      "川床の下",
+      "鉄道トンネル第1号"
+     ]
+    },
+    {
+     "text": "日本の鉄道トンネル第1号は、",
+     "start_frame": 606,
+     "end_frame": 689,
+     "highlight_tokens": [
+      "技術者",
+      "川床の下",
+      "鉄道トンネル第1号"
+     ]
+    },
+    {
+     "text": "浮き上がった川の下に生まれたんです。",
+     "start_frame": 689,
+     "end_frame": 774,
+     "highlight_tokens": [
+      "技術者",
+      "川床の下",
+      "鉄道トンネル第1号"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s15.wav",
+   "audio_duration_sec": 22.945,
+   "scene_duration_sec": 23.5,
+   "start_frame": 10728,
+   "duration_frames": 705,
+   "subtitle_chunks": [
+    {
+     "text": "大阪から神戸までの約32.7キロは、",
+     "start_frame": 0,
+     "end_frame": 117,
+     "highlight_tokens": [
+      "約32.7キロ",
+      "約28.8キロ",
+      "1.1倍",
+      "3つ"
+     ]
+    },
+    {
+     "text": "東京から横浜までの約28.8キロの、",
+     "start_frame": 117,
+     "end_frame": 232,
+     "highlight_tokens": [
+      "約32.7キロ",
+      "約28.8キロ",
+      "1.1倍",
+      "3つ"
+     ]
+    },
+    {
+     "text": "およそ1.1倍です。",
+     "start_frame": 232,
+     "end_frame": 305,
+     "highlight_tokens": [
+      "約32.7キロ",
+      "約28.8キロ",
+      "1.1倍",
+      "3つ"
+     ]
+    },
+    {
+     "text": "その短い区間に、石屋川、住吉川、芦屋川と、",
+     "start_frame": 305,
+     "end_frame": 439,
+     "highlight_tokens": [
+      "約32.7キロ",
+      "約28.8キロ",
+      "1.1倍",
+      "3つ"
+     ]
+    },
+    {
+     "text": "川の下のトンネルが3つ並びました。",
+     "start_frame": 439,
+     "end_frame": 542,
+     "highlight_tokens": [
+      "約32.7キロ",
+      "約28.8キロ",
+      "1.1倍",
+      "3つ"
+     ]
+    },
+    {
+     "text": "どれも、六甲山から海へまっすぐ下る、短い川です。",
+     "start_frame": 542,
+     "end_frame": 695,
+     "highlight_tokens": [
+      "約32.7キロ",
+      "約28.8キロ",
+      "1.1倍",
+      "3つ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s16.wav",
+   "audio_duration_sec": 21.449,
+   "scene_duration_sec": 22.167,
+   "start_frame": 11433,
+   "duration_frames": 665,
+   "subtitle_chunks": [
+    {
+     "text": "ここまでなら、答えは簡単に見えます。",
+     "start_frame": 0,
+     "end_frame": 116,
+     "highlight_tokens": [
+      "本当に",
+      "約80キロ",
+      "近江"
+     ]
+    },
+    {
+     "text": "六甲という山の、特別な事情だと。",
+     "start_frame": 116,
+     "end_frame": 229,
+     "highlight_tokens": [
+      "本当に",
+      "約80キロ",
+      "近江"
+     ]
+    },
+    {
+     "text": "でも、本当にそう言い切れるでしょうか？",
+     "start_frame": 229,
+     "end_frame": 331,
+     "highlight_tokens": [
+      "本当に",
+      "約80キロ",
+      "近江"
+     ]
+    },
+    {
+     "text": "六甲から東へ約80キロ。",
+     "start_frame": 346,
+     "end_frame": 447,
+     "highlight_tokens": [
+      "本当に",
+      "約80キロ",
+      "近江"
+     ]
+    },
+    {
+     "text": "近江の平野にも、同じ形の川が並んでいるとしたら、",
+     "start_frame": 447,
+     "end_frame": 573,
+     "highlight_tokens": [
+      "本当に",
+      "約80キロ",
+      "近江"
+     ]
+    },
+    {
+     "text": "どう説明すればいいのでしょうか？",
+     "start_frame": 573,
+     "end_frame": 650,
+     "highlight_tokens": [
+      "本当に",
+      "約80キロ",
+      "近江"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s17.wav",
+   "audio_duration_sec": 23.296,
+   "scene_duration_sec": 26.633,
+   "start_frame": 12098,
+   "duration_frames": 799,
+   "subtitle_chunks": [
+    {
+     "text": "滋賀県湖南市。",
+     "start_frame": 84,
+     "end_frame": 135,
+     "highlight_tokens": [
+      "湖南市",
+      "旧東海道",
+      "大沙川",
+      "街道"
+     ]
+    },
+    {
+     "text": "旧東海道を歩くと、道の先に、",
+     "start_frame": 145,
+     "end_frame": 230,
+     "highlight_tokens": [
+      "湖南市",
+      "旧東海道",
+      "大沙川",
+      "街道"
+     ]
+    },
+    {
+     "text": "こんもりと高い川の土手が立ちはだかります。",
+     "start_frame": 230,
+     "end_frame": 349,
+     "highlight_tokens": [
+      "湖南市",
+      "旧東海道",
+      "大沙川",
+      "街道"
+     ]
+    },
+    {
+     "text": "道はその土手を越えず、",
+     "start_frame": 349,
+     "end_frame": 409,
+     "highlight_tokens": [
+      "湖南市",
+      "旧東海道",
+      "大沙川",
+      "街道"
+     ]
+    },
+    {
+     "text": "下に開いた小さなトンネルへ入っていきます。",
+     "start_frame": 409,
+     "end_frame": 518,
+     "highlight_tokens": [
+      "湖南市",
+      "旧東海道",
+      "大沙川",
+      "街道"
+     ]
+    },
+    {
+     "text": "頭の上を流れているのは、大沙川です。",
+     "start_frame": 518,
+     "end_frame": 636,
+     "highlight_tokens": [
+      "湖南市",
+      "旧東海道",
+      "大沙川",
+      "街道"
+     ]
+    },
+    {
+     "text": "ここでくぐっているのは、鉄道ではなく、",
+     "start_frame": 636,
+     "end_frame": 730,
+     "highlight_tokens": [
+      "湖南市",
+      "旧東海道",
+      "大沙川",
+      "街道"
+     ]
+    },
+    {
+     "text": "街道の方でした。",
+     "start_frame": 730,
+     "end_frame": 789,
+     "highlight_tokens": [
+      "湖南市",
+      "旧東海道",
+      "大沙川",
+      "街道"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s18.wav",
+   "audio_duration_sec": 27.053,
+   "scene_duration_sec": 27.867,
+   "start_frame": 12897,
+   "duration_frames": 836,
+   "subtitle_chunks": [
+    {
+     "text": "六甲から約80キロ。",
+     "start_frame": 0,
+     "end_frame": 75,
+     "highlight_tokens": [
+      "約80キロ",
+      "滋賀県",
+      "家棟川",
+      "大沙川"
+     ]
+    },
+    {
+     "text": "海から遠いこの土地で、",
+     "start_frame": 87,
+     "end_frame": 145,
+     "highlight_tokens": [
+      "約80キロ",
+      "滋賀県",
+      "家棟川",
+      "大沙川"
+     ]
+    },
+    {
+     "text": "滋賀県は天井川の多い県として知られています。",
+     "start_frame": 145,
+     "end_frame": 268,
+     "highlight_tokens": [
+      "約80キロ",
+      "滋賀県",
+      "家棟川",
+      "大沙川"
+     ]
+    },
+    {
+     "text": "草津線の沿線にも、家棟川や大沙川など、",
+     "start_frame": 268,
+     "end_frame": 392,
+     "highlight_tokens": [
+      "約80キロ",
+      "滋賀県",
+      "家棟川",
+      "大沙川"
+     ]
+    },
+    {
+     "text": "川床の高い川が並びます。",
+     "start_frame": 392,
+     "end_frame": 482,
+     "highlight_tokens": [
+      "約80キロ",
+      "滋賀県",
+      "家棟川",
+      "大沙川"
+     ]
+    },
+    {
+     "text": "川の下をくぐる道は、",
+     "start_frame": 482,
+     "end_frame": 541,
+     "highlight_tokens": [
+      "約80キロ",
+      "滋賀県",
+      "家棟川",
+      "大沙川"
+     ]
+    },
+    {
+     "text": "六甲だけの名物ではありませんでした。",
+     "start_frame": 541,
+     "end_frame": 631,
+     "highlight_tokens": [
+      "約80キロ",
+      "滋賀県",
+      "家棟川",
+      "大沙川"
+     ]
+    },
+    {
+     "text": "共通点は、山の岩と、",
+     "start_frame": 652,
+     "end_frame": 715,
+     "highlight_tokens": [
+      "約80キロ",
+      "滋賀県",
+      "家棟川",
+      "大沙川"
+     ]
+    },
+    {
+     "text": "人と山との長い付き合いにありました。",
+     "start_frame": 715,
+     "end_frame": 818,
+     "highlight_tokens": [
+      "約80キロ",
+      "滋賀県",
+      "家棟川",
+      "大沙川"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s19.wav",
+   "audio_duration_sec": 24.945,
+   "scene_duration_sec": 25.5,
+   "start_frame": 13733,
+   "duration_frames": 765,
+   "subtitle_chunks": [
+    {
+     "text": "その手がかりが、『万葉集』にあります。",
+     "start_frame": 0,
+     "end_frame": 111,
+     "highlight_tokens": [
+      "万葉集",
+      "藤原宮",
+      "田上山",
+      "7世紀"
+     ]
+    },
+    {
+     "text": "巻1の「藤原宮の役民の作る歌」には、",
+     "start_frame": 111,
+     "end_frame": 205,
+     "highlight_tokens": [
+      "万葉集",
+      "藤原宮",
+      "田上山",
+      "7世紀"
+     ]
+    },
+    {
+     "text": "近江の田上山で切り出した檜を、",
+     "start_frame": 205,
+     "end_frame": 292,
+     "highlight_tokens": [
+      "万葉集",
+      "藤原宮",
+      "田上山",
+      "7世紀"
+     ]
+    },
+    {
+     "text": "川に浮かべて運ぶ様子が詠まれています。",
+     "start_frame": 292,
+     "end_frame": 404,
+     "highlight_tokens": [
+      "万葉集",
+      "藤原宮",
+      "田上山",
+      "7世紀"
+     ]
+    },
+    {
+     "text": "7世紀の終わり、都をつくるために、",
+     "start_frame": 404,
+     "end_frame": 492,
+     "highlight_tokens": [
+      "万葉集",
+      "藤原宮",
+      "田上山",
+      "7世紀"
+     ]
+    },
+    {
+     "text": "この辺りの山から木が運び出されていたんです。",
+     "start_frame": 492,
+     "end_frame": 607,
+     "highlight_tokens": [
+      "万葉集",
+      "藤原宮",
+      "田上山",
+      "7世紀"
+     ]
+    },
+    {
+     "text": "木を失った山は、雨のたびに砂を流しやすくなります。",
+     "start_frame": 607,
+     "end_frame": 755,
+     "highlight_tokens": [
+      "万葉集",
+      "藤原宮",
+      "田上山",
+      "7世紀"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s20.wav",
+   "audio_duration_sec": 26.237,
+   "scene_duration_sec": 26.8,
+   "start_frame": 14498,
+   "duration_frames": 804,
+   "subtitle_chunks": [
+    {
+     "text": "時代は下って1873年、",
+     "start_frame": 0,
+     "end_frame": 87,
+     "highlight_tokens": [
+      "1873年",
+      "デ・レーケ",
+      "淀川水系",
+      "砂防"
+     ]
+    },
+    {
+     "text": "オランダ人技師のデ・レーケが来日します。",
+     "start_frame": 87,
+     "end_frame": 207,
+     "highlight_tokens": [
+      "1873年",
+      "デ・レーケ",
+      "淀川水系",
+      "砂防"
+     ]
+    },
+    {
+     "text": "デ・レーケは淀川水系で、砂防と治水に取り組みました。",
+     "start_frame": 207,
+     "end_frame": 360,
+     "highlight_tokens": [
+      "1873年",
+      "デ・レーケ",
+      "淀川水系",
+      "砂防"
+     ]
+    },
+    {
+     "text": "山で土砂を止める工事を重ねたのは、",
+     "start_frame": 360,
+     "end_frame": 448,
+     "highlight_tokens": [
+      "1873年",
+      "デ・レーケ",
+      "淀川水系",
+      "砂防"
+     ]
+    },
+    {
+     "text": "川の中に積もる砂の出どころが、",
+     "start_frame": 448,
+     "end_frame": 526,
+     "highlight_tokens": [
+      "1873年",
+      "デ・レーケ",
+      "淀川水系",
+      "砂防"
+     ]
+    },
+    {
+     "text": "山にあったからです。",
+     "start_frame": 526,
+     "end_frame": 588,
+     "highlight_tokens": [
+      "1873年",
+      "デ・レーケ",
+      "淀川水系",
+      "砂防"
+     ]
+    },
+    {
+     "text": "六甲で1938年の水害後に本格化した砂防と、",
+     "start_frame": 588,
+     "end_frame": 736,
+     "highlight_tokens": [
+      "1873年",
+      "デ・レーケ",
+      "淀川水系",
+      "砂防"
+     ]
+    },
+    {
+     "text": "同じ発想でした。",
+     "start_frame": 736,
+     "end_frame": 794,
+     "highlight_tokens": [
+      "1873年",
+      "デ・レーケ",
+      "淀川水系",
+      "砂防"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s21.wav",
+   "audio_duration_sec": 33.966,
+   "scene_duration_sec": 34.9,
+   "start_frame": 15302,
+   "duration_frames": 1047,
+   "subtitle_chunks": [
+    {
+     "text": "では、重ねてみましょう。",
+     "start_frame": 0,
+     "end_frame": 70,
+     "highlight_tokens": [
+      "重ねると",
+      "花崗岩",
+      "堤防",
+      "3つがそろう"
+     ]
+    },
+    {
+     "text": "地質図の花崗岩の山と、天井川の位置を、",
+     "start_frame": 82,
+     "end_frame": 197,
+     "highlight_tokens": [
+      "重ねると",
+      "花崗岩",
+      "堤防",
+      "3つがそろう"
+     ]
+    },
+    {
+     "text": "1枚の地図に重ねると——。",
+     "start_frame": 197,
+     "end_frame": 277,
+     "highlight_tokens": [
+      "重ねると",
+      "花崗岩",
+      "堤防",
+      "3つがそろう"
+     ]
+    },
+    {
+     "text": "六甲でも近江でも、",
+     "start_frame": 277,
+     "end_frame": 334,
+     "highlight_tokens": [
+      "重ねると",
+      "花崗岩",
+      "堤防",
+      "3つがそろう"
+     ]
+    },
+    {
+     "text": "川は花崗岩の山から平地へ出たところで、",
+     "start_frame": 334,
+     "end_frame": 438,
+     "highlight_tokens": [
+      "重ねると",
+      "花崗岩",
+      "堤防",
+      "3つがそろう"
+     ]
+    },
+    {
+     "text": "堤防に挟まれて続いています。",
+     "start_frame": 438,
+     "end_frame": 528,
+     "highlight_tokens": [
+      "重ねると",
+      "花崗岩",
+      "堤防",
+      "3つがそろう"
+     ]
+    },
+    {
+     "text": "崩れやすい山、木を失った斜面、堤防で動けない川。",
+     "start_frame": 528,
+     "end_frame": 700,
+     "highlight_tokens": [
+      "重ねると",
+      "花崗岩",
+      "堤防",
+      "3つがそろう"
+     ]
+    },
+    {
+     "text": "この3つがそろうと、川は上がるんです。",
+     "start_frame": 700,
+     "end_frame": 809,
+     "highlight_tokens": [
+      "重ねると",
+      "花崗岩",
+      "堤防",
+      "3つがそろう"
+     ]
+    },
+    {
+     "text": "では、いったん高くなった川を、",
+     "start_frame": 830,
+     "end_frame": 910,
+     "highlight_tokens": [
+      "重ねると",
+      "花崗岩",
+      "堤防",
+      "3つがそろう"
+     ]
+    },
+    {
+     "text": "街の高さまで下ろした街は、あるのでしょうか？",
+     "start_frame": 910,
+     "end_frame": 1025,
+     "highlight_tokens": [
+      "重ねると",
+      "花崗岩",
+      "堤防",
+      "3つがそろう"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s22.wav",
+   "audio_duration_sec": 25.876,
+   "scene_duration_sec": 29.233,
+   "start_frame": 16349,
+   "duration_frames": 877,
+   "subtitle_chunks": [
+    {
+     "text": "滋賀県草津市。",
+     "start_frame": 84,
+     "end_frame": 139,
+     "highlight_tokens": [
+      "草津市",
+      "JR東海道本線",
+      "国道1号",
+      "旧草津川"
+     ]
+    },
+    {
+     "text": "かつてJR東海道本線と国道1号は、",
+     "start_frame": 149,
+     "end_frame": 258,
+     "highlight_tokens": [
+      "草津市",
+      "JR東海道本線",
+      "国道1号",
+      "旧草津川"
+     ]
+    },
+    {
+     "text": "この街で川の下をくぐっていました。",
+     "start_frame": 258,
+     "end_frame": 354,
+     "highlight_tokens": [
+      "草津市",
+      "JR東海道本線",
+      "国道1号",
+      "旧草津川"
+     ]
+    },
+    {
+     "text": "旧草津川です。",
+     "start_frame": 354,
+     "end_frame": 404,
+     "highlight_tokens": [
+      "草津市",
+      "JR東海道本線",
+      "国道1号",
+      "旧草津川"
+     ]
+    },
+    {
+     "text": "ところが、いまの空中写真を見ると、",
+     "start_frame": 414,
+     "end_frame": 506,
+     "highlight_tokens": [
+      "草津市",
+      "JR東海道本線",
+      "国道1号",
+      "旧草津川"
+     ]
+    },
+    {
+     "text": "その川筋に水は流れていません。",
+     "start_frame": 506,
+     "end_frame": 600,
+     "highlight_tokens": [
+      "草津市",
+      "JR東海道本線",
+      "国道1号",
+      "旧草津川"
+     ]
+    },
+    {
+     "text": "堤防の帯だけが、住宅地より一段高く、",
+     "start_frame": 600,
+     "end_frame": 709,
+     "highlight_tokens": [
+      "草津市",
+      "JR東海道本線",
+      "国道1号",
+      "旧草津川"
+     ]
+    },
+    {
+     "text": "街を横切っています。",
+     "start_frame": 709,
+     "end_frame": 779,
+     "highlight_tokens": [
+      "草津市",
+      "JR東海道本線",
+      "国道1号",
+      "旧草津川"
+     ]
+    },
+    {
+     "text": "川は、どこへ消えたのでしょうか？",
+     "start_frame": 779,
+     "end_frame": 867,
+     "highlight_tokens": [
+      "草津市",
+      "JR東海道本線",
+      "国道1号",
+      "旧草津川"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s23.wav",
+   "audio_duration_sec": 26.446,
+   "scene_duration_sec": 27.0,
+   "start_frame": 17226,
+   "duration_frames": 810,
+   "subtitle_chunks": [
+    {
+     "text": "答えは、2002年の付け替えです。",
+     "start_frame": 0,
+     "end_frame": 103,
+     "highlight_tokens": [
+      "2002年",
+      "放水路",
+      "新草津川",
+      "廃川"
+     ]
+    },
+    {
+     "text": "滋賀県は、草津川の流れを、",
+     "start_frame": 103,
+     "end_frame": 180,
+     "highlight_tokens": [
+      "2002年",
+      "放水路",
+      "新草津川",
+      "廃川"
+     ]
+    },
+    {
+     "text": "新しく掘った放水路へ移しました。",
+     "start_frame": 180,
+     "end_frame": 276,
+     "highlight_tokens": [
+      "2002年",
+      "放水路",
+      "新草津川",
+      "廃川"
+     ]
+    },
+    {
+     "text": "新草津川です。",
+     "start_frame": 276,
+     "end_frame": 330,
+     "highlight_tokens": [
+      "2002年",
+      "放水路",
+      "新草津川",
+      "廃川"
+     ]
+    },
+    {
+     "text": "古い川筋は廃川となり、",
+     "start_frame": 340,
+     "end_frame": 410,
+     "highlight_tokens": [
+      "2002年",
+      "放水路",
+      "新草津川",
+      "廃川"
+     ]
+    },
+    {
+     "text": "高い川床の上を水が流れることはなくなりました。",
+     "start_frame": 410,
+     "end_frame": 536,
+     "highlight_tokens": [
+      "2002年",
+      "放水路",
+      "新草津川",
+      "廃川"
+     ]
+    },
+    {
+     "text": "積もった砂を掘り下げるのではなく、",
+     "start_frame": 536,
+     "end_frame": 610,
+     "highlight_tokens": [
+      "2002年",
+      "放水路",
+      "新草津川",
+      "廃川"
+     ]
+    },
+    {
+     "text": "川そのものの通り道を変える。",
+     "start_frame": 610,
+     "end_frame": 699,
+     "highlight_tokens": [
+      "2002年",
+      "放水路",
+      "新草津川",
+      "廃川"
+     ]
+    },
+    {
+     "text": "天井川の終わらせ方は、これでした。",
+     "start_frame": 699,
+     "end_frame": 800,
+     "highlight_tokens": [
+      "2002年",
+      "放水路",
+      "新草津川",
+      "廃川"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s24.wav",
+   "audio_duration_sec": 23.467,
+   "scene_duration_sec": 24.0,
+   "start_frame": 18036,
+   "duration_frames": 720,
+   "subtitle_chunks": [
+    {
+     "text": "いま、旧草津川の堤防の跡は、",
+     "start_frame": 0,
+     "end_frame": 83,
+     "highlight_tokens": [
+      "草津川跡地公園",
+      "一段高い帯",
+      "見下ろす"
+     ]
+    },
+    {
+     "text": "草津川跡地公園として整備されています。",
+     "start_frame": 83,
+     "end_frame": 191,
+     "highlight_tokens": [
+      "草津川跡地公園",
+      "一段高い帯",
+      "見下ろす"
+     ]
+    },
+    {
+     "text": "住宅地より一段高い帯の上を、歩いて渡れる公園です。",
+     "start_frame": 191,
+     "end_frame": 348,
+     "highlight_tokens": [
+      "草津川跡地公園",
+      "一段高い帯",
+      "見下ろす"
+     ]
+    },
+    {
+     "text": "かつて川が流れていた高さに立つと、",
+     "start_frame": 348,
+     "end_frame": 438,
+     "highlight_tokens": [
+      "草津川跡地公園",
+      "一段高い帯",
+      "見下ろす"
+     ]
+    },
+    {
+     "text": "足元の街並みを見下ろす形になります。",
+     "start_frame": 438,
+     "end_frame": 548,
+     "highlight_tokens": [
+      "草津川跡地公園",
+      "一段高い帯",
+      "見下ろす"
+     ]
+    },
+    {
+     "text": "川床がどれほど持ち上がっていたのかを、",
+     "start_frame": 548,
+     "end_frame": 633,
+     "highlight_tokens": [
+      "草津川跡地公園",
+      "一段高い帯",
+      "見下ろす"
+     ]
+    },
+    {
+     "text": "体で確かめられる場所です。",
+     "start_frame": 633,
+     "end_frame": 710,
+     "highlight_tokens": [
+      "草津川跡地公園",
+      "一段高い帯",
+      "見下ろす"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s25.wav",
+   "audio_duration_sec": 29.557,
+   "scene_duration_sec": 30.1,
+   "start_frame": 18756,
+   "duration_frames": 903,
+   "subtitle_chunks": [
+    {
+     "text": "冒頭で見た、地面の高さのままの線路。",
+     "start_frame": 0,
+     "end_frame": 125,
+     "highlight_tokens": [
+      "0メートル",
+      "基準線より上",
+      "動いたのは",
+      "川でした"
+     ]
+    },
+    {
+     "text": "5本の川の断面を、",
+     "start_frame": 125,
+     "end_frame": 177,
+     "highlight_tokens": [
+      "0メートル",
+      "基準線より上",
+      "動いたのは",
+      "川でした"
+     ]
+    },
+    {
+     "text": "住宅地を0メートルの基準線にそろえて重ねると——。",
+     "start_frame": 177,
+     "end_frame": 307,
+     "highlight_tokens": [
+      "0メートル",
+      "基準線より上",
+      "動いたのは",
+      "川でした"
+     ]
+    },
+    {
+     "text": "川床の線は、どれも基準線より上に浮いています。",
+     "start_frame": 307,
+     "end_frame": 445,
+     "highlight_tokens": [
+      "0メートル",
+      "基準線より上",
+      "動いたのは",
+      "川でした"
+     ]
+    },
+    {
+     "text": "線路の線は、地面の高さのまま動いていません。",
+     "start_frame": 445,
+     "end_frame": 571,
+     "highlight_tokens": [
+      "0メートル",
+      "基準線より上",
+      "動いたのは",
+      "川でした"
+     ]
+    },
+    {
+     "text": "動いたのは、電車でも街でもなく、川でした。",
+     "start_frame": 571,
+     "end_frame": 716,
+     "highlight_tokens": [
+      "0メートル",
+      "基準線より上",
+      "動いたのは",
+      "川でした"
+     ]
+    },
+    {
+     "text": "旧草津川だけは、水の流れが、",
+     "start_frame": 716,
+     "end_frame": 802,
+     "highlight_tokens": [
+      "0メートル",
+      "基準線より上",
+      "動いたのは",
+      "川でした"
+     ]
+    },
+    {
+     "text": "その高い川床から離れています。",
+     "start_frame": 802,
+     "end_frame": 893,
+     "highlight_tokens": [
+      "0メートル",
+      "基準線より上",
+      "動いたのは",
+      "川でした"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 99,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s26.wav",
+   "audio_duration_sec": 22.998,
+   "scene_duration_sec": 26.9,
+   "start_frame": 19659,
+   "duration_frames": 807,
+   "subtitle_chunks": [
+    {
+     "text": "阪神間の川沿いを歩くと、",
+     "start_frame": 84,
+     "end_frame": 156,
+     "highlight_tokens": [
+      "上り坂",
+      "川の下をくぐるトンネル",
+      "コメント"
+     ]
+    },
+    {
+     "text": "道は川に向かって上り坂になり、線路や道路は、",
+     "start_frame": 156,
+     "end_frame": 277,
+     "highlight_tokens": [
+      "上り坂",
+      "川の下をくぐるトンネル",
+      "コメント"
+     ]
+    },
+    {
+     "text": "川の手前で地面の下へ潜ります。",
+     "start_frame": 277,
+     "end_frame": 364,
+     "highlight_tokens": [
+      "上り坂",
+      "川の下をくぐるトンネル",
+      "コメント"
+     ]
+    },
+    {
+     "text": "あなたの街にも、川の手前で道が急に下り坂になったり、",
+     "start_frame": 373,
+     "end_frame": 512,
+     "highlight_tokens": [
+      "上り坂",
+      "川の下をくぐるトンネル",
+      "コメント"
+     ]
+    },
+    {
+     "text": "川の下をくぐるトンネルがあったりしますか？",
+     "start_frame": 512,
+     "end_frame": 612,
+     "highlight_tokens": [
+      "上り坂",
+      "川の下をくぐるトンネル",
+      "コメント"
+     ]
+    },
+    {
+     "text": "地元の「川が街より高い場所」を、",
+     "start_frame": 629,
+     "end_frame": 717,
+     "highlight_tokens": [
+      "上り坂",
+      "川の下をくぐるトンネル",
+      "コメント"
+     ]
+    },
+    {
+     "text": "コメントで教えてください。",
+     "start_frame": 717,
+     "end_frame": 780,
+     "highlight_tokens": [
+      "上り坂",
+      "川の下をくぐるトンネル",
+      "コメント"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s27.wav",
+   "audio_duration_sec": 31.349,
+   "scene_duration_sec": 36.767,
+   "start_frame": 20466,
+   "duration_frames": 1103,
+   "subtitle_chunks": [
+    {
+     "text": "電車が川の底をくぐるのは、",
+     "start_frame": 0,
+     "end_frame": 76,
+     "highlight_tokens": [
+      "川の方が浮き上がった",
+      "花崗岩",
+      "堤防",
+      "高さの記録"
+     ]
+    },
+    {
+     "text": "鉄道が潜ったからではありません。",
+     "start_frame": 76,
+     "end_frame": 169,
+     "highlight_tokens": [
+      "川の方が浮き上がった",
+      "花崗岩",
+      "堤防",
+      "高さの記録"
+     ]
+    },
+    {
+     "text": "急で短い川、崩れやすい花崗岩の山、",
+     "start_frame": 169,
+     "end_frame": 279,
+     "highlight_tokens": [
+      "川の方が浮き上がった",
+      "花崗岩",
+      "堤防",
+      "高さの記録"
+     ]
+    },
+    {
+     "text": "堤防で固定された流路。",
+     "start_frame": 279,
+     "end_frame": 371,
+     "highlight_tokens": [
+      "川の方が浮き上がった",
+      "花崗岩",
+      "堤防",
+      "高さの記録"
+     ]
+    },
+    {
+     "text": "この3つがそろって、川の方が浮き上がったからです。",
+     "start_frame": 371,
+     "end_frame": 517,
+     "highlight_tokens": [
+      "川の方が浮き上がった",
+      "花崗岩",
+      "堤防",
+      "高さの記録"
+     ]
+    },
+    {
+     "text": "芦屋の上り坂も、草津の高い公園も、",
+     "start_frame": 517,
+     "end_frame": 630,
+     "highlight_tokens": [
+      "川の方が浮き上がった",
+      "花崗岩",
+      "堤防",
+      "高さの記録"
+     ]
+    },
+    {
+     "text": "その高さの記録です。",
+     "start_frame": 630,
+     "end_frame": 704,
+     "highlight_tokens": [
+      "川の方が浮き上がった",
+      "花崗岩",
+      "堤防",
+      "高さの記録"
+     ]
+    },
+    {
+     "text": "ご視聴ありがとうございました。",
+     "start_frame": 704,
+     "end_frame": 786,
+     "highlight_tokens": [
+      "川の方が浮き上がった",
+      "花崗岩",
+      "堤防",
+      "高さの記録"
+     ]
+    },
+    {
+     "text": "この動画が役に立ったら、",
+     "start_frame": 786,
+     "end_frame": 849,
+     "highlight_tokens": [
+      "川の方が浮き上がった",
+      "花崗岩",
+      "堤防",
+      "高さの記録"
+     ]
+    },
+    {
+     "text": "高評価とチャンネル登録をお願いします。",
+     "start_frame": 849,
+     "end_frame": 947,
+     "highlight_tokens": [
+      "川の方が浮き上がった",
+      "花崗岩",
+      "堤防",
+      "高さの記録"
+     ]
+    }
+   ]
+  }
+ ]
+}

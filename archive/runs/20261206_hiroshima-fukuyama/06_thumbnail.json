@@ -1,0 +1,279 @@
+{
+ "badge_text": "逆転の謎",
+ "bottom_impact": "73万差でも勝つ理由",
+ "color_scheme": "yellow_red",
+ "concept": "illustration_compare",
+ "ctr_estimate": 9,
+ "ctr_reason": "3都市の数字比較と逆転の謎がスマホでも直感的",
+ "emphasis_word": "73万差",
+ "illustration_elements": {
+  "compare_items": [
+   {
+    "highlight": false,
+    "icon": "skyscraper",
+    "label": "広島市",
+    "lat": 34.3853,
+    "lon": 132.4553,
+    "position": "auto",
+    "scale": "large",
+    "tag_text": "117万人"
+   },
+   {
+    "highlight": true,
+    "icon": "building",
+    "label": "福山市",
+    "lat": 34.4859,
+    "lon": 133.3623,
+    "position": "auto",
+    "scale": "medium",
+    "tag_text": "44万人"
+   },
+   {
+    "highlight": false,
+    "icon": "port",
+    "label": "高松市",
+    "lat": 34.3428,
+    "lon": 134.0466,
+    "position": "auto",
+    "scale": "small",
+    "tag_text": "40.7万人"
+   }
+  ],
+  "highlight_region_name": "福山市",
+  "motif": "compare_buildings",
+  "neighbor_labels": [
+   "岡山市"
+  ],
+  "pointer_arrow": false
+ },
+ "map_callout": "中四国5位の工業都市",
+ "question_mark_accent": true,
+ "rationale": "広島市・福山市・高松市の3都市を数値カードと規模差イラストで並べ、73万差と県都超えのギャップを一瞬で伝える比較案。",
+ "selected_scene_id": "s25",
+ "text_layout": "outlined",
+ "top_hook": "広島より小さい福山が",
+ "variant_id": "v2",
+ "visual_style": "illustrated_compare",
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [
+   "広島県"
+  ],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "variants": [
+  {
+   "badge_text": "県境の謎",
+   "bottom_impact": "広島に73万人の差",
+   "boundary_overlay": {
+    "mode": "on",
+    "level": "prefecture",
+    "emphasize": [
+     "広島県",
+     "岡山県"
+    ],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true,
+    "label_names": [
+     "広島県",
+     "岡山県"
+    ]
+   },
+   "color_scheme": "yellow_red",
+   "concept": "map_focus",
+   "ctr_estimate": 8,
+   "ctr_reason": "県境と両市の位置・73万人差が地図で一目で伝わる",
+   "emphasis_word": "73万人",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": false,
+      "icon": "skyscraper",
+      "label": "広島市",
+      "lat": 34.3853,
+      "lon": 132.4553,
+      "position": "left",
+      "scale": "large",
+      "tag_text": "117万人"
+     },
+     {
+      "highlight": true,
+      "icon": "building",
+      "label": "福山市",
+      "lat": 34.4859,
+      "lon": 133.3623,
+      "position": "right",
+      "scale": "medium",
+      "tag_text": "44万人"
+     }
+    ],
+    "highlight_region_name": "福山市",
+    "motif": "compare_buildings",
+    "neighbor_labels": [
+     "岡山市",
+     "高松市"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "瀬戸内2大都市",
+   "question_mark_accent": true,
+   "rationale": "明るい色別標高図に広島・岡山の県境線と両市の実座標ビルイラストを置き、位置関係と73万人差を直感的に見せる王道案。",
+   "selected_scene_id": "s01",
+   "text_layout": "outlined",
+   "top_hook": "岡山に近い福山と",
+   "variant_id": "v1",
+   "visual_style": "illustrated_map"
+  },
+  {
+   "badge_text": "逆転の謎",
+   "bottom_impact": "73万差でも勝つ理由",
+   "color_scheme": "yellow_red",
+   "concept": "illustration_compare",
+   "ctr_estimate": 9,
+   "ctr_reason": "3都市の数字比較と逆転の謎がスマホでも直感的",
+   "emphasis_word": "73万差",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": false,
+      "icon": "skyscraper",
+      "label": "広島市",
+      "lat": 34.3853,
+      "lon": 132.4553,
+      "position": "auto",
+      "scale": "large",
+      "tag_text": "117万人"
+     },
+     {
+      "highlight": true,
+      "icon": "building",
+      "label": "福山市",
+      "lat": 34.4859,
+      "lon": 133.3623,
+      "position": "auto",
+      "scale": "medium",
+      "tag_text": "44万人"
+     },
+     {
+      "highlight": false,
+      "icon": "port",
+      "label": "高松市",
+      "lat": 34.3428,
+      "lon": 134.0466,
+      "position": "auto",
+      "scale": "small",
+      "tag_text": "40.7万人"
+     }
+    ],
+    "highlight_region_name": "福山市",
+    "motif": "compare_buildings",
+    "neighbor_labels": [
+     "岡山市"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "中四国5位の工業都市",
+   "question_mark_accent": true,
+   "rationale": "広島市・福山市・高松市の3都市を数値カードと規模差イラストで並べ、73万差と県都超えのギャップを一瞬で伝える比較案。",
+   "selected_scene_id": "s25",
+   "text_layout": "outlined",
+   "top_hook": "広島より小さい福山が",
+   "variant_id": "v2",
+   "visual_style": "illustrated_compare",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [
+     "広島県"
+    ],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   }
+  },
+  {
+   "badge_text": "港と県境",
+   "bottom_impact": "広島と73万人差の謎",
+   "color_scheme": "yellow_red",
+   "concept": "hook_banner",
+   "ctr_estimate": 7,
+   "ctr_reason": "白赤2段バナーで県都と非県都の対比を強く訴求",
+   "emphasis_word": "73万人",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": false,
+      "icon": "skyscraper",
+      "label": "広島市",
+      "lat": 34.3853,
+      "lon": 132.4553,
+      "position": "auto",
+      "scale": "large",
+      "tag_text": "117万人"
+     },
+     {
+      "highlight": true,
+      "icon": "building",
+      "label": "福山市",
+      "lat": 34.4859,
+      "lon": 133.3623,
+      "position": "auto",
+      "scale": "medium",
+      "tag_text": "44万人"
+     }
+    ],
+    "highlight_region_name": "福山市",
+    "motif": "bullseye_pins",
+    "neighbor_labels": [
+     "広島市",
+     "笠岡市"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "福山・笠岡の臨海部",
+   "question_mark_accent": true,
+   "rationale": "白帯と赤帯の2段バナーで「県都ではない福山」と「73万人差」の疑問を強く打ち出す高コントラスト案。",
+   "selected_scene_id": "s04",
+   "text_layout": "banner",
+   "top_hook": "なぜ県都じゃない福山",
+   "variant_id": "v3",
+   "visual_style": "banner_impact",
+   "boundary_overlay": {
+    "mode": "on",
+    "level": "prefecture",
+    "emphasize": [
+     "広島県"
+    ],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   }
+  }
+ ],
+ "recommended_index": 1,
+ "youtube_titles": {
+  "options": [
+   {
+    "pattern": "question",
+    "rationale": "実測勝ち構文「常識の肩書き（県都）＋逆転」を冒頭22字に置き、後半で両市の比較実数117万人と44万人を補完する。",
+    "title": "なぜ県都・広島に次ぐ福山は工業で上回るのか？ 117万人と44万人を分けた港と県境"
+   },
+   {
+    "pattern": "contrast",
+    "rationale": "両市の人口実数を冒頭に並べて規模差を示しつつ、県都・高松超えの事実で意外性を作る対比型。",
+    "title": "広島市117万人と福山市44万人を分けた決定的な差。県都ではないのに高松を超えた巨大工業都市の正体"
+   },
+   {
+    "pattern": "number_gap",
+    "rationale": "サムネに載せない「2.66倍」を冒頭に置き、日本一の製鉄所という別の切り口でクリックを誘う数字ギャップ型。",
+    "title": "同じ広島県で2.66倍もの人口差。なぜ福山市は44万人でも日本一の製鉄所を抱える大都市に育ったのか"
+   },
+   {
+    "pattern": "reveal",
+    "rationale": "明治期の岡山県所属や宇品築港など、人口差と工業都市化の背景にある歴史的転換点を予告する種明かし型。",
+    "title": "岡山県だった福山が広島へ移った日。117万人と44万人の大差を生んだ「宇品築港」と県境またぐ製鉄所"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

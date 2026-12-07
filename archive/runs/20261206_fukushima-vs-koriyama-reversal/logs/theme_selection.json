@@ -1,0 +1,217 @@
+{
+ "mode": "auto_claude",
+ "candidates": [
+  {
+   "title": "なぜ県都・福島より郡山の方が人口が多い？ 33万人と28万人を分けた水路と鉄道の差",
+   "theme_slug": "fukushima-vs-koriyama-reversal",
+   "region": "東北（福島県）",
+   "target_place": "福島県福島市・郡山市",
+   "core_paradox": "県庁所在地の福島市より、県庁のない郡山市の方が約5万人多い",
+   "hypothesis_hook": "県庁・城下町の福島は、安積疏水と鉄道の結節点・郡山に、いつどの物差しで抜かれたのか",
+   "primary_sources_hint": "国勢調査（旧市域換算の人口推移）、国土地理院標高タイル・迅速測図、国土数値情報（鉄道）、安積疏水の公文書・市史",
+   "novelty_reason": "福島・郡山は過去に未制作で東北の地方中核都市。県都の肩書き＋逆転の実測ヒット型に合致。盆地の城下町と台地の開拓都市という地形差を標高図1枚で示せる。",
+   "format_type": "versus_compare",
+   "hook_angle": "fallen_number_one",
+   "genre": "versus",
+   "reveal_layers": [
+    "elevation",
+    "transport",
+    "statistics",
+    "old_map"
+   ],
+   "featured_places": [
+    "福島県福島市",
+    "福島県郡山市"
+   ],
+   "key_question": "県庁のある福島市が、なぜ県庁のない郡山市に人口で抜かれたのか。",
+   "thumbnail_hook": "県都より郡山が？",
+   "scores": {
+    "gap": 5,
+    "myth_bust": 4,
+    "map_reveal": 4,
+    "relatability": 4,
+    "verifiability": 5,
+    "freshness": 5
+   }
+  },
+  {
+   "title": "なぜ県都・前橋より高崎の方が人口が多い？ 33万人と37万人を分けた分岐駅と新幹線",
+   "theme_slug": "maebashi-vs-takasaki-junction",
+   "region": "関東（群馬県）",
+   "target_place": "群馬県前橋市・高崎市",
+   "core_paradox": "県庁所在地の前橋より、鉄道の分岐駅を持つ高崎の方が大きい",
+   "hypothesis_hook": "上越・北陸新幹線と信越線の分岐が、県庁の街を追い越した",
+   "primary_sources_hint": "国勢調査、国土数値情報（鉄道・行政区域）、国土地理院の利根川旧河道・標高図、県史・市史",
+   "novelty_reason": "高崎は〇選で触れたが対比は未制作。インフラ分岐が主軸で切り口が異なる。",
+   "format_type": "versus_compare",
+   "hook_angle": "infrastructure_fork",
+   "genre": "versus",
+   "reveal_layers": [
+    "transport",
+    "statistics",
+    "elevation"
+   ],
+   "featured_places": [
+    "群馬県前橋市",
+    "群馬県高崎市"
+   ],
+   "key_question": "県庁を持つ前橋が、なぜ鉄道の街・高崎に人口で抜かれたのか。",
+   "thumbnail_hook": "県都より高崎が？",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 4,
+    "map_reveal": 4,
+    "relatability": 4,
+    "verifiability": 5,
+    "freshness": 3
+   }
+  },
+  {
+   "title": "なぜ室蘭は苫小牧に抜かれた？ 鉄の街から港の街へ逆転した北海道の室蘭と苫小牧の差",
+   "theme_slug": "muroran-vs-tomakomai",
+   "region": "北海道（胆振）",
+   "target_place": "北海道室蘭市・苫小牧市",
+   "core_paradox": "かつて道内有数の工業都市だった室蘭が、隣の苫小牧に人口で大差をつけられた",
+   "hypothesis_hook": "天然の良港と掘り込み港という、地形の逆転が分けたのか",
+   "primary_sources_hint": "国勢調査、国土地理院旧版空中写真・標高図、苫小牧港開発の公文書、市史",
+   "novelty_reason": "北海道の港湾工業都市対比は未制作。新旧空中写真で掘り込み港が見える。",
+   "format_type": "versus_compare",
+   "hook_angle": "fallen_number_one",
+   "genre": "versus",
+   "reveal_layers": [
+    "aerial_old_new",
+    "transport",
+    "statistics"
+   ],
+   "featured_places": [
+    "北海道室蘭市",
+    "北海道苫小牧市"
+   ],
+   "key_question": "天然の良港を持つ室蘭が、なぜ人工の港の苫小牧に抜かれたのか。",
+   "thumbnail_hook": "室蘭が抜かれた？",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 4,
+    "map_reveal": 5,
+    "relatability": 3,
+    "verifiability": 4,
+    "freshness": 5
+   }
+  },
+  {
+   "title": "なぜ県都・津より四日市の方が人口が多い？ 27万人と31万人を分けた港と工業の差",
+   "theme_slug": "tsu-vs-yokkaichi",
+   "region": "東海（三重県）",
+   "target_place": "三重県津市・四日市市",
+   "core_paradox": "県庁所在地の津より、港湾工業都市の四日市の方が大きい",
+   "hypothesis_hook": "城下町の津と、港と鉄道の四日市を分けた分岐点",
+   "primary_sources_hint": "国勢調査（合併換算）、国土数値情報、旧版地形図、市史",
+   "novelty_reason": "三重の対比は未制作だが四日市は〇選に登場済みで新鮮さはやや低い。",
+   "format_type": "versus_compare",
+   "hook_angle": "counterintuitive_stat",
+   "genre": "versus",
+   "reveal_layers": [
+    "transport",
+    "statistics",
+    "boundary"
+   ],
+   "featured_places": [
+    "三重県津市",
+    "三重県四日市市"
+   ],
+   "key_question": "県庁のある津が、なぜ四日市に人口で抜かれたのか。",
+   "thumbnail_hook": "県都より四日市？",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 3,
+    "map_reveal": 3,
+    "relatability": 3,
+    "verifiability": 4,
+    "freshness": 3
+   }
+  },
+  {
+   "title": "なぜ県都・佐賀より県外の久留米の方が人口が多い？ 23万人と30万人を分けた鳥栖の分岐",
+   "theme_slug": "saga-vs-kurume",
+   "region": "九州（佐賀・福岡）",
+   "target_place": "佐賀県佐賀市・福岡県久留米市",
+   "core_paradox": "県境をまたぐと、県都より隣県の街の方が大きい",
+   "hypothesis_hook": "福岡への近さと筑後川・鉄道の分岐が、県都の人口を分けた",
+   "primary_sources_hint": "国勢調査、国土地理院標高図・水系、国土数値情報（鉄道・行政区域）",
+   "novelty_reason": "県境をまたぐ比較で九州の過去回と違う視点。ただし条件が似た2都市かは弱い。",
+   "format_type": "versus_compare",
+   "hook_angle": "counterintuitive_stat",
+   "genre": "versus",
+   "reveal_layers": [
+    "hydrology",
+    "transport",
+    "boundary"
+   ],
+   "featured_places": [
+    "佐賀県佐賀市",
+    "福岡県久留米市"
+   ],
+   "key_question": "県都の佐賀が、なぜ隣県の久留米より小さいのか。",
+   "thumbnail_hook": "県都が負ける？",
+   "scores": {
+    "gap": 3,
+    "myth_bust": 3,
+    "map_reveal": 4,
+    "relatability": 3,
+    "verifiability": 4,
+    "freshness": 4
+   }
+  }
+ ],
+ "selected_index": 0,
+ "selected_theme": {
+  "title": "なぜ県都・福島より郡山の方が人口が多い？ 33万人と28万人を分けた水路と鉄道の差",
+  "theme_slug": "fukushima-vs-koriyama-reversal",
+  "region": "東北（福島県）",
+  "target_place": "福島県福島市・郡山市",
+  "core_paradox": "県庁所在地の福島市より、県庁のない郡山市の方が約5万人多い",
+  "key_question": "県庁のある福島市が、なぜ県庁のない郡山市に人口で抜かれたのか。",
+  "format_type": "versus_compare",
+  "hook_angle": "fallen_number_one",
+  "genre": "versus",
+  "reveal_layers": [
+   "elevation",
+   "transport",
+   "statistics",
+   "old_map"
+  ],
+  "featured_places": [
+   "福島県福島市",
+   "福島県郡山市"
+  ],
+  "thumbnail_hook": "県都より郡山が？"
+ },
+ "ranking": [
+  {
+   "index": 0,
+   "title": "なぜ県都・福島より郡山の方が人口が多い？ 33万人と28万人を分けた水路と鉄道の差",
+   "score": 29.55
+  },
+  {
+   "index": 1,
+   "title": "なぜ県都・前橋より高崎の方が人口が多い？ 33万人と37万人を分けた分岐駅と新幹線",
+   "score": 26.9
+  },
+  {
+   "index": 2,
+   "title": "なぜ室蘭は苫小牧に抜かれた？ 鉄の街から港の街へ逆転した北海道の室蘭と苫小牧の差",
+   "score": 26.8
+  },
+  {
+   "index": 4,
+   "title": "なぜ県都・佐賀より県外の久留米の方が人口が多い？ 23万人と30万人を分けた鳥栖の分岐",
+   "score": 23.6
+  },
+  {
+   "index": 3,
+   "title": "なぜ県都・津より四日市の方が人口が多い？ 27万人と31万人を分けた港と工業の差",
+   "score": 22.7
+  }
+ ],
+ "genre": "versus"
+}

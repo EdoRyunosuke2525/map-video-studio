@@ -1,0 +1,719 @@
+{
+ "generated_at": "2026-12-06T13:42:33.398750+09:00",
+ "video_title": "道内最大だった函館は、なぜ札幌の8分の1に？ 港・本府・線路が分けた172万人の差",
+ "target_place": "北海道函館市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(42.4, 141.0), zoom=7"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "global",
+    "s05"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z7_42_40000_141_00000.png",
+   "notes": "zoom=7, center=(42.4, 141.0)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s09",
+    "s23",
+    "s26",
+    "s30"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s06",
+    "s23",
+    "s30"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02",
+    "s07",
+    "s11",
+    "s15",
+    "s19",
+    "s21",
+    "s25",
+    "s28"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z7_42_40000_141_00000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03",
+    "s10",
+    "s14",
+    "s18",
+    "s20"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z7_42_45000_140_85000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s04",
+    "s08",
+    "s12",
+    "s16",
+    "s17",
+    "s24",
+    "s29"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z7_42_50000_140_90000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 最適化ベクトルタイル（海岸線 / experimental_bvmap coastline）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/vt.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Coastline: 函館湾の海岸線"
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s13",
+    "s22"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z7_42_42000_141_00000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s13",
+    "s22"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 函館市"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s26"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_41_90450_140_64840.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "aerial_photo",
+   "title": "NASA VIIRS Black Marble（夜間光衛星タイル）",
+   "publisher_or_institution": "NASA EOSDIS GIBS",
+   "year": "",
+   "url": "https://earthdata.nasa.gov/gibs",
+   "license": "Public Domain (NASA EOSDIS GIBS)",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s27"
+   ],
+   "local_path": "04_assets/maps/gsi_viirs_black_marble_z7_42_55000_141_10000.png",
+   "notes": "VIIRS Black Marble mosaic"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s27"
+   ],
+   "local_path": "04_assets/maps/nightlights_s27.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s27"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Night-light prefecture boundaries"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "国勢調査（1920年・1940年・1980年・2015年・2020年 市区町村別人口）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "1920〜2020",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s08",
+    "s17",
+    "s21",
+    "s22",
+    "s27",
+    "s28"
+   ],
+   "local_path": "",
+   "notes": "1920年の函館・小樽・札幌の人口、1940年の札幌と函館の順位逆転、1980年の函館ピーク、2015→2020年の函館・札幌の増減を引く。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "modern_map",
+   "title": "地理院地図（標高・色別標高図・陰影起伏図・空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "現在",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s09",
+    "s13",
+    "s23",
+    "s26",
+    "s29",
+    "s30"
+   ],
+   "local_path": "",
+   "notes": "函館山の標高334m、陸繋砂州の地形、函館〜札幌の直線距離、津軽海峡の幅を計測。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "local_history",
+   "title": "函館市史（デジタル版）",
+   "publisher_or_institution": "函館市中央図書館",
+   "year": "各巻",
+   "url": "https://archives.c.fun.ac.jp/hakodateshishi/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s07",
+    "s09",
+    "s10",
+    "s11",
+    "s20",
+    "s24",
+    "s28"
+   ],
+   "local_path": "",
+   "notes": "宇須岸館、高田屋嘉兵衛の択捉航路、開港、函館大火の記述を引く。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "primary_document",
+   "title": "国立公文書館デジタルアーカイブ（開拓使関係公文書・条約関係）",
+   "publisher_or_institution": "国立公文書館",
+   "year": "1854〜1886",
+   "url": "https://www.digital.archives.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s11",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s28"
+   ],
+   "local_path": "",
+   "notes": "1869年の開拓使設置、1882〜1886年の三県一局から北海道庁への変遷、1859年の開港関係の記録を引く。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "primary_document",
+   "title": "アジア歴史資料センター（条約・開港関係）",
+   "publisher_or_institution": "国立公文書館 アジア歴史資料センター",
+   "year": "1854〜1859",
+   "url": "https://www.jacar.archives.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "",
+   "notes": "日米和親条約・日米修好通商条約と箱館開港の記述ポイント。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "primary_document",
+   "title": "国立国会図書館デジタルコレクション（鉄道史・北海道史資料）",
+   "publisher_or_institution": "国立国会図書館",
+   "year": "1880〜1930",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s12",
+    "s18",
+    "s19",
+    "s22"
+   ],
+   "local_path": "",
+   "notes": "幌内鉄道（1880年）、函館〜小樽間全通（1904年）の資料と、旧版の北海道鉄道路線図を探す。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "other",
+   "title": "北海道新幹線・青函トンネル資料",
+   "publisher_or_institution": "鉄道・運輸機構",
+   "year": "1988〜2016",
+   "url": "https://www.jrtt.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s04",
+    "s23",
+    "s25",
+    "s26",
+    "s28",
+    "s30"
+   ],
+   "local_path": "",
+   "notes": "青函トンネル全長53.85km（1988年）と新青森〜新函館北斗間開業（2016年）、新函館北斗〜函館間の距離の記述を確認する。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "statistics",
+   "title": "国土数値情報（行政区域・鉄道）",
+   "publisher_or_institution": "国土交通省",
+   "year": "各年",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03",
+    "s13",
+    "s18",
+    "s19",
+    "s22"
+   ],
+   "local_path": "",
+   "notes": "現市域の境界と現在の鉄道ネットワークを地図化し、旧版地図に重ねる。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "historical_map",
+   "title": "箱館港の古地図",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "幕末〜明治初期",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "primary_document",
+   "title": "開拓使関係公文書（要旨）",
+   "publisher_or_institution": "国立公文書館",
+   "year": "1869〜1886",
+   "url": "https://www.digital.archives.go.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "",
+   "notes": "開拓使・三県・北海道庁 / 中心は段階的に札幌へ",
+   "citation_text": "国立公文書館デジタルアーカイブ 開拓使関係公文書より要旨"
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "archival_photo",
+   "title": "北方資料データベース",
+   "publisher_or_institution": "北海道大学附属図書館",
+   "year": "現在",
+   "url": "https://www2.lib.hokudai.ac.jp/hoppodb/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "historical_map",
+   "title": "北海道鉄道路線図",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "明治後期",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "statistics",
+   "title": "災害をもたらした気象事例（洞爺丸台風）",
+   "publisher_or_institution": "気象庁",
+   "year": "1954",
+   "url": "https://www.data.jma.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "archival_photo",
+   "title": "Kanemori Red Brick Warehouse and La Vista Hakodate Bay.jpg",
+   "publisher_or_institution": "掬茶 (Wikimedia Commons)",
+   "year": "2024",
+   "url": "https://commons.wikimedia.org/wiki/File:Kanemori_Red_Brick_Warehouse_and_La_Vista_Hakodate_Bay.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/images/s02.jpg",
+   "notes": "資料・写真: 掬茶 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "archival_photo",
+   "title": "Hokkaido Sapporo Odori Park.jpg",
+   "publisher_or_institution": "Nkns (Wikimedia Commons)",
+   "year": "2004",
+   "url": "https://commons.wikimedia.org/wiki/File:Hokkaido_Sapporo_Odori_Park.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/images/s02_secondary.jpg",
+   "notes": "資料・写真: Nkns / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "ai_illustration",
+   "title": "Hakodateyama and tombolo relief map from GSI data.png",
+   "publisher_or_institution": "Peka (Wikimedia Commons)",
+   "year": "2025",
+   "url": "https://commons.wikimedia.org/wiki/File:Hakodateyama_and_tombolo_relief_map_from_GSI_data.png",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "04_assets/images/s07_illustration.png",
+   "notes": "イラスト: Peka / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "archival_photo",
+   "title": "北海道道675号立待岬函館停車場線・中央分離帯に設置の高田屋嘉兵衛像.jpg",
+   "publisher_or_institution": "BATACHAN (Wikimedia Commons)",
+   "year": "2018",
+   "url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E6%B5%B7%E9%81%93%E9%81%93675%E5%8F%B7%E7%AB%8B%E5%BE%85%E5%B2%AC%E5%87%BD%E9%A4%A8%E5%81%9C%E8%BB%8A%E5%A0%B4%E7%B7%9A%E3%83%BB%E4%B8%AD%E5%A4%AE%E5%88%86%E9%9B%A2%E5%B8%AF%E3%81%AB%E8%A8%AD%E7%BD%AE%E3%81%AE%E9%AB%98%E7%94%B0%E5%B1%8B%E5%98%89%E5%85%B5%E8%A1%9B%E5%83%8F.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s10"
+   ],
+   "local_path": "04_assets/images/s10.jpg",
+   "notes": "資料・写真: BATACHAN / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "General View of Hakodate Port from Ezo Nisshi vol3 by Matsuura Takeshiro (Hakodate City Central Library).jpg",
+   "publisher_or_institution": "Matsuura Takeshiro 松浦武四郎 (1818-1888) (Wikimedia Commons)",
+   "year": "",
+   "url": "https://commons.wikimedia.org/wiki/File:General_View_of_Hakodate_Port_from_Ezo_Nisshi_vol3_by_Matsuura_Takeshiro_(Hakodate_City_Central_Library).jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "04_assets/images/s12.jpg",
+   "notes": "資料・写真: Matsuura Takeshiro 松浦武四郎 (1818-1888) / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "archival_photo",
+   "title": "Eto Shimpei and Shima as fugitives 1874.jpg",
+   "publisher_or_institution": "Unknown (Wikimedia Commons)",
+   "year": "1874",
+   "url": "https://commons.wikimedia.org/wiki/File:Eto_Shimpei_and_Shima_as_fugitives_1874.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "04_assets/images/s14.jpg",
+   "notes": "資料・写真: Unknown / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "archival_photo",
+   "title": "Sapporo Clock Tower Hokkaido Japan 2.jpg",
+   "publisher_or_institution": "Unknown (Wikimedia Commons)",
+   "year": "",
+   "url": "https://commons.wikimedia.org/wiki/File:Sapporo_Clock_Tower_Hokkaido_Japan_2.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "04_assets/images/s16.jpg",
+   "notes": "資料・写真: Unknown / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "archival_photo",
+   "title": "1925 Taisho 14 Japanese Panoramic Railroad Atlas - Geographicus - RailroadGuide-taisho14-1925.jpg",
+   "publisher_or_institution": "http://www.geographicus.com/mm5/cartographers/ (Wikimedia Commons)",
+   "year": "1925",
+   "url": "https://commons.wikimedia.org/wiki/File:1925_Taisho_14_Japanese_Panoramic_Railroad_Atlas_-_Geographicus_-_RailroadGuide-taisho14-1925.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "04_assets/images/s19.jpg",
+   "notes": "資料・写真: http://www.geographicus.com/mm5/cartographers/ / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "archival_photo",
+   "title": "函館大火史",
+   "publisher_or_institution": "函館消防本部 編 (国立国会図書館デジタルコレクション)",
+   "year": "1937",
+   "url": "https://dl.ndl.go.jp/pid/1257301",
+   "license": "国立国会図書館デジタルコレクション（保護期間満了・インターネット公開）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "04_assets/images/s20.jpg",
+   "notes": "資料: 函館大火史（国立国会図書館デジタルコレクション）"
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "archival_photo",
+   "title": "Mashu Maru at Hakodate in winter.jpg",
+   "publisher_or_institution": "掬茶 (Wikimedia Commons)",
+   "year": "2023",
+   "url": "https://commons.wikimedia.org/wiki/File:Mashu_Maru_at_Hakodate_in_winter.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "04_assets/images/s24.jpg",
+   "notes": "資料・写真: 掬茶 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-039",
+   "category": "ai_illustration",
+   "title": "Seikan-tunnel-north-side-entrance 20130820 125614.jpg",
+   "publisher_or_institution": "Amayagan (Wikimedia Commons)",
+   "year": "2013",
+   "url": "https://commons.wikimedia.org/wiki/File:Seikan-tunnel-north-side-entrance_20130820_125614.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s25"
+   ],
+   "local_path": "04_assets/images/s25_illustration.png",
+   "notes": "イラスト: Amayagan / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-040",
+   "category": "archival_photo",
+   "title": "Hokkaido Hakodate night view xl.jpg",
+   "publisher_or_institution": "洞内定晴 (Wikimedia Commons)",
+   "year": "",
+   "url": "https://commons.wikimedia.org/wiki/File:Hokkaido_Hakodate_night_view_xl.jpg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s29"
+   ],
+   "local_path": "04_assets/images/s29.jpg",
+   "notes": "資料・写真: 洞内定晴 / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-041",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

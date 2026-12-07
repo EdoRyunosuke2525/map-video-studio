@@ -1,0 +1,223 @@
+{
+ "mode": "auto_claude",
+ "candidates": [
+  {
+   "title": "なぜ県庁所在地なのに新幹線が来ない？ 地図で見える「新幹線空白の県都」5選",
+   "theme_slug": "shinkansen-less-capitals-5",
+   "region": "全国（近畿・山陰・九州・東海）",
+   "target_place": "新幹線駅のない県庁所在地5市（津市・和歌山市・松江市・鳥取市・宮崎市）",
+   "core_paradox": "県庁所在地という肩書きがあるのに、新幹線駅がない県都が5つある。",
+   "hypothesis_hook": "答えは人口ではなく、整備計画の路線ルートと山・海岸線の地形にあるのではないか。",
+   "primary_sources_hint": "全国新幹線鉄道整備法・基本計画/整備計画の路線図、国土数値情報(鉄道)、国勢調査、国土地理院標高タイル",
+   "novelty_reason": "過去の「孤立新幹線駅」とは逆の『駅がない県都』で、肩書きが裏切られる型。直近形式(boundary/versus/single)と別形式かつ別切り口。",
+   "format_type": "multi_city_list",
+   "hook_angle": "infrastructure_fork",
+   "genre": "ranking_list",
+   "featured_places": [
+    "津市",
+    "和歌山市",
+    "松江市",
+    "鳥取市",
+    "宮崎市"
+   ],
+   "reveal_layers": [
+    "transport",
+    "elevation",
+    "statistics"
+   ],
+   "key_question": "なぜ人口20万〜40万人の県都が、新幹線ネットワークから外れたのか。",
+   "thumbnail_hook": "県都なのに新幹線なし",
+   "scores": {
+    "gap": 5,
+    "myth_bust": 4,
+    "map_reveal": 4,
+    "relatability": 5,
+    "verifiability": 4,
+    "freshness": 5
+   }
+  },
+  {
+   "title": "なぜ火山の真下の鹿児島市に59万人？ 桜島と灰の街が選んだ立地",
+   "theme_slug": "kagoshima-sakurajima-city",
+   "region": "九州（鹿児島県）",
+   "target_place": "鹿児島県鹿児島市",
+   "core_paradox": "噴火を繰り返す桜島を目の前に、59万人の大都市が成立している。",
+   "hypothesis_hook": "シラス台地と錦江湾の港の地形が、危険と立地の価値を両立させたのでは。",
+   "primary_sources_hint": "国土地理院標高タイル・陰影起伏図、気象庁火山資料、国勢調査、鹿児島市史",
+   "novelty_reason": "過去に火山直下の都市はなく、extreme_site系でも未扱いの地域。",
+   "format_type": "single_deep_dive",
+   "hook_angle": "extreme_site_big_city",
+   "genre": "why_paradox",
+   "featured_places": [
+    "鹿児島市",
+    "桜島"
+   ],
+   "reveal_layers": [
+    "elevation",
+    "hydrology",
+    "statistics"
+   ],
+   "key_question": "なぜ桜島の目の前に九州有数の都市が育ったのか。",
+   "thumbnail_hook": "火山の真下に59万人",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 3,
+    "map_reveal": 4,
+    "relatability": 3,
+    "verifiability": 4,
+    "freshness": 4
+   }
+  },
+  {
+   "title": "なぜ県庁所在地・福島より郡山の方が人口が多い？ 32万人と27万人を分けた鉄道と盆地",
+   "theme_slug": "koriyama-vs-fukushima",
+   "region": "東北（福島県）",
+   "target_place": "福島県郡山市・福島市",
+   "core_paradox": "県都・福島市より、県の中央にある郡山市の方が人口が多い。",
+   "hypothesis_hook": "鉄道の結節点と安積疏水の開拓が県都の座とは別の集積を生んだのでは。",
+   "primary_sources_hint": "国勢調査(旧市域補正)、安積疏水資料、国土数値情報(鉄道)、国土地理院標高タイル",
+   "novelty_reason": "県都vs非県都の逆転型だが、東北の別地域・別の主因(疏水開拓と鉄道)。",
+   "format_type": "versus_compare",
+   "hook_angle": "counterintuitive_stat",
+   "genre": "versus",
+   "featured_places": [
+    "郡山市",
+    "福島市"
+   ],
+   "reveal_layers": [
+    "transport",
+    "elevation",
+    "statistics",
+    "old_map"
+   ],
+   "key_question": "県庁を持たない郡山が、なぜ福島市を追い越したのか。",
+   "thumbnail_hook": "県都より郡山が多い？",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 4,
+    "map_reveal": 4,
+    "relatability": 4,
+    "verifiability": 4,
+    "freshness": 3
+   }
+  },
+  {
+   "title": "なぜ大阪府の端が兵庫と京都に食い込む？ 古地図で解く能勢の境界ミステリー",
+   "theme_slug": "nose-osaka-border",
+   "region": "近畿（大阪府・京都府・兵庫県）",
+   "target_place": "大阪府豊能郡能勢町",
+   "core_paradox": "大阪府なのに、北端の能勢町は山あいで京都・兵庫に囲まれて突き出している。",
+   "hypothesis_hook": "摂津国の旧国境と川筋が、現在の府県境にそのまま残っているのでは。",
+   "primary_sources_hint": "旧版地形図、国土数値情報(行政区域)、国土地理院標高タイル、能勢町史",
+   "novelty_reason": "近畿の府県境は未扱いで、町田・馬籠等と別地域・別の仕組み。",
+   "format_type": "boundary_mystery",
+   "hook_angle": "unnatural_border",
+   "genre": "border_mystery",
+   "featured_places": [
+    "能勢町"
+   ],
+   "reveal_layers": [
+    "boundary",
+    "old_map",
+    "hydrology"
+   ],
+   "key_question": "なぜ能勢は大阪府として北へ突き出しているのか。",
+   "thumbnail_hook": "大阪の飛び出し",
+   "scores": {
+    "gap": 3,
+    "myth_bust": 3,
+    "map_reveal": 4,
+    "relatability": 3,
+    "verifiability": 3,
+    "freshness": 3
+   }
+  },
+  {
+   "title": "なぜ川の下を道がくぐる？ 住宅街の上を流れていた「天井川」5選",
+   "theme_slug": "tenjogawa-tunnel-5",
+   "region": "近畿・東海ほか",
+   "target_place": "天井川と川底トンネルの5地点（滋賀・京都・兵庫ほか）",
+   "core_paradox": "川が周囲の住宅地より高い位置を流れ、道路と鉄道が川の下をくぐる。",
+   "hypothesis_hook": "上流の森林伐採と土砂堆積、堤防のかさ上げが川底を持ち上げたのでは。",
+   "primary_sources_hint": "国土地理院標高タイル・旧版地形図、河川整備資料、自治体史",
+   "novelty_reason": "過去の「見えない川」と逆に、見える川が高い。地形の罠で新規。",
+   "format_type": "multi_city_list",
+   "hook_angle": "hidden_terrain_trap",
+   "genre": "ranking_list",
+   "featured_places": [
+    "草津川跡（草津市）",
+    "大谷川（京都府）",
+    "住吉川（神戸市）",
+    "旧草津川周辺",
+    "石津川周辺"
+   ],
+   "reveal_layers": [
+    "elevation",
+    "hydrology",
+    "old_map"
+   ],
+   "key_question": "なぜ川が街より高い場所を流れるようになったのか。",
+   "thumbnail_hook": "川の下をくぐる道",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 3,
+    "map_reveal": 5,
+    "relatability": 3,
+    "verifiability": 3,
+    "freshness": 4
+   }
+  }
+ ],
+ "selected_index": 0,
+ "selected_theme": {
+  "title": "なぜ県庁所在地なのに新幹線が来ない？ 地図で見える「新幹線空白の県都」5選",
+  "theme_slug": "shinkansen-less-capitals-5",
+  "region": "全国（近畿・山陰・九州・東海）",
+  "target_place": "新幹線駅のない県庁所在地5市（津市・和歌山市・松江市・鳥取市・宮崎市）",
+  "core_paradox": "県庁所在地という肩書きがあるのに、新幹線駅がない県都が5つある。",
+  "key_question": "なぜ人口20万〜40万人の県都が、新幹線ネットワークから外れたのか。",
+  "format_type": "multi_city_list",
+  "hook_angle": "infrastructure_fork",
+  "genre": "ranking_list",
+  "reveal_layers": [
+   "transport",
+   "elevation",
+   "statistics"
+  ],
+  "featured_places": [
+   "津市",
+   "和歌山市",
+   "松江市",
+   "鳥取市",
+   "宮崎市"
+  ],
+  "thumbnail_hook": "県都なのに新幹線なし"
+ },
+ "ranking": [
+  {
+   "index": 0,
+   "title": "なぜ県庁所在地なのに新幹線が来ない？ 地図で見える「新幹線空白の県都」5選",
+   "score": 30.95
+  },
+  {
+   "index": 4,
+   "title": "なぜ川の下を道がくぐる？ 住宅街の上を流れていた「天井川」5選",
+   "score": 25.3
+  },
+  {
+   "index": 2,
+   "title": "なぜ県庁所在地・福島より郡山の方が人口が多い？ 32万人と27万人を分けた鉄道と盆地",
+   "score": 24.15
+  },
+  {
+   "index": 1,
+   "title": "なぜ火山の真下の鹿児島市に59万人？ 桜島と灰の街が選んだ立地",
+   "score": 22.75
+  },
+  {
+   "index": 3,
+   "title": "なぜ大阪府の端が兵庫と京都に食い込む？ 古地図で解く能勢の境界ミステリー",
+   "score": 21.6
+  }
+ ]
+}

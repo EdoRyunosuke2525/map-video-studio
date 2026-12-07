@@ -1,0 +1,3365 @@
+{
+ "video_title": "道内最大だった函館は、なぜ札幌の8分の1に？ 港・本府・線路が分けた172万人の差",
+ "theme_slug": "hakodate",
+ "target_place": "北海道函館市",
+ "format_type": "single_deep_dive",
+ "featured_places": [
+  "北海道函館市",
+  "北海道札幌市",
+  "北海道小樽市",
+  "北海道北斗市"
+ ],
+ "map_center": {
+  "lat": 42.4,
+  "lon": 141,
+  "zoom": 7
+ },
+ "reading_overrides": [
+  {
+   "surface": "箱館",
+   "reading": "はこだて",
+   "kind": "place"
+  },
+  {
+   "surface": "函館山",
+   "reading": "はこだてやま",
+   "kind": "place"
+  },
+  {
+   "surface": "宇須岸館",
+   "reading": "うすけしだて",
+   "kind": "facility"
+  },
+  {
+   "surface": "高田屋嘉兵衛",
+   "reading": "たかたやかへえ",
+   "kind": "person"
+  },
+  {
+   "surface": "嘉兵衛",
+   "reading": "かへえ",
+   "kind": "person"
+  },
+  {
+   "surface": "択捉島",
+   "reading": "えとろふとう",
+   "kind": "place"
+  },
+  {
+   "surface": "淡路島",
+   "reading": "あわじしま",
+   "kind": "place"
+  },
+  {
+   "surface": "島義勇",
+   "reading": "しまよしたけ",
+   "kind": "person"
+  },
+  {
+   "surface": "開拓判官",
+   "reading": "かいたくはんがん",
+   "kind": "term"
+  },
+  {
+   "surface": "開拓使",
+   "reading": "かいたくし",
+   "kind": "term"
+  },
+  {
+   "surface": "本府",
+   "reading": "ほんぷ",
+   "kind": "term"
+  },
+  {
+   "surface": "幌内鉄道",
+   "reading": "ほろないてつどう",
+   "kind": "facility"
+  },
+  {
+   "surface": "幌内炭鉱",
+   "reading": "ほろないたんこう",
+   "kind": "facility"
+  },
+  {
+   "surface": "手宮",
+   "reading": "てみや",
+   "kind": "place"
+  },
+  {
+   "surface": "小樽",
+   "reading": "おたる",
+   "kind": "place"
+  },
+  {
+   "surface": "根室県",
+   "reading": "ねむろけん",
+   "kind": "place"
+  },
+  {
+   "surface": "石狩平野",
+   "reading": "いしかりへいや",
+   "kind": "place"
+  },
+  {
+   "surface": "陸繋島",
+   "reading": "りくけいとう",
+   "kind": "term"
+  },
+  {
+   "surface": "砂州",
+   "reading": "さす",
+   "kind": "term"
+  },
+  {
+   "surface": "演武場",
+   "reading": "えんぶじょう",
+   "kind": "facility"
+  },
+  {
+   "surface": "洞爺丸",
+   "reading": "とうやまる",
+   "kind": "other"
+  },
+  {
+   "surface": "青函連絡船",
+   "reading": "せいかんれんらくせん",
+   "kind": "facility"
+  },
+  {
+   "surface": "青函トンネル",
+   "reading": "せいかんとんねる",
+   "kind": "facility"
+  },
+  {
+   "surface": "新函館北斗",
+   "reading": "しんはこだてほくと",
+   "kind": "facility"
+  },
+  {
+   "surface": "北斗市",
+   "reading": "ほくとし",
+   "kind": "place"
+  },
+  {
+   "surface": "津軽海峡",
+   "reading": "つがるかいきょう",
+   "kind": "place"
+  },
+  {
+   "surface": "大火",
+   "reading": "たいか",
+   "kind": "term"
+  },
+  {
+   "surface": "下田",
+   "reading": "しもだ",
+   "kind": "place"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "chapter_title": "玄関口はなぜ抜かれた",
+   "chapter_subtitle": "1920年、北海道一の街は函館だった",
+   "narration": "1920年、北海道一の街は函館でした。いまは函館25万人、札幌197万人。差は172万人です。なぜでしょうか？",
+   "highlight_tokens": [
+    "1920年",
+    "函館",
+    "25万人",
+    "197万人",
+    "172万人"
+   ],
+   "visual_type": "earth_3d",
+   "story_beat": "cold_open",
+   "visual_spec": {
+    "headline": "差は172万人",
+    "callout_value": "172万人",
+    "callout_label": "2020年の人口差",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 42.4,
+     "lon": 140.9,
+     "zoom": 7,
+     "pitch": 55,
+     "bearing_start": -25,
+     "bearing_end": 15,
+     "camera_motion": "fly_in"
+    },
+    "markers": [
+     {
+      "name": "函館",
+      "lat": 41.7737,
+      "lon": 140.7266,
+      "kind": "city"
+     },
+     {
+      "name": "札幌",
+      "lat": 43.0687,
+      "lon": 141.3508,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "総務省統計局 国勢調査（2020年）",
+    "source_ids": [
+     0,
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（1920年・1940年・1980年・2015年・2020年 市区町村別人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "地理院地図（標高・色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "1920年、北海道一の街は函館でした。",
+    "いまは函館25万人、札幌197万人。",
+    "差は172万人です。",
+    "なぜでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "chapter_title": "玄関口はなぜ抜かれた",
+   "narration": "札幌は昔から大都市。そう思いますよね。でも1920年の国勢調査では、函館が約14万5千人。札幌より4万人以上多かったんです。",
+   "highlight_tokens": [
+    "1920年",
+    "約14万5千人",
+    "4万人以上"
+   ],
+   "visual_type": "comparison_split",
+   "story_beat": "misconception",
+   "visual_spec": {
+    "headline": "1920年は函館が上",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 42.4,
+     "lon": 141,
+     "zoom": 7,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Hakodate Bay red brick warehouses Hakodate Hokkaido",
+    "image_caption": "函館ベイエリアの金森赤レンガ倉庫",
+    "secondary_image_query": "Odori Park Sapporo Hokkaido",
+    "secondary_image_caption": "札幌市の大通公園",
+    "source_citation": "総務省統計局 国勢調査（1920年）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（1920年・1940年・1980年・2015年・2020年 市区町村別人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1920年、北海道一の街は函館だった",
+   "subtitle_lines": [
+    "札幌は昔から大都市。",
+    "そう思いますよね。",
+    "でも1920年の国勢調査では、函館が約14万5千人。",
+    "札幌より4万人以上多かったんです。"
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "chapter_title": "玄関口はなぜ抜かれた",
+   "narration": "良い港の強みは、なぜ効かなくなったのか？なぜ首都は原野の札幌に？線路はどこへ延びたのか？",
+   "highlight_tokens": [
+    "港",
+    "札幌",
+    "線路"
+   ],
+   "visual_type": "map_route",
+   "story_beat": "clue",
+   "visual_spec": {
+    "headline": "3つの手がかり",
+    "map_style": "std",
+    "map_view": {
+     "lat": 42.45,
+     "lon": 140.85,
+     "zoom": 7,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "函館本線",
+      "kind": "rail",
+      "mode_label": "鉄道",
+      "waypoints": [
+       {
+        "lat": 41.7737,
+        "lon": 140.7266
+       },
+       {
+        "lat": 42.107,
+        "lon": 140.574
+       },
+       {
+        "lat": 42.513,
+        "lon": 140.378
+       },
+       {
+        "lat": 42.901,
+        "lon": 140.759
+       },
+       {
+        "lat": 43.1977,
+        "lon": 140.9938
+       },
+       {
+        "lat": 43.0687,
+        "lon": 141.3508
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "函館",
+      "lat": 41.7737,
+      "lon": 140.7266,
+      "kind": "port"
+     },
+     {
+      "name": "小樽",
+      "lat": 43.1977,
+      "lon": 140.9938,
+      "kind": "port"
+     },
+     {
+      "name": "札幌",
+      "lat": 43.0687,
+      "lon": 141.3508,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土数値情報（鉄道）",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報（行政区域・鉄道）",
+      "publisher_or_institution": "国土交通省",
+      "year": "各年",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1920年、北海道一の街は函館だった",
+   "subtitle_lines": [
+    "良い港の強みは、なぜ効かなくなったのか？",
+    "なぜ首都は原野の札幌に？",
+    "線路はどこへ延びたのか？"
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 0,
+   "chapter_title": "玄関口はなぜ抜かれた",
+   "narration": "ただ、新幹線だけは函館側が先でした。物差しを変えると、順位は逆転します。地図を重ねると、理由が見えてきます。",
+   "highlight_tokens": [
+    "新幹線",
+    "函館側",
+    "逆転"
+   ],
+   "visual_type": "map_standard",
+   "story_beat": "yardstick",
+   "visual_spec": {
+    "headline": "新幹線は函館側が先",
+    "callout_value": "2016年",
+    "callout_label": "新幹線が北海道へ",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 42.5,
+     "lon": 140.9,
+     "zoom": 7,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "markers": [
+     {
+      "name": "新函館北斗駅",
+      "lat": 41.9045,
+      "lon": 140.6484,
+      "kind": "station"
+     },
+     {
+      "name": "札幌駅",
+      "lat": 43.0687,
+      "lon": 141.3508,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "鉄道・運輸機構 北海道新幹線資料",
+    "source_ids": [
+     6,
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "北海道新幹線・青函トンネル資料",
+      "publisher_or_institution": "鉄道・運輸機構",
+      "year": "1988〜2016",
+      "category": "other",
+      "url": "https://www.jrtt.go.jp/"
+     },
+     {
+      "title": "地理院地図（標高・色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1920年、北海道一の街は函館だった",
+   "subtitle_lines": [
+    "ただ、新幹線だけは函館側が先でした。",
+    "物差しを変えると、順位は逆転します。",
+    "地図を重ねると、理由が見えてきます。"
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "chapter_title": "天然の良港は、本当に最強だったのか",
+   "chapter_subtitle": "函館山と砂州が作った港を地形図で確かめる",
+   "narration": "函館山の標高は334メートル。東京タワーは333メートル。わずか1メートルの差です。色別標高図で見ると、この山だけが海に突き出しています。まるで島のようです。実はこの山、もともと本当に島でした。",
+   "highlight_tokens": [
+    "334メートル",
+    "東京タワー",
+    "島"
+   ],
+   "visual_type": "map_elevation",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "headline": "函館山は334m",
+    "callout_value": "334m",
+    "callout_label": "函館山の標高",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 41.768,
+     "lon": 140.725,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "markers": [
+     {
+      "name": "函館山",
+      "lat": 41.7593,
+      "lon": 140.7044,
+      "kind": "peak"
+     },
+     {
+      "name": "函館駅",
+      "lat": 41.7737,
+      "lon": 140.7266,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 地理院地図（色別標高図）",
+    "source_ids": [
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標高・色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "函館山の標高は334メートル。",
+    "東京タワーは333メートル。",
+    "わずか1メートルの差です。",
+    "色別標高図で見ると、",
+    "この山だけが海に突き出しています。",
+    "まるで島のようです。",
+    "実はこの山、もともと本当に島でした。"
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "chapter_title": "天然の良港は、本当に最強だったのか",
+   "narration": "山頂から北東へ、断面を切ってみます。334メートルから一気に下り、その先は海抜の低い、平らな土地が続きます。これが砂州です。流れてきた砂が島と本土をつなぎ、陸繋島になりました。函館の古い市街地は、この細い砂の上に載っています。",
+   "highlight_tokens": [
+    "砂州",
+    "陸繋島",
+    "市街地"
+   ],
+   "visual_type": "terrain_profile",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "山と砂州の断面",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 41.785,
+     "lon": 140.74,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "routes": [
+     {
+      "label": "断面測線",
+      "kind": "road",
+      "mode_label": "断面",
+      "waypoints": [
+       {
+        "lat": 41.7593,
+        "lon": 140.7044
+       },
+       {
+        "lat": 41.7737,
+        "lon": 140.73
+       },
+       {
+        "lat": 41.7969,
+        "lon": 140.757
+       },
+       {
+        "lat": 41.82,
+        "lon": 140.78
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "函館山",
+      "lat": 41.7593,
+      "lon": 140.7044,
+      "kind": "peak"
+     },
+     {
+      "name": "五稜郭",
+      "lat": 41.7969,
+      "lon": 140.757,
+      "kind": "castle"
+     }
+    ],
+    "source_citation": "国土地理院 地理院地図（標高・陰影起伏図）",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標高・色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "函館山と砂州が作った港を地形図で確かめる",
+   "subtitle_lines": [
+    "山頂から北東へ、断面を切ってみます。",
+    "334メートルから一気に下り、",
+    "その先は海抜の低い、平らな土地が続きます。",
+    "これが砂州です。",
+    "流れてきた砂が島と本土をつなぎ、陸繋島になりました。",
+    "函館の古い市街地は、この細い砂の上に載っています。"
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "chapter_title": "天然の良港は、本当に最強だったのか",
+   "narration": "函館山と砂州が囲むように、湾の内側は波が穏やかです。函館港は、冬も凍らない港として知られます。津軽海峡のいちばん狭いところは約19.5キロ。本州から渡る船にとって、ここは最初にたどり着く入口でした。地形だけ見れば、港町が育つ条件はそろっていたのです。",
+   "highlight_tokens": [
+    "凍らない港",
+    "約19.5キロ",
+    "入口"
+   ],
+   "visual_type": "illustration_diagram",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "山と砂州が守る港",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 41.77,
+     "lon": 140.72,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "illustration",
+    "illustration_style": "cross_section",
+    "illustration_prompt": "Bird's-eye cross-section of a tombolo: a small steep mountain island joined to the mainland by a low narrow sandy isthmus covered with a harbor town, a calm sheltered bay with ships on one side and open rough strait on the other, soft documentary book illustration, no text, no numbers",
+    "image_query": "Hakodate tombolo Mount Hakodate Hokkaido",
+    "image_caption": "函館山と砂州（陸繋島）の模式図",
+    "diagram_callouts": [
+     {
+      "label": "函館山",
+      "detail": "かつての島",
+      "highlight": false
+     },
+     {
+      "label": "砂州",
+      "detail": "市街地が載る",
+      "highlight": true
+     },
+     {
+      "label": "函館湾",
+      "detail": "波が穏やかな港",
+      "highlight": false
+     }
+    ],
+    "source_citation": "国土地理院 地理院地図 / 函館市史",
+    "source_ids": [
+     1,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標高・色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "函館市史（デジタル版）",
+      "publisher_or_institution": "函館市中央図書館",
+      "year": "各巻",
+      "category": "local_history",
+      "url": "https://archives.c.fun.ac.jp/hakodateshishi/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "函館山と砂州が作った港を地形図で確かめる",
+   "subtitle_lines": [
+    "函館山と砂州が囲むように、湾の内側は波が穏やかです。",
+    "函館港は、冬も凍らない港として知られます。",
+    "津軽海峡のいちばん狭いところは約19.5キロ。",
+    "本州から渡る船にとって、",
+    "ここは最初にたどり着く入口でした。",
+    "地形だけ見れば、港町が育つ条件はそろっていたのです。"
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "chapter_title": "天然の良港は、本当に最強だったのか",
+   "narration": "この港町は、1920年の国勢調査で約14万5千人。小樽の約10万8千人、札幌の約10万3千人を抑えて、道内最大でした。地形だけなら、函館の勝ちです。でも、港の条件は今も変わっていません。では、1859年に港が世界へ開かれたとき、何が動き始めたのでしょうか？",
+   "highlight_tokens": [
+    "1920年",
+    "道内最大",
+    "1859年"
+   ],
+   "visual_type": "mesh_chart",
+   "story_beat": "twist",
+   "visual_spec": {
+    "headline": "1920年 道内の三大都市",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 42.4,
+     "lon": 141,
+     "zoom": 7,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "1920年 国勢調査人口",
+     "unit": "人",
+     "subtitle": "当時の市域",
+     "items": [
+      {
+       "label": "函館",
+       "value": 144749,
+       "highlight": true
+      },
+      {
+       "label": "小樽",
+       "value": 108113,
+       "highlight": false
+      },
+      {
+       "label": "札幌",
+       "value": 102580,
+       "highlight": false
+      }
+     ],
+     "footnote": "出典: 総務省統計局 国勢調査（1920年）"
+    },
+    "source_citation": "総務省統計局 国勢調査（1920年）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（1920年・1940年・1980年・2015年・2020年 市区町村別人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "函館山と砂州が作った港を地形図で確かめる",
+   "subtitle_lines": [
+    "この港町は、1920年の国勢調査で約14万5千人。",
+    "小樽の約10万8千人、",
+    "札幌の約10万3千人を抑えて、",
+    "道内最大でした。",
+    "地形だけなら、函館の勝ちです。",
+    "でも、港の条件は今も変わっていません。",
+    "では、1859年に港が世界へ開かれたとき、",
+    "何が動き始めたのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "chapter_title": "世界に開かれた箱館",
+   "chapter_subtitle": "1859年、横浜・長崎と並んだ港の起点",
+   "narration": "函館湾の海岸線を光らせてみます。砂州の付け根から湾の奥まで、船を守る弧がぐるりと続きます。函館市史は、15世紀半ばに築かれた宇須岸館を、のちの箱館の起点としています。港町の歴史は、札幌よりずっと古いんです。",
+   "highlight_tokens": [
+    "函館湾",
+    "15世紀半ば",
+    "宇須岸館"
+   ],
+   "visual_type": "map_coastline_glow",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "函館湾の弧",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 41.795,
+     "lon": 140.705,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "map_overlay": {
+     "show_coastline_highlight": true
+    },
+    "routes": [
+     {
+      "label": "函館湾の海岸線",
+      "kind": "coastline",
+      "mode_label": "海岸線",
+      "waypoints": [
+       {
+        "lat": 41.765,
+        "lon": 140.709
+       },
+       {
+        "lat": 41.7737,
+        "lon": 140.724
+       },
+       {
+        "lat": 41.79,
+        "lon": 140.729
+       },
+       {
+        "lat": 41.81,
+        "lon": 140.708
+       },
+       {
+        "lat": 41.83,
+        "lon": 140.68
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "函館港",
+      "lat": 41.776,
+      "lon": 140.718,
+      "kind": "port"
+     }
+    ],
+    "source_citation": "国土地理院 空中写真 / 函館市史",
+    "source_ids": [
+     1,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標高・色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "函館市史（デジタル版）",
+      "publisher_or_institution": "函館市中央図書館",
+      "year": "各巻",
+      "category": "local_history",
+      "url": "https://archives.c.fun.ac.jp/hakodateshishi/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "函館湾の海岸線を光らせてみます。",
+    "砂州の付け根から湾の奥まで、",
+    "船を守る弧がぐるりと続きます。",
+    "函館市史は、15世紀半ばに築かれた宇須岸館を、",
+    "のちの箱館の起点としています。",
+    "港町の歴史は、札幌よりずっと古いんです。"
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "chapter_title": "世界に開かれた箱館",
+   "narration": "1799年、淡路島出身の商人、高田屋嘉兵衛が、箱館を拠点に択捉島への航路を開きます。北の海へ向かう船は、まずこの港に集まりました。いまも函館の街には、嘉兵衛の銅像が立っています。札幌がまだ原野だった頃、箱館はすでに北の海運の拠点でした。",
+   "highlight_tokens": [
+    "1799年",
+    "高田屋嘉兵衛",
+    "択捉島"
+   ],
+   "visual_type": "photo_archive",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "高田屋嘉兵衛の航路",
+    "map_style": "std",
+    "map_view": {
+     "lat": 41.76,
+     "lon": 140.715,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Takadaya Kahei statue Hakodate Hokkaido",
+    "image_caption": "函館市内に立つ高田屋嘉兵衛の銅像",
+    "source_citation": "函館市史（デジタル版）",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "函館市史（デジタル版）",
+      "publisher_or_institution": "函館市中央図書館",
+      "year": "各巻",
+      "category": "local_history",
+      "url": "https://archives.c.fun.ac.jp/hakodateshishi/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1859年、横浜・長崎と並んだ港の起点",
+   "subtitle_lines": [
+    "1799年、淡路島出身の商人、",
+    "高田屋嘉兵衛が、",
+    "箱館を拠点に択捉島への航路を開きます。",
+    "北の海へ向かう船は、まずこの港に集まりました。",
+    "いまも函館の街には、嘉兵衛の銅像が立っています。",
+    "札幌がまだ原野だった頃、",
+    "箱館はすでに北の海運の拠点でした。"
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "chapter_title": "世界に開かれた箱館",
+   "narration": "1854年、日米和親条約で、箱館は下田とともに開港地になり、ペリーの艦隊も箱館へ来航します。1859年には、横浜、長崎と並んで、貿易港として開かれました。外国の領事館が置かれ、船と人と情報が、この港から北海道へ入っていきました。",
+   "highlight_tokens": [
+    "1854年",
+    "1859年",
+    "横浜",
+    "長崎"
+   ],
+   "visual_type": "timeline",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "北の窓口になるまで",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 41.77,
+     "lon": 140.72,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "timeline_events": [
+     {
+      "year": "15世紀半ば",
+      "title": "宇須岸館",
+      "detail": "箱館の起点とされる",
+      "highlight": false
+     },
+     {
+      "year": "1799",
+      "title": "択捉航路",
+      "detail": "高田屋嘉兵衛が拠点化",
+      "highlight": false
+     },
+     {
+      "year": "1854",
+      "title": "開港地に",
+      "detail": "和親条約で下田と",
+      "highlight": false
+     },
+     {
+      "year": "1859",
+      "title": "貿易港に",
+      "detail": "横浜・長崎と並ぶ",
+      "highlight": true
+     }
+    ],
+    "source_citation": "国立公文書館 / アジア歴史資料センター / 函館市史",
+    "source_ids": [
+     3,
+     4,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立公文書館デジタルアーカイブ（開拓使関係公文書・条約関係）",
+      "publisher_or_institution": "国立公文書館",
+      "year": "1854〜1886",
+      "category": "primary_document",
+      "url": "https://www.digital.archives.go.jp/"
+     },
+     {
+      "title": "アジア歴史資料センター（条約・開港関係）",
+      "publisher_or_institution": "国立公文書館 アジア歴史資料センター",
+      "year": "1854〜1859",
+      "category": "primary_document",
+      "url": "https://www.jacar.archives.go.jp/"
+     },
+     {
+      "title": "函館市史（デジタル版）",
+      "publisher_or_institution": "函館市中央図書館",
+      "year": "各巻",
+      "category": "local_history",
+      "url": "https://archives.c.fun.ac.jp/hakodateshishi/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1859年、横浜・長崎と並んだ港の起点",
+   "subtitle_lines": [
+    "1854年、日米和親条約で、",
+    "箱館は下田とともに開港地になり、",
+    "ペリーの艦隊も箱館へ来航します。",
+    "1859年には、横浜、長崎と並んで、",
+    "貿易港として開かれました。",
+    "外国の領事館が置かれ、船と人と情報が、",
+    "この港から北海道へ入っていきました。"
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "chapter_title": "世界に開かれた箱館",
+   "narration": "1859年、函館は横浜、長崎と並ぶ日本の窓口でした。ところが、そのわずか10年後。新しい北海道の首都に選ばれたのは、海から離れた原野の札幌でした。ここで一度、立ち止まって考えてみてください。港も領事館もある街を差し置いて、政府は何を見ていたのでしょうか？",
+   "highlight_tokens": [
+    "10年後",
+    "原野の札幌",
+    "政府"
+   ],
+   "visual_type": "document_archive",
+   "story_beat": "rehook",
+   "visual_spec": {
+    "headline": "港の街を差し置いて",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 41.77,
+     "lon": 140.72,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "archive",
+    "image_query": "Hakodate port old map Edo period Hokkaido",
+    "image_caption": "幕末の箱館港を描いた古地図",
+    "document_meta": {
+     "title": "箱館港の古地図",
+     "publisher": "国立国会図書館デジタルコレクション",
+     "year": "幕末〜明治初期",
+     "document_type": "old_map"
+    },
+    "source_citation": "国立国会図書館デジタルコレクション",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション（鉄道史・北海道史資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1880〜1930",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "1859年、横浜・長崎と並んだ港の起点",
+   "subtitle_lines": [
+    "1859年、函館は横浜、長崎と並ぶ日本の窓口でした。",
+    "ところが、そのわずか10年後。",
+    "新しい北海道の首都に選ばれたのは、",
+    "海から離れた原野の札幌でした。",
+    "ここで一度、立ち止まって考えてみてください。",
+    "港も領事館もある街を差し置いて、",
+    "政府は何を見ていたのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 3,
+   "chapter_title": "首都が札幌に決まった日",
+   "chapter_subtitle": "開拓使の本府が選んだのは、海でなく平野だった",
+   "narration": "地図で比べると、違いがはっきりします。函館は、山と海に挟まれた細い砂州の街。札幌は、石狩平野の真ん中です。直線距離は約150キロ。函館は北海道の南の端にあり、札幌の周りには、平らな土地が大きく広がっています。",
+   "highlight_tokens": [
+    "砂州",
+    "石狩平野",
+    "約150キロ"
+   ],
+   "visual_type": "map_vector_compare",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "砂州の港と平野",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 42.42,
+     "lon": 141,
+     "zoom": 7,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "map_overlay": {
+     "banner_text": "函館は南の端、札幌は平野の中心",
+     "highlight_regions": [
+      {
+       "name": "函館市",
+       "prefecture": "北海道",
+       "admin_level": "municipality",
+       "style": "coral_contour"
+      },
+      {
+       "name": "札幌市",
+       "prefecture": "北海道",
+       "admin_level": "municipality",
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "routes": [
+     {
+      "label": "直線 約150km",
+      "kind": "vector_arrow",
+      "mode_label": "距離",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 41.7737,
+        "lon": 140.7266
+       },
+       {
+        "lat": 43.0687,
+        "lon": 141.3508
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "函館",
+      "lat": 41.7737,
+      "lon": 140.7266,
+      "kind": "city"
+     },
+     {
+      "name": "札幌",
+      "lat": 43.0687,
+      "lon": 141.3508,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土地理院 地理院地図 / 国土数値情報（行政区域）",
+    "source_ids": [
+     1,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標高・色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "国土数値情報（行政区域・鉄道）",
+      "publisher_or_institution": "国土交通省",
+      "year": "各年",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "地図で比べると、違いがはっきりします。",
+    "函館は、山と海に挟まれた細い砂州の街。",
+    "札幌は、石狩平野の真ん中です。",
+    "直線距離は約150キロ。",
+    "函館は北海道の南の端にあり、札幌の周りには、",
+    "平らな土地が大きく広がっています。"
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "chapter_title": "首都が札幌に決まった日",
+   "narration": "1869年、明治政府は北海道開拓のために開拓使を置きます。同じ年、開拓判官の島義勇が札幌に入り、本府の建設に着手しました。何もない原野に、碁盤の目の街を描いたのです。そして1871年、開拓使の本庁が札幌に移ります。",
+   "highlight_tokens": [
+    "1869年",
+    "開拓使",
+    "島義勇",
+    "1871年"
+   ],
+   "visual_type": "photo_archive",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "原野に本府を描く",
+    "map_style": "std",
+    "map_view": {
+     "lat": 43.0621,
+     "lon": 141.3544,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Shima Yoshitake statue Sapporo City Hall Hokkaido",
+    "image_caption": "札幌市役所に置かれた島義勇の像",
+    "source_citation": "国立公文書館 開拓使関係公文書",
+    "source_ids": [
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立公文書館デジタルアーカイブ（開拓使関係公文書・条約関係）",
+      "publisher_or_institution": "国立公文書館",
+      "year": "1854〜1886",
+      "category": "primary_document",
+      "url": "https://www.digital.archives.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "開拓使の本府が選んだのは、海でなく平野だった",
+   "subtitle_lines": [
+    "1869年、",
+    "明治政府は北海道開拓のために開拓使を置きます。",
+    "同じ年、開拓判官の島義勇が札幌に入り、",
+    "本府の建設に着手しました。",
+    "何もない原野に、碁盤の目の街を描いたのです。",
+    "そして1871年、開拓使の本庁が札幌に移ります。"
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "chapter_title": "首都が札幌に決まった日",
+   "narration": "開拓使の公文書を年順にたどると、組織の動きが見えてきます。1882年に開拓使が廃止されると、北海道は函館県、札幌県、根室県の3つに分かれました。函館は県庁所在地として残ります。ところが4年後の1886年、北海道庁が置かれたのは札幌でした。",
+   "highlight_tokens": [
+    "1882年",
+    "函館県",
+    "1886年",
+    "北海道庁"
+   ],
+   "visual_type": "literature_quote",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "3県から北海道庁へ",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 43.064,
+     "lon": 141.3478,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "literature_card": {
+     "source_title": "開拓使関係公文書（要旨）",
+     "author_or_institution": "国立公文書館",
+     "publication_year": "1869〜1886",
+     "source_category": "primary_document",
+     "display_style": "highlight_strip",
+     "excerpt_quote": "（要旨）1869年 開拓使設置。1871年 本庁を札幌へ。1882年 開拓使廃止、函館・札幌・根室の3県。1886年 北海道庁を札幌に置く。",
+     "highlight_phrases": [
+      "函館・札幌・根室の3県",
+      "北海道庁を札幌に"
+     ],
+     "key_points": [
+      "函館は1882〜86年に県庁所在地",
+      "1886年に道庁は札幌"
+     ],
+     "commentary_focus": "中心は段階的に札幌へ",
+     "citation_text": "国立公文書館デジタルアーカイブ 開拓使関係公文書より要旨",
+     "source_url": "https://www.digital.archives.go.jp/",
+     "page_or_section": "開拓使・三県・北海道庁"
+    },
+    "source_citation": "国立公文書館デジタルアーカイブ",
+    "source_ids": [
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立公文書館デジタルアーカイブ（開拓使関係公文書・条約関係）",
+      "publisher_or_institution": "国立公文書館",
+      "year": "1854〜1886",
+      "category": "primary_document",
+      "url": "https://www.digital.archives.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "開拓使の本府が選んだのは、海でなく平野だった",
+   "subtitle_lines": [
+    "開拓使の公文書を年順にたどると、",
+    "組織の動きが見えてきます。",
+    "1882年に開拓使が廃止されると、",
+    "北海道は函館県、札幌県、",
+    "根室県の3つに分かれました。",
+    "函館は県庁所在地として残ります。",
+    "ところが4年後の1886年、",
+    "北海道庁が置かれたのは札幌でした。"
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "chapter_title": "首都が札幌に決まった日",
+   "narration": "1876年には札幌農学校が開校します。いまの北海道大学です。札幌の時計台は、その演武場として建てられました。役所と学校。北海道を動かす仕組みが、平野の札幌に集まっていきます。それでも、この時点の人口では、まだ函館が上でした。",
+   "highlight_tokens": [
+    "1876年",
+    "札幌農学校",
+    "時計台"
+   ],
+   "visual_type": "photo_archive",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "札幌農学校の演武場",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 43.0625,
+     "lon": 141.3536,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Sapporo Clock Tower building Sapporo Hokkaido",
+    "image_caption": "札幌市時計台（旧札幌農学校演武場）",
+    "source_citation": "北海道大学 北方資料データベース",
+    "source_refs": [
+     {
+      "title": "北方資料データベース",
+      "publisher_or_institution": "北海道大学附属図書館",
+      "year": "現在",
+      "category": "archival_photo",
+      "url": "https://www2.lib.hokudai.ac.jp/hoppodb/"
+     },
+     {
+      "title": "国立公文書館デジタルアーカイブ（開拓使関係公文書・条約関係）",
+      "publisher_or_institution": "国立公文書館",
+      "year": "1854〜1886",
+      "category": "primary_document",
+      "url": "https://www.digital.archives.go.jp/"
+     }
+    ],
+    "source_ids": [
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "開拓使の本府が選んだのは、海でなく平野だった",
+   "subtitle_lines": [
+    "1876年には札幌農学校が開校します。",
+    "いまの北海道大学です。",
+    "札幌の時計台は、その演武場として建てられました。",
+    "役所と学校。",
+    "北海道を動かす仕組みが、",
+    "平野の札幌に集まっていきます。",
+    "それでも、この時点の人口では、まだ函館が上でした。"
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "chapter_title": "首都が札幌に決まった日",
+   "narration": "注目したいのは年号です。本庁が札幌に移ったのは1871年。人口で札幌が函館を抜くのは1940年。70年近い開きがあります。行政の中心が移っても、順位はすぐには入れ替わらなかったんです。では、その間に北海道の鉄道は、どちらへ向かって延びていったのでしょうか？",
+   "highlight_tokens": [
+    "1871年",
+    "1940年",
+    "70年"
+   ],
+   "visual_type": "map_standard",
+   "story_beat": "twist",
+   "visual_spec": {
+    "headline": "逆転まで約70年",
+    "callout_value": "約70年",
+    "callout_label": "本庁移転から逆転",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 42.5,
+     "lon": 141,
+     "zoom": 7,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "函館",
+      "lat": 41.7737,
+      "lon": 140.7266,
+      "kind": "city"
+     },
+     {
+      "name": "札幌",
+      "lat": 43.0687,
+      "lon": 141.3508,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国立公文書館 / 総務省統計局 国勢調査",
+    "source_ids": [
+     3,
+     0
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立公文書館デジタルアーカイブ（開拓使関係公文書・条約関係）",
+      "publisher_or_institution": "国立公文書館",
+      "year": "1854〜1886",
+      "category": "primary_document",
+      "url": "https://www.digital.archives.go.jp/"
+     },
+     {
+      "title": "国勢調査（1920年・1940年・1980年・2015年・2020年 市区町村別人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "開拓使の本府が選んだのは、海でなく平野だった",
+   "subtitle_lines": [
+    "注目したいのは年号です。",
+    "本庁が札幌に移ったのは1871年。",
+    "人口で札幌が函館を抜くのは1940年。",
+    "70年近い開きがあります。",
+    "行政の中心が移っても、",
+    "順位はすぐには入れ替わらなかったんです。",
+    "では、その間に北海道の鉄道は、",
+    "どちらへ向かって延びていったのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 4,
+   "chapter_title": "線路が集まったのは札幌だった",
+   "chapter_subtitle": "鉄道と石炭と大火、そして1940年の逆転",
+   "narration": "1880年、手宮と札幌を結ぶ幌内鉄道が開業します。線路はのちに、内陸の幌内炭鉱まで延びました。石炭は線路で小樽の港へ運ばれます。北海道で最初の本格的な鉄道は、函館ではなく、石狩平野の炭鉱と小樽港を結ぶ線だったのです。",
+   "highlight_tokens": [
+    "1880年",
+    "幌内鉄道",
+    "石炭",
+    "小樽"
+   ],
+   "visual_type": "map_route",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "最初の鉄道は小樽へ",
+    "map_style": "std",
+    "map_view": {
+     "lat": 43.17,
+     "lon": 141.45,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "幌内鉄道",
+      "kind": "rail",
+      "mode_label": "鉄道",
+      "waypoints": [
+       {
+        "lat": 43.205,
+        "lon": 140.999
+       },
+       {
+        "lat": 43.1357,
+        "lon": 141.1651
+       },
+       {
+        "lat": 43.0687,
+        "lon": 141.3508
+       },
+       {
+        "lat": 43.11,
+        "lon": 141.537
+       },
+       {
+        "lat": 43.204,
+        "lon": 141.759
+       },
+       {
+        "lat": 43.256,
+        "lon": 141.903
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "手宮",
+      "lat": 43.205,
+      "lon": 140.999,
+      "kind": "port"
+     },
+     {
+      "name": "札幌",
+      "lat": 43.0687,
+      "lon": 141.3508,
+      "kind": "station"
+     },
+     {
+      "name": "幌内",
+      "lat": 43.256,
+      "lon": 141.903,
+      "kind": "factory"
+     }
+    ],
+    "source_citation": "国立国会図書館デジタルコレクション（鉄道史資料）",
+    "source_ids": [
+     5,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション（鉄道史・北海道史資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1880〜1930",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "国土数値情報（行政区域・鉄道）",
+      "publisher_or_institution": "国土交通省",
+      "year": "各年",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1880年、手宮と札幌を結ぶ幌内鉄道が開業します。",
+    "線路はのちに、内陸の幌内炭鉱まで延びました。",
+    "石炭は線路で小樽の港へ運ばれます。",
+    "北海道で最初の本格的な鉄道は、函館ではなく、",
+    "石狩平野の炭鉱と小樽港を結ぶ線だったのです。"
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "chapter_title": "線路が集まったのは札幌だった",
+   "narration": "1904年、函館と小樽を結ぶ線路がつながります。いまの函館本線です。函館から札幌まで、線路一本で行けるようになりました。ただ、直線なら約150キロの道のりが、営業キロでは約319キロ。直線の約2倍です。そして路線図を広げると、函館は線路の南の終点。網の目は、札幌と小樽の周りに集まっていました。",
+   "highlight_tokens": [
+    "1904年",
+    "約150キロ",
+    "約319キロ",
+    "南の終点"
+   ],
+   "visual_type": "document_archive",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "headline": "函館は線路の終点",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 42.5,
+     "lon": 140.9,
+     "zoom": 7,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "archive",
+    "image_query": "Hokkaido railway map Meiji era",
+    "image_caption": "明治後期の北海道鉄道路線図",
+    "document_meta": {
+     "title": "北海道鉄道路線図",
+     "publisher": "国立国会図書館デジタルコレクション",
+     "year": "明治後期",
+     "document_type": "old_map"
+    },
+    "source_citation": "国立国会図書館デジタルコレクション / 国土数値情報（鉄道）",
+    "source_ids": [
+     5,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国立国会図書館デジタルコレクション（鉄道史・北海道史資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1880〜1930",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "国土数値情報（行政区域・鉄道）",
+      "publisher_or_institution": "国土交通省",
+      "year": "各年",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "鉄道と石炭と大火、そして1940年の逆転",
+   "subtitle_lines": [
+    "1904年、函館と小樽を結ぶ線路がつながります。",
+    "いまの函館本線です。",
+    "函館から札幌まで、線路一本で行けるようになりました。",
+    "ただ、直線なら約150キロの道のりが、",
+    "営業キロでは約319キロ。",
+    "直線の約2倍です。",
+    "そして路線図を広げると、函館は線路の南の終点。",
+    "網の目は、札幌と小樽の周りに集まっていました。"
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "chapter_title": "線路が集まったのは札幌だった",
+   "narration": "1934年3月21日、強風の夜に、函館で大火が起きます。死者は2,166人。約1万1千戸が焼けました。函館では1879年の大火のあとにも、延焼を防ぐ広い道がつくられていました。それでも炎は、砂州の上の街を広くのみ込みました。",
+   "highlight_tokens": [
+    "1934年3月21日",
+    "2,166人",
+    "約1万1千戸"
+   ],
+   "visual_type": "photo_archive",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "1934年 函館大火",
+    "map_style": "std",
+    "map_view": {
+     "lat": 41.775,
+     "lon": 140.73,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "archive",
+    "image_query": "Hakodate great fire 1934 ruins Hakodate Hokkaido",
+    "image_caption": "1934年の函館大火の焼け跡",
+    "source_citation": "函館市史（デジタル版）",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "函館市史（デジタル版）",
+      "publisher_or_institution": "函館市中央図書館",
+      "year": "各巻",
+      "category": "local_history",
+      "url": "https://archives.c.fun.ac.jp/hakodateshishi/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "鉄道と石炭と大火、そして1940年の逆転",
+   "subtitle_lines": [
+    "1934年3月21日、強風の夜に、",
+    "函館で大火が起きます。",
+    "死者は2,166人。",
+    "約1万1千戸が焼けました。",
+    "函館では1879年の大火のあとにも、",
+    "延焼を防ぐ広い道がつくられていました。",
+    "それでも炎は、砂州の上の街を広くのみ込みました。"
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "chapter_title": "線路が集まったのは札幌だった",
+   "narration": "国勢調査の数字を並べます。1920年、函館は札幌を約4万2千人リードしていました。20年後の1940年。札幌は約20万6千人、函館は約20万4千人。わずか約2千人の差で、順位が入れ替わりました。",
+   "highlight_tokens": [
+    "1920年",
+    "約4万2千人",
+    "1940年",
+    "約2千人"
+   ],
+   "visual_type": "mesh_chart",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "1940年 順位が逆転",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 42.4,
+     "lon": 141,
+     "zoom": 7,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "函館と札幌の国勢調査人口",
+     "unit": "人",
+     "subtitle": "当時の市域",
+     "y_axis_label": "人口",
+     "items": [
+      {
+       "label": "1920 函館",
+       "value": 144749,
+       "highlight": false
+      },
+      {
+       "label": "1920 札幌",
+       "value": 102580,
+       "highlight": false
+      },
+      {
+       "label": "1940 函館",
+       "value": 203862,
+       "highlight": false
+      },
+      {
+       "label": "1940 札幌",
+       "value": 206103,
+       "highlight": true
+      }
+     ],
+     "annotations": [
+      {
+       "label": "1940",
+       "text": "差は約2千人",
+       "color": "red"
+      }
+     ],
+     "footnote": "出典: 総務省統計局 国勢調査"
+    },
+    "source_citation": "総務省統計局 国勢調査（1920年・1940年）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（1920年・1940年・1980年・2015年・2020年 市区町村別人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "鉄道と石炭と大火、そして1940年の逆転",
+   "subtitle_lines": [
+    "国勢調査の数字を並べます。",
+    "1920年、",
+    "函館は札幌を約4万2千人リードしていました。",
+    "20年後の1940年。",
+    "札幌は約20万6千人、函館は約20万4千人。",
+    "わずか約2千人の差で、順位が入れ替わりました。"
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "chapter_title": "線路が集まったのは札幌だった",
+   "narration": "では、線路と人口を一枚の地図に重ねてみます。重ねてみると——。線路も石炭も、石狩平野の札幌と小樽へ流れ込んでいます。函館は、その流れの南の端。港の強みは変わらないまま、北海道の中心が、海の入口から平野の線路へ移っていたのです。",
+   "highlight_tokens": [
+    "重ねてみると",
+    "石狩平野",
+    "南の端"
+   ],
+   "visual_type": "map_vector_compare",
+   "story_beat": "aha_reveal",
+   "visual_spec": {
+    "headline": "線路は平野へ集まる",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 42.55,
+     "lon": 141.2,
+     "zoom": 7,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "map_overlay": {
+     "banner_text": "線路と石炭の流れは札幌・小樽へ",
+     "highlight_regions": [
+      {
+       "name": "札幌市",
+       "prefecture": "北海道",
+       "admin_level": "municipality",
+       "style": "coral_contour"
+      },
+      {
+       "name": "小樽市",
+       "prefecture": "北海道",
+       "admin_level": "municipality",
+       "style": "coral_contour"
+      },
+      {
+       "name": "函館市",
+       "prefecture": "北海道",
+       "admin_level": "municipality",
+       "style": "dashed_outline"
+      }
+     ]
+    },
+    "routes": [
+     {
+      "label": "石炭の流れ",
+      "kind": "vector_arrow",
+      "mode_label": "1880年〜",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 43.256,
+        "lon": 141.903
+       },
+       {
+        "lat": 43.0687,
+        "lon": 141.3508
+       },
+       {
+        "lat": 43.205,
+        "lon": 140.999
+       }
+      ]
+     },
+     {
+      "label": "1904年 函館〜小樽",
+      "kind": "vector_arrow",
+      "mode_label": "鉄道",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 41.7737,
+        "lon": 140.7266
+       },
+       {
+        "lat": 42.513,
+        "lon": 140.378
+       },
+       {
+        "lat": 43.1977,
+        "lon": 140.9938
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "函館",
+      "lat": 41.7737,
+      "lon": 140.7266,
+      "kind": "port"
+     },
+     {
+      "name": "小樽",
+      "lat": 43.1977,
+      "lon": 140.9938,
+      "kind": "port"
+     },
+     {
+      "name": "札幌",
+      "lat": 43.0687,
+      "lon": 141.3508,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土数値情報（鉄道） / 国勢調査 / 国立国会図書館デジタルコレクション",
+    "source_ids": [
+     7,
+     0,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報（行政区域・鉄道）",
+      "publisher_or_institution": "国土交通省",
+      "year": "各年",
+      "category": "statistics",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     },
+     {
+      "title": "国勢調査（1920年・1940年・1980年・2015年・2020年 市区町村別人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "国立国会図書館デジタルコレクション（鉄道史・北海道史資料）",
+      "publisher_or_institution": "国立国会図書館",
+      "year": "1880〜1930",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "鉄道と石炭と大火、そして1940年の逆転",
+   "subtitle_lines": [
+    "では、線路と人口を一枚の地図に重ねてみます。",
+    "重ねてみると——。",
+    "線路も石炭も、",
+    "石狩平野の札幌と小樽へ流れ込んでいます。",
+    "函館は、その流れの南の端。",
+    "港の強みは変わらないまま、北海道の中心が、",
+    "海の入口から平野の線路へ移っていたのです。"
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 4,
+   "chapter_title": "線路が集まったのは札幌だった",
+   "narration": "これで答えが出た、と思いますよね。でも、冒頭の約束を思い出してください。2016年、北海道新幹線が先に着いたのは、札幌ではなく函館側でした。鉄道の開業順で比べると、順位は逆になります。それで函館が巻き返したと、本当に言い切れるでしょうか？",
+   "highlight_tokens": [
+    "2016年",
+    "北海道新幹線",
+    "函館側"
+   ],
+   "visual_type": "earth_3d",
+   "story_beat": "rehook",
+   "visual_spec": {
+    "headline": "新幹線は函館側が先",
+    "callout_value": "2016年",
+    "callout_label": "北海道新幹線開業",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 41.55,
+     "lon": 140.5,
+     "zoom": 8,
+     "pitch": 50,
+     "bearing_start": 10,
+     "bearing_end": 45,
+     "camera_motion": "orbit"
+    },
+    "markers": [
+     {
+      "name": "新函館北斗駅",
+      "lat": 41.9045,
+      "lon": 140.6484,
+      "kind": "station"
+     },
+     {
+      "name": "竜飛岬",
+      "lat": 41.2595,
+      "lon": 140.3443,
+      "kind": "mountain"
+     }
+    ],
+    "source_citation": "鉄道・運輸機構 北海道新幹線資料",
+    "source_ids": [
+     6,
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "北海道新幹線・青函トンネル資料",
+      "publisher_or_institution": "鉄道・運輸機構",
+      "year": "1988〜2016",
+      "category": "other",
+      "url": "https://www.jrtt.go.jp/"
+     },
+     {
+      "title": "地理院地図（標高・色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "鉄道と石炭と大火、そして1940年の逆転",
+   "subtitle_lines": [
+    "これで答えが出た、と思いますよね。",
+    "でも、冒頭の約束を思い出してください。",
+    "2016年、北海道新幹線が先に着いたのは、",
+    "札幌ではなく函館側でした。",
+    "鉄道の開業順で比べると、順位は逆になります。",
+    "それで函館が巻き返したと、",
+    "本当に言い切れるでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "chapter_title": "海峡の玄関は、通過点になった",
+   "chapter_subtitle": "青函連絡船・青函トンネル・新幹線と人口の行方",
+   "narration": "1954年9月、洞爺丸台風が津軽海峡を襲います。青函連絡船の洞爺丸が沈み、約1,150人が犠牲になりました。本州と北海道を結ぶ道は、長いあいだ海の上の船だけでした。この海難のあと、海の下を通るトンネルの計画が、現実に向かっていきます。",
+   "highlight_tokens": [
+    "1954年",
+    "洞爺丸",
+    "約1,150人"
+   ],
+   "visual_type": "photo_archive",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "海の上の道",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 41.7745,
+     "lon": 140.7225,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Mashu Maru Seikan ferry memorial ship Hakodate Hokkaido",
+    "image_caption": "函館港に保存されている青函連絡船・摩周丸",
+    "source_citation": "函館市史 / 気象庁 台風資料",
+    "source_ids": [
+     2
+    ],
+    "source_refs": [
+     {
+      "title": "災害をもたらした気象事例（洞爺丸台風）",
+      "publisher_or_institution": "気象庁",
+      "year": "1954",
+      "category": "statistics",
+      "url": "https://www.data.jma.go.jp/"
+     },
+     {
+      "title": "函館市史（デジタル版）",
+      "publisher_or_institution": "函館市中央図書館",
+      "year": "各巻",
+      "category": "local_history",
+      "url": "https://archives.c.fun.ac.jp/hakodateshishi/"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1954年9月、洞爺丸台風が津軽海峡を襲います。",
+    "青函連絡船の洞爺丸が沈み、約1,",
+    "150人が犠牲になりました。",
+    "本州と北海道を結ぶ道は、",
+    "長いあいだ海の上の船だけでした。",
+    "この海難のあと、海の下を通るトンネルの計画が、",
+    "現実に向かっていきます。"
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "chapter_title": "海峡の玄関は、通過点になった",
+   "narration": "1988年3月、青函トンネルが開通します。全長は約53.85キロ。東京駅から横浜駅までの、2倍近い長さが海の下を貫いています。同じ月、青函連絡船は役目を終えました。函館の港で船に乗り換える旅は、ここで終わったのです。",
+   "highlight_tokens": [
+    "1988年3月",
+    "約53.85キロ",
+    "2倍近い"
+   ],
+   "visual_type": "illustration_diagram",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "headline": "海の下の53.85km",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 41.3,
+     "lon": 140.3,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "illustration",
+    "illustration_style": "cross_section",
+    "illustration_prompt": "Cross-section of an undersea railway tunnel running deep beneath a strait between two coastlines, train inside the tunnel, sea surface above with a ferry fading away, calm documentary book illustration, no text, no numbers",
+    "image_query": "Seikan Tunnel cross section Tsugaru Strait",
+    "image_caption": "青函トンネルの断面模式図",
+    "diagram_callouts": [
+     {
+      "label": "青函トンネル",
+      "detail": "全長 約53.85km",
+      "highlight": true
+     },
+     {
+      "label": "津軽海峡",
+      "detail": "船の時代の道",
+      "highlight": false
+     },
+     {
+      "label": "連絡船",
+      "detail": "1988年に廃止",
+      "highlight": false
+     }
+    ],
+    "source_citation": "鉄道・運輸機構 青函トンネル資料",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "北海道新幹線・青函トンネル資料",
+      "publisher_or_institution": "鉄道・運輸機構",
+      "year": "1988〜2016",
+      "category": "other",
+      "url": "https://www.jrtt.go.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "青函連絡船・青函トンネル・新幹線と人口の行方",
+   "subtitle_lines": [
+    "1988年3月、青函トンネルが開通します。",
+    "全長は約53.85キロ。",
+    "東京駅から横浜駅までの、",
+    "2倍近い長さが海の下を貫いています。",
+    "同じ月、青函連絡船は役目を終えました。",
+    "函館の港で船に乗り換える旅は、ここで終わったのです。"
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 5,
+   "chapter_title": "海峡の玄関は、通過点になった",
+   "narration": "そして2016年3月、北海道新幹線が新函館北斗駅まで開業します。空中写真を比べると、駅の周りは、かつて田畑が広がっていた場所です。函館駅までは約18キロ。新幹線の駅は、函館市の外、北斗市に置かれたのです。",
+   "highlight_tokens": [
+    "2016年3月",
+    "新函館北斗駅",
+    "約18キロ",
+    "北斗市"
+   ],
+   "visual_type": "map_historical_compare",
+   "story_beat": "payoff",
+   "visual_spec": {
+    "headline": "駅は函館の外に",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "lat": 41.9045,
+     "lon": 140.6484,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "markers": [
+     {
+      "name": "新函館北斗駅",
+      "lat": 41.9045,
+      "lon": 140.6484,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 空中写真（1970年代・現在）",
+    "source_ids": [
+     1,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標高・色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "北海道新幹線・青函トンネル資料",
+      "publisher_or_institution": "鉄道・運輸機構",
+      "year": "1988〜2016",
+      "category": "other",
+      "url": "https://www.jrtt.go.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "青函連絡船・青函トンネル・新幹線と人口の行方",
+   "subtitle_lines": [
+    "そして2016年3月、",
+    "北海道新幹線が新函館北斗駅まで開業します。",
+    "空中写真を比べると、駅の周りは、",
+    "かつて田畑が広がっていた場所です。",
+    "函館駅までは約18キロ。",
+    "新幹線の駅は、函館市の外、北斗市に置かれたのです。"
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 5,
+   "chapter_title": "海峡の玄関は、通過点になった",
+   "narration": "開業をはさむ2015年と2020年の国勢調査を比べます。函館は約26万6千人から約25万1千人へ、およそ1万5千人減りました。札幌は約195万2千人から約197万3千人へ、およそ2万1千人増えています。2020年の差は約172万人。函館市の人口のおよそ7つ分です。新幹線が先に来ても、差は広がりました。",
+   "highlight_tokens": [
+    "1万5千人減",
+    "2万1千人増",
+    "約172万人",
+    "7つ分"
+   ],
+   "visual_type": "map_night_lights",
+   "story_beat": "payoff",
+   "visual_spec": {
+    "headline": "差は広がった",
+    "map_style": "night_lights",
+    "map_view": {
+     "lat": 42.55,
+     "lon": 141.1,
+     "zoom": 7,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "night_lights": {
+     "eyebrow": "2020年 国勢調査",
+     "highlight_prefectures": [
+      "北海道"
+     ],
+     "highlight_region_label": "道南と石狩平野",
+     "featured_cities": [
+      {
+       "name": "札幌",
+       "lat": 43.0687,
+       "lon": 141.3508,
+       "population_label": "197.3万人",
+       "highlight": true,
+       "reveal_order": 1
+      },
+      {
+       "name": "函館",
+       "lat": 41.7737,
+       "lon": 140.7266,
+       "population_label": "25.1万人",
+       "highlight": true,
+       "reveal_order": 2
+      },
+      {
+       "name": "小樽",
+       "lat": 43.1977,
+       "lon": 140.9938,
+       "population_label": "11.1万人",
+       "highlight": false,
+       "reveal_order": 3
+      }
+     ],
+     "comparison_stats": [
+      {
+       "label": "函館 2015→2020",
+       "value": "−1.5万人",
+       "accent_color": "coral"
+      },
+      {
+       "label": "札幌 2015→2020",
+       "value": "＋2.1万人",
+       "accent_color": "gold",
+       "highlight": true
+      }
+     ],
+     "definition_note": "国勢調査人口（当時の市域）",
+     "dim_non_highlighted": true
+    },
+    "source_citation": "総務省統計局 国勢調査（2015年・2020年）",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国勢調査（1920年・1940年・1980年・2015年・2020年 市区町村別人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "青函連絡船・青函トンネル・新幹線と人口の行方",
+   "subtitle_lines": [
+    "開業をはさむ2015年と",
+    "2020年の国勢調査を比べます。",
+    "函館は約26万6千人から約25万1千人へ、",
+    "およそ1万5千人減りました。",
+    "札幌は約195万2千人から約197万3千人へ、",
+    "およそ2万1千人増えています。",
+    "2020年の差は約172万人。",
+    "函館市の人口のおよそ7つ分です。",
+    "新幹線が先に来ても、差は広がりました。"
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 5,
+   "chapter_title": "海峡の玄関は、通過点になった",
+   "narration": "年表に並べ直します。1859年の開港、1871年の本庁移転、1880年の鉄道、1940年の人口逆転、1988年の連絡船廃止、2016年の新幹線。船で北海道へ入る時代、函館は入口でした。線路とトンネルで通り抜ける時代になると、その入口は、通過点へと変わっていきました。",
+   "highlight_tokens": [
+    "入口",
+    "通過点",
+    "1940年"
+   ],
+   "visual_type": "timeline",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "入口から通過点へ",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 42.4,
+     "lon": 141,
+     "zoom": 7,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "timeline_events": [
+     {
+      "year": "1859",
+      "title": "港を開く",
+      "detail": "貿易港として開港",
+      "highlight": false
+     },
+     {
+      "year": "1871",
+      "title": "本庁が札幌へ",
+      "detail": "開拓使本庁が移転",
+      "highlight": false
+     },
+     {
+      "year": "1880",
+      "title": "幌内鉄道",
+      "detail": "手宮〜札幌が開業",
+      "highlight": false
+     },
+     {
+      "year": "1940",
+      "title": "人口逆転",
+      "detail": "札幌が函館を上回る",
+      "highlight": true
+     },
+     {
+      "year": "1988",
+      "title": "連絡船廃止",
+      "detail": "青函トンネル開通",
+      "highlight": false
+     },
+     {
+      "year": "2016",
+      "title": "新幹線開業",
+      "detail": "新函館北斗まで",
+      "highlight": false
+     }
+    ],
+    "source_citation": "函館市史 / 国立公文書館 / 国勢調査 / 鉄道・運輸機構",
+    "source_ids": [
+     2,
+     3,
+     0,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "函館市史（デジタル版）",
+      "publisher_or_institution": "函館市中央図書館",
+      "year": "各巻",
+      "category": "local_history",
+      "url": "https://archives.c.fun.ac.jp/hakodateshishi/"
+     },
+     {
+      "title": "国立公文書館デジタルアーカイブ（開拓使関係公文書・条約関係）",
+      "publisher_or_institution": "国立公文書館",
+      "year": "1854〜1886",
+      "category": "primary_document",
+      "url": "https://www.digital.archives.go.jp/"
+     },
+     {
+      "title": "国勢調査（1920年・1940年・1980年・2015年・2020年 市区町村別人口）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "1920〜2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "北海道新幹線・青函トンネル資料",
+      "publisher_or_institution": "鉄道・運輸機構",
+      "year": "1988〜2016",
+      "category": "other",
+      "url": "https://www.jrtt.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "青函連絡船・青函トンネル・新幹線と人口の行方",
+   "subtitle_lines": [
+    "年表に並べ直します。",
+    "1859年の開港、1871年の本庁移転、",
+    "1880年の鉄道、1940年の人口逆転、",
+    "1988年の連絡船廃止、2016年の新幹線。",
+    "船で北海道へ入る時代、函館は入口でした。",
+    "線路とトンネルで通り抜ける時代になると、",
+    "その入口は、通過点へと変わっていきました。"
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "chapter_subtitle": "砂州の街に残るもの",
+   "narration": "函館山の山頂に登ると、両側を海に挟まれた、くびれた光の帯が見えます。冒頭で見た、あの砂州の上の街です。あなたの街にも、かつては地域の玄関口だったのに、鉄道や新幹線の通り方で、別の街に追い抜かれた場所はありますか？新幹線の駅が中心から離れた例も、ぜひコメントで教えてください。",
+   "highlight_tokens": [
+    "函館山",
+    "砂州",
+    "玄関口"
+   ],
+   "visual_type": "photo_archive",
+   "story_beat": "viewer_question",
+   "visual_spec": {
+    "headline": "くびれた光の帯",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 41.7593,
+     "lon": 140.7044,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Hakodate night view from Mount Hakodate Hokkaido",
+    "image_caption": "函館山から見た函館の夜景",
+    "source_citation": "国土地理院 地理院地図",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標高・色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "函館山の山頂に登ると、両側を海に挟まれた、",
+    "くびれた光の帯が見えます。",
+    "冒頭で見た、あの砂州の上の街です。",
+    "あなたの街にも、かつては地域の玄関口だったのに、",
+    "鉄道や新幹線の通り方で、",
+    "別の街に追い抜かれた場所はありますか？",
+    "新幹線の駅が中心から離れた例も、",
+    "ぜひコメントで教えてください。"
+   ]
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "narration": "函館の港は、今も良い港のままです。変わったのは、北海道を動かす道でした。海から入る時代の入口が、平野と線路の時代には、南の端になったのです。新函館北斗から函館へ向かう、はこだてライナーの18キロが、その距離を今も見せています。ご視聴ありがとうございました。この動画が役に立ったら、高評価とチャンネル登録をお願いします。",
+   "highlight_tokens": [
+    "良い港のまま",
+    "南の端",
+    "18キロ"
+   ],
+   "visual_type": "earth_3d",
+   "story_beat": "conclusion",
+   "visual_spec": {
+    "headline": "港は変わらず、道が変わった",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 41.84,
+     "lon": 140.69,
+     "zoom": 10,
+     "pitch": 55,
+     "bearing_start": -30,
+     "bearing_end": 10,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "函館駅",
+      "lat": 41.7737,
+      "lon": 140.7266,
+      "kind": "station"
+     },
+     {
+      "name": "新函館北斗駅",
+      "lat": 41.9045,
+      "lon": 140.6484,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 地理院地図 / 鉄道・運輸機構",
+    "source_ids": [
+     1,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（標高・色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "北海道新幹線・青函トンネル資料",
+      "publisher_or_institution": "鉄道・運輸機構",
+      "year": "1988〜2016",
+      "category": "other",
+      "url": "https://www.jrtt.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "砂州の街に残るもの",
+   "subtitle_lines": [
+    "函館の港は、今も良い港のままです。",
+    "変わったのは、北海道を動かす道でした。",
+    "海から入る時代の入口が、",
+    "平野と線路の時代には、南の端になったのです。",
+    "新函館北斗から函館へ向かう、",
+    "はこだてライナーの18キロが、",
+    "その距離を今も見せています。",
+    "ご視聴ありがとうございました。",
+    "この動画が役に立ったら、",
+    "高評価とチャンネル登録をお願いします。"
+   ]
+  }
+ ]
+}

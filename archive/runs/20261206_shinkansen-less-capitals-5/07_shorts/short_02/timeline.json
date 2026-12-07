@@ -1,0 +1,205 @@
+{
+ "short_id": "short_02",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "total_frames": 1070,
+ "total_duration_sec": 35.667,
+ "segments": [
+  {
+   "index": 0,
+   "start_frame": 4,
+   "duration_frames": 150,
+   "audio_file": "07_shorts/short_02/audio/seg_01.wav",
+   "audio_duration_sec": 4.837,
+   "visual_scene_id": "s05_06",
+   "credit_line": "地図: 国土地理院 / 資料: Wikimedia Commons（CC BY 4.0）",
+   "subtitle_chunks": [
+    {
+     "text": "人口が少ないから",
+     "start_frame": 0,
+     "end_frame": 37,
+     "highlight_tokens": [
+      "違います"
+     ]
+    },
+    {
+     "text": "新幹線が来ない？",
+     "start_frame": 37,
+     "end_frame": 89,
+     "highlight_tokens": [
+      "違います"
+     ]
+    },
+    {
+     "text": "実は違います。",
+     "start_frame": 104,
+     "end_frame": 150,
+     "highlight_tokens": [
+      "違います"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "start_frame": 154,
+   "duration_frames": 258,
+   "audio_file": "07_shorts/short_02/audio/seg_02.wav",
+   "audio_duration_sec": 8.453,
+   "visual_scene_id": "s04_04",
+   "on_screen_text": "福井26万人に駅",
+   "credit_line": "",
+   "subtitle_chunks": [
+    {
+     "text": "福井市の人口は約26万人。",
+     "start_frame": 0,
+     "end_frame": 84,
+     "highlight_tokens": [
+      "26万人",
+      "2024年"
+     ]
+    },
+    {
+     "text": "宮崎市や和歌山市より少ないのに",
+     "start_frame": 94,
+     "end_frame": 165,
+     "highlight_tokens": [
+      "26万人",
+      "2024年"
+     ]
+    },
+    {
+     "text": "2024年に新幹線が開業しました。",
+     "start_frame": 165,
+     "end_frame": 258,
+     "highlight_tokens": [
+      "26万人",
+      "2024年"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "start_frame": 412,
+   "duration_frames": 250,
+   "audio_file": "07_shorts/short_02/audio/seg_03.wav",
+   "audio_duration_sec": 8.172,
+   "visual_scene_id": "s05_06",
+   "on_screen_text": "宮崎40万 vs 福島28万",
+   "credit_line": "地図: 国土地理院 / 資料: Wikimedia Commons（CC BY 4.0）",
+   "subtitle_chunks": [
+    {
+     "text": "宮崎市は40万人で",
+     "start_frame": 0,
+     "end_frame": 53,
+     "highlight_tokens": [
+      "40万人",
+      "28万人"
+     ]
+    },
+    {
+     "text": "福島市の28万人より多い。",
+     "start_frame": 53,
+     "end_frame": 142,
+     "highlight_tokens": [
+      "40万人",
+      "28万人"
+     ]
+    },
+    {
+     "text": "それでも福島に駅があり",
+     "start_frame": 142,
+     "end_frame": 193,
+     "highlight_tokens": [
+      "40万人",
+      "28万人"
+     ]
+    },
+    {
+     "text": "宮崎にはありません。",
+     "start_frame": 193,
+     "end_frame": 250,
+     "highlight_tokens": [
+      "40万人",
+      "28万人"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "start_frame": 662,
+   "duration_frames": 169,
+   "audio_file": "07_shorts/short_02/audio/seg_04.wav",
+   "audio_duration_sec": 5.489,
+   "visual_scene_id": "s05_05",
+   "credit_line": "地図: 国土地理院",
+   "subtitle_chunks": [
+    {
+     "text": "5つの県都を地図に重ねると",
+     "start_frame": 0,
+     "end_frame": 66,
+     "highlight_tokens": [
+      "5つ"
+     ]
+    },
+    {
+     "text": "どれも営業中の新幹線の線の外側でした。",
+     "start_frame": 66,
+     "end_frame": 169,
+     "highlight_tokens": [
+      "5つ"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "start_frame": 831,
+   "duration_frames": 194,
+   "audio_file": "07_shorts/short_02/audio/seg_05.wav",
+   "audio_duration_sec": 6.318,
+   "visual_scene_id": "s05_10",
+   "credit_line": "地図: 国土地理院",
+   "subtitle_chunks": [
+    {
+     "text": "駅を分けたのは",
+     "start_frame": 0,
+     "end_frame": 33,
+     "highlight_tokens": [
+      "整備計画"
+     ]
+    },
+    {
+     "text": "人口ではなく",
+     "start_frame": 33,
+     "end_frame": 63,
+     "highlight_tokens": [
+      "整備計画"
+     ]
+    },
+    {
+     "text": "整備計画に入ったかどうか。",
+     "start_frame": 63,
+     "end_frame": 147,
+     "highlight_tokens": [
+      "整備計画"
+     ]
+    },
+    {
+     "text": "答えは本編で。",
+     "start_frame": 147,
+     "end_frame": 194,
+     "highlight_tokens": [
+      "整備計画"
+     ]
+    }
+   ]
+  }
+ ],
+ "end_card_start_frame": 1025,
+ "end_card_frames": 45,
+ "audio_backend": "aivisspeech"
+}

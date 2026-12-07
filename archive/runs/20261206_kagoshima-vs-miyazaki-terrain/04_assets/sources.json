@@ -1,0 +1,683 @@
+{
+ "generated_at": "2026-12-06T15:35:58.803648+09:00",
+ "video_title": "なぜ活火山の鹿児島が宮崎より19万人多いのか？ 58万人と39万人を分けた港と鉄道",
+ "target_place": "鹿児島県鹿児島市・宮崎県宮崎市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(31.75, 131.0), zoom=8"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "global",
+    "s06",
+    "s14",
+    "s23"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z8_31_75000_131_00000.png",
+   "notes": "zoom=8, center=(31.75, 131.0)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s09",
+    "s12",
+    "s18",
+    "s24",
+    "s27",
+    "s30",
+    "s35",
+    "s37"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s08",
+    "s25",
+    "s26",
+    "s37"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "aerial_photo",
+   "title": "NASA VIIRS Black Marble（夜間光衛星タイル）",
+   "publisher_or_institution": "NASA EOSDIS GIBS",
+   "year": "",
+   "url": "https://earthdata.nasa.gov/gibs",
+   "license": "Public Domain (NASA EOSDIS GIBS)",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/maps/gsi_viirs_black_marble_z8_31_78000_131_02000.png",
+   "notes": "VIIRS Black Marble mosaic"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/maps/nightlights_s02.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02",
+    "s05",
+    "s15",
+    "s36"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Night-light prefecture boundaries"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03",
+    "s20",
+    "s31"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z8_31_75000_131_00000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03",
+    "s20",
+    "s26",
+    "s27",
+    "s31"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 鹿児島市"
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s04",
+    "s10",
+    "s16",
+    "s19",
+    "s21",
+    "s26",
+    "s29",
+    "s33",
+    "s38"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z8_31_75000_131_00000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s07",
+    "s11",
+    "s17",
+    "s22",
+    "s28",
+    "s34"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z8_31_75000_131_00000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s13",
+    "s32"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z8_31_80000_131_10000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s18",
+    "s26"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 国分（隼人）〜鹿児島間（1901年開業）"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "modern_map",
+   "title": "国土地理院 最適化ベクトルタイル（海岸線 / experimental_bvmap coastline）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/vt.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s27"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Coastline: 錦江湾・鹿児島港の海岸線"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s30"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_31_59200_130_55300.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "statistics",
+   "title": "令和7年（2025年）・令和2年（2020年）国勢調査 人口等基本集計結果",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2025年",
+   "url": "https://www.stat.go.jp/data/kokusei/2025/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s08",
+    "s10",
+    "s11",
+    "s21",
+    "s23",
+    "s24",
+    "s25",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "鹿児島市580,549人・宮崎市389,588人、2020年からの増減（-2.1%・-2.9%）、および2020年調査のDID人口・面積（鹿児島478,507人・75.71km² / 宮崎277,345人・51.79km²）を引用。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "statistics",
+   "title": "全国都道府県市区町村別面積調・統計でみる市区町村のすがた",
+   "publisher_or_institution": "国土地理院・総務省統計局",
+   "year": "2024年",
+   "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03",
+    "s07",
+    "s08",
+    "s25",
+    "s26",
+    "s32",
+    "s34"
+   ],
+   "local_path": "",
+   "notes": "鹿児島市（総面積約547.61km²・可住地面積約248.50km²）と宮崎市（総面積約643.54km²・可住地面積約297.48km²）の面積および可住地面積割合を比較参照。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "local_history",
+   "title": "鹿児島市・宮崎市 市勢統計・合併沿革資料",
+   "publisher_or_institution": "鹿児島市・宮崎市",
+   "year": "2025年",
+   "url": "https://www.city.kagoshima.lg.jp/kikakuzaisei/kikaku/seisaku/shisei/tokei/kokusei/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s22",
+    "s35",
+    "s36",
+    "s37"
+   ],
+   "local_path": "",
+   "notes": "1920年〜2025年の現市域組み替え人口推移、1967年谷山市合併・2004年5町編入（鹿児島市）、1924年市制施行・2006年3町・2010年清武町編入（宮崎市）を検証。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "primary_document",
+   "title": "宮崎県再置関係公文書・宮崎県沿革史料",
+   "publisher_or_institution": "宮崎県・国立公文書館",
+   "year": "1883年（令和公開）",
+   "url": "https://www.pref.miyazaki.lg.jp/kensei/koho/miyazakiken/ayumi.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s15",
+    "s16",
+    "s17",
+    "s19",
+    "s20"
+   ],
+   "local_path": "",
+   "notes": "1873年宮崎県設置、1876年8月鹿児島県への合併、川越進らの分県運動を経た1883年5月9日の宮崎県再置（太政官布告）を確認。; 県合併と再置の公式記録",
+   "citation_text": "宮崎県・国立公文書館『宮崎県再置関係公文書・宮崎県沿革史料』1883年"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "primary_document",
+   "title": "1914 桜島噴火 災害教訓の継承に関する専門調査会報告書",
+   "publisher_or_institution": "内閣府（防災担当）",
+   "year": "2011年",
+   "url": "https://www.bousai.go.jp/kyoiku/kyokun/kyoukunnokeishou/rep/1914_sakurajima_funka/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s09",
+    "s27"
+   ],
+   "local_path": "",
+   "notes": "1914年1月12日桜島大正大噴火による瀬戸海峡（幅約300〜400m・水深約70〜80m）の閉塞と大隅半島との陸続き化、ならびに宮崎平野・大淀川流域への降灰被害を確認。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "statistics",
+   "title": "空港管理状況調書・鉄道沿革統計資料",
+   "publisher_or_institution": "国土交通省",
+   "year": "2024年",
+   "url": "https://www.mlit.go.jp/koku/15_bf_000185.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03",
+    "s18",
+    "s19",
+    "s20",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s34",
+    "s37"
+   ],
+   "local_path": "",
+   "notes": "1901年鹿児島駅開業、1913年宮崎駅開業、1932年日豊本線全通、2004・2011年九州新幹線開業年次、および鹿児島空港（約560〜580万人）対宮崎空港（約320〜330万人）の年間乗降客数比較を参照。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "modern_map",
+   "title": "地理院地図（電子国土Web）色別標高図・陰影起伏図",
+   "publisher_or_institution": "国土地理院",
+   "year": "2025年",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s06",
+    "s08",
+    "s14",
+    "s25",
+    "s26",
+    "s27",
+    "s30",
+    "s32",
+    "s37",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "錦江湾内の鹿児島港とシラス台地に挟まれた低地、日向灘に開けた宮崎平野と大淀川流域の標高・地形断面対比に使用。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "primary_document",
+   "title": "宮崎県再置関係公文書・太政官布告記録",
+   "publisher_or_institution": "宮崎県・国立公文書館",
+   "year": "1883年",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "statistics",
+   "title": "令和7年（2025年）国勢調査 人口等基本集計結果",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2025年",
+   "url": "",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s33"
+   ],
+   "local_path": "",
+   "notes": "2020〜2025年の最新人口増減",
+   "citation_text": "総務省統計局『令和7年（2025年）国勢調査 人口等基本集計結果』2025年"
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "archival_photo",
+   "title": "Kagoshima City Hall 20260221.jpg",
+   "publisher_or_institution": "Suicasmo (Wikimedia Commons)",
+   "year": "2026",
+   "url": "https://commons.wikimedia.org/wiki/File:Kagoshima_City_Hall_20260221.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "04_assets/images/s07.jpg",
+   "notes": "資料・写真: Suicasmo / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "archival_photo",
+   "title": "Sakurajima 1914 eruptions in Kurokami.png",
+   "publisher_or_institution": "九州鉄道管理局 (Wikimedia Commons)",
+   "year": "1914",
+   "url": "https://commons.wikimedia.org/wiki/File:Sakurajima_1914_eruptions_in_Kurokami.png",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "04_assets/images/s09.png",
+   "notes": "資料・写真: 九州鉄道管理局 / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "archival_photo",
+   "title": "Tsurumaru Castle Ruins.jpg",
+   "publisher_or_institution": "NMaia (Wikimedia Commons)",
+   "year": "2021",
+   "url": "https://commons.wikimedia.org/wiki/File:Tsurumaru_Castle_Ruins.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "04_assets/images/s12.jpg",
+   "notes": "資料・写真: NMaia / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "ai_illustration",
+   "title": "Obi Castle Otemon.jpg",
+   "publisher_or_institution": "ja:User:Sanjo (Wikimedia Commons)",
+   "year": "2008",
+   "url": "https://commons.wikimedia.org/wiki/File:Obi_Castle_Otemon.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "04_assets/images/s13_illustration.png",
+   "notes": "イラスト: ja:User:Sanjo / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "archival_photo",
+   "title": "Miyazaki Prefectural Office Building Higashimon Monchu.jpg",
+   "publisher_or_institution": "Suikotei (Wikimedia Commons)",
+   "year": "2025",
+   "url": "https://commons.wikimedia.org/wiki/File:Miyazaki_Prefectural_Office_Building_Higashimon_Monchu.jpg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "04_assets/images/s16.jpg",
+   "notes": "資料・写真: Suikotei / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "archival_photo",
+   "title": "Kagoshima-Chuo Station Sign (Kyushu Shinkansen).jpg",
+   "publisher_or_institution": "そらみみ (Wikimedia Commons)",
+   "year": "2014",
+   "url": "https://commons.wikimedia.org/wiki/File:Kagoshima-Chuo_Station_Sign_(Kyushu_Shinkansen).jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s28"
+   ],
+   "local_path": "04_assets/images/s28.jpg",
+   "notes": "資料・写真: そらみみ / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "ai_illustration",
+   "title": "Kagoshima Bay from Sakurajima Lava Beach Park 1.jpg",
+   "publisher_or_institution": "そらみみ (Wikimedia Commons)",
+   "year": "2018",
+   "url": "https://commons.wikimedia.org/wiki/File:Kagoshima_Bay_from_Sakurajima_Lava_Beach_Park_1.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s32"
+   ],
+   "local_path": "04_assets/images/s32_illustration.png",
+   "notes": "イラスト: そらみみ / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "Kagoshima Port Sakurajima Ferry Terminal, Kagoshima Aquarium and Mount Sakurajima.jpg",
+   "publisher_or_institution": "そらみみ (Wikimedia Commons)",
+   "year": "2018",
+   "url": "https://commons.wikimedia.org/wiki/File:Kagoshima_Port_Sakurajima_Ferry_Terminal,_Kagoshima_Aquarium_and_Mount_Sakurajima.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s35"
+   ],
+   "local_path": "04_assets/images/s35.jpg",
+   "notes": "資料・写真: そらみみ / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "archival_photo",
+   "title": "Oyodogawa River from Tachibanabashi Bridge near Miyazaki City Hall.jpg",
+   "publisher_or_institution": "そらみみ (Wikimedia Commons)",
+   "year": "2017",
+   "url": "https://commons.wikimedia.org/wiki/File:Oyodogawa_River_from_Tachibanabashi_Bridge_near_Miyazaki_City_Hall.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s35"
+   ],
+   "local_path": "04_assets/images/s35_secondary.jpg",
+   "notes": "資料・写真: そらみみ / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "archival_photo",
+   "title": "Kagoshima Bay from Tsukiyomi Shrine 2.JPG",
+   "publisher_or_institution": "そらみみ (Wikimedia Commons)",
+   "year": "2014",
+   "url": "https://commons.wikimedia.org/wiki/File:Kagoshima_Bay_from_Tsukiyomi_Shrine_2.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s38"
+   ],
+   "local_path": "04_assets/images/s38.jpg",
+   "notes": "資料・写真: そらみみ / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

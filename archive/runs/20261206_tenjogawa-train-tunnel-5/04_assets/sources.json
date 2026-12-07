@@ -1,0 +1,639 @@
+{
+ "generated_at": "2026-12-06T15:37:08.469631+09:00",
+ "video_title": "電車が川の底を3回くぐる？芦屋川から旧草津川まで 住宅街より高い「天井川」5選",
+ "target_place": "芦屋川・住吉川・石屋川・大沙川・旧草津川",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(34.87, 135.65), zoom=8"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "global",
+    "s04"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z8_34_87000_135_65000.png",
+   "notes": "zoom=8, center=(34.87, 135.65)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s09",
+    "s15",
+    "s21",
+    "s23"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 大阪〜神戸（1874年開業）"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s13",
+    "s16",
+    "s22",
+    "s27"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s06",
+    "s09",
+    "s16",
+    "s21",
+    "s23",
+    "s27"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02",
+    "s07",
+    "s09",
+    "s10",
+    "s12",
+    "s17",
+    "s20",
+    "s21",
+    "s23",
+    "s24"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z14_34_73300_135_30250.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03",
+    "s15",
+    "s26"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z9_34_87000_135_65000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s05",
+    "s08",
+    "s14",
+    "s19",
+    "s25"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z11_34_77810_135_26360.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s11",
+    "s18"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z11_34_74000_135_27000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s11",
+    "s18"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 芦屋市"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z14_34_71600_135_24750.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "modern_map",
+   "title": "地理院地図（標高タイル・断面図・陰影起伏図・旧版地図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "現行",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s03",
+    "s04",
+    "s06",
+    "s09",
+    "s11",
+    "s12",
+    "s13",
+    "s16",
+    "s17",
+    "s18",
+    "s21",
+    "s22",
+    "s25",
+    "s26",
+    "s27"
+   ],
+   "local_path": "",
+   "notes": "5河川の川床・堤防外の住宅地・線路面の高さを断面図機能で測り、同一縮尺で重ねる。旧版地図で築堤の描かれ方を確認する。"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "statistics",
+   "title": "国土数値情報（鉄道・河川・行政区域データ）",
+   "publisher_or_institution": "国土交通省 国土政策局",
+   "year": "現行",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03",
+    "s11",
+    "s15"
+   ],
+   "local_path": "",
+   "notes": "鉄道と河川の交差位置の確認。JR東海道本線と草津線のルート照合に使う。"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "primary_document",
+   "title": "六甲砂防事務所 阪神大水害・六甲山系の砂防事業資料",
+   "publisher_or_institution": "国土交通省 近畿地方整備局 六甲砂防事務所",
+   "year": "現行",
+   "url": "https://www.kkr.mlit.go.jp/rokko/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s08",
+    "s09",
+    "s10",
+    "s20"
+   ],
+   "local_path": "",
+   "notes": "1938年7月の阪神大水害の被害状況、六甲山の地質と砂防事業の経過。死者・行方不明者数は出典の数え方を確認する。"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "primary_document",
+   "title": "日本鉄道史（上篇）",
+   "publisher_or_institution": "鉄道省（国立国会図書館デジタルコレクション）",
+   "year": "1921",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s07",
+    "s10",
+    "s12",
+    "s14",
+    "s15"
+   ],
+   "local_path": "",
+   "notes": "1874年の大阪〜神戸間開業と、阪神間の川の下のトンネルに関する記述。石屋川トンネルの竣工年を照合する。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "modern_map",
+   "title": "地質図Navi（20万分の1日本シームレス地質図）",
+   "publisher_or_institution": "産業技術総合研究所 地質調査総合センター",
+   "year": "現行",
+   "url": "https://gbank.gsj.jp/geonavi/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s05",
+    "s21"
+   ],
+   "local_path": "",
+   "notes": "六甲山地と湖南・田上山地周辺の花崗岩分布を地質図で確認する。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "local_history",
+   "title": "草津川放水路事業・旧草津川に関する資料",
+   "publisher_or_institution": "滋賀県 土木交通部",
+   "year": "2002",
+   "url": "https://www.pref.shiga.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s22",
+    "s23",
+    "s27"
+   ],
+   "local_path": "",
+   "notes": "2002年の付け替え経過と旧河道の取り扱い。国道1号・JRとの交差の現況をここで確認する。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "local_history",
+   "title": "草津川跡地公園に関する資料",
+   "publisher_or_institution": "草津市",
+   "year": "2012",
+   "url": "https://www.city.kusatsu.shiga.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s24",
+    "s27"
+   ],
+   "local_path": "",
+   "notes": "旧草津川の堤防跡の公園化の経過と開園年・区間。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "other",
+   "title": "河川に関する用語解説（天井川・築堤・河床）",
+   "publisher_or_institution": "国土交通省 水管理・国土保全局",
+   "year": "現行",
+   "url": "https://www.mlit.go.jp/river/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02",
+    "s06",
+    "s17",
+    "s18",
+    "s25"
+   ],
+   "local_path": "",
+   "notes": "天井川の定義と成因（土砂堆積・堤防かさ上げ）の公式説明を引用する。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "primary_document",
+   "title": "日本鉄道史 上篇",
+   "publisher_or_institution": "鉄道省",
+   "year": "1921",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "historical_map",
+   "title": "明治期の旧版地形図（六甲南麓）",
+   "publisher_or_institution": "国土地理院（旧陸地測量部）",
+   "year": "明治期",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "primary_document",
+   "title": "万葉集 巻1",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "8世紀成立",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "primary_document",
+   "title": "万葉集 巻1「藤原宮の役民の作る歌」",
+   "publisher_or_institution": "作者未詳（国立国会図書館デジタルコレクション）",
+   "year": "8世紀成立",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "",
+   "notes": "巻1・50 / 都の材木は近江の山から",
+   "citation_text": "『万葉集』巻1・50 藤原宮の役民の作る歌"
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "local_history",
+   "title": "淀川の歴史（デ・レーケと淀川改修）",
+   "publisher_or_institution": "国土交通省 近畿地方整備局 淀川河川事務所",
+   "year": "現行",
+   "url": "https://www.kkr.mlit.go.jp/yodogawa/",
+   "license": "一次資料・統計参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "archival_photo",
+   "title": "芦屋川湖線水路橋（芦屋駅方面から撮影）.jpg",
+   "publisher_or_institution": "Yaritsusozai (Wikimedia Commons)",
+   "year": "2019",
+   "url": "https://commons.wikimedia.org/wiki/File:%E8%8A%A6%E5%B1%8B%E5%B7%9D%E6%B9%96%E7%B7%9A%E6%B0%B4%E8%B7%AF%E6%A9%8B%EF%BC%88%E8%8A%A6%E5%B1%8B%E9%A7%85%E6%96%B9%E9%9D%A2%E3%81%8B%E3%82%89%E6%92%AE%E5%BD%B1%EF%BC%89.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/images/s02.jpg",
+   "notes": "資料・写真: Yaritsusozai / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "ai_illustration",
+   "title": "Granite Café in Rokko Garden Terrace.JPG",
+   "publisher_or_institution": "そらみみ (Wikimedia Commons)",
+   "year": "2014",
+   "url": "https://commons.wikimedia.org/wiki/File:Granite_Caf%C3%A9_in_Rokko_Garden_Terrace.JPG",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "04_assets/images/s05_illustration.png",
+   "notes": "イラスト: そらみみ / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "archival_photo",
+   "title": "日本鉄道史",
+   "publisher_or_institution": "鉄道省 編 (国立国会図書館デジタルコレクション)",
+   "year": "1921",
+   "url": "https://dl.ndl.go.jp/pid/2127152",
+   "license": "国立国会図書館デジタルコレクション（保護期間満了・インターネット公開）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "04_assets/images/s07.jpg",
+   "notes": "資料: 日本鉄道史（国立国会図書館デジタルコレクション）"
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "archival_photo",
+   "title": "Ishouan01s2048.jpg",
+   "publisher_or_institution": "663highland (Wikimedia Commons)",
+   "year": "2005",
+   "url": "https://commons.wikimedia.org/wiki/File:Ishouan01s2048.jpg",
+   "license": "CC BY 2.5",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "04_assets/images/s08.jpg",
+   "notes": "資料・写真: 663highland / Wikimedia Commons (CC BY 2.5)"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "archival_photo",
+   "title": "Guichi in 1909.jpg",
+   "publisher_or_institution": "Unknown authorUnknown author (Wikimedia Commons)",
+   "year": "1915",
+   "url": "https://commons.wikimedia.org/wiki/File:Guichi_in_1909.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "04_assets/images/s12.jpg",
+   "notes": "資料・写真: Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "archival_photo",
+   "title": "Ishiyagawa tunnel.jpg",
+   "publisher_or_institution": "Japanese Ministry of Railways? (Wikimedia Commons)",
+   "year": "1919",
+   "url": "https://commons.wikimedia.org/wiki/File:Ishiyagawa_tunnel.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "04_assets/images/s14.jpg",
+   "notes": "資料・写真: Japanese Ministry of Railways? / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "archival_photo",
+   "title": "Ōsuna-gawa rail tunnel west portal 01.jpg",
+   "publisher_or_institution": "Motokoka (Wikimedia Commons)",
+   "year": "2019",
+   "url": "https://commons.wikimedia.org/wiki/File:%C5%8Csuna-gawa_rail_tunnel_west_portal_01.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "04_assets/images/s17.jpg",
+   "notes": "資料・写真: Motokoka / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "Borstbeeld Johannis de Rijke Colijnsplaat.JPG",
+   "publisher_or_institution": "Bic (Wikimedia Commons)",
+   "year": "2014",
+   "url": "https://commons.wikimedia.org/wiki/File:Borstbeeld_Johannis_de_Rijke_Colijnsplaat.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "04_assets/images/s20.jpg",
+   "notes": "資料・写真: Bic / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "archival_photo",
+   "title": "Kusatsu River Ruins Park 2021-07 ac (1).jpg",
+   "publisher_or_institution": "Asturio Cantabrio (Wikimedia Commons)",
+   "year": "2021",
+   "url": "https://commons.wikimedia.org/wiki/File:Kusatsu_River_Ruins_Park_2021-07_ac_(1).jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "04_assets/images/s24.jpg",
+   "notes": "資料・写真: Asturio Cantabrio / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "ai_illustration",
+   "title": "天井川5本の断面比較（イメージ）",
+   "publisher_or_institution": "map-video-studio（模式図生成）",
+   "year": "",
+   "url": "",
+   "license": "Generated local schematic illustration",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s25"
+   ],
+   "local_path": "04_assets/images/s25_diagram.svg",
+   "notes": "模式図: ローカル図解生成 / 要約: Five simplified river cross-sections stacked on one common flat ground baseline, each riverbed raised above the surrounding houses between l"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

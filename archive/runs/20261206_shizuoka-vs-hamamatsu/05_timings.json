@@ -1,0 +1,3212 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech",
+ "total_duration_sec": 998.233,
+ "total_frames": 29947,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/s01.wav",
+   "audio_duration_sec": 13.227,
+   "scene_duration_sec": 14.933,
+   "start_frame": 0,
+   "duration_frames": 448,
+   "subtitle_chunks": [
+    {
+     "text": "静岡県の県都、静岡市は69万人。",
+     "start_frame": 30,
+     "end_frame": 162,
+     "highlight_tokens": [
+      "69万人",
+      "79万人",
+      "9.7万人"
+     ]
+    },
+    {
+     "text": "ところが、県庁のない浜松市は79万人。",
+     "start_frame": 162,
+     "end_frame": 296,
+     "highlight_tokens": [
+      "69万人",
+      "79万人",
+      "9.7万人"
+     ]
+    },
+    {
+     "text": "9.7万人も多いんです。",
+     "start_frame": 296,
+     "end_frame": 368,
+     "highlight_tokens": [
+      "69万人",
+      "79万人",
+      "9.7万人"
+     ]
+    },
+    {
+     "text": "なぜでしょうか？",
+     "start_frame": 378,
+     "end_frame": 433,
+     "highlight_tokens": [
+      "69万人",
+      "79万人",
+      "9.7万人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s02.wav",
+   "audio_duration_sec": 10.598,
+   "scene_duration_sec": 11.133,
+   "start_frame": 448,
+   "duration_frames": 334,
+   "subtitle_chunks": [
+    {
+     "text": "県庁があるのだから、静岡の方が大きいはず。",
+     "start_frame": 0,
+     "end_frame": 130,
+     "highlight_tokens": [
+      "県庁",
+      "2003年"
+     ]
+    },
+    {
+     "text": "そう思いますよね。",
+     "start_frame": 130,
+     "end_frame": 184,
+     "highlight_tokens": [
+      "県庁",
+      "2003年"
+     ]
+    },
+    {
+     "text": "でも2003年には、実際に静岡が上でした。",
+     "start_frame": 194,
+     "end_frame": 324,
+     "highlight_tokens": [
+      "県庁",
+      "2003年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s03.wav",
+   "audio_duration_sec": 10.867,
+   "scene_duration_sec": 11.433,
+   "start_frame": 782,
+   "duration_frames": 343,
+   "subtitle_chunks": [
+    {
+     "text": "江戸時代に2.4倍の町だった静岡は、なぜ抜かれた？",
+     "start_frame": 0,
+     "end_frame": 145,
+     "highlight_tokens": [
+      "2.4倍",
+      "同じ線路",
+      "二度"
+     ]
+    },
+    {
+     "text": "同じ線路で、何が違った？",
+     "start_frame": 160,
+     "end_frame": 240,
+     "highlight_tokens": [
+      "2.4倍",
+      "同じ線路",
+      "二度"
+     ]
+    },
+    {
+     "text": "順位はなぜ二度入れ替わった？",
+     "start_frame": 255,
+     "end_frame": 333,
+     "highlight_tokens": [
+      "2.4倍",
+      "同じ線路",
+      "二度"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s04.wav",
+   "audio_duration_sec": 8.836,
+   "scene_duration_sec": 9.4,
+   "start_frame": 1125,
+   "duration_frames": 282,
+   "subtitle_chunks": [
+    {
+     "text": "物差しは国勢調査と、今の市の範囲。",
+     "start_frame": 0,
+     "end_frame": 120,
+     "highlight_tokens": [
+      "国勢調査",
+      "今の市の範囲",
+      "ひっくり返ります"
+     ]
+    },
+    {
+     "text": "ただし数え方を変えると、",
+     "start_frame": 120,
+     "end_frame": 180,
+     "highlight_tokens": [
+      "国勢調査",
+      "今の市の範囲",
+      "ひっくり返ります"
+     ]
+    },
+    {
+     "text": "大小はもう一度ひっくり返ります。",
+     "start_frame": 180,
+     "end_frame": 272,
+     "highlight_tokens": [
+      "国勢調査",
+      "今の市の範囲",
+      "ひっくり返ります"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s05.wav",
+   "audio_duration_sec": 28.426,
+   "scene_duration_sec": 31.767,
+   "start_frame": 1407,
+   "duration_frames": 953,
+   "subtitle_chunks": [
+    {
+     "text": "浜松市の面積は、1,558平方キロ。",
+     "start_frame": 84,
+     "end_frame": 228,
+     "highlight_tokens": [
+      "1,558平方キロ",
+      "1,412平方キロ",
+      "1.10倍",
+      "1.14倍"
+     ]
+    },
+    {
+     "text": "静岡市は、1,412平方キロです。",
+     "start_frame": 228,
+     "end_frame": 354,
+     "highlight_tokens": [
+      "1,558平方キロ",
+      "1,412平方キロ",
+      "1.10倍",
+      "1.14倍"
+     ]
+    },
+    {
+     "text": "たしかに、浜松の方が広い。",
+     "start_frame": 354,
+     "end_frame": 443,
+     "highlight_tokens": [
+      "1,558平方キロ",
+      "1,412平方キロ",
+      "1.10倍",
+      "1.14倍"
+     ]
+    },
+    {
+     "text": "では、この広さだけで、",
+     "start_frame": 453,
+     "end_frame": 503,
+     "highlight_tokens": [
+      "1,558平方キロ",
+      "1,412平方キロ",
+      "1.10倍",
+      "1.14倍"
+     ]
+    },
+    {
+     "text": "人口の差は説明できるのでしょうか？",
+     "start_frame": 503,
+     "end_frame": 593,
+     "highlight_tokens": [
+      "1,558平方キロ",
+      "1,412平方キロ",
+      "1.10倍",
+      "1.14倍"
+     ]
+    },
+    {
+     "text": "面積の比は、約1.10倍。",
+     "start_frame": 608,
+     "end_frame": 714,
+     "highlight_tokens": [
+      "1,558平方キロ",
+      "1,412平方キロ",
+      "1.10倍",
+      "1.14倍"
+     ]
+    },
+    {
+     "text": "人口の比は、約1.14倍です。",
+     "start_frame": 724,
+     "end_frame": 843,
+     "highlight_tokens": [
+      "1,558平方キロ",
+      "1,412平方キロ",
+      "1.10倍",
+      "1.14倍"
+     ]
+    },
+    {
+     "text": "わずかですが、ここにずれがあります。",
+     "start_frame": 843,
+     "end_frame": 943,
+     "highlight_tokens": [
+      "1,558平方キロ",
+      "1,412平方キロ",
+      "1.10倍",
+      "1.14倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s06.wav",
+   "audio_duration_sec": 26.556,
+   "scene_duration_sec": 27.1,
+   "start_frame": 2360,
+   "duration_frames": 813,
+   "subtitle_chunks": [
+    {
+     "text": "浜松市の広さは、東京23区の約2.5倍。",
+     "start_frame": 0,
+     "end_frame": 151,
+     "highlight_tokens": [
+      "約2.5倍",
+      "約1.7倍",
+      "1位",
+      "2位"
+     ]
+    },
+    {
+     "text": "静岡市の葵区だけでも、23区の約1.7倍あります。",
+     "start_frame": 151,
+     "end_frame": 319,
+     "highlight_tokens": [
+      "約2.5倍",
+      "約1.7倍",
+      "1位",
+      "2位"
+     ]
+    },
+    {
+     "text": "政令指定都市の面積で比べると、浜松が1位、",
+     "start_frame": 319,
+     "end_frame": 441,
+     "highlight_tokens": [
+      "約2.5倍",
+      "約1.7倍",
+      "1位",
+      "2位"
+     ]
+    },
+    {
+     "text": "静岡が2位。",
+     "start_frame": 441,
+     "end_frame": 497,
+     "highlight_tokens": [
+      "約2.5倍",
+      "約1.7倍",
+      "1位",
+      "2位"
+     ]
+    },
+    {
+     "text": "日本でいちばん広い政令市と、2番目に広い政令市です。",
+     "start_frame": 497,
+     "end_frame": 650,
+     "highlight_tokens": [
+      "約2.5倍",
+      "約1.7倍",
+      "1位",
+      "2位"
+     ]
+    },
+    {
+     "text": "そして、その広さの大半は、人の少ない山なんです。",
+     "start_frame": 650,
+     "end_frame": 803,
+     "highlight_tokens": [
+      "約2.5倍",
+      "約1.7倍",
+      "1位",
+      "2位"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s07.wav",
+   "audio_duration_sec": 26.314,
+   "scene_duration_sec": 26.867,
+   "start_frame": 3173,
+   "duration_frames": 806,
+   "subtitle_chunks": [
+    {
+     "text": "色別標高図で見ると、2つの市の北側は、一面の山です。",
+     "start_frame": 0,
+     "end_frame": 170,
+     "highlight_tokens": [
+      "天竜区",
+      "約6割",
+      "葵区",
+      "約76％"
+     ]
+    },
+    {
+     "text": "浜松の天竜区は、市の面積の約6割。",
+     "start_frame": 170,
+     "end_frame": 300,
+     "highlight_tokens": [
+      "天竜区",
+      "約6割",
+      "葵区",
+      "約76％"
+     ]
+    },
+    {
+     "text": "静岡の葵区は、市域の約76％を占め、",
+     "start_frame": 300,
+     "end_frame": 425,
+     "highlight_tokens": [
+      "天竜区",
+      "約6割",
+      "葵区",
+      "約76％"
+     ]
+    },
+    {
+     "text": "その大部分が山あいです。",
+     "start_frame": 425,
+     "end_frame": 514,
+     "highlight_tokens": [
+      "天竜区",
+      "約6割",
+      "葵区",
+      "約76％"
+     ]
+    },
+    {
+     "text": "人が集まって住むのは、南側の平地と台地だけ。",
+     "start_frame": 514,
+     "end_frame": 658,
+     "highlight_tokens": [
+      "天竜区",
+      "約6割",
+      "葵区",
+      "約76％"
+     ]
+    },
+    {
+     "text": "この山の広さは、最後にもう一度、効いてきます。",
+     "start_frame": 658,
+     "end_frame": 796,
+     "highlight_tokens": [
+      "天竜区",
+      "約6割",
+      "葵区",
+      "約76％"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s08.wav",
+   "audio_duration_sec": 26.791,
+   "scene_duration_sec": 27.6,
+   "start_frame": 3979,
+   "duration_frames": 828,
+   "subtitle_chunks": [
+    {
+     "text": "人口を面積で割ると、",
+     "start_frame": 0,
+     "end_frame": 64,
+     "highlight_tokens": [
+      "約507人",
+      "約491人",
+      "4ポイント"
+     ]
+    },
+    {
+     "text": "浜松は1平方キロあたり約507人。",
+     "start_frame": 64,
+     "end_frame": 189,
+     "highlight_tokens": [
+      "約507人",
+      "約491人",
+      "4ポイント"
+     ]
+    },
+    {
+     "text": "静岡は約491人です。",
+     "start_frame": 189,
+     "end_frame": 288,
+     "highlight_tokens": [
+      "約507人",
+      "約491人",
+      "4ポイント"
+     ]
+    },
+    {
+     "text": "密度は、ほぼ同じ。",
+     "start_frame": 300,
+     "end_frame": 365,
+     "highlight_tokens": [
+      "約507人",
+      "約491人",
+      "4ポイント"
+     ]
+    },
+    {
+     "text": "広さの差が効いているのは確かです。",
+     "start_frame": 377,
+     "end_frame": 473,
+     "highlight_tokens": [
+      "約507人",
+      "約491人",
+      "4ポイント"
+     ]
+    },
+    {
+     "text": "でも、面積の差は約10％、人口の差は約14％。",
+     "start_frame": 473,
+     "end_frame": 662,
+     "highlight_tokens": [
+      "約507人",
+      "約491人",
+      "4ポイント"
+     ]
+    },
+    {
+     "text": "広さだけでは割り切れない、4ポイントが残ります。",
+     "start_frame": 683,
+     "end_frame": 810,
+     "highlight_tokens": [
+      "約507人",
+      "約491人",
+      "4ポイント"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s09.wav",
+   "audio_duration_sec": 21.94,
+   "scene_duration_sec": 22.667,
+   "start_frame": 4807,
+   "duration_frames": 680,
+   "subtitle_chunks": [
+    {
+     "text": "つまり、浜松の多さは、広さだけでは説明しきれません。",
+     "start_frame": 0,
+     "end_frame": 155,
+     "highlight_tokens": [
+      "広さだけでは",
+      "150年以上前"
+     ]
+    },
+    {
+     "text": "では、この差は昔からあったのでしょうか？",
+     "start_frame": 155,
+     "end_frame": 261,
+     "highlight_tokens": [
+      "広さだけでは",
+      "150年以上前"
+     ]
+    },
+    {
+     "text": "2つの町の大きさを、",
+     "start_frame": 276,
+     "end_frame": 330,
+     "highlight_tokens": [
+      "広さだけでは",
+      "150年以上前"
+     ]
+    },
+    {
+     "text": "合併も鉄道もない時代までさかのぼると、",
+     "start_frame": 330,
+     "end_frame": 423,
+     "highlight_tokens": [
+      "広さだけでは",
+      "150年以上前"
+     ]
+    },
+    {
+     "text": "意外な数字が出てきます。",
+     "start_frame": 423,
+     "end_frame": 497,
+     "highlight_tokens": [
+      "広さだけでは",
+      "150年以上前"
+     ]
+    },
+    {
+     "text": "150年以上前、どちらの町が、",
+     "start_frame": 497,
+     "end_frame": 593,
+     "highlight_tokens": [
+      "広さだけでは",
+      "150年以上前"
+     ]
+    },
+    {
+     "text": "どれほど大きかったのでしょうか？",
+     "start_frame": 593,
+     "end_frame": 665,
+     "highlight_tokens": [
+      "広さだけでは",
+      "150年以上前"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s10.wav",
+   "audio_duration_sec": 27.141,
+   "scene_duration_sec": 30.5,
+   "start_frame": 5487,
+   "duration_frames": 915,
+   "subtitle_chunks": [
+    {
+     "text": "1570年、徳川家康は浜松城に入ります。",
+     "start_frame": 84,
+     "end_frame": 242,
+     "highlight_tokens": [
+      "1570年",
+      "浜松城",
+      "1607年",
+      "駿府"
+     ]
+    },
+    {
+     "text": "ここで約17年を過ごし、",
+     "start_frame": 242,
+     "end_frame": 311,
+     "highlight_tokens": [
+      "1570年",
+      "浜松城",
+      "1607年",
+      "駿府"
+     ]
+    },
+    {
+     "text": "1586年に駿府へ移りました。",
+     "start_frame": 311,
+     "end_frame": 429,
+     "highlight_tokens": [
+      "1570年",
+      "浜松城",
+      "1607年",
+      "駿府"
+     ]
+    },
+    {
+     "text": "そして1607年、将軍職を譲った家康は、",
+     "start_frame": 429,
+     "end_frame": 550,
+     "highlight_tokens": [
+      "1570年",
+      "浜松城",
+      "1607年",
+      "駿府"
+     ]
+    },
+    {
+     "text": "再び駿府に入り、大御所として政治を動かします。",
+     "start_frame": 550,
+     "end_frame": 695,
+     "highlight_tokens": [
+      "1570年",
+      "浜松城",
+      "1607年",
+      "駿府"
+     ]
+    },
+    {
+     "text": "同じ人物が拠点にした2つの町。",
+     "start_frame": 695,
+     "end_frame": 803,
+     "highlight_tokens": [
+      "1570年",
+      "浜松城",
+      "1607年",
+      "駿府"
+     ]
+    },
+    {
+     "text": "その後の姿は、大きく分かれました。",
+     "start_frame": 803,
+     "end_frame": 905,
+     "highlight_tokens": [
+      "1570年",
+      "浜松城",
+      "1607年",
+      "駿府"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s11.wav",
+   "audio_duration_sec": 24.528,
+   "scene_duration_sec": 25.067,
+   "start_frame": 6402,
+   "duration_frames": 752,
+   "subtitle_chunks": [
+    {
+     "text": "その差を、数字で残した資料があります。",
+     "start_frame": 0,
+     "end_frame": 110,
+     "highlight_tokens": [
+      "東海道宿村大概帳",
+      "1843年",
+      "府中宿",
+      "浜松宿"
+     ]
+    },
+    {
+     "text": "幕府の道中奉行がまとめた、『東海道宿村大概帳』です。",
+     "start_frame": 110,
+     "end_frame": 264,
+     "highlight_tokens": [
+      "東海道宿村大概帳",
+      "1843年",
+      "府中宿",
+      "浜松宿"
+     ]
+    },
+    {
+     "text": "街道の宿場を一つずつ調べ、",
+     "start_frame": 264,
+     "end_frame": 334,
+     "highlight_tokens": [
+      "東海道宿村大概帳",
+      "1843年",
+      "府中宿",
+      "浜松宿"
+     ]
+    },
+    {
+     "text": "1843年ごろの人口と家の数を書き上げた記録です。",
+     "start_frame": 334,
+     "end_frame": 503,
+     "highlight_tokens": [
+      "東海道宿村大概帳",
+      "1843年",
+      "府中宿",
+      "浜松宿"
+     ]
+    },
+    {
+     "text": "府中宿、つまり今の静岡の中心部と、浜松宿。",
+     "start_frame": 503,
+     "end_frame": 663,
+     "highlight_tokens": [
+      "東海道宿村大概帳",
+      "1843年",
+      "府中宿",
+      "浜松宿"
+     ]
+    },
+    {
+     "text": "2つのページを並べてみます。",
+     "start_frame": 663,
+     "end_frame": 742,
+     "highlight_tokens": [
+      "東海道宿村大概帳",
+      "1843年",
+      "府中宿",
+      "浜松宿"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s12.wav",
+   "audio_duration_sec": 28.078,
+   "scene_duration_sec": 28.633,
+   "start_frame": 7154,
+   "duration_frames": 859,
+   "subtitle_chunks": [
+    {
+     "text": "府中宿は、人口1万4071人、家の数3,673軒。",
+     "start_frame": 0,
+     "end_frame": 218,
+     "highlight_tokens": [
+      "1万4071人",
+      "5,964人",
+      "約2.4倍"
+     ]
+    },
+    {
+     "text": "浜松宿は、5,964人、1,622軒です。",
+     "start_frame": 218,
+     "end_frame": 398,
+     "highlight_tokens": [
+      "1万4071人",
+      "5,964人",
+      "約2.4倍"
+     ]
+    },
+    {
+     "text": "府中宿は、浜松宿の約2.4倍。",
+     "start_frame": 398,
+     "end_frame": 522,
+     "highlight_tokens": [
+      "1万4071人",
+      "5,964人",
+      "約2.4倍"
+     ]
+    },
+    {
+     "text": "家の数でも、2倍を超えています。",
+     "start_frame": 522,
+     "end_frame": 618,
+     "highlight_tokens": [
+      "1万4071人",
+      "5,964人",
+      "約2.4倍"
+     ]
+    },
+    {
+     "text": "東海道の宿場の中でも、群を抜く人口です。",
+     "start_frame": 618,
+     "end_frame": 746,
+     "highlight_tokens": [
+      "1万4071人",
+      "5,964人",
+      "約2.4倍"
+     ]
+    },
+    {
+     "text": "今とは、順位がまったく逆だったんです。",
+     "start_frame": 746,
+     "end_frame": 849,
+     "highlight_tokens": [
+      "1万4071人",
+      "5,964人",
+      "約2.4倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s13.wav",
+   "audio_duration_sec": 27.305,
+   "scene_duration_sec": 27.867,
+   "start_frame": 8013,
+   "duration_frames": 836,
+   "subtitle_chunks": [
+    {
+     "text": "年表に並べると、駿府の重みが見えてきます。",
+     "start_frame": 0,
+     "end_frame": 129,
+     "highlight_tokens": [
+      "1601年",
+      "伝馬",
+      "1869年",
+      "静岡"
+     ]
+    },
+    {
+     "text": "1601年、東海道に宿場と伝馬の制度が整います。",
+     "start_frame": 129,
+     "end_frame": 297,
+     "highlight_tokens": [
+      "1601年",
+      "伝馬",
+      "1869年",
+      "静岡"
+     ]
+    },
+    {
+     "text": "その6年後、家康は駿府に入りました。",
+     "start_frame": 297,
+     "end_frame": 424,
+     "highlight_tokens": [
+      "1601年",
+      "伝馬",
+      "1869年",
+      "静岡"
+     ]
+    },
+    {
+     "text": "府中宿は、大御所の城下町を抱えた宿場です。",
+     "start_frame": 424,
+     "end_frame": 562,
+     "highlight_tokens": [
+      "1601年",
+      "伝馬",
+      "1869年",
+      "静岡"
+     ]
+    },
+    {
+     "text": "そして1869年、駿府は『静岡』と名前を改め、",
+     "start_frame": 562,
+     "end_frame": 703,
+     "highlight_tokens": [
+      "1601年",
+      "伝馬",
+      "1869年",
+      "静岡"
+     ]
+    },
+    {
+     "text": "新しい時代の県の中心へと進んでいきます。",
+     "start_frame": 703,
+     "end_frame": 826,
+     "highlight_tokens": [
+      "1601年",
+      "伝馬",
+      "1869年",
+      "静岡"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s14.wav",
+   "audio_duration_sec": 28.753,
+   "scene_duration_sec": 29.467,
+   "start_frame": 8849,
+   "duration_frames": 884,
+   "subtitle_chunks": [
+    {
+     "text": "江戸時代は、静岡が浜松の2.4倍の町でした。",
+     "start_frame": 0,
+     "end_frame": 154,
+     "highlight_tokens": [
+      "2.4倍",
+      "県庁",
+      "1876年"
+     ]
+    },
+    {
+     "text": "しかも明治になると、県庁まで静岡に置かれます。",
+     "start_frame": 154,
+     "end_frame": 292,
+     "highlight_tokens": [
+      "2.4倍",
+      "県庁",
+      "1876年"
+     ]
+    },
+    {
+     "text": "ここで一度、立ち止まって考えてみてください。",
+     "start_frame": 292,
+     "end_frame": 407,
+     "highlight_tokens": [
+      "2.4倍",
+      "県庁",
+      "1876年"
+     ]
+    },
+    {
+     "text": "これだけ有利だった静岡が、なぜ抜かれたのでしょうか？",
+     "start_frame": 407,
+     "end_frame": 542,
+     "highlight_tokens": [
+      "2.4倍",
+      "県庁",
+      "1876年"
+     ]
+    },
+    {
+     "text": "鍵は、1876年に地図から消えた、",
+     "start_frame": 557,
+     "end_frame": 678,
+     "highlight_tokens": [
+      "2.4倍",
+      "県庁",
+      "1876年"
+     ]
+    },
+    {
+     "text": "一つの県にあります。",
+     "start_frame": 678,
+     "end_frame": 743,
+     "highlight_tokens": [
+      "2.4倍",
+      "県庁",
+      "1876年"
+     ]
+    },
+    {
+     "text": "県庁を失った町は、どこへ向かったのでしょうか？",
+     "start_frame": 743,
+     "end_frame": 869,
+     "highlight_tokens": [
+      "2.4倍",
+      "県庁",
+      "1876年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s15.wav",
+   "audio_duration_sec": 26.031,
+   "scene_duration_sec": 29.367,
+   "start_frame": 9733,
+   "duration_frames": 881,
+   "subtitle_chunks": [
+    {
+     "text": "1871年の廃藩置県のあと、",
+     "start_frame": 84,
+     "end_frame": 193,
+     "highlight_tokens": [
+      "浜松県",
+      "1876年8月",
+      "5年ほど"
+     ]
+    },
+    {
+     "text": "遠江の国には浜松県が置かれました。",
+     "start_frame": 193,
+     "end_frame": 307,
+     "highlight_tokens": [
+      "浜松県",
+      "1876年8月",
+      "5年ほど"
+     ]
+    },
+    {
+     "text": "県庁は浜松です。",
+     "start_frame": 307,
+     "end_frame": 367,
+     "highlight_tokens": [
+      "浜松県",
+      "1876年8月",
+      "5年ほど"
+     ]
+    },
+    {
+     "text": "ところが1876年8月、浜松県は廃止され、",
+     "start_frame": 377,
+     "end_frame": 526,
+     "highlight_tokens": [
+      "浜松県",
+      "1876年8月",
+      "5年ほど"
+     ]
+    },
+    {
+     "text": "静岡県に合わさります。",
+     "start_frame": 526,
+     "end_frame": 610,
+     "highlight_tokens": [
+      "浜松県",
+      "1876年8月",
+      "5年ほど"
+     ]
+    },
+    {
+     "text": "浜松が県庁の町だったのは、わずか5年ほど。",
+     "start_frame": 610,
+     "end_frame": 751,
+     "highlight_tokens": [
+      "浜松県",
+      "1876年8月",
+      "5年ほど"
+     ]
+    },
+    {
+     "text": "県の中心は、静岡に一本化されました。",
+     "start_frame": 751,
+     "end_frame": 871,
+     "highlight_tokens": [
+      "浜松県",
+      "1876年8月",
+      "5年ほど"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s16.wav",
+   "audio_duration_sec": 25.133,
+   "scene_duration_sec": 25.667,
+   "start_frame": 10614,
+   "duration_frames": 770,
+   "subtitle_chunks": [
+    {
+     "text": "県庁を得た町が伸び、失った町は沈む。",
+     "start_frame": 0,
+     "end_frame": 125,
+     "highlight_tokens": [
+      "県庁",
+      "工場",
+      "オルガン"
+     ]
+    },
+    {
+     "text": "そう考えるのが自然です。",
+     "start_frame": 125,
+     "end_frame": 199,
+     "highlight_tokens": [
+      "県庁",
+      "工場",
+      "オルガン"
+     ]
+    },
+    {
+     "text": "実際、明治の静岡は、県の政治の中心になりました。",
+     "start_frame": 209,
+     "end_frame": 373,
+     "highlight_tokens": [
+      "県庁",
+      "工場",
+      "オルガン"
+     ]
+    },
+    {
+     "text": "けれども浜松は、ここから別の道を歩み始めます。",
+     "start_frame": 373,
+     "end_frame": 520,
+     "highlight_tokens": [
+      "県庁",
+      "工場",
+      "オルガン"
+     ]
+    },
+    {
+     "text": "役所ではなく、工場です。",
+     "start_frame": 520,
+     "end_frame": 602,
+     "highlight_tokens": [
+      "県庁",
+      "工場",
+      "オルガン"
+     ]
+    },
+    {
+     "text": "その最初の一歩は、小学校の壊れたオルガンでした。",
+     "start_frame": 613,
+     "end_frame": 760,
+     "highlight_tokens": [
+      "県庁",
+      "工場",
+      "オルガン"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s17.wav",
+   "audio_duration_sec": 23.949,
+   "scene_duration_sec": 24.5,
+   "start_frame": 11384,
+   "duration_frames": 735,
+   "subtitle_chunks": [
+    {
+     "text": "1887年、",
+     "start_frame": 0,
+     "end_frame": 50,
+     "highlight_tokens": [
+      "1887年",
+      "山葉寅楠",
+      "1897年",
+      "ヤマハ"
+     ]
+    },
+    {
+     "text": "浜松尋常小学校の輸入オルガンが故障します。",
+     "start_frame": 50,
+     "end_frame": 199,
+     "highlight_tokens": [
+      "1887年",
+      "山葉寅楠",
+      "1897年",
+      "ヤマハ"
+     ]
+    },
+    {
+     "text": "修理を頼まれたのは、",
+     "start_frame": 199,
+     "end_frame": 251,
+     "highlight_tokens": [
+      "1887年",
+      "山葉寅楠",
+      "1897年",
+      "ヤマハ"
+     ]
+    },
+    {
+     "text": "医療機械の修理をしていた山葉寅楠でした。",
+     "start_frame": 251,
+     "end_frame": 364,
+     "highlight_tokens": [
+      "1887年",
+      "山葉寅楠",
+      "1897年",
+      "ヤマハ"
+     ]
+    },
+    {
+     "text": "仕組みを確かめた寅楠は、",
+     "start_frame": 364,
+     "end_frame": 428,
+     "highlight_tokens": [
+      "1887年",
+      "山葉寅楠",
+      "1897年",
+      "ヤマハ"
+     ]
+    },
+    {
+     "text": "国産のオルガンづくりに挑みます。",
+     "start_frame": 428,
+     "end_frame": 518,
+     "highlight_tokens": [
+      "1887年",
+      "山葉寅楠",
+      "1897年",
+      "ヤマハ"
+     ]
+    },
+    {
+     "text": "そして1897年、日本楽器製造、",
+     "start_frame": 518,
+     "end_frame": 646,
+     "highlight_tokens": [
+      "1887年",
+      "山葉寅楠",
+      "1897年",
+      "ヤマハ"
+     ]
+    },
+    {
+     "text": "今のヤマハが設立されます。",
+     "start_frame": 646,
+     "end_frame": 725,
+     "highlight_tokens": [
+      "1887年",
+      "山葉寅楠",
+      "1897年",
+      "ヤマハ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s18.wav",
+   "audio_duration_sec": 26.321,
+   "scene_duration_sec": 26.867,
+   "start_frame": 12119,
+   "duration_frames": 806,
+   "subtitle_chunks": [
+    {
+     "text": "その後も、浜松には作る会社が続きます。",
+     "start_frame": 0,
+     "end_frame": 127,
+     "highlight_tokens": [
+      "1909年",
+      "スズキ",
+      "1948年",
+      "本田技研工業"
+     ]
+    },
+    {
+     "text": "1909年、鈴木式織機製作所。",
+     "start_frame": 127,
+     "end_frame": 249,
+     "highlight_tokens": [
+      "1909年",
+      "スズキ",
+      "1948年",
+      "本田技研工業"
+     ]
+    },
+    {
+     "text": "今のスズキの源流です。",
+     "start_frame": 249,
+     "end_frame": 321,
+     "highlight_tokens": [
+      "1909年",
+      "スズキ",
+      "1948年",
+      "本田技研工業"
+     ]
+    },
+    {
+     "text": "1948年には、本田宗一郎が、",
+     "start_frame": 331,
+     "end_frame": 437,
+     "highlight_tokens": [
+      "1909年",
+      "スズキ",
+      "1948年",
+      "本田技研工業"
+     ]
+    },
+    {
+     "text": "本田技研工業を浜松で設立します。",
+     "start_frame": 437,
+     "end_frame": 558,
+     "highlight_tokens": [
+      "1909年",
+      "スズキ",
+      "1948年",
+      "本田技研工業"
+     ]
+    },
+    {
+     "text": "楽器、織機、オートバイ。",
+     "start_frame": 558,
+     "end_frame": 636,
+     "highlight_tokens": [
+      "1909年",
+      "スズキ",
+      "1948年",
+      "本田技研工業"
+     ]
+    },
+    {
+     "text": "県庁を失った町に、作る仕事が積み重なっていきました。",
+     "start_frame": 646,
+     "end_frame": 796,
+     "highlight_tokens": [
+      "1909年",
+      "スズキ",
+      "1948年",
+      "本田技研工業"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s19.wav",
+   "audio_duration_sec": 26.041,
+   "scene_duration_sec": 26.767,
+   "start_frame": 12925,
+   "duration_frames": 803,
+   "subtitle_chunks": [
+    {
+     "text": "一方、静岡の周りでは、茶が清水の港から、",
+     "start_frame": 0,
+     "end_frame": 116,
+     "highlight_tokens": [
+      "清水",
+      "茶",
+      "9.7万人"
+     ]
+    },
+    {
+     "text": "海外へ積み出されていきました。",
+     "start_frame": 116,
+     "end_frame": 206,
+     "highlight_tokens": [
+      "清水",
+      "茶",
+      "9.7万人"
+     ]
+    },
+    {
+     "text": "県庁と港と工場。",
+     "start_frame": 206,
+     "end_frame": 277,
+     "highlight_tokens": [
+      "清水",
+      "茶",
+      "9.7万人"
+     ]
+    },
+    {
+     "text": "2つの町は、それぞれ別の強みを育てたわけです。",
+     "start_frame": 287,
+     "end_frame": 431,
+     "highlight_tokens": [
+      "清水",
+      "茶",
+      "9.7万人"
+     ]
+    },
+    {
+     "text": "県庁の有無だけでは、",
+     "start_frame": 431,
+     "end_frame": 483,
+     "highlight_tokens": [
+      "清水",
+      "茶",
+      "9.7万人"
+     ]
+    },
+    {
+     "text": "9.7万人の差は説明しきれません。",
+     "start_frame": 483,
+     "end_frame": 589,
+     "highlight_tokens": [
+      "清水",
+      "茶",
+      "9.7万人"
+     ]
+    },
+    {
+     "text": "では、同じ東海道線の上に並ぶ2つの町に、",
+     "start_frame": 589,
+     "end_frame": 711,
+     "highlight_tokens": [
+      "清水",
+      "茶",
+      "9.7万人"
+     ]
+    },
+    {
+     "text": "交通の差はあったのでしょうか？",
+     "start_frame": 711,
+     "end_frame": 788,
+     "highlight_tokens": [
+      "清水",
+      "茶",
+      "9.7万人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s20.wav",
+   "audio_duration_sec": 29.439,
+   "scene_duration_sec": 32.8,
+   "start_frame": 13728,
+   "duration_frames": 984,
+   "subtitle_chunks": [
+    {
+     "text": "東海道線は、1888年に浜松駅、",
+     "start_frame": 84,
+     "end_frame": 218,
+     "highlight_tokens": [
+      "1888年",
+      "1889年",
+      "約77キロ"
+     ]
+    },
+    {
+     "text": "翌1889年に静岡駅が開業します。",
+     "start_frame": 218,
+     "end_frame": 358,
+     "highlight_tokens": [
+      "1888年",
+      "1889年",
+      "約77キロ"
+     ]
+    },
+    {
+     "text": "開業の差は、わずか半年ほど。",
+     "start_frame": 358,
+     "end_frame": 457,
+     "highlight_tokens": [
+      "1888年",
+      "1889年",
+      "約77キロ"
+     ]
+    },
+    {
+     "text": "1889年には新橋から神戸までがつながり、",
+     "start_frame": 467,
+     "end_frame": 589,
+     "highlight_tokens": [
+      "1888年",
+      "1889年",
+      "約77キロ"
+     ]
+    },
+    {
+     "text": "2つの町は同じ幹線の上に並びました。",
+     "start_frame": 589,
+     "end_frame": 707,
+     "highlight_tokens": [
+      "1888年",
+      "1889年",
+      "約77キロ"
+     ]
+    },
+    {
+     "text": "両駅の距離は、線路で約77キロ。",
+     "start_frame": 707,
+     "end_frame": 837,
+     "highlight_tokens": [
+      "1888年",
+      "1889年",
+      "約77キロ"
+     ]
+    },
+    {
+     "text": "東京駅から小田原駅までより、少し短い距離です。",
+     "start_frame": 837,
+     "end_frame": 974,
+     "highlight_tokens": [
+      "1888年",
+      "1889年",
+      "約77キロ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s21.wav",
+   "audio_duration_sec": 28.263,
+   "scene_duration_sec": 28.8,
+   "start_frame": 14712,
+   "duration_frames": 864,
+   "subtitle_chunks": [
+    {
+     "text": "その後の高速交通も、ほぼ同じ条件です。",
+     "start_frame": 0,
+     "end_frame": 133,
+     "highlight_tokens": [
+      "1964年",
+      "1969年",
+      "2012年",
+      "新東名"
+     ]
+    },
+    {
+     "text": "1964年に開業した東海道新幹線は、",
+     "start_frame": 133,
+     "end_frame": 259,
+     "highlight_tokens": [
+      "1964年",
+      "1969年",
+      "2012年",
+      "新東名"
+     ]
+    },
+    {
+     "text": "最初の日から、静岡駅にも浜松駅にも停まりました。",
+     "start_frame": 259,
+     "end_frame": 408,
+     "highlight_tokens": [
+      "1964年",
+      "1969年",
+      "2012年",
+      "新東名"
+     ]
+    },
+    {
+     "text": "1969年に全線開通した東名高速も、",
+     "start_frame": 408,
+     "end_frame": 532,
+     "highlight_tokens": [
+      "1964年",
+      "1969年",
+      "2012年",
+      "新東名"
+     ]
+    },
+    {
+     "text": "2012年に開通した新東名も、",
+     "start_frame": 532,
+     "end_frame": 636,
+     "highlight_tokens": [
+      "1964年",
+      "1969年",
+      "2012年",
+      "新東名"
+     ]
+    },
+    {
+     "text": "2つの市を通ります。",
+     "start_frame": 636,
+     "end_frame": 704,
+     "highlight_tokens": [
+      "1964年",
+      "1969年",
+      "2012年",
+      "新東名"
+     ]
+    },
+    {
+     "text": "線路と道路は、",
+     "start_frame": 704,
+     "end_frame": 749,
+     "highlight_tokens": [
+      "1964年",
+      "1969年",
+      "2012年",
+      "新東名"
+     ]
+    },
+    {
+     "text": "2つの町をほぼ同じように結んできたんです。",
+     "start_frame": 749,
+     "end_frame": 854,
+     "highlight_tokens": [
+      "1964年",
+      "1969年",
+      "2012年",
+      "新東名"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s22.wav",
+   "audio_duration_sec": 22.931,
+   "scene_duration_sec": 23.467,
+   "start_frame": 15576,
+   "duration_frames": 704,
+   "subtitle_chunks": [
+    {
+     "text": "では、地形はどうでしょうか？",
+     "start_frame": 0,
+     "end_frame": 71,
+     "highlight_tokens": [
+      "三方原",
+      "天竜川",
+      "100メートル"
+     ]
+    },
+    {
+     "text": "浜松駅の北で、東西に断面を切ってみます。",
+     "start_frame": 86,
+     "end_frame": 213,
+     "highlight_tokens": [
+      "三方原",
+      "天竜川",
+      "100メートル"
+     ]
+    },
+    {
+     "text": "浜名湖の岸から天竜川までのあいだには、",
+     "start_frame": 213,
+     "end_frame": 316,
+     "highlight_tokens": [
+      "三方原",
+      "天竜川",
+      "100メートル"
+     ]
+    },
+    {
+     "text": "三方原の台地と低地が、",
+     "start_frame": 316,
+     "end_frame": 375,
+     "highlight_tokens": [
+      "三方原",
+      "天竜川",
+      "100メートル"
+     ]
+    },
+    {
+     "text": "切れ目なく続いています。",
+     "start_frame": 375,
+     "end_frame": 449,
+     "highlight_tokens": [
+      "三方原",
+      "天竜川",
+      "100メートル"
+     ]
+    },
+    {
+     "text": "高さは、ほとんどが100メートルに届きません。",
+     "start_frame": 449,
+     "end_frame": 571,
+     "highlight_tokens": [
+      "三方原",
+      "天竜川",
+      "100メートル"
+     ]
+    },
+    {
+     "text": "平らな土地が、東西に大きく広がっているんです。",
+     "start_frame": 571,
+     "end_frame": 694,
+     "highlight_tokens": [
+      "三方原",
+      "天竜川",
+      "100メートル"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s23.wav",
+   "audio_duration_sec": 25.88,
+   "scene_duration_sec": 26.6,
+   "start_frame": 16280,
+   "duration_frames": 798,
+   "subtitle_chunks": [
+    {
+     "text": "静岡の中心部は違います。",
+     "start_frame": 0,
+     "end_frame": 81,
+     "highlight_tokens": [
+      "安倍川",
+      "賤機山",
+      "有度山"
+     ]
+    },
+    {
+     "text": "安倍川がつくった平野に、北から山が迫っています。",
+     "start_frame": 92,
+     "end_frame": 232,
+     "highlight_tokens": [
+      "安倍川",
+      "賤機山",
+      "有度山"
+     ]
+    },
+    {
+     "text": "駿府城の跡のすぐ北には、賤機山の尾根が伸び、",
+     "start_frame": 232,
+     "end_frame": 359,
+     "highlight_tokens": [
+      "安倍川",
+      "賤機山",
+      "有度山"
+     ]
+    },
+    {
+     "text": "東には有度山。",
+     "start_frame": 359,
+     "end_frame": 422,
+     "highlight_tokens": [
+      "安倍川",
+      "賤機山",
+      "有度山"
+     ]
+    },
+    {
+     "text": "平らな土地は、山と駿河湾に囲まれています。",
+     "start_frame": 422,
+     "end_frame": 556,
+     "highlight_tokens": [
+      "安倍川",
+      "賤機山",
+      "有度山"
+     ]
+    },
+    {
+     "text": "線路の条件が同じなら、",
+     "start_frame": 556,
+     "end_frame": 621,
+     "highlight_tokens": [
+      "安倍川",
+      "賤機山",
+      "有度山"
+     ]
+    },
+    {
+     "text": "平らな土地の広さの違いは、",
+     "start_frame": 621,
+     "end_frame": 689,
+     "highlight_tokens": [
+      "安倍川",
+      "賤機山",
+      "有度山"
+     ]
+    },
+    {
+     "text": "街の広がり方をどう変えたのでしょうか？",
+     "start_frame": 689,
+     "end_frame": 783,
+     "highlight_tokens": [
+      "安倍川",
+      "賤機山",
+      "有度山"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s24.wav",
+   "audio_duration_sec": 30.741,
+   "scene_duration_sec": 34.267,
+   "start_frame": 17078,
+   "duration_frames": 1028,
+   "subtitle_chunks": [
+    {
+     "text": "ここで、冒頭の数字を思い出してください。",
+     "start_frame": 84,
+     "end_frame": 196,
+     "highlight_tokens": [
+      "2003年",
+      "約58万人",
+      "約47万人"
+     ]
+    },
+    {
+     "text": "2003年には、静岡の方が浜松より大きかったんです。",
+     "start_frame": 196,
+     "end_frame": 351,
+     "highlight_tokens": [
+      "2003年",
+      "約58万人",
+      "約47万人"
+     ]
+    },
+    {
+     "text": "でも、さらに前へさかのぼると、話は逆になります。",
+     "start_frame": 351,
+     "end_frame": 494,
+     "highlight_tokens": [
+      "2003年",
+      "約58万人",
+      "約47万人"
+     ]
+    },
+    {
+     "text": "2000年の国勢調査で、旧浜松市は約58万人。",
+     "start_frame": 494,
+     "end_frame": 659,
+     "highlight_tokens": [
+      "2003年",
+      "約58万人",
+      "約47万人"
+     ]
+    },
+    {
+     "text": "旧静岡市は約47万人。",
+     "start_frame": 659,
+     "end_frame": 752,
+     "highlight_tokens": [
+      "2003年",
+      "約58万人",
+      "約47万人"
+     ]
+    },
+    {
+     "text": "合併の前は、浜松の方が大きな町でした。",
+     "start_frame": 762,
+     "end_frame": 898,
+     "highlight_tokens": [
+      "2003年",
+      "約58万人",
+      "約47万人"
+     ]
+    },
+    {
+     "text": "順位は、いつ、どうやって入れ替わったのでしょうか？",
+     "start_frame": 898,
+     "end_frame": 1013,
+     "highlight_tokens": [
+      "2003年",
+      "約58万人",
+      "約47万人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s25.wav",
+   "audio_duration_sec": 29.533,
+   "scene_duration_sec": 30.067,
+   "start_frame": 18106,
+   "duration_frames": 902,
+   "subtitle_chunks": [
+    {
+     "text": "2003年4月1日、静岡市は隣の清水市と合併します。",
+     "start_frame": 0,
+     "end_frame": 184,
+     "highlight_tokens": [
+      "2003年4月1日",
+      "清水市",
+      "約70万人",
+      "14番目"
+     ]
+    },
+    {
+     "text": "約47万人の町に、港町の清水が加わり、",
+     "start_frame": 184,
+     "end_frame": 313,
+     "highlight_tokens": [
+      "2003年4月1日",
+      "清水市",
+      "約70万人",
+      "14番目"
+     ]
+    },
+    {
+     "text": "新しい静岡市は約70万人になりました。",
+     "start_frame": 313,
+     "end_frame": 450,
+     "highlight_tokens": [
+      "2003年4月1日",
+      "清水市",
+      "約70万人",
+      "14番目"
+     ]
+    },
+    {
+     "text": "ここで静岡は、旧浜松市を10万人ほど上回ります。",
+     "start_frame": 450,
+     "end_frame": 612,
+     "highlight_tokens": [
+      "2003年4月1日",
+      "清水市",
+      "約70万人",
+      "14番目"
+     ]
+    },
+    {
+     "text": "2005年4月には、全国で14番目の政令指定都市に。",
+     "start_frame": 612,
+     "end_frame": 773,
+     "highlight_tokens": [
+      "2003年4月1日",
+      "清水市",
+      "約70万人",
+      "14番目"
+     ]
+    },
+    {
+     "text": "県都が、人口でも県の1番に立った瞬間です。",
+     "start_frame": 773,
+     "end_frame": 892,
+     "highlight_tokens": [
+      "2003年4月1日",
+      "清水市",
+      "約70万人",
+      "14番目"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s26.wav",
+   "audio_duration_sec": 33.322,
+   "scene_duration_sec": 34.267,
+   "start_frame": 19008,
+   "duration_frames": 1028,
+   "subtitle_chunks": [
+    {
+     "text": "そして、2005年7月1日。",
+     "start_frame": 0,
+     "end_frame": 110,
+     "highlight_tokens": [
+      "2005年7月1日",
+      "11の市町村",
+      "80万人超"
+     ]
+    },
+    {
+     "text": "浜松市と周りの11の市町村が、",
+     "start_frame": 122,
+     "end_frame": 217,
+     "highlight_tokens": [
+      "2005年7月1日",
+      "11の市町村",
+      "80万人超"
+     ]
+    },
+    {
+     "text": "一つの浜松市になります。",
+     "start_frame": 217,
+     "end_frame": 300,
+     "highlight_tokens": [
+      "2005年7月1日",
+      "11の市町村",
+      "80万人超"
+     ]
+    },
+    {
+     "text": "浜北、天竜、舞阪、雄踏、細江、引佐、三ヶ日、",
+     "start_frame": 300,
+     "end_frame": 440,
+     "highlight_tokens": [
+      "2005年7月1日",
+      "11の市町村",
+      "80万人超"
+     ]
+    },
+    {
+     "text": "春野、佐久間、水窪、龍山。",
+     "start_frame": 440,
+     "end_frame": 558,
+     "highlight_tokens": [
+      "2005年7月1日",
+      "11の市町村",
+      "80万人超"
+     ]
+    },
+    {
+     "text": "境界を重ねてみると——。",
+     "start_frame": 558,
+     "end_frame": 621,
+     "highlight_tokens": [
+      "2005年7月1日",
+      "11の市町村",
+      "80万人超"
+     ]
+    },
+    {
+     "text": "約60万人の旧浜松市を、周りの町が一気に囲みます。",
+     "start_frame": 633,
+     "end_frame": 816,
+     "highlight_tokens": [
+      "2005年7月1日",
+      "11の市町村",
+      "80万人超"
+     ]
+    },
+    {
+     "text": "合併後の人口は80万人超。",
+     "start_frame": 816,
+     "end_frame": 910,
+     "highlight_tokens": [
+      "2005年7月1日",
+      "11の市町村",
+      "80万人超"
+     ]
+    },
+    {
+     "text": "静岡を抜き返しました。",
+     "start_frame": 931,
+     "end_frame": 1006,
+     "highlight_tokens": [
+      "2005年7月1日",
+      "11の市町村",
+      "80万人超"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s27.wav",
+   "audio_duration_sec": 26.485,
+   "scene_duration_sec": 27.033,
+   "start_frame": 20036,
+   "duration_frames": 811,
+   "subtitle_chunks": [
+    {
+     "text": "当時の市の範囲で、数字を並べてみます。",
+     "start_frame": 0,
+     "end_frame": 111,
+     "highlight_tokens": [
+      "2005年",
+      "12市町村",
+      "境界線"
+     ]
+    },
+    {
+     "text": "合併の前は、浜松が上。",
+     "start_frame": 111,
+     "end_frame": 197,
+     "highlight_tokens": [
+      "2005年",
+      "12市町村",
+      "境界線"
+     ]
+    },
+    {
+     "text": "清水と合わさった静岡が上。",
+     "start_frame": 207,
+     "end_frame": 294,
+     "highlight_tokens": [
+      "2005年",
+      "12市町村",
+      "境界線"
+     ]
+    },
+    {
+     "text": "そして2005年、12市町村の合併で、",
+     "start_frame": 304,
+     "end_frame": 422,
+     "highlight_tokens": [
+      "2005年",
+      "12市町村",
+      "境界線"
+     ]
+    },
+    {
+     "text": "浜松が再び上へ。",
+     "start_frame": 422,
+     "end_frame": 483,
+     "highlight_tokens": [
+      "2005年",
+      "12市町村",
+      "境界線"
+     ]
+    },
+    {
+     "text": "どちらの入れ替わりも、",
+     "start_frame": 483,
+     "end_frame": 538,
+     "highlight_tokens": [
+      "2005年",
+      "12市町村",
+      "境界線"
+     ]
+    },
+    {
+     "text": "境界線が動いた日に起きています。",
+     "start_frame": 538,
+     "end_frame": 630,
+     "highlight_tokens": [
+      "2005年",
+      "12市町村",
+      "境界線"
+     ]
+    },
+    {
+     "text": "順位を決めた最大の出来事は、",
+     "start_frame": 630,
+     "end_frame": 710,
+     "highlight_tokens": [
+      "2005年",
+      "12市町村",
+      "境界線"
+     ]
+    },
+    {
+     "text": "合併という行政の決定だったんです。",
+     "start_frame": 710,
+     "end_frame": 801,
+     "highlight_tokens": [
+      "2005年",
+      "12市町村",
+      "境界線"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s28.wav",
+   "audio_duration_sec": 26.48,
+   "scene_duration_sec": 27.2,
+   "start_frame": 20847,
+   "duration_frames": 816,
+   "subtitle_chunks": [
+    {
+     "text": "ところが、話はここで終わりません。",
+     "start_frame": 0,
+     "end_frame": 108,
+     "highlight_tokens": [
+      "約8.1万人",
+      "約9.7万人",
+      "開いた"
+     ]
+    },
+    {
+     "text": "合併は、一度きりの出来事です。",
+     "start_frame": 108,
+     "end_frame": 211,
+     "highlight_tokens": [
+      "約8.1万人",
+      "約9.7万人",
+      "開いた"
+     ]
+    },
+    {
+     "text": "今の市の範囲で比べると、",
+     "start_frame": 211,
+     "end_frame": 278,
+     "highlight_tokens": [
+      "約8.1万人",
+      "約9.7万人",
+      "開いた"
+     ]
+    },
+    {
+     "text": "2005年の差は約8.1万人でした。",
+     "start_frame": 278,
+     "end_frame": 392,
+     "highlight_tokens": [
+      "約8.1万人",
+      "約9.7万人",
+      "開いた"
+     ]
+    },
+    {
+     "text": "それが2020年には、約9.7万人に開いています。",
+     "start_frame": 392,
+     "end_frame": 556,
+     "highlight_tokens": [
+      "約8.1万人",
+      "約9.7万人",
+      "開いた"
+     ]
+    },
+    {
+     "text": "合併でついた差なら、",
+     "start_frame": 556,
+     "end_frame": 610,
+     "highlight_tokens": [
+      "約8.1万人",
+      "約9.7万人",
+      "開いた"
+     ]
+    },
+    {
+     "text": "その後は縮まってもおかしくないはず。",
+     "start_frame": 610,
+     "end_frame": 705,
+     "highlight_tokens": [
+      "約8.1万人",
+      "約9.7万人",
+      "開いた"
+     ]
+    },
+    {
+     "text": "なぜ、差はかえって開いたのでしょうか？",
+     "start_frame": 705,
+     "end_frame": 801,
+     "highlight_tokens": [
+      "約8.1万人",
+      "約9.7万人",
+      "開いた"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 6,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s29.wav",
+   "audio_duration_sec": 27.031,
+   "scene_duration_sec": 30.367,
+   "start_frame": 21663,
+   "duration_frames": 911,
+   "subtitle_chunks": [
+    {
+     "text": "ここで、別の説明も立ててみます。",
+     "start_frame": 84,
+     "end_frame": 183,
+     "highlight_tokens": [
+      "1990年",
+      "日系ブラジル人",
+      "外国人の住民"
+     ]
+    },
+    {
+     "text": "浜松では、1990年の出入国管理法の改正のあと、",
+     "start_frame": 183,
+     "end_frame": 343,
+     "highlight_tokens": [
+      "1990年",
+      "日系ブラジル人",
+      "外国人の住民"
+     ]
+    },
+    {
+     "text": "日系ブラジル人をはじめ、",
+     "start_frame": 343,
+     "end_frame": 407,
+     "highlight_tokens": [
+      "1990年",
+      "日系ブラジル人",
+      "外国人の住民"
+     ]
+    },
+    {
+     "text": "外国人の住民が大きく増えました。",
+     "start_frame": 407,
+     "end_frame": 507,
+     "highlight_tokens": [
+      "1990年",
+      "日系ブラジル人",
+      "外国人の住民"
+     ]
+    },
+    {
+     "text": "もし、9.7万人の差の多くがここにあるなら、",
+     "start_frame": 507,
+     "end_frame": 627,
+     "highlight_tokens": [
+      "1990年",
+      "日系ブラジル人",
+      "外国人の住民"
+     ]
+    },
+    {
+     "text": "話は変わります。",
+     "start_frame": 627,
+     "end_frame": 689,
+     "highlight_tokens": [
+      "1990年",
+      "日系ブラジル人",
+      "外国人の住民"
+     ]
+    },
+    {
+     "text": "合併でも減り方でもなく、",
+     "start_frame": 689,
+     "end_frame": 759,
+     "highlight_tokens": [
+      "1990年",
+      "日系ブラジル人",
+      "外国人の住民"
+     ]
+    },
+    {
+     "text": "外国から来た人の数の差だった、",
+     "start_frame": 759,
+     "end_frame": 838,
+     "highlight_tokens": [
+      "1990年",
+      "日系ブラジル人",
+      "外国人の住民"
+     ]
+    },
+    {
+     "text": "ということになるからです。",
+     "start_frame": 838,
+     "end_frame": 901,
+     "highlight_tokens": [
+      "1990年",
+      "日系ブラジル人",
+      "外国人の住民"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s30.wav",
+   "audio_duration_sec": 24.97,
+   "scene_duration_sec": 25.533,
+   "start_frame": 22574,
+   "duration_frames": 766,
+   "subtitle_chunks": [
+    {
+     "text": "確かめてみます。",
+     "start_frame": 0,
+     "end_frame": 52,
+     "highlight_tokens": [
+      "2万人台",
+      "2万人",
+      "7万人以上"
+     ]
+    },
+    {
+     "text": "浜松の外国人住民は、2万人台。",
+     "start_frame": 63,
+     "end_frame": 188,
+     "highlight_tokens": [
+      "2万人台",
+      "2万人",
+      "7万人以上"
+     ]
+    },
+    {
+     "text": "静岡との差は、多く見積もっても2万人に届きません。",
+     "start_frame": 188,
+     "end_frame": 339,
+     "highlight_tokens": [
+      "2万人台",
+      "2万人",
+      "7万人以上"
+     ]
+    },
+    {
+     "text": "仮に、その差を丸ごと引いても、",
+     "start_frame": 339,
+     "end_frame": 418,
+     "highlight_tokens": [
+      "2万人台",
+      "2万人",
+      "7万人以上"
+     ]
+    },
+    {
+     "text": "浜松の方が7万人以上多いままです。",
+     "start_frame": 418,
+     "end_frame": 528,
+     "highlight_tokens": [
+      "2万人台",
+      "2万人",
+      "7万人以上"
+     ]
+    },
+    {
+     "text": "外国人住民の多さは、差の一部にすぎません。",
+     "start_frame": 528,
+     "end_frame": 662,
+     "highlight_tokens": [
+      "2万人台",
+      "2万人",
+      "7万人以上"
+     ]
+    },
+    {
+     "text": "別の説明は、ここで外れます。",
+     "start_frame": 662,
+     "end_frame": 756,
+     "highlight_tokens": [
+      "2万人台",
+      "2万人",
+      "7万人以上"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s31",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s31.wav",
+   "audio_duration_sec": 27.857,
+   "scene_duration_sec": 28.4,
+   "start_frame": 23340,
+   "duration_frames": 852,
+   "subtitle_chunks": [
+    {
+     "text": "では、開いた差はどこから来たのか？",
+     "start_frame": 0,
+     "end_frame": 94,
+     "highlight_tokens": [
+      "約1.7％",
+      "約4.1％",
+      "2倍以上"
+     ]
+    },
+    {
+     "text": "国勢調査で、",
+     "start_frame": 109,
+     "end_frame": 147,
+     "highlight_tokens": [
+      "約1.7％",
+      "約4.1％",
+      "2倍以上"
+     ]
+    },
+    {
+     "text": "2005年から2020年の人口の減り方を比べます。",
+     "start_frame": 147,
+     "end_frame": 297,
+     "highlight_tokens": [
+      "約1.7％",
+      "約4.1％",
+      "2倍以上"
+     ]
+    },
+    {
+     "text": "浜松は約1万3千人減り、減少率は約1.7％。",
+     "start_frame": 297,
+     "end_frame": 482,
+     "highlight_tokens": [
+      "約1.7％",
+      "約4.1％",
+      "2倍以上"
+     ]
+    },
+    {
+     "text": "静岡は約3万人減り、約4.1％です。",
+     "start_frame": 482,
+     "end_frame": 633,
+     "highlight_tokens": [
+      "約1.7％",
+      "約4.1％",
+      "2倍以上"
+     ]
+    },
+    {
+     "text": "どちらも減っています。",
+     "start_frame": 633,
+     "end_frame": 691,
+     "highlight_tokens": [
+      "約1.7％",
+      "約4.1％",
+      "2倍以上"
+     ]
+    },
+    {
+     "text": "ただ、静岡の方が、2倍以上の速さで減ったんです。",
+     "start_frame": 701,
+     "end_frame": 842,
+     "highlight_tokens": [
+      "約1.7％",
+      "約4.1％",
+      "2倍以上"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s32",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s32.wav",
+   "audio_duration_sec": 25.29,
+   "scene_duration_sec": 26.0,
+   "start_frame": 24192,
+   "duration_frames": 780,
+   "subtitle_chunks": [
+    {
+     "text": "合併で逆転し、減り方の差で開いた。",
+     "start_frame": 0,
+     "end_frame": 123,
+     "highlight_tokens": [
+      "山あい",
+      "もう一つの逆転",
+      "本当に"
+     ]
+    },
+    {
+     "text": "市の人口で比べる限り、浜松の方が多い。",
+     "start_frame": 123,
+     "end_frame": 258,
+     "highlight_tokens": [
+      "山あい",
+      "もう一つの逆転",
+      "本当に"
+     ]
+    },
+    {
+     "text": "これは確かです。",
+     "start_frame": 258,
+     "end_frame": 312,
+     "highlight_tokens": [
+      "山あい",
+      "もう一つの逆転",
+      "本当に"
+     ]
+    },
+    {
+     "text": "でも、市の人口は、山あいの集落まで含めた数です。",
+     "start_frame": 322,
+     "end_frame": 467,
+     "highlight_tokens": [
+      "山あい",
+      "もう一つの逆転",
+      "本当に"
+     ]
+    },
+    {
+     "text": "冒頭でお約束した、",
+     "start_frame": 467,
+     "end_frame": 526,
+     "highlight_tokens": [
+      "山あい",
+      "もう一つの逆転",
+      "本当に"
+     ]
+    },
+    {
+     "text": "もう一つの逆転を思い出してください。",
+     "start_frame": 526,
+     "end_frame": 625,
+     "highlight_tokens": [
+      "山あい",
+      "もう一つの逆転",
+      "本当に"
+     ]
+    },
+    {
+     "text": "人が多い街は浜松だと、本当に言い切れるでしょうか？",
+     "start_frame": 625,
+     "end_frame": 765,
+     "highlight_tokens": [
+      "山あい",
+      "もう一つの逆転",
+      "本当に"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s33",
+   "chapter_no": 7,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s33.wav",
+   "audio_duration_sec": 20.786,
+   "scene_duration_sec": 24.133,
+   "start_frame": 24972,
+   "duration_frames": 724,
+   "subtitle_chunks": [
+    {
+     "text": "物差しを変えます。",
+     "start_frame": 84,
+     "end_frame": 141,
+     "highlight_tokens": [
+      "人口集中地区",
+      "4,000人",
+      "5,000人"
+     ]
+    },
+    {
+     "text": "使うのは、国勢調査の人口集中地区です。",
+     "start_frame": 151,
+     "end_frame": 275,
+     "highlight_tokens": [
+      "人口集中地区",
+      "4,000人",
+      "5,000人"
+     ]
+    },
+    {
+     "text": "1平方キロあたり4,",
+     "start_frame": 275,
+     "end_frame": 314,
+     "highlight_tokens": [
+      "人口集中地区",
+      "4,000人",
+      "5,000人"
+     ]
+    },
+    {
+     "text": "000人以上の地区が隣り合い、合わせて5,",
+     "start_frame": 314,
+     "end_frame": 406,
+     "highlight_tokens": [
+      "人口集中地区",
+      "4,000人",
+      "5,000人"
+     ]
+    },
+    {
+     "text": "000人以上になる範囲。",
+     "start_frame": 406,
+     "end_frame": 478,
+     "highlight_tokens": [
+      "人口集中地区",
+      "4,000人",
+      "5,000人"
+     ]
+    },
+    {
+     "text": "山も畑も除いて、",
+     "start_frame": 478,
+     "end_frame": 521,
+     "highlight_tokens": [
+      "人口集中地区",
+      "4,000人",
+      "5,000人"
+     ]
+    },
+    {
+     "text": "人が実際に密集して暮らす街の部分だけを、",
+     "start_frame": 521,
+     "end_frame": 630,
+     "highlight_tokens": [
+      "人口集中地区",
+      "4,000人",
+      "5,000人"
+     ]
+    },
+    {
+     "text": "切り出して数える物差しです。",
+     "start_frame": 630,
+     "end_frame": 714,
+     "highlight_tokens": [
+      "人口集中地区",
+      "4,000人",
+      "5,000人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s34",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s34.wav",
+   "audio_duration_sec": 22.414,
+   "scene_duration_sec": 22.967,
+   "start_frame": 25696,
+   "duration_frames": 689,
+   "subtitle_chunks": [
+    {
+     "text": "ここで、第1章の山の数字が効いてきます。",
+     "start_frame": 0,
+     "end_frame": 122,
+     "highlight_tokens": [
+      "第1章",
+      "1970年代",
+      "台地"
+     ]
+    },
+    {
+     "text": "2つの市とも、市域の大半は山でした。",
+     "start_frame": 122,
+     "end_frame": 241,
+     "highlight_tokens": [
+      "第1章",
+      "1970年代",
+      "台地"
+     ]
+    },
+    {
+     "text": "違うのは、山の外側の住み方です。",
+     "start_frame": 241,
+     "end_frame": 350,
+     "highlight_tokens": [
+      "第1章",
+      "1970年代",
+      "台地"
+     ]
+    },
+    {
+     "text": "1970年代の空中写真と今を重ねると、",
+     "start_frame": 350,
+     "end_frame": 480,
+     "highlight_tokens": [
+      "第1章",
+      "1970年代",
+      "台地"
+     ]
+    },
+    {
+     "text": "浜松では台地の畑の間に、",
+     "start_frame": 480,
+     "end_frame": 544,
+     "highlight_tokens": [
+      "第1章",
+      "1970年代",
+      "台地"
+     ]
+    },
+    {
+     "text": "住宅が広く散らばるように増えていったのが分かります。",
+     "start_frame": 544,
+     "end_frame": 679,
+     "highlight_tokens": [
+      "第1章",
+      "1970年代",
+      "台地"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s35",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s35.wav",
+   "audio_duration_sec": 22.7,
+   "scene_duration_sec": 23.267,
+   "start_frame": 26385,
+   "duration_frames": 698,
+   "subtitle_chunks": [
+    {
+     "text": "人口集中地区で数え直すと——。",
+     "start_frame": 0,
+     "end_frame": 99,
+     "highlight_tokens": [
+      "8割以上",
+      "6割ほど",
+      "上回る"
+     ]
+    },
+    {
+     "text": "順位は裏返ります。",
+     "start_frame": 99,
+     "end_frame": 157,
+     "highlight_tokens": [
+      "8割以上",
+      "6割ほど",
+      "上回る"
+     ]
+    },
+    {
+     "text": "静岡では、市の人口の8割以上が、",
+     "start_frame": 167,
+     "end_frame": 262,
+     "highlight_tokens": [
+      "8割以上",
+      "6割ほど",
+      "上回る"
+     ]
+    },
+    {
+     "text": "この密集した範囲に住んでいます。",
+     "start_frame": 262,
+     "end_frame": 357,
+     "highlight_tokens": [
+      "8割以上",
+      "6割ほど",
+      "上回る"
+     ]
+    },
+    {
+     "text": "浜松は6割ほど。",
+     "start_frame": 357,
+     "end_frame": 424,
+     "highlight_tokens": [
+      "8割以上",
+      "6割ほど",
+      "上回る"
+     ]
+    },
+    {
+     "text": "市全体では9.7万人少ない静岡が、",
+     "start_frame": 434,
+     "end_frame": 543,
+     "highlight_tokens": [
+      "8割以上",
+      "6割ほど",
+      "上回る"
+     ]
+    },
+    {
+     "text": "密集した街に住む人の数では、",
+     "start_frame": 543,
+     "end_frame": 620,
+     "highlight_tokens": [
+      "8割以上",
+      "6割ほど",
+      "上回る"
+     ]
+    },
+    {
+     "text": "浜松を上回るんです。",
+     "start_frame": 620,
+     "end_frame": 688,
+     "highlight_tokens": [
+      "8割以上",
+      "6割ほど",
+      "上回る"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s36",
+   "chapter_no": 7,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s36.wav",
+   "audio_duration_sec": 27.416,
+   "scene_duration_sec": 27.967,
+   "start_frame": 27083,
+   "duration_frames": 839,
+   "subtitle_chunks": [
+    {
+     "text": "市の人口の差、約9.7万人は、",
+     "start_frame": 0,
+     "end_frame": 104,
+     "highlight_tokens": [
+      "約9.7万人",
+      "東京ドーム",
+      "約1.8杯分"
+     ]
+    },
+    {
+     "text": "東京ドームの満員の観客の約1.8杯分です。",
+     "start_frame": 104,
+     "end_frame": 239,
+     "highlight_tokens": [
+      "約9.7万人",
+      "東京ドーム",
+      "約1.8杯分"
+     ]
+    },
+    {
+     "text": "それほどの差がありながら、",
+     "start_frame": 239,
+     "end_frame": 297,
+     "highlight_tokens": [
+      "約9.7万人",
+      "東京ドーム",
+      "約1.8杯分"
+     ]
+    },
+    {
+     "text": "物差しを変えると大小は入れ替わる。",
+     "start_frame": 297,
+     "end_frame": 402,
+     "highlight_tokens": [
+      "約9.7万人",
+      "東京ドーム",
+      "約1.8杯分"
+     ]
+    },
+    {
+     "text": "浜松は、広い台地に大きく広がった街。",
+     "start_frame": 402,
+     "end_frame": 533,
+     "highlight_tokens": [
+      "約9.7万人",
+      "東京ドーム",
+      "約1.8杯分"
+     ]
+    },
+    {
+     "text": "静岡は、山と海に挟まれた平野に、ぎゅっと詰まった街。",
+     "start_frame": 533,
+     "end_frame": 698,
+     "highlight_tokens": [
+      "約9.7万人",
+      "東京ドーム",
+      "約1.8杯分"
+     ]
+    },
+    {
+     "text": "同じ政令市でも、街の形がまるで違うんです。",
+     "start_frame": 698,
+     "end_frame": 829,
+     "highlight_tokens": [
+      "約9.7万人",
+      "東京ドーム",
+      "約1.8杯分"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s37",
+   "chapter_no": 99,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s37.wav",
+   "audio_duration_sec": 18.864,
+   "scene_duration_sec": 22.767,
+   "start_frame": 27922,
+   "duration_frames": 683,
+   "subtitle_chunks": [
+    {
+     "text": "あなたの街にも、",
+     "start_frame": 84,
+     "end_frame": 129,
+     "highlight_tokens": [
+      "県庁所在地",
+      "駅前のにぎわい",
+      "コメント"
+     ]
+    },
+    {
+     "text": "県庁所在地より人が多い隣町はありませんか？",
+     "start_frame": 129,
+     "end_frame": 248,
+     "highlight_tokens": [
+      "県庁所在地",
+      "駅前のにぎわい",
+      "コメント"
+     ]
+    },
+    {
+     "text": "人口ではなく、駅前のにぎわいや、会社の数、",
+     "start_frame": 266,
+     "end_frame": 386,
+     "highlight_tokens": [
+      "県庁所在地",
+      "駅前のにぎわい",
+      "コメント"
+     ]
+    },
+    {
+     "text": "都会らしさで比べると、",
+     "start_frame": 386,
+     "end_frame": 436,
+     "highlight_tokens": [
+      "県庁所在地",
+      "駅前のにぎわい",
+      "コメント"
+     ]
+    },
+    {
+     "text": "順位は逆になりませんか？",
+     "start_frame": 436,
+     "end_frame": 502,
+     "highlight_tokens": [
+      "県庁所在地",
+      "駅前のにぎわい",
+      "コメント"
+     ]
+    },
+    {
+     "text": "地元ならではの物差しを、",
+     "start_frame": 520,
+     "end_frame": 587,
+     "highlight_tokens": [
+      "県庁所在地",
+      "駅前のにぎわい",
+      "コメント"
+     ]
+    },
+    {
+     "text": "ぜひコメントで教えてください。",
+     "start_frame": 587,
+     "end_frame": 656,
+     "highlight_tokens": [
+      "県庁所在地",
+      "駅前のにぎわい",
+      "コメント"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s38",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s38.wav",
+   "audio_duration_sec": 39.316,
+   "scene_duration_sec": 44.733,
+   "start_frame": 28605,
+   "duration_frames": 1342,
+   "subtitle_chunks": [
+    {
+     "text": "江戸時代、浜松宿の2.4倍だった府中の町。",
+     "start_frame": 0,
+     "end_frame": 144,
+     "highlight_tokens": [
+      "2.4倍",
+      "2005年",
+      "9.7万人"
+     ]
+    },
+    {
+     "text": "約160年後、市の人口の順位を裏返したのは、",
+     "start_frame": 144,
+     "end_frame": 286,
+     "highlight_tokens": [
+      "2.4倍",
+      "2005年",
+      "9.7万人"
+     ]
+    },
+    {
+     "text": "2005年の合併でした。",
+     "start_frame": 286,
+     "end_frame": 372,
+     "highlight_tokens": [
+      "2.4倍",
+      "2005年",
+      "9.7万人"
+     ]
+    },
+    {
+     "text": "その後の減り方の差が、差を9.7万人まで広げます。",
+     "start_frame": 372,
+     "end_frame": 537,
+     "highlight_tokens": [
+      "2.4倍",
+      "2005年",
+      "9.7万人"
+     ]
+    },
+    {
+     "text": "今も、静岡駅の北には駿府城の堀が残り、",
+     "start_frame": 537,
+     "end_frame": 655,
+     "highlight_tokens": [
+      "2.4倍",
+      "2005年",
+      "9.7万人"
+     ]
+    },
+    {
+     "text": "浜松駅のそばには楽器博物館が建っています。",
+     "start_frame": 655,
+     "end_frame": 785,
+     "highlight_tokens": [
+      "2.4倍",
+      "2005年",
+      "9.7万人"
+     ]
+    },
+    {
+     "text": "境界線が動いた日に、",
+     "start_frame": 785,
+     "end_frame": 845,
+     "highlight_tokens": [
+      "2.4倍",
+      "2005年",
+      "9.7万人"
+     ]
+    },
+    {
+     "text": "2つの町の順位は入れ替わったんです。",
+     "start_frame": 845,
+     "end_frame": 946,
+     "highlight_tokens": [
+      "2.4倍",
+      "2005年",
+      "9.7万人"
+     ]
+    },
+    {
+     "text": "ご視聴ありがとうございました。",
+     "start_frame": 946,
+     "end_frame": 1021,
+     "highlight_tokens": [
+      "2.4倍",
+      "2005年",
+      "9.7万人"
+     ]
+    },
+    {
+     "text": "この動画が役に立ったら、",
+     "start_frame": 1021,
+     "end_frame": 1087,
+     "highlight_tokens": [
+      "2.4倍",
+      "2005年",
+      "9.7万人"
+     ]
+    },
+    {
+     "text": "高評価とチャンネル登録をお願いします。",
+     "start_frame": 1087,
+     "end_frame": 1186,
+     "highlight_tokens": [
+      "2.4倍",
+      "2005年",
+      "9.7万人"
+     ]
+    }
+   ]
+  }
+ ]
+}

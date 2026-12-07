@@ -1,0 +1,3200 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech",
+ "total_duration_sec": 930.733,
+ "total_frames": 27922,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/s01.wav",
+   "audio_duration_sec": 14.631,
+   "scene_duration_sec": 16.333,
+   "start_frame": 0,
+   "duration_frames": 490,
+   "subtitle_chunks": [
+    {
+     "text": "活火山・桜島の目の前で平地も狭い鹿児島市は58万人。",
+     "start_frame": 30,
+     "end_frame": 217,
+     "highlight_tokens": [
+      "桜島",
+      "58万人",
+      "39万人",
+      "約19万人"
+     ]
+    },
+    {
+     "text": "対する広い宮崎平野の宮崎市は39万人。",
+     "start_frame": 217,
+     "end_frame": 365,
+     "highlight_tokens": [
+      "桜島",
+      "58万人",
+      "39万人",
+      "約19万人"
+     ]
+    },
+    {
+     "text": "なぜ約19万人も差がついたのでしょうか？",
+     "start_frame": 365,
+     "end_frame": 475,
+     "highlight_tokens": [
+      "桜島",
+      "58万人",
+      "39万人",
+      "約19万人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s02.wav",
+   "audio_duration_sec": 12.123,
+   "scene_duration_sec": 12.933,
+   "start_frame": 490,
+   "duration_frames": 388,
+   "subtitle_chunks": [
+    {
+     "text": "平地が広い宮崎の方が、人は集まりやすいはずですよね。",
+     "start_frame": 0,
+     "end_frame": 147,
+     "highlight_tokens": [
+      "宮崎",
+      "1920年",
+      "約6倍"
+     ]
+    },
+    {
+     "text": "ところが1920年の時点で、",
+     "start_frame": 168,
+     "end_frame": 254,
+     "highlight_tokens": [
+      "宮崎",
+      "1920年",
+      "約6倍"
+     ]
+    },
+    {
+     "text": "旧市街地にはすでに約6倍の差がありました。",
+     "start_frame": 254,
+     "end_frame": 370,
+     "highlight_tokens": [
+      "宮崎",
+      "1920年",
+      "約6倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s03.wav",
+   "audio_duration_sec": 15.098,
+   "scene_duration_sec": 15.633,
+   "start_frame": 878,
+   "duration_frames": 469,
+   "subtitle_chunks": [
+    {
+     "text": "実は物差しを変えると、",
+     "start_frame": 0,
+     "end_frame": 55,
+     "highlight_tokens": [
+      "物差し",
+      "港",
+      "成長率"
+     ]
+    },
+    {
+     "text": "順位が入れ替わる数字もあります。",
+     "start_frame": 55,
+     "end_frame": 152,
+     "highlight_tokens": [
+      "物差し",
+      "港",
+      "成長率"
+     ]
+    },
+    {
+     "text": "なぜ噴火後も港は強かったのか？",
+     "start_frame": 152,
+     "end_frame": 247,
+     "highlight_tokens": [
+      "物差し",
+      "港",
+      "成長率"
+     ]
+    },
+    {
+     "text": "なぜ成長率で勝る宮崎が追いつけないのか？",
+     "start_frame": 262,
+     "end_frame": 386,
+     "highlight_tokens": [
+      "物差し",
+      "港",
+      "成長率"
+     ]
+    },
+    {
+     "text": "3つの謎を追います。",
+     "start_frame": 401,
+     "end_frame": 459,
+     "highlight_tokens": [
+      "物差し",
+      "港",
+      "成長率"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s04.wav",
+   "audio_duration_sec": 22.702,
+   "scene_duration_sec": 26.067,
+   "start_frame": 1347,
+   "duration_frames": 782,
+   "subtitle_chunks": [
+    {
+     "text": "まずは統一の物差しで両市を比べます。",
+     "start_frame": 84,
+     "end_frame": 191,
+     "highlight_tokens": [
+      "58万549人",
+      "38万9,588人",
+      "19万961人",
+      "1.49倍"
+     ]
+    },
+    {
+     "text": "2025年の国勢調査では、",
+     "start_frame": 191,
+     "end_frame": 275,
+     "highlight_tokens": [
+      "58万549人",
+      "38万9,588人",
+      "19万961人",
+      "1.49倍"
+     ]
+    },
+    {
+     "text": "鹿児島市が58万549人、宮崎市が38万9,",
+     "start_frame": 275,
+     "end_frame": 450,
+     "highlight_tokens": [
+      "58万549人",
+      "38万9,588人",
+      "19万961人",
+      "1.49倍"
+     ]
+    },
+    {
+     "text": "588人でした。",
+     "start_frame": 450,
+     "end_frame": 521,
+     "highlight_tokens": [
+      "58万549人",
+      "38万9,588人",
+      "19万961人",
+      "1.49倍"
+     ]
+    },
+    {
+     "text": "その差は19万961人に達し、",
+     "start_frame": 521,
+     "end_frame": 621,
+     "highlight_tokens": [
+      "58万549人",
+      "38万9,588人",
+      "19万961人",
+      "1.49倍"
+     ]
+    },
+    {
+     "text": "人口規模ではおよそ1.49倍もの開きがあるのです。",
+     "start_frame": 621,
+     "end_frame": 772,
+     "highlight_tokens": [
+      "58万549人",
+      "38万9,588人",
+      "19万961人",
+      "1.49倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s05.wav",
+   "audio_duration_sec": 22.104,
+   "scene_duration_sec": 22.667,
+   "start_frame": 2129,
+   "duration_frames": 680,
+   "subtitle_chunks": [
+    {
+     "text": "19万961人という人口差は、収容約5万5,",
+     "start_frame": 0,
+     "end_frame": 137,
+     "highlight_tokens": [
+      "東京ドーム",
+      "約3.5杯分",
+      "19万961人"
+     ]
+    },
+    {
+     "text": "000人の東京ドームを約3.5杯分も",
+     "start_frame": 137,
+     "end_frame": 236,
+     "highlight_tokens": [
+      "東京ドーム",
+      "約3.5杯分",
+      "19万961人"
+     ]
+    },
+    {
+     "text": "満員にする人数にあたります。",
+     "start_frame": 236,
+     "end_frame": 316,
+     "highlight_tokens": [
+      "東京ドーム",
+      "約3.5杯分",
+      "19万961人"
+     ]
+    },
+    {
+     "text": "南九州を代表する2つの県庁所在地で、",
+     "start_frame": 316,
+     "end_frame": 430,
+     "highlight_tokens": [
+      "東京ドーム",
+      "約3.5杯分",
+      "19万961人"
+     ]
+    },
+    {
+     "text": "なぜこれほど規模が違うのでしょうか？",
+     "start_frame": 430,
+     "end_frame": 517,
+     "highlight_tokens": [
+      "東京ドーム",
+      "約3.5杯分",
+      "19万961人"
+     ]
+    },
+    {
+     "text": "ここから平地の広さと地形の常識を確かめていきます。",
+     "start_frame": 532,
+     "end_frame": 670,
+     "highlight_tokens": [
+      "東京ドーム",
+      "約3.5杯分",
+      "19万961人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s06.wav",
+   "audio_duration_sec": 18.31,
+   "scene_duration_sec": 18.867,
+   "start_frame": 2809,
+   "duration_frames": 566,
+   "subtitle_chunks": [
+    {
+     "text": "地形図で断面を比べると、常識が浮かびます。",
+     "start_frame": 0,
+     "end_frame": 132,
+     "highlight_tokens": [
+      "シラス台地",
+      "宮崎平野",
+      "大淀川"
+     ]
+    },
+    {
+     "text": "鹿児島市は桜島と急峻なシラス台地に挟まれ、",
+     "start_frame": 132,
+     "end_frame": 253,
+     "highlight_tokens": [
+      "シラス台地",
+      "宮崎平野",
+      "大淀川"
+     ]
+    },
+    {
+     "text": "中心部の平地がごくわずかです。",
+     "start_frame": 253,
+     "end_frame": 346,
+     "highlight_tokens": [
+      "シラス台地",
+      "宮崎平野",
+      "大淀川"
+     ]
+    },
+    {
+     "text": "対する宮崎市は、大淀川が運んだ広大な宮崎平野の",
+     "start_frame": 346,
+     "end_frame": 486,
+     "highlight_tokens": [
+      "シラス台地",
+      "宮崎平野",
+      "大淀川"
+     ]
+    },
+    {
+     "text": "真ん中に広がっています。",
+     "start_frame": 486,
+     "end_frame": 556,
+     "highlight_tokens": [
+      "シラス台地",
+      "宮崎平野",
+      "大淀川"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s07.wav",
+   "audio_duration_sec": 22.978,
+   "scene_duration_sec": 23.533,
+   "start_frame": 3375,
+   "duration_frames": 706,
+   "subtitle_chunks": [
+    {
+     "text": "実際に住める平地の広さを比べると、",
+     "start_frame": 0,
+     "end_frame": 94,
+     "highlight_tokens": [
+      "297.48平方キロ",
+      "248.50平方キロ",
+      "山手線の内側",
+      "0.78個分"
+     ]
+    },
+    {
+     "text": "宮崎市は297.48平方キロ、",
+     "start_frame": 94,
+     "end_frame": 209,
+     "highlight_tokens": [
+      "297.48平方キロ",
+      "248.50平方キロ",
+      "山手線の内側",
+      "0.78個分"
+     ]
+    },
+    {
+     "text": "鹿児島市は248.50平方キロです。",
+     "start_frame": 209,
+     "end_frame": 347,
+     "highlight_tokens": [
+      "297.48平方キロ",
+      "248.50平方キロ",
+      "山手線の内側",
+      "0.78個分"
+     ]
+    },
+    {
+     "text": "宮崎市の方が山手線の内側およそ0.78個分も広く、",
+     "start_frame": 347,
+     "end_frame": 502,
+     "highlight_tokens": [
+      "297.48平方キロ",
+      "248.50平方キロ",
+      "山手線の内側",
+      "0.78個分"
+     ]
+    },
+    {
+     "text": "可住地の割合も46.2パーセントと",
+     "start_frame": 502,
+     "end_frame": 599,
+     "highlight_tokens": [
+      "297.48平方キロ",
+      "248.50平方キロ",
+      "山手線の内側",
+      "0.78個分"
+     ]
+    },
+    {
+     "text": "45.4パーセントでほぼ並びます。",
+     "start_frame": 599,
+     "end_frame": 696,
+     "highlight_tokens": [
+      "297.48平方キロ",
+      "248.50平方キロ",
+      "山手線の内側",
+      "0.78個分"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s08.wav",
+   "audio_duration_sec": 24.948,
+   "scene_duration_sec": 25.5,
+   "start_frame": 4081,
+   "duration_frames": 765,
+   "subtitle_chunks": [
+    {
+     "text": "ところが2025年の人口を可住地面積で割ってみると、",
+     "start_frame": 0,
+     "end_frame": 137,
+     "highlight_tokens": [
+      "約2,336人",
+      "約1,310人",
+      "1.8倍"
+     ]
+    },
+    {
+     "text": "景色が一変します。",
+     "start_frame": 137,
+     "end_frame": 204,
+     "highlight_tokens": [
+      "約2,336人",
+      "約1,310人",
+      "1.8倍"
+     ]
+    },
+    {
+     "text": "可住地1平方キロあたりの人口密度は、",
+     "start_frame": 204,
+     "end_frame": 302,
+     "highlight_tokens": [
+      "約2,336人",
+      "約1,310人",
+      "1.8倍"
+     ]
+    },
+    {
+     "text": "鹿児島市が約2,336人、宮崎市が約1,",
+     "start_frame": 302,
+     "end_frame": 444,
+     "highlight_tokens": [
+      "約2,336人",
+      "約1,310人",
+      "1.8倍"
+     ]
+    },
+    {
+     "text": "310人で、およそ1.8倍の密度差があるのです。",
+     "start_frame": 444,
+     "end_frame": 593,
+     "highlight_tokens": [
+      "約2,336人",
+      "約1,310人",
+      "1.8倍"
+     ]
+    },
+    {
+     "text": "平地が狭い鹿児島に、",
+     "start_frame": 593,
+     "end_frame": 655,
+     "highlight_tokens": [
+      "約2,336人",
+      "約1,310人",
+      "1.8倍"
+     ]
+    },
+    {
+     "text": "なぜこれほど人が密集できたのでしょうか？",
+     "start_frame": 655,
+     "end_frame": 755,
+     "highlight_tokens": [
+      "約2,336人",
+      "約1,310人",
+      "1.8倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s09.wav",
+   "audio_duration_sec": 29.114,
+   "scene_duration_sec": 29.667,
+   "start_frame": 4846,
+   "duration_frames": 890,
+   "subtitle_chunks": [
+    {
+     "text": "1914年1月12日、",
+     "start_frame": 0,
+     "end_frame": 82,
+     "highlight_tokens": [
+      "1914年1月12日",
+      "大正大噴火",
+      "瀬戸海峡",
+      "宮崎平野"
+     ]
+    },
+    {
+     "text": "桜島で大正大噴火が起き、",
+     "start_frame": 82,
+     "end_frame": 157,
+     "highlight_tokens": [
+      "1914年1月12日",
+      "大正大噴火",
+      "瀬戸海峡",
+      "宮崎平野"
+     ]
+    },
+    {
+     "text": "溶岩が幅約300から400メートル、",
+     "start_frame": 157,
+     "end_frame": 269,
+     "highlight_tokens": [
+      "1914年1月12日",
+      "大正大噴火",
+      "瀬戸海峡",
+      "宮崎平野"
+     ]
+    },
+    {
+     "text": "水深70から80メートルの瀬戸海峡を",
+     "start_frame": 269,
+     "end_frame": 365,
+     "highlight_tokens": [
+      "1914年1月12日",
+      "大正大噴火",
+      "瀬戸海峡",
+      "宮崎平野"
+     ]
+    },
+    {
+     "text": "埋めて大隅半島と陸続きになりました。",
+     "start_frame": 365,
+     "end_frame": 475,
+     "highlight_tokens": [
+      "1914年1月12日",
+      "大正大噴火",
+      "瀬戸海峡",
+      "宮崎平野"
+     ]
+    },
+    {
+     "text": "火山灰は風下の宮崎平野にも降り積もったのです。",
+     "start_frame": 475,
+     "end_frame": 615,
+     "highlight_tokens": [
+      "1914年1月12日",
+      "大正大噴火",
+      "瀬戸海峡",
+      "宮崎平野"
+     ]
+    },
+    {
+     "text": "自然条件の差だけでは約19万人の",
+     "start_frame": 615,
+     "end_frame": 709,
+     "highlight_tokens": [
+      "1914年1月12日",
+      "大正大噴火",
+      "瀬戸海峡",
+      "宮崎平野"
+     ]
+    },
+    {
+     "text": "大差は説明できませんが、",
+     "start_frame": 709,
+     "end_frame": 769,
+     "highlight_tokens": [
+      "1914年1月12日",
+      "大正大噴火",
+      "瀬戸海峡",
+      "宮崎平野"
+     ]
+    },
+    {
+     "text": "そもそもこの人口差はいつ生まれたのでしょうか？",
+     "start_frame": 769,
+     "end_frame": 880,
+     "highlight_tokens": [
+      "1914年1月12日",
+      "大正大噴火",
+      "瀬戸海峡",
+      "宮崎平野"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s10.wav",
+   "audio_duration_sec": 23.818,
+   "scene_duration_sec": 27.167,
+   "start_frame": 5736,
+   "duration_frames": 815,
+   "subtitle_chunks": [
+    {
+     "text": "答えを探るため、",
+     "start_frame": 84,
+     "end_frame": 131,
+     "highlight_tokens": [
+      "1920年",
+      "21万6,682人",
+      "11万2,455人",
+      "約1.93倍"
+     ]
+    },
+    {
+     "text": "1920年の第1回国勢調査までさかのぼります。",
+     "start_frame": 131,
+     "end_frame": 284,
+     "highlight_tokens": [
+      "1920年",
+      "21万6,682人",
+      "11万2,455人",
+      "約1.93倍"
+     ]
+    },
+    {
+     "text": "今の市域に組み替えた人口でも、",
+     "start_frame": 284,
+     "end_frame": 363,
+     "highlight_tokens": [
+      "1920年",
+      "21万6,682人",
+      "11万2,455人",
+      "約1.93倍"
+     ]
+    },
+    {
+     "text": "鹿児島市21万6,682人に対し、",
+     "start_frame": 363,
+     "end_frame": 487,
+     "highlight_tokens": [
+      "1920年",
+      "21万6,682人",
+      "11万2,455人",
+      "約1.93倍"
+     ]
+    },
+    {
+     "text": "宮崎市は11万2,455人でした。",
+     "start_frame": 487,
+     "end_frame": 616,
+     "highlight_tokens": [
+      "1920年",
+      "21万6,682人",
+      "11万2,455人",
+      "約1.93倍"
+     ]
+    },
+    {
+     "text": "新幹線も高速道路もない時代に、",
+     "start_frame": 616,
+     "end_frame": 699,
+     "highlight_tokens": [
+      "1920年",
+      "21万6,682人",
+      "11万2,455人",
+      "約1.93倍"
+     ]
+    },
+    {
+     "text": "すでに約1.93倍の差があったのです。",
+     "start_frame": 699,
+     "end_frame": 805,
+     "highlight_tokens": [
+      "1920年",
+      "21万6,682人",
+      "11万2,455人",
+      "約1.93倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s11.wav",
+   "audio_duration_sec": 24.587,
+   "scene_duration_sec": 25.4,
+   "start_frame": 6551,
+   "duration_frames": 762,
+   "subtitle_chunks": [
+    {
+     "text": "さらに合併前の旧市街地だけで比べると、",
+     "start_frame": 0,
+     "end_frame": 100,
+     "highlight_tokens": [
+      "17万6,665人",
+      "2万9,768人",
+      "約5.9倍",
+      "1924年"
+     ]
+    },
+    {
+     "text": "格差はもっと鮮明になります。",
+     "start_frame": 100,
+     "end_frame": 183,
+     "highlight_tokens": [
+      "17万6,665人",
+      "2万9,768人",
+      "約5.9倍",
+      "1924年"
+     ]
+    },
+    {
+     "text": "旧鹿児島市の17万6,665人に対し、",
+     "start_frame": 183,
+     "end_frame": 313,
+     "highlight_tokens": [
+      "17万6,665人",
+      "2万9,768人",
+      "約5.9倍",
+      "1924年"
+     ]
+    },
+    {
+     "text": "当時の旧宮崎町はわずか2万9,",
+     "start_frame": 313,
+     "end_frame": 413,
+     "highlight_tokens": [
+      "17万6,665人",
+      "2万9,768人",
+      "約5.9倍",
+      "1924年"
+     ]
+    },
+    {
+     "text": "768人でした。",
+     "start_frame": 413,
+     "end_frame": 473,
+     "highlight_tokens": [
+      "17万6,665人",
+      "2万9,768人",
+      "約5.9倍",
+      "1924年"
+     ]
+    },
+    {
+     "text": "実に約5.9倍もの開きがあり、",
+     "start_frame": 494,
+     "end_frame": 586,
+     "highlight_tokens": [
+      "17万6,665人",
+      "2万9,768人",
+      "約5.9倍",
+      "1924年"
+     ]
+    },
+    {
+     "text": "宮崎市が市制を敷いたのも",
+     "start_frame": 586,
+     "end_frame": 650,
+     "highlight_tokens": [
+      "17万6,665人",
+      "2万9,768人",
+      "約5.9倍",
+      "1924年"
+     ]
+    },
+    {
+     "text": "1924年のことだったのです。",
+     "start_frame": 650,
+     "end_frame": 744,
+     "highlight_tokens": [
+      "17万6,665人",
+      "2万9,768人",
+      "約5.9倍",
+      "1924年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s12.wav",
+   "audio_duration_sec": 25.564,
+   "scene_duration_sec": 26.1,
+   "start_frame": 7313,
+   "duration_frames": 783,
+   "subtitle_chunks": [
+    {
+     "text": "この圧倒的な初期集積を作ったのは江戸時代です。",
+     "start_frame": 0,
+     "end_frame": 137,
+     "highlight_tokens": [
+      "1602年",
+      "島津忠恒",
+      "鶴丸城",
+      "77万石"
+     ]
+    },
+    {
+     "text": "1602年、島津忠恒が鶴丸城を築くと、",
+     "start_frame": 137,
+     "end_frame": 268,
+     "highlight_tokens": [
+      "1602年",
+      "島津忠恒",
+      "鶴丸城",
+      "77万石"
+     ]
+    },
+    {
+     "text": "薩摩藩77万石の政庁と武家屋敷、商人町、",
+     "start_frame": 268,
+     "end_frame": 415,
+     "highlight_tokens": [
+      "1602年",
+      "島津忠恒",
+      "鶴丸城",
+      "77万石"
+     ]
+    },
+    {
+     "text": "そして港の機能が一極に集まりました。",
+     "start_frame": 415,
+     "end_frame": 531,
+     "highlight_tokens": [
+      "1602年",
+      "島津忠恒",
+      "鶴丸城",
+      "77万石"
+     ]
+    },
+    {
+     "text": "政治と商業、",
+     "start_frame": 531,
+     "end_frame": 573,
+     "highlight_tokens": [
+      "1602年",
+      "島津忠恒",
+      "鶴丸城",
+      "77万石"
+     ]
+    },
+    {
+     "text": "さらに海上交通が城下町に集中した巨大な拠点が、",
+     "start_frame": 573,
+     "end_frame": 705,
+     "highlight_tokens": [
+      "1602年",
+      "島津忠恒",
+      "鶴丸城",
+      "77万石"
+     ]
+    },
+    {
+     "text": "すでに完成していたのです。",
+     "start_frame": 705,
+     "end_frame": 773,
+     "highlight_tokens": [
+      "1602年",
+      "島津忠恒",
+      "鶴丸城",
+      "77万石"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s13.wav",
+   "audio_duration_sec": 22.131,
+   "scene_duration_sec": 22.667,
+   "start_frame": 8096,
+   "duration_frames": 680,
+   "subtitle_chunks": [
+    {
+     "text": "一方、江戸時代の日向国、",
+     "start_frame": 0,
+     "end_frame": 82,
+     "highlight_tokens": [
+      "日向国",
+      "延岡藩",
+      "飫肥藩",
+      "小藩分立"
+     ]
+    },
+    {
+     "text": "つまり今の宮崎県域は正反対の構造でした。",
+     "start_frame": 82,
+     "end_frame": 217,
+     "highlight_tokens": [
+      "日向国",
+      "延岡藩",
+      "飫肥藩",
+      "小藩分立"
+     ]
+    },
+    {
+     "text": "延岡藩、高鍋藩、佐土原藩、",
+     "start_frame": 217,
+     "end_frame": 307,
+     "highlight_tokens": [
+      "日向国",
+      "延岡藩",
+      "飫肥藩",
+      "小藩分立"
+     ]
+    },
+    {
+     "text": "飫肥藩などの小藩と幕府領が細かく分立していたのです。",
+     "start_frame": 307,
+     "end_frame": 454,
+     "highlight_tokens": [
+      "日向国",
+      "延岡藩",
+      "飫肥藩",
+      "小藩分立"
+     ]
+    },
+    {
+     "text": "権力と商業が各地に分散したため、",
+     "start_frame": 454,
+     "end_frame": 548,
+     "highlight_tokens": [
+      "日向国",
+      "延岡藩",
+      "飫肥藩",
+      "小藩分立"
+     ]
+    },
+    {
+     "text": "鹿児島のような巨大な城下町は育ちませんでした。",
+     "start_frame": 548,
+     "end_frame": 670,
+     "highlight_tokens": [
+      "日向国",
+      "延岡藩",
+      "飫肥藩",
+      "小藩分立"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s14.wav",
+   "audio_duration_sec": 18.282,
+   "scene_duration_sec": 18.833,
+   "start_frame": 8776,
+   "duration_frames": 565,
+   "subtitle_chunks": [
+    {
+     "text": "こうした出発点の差により、",
+     "start_frame": 0,
+     "end_frame": 70,
+     "highlight_tokens": [
+      "薩摩藩",
+      "県庁所在地",
+      "追いつけなかった"
+     ]
+    },
+    {
+     "text": "明治を迎える前から南九州の都市の",
+     "start_frame": 70,
+     "end_frame": 159,
+     "highlight_tokens": [
+      "薩摩藩",
+      "県庁所在地",
+      "追いつけなかった"
+     ]
+    },
+    {
+     "text": "核は鹿児島に大きく傾いていました。",
+     "start_frame": 159,
+     "end_frame": 265,
+     "highlight_tokens": [
+      "薩摩藩",
+      "県庁所在地",
+      "追いつけなかった"
+     ]
+    },
+    {
+     "text": "江戸時代の出発点の違いはわかりましたが、",
+     "start_frame": 265,
+     "end_frame": 361,
+     "highlight_tokens": [
+      "薩摩藩",
+      "県庁所在地",
+      "追いつけなかった"
+     ]
+    },
+    {
+     "text": "明治に入って同じ県庁所在地になったあと、",
+     "start_frame": 361,
+     "end_frame": 458,
+     "highlight_tokens": [
+      "薩摩藩",
+      "県庁所在地",
+      "追いつけなかった"
+     ]
+    },
+    {
+     "text": "なぜ宮崎は追いつけなかったのでしょうか？",
+     "start_frame": 458,
+     "end_frame": 555,
+     "highlight_tokens": [
+      "薩摩藩",
+      "県庁所在地",
+      "追いつけなかった"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s15.wav",
+   "audio_duration_sec": 21.626,
+   "scene_duration_sec": 25.133,
+   "start_frame": 9341,
+   "duration_frames": 754,
+   "subtitle_chunks": [
+    {
+     "text": "ところがここで、もう一つ決定的な出来事が起きます。",
+     "start_frame": 84,
+     "end_frame": 224,
+     "highlight_tokens": [
+      "1873年",
+      "1876年8月",
+      "鹿児島県へ編入",
+      "約7年"
+     ]
+    },
+    {
+     "text": "1873年に誕生した宮崎県が、",
+     "start_frame": 224,
+     "end_frame": 329,
+     "highlight_tokens": [
+      "1873年",
+      "1876年8月",
+      "鹿児島県へ編入",
+      "約7年"
+     ]
+    },
+    {
+     "text": "わずか3年後の1876年8月に廃止され、",
+     "start_frame": 329,
+     "end_frame": 463,
+     "highlight_tokens": [
+      "1873年",
+      "1876年8月",
+      "鹿児島県へ編入",
+      "約7年"
+     ]
+    },
+    {
+     "text": "鹿児島県へ編入されたのです。",
+     "start_frame": 463,
+     "end_frame": 563,
+     "highlight_tokens": [
+      "1873年",
+      "1876年8月",
+      "鹿児島県へ編入",
+      "約7年"
+     ]
+    },
+    {
+     "text": "およそ7年もの間、",
+     "start_frame": 563,
+     "end_frame": 611,
+     "highlight_tokens": [
+      "1873年",
+      "1876年8月",
+      "鹿児島県へ編入",
+      "約7年"
+     ]
+    },
+    {
+     "text": "宮崎県そのものが日本の地図から消えていました。",
+     "start_frame": 611,
+     "end_frame": 739,
+     "highlight_tokens": [
+      "1873年",
+      "1876年8月",
+      "鹿児島県へ編入",
+      "約7年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s16.wav",
+   "audio_duration_sec": 22.922,
+   "scene_duration_sec": 23.467,
+   "start_frame": 10095,
+   "duration_frames": 704,
+   "subtitle_chunks": [
+    {
+     "text": "県庁から遠い旧日向国は、",
+     "start_frame": 0,
+     "end_frame": 67,
+     "highlight_tokens": [
+      "旧日向国",
+      "川越進",
+      "分県運動",
+      "1883年5月9日"
+     ]
+    },
+    {
+     "text": "道路や学校整備の予算配分で不利な立場に置かれました。",
+     "start_frame": 67,
+     "end_frame": 227,
+     "highlight_tokens": [
+      "旧日向国",
+      "川越進",
+      "分県運動",
+      "1883年5月9日"
+     ]
+    },
+    {
+     "text": "そこで旧飫肥藩士出身の県会議員、",
+     "start_frame": 227,
+     "end_frame": 322,
+     "highlight_tokens": [
+      "旧日向国",
+      "川越進",
+      "分県運動",
+      "1883年5月9日"
+     ]
+    },
+    {
+     "text": "川越進らが立ち上がり、",
+     "start_frame": 322,
+     "end_frame": 376,
+     "highlight_tokens": [
+      "旧日向国",
+      "川越進",
+      "分県運動",
+      "1883年5月9日"
+     ]
+    },
+    {
+     "text": "粘り強い分県運動を展開します。",
+     "start_frame": 376,
+     "end_frame": 478,
+     "highlight_tokens": [
+      "旧日向国",
+      "川越進",
+      "分県運動",
+      "1883年5月9日"
+     ]
+    },
+    {
+     "text": "そして1883年5月9日、",
+     "start_frame": 478,
+     "end_frame": 575,
+     "highlight_tokens": [
+      "旧日向国",
+      "川越進",
+      "分県運動",
+      "1883年5月9日"
+     ]
+    },
+    {
+     "text": "ついに宮崎県の再置を勝ち取ったのです。",
+     "start_frame": 575,
+     "end_frame": 694,
+     "highlight_tokens": [
+      "旧日向国",
+      "川越進",
+      "分県運動",
+      "1883年5月9日"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s17.wav",
+   "audio_duration_sec": 22.298,
+   "scene_duration_sec": 22.833,
+   "start_frame": 10799,
+   "duration_frames": 685,
+   "subtitle_chunks": [
+    {
+     "text": "公文書館と宮崎県の沿革史料には、",
+     "start_frame": 0,
+     "end_frame": 107,
+     "highlight_tokens": [
+      "太政官布告",
+      "7年間",
+      "出遅れ"
+     ]
+    },
+    {
+     "text": "1876年の鹿児島県合併から1883年5月9日の",
+     "start_frame": 107,
+     "end_frame": 287,
+     "highlight_tokens": [
+      "太政官布告",
+      "7年間",
+      "出遅れ"
+     ]
+    },
+    {
+     "text": "再置までの経緯がはっきりと残されています。",
+     "start_frame": 287,
+     "end_frame": 401,
+     "highlight_tokens": [
+      "太政官布告",
+      "7年間",
+      "出遅れ"
+     ]
+    },
+    {
+     "text": "わずか7年間の出来事でしたが、",
+     "start_frame": 413,
+     "end_frame": 495,
+     "highlight_tokens": [
+      "太政官布告",
+      "7年間",
+      "出遅れ"
+     ]
+    },
+    {
+     "text": "近代の行政と都市づくりの出遅れは、",
+     "start_frame": 495,
+     "end_frame": 584,
+     "highlight_tokens": [
+      "太政官布告",
+      "7年間",
+      "出遅れ"
+     ]
+    },
+    {
+     "text": "次のインフラ整備に直結しました。",
+     "start_frame": 584,
+     "end_frame": 675,
+     "highlight_tokens": [
+      "太政官布告",
+      "7年間",
+      "出遅れ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s18.wav",
+   "audio_duration_sec": 20.855,
+   "scene_duration_sec": 21.4,
+   "start_frame": 11484,
+   "duration_frames": 642,
+   "subtitle_chunks": [
+    {
+     "text": "その差が最も大きく表れたのが鉄道です。",
+     "start_frame": 0,
+     "end_frame": 124,
+     "highlight_tokens": [
+      "鹿児島駅",
+      "1901年6月10日",
+      "隼人駅",
+      "港"
+     ]
+    },
+    {
+     "text": "鹿児島駅は1901年6月10日に、",
+     "start_frame": 124,
+     "end_frame": 230,
+     "highlight_tokens": [
+      "鹿児島駅",
+      "1901年6月10日",
+      "隼人駅",
+      "港"
+     ]
+    },
+    {
+     "text": "今の隼人駅である国分と鹿児島を",
+     "start_frame": 230,
+     "end_frame": 314,
+     "highlight_tokens": [
+      "鹿児島駅",
+      "1901年6月10日",
+      "隼人駅",
+      "港"
+     ]
+    },
+    {
+     "text": "結ぶ路線の開通とともに開業しました。",
+     "start_frame": 314,
+     "end_frame": 417,
+     "highlight_tokens": [
+      "鹿児島駅",
+      "1901年6月10日",
+      "隼人駅",
+      "港"
+     ]
+    },
+    {
+     "text": "明治時代のうちに港と結びつく近代的な鉄道拠点が、",
+     "start_frame": 417,
+     "end_frame": 556,
+     "highlight_tokens": [
+      "鹿児島駅",
+      "1901年6月10日",
+      "隼人駅",
+      "港"
+     ]
+    },
+    {
+     "text": "いち早く整っていたのです。",
+     "start_frame": 556,
+     "end_frame": 632,
+     "highlight_tokens": [
+      "鹿児島駅",
+      "1901年6月10日",
+      "隼人駅",
+      "港"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s19.wav",
+   "audio_duration_sec": 27.177,
+   "scene_duration_sec": 27.733,
+   "start_frame": 12126,
+   "duration_frames": 832,
+   "subtitle_chunks": [
+    {
+     "text": "一方、宮崎駅が宮崎県営鉄道として開業したの",
+     "start_frame": 0,
+     "end_frame": 122,
+     "highlight_tokens": [
+      "宮崎駅",
+      "1913年12月15日",
+      "日豊本線",
+      "1932年12月6日",
+      "31年"
+     ]
+    },
+    {
+     "text": "は1913年12月15日で、",
+     "start_frame": 122,
+     "end_frame": 217,
+     "highlight_tokens": [
+      "宮崎駅",
+      "1913年12月15日",
+      "日豊本線",
+      "1932年12月6日",
+      "31年"
+     ]
+    },
+    {
+     "text": "鹿児島駅より12年以上遅れました。",
+     "start_frame": 217,
+     "end_frame": 334,
+     "highlight_tokens": [
+      "宮崎駅",
+      "1913年12月15日",
+      "日豊本線",
+      "1932年12月6日",
+      "31年"
+     ]
+    },
+    {
+     "text": "さらに小倉から大分・宮崎を経て鹿児島を",
+     "start_frame": 334,
+     "end_frame": 447,
+     "highlight_tokens": [
+      "宮崎駅",
+      "1913年12月15日",
+      "日豊本線",
+      "1932年12月6日",
+      "31年"
+     ]
+    },
+    {
+     "text": "結ぶ全長462.6キロの日豊本線が",
+     "start_frame": 447,
+     "end_frame": 562,
+     "highlight_tokens": [
+      "宮崎駅",
+      "1913年12月15日",
+      "日豊本線",
+      "1932年12月6日",
+      "31年"
+     ]
+    },
+    {
+     "text": "全通したのは1932年12月6日。",
+     "start_frame": 562,
+     "end_frame": 706,
+     "highlight_tokens": [
+      "宮崎駅",
+      "1913年12月15日",
+      "日豊本線",
+      "1932年12月6日",
+      "31年"
+     ]
+    },
+    {
+     "text": "実に31年もの時間差がついたのです。",
+     "start_frame": 706,
+     "end_frame": 822,
+     "highlight_tokens": [
+      "宮崎駅",
+      "1913年12月15日",
+      "日豊本線",
+      "1932年12月6日",
+      "31年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s20.wav",
+   "audio_duration_sec": 17.69,
+   "scene_duration_sec": 18.5,
+   "start_frame": 12958,
+   "duration_frames": 555,
+   "subtitle_chunks": [
+    {
+     "text": "行政の空白と鉄道開通の31年におよぶ時間差は、",
+     "start_frame": 0,
+     "end_frame": 142,
+     "highlight_tokens": [
+      "31年",
+      "戦後",
+      "置いてけぼり"
+     ]
+    },
+    {
+     "text": "戦前までの都市の成長ペースを大きく左右しました。",
+     "start_frame": 142,
+     "end_frame": 268,
+     "highlight_tokens": [
+      "31年",
+      "戦後",
+      "置いてけぼり"
+     ]
+    },
+    {
+     "text": "ここまでの歴史を見れば鹿児島の独走に思えますが、",
+     "start_frame": 289,
+     "end_frame": 403,
+     "highlight_tokens": [
+      "31年",
+      "戦後",
+      "置いてけぼり"
+     ]
+    },
+    {
+     "text": "本当に宮崎市は戦後もずっと",
+     "start_frame": 403,
+     "end_frame": 469,
+     "highlight_tokens": [
+      "31年",
+      "戦後",
+      "置いてけぼり"
+     ]
+    },
+    {
+     "text": "置いてけぼりだったのでしょうか？",
+     "start_frame": 469,
+     "end_frame": 537,
+     "highlight_tokens": [
+      "31年",
+      "戦後",
+      "置いてけぼり"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s21.wav",
+   "audio_duration_sec": 23.551,
+   "scene_duration_sec": 26.9,
+   "start_frame": 13513,
+   "duration_frames": 807,
+   "subtitle_chunks": [
+    {
+     "text": "ここで、あえて逆の仮説を立てて検証します。",
+     "start_frame": 84,
+     "end_frame": 210,
+     "highlight_tokens": [
+      "約2.68倍",
+      "約3.46倍",
+      "成長率"
+     ]
+    },
+    {
+     "text": "1920年から2025年まで",
+     "start_frame": 210,
+     "end_frame": 303,
+     "highlight_tokens": [
+      "約2.68倍",
+      "約3.46倍",
+      "成長率"
+     ]
+    },
+    {
+     "text": "の人口の増加倍率を比べると、",
+     "start_frame": 303,
+     "end_frame": 381,
+     "highlight_tokens": [
+      "約2.68倍",
+      "約3.46倍",
+      "成長率"
+     ]
+    },
+    {
+     "text": "鹿児島市は約2.68倍なのに対し、",
+     "start_frame": 381,
+     "end_frame": 483,
+     "highlight_tokens": [
+      "約2.68倍",
+      "約3.46倍",
+      "成長率"
+     ]
+    },
+    {
+     "text": "宮崎市は約3.46倍に達します。",
+     "start_frame": 483,
+     "end_frame": 600,
+     "highlight_tokens": [
+      "約2.68倍",
+      "約3.46倍",
+      "成長率"
+     ]
+    },
+    {
+     "text": "実は過去100年の成長率では、",
+     "start_frame": 600,
+     "end_frame": 687,
+     "highlight_tokens": [
+      "約2.68倍",
+      "約3.46倍",
+      "成長率"
+     ]
+    },
+    {
+     "text": "宮崎市の方が大きく上回っていたのです。",
+     "start_frame": 687,
+     "end_frame": 797,
+     "highlight_tokens": [
+      "約2.68倍",
+      "約3.46倍",
+      "成長率"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s22.wav",
+   "audio_duration_sec": 30.81,
+   "scene_duration_sec": 31.367,
+   "start_frame": 14320,
+   "duration_frames": 941,
+   "subtitle_chunks": [
+    {
+     "text": "では、平成の大合併はどう影響したのでしょうか？",
+     "start_frame": 0,
+     "end_frame": 129,
+     "highlight_tokens": [
+      "中核市",
+      "2006年1月1日",
+      "2010年3月23日",
+      "2004年11月1日"
+     ]
+    },
+    {
+     "text": "宮崎市は1998年に中核市へ移行し、",
+     "start_frame": 144,
+     "end_frame": 257,
+     "highlight_tokens": [
+      "中核市",
+      "2006年1月1日",
+      "2010年3月23日",
+      "2004年11月1日"
+     ]
+    },
+    {
+     "text": "2006年1月1日に佐土原町・田野町・高岡町を、",
+     "start_frame": 257,
+     "end_frame": 408,
+     "highlight_tokens": [
+      "中核市",
+      "2006年1月1日",
+      "2010年3月23日",
+      "2004年11月1日"
+     ]
+    },
+    {
+     "text": "2010年3月23日に清武町を",
+     "start_frame": 408,
+     "end_frame": 507,
+     "highlight_tokens": [
+      "中核市",
+      "2006年1月1日",
+      "2010年3月23日",
+      "2004年11月1日"
+     ]
+    },
+    {
+     "text": "編入して40万人規模へ到達しました。",
+     "start_frame": 507,
+     "end_frame": 627,
+     "highlight_tokens": [
+      "中核市",
+      "2006年1月1日",
+      "2010年3月23日",
+      "2004年11月1日"
+     ]
+    },
+    {
+     "text": "一方の鹿児島市も、1967年の谷山市合併に続き、",
+     "start_frame": 627,
+     "end_frame": 782,
+     "highlight_tokens": [
+      "中核市",
+      "2006年1月1日",
+      "2010年3月23日",
+      "2004年11月1日"
+     ]
+    },
+    {
+     "text": "2004年11月1日に5町を編入しています。",
+     "start_frame": 782,
+     "end_frame": 931,
+     "highlight_tokens": [
+      "中核市",
+      "2006年1月1日",
+      "2010年3月23日",
+      "2004年11月1日"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s23.wav",
+   "audio_duration_sec": 32.083,
+   "scene_duration_sec": 32.633,
+   "start_frame": 15261,
+   "duration_frames": 979,
+   "subtitle_chunks": [
+    {
+     "text": "戦後の現市域換算人口を時系列で追うと、",
+     "start_frame": 0,
+     "end_frame": 112,
+     "highlight_tokens": [
+      "1950年",
+      "1970年",
+      "2000年"
+     ]
+    },
+    {
+     "text": "1950年は鹿児島32万5,",
+     "start_frame": 112,
+     "end_frame": 217,
+     "highlight_tokens": [
+      "1950年",
+      "1970年",
+      "2000年"
+     ]
+    },
+    {
+     "text": "919人に対し宮崎20万5,562人でした。",
+     "start_frame": 217,
+     "end_frame": 380,
+     "highlight_tokens": [
+      "1950年",
+      "1970年",
+      "2000年"
+     ]
+    },
+    {
+     "text": "1970年には鹿児島約41万1,000人、",
+     "start_frame": 380,
+     "end_frame": 529,
+     "highlight_tokens": [
+      "1950年",
+      "1970年",
+      "2000年"
+     ]
+    },
+    {
+     "text": "宮崎25万5,888人に増え、",
+     "start_frame": 529,
+     "end_frame": 634,
+     "highlight_tokens": [
+      "1950年",
+      "1970年",
+      "2000年"
+     ]
+    },
+    {
+     "text": "2000年には鹿児島55万4,125人、",
+     "start_frame": 634,
+     "end_frame": 775,
+     "highlight_tokens": [
+      "1950年",
+      "1970年",
+      "2000年"
+     ]
+    },
+    {
+     "text": "宮崎39万2,178人へと、",
+     "start_frame": 775,
+     "end_frame": 865,
+     "highlight_tokens": [
+      "1950年",
+      "1970年",
+      "2000年"
+     ]
+    },
+    {
+     "text": "両市とも力強く拡大を続けました。",
+     "start_frame": 865,
+     "end_frame": 969,
+     "highlight_tokens": [
+      "1950年",
+      "1970年",
+      "2000年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s24.wav",
+   "audio_duration_sec": 28.199,
+   "scene_duration_sec": 29.0,
+   "start_frame": 16240,
+   "duration_frames": 870,
+   "subtitle_chunks": [
+    {
+     "text": "そこで合併による周辺部の編入を取り除き、",
+     "start_frame": 0,
+     "end_frame": 105,
+     "highlight_tokens": [
+      "人口集中地区",
+      "DID",
+      "47万8,507人",
+      "27万7,345人"
+     ]
+    },
+    {
+     "text": "建物が連なる実質的な市街地、人口集中地区、",
+     "start_frame": 105,
+     "end_frame": 247,
+     "highlight_tokens": [
+      "人口集中地区",
+      "DID",
+      "47万8,507人",
+      "27万7,345人"
+     ]
+    },
+    {
+     "text": "いわゆるDIDを2020年の国勢調査で比べます。",
+     "start_frame": 247,
+     "end_frame": 393,
+     "highlight_tokens": [
+      "人口集中地区",
+      "DID",
+      "47万8,507人",
+      "27万7,345人"
+     ]
+    },
+    {
+     "text": "すると鹿児島市は47万8,507人で市人口の",
+     "start_frame": 414,
+     "end_frame": 562,
+     "highlight_tokens": [
+      "人口集中地区",
+      "DID",
+      "47万8,507人",
+      "27万7,345人"
+     ]
+    },
+    {
+     "text": "80.7パーセントを占めたのに対し、",
+     "start_frame": 562,
+     "end_frame": 653,
+     "highlight_tokens": [
+      "人口集中地区",
+      "DID",
+      "47万8,507人",
+      "27万7,345人"
+     ]
+    },
+    {
+     "text": "宮崎市は27万7,",
+     "start_frame": 653,
+     "end_frame": 719,
+     "highlight_tokens": [
+      "人口集中地区",
+      "DID",
+      "47万8,507人",
+      "27万7,345人"
+     ]
+    },
+    {
+     "text": "345人で69.1パーセントにとどまりました。",
+     "start_frame": 719,
+     "end_frame": 852,
+     "highlight_tokens": [
+      "人口集中地区",
+      "DID",
+      "47万8,507人",
+      "27万7,345人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s25.wav",
+   "audio_duration_sec": 29.807,
+   "scene_duration_sec": 30.367,
+   "start_frame": 17110,
+   "duration_frames": 911,
+   "subtitle_chunks": [
+    {
+     "text": "市街地の面積で見ても、",
+     "start_frame": 0,
+     "end_frame": 69,
+     "highlight_tokens": [
+      "75.71平方キロ",
+      "51.79平方キロ",
+      "13.8パーセント",
+      "約20万人"
+     ]
+    },
+    {
+     "text": "鹿児島市のDIDは75.71平方キロ、",
+     "start_frame": 69,
+     "end_frame": 184,
+     "highlight_tokens": [
+      "75.71平方キロ",
+      "51.79平方キロ",
+      "13.8パーセント",
+      "約20万人"
+     ]
+    },
+    {
+     "text": "宮崎市は51.79平方キロと",
+     "start_frame": 184,
+     "end_frame": 285,
+     "highlight_tokens": [
+      "75.71平方キロ",
+      "51.79平方キロ",
+      "13.8パーセント",
+      "約20万人"
+     ]
+    },
+    {
+     "text": "約1.46倍の差があります。",
+     "start_frame": 285,
+     "end_frame": 380,
+     "highlight_tokens": [
+      "75.71平方キロ",
+      "51.79平方キロ",
+      "13.8パーセント",
+      "約20万人"
+     ]
+    },
+    {
+     "text": "鹿児島市は総面積のわずか13.8パーセントの低地に、",
+     "start_frame": 380,
+     "end_frame": 520,
+     "highlight_tokens": [
+      "75.71平方キロ",
+      "51.79平方キロ",
+      "13.8パーセント",
+      "約20万人"
+     ]
+    },
+    {
+     "text": "市民の8割以上が密集しているのです。",
+     "start_frame": 520,
+     "end_frame": 627,
+     "highlight_tokens": [
+      "75.71平方キロ",
+      "51.79平方キロ",
+      "13.8パーセント",
+      "約20万人"
+     ]
+    },
+    {
+     "text": "合併の影響を取り除いた市街地の",
+     "start_frame": 627,
+     "end_frame": 709,
+     "highlight_tokens": [
+      "75.71平方キロ",
+      "51.79平方キロ",
+      "13.8パーセント",
+      "約20万人"
+     ]
+    },
+    {
+     "text": "核でも約20万人の差がついたのは、",
+     "start_frame": 709,
+     "end_frame": 793,
+     "highlight_tokens": [
+      "75.71平方キロ",
+      "51.79平方キロ",
+      "13.8パーセント",
+      "約20万人"
+     ]
+    },
+    {
+     "text": "現代のどのインフラの差によるものなのでしょうか？",
+     "start_frame": 793,
+     "end_frame": 901,
+     "highlight_tokens": [
+      "75.71平方キロ",
+      "51.79平方キロ",
+      "13.8パーセント",
+      "約20万人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s26.wav",
+   "audio_duration_sec": 18.116,
+   "scene_duration_sec": 21.633,
+   "start_frame": 18021,
+   "duration_frames": 649,
+   "subtitle_chunks": [
+    {
+     "text": "ここで一度、立ち止まって考えてみてください。",
+     "start_frame": 84,
+     "end_frame": 198,
+     "highlight_tokens": [
+      "立ち止まって考えてみて",
+      "20万人",
+      "3つの結節点"
+     ]
+    },
+    {
+     "text": "100年の伸び率では宮崎市が勝ち、",
+     "start_frame": 198,
+     "end_frame": 286,
+     "highlight_tokens": [
+      "立ち止まって考えてみて",
+      "20万人",
+      "3つの結節点"
+     ]
+    },
+    {
+     "text": "平地も広いのに、なぜ市街地の核には20万人も",
+     "start_frame": 286,
+     "end_frame": 407,
+     "highlight_tokens": [
+      "立ち止まって考えてみて",
+      "20万人",
+      "3つの結節点"
+     ]
+    },
+    {
+     "text": "の差が残ったのでしょうか？",
+     "start_frame": 407,
+     "end_frame": 465,
+     "highlight_tokens": [
+      "立ち止まって考えてみて",
+      "20万人",
+      "3つの結節点"
+     ]
+    },
+    {
+     "text": "その鍵は、海・空・鉄道の3つの結節点にあります。",
+     "start_frame": 480,
+     "end_frame": 634,
+     "highlight_tokens": [
+      "立ち止まって考えてみて",
+      "20万人",
+      "3つの結節点"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s27.wav",
+   "audio_duration_sec": 24.135,
+   "scene_duration_sec": 24.7,
+   "start_frame": 18670,
+   "duration_frames": 741,
+   "subtitle_chunks": [
+    {
+     "text": "まず決定的なのが港の地形です。",
+     "start_frame": 0,
+     "end_frame": 103,
+     "highlight_tokens": [
+      "鹿児島港",
+      "錦江湾",
+      "宮崎港",
+      "日向灘"
+     ]
+    },
+    {
+     "text": "桜島の大噴火で東側の海峡が埋まっても、",
+     "start_frame": 103,
+     "end_frame": 222,
+     "highlight_tokens": [
+      "鹿児島港",
+      "錦江湾",
+      "宮崎港",
+      "日向灘"
+     ]
+    },
+    {
+     "text": "鹿児島港は半島と桜島に抱かれた錦江湾の内湾にあり、",
+     "start_frame": 222,
+     "end_frame": 377,
+     "highlight_tokens": [
+      "鹿児島港",
+      "錦江湾",
+      "宮崎港",
+      "日向灘"
+     ]
+    },
+    {
+     "text": "波が穏やかな天然の良港であり続けました。",
+     "start_frame": 377,
+     "end_frame": 503,
+     "highlight_tokens": [
+      "鹿児島港",
+      "錦江湾",
+      "宮崎港",
+      "日向灘"
+     ]
+    },
+    {
+     "text": "一方の宮崎港は、外洋の日向灘に面した砂浜海岸の",
+     "start_frame": 503,
+     "end_frame": 645,
+     "highlight_tokens": [
+      "鹿児島港",
+      "錦江湾",
+      "宮崎港",
+      "日向灘"
+     ]
+    },
+    {
+     "text": "河口近くに開かれているのです。",
+     "start_frame": 645,
+     "end_frame": 731,
+     "highlight_tokens": [
+      "鹿児島港",
+      "錦江湾",
+      "宮崎港",
+      "日向灘"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s28.wav",
+   "audio_duration_sec": 26.172,
+   "scene_duration_sec": 26.733,
+   "start_frame": 19411,
+   "duration_frames": 802,
+   "subtitle_chunks": [
+    {
+     "text": "続いて陸上交通の転換点です。",
+     "start_frame": 0,
+     "end_frame": 105,
+     "highlight_tokens": [
+      "武駅",
+      "2004年3月13日",
+      "鹿児島中央駅",
+      "2011年3月12日"
+     ]
+    },
+    {
+     "text": "1913年に武駅として開業し、",
+     "start_frame": 105,
+     "end_frame": 201,
+     "highlight_tokens": [
+      "武駅",
+      "2004年3月13日",
+      "鹿児島中央駅",
+      "2011年3月12日"
+     ]
+    },
+    {
+     "text": "のちに西鹿児島駅となった駅は、",
+     "start_frame": 201,
+     "end_frame": 266,
+     "highlight_tokens": [
+      "武駅",
+      "2004年3月13日",
+      "鹿児島中央駅",
+      "2011年3月12日"
+     ]
+    },
+    {
+     "text": "2004年3月13日の九州新幹線部分開業で",
+     "start_frame": 266,
+     "end_frame": 405,
+     "highlight_tokens": [
+      "武駅",
+      "2004年3月13日",
+      "鹿児島中央駅",
+      "2011年3月12日"
+     ]
+    },
+    {
+     "text": "鹿児島中央駅へ改称されました。",
+     "start_frame": 405,
+     "end_frame": 504,
+     "highlight_tokens": [
+      "武駅",
+      "2004年3月13日",
+      "鹿児島中央駅",
+      "2011年3月12日"
+     ]
+    },
+    {
+     "text": "さらに2011年3月12日の全線開通により、",
+     "start_frame": 504,
+     "end_frame": 637,
+     "highlight_tokens": [
+      "武駅",
+      "2004年3月13日",
+      "鹿児島中央駅",
+      "2011年3月12日"
+     ]
+    },
+    {
+     "text": "博多と直結する南九州最大の玄関口になったのです。",
+     "start_frame": 637,
+     "end_frame": 792,
+     "highlight_tokens": [
+      "武駅",
+      "2004年3月13日",
+      "鹿児島中央駅",
+      "2011年3月12日"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s29.wav",
+   "audio_duration_sec": 27.908,
+   "scene_duration_sec": 28.467,
+   "start_frame": 20213,
+   "duration_frames": 854,
+   "subtitle_chunks": [
+    {
+     "text": "空の玄関と経済圏の広がりにも差が表れています。",
+     "start_frame": 0,
+     "end_frame": 140,
+     "highlight_tokens": [
+      "560万から580万人",
+      "320万から330万人",
+      "72.4万人",
+      "50.6万人"
+     ]
+    },
+    {
+     "text": "年間乗降客数は離島路線や国際線を",
+     "start_frame": 140,
+     "end_frame": 245,
+     "highlight_tokens": [
+      "560万から580万人",
+      "320万から330万人",
+      "72.4万人",
+      "50.6万人"
+     ]
+    },
+    {
+     "text": "抱える鹿児島空港が約560万から580万人、",
+     "start_frame": 245,
+     "end_frame": 385,
+     "highlight_tokens": [
+      "560万から580万人",
+      "320万から330万人",
+      "72.4万人",
+      "50.6万人"
+     ]
+    },
+    {
+     "text": "宮崎空港は約320万から330万人です。",
+     "start_frame": 385,
+     "end_frame": 539,
+     "highlight_tokens": [
+      "560万から580万人",
+      "320万から330万人",
+      "72.4万人",
+      "50.6万人"
+     ]
+    },
+    {
+     "text": "10パーセント通勤圏を示す都市雇用圏も、",
+     "start_frame": 539,
+     "end_frame": 653,
+     "highlight_tokens": [
+      "560万から580万人",
+      "320万から330万人",
+      "72.4万人",
+      "50.6万人"
+     ]
+    },
+    {
+     "text": "鹿児島約72.4万人に対し宮崎は",
+     "start_frame": 653,
+     "end_frame": 755,
+     "highlight_tokens": [
+      "560万から580万人",
+      "320万から330万人",
+      "72.4万人",
+      "50.6万人"
+     ]
+    },
+    {
+     "text": "約50.6万人に達します。",
+     "start_frame": 755,
+     "end_frame": 844,
+     "highlight_tokens": [
+      "560万から580万人",
+      "320万から330万人",
+      "72.4万人",
+      "50.6万人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s30",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s30.wav",
+   "audio_duration_sec": 21.401,
+   "scene_duration_sec": 22.367,
+   "start_frame": 21067,
+   "duration_frames": 671,
+   "subtitle_chunks": [
+    {
+     "text": "ここで過去と現在の航空写真を重ねてみると——、",
+     "start_frame": 0,
+     "end_frame": 110,
+     "highlight_tokens": [
+      "重ねてみると",
+      "路面電車",
+      "新幹線駅",
+      "数キロ圏内"
+     ]
+    },
+    {
+     "text": "答えがはっきりと浮かび上がります。",
+     "start_frame": 110,
+     "end_frame": 195,
+     "highlight_tokens": [
+      "重ねてみると",
+      "路面電車",
+      "新幹線駅",
+      "数キロ圏内"
+     ]
+    },
+    {
+     "text": "鹿児島市はシラス台地に挟まれた狭い低地だからこそ、",
+     "start_frame": 216,
+     "end_frame": 346,
+     "highlight_tokens": [
+      "重ねてみると",
+      "路面電車",
+      "新幹線駅",
+      "数キロ圏内"
+     ]
+    },
+    {
+     "text": "港と路面電車、そして新幹線駅が数キロ圏内に凝縮し、",
+     "start_frame": 346,
+     "end_frame": 508,
+     "highlight_tokens": [
+      "重ねてみると",
+      "路面電車",
+      "新幹線駅",
+      "数キロ圏内"
+     ]
+    },
+    {
+     "text": "南九州と離島を結ぶ強固なターミナルになったのです。",
+     "start_frame": 508,
+     "end_frame": 649,
+     "highlight_tokens": [
+      "重ねてみると",
+      "路面電車",
+      "新幹線駅",
+      "数キロ圏内"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s31",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s31.wav",
+   "audio_duration_sec": 20.983,
+   "scene_duration_sec": 21.533,
+   "start_frame": 21738,
+   "duration_frames": 646,
+   "subtitle_chunks": [
+    {
+     "text": "つまり、",
+     "start_frame": 0,
+     "end_frame": 24,
+     "highlight_tokens": [
+      "終着ターミナル",
+      "途中駅",
+      "20万人差"
+     ]
+    },
+    {
+     "text": "新幹線が貫く西岸の終着ターミナルである鹿児島市と、",
+     "start_frame": 24,
+     "end_frame": 160,
+     "highlight_tokens": [
+      "終着ターミナル",
+      "途中駅",
+      "20万人差"
+     ]
+    },
+    {
+     "text": "日豊本線の東岸に位置し広い平野に市街地が",
+     "start_frame": 160,
+     "end_frame": 274,
+     "highlight_tokens": [
+      "終着ターミナル",
+      "途中駅",
+      "20万人差"
+     ]
+    },
+    {
+     "text": "分散した宮崎市という構造の違いです。",
+     "start_frame": 274,
+     "end_frame": 387,
+     "highlight_tokens": [
+      "終着ターミナル",
+      "途中駅",
+      "20万人差"
+     ]
+    },
+    {
+     "text": "だから宮崎は高い成長率を保ちながらも、",
+     "start_frame": 387,
+     "end_frame": 483,
+     "highlight_tokens": [
+      "終着ターミナル",
+      "途中駅",
+      "20万人差"
+     ]
+    },
+    {
+     "text": "市街地コアの20万人差を",
+     "start_frame": 483,
+     "end_frame": 555,
+     "highlight_tokens": [
+      "終着ターミナル",
+      "途中駅",
+      "20万人差"
+     ]
+    },
+    {
+     "text": "一気には埋められなかったのです。",
+     "start_frame": 555,
+     "end_frame": 636,
+     "highlight_tokens": [
+      "終着ターミナル",
+      "途中駅",
+      "20万人差"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s32",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s32.wav",
+   "audio_duration_sec": 16.327,
+   "scene_duration_sec": 16.867,
+   "start_frame": 22384,
+   "duration_frames": 506,
+   "subtitle_chunks": [
+    {
+     "text": "シラス台地という地形の制約が、",
+     "start_frame": 0,
+     "end_frame": 74,
+     "highlight_tokens": [
+      "器",
+      "2025年国勢調査",
+      "縮まり始めた"
+     ]
+    },
+    {
+     "text": "かえって都市機能と交通網を",
+     "start_frame": 74,
+     "end_frame": 138,
+     "highlight_tokens": [
+      "器",
+      "2025年国勢調査",
+      "縮まり始めた"
+     ]
+    },
+    {
+     "text": "一点へ押し込める器になりました。",
+     "start_frame": 138,
+     "end_frame": 229,
+     "highlight_tokens": [
+      "器",
+      "2025年国勢調査",
+      "縮まり始めた"
+     ]
+    },
+    {
+     "text": "では、直近の2025年国勢調査では両市の",
+     "start_frame": 229,
+     "end_frame": 357,
+     "highlight_tokens": [
+      "器",
+      "2025年国勢調査",
+      "縮まり始めた"
+     ]
+    },
+    {
+     "text": "差は縮まり始めたのでしょうか、",
+     "start_frame": 357,
+     "end_frame": 421,
+     "highlight_tokens": [
+      "器",
+      "2025年国勢調査",
+      "縮まり始めた"
+     ]
+    },
+    {
+     "text": "それとも広がったのでしょうか？",
+     "start_frame": 421,
+     "end_frame": 496,
+     "highlight_tokens": [
+      "器",
+      "2025年国勢調査",
+      "縮まり始めた"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s33",
+   "chapter_no": 6,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s33.wav",
+   "audio_duration_sec": 28.326,
+   "scene_duration_sec": 31.667,
+   "start_frame": 22890,
+   "duration_frames": 950,
+   "subtitle_chunks": [
+    {
+     "text": "最新の2025年国勢調査が、",
+     "start_frame": 84,
+     "end_frame": 174,
+     "highlight_tokens": [
+      "59万3,128人",
+      "2.1パーセント",
+      "40万1,339人",
+      "2.9パーセント"
+     ]
+    },
+    {
+     "text": "その答えを数字で示しています。",
+     "start_frame": 174,
+     "end_frame": 263,
+     "highlight_tokens": [
+      "59万3,128人",
+      "2.1パーセント",
+      "40万1,339人",
+      "2.9パーセント"
+     ]
+    },
+    {
+     "text": "2020年から2025年にかけて、",
+     "start_frame": 263,
+     "end_frame": 370,
+     "highlight_tokens": [
+      "59万3,128人",
+      "2.1パーセント",
+      "40万1,339人",
+      "2.9パーセント"
+     ]
+    },
+    {
+     "text": "鹿児島市は59万3,",
+     "start_frame": 370,
+     "end_frame": 441,
+     "highlight_tokens": [
+      "59万3,128人",
+      "2.1パーセント",
+      "40万1,339人",
+      "2.9パーセント"
+     ]
+    },
+    {
+     "text": "128人から58万549人へ",
+     "start_frame": 441,
+     "end_frame": 539,
+     "highlight_tokens": [
+      "59万3,128人",
+      "2.1パーセント",
+      "40万1,339人",
+      "2.9パーセント"
+     ]
+    },
+    {
+     "text": "2.1パーセント減少しました。",
+     "start_frame": 539,
+     "end_frame": 629,
+     "highlight_tokens": [
+      "59万3,128人",
+      "2.1パーセント",
+      "40万1,339人",
+      "2.9パーセント"
+     ]
+    },
+    {
+     "text": "一方の宮崎市は40万1,",
+     "start_frame": 629,
+     "end_frame": 718,
+     "highlight_tokens": [
+      "59万3,128人",
+      "2.1パーセント",
+      "40万1,339人",
+      "2.9パーセント"
+     ]
+    },
+    {
+     "text": "339人から38万9,588人へと、",
+     "start_frame": 718,
+     "end_frame": 857,
+     "highlight_tokens": [
+      "59万3,128人",
+      "2.1パーセント",
+      "40万1,339人",
+      "2.9パーセント"
+     ]
+    },
+    {
+     "text": "2.9パーセントの減少です。",
+     "start_frame": 857,
+     "end_frame": 940,
+     "highlight_tokens": [
+      "59万3,128人",
+      "2.1パーセント",
+      "40万1,339人",
+      "2.9パーセント"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s34",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s34.wav",
+   "audio_duration_sec": 25.362,
+   "scene_duration_sec": 25.9,
+   "start_frame": 23840,
+   "duration_frames": 777,
+   "subtitle_chunks": [
+    {
+     "text": "冒頭でお話しした通り、",
+     "start_frame": 0,
+     "end_frame": 60,
+     "highlight_tokens": [
+      "物差し",
+      "順位",
+      "宮崎市が上",
+      "鹿児島市が1.4倍"
+     ]
+    },
+    {
+     "text": "物差しを変えると両市の順位は鮮やかに入れ替わります。",
+     "start_frame": 60,
+     "end_frame": 200,
+     "highlight_tokens": [
+      "物差し",
+      "順位",
+      "宮崎市が上",
+      "鹿児島市が1.4倍"
+     ]
+    },
+    {
+     "text": "総面積や可住地面積の広さ、",
+     "start_frame": 200,
+     "end_frame": 285,
+     "highlight_tokens": [
+      "物差し",
+      "順位",
+      "宮崎市が上",
+      "鹿児島市が1.4倍"
+     ]
+    },
+    {
+     "text": "そして1920年からの",
+     "start_frame": 285,
+     "end_frame": 347,
+     "highlight_tokens": [
+      "物差し",
+      "順位",
+      "宮崎市が上",
+      "鹿児島市が1.4倍"
+     ]
+    },
+    {
+     "text": "人口増加倍率では宮崎市が上です。",
+     "start_frame": 347,
+     "end_frame": 464,
+     "highlight_tokens": [
+      "物差し",
+      "順位",
+      "宮崎市が上",
+      "鹿児島市が1.4倍"
+     ]
+    },
+    {
+     "text": "しかし人口総数やDID人口、都市雇用圏では、",
+     "start_frame": 464,
+     "end_frame": 591,
+     "highlight_tokens": [
+      "物差し",
+      "順位",
+      "宮崎市が上",
+      "鹿児島市が1.4倍"
+     ]
+    },
+    {
+     "text": "依然として鹿児島市が1.4倍から",
+     "start_frame": 591,
+     "end_frame": 681,
+     "highlight_tokens": [
+      "物差し",
+      "順位",
+      "宮崎市が上",
+      "鹿児島市が1.4倍"
+     ]
+    },
+    {
+     "text": "1.7倍以上を保っています。",
+     "start_frame": 681,
+     "end_frame": 767,
+     "highlight_tokens": [
+      "物差し",
+      "順位",
+      "宮崎市が上",
+      "鹿児島市が1.4倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s35",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s35.wav",
+   "audio_duration_sec": 25.806,
+   "scene_duration_sec": 26.367,
+   "start_frame": 24617,
+   "duration_frames": 791,
+   "subtitle_chunks": [
+    {
+     "text": "結果として、",
+     "start_frame": 0,
+     "end_frame": 38,
+     "highlight_tokens": [
+      "19万961人",
+      "19万1,789人",
+      "47.9万人",
+      "空間構造"
+     ]
+    },
+    {
+     "text": "2025年時点の人口差は19万961人となり、",
+     "start_frame": 38,
+     "end_frame": 196,
+     "highlight_tokens": [
+      "19万961人",
+      "19万1,789人",
+      "47.9万人",
+      "空間構造"
+     ]
+    },
+    {
+     "text": "2020年の19万1,",
+     "start_frame": 196,
+     "end_frame": 271,
+     "highlight_tokens": [
+      "19万961人",
+      "19万1,789人",
+      "47.9万人",
+      "空間構造"
+     ]
+    },
+    {
+     "text": "789人からほとんど縮まっていません。",
+     "start_frame": 271,
+     "end_frame": 381,
+     "highlight_tokens": [
+      "19万961人",
+      "19万1,789人",
+      "47.9万人",
+      "空間構造"
+     ]
+    },
+    {
+     "text": "狭い低地に47.9万人の市街地を凝縮した鹿児島と、",
+     "start_frame": 381,
+     "end_frame": 531,
+     "highlight_tokens": [
+      "19万961人",
+      "19万1,789人",
+      "47.9万人",
+      "空間構造"
+     ]
+    },
+    {
+     "text": "広い可住地に分散型市街地を",
+     "start_frame": 531,
+     "end_frame": 613,
+     "highlight_tokens": [
+      "19万961人",
+      "19万1,789人",
+      "47.9万人",
+      "空間構造"
+     ]
+    },
+    {
+     "text": "広げた宮崎という空間構造の違いが、",
+     "start_frame": 613,
+     "end_frame": 700,
+     "highlight_tokens": [
+      "19万961人",
+      "19万1,789人",
+      "47.9万人",
+      "空間構造"
+     ]
+    },
+    {
+     "text": "今もそのまま続いているのです。",
+     "start_frame": 700,
+     "end_frame": 781,
+     "highlight_tokens": [
+      "19万961人",
+      "19万1,789人",
+      "47.9万人",
+      "空間構造"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s36",
+   "chapter_no": 6,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s36.wav",
+   "audio_duration_sec": 17.99,
+   "scene_duration_sec": 18.533,
+   "start_frame": 25408,
+   "duration_frames": 556,
+   "subtitle_chunks": [
+    {
+     "text": "つまりこの約19万人の差は、",
+     "start_frame": 0,
+     "end_frame": 71,
+     "highlight_tokens": [
+      "400年以上",
+      "履歴書",
+      "今の街"
+     ]
+    },
+    {
+     "text": "住みやすさや平地の広さだけでは測れない、",
+     "start_frame": 71,
+     "end_frame": 158,
+     "highlight_tokens": [
+      "400年以上",
+      "履歴書",
+      "今の街"
+     ]
+    },
+    {
+     "text": "400年以上の都市の履歴書が刻んだ結果と言えます。",
+     "start_frame": 158,
+     "end_frame": 312,
+     "highlight_tokens": [
+      "400年以上",
+      "履歴書",
+      "今の街"
+     ]
+    },
+    {
+     "text": "では、この地図が示した歴史と構造の答えは、",
+     "start_frame": 312,
+     "end_frame": 431,
+     "highlight_tokens": [
+      "400年以上",
+      "履歴書",
+      "今の街"
+     ]
+    },
+    {
+     "text": "今の街のどんな風景に現れているのでしょうか？",
+     "start_frame": 431,
+     "end_frame": 546,
+     "highlight_tokens": [
+      "400年以上",
+      "履歴書",
+      "今の街"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s37",
+   "chapter_no": 99,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s37.wav",
+   "audio_duration_sec": 29.76,
+   "scene_duration_sec": 33.467,
+   "start_frame": 25964,
+   "duration_frames": 1004,
+   "subtitle_chunks": [
+    {
+     "text": "鹿児島が宮崎より約19万人多いのは、",
+     "start_frame": 84,
+     "end_frame": 191,
+     "highlight_tokens": [
+      "薩摩藩77万石",
+      "鹿児島中央駅",
+      "桜島フェリー乗り場",
+      "大淀川"
+     ]
+    },
+    {
+     "text": "薩摩藩77万石の集積と鉄道の先行、",
+     "start_frame": 191,
+     "end_frame": 318,
+     "highlight_tokens": [
+      "薩摩藩77万石",
+      "鹿児島中央駅",
+      "桜島フェリー乗り場",
+      "大淀川"
+     ]
+    },
+    {
+     "text": "そして良港と新幹線が狭い低地に重なったからです。",
+     "start_frame": 318,
+     "end_frame": 465,
+     "highlight_tokens": [
+      "薩摩藩77万石",
+      "鹿児島中央駅",
+      "桜島フェリー乗り場",
+      "大淀川"
+     ]
+    },
+    {
+     "text": "今も鹿児島中央駅では背後にシラス台地の崖が迫り、",
+     "start_frame": 465,
+     "end_frame": 597,
+     "highlight_tokens": [
+      "薩摩藩77万石",
+      "鹿児島中央駅",
+      "桜島フェリー乗り場",
+      "大淀川"
+     ]
+    },
+    {
+     "text": "数キロ圏内に路面電車と",
+     "start_frame": 597,
+     "end_frame": 657,
+     "highlight_tokens": [
+      "薩摩藩77万石",
+      "鹿児島中央駅",
+      "桜島フェリー乗り場",
+      "大淀川"
+     ]
+    },
+    {
+     "text": "桜島フェリー乗り場が密集します。",
+     "start_frame": 657,
+     "end_frame": 753,
+     "highlight_tokens": [
+      "薩摩藩77万石",
+      "鹿児島中央駅",
+      "桜島フェリー乗り場",
+      "大淀川"
+     ]
+    },
+    {
+     "text": "一方の宮崎では、大淀川の広い河川敷の先に日向灘へ",
+     "start_frame": 753,
+     "end_frame": 901,
+     "highlight_tokens": [
+      "薩摩藩77万石",
+      "鹿児島中央駅",
+      "桜島フェリー乗り場",
+      "大淀川"
+     ]
+    },
+    {
+     "text": "開けた平野を体感できます。",
+     "start_frame": 901,
+     "end_frame": 983,
+     "highlight_tokens": [
+      "薩摩藩77万石",
+      "鹿児島中央駅",
+      "桜島フェリー乗り場",
+      "大淀川"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s38",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s38.wav",
+   "audio_duration_sec": 26.173,
+   "scene_duration_sec": 31.8,
+   "start_frame": 26968,
+   "duration_frames": 954,
+   "subtitle_chunks": [
+    {
+     "text": "鹿児島と宮崎のように、歴史や交通で勝る街と、",
+     "start_frame": 0,
+     "end_frame": 137,
+     "highlight_tokens": [
+      "別の物差し",
+      "順位が入れ替わる",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "広い平地や成長率を持つ街。",
+     "start_frame": 137,
+     "end_frame": 225,
+     "highlight_tokens": [
+      "別の物差し",
+      "順位が入れ替わる",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "あなたの身近な地域でも、",
+     "start_frame": 235,
+     "end_frame": 291,
+     "highlight_tokens": [
+      "別の物差し",
+      "順位が入れ替わる",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "別の物差しを当てると順位が",
+     "start_frame": 291,
+     "end_frame": 355,
+     "highlight_tokens": [
+      "別の物差し",
+      "順位が入れ替わる",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "入れ替わる都市の比較はありますか？",
+     "start_frame": 355,
+     "end_frame": 444,
+     "highlight_tokens": [
+      "別の物差し",
+      "順位が入れ替わる",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "ぜひコメント欄で教えてください。",
+     "start_frame": 462,
+     "end_frame": 543,
+     "highlight_tokens": [
+      "別の物差し",
+      "順位が入れ替わる",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "ご視聴ありがとうございました。",
+     "start_frame": 553,
+     "end_frame": 619,
+     "highlight_tokens": [
+      "別の物差し",
+      "順位が入れ替わる",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "この動画が参考になったら、",
+     "start_frame": 628,
+     "end_frame": 697,
+     "highlight_tokens": [
+      "別の物差し",
+      "順位が入れ替わる",
+      "コメント欄"
+     ]
+    },
+    {
+     "text": "高評価とチャンネル登録をお願いします。",
+     "start_frame": 697,
+     "end_frame": 792,
+     "highlight_tokens": [
+      "別の物差し",
+      "順位が入れ替わる",
+      "コメント欄"
+     ]
+    }
+   ]
+  }
+ ]
+}

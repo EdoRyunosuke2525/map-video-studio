@@ -1,0 +1,3364 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "aivisspeech",
+ "total_duration_sec": 913.333,
+ "total_frames": 27400,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "s01_cold_open",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/s01_cold_open.wav",
+   "audio_duration_sec": 13.547,
+   "scene_duration_sec": 15.267,
+   "start_frame": 0,
+   "duration_frames": 458,
+   "subtitle_chunks": [
+    {
+     "text": "東京都内にも、約2,",
+     "start_frame": 30,
+     "end_frame": 90,
+     "highlight_tokens": [
+      "東京都内",
+      "約2,800人",
+      "2万5千人以上"
+     ]
+    },
+    {
+     "text": "800人が暮らした村が湖底へ沈みました。",
+     "start_frame": 90,
+     "end_frame": 211,
+     "highlight_tokens": [
+      "東京都内",
+      "約2,800人",
+      "2万5千人以上"
+     ]
+    },
+    {
+     "text": "さらに北海道には、",
+     "start_frame": 211,
+     "end_frame": 261,
+     "highlight_tokens": [
+      "東京都内",
+      "約2,800人",
+      "2万5千人以上"
+     ]
+    },
+    {
+     "text": "最盛期2万5千人以上の街が眠っています。",
+     "start_frame": 261,
+     "end_frame": 382,
+     "highlight_tokens": [
+      "東京都内",
+      "約2,800人",
+      "2万5千人以上"
+     ]
+    },
+    {
+     "text": "なぜ消えたのでしょうか？",
+     "start_frame": 382,
+     "end_frame": 443,
+     "highlight_tokens": [
+      "東京都内",
+      "約2,800人",
+      "2万5千人以上"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s02_misconception",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s02_misconception.wav",
+   "audio_duration_sec": 12.085,
+   "scene_duration_sec": 12.633,
+   "start_frame": 458,
+   "duration_frames": 379,
+   "subtitle_chunks": [
+    {
+     "text": "ダムに沈むのは、人の少ない山奥だけと思われがちです。",
+     "start_frame": 0,
+     "end_frame": 156,
+     "highlight_tokens": [
+      "古い航空写真",
+      "商店街や駅"
+     ]
+    },
+    {
+     "text": "でも古い航空写真には、",
+     "start_frame": 156,
+     "end_frame": 221,
+     "highlight_tokens": [
+      "古い航空写真",
+      "商店街や駅"
+     ]
+    },
+    {
+     "text": "商店街や駅が並んだ大きな街が、",
+     "start_frame": 221,
+     "end_frame": 306,
+     "highlight_tokens": [
+      "古い航空写真",
+      "商店街や駅"
+     ]
+    },
+    {
+     "text": "確かに写っているんです。",
+     "start_frame": 306,
+     "end_frame": 369,
+     "highlight_tokens": [
+      "古い航空写真",
+      "商店街や駅"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s03_clues",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s03_clues.wav",
+   "audio_duration_sec": 13.43,
+   "scene_duration_sec": 13.967,
+   "start_frame": 837,
+   "duration_frames": 419,
+   "subtitle_chunks": [
+    {
+     "text": "なぜ都内の村や温泉街が選ばれ、",
+     "start_frame": 0,
+     "end_frame": 82,
+     "highlight_tokens": [
+      "6年",
+      "68年",
+      "大夕張",
+      "5つの街"
+     ]
+    },
+    {
+     "text": "6年で沈む街と68年揺れた街に分かれたのか？",
+     "start_frame": 82,
+     "end_frame": 223,
+     "highlight_tokens": [
+      "6年",
+      "68年",
+      "大夕張",
+      "5つの街"
+     ]
+    },
+    {
+     "text": "そして大夕張の真実とは。",
+     "start_frame": 238,
+     "end_frame": 323,
+     "highlight_tokens": [
+      "6年",
+      "68年",
+      "大夕張",
+      "5つの街"
+     ]
+    },
+    {
+     "text": "5つの街を空から辿ります。",
+     "start_frame": 323,
+     "end_frame": 409,
+     "highlight_tokens": [
+      "6年",
+      "68年",
+      "大夕張",
+      "5つの街"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s04_ch1_yardstick",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s04_ch1_yardstick.wav",
+   "audio_duration_sec": 26.111,
+   "scene_duration_sec": 29.467,
+   "start_frame": 1256,
+   "duration_frames": 884,
+   "subtitle_chunks": [
+    {
+     "text": "豊かな山林と川魚に恵まれ、",
+     "start_frame": 84,
+     "end_frame": 160,
+     "highlight_tokens": [
+      "桃源郷",
+      "福島県只見町",
+      "田子倉地区",
+      "約50戸",
+      "約290人"
+     ]
+    },
+    {
+     "text": "かつて桃源郷とも呼ばれた集落が、",
+     "start_frame": 160,
+     "end_frame": 235,
+     "highlight_tokens": [
+      "桃源郷",
+      "福島県只見町",
+      "田子倉地区",
+      "約50戸",
+      "約290人"
+     ]
+    },
+    {
+     "text": "福島県只見町の田子倉地区です。",
+     "start_frame": 235,
+     "end_frame": 347,
+     "highlight_tokens": [
+      "桃源郷",
+      "福島県只見町",
+      "田子倉地区",
+      "約50戸",
+      "約290人"
+     ]
+    },
+    {
+     "text": "今回は国土地理院の旧版空中写真や地形図に",
+     "start_frame": 347,
+     "end_frame": 466,
+     "highlight_tokens": [
+      "桃源郷",
+      "福島県只見町",
+      "田子倉地区",
+      "約50戸",
+      "約290人"
+     ]
+    },
+    {
+     "text": "街や集落が写る5地域を、水没規模、",
+     "start_frame": 466,
+     "end_frame": 558,
+     "highlight_tokens": [
+      "桃源郷",
+      "福島県只見町",
+      "田子倉地区",
+      "約50戸",
+      "約290人"
+     ]
+    },
+    {
+     "text": "ダムの諸元、",
+     "start_frame": 558,
+     "end_frame": 593,
+     "highlight_tokens": [
+      "桃源郷",
+      "福島県只見町",
+      "田子倉地区",
+      "約50戸",
+      "約290人"
+     ]
+    },
+    {
+     "text": "着工から水没までの年数という物差しで辿ります。",
+     "start_frame": 593,
+     "end_frame": 722,
+     "highlight_tokens": [
+      "桃源郷",
+      "福島県只見町",
+      "田子倉地区",
+      "約50戸",
+      "約290人"
+     ]
+    },
+    {
+     "text": "田子倉の規模は約50戸、約290人でした。",
+     "start_frame": 722,
+     "end_frame": 874,
+     "highlight_tokens": [
+      "桃源郷",
+      "福島県只見町",
+      "田子倉地区",
+      "約50戸",
+      "約290人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s05_ch1_terrain",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s05_ch1_terrain.wav",
+   "audio_duration_sec": 25.308,
+   "scene_duration_sec": 25.867,
+   "start_frame": 2140,
+   "duration_frames": 776,
+   "subtitle_chunks": [
+    {
+     "text": "なぜ豪雪地帯の山奥にありながら、",
+     "start_frame": 0,
+     "end_frame": 90,
+     "highlight_tokens": [
+      "6年ほど",
+      "只見川",
+      "融雪水"
+     ]
+    },
+    {
+     "text": "わずか6年ほどで巨大な湖の底へ",
+     "start_frame": 90,
+     "end_frame": 172,
+     "highlight_tokens": [
+      "6年ほど",
+      "只見川",
+      "融雪水"
+     ]
+    },
+    {
+     "text": "沈むことになったのでしょうか？",
+     "start_frame": 172,
+     "end_frame": 244,
+     "highlight_tokens": [
+      "6年ほど",
+      "只見川",
+      "融雪水"
+     ]
+    },
+    {
+     "text": "地形断面図を見ると、答えの輪郭が浮かびます。",
+     "start_frame": 259,
+     "end_frame": 389,
+     "highlight_tokens": [
+      "6年ほど",
+      "只見川",
+      "融雪水"
+     ]
+    },
+    {
+     "text": "只見川を挟む急峻な峡谷と、豪雪が育む豊富な融雪水。",
+     "start_frame": 389,
+     "end_frame": 581,
+     "highlight_tokens": [
+      "6年ほど",
+      "只見川",
+      "融雪水"
+     ]
+    },
+    {
+     "text": "この地形と水量の組み合わせが、",
+     "start_frame": 581,
+     "end_frame": 660,
+     "highlight_tokens": [
+      "6年ほど",
+      "只見川",
+      "融雪水"
+     ]
+    },
+    {
+     "text": "大規模な水力発電の適地だったのです。",
+     "start_frame": 660,
+     "end_frame": 766,
+     "highlight_tokens": [
+      "6年ほど",
+      "只見川",
+      "融雪水"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s06_ch1_photo",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s06_ch1_photo.wav",
+   "audio_duration_sec": 27.028,
+   "scene_duration_sec": 27.567,
+   "start_frame": 2916,
+   "duration_frames": 827,
+   "subtitle_chunks": [
+    {
+     "text": "電源開発により1953年に着工された田子倉ダムは、",
+     "start_frame": 0,
+     "end_frame": 160,
+     "highlight_tokens": [
+      "1953年",
+      "1959年",
+      "145メートル",
+      "40階建て",
+      "4億9,400万立方メートル"
+     ]
+    },
+    {
+     "text": "1959年に完成し運転を始めました。",
+     "start_frame": 160,
+     "end_frame": 292,
+     "highlight_tokens": [
+      "1953年",
+      "1959年",
+      "145メートル",
+      "40階建て",
+      "4億9,400万立方メートル"
+     ]
+    },
+    {
+     "text": "堤の高さ、つまり堤高は145メートルに達します。",
+     "start_frame": 292,
+     "end_frame": 463,
+     "highlight_tokens": [
+      "1953年",
+      "1959年",
+      "145メートル",
+      "40階建て",
+      "4億9,400万立方メートル"
+     ]
+    },
+    {
+     "text": "これはおよそ40階建ての超高層ビルに",
+     "start_frame": 463,
+     "end_frame": 559,
+     "highlight_tokens": [
+      "1953年",
+      "1959年",
+      "145メートル",
+      "40階建て",
+      "4億9,400万立方メートル"
+     ]
+    },
+    {
+     "text": "匹敵するコンクリートの壁です。",
+     "start_frame": 559,
+     "end_frame": 648,
+     "highlight_tokens": [
+      "1953年",
+      "1959年",
+      "145メートル",
+      "40階建て",
+      "4億9,400万立方メートル"
+     ]
+    },
+    {
+     "text": "総貯水容量は4億9,",
+     "start_frame": 648,
+     "end_frame": 716,
+     "highlight_tokens": [
+      "1953年",
+      "1959年",
+      "145メートル",
+      "40階建て",
+      "4億9,400万立方メートル"
+     ]
+    },
+    {
+     "text": "400万立方メートルにのぼりました。",
+     "start_frame": 716,
+     "end_frame": 817,
+     "highlight_tokens": [
+      "1953年",
+      "1959年",
+      "145メートル",
+      "40階建て",
+      "4億9,400万立方メートル"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s07_ch1_episode",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s07_ch1_episode.wav",
+   "audio_duration_sec": 24.878,
+   "scene_duration_sec": 25.433,
+   "start_frame": 3743,
+   "duration_frames": 763,
+   "subtitle_chunks": [
+    {
+     "text": "わずか6年の工事の裏では、",
+     "start_frame": 0,
+     "end_frame": 68,
+     "highlight_tokens": [
+      "1953年",
+      "電源開発",
+      "田子倉ダム補償事件"
+     ]
+    },
+    {
+     "text": "集落の暮らしをめぐる激しい交渉がありました。",
+     "start_frame": 68,
+     "end_frame": 195,
+     "highlight_tokens": [
+      "1953年",
+      "電源開発",
+      "田子倉ダム補償事件"
+     ]
+    },
+    {
+     "text": "1953年の着工に際し、",
+     "start_frame": 195,
+     "end_frame": 275,
+     "highlight_tokens": [
+      "1953年",
+      "電源開発",
+      "田子倉ダム補償事件"
+     ]
+    },
+    {
+     "text": "生活基盤の喪失に直面した住民と電源開発の間で、",
+     "start_frame": 275,
+     "end_frame": 417,
+     "highlight_tokens": [
+      "1953年",
+      "電源開発",
+      "田子倉ダム補償事件"
+     ]
+    },
+    {
+     "text": "田子倉ダム補償事件と呼ばれる交渉が",
+     "start_frame": 417,
+     "end_frame": 515,
+     "highlight_tokens": [
+      "1953年",
+      "電源開発",
+      "田子倉ダム補償事件"
+     ]
+    },
+    {
+     "text": "繰り広げられたのです。",
+     "start_frame": 515,
+     "end_frame": 584,
+     "highlight_tokens": [
+      "1953年",
+      "電源開発",
+      "田子倉ダム補償事件"
+     ]
+    },
+    {
+     "text": "桃源郷と呼ばれた山村の記録は、",
+     "start_frame": 584,
+     "end_frame": 668,
+     "highlight_tokens": [
+      "1953年",
+      "電源開発",
+      "田子倉ダム補償事件"
+     ]
+    },
+    {
+     "text": "重い決断を今に伝えています。",
+     "start_frame": 668,
+     "end_frame": 753,
+     "highlight_tokens": [
+      "1953年",
+      "電源開発",
+      "田子倉ダム補償事件"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s08_ch1_vector",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s08_ch1_vector.wav",
+   "audio_duration_sec": 20.918,
+   "scene_duration_sec": 21.733,
+   "start_frame": 4506,
+   "duration_frames": 652,
+   "subtitle_chunks": [
+    {
+     "text": "ここで最初の常識が崩れます。",
+     "start_frame": 0,
+     "end_frame": 89,
+     "highlight_tokens": [
+      "戦後復興期",
+      "首都圏",
+      "国策"
+     ]
+    },
+    {
+     "text": "田子倉が沈んだのは、",
+     "start_frame": 89,
+     "end_frame": 146,
+     "highlight_tokens": [
+      "戦後復興期",
+      "首都圏",
+      "国策"
+     ]
+    },
+    {
+     "text": "ただ過疎の小さな集落だったからではありません。",
+     "start_frame": 146,
+     "end_frame": 256,
+     "highlight_tokens": [
+      "戦後復興期",
+      "首都圏",
+      "国策"
+     ]
+    },
+    {
+     "text": "戦後復興期の首都圏へ巨大な電力を送るという国策と、",
+     "start_frame": 277,
+     "end_frame": 420,
+     "highlight_tokens": [
+      "戦後復興期",
+      "首都圏",
+      "国策"
+     ]
+    },
+    {
+     "text": "狭く深い谷に豊かな水が流れる地形条件が、",
+     "start_frame": 420,
+     "end_frame": 529,
+     "highlight_tokens": [
+      "戦後復興期",
+      "首都圏",
+      "国策"
+     ]
+    },
+    {
+     "text": "この場所でピタリと重なった結果だったのです。",
+     "start_frame": 529,
+     "end_frame": 634,
+     "highlight_tokens": [
+      "戦後復興期",
+      "首都圏",
+      "国策"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s09_ch1_bridge",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s09_ch1_bridge.wav",
+   "audio_duration_sec": 20.852,
+   "scene_duration_sec": 21.4,
+   "start_frame": 5158,
+   "duration_frames": 642,
+   "subtitle_chunks": [
+    {
+     "text": "只見川の渓谷を堰き止めた田子倉ダムは、",
+     "start_frame": 0,
+     "end_frame": 106,
+     "highlight_tokens": [
+      "約50戸",
+      "東京都内の村"
+     ]
+    },
+    {
+     "text": "大都市の電力を支えるために生まれました。",
+     "start_frame": 106,
+     "end_frame": 219,
+     "highlight_tokens": [
+      "約50戸",
+      "東京都内の村"
+     ]
+    },
+    {
+     "text": "しかし、約50戸の小さな集落で",
+     "start_frame": 219,
+     "end_frame": 307,
+     "highlight_tokens": [
+      "約50戸",
+      "東京都内の村"
+     ]
+    },
+    {
+     "text": "すらこれほど大きな補償問題になったのです。",
+     "start_frame": 307,
+     "end_frame": 426,
+     "highlight_tokens": [
+      "約50戸",
+      "東京都内の村"
+     ]
+    },
+    {
+     "text": "ではなぜ、さらに規模の大きい「東京都内の村」まで",
+     "start_frame": 426,
+     "end_frame": 540,
+     "highlight_tokens": [
+      "約50戸",
+      "東京都内の村"
+     ]
+    },
+    {
+     "text": "が湖底に沈むことになったのでしょうか？",
+     "start_frame": 540,
+     "end_frame": 632,
+     "highlight_tokens": [
+      "約50戸",
+      "東京都内の村"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s10_ch2_aerial",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s10_ch2_aerial.wav",
+   "audio_duration_sec": 28.886,
+   "scene_duration_sec": 32.5,
+   "start_frame": 5800,
+   "duration_frames": 975,
+   "subtitle_chunks": [
+    {
+     "text": "福島の山奥だけではありません。",
+     "start_frame": 84,
+     "end_frame": 180,
+     "highlight_tokens": [
+      "奥多摩町",
+      "旧小河内村",
+      "約2,800人",
+      "10倍",
+      "945世帯"
+     ]
+    },
+    {
+     "text": "実は東京の西、奥多摩町にも、",
+     "start_frame": 180,
+     "end_frame": 269,
+     "highlight_tokens": [
+      "奥多摩町",
+      "旧小河内村",
+      "約2,800人",
+      "10倍",
+      "945世帯"
+     ]
+    },
+    {
+     "text": "丸ごと湖底へ沈んだ旧小河内村が存在します。",
+     "start_frame": 269,
+     "end_frame": 411,
+     "highlight_tokens": [
+      "奥多摩町",
+      "旧小河内村",
+      "約2,800人",
+      "10倍",
+      "945世帯"
+     ]
+    },
+    {
+     "text": "1950年の国勢調査で村の人口は約2,800人。",
+     "start_frame": 411,
+     "end_frame": 595,
+     "highlight_tokens": [
+      "奥多摩町",
+      "旧小河内村",
+      "約2,800人",
+      "10倍",
+      "945世帯"
+     ]
+    },
+    {
+     "text": "先ほどの田子倉の約10倍にあたる規模です。",
+     "start_frame": 595,
+     "end_frame": 709,
+     "highlight_tokens": [
+      "奥多摩町",
+      "旧小河内村",
+      "約2,800人",
+      "10倍",
+      "945世帯"
+     ]
+    },
+    {
+     "text": "山梨県の隣接村の一部も含めると、",
+     "start_frame": 729,
+     "end_frame": 827,
+     "highlight_tokens": [
+      "奥多摩町",
+      "旧小河内村",
+      "約2,800人",
+      "10倍",
+      "945世帯"
+     ]
+    },
+    {
+     "text": "移転対象は計945世帯にのぼりました。",
+     "start_frame": 827,
+     "end_frame": 957,
+     "highlight_tokens": [
+      "奥多摩町",
+      "旧小河内村",
+      "約2,800人",
+      "10倍",
+      "945世帯"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s11_ch2_nightlights",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s11_ch2_nightlights.wav",
+   "audio_duration_sec": 22.933,
+   "scene_duration_sec": 23.467,
+   "start_frame": 6775,
+   "duration_frames": 704,
+   "subtitle_chunks": [
+    {
+     "text": "なぜ東京という大都市の圏内にありながら、",
+     "start_frame": 0,
+     "end_frame": 104,
+     "highlight_tokens": [
+      "東京市",
+      "水不足",
+      "巨大な水がめ"
+     ]
+    },
+    {
+     "text": "村の主要部ごと貯水池にする道が選ばれたのでしょうか？",
+     "start_frame": 104,
+     "end_frame": 227,
+     "highlight_tokens": [
+      "東京市",
+      "水不足",
+      "巨大な水がめ"
+     ]
+    },
+    {
+     "text": "夜の光を思わせる都市の広がりを見ても、",
+     "start_frame": 242,
+     "end_frame": 335,
+     "highlight_tokens": [
+      "東京市",
+      "水不足",
+      "巨大な水がめ"
+     ]
+    },
+    {
+     "text": "都心部の急激な膨張は明らかです。",
+     "start_frame": 335,
+     "end_frame": 443,
+     "highlight_tokens": [
+      "東京市",
+      "水不足",
+      "巨大な水がめ"
+     ]
+    },
+    {
+     "text": "当時の東京市は深刻な水不足に直面しており、",
+     "start_frame": 443,
+     "end_frame": 566,
+     "highlight_tokens": [
+      "東京市",
+      "水不足",
+      "巨大な水がめ"
+     ]
+    },
+    {
+     "text": "新たな巨大な水がめが切実に求められていました。",
+     "start_frame": 566,
+     "end_frame": 694,
+     "highlight_tokens": [
+      "東京市",
+      "水不足",
+      "巨大な水がめ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s12_ch2_terrain",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s12_ch2_terrain.wav",
+   "audio_duration_sec": 23.53,
+   "scene_duration_sec": 24.067,
+   "start_frame": 7479,
+   "duration_frames": 722,
+   "subtitle_chunks": [
+    {
+     "text": "そこで白羽の矢が立ったのが、",
+     "start_frame": 0,
+     "end_frame": 63,
+     "highlight_tokens": [
+      "多摩川上流",
+      "V字谷"
+     ]
+    },
+    {
+     "text": "多摩川上流の小河内でした。",
+     "start_frame": 63,
+     "end_frame": 154,
+     "highlight_tokens": [
+      "多摩川上流",
+      "V字谷"
+     ]
+    },
+    {
+     "text": "標高断面図で谷の形を確かめると、",
+     "start_frame": 154,
+     "end_frame": 255,
+     "highlight_tokens": [
+      "多摩川上流",
+      "V字谷"
+     ]
+    },
+    {
+     "text": "両岸が急角度で迫る深いV字谷になっています。",
+     "start_frame": 255,
+     "end_frame": 390,
+     "highlight_tokens": [
+      "多摩川上流",
+      "V字谷"
+     ]
+    },
+    {
+     "text": "都心から水を送れる距離にあり、",
+     "start_frame": 390,
+     "end_frame": 471,
+     "highlight_tokens": [
+      "多摩川上流",
+      "V字谷"
+     ]
+    },
+    {
+     "text": "しかも狭い谷を塞げば大量の水を蓄えられる。",
+     "start_frame": 471,
+     "end_frame": 595,
+     "highlight_tokens": [
+      "多摩川上流",
+      "V字谷"
+     ]
+    },
+    {
+     "text": "その地形条件が、村の運命を決めたのです。",
+     "start_frame": 595,
+     "end_frame": 712,
+     "highlight_tokens": [
+      "多摩川上流",
+      "V字谷"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s13_ch2_doc",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s13_ch2_doc.wav",
+   "audio_duration_sec": 26.841,
+   "scene_duration_sec": 27.4,
+   "start_frame": 8201,
+   "duration_frames": 822,
+   "subtitle_chunks": [
+    {
+     "text": "東京都水道局の記録には、",
+     "start_frame": 0,
+     "end_frame": 74,
+     "highlight_tokens": [
+      "1938年",
+      "第二次世界大戦",
+      "1955年",
+      "1957年11月"
+     ]
+    },
+    {
+     "text": "長く険しい工事の歩みが刻まれています。",
+     "start_frame": 74,
+     "end_frame": 189,
+     "highlight_tokens": [
+      "1938年",
+      "第二次世界大戦",
+      "1955年",
+      "1957年11月"
+     ]
+    },
+    {
+     "text": "1938年に工事が始まった小河内ダムは、",
+     "start_frame": 189,
+     "end_frame": 303,
+     "highlight_tokens": [
+      "1938年",
+      "第二次世界大戦",
+      "1955年",
+      "1957年11月"
+     ]
+    },
+    {
+     "text": "第二次世界大戦による中断を余儀なくされました。",
+     "start_frame": 303,
+     "end_frame": 444,
+     "highlight_tokens": [
+      "1938年",
+      "第二次世界大戦",
+      "1955年",
+      "1957年11月"
+     ]
+    },
+    {
+     "text": "さらに1955年の町村合併で小河内村が",
+     "start_frame": 444,
+     "end_frame": 566,
+     "highlight_tokens": [
+      "1938年",
+      "第二次世界大戦",
+      "1955年",
+      "1957年11月"
+     ]
+    },
+    {
+     "text": "奥多摩町の一部となって消滅した後、",
+     "start_frame": 566,
+     "end_frame": 658,
+     "highlight_tokens": [
+      "1938年",
+      "第二次世界大戦",
+      "1955年",
+      "1957年11月"
+     ]
+    },
+    {
+     "text": "1957年11月にようやく完成を迎えたのです。",
+     "start_frame": 658,
+     "end_frame": 812,
+     "highlight_tokens": [
+      "1938年",
+      "第二次世界大戦",
+      "1955年",
+      "1957年11月"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s14_ch2_compare",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s14_ch2_compare.wav",
+   "audio_duration_sec": 24.821,
+   "scene_duration_sec": 25.367,
+   "start_frame": 9023,
+   "duration_frames": 761,
+   "subtitle_chunks": [
+    {
+     "text": "田子倉ダムと小河内ダムを並べると、",
+     "start_frame": 0,
+     "end_frame": 82,
+     "highlight_tokens": [
+      "重力式コンクリートダム",
+      "堤高149メートル",
+      "353メートル",
+      "約1億8,910万立方メートル"
+     ]
+    },
+    {
+     "text": "工期の長さだけでなく規模の迫力も見えてきます。",
+     "start_frame": 82,
+     "end_frame": 215,
+     "highlight_tokens": [
+      "重力式コンクリートダム",
+      "堤高149メートル",
+      "353メートル",
+      "約1億8,910万立方メートル"
+     ]
+    },
+    {
+     "text": "重力式コンクリートダムである小河内ダムは、",
+     "start_frame": 215,
+     "end_frame": 323,
+     "highlight_tokens": [
+      "重力式コンクリートダム",
+      "堤高149メートル",
+      "353メートル",
+      "約1億8,910万立方メートル"
+     ]
+    },
+    {
+     "text": "堤高149メートル、",
+     "start_frame": 323,
+     "end_frame": 379,
+     "highlight_tokens": [
+      "重力式コンクリートダム",
+      "堤高149メートル",
+      "353メートル",
+      "約1億8,910万立方メートル"
+     ]
+    },
+    {
+     "text": "堤頂の長さ353メートル。",
+     "start_frame": 379,
+     "end_frame": 483,
+     "highlight_tokens": [
+      "重力式コンクリートダム",
+      "堤高149メートル",
+      "353メートル",
+      "約1億8,910万立方メートル"
+     ]
+    },
+    {
+     "text": "総貯水容量は約1億8,",
+     "start_frame": 483,
+     "end_frame": 556,
+     "highlight_tokens": [
+      "重力式コンクリートダム",
+      "堤高149メートル",
+      "353メートル",
+      "約1億8,910万立方メートル"
+     ]
+    },
+    {
+     "text": "910万立方メートルに達し、",
+     "start_frame": 556,
+     "end_frame": 636,
+     "highlight_tokens": [
+      "重力式コンクリートダム",
+      "堤高149メートル",
+      "353メートル",
+      "約1億8,910万立方メートル"
+     ]
+    },
+    {
+     "text": "今も奥多摩湖として首都の水を支えています。",
+     "start_frame": 636,
+     "end_frame": 751,
+     "highlight_tokens": [
+      "重力式コンクリートダム",
+      "堤高149メートル",
+      "353メートル",
+      "約1億8,910万立方メートル"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s15_ch2_rehook",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s15_ch2_rehook.wav",
+   "audio_duration_sec": 25.583,
+   "scene_duration_sec": 26.3,
+   "start_frame": 9784,
+   "duration_frames": 789,
+   "subtitle_chunks": [
+    {
+     "text": "電力と上水道という、",
+     "start_frame": 0,
+     "end_frame": 62,
+     "highlight_tokens": [
+      "約6年",
+      "19年余り",
+      "68年",
+      "温泉街"
+     ]
+    },
+    {
+     "text": "大都市の暮らしのために沈んだ2つの地域。",
+     "start_frame": 62,
+     "end_frame": 179,
+     "highlight_tokens": [
+      "約6年",
+      "19年余り",
+      "68年",
+      "温泉街"
+     ]
+    },
+    {
+     "text": "田子倉は約6年、",
+     "start_frame": 179,
+     "end_frame": 235,
+     "highlight_tokens": [
+      "約6年",
+      "19年余り",
+      "68年",
+      "温泉街"
+     ]
+    },
+    {
+     "text": "小河内は戦時中断を挟み19年余りで竣工しました。",
+     "start_frame": 235,
+     "end_frame": 393,
+     "highlight_tokens": [
+      "約6年",
+      "19年余り",
+      "68年",
+      "温泉街"
+     ]
+    },
+    {
+     "text": "ところが次に現れるのは、",
+     "start_frame": 393,
+     "end_frame": 459,
+     "highlight_tokens": [
+      "約6年",
+      "19年余り",
+      "68年",
+      "温泉街"
+     ]
+    },
+    {
+     "text": "計画発表から完成まで実に",
+     "start_frame": 459,
+     "end_frame": 527,
+     "highlight_tokens": [
+      "約6年",
+      "19年余り",
+      "68年",
+      "温泉街"
+     ]
+    },
+    {
+     "text": "68年も揺れ続けた温泉街です。",
+     "start_frame": 527,
+     "end_frame": 642,
+     "highlight_tokens": [
+      "約6年",
+      "19年余り",
+      "68年",
+      "温泉街"
+     ]
+    },
+    {
+     "text": "なぜ、",
+     "start_frame": 642,
+     "end_frame": 656,
+     "highlight_tokens": [
+      "約6年",
+      "19年余り",
+      "68年",
+      "温泉街"
+     ]
+    },
+    {
+     "text": "そこだけが半世紀以上も止まらなかったのでしょうか？",
+     "start_frame": 656,
+     "end_frame": 774,
+     "highlight_tokens": [
+      "約6年",
+      "19年余り",
+      "68年",
+      "温泉街"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s16_ch3_timeline",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s16_ch3_timeline.wav",
+   "audio_duration_sec": 24.749,
+   "scene_duration_sec": 28.1,
+   "start_frame": 10573,
+   "duration_frames": 843,
+   "subtitle_chunks": [
+    {
+     "text": "1952年、カスリーン台風などの水害をきっかけに、",
+     "start_frame": 84,
+     "end_frame": 213,
+     "highlight_tokens": [
+      "1952年",
+      "カスリーン台風",
+      "群馬県長野原町",
+      "川原湯地区",
+      "約201世帯"
+     ]
+    },
+    {
+     "text": "利根川水系の治水と利水のため、",
+     "start_frame": 213,
+     "end_frame": 303,
+     "highlight_tokens": [
+      "1952年",
+      "カスリーン台風",
+      "群馬県長野原町",
+      "川原湯地区",
+      "約201世帯"
+     ]
+    },
+    {
+     "text": "八ッ場ダムの予備調査が始まりました。",
+     "start_frame": 303,
+     "end_frame": 411,
+     "highlight_tokens": [
+      "1952年",
+      "カスリーン台風",
+      "群馬県長野原町",
+      "川原湯地区",
+      "約201世帯"
+     ]
+    },
+    {
+     "text": "舞台は群馬県長野原町の川原湯地区です。",
+     "start_frame": 411,
+     "end_frame": 531,
+     "highlight_tokens": [
+      "1952年",
+      "カスリーン台風",
+      "群馬県長野原町",
+      "川原湯地区",
+      "約201世帯"
+     ]
+    },
+    {
+     "text": "1979年の群馬県の調査では、",
+     "start_frame": 531,
+     "end_frame": 629,
+     "highlight_tokens": [
+      "1952年",
+      "カスリーン台風",
+      "群馬県長野原町",
+      "川原湯地区",
+      "約201世帯"
+     ]
+    },
+    {
+     "text": "計画地周辺に約201世帯が暮らし、",
+     "start_frame": 629,
+     "end_frame": 743,
+     "highlight_tokens": [
+      "1952年",
+      "カスリーン台風",
+      "群馬県長野原町",
+      "川原湯地区",
+      "約201世帯"
+     ]
+    },
+    {
+     "text": "名湯の温泉街を築いていました。",
+     "start_frame": 743,
+     "end_frame": 833,
+     "highlight_tokens": [
+      "1952年",
+      "カスリーン台風",
+      "群馬県長野原町",
+      "川原湯地区",
+      "約201世帯"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s17_ch3_photo",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s17_ch3_photo.wav",
+   "audio_duration_sec": 23.615,
+   "scene_duration_sec": 24.167,
+   "start_frame": 11416,
+   "duration_frames": 725,
+   "subtitle_chunks": [
+    {
+     "text": "ここが小河内と大きく違うのは、",
+     "start_frame": 0,
+     "end_frame": 76,
+     "highlight_tokens": [
+      "温泉街",
+      "68年"
+     ]
+    },
+    {
+     "text": "旅館や商店が立ち並ぶ歴史ある温泉街だった点です。",
+     "start_frame": 76,
+     "end_frame": 224,
+     "highlight_tokens": [
+      "温泉街",
+      "68年"
+     ]
+    },
+    {
+     "text": "小河内村は村ごと合併で姿を消しましたが、",
+     "start_frame": 224,
+     "end_frame": 333,
+     "highlight_tokens": [
+      "温泉街",
+      "68年"
+     ]
+    },
+    {
+     "text": "川原湯の人々は地域の暮らしと温泉文化を",
+     "start_frame": 333,
+     "end_frame": 435,
+     "highlight_tokens": [
+      "温泉街",
+      "68年"
+     ]
+    },
+    {
+     "text": "どう残すかで長く揺れ動きました。",
+     "start_frame": 435,
+     "end_frame": 526,
+     "highlight_tokens": [
+      "温泉街",
+      "68年"
+     ]
+    },
+    {
+     "text": "その結果、",
+     "start_frame": 526,
+     "end_frame": 562,
+     "highlight_tokens": [
+      "温泉街",
+      "68年"
+     ]
+    },
+    {
+     "text": "予備調査から完成まで68年もの歳月を要したのです。",
+     "start_frame": 562,
+     "end_frame": 715,
+     "highlight_tokens": [
+      "温泉街",
+      "68年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s18_ch3_counter",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s18_ch3_counter.wav",
+   "audio_duration_sec": 22.889,
+   "scene_duration_sec": 23.433,
+   "start_frame": 12141,
+   "duration_frames": 703,
+   "subtitle_chunks": [
+    {
+     "text": "ここで疑問が湧きます。",
+     "start_frame": 0,
+     "end_frame": 65,
+     "highlight_tokens": [
+      "無人の上流",
+      "吾妻川",
+      "吾妻渓谷",
+      "狭窄部"
+     ]
+    },
+    {
+     "text": "住民がいないもっと上流の渓谷に、",
+     "start_frame": 75,
+     "end_frame": 161,
+     "highlight_tokens": [
+      "無人の上流",
+      "吾妻川",
+      "吾妻渓谷",
+      "狭窄部"
+     ]
+    },
+    {
+     "text": "ダムをずらすことはできなかったのでしょうか？",
+     "start_frame": 161,
+     "end_frame": 251,
+     "highlight_tokens": [
+      "無人の上流",
+      "吾妻川",
+      "吾妻渓谷",
+      "狭窄部"
+     ]
+    },
+    {
+     "text": "陰影起伏図で吾妻川の上流を辿ると、",
+     "start_frame": 266,
+     "end_frame": 371,
+     "highlight_tokens": [
+      "無人の上流",
+      "吾妻川",
+      "吾妻渓谷",
+      "狭窄部"
+     ]
+    },
+    {
+     "text": "答えが見えてきます。",
+     "start_frame": 371,
+     "end_frame": 437,
+     "highlight_tokens": [
+      "無人の上流",
+      "吾妻川",
+      "吾妻渓谷",
+      "狭窄部"
+     ]
+    },
+    {
+     "text": "下流の吾妻渓谷という極端な狭窄部を使わなければ、",
+     "start_frame": 437,
+     "end_frame": 567,
+     "highlight_tokens": [
+      "無人の上流",
+      "吾妻川",
+      "吾妻渓谷",
+      "狭窄部"
+     ]
+    },
+    {
+     "text": "首都圏を守るだけの治水容量を確保できなかったのです。",
+     "start_frame": 567,
+     "end_frame": 693,
+     "highlight_tokens": [
+      "無人の上流",
+      "吾妻川",
+      "吾妻渓谷",
+      "狭窄部"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s19_ch3_hist",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s19_ch3_hist.wav",
+   "audio_duration_sec": 24.776,
+   "scene_duration_sec": 25.333,
+   "start_frame": 12844,
+   "duration_frames": 760,
+   "subtitle_chunks": [
+    {
+     "text": "新旧の航空写真を重ねると、",
+     "start_frame": 0,
+     "end_frame": 84,
+     "highlight_tokens": [
+      "2009年",
+      "JR吾妻線",
+      "旧川原湯温泉駅",
+      "2014年10月"
+     ]
+    },
+    {
+     "text": "川原湯が選んだ道がはっきり分かります。",
+     "start_frame": 84,
+     "end_frame": 191,
+     "highlight_tokens": [
+      "2009年",
+      "JR吾妻線",
+      "旧川原湯温泉駅",
+      "2014年10月"
+     ]
+    },
+    {
+     "text": "2009年の政権交代による一時凍結を経ながらも、",
+     "start_frame": 191,
+     "end_frame": 320,
+     "highlight_tokens": [
+      "2009年",
+      "JR吾妻線",
+      "旧川原湯温泉駅",
+      "2014年10月"
+     ]
+    },
+    {
+     "text": "線路と道路の付け替えが進みました。",
+     "start_frame": 320,
+     "end_frame": 416,
+     "highlight_tokens": [
+      "2009年",
+      "JR吾妻線",
+      "旧川原湯温泉駅",
+      "2014年10月"
+     ]
+    },
+    {
+     "text": "かつての木造駅舎で親しまれたJR吾妻線の",
+     "start_frame": 416,
+     "end_frame": 515,
+     "highlight_tokens": [
+      "2009年",
+      "JR吾妻線",
+      "旧川原湯温泉駅",
+      "2014年10月"
+     ]
+    },
+    {
+     "text": "旧川原湯温泉駅は湖底へ沈み、",
+     "start_frame": 515,
+     "end_frame": 602,
+     "highlight_tokens": [
+      "2009年",
+      "JR吾妻線",
+      "旧川原湯温泉駅",
+      "2014年10月"
+     ]
+    },
+    {
+     "text": "2014年10月に高台の新駅が開業したのです。",
+     "start_frame": 602,
+     "end_frame": 750,
+     "highlight_tokens": [
+      "2009年",
+      "JR吾妻線",
+      "旧川原湯温泉駅",
+      "2014年10月"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s20_ch3_diagram",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s20_ch3_diagram.wav",
+   "audio_duration_sec": 21.957,
+   "scene_duration_sec": 22.5,
+   "start_frame": 13604,
+   "duration_frames": 675,
+   "subtitle_chunks": [
+    {
+     "text": "移転先の高台は、",
+     "start_frame": 0,
+     "end_frame": 58,
+     "highlight_tokens": [
+      "70メートル",
+      "20階建てのビル",
+      "湯かけ祭り",
+      "116メートル",
+      "2020年"
+     ]
+    },
+    {
+     "text": "もとの温泉街よりおよそ70メートルも高い場所です。",
+     "start_frame": 58,
+     "end_frame": 197,
+     "highlight_tokens": [
+      "70メートル",
+      "20階建てのビル",
+      "湯かけ祭り",
+      "116メートル",
+      "2020年"
+     ]
+    },
+    {
+     "text": "20階建てのビルをそのまま上へ",
+     "start_frame": 197,
+     "end_frame": 262,
+     "highlight_tokens": [
+      "70メートル",
+      "20階建てのビル",
+      "湯かけ祭り",
+      "116メートル",
+      "2020年"
+     ]
+    },
+    {
+     "text": "持ち上げたような高低差でした。",
+     "start_frame": 262,
+     "end_frame": 346,
+     "highlight_tokens": [
+      "70メートル",
+      "20階建てのビル",
+      "湯かけ祭り",
+      "116メートル",
+      "2020年"
+     ]
+    },
+    {
+     "text": "こうして住民は湯かけ祭りなどの文化を高台へつなぎ、",
+     "start_frame": 346,
+     "end_frame": 474,
+     "highlight_tokens": [
+      "70メートル",
+      "20階建てのビル",
+      "湯かけ祭り",
+      "116メートル",
+      "2020年"
+     ]
+    },
+    {
+     "text": "堤高116メートルの八ッ場ダムは2020年、",
+     "start_frame": 474,
+     "end_frame": 593,
+     "highlight_tokens": [
+      "70メートル",
+      "20階建てのビル",
+      "湯かけ祭り",
+      "116メートル",
+      "2020年"
+     ]
+    },
+    {
+     "text": "ついに完成を迎えました。",
+     "start_frame": 593,
+     "end_frame": 665,
+     "highlight_tokens": [
+      "70メートル",
+      "20階建てのビル",
+      "湯かけ祭り",
+      "116メートル",
+      "2020年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s21_ch3_bridge",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s21_ch3_bridge.wav",
+   "audio_duration_sec": 23.022,
+   "scene_duration_sec": 23.567,
+   "start_frame": 14279,
+   "duration_frames": 707,
+   "subtitle_chunks": [
+    {
+     "text": "総貯水容量1億750万立方メートルの",
+     "start_frame": 0,
+     "end_frame": 108,
+     "highlight_tokens": [
+      "1億750万立方メートル",
+      "八ッ場あがつま湖",
+      "自治体そのもの"
+     ]
+    },
+    {
+     "text": "八ッ場あがつま湖は、",
+     "start_frame": 108,
+     "end_frame": 154,
+     "highlight_tokens": [
+      "1億750万立方メートル",
+      "八ッ場あがつま湖",
+      "自治体そのもの"
+     ]
+    },
+    {
+     "text": "200世帯規模の温泉街と鉄道を",
+     "start_frame": 154,
+     "end_frame": 246,
+     "highlight_tokens": [
+      "1億750万立方メートル",
+      "八ッ場あがつま湖",
+      "自治体そのもの"
+     ]
+    },
+    {
+     "text": "高台へ移して造られました。",
+     "start_frame": 246,
+     "end_frame": 325,
+     "highlight_tokens": [
+      "1億750万立方メートル",
+      "八ッ場あがつま湖",
+      "自治体そのもの"
+     ]
+    },
+    {
+     "text": "しかし次の街では、",
+     "start_frame": 325,
+     "end_frame": 369,
+     "highlight_tokens": [
+      "1億750万立方メートル",
+      "八ッ場あがつま湖",
+      "自治体そのもの"
+     ]
+    },
+    {
+     "text": "町や村を別の場所へ移すことさえ叶わず、",
+     "start_frame": 369,
+     "end_frame": 469,
+     "highlight_tokens": [
+      "1億750万立方メートル",
+      "八ッ場あがつま湖",
+      "自治体そのもの"
+     ]
+    },
+    {
+     "text": "自治体そのものが地図から消えます。",
+     "start_frame": 469,
+     "end_frame": 576,
+     "highlight_tokens": [
+      "1億750万立方メートル",
+      "八ッ場あがつま湖",
+      "自治体そのもの"
+     ]
+    },
+    {
+     "text": "その規模とは、一体どれほどだったのでしょうか？",
+     "start_frame": 576,
+     "end_frame": 697,
+     "highlight_tokens": [
+      "1億750万立方メートル",
+      "八ッ場あがつま湖",
+      "自治体そのもの"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s22_ch4_standard",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s22_ch4_standard.wav",
+   "audio_duration_sec": 25.37,
+   "scene_duration_sec": 28.733,
+   "start_frame": 14986,
+   "duration_frames": 862,
+   "subtitle_chunks": [
+    {
+     "text": "高台へ街を再建した川原湯に対し、",
+     "start_frame": 84,
+     "end_frame": 175,
+     "highlight_tokens": [
+      "旧徳山村",
+      "揖斐川町",
+      "全8集落",
+      "466戸",
+      "およそ1,500人"
+     ]
+    },
+    {
+     "text": "全村が故郷を離れることになったのが、",
+     "start_frame": 175,
+     "end_frame": 265,
+     "highlight_tokens": [
+      "旧徳山村",
+      "揖斐川町",
+      "全8集落",
+      "466戸",
+      "およそ1,500人"
+     ]
+    },
+    {
+     "text": "岐阜県旧徳山村、現在の揖斐川町です。",
+     "start_frame": 265,
+     "end_frame": 398,
+     "highlight_tokens": [
+      "旧徳山村",
+      "揖斐川町",
+      "全8集落",
+      "466戸",
+      "およそ1,500人"
+     ]
+    },
+    {
+     "text": "揖斐川の上流に点在していた全8集落、",
+     "start_frame": 398,
+     "end_frame": 503,
+     "highlight_tokens": [
+      "旧徳山村",
+      "揖斐川町",
+      "全8集落",
+      "466戸",
+      "およそ1,500人"
+     ]
+    },
+    {
+     "text": "466戸、移転当時の住民およそ1,",
+     "start_frame": 503,
+     "end_frame": 620,
+     "highlight_tokens": [
+      "旧徳山村",
+      "揖斐川町",
+      "全8集落",
+      "466戸",
+      "およそ1,500人"
+     ]
+    },
+    {
+     "text": "500人が水没補償に伴い村外へ集団移転し、",
+     "start_frame": 620,
+     "end_frame": 758,
+     "highlight_tokens": [
+      "旧徳山村",
+      "揖斐川町",
+      "全8集落",
+      "466戸",
+      "およそ1,500人"
+     ]
+    },
+    {
+     "text": "村のすべてが湖の下へと移りました。",
+     "start_frame": 758,
+     "end_frame": 852,
+     "highlight_tokens": [
+      "旧徳山村",
+      "揖斐川町",
+      "全8集落",
+      "466戸",
+      "およそ1,500人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s23_ch4_episode",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s23_ch4_episode.wav",
+   "audio_duration_sec": 25.365,
+   "scene_duration_sec": 25.9,
+   "start_frame": 15848,
+   "duration_frames": 777,
+   "subtitle_chunks": [
+    {
+     "text": "村の消滅は、",
+     "start_frame": 0,
+     "end_frame": 45,
+     "highlight_tokens": [
+      "水資源機構",
+      "1987年4月1日",
+      "藤橋村",
+      "廃村",
+      "2008年"
+     ]
+    },
+    {
+     "text": "ダムに水が溜まるよりもずっと前に訪れました。",
+     "start_frame": 45,
+     "end_frame": 164,
+     "highlight_tokens": [
+      "水資源機構",
+      "1987年4月1日",
+      "藤橋村",
+      "廃村",
+      "2008年"
+     ]
+    },
+    {
+     "text": "水資源機構や岐阜県の記録によると、",
+     "start_frame": 164,
+     "end_frame": 260,
+     "highlight_tokens": [
+      "水資源機構",
+      "1987年4月1日",
+      "藤橋村",
+      "廃村",
+      "2008年"
+     ]
+    },
+    {
+     "text": "旧徳山村はダムの完成を待たず、",
+     "start_frame": 260,
+     "end_frame": 344,
+     "highlight_tokens": [
+      "水資源機構",
+      "1987年4月1日",
+      "藤橋村",
+      "廃村",
+      "2008年"
+     ]
+    },
+    {
+     "text": "1987年4月1日に隣接する藤橋村へ編入され、",
+     "start_frame": 344,
+     "end_frame": 511,
+     "highlight_tokens": [
+      "水資源機構",
+      "1987年4月1日",
+      "藤橋村",
+      "廃村",
+      "2008年"
+     ]
+    },
+    {
+     "text": "自治体として廃村となったのです。",
+     "start_frame": 511,
+     "end_frame": 600,
+     "highlight_tokens": [
+      "水資源機構",
+      "1987年4月1日",
+      "藤橋村",
+      "廃村",
+      "2008年"
+     ]
+    },
+    {
+     "text": "2008年の完成に先立ち、",
+     "start_frame": 600,
+     "end_frame": 683,
+     "highlight_tokens": [
+      "水資源機構",
+      "1987年4月1日",
+      "藤橋村",
+      "廃村",
+      "2008年"
+     ]
+    },
+    {
+     "text": "村の名前は地図から消えました。",
+     "start_frame": 683,
+     "end_frame": 767,
+     "highlight_tokens": [
+      "水資源機構",
+      "1987年4月1日",
+      "藤橋村",
+      "廃村",
+      "2008年"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s24_ch4_photo",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s24_ch4_photo.wav",
+   "audio_duration_sec": 25.148,
+   "scene_duration_sec": 25.7,
+   "start_frame": 16625,
+   "duration_frames": 771,
+   "subtitle_chunks": [
+    {
+     "text": "2008年に完成した徳山ダムは、",
+     "start_frame": 0,
+     "end_frame": 95,
+     "highlight_tokens": [
+      "ロックフィルダム",
+      "堤高161メートル",
+      "6億6,000万立方メートル",
+      "日本第1位",
+      "約532杯分"
+     ]
+    },
+    {
+     "text": "岩石を積み上げた堤高161メートルの",
+     "start_frame": 95,
+     "end_frame": 201,
+     "highlight_tokens": [
+      "ロックフィルダム",
+      "堤高161メートル",
+      "6億6,000万立方メートル",
+      "日本第1位",
+      "約532杯分"
+     ]
+    },
+    {
+     "text": "ロックフィルダムです。",
+     "start_frame": 201,
+     "end_frame": 259,
+     "highlight_tokens": [
+      "ロックフィルダム",
+      "堤高161メートル",
+      "6億6,000万立方メートル",
+      "日本第1位",
+      "約532杯分"
+     ]
+    },
+    {
+     "text": "そして総貯水容量は6億6,000万立方メートル。",
+     "start_frame": 259,
+     "end_frame": 402,
+     "highlight_tokens": [
+      "ロックフィルダム",
+      "堤高161メートル",
+      "6億6,000万立方メートル",
+      "日本第1位",
+      "約532杯分"
+     ]
+    },
+    {
+     "text": "日本の多目的ダムとして第1位の規模を誇ります。",
+     "start_frame": 402,
+     "end_frame": 539,
+     "highlight_tokens": [
+      "ロックフィルダム",
+      "堤高161メートル",
+      "6億6,000万立方メートル",
+      "日本第1位",
+      "約532杯分"
+     ]
+    },
+    {
+     "text": "東京ドームに換算すると、",
+     "start_frame": 539,
+     "end_frame": 609,
+     "highlight_tokens": [
+      "ロックフィルダム",
+      "堤高161メートル",
+      "6億6,000万立方メートル",
+      "日本第1位",
+      "約532杯分"
+     ]
+    },
+    {
+     "text": "実に約532杯分もの水がここに蓄えられるのです。",
+     "start_frame": 609,
+     "end_frame": 761,
+     "highlight_tokens": [
+      "ロックフィルダム",
+      "堤高161メートル",
+      "6億6,000万立方メートル",
+      "日本第1位",
+      "約532杯分"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s25_ch4_chart",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s25_ch4_chart.wav",
+   "audio_duration_sec": 23.091,
+   "scene_duration_sec": 23.633,
+   "start_frame": 17396,
+   "duration_frames": 709,
+   "subtitle_chunks": [
+    {
+     "text": "今回取り上げる5つのダムの",
+     "start_frame": 0,
+     "end_frame": 64,
+     "highlight_tokens": [
+      "徳山",
+      "6億6,000万立方メートル",
+      "田子倉",
+      "4億9,400万立方メートル"
+     ]
+    },
+    {
+     "text": "総貯水容量をグラフで比べると、",
+     "start_frame": 64,
+     "end_frame": 140,
+     "highlight_tokens": [
+      "徳山",
+      "6億6,000万立方メートル",
+      "田子倉",
+      "4億9,400万立方メートル"
+     ]
+    },
+    {
+     "text": "徳山ダムの圧倒的な大きさが際立ちます。",
+     "start_frame": 140,
+     "end_frame": 258,
+     "highlight_tokens": [
+      "徳山",
+      "6億6,000万立方メートル",
+      "田子倉",
+      "4億9,400万立方メートル"
+     ]
+    },
+    {
+     "text": "日本の第1位である徳山は6億6,",
+     "start_frame": 258,
+     "end_frame": 344,
+     "highlight_tokens": [
+      "徳山",
+      "6億6,000万立方メートル",
+      "田子倉",
+      "4億9,400万立方メートル"
+     ]
+    },
+    {
+     "text": "000万立方メートル、続く田子倉が4億9,",
+     "start_frame": 344,
+     "end_frame": 460,
+     "highlight_tokens": [
+      "徳山",
+      "6億6,000万立方メートル",
+      "田子倉",
+      "4億9,400万立方メートル"
+     ]
+    },
+    {
+     "text": "400万立方メートル。",
+     "start_frame": 460,
+     "end_frame": 535,
+     "highlight_tokens": [
+      "徳山",
+      "6億6,000万立方メートル",
+      "田子倉",
+      "4億9,400万立方メートル"
+     ]
+    },
+    {
+     "text": "なぜ揖斐川の山奥に、",
+     "start_frame": 535,
+     "end_frame": 596,
+     "highlight_tokens": [
+      "徳山",
+      "6億6,000万立方メートル",
+      "田子倉",
+      "4億9,400万立方メートル"
+     ]
+    },
+    {
+     "text": "これほど桁違いの器ができたのでしょうか？",
+     "start_frame": 596,
+     "end_frame": 699,
+     "highlight_tokens": [
+      "徳山",
+      "6億6,000万立方メートル",
+      "田子倉",
+      "4億9,400万立方メートル"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s26_ch4_aha",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s26_ch4_aha.wav",
+   "audio_duration_sec": 23.651,
+   "scene_duration_sec": 24.6,
+   "start_frame": 18105,
+   "duration_frames": 738,
+   "subtitle_chunks": [
+    {
+     "text": "古い航空写真と現在の地形を重ねてみると——、",
+     "start_frame": 0,
+     "end_frame": 116,
+     "highlight_tokens": [
+      "古い航空写真",
+      "8つもの集落",
+      "天然の器"
+     ]
+    },
+    {
+     "text": "驚くべき一致が見えてきます。",
+     "start_frame": 116,
+     "end_frame": 206,
+     "highlight_tokens": [
+      "古い航空写真",
+      "8つもの集落",
+      "天然の器"
+     ]
+    },
+    {
+     "text": "ダムのある出口は極端に狭いのに、",
+     "start_frame": 206,
+     "end_frame": 293,
+     "highlight_tokens": [
+      "古い航空写真",
+      "8つもの集落",
+      "天然の器"
+     ]
+    },
+    {
+     "text": "その奥には8つもの集落を",
+     "start_frame": 293,
+     "end_frame": 351,
+     "highlight_tokens": [
+      "古い航空写真",
+      "8つもの集落",
+      "天然の器"
+     ]
+    },
+    {
+     "text": "並べられるほど広い平地が開けていました。",
+     "start_frame": 351,
+     "end_frame": 460,
+     "highlight_tokens": [
+      "古い航空写真",
+      "8つもの集落",
+      "天然の器"
+     ]
+    },
+    {
+     "text": "人が暮らせた豊かな谷底の盆地こそ、",
+     "start_frame": 481,
+     "end_frame": 586,
+     "highlight_tokens": [
+      "古い航空写真",
+      "8つもの集落",
+      "天然の器"
+     ]
+    },
+    {
+     "text": "日本一の貯水池を生む天然の器だったのです。",
+     "start_frame": 586,
+     "end_frame": 716,
+     "highlight_tokens": [
+      "古い航空写真",
+      "8つもの集落",
+      "天然の器"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s27_ch4_rehook",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s27_ch4_rehook.wav",
+   "audio_duration_sec": 24.142,
+   "scene_duration_sec": 24.867,
+   "start_frame": 18843,
+   "duration_frames": 746,
+   "subtitle_chunks": [
+    {
+     "text": "日本最大の徳山ダムでさえ、",
+     "start_frame": 0,
+     "end_frame": 78,
+     "highlight_tokens": [
+      "466戸・約1,500人",
+      "最盛期2万5千人以上",
+      "順番が真逆"
+     ]
+    },
+    {
+     "text": "沈んだのは466戸、約1,",
+     "start_frame": 78,
+     "end_frame": 153,
+     "highlight_tokens": [
+      "466戸・約1,500人",
+      "最盛期2万5千人以上",
+      "順番が真逆"
+     ]
+    },
+    {
+     "text": "500人の山村でした。",
+     "start_frame": 153,
+     "end_frame": 245,
+     "highlight_tokens": [
+      "466戸・約1,500人",
+      "最盛期2万5千人以上",
+      "順番が真逆"
+     ]
+    },
+    {
+     "text": "では冒頭でお伝えした「最盛",
+     "start_frame": 245,
+     "end_frame": 303,
+     "highlight_tokens": [
+      "466戸・約1,500人",
+      "最盛期2万5千人以上",
+      "順番が真逆"
+     ]
+    },
+    {
+     "text": "期2万5千人以上の都市」は、",
+     "start_frame": 303,
+     "end_frame": 387,
+     "highlight_tokens": [
+      "466戸・約1,500人",
+      "最盛期2万5千人以上",
+      "順番が真逆"
+     ]
+    },
+    {
+     "text": "なぜダムに沈んだのでしょうか？",
+     "start_frame": 387,
+     "end_frame": 453,
+     "highlight_tokens": [
+      "466戸・約1,500人",
+      "最盛期2万5千人以上",
+      "順番が真逆"
+     ]
+    },
+    {
+     "text": "ここで一度、立ち止まって考えてみてください。",
+     "start_frame": 468,
+     "end_frame": 581,
+     "highlight_tokens": [
+      "466戸・約1,500人",
+      "最盛期2万5千人以上",
+      "順番が真逆"
+     ]
+    },
+    {
+     "text": "実は5つ目の街は、これまでと順番が真逆だったのです。",
+     "start_frame": 581,
+     "end_frame": 731,
+     "highlight_tokens": [
+      "466戸・約1,500人",
+      "最盛期2万5千人以上",
+      "順番が真逆"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s28_ch5_aerial",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s28_ch5_aerial.wav",
+   "audio_duration_sec": 26.031,
+   "scene_duration_sec": 29.633,
+   "start_frame": 19589,
+   "duration_frames": 889,
+   "subtitle_chunks": [
+    {
+     "text": "徳山村から北へ大きく飛び、",
+     "start_frame": 84,
+     "end_frame": 160,
+     "highlight_tokens": [
+      "北海道夕張市",
+      "大夕張",
+      "鹿島地区",
+      "1960年3月末",
+      "25,516人"
+     ]
+    },
+    {
+     "text": "最後の舞台は北海道夕張市の大夕張、",
+     "start_frame": 160,
+     "end_frame": 267,
+     "highlight_tokens": [
+      "北海道夕張市",
+      "大夕張",
+      "鹿島地区",
+      "1960年3月末",
+      "25,516人"
+     ]
+    },
+    {
+     "text": "鹿島地区です。",
+     "start_frame": 267,
+     "end_frame": 321,
+     "highlight_tokens": [
+      "北海道夕張市",
+      "大夕張",
+      "鹿島地区",
+      "1960年3月末",
+      "25,516人"
+     ]
+    },
+    {
+     "text": "1960年3月末の住民登録統計を見ると、",
+     "start_frame": 321,
+     "end_frame": 464,
+     "highlight_tokens": [
+      "北海道夕張市",
+      "大夕張",
+      "鹿島地区",
+      "1960年3月末",
+      "25,516人"
+     ]
+    },
+    {
+     "text": "この鹿島地区だけで実に25,",
+     "start_frame": 464,
+     "end_frame": 537,
+     "highlight_tokens": [
+      "北海道夕張市",
+      "大夕張",
+      "鹿島地区",
+      "1960年3月末",
+      "25,516人"
+     ]
+    },
+    {
+     "text": "516人が暮らしていました。",
+     "start_frame": 537,
+     "end_frame": 623,
+     "highlight_tokens": [
+      "北海道夕張市",
+      "大夕張",
+      "鹿島地区",
+      "1960年3月末",
+      "25,516人"
+     ]
+    },
+    {
+     "text": "1,500人の徳山村とは桁が違う、",
+     "start_frame": 644,
+     "end_frame": 742,
+     "highlight_tokens": [
+      "北海道夕張市",
+      "大夕張",
+      "鹿島地区",
+      "1960年3月末",
+      "25,516人"
+     ]
+    },
+    {
+     "text": "学校も商店街も揃った一大炭鉱都市だったのです。",
+     "start_frame": 742,
+     "end_frame": 871,
+     "highlight_tokens": [
+      "北海道夕張市",
+      "大夕張",
+      "鹿島地区",
+      "1960年3月末",
+      "25,516人"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s29_ch5_scale",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s29_ch5_scale.wav",
+   "audio_duration_sec": 22.036,
+   "scene_duration_sec": 22.6,
+   "start_frame": 20478,
+   "duration_frames": 678,
+   "subtitle_chunks": [
+    {
+     "text": "25,516人という人口は、",
+     "start_frame": 0,
+     "end_frame": 78,
+     "highlight_tokens": [
+      "25,516人",
+      "1万4,000人",
+      "日本武道館"
+     ]
+    },
+    {
+     "text": "収容人数およそ1万4,",
+     "start_frame": 78,
+     "end_frame": 140,
+     "highlight_tokens": [
+      "25,516人",
+      "1万4,000人",
+      "日本武道館"
+     ]
+    },
+    {
+     "text": "000人の日本武道館が満員になっても、",
+     "start_frame": 140,
+     "end_frame": 241,
+     "highlight_tokens": [
+      "25,516人",
+      "1万4,000人",
+      "日本武道館"
+     ]
+    },
+    {
+     "text": "さらに1万人以上があふれる規模です。",
+     "start_frame": 241,
+     "end_frame": 338,
+     "highlight_tokens": [
+      "25,516人",
+      "1万4,000人",
+      "日本武道館"
+     ]
+    },
+    {
+     "text": "これほど大きな街が湖底に沈んだと聞けば、",
+     "start_frame": 338,
+     "end_frame": 438,
+     "highlight_tokens": [
+      "25,516人",
+      "1万4,000人",
+      "日本武道館"
+     ]
+    },
+    {
+     "text": "巨大なダム建設によって住民が",
+     "start_frame": 438,
+     "end_frame": 510,
+     "highlight_tokens": [
+      "25,516人",
+      "1万4,000人",
+      "日本武道館"
+     ]
+    },
+    {
+     "text": "強制的に追い出されたのだ、",
+     "start_frame": 510,
+     "end_frame": 577,
+     "highlight_tokens": [
+      "25,516人",
+      "1万4,000人",
+      "日本武道館"
+     ]
+    },
+    {
+     "text": "と誰もが想像してしまいますよね。",
+     "start_frame": 577,
+     "end_frame": 668,
+     "highlight_tokens": [
+      "25,516人",
+      "1万4,000人",
+      "日本武道館"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s30_ch5_timeline",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s30_ch5_timeline.wav",
+   "audio_duration_sec": 26.257,
+   "scene_duration_sec": 26.8,
+   "start_frame": 21156,
+   "duration_frames": 804,
+   "subtitle_chunks": [
+    {
+     "text": "ところが冒頭で予告した「見方を変えた別の真実」が、",
+     "start_frame": 0,
+     "end_frame": 128,
+     "highlight_tokens": [
+      "1962年",
+      "1973年",
+      "三菱大夕張炭鉱閉山",
+      "1987年7月",
+      "無住化"
+     ]
+    },
+    {
+     "text": "年表で明らかになります。",
+     "start_frame": 128,
+     "end_frame": 207,
+     "highlight_tokens": [
+      "1962年",
+      "1973年",
+      "三菱大夕張炭鉱閉山",
+      "1987年7月",
+      "無住化"
+     ]
+    },
+    {
+     "text": "1962年に旧大夕張ダムが完成した時、",
+     "start_frame": 207,
+     "end_frame": 342,
+     "highlight_tokens": [
+      "1962年",
+      "1973年",
+      "三菱大夕張炭鉱閉山",
+      "1987年7月",
+      "無住化"
+     ]
+    },
+    {
+     "text": "街は沈んでいませんでした。",
+     "start_frame": 342,
+     "end_frame": 421,
+     "highlight_tokens": [
+      "1962年",
+      "1973年",
+      "三菱大夕張炭鉱閉山",
+      "1987年7月",
+      "無住化"
+     ]
+    },
+    {
+     "text": "先に1973年の三菱大夕張炭鉱閉山と",
+     "start_frame": 421,
+     "end_frame": 550,
+     "highlight_tokens": [
+      "1962年",
+      "1973年",
+      "三菱大夕張炭鉱閉山",
+      "1987年7月",
+      "無住化"
+     ]
+    },
+    {
+     "text": "1987年7月の鉄道全線廃止が起き、",
+     "start_frame": 550,
+     "end_frame": 680,
+     "highlight_tokens": [
+      "1962年",
+      "1973年",
+      "三菱大夕張炭鉱閉山",
+      "1987年7月",
+      "無住化"
+     ]
+    },
+    {
+     "text": "街は急速に無住化へ向かっていたのです。",
+     "start_frame": 680,
+     "end_frame": 794,
+     "highlight_tokens": [
+      "1962年",
+      "1973年",
+      "三菱大夕張炭鉱閉山",
+      "1987年7月",
+      "無住化"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s31_ch5_hist",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s31_ch5_hist.wav",
+   "audio_duration_sec": 24.593,
+   "scene_duration_sec": 25.133,
+   "start_frame": 21960,
+   "duration_frames": 754,
+   "subtitle_chunks": [
+    {
+     "text": "新しい夕張シューパロダムの建設に伴い、",
+     "start_frame": 0,
+     "end_frame": 101,
+     "highlight_tokens": [
+      "夕張シューパロダム",
+      "1998年",
+      "155メートル下流",
+      "旧ダム"
+     ]
+    },
+    {
+     "text": "1998年に最後の全戸が移転して",
+     "start_frame": 101,
+     "end_frame": 196,
+     "highlight_tokens": [
+      "夕張シューパロダム",
+      "1998年",
+      "155メートル下流",
+      "旧ダム"
+     ]
+    },
+    {
+     "text": "鹿島地区は無住の地となりました。",
+     "start_frame": 196,
+     "end_frame": 303,
+     "highlight_tokens": [
+      "夕張シューパロダム",
+      "1998年",
+      "155メートル下流",
+      "旧ダム"
+     ]
+    },
+    {
+     "text": "新旧の航空写真を比べると、",
+     "start_frame": 303,
+     "end_frame": 384,
+     "highlight_tokens": [
+      "夕張シューパロダム",
+      "1998年",
+      "155メートル下流",
+      "旧ダム"
+     ]
+    },
+    {
+     "text": "旧ダムの約155メートル下流に",
+     "start_frame": 384,
+     "end_frame": 468,
+     "highlight_tokens": [
+      "夕張シューパロダム",
+      "1998年",
+      "155メートル下流",
+      "旧ダム"
+     ]
+    },
+    {
+     "text": "巨大な新ダムが築かれたことで、",
+     "start_frame": 468,
+     "end_frame": 544,
+     "highlight_tokens": [
+      "夕張シューパロダム",
+      "1998年",
+      "155メートル下流",
+      "旧ダム"
+     ]
+    },
+    {
+     "text": "1962年の旧ダムも、",
+     "start_frame": 544,
+     "end_frame": 617,
+     "highlight_tokens": [
+      "夕張シューパロダム",
+      "1998年",
+      "155メートル下流",
+      "旧ダム"
+     ]
+    },
+    {
+     "text": "かつての街路や鉄道跡もろとも水没したのです。",
+     "start_frame": 617,
+     "end_frame": 744,
+     "highlight_tokens": [
+      "夕張シューパロダム",
+      "1998年",
+      "155メートル下流",
+      "旧ダム"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s32_ch5_photo",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s32_ch5_photo.wav",
+   "audio_duration_sec": 23.62,
+   "scene_duration_sec": 24.167,
+   "start_frame": 22714,
+   "duration_frames": 725,
+   "subtitle_chunks": [
+    {
+     "text": "2015年度に本格運用を始めた夕張シューパロダムは、",
+     "start_frame": 0,
+     "end_frame": 140,
+     "highlight_tokens": [
+      "2015年度",
+      "110.6メートル",
+      "約4億2,700万立方メートル",
+      "日本第4位",
+      "日本第2位"
+     ]
+    },
+    {
+     "text": "堤高110.6メートル、",
+     "start_frame": 140,
+     "end_frame": 205,
+     "highlight_tokens": [
+      "2015年度",
+      "110.6メートル",
+      "約4億2,700万立方メートル",
+      "日本第4位",
+      "日本第2位"
+     ]
+    },
+    {
+     "text": "総貯水容量は約4億2,",
+     "start_frame": 205,
+     "end_frame": 274,
+     "highlight_tokens": [
+      "2015年度",
+      "110.6メートル",
+      "約4億2,700万立方メートル",
+      "日本第4位",
+      "日本第2位"
+     ]
+    },
+    {
+     "text": "700万立方メートルで日本第4位、",
+     "start_frame": 274,
+     "end_frame": 371,
+     "highlight_tokens": [
+      "2015年度",
+      "110.6メートル",
+      "約4億2,700万立方メートル",
+      "日本第4位",
+      "日本第2位"
+     ]
+    },
+    {
+     "text": "湛水面積は日本第2位という巨湖です。",
+     "start_frame": 371,
+     "end_frame": 494,
+     "highlight_tokens": [
+      "2015年度",
+      "110.6メートル",
+      "約4億2,700万立方メートル",
+      "日本第4位",
+      "日本第2位"
+     ]
+    },
+    {
+     "text": "大夕張はダムに追われて消えたのではなく、",
+     "start_frame": 494,
+     "end_frame": 584,
+     "highlight_tokens": [
+      "2015年度",
+      "110.6メートル",
+      "約4億2,700万立方メートル",
+      "日本第4位",
+      "日本第2位"
+     ]
+    },
+    {
+     "text": "閉山後の無住化を経て湖底に眠る街となったのです。",
+     "start_frame": 584,
+     "end_frame": 715,
+     "highlight_tokens": [
+      "2015年度",
+      "110.6メートル",
+      "約4億2,700万立方メートル",
+      "日本第4位",
+      "日本第2位"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s33_ch5_chart",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s33_ch5_chart.wav",
+   "audio_duration_sec": 25.453,
+   "scene_duration_sec": 26.0,
+   "start_frame": 23439,
+   "duration_frames": 780,
+   "subtitle_chunks": [
+    {
+     "text": "ここで5地域の移転規模を並べると、",
+     "start_frame": 0,
+     "end_frame": 90,
+     "highlight_tokens": [
+      "50戸",
+      "945世帯",
+      "約201世帯",
+      "466戸",
+      "無住化"
+     ]
+    },
+    {
+     "text": "それぞれの街が辿った道の違いがくっきり見えます。",
+     "start_frame": 90,
+     "end_frame": 221,
+     "highlight_tokens": [
+      "50戸",
+      "945世帯",
+      "約201世帯",
+      "466戸",
+      "無住化"
+     ]
+    },
+    {
+     "text": "50戸の田子倉、945世帯の小河内、",
+     "start_frame": 221,
+     "end_frame": 341,
+     "highlight_tokens": [
+      "50戸",
+      "945世帯",
+      "約201世帯",
+      "466戸",
+      "無住化"
+     ]
+    },
+    {
+     "text": "約201世帯の川原湯、全村466戸の徳山、",
+     "start_frame": 341,
+     "end_frame": 501,
+     "highlight_tokens": [
+      "50戸",
+      "945世帯",
+      "約201世帯",
+      "466戸",
+      "無住化"
+     ]
+    },
+    {
+     "text": "そして閉山後に無住化した大夕張。",
+     "start_frame": 501,
+     "end_frame": 605,
+     "highlight_tokens": [
+      "50戸",
+      "945世帯",
+      "約201世帯",
+      "466戸",
+      "無住化"
+     ]
+    },
+    {
+     "text": "時代も規模も違う5つの街に、",
+     "start_frame": 605,
+     "end_frame": 684,
+     "highlight_tokens": [
+      "50戸",
+      "945世帯",
+      "約201世帯",
+      "466戸",
+      "無住化"
+     ]
+    },
+    {
+     "text": "共通する法則はないのでしょうか？",
+     "start_frame": 684,
+     "end_frame": 770,
+     "highlight_tokens": [
+      "50戸",
+      "945世帯",
+      "約201世帯",
+      "466戸",
+      "無住化"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s34_ch5_diagram",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s34_ch5_diagram.wav",
+   "audio_duration_sec": 22.558,
+   "scene_duration_sec": 23.5,
+   "start_frame": 24219,
+   "duration_frames": 705,
+   "subtitle_chunks": [
+    {
+     "text": "5地域すべての地図と地形図を重ねてみると——、",
+     "start_frame": 0,
+     "end_frame": 107,
+     "highlight_tokens": [
+      "重ねてみると",
+      "川沿いの限られた平地",
+      "天然のダム適地"
+     ]
+    },
+    {
+     "text": "ひとつの明快な法則が浮かびます。",
+     "start_frame": 107,
+     "end_frame": 196,
+     "highlight_tokens": [
+      "重ねてみると",
+      "川沿いの限られた平地",
+      "天然のダム適地"
+     ]
+    },
+    {
+     "text": "山が国土の多くを占める日本では、",
+     "start_frame": 217,
+     "end_frame": 303,
+     "highlight_tokens": [
+      "重ねてみると",
+      "川沿いの限られた平地",
+      "天然のダム適地"
+     ]
+    },
+    {
+     "text": "人が集落や温泉街を築ける川沿いの限られた平地と、",
+     "start_frame": 303,
+     "end_frame": 444,
+     "highlight_tokens": [
+      "重ねてみると",
+      "川沿いの限られた平地",
+      "天然のダム適地"
+     ]
+    },
+    {
+     "text": "出口を塞いで巨大な水を蓄えられる天然のダム適地が、",
+     "start_frame": 444,
+     "end_frame": 586,
+     "highlight_tokens": [
+      "重ねてみると",
+      "川沿いの限られた平地",
+      "天然のダム適地"
+     ]
+    },
+    {
+     "text": "地理的にまったく同じ場所だったのです。",
+     "start_frame": 586,
+     "end_frame": 683,
+     "highlight_tokens": [
+      "重ねてみると",
+      "川沿いの限られた平地",
+      "天然のダム適地"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s35_ch5_vector",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s35_ch5_vector.wav",
+   "audio_duration_sec": 23.445,
+   "scene_duration_sec": 24.0,
+   "start_frame": 24924,
+   "duration_frames": 720,
+   "subtitle_chunks": [
+    {
+     "text": "東京から川原湯、只見、徳山、",
+     "start_frame": 0,
+     "end_frame": 89,
+     "highlight_tokens": [
+      "高度成長期",
+      "都市からの要請",
+      "産業の空洞化"
+     ]
+    },
+    {
+     "text": "そして大夕張まで、地図の上で1つに結ばれます。",
+     "start_frame": 89,
+     "end_frame": 228,
+     "highlight_tokens": [
+      "高度成長期",
+      "都市からの要請",
+      "産業の空洞化"
+     ]
+    },
+    {
+     "text": "限られた谷の平地という地形の上に、",
+     "start_frame": 228,
+     "end_frame": 315,
+     "highlight_tokens": [
+      "高度成長期",
+      "都市からの要請",
+      "産業の空洞化"
+     ]
+    },
+    {
+     "text": "高度成長期の電力・水道・治水という都市からの要請と、",
+     "start_frame": 315,
+     "end_frame": 454,
+     "highlight_tokens": [
+      "高度成長期",
+      "都市からの要請",
+      "産業の空洞化"
+     ]
+    },
+    {
+     "text": "大夕張のような産業の空洞化が重なった時、",
+     "start_frame": 454,
+     "end_frame": 562,
+     "highlight_tokens": [
+      "高度成長期",
+      "都市からの要請",
+      "産業の空洞化"
+     ]
+    },
+    {
+     "text": "数千人から2万人超の街さえ姿を",
+     "start_frame": 562,
+     "end_frame": 650,
+     "highlight_tokens": [
+      "高度成長期",
+      "都市からの要請",
+      "産業の空洞化"
+     ]
+    },
+    {
+     "text": "消すことになったのです。",
+     "start_frame": 650,
+     "end_frame": 710,
+     "highlight_tokens": [
+      "高度成長期",
+      "都市からの要請",
+      "産業の空洞化"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s36_viewer_question",
+   "chapter_no": 99,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s36_viewer_question.wav",
+   "audio_duration_sec": 25.164,
+   "scene_duration_sec": 29.067,
+   "start_frame": 25644,
+   "duration_frames": 872,
+   "subtitle_chunks": [
+    {
+     "text": "今も奥多摩湖や八ッ場あがつま湖、徳山湖、",
+     "start_frame": 84,
+     "end_frame": 193,
+     "highlight_tokens": [
+      "奥多摩湖",
+      "八ッ場あがつま湖",
+      "徳山湖",
+      "シューパロ湖",
+      "旧道や集落の記憶"
+     ]
+    },
+    {
+     "text": "シューパロ湖のほとりに立てば、",
+     "start_frame": 193,
+     "end_frame": 258,
+     "highlight_tokens": [
+      "奥多摩湖",
+      "八ッ場あがつま湖",
+      "徳山湖",
+      "シューパロ湖",
+      "旧道や集落の記憶"
+     ]
+    },
+    {
+     "text": "地図と旧航空写真を頼りに、",
+     "start_frame": 258,
+     "end_frame": 336,
+     "highlight_tokens": [
+      "奥多摩湖",
+      "八ッ場あがつま湖",
+      "徳山湖",
+      "シューパロ湖",
+      "旧道や集落の記憶"
+     ]
+    },
+    {
+     "text": "高台へ移った駅や水面下に眠るかつての",
+     "start_frame": 336,
+     "end_frame": 427,
+     "highlight_tokens": [
+      "奥多摩湖",
+      "八ッ場あがつま湖",
+      "徳山湖",
+      "シューパロ湖",
+      "旧道や集落の記憶"
+     ]
+    },
+    {
+     "text": "町並みの地形を辿ることができます。",
+     "start_frame": 427,
+     "end_frame": 518,
+     "highlight_tokens": [
+      "奥多摩湖",
+      "八ッ場あがつま湖",
+      "徳山湖",
+      "シューパロ湖",
+      "旧道や集落の記憶"
+     ]
+    },
+    {
+     "text": "あなたの街や地元の近くにも、",
+     "start_frame": 528,
+     "end_frame": 607,
+     "highlight_tokens": [
+      "奥多摩湖",
+      "八ッ場あがつま湖",
+      "徳山湖",
+      "シューパロ湖",
+      "旧道や集落の記憶"
+     ]
+    },
+    {
+     "text": "ダム湖の下に旧道や集落の記憶が残る場所はありますか？",
+     "start_frame": 607,
+     "end_frame": 751,
+     "highlight_tokens": [
+      "奥多摩湖",
+      "八ッ場あがつま湖",
+      "徳山湖",
+      "シューパロ湖",
+      "旧道や集落の記憶"
+     ]
+    },
+    {
+     "text": "ぜひコメントで教えてください。",
+     "start_frame": 769,
+     "end_frame": 845,
+     "highlight_tokens": [
+      "奥多摩湖",
+      "八ッ場あがつま湖",
+      "徳山湖",
+      "シューパロ湖",
+      "旧道や集落の記憶"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s37_conclusion",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s37_conclusion.wav",
+   "audio_duration_sec": 24.052,
+   "scene_duration_sec": 29.467,
+   "start_frame": 26516,
+   "duration_frames": 884,
+   "subtitle_chunks": [
+    {
+     "text": "人の暮らしを育んだ川沿いの狭い平地と、",
+     "start_frame": 0,
+     "end_frame": 101,
+     "highlight_tokens": [
+      "川沿いの狭い平地",
+      "巨大な水がめ",
+      "高評価とチャンネル登録"
+     ]
+    },
+    {
+     "text": "大都市が求めた巨大な水がめの",
+     "start_frame": 101,
+     "end_frame": 176,
+     "highlight_tokens": [
+      "川沿いの狭い平地",
+      "巨大な水がめ",
+      "高評価とチャンネル登録"
+     ]
+    },
+    {
+     "text": "適地が同じ場所を取り合ったこと。",
+     "start_frame": 176,
+     "end_frame": 279,
+     "highlight_tokens": [
+      "川沿いの狭い平地",
+      "巨大な水がめ",
+      "高評価とチャンネル登録"
+     ]
+    },
+    {
+     "text": "それが、東京の村や2万5千人の街まで",
+     "start_frame": 279,
+     "end_frame": 381,
+     "highlight_tokens": [
+      "川沿いの狭い平地",
+      "巨大な水がめ",
+      "高評価とチャンネル登録"
+     ]
+    },
+    {
+     "text": "湖底へ沈んだ地理の背景でした。",
+     "start_frame": 381,
+     "end_frame": 481,
+     "highlight_tokens": [
+      "川沿いの狭い平地",
+      "巨大な水がめ",
+      "高評価とチャンネル登録"
+     ]
+    },
+    {
+     "text": "ご視聴ありがとうございました。",
+     "start_frame": 481,
+     "end_frame": 559,
+     "highlight_tokens": [
+      "川沿いの狭い平地",
+      "巨大な水がめ",
+      "高評価とチャンネル登録"
+     ]
+    },
+    {
+     "text": "この動画が参考になったら、",
+     "start_frame": 559,
+     "end_frame": 630,
+     "highlight_tokens": [
+      "川沿いの狭い平地",
+      "巨大な水がめ",
+      "高評価とチャンネル登録"
+     ]
+    },
+    {
+     "text": "高評価とチャンネル登録をお願いします。",
+     "start_frame": 630,
+     "end_frame": 728,
+     "highlight_tokens": [
+      "川沿いの狭い平地",
+      "巨大な水がめ",
+      "高評価とチャンネル登録"
+     ]
+    }
+   ]
+  }
+ ]
+}

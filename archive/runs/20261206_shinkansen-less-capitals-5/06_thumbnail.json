@@ -1,0 +1,196 @@
+{
+ "variant_id": "v2",
+ "concept": "illustration_compare",
+ "top_hook": "なぜ福島より宮崎が",
+ "bottom_impact": "12万人も多い謎",
+ "emphasis_word": "12万人",
+ "badge_text": "人口差",
+ "question_mark_accent": true,
+ "selected_scene_id": "s05_06",
+ "visual_style": "illustrated_compare",
+ "color_scheme": "yellow_red",
+ "map_callout": "宮崎市 駅なし",
+ "text_layout": "outlined",
+ "illustration_elements": {
+  "motif": "compare_buildings",
+  "highlight_region_name": "宮崎市",
+  "pointer_arrow": false,
+  "neighbor_labels": [],
+  "compare_items": [
+   {
+    "label": "宮崎市",
+    "tag_text": "40.1万人",
+    "icon": "skyscraper",
+    "scale": "large",
+    "position": "left",
+    "highlight": true,
+    "lat": 31.9077,
+    "lon": 131.4202
+   },
+   {
+    "label": "福島市",
+    "tag_text": "28.3万人",
+    "icon": "building",
+    "scale": "medium",
+    "position": "right",
+    "highlight": false,
+    "lat": 37.7608,
+    "lon": 140.4748
+   }
+  ]
+ },
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "ctr_estimate": 8,
+ "ctr_reason": "福島との人口差が冒頭で語られ約束回収が速い",
+ "rationale": "冒頭で語られる12万人の差と両市の建物比較が最も直感的で、実測の勝ち型に近い。",
+ "variants": [
+  {
+   "variant_id": "v1",
+   "concept": "map_focus",
+   "top_hook": "なぜ県都に駅がない",
+   "bottom_impact": "5つもある謎",
+   "emphasis_word": "5つ",
+   "badge_text": "駅ゼロ",
+   "question_mark_accent": true,
+   "selected_scene_id": "s00_02",
+   "visual_style": "illustrated_map",
+   "color_scheme": "yellow_red",
+   "map_callout": "宮崎市 40.1万人",
+   "text_layout": "outlined",
+   "illustration_elements": {
+    "motif": "bullseye_pins",
+    "highlight_region_name": "宮崎市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "津市",
+     "鳥取市",
+     "松江市"
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 6,
+   "ctr_reason": "どこ？型。5市の散在で一目の訴求はやや弱い",
+   "rationale": "5つの県都を番号ピンで見せ、場所の不思議さで引く王道案。"
+  },
+  {
+   "variant_id": "v2",
+   "concept": "illustration_compare",
+   "top_hook": "なぜ福島より宮崎が",
+   "bottom_impact": "12万人も多い謎",
+   "emphasis_word": "12万人",
+   "badge_text": "人口差",
+   "question_mark_accent": true,
+   "selected_scene_id": "s05_06",
+   "visual_style": "illustrated_compare",
+   "color_scheme": "yellow_red",
+   "map_callout": "宮崎市 駅なし",
+   "text_layout": "outlined",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "宮崎市",
+    "pointer_arrow": false,
+    "neighbor_labels": [],
+    "compare_items": [
+     {
+      "label": "宮崎市",
+      "tag_text": "40.1万人",
+      "icon": "skyscraper",
+      "scale": "large",
+      "position": "left",
+      "highlight": true,
+      "lat": 31.9077,
+      "lon": 131.4202
+     },
+     {
+      "label": "福島市",
+      "tag_text": "28.3万人",
+      "icon": "building",
+      "scale": "medium",
+      "position": "right",
+      "highlight": false,
+      "lat": 37.7608,
+      "lon": 140.4748
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 8,
+   "ctr_reason": "福島との人口差が冒頭で語られ約束回収が速い",
+   "rationale": "冒頭で語られる12万人の差と両市の建物比較が最も直感的で、実測の勝ち型に近い。"
+  },
+  {
+   "variant_id": "v3",
+   "concept": "hook_banner",
+   "top_hook": "人口40万人の県都に",
+   "bottom_impact": "駅が1つもない",
+   "emphasis_word": "1つも",
+   "badge_text": "駅ゼロ",
+   "question_mark_accent": true,
+   "selected_scene_id": "s00_01",
+   "visual_style": "banner_impact",
+   "color_scheme": "cyan_yellow",
+   "map_callout": "宮崎市",
+   "text_layout": "banner",
+   "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "宮崎市",
+    "pointer_arrow": true,
+    "neighbor_labels": []
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "ctr_estimate": 7,
+   "ctr_reason": "40万人と駅ゼロの落差が強い",
+   "rationale": "大きな人口と駅ゼロの意外性を2段バナーでぶつける案。"
+  }
+ ],
+ "recommended_index": 1,
+ "youtube_titles": {
+  "options": [
+   {
+    "title": "なぜ県庁所在地の宮崎に新幹線がない？ 40.1万人と福島28.3万人を分けた1973年の線",
+    "pattern": "question",
+    "rationale": "常識の肩書き＋逆転の勝ち構文で、比較実数を後半に置く。"
+   },
+   {
+    "title": "県庁所在地なのに新幹線の駅がない5市 津・和歌山・鳥取・松江・宮崎の共通点",
+    "pattern": "list",
+    "rationale": "条件の落差と〇選を冒頭に置き、5市の地名で判断させる。"
+   },
+   {
+    "title": "新幹線のない県都・宮崎が福島より大きい理由 駅の有無を分けた整備計画の線",
+    "pattern": "contrast",
+    "rationale": "人口の大小と駅の有無の対比で興味を引く。"
+   },
+   {
+    "title": "なぜ県都・松江や鳥取に新幹線は来ない？ 基本計画と整備計画の違いを地図で重ねる",
+    "pattern": "reveal",
+    "rationale": "種明かしを予告し、地図で確かめる構成を示す。"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

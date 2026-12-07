@@ -1,0 +1,215 @@
+{
+ "mode": "auto_agy",
+ "candidates": [
+  {
+   "core_paradox": "県庁所在地であり徳川家康ゆかりの駿府の城下町でもある静岡市（2025年国勢調査で約65.9万人）よりも、西の浜松市（約76.5万人）の方が人口が約10.6万人も多く、面積も全国2位の広さを持つ。単なる平成の大合併の差ではなく、安倍川扇状地と山に挟まれた静岡市に対し、広大な三方原台地・遠州平野と天竜川の水力、東海道本線の立地が産業と人口の逆転を生んだ。",
+   "featured_places": [
+    "静岡県浜松市",
+    "静岡県静岡市"
+   ],
+   "format_type": "versus_compare",
+   "genre": "versus",
+   "hook_angle": "counterintuitive_stat",
+   "hypothesis_hook": "平成の大合併で市域を広げたから浜松が多いと思われがちだが、実は静岡市も全国有数の広大な面積を持ち、可住地面積と戦前からの工業集積の差が20世紀前半から人口逆転を決めていた。",
+   "key_question": "県庁と駿府城を持つ静岡市より、なぜ浜松市の方が人口も産業規模も10万人以上大きくなったのか？",
+   "novelty_reason": "同じ政令指定都市でありながら県庁所在地を10.6万人も上回る逆転構図（gap:5）と、色別標高図で一目瞭然となる可住地・平野の広さの対比（map_reveal:5）、東海道沿線の視聴者にとっての身近さ（relatability:5）が極めて高い。",
+   "primary_sources_hint": "総務省2020年・2025年国勢調査、国土地理院色別標高図・地理院タイル、経済産業省工業統計、浜松市史・静岡市史",
+   "region": "東海（静岡県）",
+   "reveal_layers": [
+    "elevation",
+    "transport",
+    "statistics"
+   ],
+   "scores": {
+    "freshness": 4,
+    "gap": 5,
+    "map_reveal": 5,
+    "myth_bust": 4,
+    "relatability": 5,
+    "verifiability": 5
+   },
+   "target_place": "静岡県浜松市・静岡市",
+   "theme_slug": "hamamatsu-vs-shizuoka-plain",
+   "thumbnail_hook": "10.6万人多い謎",
+   "title": "なぜ県庁所在地・静岡より浜松の方が人口が多い？ 76万人と66万人を分けた平野と線路"
+  },
+  {
+   "core_paradox": "県庁所在地で江戸時代から城下町・生糸取引の拠点だった福島市（2025年国勢調査で約26.6万人）より、明治初期まで小さな宿場町だった郡山市（約31.3万人）の方が人口が4.7万人多く、2025年国勢調査では県内1位に返り咲いた。水不足の原野だった郡山盆地を猪苗代湖からの「安積疏水」が潤し、東北本線と磐越線の十字路となったことで逆転が起きた。",
+   "featured_places": [
+    "福島県郡山市",
+    "福島県福島市"
+   ],
+   "format_type": "versus_compare",
+   "genre": "versus",
+   "hook_angle": "infrastructure_fork",
+   "hypothesis_hook": "福島市が盆地で狭いからと思われがちだが、郡山市も盆地に位置する。決定的な差は、標高514mの猪苗代湖から引いた安積疏水の水と発電、そして鉄道の結節点としての立地だった。",
+   "key_question": "城下町でも県庁所在地でもない郡山市が、なぜ県都・福島市を抜いて県内最大の商業都市になれたのか？",
+   "novelty_reason": "2025年国勢調査で郡山市が県内人口首位となった最新性と、明治の宿場町から県都を抜いた逆転（gap:5）、猪苗代湖との標高差を活かした安積疏水と鉄道網を重ねる地図表現（map_reveal:5）および一次資料の豊富さ（verifiability:5）が際立つ。",
+   "primary_sources_hint": "総務省2020年・2025年国勢調査、国土地理院標高タイル、安積疏水関連公文書・日本遺産認定資料、郡山市史・福島市史",
+   "region": "東北（福島県）",
+   "reveal_layers": [
+    "elevation",
+    "hydrology",
+    "transport"
+   ],
+   "scores": {
+    "freshness": 5,
+    "gap": 5,
+    "map_reveal": 5,
+    "myth_bust": 5,
+    "relatability": 4,
+    "verifiability": 5
+   },
+   "target_place": "福島県郡山市・福島市",
+   "theme_slug": "koriyama-vs-fukushima-canal",
+   "thumbnail_hook": "4.7万人多い謎",
+   "title": "なぜ県都・福島より郡山の方が人口が多い？ 31万人と27万人を分けた水路と線路の交差点"
+  },
+  {
+   "core_paradox": "明治期に製糸業と政治交渉で県庁所在地の座を勝ち取った前橋市（2025年国勢調査で約32.4万人）に対し、現在の人口は隣の高崎市（約36.3万人）の方が約3.9万人多い。利根川の渡河点と主要街道の分岐を押さえていた高崎に、高崎線・信越本線・上越線、さらに上越・北陸新幹線の分岐が集中したことが明暗を分けた。",
+   "featured_places": [
+    "群馬県高崎市",
+    "群馬県前橋市"
+   ],
+   "format_type": "versus_compare",
+   "genre": "versus",
+   "hook_angle": "fallen_number_one",
+   "hypothesis_hook": "現代の新幹線の停車有無だけで差がついたと思われがちだが、明治期の鉄道敷設時に利根川架橋と碓氷峠への勾配条件から高崎が鉄道分岐点に選ばれた時点で構造が決まっていた。",
+   "key_question": "県庁所在地を勝ち取った前橋市より、なぜ隣の高崎市の方が人口と交通拠点の規模で上回ったのか？",
+   "novelty_reason": "県庁を巡る両市の歴史的対立と鉄道網の分岐という明確な因果（verifiability:5）、首都圏北縁で視聴者の関心を引くライバル構図が魅力。ただし人口差が約3.9万人と他候補よりやや穏やか。",
+   "primary_sources_hint": "総務省2020年・2025年国勢調査、群馬県史、国土地理院旧版地形図・地理院タイル、日本国有鉄道百年史",
+   "region": "関東（群馬県）",
+   "reveal_layers": [
+    "hydrology",
+    "transport",
+    "old_map"
+   ],
+   "scores": {
+    "freshness": 4,
+    "gap": 4,
+    "map_reveal": 4,
+    "myth_bust": 4,
+    "relatability": 4,
+    "verifiability": 5
+   },
+   "target_place": "群馬県高崎市・前橋市",
+   "theme_slug": "takasaki-vs-maebashi-junction",
+   "thumbnail_hook": "3.9万人多い謎",
+   "title": "なぜ県庁所在地・前橋より高崎の方が人口が多い？ 36万人と32万人を分けた川と新幹線の分岐"
+  },
+  {
+   "core_paradox": "活火山・桜島の目の前で降灰を受け、背後を急峻なシラス台地と山地に挟まれて平地が極めて狭い鹿児島市（2025年国勢調査で約58.1万人）が、広大な宮崎平野を抱える宮崎市（約39.0万人）より人口が19.1万人も多く、約1.5倍の規模を持つ。平地の広さでは宮崎が圧倒的に有利に見えるが、天然の良港・錦江湾の海運と薩摩藩77万石の集積、さらに九州新幹線の終着点としてのアクセス性が逆転を生んだ。",
+   "featured_places": [
+    "鹿児島県鹿児島市",
+    "宮崎県宮崎市"
+   ],
+   "format_type": "versus_compare",
+   "genre": "versus",
+   "hook_angle": "extreme_site_big_city",
+   "hypothesis_hook": "広大な平野がある方が大都市に育つという常識とは真逆に、色別標高図では崖と海に押し込められた鹿児島市の方が宮崎市より19万人も人口が多い。",
+   "key_question": "平地が狭く活火山の直下にある鹿児島市が、なぜ広大な宮崎平野を持つ宮崎市より19万人も人口が多いのか？",
+   "novelty_reason": "「狭い平地・活火山直下なのに58万人 vs 広大な平野なのに39万人」という19.1万人差の強烈なギャップ（gap:5）と、色別標高図を重ねた瞬間に地形の不利が際立つ視覚的インパクト（map_reveal:5）、直近動画と地域・切り口が一切被らない新鮮さ（freshness:5）が最高水準。",
+   "primary_sources_hint": "総務省2020年・2025年国勢調査、国土地理院色別標高図・地理院タイル、九州新幹線・日豊本線整備史、鹿児島市史・宮崎市史",
+   "region": "九州（鹿児島県・宮崎県）",
+   "reveal_layers": [
+    "elevation",
+    "transport",
+    "statistics"
+   ],
+   "scores": {
+    "freshness": 5,
+    "gap": 5,
+    "map_reveal": 5,
+    "myth_bust": 5,
+    "relatability": 4,
+    "verifiability": 5
+   },
+   "target_place": "鹿児島県鹿児島市・宮崎市",
+   "theme_slug": "kagoshima-vs-miyazaki-terrain",
+   "thumbnail_hook": "19万人多い謎",
+   "title": "なぜ活火山の目の前の鹿児島が宮崎より人口が多い？ 58万人と39万人を分けた港と鉄道の差"
+  },
+  {
+   "core_paradox": "江戸時代は津藩32万石の城下町で現在も県庁所在地である津市（2025年国勢調査で約26.4万人）より、明治まで宿場・港町だった四日市市（約30.4万人）の方が人口が約4.0万人多い。遠浅の砂浜で大型船が着けなかった津に対し、近代港湾として水深を確保した四日市港と名古屋方面への鉄道網、戦後の石油化学コンビナートの立地が県内最大の座を奪った。",
+   "featured_places": [
+    "三重県四日市市",
+    "三重県津市"
+   ],
+   "format_type": "versus_compare",
+   "genre": "versus",
+   "hook_angle": "fallen_number_one",
+   "hypothesis_hook": "単に名古屋のベッドタウンとして伸びただけではなく、江戸から明治にかけての伊勢湾の港湾水深と近代工業の立地条件が両市の人口を逆転させた。",
+   "key_question": "32万石の城下町で県庁所在地でもある津市より、なぜ四日市市の方が人口・経済規模で上回ったのか？",
+   "novelty_reason": "県庁と最大都市の逆転構図を「伊勢湾の港湾条件」と「名古屋への鉄道網」で明快に解ける（verifiability:5）が、人口差が4万人と比較的穏やかで、非県庁最大都市の話題自体は過去作でも一部触れている。",
+   "primary_sources_hint": "総務省2020年・2025年国勢調査、四日市港史、津市史、国土地理院旧版地形図・海図関連資料",
+   "region": "近畿・東海（三重県）",
+   "reveal_layers": [
+    "hydrology",
+    "transport",
+    "old_map"
+   ],
+   "scores": {
+    "freshness": 4,
+    "gap": 4,
+    "map_reveal": 4,
+    "myth_bust": 4,
+    "relatability": 4,
+    "verifiability": 5
+   },
+   "target_place": "三重県四日市市・津市",
+   "theme_slug": "yokkaichi-vs-tsu-port",
+   "thumbnail_hook": "4万人多い謎",
+   "title": "なぜ県庁所在地・津より四日市の方が人口が多い？ 30万人と26万人を分けた港の水深と線路"
+  }
+ ],
+ "selected_index": 3,
+ "selected_theme": {
+  "title": "なぜ活火山の目の前の鹿児島が宮崎より人口が多い？ 58万人と39万人を分けた港と鉄道の差",
+  "theme_slug": "kagoshima-vs-miyazaki-terrain",
+  "region": "九州（鹿児島県・宮崎県）",
+  "target_place": "鹿児島県鹿児島市・宮崎市",
+  "core_paradox": "活火山・桜島の目の前で降灰を受け、背後を急峻なシラス台地と山地に挟まれて平地が極めて狭い鹿児島市（2025年国勢調査で約58.1万人）が、広大な宮崎平野を抱える宮崎市（約39.0万人）より人口が19.1万人も多く、約1.5倍の規模を持つ。平地の広さでは宮崎が圧倒的に有利に見えるが、天然の良港・錦江湾の海運と薩摩藩77万石の集積、さらに九州新幹線の終着点としてのアクセス性が逆転を生んだ。",
+  "key_question": "平地が狭く活火山の直下にある鹿児島市が、なぜ広大な宮崎平野を持つ宮崎市より19万人も人口が多いのか？",
+  "format_type": "versus_compare",
+  "hook_angle": "extreme_site_big_city",
+  "genre": "versus",
+  "reveal_layers": [
+   "elevation",
+   "transport",
+   "statistics"
+  ],
+  "featured_places": [
+   "鹿児島県鹿児島市",
+   "宮崎県宮崎市"
+  ],
+  "thumbnail_hook": "19万人多い謎"
+ },
+ "ranking": [
+  {
+   "index": 3,
+   "title": "なぜ活火山の目の前の鹿児島が宮崎より人口が多い？ 58万人と39万人を分けた港と鉄道の差",
+   "score": 32.6
+  },
+  {
+   "index": 1,
+   "title": "なぜ県都・福島より郡山の方が人口が多い？ 31万人と27万人を分けた水路と線路の交差点",
+   "score": 32.6
+  },
+  {
+   "index": 0,
+   "title": "なぜ県庁所在地・静岡より浜松の方が人口が多い？ 76万人と66万人を分けた平野と線路",
+   "score": 32.25
+  },
+  {
+   "index": 4,
+   "title": "なぜ県庁所在地・津より四日市の方が人口が多い？ 30万人と26万人を分けた港の水深と線路",
+   "score": 28.65
+  },
+  {
+   "index": 2,
+   "title": "なぜ県庁所在地・前橋より高崎の方が人口が多い？ 36万人と32万人を分けた川と新幹線の分岐",
+   "score": 28.65
+  }
+ ],
+ "genre": "versus"
+}

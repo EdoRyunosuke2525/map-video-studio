@@ -1,0 +1,738 @@
+{
+ "generated_at": "2026-12-06T15:28:18.141518+09:00",
+ "video_title": "なぜ東京の村や2万5千人の街まで湖底へ？ 新旧航空写真で辿る「ダムに沈んだ日本の街」5選",
+ "target_place": "日本のダムに沈んだ街5選（田子倉・小河内・川原湯・徳山・大夕張）",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01_cold_open",
+    "s02_misconception",
+    "s03_clues",
+    "s04_ch1_yardstick",
+    "s05_ch1_terrain",
+    "s06_ch1_photo",
+    "s07_ch1_episode",
+    "s08_ch1_vector",
+    "s09_ch1_bridge",
+    "s10_ch2_aerial",
+    "s11_ch2_nightlights",
+    "s12_ch2_terrain",
+    "s13_ch2_doc",
+    "s14_ch2_compare",
+    "s15_ch2_rehook",
+    "s16_ch3_timeline",
+    "s17_ch3_photo",
+    "s18_ch3_counter",
+    "s19_ch3_hist",
+    "s20_ch3_diagram",
+    "s21_ch3_bridge",
+    "s22_ch4_standard",
+    "s23_ch4_episode",
+    "s24_ch4_photo",
+    "s25_ch4_chart",
+    "s26_ch4_aha",
+    "s27_ch4_rehook",
+    "s28_ch5_aerial",
+    "s29_ch5_scale",
+    "s30_ch5_timeline",
+    "s31_ch5_hist",
+    "s32_ch5_photo",
+    "s33_ch5_chart",
+    "s34_ch5_diagram",
+    "s35_ch5_vector",
+    "s36_viewer_question",
+    "s37_conclusion"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(37.5, 139.0), zoom=5"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "global",
+    "s04_ch1_yardstick",
+    "s12_ch2_terrain",
+    "s20_ch3_diagram",
+    "s34_ch5_diagram"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z5_37_50000_139_00000.png",
+   "notes": "zoom=5, center=(37.5, 139.0)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01_cold_open",
+    "s02_misconception",
+    "s06_ch1_photo",
+    "s10_ch2_aerial",
+    "s17_ch3_photo",
+    "s19_ch3_hist",
+    "s24_ch4_photo",
+    "s26_ch4_aha",
+    "s28_ch5_aerial",
+    "s31_ch5_hist",
+    "s32_ch5_photo",
+    "s37_conclusion"
+   ],
+   "local_path": "04_assets/maps/earth_s01_cold_open.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01_cold_open",
+    "s05_ch1_terrain",
+    "s09_ch1_bridge",
+    "s15_ch2_rehook",
+    "s18_ch3_counter",
+    "s21_ch3_bridge",
+    "s37_conclusion"
+   ],
+   "local_path": "04_assets/maps/earth_s01_cold_open.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02_misconception",
+    "s26_ch4_aha",
+    "s31_ch5_hist"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_43_09580_142_11140.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03_clues",
+    "s08_ch1_vector",
+    "s11_ch2_nightlights",
+    "s27_ch4_rehook",
+    "s35_ch5_vector"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Choropleth (japan: 対象5道県のダム総貯水容量)"
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s05_ch1_terrain",
+    "s12_ch2_terrain"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s07_ch1_episode",
+    "s09_ch1_bridge",
+    "s13_ch2_doc",
+    "s15_ch2_rehook",
+    "s16_ch3_timeline",
+    "s21_ch3_bridge",
+    "s23_ch4_episode",
+    "s29_ch5_scale",
+    "s33_ch5_chart"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z11_37_31190_139_28690.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s08_ch1_vector",
+    "s27_ch4_rehook",
+    "s35_ch5_vector"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z7_36_50000_139_50000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s09_ch1_bridge",
+    "s21_ch3_bridge"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 只見川"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s11_ch2_nightlights"
+   ],
+   "local_path": "04_assets/maps/nightlights_s11_ch2_nightlights.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s14_ch2_compare",
+    "s22_ch4_standard",
+    "s36_viewer_question"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z7_36_50000_139_10000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（国土画像情報（1974〜1978年） / gazo1）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s19_ch3_hist"
+   ],
+   "local_path": "04_assets/maps/gsi_gazo1_z14_36_54700_138_67600.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s25_ch4_chart",
+    "s30_ch5_timeline"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z11_35_65640_136_50390.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "aerial_photo",
+   "title": "地図・空中写真閲覧サービス（地理院地図・旧版空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "1947〜2024年",
+   "url": "https://www.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02_misconception",
+    "s04_ch1_yardstick",
+    "s05_ch1_terrain",
+    "s08_ch1_vector",
+    "s09_ch1_bridge",
+    "s10_ch2_aerial",
+    "s12_ch2_terrain",
+    "s15_ch2_rehook",
+    "s18_ch3_counter",
+    "s19_ch3_hist",
+    "s21_ch3_bridge",
+    "s22_ch4_standard",
+    "s26_ch4_aha",
+    "s27_ch4_rehook",
+    "s28_ch5_aerial",
+    "s31_ch5_hist",
+    "s34_ch5_diagram",
+    "s35_ch5_vector",
+    "s36_viewer_question",
+    "s37_conclusion"
+   ],
+   "local_path": "",
+   "notes": "5地域それぞれの水没前（1940〜1970年代撮影）の空中写真と現在の空中写真・陰影起伏図を重ね、街路・線路・集落の消失位置を確認する。"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "国勢調査報告",
+   "publisher_or_institution": "総務省統計局",
+   "year": "1950年〜2020年",
+   "url": "https://www.stat.go.jp/data/kokusei/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01_cold_open",
+    "s10_ch2_aerial",
+    "s11_ch2_nightlights",
+    "s37_conclusion"
+   ],
+   "local_path": "",
+   "notes": "1950年国勢調査における旧小河内村の人口（約2,800人）およびダム水没地域の人口推移の基準として参照。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "primary_document",
+   "title": "小河内ダム・小河内貯水池（奥多摩湖）事業概要および水道史資料",
+   "publisher_or_institution": "東京都水道局",
+   "year": "1957年〜現在",
+   "url": "https://www.waterworks.metro.tokyo.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01_cold_open",
+    "s03_clues",
+    "s10_ch2_aerial",
+    "s11_ch2_nightlights",
+    "s12_ch2_terrain",
+    "s13_ch2_doc",
+    "s14_ch2_compare",
+    "s15_ch2_rehook",
+    "s25_ch4_chart",
+    "s33_ch5_chart",
+    "s35_ch5_vector",
+    "s36_viewer_question",
+    "s37_conclusion"
+   ],
+   "local_path": "",
+   "notes": "小河内ダムの諸元（重力式コンクリートダム・堤高149m・堤頂長353m・総貯水容量約1億8,910万m³）、1938年着工〜1957年11月竣工、945世帯移転の経緯を確認。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "primary_document",
+   "title": "夕張シューパロダム・八ッ場ダム事業概要およびダム諸元資料",
+   "publisher_or_institution": "国土交通省",
+   "year": "1952年〜2020年",
+   "url": "https://www.mlit.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03_clues",
+    "s06_ch1_photo",
+    "s09_ch1_bridge",
+    "s14_ch2_compare",
+    "s16_ch3_timeline",
+    "s17_ch3_photo",
+    "s18_ch3_counter",
+    "s19_ch3_hist",
+    "s20_ch3_diagram",
+    "s21_ch3_bridge",
+    "s24_ch4_photo",
+    "s25_ch4_chart",
+    "s30_ch5_timeline",
+    "s31_ch5_hist",
+    "s32_ch5_photo",
+    "s33_ch5_chart",
+    "s35_ch5_vector",
+    "s36_viewer_question",
+    "s37_conclusion"
+   ],
+   "local_path": "",
+   "notes": "夕張シューパロダムの諸元（堤高110.6m・総貯水容量約4億2,700万m³・旧大夕張ダムの約155m下流）、八ッ場ダム（1952年予備調査〜2020年完成・堤高116.0m・総貯水容量1億750万m³）の公式諸元・経緯を確認。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "primary_document",
+   "title": "徳山ダム管理所・建設事業記録",
+   "publisher_or_institution": "独立行政法人水資源機構",
+   "year": "2008年〜現在",
+   "url": "https://www.water.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03_clues",
+    "s22_ch4_standard",
+    "s23_ch4_episode",
+    "s24_ch4_photo",
+    "s25_ch4_chart",
+    "s26_ch4_aha",
+    "s27_ch4_rehook",
+    "s33_ch5_chart",
+    "s35_ch5_vector",
+    "s37_conclusion"
+   ],
+   "local_path": "",
+   "notes": "徳山ダム（堤高161.0m・総貯水容量6億6,000万m³・日本第1位、2008年完成、旧徳山村466戸・約1,500人、1987年4月1日廃村）の公式記録。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "local_history",
+   "title": "夕張市史・大夕張（鹿島）地区記録",
+   "publisher_or_institution": "夕張市",
+   "year": "1960年〜2015年",
+   "url": "https://www.city.yubari.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01_cold_open",
+    "s02_misconception",
+    "s27_ch4_rehook",
+    "s28_ch5_aerial",
+    "s29_ch5_scale",
+    "s30_ch5_timeline",
+    "s31_ch5_hist",
+    "s33_ch5_chart",
+    "s35_ch5_vector",
+    "s37_conclusion"
+   ],
+   "local_path": "",
+   "notes": "1960年3月末の鹿島地区人口25,516人、1973年三菱大夕張炭鉱閉山、1987年7月22日三菱大夕張鉄道線全線廃止、1998年全戸移転の経緯を確認。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "primary_document",
+   "title": "田子倉発電所・只見川電源開発記録",
+   "publisher_or_institution": "電源開発株式会社（J-POWER）",
+   "year": "1959年〜現在",
+   "url": "https://www.jpower.co.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03_clues",
+    "s04_ch1_yardstick",
+    "s05_ch1_terrain",
+    "s06_ch1_photo",
+    "s07_ch1_episode",
+    "s08_ch1_vector",
+    "s09_ch1_bridge",
+    "s14_ch2_compare",
+    "s25_ch4_chart",
+    "s33_ch5_chart",
+    "s35_ch5_vector",
+    "s37_conclusion"
+   ],
+   "local_path": "",
+   "notes": "田子倉ダム（1953年着工〜1959年完成・一部運転開始、堤高145.0m・総貯水容量4億9,400万m³、田子倉集落約50戸・約290人）の建設・発電記録。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "primary_document",
+   "title": "田子倉発電所・只見川電源開発記録",
+   "publisher_or_institution": "電源開発株式会社（J-POWER）・只見町記録",
+   "year": "1959年〜現在",
+   "url": "https://www.jpower.co.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s07_ch1_episode"
+   ],
+   "local_path": "",
+   "notes": "只見川電源開発記録・田子倉地域記録 / 約50戸の補償交渉と6年間の工期",
+   "citation_text": "電源開発（J-POWER）「田子倉発電所・只見川電源開発記録」および只見町史・田子倉地域記録"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "primary_document",
+   "title": "小河内ダム建設・小河内貯水池記録",
+   "publisher_or_institution": "東京都水道局",
+   "year": "1957年",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s13_ch2_doc"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "primary_document",
+   "title": "徳山ダム管理所・建設事業記録",
+   "publisher_or_institution": "独立行政法人水資源機構・岐阜県市町村合併記録",
+   "year": "2008年〜現在",
+   "url": "https://www.water.go.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s23_ch4_episode"
+   ],
+   "local_path": "",
+   "notes": "徳山ダム建設事業記録 / ダム完成21年前の自治体消滅",
+   "citation_text": "独立行政法人水資源機構「徳山ダム建設事業記録」および岐阜県市町村合併記録"
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "primary_document",
+   "title": "夕張市史・鹿島（大夕張）地区住民統計",
+   "publisher_or_institution": "夕張市",
+   "year": "1960年",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s29_ch5_scale"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "archival_photo",
+   "title": "DSCN4761 (4716750056).jpg",
+   "publisher_or_institution": "contri from Yonezawa-Shi, Yamagata, Japan (Wikimedia Commons)",
+   "year": "2010",
+   "url": "https://commons.wikimedia.org/wiki/File:DSCN4761_(4716750056).jpg",
+   "license": "CC BY-SA 2.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s06_ch1_photo"
+   ],
+   "local_path": "04_assets/images/s06_ch1_photo.jpg",
+   "notes": "資料・写真: contri from Yonezawa-Shi, Yamagata, Japan / Wikimedia Commons (CC BY-SA 2.0)"
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "archival_photo",
+   "title": "Okutama lake(Ogouchi dam) (3046405998).jpg",
+   "publisher_or_institution": "Yamaguchi Yoshiaki from Japan (Wikimedia Commons)",
+   "year": "2008",
+   "url": "https://commons.wikimedia.org/wiki/File:Okutama_lake(Ogouchi_dam)_(3046405998).jpg",
+   "license": "CC BY-SA 2.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s13_ch2_doc"
+   ],
+   "local_path": "04_assets/images/s13_ch2_doc.jpg",
+   "notes": "資料・写真: Yamaguchi Yoshiaki from Japan / Wikimedia Commons (CC BY-SA 2.0)"
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "archival_photo",
+   "title": "20071028 Tadami River.jpg",
+   "publisher_or_institution": "Tyutyanya (Wikimedia Commons)",
+   "year": "2007",
+   "url": "https://commons.wikimedia.org/wiki/File:20071028_Tadami_River.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s14_ch2_compare"
+   ],
+   "local_path": "04_assets/images/s14_ch2_compare.jpg",
+   "notes": "資料・写真: Tyutyanya / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "archival_photo",
+   "title": "Ogouchi Dam @ Lake Okutama (15064770607).jpg",
+   "publisher_or_institution": "Guilhem Vellut from Annecy, France (Wikimedia Commons)",
+   "year": "2014",
+   "url": "https://commons.wikimedia.org/wiki/File:Ogouchi_Dam_@_Lake_Okutama_(15064770607).jpg",
+   "license": "CC BY 2.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s14_ch2_compare"
+   ],
+   "local_path": "04_assets/images/s14_ch2_compare_secondary.jpg",
+   "notes": "資料・写真: Guilhem Vellut from Annecy, France / Wikimedia Commons (CC BY 2.0)"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "archival_photo",
+   "title": "Yamba Ohashi Bridge 1 2016-12.jpg",
+   "publisher_or_institution": "京葉快速26 (Wikimedia Commons)",
+   "year": "2016",
+   "url": "https://commons.wikimedia.org/wiki/File:Yamba_Ohashi_Bridge_1_2016-12.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s17_ch3_photo"
+   ],
+   "local_path": "04_assets/images/s17_ch3_photo.jpg",
+   "notes": "資料・写真: 京葉快速26 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "ai_illustration",
+   "title": "Yamba-Mihodai 2016-12.jpg",
+   "publisher_or_institution": "京葉快速26 (Wikimedia Commons)",
+   "year": "2016",
+   "url": "https://commons.wikimedia.org/wiki/File:Yamba-Mihodai_2016-12.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s20_ch3_diagram"
+   ],
+   "local_path": "04_assets/images/s20_ch3_diagram_illustration.png",
+   "notes": "イラスト: 京葉快速26 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "archival_photo",
+   "title": "Tokuyama Dam from Mount Hanabusa.jpg",
+   "publisher_or_institution": "Alpsdake (Wikimedia Commons)",
+   "year": "2012",
+   "url": "https://commons.wikimedia.org/wiki/File:Tokuyama_Dam_from_Mount_Hanabusa.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s24_ch4_photo"
+   ],
+   "local_path": "04_assets/images/s24_ch4_photo.jpg",
+   "notes": "資料・写真: Alpsdake / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "Bitethu-oyubari.jpg",
+   "publisher_or_institution": "Unknown authorUnknown author (Wikimedia Commons)",
+   "year": "",
+   "url": "https://commons.wikimedia.org/wiki/File:Bitethu-oyubari.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s29_ch5_scale"
+   ],
+   "local_path": "04_assets/images/s29_ch5_scale.jpg",
+   "notes": "資料・写真: Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "archival_photo",
+   "title": "Yubarishuparo Dam 2015.jpg",
+   "publisher_or_institution": "河川一等兵 (Wikimedia Commons)",
+   "year": "2015",
+   "url": "https://commons.wikimedia.org/wiki/File:Yubarishuparo_Dam_2015.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s32_ch5_photo"
+   ],
+   "local_path": "04_assets/images/s32_ch5_photo.jpg",
+   "notes": "資料・写真: 河川一等兵 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "ai_illustration",
+   "title": "Check dam in Shizukita Valley s2.jpg",
+   "publisher_or_institution": "Alpsdake (Wikimedia Commons)",
+   "year": "2021",
+   "url": "https://commons.wikimedia.org/wiki/File:Check_dam_in_Shizukita_Valley_s2.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s34_ch5_diagram"
+   ],
+   "local_path": "04_assets/images/s34_ch5_diagram_illustration.png",
+   "notes": "イラスト: Alpsdake / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "archival_photo",
+   "title": "Ogouchi Dam @ Lake Okutama (11007503363).jpg",
+   "publisher_or_institution": "Guilhem Vellut from Annecy, France (Wikimedia Commons)",
+   "year": "2013",
+   "url": "https://commons.wikimedia.org/wiki/File:Ogouchi_Dam_@_Lake_Okutama_(11007503363).jpg",
+   "license": "CC BY 2.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s36_viewer_question"
+   ],
+   "local_path": "04_assets/images/s36_viewer_question.jpg",
+   "notes": "資料・写真: Guilhem Vellut from Annecy, France / Wikimedia Commons (CC BY 2.0)"
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "archival_photo",
+   "title": "Kawarayu-Onsen Station, Azuma Line - May 18, 2008 (1).jpg",
+   "publisher_or_institution": "Kuruman (Wikimedia Commons)",
+   "year": "2008",
+   "url": "https://commons.wikimedia.org/wiki/File:Kawarayu-Onsen_Station,_Azuma_Line_-_May_18,_2008_(1).jpg",
+   "license": "CC BY 2.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s36_viewer_question"
+   ],
+   "local_path": "04_assets/images/s36_viewer_question_secondary.jpg",
+   "notes": "資料・写真: Kuruman / Wikimedia Commons (CC BY 2.0)"
+  },
+  {
+   "source_id": "SRC-038",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "mode": "auto_claude",
+ "candidates": [
+  {
+   "title": "なぜ電車は川の底をくぐる？ 住宅街より高い「天井川」5選 地図の断面で見える法則",
+   "theme_slug": "tenjogawa-train-tunnel-5",
+   "region": "近畿（阪神間・滋賀）",
+   "target_place": "芦屋川・住吉川・石屋川（兵庫県）、旧草津川・大沙川（滋賀県）",
+   "core_paradox": "鉄道や道路が「川の下」をトンネルでくぐる。川床が周囲の住宅街より高いという常識外れの地形が、日本各地に実在する",
+   "hypothesis_hook": "六甲や湖南の花崗岩山地の風化と土砂流出、堤防のかさ上げの繰り返しが川床を押し上げた。そこに後から線路と住宅が来たため、川の下をくぐる形になった",
+   "primary_sources_hint": "国土地理院 標高タイル・色別標高図・旧版空中写真、迅速測図、国土数値情報（河川・鉄道）、国土交通省の河川整備資料、市史",
+   "novelty_reason": "形式が直近のsingle_deep_dive/versus/boundaryと異なるmulti_city_list。「川床が街より高い」断面図は1枚で謎が解ける。神戸の見えない川とは逆に『見えているのに高い川』で切り口が違う。",
+   "format_type": "multi_city_list",
+   "genre": "ranking_list",
+   "hook_angle": "hidden_terrain_trap",
+   "reveal_layers": [
+    "elevation",
+    "hydrology",
+    "old_map",
+    "transport"
+   ],
+   "featured_places": [
+    "芦屋川",
+    "住吉川",
+    "石屋川",
+    "旧草津川",
+    "大沙川"
+   ],
+   "key_question": "なぜ日本各地で川が街より高くなり、電車がその下をくぐるのか。5つの川に共通する地形と歴史の法則は何か。",
+   "thumbnail_hook": "電車が川の下をくぐる？",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 4,
+    "map_reveal": 5,
+    "relatability": 4,
+    "verifiability": 5,
+    "freshness": 3
+   }
+  },
+  {
+   "title": "なぜ噴火する火山の目の前に59万人？ 桜島と向き合う県都・鹿児島の地形",
+   "theme_slug": "kagoshima-sakurajima-city",
+   "region": "九州南部（鹿児島県）",
+   "target_place": "鹿児島県鹿児島市・桜島",
+   "core_paradox": "市街地から約4kmの活火山を前に、県都が59万人を抱えて発展してきた",
+   "hypothesis_hook": "シラス台地に挟まれた狭い海沿いの平地に城下町と港が集中し、大正噴火で陸続きになった桜島とも共存する構造が都市を形づくった",
+   "primary_sources_hint": "国土地理院 標高・火山土地条件図・旧版空中写真、気象庁 火山記録、国勢調査、鹿児島市史",
+   "novelty_reason": "極限立地×大都市は直近で未使用の切り口。ただし九州は直近地域に近く鮮度は中程度。",
+   "format_type": "single_deep_dive",
+   "genre": "why_paradox",
+   "hook_angle": "extreme_site_big_city",
+   "reveal_layers": [
+    "elevation",
+    "aerial_old_new",
+    "statistics"
+   ],
+   "featured_places": [
+    "鹿児島市",
+    "桜島"
+   ],
+   "key_question": "なぜ県都は噴火する火山の目の前に、これだけの人口を集められたのか。",
+   "thumbnail_hook": "火山の目の前に59万人",
+   "scores": {
+    "gap": 5,
+    "myth_bust": 3,
+    "map_reveal": 4,
+    "relatability": 4,
+    "verifiability": 5,
+    "freshness": 3
+   }
+  },
+  {
+   "title": "なぜ県庁所在地・福島より郡山の方が人口が多い？ 33万人と28万人を分けた疎水と線路",
+   "theme_slug": "koriyama-vs-fukushima",
+   "region": "東北（福島県）",
+   "target_place": "福島県郡山市・福島市",
+   "core_paradox": "県庁所在地の福島市より、県内の商都・郡山市の方が人口が多い",
+   "hypothesis_hook": "明治の安積疏水による開拓と、東北本線と磐越西線の結節が郡山を押し上げ、福島は県庁機能に比べて平地が限られた",
+   "primary_sources_hint": "国勢調査、国土地理院 標高・旧版地形図、国土数値情報（鉄道）、安積疏水の公的資料、市史",
+   "novelty_reason": "東北南部は直近地域と離れて新鮮。ただしversus形式が直近に2本あり減点。",
+   "format_type": "versus_compare",
+   "genre": "versus",
+   "hook_angle": "counterintuitive_stat",
+   "reveal_layers": [
+    "hydrology",
+    "transport",
+    "statistics",
+    "elevation"
+   ],
+   "featured_places": [
+    "郡山市",
+    "福島市"
+   ],
+   "key_question": "県庁所在地の福島ではなく、なぜ郡山が県内最大の都市になったのか。",
+   "thumbnail_hook": "県都より郡山が多い？",
+   "scores": {
+    "gap": 5,
+    "myth_bust": 4,
+    "map_reveal": 4,
+    "relatability": 4,
+    "verifiability": 4,
+    "freshness": 3
+   }
+  },
+  {
+   "title": "なぜ県庁所在地なのに新幹線が来ない？ 津・奈良・和歌山・松江・徳島 地図で見る「素通り」5都市",
+   "theme_slug": "capitals-without-shinkansen-5",
+   "region": "全国（近畿・中国・四国）",
+   "target_place": "津市・奈良市・和歌山市・松江市・徳島市",
+   "core_paradox": "県庁所在地なのに、新幹線の駅がない都市が複数ある",
+   "hypothesis_hook": "整備新幹線計画の路線選定や、既存幹線との並行、地形の制約が分かれ目になった",
+   "primary_sources_hint": "国土数値情報（鉄道）、全国新幹線鉄道整備法の基本計画、国勢調査、国土地理院 地図",
+   "novelty_reason": "インフラ分岐は直近未使用。ただし孤立新幹線駅5選と近く、計画史の検証負荷も高い。",
+   "format_type": "multi_city_list",
+   "genre": "infrastructure_fork",
+   "hook_angle": "infrastructure_fork",
+   "reveal_layers": [
+    "transport",
+    "statistics",
+    "elevation"
+   ],
+   "featured_places": [
+    "津市",
+    "奈良市",
+    "和歌山市",
+    "松江市",
+    "徳島市"
+   ],
+   "key_question": "県庁所在地でありながら新幹線の駅を持てない都市には、どんな共通点があるのか。",
+   "thumbnail_hook": "県都に新幹線が来ない",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 3,
+    "map_reveal": 3,
+    "relatability": 4,
+    "verifiability": 3,
+    "freshness": 3
+   }
+  },
+  {
+   "title": "なぜ京都の南の巨大な池は消えた？ 巨椋池が田んぼに変わった昭和の干拓",
+   "theme_slug": "ogura-pond-kyoto-vanished",
+   "region": "近畿（京都府南部）",
+   "target_place": "京都府京都市伏見区・宇治市・久御山町（巨椋池跡）",
+   "core_paradox": "京都盆地の南に周囲約16kmの池があったのに、昭和の干拓で農地と住宅地になり、地図から消えた",
+   "hypothesis_hook": "桂川・宇治川・木津川の合流点にあたる低地だったため洪水と水害が続き、宇治川の付け替えと干拓で池は姿を消した",
+   "primary_sources_hint": "迅速測図、旧版地形図、国土地理院 色別標高図・旧版空中写真、国土交通省 淀川の資料、市史",
+   "novelty_reason": "消えた湖は過去に八郎潟ほか5選あり、鮮度は低め。京都近郊で地図の新旧比較の絵は強い。",
+   "format_type": "single_deep_dive",
+   "genre": "hidden_terrain",
+   "hook_angle": "vanished_place",
+   "reveal_layers": [
+    "old_map",
+    "aerial_old_new",
+    "hydrology",
+    "elevation"
+   ],
+   "featured_places": [
+    "巨椋池跡",
+    "宇治市",
+    "久御山町"
+   ],
+   "key_question": "京都のすぐ南にあった巨大な池は、なぜ昭和に姿を消したのか。",
+   "thumbnail_hook": "京都南の池が消えた",
+   "scores": {
+    "gap": 4,
+    "myth_bust": 3,
+    "map_reveal": 5,
+    "relatability": 3,
+    "verifiability": 4,
+    "freshness": 2
+   }
+  }
+ ],
+ "selected_index": 0,
+ "selected_theme": {
+  "title": "なぜ電車は川の底をくぐる？ 住宅街より高い「天井川」5選 地図の断面で見える法則",
+  "theme_slug": "tenjogawa-train-tunnel-5",
+  "region": "近畿（阪神間・滋賀）",
+  "target_place": "芦屋川・住吉川・石屋川（兵庫県）、旧草津川・大沙川（滋賀県）",
+  "core_paradox": "鉄道や道路が「川の下」をトンネルでくぐる。川床が周囲の住宅街より高いという常識外れの地形が、日本各地に実在する",
+  "key_question": "なぜ日本各地で川が街より高くなり、電車がその下をくぐるのか。5つの川に共通する地形と歴史の法則は何か。",
+  "format_type": "multi_city_list",
+  "hook_angle": "hidden_terrain_trap",
+  "genre": "ranking_list",
+  "reveal_layers": [
+   "elevation",
+   "hydrology",
+   "old_map",
+   "transport"
+  ],
+  "featured_places": [
+   "芦屋川",
+   "住吉川",
+   "石屋川",
+   "旧草津川",
+   "大沙川"
+  ],
+  "thumbnail_hook": "電車が川の下をくぐる？"
+ },
+ "ranking": [
+  {
+   "index": 0,
+   "title": "なぜ電車は川の底をくぐる？ 住宅街より高い「天井川」5選 地図の断面で見える法則",
+   "score": 28.2
+  },
+  {
+   "index": 2,
+   "title": "なぜ県庁所在地・福島より郡山の方が人口が多い？ 33万人と28万人を分けた疎水と線路",
+   "score": 25.55
+  },
+  {
+   "index": 1,
+   "title": "なぜ噴火する火山の目の前に59万人？ 桜島と向き合う県都・鹿児島の地形",
+   "score": 25.05
+  },
+  {
+   "index": 3,
+   "title": "なぜ県庁所在地なのに新幹線が来ない？ 津・奈良・和歌山・松江・徳島 地図で見る「素通り」5都市",
+   "score": 23.35
+  },
+  {
+   "index": 4,
+   "title": "なぜ京都の南の巨大な池は消えた？ 巨椋池が田んぼに変わった昭和の干拓",
+   "score": 22.05
+  }
+ ]
+}

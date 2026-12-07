@@ -1,0 +1,284 @@
+{
+ "badge_text": "5選",
+ "bottom_impact": "2.5万人の街も消えた",
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "color_scheme": "yellow_red",
+ "concept": "map_focus",
+ "ctr_estimate": 8,
+ "ctr_reason": "都内村と2.5万人街の水没を全国ピン地図で直感表示",
+ "emphasis_word": "2.5万人",
+ "illustration_elements": {
+  "compare_items": [
+   {
+    "highlight": true,
+    "icon": "building",
+    "label": "大夕張(北海道)",
+    "lat": 43.095,
+    "lon": 142.088,
+    "position": "auto",
+    "scale": "large",
+    "tag_text": "2.5万人"
+   },
+   {
+    "highlight": false,
+    "icon": "house",
+    "label": "田子倉(福島)",
+    "lat": 37.31,
+    "lon": 139.286,
+    "position": "auto",
+    "scale": "small",
+    "tag_text": "約50戸"
+   },
+   {
+    "highlight": true,
+    "icon": "house",
+    "label": "小河内(東京)",
+    "lat": 35.792,
+    "lon": 139.048,
+    "position": "auto",
+    "scale": "medium",
+    "tag_text": "945世帯"
+   },
+   {
+    "highlight": false,
+    "icon": "house",
+    "label": "徳山(岐阜)",
+    "lat": 35.655,
+    "lon": 136.502,
+    "position": "auto",
+    "scale": "medium",
+    "tag_text": "全8集落"
+   }
+  ],
+  "highlight_region_name": "夕張市",
+  "motif": "bullseye_pins",
+  "neighbor_labels": [
+   "大夕張",
+   "小河内村",
+   "徳山村"
+  ],
+  "pointer_arrow": false
+ },
+ "map_callout": "全国5つのダム湖底",
+ "question_mark_accent": true,
+ "rationale": "全国に散らばる主要な水没街を明るい標高図上の番号ピンで俯瞰させ、北海道から東京・岐阜まで広がる地理的共通点と2.5万人の規模感を同時に伝える王道案。",
+ "selected_scene_id": "s03_clues",
+ "text_layout": "outlined",
+ "top_hook": "なぜ東京や北海道で",
+ "variant_id": "v1",
+ "visual_style": "illustrated_map",
+ "variants": [
+  {
+   "badge_text": "5選",
+   "bottom_impact": "2.5万人の街も消えた",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "map_focus",
+   "ctr_estimate": 8,
+   "ctr_reason": "都内村と2.5万人街の水没を全国ピン地図で直感表示",
+   "emphasis_word": "2.5万人",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "building",
+      "label": "大夕張(北海道)",
+      "lat": 43.095,
+      "lon": 142.088,
+      "position": "auto",
+      "scale": "large",
+      "tag_text": "2.5万人"
+     },
+     {
+      "highlight": false,
+      "icon": "house",
+      "label": "田子倉(福島)",
+      "lat": 37.31,
+      "lon": 139.286,
+      "position": "auto",
+      "scale": "small",
+      "tag_text": "約50戸"
+     },
+     {
+      "highlight": true,
+      "icon": "house",
+      "label": "小河内(東京)",
+      "lat": 35.792,
+      "lon": 139.048,
+      "position": "auto",
+      "scale": "medium",
+      "tag_text": "945世帯"
+     },
+     {
+      "highlight": false,
+      "icon": "house",
+      "label": "徳山(岐阜)",
+      "lat": 35.655,
+      "lon": 136.502,
+      "position": "auto",
+      "scale": "medium",
+      "tag_text": "全8集落"
+     }
+    ],
+    "highlight_region_name": "夕張市",
+    "motif": "bullseye_pins",
+    "neighbor_labels": [
+     "大夕張",
+     "小河内村",
+     "徳山村"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "全国5つのダム湖底",
+   "question_mark_accent": true,
+   "rationale": "全国に散らばる主要な水没街を明るい標高図上の番号ピンで俯瞰させ、北海道から東京・岐阜まで広がる地理的共通点と2.5万人の規模感を同時に伝える王道案。",
+   "selected_scene_id": "s03_clues",
+   "text_layout": "outlined",
+   "top_hook": "なぜ東京や北海道で",
+   "variant_id": "v1",
+   "visual_style": "illustrated_map"
+  },
+  {
+   "badge_text": "消えた街",
+   "bottom_impact": "都内2800人も湖底へ",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "gold_white",
+   "concept": "illustration_compare",
+   "ctr_estimate": 7,
+   "ctr_reason": "都内2800人と北海道2.5万人の規模対比カードで疑問を誘う",
+   "emphasis_word": "2800人",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "house",
+      "label": "東京都奥多摩町",
+      "lat": 35.792,
+      "lon": 139.048,
+      "position": "left",
+      "scale": "medium",
+      "tag_text": "2,800人"
+     },
+     {
+      "highlight": true,
+      "icon": "building",
+      "label": "北海道夕張市",
+      "lat": 43.095,
+      "lon": 142.088,
+      "position": "right",
+      "scale": "large",
+      "tag_text": "25,516人"
+     },
+     {
+      "highlight": false,
+      "icon": "house",
+      "label": "岐阜県揖斐川町",
+      "lat": 35.655,
+      "lon": 136.502,
+      "position": "auto",
+      "scale": "small",
+      "tag_text": "全8集落"
+     }
+    ],
+    "highlight_region_name": "奥多摩町",
+    "motif": "compare_buildings",
+    "neighbor_labels": [
+     "旧小河内村",
+     "大夕張",
+     "旧徳山村"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "奥多摩湖 945世帯",
+   "question_mark_accent": true,
+   "rationale": "「無人の山奥が沈む」という通説に対し、東京の2,800人・北海道の25,516人・岐阜の全8集落という規模カードを並べて数値のギャップを強調する対比案。",
+   "selected_scene_id": "s33_ch5_chart",
+   "text_layout": "outlined",
+   "top_hook": "山奥の村だけじゃない",
+   "variant_id": "v2",
+   "visual_style": "illustrated_compare"
+  },
+  {
+   "badge_text": "都内の村",
+   "bottom_impact": "2800人も湖底へ沈む",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "hook_banner",
+   "ctr_estimate": 8,
+   "ctr_reason": "東京にも湖底に沈んだ村がある意外性を白赤バナーで強調",
+   "emphasis_word": "2800人",
+   "illustration_elements": {
+    "highlight_region_name": "奥多摩町",
+    "motif": "region_highlight",
+    "neighbor_labels": [
+     "小河内ダム",
+     "奥多摩湖"
+    ],
+    "pointer_arrow": true
+   },
+   "map_callout": "奥多摩町 旧小河内村",
+   "question_mark_accent": true,
+   "rationale": "東京にも約2,800人が暮らした村が丸ごと湖底に沈んでいるという最も意外性の高いフックを白赤2段バナーで強く打ち出す案。",
+   "selected_scene_id": "s10_ch2_aerial",
+   "text_layout": "banner",
+   "top_hook": "なぜ東京都内の村まで",
+   "variant_id": "v3",
+   "visual_style": "banner_impact"
+  }
+ ],
+ "recommended_index": 0,
+ "youtube_titles": {
+  "options": [
+   {
+    "pattern": "list",
+    "rationale": "冒頭で東京の村と北海道の炭鉱街という条件の落差を示し、新旧航空写真で辿る5選企画の全体像を40字で端的に伝えている。",
+    "title": "なぜ東京の村や北海道の炭鉱街まで？ 新旧航空写真で辿るダムに沈んだ日本の街5選"
+   },
+   {
+    "pattern": "contrast",
+    "rationale": "「日本の首都・東京」という常識的な肩書きと村の消滅という逆転を冒頭に置き、945世帯と大夕張の事実で補完している。",
+    "title": "なぜ日本の首都・東京の村まで湖底に沈んだのか？ 奥多摩945世帯と大夕張が消えた地形の法則"
+   },
+   {
+    "pattern": "number_gap",
+    "rationale": "冒頭10字以内に2万5,516人という具体的な数字ギャップを置き、川原湯・田子倉・徳山など実在の街名で郷愁と関心を引く。",
+    "title": "最盛期2万5,516人の街もダムの底へ、川原湯・田子倉・徳山など地図から消えた5つの街"
+   },
+   {
+    "pattern": "reveal",
+    "rationale": "「無人地帯だけが沈む」という誤解を冒頭で否定し、旧版地形図の重ね合わせで見える地形の法則という種明かしを予告する。",
+    "title": "ダムに沈むのは無人地帯だけではない、旧版地形図を重ねて見えた「街が消える谷」の共通点"
+   },
+   {
+    "pattern": "question",
+    "rationale": "岐阜県旧徳山村の全8集落廃村という具体事実から入り、なぜ人はダム予定地と同じ谷に住むのかという地理的問いへ導く。",
+    "title": "岐阜県旧徳山村は全8集落が廃村に、なぜ人はダム予定地と同じ谷に街を作ってきたのか"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

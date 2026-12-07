@@ -1,0 +1,714 @@
+{
+ "generated_at": "2026-12-06T14:27:59.270192+09:00",
+ "video_title": "なぜ江戸4位の大都市・金沢は46万人に？ 110万人仙台と120万人広島に抜かれた地形と鉄道",
+ "target_place": "石川県金沢市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29",
+    "s30",
+    "s31",
+    "s32",
+    "s33",
+    "s34",
+    "s35",
+    "s36",
+    "s37",
+    "s38",
+    "s39"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(36.5613, 136.6562), zoom=11"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "global",
+    "s04",
+    "s12",
+    "s23",
+    "s33",
+    "s37"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z11_36_56130_136_65620.png",
+   "notes": "zoom=11, center=(36.5613, 136.6562)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s07",
+    "s16",
+    "s20",
+    "s22",
+    "s27",
+    "s36",
+    "s38",
+    "s39"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s05",
+    "s06",
+    "s11",
+    "s32",
+    "s39"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "aerial_photo",
+   "title": "NASA VIIRS Black Marble（夜間光衛星タイル）",
+   "publisher_or_institution": "NASA EOSDIS GIBS",
+   "year": "",
+   "url": "https://earthdata.nasa.gov/gibs",
+   "license": "Public Domain (NASA EOSDIS GIBS)",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02",
+    "s28"
+   ],
+   "local_path": "04_assets/maps/gsi_viirs_black_marble_z5_36_20000_136_80000.png",
+   "notes": "VIIRS Black Marble mosaic"
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02",
+    "s28"
+   ],
+   "local_path": "04_assets/maps/nightlights_s02.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02",
+    "s03",
+    "s18",
+    "s26",
+    "s28",
+    "s30"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Night-light prefecture boundaries"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03",
+    "s18",
+    "s26"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z5_36_40000_137_00000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s04"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 金沢市"
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s05"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s06",
+    "s08",
+    "s10",
+    "s14",
+    "s17",
+    "s19",
+    "s24",
+    "s31",
+    "s34"
+   ],
+   "local_path": "04_assets/maps/gsi_shaded_relief_hydro_z12_36_58000_136_63000.png",
+   "notes": "Shaded relief hydrology composite"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 犀川"
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "modern_map",
+   "title": "国土地理院 最適化ベクトルタイル（海岸線 / experimental_bvmap coastline）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/vt.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s07",
+    "s20"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Coastline: 金沢〜内灘の砂丘海岸線"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s09",
+    "s13",
+    "s15",
+    "s21",
+    "s25",
+    "s29",
+    "s35"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z11_36_56130_136_65620.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_36_61300_136_60950.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "国勢調査報告（1920年〜2025年）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "1920-2025",
+   "url": "https://www.stat.go.jp/data/kokusei/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s17",
+    "s18",
+    "s23",
+    "s24",
+    "s25",
+    "s28",
+    "s29",
+    "s30",
+    "s32",
+    "s33",
+    "s34",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "1920年（第1回）、1950年、1970年、2020年確定値および2025年最新国勢調査における金沢市・仙台市・広島市の人口比較に使用。当時市域と現市域組替を区別して引用する。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "primary_document",
+   "title": "金沢市統計書・稿本金沢市史 市街編",
+   "publisher_or_institution": "金沢市（国立国会図書館デジタルコレクション公開資料）",
+   "year": "1871-1920",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s01",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s18",
+    "s32",
+    "s35",
+    "s36",
+    "s37",
+    "s39"
+   ],
+   "local_path": "",
+   "notes": "1871年（明治4年）の総人口123,363人、士族26,028人・卒族26,888人などの武家人口構成と、1889年（明治22年）市制施行時人口94,209人の裏付けに使用。; 1871年（明治4年）人口記録 / 武家が街の約半数を占めた構造",
+   "citation_text": "金沢市『金沢市統計書』『稿本金沢市史 市街編』（1871年記録）"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "modern_map",
+   "title": "地理院地図（色別標高図・陰影起伏図・空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2024",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s12",
+    "s20",
+    "s22",
+    "s26",
+    "s27",
+    "s30",
+    "s31",
+    "s33",
+    "s38",
+    "s39"
+   ],
+   "local_path": "",
+   "notes": "金沢の犀川・浅野川による扇状地地形、内灘砂丘・河北潟の海岸線、木ノ芽峠など北陸の山岳障壁、および仙台（仙台湾・七北田川）・広島（太田川デルタ）の地形比較の地図レイヤーに使用。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "local_history",
+   "title": "金沢港の概要・石川県港湾統計資料",
+   "publisher_or_institution": "国土交通省北陸地方整備局・石川県",
+   "year": "1970-2024",
+   "url": "https://www.pref.ishikawa.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s06",
+    "s07",
+    "s19",
+    "s22",
+    "s27",
+    "s29",
+    "s31",
+    "s38"
+   ],
+   "local_path": "",
+   "notes": "1963年三八豪雪による陸路寸断の記録、大野港・金石港の統合拡張から1970年の金沢港開港に至る経緯と北陸の港湾比較に使用。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "local_history",
+   "title": "広島市統計書・広島市の歴史統計資料",
+   "publisher_or_institution": "広島市",
+   "year": "1889-2025",
+   "url": "https://www.city.hiroshima.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02",
+    "s09",
+    "s14",
+    "s18",
+    "s19",
+    "s20",
+    "s23",
+    "s25",
+    "s26",
+    "s34"
+   ],
+   "local_path": "",
+   "notes": "広島市制施行時（1889年・83,387人）、千田貞暁による宇品港築港（1889年完成）、山陽鉄道広島駅開業（1894年）、1985年100万人突破の記録確認に使用。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "local_history",
+   "title": "仙台市統計書・仙台市の人口統計資料",
+   "publisher_or_institution": "仙台市",
+   "year": "1887-2025",
+   "url": "https://www.city.sendai.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s02",
+    "s09",
+    "s14",
+    "s18",
+    "s19",
+    "s21",
+    "s23",
+    "s25",
+    "s26",
+    "s34",
+    "s37"
+   ],
+   "local_path": "",
+   "notes": "仙台市制施行時（1889年・約8.6万人）、東北本線仙台駅開業（1887年）、1989年政令指定都市移行・100万人突破、2025年国勢調査1,096,146人の確認に使用。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "historical_map",
+   "title": "金沢城下町絵図・近世都市人口推計",
+   "publisher_or_institution": "金沢市歴史資料",
+   "year": "18世紀中頃〜幕末",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "primary_document",
+   "title": "明治・大正期の金沢市街と近代産業の発展",
+   "publisher_or_institution": "金沢市歴史資料",
+   "year": "1890年代〜1920年",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "statistics",
+   "title": "令和2年国勢調査 確定値報告",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2020年",
+   "url": "",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s32"
+   ],
+   "local_path": "",
+   "notes": "令和2年国勢調査確定値 / 仙台・広島の約4割という人口規模",
+   "citation_text": "総務省統計局「令和2年国勢調査」（2020年確定値）"
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "archival_photo",
+   "title": "Kanazawa Plan m.jpg",
+   "publisher_or_institution": "Fraxinus2 (Wikimedia Commons)",
+   "year": "2014",
+   "url": "https://commons.wikimedia.org/wiki/File:Kanazawa_Plan_m.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "04_assets/images/s08.jpg",
+   "notes": "資料・写真: Fraxinus2 / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "ai_illustration",
+   "title": "20190705 Kanazawa Castle-6.jpg",
+   "publisher_or_institution": "Balon Greyjoy (Wikimedia Commons)",
+   "year": "2019",
+   "url": "https://commons.wikimedia.org/wiki/File:20190705_Kanazawa_Castle-6.jpg",
+   "license": "CC0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s10"
+   ],
+   "local_path": "04_assets/images/s10_illustration.png",
+   "notes": "イラスト: Balon Greyjoy / Wikimedia Commons (CC0)"
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "archival_photo",
+   "title": "The Fourth High School Memorial Museum of Cultural Exchange Ishikawa.jpg",
+   "publisher_or_institution": "663highland (Wikimedia Commons)",
+   "year": "2009",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Fourth_High_School_Memorial_Museum_of_Cultural_Exchange_Ishikawa.jpg",
+   "license": "CC BY 2.5",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "04_assets/images/s15.jpg",
+   "notes": "資料・写真: 663highland / Wikimedia Commons (CC BY 2.5)"
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "archival_photo",
+   "title": "Kanazawa Station in Meiji era.JPG",
+   "publisher_or_institution": "Unknown authorUnknown author (Wikimedia Commons)",
+   "year": "1868",
+   "url": "https://commons.wikimedia.org/wiki/File:Kanazawa_Station_in_Meiji_era.JPG",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "04_assets/images/s16.jpg",
+   "notes": "資料・写真: Unknown authorUnknown author / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "archival_photo",
+   "title": "Flag of Japan, sightseeing boat on Matsushima Bay - Oct 25, 2022 (1).jpg",
+   "publisher_or_institution": "John Seb Barber (Wikimedia Commons)",
+   "year": "2022",
+   "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Japan,_sightseeing_boat_on_Matsushima_Bay_-_Oct_25,_2022_(1).jpg",
+   "license": "CC BY 2.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s21"
+   ],
+   "local_path": "04_assets/images/s21.jpg",
+   "notes": "資料・写真: John Seb Barber / Wikimedia Commons (CC BY 2.0)"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "archival_photo",
+   "title": "131109 Kanazawa Castle Kanazawa Ishikawa pref Japan15n.jpg",
+   "publisher_or_institution": "663highland (Wikimedia Commons)",
+   "year": "2013",
+   "url": "https://commons.wikimedia.org/wiki/File:131109_Kanazawa_Castle_Kanazawa_Ishikawa_pref_Japan15n.jpg",
+   "license": "CC BY 2.5",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s23"
+   ],
+   "local_path": "04_assets/images/s23.jpg",
+   "notes": "資料・写真: 663highland / Wikimedia Commons (CC BY 2.5)"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "archival_photo",
+   "title": "Hiroshima Peace Memorial Park, 20240817 1032 4210.jpg",
+   "publisher_or_institution": "Jakub Hałun (Wikimedia Commons)",
+   "year": "2024",
+   "url": "https://commons.wikimedia.org/wiki/File:Hiroshima_Peace_Memorial_Park,_20240817_1032_4210.jpg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s23"
+   ],
+   "local_path": "04_assets/images/s23_secondary.jpg",
+   "notes": "資料・写真: Jakub Hałun / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "ai_illustration",
+   "title": "山脈と峠に隔てられた北陸の平野と分散型港湾の構図イメージ",
+   "publisher_or_institution": "map-video-studio（模式図生成）",
+   "year": "",
+   "url": "",
+   "license": "Generated local schematic illustration",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s31"
+   ],
+   "local_path": "04_assets/images/s31_diagram.svg",
+   "notes": "模式図: ローカル図解生成 / 要約: Topographic editorial mechanism diagram of the Sea of Japan coast in Hokuriku region showing coastal plains separated by steep mountain rang"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "Tsuzumimon Gate in front of Kanazawa Station 20150120.JPG",
+   "publisher_or_institution": "そらみみ (Wikimedia Commons)",
+   "year": "2015",
+   "url": "https://commons.wikimedia.org/wiki/File:Tsuzumimon_Gate_in_front_of_Kanazawa_Station_20150120.JPG",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s35"
+   ],
+   "local_path": "04_assets/images/s35.jpg",
+   "notes": "資料・写真: そらみみ / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "archival_photo",
+   "title": "Onosho Waterway in Nagamachi Samurai District Apr 10, 2009.jpg",
+   "publisher_or_institution": "Douglas Perkins (Wikimedia Commons)",
+   "year": "2009",
+   "url": "https://commons.wikimedia.org/wiki/File:Onosho_Waterway_in_Nagamachi_Samurai_District_Apr_10,_2009.jpg",
+   "license": "CC BY-SA 2.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s36"
+   ],
+   "local_path": "04_assets/images/s36.jpg",
+   "notes": "資料・写真: Douglas Perkins / Wikimedia Commons (CC BY-SA 2.0)"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "archival_photo",
+   "title": "1 Chome Chūō, Aoba-ku, Sendai-shi, Miyagi-ken 980-0021, Japan - panoramio.jpg",
+   "publisher_or_institution": "taro gen (Wikimedia Commons)",
+   "year": "2012",
+   "url": "https://commons.wikimedia.org/wiki/File:1_Chome_Ch%C5%AB%C5%8D,_Aoba-ku,_Sendai-shi,_Miyagi-ken_980-0021,_Japan_-_panoramio.jpg",
+   "license": "CC BY 3.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s37"
+   ],
+   "local_path": "04_assets/images/s37.jpg",
+   "notes": "資料・写真: taro gen / Wikimedia Commons (CC BY 3.0)"
+  },
+  {
+   "source_id": "SRC-036",
+   "category": "archival_photo",
+   "title": "Fountain Kenrokuen Garden Kanazawa Japan.JPG",
+   "publisher_or_institution": "Original uploader was Jovandavid at en.wikipedia (Wikimedia Commons)",
+   "year": "2005",
+   "url": "https://commons.wikimedia.org/wiki/File:Fountain_Kenrokuen_Garden_Kanazawa_Japan.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "s37"
+   ],
+   "local_path": "04_assets/images/s37_secondary.jpg",
+   "notes": "資料・写真: Original uploader was Jovandavid at en.wikipedia / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-037",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-06",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "theme_title": "なぜ県都・福島より郡山の方が人口が多い？ 33万人と28万人を分けた水路と鉄道の差",
+ "theme_slug": "fukushima-vs-koriyama-reversal",
+ "target_place": "福島県福島市・郡山市",
+ "format_type": "versus_compare",
+ "hook_angle": "fallen_number_one",
+ "genre": "versus",
+ "region": "福島県（中通り）",
+ "last_completed_stage": "assets",
+ "updated_at": "2026-12-06T15:47:03.094956+09:00",
+ "featured_places": [
+  "福島県福島市",
+  "福島県郡山市"
+ ],
+ "target_duration_minutes": 12.0,
+ "duration_tier": "standard",
+ "llm_backend": "claude",
+ "scene_count": 29,
+ "narration_chars": 3153,
+ "estimated_duration_minutes": 10.5,
+ "script_warnings": [],
+ "image_count": 9,
+ "audio_count": 13,
+ "sources_count": 37,
+ "opening_timing": {
+  "cold_open_sec": 13.4,
+  "intro_sec": 48.9,
+  "intro_scenes": 4,
+  "chapter1_start_sec": 49.9,
+  "warnings": []
+ },
+ "audio_backend": "aivisspeech",
+ "total_duration_sec": 730.633,
+ "pronunciation_entries": 298,
+ "pronunciation_applied": [
+  "中條政恒",
+  "会津若松",
+  "内務卿",
+  "分水路",
+  "士族",
+  "大久保利通",
+  "奥羽山脈",
+  "奥羽本線",
+  "安積",
+  "安積野",
+  "岩越鉄道",
+  "常磐",
+  "浜通り",
+  "浜通りの平",
+  "猪苗代湖",
+  "疏水",
+  "磐越東線",
+  "磐越西線",
+  "米沢",
+  "郡山",
+  "開成山",
+  "開成社",
+  "飯野町",
+  "麓山の飛瀑",
+  "麓山公園"
+ ],
+ "shorts": [
+  {
+   "short_id": "short_01",
+   "title": "福島より郡山が4.5万人多い？県庁のない街の逆転 #Shorts",
+   "duration_sec": 38.767,
+   "out_dir": "<repo>\\runs\\20261206_fukushima-vs-koriyama-reversal\\out\\shorts\\short_01",
+   "rendered": false
+  },
+  {
+   "short_id": "short_02",
+   "title": "福島県の人口1位は郡山でも福島でもない？ #Shorts",
+   "duration_sec": 40.833,
+   "out_dir": "<repo>\\runs\\20261206_fukushima-vs-koriyama-reversal\\out\\shorts\\short_02",
+   "rendered": false
+  }
+ ],
+ "shorts_source": "llm_claude"
+}
