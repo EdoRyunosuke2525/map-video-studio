@@ -32,6 +32,11 @@ LINK_PENDING = "pending_main_video"
 LINK_FAILED = "failed"
 LINK_NOT_APPLICABLE = "not_applicable"
 
+PLAYLIST_ADDED = "added"
+PLAYLIST_ALREADY_PRESENT = "already_in_playlist"
+PLAYLIST_SKIPPED = "skipped"
+PLAYLIST_FAILED = "failed"
+
 
 def ledger_path(run_root: Path) -> Path:
     return run_root / LEDGER_NAME

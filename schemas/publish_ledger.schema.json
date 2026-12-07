@@ -50,7 +50,17 @@
           "type": "string",
           "enum": ["api_linked", "description_linked", "pending_main_video", "failed", "not_applicable"]
         },
-        "related_video_reason": { "type": "string" }
+        "related_video_reason": { "type": "string" },
+        "playlist_status": {
+          "type": "string",
+          "enum": ["added", "already_in_playlist", "skipped", "failed"]
+        },
+        "playlist_ids": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "playlist_key": { "type": "string" },
+        "playlist_error": { "type": "string" }
       },
       "required": ["kind"],
       "additionalProperties": false

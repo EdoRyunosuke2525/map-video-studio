@@ -797,6 +797,21 @@ youtube_upload:
     api_field_candidates: ["relatedVideoId", "relatedVideo", "shortsRelatedVideoId", "linkedVideoId"]
     description_link: true          # put https://www.youtube.com/watch?v=<main_video_id> in each Short's description
     relink_existing_shorts: true    # videos.update Shorts uploaded before the main videoId was known
+  playlists:
+    # Auto-add uploaded videos (main + Shorts) to a YouTube playlist via playlistItems.insert.
+    # Resolution order for main videos: explicit genre/hook_angle -> format_type -> title/metadata
+    # fallback heuristics -> default (empty string = skip). Shorts always use the `shorts` key.
+    enabled: true
+    check_existing: true            # call playlistItems.list before insert to avoid duplicates
+    backfill_existing: true         # on re-run, add already-uploaded videos that are not yet in a playlist
+    mapping:
+      versus_compare: "PLYl-XucxUXss"    # 2都市対比・人口逆転シリーズ
+      multi_city_list: "PLFJ_TTlUhvbs"   # 徹底比較・ランキング（〇選）
+      single_deep_dive: "PLB2SQvXGcnQc"  # 地形・水系・インフラの謎
+      infrastructure: "PLB2SQvXGcnQc"    # 地形・水系・インフラの謎
+      boundary_mystery: "PLKaum1QAVwLc"  # 県境・飛び地・境界ミステリー
+      shorts: "PLUvIYUbE4W30"            # ショート動画まとめ
+      default: ""                        # optional fallback playlist ID when unmatched (empty = skip)
   auth:
     client_secret_file: secrets/youtube_client_secret.json  # env YOUTUBE_CLIENT_SECRET_FILE overrides
     token_file: secrets/youtube_token.json                  # env YOUTUBE_TOKEN_FILE overrides

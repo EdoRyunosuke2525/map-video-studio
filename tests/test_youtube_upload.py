@@ -25,6 +25,7 @@ from src.stages.upload_stage import (
     clip_description,
     clip_tags,
     inject_main_url,
+    resolve_target_playlist,
     run_upload_stage,
     upload_settings,
 )
@@ -186,11 +187,21 @@ def test_redact_strips_tokens_and_secrets():
 
 
 class FakeYouTubeClient:
-    def __init__(self, related_field: tuple[str, str] | None = None, fail_kinds: set[str] | None = None) -> None:
+    def __init__(
+        self,
+        related_field: tuple[str, str] | None = None,
+        fail_kinds: set[str] | None = None,
+        existing_playlist_items: dict[str, list[str]] | None = None,
+        fail_playlists: set[str] | None = None,
+    ) -> None:
         self.calls: list[tuple[str, Any]] = []
         self.related = related_field
         self.fail_titles = fail_kinds or set()
+        self.fail_playlists = fail_playlists or set()
         self.videos: dict[str, dict[str, Any]] = {}
+        self.playlist_items: dict[str, list[str]] = {
+            k: list(v) for k, v in (existing_playlist_items or {}).items()
+        }
         self._n = 0
 
     def insert_video(self, video_path: Path, body: dict[str, Any], *, notify_subscribers: bool) -> dict[str, Any]:
@@ -223,8 +234,35 @@ class FakeYouTubeClient:
     def discovery_revision(self) -> str:
         return "20261104"
 
+    def list_playlists(self, *, max_results: int = 50) -> list[dict[str, Any]]:
+        self.calls.append(("list_playlists", max_results))
+        return [{"id": pid, "snippet": {"title": pid}} for pid in self.playlist_items]
+
+    def list_playlist_items(self, playlist_id: str, *, max_results: int = 50) -> list[dict[str, Any]]:
+        self.calls.append(("list_playlist_items", playlist_id))
+        return [
+            {"contentDetails": {"videoId": vid}, "snippet": {"resourceId": {"videoId": vid}}}
+            for vid in self.playlist_items.get(playlist_id, [])
+        ]
+
+    def add_video_to_playlist(
+        self,
+        playlist_id: str,
+        video_id: str,
+        *,
+        position: int | None = None,
+    ) -> dict[str, Any]:
+        self.calls.append(("playlist_insert", (playlist_id, video_id)))
+        if playlist_id in self.fail_playlists:
+            raise YouTubeUploadError(f"playlistItems.insert failed Bearer ya29.SECRET for {playlist_id}")
+        self.playlist_items.setdefault(playlist_id, []).append(video_id)
+        return {"id": f"PLI_{playlist_id}_{video_id}", "snippet": {"playlistId": playlist_id, "resourceId": {"videoId": video_id}}}
+
     def inserts(self) -> list[dict[str, Any]]:
         return [b for name, b in self.calls if name == "insert"]
+
+    def playlist_inserts(self) -> list[tuple[str, str]]:
+        return [pair for name, pair in self.calls if name == "playlist_insert"]
 
 
 @pytest.fixture()
@@ -730,3 +768,162 @@ def test_cli_schedule_flag_switches_to_publish_at(default_cfg, monkeypatch, caps
     assert '"privacy_status": "private"' in out and "T18:00:00+09:00" in out
     args = pipeline.build_parser().parse_args(["upload", "--run-id", "x", "--unlisted"])
     assert args.schedule is False
+
+
+# ------------------------------------------------------------------------------------------
+# Playlist auto-assignment
+# ------------------------------------------------------------------------------------------
+
+
+def _write_plan(rp: RunPaths, *, format_type: str = "", hook_angle: str = "", title: str = "テスト") -> None:
+    rp.plan_file.write_text(
+        json.dumps({"format_type": format_type, "hook_angle": hook_angle, "title": title}, ensure_ascii=False),
+        encoding="utf-8",
+    )
+
+
+def test_resolve_target_playlist_by_format_genre_and_fallback(cfg):
+    pl_cfg = upload_settings(cfg)["playlists"]
+    rp = make_run(cfg)
+
+    # Shorts always map to `shorts`
+    short_item = {"kind": "short_01", "meta": _short_meta(rp.run_id, "short_01", "テスト")}
+    pid, key, _ = resolve_target_playlist(rp, short_item, pl_cfg)
+    assert pid == pl_cfg["mapping"]["shorts"] and key == "shorts"
+
+    # Main: format_type mapping
+    main_item = {"kind": "main", "meta": {"title": "高松と松山の比較", "description": "", "tags": []}}
+    _write_plan(rp, format_type="versus_compare")
+    pid, key, _ = resolve_target_playlist(rp, main_item, pl_cfg)
+    assert pid == pl_cfg["mapping"]["versus_compare"] and key == "versus_compare"
+
+    _write_plan(rp, format_type="multi_city_list")
+    pid, key, _ = resolve_target_playlist(rp, main_item, pl_cfg)
+    assert pid == pl_cfg["mapping"]["multi_city_list"] and key == "multi_city_list"
+
+    _write_plan(rp, format_type="boundary_mystery")
+    pid, key, _ = resolve_target_playlist(rp, main_item, pl_cfg)
+    assert pid == pl_cfg["mapping"]["boundary_mystery"] and key == "boundary_mystery"
+
+    # single_deep_dive + infrastructure_fork hook_angle -> infrastructure
+    _write_plan(rp, format_type="single_deep_dive", hook_angle="infrastructure_fork")
+    pid, key, _ = resolve_target_playlist(rp, main_item, pl_cfg)
+    assert pid == pl_cfg["mapping"]["infrastructure"] and key == "infrastructure"
+
+    # Fallback heuristic when 01_plan.json is absent
+    rp.plan_file.unlink()
+    pid, key, _ = resolve_target_playlist(
+        rp, {"kind": "main", "meta": {"title": "日本の飛び地と県境ミステリー", "description": "", "tags": []}}, pl_cfg
+    )
+    assert pid == pl_cfg["mapping"]["boundary_mystery"] and key == "boundary_mystery"
+
+    pid, key, _ = resolve_target_playlist(
+        rp, {"kind": "main", "meta": {"title": "消えた湖5選の謎", "description": "", "tags": []}}, pl_cfg
+    )
+    assert pid == pl_cfg["mapping"]["multi_city_list"] and key == "multi_city_list"
+
+    # Disabled -> empty
+    pid, _key, reason = resolve_target_playlist(rp, main_item, {**pl_cfg, "enabled": False})
+    assert pid == "" and reason == "disabled"
+
+
+def test_upload_adds_main_and_shorts_to_playlists_and_avoids_duplicates(cfg):
+    rp = make_run(cfg)
+    _write_plan(rp, format_type="versus_compare")
+    pl_map = upload_settings(cfg)["playlists"]["mapping"]
+
+    client = FakeYouTubeClient()
+    summary = run_upload_stage(cfg, rp, client=client, now=NOW)
+
+    assert client.playlist_inserts() == [
+        (pl_map["versus_compare"], "VID00000001"),
+        (pl_map["shorts"], "VID00000002"),
+        (pl_map["shorts"], "VID00000003"),
+    ]
+    # list_playlist_items is cached per playlist within a run (1 call for main, 1 shared call for both Shorts)
+    list_calls = [pid for name, pid in client.calls if name == "list_playlist_items"]
+    assert list_calls == [pl_map["versus_compare"], pl_map["shorts"]]
+
+    ledger = load_ledger(rp.root, rp.run_id)
+    assert ledger["entries"]["main"]["playlist_status"] == "added"
+    assert ledger["entries"]["main"]["playlist_ids"] == [pl_map["versus_compare"]]
+    assert ledger["entries"]["main"]["playlist_key"] == "versus_compare"
+    assert ledger["entries"]["short_01"]["playlist_status"] == "added"
+    assert ledger["entries"]["short_01"]["playlist_ids"] == [pl_map["shorts"]]
+    assert validate_json(ledger, REPO / "schemas/publish_ledger.schema.json") == []
+    assert summary["items"][0]["playlist"] == f"added:{pl_map['versus_compare']}"
+
+    # Re-run: already recorded in ledger -> no duplicate playlist API calls
+    client2 = FakeYouTubeClient()
+    run_upload_stage(cfg, rp, client=client2, now=NOW)
+    assert client2.calls == []
+
+
+def test_upload_skips_insert_when_video_already_in_remote_playlist(cfg):
+    rp = make_run(cfg, shorts=0)
+    _write_plan(rp, format_type="boundary_mystery")
+    pl_id = upload_settings(cfg)["playlists"]["mapping"]["boundary_mystery"]
+
+    # Pre-seed remote playlist with the video ID FakeYouTubeClient will assign
+    client = FakeYouTubeClient(existing_playlist_items={pl_id: ["VID00000001"]})
+    summary = run_upload_stage(cfg, rp, client=client, now=NOW)
+    assert client.playlist_inserts() == []
+    ledger = load_ledger(rp.root, rp.run_id)
+    assert ledger["entries"]["main"]["playlist_status"] == "already_in_playlist"
+    assert ledger["entries"]["main"]["playlist_ids"] == [pl_id]
+    assert summary["items"][0]["playlist"] == f"already_in_playlist:{pl_id}"
+
+
+def test_playlist_failure_does_not_fail_upload_and_redacts_secrets(cfg):
+    rp = make_run(cfg, shorts=1)
+    _write_plan(rp, format_type="versus_compare")
+    pl_map = upload_settings(cfg)["playlists"]["mapping"]
+
+    client = FakeYouTubeClient(fail_playlists={pl_map["versus_compare"]})
+    summary = run_upload_stage(cfg, rp, client=client, now=NOW)
+
+    # Both videos succeeded even though the main video's playlist insert failed
+    assert [i["action"] for i in summary["items"]] == ["uploaded", "uploaded"]
+    ledger = load_ledger(rp.root, rp.run_id)
+    main_entry = ledger["entries"]["main"]
+    assert main_entry["status"] == "uploaded"
+    assert main_entry["playlist_status"] == "failed"
+    assert "ya29.SECRET" not in main_entry["playlist_error"]
+    assert "[REDACTED]" in main_entry["playlist_error"]
+    assert ledger["entries"]["short_01"]["playlist_status"] == "added"
+    assert validate_json(ledger, REPO / "schemas/publish_ledger.schema.json") == []
+
+
+def test_playlist_backfill_on_rerun_for_previously_uploaded_videos(cfg):
+    rp = make_run(cfg, shorts=1)
+    _write_plan(rp, format_type="multi_city_list")
+    pl_map = upload_settings(cfg)["playlists"]["mapping"]
+
+    cfg.raw["youtube_upload"]["playlists"]["enabled"] = False
+    first = FakeYouTubeClient()
+    run_upload_stage(cfg, rp, client=first, now=NOW)
+    assert first.playlist_inserts() == []
+
+    cfg.raw["youtube_upload"]["playlists"]["enabled"] = True
+    second = FakeYouTubeClient()
+    run_upload_stage(cfg, rp, client=second, now=NOW)
+    assert second.inserts() == []  # videos NOT re-uploaded
+    assert second.playlist_inserts() == [
+        (pl_map["multi_city_list"], "VID00000001"),
+        (pl_map["shorts"], "VID00000002"),
+    ]
+    ledger = load_ledger(rp.root, rp.run_id)
+    assert ledger["entries"]["main"]["playlist_status"] == "added"
+    assert ledger["entries"]["short_01"]["playlist_status"] == "added"
+
+
+def test_dry_run_previews_resolved_playlist(cfg):
+    rp = make_run(cfg, shorts=1)
+    _write_plan(rp, format_type="versus_compare")
+    pl_map = upload_settings(cfg)["playlists"]["mapping"]
+
+    summary = run_upload_stage(cfg, rp, dry_run=True, now=NOW)
+    assert summary["items"][0]["playlist_id"] == pl_map["versus_compare"]
+    assert summary["items"][0]["playlist_key"] == "versus_compare"
+    assert summary["items"][1]["playlist_id"] == pl_map["shorts"]
+    assert summary["items"][1]["playlist_key"] == "shorts"

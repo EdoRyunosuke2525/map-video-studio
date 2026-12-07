@@ -71,6 +71,18 @@ class YouTubeClient(Protocol):
 
     def related_video_field(self, candidates: list[str]) -> tuple[str, str] | None: ...
 
+    def list_playlists(self, *, max_results: int = 50) -> list[dict[str, Any]]: ...
+
+    def list_playlist_items(self, playlist_id: str, *, max_results: int = 50) -> list[dict[str, Any]]: ...
+
+    def add_video_to_playlist(
+        self,
+        playlist_id: str,
+        video_id: str,
+        *,
+        position: int | None = None,
+    ) -> dict[str, Any]: ...
+
 
 # ---------------------------------------------------------------------------------------------
 # Auth
@@ -259,6 +271,65 @@ class GoogleYouTubeClient:
 
     def update_video(self, body: dict[str, Any], parts: str) -> dict[str, Any]:
         return self._execute(self._service.videos().update(part=parts, body=body), "videos.update")
+
+    def list_playlists(self, *, max_results: int = 50) -> list[dict[str, Any]]:
+        """List playlists owned by the authenticated channel (paginated)."""
+        items: list[dict[str, Any]] = []
+        page_token: str | None = None
+        page_size = min(50, max(1, int(max_results)))
+        while True:
+            kwargs: dict[str, Any] = {
+                "part": "snippet,contentDetails,status",
+                "mine": True,
+                "maxResults": page_size,
+            }
+            if page_token:
+                kwargs["pageToken"] = page_token
+            res = self._execute(self._service.playlists().list(**kwargs), "playlists.list")
+            items.extend(res.get("items") or [])
+            page_token = res.get("nextPageToken")
+            if not page_token:
+                break
+        return items
+
+    def list_playlist_items(self, playlist_id: str, *, max_results: int = 50) -> list[dict[str, Any]]:
+        """List items currently inside a playlist (paginated)."""
+        items: list[dict[str, Any]] = []
+        page_token: str | None = None
+        page_size = min(50, max(1, int(max_results)))
+        while True:
+            kwargs: dict[str, Any] = {
+                "part": "snippet,contentDetails",
+                "playlistId": playlist_id,
+                "maxResults": page_size,
+            }
+            if page_token:
+                kwargs["pageToken"] = page_token
+            res = self._execute(self._service.playlistItems().list(**kwargs), "playlistItems.list")
+            items.extend(res.get("items") or [])
+            page_token = res.get("nextPageToken")
+            if not page_token:
+                break
+        return items
+
+    def add_video_to_playlist(
+        self,
+        playlist_id: str,
+        video_id: str,
+        *,
+        position: int | None = None,
+    ) -> dict[str, Any]:
+        """Insert a video into a YouTube playlist via ``playlistItems.insert``."""
+        snippet: dict[str, Any] = {
+            "playlistId": playlist_id,
+            "resourceId": {"kind": "youtube#video", "videoId": video_id},
+        }
+        if position is not None:
+            snippet["position"] = int(position)
+        return self._execute(
+            self._service.playlistItems().insert(part="snippet", body={"snippet": snippet}),
+            "playlistItems.insert",
+        )
 
     def related_video_field(self, candidates: list[str]) -> tuple[str, str] | None:
         """Look up a Shorts→long-form "related video" field in the live discovery document.

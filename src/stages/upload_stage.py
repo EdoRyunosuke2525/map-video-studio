@@ -21,6 +21,7 @@ from __future__ import annotations
 import copy
 import io
 import json
+import re
 from datetime import datetime
 from pathlib import Path
 from typing import Any, Callable
@@ -42,6 +43,10 @@ from src.youtube_ledger import (
     LINK_FAILED,
     LINK_NOT_APPLICABLE,
     LINK_PENDING,
+    PLAYLIST_ADDED,
+    PLAYLIST_ALREADY_PRESENT,
+    PLAYLIST_FAILED,
+    PLAYLIST_SKIPPED,
     STATUS_FAILED,
     STATUS_PLANNED,
     STATUS_UPLOADED,
@@ -91,6 +96,12 @@ DEFAULT_UPLOAD_SETTINGS: dict[str, Any] = {
         "description_link": True,
         "relink_existing_shorts": True,
     },
+    "playlists": {
+        "enabled": False,
+        "check_existing": True,
+        "backfill_existing": True,
+        "mapping": {},
+    },
     "auth": {},
 }
 
@@ -100,7 +111,10 @@ def upload_settings(cfg: PipelineConfig) -> dict[str, Any]:
     merged = copy.deepcopy(DEFAULT_UPLOAD_SETTINGS)
     for key, value in (raw or {}).items():
         if isinstance(value, dict) and isinstance(merged.get(key), dict):
-            merged[key] = {**merged[key], **value}
+            sub = {**merged[key], **value}
+            if key == "playlists" and isinstance(value.get("mapping"), dict):
+                sub["mapping"] = {str(k): str(v or "") for k, v in value["mapping"].items()}
+            merged[key] = sub
         elif value is not None:
             merged[key] = value
     return merged
@@ -355,6 +369,137 @@ def _write_back_metadata(cfg: PipelineConfig, item: dict[str, Any], fields: dict
 
 
 # ---------------------------------------------------------------------------------------------
+# Playlist resolution
+# ---------------------------------------------------------------------------------------------
+
+_GENRE_TO_PLAYLIST_KEYS: dict[str, tuple[str, ...]] = {
+    "versus": ("versus", "versus_compare"),
+    "ranking_list": ("ranking_list", "multi_city_list"),
+    "border_mystery": ("border_mystery", "boundary_mystery"),
+    "infrastructure_fork": ("infrastructure_fork", "infrastructure", "single_deep_dive"),
+    "hidden_terrain": ("hidden_terrain", "infrastructure", "single_deep_dive"),
+    "why_paradox": ("why_paradox", "single_deep_dive", "infrastructure"),
+    "rise_and_fall": ("rise_and_fall", "versus_compare", "single_deep_dive"),
+}
+
+_HOOK_TO_PLAYLIST_KEYS: dict[str, tuple[str, ...]] = {
+    "unnatural_border": ("boundary_mystery", "border_mystery"),
+    "infrastructure_fork": ("infrastructure", "infrastructure_fork"),
+}
+
+_TITLE_HEURISTIC_RULES: list[tuple[tuple[str, ...], re.Pattern[str]]] = [
+    (
+        ("boundary_mystery", "border_mystery"),
+        re.compile(r"県境|市境|都県境|府県境|飛び地|越県|境界ミステリー|境界線"),
+    ),
+    (
+        ("multi_city_list", "ranking_list"),
+        re.compile(r"[0-9０-９]+選|ランキング"),
+    ),
+    (
+        ("versus_compare", "versus"),
+        re.compile(r"(?i)\bvs\b|ＶＳ|より.+の方が|に抜かれた|を分けた.+差|対比|と.+の決定的な差"),
+    ),
+    (
+        ("infrastructure", "single_deep_dive"),
+        re.compile(r"新幹線|鉄道|港湾|ダム|低地|海抜|地下水|標高|三角州|インフラ|水路|洪水|湖底"),
+    ),
+]
+
+
+def _pick_mapped(mapping: dict[str, str], keys: tuple[str, ...] | list[str]) -> tuple[str, str]:
+    for key in keys:
+        pid = str(mapping.get(key) or "").strip()
+        if pid:
+            return pid, key
+    return "", ""
+
+
+def resolve_target_playlist(
+    run_paths: RunPaths,
+    item: dict[str, Any],
+    playlist_cfg: dict[str, Any] | None,
+) -> tuple[str, str, str]:
+    """Resolve ``(playlist_id, matched_key, reason)`` for a main video or Short.
+
+    Returns an empty ``playlist_id`` when playlist auto-add is disabled or no configured ID matches.
+    """
+    cfg = playlist_cfg or {}
+    if not cfg.get("enabled"):
+        return "", "", "disabled"
+    mapping = {str(k).strip(): str(v or "").strip() for k, v in (cfg.get("mapping") or {}).items() if str(k).strip()}
+    if not mapping:
+        return "", "", "no playlist mapping configured"
+
+    if item["kind"] != MAIN_KIND:
+        pid, key = _pick_mapped(mapping, ("shorts",))
+        if pid:
+            return pid, key, "shorts mapping"
+        return "", "shorts", "no playlist id configured for shorts"
+
+    plan = _load_json(run_paths.plan_file) or {}
+    run_meta = _load_json(run_paths.meta_file) or {}
+    meta = item.get("meta") or {}
+
+    format_type = str(plan.get("format_type") or run_meta.get("format_type") or "").strip()
+    hook_angle = str(plan.get("hook_angle") or run_meta.get("hook_angle") or "").strip()
+    genre = str(run_meta.get("genre") or plan.get("genre") or "").strip()
+    title = str(meta.get("title") or plan.get("title") or "")
+    summary = str(plan.get("theme_summary") or meta.get("description") or "")[:300]
+    tags = " ".join(str(t) for t in (meta.get("tags") or []))
+    combined = f"{title} {summary} {tags}"
+
+    # 1. Primary format_type (except single_deep_dive where genre/hook_angle may be more specific).
+    if format_type and format_type != "single_deep_dive":
+        pid, key = _pick_mapped(mapping, (format_type,))
+        if pid:
+            return pid, key, f"format_type={format_type}"
+
+    # 2. Genre / hook_angle lookup (covers infrastructure_fork / border_mystery / etc.).
+    if genre:
+        pid, key = _pick_mapped(mapping, _GENRE_TO_PLAYLIST_KEYS.get(genre, (genre,)))
+        if pid:
+            return pid, key, f"genre={genre}"
+    if hook_angle and hook_angle in _HOOK_TO_PLAYLIST_KEYS:
+        pid, key = _pick_mapped(mapping, _HOOK_TO_PLAYLIST_KEYS[hook_angle])
+        if pid:
+            return pid, key, f"hook_angle={hook_angle}"
+
+    # 3. single_deep_dive (and fallback to infrastructure if single_deep_dive is unset).
+    if format_type == "single_deep_dive":
+        pid, key = _pick_mapped(mapping, ("single_deep_dive", "infrastructure"))
+        if pid:
+            return pid, key, f"format_type={format_type}"
+
+    # 4. Title / metadata fallback heuristics (when plan metadata is absent or unmapped).
+    for keys, pattern in _TITLE_HEURISTIC_RULES:
+        if pattern.search(combined):
+            pid, key = _pick_mapped(mapping, keys)
+            if pid:
+                return pid, key, f"title/metadata heuristic ({key})"
+
+    # 5. Optional default fallback.
+    pid, key = _pick_mapped(mapping, ("default",))
+    if pid:
+        return pid, key, "default fallback"
+    return "", format_type or genre or "unmatched", "no matching playlist id configured"
+
+
+def _extract_playlist_video_ids(items: list[dict[str, Any]]) -> set[str]:
+    ids: set[str] = set()
+    for it in items or []:
+        if not isinstance(it, dict):
+            continue
+        vid = (
+            (it.get("contentDetails") or {}).get("videoId")
+            or ((it.get("snippet") or {}).get("resourceId") or {}).get("videoId")
+        )
+        if vid:
+            ids.add(str(vid))
+    return ids
+
+
+# ---------------------------------------------------------------------------------------------
 # Main entry
 # ---------------------------------------------------------------------------------------------
 
@@ -491,8 +636,26 @@ def run_upload_stage(
                 and settings.get("backfill_thumbnails", True)
             )
 
+        playlist_cfg = settings.get("playlists") or {}
+
+        def playlist_backfill(item: dict[str, Any], entry: dict[str, Any] | None) -> bool:
+            if not (playlist_cfg.get("enabled") and playlist_cfg.get("backfill_existing", True)):
+                return False
+            if not (entry and entry.get("video_id")):
+                return False
+            pid, _pkey, _preason = resolve_target_playlist(run_paths, item, playlist_cfg)
+            if not pid:
+                return False
+            recorded = set(entry.get("playlist_ids") or [])
+            if pid in recorded and entry.get("playlist_status") in {PLAYLIST_ADDED, PLAYLIST_ALREADY_PRESENT}:
+                return False
+            return True
+
         needs_api = not dry_run and any(
-            force or not is_uploaded(get_entry(ledger, it["kind"])) or thumbnail_backfill(it, get_entry(ledger, it["kind"]))
+            force
+            or not is_uploaded(get_entry(ledger, it["kind"]))
+            or thumbnail_backfill(it, get_entry(ledger, it["kind"]))
+            or playlist_backfill(it, get_entry(ledger, it["kind"]))
             for it in items
         )
         relink_candidates = [
@@ -548,6 +711,93 @@ def run_upload_stage(
                 record["thumbnail"] = f"failed: {msg}"
                 print(f"[upload] {kind}: thumbnail not set ({msg}); upload itself succeeded", flush=True)
 
+        playlist_items_cache: dict[str, set[str]] = {}
+
+        def apply_playlist(item: dict[str, Any], video_id: str, record: dict[str, Any]) -> None:
+            if not playlist_cfg.get("enabled"):
+                return
+            kind = item["kind"]
+            playlist_id, matched_key, reason = resolve_target_playlist(run_paths, item, playlist_cfg)
+            entry_now = get_entry(ledger, kind) or {}
+            existing_recorded = list(entry_now.get("playlist_ids") or [])
+            if not playlist_id:
+                update_entry(
+                    ledger,
+                    kind,
+                    playlist_status=PLAYLIST_SKIPPED,
+                    playlist_key=matched_key,
+                    playlist_error="",
+                )
+                record["playlist"] = f"skipped ({reason})"
+                return
+            if playlist_id in existing_recorded and entry_now.get("playlist_status") in {
+                PLAYLIST_ADDED,
+                PLAYLIST_ALREADY_PRESENT,
+            }:
+                record["playlist"] = f"already_in_playlist:{playlist_id}"
+                return
+
+            assert client is not None
+            try:
+                if playlist_cfg.get("check_existing", True) and hasattr(client, "list_playlist_items"):
+                    if playlist_id not in playlist_items_cache:
+                        playlist_items_cache[playlist_id] = _extract_playlist_video_ids(
+                            client.list_playlist_items(playlist_id)
+                        )
+                    if video_id in playlist_items_cache[playlist_id]:
+                        updated_ids = existing_recorded + ([playlist_id] if playlist_id not in existing_recorded else [])
+                        update_entry(
+                            ledger,
+                            kind,
+                            playlist_status=PLAYLIST_ALREADY_PRESENT,
+                            playlist_ids=updated_ids,
+                            playlist_key=matched_key,
+                            playlist_error="",
+                        )
+                        record["playlist"] = f"already_in_playlist:{playlist_id}"
+                        return
+
+                client.add_video_to_playlist(playlist_id, video_id)
+                if playlist_id in playlist_items_cache:
+                    playlist_items_cache[playlist_id].add(video_id)
+                updated_ids = existing_recorded + ([playlist_id] if playlist_id not in existing_recorded else [])
+                update_entry(
+                    ledger,
+                    kind,
+                    playlist_status=PLAYLIST_ADDED,
+                    playlist_ids=updated_ids,
+                    playlist_key=matched_key,
+                    playlist_error="",
+                )
+                record["playlist"] = f"added:{playlist_id}"
+                record["playlist_id"] = playlist_id
+                record["playlist_key"] = matched_key
+                print(f"[upload] {kind}: added to playlist {playlist_id} ({matched_key}: {reason})", flush=True)
+            except Exception as exc:  # noqa: BLE001 - never fail the upload on playlist assignment
+                err_reason = str(getattr(exc, "reason", "") or "")
+                msg = redact(exc)
+                if "alreadyinplaylist" in err_reason.lower() or "videoalreadyinplaylist" in msg.lower():
+                    updated_ids = existing_recorded + ([playlist_id] if playlist_id not in existing_recorded else [])
+                    update_entry(
+                        ledger,
+                        kind,
+                        playlist_status=PLAYLIST_ALREADY_PRESENT,
+                        playlist_ids=updated_ids,
+                        playlist_key=matched_key,
+                        playlist_error="",
+                    )
+                    record["playlist"] = f"already_in_playlist:{playlist_id}"
+                    return
+                update_entry(
+                    ledger,
+                    kind,
+                    playlist_status=PLAYLIST_FAILED,
+                    playlist_key=matched_key,
+                    playlist_error=msg,
+                )
+                record["playlist"] = f"failed: {msg}"
+                print(f"[upload] {kind}: playlist add failed ({msg}); upload itself succeeded", flush=True)
+
         short_index = 0
         for item in items:
             kind = item["kind"]
@@ -561,9 +811,15 @@ def run_upload_stage(
 
             if is_uploaded(entry) and not force:
                 record.update({"action": "skipped_already_uploaded", "video_id": entry["video_id"], "publish_at": entry.get("publish_at")})
+                changed = False
                 if not dry_run and thumbnail_backfill(item, entry):
                     # Uploaded before Shorts thumbnails were enabled (or the set failed): set it now.
                     apply_thumbnail(item, str(entry["video_id"]), record)
+                    changed = True
+                if not dry_run and playlist_backfill(item, entry):
+                    apply_playlist(item, str(entry["video_id"]), record)
+                    changed = True
+                if changed:
                     save()
                 summary["items"].append(record)
                 continue
@@ -599,6 +855,11 @@ def run_upload_stage(
                 record["main_video_id"] = link_main_id
             if dry_run:
                 record["action"] = "would_upload"
+                if playlist_cfg.get("enabled"):
+                    pid, pkey, preason = resolve_target_playlist(run_paths, item, playlist_cfg)
+                    record["playlist_id"] = pid
+                    record["playlist_key"] = pkey
+                    record["playlist_reason"] = preason
                 if kind != MAIN_KIND:
                     if link_main_id == "<main_video_id>":
                         record["related_video_status"] = "will_link_after_main_upload"
@@ -674,6 +935,11 @@ def run_upload_stage(
             # Thumbnail (non-fatal)
             if want_thumbnail(kind) and item.get("thumbnail"):
                 apply_thumbnail(item, video_id, record)
+                save()
+
+            # Playlist assignment (non-fatal)
+            if playlist_cfg.get("enabled"):
+                apply_playlist(item, video_id, record)
                 save()
 
             fields = {
@@ -767,6 +1033,7 @@ __all__ = [
     "build_video_body",
     "collect_upload_items",
     "inject_main_url",
+    "resolve_target_playlist",
     "run_upload_stage",
     "upload_settings",
 ]
