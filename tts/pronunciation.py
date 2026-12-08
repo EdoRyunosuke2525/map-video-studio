@@ -122,17 +122,32 @@ def load_dictionary_file(path: Path, source: str = "dictionary") -> list[Reading
     return entries
 
 
+_NOUN_OVERRIDE_KINDS = frozenset({"place", "person", "facility", "document", "term"})
+
+
 def entries_from_script(script_data: dict[str, Any] | None) -> list[ReadingEntry]:
-    """Convert `reading_overrides` from 02_script.json into entries (invalid ones are skipped)."""
+    """Convert `reading_overrides` from 02_script.json into entries (invalid ones are skipped).
+
+    Noun-like overrides containing hiragana は/へ (e.g. 「はりまへいや」「ひろはたちょう」) are
+    normalised to katakana so TTS engines never misparse internal は/へ as particles (ワ/エ).
+    """
     out: list[ReadingEntry] = []
     for item in (script_data or {}).get("reading_overrides") or []:
         if not isinstance(item, dict):
             continue
+        kind = str(item.get("kind") or "other")
+        reading = item.get("reading")
+        if (
+            isinstance(reading, str)
+            and kind in _NOUN_OVERRIDE_KINDS
+            and ("は" in reading or "へ" in reading)
+        ):
+            reading = hiragana_to_katakana(reading)
         entry = _entry_from_yaml(
             str(item.get("surface") or ""),
-            {"reading": item.get("reading")},
+            {"reading": reading},
             source="script",
-            kind=str(item.get("kind") or "other"),
+            kind=kind,
         )
         if entry is not None:
             out.append(entry)

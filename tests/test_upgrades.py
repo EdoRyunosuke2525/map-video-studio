@@ -274,6 +274,14 @@ def test_pronunciation_dictionary_core_places_and_guards() -> None:
         "横に開けた平野。窓を開けた。": "横にひらけた平野。窓を開けた。",
         "いわゆるDID人口、一点集中型。": "いわゆるディーアイディー人口、いってんしゅうちゅう型。",
         "日本有数の水城でした。": "日本ゆうすうのみずじろでした。",
+        # measured AivisSpeech misreadings in 20261206/20261208 runs
+        "神戸港と港町と旧港。": "コウベコウとミナトマチとキュウコウ。",
+        "中心市街地が空洞化。": "チュウシンシガイチが空洞化。",
+        "高潮の被害と湧水量の回復。": "タカシオの被害とユウスイリョウの回復。",
+        "山陰道と県境と戦前・戦後期。": "サンインドウとケンザカイとセンゼン・センゴキ。",
+        "外港として栄えた街。": "外港としてさかえた街。",
+        "新幹線が通って20年。学校に通って3年。": "新幹線がとおって20年。学校に通って3年。",
+        "神戸市北区や西区、南区と東区。港北区と城東区。": "こうべ市キタクやニシク、ミナミクとヒガシク。港北区と城東区。",
     }
     for src, expected in cases.items():
         result = d.apply(src)
@@ -286,11 +294,17 @@ def test_script_overrides_win_and_invalid_readings_are_ignored() -> None:
         "reading_overrides": [
             {"surface": "神戸", "reading": "かんべ", "kind": "place"},
             {"surface": "上川盆地", "reading": "カミカワボンチ"},
+            {"surface": "播磨平野", "reading": "はりまへいや", "kind": "place"},
+            {"surface": "広畑町", "reading": "ひろはたちょう", "kind": "place"},
             {"surface": "旭川", "reading": "Asahikawa"},
         ]
     }
     entries = entries_from_script(script)
-    assert {e.surface for e in entries} == {"神戸", "上川盆地"}
+    assert {e.surface for e in entries} == {"神戸", "上川盆地", "播磨平野", "広畑町"}
+    by_surface = {e.surface: e.reading for e in entries}
+    # hiragana は/へ inside noun overrides are normalised to katakana so TTS never reads them as ワ/エ
+    assert by_surface["播磨平野"] == "ハリマヘイヤ"
+    assert by_surface["広畑町"] == "ヒロハタチョウ"
     merged = PronunciationDictionary(merge_entries(load_dictionary_file(REPO / "config/pronunciation_dict.yaml"), entries))
     assert merged.apply("三重県の神戸。").text == "三重県のかんべ。"
     cfg = load_config(load_env=False)
