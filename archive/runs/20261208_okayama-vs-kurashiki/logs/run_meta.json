@@ -1,0 +1,79 @@
+{
+ "theme_title": "なぜ瀬戸内の要衝・岡山72万人に対し倉敷は47万人もいる？ 県都と並ぶ巨大工業都市を生んだ干拓と水島",
+ "theme_slug": "okayama-vs-kurashiki",
+ "target_place": "岡山県岡山市・倉敷市",
+ "format_type": "versus_compare",
+ "hook_angle": "",
+ "genre": "versus",
+ "region": "中国地方・岡山県（旧備前国・備中国／瀬戸内海沿岸）",
+ "last_completed_stage": "assets",
+ "updated_at": "2026-12-08T12:14:52.684550+09:00",
+ "featured_places": [
+  "岡山県岡山市",
+  "岡山県倉敷市"
+ ],
+ "target_duration_minutes": 12.0,
+ "duration_tier": "standard",
+ "llm_backend": "claude",
+ "scene_count": 29,
+ "narration_chars": 2734,
+ "estimated_duration_minutes": 9.1,
+ "script_warnings": [],
+ "image_count": 9,
+ "audio_count": 13,
+ "sources_count": 35,
+ "opening_timing": {
+  "cold_open_sec": 13.5,
+  "intro_sec": 51.0,
+  "intro_scenes": 4,
+  "chapter1_start_sec": 52.0,
+  "warnings": []
+ },
+ "audio_backend": "edge_tts",
+ "total_duration_sec": 652.7,
+ "pronunciation_entries": 303,
+ "pronunciation_applied": [
+  "31万5千石",
+  "三木行治",
+  "倉敷",
+  "備中",
+  "備前",
+  "児島",
+  "児島市",
+  "児島湖",
+  "児島湾",
+  "吉備の穴海",
+  "大原孫三郎",
+  "天領",
+  "新倉敷駅",
+  "旭川",
+  "水島",
+  "沖新田",
+  "津田永忠",
+  "玉島市",
+  "百間川",
+  "締切堤防",
+  "美観地区",
+  "藩庁",
+  "製造品出荷額等",
+  "高梁川",
+  "高炉"
+ ],
+ "shorts": [
+  {
+   "short_id": "short_01",
+   "title": "岡山72万人の隣に47万人の街。倉敷はなぜ大きい？ #Shorts",
+   "duration_sec": 48.433,
+   "out_dir": "<repo>\\runs\\20261208_okayama-vs-kurashiki\\out\\shorts\\short_01",
+   "rendered": false
+  },
+  {
+   "short_id": "short_02",
+   "title": "人口は岡山が25万人上。なのに倉敷が勝つものとは？ #Shorts",
+   "duration_sec": 48.633,
+   "out_dir": "<repo>\\runs\\20261208_okayama-vs-kurashiki\\out\\shorts\\short_02",
+   "rendered": false
+  }
+ ],
+ "shorts_source": "llm_claude"
+}

@@ -1,0 +1,2741 @@
+{
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "audio_backend": "edge_tts",
+ "total_duration_sec": 829.833,
+ "total_frames": 24895,
+ "intro_lead_in_sec": 1.0,
+ "intro_lead_in_frames": 30,
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 30,
+   "audio_file": "03_audio/s01.mp3",
+   "audio_duration_sec": 12.464,
+   "scene_duration_sec": 14.167,
+   "start_frame": 0,
+   "duration_frames": 425,
+   "subtitle_chunks": [
+    {
+     "text": "姫路は約51万8,000人。",
+     "start_frame": 30,
+     "end_frame": 136,
+     "highlight_tokens": [
+      "51万8,000人",
+      "149万5,000人",
+      "約3倍"
+     ]
+    },
+    {
+     "text": "同じ面積の神戸は、約149万5,000人。",
+     "start_frame": 136,
+     "end_frame": 294,
+     "highlight_tokens": [
+      "51万8,000人",
+      "149万5,000人",
+      "約3倍"
+     ]
+    },
+    {
+     "text": "なぜ約3倍もの差が開いたのでしょうか？",
+     "start_frame": 294,
+     "end_frame": 410,
+     "highlight_tokens": [
+      "51万8,000人",
+      "149万5,000人",
+      "約3倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s02.mp3",
+   "audio_duration_sec": 9.988,
+   "scene_duration_sec": 10.533,
+   "start_frame": 425,
+   "duration_frames": 316,
+   "subtitle_chunks": [
+    {
+     "text": "戦後の貿易港ブームで、神戸が抜いたと思われがちです。",
+     "start_frame": 0,
+     "end_frame": 161,
+     "highlight_tokens": [
+      "貿易港ブーム",
+      "神戸"
+     ]
+    },
+    {
+     "text": "でも、歴史をたどると違う景色が見えてきます。",
+     "start_frame": 161,
+     "end_frame": 306,
+     "highlight_tokens": [
+      "貿易港ブーム",
+      "神戸"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s03.mp3",
+   "audio_duration_sec": 12.052,
+   "scene_duration_sec": 12.6,
+   "start_frame": 741,
+   "duration_frames": 378,
+   "subtitle_chunks": [
+    {
+     "text": "実は1920年時点で、神戸は姫路の13.3倍でした。",
+     "start_frame": 0,
+     "end_frame": 192,
+     "highlight_tokens": [
+      "1920年",
+      "13.3倍",
+      "工業"
+     ]
+    },
+    {
+     "text": "さらに物差しを工業に変えると、",
+     "start_frame": 192,
+     "end_frame": 278,
+     "highlight_tokens": [
+      "1920年",
+      "13.3倍",
+      "工業"
+     ]
+    },
+    {
+     "text": "再び大小が入れ替わります。",
+     "start_frame": 278,
+     "end_frame": 368,
+     "highlight_tokens": [
+      "1920年",
+      "13.3倍",
+      "工業"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 0,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s04.mp3",
+   "audio_duration_sec": 11.008,
+   "scene_duration_sec": 11.567,
+   "start_frame": 1119,
+   "duration_frames": 347,
+   "subtitle_chunks": [
+    {
+     "text": "なぜ海辺の小さな村が選ばれ、姫路の県庁が消えたのか？",
+     "start_frame": 0,
+     "end_frame": 168,
+     "highlight_tokens": [
+      "県庁",
+      "平地"
+     ]
+    },
+    {
+     "text": "そしてなぜ、狭い神戸で平地まで広がったのでしょうか？",
+     "start_frame": 180,
+     "end_frame": 337,
+     "highlight_tokens": [
+      "県庁",
+      "平地"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s05.mp3",
+   "audio_duration_sec": 34.648,
+   "scene_duration_sec": 38.0,
+   "start_frame": 1466,
+   "duration_frames": 1140,
+   "subtitle_chunks": [
+    {
+     "text": "まず、2025年10月実施の国勢調査を見てみます。",
+     "start_frame": 84,
+     "end_frame": 258,
+     "highlight_tokens": [
+      "2025年10月",
+      "149万4,997人",
+      "51万8,311人",
+      "約97万7,000人",
+      "2.88倍"
+     ]
+    },
+    {
+     "text": "神戸市の人口は149万4,997人。",
+     "start_frame": 258,
+     "end_frame": 429,
+     "highlight_tokens": [
+      "2025年10月",
+      "149万4,997人",
+      "51万8,311人",
+      "約97万7,000人",
+      "2.88倍"
+     ]
+    },
+    {
+     "text": "2000年以来、",
+     "start_frame": 429,
+     "end_frame": 484,
+     "highlight_tokens": [
+      "2025年10月",
+      "149万4,997人",
+      "51万8,311人",
+      "約97万7,000人",
+      "2.88倍"
+     ]
+    },
+    {
+     "text": "25年ぶりに150万人を下回りました。",
+     "start_frame": 484,
+     "end_frame": 602,
+     "highlight_tokens": [
+      "2025年10月",
+      "149万4,997人",
+      "51万8,311人",
+      "約97万7,000人",
+      "2.88倍"
+     ]
+    },
+    {
+     "text": "一方の姫路市は51万8,311人で、",
+     "start_frame": 602,
+     "end_frame": 738,
+     "highlight_tokens": [
+      "2025年10月",
+      "149万4,997人",
+      "51万8,311人",
+      "約97万7,000人",
+      "2.88倍"
+     ]
+    },
+    {
+     "text": "両市とも人口減少の局面にあります。",
+     "start_frame": 738,
+     "end_frame": 858,
+     "highlight_tokens": [
+      "2025年10月",
+      "149万4,997人",
+      "51万8,311人",
+      "約97万7,000人",
+      "2.88倍"
+     ]
+    },
+    {
+     "text": "それでも、2つの市の間には約97万7,",
+     "start_frame": 858,
+     "end_frame": 966,
+     "highlight_tokens": [
+      "2025年10月",
+      "149万4,997人",
+      "51万8,311人",
+      "約97万7,000人",
+      "2.88倍"
+     ]
+    },
+    {
+     "text": "000人、",
+     "start_frame": 966,
+     "end_frame": 1004,
+     "highlight_tokens": [
+      "2025年10月",
+      "149万4,997人",
+      "51万8,311人",
+      "約97万7,000人",
+      "2.88倍"
+     ]
+    },
+    {
+     "text": "およそ2.88倍もの開きが定着しているのです。",
+     "start_frame": 1004,
+     "end_frame": 1130,
+     "highlight_tokens": [
+      "2025年10月",
+      "149万4,997人",
+      "51万8,311人",
+      "約97万7,000人",
+      "2.88倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s06.mp3",
+   "audio_duration_sec": 30.588,
+   "scene_duration_sec": 31.133,
+   "start_frame": 2606,
+   "duration_frames": 934,
+   "subtitle_chunks": [
+    {
+     "text": "さらに不思議なのが、市の広さです。",
+     "start_frame": 0,
+     "end_frame": 122,
+     "highlight_tokens": [
+      "556.93平方キロメートル",
+      "534.56平方キロメートル",
+      "東京ドームおよそ18杯分"
+     ]
+    },
+    {
+     "text": "国土交通省の面積調によると、",
+     "start_frame": 122,
+     "end_frame": 210,
+     "highlight_tokens": [
+      "556.93平方キロメートル",
+      "534.56平方キロメートル",
+      "東京ドームおよそ18杯分"
+     ]
+    },
+    {
+     "text": "神戸市の総面積は約556.93平方キロメートル。",
+     "start_frame": 210,
+     "end_frame": 379,
+     "highlight_tokens": [
+      "556.93平方キロメートル",
+      "534.56平方キロメートル",
+      "東京ドームおよそ18杯分"
+     ]
+    },
+    {
+     "text": "姫路市は約534.56平方キロメートルで、",
+     "start_frame": 379,
+     "end_frame": 507,
+     "highlight_tokens": [
+      "556.93平方キロメートル",
+      "534.56平方キロメートル",
+      "東京ドームおよそ18杯分"
+     ]
+    },
+    {
+     "text": "その差はわずか4パーセントほどしかありません。",
+     "start_frame": 507,
+     "end_frame": 624,
+     "highlight_tokens": [
+      "556.93平方キロメートル",
+      "534.56平方キロメートル",
+      "東京ドームおよそ18杯分"
+     ]
+    },
+    {
+     "text": "ほぼ同じ面積の器の中に、",
+     "start_frame": 624,
+     "end_frame": 686,
+     "highlight_tokens": [
+      "556.93平方キロメートル",
+      "534.56平方キロメートル",
+      "東京ドームおよそ18杯分"
+     ]
+    },
+    {
+     "text": "東京ドームおよそ18杯分の観客にあたる約97万7,",
+     "start_frame": 686,
+     "end_frame": 823,
+     "highlight_tokens": [
+      "556.93平方キロメートル",
+      "534.56平方キロメートル",
+      "東京ドームおよそ18杯分"
+     ]
+    },
+    {
+     "text": "000人もの差が生まれているのです。",
+     "start_frame": 823,
+     "end_frame": 924,
+     "highlight_tokens": [
+      "556.93平方キロメートル",
+      "534.56平方キロメートル",
+      "東京ドームおよそ18杯分"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s07.mp3",
+   "audio_duration_sec": 30.28,
+   "scene_duration_sec": 30.833,
+   "start_frame": 3540,
+   "duration_frames": 925,
+   "subtitle_chunks": [
+    {
+     "text": "地形図を並べると、違和感はさらに強まります。",
+     "start_frame": 0,
+     "end_frame": 144,
+     "highlight_tokens": [
+      "播磨平野",
+      "六甲山地",
+      "幅数キロ"
+     ]
+    },
+    {
+     "text": "姫路市の背後には、広大な播磨平野が広がっています。",
+     "start_frame": 144,
+     "end_frame": 303,
+     "highlight_tokens": [
+      "播磨平野",
+      "六甲山地",
+      "幅数キロ"
+     ]
+    },
+    {
+     "text": "対する神戸市は、急峻な六甲山地と大阪湾に挟まれ、",
+     "start_frame": 303,
+     "end_frame": 448,
+     "highlight_tokens": [
+      "播磨平野",
+      "六甲山地",
+      "幅数キロ"
+     ]
+    },
+    {
+     "text": "海岸沿いの平地は幅数キロしかありません。",
+     "start_frame": 448,
+     "end_frame": 566,
+     "highlight_tokens": [
+      "播磨平野",
+      "六甲山地",
+      "幅数キロ"
+     ]
+    },
+    {
+     "text": "地形の器だけで見れば、",
+     "start_frame": 566,
+     "end_frame": 629,
+     "highlight_tokens": [
+      "播磨平野",
+      "六甲山地",
+      "幅数キロ"
+     ]
+    },
+    {
+     "text": "大きな街を築きやすいのは姫路の方に見えます。",
+     "start_frame": 629,
+     "end_frame": 763,
+     "highlight_tokens": [
+      "播磨平野",
+      "六甲山地",
+      "幅数キロ"
+     ]
+    },
+    {
+     "text": "ところが実際の人口は、神戸が3倍近いのです。",
+     "start_frame": 763,
+     "end_frame": 915,
+     "highlight_tokens": [
+      "播磨平野",
+      "六甲山地",
+      "幅数キロ"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s08.mp3",
+   "audio_duration_sec": 35.244,
+   "scene_duration_sec": 36.067,
+   "start_frame": 4465,
+   "duration_frames": 1082,
+   "subtitle_chunks": [
+    {
+     "text": "ここで、戦後の港ブームという通説が崩れます。",
+     "start_frame": 0,
+     "end_frame": 151,
+     "highlight_tokens": [
+      "1920年",
+      "60万8,644人",
+      "4万5,750人",
+      "約13.3倍"
+     ]
+    },
+    {
+     "text": "1920年、大正9年の第1回国勢調査を見ると、",
+     "start_frame": 151,
+     "end_frame": 308,
+     "highlight_tokens": [
+      "1920年",
+      "60万8,644人",
+      "4万5,750人",
+      "約13.3倍"
+     ]
+    },
+    {
+     "text": "神戸市は60万8,644人、姫路市は4万5,",
+     "start_frame": 308,
+     "end_frame": 465,
+     "highlight_tokens": [
+      "1920年",
+      "60万8,644人",
+      "4万5,750人",
+      "約13.3倍"
+     ]
+    },
+    {
+     "text": "750人でした。",
+     "start_frame": 465,
+     "end_frame": 529,
+     "highlight_tokens": [
+      "1920年",
+      "60万8,644人",
+      "4万5,750人",
+      "約13.3倍"
+     ]
+    },
+    {
+     "text": "その差はなんと約13.3倍で、",
+     "start_frame": 529,
+     "end_frame": 603,
+     "highlight_tokens": [
+      "1920年",
+      "60万8,644人",
+      "4万5,750人",
+      "約13.3倍"
+     ]
+    },
+    {
+     "text": "差の約56万3,",
+     "start_frame": 603,
+     "end_frame": 653,
+     "highlight_tokens": [
+      "1920年",
+      "60万8,644人",
+      "4万5,750人",
+      "約13.3倍"
+     ]
+    },
+    {
+     "text": "000人は現在の姫路市全体の人口を上回ります。",
+     "start_frame": 653,
+     "end_frame": 797,
+     "highlight_tokens": [
+      "1920年",
+      "60万8,644人",
+      "4万5,750人",
+      "約13.3倍"
+     ]
+    },
+    {
+     "text": "つまり今の約2.88倍という差は、",
+     "start_frame": 797,
+     "end_frame": 896,
+     "highlight_tokens": [
+      "1920年",
+      "60万8,644人",
+      "4万5,750人",
+      "約13.3倍"
+     ]
+    },
+    {
+     "text": "戦後に広がったのではなく、",
+     "start_frame": 896,
+     "end_frame": 960,
+     "highlight_tokens": [
+      "1920年",
+      "60万8,644人",
+      "4万5,750人",
+      "約13.3倍"
+     ]
+    },
+    {
+     "text": "むしろ姫路が縮めた結果だったのです。",
+     "start_frame": 960,
+     "end_frame": 1064,
+     "highlight_tokens": [
+      "1920年",
+      "60万8,644人",
+      "4万5,750人",
+      "約13.3倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 1,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s09.mp3",
+   "audio_duration_sec": 35.196,
+   "scene_duration_sec": 35.9,
+   "start_frame": 5547,
+   "duration_frames": 1077,
+   "subtitle_chunks": [
+    {
+     "text": "しかも、",
+     "start_frame": 0,
+     "end_frame": 20,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "約250万4,336人",
+      "約74万1,089人",
+      "約3.38倍"
+     ]
+    },
+    {
+     "text": "通勤や通学の広がりを示す都市雇用圏で比べると、",
+     "start_frame": 20,
+     "end_frame": 163,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "約250万4,336人",
+      "約74万1,089人",
+      "約3.38倍"
+     ]
+    },
+    {
+     "text": "差はさらに開きます。",
+     "start_frame": 163,
+     "end_frame": 231,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "約250万4,336人",
+      "約74万1,089人",
+      "約3.38倍"
+     ]
+    },
+    {
+     "text": "2020年国勢調査基準で、",
+     "start_frame": 231,
+     "end_frame": 323,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "約250万4,336人",
+      "約74万1,089人",
+      "約3.38倍"
+     ]
+    },
+    {
+     "text": "神戸都市圏は全国6位の約250万4,336人。",
+     "start_frame": 323,
+     "end_frame": 501,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "約250万4,336人",
+      "約74万1,089人",
+      "約3.38倍"
+     ]
+    },
+    {
+     "text": "姫路都市圏は約74万1,089人で、",
+     "start_frame": 501,
+     "end_frame": 633,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "約250万4,336人",
+      "約74万1,089人",
+      "約3.38倍"
+     ]
+    },
+    {
+     "text": "その差は約3.38倍に拡大します。",
+     "start_frame": 633,
+     "end_frame": 750,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "約250万4,336人",
+      "約74万1,089人",
+      "約3.38倍"
+     ]
+    },
+    {
+     "text": "いったいなぜ、戦前の1920年時点で、",
+     "start_frame": 750,
+     "end_frame": 864,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "約250万4,336人",
+      "約74万1,089人",
+      "約3.38倍"
+     ]
+    },
+    {
+     "text": "神戸はすでに姫路の13倍以上もの",
+     "start_frame": 864,
+     "end_frame": 961,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "約250万4,336人",
+      "約74万1,089人",
+      "約3.38倍"
+     ]
+    },
+    {
+     "text": "巨大な人口を抱えていたのでしょうか？",
+     "start_frame": 961,
+     "end_frame": 1062,
+     "highlight_tokens": [
+      "都市雇用圏",
+      "約250万4,336人",
+      "約74万1,089人",
+      "約3.38倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s10.mp3",
+   "audio_duration_sec": 34.98,
+   "scene_duration_sec": 38.333,
+   "start_frame": 6624,
+   "duration_frames": 1150,
+   "subtitle_chunks": [
+    {
+     "text": "時計の針を江戸時代に戻すと、両者の立場は真逆でした。",
+     "start_frame": 84,
+     "end_frame": 248,
+     "highlight_tokens": [
+      "池田輝政",
+      "15万石",
+      "兵庫津",
+      "神戸村"
+     ]
+    },
+    {
+     "text": "池田輝政らが総構えの城下町を整えた姫路藩は、",
+     "start_frame": 248,
+     "end_frame": 388,
+     "highlight_tokens": [
+      "池田輝政",
+      "15万石",
+      "兵庫津",
+      "神戸村"
+     ]
+    },
+    {
+     "text": "表高約15万石。",
+     "start_frame": 388,
+     "end_frame": 468,
+     "highlight_tokens": [
+      "池田輝政",
+      "15万石",
+      "兵庫津",
+      "神戸村"
+     ]
+    },
+    {
+     "text": "藩領の人口は幕末期に約21万から22万人規模に達し、",
+     "start_frame": 468,
+     "end_frame": 634,
+     "highlight_tokens": [
+      "池田輝政",
+      "15万石",
+      "兵庫津",
+      "神戸村"
+     ]
+    },
+    {
+     "text": "城下町には数万人規模が集まっていました。",
+     "start_frame": 634,
+     "end_frame": 756,
+     "highlight_tokens": [
+      "池田輝政",
+      "15万石",
+      "兵庫津",
+      "神戸村"
+     ]
+    },
+    {
+     "text": "一方、今の神戸側にあった港町・兵庫津も",
+     "start_frame": 756,
+     "end_frame": 874,
+     "highlight_tokens": [
+      "池田輝政",
+      "15万石",
+      "兵庫津",
+      "神戸村"
+     ]
+    },
+    {
+     "text": "人口2万人超の要衝でしたが、",
+     "start_frame": 874,
+     "end_frame": 968,
+     "highlight_tokens": [
+      "池田輝政",
+      "15万石",
+      "兵庫津",
+      "神戸村"
+     ]
+    },
+    {
+     "text": "その東隣の神戸村は、",
+     "start_frame": 968,
+     "end_frame": 1032,
+     "highlight_tokens": [
+      "池田輝政",
+      "15万石",
+      "兵庫津",
+      "神戸村"
+     ]
+    },
+    {
+     "text": "小さな海辺の村々にすぎなかったのです。",
+     "start_frame": 1032,
+     "end_frame": 1140,
+     "highlight_tokens": [
+      "池田輝政",
+      "15万石",
+      "兵庫津",
+      "神戸村"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s11.mp3",
+   "audio_duration_sec": 32.196,
+   "scene_duration_sec": 32.733,
+   "start_frame": 7774,
+   "duration_frames": 982,
+   "subtitle_chunks": [
+    {
+     "text": "西国街道と北前船が交わる地域でも、",
+     "start_frame": 0,
+     "end_frame": 107,
+     "highlight_tokens": [
+      "西国街道",
+      "北前船",
+      "開国"
+     ]
+    },
+    {
+     "text": "行政と商業の中心は姫路と兵庫津にありました。",
+     "start_frame": 107,
+     "end_frame": 254,
+     "highlight_tokens": [
+      "西国街道",
+      "北前船",
+      "開国"
+     ]
+    },
+    {
+     "text": "海辺の小さな村落群だった神戸村は、",
+     "start_frame": 254,
+     "end_frame": 350,
+     "highlight_tokens": [
+      "西国街道",
+      "北前船",
+      "開国"
+     ]
+    },
+    {
+     "text": "当時の地図の中では目立たない存在だったのです。",
+     "start_frame": 350,
+     "end_frame": 484,
+     "highlight_tokens": [
+      "西国街道",
+      "北前船",
+      "開国"
+     ]
+    },
+    {
+     "text": "ところが、幕末から明治初頭にかけての開国が、",
+     "start_frame": 484,
+     "end_frame": 612,
+     "highlight_tokens": [
+      "西国街道",
+      "北前船",
+      "開国"
+     ]
+    },
+    {
+     "text": "この力関係を一瞬でひっくり返します。",
+     "start_frame": 612,
+     "end_frame": 727,
+     "highlight_tokens": [
+      "西国街道",
+      "北前船",
+      "開国"
+     ]
+    },
+    {
+     "text": "なぜ、歴史ある兵庫津ではなく、",
+     "start_frame": 727,
+     "end_frame": 814,
+     "highlight_tokens": [
+      "西国街道",
+      "北前船",
+      "開国"
+     ]
+    },
+    {
+     "text": "東隣の神戸村に近代都市の核が生まれたのでしょうか？",
+     "start_frame": 814,
+     "end_frame": 972,
+     "highlight_tokens": [
+      "西国街道",
+      "北前船",
+      "開国"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s12.mp3",
+   "audio_duration_sec": 32.196,
+   "scene_duration_sec": 32.733,
+   "start_frame": 8756,
+   "duration_frames": 982,
+   "subtitle_chunks": [
+    {
+     "text": "転機は1868年1月1日、",
+     "start_frame": 0,
+     "end_frame": 101,
+     "highlight_tokens": [
+      "1868年1月1日",
+      "兵庫開港",
+      "遠浅",
+      "外国人居留地"
+     ]
+    },
+    {
+     "text": "慶応3年12月7日の兵庫開港です。",
+     "start_frame": 101,
+     "end_frame": 240,
+     "highlight_tokens": [
+      "1868年1月1日",
+      "兵庫開港",
+      "遠浅",
+      "外国人居留地"
+     ]
+    },
+    {
+     "text": "従来の兵庫津は遠浅で、",
+     "start_frame": 240,
+     "end_frame": 315,
+     "highlight_tokens": [
+      "1868年1月1日",
+      "兵庫開港",
+      "遠浅",
+      "外国人居留地"
+     ]
+    },
+    {
+     "text": "小舟の艀による荷役が中心でした。",
+     "start_frame": 315,
+     "end_frame": 426,
+     "highlight_tokens": [
+      "1868年1月1日",
+      "兵庫開港",
+      "遠浅",
+      "外国人居留地"
+     ]
+    },
+    {
+     "text": "そこで、より水深を得やすい東側の神戸村一帯に、",
+     "start_frame": 426,
+     "end_frame": 559,
+     "highlight_tokens": [
+      "1868年1月1日",
+      "兵庫開港",
+      "遠浅",
+      "外国人居留地"
+     ]
+    },
+    {
+     "text": "外国人居留地と近代的な新港が整備されます。",
+     "start_frame": 559,
+     "end_frame": 708,
+     "highlight_tokens": [
+      "1868年1月1日",
+      "兵庫開港",
+      "遠浅",
+      "外国人居留地"
+     ]
+    },
+    {
+     "text": "大型の汽船が直接近づける海の深さが、",
+     "start_frame": 708,
+     "end_frame": 809,
+     "highlight_tokens": [
+      "1868年1月1日",
+      "兵庫開港",
+      "遠浅",
+      "外国人居留地"
+     ]
+    },
+    {
+     "text": "国際貿易の主役を兵庫津から",
+     "start_frame": 809,
+     "end_frame": 888,
+     "highlight_tokens": [
+      "1868年1月1日",
+      "兵庫開港",
+      "遠浅",
+      "外国人居留地"
+     ]
+    },
+    {
+     "text": "神戸側へと移し替えたのです。",
+     "start_frame": 888,
+     "end_frame": 972,
+     "highlight_tokens": [
+      "1868年1月1日",
+      "兵庫開港",
+      "遠浅",
+      "外国人居留地"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 2,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s13.mp3",
+   "audio_duration_sec": 32.1,
+   "scene_duration_sec": 32.633,
+   "start_frame": 9738,
+   "duration_frames": 979,
+   "subtitle_chunks": [
+    {
+     "text": "開港からわずか21年後の1889年4月1日、",
+     "start_frame": 0,
+     "end_frame": 151,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "13万4,704人",
+      "2万4,958人",
+      "約5.4倍",
+      "飾磨県"
+     ]
+    },
+    {
+     "text": "両市で同時に市制が施行されます。",
+     "start_frame": 151,
+     "end_frame": 261,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "13万4,704人",
+      "2万4,958人",
+      "約5.4倍",
+      "飾磨県"
+     ]
+    },
+    {
+     "text": "当時の記録を見ると、神戸市の人口は13万4,704人。",
+     "start_frame": 261,
+     "end_frame": 453,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "13万4,704人",
+      "2万4,958人",
+      "約5.4倍",
+      "飾磨県"
+     ]
+    },
+    {
+     "text": "対する姫路市は2万4,958人で、",
+     "start_frame": 453,
+     "end_frame": 575,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "13万4,704人",
+      "2万4,958人",
+      "約5.4倍",
+      "飾磨県"
+     ]
+    },
+    {
+     "text": "すでに約5.4倍の差がついていました。",
+     "start_frame": 575,
+     "end_frame": 692,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "13万4,704人",
+      "2万4,958人",
+      "約5.4倍",
+      "飾磨県"
+     ]
+    },
+    {
+     "text": "さらに、姫路を県庁とした飾磨県が消え、",
+     "start_frame": 692,
+     "end_frame": 802,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "13万4,704人",
+      "2万4,958人",
+      "約5.4倍",
+      "飾磨県"
+     ]
+    },
+    {
+     "text": "鉄道の起点までもが神戸に",
+     "start_frame": 802,
+     "end_frame": 872,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "13万4,704人",
+      "2万4,958人",
+      "約5.4倍",
+      "飾磨県"
+     ]
+    },
+    {
+     "text": "集まった決め手は何だったのでしょうか？",
+     "start_frame": 872,
+     "end_frame": 969,
+     "highlight_tokens": [
+      "1889年4月1日",
+      "13万4,704人",
+      "2万4,958人",
+      "約5.4倍",
+      "飾磨県"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s14.mp3",
+   "audio_duration_sec": 30.468,
+   "scene_duration_sec": 33.833,
+   "start_frame": 10717,
+   "duration_frames": 1015,
+   "subtitle_chunks": [
+    {
+     "text": "実は明治の初め、姫路にも県庁が置かれていました。",
+     "start_frame": 84,
+     "end_frame": 241,
+     "highlight_tokens": [
+      "1871年",
+      "飾磨県",
+      "1876年8月",
+      "兵庫県"
+     ]
+    },
+    {
+     "text": "1871年の廃藩置県で、",
+     "start_frame": 241,
+     "end_frame": 328,
+     "highlight_tokens": [
+      "1871年",
+      "飾磨県",
+      "1876年8月",
+      "兵庫県"
+     ]
+    },
+    {
+     "text": "播磨国一円を管轄する飾磨県が生まれ、",
+     "start_frame": 328,
+     "end_frame": 442,
+     "highlight_tokens": [
+      "1871年",
+      "飾磨県",
+      "1876年8月",
+      "兵庫県"
+     ]
+    },
+    {
+     "text": "姫路城周辺に県庁が置かれたのです。",
+     "start_frame": 442,
+     "end_frame": 557,
+     "highlight_tokens": [
+      "1871年",
+      "飾磨県",
+      "1876年8月",
+      "兵庫県"
+     ]
+    },
+    {
+     "text": "ところが1876年8月、",
+     "start_frame": 557,
+     "end_frame": 647,
+     "highlight_tokens": [
+      "1871年",
+      "飾磨県",
+      "1876年8月",
+      "兵庫県"
+     ]
+    },
+    {
+     "text": "飾磨県は兵庫県へ統合・編入されます。",
+     "start_frame": 647,
+     "end_frame": 783,
+     "highlight_tokens": [
+      "1871年",
+      "飾磨県",
+      "1876年8月",
+      "兵庫県"
+     ]
+    },
+    {
+     "text": "こうして県都の機能が神戸へ集約され、",
+     "start_frame": 783,
+     "end_frame": 879,
+     "highlight_tokens": [
+      "1871年",
+      "飾磨県",
+      "1876年8月",
+      "兵庫県"
+     ]
+    },
+    {
+     "text": "播磨と摂津を束ねる拠点が1つに定まりました。",
+     "start_frame": 879,
+     "end_frame": 1005,
+     "highlight_tokens": [
+      "1871年",
+      "飾磨県",
+      "1876年8月",
+      "兵庫県"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s15.mp3",
+   "audio_duration_sec": 28.068,
+   "scene_duration_sec": 28.633,
+   "start_frame": 11732,
+   "duration_frames": 859,
+   "subtitle_chunks": [
+    {
+     "text": "そこへ決定的な追い風をもたらしたのが鉄道です。",
+     "start_frame": 0,
+     "end_frame": 141,
+     "highlight_tokens": [
+      "1874年",
+      "2番目の官営鉄道",
+      "大阪から神戸"
+     ]
+    },
+    {
+     "text": "飾磨県統合より前の1874年、",
+     "start_frame": 141,
+     "end_frame": 238,
+     "highlight_tokens": [
+      "1874年",
+      "2番目の官営鉄道",
+      "大阪から神戸"
+     ]
+    },
+    {
+     "text": "日本で2番目の官営鉄道として",
+     "start_frame": 238,
+     "end_frame": 320,
+     "highlight_tokens": [
+      "1874年",
+      "2番目の官営鉄道",
+      "大阪から神戸"
+     ]
+    },
+    {
+     "text": "大阪から神戸までが開通しました。",
+     "start_frame": 320,
+     "end_frame": 417,
+     "highlight_tokens": [
+      "1874年",
+      "2番目の官営鉄道",
+      "大阪から神戸"
+     ]
+    },
+    {
+     "text": "この一本の線路が、",
+     "start_frame": 417,
+     "end_frame": 470,
+     "highlight_tokens": [
+      "1874年",
+      "2番目の官営鉄道",
+      "大阪から神戸"
+     ]
+    },
+    {
+     "text": "関西の陸上輸送と神戸港の国際海運を直接結びつけます。",
+     "start_frame": 470,
+     "end_frame": 648,
+     "highlight_tokens": [
+      "1874年",
+      "2番目の官営鉄道",
+      "大阪から神戸"
+     ]
+    },
+    {
+     "text": "ヒトとモノが神戸の港へ向かって流れ込む構造が、",
+     "start_frame": 648,
+     "end_frame": 771,
+     "highlight_tokens": [
+      "1874年",
+      "2番目の官営鉄道",
+      "大阪から神戸"
+     ]
+    },
+    {
+     "text": "この時点で固まったのです。",
+     "start_frame": 771,
+     "end_frame": 849,
+     "highlight_tokens": [
+      "1874年",
+      "2番目の官営鉄道",
+      "大阪から神戸"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s16.mp3",
+   "audio_duration_sec": 30.512,
+   "scene_duration_sec": 31.067,
+   "start_frame": 12591,
+   "duration_frames": 932,
+   "subtitle_chunks": [
+    {
+     "text": "さらに1888年1月、",
+     "start_frame": 0,
+     "end_frame": 74,
+     "highlight_tokens": [
+      "1888年1月",
+      "中上川彦次郎",
+      "藤田伝三郎",
+      "山陽鉄道会社",
+      "12月23日"
+     ]
+    },
+    {
+     "text": "中上川彦次郎や藤田伝三郎ら関西の実業家が、",
+     "start_frame": 74,
+     "end_frame": 213,
+     "highlight_tokens": [
+      "1888年1月",
+      "中上川彦次郎",
+      "藤田伝三郎",
+      "山陽鉄道会社",
+      "12月23日"
+     ]
+    },
+    {
+     "text": "神戸・兵庫に本社を置く山陽鉄道会社を設立します。",
+     "start_frame": 213,
+     "end_frame": 372,
+     "highlight_tokens": [
+      "1888年1月",
+      "中上川彦次郎",
+      "藤田伝三郎",
+      "山陽鉄道会社",
+      "12月23日"
+     ]
+    },
+    {
+     "text": "線路は11月に明石へ、",
+     "start_frame": 372,
+     "end_frame": 444,
+     "highlight_tokens": [
+      "1888年1月",
+      "中上川彦次郎",
+      "藤田伝三郎",
+      "山陽鉄道会社",
+      "12月23日"
+     ]
+    },
+    {
+     "text": "12月23日には早くも姫路まで開通し、",
+     "start_frame": 444,
+     "end_frame": 561,
+     "highlight_tokens": [
+      "1888年1月",
+      "中上川彦次郎",
+      "藤田伝三郎",
+      "山陽鉄道会社",
+      "12月23日"
+     ]
+    },
+    {
+     "text": "翌年には神戸駅で東海道線と直結しました。",
+     "start_frame": 561,
+     "end_frame": 696,
+     "highlight_tokens": [
+      "1888年1月",
+      "中上川彦次郎",
+      "藤田伝三郎",
+      "山陽鉄道会社",
+      "12月23日"
+     ]
+    },
+    {
+     "text": "結果として姫路は、神戸を起点に西へ延びる大動脈の",
+     "start_frame": 696,
+     "end_frame": 826,
+     "highlight_tokens": [
+      "1888年1月",
+      "中上川彦次郎",
+      "藤田伝三郎",
+      "山陽鉄道会社",
+      "12月23日"
+     ]
+    },
+    {
+     "text": "通過点へと位置づけが変わったのです。",
+     "start_frame": 826,
+     "end_frame": 922,
+     "highlight_tokens": [
+      "1888年1月",
+      "中上川彦次郎",
+      "藤田伝三郎",
+      "山陽鉄道会社",
+      "12月23日"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 3,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s17.mp3",
+   "audio_duration_sec": 27.828,
+   "scene_duration_sec": 28.533,
+   "start_frame": 13523,
+   "duration_frames": 856,
+   "subtitle_chunks": [
+    {
+     "text": "行政と鉄道が神戸へ集まったことで、",
+     "start_frame": 0,
+     "end_frame": 90,
+     "highlight_tokens": [
+      "六甲山と海",
+      "数キロの幅",
+      "150万人近い人口"
+     ]
+    },
+    {
+     "text": "1920年の13.3倍差という土台ができました。",
+     "start_frame": 90,
+     "end_frame": 249,
+     "highlight_tokens": [
+      "六甲山と海",
+      "数キロの幅",
+      "150万人近い人口"
+     ]
+    },
+    {
+     "text": "しかし、ここで大きな疑問が残ります。",
+     "start_frame": 249,
+     "end_frame": 377,
+     "highlight_tokens": [
+      "六甲山と海",
+      "数キロの幅",
+      "150万人近い人口"
+     ]
+    },
+    {
+     "text": "六甲山と海に挟まれた神戸の平地は、",
+     "start_frame": 377,
+     "end_frame": 483,
+     "highlight_tokens": [
+      "六甲山と海",
+      "数キロの幅",
+      "150万人近い人口"
+     ]
+    },
+    {
+     "text": "わずか数キロの幅しかありません。",
+     "start_frame": 483,
+     "end_frame": 575,
+     "highlight_tokens": [
+      "六甲山と海",
+      "数キロの幅",
+      "150万人近い人口"
+     ]
+    },
+    {
+     "text": "なぜ神戸は土地が尽きて成長が止まるどころか、",
+     "start_frame": 575,
+     "end_frame": 689,
+     "highlight_tokens": [
+      "六甲山と海",
+      "数キロの幅",
+      "150万人近い人口"
+     ]
+    },
+    {
+     "text": "今も150万人近い人口を抱え続けられたのでしょうか？",
+     "start_frame": 689,
+     "end_frame": 841,
+     "highlight_tokens": [
+      "六甲山と海",
+      "数キロの幅",
+      "150万人近い人口"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 4,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s18.mp3",
+   "audio_duration_sec": 26.912,
+   "scene_duration_sec": 30.267,
+   "start_frame": 14379,
+   "duration_frames": 908,
+   "subtitle_chunks": [
+    {
+     "text": "答えは、山を削り、",
+     "start_frame": 84,
+     "end_frame": 139,
+     "highlight_tokens": [
+      "山、海へ行く",
+      "高倉山",
+      "ベルトコンベヤと運搬船"
+     ]
+    },
+    {
+     "text": "海を埋めるという大胆な地形改造にありました。",
+     "start_frame": 139,
+     "end_frame": 279,
+     "highlight_tokens": [
+      "山、海へ行く",
+      "高倉山",
+      "ベルトコンベヤと運搬船"
+     ]
+    },
+    {
+     "text": "昭和戦後期の神戸市は、「山、",
+     "start_frame": 279,
+     "end_frame": 364,
+     "highlight_tokens": [
+      "山、海へ行く",
+      "高倉山",
+      "ベルトコンベヤと運搬船"
+     ]
+    },
+    {
+     "text": "海へ行く」を合言葉に大規模な事業へ踏み切ります。",
+     "start_frame": 364,
+     "end_frame": 509,
+     "highlight_tokens": [
+      "山、海へ行く",
+      "高倉山",
+      "ベルトコンベヤと運搬船"
+     ]
+    },
+    {
+     "text": "須磨区の高倉山などの丘陵地を",
+     "start_frame": 509,
+     "end_frame": 591,
+     "highlight_tokens": [
+      "山、海へ行く",
+      "高倉山",
+      "ベルトコンベヤと運搬船"
+     ]
+    },
+    {
+     "text": "削ってニュータウンを造り、",
+     "start_frame": 591,
+     "end_frame": 643,
+     "highlight_tokens": [
+      "山、海へ行く",
+      "高倉山",
+      "ベルトコンベヤと運搬船"
+     ]
+    },
+    {
+     "text": "出た土砂を長大なベルトコンベヤと",
+     "start_frame": 643,
+     "end_frame": 719,
+     "highlight_tokens": [
+      "山、海へ行く",
+      "高倉山",
+      "ベルトコンベヤと運搬船"
+     ]
+    },
+    {
+     "text": "運搬船で大阪湾へ運んで、",
+     "start_frame": 719,
+     "end_frame": 790,
+     "highlight_tokens": [
+      "山、海へ行く",
+      "高倉山",
+      "ベルトコンベヤと運搬船"
+     ]
+    },
+    {
+     "text": "海の上に新しい平地を築き上げたのです。",
+     "start_frame": 790,
+     "end_frame": 898,
+     "highlight_tokens": [
+      "山、海へ行く",
+      "高倉山",
+      "ベルトコンベヤと運搬船"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s19.mp3",
+   "audio_duration_sec": 30.756,
+   "scene_duration_sec": 31.3,
+   "start_frame": 15287,
+   "duration_frames": 939,
+   "subtitle_chunks": [
+    {
+     "text": "この事業で1981年に",
+     "start_frame": 0,
+     "end_frame": 77,
+     "highlight_tokens": [
+      "1981年",
+      "ポートアイランド",
+      "約833ヘクタール",
+      "東京ドームおよそ177個分"
+     ]
+    },
+    {
+     "text": "第1期約436ヘクタールが完成したのが、",
+     "start_frame": 77,
+     "end_frame": 201,
+     "highlight_tokens": [
+      "1981年",
+      "ポートアイランド",
+      "約833ヘクタール",
+      "東京ドームおよそ177個分"
+     ]
+    },
+    {
+     "text": "ポートアイランドです。",
+     "start_frame": 201,
+     "end_frame": 266,
+     "highlight_tokens": [
+      "1981年",
+      "ポートアイランド",
+      "約833ヘクタール",
+      "東京ドームおよそ177個分"
+     ]
+    },
+    {
+     "text": "その後の第2期なども",
+     "start_frame": 266,
+     "end_frame": 323,
+     "highlight_tokens": [
+      "1981年",
+      "ポートアイランド",
+      "約833ヘクタール",
+      "東京ドームおよそ177個分"
+     ]
+    },
+    {
+     "text": "含めた総面積は約833ヘクタール。",
+     "start_frame": 323,
+     "end_frame": 447,
+     "highlight_tokens": [
+      "1981年",
+      "ポートアイランド",
+      "約833ヘクタール",
+      "東京ドームおよそ177個分"
+     ]
+    },
+    {
+     "text": "東京ドームおよそ177個分もの平地を、",
+     "start_frame": 447,
+     "end_frame": 560,
+     "highlight_tokens": [
+      "1981年",
+      "ポートアイランド",
+      "約833ヘクタール",
+      "東京ドームおよそ177個分"
+     ]
+    },
+    {
+     "text": "海の上に新しく造り出しました。",
+     "start_frame": 560,
+     "end_frame": 658,
+     "highlight_tokens": [
+      "1981年",
+      "ポートアイランド",
+      "約833ヘクタール",
+      "東京ドームおよそ177個分"
+     ]
+    },
+    {
+     "text": "神戸市はさらに、",
+     "start_frame": 658,
+     "end_frame": 705,
+     "highlight_tokens": [
+      "1981年",
+      "ポートアイランド",
+      "約833ヘクタール",
+      "東京ドームおよそ177個分"
+     ]
+    },
+    {
+     "text": "六甲アイランドなどの人工島も次々と生み出し、",
+     "start_frame": 705,
+     "end_frame": 829,
+     "highlight_tokens": [
+      "1981年",
+      "ポートアイランド",
+      "約833ヘクタール",
+      "東京ドームおよそ177個分"
+     ]
+    },
+    {
+     "text": "港の空間を外側へ広げたのです。",
+     "start_frame": 829,
+     "end_frame": 929,
+     "highlight_tokens": [
+      "1981年",
+      "ポートアイランド",
+      "約833ヘクタール",
+      "東京ドームおよそ177個分"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s20.mp3",
+   "audio_duration_sec": 29.36,
+   "scene_duration_sec": 30.3,
+   "start_frame": 16226,
+   "duration_frames": 909,
+   "subtitle_chunks": [
+    {
+     "text": "1960年代の空中写真と現在の地図を重ねてみると",
+     "start_frame": 0,
+     "end_frame": 145,
+     "highlight_tokens": [
+      "重ねてみると",
+      "北区や西区",
+      "街に変えてしまった"
+     ]
+    },
+    {
+     "text": "——神戸がなぜ狭い土地で止まらなかったのか、",
+     "start_frame": 145,
+     "end_frame": 241,
+     "highlight_tokens": [
+      "重ねてみると",
+      "北区や西区",
+      "街に変えてしまった"
+     ]
+    },
+    {
+     "text": "一気に浮かび上がります。",
+     "start_frame": 241,
+     "end_frame": 319,
+     "highlight_tokens": [
+      "重ねてみると",
+      "北区や西区",
+      "街に変えてしまった"
+     ]
+    },
+    {
+     "text": "海側に人工島を広げただけでなく、",
+     "start_frame": 319,
+     "end_frame": 398,
+     "highlight_tokens": [
+      "重ねてみると",
+      "北区や西区",
+      "街に変えてしまった"
+     ]
+    },
+    {
+     "text": "神戸市は六甲山を越えた北西の丘陵地、",
+     "start_frame": 398,
+     "end_frame": 503,
+     "highlight_tokens": [
+      "重ねてみると",
+      "北区や西区",
+      "街に変えてしまった"
+     ]
+    },
+    {
+     "text": "今の北区や西区でも大規模な宅地開発を",
+     "start_frame": 503,
+     "end_frame": 605,
+     "highlight_tokens": [
+      "重ねてみると",
+      "北区や西区",
+      "街に変えてしまった"
+     ]
+    },
+    {
+     "text": "進めて市域に取り込みました。",
+     "start_frame": 605,
+     "end_frame": 689,
+     "highlight_tokens": [
+      "重ねてみると",
+      "北区や西区",
+      "街に変えてしまった"
+     ]
+    },
+    {
+     "text": "山を削り、海を埋め、",
+     "start_frame": 689,
+     "end_frame": 757,
+     "highlight_tokens": [
+      "重ねてみると",
+      "北区や西区",
+      "街に変えてしまった"
+     ]
+    },
+    {
+     "text": "山越えの丘陵まで街に変えてしまったのです。",
+     "start_frame": 757,
+     "end_frame": 887,
+     "highlight_tokens": [
+      "重ねてみると",
+      "北区や西区",
+      "街に変えてしまった"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s21.mp3",
+   "audio_duration_sec": 32.048,
+   "scene_duration_sec": 32.6,
+   "start_frame": 17135,
+   "duration_frames": 978,
+   "subtitle_chunks": [
+    {
+     "text": "冒頭で見た「総面積はほぼ互角」という数字を、",
+     "start_frame": 0,
+     "end_frame": 118,
+     "highlight_tokens": [
+      "可住地面積",
+      "約228.48平方キロメートル",
+      "約1.46倍"
+     ]
+    },
+    {
+     "text": "人が住める平地、可住地面積に切り替えましょう。",
+     "start_frame": 118,
+     "end_frame": 268,
+     "highlight_tokens": [
+      "可住地面積",
+      "約228.48平方キロメートル",
+      "約1.46倍"
+     ]
+    },
+    {
+     "text": "姫路市は1946年の合併や2006年の",
+     "start_frame": 268,
+     "end_frame": 391,
+     "highlight_tokens": [
+      "可住地面積",
+      "約228.48平方キロメートル",
+      "約1.46倍"
+     ]
+    },
+    {
+     "text": "北部4町編入を経ても、",
+     "start_frame": 391,
+     "end_frame": 457,
+     "highlight_tokens": [
+      "可住地面積",
+      "約228.48平方キロメートル",
+      "約1.46倍"
+     ]
+    },
+    {
+     "text": "山地や林野が多いため可住地面積は",
+     "start_frame": 457,
+     "end_frame": 547,
+     "highlight_tokens": [
+      "可住地面積",
+      "約228.48平方キロメートル",
+      "約1.46倍"
+     ]
+    },
+    {
+     "text": "約228.48平方キロメートルです。",
+     "start_frame": 547,
+     "end_frame": 658,
+     "highlight_tokens": [
+      "可住地面積",
+      "約228.48平方キロメートル",
+      "約1.46倍"
+     ]
+    },
+    {
+     "text": "対する神戸市は約333から336平方キロメートルと、",
+     "start_frame": 658,
+     "end_frame": 832,
+     "highlight_tokens": [
+      "可住地面積",
+      "約228.48平方キロメートル",
+      "約1.46倍"
+     ]
+    },
+    {
+     "text": "約1.46倍もの広さに逆転しています。",
+     "start_frame": 832,
+     "end_frame": 968,
+     "highlight_tokens": [
+      "可住地面積",
+      "約228.48平方キロメートル",
+      "約1.46倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 4,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s22.mp3",
+   "audio_duration_sec": 29.024,
+   "scene_duration_sec": 29.733,
+   "start_frame": 18113,
+   "duration_frames": 892,
+   "subtitle_chunks": [
+    {
+     "text": "さらに2025年国勢調査では、",
+     "start_frame": 0,
+     "end_frame": 90,
+     "highlight_tokens": [
+      "中央区",
+      "プラス3.0パーセント",
+      "兵庫区",
+      "灘区"
+     ]
+    },
+    {
+     "text": "神戸市全体が減る中でも、",
+     "start_frame": 90,
+     "end_frame": 159,
+     "highlight_tokens": [
+      "中央区",
+      "プラス3.0パーセント",
+      "兵庫区",
+      "灘区"
+     ]
+    },
+    {
+     "text": "開港の起点となった中央区がプラス3.0パーセント、",
+     "start_frame": 159,
+     "end_frame": 280,
+     "highlight_tokens": [
+      "中央区",
+      "プラス3.0パーセント",
+      "兵庫区",
+      "灘区"
+     ]
+    },
+    {
+     "text": "兵庫区がプラス2.3パーセント、",
+     "start_frame": 280,
+     "end_frame": 358,
+     "highlight_tokens": [
+      "中央区",
+      "プラス3.0パーセント",
+      "兵庫区",
+      "灘区"
+     ]
+    },
+    {
+     "text": "灘区もプラス0.2パーセントと",
+     "start_frame": 358,
+     "end_frame": 426,
+     "highlight_tokens": [
+      "中央区",
+      "プラス3.0パーセント",
+      "兵庫区",
+      "灘区"
+     ]
+    },
+    {
+     "text": "沿岸都心3区で人口増加が続いています。",
+     "start_frame": 426,
+     "end_frame": 549,
+     "highlight_tokens": [
+      "中央区",
+      "プラス3.0パーセント",
+      "兵庫区",
+      "灘区"
+     ]
+    },
+    {
+     "text": "人口も、都市圏も、可住地面積も神戸が上。",
+     "start_frame": 549,
+     "end_frame": 705,
+     "highlight_tokens": [
+      "中央区",
+      "プラス3.0パーセント",
+      "兵庫区",
+      "灘区"
+     ]
+    },
+    {
+     "text": "では、経済やものづくりでも神戸の",
+     "start_frame": 705,
+     "end_frame": 788,
+     "highlight_tokens": [
+      "中央区",
+      "プラス3.0パーセント",
+      "兵庫区",
+      "灘区"
+     ]
+    },
+    {
+     "text": "圧勝と言い切れるのでしょうか？",
+     "start_frame": 788,
+     "end_frame": 877,
+     "highlight_tokens": [
+      "中央区",
+      "プラス3.0パーセント",
+      "兵庫区",
+      "灘区"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 5,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s23.mp3",
+   "audio_duration_sec": 32.292,
+   "scene_duration_sec": 35.633,
+   "start_frame": 19005,
+   "duration_frames": 1069,
+   "subtitle_chunks": [
+    {
+     "text": "ここで、",
+     "start_frame": 84,
+     "end_frame": 106,
+     "highlight_tokens": [
+      "1946年",
+      "飾磨市や広畑町、網干町",
+      "播磨臨海工業地帯",
+      "約2.88倍"
+     ]
+    },
+    {
+     "text": "冒頭でお約束した「もう一つの物差し」の出番です。",
+     "start_frame": 106,
+     "end_frame": 266,
+     "highlight_tokens": [
+      "1946年",
+      "飾磨市や広畑町、網干町",
+      "播磨臨海工業地帯",
+      "約2.88倍"
+     ]
+    },
+    {
+     "text": "実は戦後の姫路は、",
+     "start_frame": 266,
+     "end_frame": 324,
+     "highlight_tokens": [
+      "1946年",
+      "飾磨市や広畑町、網干町",
+      "播磨臨海工業地帯",
+      "約2.88倍"
+     ]
+    },
+    {
+     "text": "ただ人口差をつけられ続けたわけではありません。",
+     "start_frame": 324,
+     "end_frame": 449,
+     "highlight_tokens": [
+      "1946年",
+      "飾磨市や広畑町、網干町",
+      "播磨臨海工業地帯",
+      "約2.88倍"
+     ]
+    },
+    {
+     "text": "1946年、旧姫路市が飾磨市や広畑町、",
+     "start_frame": 449,
+     "end_frame": 584,
+     "highlight_tokens": [
+      "1946年",
+      "飾磨市や広畑町、網干町",
+      "播磨臨海工業地帯",
+      "約2.88倍"
+     ]
+    },
+    {
+     "text": "網干町などと大合併し、",
+     "start_frame": 584,
+     "end_frame": 650,
+     "highlight_tokens": [
+      "1946年",
+      "飾磨市や広畑町、網干町",
+      "播磨臨海工業地帯",
+      "約2.88倍"
+     ]
+    },
+    {
+     "text": "播磨臨海工業地帯の拠点を取り込みました。",
+     "start_frame": 650,
+     "end_frame": 786,
+     "highlight_tokens": [
+      "1946年",
+      "飾磨市や広畑町、網干町",
+      "播磨臨海工業地帯",
+      "約2.88倍"
+     ]
+    },
+    {
+     "text": "重化学工業の集積によって、",
+     "start_frame": 786,
+     "end_frame": 863,
+     "highlight_tokens": [
+      "1946年",
+      "飾磨市や広畑町、網干町",
+      "播磨臨海工業地帯",
+      "約2.88倍"
+     ]
+    },
+    {
+     "text": "戦前13.3倍あった人口差を",
+     "start_frame": 863,
+     "end_frame": 950,
+     "highlight_tokens": [
+      "1946年",
+      "飾磨市や広畑町、網干町",
+      "播磨臨海工業地帯",
+      "約2.88倍"
+     ]
+    },
+    {
+     "text": "約2.88倍まで押し戻したのです。",
+     "start_frame": 950,
+     "end_frame": 1059,
+     "highlight_tokens": [
+      "1946年",
+      "飾磨市や広畑町、網干町",
+      "播磨臨海工業地帯",
+      "約2.88倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s24.mp3",
+   "audio_duration_sec": 35.36,
+   "scene_duration_sec": 35.9,
+   "start_frame": 20074,
+   "duration_frames": 1077,
+   "subtitle_chunks": [
+    {
+     "text": "その底力は、製造業の数字にはっきりと表れています。",
+     "start_frame": 0,
+     "end_frame": 171,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "約3兆4,090億円",
+      "約1兆9,911億円",
+      "約1.7から1.8倍"
+     ]
+    },
+    {
+     "text": "令和3年、2021年の経済センサスによると、",
+     "start_frame": 171,
+     "end_frame": 299,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "約3兆4,090億円",
+      "約1兆9,911億円",
+      "約1.7から1.8倍"
+     ]
+    },
+    {
+     "text": "製造品出荷額等は神戸市が約3兆4,",
+     "start_frame": 299,
+     "end_frame": 413,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "約3兆4,090億円",
+      "約1兆9,911億円",
+      "約1.7から1.8倍"
+     ]
+    },
+    {
+     "text": "090億円に対し、姫路市も約1兆9,",
+     "start_frame": 413,
+     "end_frame": 533,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "約3兆4,090億円",
+      "約1兆9,911億円",
+      "約1.7から1.8倍"
+     ]
+    },
+    {
+     "text": "911億円に達します。",
+     "start_frame": 533,
+     "end_frame": 614,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "約3兆4,090億円",
+      "約1兆9,911億円",
+      "約1.7から1.8倍"
+     ]
+    },
+    {
+     "text": "2023年の調査でも約3兆8,",
+     "start_frame": 614,
+     "end_frame": 721,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "約3兆4,090億円",
+      "約1兆9,911億円",
+      "約1.7から1.8倍"
+     ]
+    },
+    {
+     "text": "401億円対約2兆983億円と、",
+     "start_frame": 721,
+     "end_frame": 844,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "約3兆4,090億円",
+      "約1兆9,911億円",
+      "約1.7から1.8倍"
+     ]
+    },
+    {
+     "text": "人口の2.88倍差よりずっと小さい約1.7から",
+     "start_frame": 844,
+     "end_frame": 975,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "約3兆4,090億円",
+      "約1兆9,911億円",
+      "約1.7から1.8倍"
+     ]
+    },
+    {
+     "text": "1.8倍の差にとどまっています。",
+     "start_frame": 975,
+     "end_frame": 1067,
+     "highlight_tokens": [
+      "製造品出荷額等",
+      "約3兆4,090億円",
+      "約1兆9,911億円",
+      "約1.7から1.8倍"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s25.mp3",
+   "audio_duration_sec": 31.884,
+   "scene_duration_sec": 32.433,
+   "start_frame": 21151,
+   "duration_frames": 973,
+   "subtitle_chunks": [
+    {
+     "text": "ここで2021年の製造品出荷額等を",
+     "start_frame": 0,
+     "end_frame": 101,
+     "highlight_tokens": [
+      "約224万円",
+      "約375万円",
+      "約1.68倍",
+      "再逆転"
+     ]
+    },
+    {
+     "text": "2020年国勢調査の人口で割り、",
+     "start_frame": 101,
+     "end_frame": 201,
+     "highlight_tokens": [
+      "約224万円",
+      "約375万円",
+      "約1.68倍",
+      "再逆転"
+     ]
+    },
+    {
+     "text": "住民1人あたりで計算してみます。",
+     "start_frame": 201,
+     "end_frame": 296,
+     "highlight_tokens": [
+      "約224万円",
+      "約375万円",
+      "約1.68倍",
+      "再逆転"
+     ]
+    },
+    {
+     "text": "すると神戸市の約224万円に対し、",
+     "start_frame": 296,
+     "end_frame": 410,
+     "highlight_tokens": [
+      "約224万円",
+      "約375万円",
+      "約1.68倍",
+      "再逆転"
+     ]
+    },
+    {
+     "text": "姫路市は約375万円。",
+     "start_frame": 410,
+     "end_frame": 513,
+     "highlight_tokens": [
+      "約224万円",
+      "約375万円",
+      "約1.68倍",
+      "再逆転"
+     ]
+    },
+    {
+     "text": "姫路市が神戸市を約1.68倍も上回り、",
+     "start_frame": 513,
+     "end_frame": 639,
+     "highlight_tokens": [
+      "約224万円",
+      "約375万円",
+      "約1.68倍",
+      "再逆転"
+     ]
+    },
+    {
+     "text": "立場が逆転するのです。",
+     "start_frame": 639,
+     "end_frame": 715,
+     "highlight_tokens": [
+      "約224万円",
+      "約375万円",
+      "約1.68倍",
+      "再逆転"
+     ]
+    },
+    {
+     "text": "冒頭で予告した「物差しを変えた再逆転」の答えが、",
+     "start_frame": 715,
+     "end_frame": 850,
+     "highlight_tokens": [
+      "約224万円",
+      "約375万円",
+      "約1.68倍",
+      "再逆転"
+     ]
+    },
+    {
+     "text": "まさにこのものづくりの生産力にありました。",
+     "start_frame": 850,
+     "end_frame": 963,
+     "highlight_tokens": [
+      "約224万円",
+      "約375万円",
+      "約1.68倍",
+      "再逆転"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 5,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s26.mp3",
+   "audio_duration_sec": 29.912,
+   "scene_duration_sec": 30.467,
+   "start_frame": 22124,
+   "duration_frames": 914,
+   "subtitle_chunks": [
+    {
+     "text": "2020年の国勢調査で、",
+     "start_frame": 0,
+     "end_frame": 71,
+     "highlight_tokens": [
+      "約156万4,000人",
+      "102.5パーセント",
+      "約4万7,000人",
+      "8.8パーセント"
+     ]
+    },
+    {
+     "text": "神戸市の昼間人口は約156万4,000人、",
+     "start_frame": 71,
+     "end_frame": 201,
+     "highlight_tokens": [
+      "約156万4,000人",
+      "102.5パーセント",
+      "約4万7,000人",
+      "8.8パーセント"
+     ]
+    },
+    {
+     "text": "昼夜間人口比率は約102.5パーセントと",
+     "start_frame": 201,
+     "end_frame": 303,
+     "highlight_tokens": [
+      "約156万4,000人",
+      "102.5パーセント",
+      "約4万7,000人",
+      "8.8パーセント"
+     ]
+    },
+    {
+     "text": "周辺から人が集まる中枢都市です。",
+     "start_frame": 303,
+     "end_frame": 397,
+     "highlight_tokens": [
+      "約156万4,000人",
+      "102.5パーセント",
+      "約4万7,000人",
+      "8.8パーセント"
+     ]
+    },
+    {
+     "text": "一方の姫路市は、製造業の従業者が約4万7,",
+     "start_frame": 397,
+     "end_frame": 526,
+     "highlight_tokens": [
+      "約156万4,000人",
+      "102.5パーセント",
+      "約4万7,000人",
+      "8.8パーセント"
+     ]
+    },
+    {
+     "text": "000人、市人口比約8.8パーセントを",
+     "start_frame": 526,
+     "end_frame": 633,
+     "highlight_tokens": [
+      "約156万4,000人",
+      "102.5パーセント",
+      "約4万7,000人",
+      "8.8パーセント"
+     ]
+    },
+    {
+     "text": "占める西・中播磨の産業核。",
+     "start_frame": 633,
+     "end_frame": 719,
+     "highlight_tokens": [
+      "約156万4,000人",
+      "102.5パーセント",
+      "約4万7,000人",
+      "8.8パーセント"
+     ]
+    },
+    {
+     "text": "同じ兵庫県内で、",
+     "start_frame": 719,
+     "end_frame": 774,
+     "highlight_tokens": [
+      "約156万4,000人",
+      "102.5パーセント",
+      "約4万7,000人",
+      "8.8パーセント"
+     ]
+    },
+    {
+     "text": "2つの街は異なる役割へと分かれていったのです。",
+     "start_frame": 774,
+     "end_frame": 904,
+     "highlight_tokens": [
+      "約156万4,000人",
+      "102.5パーセント",
+      "約4万7,000人",
+      "8.8パーセント"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 99,
+   "show_chapter_card": true,
+   "chapter_card_frames": 84,
+   "narration_offset_frames": 84,
+   "audio_file": "03_audio/s27.mp3",
+   "audio_duration_sec": 28.04,
+   "scene_duration_sec": 31.967,
+   "start_frame": 23038,
+   "duration_frames": 959,
+   "subtitle_chunks": [
+    {
+     "text": "今、三宮や旧居留地から海を眺めれば、",
+     "start_frame": 84,
+     "end_frame": 194,
+     "highlight_tokens": [
+      "旧居留地",
+      "ポートアイランド",
+      "城下町",
+      "臨海工業地帯"
+     ]
+    },
+    {
+     "text": "山と海の近さやポートアイランド、",
+     "start_frame": 194,
+     "end_frame": 270,
+     "highlight_tokens": [
+      "旧居留地",
+      "ポートアイランド",
+      "城下町",
+      "臨海工業地帯"
+     ]
+    },
+    {
+     "text": "山越えのニュータウンという地形改造の痕跡が見えます。",
+     "start_frame": 270,
+     "end_frame": 420,
+     "highlight_tokens": [
+      "旧居留地",
+      "ポートアイランド",
+      "城下町",
+      "臨海工業地帯"
+     ]
+    },
+    {
+     "text": "姫路でも駅北側の城下町と南側の",
+     "start_frame": 420,
+     "end_frame": 515,
+     "highlight_tokens": [
+      "旧居留地",
+      "ポートアイランド",
+      "城下町",
+      "臨海工業地帯"
+     ]
+    },
+    {
+     "text": "臨海工業地帯が二層になって残ります。",
+     "start_frame": 515,
+     "end_frame": 636,
+     "highlight_tokens": [
+      "旧居留地",
+      "ポートアイランド",
+      "城下町",
+      "臨海工業地帯"
+     ]
+    },
+    {
+     "text": "あなたの街にも、",
+     "start_frame": 636,
+     "end_frame": 674,
+     "highlight_tokens": [
+      "旧居留地",
+      "ポートアイランド",
+      "城下町",
+      "臨海工業地帯"
+     ]
+    },
+    {
+     "text": "昔と今で隣の街と立場が入れ替わったり、",
+     "start_frame": 674,
+     "end_frame": 778,
+     "highlight_tokens": [
+      "旧居留地",
+      "ポートアイランド",
+      "城下町",
+      "臨海工業地帯"
+     ]
+    },
+    {
+     "text": "別の指標で逆転したりする都市の",
+     "start_frame": 778,
+     "end_frame": 862,
+     "highlight_tokens": [
+      "旧居留地",
+      "ポートアイランド",
+      "城下町",
+      "臨海工業地帯"
+     ]
+    },
+    {
+     "text": "組み合わせはありますか？",
+     "start_frame": 862,
+     "end_frame": 932,
+     "highlight_tokens": [
+      "旧居留地",
+      "ポートアイランド",
+      "城下町",
+      "臨海工業地帯"
+     ]
+    }
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 99,
+   "show_chapter_card": false,
+   "chapter_card_frames": 0,
+   "narration_offset_frames": 0,
+   "audio_file": "03_audio/s28.mp3",
+   "audio_duration_sec": 24.512,
+   "scene_duration_sec": 29.933,
+   "start_frame": 23997,
+   "duration_frames": 898,
+   "subtitle_chunks": [
+    {
+     "text": "水深のある開港地から線路と行政を集め、",
+     "start_frame": 0,
+     "end_frame": 106,
+     "highlight_tokens": [
+      "開港地",
+      "神戸",
+      "姫路"
+     ]
+    },
+    {
+     "text": "山を削り海を埋めた神戸と、",
+     "start_frame": 106,
+     "end_frame": 176,
+     "highlight_tokens": [
+      "開港地",
+      "神戸",
+      "姫路"
+     ]
+    },
+    {
+     "text": "城下町から重化学工業へ",
+     "start_frame": 176,
+     "end_frame": 243,
+     "highlight_tokens": [
+      "開港地",
+      "神戸",
+      "姫路"
+     ]
+    },
+    {
+     "text": "脱皮した姫路——2つの街の現在地は、",
+     "start_frame": 243,
+     "end_frame": 335,
+     "highlight_tokens": [
+      "開港地",
+      "神戸",
+      "姫路"
+     ]
+    },
+    {
+     "text": "海と線路と工業が塗り替えた地図の帰結です。",
+     "start_frame": 335,
+     "end_frame": 467,
+     "highlight_tokens": [
+      "開港地",
+      "神戸",
+      "姫路"
+     ]
+    },
+    {
+     "text": "ご視聴ありがとうございました。",
+     "start_frame": 467,
+     "end_frame": 561,
+     "highlight_tokens": [
+      "開港地",
+      "神戸",
+      "姫路"
+     ]
+    },
+    {
+     "text": "この動画が役に立ったら、",
+     "start_frame": 561,
+     "end_frame": 627,
+     "highlight_tokens": [
+      "開港地",
+      "神戸",
+      "姫路"
+     ]
+    },
+    {
+     "text": "高評価とチャンネル登録をお願いします。",
+     "start_frame": 627,
+     "end_frame": 742,
+     "highlight_tokens": [
+      "開港地",
+      "神戸",
+      "姫路"
+     ]
+    }
+   ]
+  }
+ ]
+}

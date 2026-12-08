@@ -1,0 +1,248 @@
+{
+ "badge_text": "人口逆転",
+ "bottom_impact": "人口約3倍もいる謎",
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "color_scheme": "yellow_red",
+ "concept": "map_focus",
+ "ctr_estimate": 8,
+ "ctr_reason": "実座標の建物大小対比と3倍差で一目で逆転が伝わる",
+ "emphasis_word": "3倍",
+ "illustration_elements": {
+  "compare_items": [
+   {
+    "highlight": true,
+    "icon": "skyscraper",
+    "label": "神戸市",
+    "lat": 34.6901,
+    "lon": 135.1955,
+    "position": "auto",
+    "scale": "large",
+    "tag_text": "149.5万"
+   },
+   {
+    "highlight": false,
+    "icon": "building",
+    "label": "姫路市",
+    "lat": 34.8151,
+    "lon": 134.6853,
+    "position": "auto",
+    "scale": "small",
+    "tag_text": "51.8万"
+   }
+  ],
+  "highlight_region_name": "神戸市",
+  "motif": "compare_buildings",
+  "neighbor_labels": [
+   "明石市",
+   "大阪市"
+  ],
+  "pointer_arrow": false
+ },
+ "map_callout": "神戸 149万人",
+ "question_mark_accent": true,
+ "rationale": "2都市対比の勝ち構図である明るい地形図上の実座標建物比較を用い、姫路と神戸の位置関係と約3倍の人口差を直感的に見せるため。",
+ "selected_scene_id": "s04",
+ "text_layout": "outlined",
+ "top_hook": "なぜ姫路より神戸が",
+ "variant_id": "v1",
+ "visual_style": "illustrated_map",
+ "variants": [
+  {
+   "badge_text": "人口逆転",
+   "bottom_impact": "人口約3倍もいる謎",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "map_focus",
+   "ctr_estimate": 8,
+   "ctr_reason": "実座標の建物大小対比と3倍差で一目で逆転が伝わる",
+   "emphasis_word": "3倍",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "skyscraper",
+      "label": "神戸市",
+      "lat": 34.6901,
+      "lon": 135.1955,
+      "position": "auto",
+      "scale": "large",
+      "tag_text": "149.5万"
+     },
+     {
+      "highlight": false,
+      "icon": "building",
+      "label": "姫路市",
+      "lat": 34.8151,
+      "lon": 134.6853,
+      "position": "auto",
+      "scale": "small",
+      "tag_text": "51.8万"
+     }
+    ],
+    "highlight_region_name": "神戸市",
+    "motif": "compare_buildings",
+    "neighbor_labels": [
+     "明石市",
+     "大阪市"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "神戸 149万人",
+   "question_mark_accent": true,
+   "rationale": "2都市対比の勝ち構図である明るい地形図上の実座標建物比較を用い、姫路と神戸の位置関係と約3倍の人口差を直感的に見せるため。",
+   "selected_scene_id": "s04",
+   "text_layout": "outlined",
+   "top_hook": "なぜ姫路より神戸が",
+   "variant_id": "v1",
+   "visual_style": "illustrated_map"
+  },
+  {
+   "badge_text": "面積ほぼ同じ",
+   "bottom_impact": "2.88倍もの人口差",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "illustration_compare",
+   "ctr_estimate": 7,
+   "ctr_reason": "面積互角と2.88倍差のカード対比が明快で目を引く",
+   "emphasis_word": "2.88倍",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "port",
+      "label": "神戸市",
+      "lat": 34.6901,
+      "lon": 135.1955,
+      "position": "left",
+      "scale": "large",
+      "tag_text": "149.5万人"
+     },
+     {
+      "highlight": false,
+      "icon": "building",
+      "label": "姫路市",
+      "lat": 34.8151,
+      "lon": 134.6853,
+      "position": "right",
+      "scale": "small",
+      "tag_text": "51.8万人"
+     }
+    ],
+    "highlight_region_name": "神戸市",
+    "motif": "compare_buildings",
+    "neighbor_labels": [
+     "明石市",
+     "加古川市"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "面積ほぼ互角",
+   "question_mark_accent": true,
+   "rationale": "面積がほぼ同じ2都市の数値カードを左側に並べ、右側の地図と合わせて人口規模の構造差を瞬時に比較させるため。",
+   "selected_scene_id": "s06",
+   "text_layout": "outlined",
+   "top_hook": "面積互角の姫路と神戸",
+   "variant_id": "v2",
+   "visual_style": "illustrated_compare"
+  },
+  {
+   "badge_text": "城下町の謎",
+   "bottom_impact": "神戸が約3倍に逆転",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "hook_banner",
+   "ctr_estimate": 7,
+   "ctr_reason": "白赤2段バナーで江戸と現代の歴史的逆転を強く訴求",
+   "emphasis_word": "3倍",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "port",
+      "label": "神戸市",
+      "lat": 34.6901,
+      "lon": 135.1955,
+      "position": "auto",
+      "scale": "large",
+      "tag_text": "約3倍"
+     },
+     {
+      "highlight": false,
+      "icon": "building",
+      "label": "姫路市",
+      "lat": 34.8151,
+      "lon": 134.6853,
+      "position": "auto",
+      "scale": "small",
+      "tag_text": "城下町"
+     }
+    ],
+    "highlight_region_name": "神戸市",
+    "motif": "region_highlight",
+    "neighbor_labels": [
+     "姫路市",
+     "大阪市"
+    ],
+    "pointer_arrow": true
+   },
+   "map_callout": "神戸港と鉄道",
+   "question_mark_accent": true,
+   "rationale": "白帯と赤帯の高コントラストバナーで「昔は姫路が上」という常識と「神戸が約3倍に逆転」というギャップを強くぶつけるため。",
+   "selected_scene_id": "s15",
+   "text_layout": "banner",
+   "top_hook": "昔は姫路が上だった",
+   "variant_id": "v3",
+   "visual_style": "banner_impact"
+  }
+ ],
+ "recommended_index": 0,
+ "youtube_titles": {
+  "options": [
+   {
+    "pattern": "question",
+    "rationale": "実測CTR上位の「なぜ常識の肩書きより意外側か＋両者の実数」構文を使い、サムネの倍率訴求を実人口149万人と52万人で補完するため。",
+    "title": "なぜ巨大城下町・姫路より神戸の方が人口が多い？ 149万人と52万人を分けた港と線路"
+   },
+   {
+    "pattern": "number_gap",
+    "rationale": "冒頭に両市の正確な人口を並べて規模の落差を提示し、城下町を抜いた港と山の歴史的好奇心を引くため。",
+    "title": "姫路51.8万人と神戸149.5万人を分けた決定的な差。城下町を抜いた港と山の意外な歴史"
+   },
+   {
+    "pattern": "contrast",
+    "rationale": "サムネが見せない「98万人差」という具体数と「山を削って海を埋めた」という物理的アクションを掛け合わせるため。",
+    "title": "同じ面積の姫路と神戸で98万人もの差がついた理由。山を削って海を埋めた大逆転劇"
+   },
+   {
+    "pattern": "reveal",
+    "rationale": "「戦後の港ブーム」という通説を覆す戦前13倍差の事実と旧版地図の種明かしを予告し、知的好奇心を刺激するため。",
+    "title": "戦前は13倍差もあった神戸と姫路。旧版地図を重ねて見えた「山を海へ運んだ」人口の秘密"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

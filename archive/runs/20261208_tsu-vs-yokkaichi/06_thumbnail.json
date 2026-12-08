@@ -1,0 +1,238 @@
+{
+ "variant_id": "v1",
+ "concept": "map_focus",
+ "top_hook": "なぜ津より四日市が",
+ "bottom_impact": "3.5万人も多い謎",
+ "emphasis_word": "3.5万人",
+ "badge_text": "人口逆転",
+ "question_mark_accent": true,
+ "selected_scene_id": "s05",
+ "visual_style": "illustrated_map",
+ "color_scheme": "yellow_red",
+ "text_layout": "outlined",
+ "map_callout": "県庁は津市",
+ "illustration_elements": {
+  "motif": "compare_buildings",
+  "highlight_region_name": "四日市市",
+  "pointer_arrow": false,
+  "neighbor_labels": [
+   "津市",
+   "四日市市"
+  ],
+  "compare_items": [
+   {
+    "label": "四日市市",
+    "tag_text": "31.1万人",
+    "scale": "large",
+    "icon": "skyscraper",
+    "position": "auto",
+    "highlight": true,
+    "lat": 34.965,
+    "lon": 136.6245
+   },
+   {
+    "label": "津市",
+    "tag_text": "27.6万人",
+    "scale": "small",
+    "icon": "building",
+    "position": "auto",
+    "highlight": false,
+    "lat": 34.7186,
+    "lon": 136.5054
+   }
+  ]
+ },
+ "boundary_overlay": {
+  "mode": "on",
+  "level": "municipality",
+  "emphasize": [
+   "津市",
+   "四日市市"
+  ],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "rationale": "2都市の実座標にサイズ差の建物を置く実測の勝ち構図で、逆転の差を一目で見せる。",
+ "ctr_estimate": 8,
+ "ctr_reason": "勝ち型4点セットを満たす王道構図",
+ "variants": [
+  {
+   "variant_id": "v1",
+   "concept": "map_focus",
+   "top_hook": "なぜ津より四日市が",
+   "bottom_impact": "3.5万人も多い謎",
+   "emphasis_word": "3.5万人",
+   "badge_text": "人口逆転",
+   "question_mark_accent": true,
+   "selected_scene_id": "s05",
+   "visual_style": "illustrated_map",
+   "color_scheme": "yellow_red",
+   "text_layout": "outlined",
+   "map_callout": "県庁は津市",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "四日市市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "津市",
+     "四日市市"
+    ],
+    "compare_items": [
+     {
+      "label": "四日市市",
+      "tag_text": "31.1万人",
+      "scale": "large",
+      "icon": "skyscraper",
+      "position": "auto",
+      "highlight": true,
+      "lat": 34.965,
+      "lon": 136.6245
+     },
+     {
+      "label": "津市",
+      "tag_text": "27.6万人",
+      "scale": "small",
+      "icon": "building",
+      "position": "auto",
+      "highlight": false,
+      "lat": 34.7186,
+      "lon": 136.5054
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "on",
+    "level": "municipality",
+    "emphasize": [
+     "津市",
+     "四日市市"
+    ],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "rationale": "2都市の実座標にサイズ差の建物を置く実測の勝ち構図で、逆転の差を一目で見せる。",
+   "ctr_estimate": 8,
+   "ctr_reason": "勝ち型4点セットを満たす王道構図"
+  },
+  {
+   "variant_id": "v2",
+   "concept": "illustration_compare",
+   "top_hook": "県庁所在地なのに2位",
+   "bottom_impact": "3.5万人も下",
+   "emphasis_word": "3.5万人",
+   "badge_text": "県都の謎",
+   "question_mark_accent": true,
+   "selected_scene_id": "s18",
+   "visual_style": "illustrated_compare",
+   "color_scheme": "gold_white",
+   "text_layout": "outlined",
+   "map_callout": "津市 vs 四日市市",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "津市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "津市",
+     "四日市市"
+    ],
+    "compare_items": [
+     {
+      "label": "津市",
+      "tag_text": "27.6万人",
+      "scale": "medium",
+      "icon": "building",
+      "position": "left",
+      "highlight": false,
+      "lat": 34.7186,
+      "lon": 136.5054
+     },
+     {
+      "label": "四日市市",
+      "tag_text": "31.1万人",
+      "scale": "large",
+      "icon": "port",
+      "position": "right",
+      "highlight": true,
+      "lat": 34.965,
+      "lon": 136.6245
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "rationale": "左右の数字カードで県都が下位になる構造の差を数字で見せる。",
+   "ctr_estimate": 7,
+   "ctr_reason": "数字カードで差が明快、やや説明的"
+  },
+  {
+   "variant_id": "v3",
+   "concept": "hook_banner",
+   "top_hook": "県庁の津より上？",
+   "bottom_impact": "31万人の港町",
+   "emphasis_word": "31万人",
+   "badge_text": "逆転",
+   "question_mark_accent": true,
+   "selected_scene_id": "s25",
+   "visual_style": "banner_impact",
+   "color_scheme": "yellow_red",
+   "text_layout": "banner",
+   "map_callout": "四日市市",
+   "illustration_elements": {
+    "motif": "region_highlight",
+    "highlight_region_name": "四日市市",
+    "pointer_arrow": true,
+    "neighbor_labels": [
+     "津市",
+     "名古屋"
+    ],
+    "compare_items": []
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "rationale": "問いと数字を2段バナーでぶつけ、意外性で指を止める。",
+   "ctr_estimate": 6,
+   "ctr_reason": "意外性は強いが差の数字が弱い"
+  }
+ ],
+ "recommended_index": 0,
+ "youtube_titles": {
+  "options": [
+   {
+    "title": "なぜ県庁所在地・津市より四日市市の方が人口が多い？ 31万人と28万人を分けた港と鉄道",
+    "pattern": "question",
+    "rationale": "常識の肩書き＋逆転の実測勝ち構文で、両者の実数を補完する。"
+   },
+   {
+    "title": "県庁所在地の津市なのに、四日市市に抜かれた。広い県都と港町を分けた決定的な差",
+    "pattern": "contrast",
+    "rationale": "「なのに／抜かれた」で逆転を示し、広さと港の対比を匂わせる。"
+   },
+   {
+    "title": "津市は四日市市の3.4倍の広さ。それでも人口で負ける県都の理由",
+    "pattern": "number_gap",
+    "rationale": "サムネに無い面積3.4倍を第二の事実として置く。"
+   },
+   {
+    "title": "県都・津より四日市が大きいのはなぜ？ 港・燃料廠・名古屋との距離で読み解く",
+    "pattern": "reveal",
+    "rationale": "決め手の要素を予告して種明かし感を出す。"
+   },
+   {
+    "title": "三重県の最大都市は県庁所在地ではない。津市と四日市市、人口の差を生んだ歴史",
+    "pattern": "reveal",
+    "rationale": "県庁所在地＝最大都市という常識を否定して入る。"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

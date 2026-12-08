@@ -1,0 +1,272 @@
+{
+ "badge_text": "人口逆転",
+ "bottom_impact": "3.9万人も多い謎",
+ "boundary_overlay": {
+  "mode": "on",
+  "level": "municipality",
+  "emphasize": [
+   "高崎市",
+   "前橋市"
+  ],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true,
+  "label_names": [
+   "高崎市",
+   "前橋市"
+  ]
+ },
+ "color_scheme": "yellow_red",
+ "concept": "map_focus",
+ "ctr_estimate": 9,
+ "ctr_reason": "実座標の建物差と3.9万人差が0.5秒で伝わる勝ち構図",
+ "emphasis_word": "3.9万人",
+ "illustration_elements": {
+  "compare_items": [
+   {
+    "highlight": true,
+    "icon": "skyscraper",
+    "label": "高崎市",
+    "lat": 36.3219,
+    "lon": 139.0033,
+    "position": "left",
+    "scale": "large",
+    "tag_text": "36.3万人"
+   },
+   {
+    "highlight": false,
+    "icon": "building",
+    "label": "前橋市",
+    "lat": 36.3895,
+    "lon": 139.0634,
+    "position": "right",
+    "scale": "medium",
+    "tag_text": "32.4万人"
+   }
+  ],
+  "highlight_region_name": "高崎市",
+  "motif": "compare_buildings",
+  "neighbor_labels": [
+   "高崎市",
+   "前橋市",
+   "伊勢崎市"
+  ],
+  "pointer_arrow": false
+ },
+ "map_callout": "高崎市 約10km隣",
+ "question_mark_accent": true,
+ "rationale": "明るい色別標高図上の実座標にサイズ差のある建物イラストと実数タグを並べ、2都市の近接性と人口逆転を最も直感的に伝える実測の勝ち構図。",
+ "selected_scene_id": "s01_05_evidence",
+ "text_layout": "outlined",
+ "top_hook": "なぜ前橋より高崎が",
+ "variant_id": "v1",
+ "visual_style": "illustrated_map",
+ "variants": [
+  {
+   "badge_text": "人口逆転",
+   "bottom_impact": "3.9万人も多い謎",
+   "boundary_overlay": {
+    "mode": "on",
+    "level": "municipality",
+    "emphasize": [
+     "高崎市",
+     "前橋市"
+    ],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true,
+    "label_names": [
+     "高崎市",
+     "前橋市"
+    ]
+   },
+   "color_scheme": "yellow_red",
+   "concept": "map_focus",
+   "ctr_estimate": 9,
+   "ctr_reason": "実座標の建物差と3.9万人差が0.5秒で伝わる勝ち構図",
+   "emphasis_word": "3.9万人",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "skyscraper",
+      "label": "高崎市",
+      "lat": 36.3219,
+      "lon": 139.0033,
+      "position": "left",
+      "scale": "large",
+      "tag_text": "36.3万人"
+     },
+     {
+      "highlight": false,
+      "icon": "building",
+      "label": "前橋市",
+      "lat": 36.3895,
+      "lon": 139.0634,
+      "position": "right",
+      "scale": "medium",
+      "tag_text": "32.4万人"
+     }
+    ],
+    "highlight_region_name": "高崎市",
+    "motif": "compare_buildings",
+    "neighbor_labels": [
+     "高崎市",
+     "前橋市",
+     "伊勢崎市"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "高崎市 約10km隣",
+   "question_mark_accent": true,
+   "rationale": "明るい色別標高図上の実座標にサイズ差のある建物イラストと実数タグを並べ、2都市の近接性と人口逆転を最も直感的に伝える実測の勝ち構図。",
+   "selected_scene_id": "s01_05_evidence",
+   "text_layout": "outlined",
+   "top_hook": "なぜ前橋より高崎が",
+   "variant_id": "v1",
+   "visual_style": "illustrated_map"
+  },
+  {
+   "badge_text": "県都逆転",
+   "bottom_impact": "乗客3倍以上の差",
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "color_scheme": "yellow_red",
+   "concept": "illustration_compare",
+   "ctr_estimate": 8,
+   "ctr_reason": "駅乗客3.3倍の数字カードで県都との逆転構造を直感化",
+   "emphasis_word": "3倍",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "train",
+      "label": "高崎駅",
+      "lat": 36.3224,
+      "lon": 139.0127,
+      "position": "left",
+      "scale": "large",
+      "tag_text": "乗客3.3倍"
+     },
+     {
+      "highlight": false,
+      "icon": "building",
+      "label": "前橋駅",
+      "lat": 36.3833,
+      "lon": 139.0731,
+      "position": "right",
+      "scale": "small",
+      "tag_text": "県都・32万人"
+     }
+    ],
+    "highlight_region_name": "高崎駅",
+    "motif": "compare_buildings",
+    "neighbor_labels": [
+     "高崎市",
+     "前橋市"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "高崎駅 乗客3.3倍",
+   "question_mark_accent": true,
+   "rationale": "左側の数字カードで高崎駅と前橋駅の乗客数3.3倍という構造差を際立たせ、右側の地図と対比させるインフォグラフィック案。",
+   "selected_scene_id": "s01_03_episode",
+   "text_layout": "outlined",
+   "top_hook": "県庁がない高崎の駅",
+   "variant_id": "v2",
+   "visual_style": "illustrated_compare"
+  },
+  {
+   "badge_text": "双子都市",
+   "bottom_impact": "3.9万人差の正体",
+   "boundary_overlay": {
+    "mode": "on",
+    "level": "municipality",
+    "emphasize": [
+     "高崎市",
+     "前橋市"
+    ],
+    "line_style": "white_casing_red_dash",
+    "show_labels": true,
+    "label_names": [
+     "高崎市",
+     "前橋市"
+    ]
+   },
+   "color_scheme": "yellow_red",
+   "concept": "hook_banner",
+   "ctr_estimate": 7,
+   "ctr_reason": "白赤バナーで問いを強調するが地図の視認性はやや低下",
+   "emphasis_word": "3.9万人",
+   "illustration_elements": {
+    "compare_items": [
+     {
+      "highlight": true,
+      "icon": "train",
+      "label": "高崎市",
+      "lat": 36.3219,
+      "lon": 139.0033,
+      "position": "auto",
+      "scale": "large",
+      "tag_text": "36.3万人"
+     },
+     {
+      "highlight": false,
+      "icon": "building",
+      "label": "前橋市",
+      "lat": 36.3895,
+      "lon": 139.0634,
+      "position": "auto",
+      "scale": "medium",
+      "tag_text": "32.4万人"
+     }
+    ],
+    "highlight_region_name": "高崎市",
+    "motif": "bullseye_pins",
+    "neighbor_labels": [
+     "高崎市",
+     "前橋市",
+     "安中市"
+    ],
+    "pointer_arrow": false
+   },
+   "map_callout": "6町村編入で逆転",
+   "question_mark_accent": true,
+   "rationale": "白帯と赤帯の2段バナーで「なぜ隣の前橋を抜いた？」という意外性の問いを強く打ち出し、合併境界の赤破線と二重丸ピンで視線を引く構成。",
+   "selected_scene_id": "s04_02_aha_reveal",
+   "text_layout": "banner",
+   "top_hook": "なぜ隣の前橋を抜いた",
+   "variant_id": "v3",
+   "visual_style": "banner_impact"
+  }
+ ],
+ "recommended_index": 0,
+ "youtube_titles": {
+  "options": [
+   {
+    "pattern": "question",
+    "rationale": "「県庁所在地」という常識の肩書きと両市の実数対比を冒頭に置き、サムネの差の数字を補完する実測の勝ち構文。",
+    "title": "なぜ県庁所在地・前橋より高崎の方が人口が多い？ 36.3万人と32.4万人を分けた線路と合併"
+   },
+   {
+    "pattern": "number_gap",
+    "rationale": "両市の実数対比から入り、県都ではないのに駅乗客3倍という落差でクリックを誘う数字ギャップ型。",
+    "title": "高崎市36.3万人と前橋市32.4万人を分けた決定的な差。県都ではないのに駅乗客が3倍になった理由"
+   },
+   {
+    "pattern": "reveal",
+    "rationale": "「新幹線で抜いた」という通説を冒頭で否定し、86年ぶりの逆転の種明かしへの好奇心を刺激する。",
+    "title": "上越新幹線ができても高崎は前橋に勝てなかった？ 86年続いた人口序列が2006年に崩れた日"
+   },
+   {
+    "pattern": "contrast",
+    "rationale": "約10kmという近接性と運命の対比を前面に出し、地形と交通の地理ドラマとして訴求する。",
+    "title": "わずか10km隣の前橋と高崎、なぜ栄え方が真逆なのか？ 城下町の運命を分けた利根川と鉄道"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

@@ -1,0 +1,2920 @@
+{
+ "video_title": "県都・津より四日市が3万5千人多いのはなぜ？ 港と鉄道と合併が分けた三重の2大都市",
+ "theme_slug": "tsu-vs-yokkaichi",
+ "target_place": "三重県津市・四日市市",
+ "format_type": "versus_compare",
+ "featured_places": [
+  "三重県津市",
+  "三重県四日市市"
+ ],
+ "map_center": {
+  "lat": 34.85,
+  "lon": 136.57,
+  "zoom": 9
+ },
+ "reading_overrides": [
+  {
+   "surface": "四日市",
+   "reading": "よっかいち",
+   "kind": "place"
+  },
+  {
+   "surface": "安濃津県",
+   "reading": "あのつけん",
+   "kind": "place"
+  },
+  {
+   "surface": "津市",
+   "reading": "つし",
+   "kind": "place"
+  },
+  {
+   "surface": "津城",
+   "reading": "つじょう",
+   "kind": "facility"
+  },
+  {
+   "surface": "津藩",
+   "reading": "つはん",
+   "kind": "term"
+  },
+  {
+   "surface": "津駅",
+   "reading": "つえき",
+   "kind": "facility"
+  },
+  {
+   "surface": "津",
+   "reading": "つ",
+   "kind": "place",
+   "note": "単独の津（しん誤読防止）"
+  },
+  {
+   "surface": "三重郡",
+   "reading": "みえぐん",
+   "kind": "place"
+  },
+  {
+   "surface": "度会県",
+   "reading": "わたらいけん",
+   "kind": "place"
+  },
+  {
+   "surface": "藤堂高虎",
+   "reading": "とうどうたかとら",
+   "kind": "person"
+  },
+  {
+   "surface": "稲葉三右衛門",
+   "reading": "いなばさんえもん",
+   "kind": "person"
+  },
+  {
+   "surface": "伊予",
+   "reading": "いよ",
+   "kind": "place"
+  },
+  {
+   "surface": "今治",
+   "reading": "いまばり",
+   "kind": "place"
+  },
+  {
+   "surface": "東海道宿村大概帳",
+   "reading": "とうかいどうしゅくそんたいがいちょう",
+   "kind": "document"
+  },
+  {
+   "surface": "天保",
+   "reading": "てんぽう",
+   "kind": "term"
+  },
+  {
+   "surface": "家数",
+   "reading": "いえかず",
+   "kind": "term"
+  },
+  {
+   "surface": "日永の追分",
+   "reading": "ひながのおいわけ",
+   "kind": "place"
+  },
+  {
+   "surface": "追分",
+   "reading": "おいわけ",
+   "kind": "place"
+  },
+  {
+   "surface": "潮吹き堤防",
+   "reading": "しおふきていぼう",
+   "kind": "facility"
+  },
+  {
+   "surface": "関西鉄道",
+   "reading": "かんせいてつどう",
+   "kind": "facility"
+  },
+  {
+   "surface": "燃料廠",
+   "reading": "ねんりょうしょう",
+   "kind": "facility"
+  },
+  {
+   "surface": "磯津",
+   "reading": "いそづ",
+   "kind": "place"
+  },
+  {
+   "surface": "久居市",
+   "reading": "ひさいし",
+   "kind": "place"
+  },
+  {
+   "surface": "河芸町",
+   "reading": "かわげちょう",
+   "kind": "place"
+  },
+  {
+   "surface": "芸濃町",
+   "reading": "げいのうちょう",
+   "kind": "place"
+  },
+  {
+   "surface": "美里村",
+   "reading": "みさとむら",
+   "kind": "place"
+  },
+  {
+   "surface": "安濃町",
+   "reading": "あのうちょう",
+   "kind": "place"
+  },
+  {
+   "surface": "香良洲町",
+   "reading": "からすちょう",
+   "kind": "place"
+  },
+  {
+   "surface": "一志町",
+   "reading": "いちしちょう",
+   "kind": "place"
+  },
+  {
+   "surface": "白山町",
+   "reading": "はくさんちょう",
+   "kind": "place"
+  },
+  {
+   "surface": "美杉村",
+   "reading": "みすぎむら",
+   "kind": "place"
+  },
+  {
+   "surface": "美杉",
+   "reading": "みすぎ",
+   "kind": "place"
+  },
+  {
+   "surface": "楠町",
+   "reading": "くすちょう",
+   "kind": "place"
+  },
+  {
+   "surface": "鈴鹿山脈",
+   "reading": "すずかさんみゃく",
+   "kind": "place"
+  },
+  {
+   "surface": "伊勢平野",
+   "reading": "いせへいや",
+   "kind": "place"
+  },
+  {
+   "surface": "太政類典",
+   "reading": "だじょうるいてん",
+   "kind": "document"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "chapter_subtitle": "県都が県内2位",
+   "story_beat": "cold_open",
+   "narration": "三重県の県庁所在地、津市の人口は27万6千人。ところが四日市市は31万1千人。県都より、3万5千人も多いんです。",
+   "highlight_tokens": [
+    "津市",
+    "27万6千人",
+    "四日市市",
+    "31万1千人",
+    "3万5千人"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "県都より多い四日市",
+    "callout_value": "3.5万人",
+    "callout_label": "四日市が多い差",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 136.57,
+     "zoom": 10,
+     "pitch": 55,
+     "bearing_start": -20,
+     "bearing_end": 15,
+     "camera_motion": "fly_in"
+    },
+    "markers": [
+     {
+      "name": "津市",
+      "lat": 34.7186,
+      "lon": 136.5057,
+      "kind": "city"
+     },
+     {
+      "name": "四日市市",
+      "lat": 34.965,
+      "lon": 136.6244,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "総務省統計局 令和2年国勢調査",
+    "source_ids": [
+     0,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・地域メッシュ統計）",
+      "publisher_or_institution": "総務省統計局 / e-Stat",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "三重県の県庁所在地、津市の人口は27万6千人。",
+    "ところが四日市市は31万1千人。",
+    "県都より、3万5千人も多いんです。"
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "misconception",
+   "narration": "県庁があり、城下町の歴史もあり、面積もずっと広い。普通なら、津が一番の街のはずですよね。まずは市の人口で比べ、後半で物差しを変えます。すると、大小が逆転するんです。",
+   "highlight_tokens": [
+    "県庁",
+    "城下町",
+    "物差し",
+    "逆転"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "県庁の街が一番のはず？",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.82,
+     "lon": 136.5,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "津市",
+       "prefecture": "三重県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "show_label": true
+      },
+      {
+       "name": "四日市市",
+       "prefecture": "三重県",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "show_label": true
+      }
+     ]
+    },
+    "markers": [
+     {
+      "name": "三重県庁",
+      "lat": 34.7303,
+      "lon": 136.5086,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土数値情報 行政区域データ",
+    "source_ids": [
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報 行政区域データ（N03）",
+      "publisher_or_institution": "国土交通省",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "県都が県内2位",
+   "subtitle_lines": [
+    "県庁があり、城下町の歴史もあり、面積もずっと広い。",
+    "普通なら、津が一番の街のはずですよね。",
+    "まずは市の人口で比べ、後半で物差しを変えます。",
+    "すると、大小が逆転するんです。"
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "chapter_title": "導入",
+   "story_beat": "clue",
+   "narration": "答えの鍵は、四日市港に残る古い堤防です。県名の「三重」は、なぜ四日市側の郡の名前なのか？ そして、津の広さはどこから来たのか？",
+   "highlight_tokens": [
+    "四日市港",
+    "堤防",
+    "三重",
+    "津の広さ"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "港に残る明治の堤防",
+    "media_kind": "photo",
+    "image_query": "Shiofuki breakwater Yokkaichi port Mie",
+    "image_caption": "四日市港の潮吹き堤防",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.9627,
+     "lon": 136.6385,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "四日市港管理組合 四日市港の歴史",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "四日市港の歴史（稲葉三右衛門・潮吹き堤防・開港）",
+      "publisher_or_institution": "四日市港管理組合",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.port-of-yokkaichi.or.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "県都が県内2位",
+   "subtitle_lines": [
+    "答えの鍵は、四日市港に残る古い堤防です。",
+    "県名の「三重」は、なぜ四日市側の郡の名前なのか？",
+    "そして、津の広さはどこから来たのか？"
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 1,
+   "chapter_title": "県庁があるのに2位？",
+   "chapter_subtitle": "同じ物差しで測る",
+   "story_beat": "evidence",
+   "narration": "2020年の国勢調査です。四日市市は31万1031人、津市は27万6127人。三重県で人口が一番多いのは、県庁のない四日市です。差の3万5千人は、満員の東京ドームのおよそ3分の2。県の中心という肩書きと人口が、ここで食い違っています。",
+   "highlight_tokens": [
+    "2020年",
+    "31万1031人",
+    "27万6127人",
+    "東京ドーム",
+    "3分の2"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "人口は四日市が上",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 136.57,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "2020年国勢調査の人口",
+     "unit": "人",
+     "subtitle": "行政市域で比較",
+     "y_axis_label": "人口",
+     "footnote": "出典: 令和2年国勢調査",
+     "items": [
+      {
+       "label": "四日市市",
+       "value": 311031,
+       "highlight": true
+      },
+      {
+       "label": "津市（県庁所在地）",
+       "value": 276127,
+       "highlight": false
+      }
+     ],
+     "annotations": [
+      {
+       "label": "差",
+       "text": "約3万5千人",
+       "color": "yellow"
+      }
+     ]
+    },
+    "source_citation": "総務省統計局 令和2年国勢調査",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・地域メッシュ統計）",
+      "publisher_or_institution": "総務省統計局 / e-Stat",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "2020年の国勢調査です。",
+    "四日市市は31万1031人、津市は27万6127人。",
+    "三重県で人口が一番多いのは、県庁のない四日市です。",
+    "差の3万5千人は、満員の東京ドームのおよそ3分の2。",
+    "県の中心という肩書きと人口が、",
+    "ここで食い違っています。"
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "chapter_title": "県庁があるのに2位？",
+   "story_beat": "scale_compare",
+   "narration": "市の範囲を地図に重ねると、違いは一目瞭然です。津市は約711平方キロ。山手線の内側の、およそ11倍の広さです。四日市市は約206平方キロ。津は3.4倍も広いのに、住んでいる人は少ない。広さは、津の味方にならなかったのでしょうか？",
+   "highlight_tokens": [
+    "711平方キロ",
+    "山手線",
+    "11倍",
+    "206平方キロ",
+    "3.4倍"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "津は3.4倍の広さ",
+    "callout_value": "3.4倍",
+    "callout_label": "津の面積/四日市",
+    "map_style": "std",
+    "map_view": {
+     "lat": 34.78,
+     "lon": 136.42,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "津市",
+       "prefecture": "三重県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "label": "津市 約711km²",
+       "show_label": true
+      },
+      {
+       "name": "四日市市",
+       "prefecture": "三重県",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "label": "四日市市 約206km²",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "国土地理院 全国都道府県市区町村別面積調（2020年）",
+    "source_ids": [
+     1,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     },
+     {
+      "title": "国土数値情報 行政区域データ（N03）",
+      "publisher_or_institution": "国土交通省",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "同じ物差しで測る",
+   "subtitle_lines": [
+    "市の範囲を地図に重ねると、違いは一目瞭然です。",
+    "津市は約711平方キロ。",
+    "山手線の内側の、およそ11倍の広さです。",
+    "四日市市は約206平方キロ。",
+    "津は3.4倍も広いのに、住んでいる人は少ない。",
+    "広さは、津の味方にならなかったのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "chapter_title": "県庁があるのに2位？",
+   "story_beat": "twist",
+   "narration": "では、地形の差でしょうか？鈴鹿山脈から四日市の海まで、標高を切ってみます。山を下りると、海沿いには平らな伊勢平野が広がります。津の市街地も、同じ伊勢平野の海沿いです。地形だけでは、この差は説明できません。",
+   "highlight_tokens": [
+    "鈴鹿山脈",
+    "伊勢平野",
+    "標高",
+    "地形"
+   ],
+   "visual_type": "terrain_profile",
+   "visual_spec": {
+    "headline": "山から海へ平野が続く",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 34.99,
+     "lon": 136.53,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "鈴鹿山脈〜四日市港 断面",
+      "kind": "road",
+      "mode_label": "断面測線",
+      "waypoints": [
+       {
+        "lat": 35.0197,
+        "lon": 136.4214
+       },
+       {
+        "lat": 35.01,
+        "lon": 136.47
+       },
+       {
+        "lat": 34.965,
+        "lon": 136.6244
+       },
+       {
+        "lat": 34.96,
+        "lon": 136.65
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "御在所岳",
+      "lat": 35.0197,
+      "lon": 136.4214,
+      "kind": "peak"
+     },
+     {
+      "name": "四日市市役所",
+      "lat": 34.965,
+      "lon": 136.6244,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "国土地理院 標高タイル・色別標高図",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "同じ物差しで測る",
+   "subtitle_lines": [
+    "では、地形の差でしょうか？",
+    "鈴鹿山脈から四日市の海まで、標高を切ってみます。",
+    "山を下りると、海沿いには平らな伊勢平野が広がります。",
+    "津の市街地も、同じ伊勢平野の海沿いです。",
+    "地形だけでは、この差は説明できません。"
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "chapter_title": "県庁があるのに2位？",
+   "story_beat": "evidence",
+   "narration": "上空から見ると、津と四日市は、同じ海岸線に並ぶ兄弟のような街です。駅どうしの距離は、直線で約27キロ。平野も海も、条件はよく似ています。では、同じ平野に並んでいた二つの街は、いつ、何をきっかけに分かれ始めたのでしょうか？",
+   "highlight_tokens": [
+    "約27キロ",
+    "同じ海岸線",
+    "分かれ始めた"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "同じ海岸に並ぶ2都市",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 136.56,
+     "zoom": 10,
+     "pitch": 50,
+     "bearing_start": 20,
+     "bearing_end": -15,
+     "camera_motion": "orbit"
+    },
+    "markers": [
+     {
+      "name": "津駅",
+      "lat": 34.7343,
+      "lon": 136.5106,
+      "kind": "station"
+     },
+     {
+      "name": "近鉄四日市駅",
+      "lat": 34.9654,
+      "lon": 136.6178,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 地理院タイル",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "同じ物差しで測る",
+   "subtitle_lines": [
+    "上空から見ると、津と四日市は、",
+    "同じ海岸線に並ぶ兄弟のような街です。",
+    "駅どうしの距離は、直線で約27キロ。",
+    "平野も海も、条件はよく似ています。",
+    "では、同じ平野に並んでいた二つの街は、いつ、",
+    "何をきっかけに分かれ始めたのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 2,
+   "chapter_title": "城下町と宿場町",
+   "chapter_subtitle": "出発点は津が上だった",
+   "story_beat": "episode",
+   "narration": "1608年、藤堂高虎が、伊予の今治から津へ移ってきます。高虎は津城を整え、城下町をつくりました。津藩は、のちに32万石を超える大きな藩になります。江戸時代、格で上だったのは、間違いなく津の方でした。",
+   "highlight_tokens": [
+    "1608年",
+    "藤堂高虎",
+    "津城",
+    "32万石"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "藤堂高虎の城下町",
+    "media_kind": "photo",
+    "image_query": "Tsu Castle ruins stone wall Tsu Mie",
+    "image_caption": "津城跡の石垣",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.7189,
+     "lon": 136.5056,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "津市 津市の沿革",
+    "source_ids": [
+     9
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "津市史・津市の沿革（藤堂高虎・市制・2006年合併）",
+      "publisher_or_institution": "津市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.info.city.tsu.mie.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1608年、藤堂高虎が、",
+    "伊予の今治から津へ移ってきます。",
+    "高虎は津城を整え、城下町をつくりました。",
+    "津藩は、のちに32万石を超える大きな藩になります。",
+    "江戸時代、格で上だったのは、間違いなく津の方でした。"
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "chapter_title": "城下町と宿場町",
+   "story_beat": "evidence",
+   "narration": "一方の四日市は、東海道の宿場町でした。天保14年の東海道宿村大概帳を見ると、四日市宿は家数1811軒、人口7114人。城もなく、藩の中心でもない、街道の町です。ただ、この町には、人と荷物を集める仕掛けがありました。",
+   "highlight_tokens": [
+    "東海道宿村大概帳",
+    "天保14年",
+    "1811軒",
+    "7114人"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "四日市宿は7114人",
+    "media_kind": "archive",
+    "image_query": "Tokaido shukuson taigaicho Yokkaichi",
+    "image_caption": "東海道宿村大概帳（四日市宿）",
+    "document_meta": {
+     "title": "東海道宿村大概帳",
+     "publisher": "国立国会図書館デジタルコレクション",
+     "year": "1843",
+     "document_type": "official_record"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.969,
+     "lon": 136.623,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "東海道宿村大概帳（国立国会図書館デジタルコレクション）",
+    "source_ids": [
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "東海道宿村大概帳（四日市宿・天保14年）",
+      "publisher_or_institution": "国立国会図書館デジタルコレクション",
+      "year": "1843",
+      "category": "primary_document",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "出発点は津が上だった",
+   "subtitle_lines": [
+    "一方の四日市は、東海道の宿場町でした。",
+    "天保14年の東海道宿村大概帳を見ると、",
+    "四日市宿は家数1811軒、人口7114人。",
+    "城もなく、藩の中心でもない、街道の町です。",
+    "ただ、この町には、",
+    "人と荷物を集める仕掛けがありました。"
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "chapter_title": "城下町と宿場町",
+   "story_beat": "clue",
+   "narration": "宿場の南、日永の追分で、東海道から伊勢参りの道が分かれます。江戸や京からの旅人が、ここで伊勢へ向かいました。それでも、まだ津を抜く理由にはなりません。県名の三重は、四日市のある郡の名前です。三重県の県庁は、なぜ一度、四日市に置かれたのでしょうか？",
+   "highlight_tokens": [
+    "日永の追分",
+    "東海道",
+    "伊勢参り",
+    "三重"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "東海道と伊勢の分かれ道",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.86,
+     "lon": 136.57,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "東海道",
+      "kind": "road",
+      "mode_label": "街道",
+      "waypoints": [
+       {
+        "lat": 34.969,
+        "lon": 136.623
+       },
+       {
+        "lat": 34.931,
+        "lon": 136.5995
+       },
+       {
+        "lat": 34.893,
+        "lon": 136.555
+       }
+      ]
+     },
+     {
+      "label": "伊勢街道",
+      "kind": "road",
+      "mode_label": "街道",
+      "waypoints": [
+       {
+        "lat": 34.931,
+        "lon": 136.5995
+       },
+       {
+        "lat": 34.827,
+        "lon": 136.59
+       },
+       {
+        "lat": 34.7343,
+        "lon": 136.5106
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "四日市宿",
+      "lat": 34.969,
+      "lon": 136.623,
+      "kind": "city"
+     },
+     {
+      "name": "日永の追分",
+      "lat": 34.931,
+      "lon": 136.5995,
+      "kind": "city"
+     },
+     {
+      "name": "津",
+      "lat": 34.7189,
+      "lon": 136.5056,
+      "kind": "castle"
+     }
+    ],
+    "source_citation": "四日市市史／国土地理院 地理院タイル",
+    "source_ids": [
+     8,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "四日市市史・四日市公害関係資料",
+      "publisher_or_institution": "四日市市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.city.yokkaichi.lg.jp/"
+     },
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "出発点は津が上だった",
+   "subtitle_lines": [
+    "宿場の南、日永の追分で、",
+    "東海道から伊勢参りの道が分かれます。",
+    "江戸や京からの旅人が、ここで伊勢へ向かいました。",
+    "それでも、まだ津を抜く理由にはなりません。",
+    "県名の三重は、四日市のある郡の名前です。",
+    "三重県の県庁は、なぜ一度、",
+    "四日市に置かれたのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 3,
+   "chapter_title": "県庁は津へ、港は四日市へ",
+   "chapter_subtitle": "稲葉三右衛門の築港",
+   "story_beat": "rehook",
+   "narration": "ここで、話が一度ひっくり返ります。1871年、津を中心に安濃津県が置かれます。ところが翌年、県庁は四日市へ移り、郡の名をとって三重県と改称。さらに翌年、県庁は津へ戻りました。ここで一度、考えてみてください。県庁を手放した四日市に、何が残ったのでしょうか？",
+   "highlight_tokens": [
+    "1871年",
+    "安濃津県",
+    "1872年",
+    "三重県",
+    "県庁"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "県庁は四日市にあった",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 136.57,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "timeline_events": [
+     {
+      "year": "1871",
+      "title": "安濃津県が誕生",
+      "detail": "津を中心に置かれる",
+      "highlight": false
+     },
+     {
+      "year": "1872",
+      "title": "県庁が四日市へ",
+      "detail": "三重県に改称",
+      "highlight": true
+     },
+     {
+      "year": "1873",
+      "title": "県庁が津へ戻る",
+      "detail": "わずか1年余り",
+      "highlight": true
+     },
+     {
+      "year": "1876",
+      "title": "度会県と合併",
+      "detail": "いまの県域に",
+      "highlight": false
+     },
+     {
+      "year": "1889",
+      "title": "津が市制施行",
+      "detail": "初期の市の一つ",
+      "highlight": false
+     },
+     {
+      "year": "1897",
+      "title": "四日市が市制",
+      "detail": "港町が市に",
+      "highlight": false
+     }
+    ],
+    "source_citation": "国立公文書館 太政類典／津市の沿革",
+    "source_ids": [
+     6,
+     9
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "太政類典（安濃津県の三重県改称・県庁移転・度会県合併関係）",
+      "publisher_or_institution": "国立公文書館 デジタルアーカイブ",
+      "year": "1871-1876",
+      "category": "primary_document",
+      "url": "https://www.digital.archives.go.jp/"
+     },
+     {
+      "title": "津市史・津市の沿革（藤堂高虎・市制・2006年合併）",
+      "publisher_or_institution": "津市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.info.city.tsu.mie.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "ここで、話が一度ひっくり返ります。",
+    "1871年、津を中心に安濃津県が置かれます。",
+    "ところが翌年、県庁は四日市へ移り、",
+    "郡の名をとって三重県と改称。",
+    "さらに翌年、県庁は津へ戻りました。",
+    "ここで一度、考えてみてください。",
+    "県庁を手放した四日市に、何が残ったのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 3,
+   "chapter_title": "県庁は津へ、港は四日市へ",
+   "story_beat": "episode",
+   "narration": "答えは、港です。四日市港管理組合がまとめた港の歴史には、幕末の大地震で荒れた港を、四日市の商人、稲葉三右衛門が私財を投じて修築したと記されています。着手は1873年。県庁が津へ戻った、まさにその年でした。",
+   "highlight_tokens": [
+    "稲葉三右衛門",
+    "私財",
+    "1873年",
+    "港"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "商人が私財で港を築く",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.9627,
+     "lon": 136.6385,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "literature_card": {
+     "source_title": "四日市港の歴史",
+     "author_or_institution": "四日市港管理組合",
+     "publication_year": "現在",
+     "source_category": "local_history",
+     "excerpt_quote": "（要旨）安政の大地震で荒廃した四日市港を、地元の商人・稲葉三右衛門が私財を投じて修築。明治6年に着手し、明治17年に完成した。",
+     "highlight_phrases": [
+      "稲葉三右衛門",
+      "私財を投じて",
+      "明治6年"
+     ],
+     "key_points": [
+      "県庁が津へ戻った年に着手",
+      "完成まで10年以上"
+     ],
+     "commentary_focus": "県庁を失った町に残った港",
+     "citation_text": "四日市港管理組合「四日市港の歴史」（要旨）",
+     "source_url": "https://www.yokkaichi-port.or.jp/",
+     "display_style": "highlight_strip"
+    },
+    "source_citation": "四日市港管理組合 四日市港の歴史",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "四日市港の歴史（稲葉三右衛門・潮吹き堤防・開港）",
+      "publisher_or_institution": "四日市港管理組合",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.port-of-yokkaichi.or.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "稲葉三右衛門の築港",
+   "subtitle_lines": [
+    "答えは、港です。",
+    "四日市港管理組合がまとめた港の歴史には、",
+    "幕末の大地震で荒れた港を、四日市の商人、",
+    "稲葉三右衛門が私財を投じて修築したと記されています。",
+    "着手は1873年。",
+    "県庁が津へ戻った、まさにその年でした。"
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 3,
+   "chapter_title": "県庁は津へ、港は四日市へ",
+   "story_beat": "payoff",
+   "narration": "工事は難航を重ね、完成したのは1884年。10年以上の歳月でした。冒頭で見た古い堤防は、明治の港づくりの中で築かれた潮吹き堤防です。打ち寄せる波の力を逃がす工夫を備え、いまも国の重要文化財として残っています。",
+   "highlight_tokens": [
+    "1884年",
+    "潮吹き堤防",
+    "重要文化財"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "明治の潮吹き堤防",
+    "media_kind": "photo",
+    "image_query": "Shiofuki breakwater Important Cultural Property Yokkaichi Mie",
+    "image_caption": "四日市港 潮吹き堤防（重要文化財）",
+    "map_style": "std",
+    "map_view": {
+     "lat": 34.9627,
+     "lon": 136.6385,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "四日市港管理組合 四日市港の歴史",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "四日市港の歴史（稲葉三右衛門・潮吹き堤防・開港）",
+      "publisher_or_institution": "四日市港管理組合",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.port-of-yokkaichi.or.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "稲葉三右衛門の築港",
+   "subtitle_lines": [
+    "工事は難航を重ね、完成したのは1884年。",
+    "10年以上の歳月でした。",
+    "冒頭で見た古い堤防は、",
+    "明治の港づくりの中で築かれた潮吹き堤防です。",
+    "打ち寄せる波の力を逃がす工夫を備え、",
+    "いまも国の重要文化財として残っています。"
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "chapter_title": "県庁は津へ、港は四日市へ",
+   "story_beat": "evidence",
+   "narration": "港の力は、制度にも表れます。1897年に四日市は市になり、1899年には、外国と貿易ができる開港場に指定されました。市制は津が1889年で、8年先輩です。ただ、外国船が入る港を持ったのは、四日市の方でした。港を手にした四日市に、鉄道と工場はどう積み重なったのでしょうか？",
+   "highlight_tokens": [
+    "1897年",
+    "1899年",
+    "開港場",
+    "1889年"
+   ],
+   "visual_type": "map_coastline_glow",
+   "visual_spec": {
+    "headline": "1899年 開港場に指定",
+    "callout_value": "1899年",
+    "callout_label": "開港場に指定",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 34.958,
+     "lon": 136.645,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "map_overlay": {
+     "show_coastline_highlight": true
+    },
+    "routes": [
+     {
+      "label": "四日市港の海岸線",
+      "kind": "coastline",
+      "mode_label": "海岸線",
+      "waypoints": [
+       {
+        "lat": 34.99,
+        "lon": 136.66
+       },
+       {
+        "lat": 34.975,
+        "lon": 136.645
+       },
+       {
+        "lat": 34.962,
+        "lon": 136.64
+       },
+       {
+        "lat": 34.945,
+        "lon": 136.643
+       },
+       {
+        "lat": 34.925,
+        "lon": 136.647
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "潮吹き堤防",
+      "lat": 34.9627,
+      "lon": 136.6385,
+      "kind": "port"
+     }
+    ],
+    "source_citation": "四日市港管理組合／四日市市史",
+    "source_ids": [
+     7,
+     8,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "四日市港の歴史（稲葉三右衛門・潮吹き堤防・開港）",
+      "publisher_or_institution": "四日市港管理組合",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.port-of-yokkaichi.or.jp/"
+     },
+     {
+      "title": "四日市市史・四日市公害関係資料",
+      "publisher_or_institution": "四日市市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.city.yokkaichi.lg.jp/"
+     },
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "稲葉三右衛門の築港",
+   "subtitle_lines": [
+    "港の力は、制度にも表れます。",
+    "1897年に四日市は市になり、",
+    "1899年には、",
+    "外国と貿易ができる開港場に指定されました。",
+    "市制は津が1889年で、8年先輩です。",
+    "ただ、外国船が入る港を持ったのは、四日市の方でした。",
+    "港を手にした四日市に、",
+    "鉄道と工場はどう積み重なったのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 4,
+   "chapter_title": "港と鉄道と工場",
+   "chapter_subtitle": "名古屋まで約33キロ",
+   "story_beat": "scale_compare",
+   "narration": "海の港に、陸の線路がつながります。1890年、関西鉄道が四日市まで開通し、1895年には名古屋とも結ばれました。四日市から名古屋駅までは、直線で約33キロ。東京駅から横浜駅より、少し遠いくらいです。津からは約60キロ。ほぼ2倍の距離があります。",
+   "highlight_tokens": [
+    "1890年",
+    "関西鉄道",
+    "1895年",
+    "約33キロ",
+    "約60キロ"
+   ],
+   "visual_type": "map_route",
+   "visual_spec": {
+    "headline": "名古屋まで津の半分",
+    "callout_value": "約33km",
+    "callout_label": "四日市〜名古屋",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 34.95,
+     "lon": 136.7,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "routes": [
+     {
+      "label": "関西鉄道（四日市〜名古屋）",
+      "kind": "rail",
+      "mode_label": "鉄道",
+      "waypoints": [
+       {
+        "lat": 34.9721,
+        "lon": 136.6236
+       },
+       {
+        "lat": 35.0656,
+        "lon": 136.6839
+       },
+       {
+        "lat": 35.1709,
+        "lon": 136.8815
+       }
+      ]
+     },
+     {
+      "label": "津〜名古屋 直線約60km",
+      "kind": "road",
+      "mode_label": "直線距離",
+      "waypoints": [
+       {
+        "lat": 34.7343,
+        "lon": 136.5106
+       },
+       {
+        "lat": 35.1709,
+        "lon": 136.8815
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "名古屋駅",
+      "lat": 35.1709,
+      "lon": 136.8815,
+      "kind": "station"
+     },
+     {
+      "name": "四日市",
+      "lat": 34.9654,
+      "lon": 136.6178,
+      "kind": "station"
+     },
+     {
+      "name": "津駅",
+      "lat": 34.7343,
+      "lon": 136.5106,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 地理院地図（距離計測）／四日市市史",
+    "source_ids": [
+     2,
+     8
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     },
+     {
+      "title": "四日市市史・四日市公害関係資料",
+      "publisher_or_institution": "四日市市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.city.yokkaichi.lg.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "海の港に、陸の線路がつながります。",
+    "1890年、関西鉄道が四日市まで開通し、",
+    "1895年には名古屋とも結ばれました。",
+    "四日市から名古屋駅までは、直線で約33キロ。",
+    "東京駅から横浜駅より、少し遠いくらいです。",
+    "津からは約60キロ。",
+    "ほぼ2倍の距離があります。"
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 4,
+   "chapter_title": "港と鉄道と工場",
+   "story_beat": "episode",
+   "narration": "臨海部の変化を、新旧の空中写真で比べます。戦時中、ここには海軍の燃料廠が建てられました。戦後、その跡地を中心に石油化学の工場が並び、1959年、第1コンビナートが動き始めます。港と鉄道、そして大工場。働く場所が、この海辺に集まりました。",
+   "highlight_tokens": [
+    "燃料廠",
+    "1959年",
+    "第1コンビナート",
+    "働く場所"
+   ],
+   "visual_type": "map_historical_compare",
+   "visual_spec": {
+    "headline": "燃料廠跡にコンビナート",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "lat": 34.937,
+     "lon": 136.638,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "markers": [
+     {
+      "name": "塩浜（第1コンビナート）",
+      "lat": 34.937,
+      "lon": 136.638,
+      "kind": "factory"
+     }
+    ],
+    "source_citation": "国土地理院 空中写真・旧版空中写真／四日市市史",
+    "source_ids": [
+     2,
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     },
+     {
+      "title": "四日市市史・四日市公害関係資料",
+      "publisher_or_institution": "四日市市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.city.yokkaichi.lg.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "名古屋まで約33キロ",
+   "subtitle_lines": [
+    "臨海部の変化を、新旧の空中写真で比べます。",
+    "戦時中、ここには海軍の燃料廠が建てられました。",
+    "戦後、その跡地を中心に石油化学の工場が並び、",
+    "1959年、第1コンビナートが動き始めます。",
+    "港と鉄道、そして大工場。",
+    "働く場所が、この海辺に集まりました。"
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 4,
+   "chapter_title": "港と鉄道と工場",
+   "story_beat": "evidence",
+   "narration": "その一方で、工場の煙は暮らしを直撃しました。1967年、磯津地区のぜんそく患者9人が、コンビナートの企業を相手に裁判を起こします。1972年の判決で、患者側が勝訴しました。人を集めた産業は、地域に重い負担も残したのです。",
+   "highlight_tokens": [
+    "1967年",
+    "磯津",
+    "9人",
+    "1972年"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "1972年 公害訴訟判決",
+    "media_kind": "photo",
+    "image_query": "Yokkaichi petrochemical complex Kombinat Mie",
+    "image_caption": "四日市コンビナート",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.917,
+     "lon": 136.645,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "四日市市 四日市公害関係資料",
+    "source_ids": [
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "四日市市史・四日市公害関係資料",
+      "publisher_or_institution": "四日市市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.city.yokkaichi.lg.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "名古屋まで約33キロ",
+   "subtitle_lines": [
+    "その一方で、工場の煙は暮らしを直撃しました。",
+    "1967年、磯津地区のぜんそく患者9人が、",
+    "コンビナートの企業を相手に裁判を起こします。",
+    "1972年の判決で、患者側が勝訴しました。",
+    "人を集めた産業は、地域に重い負担も残したのです。"
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 4,
+   "chapter_title": "港と鉄道と工場",
+   "story_beat": "rehook",
+   "narration": "ここまで見ると、四日市の圧勝に思えます。ところが、差はたった3万5千人。本当に、これが街の実力の差だと言い切れるでしょうか？ 実は津は、2006年に周りの9つの市町村と合併していました。合併を巻き戻したら、津は何万人の街なのでしょうか？",
+   "highlight_tokens": [
+    "3万5千人",
+    "2006年",
+    "9つの市町村",
+    "合併"
+   ],
+   "visual_type": "comparison_split",
+   "visual_spec": {
+    "headline": "差は本当に3.5万人？",
+    "media_kind": "photo",
+    "image_query": "Tsu Station building Tsu Mie",
+    "image_caption": "津駅",
+    "secondary_image_query": "Kintetsu Yokkaichi Station Yokkaichi Mie",
+    "secondary_image_caption": "近鉄四日市駅",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 136.57,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "津市の沿革／令和2年国勢調査",
+    "source_ids": [
+     9,
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "津市史・津市の沿革（藤堂高虎・市制・2006年合併）",
+      "publisher_or_institution": "津市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.info.city.tsu.mie.jp/"
+     },
+     {
+      "title": "令和2年国勢調査（人口等基本集計・地域メッシュ統計）",
+      "publisher_or_institution": "総務省統計局 / e-Stat",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "名古屋まで約33キロ",
+   "subtitle_lines": [
+    "ここまで見ると、四日市の圧勝に思えます。",
+    "ところが、差はたった3万5千人。",
+    "本当に、これが街の実力の差だと言い切れるでしょうか？",
+    "実は津は、",
+    "2006年に周りの9つの市町村と合併していました。",
+    "合併を巻き戻したら、津は何万人の街なのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 5,
+   "chapter_title": "合併を巻き戻す",
+   "chapter_subtitle": "2006年の10市町村合併",
+   "story_beat": "evidence",
+   "narration": "2006年1月1日、津市は久居市、河芸町、芸濃町、美里村、安濃町、香良洲町、一志町、白山町、美杉村と合併しました。海辺の街から、奈良県境の山あいまで。711平方キロの広さは、この合併で生まれたものです。四日市も2005年に楠町を編入しましたが、規模がまるで違います。",
+   "highlight_tokens": [
+    "2006年1月1日",
+    "久居市",
+    "美杉村",
+    "711平方キロ",
+    "楠町"
+   ],
+   "visual_type": "map_vector_compare",
+   "visual_spec": {
+    "headline": "10市町村が一つの津に",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 34.72,
+     "lon": 136.4,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "map_overlay": {
+     "banner_text": "2006年 津市と9市町村が合併",
+     "highlight_regions": [
+      {
+       "name": "津市",
+       "prefecture": "三重県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "show_label": true
+      },
+      {
+       "name": "四日市市",
+       "prefecture": "三重県",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "show_label": true
+      }
+     ]
+    },
+    "routes": [
+     {
+      "label": "旧久居市",
+      "kind": "vector_arrow",
+      "mode_label": "合併",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 34.6772,
+        "lon": 136.4713
+       },
+       {
+        "lat": 34.7186,
+        "lon": 136.5057
+       }
+      ]
+     },
+     {
+      "label": "旧美杉村",
+      "kind": "vector_arrow",
+      "mode_label": "合併",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 34.5208,
+        "lon": 136.2876
+       },
+       {
+        "lat": 34.7186,
+        "lon": 136.5057
+       }
+      ]
+     },
+     {
+      "label": "旧河芸町",
+      "kind": "vector_arrow",
+      "mode_label": "合併",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 34.788,
+        "lon": 136.541
+       },
+       {
+        "lat": 34.7186,
+        "lon": 136.5057
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "津市役所",
+      "lat": 34.7186,
+      "lon": 136.5057,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "津市の沿革／歴史的行政区域データセットβ",
+    "source_ids": [
+     9,
+     4,
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "津市史・津市の沿革（藤堂高虎・市制・2006年合併）",
+      "publisher_or_institution": "津市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.info.city.tsu.mie.jp/"
+     },
+     {
+      "title": "歴史的行政区域データセットβ",
+      "publisher_or_institution": "人文学オープンデータ共同利用センター（CODH）",
+      "year": "2020s",
+      "category": "historical_map",
+      "url": "http://geoshape.ex.nii.ac.jp/city/"
+     },
+     {
+      "title": "国土数値情報 行政区域データ（N03）",
+      "publisher_or_institution": "国土交通省",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "2006年1月1日、津市は久居市、河芸町、",
+    "芸濃町、美里村、安濃町、香良洲町、一志町、",
+    "白山町、美杉村と合併しました。",
+    "海辺の街から、奈良県境の山あいまで。",
+    "711平方キロの広さは、この合併で生まれたものです。",
+    "四日市も2005年に楠町を編入しましたが、",
+    "規模がまるで違います。"
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 5,
+   "chapter_title": "合併を巻き戻す",
+   "story_beat": "aha_reveal",
+   "narration": "では、合併前の範囲に戻してみます。2000年の国勢調査で、旧津市はおよそ16万人。同じ年の四日市市は、およそ29万人。重ねてみると——差は約13万人。県都の津は、もともと四日市の6割に満たない街だったんです。",
+   "highlight_tokens": [
+    "2000年",
+    "約16万人",
+    "約29万人",
+    "約13万人",
+    "6割"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "巻き戻すと差は13万人",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 136.57,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "horizontal_bar",
+     "title": "合併前と現在の人口",
+     "unit": "万人",
+     "subtitle": "旧市域と現市域",
+     "x_axis_label": "人口（万人）",
+     "footnote": "2000年は概数。国勢調査",
+     "items": [
+      {
+       "label": "2000年 四日市市",
+       "value": 29,
+       "highlight": true
+      },
+      {
+       "label": "2000年 旧津市",
+       "value": 16,
+       "highlight": true
+      },
+      {
+       "label": "2020年 四日市市",
+       "value": 31.1,
+       "highlight": false,
+       "dashed": true
+      },
+      {
+       "label": "2020年 津市（合併後）",
+       "value": 27.6,
+       "highlight": false,
+       "dashed": true
+      }
+     ],
+     "annotations": [
+      {
+       "label": "2000年の差",
+       "text": "約13万人",
+       "color": "red"
+      },
+      {
+       "label": "2020年の差",
+       "text": "約3.5万人",
+       "color": "cyan"
+      }
+     ]
+    },
+    "source_citation": "総務省統計局 平成12年・令和2年国勢調査",
+    "source_ids": [
+     0,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・地域メッシュ統計）",
+      "publisher_or_institution": "総務省統計局 / e-Stat",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "歴史的行政区域データセットβ",
+      "publisher_or_institution": "人文学オープンデータ共同利用センター（CODH）",
+      "year": "2020s",
+      "category": "historical_map",
+      "url": "http://geoshape.ex.nii.ac.jp/city/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "2006年の10市町村合併",
+   "subtitle_lines": [
+    "では、合併前の範囲に戻してみます。",
+    "2000年の国勢調査で、旧津市はおよそ16万人。",
+    "同じ年の四日市市は、およそ29万人。",
+    "重ねてみると——差は約13万人。",
+    "県都の津は、",
+    "もともと四日市の6割に満たない街だったんです。"
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 5,
+   "chapter_title": "合併を巻き戻す",
+   "story_beat": "evidence",
+   "narration": "つまり、二つの街の差は、合併で縮んで見えていたわけです。四日市では、港と鉄道と工場が狭い市域に重なり、人が集まりました。津は県庁の街として、周りの町村を合わせて大きくなりました。それでも、広い津は本当に小さな街なのでしょうか？",
+   "highlight_tokens": [
+    "合併",
+    "港",
+    "鉄道",
+    "工場",
+    "県庁"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "増え方の仕組みが違う",
+    "media_kind": "illustration",
+    "illustration_style": "editorial_diagram",
+    "illustration_prompt": "Two coastal Japanese cities side by side on a plain by a bay: left city with port, railway and factories densely packed in a small area; right city with a castle town core and many surrounding villages and mountains joined into one wide area, clean editorial style, no text, no numbers",
+    "diagram_callouts": [
+     {
+      "label": "四日市",
+      "detail": "港・鉄道・工場が集中",
+      "highlight": true
+     },
+     {
+      "label": "津",
+      "detail": "県庁＋周辺町村を合併",
+      "highlight": false
+     }
+    ],
+    "image_query": "Ise Bay coast Yokkaichi Tsu Mie",
+    "image_caption": "津と四日市の成り立ちの比較図",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 136.57,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "津市の沿革／四日市市史をもとに作図",
+    "source_ids": [
+     9,
+     8
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "津市史・津市の沿革（藤堂高虎・市制・2006年合併）",
+      "publisher_or_institution": "津市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.info.city.tsu.mie.jp/"
+     },
+     {
+      "title": "四日市市史・四日市公害関係資料",
+      "publisher_or_institution": "四日市市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.city.yokkaichi.lg.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "2006年の10市町村合併",
+   "subtitle_lines": [
+    "つまり、二つの街の差は、",
+    "合併で縮んで見えていたわけです。",
+    "四日市では、港と鉄道と工場が狭い市域に重なり、",
+    "人が集まりました。",
+    "津は県庁の街として、",
+    "周りの町村を合わせて大きくなりました。",
+    "それでも、広い津は本当に小さな街なのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 6,
+   "chapter_title": "物差しを変える",
+   "chapter_subtitle": "面積と密度",
+   "story_beat": "payoff",
+   "narration": "最後に、物差しを人口密度に変えます。1平方キロあたり、四日市は約1500人。津は約390人。四日市の密度は、津の約3.9倍です。前半で見た、津の3.4倍の広さ。その裏返しが、この密度の差でした。広さでは津、濃さでは四日市が上なんです。",
+   "highlight_tokens": [
+    "人口密度",
+    "約1500人",
+    "約390人",
+    "3.9倍",
+    "3.4倍"
+   ],
+   "visual_type": "map_night_lights",
+   "visual_spec": {
+    "headline": "密度は四日市が3.9倍",
+    "map_style": "night_lights",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 136.55,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "night_lights": {
+     "eyebrow": "人口密度で比べる",
+     "highlight_prefectures": [
+      "三重県"
+     ],
+     "highlight_region_label": "伊勢平野北部〜中部",
+     "featured_cities": [
+      {
+       "name": "四日市市",
+       "lat": 34.965,
+       "lon": 136.6244,
+       "population_label": "31.1万人",
+       "note": "約1,507人/km²",
+       "highlight": true,
+       "reveal_order": 1
+      },
+      {
+       "name": "津市",
+       "lat": 34.7186,
+       "lon": 136.5057,
+       "population_label": "27.6万人",
+       "note": "約388人/km²",
+       "highlight": true,
+       "reveal_order": 2
+      }
+     ],
+     "comparison_stats": [
+      {
+       "label": "四日市の人口密度",
+       "value": "約1,507人/km²",
+       "accent_color": "gold",
+       "highlight": true
+      },
+      {
+       "label": "津の人口密度",
+       "value": "約388人/km²",
+       "accent_color": "cyan",
+       "highlight": false
+      }
+     ],
+     "definition_note": "2020年国勢調査人口÷面積調の面積",
+     "imagery_disclaimer": "人口・統計データに基づくイメージ表現",
+     "dim_non_highlighted": true,
+     "use_viirs_backdrop": true
+    },
+    "source_citation": "令和2年国勢調査・面積調から算出",
+    "source_ids": [
+     0,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・地域メッシュ統計）",
+      "publisher_or_institution": "総務省統計局 / e-Stat",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521"
+     },
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "最後に、物差しを人口密度に変えます。",
+    "1平方キロあたり、四日市は約1500人。",
+    "津は約390人。",
+    "四日市の密度は、津の約3.9倍です。",
+    "前半で見た、津の3.4倍の広さ。",
+    "その裏返しが、この密度の差でした。",
+    "広さでは津、濃さでは四日市が上なんです。"
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 6,
+   "chapter_title": "物差しを変える",
+   "story_beat": "counter_argument",
+   "narration": "ただ、広いことは弱さではありません。津の市域は、伊勢湾の海辺から、奈良県境に近い美杉の山あいまで続きます。県庁や県の機関、そして三重大学も津にあります。人口では県内2位でも、県全体を支える役割は、津に集まっています。",
+   "highlight_tokens": [
+    "美杉",
+    "県庁",
+    "三重大学",
+    "県内2位"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "海辺から山あいまで",
+    "callout_value": "711km²",
+    "callout_label": "津市の面積",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 34.65,
+     "lon": 136.38,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "津市",
+       "prefecture": "三重県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "show_label": true
+      }
+     ]
+    },
+    "markers": [
+     {
+      "name": "三重県庁",
+      "lat": 34.7303,
+      "lon": 136.5086,
+      "kind": "city"
+     },
+     {
+      "name": "美杉",
+      "lat": 34.5208,
+      "lon": 136.2876,
+      "kind": "mountain"
+     }
+    ],
+    "source_citation": "国土地理院 陰影起伏図／国土数値情報 行政区域",
+    "source_ids": [
+     2,
+     3
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     },
+     {
+      "title": "国土数値情報 行政区域データ（N03）",
+      "publisher_or_institution": "国土交通省",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "面積と密度",
+   "subtitle_lines": [
+    "ただ、広いことは弱さではありません。",
+    "津の市域は、伊勢湾の海辺から、",
+    "奈良県境に近い美杉の山あいまで続きます。",
+    "県庁や県の機関、そして三重大学も津にあります。",
+    "人口では県内2位でも、県全体を支える役割は、",
+    "津に集まっています。"
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "chapter_subtitle": "県庁の街と港の街",
+   "story_beat": "viewer_question",
+   "narration": "県庁がある街と、港がある街。あなたの県では、どちらが大きくなりましたか？ 県庁所在地より人口の多い街があるなら、決め手は港なのか、鉄道なのか、それとも工場なのか。地元ならではの見方を、ぜひコメントで教えてください。",
+   "highlight_tokens": [
+    "県庁",
+    "港",
+    "鉄道",
+    "工場"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "あなたの県では？",
+    "media_kind": "photo",
+    "image_query": "Mie Prefectural Government Office building Tsu Mie",
+    "image_caption": "三重県庁舎",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.7303,
+     "lon": 136.5086,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "source_citation": "津市 津市の沿革",
+    "source_ids": [
+     9
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "津市史・津市の沿革（藤堂高虎・市制・2006年合併）",
+      "publisher_or_institution": "津市",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.info.city.tsu.mie.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "県庁がある街と、港がある街。",
+    "あなたの県では、どちらが大きくなりましたか？",
+    "県庁所在地より人口の多い街があるなら、",
+    "決め手は港なのか、鉄道なのか、",
+    "それとも工場なのか。",
+    "地元ならではの見方を、ぜひコメントで教えてください。"
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 99,
+   "chapter_title": "まとめ",
+   "story_beat": "conclusion",
+   "narration": "県庁を持った津と、港を持った四日市。肩書きよりも、港と鉄道に重なった働く場所が、人を集めました。いまも津駅の近くには県庁が建ち、四日市の旧港では、明治の潮吹き堤防が波を受けています。ご視聴ありがとうございました。この動画が役に立ったら、高評価とチャンネル登録をお願いします。",
+   "highlight_tokens": [
+    "津",
+    "四日市",
+    "潮吹き堤防",
+    "港と鉄道"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "県庁の津、港の四日市",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 34.85,
+     "lon": 136.58,
+     "zoom": 10,
+     "pitch": 48,
+     "bearing_start": -25,
+     "bearing_end": 15,
+     "camera_motion": "zoom_out"
+    },
+    "markers": [
+     {
+      "name": "三重県庁",
+      "lat": 34.7303,
+      "lon": 136.5086,
+      "kind": "city"
+     },
+     {
+      "name": "潮吹き堤防",
+      "lat": 34.9627,
+      "lon": 136.6385,
+      "kind": "port"
+     }
+    ],
+    "source_citation": "国土地理院 地理院タイル／四日市港管理組合",
+    "source_ids": [
+     2,
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "現在",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/development/ichiran.html"
+     },
+     {
+      "title": "四日市港の歴史（稲葉三右衛門・潮吹き堤防・開港）",
+      "publisher_or_institution": "四日市港管理組合",
+      "year": "現在",
+      "category": "local_history",
+      "url": "https://www.port-of-yokkaichi.or.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "県庁の街と港の街",
+   "subtitle_lines": [
+    "県庁を持った津と、港を持った四日市。",
+    "肩書きよりも、港と鉄道に重なった働く場所が、",
+    "人を集めました。",
+    "いまも津駅の近くには県庁が建ち、",
+    "四日市の旧港では、",
+    "明治の潮吹き堤防が波を受けています。",
+    "ご視聴ありがとうございました。",
+    "この動画が役に立ったら、",
+    "高評価とチャンネル登録をお願いします。"
+   ]
+  }
+ ]
+}

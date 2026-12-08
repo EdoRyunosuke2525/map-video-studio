@@ -1,0 +1,597 @@
+{
+ "generated_at": "2026-12-08T12:18:29.460552+09:00",
+ "video_title": "県都・津より四日市が3万5千人多いのはなぜ？ 港と鉄道と合併が分けた三重の2大都市",
+ "target_place": "三重県津市・四日市市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(34.85, 136.57), zoom=9"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "global",
+    "s06",
+    "s15"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z9_34_85000_136_57000.png",
+   "notes": "zoom=9, center=(34.85, 136.57)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s01",
+    "s07",
+    "s14",
+    "s16",
+    "s25"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s01",
+    "s07",
+    "s23",
+    "s25"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s02",
+    "s10",
+    "s12",
+    "s24"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z9_34_82000_136_50000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s02",
+    "s05",
+    "s19",
+    "s23"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 津市"
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s03",
+    "s04",
+    "s08",
+    "s09",
+    "s11",
+    "s17",
+    "s18",
+    "s20",
+    "s21"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z13_34_96270_136_63850.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s05",
+    "s13"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z9_34_78000_136_42000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s06"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 最適化ベクトルタイル（海岸線 / experimental_bvmap coastline）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/vt.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Coastline: 四日市港の海岸線"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s15"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 関西鉄道（四日市〜名古屋）"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_34_93700_136_63800.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z10_34_72000_136_40000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "04_assets/maps/nightlights_s22.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Night-light prefecture boundaries"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "令和2年国勢調査（人口等基本集計・地域メッシュ統計）",
+   "publisher_or_institution": "総務省統計局 / e-Stat",
+   "year": "2020",
+   "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00200521",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s01",
+    "s04",
+    "s18",
+    "s20",
+    "s22"
+   ],
+   "local_path": "",
+   "notes": "津市・四日市市の確定人口、昼夜間人口、500mメッシュ人口。2025年国勢調査の速報・確定値が出ていればそちらで差を確認する。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "statistics",
+   "title": "全国都道府県市区町村別面積調",
+   "publisher_or_institution": "国土地理院",
+   "year": "2020",
+   "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s05",
+    "s22"
+   ],
+   "local_path": "",
+   "notes": "津市・四日市市の面積（約711km²・約206km²）。人口密度計算の分母。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "modern_map",
+   "title": "地理院タイル（標準地図・色別標高図・陰影起伏図・空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "現在",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s01",
+    "s06",
+    "s07",
+    "s10",
+    "s14",
+    "s15",
+    "s16",
+    "s23",
+    "s25"
+   ],
+   "local_path": "",
+   "notes": "第1章の地形比較、第6章のメッシュ人口との重ね合わせ。旧版空中写真で臨海部の変遷も確認する。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（N03）",
+   "publisher_or_institution": "国土交通省",
+   "year": "現在",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s02",
+    "s05",
+    "s19",
+    "s23"
+   ],
+   "local_path": "",
+   "notes": "現在の津市・四日市市の境界を同縮尺で描く。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "historical_map",
+   "title": "歴史的行政区域データセットβ",
+   "publisher_or_institution": "人文学オープンデータ共同利用センター（CODH）",
+   "year": "2020s",
+   "url": "http://geoshape.ex.nii.ac.jp/city/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s19",
+    "s20"
+   ],
+   "local_path": "",
+   "notes": "旧市町村界を現在の津市・四日市市に組み替える際の基準データ。第5章。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "primary_document",
+   "title": "東海道宿村大概帳（四日市宿・天保14年）",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "1843",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "",
+   "notes": "四日市宿の人口7,114人・家数1,811軒の根拠。具体の巻・頁は台本段階で確認。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "primary_document",
+   "title": "太政類典（安濃津県の三重県改称・県庁移転・度会県合併関係）",
+   "publisher_or_institution": "国立公文書館 デジタルアーカイブ",
+   "year": "1871-1876",
+   "url": "https://www.digital.archives.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "",
+   "notes": "1872年と1876年の県庁位置の記述を確認する。確認できなければ第3章は築港中心に組み替える。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "local_history",
+   "title": "四日市港の歴史（稲葉三右衛門・潮吹き堤防・開港）",
+   "publisher_or_institution": "四日市港管理組合",
+   "year": "現在",
+   "url": "https://www.port-of-yokkaichi.or.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s03",
+    "s12",
+    "s13",
+    "s14",
+    "s25"
+   ],
+   "local_path": "",
+   "notes": "築港1873〜1884年、1899年開港場指定、現在の取扱貨物量。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "local_history",
+   "title": "四日市市史・四日市公害関係資料",
+   "publisher_or_institution": "四日市市",
+   "year": "現在",
+   "url": "https://www.city.yokkaichi.lg.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s10",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s21"
+   ],
+   "local_path": "",
+   "notes": "海軍燃料廠、第1コンビナート（1959年）、公害訴訟（1967〜1972年）の記述。"
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "local_history",
+   "title": "津市史・津市の沿革（藤堂高虎・市制・2006年合併）",
+   "publisher_or_institution": "津市",
+   "year": "現在",
+   "url": "https://www.info.city.tsu.mie.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s08",
+    "s11",
+    "s18",
+    "s19",
+    "s21",
+    "s24"
+   ],
+   "local_path": "",
+   "notes": "津城・津藩の歴史、1889年市制、2006年1月1日の合併の経緯。"
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "primary_document",
+   "title": "東海道宿村大概帳",
+   "publisher_or_institution": "国立国会図書館デジタルコレクション",
+   "year": "1843",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s09"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "local_history",
+   "title": "四日市港の歴史",
+   "publisher_or_institution": "四日市港管理組合",
+   "year": "現在",
+   "url": "https://www.yokkaichi-port.or.jp/",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "",
+   "notes": "県庁を失った町に残った港",
+   "citation_text": "四日市港管理組合「四日市港の歴史」（要旨）"
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "archival_photo",
+   "title": "Kiriyama Castle ruins 2.jpg",
+   "publisher_or_institution": "文屋将監 (Wikimedia Commons)",
+   "year": "2014",
+   "url": "https://commons.wikimedia.org/wiki/File:Kiriyama_Castle_ruins_2.jpg",
+   "license": "CC BY 3.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s08"
+   ],
+   "local_path": "04_assets/images/s08.jpg",
+   "notes": "資料・写真: 文屋将監 / Wikimedia Commons (CC BY 3.0)"
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "archival_photo",
+   "title": "Gasometer in Yokkaichi Kombinat 01.jpg",
+   "publisher_or_institution": "Ken OHYAMA (Wikimedia Commons)",
+   "year": "2010",
+   "url": "https://commons.wikimedia.org/wiki/File:Gasometer_in_Yokkaichi_Kombinat_01.jpg",
+   "license": "CC BY-SA 2.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s17"
+   ],
+   "local_path": "04_assets/images/s17.jpg",
+   "notes": "資料・写真: Ken OHYAMA / Wikimedia Commons (CC BY-SA 2.0)"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "archival_photo",
+   "title": "Tsu Police Station 20091217.jpg",
+   "publisher_or_institution": "Xjm91587 (Wikimedia Commons)",
+   "year": "2009",
+   "url": "https://commons.wikimedia.org/wiki/File:Tsu_Police_Station_20091217.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "04_assets/images/s18.jpg",
+   "notes": "資料・写真: Xjm91587 / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "archival_photo",
+   "title": "Kintetsu 2016 at Kintetsu Yokkaichi Station.jpg",
+   "publisher_or_institution": "Route78 at Japanese Wikipedia (Wikimedia Commons)",
+   "year": "2008",
+   "url": "https://commons.wikimedia.org/wiki/File:Kintetsu_2016_at_Kintetsu_Yokkaichi_Station.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s18"
+   ],
+   "local_path": "04_assets/images/s18_secondary.jpg",
+   "notes": "資料・写真: Route78 at Japanese Wikipedia / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "ai_illustration",
+   "title": "Aythya marila mariloides in Ise Bay s2.JPG",
+   "publisher_or_institution": "Alpsdake (Wikimedia Commons)",
+   "year": "2013",
+   "url": "https://commons.wikimedia.org/wiki/File:Aythya_marila_mariloides_in_Ise_Bay_s2.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s21"
+   ],
+   "local_path": "04_assets/images/s21_illustration.png",
+   "notes": "イラスト: Alpsdake / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "Mie Prefectural Office Building and Mie Prefectural Assembly.jpg",
+   "publisher_or_institution": "Alpsdake (Wikimedia Commons)",
+   "year": "2013",
+   "url": "https://commons.wikimedia.org/wiki/File:Mie_Prefectural_Office_Building_and_Mie_Prefectural_Assembly.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s24"
+   ],
+   "local_path": "04_assets/images/s24.jpg",
+   "notes": "資料・写真: Alpsdake / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

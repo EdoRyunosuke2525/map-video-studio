@@ -1,0 +1,619 @@
+{
+ "generated_at": "2026-12-08T12:18:43.941439+09:00",
+ "video_title": "なぜ県庁・前橋より高崎が3.9万人多い？ 新幹線と城下町が分けた2006年の逆転",
+ "target_place": "群馬県高崎市・前橋市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s00_01_cold_open",
+    "s00_02_yardstick",
+    "s00_03_clue",
+    "s01_01_misconception",
+    "s01_02_twist",
+    "s01_03_episode",
+    "s01_04_scale_compare",
+    "s01_05_evidence",
+    "s02_01_terrain",
+    "s02_02_hydrology",
+    "s02_03_takasaki_castle",
+    "s02_04_illustration",
+    "s02_05_rehook1",
+    "s03_01_timeline",
+    "s03_02_literature",
+    "s03_03_photo_rinkokaku",
+    "s03_04_vector_rail",
+    "s03_05_census_1920",
+    "s04_01_historical_aerial",
+    "s04_02_aha_reveal",
+    "s04_03_episode_merger",
+    "s04_04_maebashi_merger",
+    "s04_05_rehook2",
+    "s05_01_scale_economy",
+    "s05_02_payoff_daytime",
+    "s05_03_night_lights",
+    "s05_04_viewer_question",
+    "s99_01_present_link",
+    "s99_02_conclusion"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(36.3563, 139.0318), zoom=11"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "global",
+    "s00_03_clue",
+    "s01_05_evidence",
+    "s03_05_census_1920"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z11_36_35630_139_03180.png",
+   "notes": "zoom=11, center=(36.3563, 139.0318)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s00_01_cold_open",
+    "s01_03_episode",
+    "s02_05_rehook1",
+    "s04_01_historical_aerial",
+    "s04_02_aha_reveal",
+    "s05_04_viewer_question",
+    "s99_02_conclusion"
+   ],
+   "local_path": "04_assets/maps/earth_s00_01_cold_open.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s00_01_cold_open",
+    "s02_01_terrain",
+    "s02_02_hydrology",
+    "s99_02_conclusion"
+   ],
+   "local_path": "04_assets/maps/earth_s00_01_cold_open.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s00_02_yardstick",
+    "s01_02_twist",
+    "s02_02_hydrology",
+    "s02_03_takasaki_castle",
+    "s03_01_timeline",
+    "s04_03_episode_merger",
+    "s05_01_scale_economy"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z11_36_35630_139_03180.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s00_02_yardstick",
+    "s03_04_vector_rail",
+    "s04_02_aha_reveal"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 前橋市"
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s00_03_clue",
+    "s02_02_hydrology",
+    "s04_02_aha_reveal",
+    "s05_04_viewer_question"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: JR高崎線・両毛線"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s01_01_misconception",
+    "s02_04_illustration",
+    "s03_03_photo_rinkokaku",
+    "s04_04_maebashi_merger",
+    "s05_02_payoff_daytime",
+    "s99_01_present_link"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z14_36_32240_139_01280.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s01_04_scale_compare",
+    "s03_02_literature",
+    "s04_05_rehook2"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z11_36_35630_139_03180.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s02_01_terrain"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s03_04_vector_rail"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z10_36_35000_139_03000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s04_01_historical_aerial"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z12_36_35630_139_03180.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s05_03_night_lights"
+   ],
+   "local_path": "04_assets/maps/nightlights_s05_03_night_lights.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s05_03_night_lights"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Night-light prefecture boundaries"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "statistics",
+   "title": "令和7年（2025年）国勢調査 人口等基本集計結果（確報）",
+   "publisher_or_institution": "総務省統計局・群馬県企画部統計課",
+   "year": "2026",
+   "url": "https://www.stat.go.jp/data/kokusei/2025/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s00_01_cold_open",
+    "s00_02_yardstick",
+    "s01_04_scale_compare",
+    "s04_04_maebashi_merger",
+    "s04_05_rehook2",
+    "s05_03_night_lights",
+    "s99_02_conclusion"
+   ],
+   "local_path": "",
+   "notes": "高崎市363,477人（2020年組替値372,973人）、前橋市324,191人（同332,149人）、両市の人口差39,286人、および群馬県総人口1,865,934人の根拠として引用。"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "令和2年（2020年）国勢調査 従業地・通学地による人口・就業状態等集計 及び 時系列データ",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2022",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s00_02_yardstick",
+    "s01_02_twist",
+    "s03_05_census_1920",
+    "s04_01_historical_aerial",
+    "s04_03_episode_merger",
+    "s04_04_maebashi_merger",
+    "s04_05_rehook2",
+    "s05_02_payoff_daytime",
+    "s05_03_night_lights",
+    "s99_02_conclusion"
+   ],
+   "local_path": "",
+   "notes": "昼夜間人口比率（前橋市104.0%、純流入約12,496人／高崎市101.6%、純流入約4,810人）および1920年〜2020年の人口推移（1980年・2000年・2010年比較値）の根拠。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "statistics",
+   "title": "各駅の乗車人員 2024年度",
+   "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+   "year": "2025",
+   "url": "https://www.jreast.co.jp/passenger/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s00_01_cold_open",
+    "s01_03_episode",
+    "s01_05_evidence",
+    "s05_04_viewer_question"
+   ],
+   "local_path": "",
+   "notes": "高崎駅32,723人・前橋駅9,902人（2024年度1日平均乗車人員、約3.3倍差）の根拠として引用。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "statistics",
+   "title": "令和3年（2021年）経済センサス‐活動調査 及び 工業統計調査",
+   "publisher_or_institution": "総務省・経済産業省",
+   "year": "2023",
+   "url": "https://www.stat.go.jp/data/e-census/2021/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s05_01_scale_economy"
+   ],
+   "local_path": "",
+   "notes": "事業所数（高崎16,497 vs 前橋15,099）、製造品出荷額等（高崎約8,723億円 vs 前橋約4,849億円）、小売業売場面積（高崎約49.7万㎡ vs 前橋約46.4万㎡）の比較根拠。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "modern_map",
+   "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+   "publisher_or_institution": "国土地理院",
+   "year": "2025",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s00_02_yardstick",
+    "s00_03_clue",
+    "s01_05_evidence",
+    "s02_01_terrain",
+    "s02_02_hydrology",
+    "s02_04_illustration",
+    "s04_01_historical_aerial",
+    "s04_02_aha_reveal",
+    "s05_04_viewer_question",
+    "s99_01_present_link"
+   ],
+   "local_path": "",
+   "notes": "利根川・烏川沿いの河岸段丘・扇状地末端の地形条件と、約10km離れた両市中心部の位置関係の視覚化・標高確認に使用。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "academic_paper",
+   "title": "都市雇用圏（Urban Employment Area）2020年国勢調査基準データ",
+   "publisher_or_institution": "東京大学空間情報科学研究センター（金本良嗣・徳岡一幸）",
+   "year": "2024",
+   "url": "https://www.csis.u-tokyo.ac.jp/UEA/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s05_03_night_lights",
+    "s99_02_conclusion"
+   ],
+   "local_path": "",
+   "notes": "2020年国勢調査基準で高崎市を包含し、人口1,205,913人・全国第12位規模の一体圏域として「前橋都市圏」が定義されている根拠。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "local_history",
+   "title": "高崎市史・前橋市史 及び 群馬県市町村合併の記録",
+   "publisher_or_institution": "群馬県・前橋市・高崎市",
+   "year": "2020",
+   "url": "https://www.pref.gunma.jp/page/3343.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s00_03_clue",
+    "s01_01_misconception",
+    "s01_03_episode",
+    "s02_02_hydrology",
+    "s02_03_takasaki_castle",
+    "s02_04_illustration",
+    "s02_05_rehook1",
+    "s03_01_timeline",
+    "s03_02_literature",
+    "s03_03_photo_rinkokaku",
+    "s03_04_vector_rail",
+    "s04_02_aha_reveal",
+    "s04_03_episode_merger",
+    "s04_04_maebashi_merger",
+    "s99_01_present_link"
+   ],
+   "local_path": "",
+   "notes": "1598年井伊直政の高崎築城、1767年松平家の川越移封と利根川浸食、1876〜1882年の県庁移転問題（楫取素彦と高崎側の行政訴訟）、1884年高崎線開業・1889年両毛鉄道開通、2004〜2009年市町村合併の経緯。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "historical_map",
+   "title": "高崎城下と中山道・三国街道の結節点",
+   "publisher_or_institution": "高崎市史・歴史資料",
+   "year": "1598年",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s02_03_takasaki_castle"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "primary_document",
+   "title": "群馬県公文書館史料・高崎市公式年表",
+   "publisher_or_institution": "群馬県・高崎市",
+   "year": "2020",
+   "url": "",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s03_02_literature"
+   ],
+   "local_path": "",
+   "notes": "明治14〜15年（1881〜1882年）県庁移転関係記録 / 行政の座が高崎から前橋へ移った決定的記録",
+   "citation_text": "群馬県公文書館・高崎市公式年表（2020）"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "statistics",
+   "title": "令和2年国勢調査 従業地・通学地による人口集計",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2022",
+   "url": "",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s05_02_payoff_daytime"
+   ],
+   "local_path": "",
+   "notes": "群馬県市町村別 昼夜間人口・昼夜間人口比率 / 昼間の吸引力で前橋が高崎を上回る逆転データ",
+   "citation_text": "総務省統計局「令和2年国勢調査」（2022）"
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "archival_photo",
+   "title": "Shinkansen E4 at Takasaki Station 2009-08-23.jpg",
+   "publisher_or_institution": "Kuruman (Wikimedia Commons)",
+   "year": "2009",
+   "url": "https://commons.wikimedia.org/wiki/File:Shinkansen_E4_at_Takasaki_Station_2009-08-23.jpg",
+   "license": "CC BY 2.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s01_01_misconception"
+   ],
+   "local_path": "04_assets/images/s01_01_misconception.jpg",
+   "notes": "資料・写真: Kuruman / Wikimedia Commons (CC BY 2.0)"
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "archival_photo",
+   "title": "Takasaki Station west exit - Aug 5 2021 various.jpeg",
+   "publisher_or_institution": "Nesnad (Wikimedia Commons)",
+   "year": "2021",
+   "url": "https://commons.wikimedia.org/wiki/File:Takasaki_Station_west_exit_-_Aug_5_2021_various.jpeg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s01_03_episode"
+   ],
+   "local_path": "04_assets/images/s01_03_episode.jpeg",
+   "notes": "資料・写真: Nesnad / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "archival_photo",
+   "title": "Gunma Chuo Bus 513 at Maebashi Station 02.jpg",
+   "publisher_or_institution": "Suikotei (Wikimedia Commons)",
+   "year": "2019",
+   "url": "https://commons.wikimedia.org/wiki/File:Gunma_Chuo_Bus_513_at_Maebashi_Station_02.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s01_03_episode"
+   ],
+   "local_path": "04_assets/images/s01_03_episode_secondary.jpg",
+   "notes": "資料・写真: Suikotei / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "archival_photo",
+   "title": "Yamana-jo castle.jpg",
+   "publisher_or_institution": "文屋将監 (Wikimedia Commons)",
+   "year": "2015",
+   "url": "https://commons.wikimedia.org/wiki/File:Yamana-jo_castle.jpg",
+   "license": "CC BY 3.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s02_03_takasaki_castle"
+   ],
+   "local_path": "04_assets/images/s02_03_takasaki_castle.jpg",
+   "notes": "資料・写真: 文屋将監 / Wikimedia Commons (CC BY 3.0)"
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "ai_illustration",
+   "title": "Salix reinii Tone River Maebashi1.JPG",
+   "publisher_or_institution": "Daniel J. Layton (Wikimedia Commons)",
+   "year": "2009",
+   "url": "https://commons.wikimedia.org/wiki/File:Salix_reinii_Tone_River_Maebashi1.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s02_04_illustration"
+   ],
+   "local_path": "04_assets/images/s02_04_illustration_illustration.png",
+   "notes": "イラスト: Daniel J. Layton / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "archival_photo",
+   "title": "Gunma Prefectural Office before 1928.jpg",
+   "publisher_or_institution": "群馬県義会事務局 (Wikimedia Commons)",
+   "year": "1928",
+   "url": "https://commons.wikimedia.org/wiki/File:Gunma_Prefectural_Office_before_1928.jpg",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s02_05_rehook1"
+   ],
+   "local_path": "04_assets/images/s02_05_rehook1.jpg",
+   "notes": "資料・写真: 群馬県義会事務局 / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "archival_photo",
+   "title": "261011 Rinkokaku Maebashi Japan07s3.jpg",
+   "publisher_or_institution": "663highland (Wikimedia Commons)",
+   "year": "2026",
+   "url": "https://commons.wikimedia.org/wiki/File:261011_Rinkokaku_Maebashi_Japan07s3.jpg",
+   "license": "CC BY-SA 4.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s03_03_photo_rinkokaku"
+   ],
+   "local_path": "04_assets/images/s03_03_photo_rinkokaku.jpg",
+   "notes": "資料・写真: 663highland / Wikimedia Commons (CC BY-SA 4.0)"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "ai_illustration",
+   "title": "Takasaki Shinkin Bank Maebashi Minami branch.jpg",
+   "publisher_or_institution": "Suikotei (Wikimedia Commons)",
+   "year": "2025",
+   "url": "https://commons.wikimedia.org/wiki/File:Takasaki_Shinkin_Bank_Maebashi_Minami_branch.jpg",
+   "license": "CC BY 4.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s04_05_rehook2"
+   ],
+   "local_path": "04_assets/images/s04_05_rehook2_illustration.png",
+   "notes": "イラスト: Suikotei / Wikimedia Commons (CC BY 4.0)"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "Takasaki heliport aerial shot.jpg",
+   "publisher_or_institution": "国土地理院 (Wikimedia Commons)",
+   "year": "2020",
+   "url": "https://commons.wikimedia.org/wiki/File:Takasaki_heliport_aerial_shot.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s99_01_present_link"
+   ],
+   "local_path": "04_assets/images/s99_01_present_link.jpg",
+   "notes": "資料・写真: 国土地理院 / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

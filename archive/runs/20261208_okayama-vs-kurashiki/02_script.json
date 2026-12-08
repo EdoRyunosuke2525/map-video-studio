@@ -1,0 +1,3152 @@
+{
+ "video_title": "岡山72万人の隣に倉敷47万人、なぜ？ 県都でもない街を生んだ干拓と水島",
+ "theme_slug": "okayama-vs-kurashiki",
+ "target_place": "岡山県岡山市・倉敷市",
+ "format_type": "versus_compare",
+ "featured_places": [
+  "岡山県岡山市",
+  "岡山県倉敷市"
+ ],
+ "map_center": {
+  "lat": 34.6,
+  "lon": 133.83,
+  "zoom": 10
+ },
+ "reading_overrides": [
+  {
+   "surface": "倉敷",
+   "reading": "くらしき",
+   "kind": "place"
+  },
+  {
+   "surface": "備前",
+   "reading": "びぜん",
+   "kind": "place"
+  },
+  {
+   "surface": "備中",
+   "reading": "びっちゅう",
+   "kind": "place"
+  },
+  {
+   "surface": "高梁川",
+   "reading": "たかはしがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "旭川",
+   "reading": "あさひがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "百間川",
+   "reading": "ひゃっけんがわ",
+   "kind": "place"
+  },
+  {
+   "surface": "沖新田",
+   "reading": "おきしんでん",
+   "kind": "place"
+  },
+  {
+   "surface": "児島湾",
+   "reading": "こじまわん",
+   "kind": "place"
+  },
+  {
+   "surface": "児島湖",
+   "reading": "こじまこ",
+   "kind": "place"
+  },
+  {
+   "surface": "児島市",
+   "reading": "こじまし",
+   "kind": "place"
+  },
+  {
+   "surface": "児島",
+   "reading": "こじま",
+   "kind": "place"
+  },
+  {
+   "surface": "玉島市",
+   "reading": "たましまし",
+   "kind": "place"
+  },
+  {
+   "surface": "水島",
+   "reading": "みずしま",
+   "kind": "place"
+  },
+  {
+   "surface": "吉備の穴海",
+   "reading": "きびのあなうみ",
+   "kind": "place"
+  },
+  {
+   "surface": "美観地区",
+   "reading": "びかんちく",
+   "kind": "place"
+  },
+  {
+   "surface": "新倉敷駅",
+   "reading": "しんくらしきえき",
+   "kind": "facility"
+  },
+  {
+   "surface": "津田永忠",
+   "reading": "つだながただ",
+   "kind": "person"
+  },
+  {
+   "surface": "大原孫三郎",
+   "reading": "おおはらまごさぶろう",
+   "kind": "person"
+  },
+  {
+   "surface": "三木行治",
+   "reading": "みきゆきはる",
+   "kind": "person"
+  },
+  {
+   "surface": "31万5千石",
+   "reading": "さんじゅういちまんごせんごく",
+   "kind": "term"
+  },
+  {
+   "surface": "天領",
+   "reading": "てんりょう",
+   "kind": "term"
+  },
+  {
+   "surface": "藩庁",
+   "reading": "はんちょう",
+   "kind": "term"
+  },
+  {
+   "surface": "締切堤防",
+   "reading": "しめきりていぼう",
+   "kind": "facility"
+  },
+  {
+   "surface": "製造品出荷額等",
+   "reading": "せいぞうひんしゅっかがくとう",
+   "kind": "term"
+  },
+  {
+   "surface": "高炉",
+   "reading": "こうろ",
+   "kind": "term"
+  },
+  {
+   "surface": "要衝",
+   "reading": "ようしょう",
+   "kind": "term"
+  }
+ ],
+ "scenes": [
+  {
+   "scene_id": "s01",
+   "chapter_no": 0,
+   "chapter_title": "県都の隣の、もう一つの大都市",
+   "chapter_subtitle": "岡山72万人と倉敷47万人",
+   "story_beat": "cold_open",
+   "narration": "県庁所在地の岡山市は約72万人。ところが隣の倉敷市も、約47万人いるんです。なぜでしょうか？",
+   "highlight_tokens": [
+    "72万人",
+    "47万人",
+    "倉敷市"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "県都の隣に47万人",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 34.62,
+     "lon": 133.85,
+     "zoom": 10,
+     "pitch": 55,
+     "bearing_start": -20,
+     "bearing_end": 15,
+     "camera_motion": "fly_in"
+    },
+    "callout_value": "47万人",
+    "callout_label": "倉敷市 2020年",
+    "markers": [
+     {
+      "name": "岡山駅",
+      "lat": 34.6662,
+      "lon": 133.9177,
+      "kind": "station"
+     },
+     {
+      "name": "倉敷駅",
+      "lat": 34.6013,
+      "lon": 133.7666,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "総務省統計局 令和2年国勢調査",
+    "source_ids": [
+     0,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・従業地通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・年代別の写真・旧版地形図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "随時",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": false,
+   "subtitle_lines": [
+    "県庁所在地の岡山市は約72万人。",
+    "ところが隣の倉敷市も、約47万人いるんです。",
+    "なぜでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s02",
+   "chapter_no": 0,
+   "chapter_title": "県都の隣の、もう一つの大都市",
+   "story_beat": "misconception",
+   "narration": "倉敷は白壁の観光地。岡山のベッドタウンだろう、と思いますよね。でも倉敷は、県庁所在地の金沢市や富山市よりも、人口が多いんです。",
+   "highlight_tokens": [
+    "白壁の観光地",
+    "金沢市",
+    "富山市"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "観光地だけの街？",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.5955,
+     "lon": 133.7717,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Kurashiki Bikan historical quarter canal Kurashiki Okayama",
+    "image_caption": "倉敷美観地区の倉敷川と白壁の町並み",
+    "source_citation": "写真: Wikimedia Commons／人口: 令和2年国勢調査",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・従業地通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "岡山72万人と倉敷47万人",
+   "subtitle_lines": [
+    "倉敷は白壁の観光地。",
+    "岡山のベッドタウンだろう、と思いますよね。",
+    "でも倉敷は、県庁所在地の金沢市や富山市よりも、",
+    "人口が多いんです。"
+   ]
+  },
+  {
+   "scene_id": "s03",
+   "chapter_no": 0,
+   "chapter_title": "県都の隣の、もう一つの大都市",
+   "story_beat": "clue",
+   "narration": "面積は岡山の半分以下なのに、なぜこれほど人が多いのか？ 鍵は、海を埋めて生まれた平らな土地にあります。",
+   "highlight_tokens": [
+    "半分以下",
+    "海を埋めて"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "海を埋めた平地",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 34.56,
+     "lon": 133.82,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "callout_value": "半分以下",
+    "callout_label": "倉敷の面積",
+    "markers": [
+     {
+      "name": "水島",
+      "lat": 34.505,
+      "lon": 133.74,
+      "kind": "port"
+     },
+     {
+      "name": "倉敷駅",
+      "lat": 34.6013,
+      "lon": 133.7666,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 色別標高図",
+    "source_ids": [
+     2,
+     1
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・年代別の写真・旧版地形図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "随時",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "岡山72万人と倉敷47万人",
+   "subtitle_lines": [
+    "面積は岡山の半分以下なのに、",
+    "なぜこれほど人が多いのか？",
+    "鍵は、海を埋めて生まれた平らな土地にあります。"
+   ]
+  },
+  {
+   "scene_id": "s04",
+   "chapter_no": 0,
+   "chapter_title": "県都の隣の、もう一つの大都市",
+   "story_beat": "yardstick",
+   "narration": "まずは今の市の範囲で、人口を比べます。後半で物差しをモノづくりの力に変えると、この大小が逆転します。",
+   "highlight_tokens": [
+    "今の市の範囲",
+    "逆転"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "物差しは今の市域",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.7,
+     "lon": 133.85,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "岡山市",
+       "prefecture": "岡山県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "show_label": true
+      },
+      {
+       "name": "倉敷市",
+       "prefecture": "岡山県",
+       "admin_level": "municipality",
+       "style": "blue_contour",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "国土数値情報 行政区域データ",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報（行政区域データ N03）",
+      "publisher_or_institution": "国土交通省",
+      "year": "随時",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "岡山72万人と倉敷47万人",
+   "subtitle_lines": [
+    "まずは今の市の範囲で、人口を比べます。",
+    "後半で物差しをモノづくりの力に変えると、",
+    "この大小が逆転します。"
+   ]
+  },
+  {
+   "scene_id": "s05",
+   "chapter_no": 1,
+   "chapter_title": "県都72万人の隣にいる、47万人の街",
+   "chapter_subtitle": "合併の足し算では説明できないのか",
+   "story_beat": "evidence",
+   "narration": "2020年の国勢調査です。岡山市は72万4691人。倉敷市は約47万5千人で、岡山の約65%にあたります。差は約25万人、東京ドームでおよそ4杯半分です。そして倉敷は、金沢市、高松市、富山市という3つの県庁所在地を、すべて上回っています。",
+   "highlight_tokens": [
+    "72万4691人",
+    "約65%",
+    "25万人",
+    "4杯半"
+   ],
+   "visual_type": "mesh_chart",
+   "visual_spec": {
+    "headline": "県庁所在地を上回る",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.6,
+     "lon": 133.83,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "chart_data": {
+     "chart_type": "bar",
+     "title": "2020年 人口（行政市域）",
+     "unit": "万人",
+     "subtitle": "令和2年国勢調査",
+     "y_axis_label": "人口（万人）",
+     "footnote": "周辺自治体を含まない行政市域の比較",
+     "items": [
+      {
+       "label": "岡山市",
+       "value": 72.5,
+       "highlight": true
+      },
+      {
+       "label": "倉敷市",
+       "value": 47.5,
+       "highlight": true
+      },
+      {
+       "label": "金沢市",
+       "value": 46.3,
+       "highlight": false
+      },
+      {
+       "label": "高松市",
+       "value": 41.7,
+       "highlight": false
+      },
+      {
+       "label": "富山市",
+       "value": 41.4,
+       "highlight": false
+      }
+     ],
+     "annotations": [
+      {
+       "label": "倉敷市",
+       "text": "県都3市より多い",
+       "color": "yellow"
+      }
+     ]
+    },
+    "source_citation": "総務省統計局 令和2年国勢調査",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・従業地通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "2020年の国勢調査です。",
+    "岡山市は72万4691人。",
+    "倉敷市は約47万5千人で、",
+    "岡山の約65%にあたります。",
+    "差は約25万人、東京ドームでおよそ4杯半分です。",
+    "そして倉敷は、金沢市、高松市、",
+    "富山市という3つの県庁所在地を、",
+    "すべて上回っています。"
+   ]
+  },
+  {
+   "scene_id": "s06",
+   "chapter_no": 1,
+   "chapter_title": "県都72万人の隣にいる、47万人の街",
+   "story_beat": "counter_argument",
+   "narration": "合併で市域を広げただけでは？ そう考えたくなります。倉敷は1967年に、児島市・玉島市と合併しました。でも岡山市も、2005年と2007年に周辺の町を編入し、2009年に政令指定都市になっています。両方とも合併しているので、合併だけでは差の説明がつきません。",
+   "highlight_tokens": [
+    "1967年",
+    "2005年",
+    "2007年",
+    "2009年"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "両市とも合併した",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.6,
+     "lon": 133.83,
+     "zoom": 9,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "timeline_events": [
+     {
+      "year": "1967",
+      "title": "倉敷3市合併",
+      "detail": "倉敷・児島・玉島",
+      "highlight": true
+     },
+     {
+      "year": "2005",
+      "title": "両市が町を編入",
+      "detail": "倉敷は船穂・真備",
+      "highlight": false
+     },
+     {
+      "year": "2007",
+      "title": "岡山市が編入",
+      "detail": "建部町・瀬戸町",
+      "highlight": false
+     },
+     {
+      "year": "2009",
+      "title": "岡山が政令市",
+      "detail": "政令指定都市へ",
+      "highlight": true
+     }
+    ],
+    "source_citation": "倉敷市・岡山市 市制沿革",
+    "source_ids": [
+     7,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "倉敷市・岡山市 公式サイト（市制沿革・統計）",
+      "publisher_or_institution": "倉敷市／岡山市",
+      "year": "随時",
+      "category": "primary_document",
+      "url": "https://www.city.kurashiki.okayama.jp/"
+     },
+     {
+      "title": "倉敷市史・岡山市史・岡山県史（干拓・水島開発・市制沿革）",
+      "publisher_or_institution": "倉敷市／岡山市／岡山県",
+      "year": "各版",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "合併の足し算では説明できないのか",
+   "subtitle_lines": [
+    "合併で市域を広げただけでは？",
+    "そう考えたくなります。",
+    "倉敷は1967年に、児島市・玉島市と合併しました。",
+    "でも岡山市も、",
+    "2005年と2007年に周辺の町を編入し、",
+    "2009年に政令指定都市になっています。",
+    "両方とも合併しているので、",
+    "合併だけでは差の説明がつきません。"
+   ]
+  },
+  {
+   "scene_id": "s07",
+   "chapter_no": 1,
+   "chapter_title": "県都72万人の隣にいる、47万人の街",
+   "story_beat": "clue",
+   "narration": "密度で見ると、景色が変わります。岡山市の面積は約790平方キロ。北部には山あいの集落が広がります。倉敷市は約356平方キロで、岡山の半分以下。人口密度は岡山の約917人に対し、倉敷は約1330人。およそ1.5倍です。",
+   "highlight_tokens": [
+    "790平方キロ",
+    "356平方キロ",
+    "1.5倍"
+   ],
+   "visual_type": "terrain_profile",
+   "visual_spec": {
+    "headline": "山あいを抱える岡山",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 34.72,
+     "lon": 133.9,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "routes": [
+     {
+      "label": "岡山市北部→児島湾",
+      "kind": "road",
+      "mode_label": "断面測線",
+      "waypoints": [
+       {
+        "lat": 34.86,
+        "lon": 133.86
+       },
+       {
+        "lat": 34.6662,
+        "lon": 133.9177
+       },
+       {
+        "lat": 34.585,
+        "lon": 133.95
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "岡山駅",
+      "lat": 34.6662,
+      "lon": 133.9177,
+      "kind": "station"
+     }
+    ],
+    "source_citation": "国土地理院 標高タイル／面積調／令和2年国勢調査",
+    "source_ids": [
+     2,
+     1,
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・年代別の写真・旧版地形図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "随時",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     },
+     {
+      "title": "令和2年国勢調査（人口等基本集計・従業地通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "合併の足し算では説明できないのか",
+   "subtitle_lines": [
+    "密度で見ると、景色が変わります。",
+    "岡山市の面積は約790平方キロ。",
+    "北部には山あいの集落が広がります。",
+    "倉敷市は約356平方キロで、岡山の半分以下。",
+    "人口密度は岡山の約917人に対し、",
+    "倉敷は約1330人。",
+    "およそ1.5倍です。"
+   ]
+  },
+  {
+   "scene_id": "s08",
+   "chapter_no": 1,
+   "chapter_title": "県都72万人の隣にいる、47万人の街",
+   "story_beat": "scale_compare",
+   "narration": "倉敷市の面積は、山手線の内側のおよそ5.6倍。そこに47万人が暮らしています。両市とも合併しているのに、なぜ密度がこれほど違うのか？岡山と倉敷は、そもそも別々の国と領主のもとで、どんな違う歩みを始めていたのでしょうか？",
+   "highlight_tokens": [
+    "山手線の内側",
+    "5.6倍",
+    "別々の国"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "密度は倉敷が1.5倍",
+    "map_style": "std",
+    "map_view": {
+     "lat": 34.6,
+     "lon": 133.78,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "callout_value": "約1.5倍",
+    "callout_label": "倉敷の人口密度",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "倉敷市",
+       "prefecture": "岡山県",
+       "admin_level": "municipality",
+       "style": "amber_glow",
+       "show_label": true
+      },
+      {
+       "name": "岡山市",
+       "prefecture": "岡山県",
+       "admin_level": "municipality",
+       "style": "dashed_outline",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "国土地理院 面積調／令和2年国勢調査",
+    "source_ids": [
+     1,
+     0
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "全国都道府県市区町村別面積調",
+      "publisher_or_institution": "国土地理院",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm"
+     },
+     {
+      "title": "令和2年国勢調査（人口等基本集計・従業地通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "合併の足し算では説明できないのか",
+   "subtitle_lines": [
+    "倉敷市の面積は、山手線の内側のおよそ5.6倍。",
+    "そこに47万人が暮らしています。",
+    "両市とも合併しているのに、",
+    "なぜ密度がこれほど違うのか？",
+    "岡山と倉敷は、そもそも別々の国と領主のもとで、",
+    "どんな違う歩みを始めていたのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s09",
+   "chapter_no": 2,
+   "chapter_title": "備前の城下町と、備中の天領の港",
+   "chapter_subtitle": "同じ河口平野に生まれた、性格の違う2つの町",
+   "story_beat": "evidence",
+   "narration": "地図に、2つの町の中心を置きます。東の岡山は備前の国。池田氏31万5千石の岡山藩の城下町で、岡山城のまわりに政治が集まりました。西の倉敷は備中の国。こちらには、城も藩庁もありませんでした。",
+   "highlight_tokens": [
+    "備前",
+    "31万5千石",
+    "備中"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "城下町と港町",
+    "map_style": "relief",
+    "map_view": {
+     "lat": 34.63,
+     "lon": 133.85,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "markers": [
+     {
+      "name": "岡山城",
+      "lat": 34.665,
+      "lon": 133.9358,
+      "kind": "castle"
+     },
+     {
+      "name": "倉敷美観地区",
+      "lat": 34.5955,
+      "lon": 133.7717,
+      "kind": "city"
+     }
+    ],
+    "source_citation": "岡山県史・岡山市史・倉敷市史",
+    "source_ids": [
+     6,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "倉敷市史・岡山市史・岡山県史（干拓・水島開発・市制沿革）",
+      "publisher_or_institution": "倉敷市／岡山市／岡山県",
+      "year": "各版",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・年代別の写真・旧版地形図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "随時",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "地図に、2つの町の中心を置きます。",
+    "東の岡山は備前の国。",
+    "池田氏31万5千石の岡山藩の城下町で、",
+    "岡山城のまわりに政治が集まりました。",
+    "西の倉敷は備中の国。",
+    "こちらには、城も藩庁もありませんでした。"
+   ]
+  },
+  {
+   "scene_id": "s10",
+   "chapter_no": 2,
+   "chapter_title": "備前の城下町と、備中の天領の港",
+   "story_beat": "episode",
+   "narration": "では倉敷は、何で栄えたのか？1642年、倉敷は幕府が直接治める天領になります。高梁川の水運につながる倉敷川に、米や綿が集まりました。いま美観地区に並ぶ白壁の蔵は、この港町の名残です。",
+   "highlight_tokens": [
+    "1642年",
+    "天領",
+    "倉敷川"
+   ],
+   "visual_type": "map_aerial",
+   "visual_spec": {
+    "headline": "天領の川港",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 34.5955,
+     "lon": 133.7717,
+     "zoom": 15,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "callout_value": "1642年",
+    "callout_label": "幕府の天領に",
+    "markers": [
+     {
+      "name": "倉敷川",
+      "lat": 34.5955,
+      "lon": 133.7717,
+      "kind": "port"
+     }
+    ],
+    "source_citation": "倉敷市史",
+    "source_ids": [
+     6,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "倉敷市史・岡山市史・岡山県史（干拓・水島開発・市制沿革）",
+      "publisher_or_institution": "倉敷市／岡山市／岡山県",
+      "year": "各版",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・年代別の写真・旧版地形図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "随時",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "同じ河口平野に生まれた、性格の違う2つの町",
+   "subtitle_lines": [
+    "では倉敷は、何で栄えたのか？",
+    "1642年、倉敷は幕府が直接治める天領になります。",
+    "高梁川の水運につながる倉敷川に、",
+    "米や綿が集まりました。",
+    "いま美観地区に並ぶ白壁の蔵は、この港町の名残です。"
+   ]
+  },
+  {
+   "scene_id": "s11",
+   "chapter_no": 2,
+   "chapter_title": "備前の城下町と、備中の天領の港",
+   "story_beat": "episode",
+   "narration": "1888年、この町の有力者たちが倉敷紡績所を興します。のちに経営を継いだ大原孫三郎は、1930年に大原美術館を開きました。城下町の岡山が行政の町なら、倉敷は早くから、モノをつくって稼ぐ町だったのです。",
+   "highlight_tokens": [
+    "1888年",
+    "大原孫三郎",
+    "1930年"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "紡績から始まった",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.5935,
+     "lon": 133.7735,
+     "zoom": 15,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Kurashiki Ivy Square former spinning mill Kurashiki Okayama",
+    "image_caption": "倉敷紡績所の跡地に残るアイビースクエアの赤れんが",
+    "source_citation": "写真: Wikimedia Commons／倉敷市史",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "倉敷市史・岡山市史・岡山県史（干拓・水島開発・市制沿革）",
+      "publisher_or_institution": "倉敷市／岡山市／岡山県",
+      "year": "各版",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "同じ河口平野に生まれた、性格の違う2つの町",
+   "subtitle_lines": [
+    "1888年、",
+    "この町の有力者たちが倉敷紡績所を興します。",
+    "のちに経営を継いだ大原孫三郎は、",
+    "1930年に大原美術館を開きました。",
+    "城下町の岡山が行政の町なら、倉敷は早くから、",
+    "モノをつくって稼ぐ町だったのです。"
+   ]
+  },
+  {
+   "scene_id": "s12",
+   "chapter_no": 2,
+   "chapter_title": "備前の城下町と、備中の天領の港",
+   "story_beat": "rehook",
+   "narration": "ここで1つ、意外な事実があります。いまは陸続きの児島は、かつて海に浮かぶ島でした。岡山と倉敷の南には、吉備の穴海と呼ばれる浅い海が広がっていたのです。その海は、いつ、誰の手で陸になったのでしょうか？",
+   "highlight_tokens": [
+    "児島",
+    "島",
+    "吉備の穴海"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "児島はかつて島",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.55,
+     "lon": 133.85,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "illustration",
+    "illustration_style": "historical_scene",
+    "illustration_prompt": "Bird's-eye view of a shallow inland sea with a large hilly island separated from a mainland plain by tidal flats and narrow channels, small wooden boats, calm water, soft historical painting style, no text, no numbers",
+    "diagram_callouts": [
+     {
+      "label": "浅い海",
+      "detail": "吉備の穴海",
+      "highlight": true
+     },
+     {
+      "label": "児島",
+      "detail": "海に浮かぶ島",
+      "highlight": false
+     }
+    ],
+    "image_query": "Kojima peninsula Kurashiki Okayama",
+    "image_caption": "かつて島だった児島のイメージ",
+    "source_citation": "倉敷市史／国土地理院 旧版地形図",
+    "source_ids": [
+     6,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "倉敷市史・岡山市史・岡山県史（干拓・水島開発・市制沿革）",
+      "publisher_or_institution": "倉敷市／岡山市／岡山県",
+      "year": "各版",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・年代別の写真・旧版地形図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "随時",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "同じ河口平野に生まれた、性格の違う2つの町",
+   "subtitle_lines": [
+    "ここで1つ、意外な事実があります。",
+    "いまは陸続きの児島は、かつて海に浮かぶ島でした。",
+    "岡山と倉敷の南には、",
+    "吉備の穴海と呼ばれる浅い海が広がっていたのです。",
+    "その海は、いつ、誰の手で陸になったのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s13",
+   "chapter_no": 3,
+   "chapter_title": "海を埋めて生まれた、平らな低地",
+   "chapter_subtitle": "農地になった岡山、工場の下地になった倉敷",
+   "story_beat": "episode",
+   "narration": "17世紀の終わり、岡山藩士の津田永忠が動きます。旭川の洪水を逃がす放水路、百間川を整え、児島湾の干潟を沖新田に変えました。海だった場所に、まっすぐな水路と田んぼが生まれます。",
+   "highlight_tokens": [
+    "津田永忠",
+    "百間川",
+    "沖新田"
+   ],
+   "visual_type": "map_hydrology",
+   "visual_spec": {
+    "headline": "放水路と新田",
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "lat": 34.63,
+     "lon": 133.96,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "routes": [
+     {
+      "label": "旭川",
+      "kind": "river",
+      "mode_label": "本流",
+      "osm_query_name": "旭川",
+      "waypoints": [
+       {
+        "lat": 34.69,
+        "lon": 133.93
+       },
+       {
+        "lat": 34.66,
+        "lon": 133.94
+       },
+       {
+        "lat": 34.62,
+        "lon": 133.95
+       },
+       {
+        "lat": 34.595,
+        "lon": 133.96
+       }
+      ]
+     },
+     {
+      "label": "百間川",
+      "kind": "diversion",
+      "mode_label": "放水路",
+      "osm_query_name": "百間川",
+      "highlight_band": true,
+      "waypoints": [
+       {
+        "lat": 34.682,
+        "lon": 133.946
+       },
+       {
+        "lat": 34.65,
+        "lon": 133.97
+       },
+       {
+        "lat": 34.61,
+        "lon": 133.99
+       }
+      ]
+     }
+    ],
+    "map_overlay": {
+     "eyebrow": "岡山藩の治水と干拓",
+     "info_cards": [
+      {
+       "title": "沖新田",
+       "stat_value": "17世紀末",
+       "subtext": "児島湾の干拓",
+       "lat": 34.6,
+       "lon": 133.98,
+       "accent_color": "orange"
+      }
+     ]
+    },
+    "source_citation": "岡山県史・岡山市史／地理院地図",
+    "source_ids": [
+     6,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "倉敷市史・岡山市史・岡山県史（干拓・水島開発・市制沿革）",
+      "publisher_or_institution": "倉敷市／岡山市／岡山県",
+      "year": "各版",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・年代別の写真・旧版地形図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "随時",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "17世紀の終わり、岡山藩士の津田永忠が動きます。",
+    "旭川の洪水を逃がす放水路、百間川を整え、",
+    "児島湾の干潟を沖新田に変えました。",
+    "海だった場所に、まっすぐな水路と田んぼが生まれます。"
+   ]
+  },
+  {
+   "scene_id": "s14",
+   "chapter_no": 3,
+   "chapter_title": "海を埋めて生まれた、平らな低地",
+   "story_beat": "evidence",
+   "narration": "明治の地形図を開くと、児島湾にはまだ広い海面が残っています。干拓はその後も続き、1959年には締切堤防が完成。海を仕切った内側に、淡水の児島湖が生まれました。岡山側の干拓地は、こうして農地として定着します。",
+   "highlight_tokens": [
+    "明治",
+    "1959年",
+    "児島湖",
+    "農地"
+   ],
+   "visual_type": "document_archive",
+   "visual_spec": {
+    "headline": "明治の児島湾",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.59,
+     "lon": 133.93,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "archive",
+    "image_query": "Kojima Bay old topographic map Okayama",
+    "image_caption": "明治期の旧版地形図に見る児島湾",
+    "document_meta": {
+     "title": "旧版地形図 児島湾周辺",
+     "publisher": "陸地測量部（国土地理院所蔵）",
+     "year": "明治期",
+     "document_type": "old_map"
+    },
+    "source_citation": "国土地理院 旧版地形図／岡山県史",
+    "source_ids": [
+     2,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・年代別の写真・旧版地形図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "随時",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "倉敷市史・岡山市史・岡山県史（干拓・水島開発・市制沿革）",
+      "publisher_or_institution": "倉敷市／岡山市／岡山県",
+      "year": "各版",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "農地になった岡山、工場の下地になった倉敷",
+   "subtitle_lines": [
+    "明治の地形図を開くと、",
+    "児島湾にはまだ広い海面が残っています。",
+    "干拓はその後も続き、1959年には締切堤防が完成。",
+    "海を仕切った内側に、淡水の児島湖が生まれました。",
+    "岡山側の干拓地は、こうして農地として定着します。"
+   ]
+  },
+  {
+   "scene_id": "s15",
+   "chapter_no": 3,
+   "chapter_title": "海を埋めて生まれた、平らな低地",
+   "story_beat": "clue",
+   "narration": "西の倉敷側では、高梁川が暴れ川でした。大正時代の改修で、2つに分かれていた流れが、西側の1本にまとめられます。河口には、平らな低地と浅い海が残りました。同じ干拓の地域でも、こちらには別の運命が待っていました。",
+   "highlight_tokens": [
+    "高梁川",
+    "大正時代",
+    "1本にまとめ"
+   ],
+   "visual_type": "map_elevation",
+   "visual_spec": {
+    "headline": "高梁川を1本に",
+    "map_style": "hillshade",
+    "map_view": {
+     "lat": 34.57,
+     "lon": 133.72,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "pan"
+    },
+    "routes": [
+     {
+      "label": "高梁川",
+      "kind": "river",
+      "mode_label": "現在の流路",
+      "osm_query_name": "高梁川",
+      "waypoints": [
+       {
+        "lat": 34.672,
+        "lon": 133.708
+       },
+       {
+        "lat": 34.62,
+        "lon": 133.733
+       },
+       {
+        "lat": 34.57,
+        "lon": 133.7
+       },
+       {
+        "lat": 34.52,
+        "lon": 133.69
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "水島",
+      "lat": 34.505,
+      "lon": 133.74,
+      "kind": "port"
+     }
+    ],
+    "source_citation": "倉敷市史／地理院地図",
+    "source_ids": [
+     6,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "倉敷市史・岡山市史・岡山県史（干拓・水島開発・市制沿革）",
+      "publisher_or_institution": "倉敷市／岡山市／岡山県",
+      "year": "各版",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・年代別の写真・旧版地形図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "随時",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "農地になった岡山、工場の下地になった倉敷",
+   "subtitle_lines": [
+    "西の倉敷側では、高梁川が暴れ川でした。",
+    "大正時代の改修で、2つに分かれていた流れが、",
+    "西側の1本にまとめられます。",
+    "河口には、平らな低地と浅い海が残りました。",
+    "同じ干拓の地域でも、",
+    "こちらには別の運命が待っていました。"
+   ]
+  },
+  {
+   "scene_id": "s16",
+   "chapter_no": 3,
+   "chapter_title": "海を埋めて生まれた、平らな低地",
+   "story_beat": "twist",
+   "narration": "広くて平らな低地は、岡山にもありました。それなのに、戦時中に航空機工場が置かれたのは、倉敷側の水島でした。この工場は、戦後どうやってコンビナートにつながったのでしょうか？",
+   "highlight_tokens": [
+    "航空機工場",
+    "水島",
+    "コンビナート"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "岡山側は田園に",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.587,
+     "lon": 133.974,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Kojima Lake embankment Okayama",
+    "image_caption": "児島湖と締切堤防",
+    "source_citation": "写真: Wikimedia Commons／岡山県史",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "倉敷市史・岡山市史・岡山県史（干拓・水島開発・市制沿革）",
+      "publisher_or_institution": "倉敷市／岡山市／岡山県",
+      "year": "各版",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "農地になった岡山、工場の下地になった倉敷",
+   "subtitle_lines": [
+    "広くて平らな低地は、岡山にもありました。",
+    "それなのに、戦時中に航空機工場が置かれたのは、",
+    "倉敷側の水島でした。",
+    "この工場は、",
+    "戦後どうやってコンビナートにつながったのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s17",
+   "chapter_no": 4,
+   "chapter_title": "水島――戦時の工場がコンビナートになるまで",
+   "chapter_subtitle": "県の用地造成と新産業都市という選択",
+   "story_beat": "episode",
+   "narration": "1943年、三菱重工業が水島に航空機製作所を開きます。高梁川の河口に広がる平らな土地が、工場の敷地になりました。戦争が終わると、この工場の跡地と港が、新しい工業地帯の足場として残ります。",
+   "highlight_tokens": [
+    "1943年",
+    "航空機製作所",
+    "跡地"
+   ],
+   "visual_type": "map_aerial",
+   "visual_spec": {
+    "headline": "1943年の水島",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 34.52,
+     "lon": 133.73,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "callout_value": "1943年",
+    "callout_label": "航空機工場開設",
+    "markers": [
+     {
+      "name": "水島",
+      "lat": 34.52,
+      "lon": 133.73,
+      "kind": "factory"
+     }
+    ],
+    "source_citation": "倉敷市史／地理院地図 空中写真",
+    "source_ids": [
+     6,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "倉敷市史・岡山市史・岡山県史（干拓・水島開発・市制沿革）",
+      "publisher_or_institution": "倉敷市／岡山市／岡山県",
+      "year": "各版",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     },
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・年代別の写真・旧版地形図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "随時",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1943年、",
+    "三菱重工業が水島に航空機製作所を開きます。",
+    "高梁川の河口に広がる平らな土地が、",
+    "工場の敷地になりました。",
+    "戦争が終わると、この工場の跡地と港が、",
+    "新しい工業地帯の足場として残ります。"
+   ]
+  },
+  {
+   "scene_id": "s18",
+   "chapter_no": 4,
+   "chapter_title": "水島――戦時の工場がコンビナートになるまで",
+   "story_beat": "episode",
+   "narration": "1950年代、三木行治知事のもとで、岡山県は水島の海を埋め立てる工業用地の造成を、県の事業として進めます。1961年には製油所が動き出し、1964年には岡山県南が、新産業都市に指定されました。",
+   "highlight_tokens": [
+    "三木行治",
+    "1961年",
+    "1964年",
+    "新産業都市"
+   ],
+   "visual_type": "timeline",
+   "visual_spec": {
+    "headline": "水島開発の歩み",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.51,
+     "lon": 133.74,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "timeline_events": [
+     {
+      "year": "1943",
+      "title": "航空機製作所",
+      "detail": "三菱重工業",
+      "highlight": false
+     },
+     {
+      "year": "1950年代",
+      "title": "県が用地造成",
+      "detail": "三木行治知事のもと",
+      "highlight": true
+     },
+     {
+      "year": "1961",
+      "title": "製油所が稼働",
+      "detail": "石油化学の核",
+      "highlight": false
+     },
+     {
+      "year": "1964",
+      "title": "新産業都市指定",
+      "detail": "岡山県南",
+      "highlight": true
+     },
+     {
+      "year": "1967",
+      "title": "第1高炉火入れ",
+      "detail": "鉄鋼の拠点に",
+      "highlight": false
+     }
+    ],
+    "source_citation": "岡山県史・倉敷市史／各社沿革",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "倉敷市史・岡山市史・岡山県史（干拓・水島開発・市制沿革）",
+      "publisher_or_institution": "倉敷市／岡山市／岡山県",
+      "year": "各版",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "県の用地造成と新産業都市という選択",
+   "subtitle_lines": [
+    "1950年代、三木行治知事のもとで、",
+    "岡山県は水島の海を埋め立てる工業用地の造成を、",
+    "県の事業として進めます。",
+    "1961年には製油所が動き出し、",
+    "1964年には岡山県南が、",
+    "新産業都市に指定されました。"
+   ]
+  },
+  {
+   "scene_id": "s19",
+   "chapter_no": 4,
+   "chapter_title": "水島――戦時の工場がコンビナートになるまで",
+   "story_beat": "evidence",
+   "narration": "水島に揃っていた条件は4つです。平らな埋立地、高梁川の工業用水、船が入れる港、そして工場の跡地と県の用地造成。1967年には製鉄所の第1高炉に火が入り、鉄と石油と化学が、一つの海辺でつながりました。",
+   "highlight_tokens": [
+    "4つ",
+    "工業用水",
+    "1967年",
+    "第1高炉"
+   ],
+   "visual_type": "illustration_diagram",
+   "visual_spec": {
+    "headline": "水島の4条件",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.51,
+     "lon": 133.74,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "illustration",
+    "illustration_style": "mechanism_map",
+    "illustration_prompt": "Cross-section style diagram of a coastal industrial zone built on flat reclaimed land, a river supplying water from the left, deep harbor with cargo ships on the right, steel blast furnace and oil tanks, clean editorial style, no text, no numbers",
+    "diagram_callouts": [
+     {
+      "label": "埋立地",
+      "detail": "広く平らな用地",
+      "highlight": true
+     },
+     {
+      "label": "工業用水",
+      "detail": "高梁川から",
+      "highlight": false
+     },
+     {
+      "label": "港",
+      "detail": "大型船が着く",
+      "highlight": false
+     }
+    ],
+    "image_query": "Mizushima industrial area Kurashiki Okayama",
+    "image_caption": "水島臨海工業地帯の立地条件",
+    "source_citation": "岡山県史・倉敷市史",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "倉敷市史・岡山市史・岡山県史（干拓・水島開発・市制沿革）",
+      "publisher_or_institution": "倉敷市／岡山市／岡山県",
+      "year": "各版",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "県の用地造成と新産業都市という選択",
+   "subtitle_lines": [
+    "水島に揃っていた条件は4つです。",
+    "平らな埋立地、高梁川の工業用水、",
+    "船が入れる港、そして工場の跡地と県の用地造成。",
+    "1967年には製鉄所の第1高炉に火が入り、",
+    "鉄と石油と化学が、一つの海辺でつながりました。"
+   ]
+  },
+  {
+   "scene_id": "s20",
+   "chapter_no": 4,
+   "chapter_title": "水島――戦時の工場がコンビナートになるまで",
+   "story_beat": "rehook",
+   "narration": "いまの水島には、煙突とタンクが海沿いに並びます。人口では岡山に25万人及ばない倉敷が、モノをつくる力では岡山を大きく上回る。そんな裏返りが、本当に言い切れるのでしょうか？ ここで一度、止めて考えてみてください。",
+   "highlight_tokens": [
+    "25万人",
+    "モノをつくる力",
+    "裏返り"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "本当に裏返る？",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.5,
+     "lon": 133.74,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Mizushima industrial complex night Kurashiki Okayama",
+    "image_caption": "水島コンビナートの工場群",
+    "source_citation": "写真: Wikimedia Commons",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "倉敷市史・岡山市史・岡山県史（干拓・水島開発・市制沿革）",
+      "publisher_or_institution": "倉敷市／岡山市／岡山県",
+      "year": "各版",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "県の用地造成と新産業都市という選択",
+   "subtitle_lines": [
+    "いまの水島には、煙突とタンクが海沿いに並びます。",
+    "人口では岡山に25万人及ばない倉敷が、",
+    "モノをつくる力では岡山を大きく上回る。",
+    "そんな裏返りが、本当に言い切れるのでしょうか？",
+    "ここで一度、止めて考えてみてください。"
+   ]
+  },
+  {
+   "scene_id": "s21",
+   "chapter_no": 5,
+   "chapter_title": "地図を重ねると見える、工場の下の昔の海",
+   "chapter_subtitle": "空中写真と今の地図、そして1967年",
+   "story_beat": "clue",
+   "narration": "冒頭で見た、面積は半分なのに密度は1.5倍という謎。その答えが、この海岸線に隠れています。いまの水島の海岸線をなぞってみます。工場群は、海に向かって四角く突き出していますね。",
+   "highlight_tokens": [
+    "1.5倍",
+    "海岸線",
+    "四角く"
+   ],
+   "visual_type": "map_coastline_glow",
+   "visual_spec": {
+    "headline": "四角い海岸線",
+    "map_style": "aerial",
+    "map_view": {
+     "lat": 34.49,
+     "lon": 133.745,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_in"
+    },
+    "map_overlay": {
+     "show_coastline_highlight": true
+    },
+    "routes": [
+     {
+      "label": "水島の海岸線",
+      "kind": "coastline",
+      "mode_label": "海岸線",
+      "waypoints": [
+       {
+        "lat": 34.505,
+        "lon": 133.7
+       },
+       {
+        "lat": 34.485,
+        "lon": 133.715
+       },
+       {
+        "lat": 34.47,
+        "lon": 133.735
+       },
+       {
+        "lat": 34.472,
+        "lon": 133.76
+       },
+       {
+        "lat": 34.488,
+        "lon": 133.778
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院 地理院地図・海岸線",
+    "source_ids": [
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・年代別の写真・旧版地形図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "随時",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "冒頭で見た、面積は半分なのに密度は1.5倍という謎。",
+    "その答えが、この海岸線に隠れています。",
+    "いまの水島の海岸線をなぞってみます。",
+    "工場群は、海に向かって四角く突き出していますね。"
+   ]
+  },
+  {
+   "scene_id": "s22",
+   "chapter_no": 5,
+   "chapter_title": "地図を重ねると見える、工場の下の昔の海",
+   "story_beat": "aha_reveal",
+   "narration": "では、戦後間もない空中写真を重ねてみると――。いま工場が並ぶ場所の多くは、当時まだ海と干潟でした。水島の工場群は、昔の海岸線より沖に、海を埋めてつくった土地の上に載っているのです。",
+   "highlight_tokens": [
+    "重ねてみると",
+    "海と干潟",
+    "海を埋めて"
+   ],
+   "visual_type": "map_historical_compare",
+   "visual_spec": {
+    "headline": "工場の下は昔の海",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "lat": 34.505,
+     "lon": 133.74,
+     "zoom": 13,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "markers": [
+     {
+      "name": "水島",
+      "lat": 34.505,
+      "lon": 133.74,
+      "kind": "factory"
+     }
+    ],
+    "source_citation": "国土地理院 空中写真（1947〜48年ごろ米軍撮影）／地理院地図",
+    "source_ids": [
+     3,
+     2
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "空中写真閲覧サービス（1947〜48年ごろ米軍撮影）",
+      "publisher_or_institution": "国土地理院",
+      "year": "1947",
+      "category": "aerial_photo",
+      "url": "https://mapps.gsi.go.jp/maplibSearch.do"
+     },
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・年代別の写真・旧版地形図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "随時",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "空中写真と今の地図、そして1967年",
+   "subtitle_lines": [
+    "では、戦後間もない空中写真を重ねてみると――。",
+    "いま工場が並ぶ場所の多くは、当時まだ海と干潟でした。",
+    "水島の工場群は、昔の海岸線より沖に、",
+    "海を埋めてつくった土地の上に載っているのです。"
+   ]
+  },
+  {
+   "scene_id": "s23",
+   "chapter_no": 5,
+   "chapter_title": "地図を重ねると見える、工場の下の昔の海",
+   "story_beat": "evidence",
+   "narration": "そしてもう一枚の記録。1967年2月、倉敷市・児島市・玉島市が合併します。製鉄所の高炉に火が入ったのと、同じ年です。工場も港も、そこで働く人の住まいも、一つの市にまとまりました。",
+   "highlight_tokens": [
+    "1967年2月",
+    "同じ年",
+    "一つの市"
+   ],
+   "visual_type": "literature_quote",
+   "visual_spec": {
+    "headline": "1967年の3市合併",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.55,
+     "lon": 133.75,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "literature_card": {
+     "source_title": "倉敷市の沿革（要約）",
+     "author_or_institution": "倉敷市",
+     "publication_year": "随時",
+     "source_category": "official_record",
+     "excerpt_quote": "昭和42年2月1日、倉敷市・児島市・玉島市が合併し、新しい倉敷市が発足。平成17年8月1日、船穂町・真備町を編入。",
+     "highlight_phrases": [
+      "昭和42年2月1日",
+      "合併"
+     ],
+     "key_points": [
+      "水島と港が一つの市に",
+      "2005年に現市域が確定"
+     ],
+     "commentary_focus": "高炉の火入れと同じ年",
+     "citation_text": "倉敷市 公式サイト 市制沿革（要約）",
+     "display_style": "highlight_strip",
+     "page_or_section": "市の沿革"
+    },
+    "source_citation": "倉敷市 市制沿革",
+    "source_ids": [
+     7,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "倉敷市・岡山市 公式サイト（市制沿革・統計）",
+      "publisher_or_institution": "倉敷市／岡山市",
+      "year": "随時",
+      "category": "primary_document",
+      "url": "https://www.city.kurashiki.okayama.jp/"
+     },
+     {
+      "title": "倉敷市史・岡山市史・岡山県史（干拓・水島開発・市制沿革）",
+      "publisher_or_institution": "倉敷市／岡山市／岡山県",
+      "year": "各版",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": ""
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "空中写真と今の地図、そして1967年",
+   "subtitle_lines": [
+    "そしてもう一枚の記録。",
+    "1967年2月、倉敷市・児島市・玉島市が合併します。",
+    "製鉄所の高炉に火が入ったのと、同じ年です。",
+    "工場も港も、そこで働く人の住まいも、",
+    "一つの市にまとまりました。"
+   ]
+  },
+  {
+   "scene_id": "s24",
+   "chapter_no": 5,
+   "chapter_title": "地図を重ねると見える、工場の下の昔の海",
+   "story_beat": "payoff",
+   "narration": "海を埋めた平地に、工場と住宅がぎっしり並ぶ倉敷。山あいを広く抱える岡山。密度1.5倍の差は、街の下にある土地の成り立ちの違いでもあったのです。では、どちらが大きい街かという問いは、どう考え直せばよいのでしょうか？",
+   "highlight_tokens": [
+    "海を埋めた平地",
+    "山あい",
+    "1.5倍"
+   ],
+   "visual_type": "map_standard",
+   "visual_spec": {
+    "headline": "平地の倉敷、山の岡山",
+    "map_style": "std",
+    "map_view": {
+     "lat": 34.68,
+     "lon": 133.85,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "zoom_out"
+    },
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "name": "倉敷市",
+       "prefecture": "岡山県",
+       "admin_level": "municipality",
+       "style": "amber_glow",
+       "show_label": true
+      },
+      {
+       "name": "岡山市",
+       "prefecture": "岡山県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "show_label": true
+      }
+     ]
+    },
+    "source_citation": "国土数値情報 行政区域／令和2年国勢調査",
+    "source_ids": [
+     4,
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "国土数値情報（行政区域データ N03）",
+      "publisher_or_institution": "国土交通省",
+      "year": "随時",
+      "category": "modern_map",
+      "url": "https://nlftp.mlit.go.jp/ksj/"
+     },
+     {
+      "title": "令和2年国勢調査（人口等基本集計・従業地通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "空中写真と今の地図、そして1967年",
+   "subtitle_lines": [
+    "海を埋めた平地に、工場と住宅がぎっしり並ぶ倉敷。",
+    "山あいを広く抱える岡山。",
+    "密度1.5倍の差は、",
+    "街の下にある土地の成り立ちの違いでもあったのです。",
+    "では、どちらが大きい街かという問いは、",
+    "どう考え直せばよいのでしょうか？"
+   ]
+  },
+  {
+   "scene_id": "s25",
+   "chapter_no": 6,
+   "chapter_title": "物差しを変えると、順位が裏返る",
+   "chapter_subtitle": "人口の岡山、モノをつくる倉敷",
+   "story_beat": "payoff",
+   "narration": "人口で数えると、岡山が約25万人上でした。ところが物差しを製造品出荷額等に変えた途端、景色が変わります。倉敷は兆円単位で、岡山市を大きく上回るのです。冒頭で予告した、2回目の逆転です。",
+   "highlight_tokens": [
+    "25万人",
+    "製造品出荷額等",
+    "兆円単位",
+    "逆転"
+   ],
+   "visual_type": "map_night_lights",
+   "visual_spec": {
+    "headline": "物差しで裏返る",
+    "map_style": "night_lights",
+    "map_view": {
+     "lat": 34.6,
+     "lon": 133.84,
+     "zoom": 10,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "night_lights": {
+     "eyebrow": "2回目の逆転",
+     "highlight_region_label": "岡山市・倉敷市",
+     "dim_non_highlighted": true,
+     "use_viirs_backdrop": true,
+     "featured_cities": [
+      {
+       "name": "岡山市",
+       "lat": 34.6551,
+       "lon": 133.9195,
+       "population_label": "72.5万人",
+       "highlight": true,
+       "reveal_order": 1
+      },
+      {
+       "name": "倉敷市",
+       "lat": 34.585,
+       "lon": 133.772,
+       "population_label": "47.5万人",
+       "highlight": true,
+       "reveal_order": 2
+      }
+     ],
+     "comparison_stats": [
+      {
+       "label": "人口",
+       "value": "岡山が上",
+       "subtext": "差は約25万人",
+       "accent_color": "amber"
+      },
+      {
+       "label": "製造品出荷額等",
+       "value": "倉敷が上",
+       "subtext": "兆円単位",
+       "accent_color": "coral",
+       "highlight": true
+      }
+     ],
+     "definition_note": "行政市域で比較",
+     "imagery_disclaimer": "人口・統計データに基づくイメージ表現"
+    },
+    "source_citation": "令和2年国勢調査／経済産業省 経済構造実態調査",
+    "source_ids": [
+     0,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・従業地通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     },
+     {
+      "title": "経済構造実態調査・工業統計調査（製造業）",
+      "publisher_or_institution": "経済産業省",
+      "year": "直近",
+      "category": "statistics",
+      "url": "https://www.meti.go.jp/statistics/tyo/census/index.html"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "人口で数えると、岡山が約25万人上でした。",
+    "ところが物差しを製造品出荷額等に変えた途端、",
+    "景色が変わります。",
+    "倉敷は兆円単位で、岡山市を大きく上回るのです。",
+    "冒頭で予告した、2回目の逆転です。"
+   ]
+  },
+  {
+   "scene_id": "s26",
+   "chapter_no": 6,
+   "chapter_title": "物差しを変えると、順位が裏返る",
+   "story_beat": "counter_argument",
+   "narration": "一方の岡山駅は、山陽新幹線と瀬戸大橋線が交わる結節点です。県庁も、大きな商業施設も、岡山に集まります。倉敷にも新倉敷駅がありますが、行政と交通の中心は、はっきりと岡山なのです。",
+   "highlight_tokens": [
+    "岡山駅",
+    "瀬戸大橋線",
+    "新倉敷駅"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "交通と行政は岡山",
+    "map_style": "blank",
+    "map_view": {
+     "lat": 34.6662,
+     "lon": 133.9177,
+     "zoom": 14,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Okayama Station building Kita-ku Okayama",
+    "image_caption": "岡山駅の駅舎",
+    "source_citation": "写真: Wikimedia Commons",
+    "source_ids": [
+     7
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "倉敷市・岡山市 公式サイト（市制沿革・統計）",
+      "publisher_or_institution": "倉敷市／岡山市",
+      "year": "随時",
+      "category": "primary_document",
+      "url": "https://www.city.kurashiki.okayama.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口の岡山、モノをつくる倉敷",
+   "subtitle_lines": [
+    "一方の岡山駅は、",
+    "山陽新幹線と瀬戸大橋線が交わる結節点です。",
+    "県庁も、大きな商業施設も、岡山に集まります。",
+    "倉敷にも新倉敷駅がありますが、",
+    "行政と交通の中心は、はっきりと岡山なのです。"
+   ]
+  },
+  {
+   "scene_id": "s27",
+   "chapter_no": 6,
+   "chapter_title": "物差しを変えると、順位が裏返る",
+   "story_beat": "evidence",
+   "narration": "両市の間では、毎日多くの人が通勤や通学で行き来しています。岡山は行政と交通と商業の中心。倉敷はモノをつくる中心。2つの街は、競い合うというより、役割を分け合って大きくなってきました。",
+   "highlight_tokens": [
+    "通勤",
+    "役割を分け合って"
+   ],
+   "visual_type": "map_vector_compare",
+   "visual_spec": {
+    "headline": "役割を分け合う2都市",
+    "map_style": "satellite_dark",
+    "map_view": {
+     "lat": 34.62,
+     "lon": 133.84,
+     "zoom": 11,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "map_overlay": {
+     "banner_text": "行政の岡山 × モノづくりの倉敷",
+     "highlight_regions": [
+      {
+       "name": "岡山市",
+       "prefecture": "岡山県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "show_label": true
+      },
+      {
+       "name": "倉敷市",
+       "prefecture": "岡山県",
+       "admin_level": "municipality",
+       "style": "coral_contour",
+       "show_label": true
+      }
+     ]
+    },
+    "routes": [
+     {
+      "label": "倉敷→岡山",
+      "kind": "vector_arrow",
+      "mode_label": "通勤・通学",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 34.6013,
+        "lon": 133.7666
+       },
+       {
+        "lat": 34.6662,
+        "lon": 133.9177
+       }
+      ]
+     },
+     {
+      "label": "岡山→水島",
+      "kind": "vector_arrow",
+      "mode_label": "通勤",
+      "curved": true,
+      "waypoints": [
+       {
+        "lat": 34.6662,
+        "lon": 133.9177
+       },
+       {
+        "lat": 34.515,
+        "lon": 133.74
+       }
+      ]
+     }
+    ],
+    "markers": [
+     {
+      "name": "岡山駅",
+      "lat": 34.6662,
+      "lon": 133.9177,
+      "kind": "station"
+     },
+     {
+      "name": "倉敷駅",
+      "lat": 34.6013,
+      "lon": 133.7666,
+      "kind": "station"
+     },
+     {
+      "name": "水島",
+      "lat": 34.515,
+      "lon": 133.74,
+      "kind": "factory"
+     }
+    ],
+    "source_citation": "令和2年国勢調査 従業地・通学地集計",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年国勢調査（人口等基本集計・従業地通学地集計）",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2020",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/index.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "人口の岡山、モノをつくる倉敷",
+   "subtitle_lines": [
+    "両市の間では、",
+    "毎日多くの人が通勤や通学で行き来しています。",
+    "岡山は行政と交通と商業の中心。",
+    "倉敷はモノをつくる中心。",
+    "2つの街は、競い合うというより、",
+    "役割を分け合って大きくなってきました。"
+   ]
+  },
+  {
+   "scene_id": "s28",
+   "chapter_no": 99,
+   "chapter_title": "海を陸にした街の、2つの顔",
+   "chapter_subtitle": "今の風景に残るもの",
+   "story_beat": "conclusion",
+   "narration": "倉敷が47万人の街になったのは、江戸時代から続く干拓の低地に、戦時中の工場、県の用地造成、新産業都市の指定が積み重なったからです。いまも倉敷の街から南へ向かうと、水島臨海鉄道が工場沿いを走り、岡山の干拓地には、まっすぐな水路が残っています。",
+   "highlight_tokens": [
+    "47万人",
+    "干拓",
+    "水島臨海鉄道",
+    "まっすぐな水路"
+   ],
+   "visual_type": "earth_3d",
+   "visual_spec": {
+    "headline": "干拓が生んだ2つの顔",
+    "map_style": "earth_3d",
+    "map_view": {
+     "lat": 34.57,
+     "lon": 133.84,
+     "zoom": 10,
+     "pitch": 50,
+     "bearing_start": 20,
+     "bearing_end": -15,
+     "camera_motion": "orbit"
+    },
+    "markers": [
+     {
+      "name": "岡山駅",
+      "lat": 34.6662,
+      "lon": 133.9177,
+      "kind": "station"
+     },
+     {
+      "name": "倉敷駅",
+      "lat": 34.6013,
+      "lon": 133.7666,
+      "kind": "station"
+     },
+     {
+      "name": "水島",
+      "lat": 34.505,
+      "lon": 133.74,
+      "kind": "factory"
+     },
+     {
+      "name": "児島湖",
+      "lat": 34.59,
+      "lon": 133.93,
+      "kind": "port"
+     }
+    ],
+    "source_citation": "国土地理院 地理院地図／倉敷市史・岡山県史",
+    "source_ids": [
+     2,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・陰影起伏図・年代別の写真・旧版地形図）",
+      "publisher_or_institution": "国土地理院",
+      "year": "随時",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "倉敷市史・岡山市史・岡山県史（干拓・水島開発・市制沿革）",
+      "publisher_or_institution": "倉敷市／岡山市／岡山県",
+      "year": "各版",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "倉敷が47万人の街になったのは、",
+    "江戸時代から続く干拓の低地に、戦時中の工場、",
+    "県の用地造成、",
+    "新産業都市の指定が積み重なったからです。",
+    "いまも倉敷の街から南へ向かうと、",
+    "水島臨海鉄道が工場沿いを走り、",
+    "岡山の干拓地には、まっすぐな水路が残っています。"
+   ]
+  },
+  {
+   "scene_id": "s29",
+   "chapter_no": 99,
+   "chapter_title": "海を陸にした街の、2つの顔",
+   "story_beat": "viewer_question",
+   "narration": "あなたの街にも、県庁所在地ではないのに県都と並ぶ街や、観光地の顔の裏に別の顔を持つ街はありますか？ 人口、工場、商業。どの物差しで比べると順位が入れ替わるか、ぜひコメントで教えてください。ご視聴ありがとうございました。この動画が役に立ったら、高評価とチャンネル登録をお願いします。",
+   "highlight_tokens": [
+    "どの物差し",
+    "順位が入れ替わる"
+   ],
+   "visual_type": "photo_archive",
+   "visual_spec": {
+    "headline": "あなたの街の物差しは？",
+    "map_style": "pale",
+    "map_view": {
+     "lat": 34.53,
+     "lon": 133.75,
+     "zoom": 12,
+     "pitch": 0,
+     "bearing_start": 0,
+     "bearing_end": 0,
+     "camera_motion": "static"
+    },
+    "media_kind": "photo",
+    "image_query": "Mizushima Rinkai Railway train Kurashiki Okayama",
+    "image_caption": "工場地帯へ向かう水島臨海鉄道",
+    "source_citation": "写真: Wikimedia Commons",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "倉敷市史・岡山市史・岡山県史（干拓・水島開発・市制沿革）",
+      "publisher_or_institution": "倉敷市／岡山市／岡山県",
+      "year": "各版",
+      "category": "local_history",
+      "url": "https://dl.ndl.go.jp/"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "show_chapter_card": false,
+   "chapter_subtitle": "今の風景に残るもの",
+   "subtitle_lines": [
+    "あなたの街にも、",
+    "県庁所在地ではないのに県都と並ぶ街や、",
+    "観光地の顔の裏に別の顔を持つ街はありますか？",
+    "人口、工場、商業。",
+    "どの物差しで比べると順位が入れ替わるか、",
+    "ぜひコメントで教えてください。",
+    "ご視聴ありがとうございました。",
+    "この動画が役に立ったら、",
+    "高評価とチャンネル登録をお願いします。"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,628 @@
+{
+ "generated_at": "2026-12-08T12:19:43.201592+09:00",
+ "video_title": "岡山72万人の隣に倉敷47万人、なぜ？ 県都でもない街を生んだ干拓と水島",
+ "target_place": "岡山県岡山市・倉敷市",
+ "sources": [
+  {
+   "source_id": "SRC-001",
+   "category": "modern_map",
+   "title": "Japan Vector Coastline Projection (WGS84 / Web Mercator)",
+   "publisher_or_institution": "map-video-studio",
+   "year": "",
+   "url": "https://www.gsi.go.jp/",
+   "license": "Open public geometry / computed projection",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s03",
+    "s04",
+    "s05",
+    "s06",
+    "s07",
+    "s08",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s21",
+    "s22",
+    "s23",
+    "s24",
+    "s25",
+    "s26",
+    "s27",
+    "s28",
+    "s29"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Default center=(34.6, 133.83), zoom=10"
+  },
+  {
+   "source_id": "SRC-002",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（色別標高図 / relief）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "global",
+    "s03",
+    "s09"
+   ],
+   "local_path": "04_assets/maps/gsi_relief_z10_34_60000_133_83000.png",
+   "notes": "zoom=10, center=(34.6, 133.83)"
+  },
+  {
+   "source_id": "SRC-003",
+   "category": "aerial_photo",
+   "title": "国土地理院 地理院タイル（全国最新写真（シームレス） / seamlessphoto）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s01",
+    "s10",
+    "s17",
+    "s21",
+    "s22",
+    "s28"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-004",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（陰影起伏図 / hillshademap）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s01",
+    "s07",
+    "s13",
+    "s15",
+    "s28"
+   ],
+   "local_path": "04_assets/maps/earth_s01.png",
+   "notes": "3D Earth texture blend"
+  },
+  {
+   "source_id": "SRC-005",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（白地図 / blank）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s02",
+    "s05",
+    "s06",
+    "s11",
+    "s12",
+    "s14",
+    "s18",
+    "s19",
+    "s23",
+    "s26"
+   ],
+   "local_path": "04_assets/maps/gsi_blank_z14_34_59550_133_77170.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-006",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（淡色地図 / pale）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s04",
+    "s13",
+    "s16",
+    "s20",
+    "s29"
+   ],
+   "local_path": "04_assets/maps/gsi_pale_z10_34_70000_133_85000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-007",
+   "category": "modern_map",
+   "title": "国土数値情報 行政区域データ（国土交通省）",
+   "publisher_or_institution": "国土交通省 国土数値情報",
+   "year": "",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s04",
+    "s08",
+    "s24",
+    "s27"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Region: 岡山市"
+  },
+  {
+   "source_id": "SRC-008",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標高タイル（DEM） / dem_png）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s07"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "標高断面サンプリング"
+  },
+  {
+   "source_id": "SRC-009",
+   "category": "modern_map",
+   "title": "国土地理院 地理院タイル（標準地図 / std）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s08",
+    "s24"
+   ],
+   "local_path": "04_assets/maps/gsi_std_z10_34_60000_133_78000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-010",
+   "category": "modern_map",
+   "title": "国土地理院 河川中心線ベクトルタイル（experimental_rvrcl）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s13"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Route: 旭川"
+  },
+  {
+   "source_id": "SRC-011",
+   "category": "modern_map",
+   "title": "国土地理院 最適化ベクトルタイル（海岸線 / experimental_bvmap coastline）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/vt.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s21"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Coastline: 水島の海岸線"
+  },
+  {
+   "source_id": "SRC-012",
+   "category": "historical_map",
+   "title": "国土地理院 地理院タイル（空中写真（1961〜1969年） / ort_old10）",
+   "publisher_or_institution": "国土交通省 国土地理院",
+   "year": "",
+   "url": "https://maps.gsi.go.jp/development/ichiran.html",
+   "license": "国土地理院コンテンツ利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "04_assets/maps/gsi_ort_old10_z13_34_50500_133_74000.png",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-013",
+   "category": "statistics",
+   "title": "総務省統計局 国勢調査 都市人口分布データ（夜景可視化ベース）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "政府標準利用規約（出典明記で商用利用可）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s25"
+   ],
+   "local_path": "04_assets/maps/nightlights_s25.png",
+   "notes": "Census city population night-light texture"
+  },
+  {
+   "source_id": "SRC-014",
+   "category": "modern_map",
+   "title": "都道府県境界・日本地図ポリゴン（Natural Earth / Public Domain）",
+   "publisher_or_institution": "Natural Earth",
+   "year": "",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public Domain",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s25"
+   ],
+   "local_path": "04_assets/map_data.json",
+   "notes": "Night-light prefecture boundaries"
+  },
+  {
+   "source_id": "SRC-015",
+   "category": "aerial_photo",
+   "title": "Esri World Imagery（衛星画像タイル）",
+   "publisher_or_institution": "Esri",
+   "year": "",
+   "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+   "license": "Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s27"
+   ],
+   "local_path": "04_assets/maps/gsi_esri_imagery_z11_34_62000_133_84000.png",
+   "notes": "Satellite backdrop"
+  },
+  {
+   "source_id": "SRC-016",
+   "category": "statistics",
+   "title": "令和2年国勢調査（人口等基本集計・従業地通学地集計）",
+   "publisher_or_institution": "総務省統計局",
+   "year": "2020",
+   "url": "https://www.stat.go.jp/data/kokusei/2020/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s01",
+    "s02",
+    "s05",
+    "s07",
+    "s08",
+    "s24",
+    "s25",
+    "s27"
+   ],
+   "local_path": "",
+   "notes": "岡山市・倉敷市の人口（行政市域）、金沢・高松・富山との比較、通勤・通学流動。2025年国勢調査の確定値が公表されたら差し替える。"
+  },
+  {
+   "source_id": "SRC-017",
+   "category": "statistics",
+   "title": "全国都道府県市区町村別面積調",
+   "publisher_or_institution": "国土地理院",
+   "year": "2020",
+   "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO-title.htm",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s03",
+    "s07",
+    "s08"
+   ],
+   "local_path": "",
+   "notes": "岡山市約789.95km²、倉敷市約355.63km²。人口密度（人/km²）の算出に使う。"
+  },
+  {
+   "source_id": "SRC-018",
+   "category": "modern_map",
+   "title": "地理院地図（色別標高図・陰影起伏図・年代別の写真・旧版地形図）",
+   "publisher_or_institution": "国土地理院",
+   "year": "随時",
+   "url": "https://maps.gsi.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s01",
+    "s03",
+    "s07",
+    "s09",
+    "s10",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s17",
+    "s21",
+    "s22",
+    "s28"
+   ],
+   "local_path": "",
+   "notes": "水島・児島・高梁川河口の標高と海岸線。明治期の旧版地形図と現在の地図を重ねる場面（第5章）の素材。"
+  },
+  {
+   "source_id": "SRC-019",
+   "category": "aerial_photo",
+   "title": "空中写真閲覧サービス（1947〜48年ごろ米軍撮影）",
+   "publisher_or_institution": "国土地理院",
+   "year": "1947",
+   "url": "https://mapps.gsi.go.jp/maplibSearch.do",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s22"
+   ],
+   "local_path": "",
+   "notes": "水島周辺の戦後間もない海岸線・干拓地の位置。現在の工場区画との重ね合わせに使う（撮影日・図郭を確認）。"
+  },
+  {
+   "source_id": "SRC-020",
+   "category": "modern_map",
+   "title": "国土数値情報（行政区域データ N03）",
+   "publisher_or_institution": "国土交通省",
+   "year": "随時",
+   "url": "https://nlftp.mlit.go.jp/ksj/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s04",
+    "s24"
+   ],
+   "local_path": "",
+   "notes": "岡山市・倉敷市の現市域の境界。市域の形と、山間部を含む岡山市との違いを示す地図に使う。"
+  },
+  {
+   "source_id": "SRC-021",
+   "category": "statistics",
+   "title": "経済構造実態調査・工業統計調査（製造業）",
+   "publisher_or_institution": "経済産業省",
+   "year": "直近",
+   "url": "https://www.meti.go.jp/statistics/tyo/census/index.html",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s25"
+   ],
+   "local_path": "",
+   "notes": "倉敷市・岡山市の製造品出荷額等・従業者数。第6章の物差し切り替えの根拠。数値は台本前に直近調査で確定。"
+  },
+  {
+   "source_id": "SRC-022",
+   "category": "local_history",
+   "title": "倉敷市史・岡山市史・岡山県史（干拓・水島開発・市制沿革）",
+   "publisher_or_institution": "倉敷市／岡山市／岡山県",
+   "year": "各版",
+   "url": "https://dl.ndl.go.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s06",
+    "s09",
+    "s10",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s16",
+    "s17",
+    "s18",
+    "s19",
+    "s20",
+    "s23",
+    "s28",
+    "s29"
+   ],
+   "local_path": "",
+   "notes": "天領・倉敷代官所（1642年）、津田永忠の干拓、水島開発（1943年工場〜1964年新産業都市）、1967年・2005年の合併。国立国会図書館デジタルコレクションで公開範囲のみ引用し、各自治体サイトの沿革ページで照合。"
+  },
+  {
+   "source_id": "SRC-023",
+   "category": "primary_document",
+   "title": "倉敷市・岡山市 公式サイト（市制沿革・統計）",
+   "publisher_or_institution": "倉敷市／岡山市",
+   "year": "随時",
+   "url": "https://www.city.kurashiki.okayama.jp/",
+   "license": "公的資料・一次出典参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s06",
+    "s23",
+    "s26"
+   ],
+   "local_path": "",
+   "notes": "合併年月日、統計書の現市域組替人口。岡山市側は https://www.city.okayama.jp/ で同様に確認。"
+  },
+  {
+   "source_id": "SRC-024",
+   "category": "historical_map",
+   "title": "旧版地形図 児島湾周辺",
+   "publisher_or_institution": "陸地測量部（国土地理院所蔵）",
+   "year": "明治期",
+   "url": "",
+   "license": "歴史資料・図版参照",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "",
+   "notes": ""
+  },
+  {
+   "source_id": "SRC-025",
+   "category": "primary_document",
+   "title": "倉敷市の沿革（要約）",
+   "publisher_or_institution": "倉敷市",
+   "year": "随時",
+   "url": "",
+   "license": "文献・一次資料引用（出典明記）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s23"
+   ],
+   "local_path": "",
+   "notes": "市の沿革 / 高炉の火入れと同じ年",
+   "citation_text": "倉敷市 公式サイト 市制沿革（要約）"
+  },
+  {
+   "source_id": "SRC-026",
+   "category": "archival_photo",
+   "title": "倉敷川 Kurashiki Canal - panoramio (1).jpg",
+   "publisher_or_institution": "lienyuan lee (Wikimedia Commons)",
+   "year": "2014",
+   "url": "https://commons.wikimedia.org/wiki/File:%E5%80%89%E6%95%B7%E5%B7%9D_Kurashiki_Canal_-_panoramio_(1).jpg",
+   "license": "CC BY 3.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s02"
+   ],
+   "local_path": "04_assets/images/s02.jpg",
+   "notes": "資料・写真: lienyuan lee / Wikimedia Commons (CC BY 3.0)"
+  },
+  {
+   "source_id": "SRC-027",
+   "category": "archival_photo",
+   "title": "倉敷アイビースクエア Kurashiki Ivy Square 2009.08.24 - panoramio.jpg",
+   "publisher_or_institution": "Nankou Oronain (as36… (Wikimedia Commons)",
+   "year": "2009",
+   "url": "https://commons.wikimedia.org/wiki/File:%E5%80%89%E6%95%B7%E3%82%A2%E3%82%A4%E3%83%93%E3%83%BC%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2_Kurashiki_Ivy_Square_2009.08.24_-_panoramio.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s11"
+   ],
+   "local_path": "04_assets/images/s11.jpg",
+   "notes": "資料・写真: Nankou Oronain (as36… / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-028",
+   "category": "ai_illustration",
+   "title": "児島湖 - panoramio.jpg",
+   "publisher_or_institution": "z tanuki (Wikimedia Commons)",
+   "year": "2010",
+   "url": "https://commons.wikimedia.org/wiki/File:%E5%85%90%E5%B3%B6%E6%B9%96_-_panoramio.jpg",
+   "license": "CC BY 3.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s12"
+   ],
+   "local_path": "04_assets/images/s12_illustration.png",
+   "notes": "イラスト: z tanuki / Wikimedia Commons (CC BY 3.0)"
+  },
+  {
+   "source_id": "SRC-029",
+   "category": "archival_photo",
+   "title": "児島湾大橋 - panoramio.jpg",
+   "publisher_or_institution": "Yoshio Kohara (Wikimedia Commons)",
+   "year": "2009",
+   "url": "https://commons.wikimedia.org/wiki/File:%E5%85%90%E5%B3%B6%E6%B9%BE%E5%A4%A7%E6%A9%8B_-_panoramio.jpg",
+   "license": "CC BY 3.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s14"
+   ],
+   "local_path": "04_assets/images/s14.jpg",
+   "notes": "資料・写真: Yoshio Kohara / Wikimedia Commons (CC BY 3.0)"
+  },
+  {
+   "source_id": "SRC-030",
+   "category": "archival_photo",
+   "title": "児島湖締切堤防の夕日(2011年11月26日撮影).JPG",
+   "publisher_or_institution": "Purerst (Wikimedia Commons)",
+   "year": "2011",
+   "url": "https://commons.wikimedia.org/wiki/File:%E5%85%90%E5%B3%B6%E6%B9%96%E7%B7%A0%E5%88%87%E5%A0%A4%E9%98%B2%E3%81%AE%E5%A4%95%E6%97%A5(2011%E5%B9%B411%E6%9C%8826%E6%97%A5%E6%92%AE%E5%BD%B1).JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s16"
+   ],
+   "local_path": "04_assets/images/s16.jpg",
+   "notes": "資料・写真: Purerst / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-031",
+   "category": "ai_illustration",
+   "title": "Kurashiki city mizushima industrial area.JPG",
+   "publisher_or_institution": "tatushin (Wikimedia Commons)",
+   "year": "",
+   "url": "https://commons.wikimedia.org/wiki/File:Kurashiki_city_mizushima_industrial_area.JPG",
+   "license": "Public domain",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s19"
+   ],
+   "local_path": "04_assets/images/s19_illustration.png",
+   "notes": "イラスト: tatushin / Wikimedia Commons (Public domain)"
+  },
+  {
+   "source_id": "SRC-032",
+   "category": "archival_photo",
+   "title": "Yatakayama-mizusima.jpg",
+   "publisher_or_institution": "じぇい☆ (Wikimedia Commons)",
+   "year": "2011",
+   "url": "https://commons.wikimedia.org/wiki/File:Yatakayama-mizusima.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s20"
+   ],
+   "local_path": "04_assets/images/s20.jpg",
+   "notes": "資料・写真: じぇい☆ / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-033",
+   "category": "archival_photo",
+   "title": "Okayama Kita police station.jpg",
+   "publisher_or_institution": "Phronimoi (Wikimedia Commons)",
+   "year": "2010",
+   "url": "https://commons.wikimedia.org/wiki/File:Okayama_Kita_police_station.jpg",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s26"
+   ],
+   "local_path": "04_assets/images/s26.jpg",
+   "notes": "資料・写真: Phronimoi / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-034",
+   "category": "archival_photo",
+   "title": "MR kiha37 101 kiha37 102 Mizushima rinkai color.JPG",
+   "publisher_or_institution": "Mitsuki-2368 (Wikimedia Commons)",
+   "year": "2014",
+   "url": "https://commons.wikimedia.org/wiki/File:MR_kiha37_101_kiha37_102_Mizushima_rinkai_color.JPG",
+   "license": "CC BY-SA 3.0",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "s29"
+   ],
+   "local_path": "04_assets/images/s29.jpg",
+   "notes": "資料・写真: Mitsuki-2368 / Wikimedia Commons (CC BY-SA 3.0)"
+  },
+  {
+   "source_id": "SRC-035",
+   "category": "audio",
+   "title": "012_long_BPM117",
+   "publisher_or_institution": "ユーザー配置音源 (Shared Local Audio Library)",
+   "year": "",
+   "url": "",
+   "license": "商用利用可（ユーザー配置音源・利用規約確認済み）",
+   "retrieved_at": "2026-12-08",
+   "scene_ids": [
+    "global"
+   ],
+   "local_path": "shared_audio/bgm/012_long_BPM117.mp3",
+   "notes": "BGM: 012_long_BPM117 / ユーザー配置音源"
+  }
+ ]
+}

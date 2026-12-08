@@ -1,0 +1,27 @@
+{
+ "scenes": [
+  {
+   "scope": {
+    "vertices": 82,
+    "outside_canvas_ratio": 0.0,
+    "overreach_ratio": 0.0
+   },
+   "alignment": {
+    "samples": 69,
+    "median_offset_px": 4,
+    "aligned_ratio": 0.406,
+    "mean_shift_px": 1.83,
+    "mean_side_contrast": 37.4
+   },
+   "warnings": [
+    "coastline is shifted 1.83px against the backdrop (projection/registration)",
+    "coastline does not follow the backdrop's shore (median offset 4px, aligned 41%); at wide zooms the map tiles are generalised — zoom in (11-14)"
+   ],
+   "ok": false,
+   "scene_id": "s21",
+   "label": "水島の海岸線",
+   "geometry_source": "gsi_coastline",
+   "effective_zoom": 12
+  }
+ ]
+}

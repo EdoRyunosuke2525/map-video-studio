@@ -1,0 +1,44 @@
+{
+ "scenes": [
+  {
+   "scope": {
+    "vertices": 81,
+    "outside_canvas_ratio": 0.0,
+    "overreach_ratio": 0.0
+   },
+   "alignment": {
+    "samples": 112,
+    "median_offset_px": 1.0,
+    "aligned_ratio": 0.652,
+    "mean_shift_px": 0.66,
+    "mean_side_contrast": 122.5
+   },
+   "warnings": [],
+   "ok": true,
+   "scene_id": "s12",
+   "label": "兵庫津〜神戸村の海岸線",
+   "geometry_source": "gsi_coastline",
+   "effective_zoom": 13
+  },
+  {
+   "scope": {
+    "vertices": 85,
+    "outside_canvas_ratio": 0.0,
+    "overreach_ratio": 0.0
+   },
+   "alignment": {
+    "samples": 66,
+    "median_offset_px": 1.0,
+    "aligned_ratio": 0.667,
+    "mean_shift_px": 0.5,
+    "mean_side_contrast": 77.7
+   },
+   "warnings": [],
+   "ok": true,
+   "scene_id": "s23",
+   "label": "姫路臨海部（網干〜飾磨）の海岸線",
+   "geometry_source": "gsi_coastline",
+   "effective_zoom": 12
+  }
+ ]
+}

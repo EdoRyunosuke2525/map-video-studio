@@ -1,0 +1,221 @@
+{
+ "variant_id": "v2",
+ "concept": "illustration_compare",
+ "top_hook": "県庁所在地でもないのに",
+ "bottom_impact": "47万人もいる",
+ "emphasis_word": "47万人",
+ "badge_text": "人口の謎",
+ "question_mark_accent": true,
+ "selected_scene_id": "s08",
+ "visual_style": "illustrated_compare",
+ "color_scheme": "gold_white",
+ "map_callout": "岡山市と倉敷市",
+ "text_layout": "outlined",
+ "illustration_elements": {
+  "motif": "compare_buildings",
+  "highlight_region_name": "倉敷市",
+  "pointer_arrow": false,
+  "neighbor_labels": [
+   "岡山市",
+   "倉敷市"
+  ],
+  "compare_items": [
+   {
+    "label": "岡山市",
+    "tag_text": "72万人",
+    "icon": "skyscraper",
+    "scale": "large",
+    "position": "left",
+    "highlight": false
+   },
+   {
+    "label": "倉敷市",
+    "tag_text": "47万人",
+    "icon": "port",
+    "scale": "medium",
+    "position": "right",
+    "highlight": true
+   }
+  ]
+ },
+ "boundary_overlay": {
+  "mode": "off",
+  "level": "prefecture",
+  "emphasize": [],
+  "line_style": "white_casing_dark_dash",
+  "show_labels": true
+ },
+ "rationale": "県都との数字カード対比で、2者の差を数字で一目で伝える。",
+ "ctr_estimate": 7,
+ "ctr_reason": "数字カードで差が直感的に伝わる",
+ "variants": [
+  {
+   "variant_id": "v1",
+   "concept": "map_focus",
+   "top_hook": "なぜ岡山の隣に",
+   "bottom_impact": "倉敷が47万人も",
+   "emphasis_word": "47万人",
+   "badge_text": "県都級の謎",
+   "question_mark_accent": true,
+   "selected_scene_id": "s01",
+   "visual_style": "illustrated_map",
+   "color_scheme": "yellow_red",
+   "map_callout": "倉敷市 水島",
+   "text_layout": "outlined",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "倉敷市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "岡山市",
+     "児島湾"
+    ],
+    "compare_items": [
+     {
+      "label": "岡山市",
+      "tag_text": "72万人",
+      "icon": "skyscraper",
+      "scale": "large",
+      "lat": 34.6551,
+      "lon": 133.9195,
+      "position": "right",
+      "highlight": false
+     },
+     {
+      "label": "倉敷市",
+      "tag_text": "47万人",
+      "icon": "building",
+      "scale": "medium",
+      "lat": 34.585,
+      "lon": 133.772,
+      "position": "left",
+      "highlight": true
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "on",
+    "level": "municipality",
+    "emphasize": [
+     "岡山市",
+     "倉敷市"
+    ],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "rationale": "2都市の実座標にサイズ差のある建物を置く実測の勝ち構図で、場所の不思議さを見せる。",
+   "ctr_estimate": 7,
+   "ctr_reason": "勝ち構図だが数字の差が間接的"
+  },
+  {
+   "variant_id": "v2",
+   "concept": "illustration_compare",
+   "top_hook": "県庁所在地でもないのに",
+   "bottom_impact": "47万人もいる",
+   "emphasis_word": "47万人",
+   "badge_text": "人口の謎",
+   "question_mark_accent": true,
+   "selected_scene_id": "s08",
+   "visual_style": "illustrated_compare",
+   "color_scheme": "gold_white",
+   "map_callout": "岡山市と倉敷市",
+   "text_layout": "outlined",
+   "illustration_elements": {
+    "motif": "compare_buildings",
+    "highlight_region_name": "倉敷市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "岡山市",
+     "倉敷市"
+    ],
+    "compare_items": [
+     {
+      "label": "岡山市",
+      "tag_text": "72万人",
+      "icon": "skyscraper",
+      "scale": "large",
+      "position": "left",
+      "highlight": false
+     },
+     {
+      "label": "倉敷市",
+      "tag_text": "47万人",
+      "icon": "port",
+      "scale": "medium",
+      "position": "right",
+      "highlight": true
+     }
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "rationale": "県都との数字カード対比で、2者の差を数字で一目で伝える。",
+   "ctr_estimate": 7,
+   "ctr_reason": "数字カードで差が直感的に伝わる"
+  },
+  {
+   "variant_id": "v3",
+   "concept": "hook_banner",
+   "top_hook": "岡山72万人が",
+   "bottom_impact": "倉敷に抜かれる？",
+   "emphasis_word": "抜かれる",
+   "badge_text": "二度の逆転",
+   "question_mark_accent": true,
+   "selected_scene_id": "s25",
+   "visual_style": "banner_impact",
+   "color_scheme": "yellow_red",
+   "map_callout": "水島 工業地帯",
+   "text_layout": "banner",
+   "illustration_elements": {
+    "motif": "bullseye_pins",
+    "highlight_region_name": "倉敷市",
+    "pointer_arrow": false,
+    "neighbor_labels": [
+     "岡山市",
+     "水島"
+    ]
+   },
+   "boundary_overlay": {
+    "mode": "off",
+    "level": "prefecture",
+    "emphasize": [],
+    "line_style": "white_casing_dark_dash",
+    "show_labels": true
+   },
+   "rationale": "物差しで大小が裏返る意外性を、問いの形で強くぶつける。",
+   "ctr_estimate": 6,
+   "ctr_reason": "意外性は強いが断定表現が弱い"
+  }
+ ],
+ "recommended_index": 1,
+ "youtube_titles": {
+  "options": [
+   {
+    "title": "県都ではないのに高松・金沢を超えた倉敷。岡山72万人と並ぶ工業都市を生んだ干拓と水島",
+    "pattern": "contrast",
+    "rationale": "常識の肩書き＋逆転の勝ち構文で、サムネの数字と重複させず補完する。"
+   },
+   {
+    "title": "なぜ県庁所在地でもない倉敷が、金沢・富山・高松より人口が多い？ 岡山との差を生んだ干拓",
+    "pattern": "question",
+    "rationale": "肩書きの否定と具体的な比較対象で違和感を作る疑問型。"
+   },
+   {
+    "title": "岡山市72万人と倉敷市47万人を分けた決定的な差。白壁の観光地が巨大工業都市になった理由",
+    "pattern": "number_gap",
+    "rationale": "両者の実数対比と意外な顔で数字ギャップを提示する。"
+   },
+   {
+    "title": "工場の下は昔の海だった。倉敷・水島の四角い海岸線が語る、県都と並ぶ街の正体",
+    "pattern": "reveal",
+    "rationale": "地図の重ね合わせという種明かしを予告して好奇心を引く。"
+   }
+  ],
+  "recommended_index": 0
+ }
+}

@@ -1,0 +1,3582 @@
+{
+ "featured_places": [
+  "群馬県高崎市",
+  "群馬県前橋市"
+ ],
+ "format_type": "versus_compare",
+ "map_center": {
+  "lat": 36.3563,
+  "lon": 139.0318,
+  "zoom": 11
+ },
+ "reading_overrides": [
+  {
+   "kind": "place",
+   "reading": "まえばし",
+   "surface": "前橋"
+  },
+  {
+   "kind": "place",
+   "reading": "たかさき",
+   "surface": "高崎"
+  },
+  {
+   "kind": "place",
+   "reading": "ぐんま",
+   "surface": "群馬"
+  },
+  {
+   "kind": "place",
+   "reading": "とねがわ",
+   "surface": "利根川"
+  },
+  {
+   "kind": "place",
+   "reading": "からすがわ",
+   "surface": "烏川"
+  },
+  {
+   "kind": "place",
+   "reading": "かんとうへいや",
+   "surface": "関東平野"
+  },
+  {
+   "kind": "place",
+   "reading": "あかぎやま",
+   "surface": "赤城山"
+  },
+  {
+   "kind": "place",
+   "reading": "はるなさん",
+   "surface": "榛名山"
+  },
+  {
+   "kind": "place",
+   "reading": "むさしのくに",
+   "surface": "武蔵国"
+  },
+  {
+   "kind": "place",
+   "reading": "かわごえ",
+   "surface": "川越"
+  },
+  {
+   "kind": "place",
+   "reading": "えちご",
+   "surface": "越後"
+  },
+  {
+   "kind": "place",
+   "reading": "しんえつ",
+   "surface": "信越"
+  },
+  {
+   "kind": "place",
+   "reading": "きたかんとう",
+   "surface": "北関東"
+  },
+  {
+   "kind": "place",
+   "reading": "せいもう",
+   "surface": "西毛"
+  },
+  {
+   "kind": "place",
+   "reading": "くらぶちむら",
+   "surface": "倉渕村"
+  },
+  {
+   "kind": "place",
+   "reading": "みさとまち",
+   "surface": "箕郷町"
+  },
+  {
+   "kind": "place",
+   "reading": "ぐんままち",
+   "surface": "群馬町"
+  },
+  {
+   "kind": "place",
+   "reading": "しんまち",
+   "surface": "新町"
+  },
+  {
+   "kind": "place",
+   "reading": "はるなまち",
+   "surface": "榛名町"
+  },
+  {
+   "kind": "place",
+   "reading": "よしいまち",
+   "surface": "吉井町"
+  },
+  {
+   "kind": "place",
+   "reading": "おおごまち",
+   "surface": "大胡町"
+  },
+  {
+   "kind": "place",
+   "reading": "みやぎむら",
+   "surface": "宮城村"
+  },
+  {
+   "kind": "place",
+   "reading": "かすかわむら",
+   "surface": "粕川村"
+  },
+  {
+   "kind": "place",
+   "reading": "ふじみむら",
+   "surface": "富士見村"
+  },
+  {
+   "kind": "place",
+   "reading": "くまがやけん",
+   "surface": "熊谷県"
+  },
+  {
+   "kind": "place",
+   "reading": "まえばしじょう",
+   "surface": "前橋城"
+  },
+  {
+   "kind": "place",
+   "reading": "たかさきじょう",
+   "surface": "高崎城"
+  },
+  {
+   "kind": "place",
+   "reading": "みのわじょう",
+   "surface": "箕輪城"
+  },
+  {
+   "kind": "place",
+   "reading": "わだじょう",
+   "surface": "和田城"
+  },
+  {
+   "kind": "facility",
+   "reading": "あんこくじ",
+   "surface": "安国寺"
+  },
+  {
+   "kind": "facility",
+   "reading": "りんこうかく",
+   "surface": "臨江閣"
+  },
+  {
+   "kind": "facility",
+   "reading": "ぐんまけんちょう",
+   "surface": "群馬県庁"
+  },
+  {
+   "kind": "facility",
+   "reading": "たかさきえき",
+   "surface": "高崎駅"
+  },
+  {
+   "kind": "facility",
+   "reading": "まえばしえき",
+   "surface": "前橋駅"
+  },
+  {
+   "kind": "facility",
+   "reading": "じょうえつしんかんせん",
+   "surface": "上越新幹線"
+  },
+  {
+   "kind": "facility",
+   "reading": "ほくりくしんかんせん",
+   "surface": "北陸新幹線"
+  },
+  {
+   "kind": "facility",
+   "reading": "にっぽんてつどう",
+   "surface": "日本鉄道"
+  },
+  {
+   "kind": "facility",
+   "reading": "りょうもうてつどう",
+   "surface": "両毛鉄道"
+  },
+  {
+   "kind": "facility",
+   "reading": "りょうもうせん",
+   "surface": "両毛線"
+  },
+  {
+   "kind": "facility",
+   "reading": "たかさきせん",
+   "surface": "高崎線"
+  },
+  {
+   "kind": "facility",
+   "reading": "なかせんどう",
+   "surface": "中山道"
+  },
+  {
+   "kind": "facility",
+   "reading": "みくにかいどう",
+   "surface": "三国街道"
+  },
+  {
+   "kind": "person",
+   "reading": "いいなおまさ",
+   "surface": "井伊直政"
+  },
+  {
+   "kind": "person",
+   "reading": "とくがわいえやす",
+   "surface": "徳川家康"
+  },
+  {
+   "kind": "person",
+   "reading": "まつだいらとものり",
+   "surface": "松平朝矩"
+  },
+  {
+   "kind": "person",
+   "reading": "かとりもとひこ",
+   "surface": "楫取素彦"
+  },
+  {
+   "kind": "term",
+   "reading": "かがんだんきゅう",
+   "surface": "河岸段丘"
+  },
+  {
+   "kind": "term",
+   "reading": "ちゅうやかんじんこうひりつ",
+   "surface": "昼夜間人口比率"
+  },
+  {
+   "kind": "term",
+   "reading": "じゅんりゅうにゅう",
+   "surface": "純流入"
+  },
+  {
+   "kind": "term",
+   "reading": "としこようけん",
+   "surface": "都市雇用圏"
+  },
+  {
+   "kind": "term",
+   "reading": "へいせいのだいがっぺい",
+   "surface": "平成の大合併"
+  },
+  {
+   "kind": "term",
+   "reading": "ちゅうかくし",
+   "surface": "中核市"
+  },
+  {
+   "kind": "term",
+   "reading": "じょうしゃじんいん",
+   "surface": "乗車人員"
+  },
+  {
+   "kind": "term",
+   "reading": "じぎょうしょすう",
+   "surface": "事業所数"
+  },
+  {
+   "kind": "term",
+   "reading": "せいぞうひんしゅっかがくとう",
+   "surface": "製造品出荷額等"
+  },
+  {
+   "kind": "term",
+   "reading": "しゅくばまち",
+   "surface": "宿場町"
+  },
+  {
+   "kind": "term",
+   "reading": "けんれい",
+   "surface": "県令"
+  },
+  {
+   "kind": "term",
+   "reading": "きゅうしぞく",
+   "surface": "旧士族"
+  },
+  {
+   "kind": "document",
+   "reading": "こくせいちょうさ",
+   "surface": "国勢調査"
+  },
+  {
+   "kind": "document",
+   "reading": "けいざいセンサス",
+   "surface": "経済センサス"
+  },
+  {
+   "kind": "document",
+   "reading": "ちりいんちず",
+   "surface": "地理院地図"
+  }
+ ],
+ "scenes": [
+  {
+   "chapter_no": 0,
+   "chapter_subtitle": "36.3万人と32.4万人を分けた地図の謎",
+   "chapter_title": "導入：県庁所在地より大きい隣の街",
+   "highlight_tokens": [
+    "前橋市",
+    "約32.4万人",
+    "高崎市",
+    "約36.3万人",
+    "3倍以上"
+   ],
+   "narration": "群馬の県庁所在地、前橋市は約32.4万人。隣の高崎市は約36.3万人で、駅の乗客数は3倍以上です。なぜ県庁を持たない高崎が上なのでしょうか？",
+   "scene_id": "s00_01_cold_open",
+   "show_chapter_card": false,
+   "story_beat": "cold_open",
+   "visual_spec": {
+    "callout_label": "高崎と前橋の人口差",
+    "callout_value": "約3.9万人",
+    "headline": "前橋より高崎が3.9万人多い？",
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": 15,
+     "bearing_start": -25,
+     "camera_motion": "fly_in",
+     "lat": 36.3563,
+     "lon": 139.0318,
+     "pitch": 52,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.3911,
+      "lon": 139.0609,
+      "name": "前橋市（県庁所在地）"
+     },
+     {
+      "kind": "city",
+      "lat": 36.3224,
+      "lon": 139.0128,
+      "name": "高崎市"
+     }
+    ],
+    "source_citation": "総務省統計局「令和7年国勢調査」・JR東日本「各駅の乗車人員 2024年度」",
+    "source_ids": [
+     0,
+     2
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和7年（2025年）国勢調査 人口等基本集計結果（確報）",
+      "publisher_or_institution": "総務省統計局・群馬県企画部統計課",
+      "year": "2026",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2025/index.html"
+     },
+     {
+      "title": "各駅の乗車人員 2024年度",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2025",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/passenger/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "visual_type": "earth_3d",
+   "subtitle_lines": [
+    "群馬の県庁所在地、前橋市は約32.4万人。",
+    "隣の高崎市は約36.3万人で、",
+    "駅の乗客数は3倍以上です。",
+    "なぜ県庁を持たない高崎が上なのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 0,
+   "chapter_title": "導入：県庁所在地より大きい隣の街",
+   "highlight_tokens": [
+    "1980年",
+    "4万人以上",
+    "物差し",
+    "ひっくり返ります"
+   ],
+   "narration": "今回は令和7年国勢調査の市域人口で比べます。実は1980年まで、前橋の方が4万人以上多かったのです。そして物差しを一つ変えると、この優位はもう一度ひっくり返ります。",
+   "scene_id": "s00_02_yardstick",
+   "show_chapter_card": false,
+   "story_beat": "yardstick",
+   "visual_spec": {
+    "callout_label": "両市中心部の直線距離",
+    "callout_value": "約10km",
+    "headline": "物差しで優位がもう一度逆転",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "name": "前橋市",
+       "prefecture": "群馬県",
+       "show_label": true,
+       "style": "blue_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "name": "高崎市",
+       "prefecture": "群馬県",
+       "show_label": true,
+       "style": "coral_contour"
+      }
+     ]
+    },
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.3563,
+     "lon": 139.0318,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "総務省統計局「令和7年国勢調査」・国土地理院「地理院地図」",
+    "source_ids": [
+     0,
+     1,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和7年（2025年）国勢調査 人口等基本集計結果（確報）",
+      "publisher_or_institution": "総務省統計局・群馬県企画部統計課",
+      "year": "2026",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2025/index.html"
+     },
+     {
+      "title": "令和2年（2020年）国勢調査 従業地・通学地による人口・就業状態等集計 及び 時系列データ",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2022",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（淡色地図）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_standard",
+   "chapter_subtitle": "36.3万人と32.4万人を分けた地図の謎",
+   "subtitle_lines": [
+    "今回は令和7年国勢調査の市域人口で比べます。",
+    "実は1980年まで、",
+    "前橋の方が4万人以上多かったのです。",
+    "そして物差しを一つ変えると、",
+    "この優位はもう一度ひっくり返ります。"
+   ]
+  },
+  {
+   "chapter_no": 0,
+   "chapter_title": "導入：県庁所在地より大きい隣の街",
+   "highlight_tokens": [
+    "前橋の城",
+    "宿場町",
+    "2006年",
+    "地図を重ねて"
+   ],
+   "narration": "なぜ前橋の城は川に削られ、高崎に宿場町が生まれたのか？ なぜ鉄道は高崎を選び、人口は2006年に逆転したのか？ 地図を重ねて解き明かします。",
+   "scene_id": "s00_03_clue",
+   "show_chapter_card": false,
+   "story_beat": "clue",
+   "visual_spec": {
+    "callout_label": "城と鉄道と平成合併",
+    "callout_value": "3つの謎",
+    "headline": "川と街道、そして2006年の線",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 36.3563,
+     "lon": 139.0318,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "routes": [
+     {
+      "kind": "rail",
+      "label": "JR高崎線・両毛線",
+      "mode_label": "鉄道網",
+      "waypoints": [
+       {
+        "lat": 36.2768,
+        "lon": 139.1052
+       },
+       {
+        "lat": 36.3224,
+        "lon": 139.0128
+       },
+       {
+        "lat": 36.3833,
+        "lon": 139.0731
+       }
+      ]
+     }
+    ],
+    "source_citation": "高崎市史・前橋市史・国土地理院「色別標高図」",
+    "source_ids": [
+     4,
+     6
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "高崎市史・前橋市史 及び 群馬県市町村合併の記録",
+      "publisher_or_institution": "群馬県・前橋市・高崎市",
+      "year": "2020",
+      "category": "local_history",
+      "url": "https://www.pref.gunma.jp/page/3343.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "visual_type": "map_route",
+   "chapter_subtitle": "36.3万人と32.4万人を分けた地図の謎",
+   "subtitle_lines": [
+    "なぜ前橋の城は川に削られ、",
+    "高崎に宿場町が生まれたのか？",
+    "なぜ鉄道は高崎を選び、",
+    "人口は2006年に逆転したのか？",
+    "地図を重ねて解き明かします。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_subtitle": "新幹線だけでは決まらなかった20年間の人口順列",
+   "chapter_title": "第1章：通説の検証",
+   "highlight_tokens": [
+    "1982年",
+    "上越新幹線",
+    "高崎駅",
+    "50分前後"
+   ],
+   "narration": "高崎が前橋を上回ったのは、1982年に上越新幹線が停まった瞬間だから。そう思い浮かべる方は多いですよね。北関東の玄関口として巨大な駅ビルがそびえ、東京へも新幹線で結ばれる姿を見れば、それも当然に思えます。",
+   "scene_id": "s01_01_misconception",
+   "story_beat": "misconception",
+   "visual_spec": {
+    "headline": "上越新幹線が開業した高崎駅",
+    "image_caption": "上越新幹線と北陸新幹線が発着するJR高崎駅",
+    "image_query": "Takasaki Station Shinkansen Takasaki Gunma",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.3224,
+     "lon": 139.0128,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "media_kind": "photo",
+    "source_citation": "高崎市史資料・JRTT鉄道整備資料",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "高崎市史・前橋市史 及び 群馬県市町村合併の記録",
+      "publisher_or_institution": "群馬県・前橋市・高崎市",
+      "year": "2020",
+      "category": "local_history",
+      "url": "https://www.pref.gunma.jp/page/3343.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "高崎が前橋を上回ったのは、",
+    "1982年に上越新幹線が停まった瞬間だから。",
+    "そう思い浮かべる方は多いですよね。",
+    "北関東の玄関口として巨大な駅ビルがそびえ、",
+    "東京へも新幹線で結ばれる姿を見れば、",
+    "それも当然に思えます。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "第1章：通説の検証",
+   "highlight_tokens": [
+    "1980年",
+    "約26.5万人",
+    "2000年",
+    "約4.4万人"
+   ],
+   "narration": "ところが、国勢調査の数字をたどると、それでは説明がつかないんです。当時の市域で比べると、新幹線開業直前の1980年は前橋が約26.5万人に対し、高崎は約22.1万人。さらに2000年になっても、前橋は約28.4万人で、高崎を約4.4万人も上回り続けていたのです。",
+   "scene_id": "s01_02_twist",
+   "story_beat": "twist",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "yellow",
+       "label": "1982年 上越新幹線開業",
+       "text": "開業後も前橋優位が継続"
+      },
+      {
+       "color": "cyan",
+       "label": "2000年 約4.4万人差",
+       "text": "旧市域では前橋が1位"
+      }
+     ],
+     "chart_type": "line",
+     "footnote": "※当時の行政市域による国勢調査人口（前橋は概数）",
+     "items": [
+      {
+       "highlight": true,
+       "label": "1980年 前橋",
+       "note": "約26.5万人",
+       "value": 26.5
+      },
+      {
+       "highlight": false,
+       "label": "1980年 高崎",
+       "note": "22.1万人",
+       "value": 22.1
+      },
+      {
+       "highlight": true,
+       "label": "2000年 前橋",
+       "note": "約28.4万人",
+       "value": 28.4
+      },
+      {
+       "highlight": false,
+       "label": "2000年 高崎",
+       "note": "24.0万人",
+       "value": 24
+      }
+     ],
+     "subtitle": "旧市域ベースでの国勢調査推移（1980年→2000年）",
+     "title": "新幹線開業前後も前橋市が人口1位を維持",
+     "unit": "万人",
+     "x_axis_label": "調査年・都市",
+     "y_axis_label": "人口（万人）"
+    },
+    "headline": "新幹線後も20年以上前橋が1位",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.3563,
+     "lon": 139.0318,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "総務省統計局「国勢調査（1980年・2000年）」",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年（2020年）国勢調査 従業地・通学地による人口・就業状態等集計 及び 時系列データ",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2022",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新幹線だけでは決まらなかった20年間の人口順列",
+   "subtitle_lines": [
+    "ところが、国勢調査の数字をたどると、",
+    "それでは説明がつかないんです。",
+    "当時の市域で比べると、",
+    "新幹線開業直前の1980年は",
+    "前橋が約26.5万人に対し、",
+    "高崎は約22.1万人。",
+    "さらに2000年になっても、",
+    "前橋は約28.4万人で、",
+    "高崎を約4.4万人も上回り続けていたのです。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "第1章：通説の検証",
+   "highlight_tokens": [
+    "1982年11月15日",
+    "1997年10月1日",
+    "3万2,723人",
+    "9,902人",
+    "約3.3倍"
+   ],
+   "narration": "実際、高崎駅には1982年11月15日に上越新幹線が開通し、1997年10月1日には北陸新幹線も分岐して巨大ターミナルへ変貌しました。JR東日本の2024年度データでは、1日平均乗車人員は高崎駅が3万2,723人、前橋駅は9,902人。駅の利用者だけを見れば、約3.3倍もの大差がついています。",
+   "scene_id": "s01_03_episode",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "駅乗客数は高崎が前橋の3.3倍",
+    "image_caption": "JR高崎駅西口前の市街地（2024年度32,723人/日）",
+    "image_query": "Takasaki Station West Exit Takasaki Gunma",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.3563,
+     "lon": 139.0318,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "media_kind": "photo",
+    "secondary_image_caption": "JR前橋駅周辺の市街地（2024年度9,902人/日）",
+    "secondary_image_query": "Maebashi Station Maebashi Gunma",
+    "source_citation": "東日本旅客鉄道「各駅の乗車人員 2024年度」・高崎市史資料",
+    "source_ids": [
+     2,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "各駅の乗車人員 2024年度",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2025",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/passenger/"
+     },
+     {
+      "title": "高崎市史・前橋市史 及び 群馬県市町村合併の記録",
+      "publisher_or_institution": "群馬県・前橋市・高崎市",
+      "year": "2020",
+      "category": "local_history",
+      "url": "https://www.pref.gunma.jp/page/3343.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "comparison_split",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新幹線だけでは決まらなかった20年間の人口順列",
+   "subtitle_lines": [
+    "実際、高崎駅には1982年11月15日に",
+    "上越新幹線が開通し、",
+    "1997年10月1日には北陸新幹線も",
+    "分岐して巨大ターミナルへ変貌しました。",
+    "JR東日本の2024年度データでは、",
+    "1日平均乗車人員は高崎駅が3万2,723人、",
+    "前橋駅は9,902人。",
+    "駅の利用者だけを見れば、",
+    "約3.3倍もの大差がついています。"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "第1章：通説の検証",
+   "highlight_tokens": [
+    "36万3,477人",
+    "32万4,191人",
+    "3万9,286人",
+    "東京ドーム"
+   ],
+   "narration": "そして令和7年、2025年の国勢調査では高崎市36万3,477人、前橋市32万4,191人。その差は3万9,286人に達しています。東京ドームの観客席およそ7割がまるごと埋まるほどの人数差です。それなのになぜ、新幹線が通って20年以上も人口では負けていたのでしょうか？",
+   "scene_id": "s01_04_scale_compare",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "red",
+       "label": "人口差 39,286人",
+       "text": "東京ドーム収容人員の約7割規模"
+      }
+     ],
+     "chart_type": "horizontal_bar",
+     "footnote": "※2020年組替値は高崎372,973人(-2.5%)・前橋332,149人(-2.4%)",
+     "items": [
+      {
+       "highlight": true,
+       "label": "高崎市（2025年）",
+       "note": "363,477人",
+       "value": 36.35
+      },
+      {
+       "highlight": false,
+       "label": "前橋市（2025年）",
+       "note": "324,191人",
+       "value": 32.42
+      }
+     ],
+     "subtitle": "令和7年（2025年）国勢調査 確報値による比較",
+     "title": "現在の行政市域人口は高崎が約3.9万人リード",
+     "unit": "万人",
+     "x_axis_label": "人口（万人）",
+     "y_axis_label": "都市"
+    },
+    "headline": "最新人口差は約3万9千人",
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.3563,
+     "lon": 139.0318,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "総務省統計局「令和7年（2025年）国勢調査」",
+    "source_ids": [
+     0
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和7年（2025年）国勢調査 人口等基本集計結果（確報）",
+      "publisher_or_institution": "総務省統計局・群馬県企画部統計課",
+      "year": "2026",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2025/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新幹線だけでは決まらなかった20年間の人口順列",
+   "subtitle_lines": [
+    "そして令和7年、",
+    "2025年の国勢調査では高崎市36万3,",
+    "477人、前橋市32万4,191人。",
+    "その差は3万9,286人に達しています。",
+    "東京ドームの観客席およそ7割が",
+    "まるごと埋まるほどの人数差です。",
+    "それなのになぜ、新幹線が通って20年以上も",
+    "人口では負けていたのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 1,
+   "chapter_title": "第1章：通説の検証",
+   "highlight_tokens": [
+    "約10キロ",
+    "県庁のある前橋",
+    "すべて高崎"
+   ],
+   "narration": "実は、人口では負けていた時期でさえ、鉄道と商業の要衝はずっと高崎に集まっていました。同じ平野に約10キロしか離れず並び立ちながら、なぜ鉄道と商業の主役は県庁のある前橋ではなく、すべて高崎に集まったのでしょうか？",
+   "scene_id": "s01_05_evidence",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "callout_label": "高崎駅の1日平均乗車人員",
+    "callout_value": "約3.3倍",
+    "headline": "約10km離れた二大都市の分担",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 36.3563,
+     "lon": 139.0318,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 36.3224,
+      "lon": 139.0128,
+      "name": "高崎駅（32,723人/日）"
+     },
+     {
+      "kind": "station",
+      "lat": 36.3833,
+      "lon": 139.0731,
+      "name": "前橋駅（9,902人/日）"
+     }
+    ],
+    "source_citation": "JR東日本「各駅の乗車人員 2024年度」・国土地理院「地理院地図」",
+    "source_ids": [
+     2,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "各駅の乗車人員 2024年度",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2025",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/passenger/"
+     },
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（色別標高図）"
+   },
+   "visual_type": "map_standard",
+   "show_chapter_card": false,
+   "chapter_subtitle": "新幹線だけでは決まらなかった20年間の人口順列",
+   "subtitle_lines": [
+    "実は、人口では負けていた時期でさえ、",
+    "鉄道と商業の要衝はずっと高崎に集まっていました。",
+    "同じ平野に約10キロしか離れず並び立ちながら、",
+    "なぜ鉄道と商業の主役は県庁のある前橋ではなく、",
+    "すべて高崎に集まったのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_subtitle": "利根川に削られた城と、二大街道の交差点",
+   "chapter_title": "第2章：起点・城と街道",
+   "highlight_tokens": [
+    "扇状地の末端",
+    "約105メートル",
+    "約95メートル",
+    "直線わずか10キロ"
+   ],
+   "narration": "答えの土台は、江戸時代の地形にあります。地理院地図で標高断面を見ると、関東平野の北西端、赤城山と榛名山の裾野が広がる扇状地の末端に両市は並んでいます。標高約105メートルの前橋城跡と、約95メートルの高崎城跡。東京駅から品川駅を少し超えるほど、直線わずか10キロの至近距離です。",
+   "scene_id": "s02_01_terrain",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "headline": "扇状地末端に並ぶ2つの城跡",
+    "map_style": "hillshade",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 36.3565,
+     "lon": 139.0321,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "markers": [
+     {
+      "kind": "castle",
+      "lat": 36.3911,
+      "lon": 139.0609,
+      "name": "前橋城跡（約105m）"
+     },
+     {
+      "kind": "castle",
+      "lat": 36.3219,
+      "lon": 139.0033,
+      "name": "高崎城跡（約95m）"
+     }
+    ],
+    "routes": [
+     {
+      "kind": "border",
+      "label": "前橋城跡〜高崎城跡 測線（約10km）",
+      "mode_label": "標高測線",
+      "waypoints": [
+       {
+        "lat": 36.3911,
+        "lon": 139.0609
+       },
+       {
+        "lat": 36.3565,
+        "lon": 139.0321
+       },
+       {
+        "lat": 36.3219,
+        "lon": 139.0033
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院「地理院地図・標高タイル（陰影起伏図）」",
+    "source_ids": [
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（陰影起伏図）"
+   },
+   "visual_type": "terrain_profile",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "答えの土台は、江戸時代の地形にあります。",
+    "地理院地図で標高断面を見ると、",
+    "関東平野の北西端、赤城山と榛名山の裾野が広が",
+    "る扇状地の末端に両市は並んでいます。",
+    "標高約105メートルの前橋城跡と、",
+    "約95メートルの高崎城跡。",
+    "東京駅から品川駅を少し超えるほど、",
+    "直線わずか10キロの至近距離です。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "第2章：起点・城と街道",
+   "highlight_tokens": [
+    "利根川左岸",
+    "河岸段丘",
+    "1767年",
+    "松平朝矩",
+    "約100年間"
+   ],
+   "narration": "しかし、すぐ隣でも背負った川が違いました。前橋城は利根川左岸の河岸段丘の上に築かれますが、上流から流れ下る利根川の激流が何度も城の崖を削り取りました。ついに1767年、藩主の松平朝矩は城の維持を諦め、武蔵国川越へ居城を移さざるを得なくなります。1867年の再築城まで、約100年間も本城を失ったのです。",
+   "scene_id": "s02_02_hydrology",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "利根川の激流に削られた前橋城",
+    "map_overlay": {
+     "eyebrow": "江戸時代の河川浸食と築城リスク",
+     "info_cards": [
+      {
+       "accent_color": "red",
+       "lat": 36.3911,
+       "lon": 139.0609,
+       "prefecture": "群馬県",
+       "side": "right",
+       "stat_value": "約100年不在",
+       "subtext": "1767年川越移封〜1867年再築城",
+       "title": "前橋城（厩橋城）の衰退"
+      },
+      {
+       "accent_color": "cyan",
+       "lat": 36.3219,
+       "lon": 139.0033,
+       "prefecture": "群馬県",
+       "side": "left",
+       "stat_value": "烏川東岸",
+       "subtext": "中山道・三国街道の合流点",
+       "title": "高崎城の街道拠点性"
+      }
+     ]
+    },
+    "map_style": "shaded_relief_hydro",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.36,
+     "lon": 139.04,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "routes": [
+     {
+      "kind": "river",
+      "label": "利根川（前橋城西崖を浸食）",
+      "mode_label": "主要河川",
+      "osm_query_name": "利根川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.475,
+        "lon": 139.01
+       },
+       {
+        "lat": 36.435,
+        "lon": 139.035
+       },
+       {
+        "lat": 36.391,
+        "lon": 139.056
+       },
+       {
+        "lat": 36.365,
+        "lon": 139.072
+       },
+       {
+        "lat": 36.31,
+        "lon": 139.115
+       }
+      ]
+     },
+     {
+      "kind": "river",
+      "label": "烏川（高崎城西側を南下）",
+      "mode_label": "支流河川",
+      "osm_query_name": "烏川",
+      "snap_to_geo": true,
+      "waypoints": [
+       {
+        "lat": 36.38,
+        "lon": 138.91
+       },
+       {
+        "lat": 36.325,
+        "lon": 138.994
+       },
+       {
+        "lat": 36.303,
+        "lon": 139.012
+       },
+       {
+        "lat": 36.275,
+        "lon": 139.12
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院「治水地形分類図」・前橋市史",
+    "source_ids": [
+     4,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "高崎市史・前橋市史 及び 群馬県市町村合併の記録",
+      "publisher_or_institution": "群馬県・前橋市・高崎市",
+      "year": "2020",
+      "category": "local_history",
+      "url": "https://www.pref.gunma.jp/page/3343.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 陰影起伏図・河川データをもとに作成"
+   },
+   "visual_type": "map_hydrology",
+   "show_chapter_card": false,
+   "chapter_subtitle": "利根川に削られた城と、二大街道の交差点",
+   "subtitle_lines": [
+    "しかし、すぐ隣でも背負った川が違いました。",
+    "前橋城は利根川左岸の河岸段丘の上に築かれますが、",
+    "上流から流れ下る利根川の激流が",
+    "何度も城の崖を削り取りました。",
+    "ついに1767年、藩主の松平朝矩は城の維持を諦め、",
+    "武蔵国川越へ居城を移さざるを得なくなります。",
+    "1867年の再築城まで、",
+    "約100年間も本城を失ったのです。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "第2章：起点・城と街道",
+   "highlight_tokens": [
+    "1598年",
+    "井伊直政",
+    "高崎城",
+    "中山道",
+    "三国街道"
+   ],
+   "narration": "一方、烏川の東岸に開かれた高崎は真逆の道を歩みます。1598年、徳川家康の命を受けた井伊直政が箕輪城から移り、和田城跡に高崎城を築きました。ここで中山道と越後へ抜ける三国街道が交差するため、高崎は巨大な宿場町と商業の拠点として一気に整備されていったのです。",
+   "scene_id": "s02_03_takasaki_castle",
+   "story_beat": "episode",
+   "visual_spec": {
+    "document_meta": {
+     "document_type": "old_map",
+     "publisher": "高崎市史・歴史資料",
+     "title": "高崎城下と中山道・三国街道の結節点",
+     "year": "1598年"
+    },
+    "headline": "街道が交わる高崎城の築城",
+    "image_caption": "江戸期に築かれた高崎城跡の堀と城郭遺構",
+    "image_query": "Takasaki Castle moat Takasaki Gunma",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.3219,
+     "lon": 139.0033,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "media_kind": "archive",
+    "source_citation": "高崎市公式歴史資料・高崎市史",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "高崎市史・前橋市史 及び 群馬県市町村合併の記録",
+      "publisher_or_institution": "群馬県・前橋市・高崎市",
+      "year": "2020",
+      "category": "local_history",
+      "url": "https://www.pref.gunma.jp/page/3343.html"
+     }
+    ],
+    "map_credit": "資料: 国立国会図書館デジタルコレクション 等（パブリックドメイン）"
+   },
+   "visual_type": "document_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "利根川に削られた城と、二大街道の交差点",
+   "subtitle_lines": [
+    "一方、烏川の東岸に開かれた高崎は真逆の道を歩みます。",
+    "1598年、",
+    "徳川家康の命を受けた井伊直政が箕輪城から移り、",
+    "和田城跡に高崎城を築きました。",
+    "ここで中山道と越後へ抜ける三国街道が交差するため、",
+    "高崎は巨大な宿場町と商業の拠点と",
+    "して一気に整備されていったのです。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "第2章：起点・城と街道",
+   "highlight_tokens": [
+    "10キロ圏内",
+    "利根川の浸食",
+    "二大街道の交差点"
+   ],
+   "narration": "つまり同じ10キロ圏内でありながら、前橋は利根川の浸食で城下町がたびたび揺らいだのに対し、高崎は二大街道の交差点として人の往来と商いを引き受け続けました。この江戸時代の役割分担が、現代へ続く都市の骨格を決めたのです。",
+   "scene_id": "s02_04_illustration",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "diagram_callouts": [
+     {
+      "detail": "河岸段丘を利根川が削り100年城主不在に",
+      "highlight": false,
+      "label": "前橋側の河川浸食"
+     },
+     {
+      "detail": "中山道と三国街道が交わり商都へ成長",
+      "highlight": true,
+      "label": "高崎側の街道結節点"
+     },
+     {
+      "detail": "わずか10km間で役割が明確に分岐",
+      "highlight": false,
+      "label": "江戸期の都市骨格形成"
+     }
+    ],
+    "headline": "河川浸食の前橋と交通の高崎",
+    "illustration_prompt": "Minimalist editorial bird-eye topographical map illustration of northwestern Kanto plain in Gunma, showing an eroding river bluff beside an old castle terrace on the east bank of a wide river on one side, contrasted with two historic highways intersecting at a flatland fortified town beside a smaller western river, muted earth and slate palette, clean flat cartographic vector style, no text, no numbers, no labels",
+    "illustration_style": "mechanism_map",
+    "image_caption": "前橋市街西側を流れる利根川と河岸段丘",
+    "image_query": "Tone River Maebashi Gunma",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.3563,
+     "lon": 139.0318,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "media_kind": "illustration",
+    "source_citation": "前橋市史・高崎市史・国土地理院「地理院地図」",
+    "source_ids": [
+     4,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "高崎市史・前橋市史 及び 群馬県市町村合併の記録",
+      "publisher_or_institution": "群馬県・前橋市・高崎市",
+      "year": "2020",
+      "category": "local_history",
+      "url": "https://www.pref.gunma.jp/page/3343.html"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "visual_type": "illustration_diagram",
+   "show_chapter_card": false,
+   "chapter_subtitle": "利根川に削られた城と、二大街道の交差点",
+   "subtitle_lines": [
+    "つまり同じ10キロ圏内でありながら、",
+    "前橋は利根川の浸食で城下町が",
+    "たびたび揺らいだのに対し、",
+    "高崎は二大街道の交差点として人の",
+    "往来と商いを引き受け続けました。",
+    "この江戸時代の役割分担が、",
+    "現代へ続く都市の骨格を決めたのです。"
+   ]
+  },
+  {
+   "chapter_no": 2,
+   "chapter_title": "第2章：起点・城と街道",
+   "highlight_tokens": [
+    "明治の県庁",
+    "行政訴訟",
+    "城さえ失った前橋"
+   ],
+   "narration": "ところが、ここで歴史は意外なねじれを起こします。街道と商業の主役が高崎だったのに、そこには住民が行政訴訟まで起こした大紛争がありました。なぜ城さえ一時失っていた前橋に、明治の県庁が移されたのでしょうか？",
+   "scene_id": "s02_05_rehook1",
+   "story_beat": "rehook",
+   "visual_spec": {
+    "headline": "なぜ明治の県庁は前橋に？",
+    "image_caption": "前橋城本丸跡にそびえる現在の群馬県庁庁舎",
+    "image_query": "Gunma Prefectural Office Maebashi Gunma",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.3911,
+     "lon": 139.0609,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "media_kind": "photo",
+    "source_citation": "群馬県公文書館・前橋市史",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "高崎市史・前橋市史 及び 群馬県市町村合併の記録",
+      "publisher_or_institution": "群馬県・前橋市・高崎市",
+      "year": "2020",
+      "category": "local_history",
+      "url": "https://www.pref.gunma.jp/page/3343.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "利根川に削られた城と、二大街道の交差点",
+   "subtitle_lines": [
+    "ところが、ここで歴史は意外なねじれを起こします。",
+    "街道と商業の主役が高崎だったのに、",
+    "そこには住民が行政訴訟まで",
+    "起こした大紛争がありました。",
+    "なぜ城さえ一時失っていた前橋に、",
+    "明治の県庁が移されたのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_subtitle": "県庁を勝ち取った前橋と、線路の分岐点になった高崎",
+   "chapter_title": "第3章：県庁と鉄道の分岐点",
+   "highlight_tokens": [
+    "1876年8月",
+    "熊谷県",
+    "第二次群馬県",
+    "高崎の安国寺"
+   ],
+   "narration": "明治の初め、県庁の座は実際に一度高崎へ置かれていました。1876年8月、熊谷県から分離して第二次群馬県が再設置された際、仮の県庁が置かれたのは高崎の安国寺だったのです。しかしわずか5年後、その座は前橋へ移ることになります。",
+   "scene_id": "s03_01_timeline",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "県庁移転と鉄道開通の明治史",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.3563,
+     "lon": 139.0318,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "群馬県公文書館・高崎市公式年表・日本国有鉄道史資料",
+    "source_ids": [
+     6
+    ],
+    "timeline_events": [
+     {
+      "detail": "安国寺に第二次県庁を置く",
+      "highlight": false,
+      "title": "高崎に仮県庁設置",
+      "year": "1876年"
+     },
+     {
+      "detail": "楫取素彦が城跡移転を決断",
+      "highlight": true,
+      "title": "前橋への移転決定",
+      "year": "1881年"
+     },
+     {
+      "detail": "前橋県庁が正式に確定",
+      "highlight": false,
+      "title": "高崎側の訴訟敗訴",
+      "year": "1882年"
+     },
+     {
+      "detail": "5月高崎、8月前橋へ延伸",
+      "highlight": true,
+      "title": "日本鉄道が高崎開業",
+      "year": "1884年"
+     },
+     {
+      "detail": "高崎が幹線分岐の要衝に",
+      "highlight": false,
+      "title": "両毛鉄道が全通",
+      "year": "1889年"
+     }
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "高崎市史・前橋市史 及び 群馬県市町村合併の記録",
+      "publisher_or_institution": "群馬県・前橋市・高崎市",
+      "year": "2020",
+      "category": "local_history",
+      "url": "https://www.pref.gunma.jp/page/3343.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "timeline",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "明治の初め、",
+    "県庁の座は実際に一度高崎へ置かれていました。",
+    "1876年8月、",
+    "熊谷県から分離して第二次群馬県が再設置された際、",
+    "仮の県庁が置かれたのは高崎の安国寺だったのです。",
+    "しかしわずか5年後、",
+    "その座は前橋へ移ることになります。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "第3章：県庁と鉄道の分岐点",
+   "highlight_tokens": [
+    "1881年",
+    "楫取素彦",
+    "行政訴訟",
+    "1882年"
+   ],
+   "narration": "1881年、初代県令の楫取素彦が、広大な前橋城跡への県庁移転を正式に決定します。これに猛反発した高崎の住民や旧士族たちは反対運動を起こし、ついには行政訴訟にまで踏み切りました。しかし1882年に高崎側の訴えは退けられ、県庁は前橋に確定します。",
+   "scene_id": "s03_02_literature",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "1881年県庁移転と行政訴訟",
+    "literature_card": {
+     "author_or_institution": "群馬県・高崎市",
+     "citation_text": "群馬県公文書館・高崎市公式年表（2020）",
+     "commentary_focus": "行政の座が高崎から前橋へ移った決定的記録",
+     "display_style": "paper_excerpt",
+     "excerpt_quote": "1876年に高崎安国寺へ仮設置された群馬県庁は、1881年に前橋への移転が決定され、高崎側の行政訴訟も1882年に退けられた。",
+     "highlight_phrases": [
+      "安国寺へ仮設置",
+      "1881年に前橋への移転",
+      "行政訴訟も1882年に退けられた"
+     ],
+     "key_points": [
+      "明治9年（1876年）は高崎に仮県庁を設置",
+      "初代県令・楫取素彦が前橋城跡移転を決断"
+     ],
+     "page_or_section": "明治14〜15年（1881〜1882年）県庁移転関係記録",
+     "publication_year": "2020",
+     "source_category": "official_record",
+     "source_title": "群馬県公文書館史料・高崎市公式年表"
+    },
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.3911,
+     "lon": 139.0609,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "source_citation": "群馬県公文書館・高崎市公式年表",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "高崎市史・前橋市史 及び 群馬県市町村合併の記録",
+      "publisher_or_institution": "群馬県・前橋市・高崎市",
+      "year": "2020",
+      "category": "local_history",
+      "url": "https://www.pref.gunma.jp/page/3343.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "show_chapter_card": false,
+   "chapter_subtitle": "県庁を勝ち取った前橋と、線路の分岐点になった高崎",
+   "subtitle_lines": [
+    "1881年、初代県令の楫取素彦が、",
+    "広大な前橋城跡への県庁移転を正式に決定します。",
+    "これに猛反発した高崎の",
+    "住民や旧士族たちは反対運動を起こし、",
+    "ついには行政訴訟にまで踏み切りました。",
+    "しかし1882年に高崎側の訴えは退けられ、",
+    "県庁は前橋に確定します。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "第3章：県庁と鉄道の分岐点",
+   "highlight_tokens": [
+    "更地同然",
+    "前橋城の跡地",
+    "製糸業",
+    "県内最大の都市"
+   ],
+   "narration": "ここで第2章の伏線が効いてきます。かつて利根川の浸食で城主が川越へ移り、更地同然となっていた前橋城の広大な跡地こそが、新しい県庁舎を受け入れる器になったのです。製糸業の拠点と県庁を両輪に、前橋は県内最大の都市へと成長していきました。",
+   "scene_id": "s03_03_photo_rinkokaku",
+   "story_beat": "payoff",
+   "visual_spec": {
+    "headline": "製糸業と県庁が育てた前橋",
+    "image_caption": "明治の迎賓館として前橋市に建てられた臨江閣",
+    "image_query": "Rinkokaku Maebashi Gunma",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.3944,
+     "lon": 139.0589,
+     "pitch": 0,
+     "zoom": 14
+    },
+    "media_kind": "photo",
+    "source_citation": "前橋市史・群馬県公文書館資料",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "高崎市史・前橋市史 及び 群馬県市町村合併の記録",
+      "publisher_or_institution": "群馬県・前橋市・高崎市",
+      "year": "2020",
+      "category": "local_history",
+      "url": "https://www.pref.gunma.jp/page/3343.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": false,
+   "chapter_subtitle": "県庁を勝ち取った前橋と、線路の分岐点になった高崎",
+   "subtitle_lines": [
+    "ここで第2章の伏線が効いてきます。",
+    "かつて利根川の浸食で城主が川越へ移り、",
+    "更地同然となっていた前橋城の広大な跡地こそが、",
+    "新しい県庁舎を受け入れる器になったのです。",
+    "製糸業の拠点と県庁を両輪に、",
+    "前橋は県内最大の都市へと成長していきました。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "第3章：県庁と鉄道の分岐点",
+   "highlight_tokens": [
+    "1884年5月1日",
+    "JR高崎線",
+    "1889年",
+    "両毛鉄道",
+    "鉄道の分岐点"
+   ],
+   "narration": "ところが県庁争奪戦に敗れた直後、高崎は交通で主役の座を奪い返します。1884年5月1日、東京から北上した日本鉄道、現在のJR高崎線が高崎駅まで開通しました。前橋へ延伸されたのはその3か月後。さらに1889年には両毛鉄道も全通し、高崎は関東と信越を結ぶ鉄道の分岐点に決まったのです。",
+   "scene_id": "s03_04_vector_rail",
+   "story_beat": "episode",
+   "visual_spec": {
+    "headline": "1884年鉄道が高崎を分岐点に",
+    "map_overlay": {
+     "banner_text": "1884年 高崎線開業 → 1889年 両毛鉄道全通で鉄道網の結節点へ",
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "name": "高崎市",
+       "prefecture": "群馬県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "name": "前橋市",
+       "prefecture": "群馬県",
+       "show_label": true,
+       "style": "blue_contour"
+      }
+     ]
+    },
+    "map_style": "satellite_dark",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_in",
+     "lat": 36.35,
+     "lon": 139.03,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "station",
+      "lat": 36.3224,
+      "lon": 139.0128,
+      "name": "高崎駅（1884年5月開業）"
+     },
+     {
+      "kind": "station",
+      "lat": 36.3833,
+      "lon": 139.0731,
+      "name": "前橋駅（1884年8月延伸）"
+     }
+    ],
+    "routes": [
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "東京方面→高崎（1884年5月）",
+      "mode_label": "日本鉄道",
+      "waypoints": [
+       {
+        "lat": 36.236,
+        "lon": 139.188
+       },
+       {
+        "lat": 36.3224,
+        "lon": 139.0128
+       }
+      ]
+     },
+     {
+      "curved": true,
+      "kind": "vector_arrow",
+      "label": "高崎→前橋・小山（1889年全通）",
+      "mode_label": "両毛鉄道",
+      "waypoints": [
+       {
+        "lat": 36.3224,
+        "lon": 139.0128
+       },
+       {
+        "lat": 36.3833,
+        "lon": 139.0731
+       },
+       {
+        "lat": 36.3266,
+        "lon": 139.1945
+       }
+      ]
+     }
+    ],
+    "source_citation": "日本国有鉄道・群馬県鉄道史資料",
+    "source_ids": [
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "高崎市史・前橋市史 及び 群馬県市町村合併の記録",
+      "publisher_or_institution": "群馬県・前橋市・高崎市",
+      "year": "2020",
+      "category": "local_history",
+      "url": "https://www.pref.gunma.jp/page/3343.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）を加工／行政界: 国土数値情報"
+   },
+   "visual_type": "map_vector_compare",
+   "show_chapter_card": false,
+   "chapter_subtitle": "県庁を勝ち取った前橋と、線路の分岐点になった高崎",
+   "subtitle_lines": [
+    "ところが県庁争奪戦に敗れた直後、",
+    "高崎は交通で主役の座を奪い返します。",
+    "1884年5月1日、",
+    "東京から北上した日本鉄道、",
+    "現在のJR高崎線が高崎駅まで開通しました。",
+    "前橋へ延伸されたのはその3か月後。",
+    "さらに1889年には両毛鉄道も全通し、",
+    "高崎は関東と信越を結ぶ鉄道の分岐点に決まったのです。"
+   ]
+  },
+  {
+   "chapter_no": 3,
+   "chapter_title": "第3章：県庁と鉄道の分岐点",
+   "highlight_tokens": [
+    "1920年",
+    "約6.2万人",
+    "約3.7万人",
+    "約1.7倍",
+    "2006年"
+   ],
+   "narration": "こうして「行政・製糸の前橋」と「鉄道・商業の高崎」という住み分けが生まれます。1920年の第1回国勢調査では、前橋市が約6.2万人に対し、高崎市は約3.7万人。前橋が約1.7倍もの差をつけて先行し、その後80年以上も1位を守り続けました。では、なぜ2006年にこの順位が突然ひっくり返ったのでしょうか？",
+   "scene_id": "s03_05_census_1920",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "cyan",
+       "label": "前橋が約1.7倍リード",
+       "text": "行政と製糸業の集積が人口を牽引"
+      }
+     ],
+     "chart_type": "bar",
+     "footnote": "※旧市域人口（前橋約6.2万人 vs 高崎36,792人）",
+     "items": [
+      {
+       "highlight": true,
+       "label": "前橋市（1920年）",
+       "note": "約6.2万人",
+       "value": 6.2
+      },
+      {
+       "highlight": false,
+       "label": "高崎市（1920年）",
+       "note": "36,792人",
+       "value": 3.68
+      }
+     ],
+     "subtitle": "大正9年（1920年）第1回国勢調査 人口比較",
+     "title": "近代初期は県庁所在地・前橋が大幅に先行",
+     "unit": "万人",
+     "x_axis_label": "都市",
+     "y_axis_label": "人口（万人）"
+    },
+    "headline": "1920年は前橋が約1.7倍",
+    "map_style": "relief",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.3563,
+     "lon": 139.0318,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "総務省統計局「大正9年国勢調査」",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年（2020年）国勢調査 従業地・通学地による人口・就業状態等集計 及び 時系列データ",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2022",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "県庁を勝ち取った前橋と、線路の分岐点になった高崎",
+   "subtitle_lines": [
+    "こうして「行政・製糸の前橋」と",
+    "「鉄道・商業の高崎」という住み分けが生まれます。",
+    "1920年の第1回国勢調査では、",
+    "前橋市が約6.2万人に対し、",
+    "高崎市は約3.7万人。",
+    "前橋が約1.7倍もの差をつけて先行し、",
+    "その後80年以上も1位を守り続けました。",
+    "では、なぜ2006年にこの順位が",
+    "突然ひっくり返ったのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_subtitle": "平成の大合併で地図に現れた「西毛の扇」と逆転の瞬間",
+   "chapter_title": "第4章：変貌・2006年の大逆転",
+   "highlight_tokens": [
+    "1960年代から70年代",
+    "空中写真",
+    "2000年",
+    "約28.4万人",
+    "約24.0万人"
+   ],
+   "narration": "1960年代から70年代の空中写真と現在を見比べると、高崎と前橋の市街地はそれぞれの幹線道路と鉄道沿いに大きく広がりました。それでも2000年の国勢調査までは、旧市域で前橋が約28.4万人、高崎が約24.0万人。前橋の優位は揺るがないままだったのです。",
+   "scene_id": "s04_01_historical_aerial",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "高度成長期から広がる両市街地",
+    "map_style": "historical_aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 36.3563,
+     "lon": 139.0318,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.3224,
+      "lon": 139.0128,
+      "name": "高崎中心部"
+     },
+     {
+      "kind": "city",
+      "lat": 36.3911,
+      "lon": 139.0609,
+      "name": "前橋中心部"
+     }
+    ],
+    "source_citation": "国土地理院「空中写真・旧版空中写真」・総務省「国勢調査」",
+    "source_ids": [
+     1,
+     4
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年（2020年）国勢調査 従業地・通学地による人口・就業状態等集計 及び 時系列データ",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2022",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "空中写真: 国土地理院（過去の空中写真・全国最新写真）"
+   },
+   "visual_type": "map_historical_compare",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "1960年代から70年代の",
+    "空中写真と現在を見比べると、",
+    "高崎と前橋の市街地はそれぞれの",
+    "幹線道路と鉄道沿いに大きく広がりました。",
+    "それでも2000年の国勢調査までは、",
+    "旧市域で前橋が約28.4万人、",
+    "高崎が約24.0万人。",
+    "前橋の優位は揺るがないままだったのです。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "第4章：変貌・2006年の大逆転",
+   "highlight_tokens": [
+    "2006年",
+    "平成の大合併",
+    "鉄道路線網",
+    "西毛エリア"
+   ],
+   "narration": "ところが、2000年までの市域に2006年からの平成の大合併、そして鉄道路線網を重ねてみると——。高崎の市域が、放射状に広がる線路ごと西毛エリアの周辺町村を一気に飲み込んでいく姿が浮かび上がります。鉄道の分岐点に築いた商圏の広がりが、そのまま巨大な市域へと姿を変えたのです。",
+   "scene_id": "s04_02_aha_reveal",
+   "story_beat": "aha_reveal",
+   "visual_spec": {
+    "callout_label": "高崎市の合併後10年増加",
+    "callout_value": "+13.1万人",
+    "headline": "路線網と合併域で解けた逆転",
+    "map_overlay": {
+     "highlight_regions": [
+      {
+       "admin_level": "municipality",
+       "name": "高崎市",
+       "prefecture": "群馬県",
+       "show_label": true,
+       "style": "coral_contour"
+      },
+      {
+       "admin_level": "municipality",
+       "name": "前橋市",
+       "prefecture": "群馬県",
+       "show_label": true,
+       "style": "blue_contour"
+      }
+     ]
+    },
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 36.345,
+     "lon": 138.96,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "routes": [
+     {
+      "kind": "rail",
+      "label": "JR高崎線（新町方面）",
+      "mode_label": "幹線鉄道",
+      "waypoints": [
+       {
+        "lat": 36.2768,
+        "lon": 139.1052
+       },
+       {
+        "lat": 36.3005,
+        "lon": 139.0485
+       },
+       {
+        "lat": 36.3224,
+        "lon": 139.0128
+       }
+      ]
+     },
+     {
+      "kind": "rail",
+      "label": "上信電鉄（吉井方面）",
+      "mode_label": "地方鉄道",
+      "waypoints": [
+       {
+        "lat": 36.3224,
+        "lon": 139.0128
+       },
+       {
+        "lat": 36.2562,
+        "lon": 138.9838
+       },
+       {
+        "lat": 36.2588,
+        "lon": 138.8915
+       }
+      ]
+     },
+     {
+      "kind": "rail",
+      "label": "JR両毛線・上越線方面",
+      "mode_label": "幹線鉄道",
+      "waypoints": [
+       {
+        "lat": 36.3224,
+        "lon": 139.0128
+       },
+       {
+        "lat": 36.379,
+        "lon": 139.0468
+       },
+       {
+        "lat": 36.3833,
+        "lon": 139.0731
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土数値情報（行政区域・鉄道）・群馬県市町村合併一覧",
+    "source_ids": [
+     4,
+     6
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "高崎市史・前橋市史 及び 群馬県市町村合併の記録",
+      "publisher_or_institution": "群馬県・前橋市・高崎市",
+      "year": "2020",
+      "category": "local_history",
+      "url": "https://www.pref.gunma.jp/page/3343.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）／行政界: 国土数値情報"
+   },
+   "visual_type": "map_route",
+   "show_chapter_card": false,
+   "chapter_subtitle": "平成の大合併で地図に現れた「西毛の扇」と逆転の瞬間",
+   "subtitle_lines": [
+    "ところが、",
+    "2000年までの市域に2006年からの平成の大合併、",
+    "そして鉄道路線網を重ねてみると——。",
+    "高崎の市域が、",
+    "放射状に広がる線路ごと西毛エリアの周辺町村を",
+    "一気に飲み込んでいく姿が浮かび上がります。",
+    "鉄道の分岐点に築いた商圏の広がりが、",
+    "そのまま巨大な市域へと姿を変えたのです。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "第4章：変貌・2006年の大逆転",
+   "highlight_tokens": [
+    "倉渕村",
+    "箕郷町",
+    "群馬町",
+    "新町",
+    "榛名町",
+    "吉井町",
+    "37万1,302人",
+    "約86年ぶり"
+   ],
+   "narration": "2006年1月と10月、高崎市は倉渕村・箕郷町・群馬町・新町・榛名町の5町村を編入し、2009年には吉井町も加わりました。これで人口は2000年の約24.0万人から2010年の37万1,302人へと約13.1万人も増加。1920年以来およそ86年ぶりに前橋を抜き去り、群馬県1位の座を手にしたのです。",
+   "scene_id": "s04_03_episode_merger",
+   "story_beat": "episode",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "red",
+       "label": "2006年 5町村編入で逆転",
+       "text": "2000年24.0万→2010年37.1万人"
+      }
+     ],
+     "chart_type": "line",
+     "footnote": "※2000年は合併前旧市域、2010年以降は合併後現市域の国勢調査人口",
+     "items": [
+      {
+       "highlight": false,
+       "label": "2000年 高崎",
+       "note": "239,904人",
+       "value": 23.99
+      },
+      {
+       "highlight": false,
+       "label": "2000年 前橋",
+       "note": "約28.4万人",
+       "value": 28.4
+      },
+      {
+       "highlight": true,
+       "label": "2010年 高崎",
+       "note": "371,302人",
+       "value": 37.13
+      },
+      {
+       "highlight": false,
+       "label": "2010年 前橋",
+       "note": "約34.0万人",
+       "value": 34
+      }
+     ],
+     "subtitle": "平成の大合併前後の人口逆転（2000年→2010年）",
+     "title": "6町村編入により2006年以降で順位が逆転",
+     "unit": "万人",
+     "x_axis_label": "年次・都市",
+     "y_axis_label": "人口（万人）"
+    },
+    "headline": "6町村編入で86年ぶりの逆転",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.3563,
+     "lon": 139.0318,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "source_citation": "群馬県市町村合併一覧・総務省「国勢調査（2000年・2010年）」",
+    "source_ids": [
+     1,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年（2020年）国勢調査 従業地・通学地による人口・就業状態等集計 及び 時系列データ",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2022",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "高崎市史・前橋市史 及び 群馬県市町村合併の記録",
+      "publisher_or_institution": "群馬県・前橋市・高崎市",
+      "year": "2020",
+      "category": "local_history",
+      "url": "https://www.pref.gunma.jp/page/3343.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": false,
+   "chapter_subtitle": "平成の大合併で地図に現れた「西毛の扇」と逆転の瞬間",
+   "subtitle_lines": [
+    "2006年1月と10月、",
+    "高崎市は倉渕村・箕郷町・群馬町・新町・榛名町の",
+    "5町村を編入し、2009年には吉井町も加わりました。",
+    "これで人口は2000年の",
+    "約24.0万人から2010年の37万1,",
+    "302人へと約13.1万人も増加。",
+    "1920年以来およそ86年ぶりに前橋を抜き去り、",
+    "群馬県1位の座を手にしたのです。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "第4章：変貌・2006年の大逆転",
+   "highlight_tokens": [
+    "大胡町",
+    "宮城村",
+    "粕川村",
+    "富士見村",
+    "中核市",
+    "約3.9万人の差"
+   ],
+   "narration": "もちろん前橋市も2004年に大胡町・宮城村・粕川村、2009年に富士見村を編入して中核市へ移行しました。しかし2010年時点の前橋市は約34.0万人にとどまり、高崎市との間に3万人以上の差がつきます。2025年国勢調査でも両市ともに減少局面に入りながら、約3.9万人の差は維持されています。",
+   "scene_id": "s04_04_maebashi_merger",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "callout_label": "2010年時点の前橋市人口",
+    "callout_value": "約34.0万人",
+    "headline": "前橋も4町村編入し中核市へ",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 36.395,
+     "lon": 139.1,
+     "pitch": 0,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.412,
+      "lon": 139.156,
+      "name": "旧大胡町・宮城村・粕川村方面"
+     },
+     {
+      "kind": "city",
+      "lat": 36.445,
+      "lon": 139.075,
+      "name": "旧富士見村方面"
+     }
+    ],
+    "source_citation": "前橋市統計・総務省「国勢調査（2010年・2025年）」",
+    "source_ids": [
+     0,
+     1,
+     6
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和7年（2025年）国勢調査 人口等基本集計結果（確報）",
+      "publisher_or_institution": "総務省統計局・群馬県企画部統計課",
+      "year": "2026",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2025/index.html"
+     },
+     {
+      "title": "令和2年（2020年）国勢調査 従業地・通学地による人口・就業状態等集計 及び 時系列データ",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2022",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "高崎市史・前橋市史 及び 群馬県市町村合併の記録",
+      "publisher_or_institution": "群馬県・前橋市・高崎市",
+      "year": "2020",
+      "category": "local_history",
+      "url": "https://www.pref.gunma.jp/page/3343.html"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（標準地図）"
+   },
+   "visual_type": "map_standard",
+   "show_chapter_card": false,
+   "chapter_subtitle": "平成の大合併で地図に現れた「西毛の扇」と逆転の瞬間",
+   "subtitle_lines": [
+    "もちろん前橋市も2004年に大胡町・宮城村・粕川村、",
+    "2009年に富士見村を編入して中核市へ移行しました。",
+    "しかし2010年時点の前橋市は",
+    "約34.0万人にとどまり、",
+    "高崎市との間に3万人以上の差がつきます。",
+    "2025年国勢調査でも両市と",
+    "もに減少局面に入りながら、",
+    "約3.9万人の差は維持されています。"
+   ]
+  },
+  {
+   "chapter_no": 4,
+   "chapter_title": "第4章：変貌・2006年の大逆転",
+   "highlight_tokens": [
+    "立ち止まって考えてみてください",
+    "ある物差し",
+    "前橋が逆転"
+   ],
+   "narration": "人口も駅の乗客数も高崎が上。では高崎の完全勝利と言い切れるのでしょうか？ ここで一度、立ち止まって考えてみてください。冒頭でお伝えした通り、実はある「物差し」に切り替えると、なぜ今度は前橋が逆転して見えてくるのでしょうか？",
+   "scene_id": "s04_05_rehook2",
+   "story_beat": "rehook",
+   "visual_spec": {
+    "diagram_callouts": [
+     {
+      "detail": "人口・駅利用者・小売商業は高崎が先行",
+      "highlight": false,
+      "label": "市の総量では高崎優位"
+     },
+     {
+      "detail": "昼間に集まる人の比率に物差しを変更",
+      "highlight": true,
+      "label": "もう一つの物差しが存在"
+     },
+     {
+      "detail": "通勤圏で見ると意外な構図が浮上",
+      "highlight": false,
+      "label": "双子都市としての正体"
+     }
+    ],
+    "headline": "高崎の完全勝利と言えるのか？",
+    "illustration_prompt": "Minimalist editorial infographic illustration showing two neighboring twin city hubs linked by a railway line, contrasting a busy railway terminal silhouette on one side and a tall administrative tower silhouette on the other side over a subtle grid, slate navy and warm amber tones, clean flat vector style, no text, no numbers",
+    "illustration_style": "editorial_diagram",
+    "image_caption": "約10キロの距離で並び立つ前橋市と高崎市の都市軸",
+    "image_query": "Maebashi Takasaki Gunma skyline",
+    "map_style": "blank",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.3563,
+     "lon": 139.0318,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "media_kind": "illustration",
+    "source_citation": "総務省「令和7年国勢調査」・総務省「令和2年国勢調査」",
+    "source_ids": [
+     0,
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和7年（2025年）国勢調査 人口等基本集計結果（確報）",
+      "publisher_or_institution": "総務省統計局・群馬県企画部統計課",
+      "year": "2026",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2025/index.html"
+     },
+     {
+      "title": "令和2年（2020年）国勢調査 従業地・通学地による人口・就業状態等集計 及び 時系列データ",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2022",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     }
+    ],
+    "map_credit": "イラスト: AI生成（イメージ）"
+   },
+   "visual_type": "illustration_diagram",
+   "show_chapter_card": false,
+   "chapter_subtitle": "平成の大合併で地図に現れた「西毛の扇」と逆転の瞬間",
+   "subtitle_lines": [
+    "人口も駅の乗客数も高崎が上。",
+    "では高崎の完全勝利と言い切れるのでしょうか？",
+    "ここで一度、立ち止まって考えてみてください。",
+    "冒頭でお伝えした通り、",
+    "実はある「物差し」に切り替えると、",
+    "なぜ今度は前橋が逆転して見えてくるのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_subtitle": "「昼間人口」と「都市雇用圏」で逆転する二つの核",
+   "chapter_title": "第5章：双子都市の正体",
+   "highlight_tokens": [
+    "1万6,497",
+    "約8,723億円",
+    "約49.7万平方メートル",
+    "約10.6個分"
+   ],
+   "narration": "まず2021年の経済センサス等で産業規模を比べると、確かに高崎市が優勢です。事業所数は高崎が1万6,497に対し前橋が1万5,099。製造品出荷額等は高崎が約8,723億円で前橋の約1.8倍に達します。小売業の売場面積も約49.7万平方メートルと、東京ドームの建築面積およそ10.6個分に及ぶ商業集積です。",
+   "scene_id": "s05_01_scale_economy",
+   "story_beat": "scale_compare",
+   "visual_spec": {
+    "chart_data": {
+     "annotations": [
+      {
+       "color": "yellow",
+       "label": "小売売場面積 約49.7万㎡",
+       "text": "東京ドーム建築面積の約10.6個分"
+      }
+     ],
+     "chart_type": "bar",
+     "footnote": "※令和3年（2021年）経済センサス‐活動調査等による（製造品出荷額等は前橋約4,849億円）",
+     "items": [
+      {
+       "highlight": true,
+       "label": "高崎 製造品出荷額等",
+       "note": "約8,723億円",
+       "value": 8723
+      },
+      {
+       "highlight": false,
+       "label": "前橋 製造品出荷額等",
+       "note": "約4,849億円",
+       "value": 4849
+      }
+     ],
+     "subtitle": "経済規模の指標（製造品出荷額等・2021年）",
+     "title": "産業・製造業と商業集積では高崎市が大きくリード",
+     "unit": "億円",
+     "x_axis_label": "都市",
+     "y_axis_label": "製造品出荷額等（億円）"
+    },
+    "headline": "事業所数・製造品は高崎が優位",
+    "map_style": "pale",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.3563,
+     "lon": 139.0318,
+     "pitch": 0,
+     "zoom": 11
+    },
+    "source_citation": "総務省・経済産業省「令和3年経済センサス‐活動調査」",
+    "source_ids": [
+     3
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和3年（2021年）経済センサス‐活動調査 及び 工業統計調査",
+      "publisher_or_institution": "総務省・経済産業省",
+      "year": "2023",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/e-census/2021/index.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "mesh_chart",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "まず2021年の経済センサス等で産業規模を比べると、",
+    "確かに高崎市が優勢です。",
+    "事業所数は高崎が1万6,",
+    "497に対し前橋が1万5,099。",
+    "製造品出荷額等は高崎が約8,",
+    "723億円で前橋の約1.8倍に達します。",
+    "小売業の売場面積も約49.7万平方メートルと、",
+    "東京ドームの建築面積およそ10.6個分に",
+    "及ぶ商業集積です。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "第5章：双子都市の正体",
+   "highlight_tokens": [
+    "昼夜間人口比率",
+    "101.6％",
+    "104.0％",
+    "約1万2,496人"
+   ],
+   "narration": "しかし、2020年国勢調査の「昼夜間人口比率」に物差しを切り替えると景色が一変します。高崎市が101.6％、昼間の純流入は約4,810人であるのに対し、前橋市は104.0％、実に約1万2,496人もの純流入を記録しています。冒頭で触れたもう一つの逆転とは、昼間に人を集める前橋の底力でした。",
+   "scene_id": "s05_02_payoff_daytime",
+   "story_beat": "payoff",
+   "visual_spec": {
+    "headline": "昼夜間人口比率は前橋が逆転",
+    "literature_card": {
+     "author_or_institution": "総務省統計局",
+     "citation_text": "総務省統計局「令和2年国勢調査」（2022）",
+     "commentary_focus": "昼間の吸引力で前橋が高崎を上回る逆転データ",
+     "display_style": "highlight_strip",
+     "excerpt_quote": "2020年国勢調査における昼夜間人口比率は、高崎市の101.6％（純流入約4,810人）に対し、前橋市は104.0％（純流入約12,496人）となった。",
+     "highlight_phrases": [
+      "101.6％",
+      "前橋市は104.0％",
+      "約12,496人"
+     ],
+     "key_points": [
+      "前橋市の昼間純流入は高崎市の約2.6倍",
+      "行政・医療・教育機能が昼間の通勤通学を集積"
+     ],
+     "page_or_section": "群馬県市町村別 昼夜間人口・昼夜間人口比率",
+     "publication_year": "2022",
+     "source_category": "statistics",
+     "source_title": "令和2年国勢調査 従業地・通学地による人口集計"
+    },
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.3911,
+     "lon": 139.0609,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "source_citation": "総務省統計局「令和2年国勢調査」",
+    "source_ids": [
+     1
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和2年（2020年）国勢調査 従業地・通学地による人口・就業状態等集計 及び 時系列データ",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2022",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     }
+    ],
+    "map_credit": ""
+   },
+   "visual_type": "literature_quote",
+   "show_chapter_card": false,
+   "chapter_subtitle": "「昼間人口」と「都市雇用圏」で逆転する二つの核",
+   "subtitle_lines": [
+    "しかし、2020年国勢調査の「昼夜間人口比率」に",
+    "物差しを切り替えると景色が一変します。",
+    "高崎市が101.6％、昼間の純流入は約4,",
+    "810人であるのに対し、",
+    "前橋市は104.0％、実に約1万2,",
+    "496人もの純流入を記録しています。",
+    "冒頭で触れたもう一つの逆転とは、",
+    "昼間に人を集める前橋の底力でした。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "第5章：双子都市の正体",
+   "highlight_tokens": [
+    "都市雇用圏",
+    "約120万6千人",
+    "全国第12位",
+    "前橋都市圏",
+    "双子都市"
+   ],
+   "narration": "さらに東京大学空間情報科学研究センターの2020年基準「都市雇用圏」を見ると、両市は別々の街ではなく、約120万6千人・全国第12位規模の「前橋都市圏」として一つに数えられています。高崎は交通と商業・工業の核、前橋は行政と雇用の核として、一つの巨大都市圏を分かち合う双子都市なのです。",
+   "scene_id": "s05_03_night_lights",
+   "story_beat": "counter_argument",
+   "visual_spec": {
+    "headline": "120万人の前橋都市圏の双子核",
+    "map_style": "night_lights",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "zoom_out",
+     "lat": 36.36,
+     "lon": 139.04,
+     "pitch": 0,
+     "zoom": 9
+    },
+    "night_lights": {
+     "comparison_stats": [
+      {
+       "accent_color": "gold",
+       "highlight": true,
+       "label": "前橋都市圏（2020年基準）",
+       "side": "left",
+       "subtext": "10%通勤圏・全国第12位規模",
+       "value": "120.6万人"
+      },
+      {
+       "accent_color": "cyan",
+       "highlight": false,
+       "label": "昼夜間人口比率（2020年）",
+       "side": "right",
+       "subtext": "純流入 前橋1.25万 vs 高崎0.48万",
+       "value": "前橋104.0%"
+      }
+     ],
+     "definition_note": "都市雇用圏：10%通勤圏に基づく一体圏域（2020年国勢調査基準）",
+     "dim_non_highlighted": true,
+     "eyebrow": "関東北西部の都市集積と通勤圏構造",
+     "featured_cities": [
+      {
+       "highlight": true,
+       "lat": 36.3911,
+       "lon": 139.0609,
+       "name": "前橋市",
+       "note": "行政・教育・昼間流入の核",
+       "population_label": "32.4万人（昼夜比104.0%）",
+       "reveal_order": 1,
+       "side": "right"
+      },
+      {
+       "highlight": true,
+       "lat": 36.3224,
+       "lon": 139.0128,
+       "name": "高崎市",
+       "note": "新幹線・商業・製造の核",
+       "population_label": "36.3万人（昼夜比101.6%）",
+       "reveal_order": 2,
+       "side": "left"
+      }
+     ],
+     "highlight_prefectures": [
+      "群馬県"
+     ],
+     "highlight_region_label": "群馬県（前橋都市圏）",
+     "imagery_disclaimer": "人口・統計データに基づくイメージ表現",
+     "use_viirs_backdrop": true
+    },
+    "source_citation": "東京大学空間情報科学研究センター「都市雇用圏（2020年基準）」・総務省「国勢調査」",
+    "source_ids": [
+     0,
+     1,
+     5
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和7年（2025年）国勢調査 人口等基本集計結果（確報）",
+      "publisher_or_institution": "総務省統計局・群馬県企画部統計課",
+      "year": "2026",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2025/index.html"
+     },
+     {
+      "title": "令和2年（2020年）国勢調査 従業地・通学地による人口・就業状態等集計 及び 時系列データ",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2022",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "都市雇用圏（Urban Employment Area）2020年国勢調査基準データ",
+      "publisher_or_institution": "東京大学空間情報科学研究センター（金本良嗣・徳岡一幸）",
+      "year": "2024",
+      "category": "academic_paper",
+      "url": "https://www.csis.u-tokyo.ac.jp/UEA/"
+     }
+    ],
+    "map_credit": "夜間光: NASA Black Marble（VIIRS）／地図: 国土地理院"
+   },
+   "visual_type": "map_night_lights",
+   "show_chapter_card": false,
+   "chapter_subtitle": "「昼間人口」と「都市雇用圏」で逆転する二つの核",
+   "subtitle_lines": [
+    "さらに東京大学空間情報科学研究センターの",
+    "2020年基準「都市雇用圏」を見ると、",
+    "両市は別々の街ではなく、",
+    "約120万6千人・全国第12位規模の",
+    "「前橋都市圏」として一つに数えられています。",
+    "高崎は交通と商業・工業の核、",
+    "前橋は行政と雇用の核として、",
+    "一つの巨大都市圏を分かち合う双子都市なのです。"
+   ]
+  },
+  {
+   "chapter_no": 5,
+   "chapter_title": "第5章：双子都市の正体",
+   "highlight_tokens": [
+    "あなたの都道府県",
+    "もう一つの中心都市",
+    "コメント欄"
+   ],
+   "narration": "あなたの都道府県にも、県庁所在地より人口や商業が大きい「もう一つの中心都市」はありますか？ 駅前の賑わいと行政の街、どちらに魅力を感じるか、ぜひコメント欄で教えてください。では、この300年以上に及ぶ住み分けは、いま現地にどんな風景を残しているのでしょうか？",
+   "scene_id": "s05_04_viewer_question",
+   "story_beat": "viewer_question",
+   "visual_spec": {
+    "callout_label": "両毛線が結ぶ両市街の時間",
+    "callout_value": "約15分",
+    "headline": "あなたの街にも双子の核が？",
+    "map_style": "aerial",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "pan",
+     "lat": 36.3563,
+     "lon": 139.0318,
+     "pitch": 0,
+     "zoom": 12
+    },
+    "routes": [
+     {
+      "kind": "rail",
+      "label": "JR両毛線（高崎〜前橋 約15分）",
+      "mode_label": "都市間鉄道",
+      "waypoints": [
+       {
+        "lat": 36.3224,
+        "lon": 139.0128
+       },
+       {
+        "lat": 36.3455,
+        "lon": 139.017
+       },
+       {
+        "lat": 36.379,
+        "lon": 139.0468
+       },
+       {
+        "lat": 36.3833,
+        "lon": 139.0731
+       }
+      ]
+     }
+    ],
+    "source_citation": "国土地理院「空中写真」・JR東日本「各駅の乗車人員」",
+    "source_ids": [
+     2,
+     4
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "各駅の乗車人員 2024年度",
+      "publisher_or_institution": "東日本旅客鉄道株式会社（JR東日本）",
+      "year": "2025",
+      "category": "statistics",
+      "url": "https://www.jreast.co.jp/passenger/"
+     },
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     }
+    ],
+    "map_credit": "地図: 国土地理院 地理院タイル（全国最新写真）"
+   },
+   "visual_type": "map_aerial",
+   "show_chapter_card": false,
+   "chapter_subtitle": "「昼間人口」と「都市雇用圏」で逆転する二つの核",
+   "subtitle_lines": [
+    "あなたの都道府県にも、",
+    "県庁所在地より人口や商業が",
+    "大きい「もう一つの中心都市」はありますか？",
+    "駅前の賑わいと行政の街、",
+    "どちらに魅力を感じるか、",
+    "ぜひコメント欄で教えてください。",
+    "では、この300年以上に及ぶ住み分けは、",
+    "いま現地にどんな風景を残しているのでしょうか？"
+   ]
+  },
+  {
+   "chapter_no": 99,
+   "chapter_subtitle": "10kmの距離に残る歴史の風景",
+   "chapter_title": "まとめ：一つの街になった双子都市",
+   "highlight_tokens": [
+    "平成の大合併",
+    "33階建ての群馬県庁",
+    "高崎駅"
+   ],
+   "narration": "高崎の人口優位は、江戸の街道と明治の鉄道分岐点としての蓄積が2006年の平成の大合併で市域に組み込まれた結果でした。いま現地を訪れると、利根川に守られず更地になった本丸跡には33階建ての群馬県庁がそびえ、10キロ先には2本の新幹線が交わる高崎駅が堂々と構えています。",
+   "scene_id": "s99_01_present_link",
+   "story_beat": "evidence",
+   "visual_spec": {
+    "headline": "本丸跡の県庁と新幹線ターミナル",
+    "image_caption": "鉄道と商業の要衝として広がる高崎市の市街地",
+    "image_query": "Takasaki Gunma aerial view",
+    "map_style": "std",
+    "map_view": {
+     "bearing_end": 0,
+     "bearing_start": 0,
+     "camera_motion": "static",
+     "lat": 36.3224,
+     "lon": 139.0128,
+     "pitch": 0,
+     "zoom": 13
+    },
+    "media_kind": "photo",
+    "source_citation": "国土地理院・前橋市史・高崎市史",
+    "source_ids": [
+     4,
+     6
+    ],
+    "callout_value": "",
+    "callout_label": "",
+    "highlight_region_name": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "markers": [],
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "地理院地図（色別標高図・治水地形分類図・空中写真）",
+      "publisher_or_institution": "国土地理院",
+      "year": "2025",
+      "category": "modern_map",
+      "url": "https://maps.gsi.go.jp/"
+     },
+     {
+      "title": "高崎市史・前橋市史 及び 群馬県市町村合併の記録",
+      "publisher_or_institution": "群馬県・前橋市・高崎市",
+      "year": "2020",
+      "category": "local_history",
+      "url": "https://www.pref.gunma.jp/page/3343.html"
+     }
+    ],
+    "map_credit": "写真: Wikimedia Commons（ライセンスはクレジット参照）"
+   },
+   "visual_type": "photo_archive",
+   "show_chapter_card": true,
+   "subtitle_lines": [
+    "高崎の人口優位は、江戸の街道と明治の鉄道分岐点と",
+    "しての蓄積が2006年の",
+    "平成の大合併で市域に組み込まれた結果でした。",
+    "いま現地を訪れると、",
+    "利根川に守られず更地になった本丸跡には",
+    "33階建ての群馬県庁がそびえ、",
+    "10キロ先には2本の新幹線が",
+    "交わる高崎駅が堂々と構えています。"
+   ]
+  },
+  {
+   "chapter_no": 99,
+   "chapter_title": "まとめ：一つの街になった双子都市",
+   "highlight_tokens": [
+    "2025年",
+    "両毛線",
+    "約15分",
+    "120万人"
+   ],
+   "narration": "2025年の調査では両市とも緩やかな減少に入りましたが、両毛線が約15分で結ぶこの地では、昼は前橋へ通い、買い物や新幹線は高崎へ集まる日常が続いています。川と線路が描いた二つの核が、今も120万人の群馬の暮らしを分け合って支えているのです。ご視聴ありがとうございました。よろしければ、高評価とチャンネル登録をお願いします。",
+   "scene_id": "s99_02_conclusion",
+   "story_beat": "conclusion",
+   "visual_spec": {
+    "callout_label": "全国12位の前橋都市圏",
+    "callout_value": "120.6万人",
+    "headline": "地図が映す120万人の共存構造",
+    "map_style": "earth_3d",
+    "map_view": {
+     "bearing_end": -20,
+     "bearing_start": 15,
+     "camera_motion": "zoom_out",
+     "lat": 36.3563,
+     "lon": 139.0318,
+     "pitch": 48,
+     "zoom": 10
+    },
+    "markers": [
+     {
+      "kind": "city",
+      "lat": 36.3911,
+      "lon": 139.0609,
+      "name": "前橋市（県庁・昼間流入核）"
+     },
+     {
+      "kind": "city",
+      "lat": 36.3224,
+      "lon": 139.0128,
+      "name": "高崎市（新幹線・商業核）"
+     }
+    ],
+    "source_citation": "総務省「令和7年国勢調査」・東大CSIS「都市雇用圏（2020年基準）」",
+    "source_ids": [
+     0,
+     1,
+     5
+    ],
+    "highlight_region_name": "",
+    "image_query": "",
+    "image_caption": "",
+    "secondary_image_query": "",
+    "secondary_image_caption": "",
+    "document_meta": {
+     "title": "",
+     "publisher": "",
+     "year": "",
+     "document_type": "none"
+    },
+    "routes": [],
+    "chart_data": {
+     "chart_type": "none",
+     "title": "",
+     "unit": "",
+     "items": []
+    },
+    "timeline_events": [],
+    "counter": {
+     "enabled": false,
+     "start_value": 0,
+     "end_value": 0,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0
+    },
+    "source_refs": [
+     {
+      "title": "令和7年（2025年）国勢調査 人口等基本集計結果（確報）",
+      "publisher_or_institution": "総務省統計局・群馬県企画部統計課",
+      "year": "2026",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2025/index.html"
+     },
+     {
+      "title": "令和2年（2020年）国勢調査 従業地・通学地による人口・就業状態等集計 及び 時系列データ",
+      "publisher_or_institution": "総務省統計局",
+      "year": "2022",
+      "category": "statistics",
+      "url": "https://www.stat.go.jp/data/kokusei/2020/kekka.html"
+     },
+     {
+      "title": "都市雇用圏（Urban Employment Area）2020年国勢調査基準データ",
+      "publisher_or_institution": "東京大学空間情報科学研究センター（金本良嗣・徳岡一幸）",
+      "year": "2024",
+      "category": "academic_paper",
+      "url": "https://www.csis.u-tokyo.ac.jp/UEA/"
+     }
+    ],
+    "map_credit": "地形: 国土地理院 標高タイル・地理院タイルをもとに作成"
+   },
+   "visual_type": "earth_3d",
+   "show_chapter_card": false,
+   "chapter_subtitle": "10kmの距離に残る歴史の風景",
+   "subtitle_lines": [
+    "2025年の調査では両市とも",
+    "緩やかな減少に入りましたが、",
+    "両毛線が約15分で結ぶこの地では、",
+    "昼は前橋へ通い、",
+    "買い物や新幹線は高崎へ集まる日常が続いています。",
+    "川と線路が描いた二つの核が、",
+    "今も120万人の群馬の暮らしを",
+    "分け合って支えているのです。",
+    "ご視聴ありがとうございました。",
+    "よろしければ、高評価とチャンネル登録をお願いします。"
+   ]
+  }
+ ],
+ "target_place": "群馬県高崎市・前橋市",
+ "theme_slug": "maebashi-vs-takasaki",
+ "video_title": "なぜ県庁・前橋より高崎が3.9万人多い？ 新幹線と城下町が分けた2006年の逆転"
+}
