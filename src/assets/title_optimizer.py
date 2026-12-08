@@ -29,7 +29,7 @@ _CONTRAST_RE = re.compile(r"(のに|なのに|vs|VS|ＶＳ|より|逆転|明暗|
 GENRE_HEAD_RULES: dict[str, dict[str, Any]] = {
     "why_paradox": {"need": r"(なぜ|どうして)", "bonus": r"(のに|なのに|[0-9０-９]+万?人)", "label": "なぜ＋地名＋数字の逆説"},
     "ranking_list": {"need": r"[0-9０-９]+選", "bonus": r"(なのに|ない|だけ|共通|法則|意外)", "label": "条件の落差＋〇選"},
-    "versus": {"need": r"(vs|VS|ＶＳ|と.{1,8}(の差|の明暗|で)|より|明暗|分かれ)", "bonus": r"(なぜ|？)", "label": "A vs B／明暗"},
+    "versus": {"need": r"(vs|VS|ＶＳ|と.{1,14}(の差|の明暗|を分け|で)|より|明暗|分け|抜かれ|逆転)", "bonus": r"(なぜ|？)", "label": "A vs B／明暗"},
     "border_mystery": {"need": r"(県境|市境|境界|飛び地|境目)", "bonus": r"(なぜ|？|川|渡らず)", "label": "奇妙な境界＋なぜ"},
     "rise_and_fall": {"need": r"(かつて|日本一|県内一|抜かれ|転落|逆転|衰退|消え)", "bonus": r"[0-9０-９]", "label": "かつての栄光と今の落差"},
     "infrastructure_fork": {"need": r"(駅|新幹線|鉄道|線路|港|空港|道路|高速)", "bonus": r"(なぜ|ない|通らない|避け|曲が)", "label": "インフラの不自然さ"},
@@ -42,7 +42,7 @@ GENRE_BY_FORMAT = {
     "single_deep_dive": "why_paradox",
 }
 # Mechanical / explanatory phrasing that reads like a generated or textbook title.
-STIFF_PHRASES = ("について", "を徹底解説", "徹底解説", "とは何か", "の歴史", "を解説", "を考察", "その理由とは", "の真相とは")
+STIFF_PHRASES = ("について", "を徹底解説", "徹底解説", "とは何か", "の歴史", "を解説", "を考察", "その理由とは", "の真相とは", "を含むのに")
 # Technical or abstract jargon that underperforms on home/browse feeds compared to plain curiosity.
 JARGON_TITLE_WORDS = ("DID", "都市雇用圏", "物差しを変えると", "再逆転", "2極", "二極", "昼夜間人口")
 # Interchangeable tails that fit every theme (the old fallback template won 5 runs with them).

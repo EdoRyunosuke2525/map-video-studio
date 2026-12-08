@@ -463,19 +463,72 @@ def summarize_credits(
     }
 
 
+def _resolve_series_playlists(
+    plan_data: dict[str, Any] | None,
+    script_data: dict[str, Any],
+    cfg: Any | None,
+) -> list[tuple[str, str]]:
+    """Return up to 2 (label, playlist_url) pairs for cross-linking in the description."""
+    raw = getattr(cfg, "raw", {}) if cfg is not None and isinstance(getattr(cfg, "raw", None), dict) else {}
+    pl_cfg = (raw.get("youtube_upload") or {}).get("playlists") or {}
+    mapping = pl_cfg.get("mapping") if isinstance(pl_cfg, dict) else None
+    if not isinstance(mapping, dict) or not mapping:
+        return []
+
+    label_by_key = {
+        "versus_compare": "2都市対比・人口逆転シリーズ",
+        "multi_city_list": "徹底比較・ランキング（〇選）",
+        "single_deep_dive": "地形・水系・インフラの謎",
+        "infrastructure": "地形・水系・インフラの謎",
+        "boundary_mystery": "県境・飛び地・境界ミステリー",
+    }
+    theme = (plan_data or {}).get("theme", {}) if isinstance(plan_data, dict) else {}
+    fmt = str(theme.get("format_type") or script_data.get("format_type") or "").strip()
+    genre = str(theme.get("genre") or "").strip()
+    key = fmt
+    if genre in {"versus", "rise_and_fall"} and "versus_compare" in mapping:
+        key = "versus_compare"
+    elif genre == "border_mystery" and "boundary_mystery" in mapping:
+        key = "boundary_mystery"
+    elif genre == "ranking_list" and "multi_city_list" in mapping:
+        key = "multi_city_list"
+    elif genre == "infrastructure_fork" and "infrastructure" in mapping:
+        key = "infrastructure"
+
+    out: list[tuple[str, str]] = []
+    seen_ids: set[str] = set()
+    for cand_key in (key, "versus_compare"):
+        pid = str(mapping.get(cand_key) or "").strip()
+        if not pid or pid in seen_ids:
+            continue
+        seen_ids.add(pid)
+        label = label_by_key.get(cand_key, "関連シリーズ")
+        out.append((label, f"https://www.youtube.com/playlist?list={pid}"))
+        if len(out) >= 2:
+            break
+    return out
+
+
 def build_pinned_comment_memo(
     sources_data: dict[str, Any],
     credits_data: dict[str, Any] | None = None,
     *,
     plan_data: dict[str, Any] | None = None,
 ) -> str:
-    """Build a pinned-comment note: topic-specific viewer debate question + optional CC attributions."""
+    """Build a pinned-comment note: topic-specific viewer debate question + next-topic request + CC attributions."""
     sections: list[str] = []
     arc = (plan_data or {}).get("narrative_arc") if isinstance(plan_data, dict) else None
     viewer_question = _clean_single_line(str((arc or {}).get("viewer_question") or ""))
+    if not viewer_question and isinstance(plan_data, dict):
+        theme = plan_data.get("theme") or {}
+        place = _clean_single_line(str(theme.get("target_place") or ""))
+        if place:
+            viewer_question = f"{place}について、地元の方ならではの視点や別の指標で見たときの印象はいかがですか？"
     if viewer_question:
         sections.append(
-            f"【コメントで教えてください】\n{viewer_question}\nあなたの地元や実体験、別の視点からの気づきもぜひお聞かせください！"
+            f"【コメントで教えてください】\n{viewer_question}\n"
+            "あなたの地元や実体験、別の視点からの気づきもぜひお聞かせください！\n"
+            "「次は〇〇と△△を比べてほしい」といった企画リクエストも大歓迎です。"
         )
 
     images = (credits_data or {}).get("images", []) if isinstance(credits_data, dict) else []
@@ -537,6 +590,14 @@ def build_youtube_description(
     for ch in chapters:
         lines.append(f"{ch['time']} {ch['title']}")
     lines.append("")
+
+    # 2.5 Series playlists (binge-watching funnel to lift returning viewers)
+    series_links = _resolve_series_playlists(plan_data, script_data, cfg)
+    if series_links:
+        lines.append("【あわせて見たいシリーズ】")
+        for label, url in series_links:
+            lines.append(f"▶ {label}: {url}")
+        lines.append("")
 
     # 3. Concise notes (AI assistance, synthetic voice, source/image policy, survey date, correction invite)
     ai_note = (

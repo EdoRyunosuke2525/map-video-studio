@@ -138,17 +138,25 @@ def generate_youtube_tags(
 
     raw_place_candidates: list[str] = []
     topic_suffix_tags: list[str] = []
+    bare_city_tags: list[str] = []
     for place in clean_places[:2]:
         raw_place_candidates.append(place)
         no_pref = re.sub(r"^.{2,3}?[都道府県](?=.)", "", place).strip()
         if no_pref and no_pref != place and _is_valid_core_tag(no_pref):
             raw_place_candidates.append(no_pref)
         city_base = no_pref or place
+        bare_city = re.sub(r"[市町村区郡]$", "", city_base).strip()
+        if bare_city and bare_city != city_base and len(bare_city) >= 2 and _is_valid_core_tag(bare_city):
+            bare_city_tags.append(bare_city)
         if not re.search(r"[・と]", city_base):
             topic_suffix_tags.append(f"{city_base} 地理")
             topic_suffix_tags.append(f"{city_base} 歴史")
     for place in clean_places[2:4]:
         raw_place_candidates.append(place)
+    raw_place_candidates.extend(bare_city_tags[:2])
+    fmt = str(theme.get("format_type") or script_data.get("format_type") or "").strip()
+    if fmt == "versus_compare":
+        raw_place_candidates.extend(["人口逆転", "都市比較"])
     raw_place_candidates.extend(topic_suffix_tags[:2])
 
     for rtag in region_tags[:2]:
@@ -225,7 +233,9 @@ def generate_youtube_hashtags(
 
     candidates: list[str] = ["見えてくる地理"]
     if target_place and not re.search(r"[0-9０-９]+選", target_place):
-        candidates.append(target_place)
+        for part in _split_compound_place(target_place):
+            no_pref = re.sub(r"^.{2,3}?[都道府県](?=.)", "", part).strip()
+            candidates.append(no_pref or part)
     for t in tags:
         if " " not in t and "　" not in t:
             candidates.append(t)

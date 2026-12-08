@@ -202,6 +202,8 @@ theme_genres:
     structure: "今の何気ない街並み→違和感（道の曲がり・標高差）→古地図・空中写真で消えた地形→暮らしへの影響。"
 
 planning:
+  # Measured golden sweet spot (2026-12-08): 11-13 min hits (Matsuyama 12:11, Hiroshima 12:05)
+  # convert ~1.89 subs/1k vs ~1.09 subs/1k on 16-19 min runs where late-video retention fades.
   target_duration_minutes: 12
   min_duration_minutes: 8
   max_duration_minutes: 19.5
@@ -697,7 +699,7 @@ youtube:
   source_policy_note: "※ 地図・写真・資料の出典やイメージ注記は動画内および下記クレジットに記載しています。統計数値は各資料の調査時点に基づいています。"
   correction_note: "※ 内容に誤りや不足にお気づきの点がありましたら、コメント欄にてお知らせください。"
   max_key_sources: 8
-  max_tags: 8
+  max_tags: 10
   # Title shortlist size (3-5) in youtube_metadata.json `title_candidates` / `title_analysis`
   title_candidate_count: 4
   max_hashtags: 4
@@ -740,6 +742,7 @@ shorts:
     early_segments: 2
     discouraged_angles: ["myth_bust"]
     require_number_in_hook: true
+    require_hook_tension: true
   # Slightly brisker delivery than the long-form narration (merged into tts.<backend>)
   tts_overrides:
     aivisspeech:

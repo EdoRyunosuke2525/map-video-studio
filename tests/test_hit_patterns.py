@@ -439,3 +439,132 @@ def test_shorts_jargon_gate_compaction_and_enriched_metadata(tmp_path: Path):
         {"total_duration_sec": 38.0},
     )
     assert "見えてくる地理" in meta["tags"] and "山口県" in meta["tags"] and "下関市" in meta["tags"]
+    assert "playlist?list=" in meta["description"]
+
+
+# ------------------------------------------------------------------------------------------
+# 2026-12-08 3-hit analysis (Hiroshima vs Fukuyama, binge funnel, hashtags, Shorts tension)
+# ------------------------------------------------------------------------------------------
+
+
+def test_hiroshima_fukuyama_title_recognized_as_versus_and_stiff_niigata_penalised():
+    places = place_tokens(["広島県広島市・福山市", "広島県広島市", "広島県福山市"])
+    hit = score_title(
+        "広島市117万人と福山市44万人を分けた決定的な差。県都ではないのに高松を超えた巨大工業都市の正体",
+        place_names=places,
+        genre="versus",
+    )
+    assert any("ジャンルの型（A vs B／明暗）" in n for n in hit["notes"]), hit["notes"]
+    assert not any("ジャンルの型が弱い" in n for n in hit["notes"]), hit["notes"]
+    assert hit["score"] >= 100.0
+
+    niigata = score_title(
+        "新潟市は標高0m以下の低地を含むのに、なぜ洪水で中心部が沈まないのか",
+        place_names=["新潟県新潟市"],
+        genre="why_paradox",
+    )
+    assert any("説明調" in n and "を含むのに" in n for n in niigata["notes"]), niigata["notes"]
+
+
+def test_description_includes_series_playlist_links_and_pinned_comment_fallback():
+    from src.assets.description_builder import build_pinned_comment_memo, build_youtube_description
+    from src.config import load_config
+
+    cfg = load_config(load_env=False)
+    plan = {
+        "theme": {
+            "target_place": "広島県広島市・福山市",
+            "format_type": "versus_compare",
+            "hook_paradox": "広島117万人と福山44万人の差。",
+        }
+    }
+    script = {
+        "video_title": "広島市と福山市",
+        "target_place": "広島県広島市・福山市",
+        "format_type": "versus_compare",
+        "scenes": [{"scene_id": "s01", "chapter_no": 0, "chapter_title": "導入"}],
+    }
+    desc = build_youtube_description(plan, script, {"fps": 30, "scenes": [{"scene_id": "s01", "start_frame": 0}]}, {"sources": []}, cfg=cfg)
+    assert "【あわせて見たいシリーズ】" in desc
+    assert "https://www.youtube.com/playlist?list=PLYl-XucxUXss" in desc
+
+    memo = build_pinned_comment_memo({"sources": []}, None, plan_data=plan)
+    assert "広島県広島市・福山市" in memo
+    assert "リクエスト" in memo
+
+
+def test_compound_place_hashtags_and_versus_bare_city_tags():
+    from src.assets.youtube_metadata import generate_youtube_hashtags, generate_youtube_tags
+
+    plan = {
+        "theme": {
+            "target_place": "広島県広島市・福山市",
+            "featured_places": ["広島県広島市", "広島県福山市"],
+            "format_type": "versus_compare",
+            "region": "中国地方（広島県）",
+        }
+    }
+    tags = generate_youtube_tags(plan, {"scenes": [], "format_type": "versus_compare"}, max_tags=10)
+    assert "広島" in tags and "福山" in tags, tags
+    assert "人口逆転" in tags or "都市比較" in tags, tags
+    hashtags = generate_youtube_hashtags(plan, {"target_place": "広島県広島市・福山市"}, tags, max_hashtags=4)
+    assert "#広島市" in hashtags and "#福山市" in hashtags, hashtags
+    assert not any("・" in h for h in hashtags), hashtags
+
+
+def test_shorts_rejects_flat_declarative_spoiler_hook():
+    from src.config import load_config
+    from src.stages.shorts_stage import autofix_shorts, shorts_settings, validate_shorts
+
+    cfg = load_config(load_env=False)
+    settings = shorts_settings(cfg)
+    script_data = {"target_place": "兵庫県神戸市", "scenes": [{"scene_id": "sc01"}, {"scene_id": "sc02"}, {"scene_id": "sc03"}]}
+    payload = autofix_shorts(
+        {
+            "shorts": [
+                {
+                    "short_id": "short_01",
+                    "angle": "cold_open_mystery",
+                    "hook_text": "神戸の大通りは昔川だった",
+                    "cover_top": "神戸の大通りの謎",
+                    "cover_bottom": "155年前は川",
+                    "title": "神戸の大通りは155年前まで川だった？",
+                    "description_lead": "神戸の旧生田川をたどります。",
+                    "hashtags": ["#Shorts", "#神戸市"],
+                    "segments": [
+                        {"narration": "三宮の大通りは、155年前まで川でした。", "visual_scene_id": "sc01"},
+                        {"narration": "明治の付け替え工事で流れが変わったのです。" + "あ" * 90, "visual_scene_id": "sc02"},
+                        {"narration": "続きは本編で。" + "い" * 60, "visual_scene_id": "sc03"},
+                    ],
+                    "cta_text": "続きは本編で",
+                }
+            ]
+        }
+    )
+    errs = validate_shorts(payload, script_data, count=1, settings=settings)
+    assert any("flat declarative spoiler" in e for e in errs), errs
+
+
+def test_theme_candidate_score_rewards_versus_and_penalises_off_persona_rent():
+    from src.stages.theme_stage import candidate_score
+
+    base_scores = {"gap": 4, "myth_bust": 4, "map_reveal": 4, "relatability": 4, "verifiability": 4, "freshness": 4}
+    versus_cand = {
+        "title": "なぜ県都・福島より郡山の方が人口が多い？ 33万人と28万人の差",
+        "format_type": "versus_compare",
+        "hook_angle": "counterintuitive_stat",
+        "featured_places": ["福島県福島市", "福島県郡山市"],
+        "target_place": "福島県福島市・郡山市",
+        "region": "東北地方",
+        "scores": base_scores,
+    }
+    rent_cand = {
+        "title": "都心45分で家賃が割に合う東京の鉄道5選",
+        "format_type": "multi_city_list",
+        "hook_angle": "counterintuitive_stat",
+        "featured_places": ["東京都"],
+        "target_place": "東京都",
+        "region": "関東地方",
+        "scores": base_scores,
+    }
+    assert candidate_score(versus_cand) > candidate_score(rent_cand) + 4.0

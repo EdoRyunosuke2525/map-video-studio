@@ -28,6 +28,8 @@ SCORE_KEYS = ("gap", "myth_bust", "map_reveal", "relatability", "verifiability",
 # Weighted: the cold-open gap and the map "aha" carry the channel; verifiability is a hard floor.
 SCORE_WEIGHTS = {"gap": 1.4, "myth_bust": 1.0, "map_reveal": 1.3, "relatability": 0.9, "verifiability": 1.0, "freshness": 1.0}
 CLICKBAIT_WORDS = ("衝撃", "ヤバい", "やばい", "驚愕", "絶対", "閲覧注意", "誰も知らない")
+# Lifestyle / real-estate topics drift away from the measured audience (96 % male, 88.5 % age 45+ geography/history).
+OFF_PERSONA_KEYWORDS = ("家賃", "住みやすい", "コスパ", "おすすめ駅", "賃貸", "引っ越し", "移住先")
 
 
 def format_past_runs(entries: list[dict[str, Any]]) -> str:
@@ -88,13 +90,18 @@ def candidate_score(
     title = str(candidate.get("title") or "")
     if any(w in title for w in CLICKBAIT_WORDS):
         total -= 2.0
+    if any(w in title for w in OFF_PERSONA_KEYWORDS):
+        total -= 3.0
     head = title[:28]
     if re.search(r"[0-9０-９]", head) or re.search(r"(なぜ|？|\?|のに|vs|VS)", head):
         total += 0.5
-    # Measured hit (CTR 9.5 %): a well-known status reversed by a number — 「四国の玄関口・高松より松山」.
+    # Measured 3-hit streak (Matsuyama/Takamatsu 17k, Hiroshima/Fukuyama 16k/30h, Yamaguchi/Shimonoseki 8.6k):
+    # 2-city versus + well-known status reversed by a number (23x avg views, 2.7x CTR vs other formats).
     from src.assets.title_optimizer import status_reversal
 
     if status_reversal(title):
+        total += 1.0
+    if fmt == "versus_compare" and len(candidate.get("featured_places") or []) >= 2:
         total += 0.75
     return round(total, 2)
 

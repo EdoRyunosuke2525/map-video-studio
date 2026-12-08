@@ -88,6 +88,8 @@ DEFAULT_SHORTS_QUALITY: dict[str, Any] = {
     "discouraged_angles": ["myth_bust"],
     # Hooks without a concrete number: 45.3 % vs 51.3 %; one number in segments 0-1: 42.7 %.
     "require_number_in_hook": True,
+    # Flat declarative spoilers ("〜は155年前まで川でした。" 24.3 % stayed-to-watch) lose viewers.
+    "require_hook_tension": True,
 }
 
 ANGLE_ORDER = ("cold_open_mystery", "aha_reveal", "surprising_number", "comparison", "myth_bust")
@@ -238,6 +240,8 @@ def autofix_shorts(payload: dict[str, Any], script_data: dict[str, Any] | None =
 
 
 _HOOK_NUMBER_RE = re.compile(r"[0-9０-９]|[一二三四五六七八九十百千]+(?:万|倍|割|年|人|か所|県|市|駅|本|分の)")
+_HOOK_TENSION_RE = re.compile(r"(なぜ|どうして|？|\?|のに|なのに|より|差|逆転|だけ|ゼロ|ない|実は|ところが|しかし|秘密|謎|矛盾|vs|VS)")
+_FLAT_DECLARATIVE_END_RE = re.compile(r"(?:でした|だった|です|ます)[。．]?$")
 
 
 def shorts_quality(settings: dict[str, Any]) -> dict[str, Any]:
@@ -285,6 +289,16 @@ def validate_shorts(
             errors.append(
                 f"shorts[{i}].segments[0].narration has no concrete number; open with a gap the viewer can see "
                 "(e.g. 「高松より松山の方が、9万4千人も人口が多い。なぜ？」)."
+            )
+        if (
+            quality.get("require_hook_tension")
+            and first
+            and _FLAT_DECLARATIVE_END_RE.search(first)
+            and not _HOOK_TENSION_RE.search(first)
+        ):
+            errors.append(
+                f"shorts[{i}].segments[0].narration is a flat declarative spoiler without a question or contrast "
+                "(e.g. 「〜でした。」 lost 75%+ viewers); add a paradox/contrast or end with a question."
             )
         early = "".join(str(s.get("narration") or "") for s in segs[:early_n])
         heavy = [w for w in quality.get("early_heavy_terms") or [] if w in early]
@@ -720,11 +734,16 @@ def build_short_metadata(
             key_sources.append(f"・{src.get('publisher_or_institution', '')}「{src.get('title')}」".replace("「」", ""))
         if len(key_sources) >= 3:
             break
+    from src.assets.description_builder import _resolve_series_playlists
+
+    series_links = _resolve_series_playlists(plan_data, script_data, cfg)
+    series_line = f"▶ {series_links[0][0]}: {series_links[0][1]}" if series_links else None
     lines = [
         str(short.get("description_lead") or "").strip(),
         "",
         f"▶ 本編（フル解説）: {main_title}",
         f"　{main_url}" if main_url else MAIN_URL_PLACEHOLDER_LINE,
+        *( [series_line] if series_line else [] ),
         "",
         "【主な出典】",
         *(key_sources or ["・国土地理院 地理院タイル ほか（本編の概要欄に詳細）"]),
