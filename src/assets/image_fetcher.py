@@ -16,7 +16,7 @@ from urllib.parse import urlparse
 import requests
 from PIL import Image, ImageDraw, ImageFont
 
-from src.assets.image_relevance import is_acceptable, score_candidate
+from src.assets.image_relevance import caption_keywords, is_acceptable, score_candidate
 from src.assets.ndl_fetcher import search_ndl_digital
 from src.assets.text_layout import estimate_text_em, fit_text
 
@@ -51,16 +51,28 @@ def _extract_year(text: str) -> str:
     return m.group(1) if m else ""
 
 
+_WARD_TOKEN_RE = re.compile(r"^[A-Za-z]+-ku$", re.IGNORECASE)
+
+
 def _build_query_variants(query: str, caption: str = "") -> list[str]:
     """Generate progressively simpler search queries for Wikimedia Commons / NDL."""
     variants: list[str] = []
     words = [w for w in query.strip().split() if w]
     if words:
         variants.append(" ".join(words))
+        # Ward tokens ("Kita-ku") lure unrelated ward facilities ("Okayama Kita police station").
+        no_ward = [w for w in words if not _WARD_TOKEN_RE.match(w)]
+        if no_ward and len(no_ward) < len(words):
+            variants.append(" ".join(no_ward))
         if len(words) > 3:
             variants.append(" ".join(words[:3]))
         if len(words) > 2:
             variants.append(" ".join(words[:2]))
+    jp_kws = caption_keywords(caption)
+    if jp_kws:
+        jp_short = " ".join(jp_kws[:3])
+        if jp_short not in variants:
+            variants.append(jp_short)
     if caption and caption.strip() and caption.strip() not in variants:
         variants.append(caption.strip()[:40])
     seen: set[str] = set()
@@ -139,6 +151,7 @@ def search_wikimedia_commons(
     min_score: float = 0.34,
     early_accept_score: float = 0.8,
     rejected: list[dict[str, Any]] | None = None,
+    media_kind: str = "",
 ) -> dict[str, Any] | None:
     """Query Wikimedia Commons for a commercial-use compatible, *relevant* image.
 
@@ -204,6 +217,7 @@ def search_wikimedia_commons(
                 caption=caption,
                 width=width,
                 height=int(info.get("height") or 0),
+                media_kind=media_kind,
             )
             if not is_acceptable(scored, min_score):
                 if rejected is not None:
@@ -461,6 +475,7 @@ def fetch_scene_image(
                         min_score=min_score,
                         early_accept_score=early_accept,
                         rejected=rejected,
+                        media_kind=media_kind,
                     )
                 elif source == "pexels":
                     key = os.environ.get(assets_config.get("pexels", {}).get("api_key_env", "PEXELS_API_KEY"), "")

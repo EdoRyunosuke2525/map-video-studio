@@ -187,6 +187,25 @@ def run_assets_stage(
         credits_data=credits,
     )
 
+    image_audit = {
+        "total": len(image_records),
+        "downloaded": sum(1 for r in image_records if r.get("status") == "downloaded"),
+        "fallback": sum(1 for r in image_records if r.get("status") == "fallback_generated"),
+        "total_rejected_candidates": sum(int(r.get("rejected_candidates") or 0) for r in image_records),
+        "low_confidence": [
+            {
+                "scene_id": r.get("scene_id"),
+                "query": r.get("query", ""),
+                "title": r.get("title", ""),
+                "relevance_score": r.get("relevance_score"),
+            }
+            for r in image_records
+            if r.get("status") == "downloaded"
+            and r.get("relevance_score") is not None
+            and float(r["relevance_score"]) < 0.55
+        ],
+    }
+
     (run_paths.logs_dir / "assets_log.json").write_text(
         json.dumps(
             {
@@ -199,6 +218,7 @@ def run_assets_stage(
                 "audio_downloaded_count": sum(1 for r in audio_records if r["status"] == "downloaded"),
                 "sources_count": len(sources_data["sources"]),
                 "geo_verification": map_data.get("verification", {}),
+                "image_audit": image_audit,
             },
             ensure_ascii=False,
             indent=2,

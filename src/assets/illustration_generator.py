@@ -567,6 +567,7 @@ def generate_scene_illustration(
                     caption=caption,
                     used_urls=used_urls,
                     min_score=float((assets_config.get("image_relevance") or {}).get("min_score", 0.34)),
+                    media_kind="illustration",
                 )
                 if hit and hit.get("download_url"):
                     resp = requests.get(hit["download_url"], headers={"User-Agent": user_agent}, timeout=timeout_sec)

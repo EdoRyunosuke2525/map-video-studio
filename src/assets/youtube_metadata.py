@@ -16,7 +16,7 @@ from src.assets.description_builder import (
 )
 from src.assets.title_optimizer import PATTERN_LABELS, select_titles
 from src.config import PipelineConfig
-from src.run_manager import RunPaths
+from src.run_manager import RunPaths, list_past_runs
 from src.schema_validator import assert_valid_json
 
 JST = timezone(timedelta(hours=9))
@@ -259,6 +259,107 @@ def generate_youtube_hashtags(
     return out
 
 
+_REGION_BLOCKS: tuple[tuple[str, tuple[str, ...]], ...] = (
+    ("北海道", ("北海道",)),
+    ("東北", ("東北", "青森", "岩手", "宮城", "秋田", "山形", "福島")),
+    ("関東", ("関東", "茨城", "栃木", "群馬", "埼玉", "千葉", "東京", "神奈川")),
+    ("中部", ("中部", "北陸", "甲信越", "東海", "新潟", "富山", "石川", "福井", "山梨", "長野", "岐阜", "静岡", "愛知")),
+    ("近畿", ("近畿", "関西", "三重", "滋賀", "京都", "大阪", "兵庫", "奈良", "和歌山")),
+    ("中国", ("中国", "山陽", "山陰", "鳥取", "島根", "岡山", "広島", "山口")),
+    ("四国", ("四国", "瀬戸内", "徳島", "香川", "愛媛", "高知")),
+    ("九州", ("九州", "沖縄", "福岡", "佐賀", "長崎", "熊本", "大分", "宮崎", "鹿児島")),
+)
+_ADJACENT_BLOCKS: dict[str, set[str]] = {
+    "北海道": {"東北"},
+    "東北": {"北海道", "関東", "中部"},
+    "関東": {"東北", "中部"},
+    "中部": {"関東", "近畿", "東北"},
+    "近畿": {"中部", "中国", "四国"},
+    "中国": {"四国", "近畿", "九州"},
+    "四国": {"中国", "近畿", "九州"},
+    "九州": {"中国", "四国"},
+}
+
+
+def _detect_region_block(text: str) -> str:
+    blob = str(text or "")
+    for block, keywords in _REGION_BLOCKS:
+        if any(k in blob for k in keywords):
+            return block
+    return ""
+
+
+def recommend_end_screen_videos(
+    plan_data: dict[str, Any] | None,
+    script_data: dict[str, Any],
+    past_runs: list[dict[str, Any]] | None,
+    *,
+    current_run_id: str = "",
+    max_items: int = 2,
+) -> list[dict[str, str]]:
+    """Pick up to 2 past/archived videos for the last-20s End Screen (TV binge & mutual-link loop).
+
+    Measured 2026-12-09 (youtube.md): releasing neighboring-prefecture versus videos
+    (Hiroshima/Fukuyama -> Okayama/Kurashiki) lifted initial Suggested traffic from 2.6% to 6.7%,
+    and TV viewers (44.1% of watch time) rely on End Screens to click a 2nd video.
+    """
+    if not past_runs:
+        return []
+    theme = (plan_data or {}).get("theme", {}) if isinstance(plan_data, dict) else {}
+    cur_fmt = str(theme.get("format_type") or script_data.get("format_type") or "").strip()
+    cur_region = str(theme.get("region") or theme.get("target_place") or script_data.get("target_place") or "")
+    cur_block = _detect_region_block(cur_region)
+    cur_title = str(theme.get("title") or script_data.get("video_title") or "").strip()
+
+    scored: list[tuple[float, dict[str, str]]] = []
+    seen_ids: set[str] = set()
+    for run in past_runs:
+        rid = str(run.get("run_id") or "").strip()
+        title = str(run.get("title") or "").strip()
+        if not rid or not title or rid == current_run_id or title == cur_title or rid in seen_ids:
+            continue
+        seen_ids.add(rid)
+        fmt = str(run.get("format_type") or "").strip()
+        reg = str(run.get("region") or run.get("target_place") or "").strip()
+        block = _detect_region_block(f"{reg} {title}")
+
+        score = 0.0
+        reasons: list[str] = []
+        if cur_block and block == cur_block:
+            score += 3.5
+            reasons.append(f"同エリア（{block}）の相互推薦")
+        elif cur_block and block in _ADJACENT_BLOCKS.get(cur_block, set()):
+            score += 2.2
+            reasons.append(f"隣接エリア（{block}）の相互推薦")
+        if fmt == "versus_compare":
+            score += 2.5 if cur_fmt == "versus_compare" else 1.5
+            reasons.append("2都市対比シリーズ")
+        elif cur_fmt and fmt == cur_fmt:
+            score += 1.5
+            reasons.append("同シリーズ")
+        elif fmt == "multi_city_list":
+            score += 1.2
+            reasons.append("リピーター獲得向け〇選")
+
+        if score <= 0:
+            continue
+        scored.append(
+            (
+                score,
+                {
+                    "run_id": rid,
+                    "title": title,
+                    "format_type": fmt,
+                    "region": reg,
+                    "reason": "・".join(reasons[:2]),
+                },
+            )
+        )
+
+    scored.sort(key=lambda item: (-item[0], item[1]["run_id"]))
+    return [row for _, row in scored[: max(1, max_items)]]
+
+
 def build_youtube_metadata(
     *,
     run_paths: RunPaths,
@@ -366,6 +467,20 @@ def build_youtube_metadata(
         ]
     if pinned_comment:
         payload["pinned_comment"] = pinned_comment
+    if cfg is not None:
+        try:
+            past_runs = list_past_runs(cfg.runs_dir, archive_dir=cfg.archive_dir)
+            end_recs = recommend_end_screen_videos(
+                plan_data,
+                script_data,
+                past_runs,
+                current_run_id=run_paths.run_id,
+                max_items=2,
+            )
+            if end_recs:
+                payload["end_screen_recommendations"] = end_recs
+        except Exception:  # noqa: BLE001
+            pass
     return payload
 
 
@@ -421,6 +536,20 @@ def format_youtube_post_text(metadata: dict[str, Any]) -> str:
             "",
         ]
     )
+    if metadata.get("end_screen_recommendations"):
+        lines.extend(
+            [
+                "========================================",
+                "【終了画面（ラスト20秒）おすすめリンク候補（TV回遊・登録転換用）】",
+                "========================================",
+                "",
+            ]
+        )
+        for idx, rec in enumerate(metadata["end_screen_recommendations"], start=1):
+            lines.append(f"{idx}. {rec['title']}  ({rec['run_id']})")
+            lines.append(f"   選定理由: {rec['reason']}")
+        lines.append("※ 上記2本＋チャンネル登録ボタンを終了画面に配置してください。")
+        lines.append("")
     if metadata.get("pinned_comment"):
         lines.extend(
             [

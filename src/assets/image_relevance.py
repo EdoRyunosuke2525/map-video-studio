@@ -85,15 +85,135 @@ FOREIGN_PHRASES = (
     "los angeles", "san francisco", "washington dc", "sri lanka",
 )
 
+# Compound kinds extracted BEFORE single-word SUBJECT_KINDS so "police station" is never
+# mistaken for a railway "station" (measured bug: Okayama Kita police station.jpg for
+# "Okayama Station building Kita-ku Okayama", and Tsu Police Station for "Tsu Station").
+COMPOUND_SUBJECT_KINDS: tuple[tuple[str, str], ...] = (
+    (r"\bpolice\s+(?:station|box|headquarters|office)\b", "police_station"),
+    (r"\bkoban\b", "police_station"),
+    (r"\bfire\s+(?:station|department|house)\b", "fire_station"),
+    (r"\b(?:power|thermal\s+power|nuclear\s+power|hydroelectric)\s+(?:station|plant)\b", "power_station"),
+    (r"\bpumping\s+station\b", "pumping_station"),
+    (r"\b(?:weather|meteorological)\s+(?:station|observatory)\b", "weather_station"),
+    (r"\b(?:gas|petrol|fuel|service)\s+station\b", "gas_station"),
+    (r"\b(?:roadside\s+station|michi\s+no\s+eki|michinoeki)\b", "roadside_station"),
+    (r"\b(?:broadcasting|tv|television|radio)\s+station\b", "broadcasting_station"),
+    (r"\bspace\s+station\b", "space_station"),
+    (r"\bbus\s+(?:station|terminal|stop)\b", "bus_stop"),
+    (r"\bsubway\s+exit\b|\bexit\s*\d+\s*hall\b|\bexit\d+hall\b", "subway_exit"),
+    (r"\b(?:railway|train)\s+station\b", "station"),
+    (r"\b(?:city|town|village)\s+hall\b|\bmunicipal\s+office\b", "city_hall"),
+    (r"\bprefectural\s+(?:government\s+)?office\b", "prefectural_office"),
+    (r"\bpost\s+office\b", "post_office"),
+    (r"\b(?:shinkin|credit)\s+bank\b", "bank"),
+    (r"\bmanhole\s+cover\b", "manhole"),
+    (r"\b(?:coat\s+of\s+arms|(?:city|prefectural|town)\s+emblem)\b", "emblem"),
+    (r"\b(?:locator|blank)\s+map\b", "locator_map"),
+)
+
 # Kinds of subject. A hit whose *title* names a kind the query does not ask for
 # ("Seibu Tamagawa-Josui sta" for an aqueduct map) is usually a different subject.
 SUBJECT_KINDS = {
     "station", "sta", "stn", "bridge", "school", "university", "temple", "shrine", "castle", "hotel",
-    "airport", "museum", "hospital", "tower", "stadium", "mall", "church", "park", "dam", "port",
-    "harbor", "harbour", "tunnel", "interchange", "bus", "locomotive", "train", "ship", "aqueduct",
-    "canal", "river", "pond", "lake", "map", "observatory", "factory", "office", "monument", "street",
+    "airport", "museum", "hospital", "clinic", "tower", "stadium", "mall", "church", "park", "dam",
+    "port", "harbor", "harbour", "tunnel", "interchange", "bus", "locomotive", "train", "ship",
+    "aqueduct", "canal", "river", "pond", "lake", "map", "observatory", "factory", "office",
+    "monument", "street", "police", "fire", "bank", "branch", "shinkin", "subway", "exit", "hall",
+    "heliport", "manhole", "signboard", "plaque", "flag", "emblem", "logo", "crest", "ticket",
+    "timetable", "cemetery", "gravestone", "tomb", "peninsula", "bay", "island", "coast", "skyline",
+    "aerial", "cityscape", "panorama", "diagram",
 }
-SUBJECT_KIND_SYNONYMS = {"sta": "station", "stn": "station", "harbour": "harbor"}
+SUBJECT_KIND_SYNONYMS = {
+    "sta": "station",
+    "stn": "station",
+    "harbour": "harbor",
+    "police": "police_station",
+    "shinkin": "bank",
+    "cityscape": "skyline",
+    "panorama": "skyline",
+}
+
+# Japanese subject-kind patterns applied to raw titles & captions (order matters: specific first).
+JP_SUBJECT_KINDS: tuple[tuple[str, str], ...] = (
+    (r"警察署|交番", "police_station"),
+    (r"消防署", "fire_station"),
+    (r"発電所", "power_station"),
+    (r"浄水場|ポンプ場", "pumping_station"),
+    (r"道の駅", "roadside_station"),
+    (r"郵便局", "post_office"),
+    (r"市役所|区役所|町役場|村役場", "city_hall"),
+    (r"県庁|府庁|都庁|道庁", "prefectural_office"),
+    (r"銀行|信用金庫|支店", "bank"),
+    (r"博物館|美術館|資料館|記念館", "museum"),
+    (r"神社|大社|神宮", "shrine"),
+    (r"寺院|本堂|山門|五重塔", "temple"),
+    (r"大橋|鉄橋|橋梁|吊り橋", "bridge"),
+    (r"駅舎|駅", "station"),
+    (r"城跡|天守|(?<![宮茨安結岩都稲新赤])城(?![県市町区])", "castle"),
+    (r"湖", "lake"),
+    (r"運河|堀川|疏水|上水", "canal"),
+    (r"川|河川", "river"),
+    (r"空港", "airport"),
+    (r"港|漁港|埠頭", "port"),
+    (r"ダム", "dam"),
+    (r"トンネル", "tunnel"),
+    (r"病院|診療所", "hospital"),
+    (r"小学校|中学校|高校|高等学校|学校", "school"),
+    (r"大学", "university"),
+    (r"公園|庭園", "park"),
+    (r"バス", "bus"),
+    (r"マンホール", "manhole"),
+    (r"看板|案内板", "signboard"),
+    (r"地形図|古地図|絵図|地図", "map"),
+    (r"半島", "peninsula"),
+    (r"湾", "bay"),
+)
+
+# Facility / meta kinds that are NEVER acceptable unless the query or caption explicitly asks for them.
+HARD_CONFLICT_KINDS = {
+    "police_station", "fire_station", "power_station", "pumping_station", "gas_station",
+    "roadside_station", "weather_station", "broadcasting_station", "space_station", "post_office",
+    "bank", "branch", "school", "hospital", "clinic", "church", "cemetery", "gravestone", "tomb",
+    "manhole", "signboard", "flag", "emblem", "logo", "crest", "ticket", "timetable",
+    "locator_map", "subway_exit", "bus_stop",
+}
+
+# Landmarks where "<Name> <Kind>" must match the named landmark (prevents "Yamana-jo castle"
+# matching "Takasaki Castle" or "Kiriyama Castle" matching "Tsu Castle" via Commons categories).
+NAMED_LANDMARK_KINDS = {
+    "castle", "station", "bridge", "shrine", "temple", "dam", "airport", "museum", "tower", "observatory",
+}
+_LANDMARK_STOP_PREFIXES = {
+    "old", "new", "former", "modern", "central", "north", "south", "east", "west", "main", "jr",
+    "the", "at", "in", "of", "on", "to", "by", "for", "from", "near", "around", "japanese", "japan",
+    "historic", "historical", "national", "prefectural", "municipal", "city", "town", "royal",
+    "great", "grand", "big", "small", "little", "upper", "lower", "inner", "outer", "ruins", "moat",
+    "building", "gate", "keep", "hall", "line", "express", "shinkansen", "railway", "train", "subway",
+}
+
+# Biology / wildlife / flora categories & Latin genus tokens (prevents iNaturalist / botanical
+# uploads like "Salix reinii Tone River" or "Aythya marila in Ise Bay" on geography queries).
+BIOLOGY_CATEGORY_MARKERS = (
+    "birds of", "flora of", "plants of", "insects of", "butterflies of", "moths of", "fungi of",
+    "animals of", "fauna of", "fishes of", "reptiles of", "amphibians of", "mammals of",
+    "wildflowers of", "trees of", "lichens of", "spiders of", "mollusca", "arthropoda",
+    "lepidoptera", "coleoptera", "hymenoptera", "diptera", "hemiptera", "odonata", "orthoptera",
+    "botany of", "ornithology", "entomology", "inaturalist",
+)
+BIOLOGY_GENUS_TOKENS = {
+    "salix", "aythya", "quercus", "pinus", "prunus", "acer", "ardea", "anas", "larus", "corvus",
+    "passer", "papilio", "camellia", "hydrangea", "rhododendron", "fagus", "cryptomeria",
+    "chamaecyparis", "alnus", "betula", "populus", "ulmus", "zelkova", "phragmites", "miscanthus",
+    "solidago", "artemisia", "polygonum", "carex", "juncus", "typha", "motacilla", "emberiza",
+    "turdus", "hypsipetes", "zosterops", "parus", "egretta", "phalacrocorax", "podiceps", "fulica",
+    "gallinula", "charadrius", "calidris", "tringa", "sterna", "milvus", "buteo", "falco",
+}
+NATURE_QUERY_HINTS = {
+    "bird", "birds", "flora", "plant", "plants", "tree", "trees", "flower", "flowers", "cherry",
+    "sakura", "animal", "animals", "wildlife", "fish", "fishes", "insect", "insects", "butterfly",
+    "forest", "willow", "pine", "cedar", "bamboo", "botanical", "species",
+}
+NATURE_JP_HINTS = ("鳥", "植物", "花", "桜", "魚", "動物", "樹木", "昆虫", "蝶", "柳", "松", "杉")
 
 _CJK_RUN = re.compile(r"[㐀-鿿゠-ヿー々〆]{2,}")
 _CJK_SPLIT = re.compile(r"[のとやへにでをがは・、。（）()「」『』\s]+")
@@ -190,6 +310,69 @@ def candidate_text(title: str, description: str = "", categories: str = "", obje
     return normalize_text(" ".join([title or "", description or "", categories or "", object_name or ""]))
 
 
+def extract_subject_kinds(norm_text: str, raw_text: str = "") -> set[str]:
+    """Extract canonical subject kinds from English (compound-first) and Japanese text."""
+    found: set[str] = set()
+    working = norm_text or ""
+    for pattern, kind in COMPOUND_SUBJECT_KINDS:
+        if re.search(pattern, working):
+            found.add(kind)
+            # Strip matched compound span so "police station" does NOT also emit "station".
+            working = re.sub(pattern, " ", working)
+    for w in working.split():
+        if w in SUBJECT_KINDS:
+            found.add(SUBJECT_KIND_SYNONYMS.get(w, w))
+    jp_working = raw_text or ""
+    if jp_working:
+        for pattern, kind in JP_SUBJECT_KINDS:
+            if re.search(pattern, jp_working):
+                found.add(kind)
+                jp_working = re.sub(pattern, " ", jp_working)
+    return found
+
+
+_NAMED_LANDMARK_RE = re.compile(
+    r"\b([a-z]{3,})\s+(?:jo\s+)?(castle|station|sta|stn|bridge|shrine|temple|jinja|dam|airport|museum|tower|observatory)\b"
+)
+_LANDMARK_KIND_MAP = {"sta": "station", "stn": "station", "jinja": "shrine"}
+
+
+def extract_named_landmarks(norm_text: str) -> list[tuple[str, str]]:
+    """Extract ``(name, kind)`` pairs such as ``('takasaki', 'castle')`` or ``('yamana', 'castle')``."""
+    working = norm_text or ""
+    for pattern, _ in COMPOUND_SUBJECT_KINDS:
+        working = re.sub(pattern, " ", working)
+    out: list[tuple[str, str]] = []
+    for m in _NAMED_LANDMARK_RE.finditer(working):
+        name = m.group(1)
+        kind = _LANDMARK_KIND_MAP.get(m.group(2), m.group(2))
+        if name in _LANDMARK_STOP_PREFIXES or name in SUBJECT_KINDS or name in GENERIC_TOKENS:
+            continue
+        pair = (name, kind)
+        if pair not in out:
+            out.append(pair)
+    return out
+
+
+def is_biology_candidate(
+    title_text: str,
+    categories_text: str,
+    query_norm: str,
+    caption: str = "",
+) -> bool:
+    """True when a Commons hit is a flora/fauna/taxonomy specimen but the query isn't about nature."""
+    q_words = set(query_norm.split())
+    if q_words & NATURE_QUERY_HINTS or any(h in (caption or "") for h in NATURE_JP_HINTS):
+        return False
+    cat_norm = normalize_text(categories_text)
+    if any(marker in cat_norm for marker in BIOLOGY_CATEGORY_MARKERS):
+        return True
+    title_words = title_text.split()
+    if title_words and title_words[0] in BIOLOGY_GENUS_TOKENS:
+        return True
+    return False
+
+
 def score_candidate(
     query: str,
     *,
@@ -200,27 +383,32 @@ def score_candidate(
     caption: str = "",
     width: int = 0,
     height: int = 0,
+    media_kind: str = "",
 ) -> dict[str, Any]:
     """Score one search hit against the full query. Returns ``{score, reject, reason, ...}``."""
     tokens = query_tokens(query)
     raw_text = " ".join([title or "", description or "", categories or "", object_name or ""])
+    raw_title_obj = " ".join([title or "", object_name or ""])
     text = candidate_text(title, description, categories, object_name)
-    title_text = normalize_text(title)
+    title_text = normalize_text(raw_title_obj)
+    query_norm = normalize_text(query)
 
     total = sum(w for _, w in tokens) or 1.0
     matched = [t for t, _ in tokens if _has_word(text, t)]
     coverage = sum(w for t, w in tokens if t in matched) / total
     title_hits = sum(1 for t, _ in tokens if _has_word(title_text, t))
+    non_generic_title_hits = sum(1 for t, w in tokens if w >= 1.0 and _has_word(title_text, t))
 
     # Japanese-titled Commons files are often the most relevant ones for local history:
     # caption keyword coverage counts like the English query coverage.
     jp_words = caption_keywords(caption)
     jp_hits = [w for w in jp_words if w in raw_text]
+    jp_title_hits = [w for w in jp_words if w in raw_title_obj]
     jp_coverage = (sum(len(w) for w in jp_hits) / sum(len(w) for w in jp_words)) if jp_words else 0.0
     score = max(coverage, jp_coverage) + 0.25 * min(coverage, jp_coverage) + min(0.1, 0.04 * title_hits)
 
-    q_kinds = {SUBJECT_KIND_SYNONYMS.get(t, t) for t, _ in tokens if t in SUBJECT_KINDS}
-    t_kinds = {SUBJECT_KIND_SYNONYMS.get(w, w) for w in title_text.split() if w in SUBJECT_KINDS}
+    q_kinds = extract_subject_kinds(query_norm, caption)
+    t_kinds = extract_subject_kinds(title_text, raw_title_obj)
     kind_mismatch = bool(t_kinds) and not (t_kinds & q_kinds)
     if kind_mismatch:
         score -= 0.2
@@ -235,14 +423,56 @@ def score_candidate(
             score += 0.03
 
     reject = ""
-    query_norm = normalize_text(query)
+    # 1. Incompatible facility / meta subject kind (e.g. "Okayama Kita police station" for
+    #    "Okayama Station", "Tsu Police Station" for "Tsu Station", "Shinkin Bank" for "skyline").
+    hard_conflicts = (t_kinds & HARD_CONFLICT_KINDS) - q_kinds
+    if hard_conflicts:
+        reject = f"kind_conflict:{'/'.join(sorted(hard_conflicts))}"
+    # Vehicle-focused shot ("Gunma Chuo Bus 513 at Maebashi Station") when asking for a station/view.
+    if not reject and "bus" in t_kinds and "bus" not in q_kinds:
+        reject = "kind_conflict:bus"
+    # Map/archive query returning a physical structure photo (e.g. "児島湾大橋" for "Kojima Bay old map").
+    if not reject and "map" in q_kinds and "map" not in t_kinds:
+        phys_conflict = t_kinds & {"bridge", "station", "castle", "shrine", "temple", "hospital", "school", "bank", "bus", "train"}
+        if phys_conflict:
+            reject = f"kind_conflict:{'/'.join(sorted(phys_conflict))}"
+    # Broad landscape / skyline / coastal query returning a specific unrelated facility or waterbody
+    # (e.g. "Subway Sannomiya exit1hall" for "skyline", "児島湖" for "Kojima peninsula").
+    if not reject and (q_kinds & {"skyline", "aerial", "peninsula", "bay", "coast"}):
+        broad_conflict = (t_kinds & {"lake", "bridge", "bank", "branch", "subway", "exit", "hall", "bus", "hospital", "school", "station"}) - q_kinds
+        if broad_conflict:
+            reject = f"kind_conflict:{'/'.join(sorted(broad_conflict))}"
+    # Photo scene returning a diagram/map/logo/emblem.
+    if not reject and media_kind == "photo":
+        non_photo = (t_kinds & {"locator_map", "diagram", "logo", "emblem", "flag", "crest"}) - q_kinds
+        if non_photo:
+            reject = f"kind_conflict:{'/'.join(sorted(non_photo))}"
+
+    # 2. Named landmark mismatch: query asks for "Takasaki Castle" / "Tsu Castle", hit title names
+    #    "Yamana-jo castle" / "Kiriyama Castle" (matched only via Commons city categories).
+    if not reject and not jp_title_hits:
+        q_landmarks = extract_named_landmarks(query_norm)
+        t_landmarks = extract_named_landmarks(title_text)
+        for q_name, q_kind in q_landmarks:
+            if _has_word(title_text, q_name):
+                continue
+            other_names = [t_name for t_name, t_kind in t_landmarks if t_kind == q_kind and t_name != q_name]
+            if other_names:
+                reject = f"landmark_mismatch:{q_name}!={other_names[0]}"
+                break
+
+    # 3. Biology / wildlife / botanical specimen photos on geography queries.
+    if not reject and is_biology_candidate(title_text, categories, query_norm, caption):
+        reject = "biology_subject"
+
+    # 4. Place / city / foreign conflicts.
     q_places = places_in(query_norm)
     c_places = places_in(text)
-    if q_places and c_places and not (q_places & c_places):
+    if not reject and q_places and c_places and not (q_places & c_places):
         reject = f"place_conflict:{'/'.join(sorted(c_places))}"
     # Same prefecture, other municipality: 「Yamaguchi city hall」 → 「Shimonoseki City Hall」.
     q_cities = cities_in(query_norm)
-    t_cities = cities_in(normalize_text(" ".join([title or "", object_name or ""])))
+    t_cities = cities_in(title_text)
     if not reject and q_cities and t_cities and not (q_cities & t_cities):
         reject = f"city_conflict:{'/'.join(sorted(t_cities))}"
     # A dated subject (「Kanpo 1959」) must not come back as a document from another era (2017).
@@ -255,6 +485,11 @@ def score_candidate(
     c_foreign = foreign_in(candidate_text(title, "", categories, object_name)) - q_foreign
     if not reject and c_foreign and not q_foreign:
         reject = f"foreign:{'/'.join(sorted(c_foreign))}"
+
+    # 5. Title-only grounding: if the candidate matched ONLY via Commons categories/description
+    #    with zero specific query token or Japanese caption keyword in its title, reject it.
+    if not reject and non_generic_title_hits == 0 and not jp_title_hits and tokens:
+        reject = "no_title_match"
 
     return {
         "score": round(score, 3),

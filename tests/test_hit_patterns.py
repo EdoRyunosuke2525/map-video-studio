@@ -568,3 +568,65 @@ def test_theme_candidate_score_rewards_versus_and_penalises_off_persona_rent():
         "scores": base_scores,
     }
     assert candidate_score(versus_cand) > candidate_score(rent_cand) + 4.0
+
+
+def test_end_screen_recommendations_prioritize_same_and_adjacent_region():
+    from src.assets.youtube_metadata import format_youtube_post_text, recommend_end_screen_videos
+
+    plan_data = {
+        "theme": {
+            "title": "なぜ県都・岡山より倉敷が47万人も？",
+            "format_type": "versus_compare",
+            "region": "中国地方（岡山県）",
+            "target_place": "岡山県岡山市・倉敷市",
+        }
+    }
+    script_data = {"video_title": plan_data["theme"]["title"], "format_type": "versus_compare"}
+    past_runs = [
+        {
+            "run_id": "20261208_okayama-vs-kurashiki",
+            "title": plan_data["theme"]["title"],
+            "format_type": "versus_compare",
+            "region": "中国地方（岡山県）",
+        },
+        {
+            "run_id": "20261206_hiroshima-vs-fukuyama",
+            "title": "広島市117万人と福山市44万人を分けた決定的な差",
+            "format_type": "versus_compare",
+            "region": "中国地方（広島県）",
+        },
+        {
+            "run_id": "20261128_matsuyama-vs-takamatsu-shikoku",
+            "title": "なぜ四国の玄関口・高松より松山の方が人口が多い？",
+            "format_type": "versus_compare",
+            "region": "四国地方",
+        },
+        {
+            "run_id": "20261201_aomori-snow",
+            "title": "なぜ豪雪の青森市に26万人？",
+            "format_type": "single_deep_dive",
+            "region": "東北地方（青森県）",
+        },
+    ]
+    recs = recommend_end_screen_videos(
+        plan_data,
+        script_data,
+        past_runs,
+        current_run_id="20261208_okayama-vs-kurashiki",
+        max_items=2,
+    )
+    assert len(recs) == 2
+    assert recs[0]["run_id"] == "20261206_hiroshima-vs-fukuyama"
+    assert recs[1]["run_id"] == "20261128_matsuyama-vs-takamatsu-shikoku"
+    post_text = format_youtube_post_text(
+        {
+            "title": plan_data["theme"]["title"],
+            "title_candidates": [plan_data["theme"]["title"]],
+            "tags": ["見えてくる地理"],
+            "hashtags": ["#見えてくる地理"],
+            "description": "test",
+            "end_screen_recommendations": recs,
+        }
+    )
+    assert "終了画面（ラスト20秒）おすすめリンク候補" in post_text
+    assert "広島市117万人と福山市44万人" in post_text

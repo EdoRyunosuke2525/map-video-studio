@@ -217,6 +217,36 @@
     },
     "publish_at": {
       "type": "string"
+    },
+    "end_screen_recommendations": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "properties": {
+          "run_id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "format_type": {
+            "type": "string"
+          },
+          "region": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "run_id",
+          "title",
+          "reason"
+        ],
+        "additionalProperties": false
+      }
     }
   },
   "required": [

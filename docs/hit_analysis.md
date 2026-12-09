@@ -211,3 +211,30 @@
 | テーマ選定 | 3連勝実績を反映し `status_reversal` (+1.0) / `versus_compare` (+0.75) を優遇、ペルソナ外の生活・家賃系キーワード（`OFF_PERSONA_KEYWORDS`）を減点 | `src/stages/theme_stage.py` |
 | プロンプト | 3連勝実測と「市域 vs 都市圏」比較単位の先回り明示ルールを反映 | `prompts/theme.md`, `prompts/plan.md`, `prompts/script.md`, `prompts/thumbnail.md` |
 
+---
+
+## 11. 2026-12-09 4連勝確認（岡山vs倉敷 CTR 9.3%）・97都市分布・写真誤取得対策
+
+> 対象: チャンネル実測分析レポート（2026-12-09夜時点：登録142人・累計10.7〜10.8万回・総再生2,199.3時間＝収益化4,000時間の55.0%達成・97都市データ）＋ `20261208` ラン群の画像クレジット全件監査。
+
+### 長尺4本目のヒット確認（岡山vs倉敷 `20261208_okayama-vs-kurashiki`）
+- **実績**: 公開4時間40分で **3,033回再生**・総再生 **111.4時間**（約 **36.9時間/1,000再生**）・インプレッション1.0万・**CTR 9.3%**・インプ経由平均視聴時間 **4分35秒**・TV視聴 **49.9%**。
+- **隣接県・相互推薦ループの実証**: 『広島 vs 福山』（48hで2.6万回・CTR 8.0%・ピーク時速1,370回/時）の直後に隣県の『岡山 vs 倉敷』を公開したことで、初期の関連動画流入が **6.7%**（チャンネル平均2.6%の2.5倍超）で立ち上がった。
+- **97都市データ（地元・近隣都市の深い視聴）**: 対象自治体・近隣都市では平均視聴時間が **5分01秒〜6分52秒**（下関6:52・山口6:18・四国中央5:45・福山5:27・高松5:08・丸亀5:06・松山5:01）と突出し、中国・四国7県だけで視聴回数18.8%から**総再生時間の34.4%（755.8時間）**を生み出している。
+- **視聴環境と収益化ボトルネック**: 男性91.2%・45歳以上75.9%、**テレビ44.1%（共視聴1.28）＋PC 14.5%＝大画面58.6%**、字幕なし64.3%。未登録視聴99.5%・登録転換率0.13〜0.21%のため、**終了画面（ラスト20秒）の同エリア／同シリーズ相互リンク**によるTVリモコン1クリック回遊が登録者1,000人突破の鍵。
+
+### 動画内写真の誤取得（岡山駅 → 岡山北警察署 等）の根本原因と対策
+`20261208` ラン群の `credits.json` 全件監査で、Wikimedia Commons 検索の以下の構造的欠陥を特定・修正した：
+1. **複合施設種の誤一致**: `Okayama Station building Kita-ku Okayama` → `Okayama Kita police station.jpg`（スコア1.18）、`Tsu Station building Tsu Mie` → `Tsu Police Station 20091217.jpg`（1.16）。`police station` が `station` として一致していた → `COMPOUND_SUBJECT_KINDS` で `police_station` / `fire_station` / `power_station` 等を先に切り出し、`HARD_CONFLICT_KINDS` として即時却下。
+2. **区名トークンのノイズ**: `Kita-ku` が区名一致で `Okayama Kita police station` を引き寄せた → `_build_query_variants` で `-ku` を除いたクエリと日本語キーワードクエリを併用、`prompts/script.md` でも行政区名の省略を指示。
+3. **カテゴリ経由の別名ランドマーク誤爆**: `Takasaki Castle` → `Yamana-jo castle.jpg`、`Tsu Castle` → `Kiriyama Castle ruins 2.jpg`（Commons の市カテゴリで地名一致） → 固有名ランドマーク対照（`landmark_mismatch`）とタイトル未一致却下（`no_title_match`）を追加。
+4. **日本語施設種・生物写真の混入**: `児島湾大橋`（地形図クエリ）、`児島湖`（児島半島クエリ）、`Salix reinii`（利根川）、`Aythya marila`（伊勢湾）、`Takasaki Shinkin Bank`（市街地）、`Gunma Chuo Bus`（前橋駅） → `JP_SUBJECT_KINDS` と `is_biology_candidate`（動植物カテゴリ・属名検出）および `media_kind` 判定で全11件の誤取得を100%却下しつつ、正常画像9/9件を通過確認。
+
+### パイプラインへの反映（2026-12-09）
+| 領域 | 変更 | 場所 |
+| :--- | :--- | :--- |
+| 写真関連度ゲート | 複合施設種（`police_station` 等）・日本語施設種・固有名ランドマーク不一致・動植物標本・タイトル未一致の即時却下、`media_kind` 連携 | `src/assets/image_relevance.py`, `src/assets/image_fetcher.py`, `src/assets/illustration_generator.py` |
+| 画像監査ログ | `logs/assets_log.json` に `image_audit`（却下候補数・低スコア一覧・フォールバック数）を記録 | `src/stages/assets_stage.py` |
+| 終了画面レコメンド | 同エリア・隣接エリア・同シリーズの過去動画2本を自動選出し `out/youtube_metadata.json` / `out/youtube_post.txt` へ出力（TV回遊・登録転換用） | `src/assets/youtube_metadata.py`, `schemas/youtube_metadata.schema.json` |
+| 企画・脚本プロンプト | 4連勝実績＋全国ブロック横展開（東北・北海道・九州・北関東・東海）・隣接県ループ方針、および `image_query` での区名省略ルールを追記 | `prompts/theme.md`, `prompts/plan.md`, `prompts/script.md`, `docs/style_reference.md` |
+

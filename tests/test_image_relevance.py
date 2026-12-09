@@ -139,3 +139,134 @@ def test_ndl_title_scoring_and_rights():
     assert is_rights_allowed("pdm", ["pdm", "cc0"])
     assert not is_rights_allowed(None, ["pdm"]) and not is_rights_allowed("undet", ["pdm"])
     assert not is_rights_allowed("ccbync", ["pdm", "ccbync"])
+
+
+def test_police_station_rejected_for_railway_station_query():
+    """Regression: Okayama Station -> Okayama Kita police station & Tsu Station -> Tsu Police Station."""
+    okayama_police = score_candidate(
+        "Okayama Station building Kita-ku Okayama",
+        title="Okayama Kita police station.jpg",
+        caption="岡山駅駅舎",
+        media_kind="photo",
+    )
+    assert okayama_police["reject"] == "kind_conflict:police_station"
+    assert not is_acceptable(okayama_police, 0.34)
+
+    tsu_police = score_candidate(
+        "Tsu Station building Tsu Mie",
+        title="Tsu Police Station 20091217.jpg",
+        caption="津駅駅舎",
+        media_kind="photo",
+    )
+    assert tsu_police["reject"] == "kind_conflict:police_station"
+
+    # Real railway station building (including East/West Exit shots) must pass.
+    okayama_station = score_candidate(
+        "Okayama Station building Kita-ku Okayama",
+        title="JR Okayama Station East Exit 2023.jpg",
+        caption="岡山駅駅舎",
+        media_kind="photo",
+        width=1600,
+        height=1000,
+    )
+    assert is_acceptable(okayama_station, 0.34)
+
+
+def test_wrong_named_landmark_rejected_despite_city_category():
+    """Regression: Yamana-jo castle for Takasaki Castle; Kiriyama Castle for Tsu Castle."""
+    yamana = score_candidate(
+        "Takasaki Castle moat Takasaki Gunma",
+        title="Yamana-jo castle.jpg",
+        categories="Castles in Takasaki, Gunma",
+        caption="高崎城の堀",
+        media_kind="archive",
+    )
+    assert yamana["reject"].startswith("landmark_mismatch:takasaki")
+    assert not is_acceptable(yamana, 0.34)
+
+    kiriyama = score_candidate(
+        "Tsu Castle ruins stone wall Tsu Mie",
+        title="Kiriyama Castle ruins 2.jpg",
+        categories="Castles in Tsu, Mie",
+        caption="津城跡の石垣",
+        media_kind="photo",
+    )
+    assert kiriyama["reject"].startswith("landmark_mismatch:tsu")
+
+
+def test_biology_and_unrelated_facility_hits_rejected():
+    """Regression: flora/fauna specimens, bank branches, subway exit halls, and buses."""
+    willow = score_candidate(
+        "Tone River Maebashi Gunma",
+        title="Salix reinii Tone River Maebashi1.JPG",
+        categories="Flora of Gunma Prefecture",
+        caption="利根川",
+    )
+    assert willow["reject"] == "biology_subject"
+
+    duck = score_candidate(
+        "Ise Bay coast Yokkaichi Tsu Mie",
+        title="Aythya marila mariloides in Ise Bay s2.JPG",
+        categories="Birds of Mie Prefecture",
+        caption="伊勢湾岸",
+    )
+    assert duck["reject"] == "biology_subject"
+
+    bank = score_candidate(
+        "Maebashi Takasaki Gunma skyline",
+        title="Takasaki Shinkin Bank Maebashi Minami branch.jpg",
+        caption="前橋と高崎の市街地",
+    )
+    assert bank["reject"].startswith("kind_conflict:")
+
+    subway_exit = score_candidate(
+        "Kobe Sannomiya urban skyline Hyogo",
+        title="Subway Sannomiya Hanadokeimae exit1hall.jpg",
+        caption="神戸三宮の市街地",
+        media_kind="photo",
+    )
+    assert subway_exit["reject"].startswith("kind_conflict:")
+
+    bus = score_candidate(
+        "Maebashi Station Maebashi Gunma",
+        title="Gunma Chuo Bus 513 at Maebashi Station 02.jpg",
+        caption="前橋駅",
+        media_kind="photo",
+    )
+    assert bus["reject"] == "kind_conflict:bus"
+
+
+def test_japanese_subject_kind_conflicts_rejected():
+    """Regression: 児島湾大橋 for old topographic map; 児島湖 for Kojima peninsula."""
+    bridge = score_candidate(
+        "Kojima Bay old topographic map Okayama",
+        title="児島湾大橋 - panoramio.jpg",
+        caption="児島湾の旧地形図",
+        media_kind="archive",
+    )
+    assert bridge["reject"] == "kind_conflict:bridge"
+
+    lake = score_candidate(
+        "Kojima peninsula Kurashiki Okayama",
+        title="児島湖 - panoramio.jpg",
+        caption="児島半島",
+    )
+    assert lake["reject"] == "kind_conflict:lake"
+
+    # Matching Japanese subject kind (Lake Kojima embankment) passes cleanly.
+    embankment = score_candidate(
+        "Kojima Lake embankment Okayama",
+        title="児島湖締切堤防の夕日(2011年11月26日撮影).JPG",
+        caption="児島湖締切堤防",
+        media_kind="photo",
+    )
+    assert is_acceptable(embankment, 0.34)
+
+
+def test_query_variants_strip_ward_tokens_and_add_jp_keywords():
+    variants = image_fetcher._build_query_variants(
+        "Okayama Station building Kita-ku Okayama",
+        caption="岡山駅駅舎と駅前広場",
+    )
+    assert "Okayama Station building Okayama" in variants
+    assert any("岡山駅駅舎" in v for v in variants)
