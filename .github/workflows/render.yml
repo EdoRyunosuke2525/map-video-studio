@@ -23,9 +23,9 @@ on:
         default: "2"
         type: string
       retention_days:
-        description: "Artifact retention days (keep low to save GitHub storage quota)"
+        description: "Artifact retention days (keep at 1 for public repos; auto-deleted after fetch-render)"
         required: false
-        default: "7"
+        default: "1"
         type: string
       render_target:
         description: "What to render: main (long-form + thumbnails), shorts (07_shorts only) or all"
@@ -51,7 +51,7 @@ concurrency:
   cancel-in-progress: true
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   render-video:
@@ -59,23 +59,38 @@ jobs:
     # 15-18 min long-form videos (~32k frames) need more than 90 min at concurrency=2.
     # Keep in sync with src/remote_render.py::remote_wait_timeout_seconds (180 min cap).
     timeout-minutes: 180
+    outputs:
+      run_id: ${{ steps.meta.outputs.run_id }}
+      render_main: ${{ steps.meta.outputs.render_main }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           fetch-depth: 1
+          persist-credentials: false
 
       - name: Resolve run_id and render parameters
         id: meta
         shell: bash
+        env:
+          INPUT_RUN_ID: ${{ inputs.run_id }}
+          INPUT_RENDER_TARGET: ${{ inputs.render_target }}
+          INPUT_REFRESH_ASSETS: ${{ inputs.refresh_assets }}
+          INPUT_CRF: ${{ inputs.crf }}
+          INPUT_CONCURRENCY: ${{ inputs.concurrency }}
+          INPUT_RETENTION_DAYS: ${{ inputs.retention_days }}
         run: |
           set -euo pipefail
-          RUN_ID="${{ inputs.run_id }}"
+          RUN_ID="${INPUT_RUN_ID}"
           if [[ -z "$RUN_ID" && "${GITHUB_REF_NAME}" == render/* ]]; then
             RUN_ID="${GITHUB_REF_NAME#render/}"
           fi
           if [[ -z "$RUN_ID" ]]; then
             echo "ERROR: Could not resolve run_id from inputs or branch '${GITHUB_REF_NAME}'." >&2
+            exit 1
+          fi
+          if [[ ! "$RUN_ID" =~ ^[A-Za-z0-9._-]+$ || "$RUN_ID" == *".."* ]]; then
+            echo "ERROR: Invalid run_id '${RUN_ID}'." >&2
             exit 1
           fi
           if [[ ! -f "runs/${RUN_ID}/02_script.json" || ! -f "runs/${RUN_ID}/05_timings.json" ]]; then
@@ -85,7 +100,7 @@ jobs:
 
           # main | shorts | all — workflow input first, then the staged render_request.json
           # (push-triggered runs have no inputs), else main.
-          TARGET="${{ inputs.render_target }}"
+          TARGET="${INPUT_RENDER_TARGET}"
           if [[ -z "$TARGET" && -f "runs/${RUN_ID}/render_request.json" ]]; then
             TARGET=$(python -c "import json,sys; print(json.load(open(sys.argv[1], encoding='utf-8')).get('target', 'main'))" "runs/${RUN_ID}/render_request.json")
           fi
@@ -99,7 +114,7 @@ jobs:
           [[ "$TARGET" == "main" || "$TARGET" == "all" ]] && RENDER_MAIN=true
           [[ "$TARGET" == "shorts" || "$TARGET" == "all" ]] && RENDER_SHORTS=true
 
-          REFRESH_ASSETS="${{ inputs.refresh_assets }}"
+          REFRESH_ASSETS="${INPUT_REFRESH_ASSETS}"
           if [[ -z "$REFRESH_ASSETS" ]]; then
             REFRESH_ASSETS="false"
           fi
@@ -107,12 +122,26 @@ jobs:
             REFRESH_ASSETS="true"
           fi
 
-          CRF="${{ inputs.crf }}"
+          CRF="${INPUT_CRF}"
           [[ -n "$CRF" ]] || CRF="22"
-          CONCURRENCY="${{ inputs.concurrency }}"
+          if [[ ! "$CRF" =~ ^[0-9]+$ ]]; then
+            echo "ERROR: Invalid crf '${CRF}'." >&2
+            exit 1
+          fi
+
+          CONCURRENCY="${INPUT_CONCURRENCY}"
           [[ -n "$CONCURRENCY" ]] || CONCURRENCY="2"
-          RETENTION_DAYS="${{ inputs.retention_days }}"
-          [[ -n "$RETENTION_DAYS" ]] || RETENTION_DAYS="7"
+          if [[ ! "$CONCURRENCY" =~ ^[0-9]+$ ]]; then
+            echo "ERROR: Invalid concurrency '${CONCURRENCY}'." >&2
+            exit 1
+          fi
+
+          RETENTION_DAYS="${INPUT_RETENTION_DAYS}"
+          [[ -n "$RETENTION_DAYS" ]] || RETENTION_DAYS="1"
+          if [[ ! "$RETENTION_DAYS" =~ ^[1-9][0-9]*$ ]] || (( RETENTION_DAYS > 90 )); then
+            echo "ERROR: Invalid retention_days '${RETENTION_DAYS}'." >&2
+            exit 1
+          fi
 
           echo "run_id=${RUN_ID}" >> "$GITHUB_OUTPUT"
           echo "refresh_assets=${REFRESH_ASSETS}" >> "$GITHUB_OUTPUT"
@@ -131,7 +160,7 @@ jobs:
           fc-list : family style | grep -i "Noto Sans CJK JP" | head -n 12 || true
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.12"
           cache: "pip"
@@ -141,7 +170,7 @@ jobs:
         run: python -m pip install --upgrade pip && pip install -r requirements.txt
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with:
           node-version: "20"
           cache: "npm"
@@ -152,7 +181,7 @@ jobs:
         run: npm ci
 
       - name: Cache Remotion headless browser
-        uses: actions/cache@v4
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         with:
           path: remotion/node_modules/.remotion
           key: remotion-browser-${{ runner.os }}-${{ hashFiles('remotion/package-lock.json') }}
@@ -161,22 +190,42 @@ jobs:
         working-directory: remotion
         run: npx remotion browser ensure
 
+      - name: Fetch private BGM from secret URL (optional)
+        shell: bash
+        env:
+          BGM_DOWNLOAD_URL: ${{ secrets.BGM_DOWNLOAD_URL }}
+          BGM_FILENAME: ${{ secrets.BGM_FILENAME }}
+        run: |
+          set -euo pipefail
+          if [[ -n "$BGM_DOWNLOAD_URL" ]]; then
+            NAME="${BGM_FILENAME:-custom_bgm.mp3}"
+            if [[ ! "$NAME" =~ ^[A-Za-z0-9._-]+$ || "$NAME" == *".."* ]]; then
+              echo "ERROR: Invalid BGM_FILENAME '${NAME}'." >&2
+              exit 1
+            fi
+            mkdir -p assets/audio/bgm
+            curl -fsSL "$BGM_DOWNLOAD_URL" -o "assets/audio/bgm/${NAME}"
+          fi
+
       - name: Prepare GIS & archival assets on runner
         if: steps.meta.outputs.refresh_assets == 'true'
         env:
+          RUN_ID: ${{ steps.meta.outputs.run_id }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
           FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
-        run: python pipeline.py assets --run-id "${{ steps.meta.outputs.run_id }}"
+        run: python pipeline.py assets --run-id "$RUN_ID"
 
       - name: Report video length and free resources
         shell: bash
+        env:
+          RUN_ID: ${{ steps.meta.outputs.run_id }}
         run: |
           python - <<'EOF'
-          import json, pathlib
-          t = json.loads(pathlib.Path("runs/${{ steps.meta.outputs.run_id }}/05_timings.json").read_text(encoding="utf-8"))
+          import json, os, pathlib
+          t = json.loads((pathlib.Path("runs") / os.environ["RUN_ID"] / "05_timings.json").read_text(encoding="utf-8"))
           print(f"total_duration_sec={t.get('total_duration_sec')} total_frames={t.get('total_frames')} scenes={len(t.get('scenes', []))}")
           EOF
           nproc; free -h; df -h .
@@ -184,14 +233,17 @@ jobs:
       - name: Render video with Remotion
         if: steps.meta.outputs.render_main == 'true'
         env:
+          RUN_ID: ${{ steps.meta.outputs.run_id }}
+          CRF: ${{ steps.meta.outputs.crf }}
+          CONCURRENCY: ${{ steps.meta.outputs.concurrency }}
           REMOTION_USE_MANAGED_BROWSER: "1"
           # Long-form renders bundle 40+ scenes of map data; give the Node bundler/renderer headroom.
           NODE_OPTIONS: "--max-old-space-size=6144"
         run: |
           python pipeline.py render \
-            --run-id "${{ steps.meta.outputs.run_id }}" \
-            --crf "${{ steps.meta.outputs.crf }}" \
-            --concurrency "${{ steps.meta.outputs.concurrency }}" \
+            --run-id "$RUN_ID" \
+            --crf "$CRF" \
+            --concurrency "$CONCURRENCY" \
             --managed-browser
 
       # Renders every variant in 06_thumbnail.json (out/thumbnail_<n>.png + out/thumbnail.png).
@@ -200,10 +252,11 @@ jobs:
       - name: Render YouTube thumbnails (1280x720, 2-3 variants) with Remotion
         if: steps.meta.outputs.render_main == 'true'
         env:
+          RUN_ID: ${{ steps.meta.outputs.run_id }}
           REMOTION_USE_MANAGED_BROWSER: "1"
         run: |
           python pipeline.py thumbnail \
-            --run-id "${{ steps.meta.outputs.run_id }}" \
+            --run-id "$RUN_ID" \
             --managed-browser
 
       # Shorts are designed + narrated locally (07_shorts/ is staged); the runner only renders
@@ -211,16 +264,17 @@ jobs:
       - name: Render YouTube Shorts (1080x1920) with Remotion
         if: steps.meta.outputs.render_shorts == 'true'
         env:
+          RUN_ID: ${{ steps.meta.outputs.run_id }}
           REMOTION_USE_MANAGED_BROWSER: "1"
           NODE_OPTIONS: "--max-old-space-size=6144"
         run: |
           python pipeline.py shorts \
-            --run-id "${{ steps.meta.outputs.run_id }}" \
+            --run-id "$RUN_ID" \
             --render-only \
             --managed-browser
 
       - name: Upload rendered video and metadata artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: render-${{ steps.meta.outputs.run_id }}
           path: |
@@ -237,46 +291,73 @@ jobs:
 
       - name: Upload render log on failure
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: render-logs-${{ steps.meta.outputs.run_id }}
           path: runs/${{ steps.meta.outputs.run_id }}/logs/
-          retention-days: 3
+          retention-days: 1
           if-no-files-found: ignore
-
-      - name: Optionally attach output to Draft Release
-        if: inputs.upload_release == true && steps.meta.outputs.render_main == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          RUN_ID="${{ steps.meta.outputs.run_id }}"
-          TAG="render-${RUN_ID}-${{ github.run_number }}"
-          gh release create "$TAG" \
-            "runs/${RUN_ID}/out/video.mp4" \
-            "runs/${RUN_ID}/out/thumbnail.png" \
-            "runs/${RUN_ID}/out/description.txt" \
-            "runs/${RUN_ID}/out/youtube_metadata.json" \
-            "runs/${RUN_ID}/out/youtube_post.txt" \
-            --draft \
-            --title "Render: ${RUN_ID}" \
-            --notes "Automated Remotion render from GitHub Actions run #${{ github.run_id }}."
 
       - name: Write job summary
         shell: bash
+        env:
+          RUN_ID: ${{ steps.meta.outputs.run_id }}
+          RENDER_TARGET: ${{ steps.meta.outputs.render_target }}
+          CRF: ${{ steps.meta.outputs.crf }}
+          RETENTION_DAYS: ${{ steps.meta.outputs.retention_days }}
+          WF_RUN_ID: ${{ github.run_id }}
         run: |
-          RUN_ID="${{ steps.meta.outputs.run_id }}"
           VIDEO_SIZE=$(du -h "runs/${RUN_ID}/out/video.mp4" 2>/dev/null | cut -f1 || echo "n/a")
           SHORTS=$(ls runs/${RUN_ID}/out/shorts/*/video.mp4 2>/dev/null | wc -l)
           {
             echo "### Remotion Render Complete"
             echo "- **Run ID**: \`${RUN_ID}\`"
-            echo "- **Target**: ${{ steps.meta.outputs.render_target }}"
-            echo "- **Video Size**: ${VIDEO_SIZE} (CRF=${{ steps.meta.outputs.crf }})"
+            echo "- **Target**: ${RENDER_TARGET}"
+            echo "- **Video Size**: ${VIDEO_SIZE} (CRF=${CRF})"
             echo "- **Shorts**: ${SHORTS}"
-            echo "- **Artifact**: \`render-${RUN_ID}\` (retention: ${{ steps.meta.outputs.retention_days }} days)"
+            echo "- **Artifact**: \`render-${RUN_ID}\` (retention: ${RETENTION_DAYS} days)"
             echo ""
             echo "Download locally with:"
             echo "\`\`\`powershell"
-            echo ".venv\\Scripts\\python.exe pipeline.py fetch-render --run-id ${RUN_ID} --workflow-run-id ${{ github.run_id }}"
+            echo ".venv\\Scripts\\python.exe pipeline.py fetch-render --run-id ${RUN_ID} --workflow-run-id ${WF_RUN_ID}"
             echo "\`\`\`"
           } >> "$GITHUB_STEP_SUMMARY"
+
+  publish-draft-release:
+    needs: render-video
+    if: inputs.upload_release == true && needs.render-video.outputs.render_main == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download rendered artifact
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: render-${{ needs.render-video.outputs.run_id }}
+          path: release_staging
+
+      - name: Attach output to Draft Release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ needs.render-video.outputs.run_id }}
+          RUN_NUMBER: ${{ github.run_number }}
+          WF_RUN_ID: ${{ github.run_id }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          TAG="render-${RUN_ID}-${RUN_NUMBER}"
+          FILES=()
+          for f in video.mp4 thumbnail.png description.txt youtube_metadata.json youtube_post.txt; do
+            if [[ -f "release_staging/out/${f}" ]]; then
+              FILES+=("release_staging/out/${f}")
+            elif [[ -f "release_staging/${f}" ]]; then
+              FILES+=("release_staging/${f}")
+            fi
+          done
+          gh release create "$TAG" \
+            --repo "$REPO" \
+            "${FILES[@]}" \
+            --draft \
+            --title "Render: ${RUN_ID}" \
+            --notes "Automated Remotion render from GitHub Actions run #${WF_RUN_ID}."

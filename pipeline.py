@@ -194,6 +194,16 @@ def build_parser() -> argparse.ArgumentParser:
         help="Keep the temporary render/<run_id> branch after --remote-render / remote-render completes.",
     )
     parser.add_argument(
+        "--keep-artifact",
+        action="store_true",
+        help="Keep the GitHub Actions artifact after fetch-render / --remote-render (default: auto-delete).",
+    )
+    parser.add_argument(
+        "--exclude-user-bgm",
+        action="store_true",
+        help="Exclude user_local BGM files from render/<run_id> staging (e.g. when using secrets.BGM_DOWNLOAD_URL).",
+    )
+    parser.add_argument(
         "--crf",
         type=int,
         default=None,
@@ -822,6 +832,8 @@ def main(argv: list[str] | None = None) -> int:
                 concurrency=args.concurrency if args.concurrency is not None else 2,
                 cleanup_branch=not args.keep_remote_branch,
                 target="shorts",
+                delete_artifact=not args.keep_artifact,
+                include_user_bgm=not args.exclude_user_bgm,
             )
             print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
             return _maybe_auto_upload(cfg, run_paths, args, include_shorts=True, config_default=False)
@@ -853,6 +865,7 @@ def main(argv: list[str] | None = None) -> int:
             dry_run=args.dry_run,
             crf=args.crf if args.crf is not None else 22,
             concurrency=args.concurrency if args.concurrency is not None else 2,
+            include_user_bgm=not args.exclude_user_bgm,
         )
         print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
         return 0
@@ -862,6 +875,7 @@ def main(argv: list[str] | None = None) -> int:
             run_paths,
             cfg.repo_root,
             workflow_run_id=args.workflow_run_id,
+            delete_artifact=not args.keep_artifact,
         )
         print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
         if not summary.get("downloaded"):
@@ -879,6 +893,8 @@ def main(argv: list[str] | None = None) -> int:
             concurrency=args.concurrency if args.concurrency is not None else 2,
             cleanup_branch=not args.keep_remote_branch,
             target="all" if has_shorts else "main",
+            delete_artifact=not args.keep_artifact,
+            include_user_bgm=not args.exclude_user_bgm,
         )
         print(json.dumps(summary, ensure_ascii=False, indent=2), flush=True)
         print(f"[remote-render] wrote {run_paths.video_file}", flush=True)

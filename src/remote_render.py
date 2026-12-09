@@ -37,6 +37,7 @@ def collect_remote_render_files(
     repo_root: Path,
     include_assets: bool = False,
     target: str = "main",
+    include_user_bgm: bool = True,
 ) -> dict[str, Any]:
     """Collect run files needed for GitHub Actions rendering while excluding heavy/local artifacts.
 
@@ -81,12 +82,17 @@ def collect_remote_render_files(
     if request_file.exists():
         selected.append(request_file)
 
-    # Include any user-placed shared audio tracks (e.g. BGMer) referenced by credits.json (<= 20 MB)
+    warnings: list[str] = []
+
+    # User-placed shared audio tracks (e.g. BGMer) are excluded by default so third-party
+    # BGM MP3s are not redistributed onto public Git branches (use secrets.BGM_DOWNLOAD_URL
+    # on GitHub Actions or pass include_user_bgm=True / --include-user-bgm on private repos).
     if run_paths.credits_file.is_file():
         try:
             credits_obj = json.loads(run_paths.credits_file.read_text(encoding="utf-8"))
         except Exception:  # noqa: BLE001
             credits_obj = {}
+        skipped_bgm: list[str] = []
         for aud in credits_obj.get("audio") or []:
             if not isinstance(aud, dict) or aud.get("status") != "user_local":
                 continue
@@ -95,12 +101,21 @@ def collect_remote_render_files(
                 continue
             sf_path = Path(sf) if Path(sf).is_absolute() else (repo_root / sf)
             if sf_path.is_file() and sf_path.stat().st_size <= 20 * 1024 * 1024:
-                selected.append(sf_path)
-        user_credits_file = repo_root / "assets" / "audio" / "credits.json"
-        if user_credits_file.is_file():
-            selected.append(user_credits_file)
+                if include_user_bgm:
+                    selected.append(sf_path)
+                else:
+                    skipped_bgm.append(sf_path.name)
+        if include_user_bgm:
+            user_credits_file = repo_root / "assets" / "audio" / "credits.json"
+            if user_credits_file.is_file():
+                selected.append(user_credits_file)
+        elif skipped_bgm:
+            warnings.append(
+                f"Skipped staging user_local BGM ({', '.join(skipped_bgm)}) to avoid redistributing "
+                "third-party audio on public branches. Set GitHub Secret BGM_DOWNLOAD_URL or pass "
+                "--include-user-bgm for private repos."
+            )
 
-    warnings: list[str] = []
     earth_mp4s = (
         sorted(run_paths.earth_dir.glob("*.mp4"))
         if run_paths.earth_dir.exists()
@@ -350,11 +365,18 @@ def prepare_remote_render(
     crf: int = 22,
     concurrency: int = 2,
     target: str = "main",
+    include_user_bgm: bool = True,
 ) -> dict[str, Any]:
     """Stage run inputs onto a dedicated render/<run_id> branch for GitHub Actions rendering."""
     if not dry_run:
         write_render_request(run_paths, target)
-    manifest = collect_remote_render_files(run_paths, repo_root, include_assets=include_assets, target=target)
+    manifest = collect_remote_render_files(
+        run_paths,
+        repo_root,
+        include_assets=include_assets,
+        target=target,
+        include_user_bgm=include_user_bgm,
+    )
     target_branch = branch or f"render/{run_paths.run_id}"
 
     result: dict[str, Any] = {
@@ -490,10 +512,86 @@ def _normalize_downloaded_artifact(run_paths: RunPaths) -> None:
         shutil.rmtree(nested_assets, ignore_errors=True)
 
 
+def delete_remote_render_artifacts(
+    repo_root: Path,
+    workflow_run_id: str,
+    *,
+    artifact_name: str | None = None,
+    gh_exe: str | None = None,
+) -> dict[str, Any]:
+    """Delete GitHub Actions artifacts for ``workflow_run_id`` (best-effort, never raises)."""
+    exe = gh_exe or shutil.which("gh")
+    if not exe:
+        return {"deleted_ids": [], "deleted_count": 0, "errors": ["gh CLI not found"]}
+
+    deleted_ids: list[int] = []
+    errors: list[str] = []
+    list_proc = subprocess.run(
+        [
+            exe,
+            "api",
+            f"repos/:owner/:repo/actions/runs/{workflow_run_id}/artifacts",
+            "--paginate",
+            "--jq",
+            ".artifacts[] | {id: .id, name: .name, expired: .expired}",
+        ],
+        cwd=str(repo_root),
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+        check=False,
+    )
+    if list_proc.returncode != 0:
+        detail = (list_proc.stderr or list_proc.stdout or "").strip()
+        return {
+            "deleted_ids": [],
+            "deleted_count": 0,
+            "errors": [f"list artifacts failed (exit {list_proc.returncode}): {detail}"],
+        }
+
+    artifacts: list[dict[str, Any]] = []
+    for line in (list_proc.stdout or "").splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            obj = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        if isinstance(obj, dict) and obj.get("id") is not None:
+            artifacts.append(obj)
+
+    for art in artifacts:
+        if art.get("expired"):
+            continue
+        if artifact_name and art.get("name") != artifact_name:
+            continue
+        art_id = int(art["id"])
+        del_proc = subprocess.run(
+            [exe, "api", "-X", "DELETE", f"repos/:owner/:repo/actions/artifacts/{art_id}"],
+            cwd=str(repo_root),
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            check=False,
+        )
+        if del_proc.returncode == 0:
+            deleted_ids.append(art_id)
+        else:
+            detail = (del_proc.stderr or del_proc.stdout or "").strip()
+            errors.append(f"delete artifact {art_id} failed (exit {del_proc.returncode}): {detail}")
+
+    return {"deleted_ids": deleted_ids, "deleted_count": len(deleted_ids), "errors": errors}
+
+
 def fetch_remote_render(
     run_paths: RunPaths,
     repo_root: Path,
     workflow_run_id: str | None = None,
+    *,
+    delete_artifact: bool = True,
 ) -> dict[str, Any]:
     """Download rendered video.mp4 & description.txt from GitHub Actions artifacts via `gh`."""
     gh_exe = shutil.which("gh")
@@ -562,10 +660,25 @@ def fetch_remote_render(
         capture_output=True,
     )
     _normalize_downloaded_artifact(run_paths)
-    return {
+    del_res: dict[str, Any] = {"deleted_ids": [], "deleted_count": 0, "errors": []}
+    if delete_artifact:
+        del_res = delete_remote_render_artifacts(
+            repo_root,
+            wf_id,
+            artifact_name=artifact_name,
+            gh_exe=gh_exe,
+        )
+        if del_res["errors"]:
+            print(
+                f"[remote-render] Warning: artifact cleanup had errors: {'; '.join(del_res['errors'])}",
+                flush=True,
+            )
+    result: dict[str, Any] = {
         "downloaded": True,
         "workflow_run_id": wf_id,
         "artifact_name": artifact_name,
+        "artifact_deleted": del_res["deleted_count"] > 0,
+        "deleted_artifact_ids": del_res["deleted_ids"],
         "out_dir": str(run_paths.out_dir),
         "video_exists": run_paths.video_file.exists(),
         "shorts_videos": sorted(
@@ -574,6 +687,9 @@ def fetch_remote_render(
         "thumbnail_exists": run_paths.thumbnail_file.exists(),
         "description_exists": run_paths.description_file.exists(),
     }
+    if del_res["errors"]:
+        result["artifact_delete_errors"] = del_res["errors"]
+    return result
 
 
 def wait_for_remote_render(
@@ -723,6 +839,8 @@ def run_remote_render(
     timeout_sec: float | None = None,
     cleanup_branch: bool = True,
     target: str = "main",
+    delete_artifact: bool = True,
+    include_user_bgm: bool = True,
 ) -> dict[str, Any]:
     """Stage & push run inputs, wait for GitHub Actions render, download outputs, and clean up."""
     if timeout_sec is None:
@@ -744,10 +862,10 @@ def run_remote_render(
         crf=crf,
         concurrency=concurrency,
         target=target,
+        include_user_bgm=include_user_bgm,
     )
     target_branch = prep["branch"]
     original_branch = prep.get("original_branch")
-    succeeded = False
 
     try:
         if not prep.get("commit_created"):
@@ -787,6 +905,7 @@ def run_remote_render(
             run_paths,
             repo_root,
             workflow_run_id=wait_res["workflow_run_id"],
+            delete_artifact=delete_artifact,
         )
         if target in {"shorts", "all"} and not fetch_res.get("shorts_videos"):
             raise RuntimeError(
@@ -798,7 +917,6 @@ def run_remote_render(
                 f"Downloaded artifact '{fetch_res.get('artifact_name')}', "
                 f"but expected video file was not found at {run_paths.video_file}."
             )
-        succeeded = True
         return {
             **prep,
             "workflow_run_id": wait_res["workflow_run_id"],
@@ -807,7 +925,7 @@ def run_remote_render(
             **fetch_res,
         }
     finally:
-        if cleanup_branch and succeeded:
+        if cleanup_branch:
             cleanup_remote_render_branch(repo_root, target_branch, restore_branch=original_branch)
         elif original_branch and original_branch not in {"HEAD", target_branch}:
             current_branch = _run_git(

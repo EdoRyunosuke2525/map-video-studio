@@ -1030,7 +1030,7 @@ def test_remote_render_packaging_and_workflow_yaml(tmp_path: Path) -> None:
     assert "render/**" in on_block["push"]["branches"]
     wf_text = wf_path.read_text(encoding="utf-8")
     assert "fonts-noto-cjk" in wf_text
-    assert "actions/upload-artifact@v4" in wf_text
+    assert "actions/upload-artifact@" in wf_text
 
 
 def test_render_stage_cli_overrides(tmp_path: Path) -> None:
@@ -1164,6 +1164,11 @@ def test_single_command_remote_render_flow_and_cli_dispatch(tmp_path: Path) -> N
             run_paths.video_file.write_bytes(b"MP4REMOTE")
             run_paths.description_file.write_text("desc", encoding="utf-8")
             return subprocess.CompletedProcess(cmd, 0, stdout="", stderr="")
+        if cmd[1] == "api" and "/actions/runs/998877/artifacts" in " ".join(cmd):
+            art_line = json.dumps({"id": 777001, "name": f"render-{run_paths.run_id}", "expired": False})
+            return subprocess.CompletedProcess(cmd, 0, stdout=art_line + "\n", stderr="")
+        if cmd[1:4] == ["api", "-X", "DELETE"] and "/actions/artifacts/777001" in " ".join(cmd):
+            return subprocess.CompletedProcess(cmd, 0, stdout="", stderr="")
         raise AssertionError(f"Unexpected subprocess cmd: {cmd}")
 
     with (
@@ -1182,6 +1187,8 @@ def test_single_command_remote_render_flow_and_cli_dispatch(tmp_path: Path) -> N
     assert result["downloaded"] is True
     assert result["workflow_run_id"] == "998877"
     assert result["video_exists"] is True
+    assert result["artifact_deleted"] is True
+    assert result["deleted_artifact_ids"] == [777001]
     assert ["push", "-u", "origin", f"render/{run_paths.run_id}"] in git_calls
     assert ["push", "origin", "--delete", f"render/{run_paths.run_id}"] in git_calls
     assert ["branch", "-D", f"render/{run_paths.run_id}"] in git_calls
@@ -1320,8 +1327,16 @@ def test_remote_render_isolated_index_dirty_tree_and_artifact_normalization(tmp_
     ).stdout
     assert prep1["branch"] not in local_branches
 
-    # Verify artifact flattening for actions/upload-artifact@v4 multi-path layout
+    # Verify artifact flattening for actions/upload-artifact@v4 multi-path layout and auto-deletion
+    deleted_api_calls: list[list[str]] = []
+
     def fake_nested_download(cmd, **kwargs):
+        if cmd[1] == "api" and "/actions/runs/555111/artifacts" in " ".join(cmd):
+            art_line = json.dumps({"id": 888001, "name": f"render-{run_paths.run_id}", "expired": False})
+            return subprocess.CompletedProcess(cmd, 0, stdout=art_line + "\n", stderr="")
+        if cmd[1:4] == ["api", "-X", "DELETE"]:
+            deleted_api_calls.append(cmd)
+            return subprocess.CompletedProcess(cmd, 0, stdout="", stderr="")
         dest_dir = Path(cmd[cmd.index("-D") + 1])
         (dest_dir / "out").mkdir(parents=True, exist_ok=True)
         (dest_dir / "04_assets").mkdir(parents=True, exist_ok=True)
@@ -1338,6 +1353,9 @@ def test_remote_render_isolated_index_dirty_tree_and_artifact_normalization(tmp_
 
     assert dl["video_exists"] is True
     assert dl["description_exists"] is True
+    assert dl["artifact_deleted"] is True
+    assert dl["deleted_artifact_ids"] == [888001]
+    assert len(deleted_api_calls) == 1
     assert run_paths.video_file.read_bytes() == b"NESTEDMP4"
     assert run_paths.description_file.read_text(encoding="utf-8") == "nested desc"
     assert run_paths.sources_file.read_text(encoding="utf-8") == '{"sources":[]}'
@@ -3701,8 +3719,15 @@ def test_intro_lead_in_subtitle_sync_and_shared_bgm_staging(tmp_path: Path) -> N
     assert (staged / "shared_audio" / "bgm" / "BGMer_sunny_doc.wav").is_file()
     assert (staged / "shared_audio" / "se" / "se_page_turn.wav").is_file()
 
+    # Default stages user_local BGM; include_user_bgm=False excludes it when desired
     manifest = collect_remote_render_files(run_paths, tmp_path, include_assets=False)
     assert any("BGMer_sunny_doc.wav" in p for p in manifest["files"])
+
+    manifest_no_bgm = collect_remote_render_files(
+        run_paths, tmp_path, include_assets=False, include_user_bgm=False
+    )
+    assert not any("BGMer_sunny_doc.wav" in p for p in manifest_no_bgm["files"])
+    assert any("BGM_DOWNLOAD_URL" in w for w in manifest_no_bgm["warnings"])
 
 
 def test_channel_identity_and_multi_city_list_format(tmp_path: Path) -> None:
