@@ -728,25 +728,33 @@ def build_short_metadata(
     hashtags = hashtags[:5]
 
     from src.assets.description_builder import _SKIP_SOURCE_TITLES, _resolve_series_playlists
+    from src.public_text import strip_editorial_notes, strip_editorial_notes_multiline
+
     used_scene_ids = {str(s.get("visual_scene_id")) for s in short.get("segments") or []} | set(short.get("source_scene_ids") or [])
     key_sources = []
     for src in sources.get("sources") or []:
+        raw_pub = str(src.get("publisher_or_institution") or "")
+        raw_title = str(src.get("title") or "")
         if (
             set(src.get("scene_ids") or []) & used_scene_ids
-            and src.get("title")
-            and src.get("title") not in _SKIP_SOURCE_TITLES
-            and "map-video-studio" not in str(src.get("publisher_or_institution") or "")
+            and raw_title
+            and raw_title not in _SKIP_SOURCE_TITLES
+            and "map-video-studio" not in raw_pub
+            and "制作チーム" not in raw_pub
         ):
-            key_sources.append(f"・{src.get('publisher_or_institution', '')}「{src.get('title')}」".replace("「」", ""))
+            clean_pub = strip_editorial_notes(raw_pub)
+            clean_title = strip_editorial_notes(raw_title)
+            if clean_title:
+                key_sources.append(f"・{clean_pub}「{clean_title}」".replace("「」", ""))
         if len(key_sources) >= 3:
             break
 
     series_links = _resolve_series_playlists(plan_data, script_data, cfg)
     series_line = f"▶ {series_links[0][0]}: {series_links[0][1]}" if series_links else None
     lines = [
-        str(short.get("description_lead") or "").strip(),
+        strip_editorial_notes(str(short.get("description_lead") or "")),
         "",
-        f"▶ 本編（フル解説）: {main_title}",
+        f"▶ 本編（フル解説）: {strip_editorial_notes(main_title)}",
         f"　{main_url}" if main_url else MAIN_URL_PLACEHOLDER_LINE,
         *( [series_line] if series_line else [] ),
         "",
@@ -758,8 +766,8 @@ def build_short_metadata(
         "",
         " ".join(hashtags),
     ]
-    description = "\n".join(line for line in lines if line is not None).strip()
-    title = " ".join(str(short.get("title") or "").split())
+    description = strip_editorial_notes_multiline("\n".join(line for line in lines if line is not None).strip())
+    title = strip_editorial_notes(" ".join(str(short.get("title") or "").split()))
     if "#shorts" not in title.lower():
         title = f"{title} #Shorts"
     out_rel = f"out/shorts/{short['short_id']}"

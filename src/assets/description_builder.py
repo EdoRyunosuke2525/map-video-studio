@@ -7,7 +7,7 @@ import re
 from pathlib import Path
 from typing import Any
 
-from src.public_text import strip_editorial_notes
+from src.public_text import strip_editorial_notes, strip_editorial_notes_multiline
 
 _KEY_SOURCE_CATEGORIES = {
     "primary_document",
@@ -269,13 +269,18 @@ def select_key_sources(
             continue
 
         seen_keys.append((pub_stem, t_stem, t_full))
-        clean_pub = _strip_parentheticals(pub) or pub
-        clean_title = _strip_parentheticals(title) if len(title) > 28 else title
+        if "制作チーム" in pub or "検証メモ" in title or "検証注記" in pub:
+            continue
+        clean_pub = strip_editorial_notes(_strip_parentheticals(pub) or pub)
+        clean_title = strip_editorial_notes(_strip_parentheticals(title) if len(title) > 28 else title)
+        if not clean_title:
+            continue
+        clean_year = strip_editorial_notes(_clean_single_line(str(src.get("year") or "")))
         curated.append(
             {
                 "publisher": clean_pub,
-                "title": clean_title or title,
-                "year": _clean_single_line(str(src.get("year") or "")),
+                "title": clean_title,
+                "year": clean_year,
                 "url": _clean_single_line(str(src.get("url") or "")),
             }
         )
@@ -697,7 +702,7 @@ def build_youtube_description(
             lines.append("")
             lines.append(" ".join(clean_tags))
 
-    text = "\n".join(lines).rstrip() + "\n"
+    text = strip_editorial_notes_multiline("\n".join(lines).rstrip()) + "\n"
     if len(text) > 4900:
         text = text[:4895].rstrip() + "\n"
     return text

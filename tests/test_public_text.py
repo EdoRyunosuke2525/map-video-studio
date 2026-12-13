@@ -4,10 +4,16 @@ from src.assets.description_builder import (
     build_youtube_description,
     description_lead_from_script,
     public_chapter_title,
+    select_key_sources,
 )
-from src.public_text import has_editorial_note, strip_editorial_notes
+from src.public_text import (
+    has_editorial_note,
+    strip_editorial_notes,
+    strip_editorial_notes_multiline,
+)
 from src.script_compaction import derive_subtitle_lines
 from src.stages.shorts_stage import _HOOK_TENSION_RE
+from src.stages.upload_stage import clip_description, clip_title
 
 
 def test_strip_editorial_notes_removes_published_planning_notes():
@@ -57,3 +63,63 @@ def test_subtitles_never_split_at_thousands_separator():
 def test_past_superlative_hook_counts_as_tension():
     assert _HOOK_TENSION_RE.search("1975年、九州で一番大きかった街は北九州でした。")
     assert _HOOK_TENSION_RE.search("江戸時代は全国4位の城下町でした。")
+
+
+def test_select_key_sources_strips_editorial_notes_from_year_and_drops_internal_memos():
+    sources_data = {
+        "sources": [
+            {
+                "category": "statistics",
+                "publisher_or_institution": "総務省統計局",
+                "title": "国勢調査（人口等基本集計・時系列）",
+                "year": "2020（2025年確定値が公表済みなら優先して差し替え）",
+            },
+            {
+                "category": "primary_document",
+                "publisher_or_institution": "名古屋市",
+                "title": "名古屋市臨海部防災区域建築条例",
+                "year": "伊勢湾台風後（制定年は要確認）",
+            },
+            {
+                "category": "other",
+                "publisher_or_institution": "見えてくる地理 制作チーム",
+                "title": "本動画の検証メモ（企画・調査データ）",
+                "year": "2026",
+            },
+        ]
+    }
+    curated = select_key_sources(sources_data)
+    assert len(curated) == 2
+    years = {item["publisher"]: item["year"] for item in curated}
+    assert years["総務省統計局"] == "2020"
+    assert years["名古屋市"] == "伊勢湾台風後"
+
+    desc = build_youtube_description({}, {"scenes": []}, None, sources_data)
+    assert not has_editorial_note(desc)
+    assert "（2020）" in desc
+    assert "（伊勢湾台風後）" in desc
+    assert "検証メモ" not in desc
+
+
+def test_strip_editorial_notes_multiline_preserves_layout_and_upload_gate_cleans_legacy_metadata():
+    legacy_desc = (
+        "三重県の県庁所在地は津市（27.5万人）なのに、人口は四日市市が多い（人口数値は企画メモ値。台本段階で照合）。\n"
+        "\n"
+        "▶ 本編（フル解説）: タイトル\n"
+        "　https://www.youtube.com/watch?v=abc12345678\n"
+        "\n"
+        "【主な出典】\n"
+        "・総務省統計局『国勢調査』（2005〜2020（2025年調査の公表値は要確認））\n"
+        "・見えてくる地理 制作チーム『本動画の検証メモ（企画・調査データ）』（2026）\n"
+    )
+    cleaned = strip_editorial_notes_multiline(legacy_desc)
+    assert not has_editorial_note(cleaned)
+    assert "　https://www.youtube.com/watch?v=abc12345678" in cleaned
+    assert "・総務省統計局『国勢調査』（2005〜2020）" in cleaned
+    assert "検証メモ" not in cleaned
+    assert "\n\n▶ 本編" in cleaned
+
+    # Upload gate catches legacy cached metadata even if built before the fix
+    assert not has_editorial_note(clip_description(legacy_desc))
+    assert "（2005〜2020）" in clip_description(legacy_desc)
+    assert clip_title("津市vs四日市市（タイトル案：要確認）") == "津市vs四日市市"

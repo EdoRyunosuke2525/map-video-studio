@@ -28,6 +28,7 @@ from typing import Any, Callable
 
 from src.config import PipelineConfig
 from src.file_lock import atomic_write_text, file_lock
+from src.public_text import strip_editorial_notes, strip_editorial_notes_multiline
 from src.run_manager import RunPaths
 from src.schema_validator import validate_json
 from src.youtube_client import (
@@ -131,12 +132,12 @@ def _clean_text(text: str) -> str:
 
 
 def clip_title(title: str) -> str:
-    t = " ".join(_clean_text(title).split())
+    t = strip_editorial_notes(" ".join(_clean_text(title).split()))
     return t[:TITLE_MAX]
 
 
 def clip_description(text: str, max_bytes: int = DESCRIPTION_MAX_BYTES) -> str:
-    text = _clean_text(text).strip()
+    text = strip_editorial_notes_multiline(_clean_text(text)).strip()
     if len(text.encode("utf-8")) <= max_bytes:
         return text
     out: list[str] = []

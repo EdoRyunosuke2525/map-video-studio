@@ -25,8 +25,14 @@ EDITORIAL_NOTE_TERMS: tuple[str, ...] = (
     "照合",
     "要確認",
     "要検証",
+    "要チェック",
     "未検証",
+    "未確認",
     "検証していません",
+    "検証メモ",
+    "検証注記",
+    "修正予定",
+    "確定待ち",
     "確定する",
     "確定させる",
     "確定値が揃",
@@ -67,3 +73,32 @@ def strip_editorial_notes(text: str) -> str:
         s = _PAREN_RE.sub(lambda m: "" if _NOTE_RE.search(m.group(0)) else m.group(0), s)
     kept = [seg for seg in _SENTENCE_RE.findall(s) if seg.strip() and not _NOTE_RE.search(seg)]
     return " ".join("".join(kept).split()).strip()
+
+
+def strip_editorial_notes_multiline(text: str) -> str:
+    """Line-preserving counterpart of :func:`strip_editorial_notes` for full YouTube descriptions.
+
+    Clean lines keep their exact spacing (including leading full-width indentation); lines that
+    contain a production note are stripped and dropped if nothing meaningful remains.
+    """
+    if not text:
+        return ""
+    if not _NOTE_RE.search(text):
+        return text
+    out: list[str] = []
+    for raw_line in text.splitlines():
+        if not raw_line.strip():
+            if out and out[-1] != "":
+                out.append("")
+            continue
+        if not _NOTE_RE.search(raw_line):
+            out.append(raw_line)
+            continue
+        leading = raw_line[: len(raw_line) - len(raw_line.lstrip(" \t\u3000"))]
+        cleaned = strip_editorial_notes(raw_line)
+        # Drop lines that were only a bullet/note (e.g. "・" after stripping)
+        if not cleaned or cleaned in {"・", "-", "※", "・『』", "・（）"}:
+            continue
+        out.append(f"{leading}{cleaned}")
+    result = "\n".join(out).rstrip()
+    return result + ("\n" if text.endswith("\n") and result else "")
