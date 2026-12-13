@@ -1081,7 +1081,7 @@ def test_render_stage_cli_overrides(tmp_path: Path) -> None:
     captured_cmd: dict[str, list[str]] = {}
 
     def fake_subprocess_run(cmd, **kwargs):
-        captured_cmd["cmd"] = list(cmd)
+        captured_cmd.setdefault("cmd", list(cmd))  # later calls: post-render loudnorm (src/loudness.py)
         run_paths.video_file.parent.mkdir(parents=True, exist_ok=True)
         run_paths.video_file.write_bytes(b"MOCKMP4")
         return subprocess.CompletedProcess(cmd, 0, stdout="ok", stderr="")

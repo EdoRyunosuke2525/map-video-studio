@@ -7,6 +7,8 @@ import re
 from pathlib import Path
 from typing import Any
 
+from src.public_text import strip_editorial_notes
+
 _KEY_SOURCE_CATEGORIES = {
     "primary_document",
     "statistics",
@@ -32,6 +34,44 @@ def _format_timestamp(seconds: float) -> str:
 
 def _clean_single_line(text: str) -> str:
     return " ".join((text or "").split())
+
+
+_CHAPTER_LABEL_RE = re.compile(
+    r"^(?:第\s*[0-9０-９一二三四五六七八九十]+\s*章|(?:導入|起点|分岐点|変貌|決着|比較と別解|通説の検証|まとめ)の章)\s*[：:・|｜\-－ ]*"
+)
+
+
+def public_chapter_title(title: str) -> str:
+    """Drop internal structure labels (「起点の章：」「第1章：」) from YouTube chapter titles; a
+    bare label falls back to the original text."""
+    raw = strip_editorial_notes(title)
+    cleaned = _CHAPTER_LABEL_RE.sub("", raw).strip()
+    return cleaned or raw
+
+
+def description_lead_from_script(script_data: dict[str, Any] | None, max_chars: int = 140) -> str:
+    """First sentences of the cold-open narration (≤ ``max_chars``), for the description's
+    above-the-fold lines. The closing CTA and production notes are never used."""
+    scenes = (script_data or {}).get("scenes") or []
+    if not isinstance(scenes, list) or not scenes:
+        return ""
+    opening = [s for s in scenes if isinstance(s, dict) and s.get("story_beat") == "cold_open"]
+    if not opening:
+        opening = [s for s in scenes[:1] if isinstance(s, dict)]
+    text = strip_editorial_notes(" ".join(str(s.get("narration") or "") for s in opening))
+    if not text:
+        return ""
+    out = ""
+    for sent in re.findall(r"[^。！？!?]+[。！？!?]?", text):
+        sent = sent.strip()
+        if not sent:
+            continue
+        if out and len(out) + len(sent) > max_chars:
+            break
+        out += sent
+        if len(out) >= max_chars:
+            break
+    return out
 
 
 def _strip_parentheticals(text: str) -> str:
@@ -60,7 +100,7 @@ def extract_chapters(
         if not chapters:
             sec = 0  # YouTube requires first chapter timestamp to start at 00:00
         ts = _format_timestamp(sec)
-        ch_title = _clean_single_line(
+        ch_title = public_chapter_title(
             str(sc.get("chapter_title") or ("導入" if ch_no == 0 else "まとめ"))
         )
         chapters.append({"time": ts, "seconds": sec, "title": ch_title})
@@ -518,7 +558,7 @@ def build_pinned_comment_memo(
     """Build a pinned-comment note: topic-specific viewer debate question + next-topic request + CC attributions."""
     sections: list[str] = []
     arc = (plan_data or {}).get("narrative_arc") if isinstance(plan_data, dict) else None
-    viewer_question = _clean_single_line(str((arc or {}).get("viewer_question") or ""))
+    viewer_question = strip_editorial_notes(str((arc or {}).get("viewer_question") or ""))
     if not viewer_question and isinstance(plan_data, dict):
         theme = plan_data.get("theme") or {}
         place = _clean_single_line(str(theme.get("target_place") or ""))
@@ -569,10 +609,14 @@ def build_youtube_description(
     target_place = _clean_single_line(str(script_data.get("target_place") or ""))
     yt_cfg = getattr(cfg, "raw", {}).get("youtube", {}) if cfg is not None and isinstance(getattr(cfg, "raw", None), dict) else {}
 
-    # 1. Brief intro (1-2 sentences)
+    # 1. Brief intro (1-2 sentences). The lead comes from the final cold-open narration (the
+    # numbers the viewer actually hears); the plan's hook_paradox is pre-fact-check and only a
+    # fallback. Both are stripped of production notes (企画メモ / 照合 / 差し替え …).
     theme = (plan_data or {}).get("theme", {}) if isinstance(plan_data, dict) else {}
-    hook_paradox = _clean_single_line(str(theme.get("hook_paradox") or ""))
-    core_question = _clean_single_line(str(theme.get("core_question") or ""))
+    hook_paradox = description_lead_from_script(script_data) or strip_editorial_notes(
+        str(theme.get("hook_paradox") or "")
+    )
+    core_question = strip_editorial_notes(str(theme.get("core_question") or ""))
     if hook_paradox:
         lines.append(hook_paradox)
     if core_question and core_question not in hook_paradox:

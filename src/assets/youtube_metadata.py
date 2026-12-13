@@ -469,7 +469,7 @@ def build_youtube_metadata(
         payload["pinned_comment"] = pinned_comment
     if cfg is not None:
         try:
-            past_runs = list_past_runs(cfg.runs_dir, archive_dir=cfg.archive_dir)
+            past_runs = list_past_runs(cfg.runs_dir)
             end_recs = recommend_end_screen_videos(
                 plan_data,
                 script_data,

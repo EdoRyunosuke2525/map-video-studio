@@ -631,6 +631,13 @@ video:
   height: 1080
   crf: 20
   concurrency: 0
+  # Post-render EBU R128 two-pass loudnorm (src/loudness.py). Measured -17.6 / -20 LUFS before;
+  # YouTube's reference is -14 LUFS and it never turns quiet videos up.
+  loudness:
+    enabled: true
+    target_lufs: -14.0
+    true_peak_db: -1.5
+    lra: 11.0
   render_timeout_sec: 7200
   # Long-form scaling: timeout = max(render_timeout_sec, video_minutes * this + 600)
   render_timeout_per_video_minute_sec: 480

@@ -358,9 +358,9 @@ def create_schematic_placeholder(
     doc_title = str((document_meta or {}).get("title") or caption or query or "参考図版")
     doc_pub = str((document_meta or {}).get("publisher") or "")
     doc_year = str((document_meta or {}).get("year") or "")
-    badge_text = "ARCHIVAL REFERENCE PLATE" if doc_pub else "SCHEMATIC REFERENCE"
+    badge_text = "参考資料（イメージ）" if doc_pub else "参考イメージ"
     pub_line = f"機関・資料: {doc_pub} ({doc_year})".strip() if (doc_pub or doc_year) else ""
-    query_line = f"検索参照: {query}" if query else ""
+    query_line = ""  # the romaji search query is an internal detail, never shown on screen
 
     layout = layout_placeholder_text(doc_title, pub_line, query_line)
 

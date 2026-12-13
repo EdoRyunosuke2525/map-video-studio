@@ -240,7 +240,7 @@ def autofix_shorts(payload: dict[str, Any], script_data: dict[str, Any] | None =
 
 
 _HOOK_NUMBER_RE = re.compile(r"[0-9０-９]|[一二三四五六七八九十百千]+(?:万|倍|割|年|人|か所|県|市|駅|本|分の)")
-_HOOK_TENSION_RE = re.compile(r"(なぜ|どうして|？|\?|のに|なのに|より|差|逆転|だけ|ゼロ|ない|実は|ところが|しかし|秘密|謎|矛盾|vs|VS)")
+_HOOK_TENSION_RE = re.compile(r"(なぜ|どうして|？|\?|のに|なのに|より|差|逆転|だけ|ゼロ|ない|実は|ところが|しかし|秘密|謎|矛盾|vs|VS|一番|最大|日本一|県内一|第[0-9０-９一二三四五]|[0-9０-９]+位|倍|かつて|当時)")
 _FLAT_DECLARATIVE_END_RE = re.compile(r"(?:でした|だった|です|ます)[。．]?$")
 
 
@@ -727,14 +727,19 @@ def build_short_metadata(
             hashtags.append(t)
     hashtags = hashtags[:5]
 
+    from src.assets.description_builder import _SKIP_SOURCE_TITLES, _resolve_series_playlists
     used_scene_ids = {str(s.get("visual_scene_id")) for s in short.get("segments") or []} | set(short.get("source_scene_ids") or [])
     key_sources = []
     for src in sources.get("sources") or []:
-        if set(src.get("scene_ids") or []) & used_scene_ids and src.get("title"):
+        if (
+            set(src.get("scene_ids") or []) & used_scene_ids
+            and src.get("title")
+            and src.get("title") not in _SKIP_SOURCE_TITLES
+            and "map-video-studio" not in str(src.get("publisher_or_institution") or "")
+        ):
             key_sources.append(f"・{src.get('publisher_or_institution', '')}「{src.get('title')}」".replace("「」", ""))
         if len(key_sources) >= 3:
             break
-    from src.assets.description_builder import _resolve_series_playlists
 
     series_links = _resolve_series_playlists(plan_data, script_data, cfg)
     series_line = f"▶ {series_links[0][0]}: {series_links[0][1]}" if series_links else None
@@ -1015,6 +1020,9 @@ def render_shorts(
             ["render", "src/index.ts", str(settings["composition_id"]), str(video), f"--props={props_file}", f"--crf={crf}"],
             f"{sid}_render.log", int(settings.get("render_timeout_sec", 1800)), managed,
         )
+        from src.loudness import normalize_loudness
+
+        normalize_loudness(video, resolve_ffmpeg_executables(cfg)[0], cfg)
         _run_remotion(
             cfg, run_paths,
             ["still", "src/index.ts", str(settings["cover_composition_id"]), str(cover), f"--props={props_file}"],

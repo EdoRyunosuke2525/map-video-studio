@@ -28,7 +28,7 @@ SUBTITLE_TARGET = 22
 SUBTITLE_MAX = 26
 
 _SENTENCE_RE = re.compile(r"(?<=[。！？!?])")
-_COMMA_RE = re.compile(r"(?<=[、，,])")
+_COMMA_RE = re.compile(r"(?<=[、])|(?<=[，,])(?!\d)")
 # Break-after candidates inside a long clause (particles / te-forms), longest first.
 _PARTICLE_RE = re.compile(r"(から|まで|より|には|では|とは|へは|ので|けど|ても|でも|して|され|[はがをにでとのもへ])")
 _OPEN_BRACKETS = "「『（(【"

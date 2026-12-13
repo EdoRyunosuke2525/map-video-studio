@@ -64,7 +64,6 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
   const lat = view?.lat ?? mapData.map_center.lat;
   const lon = view?.lon ?? mapData.map_center.lon;
   const effectiveZoom = sceneGeo?.effective_zoom ?? view?.zoom ?? mapData.map_center.zoom;
-  const approxAltKm = Math.max(1.2, ((40075 / Math.pow(2, effectiveZoom)) * 0.55) / cam.scale).toFixed(1);
 
   const plannedOffsets = useMemo(
     () =>
@@ -364,10 +363,7 @@ export const Earth3DView: React.FC<Earth3DViewProps> = ({
           </svg>
           <div>
             <div style={{ fontSize: FONT_SIZES.minCaption, fontWeight: TOCHI_THEME.weightBlack, color: TOCHI_THEME.accentCyan }}>
-              3D AERIAL VIEW {highlightRegionName ? `| ${highlightRegionName}` : ""}
-            </div>
-            <div style={{ fontSize: FONT_SIZES.minCaption, color: TOCHI_THEME.textWhite, fontWeight: TOCHI_THEME.weightBold, marginTop: 2 }}>
-              {lat.toFixed(3)}°N, {lon.toFixed(3)}°E ・ ALT ~{approxAltKm}km ・ TILT {Math.round(cam.tiltDeg)}°
+              {highlightRegionName ? `上空から見る ${highlightRegionName}` : "上空から見る"}
             </div>
           </div>
         </div>

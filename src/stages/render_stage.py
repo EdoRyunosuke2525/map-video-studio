@@ -249,10 +249,16 @@ def run_render_stage(
             f"Remotion render failed (code={proc.returncode}). Check {run_paths.logs_dir / 'render.log'}"
         )
 
+    from src.loudness import normalize_loudness
+
+    loudness = normalize_loudness(run_paths.video_file, ffmpeg_exe, cfg)
+    print(f"[render] loudness: {loudness}", flush=True)
+
     save_run_meta(
         run_paths,
         {
             "last_completed_stage": "render",
+            "loudness": loudness,
             "video_file": str(run_paths.video_file),
             "video_size_bytes": run_paths.video_file.stat().st_size,
             "description_file": str(run_paths.description_file),
