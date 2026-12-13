@@ -213,7 +213,7 @@ class AivisSpeechBackend(TTSBackend):
             return set()
         try:
             self._ensure_ready()
-            resp = requests.get(f"{self.base_url}/user_dict", timeout=10)
+            resp = requests.get(f"{self.base_url}/user_dict", timeout=10, **self._proxy_kwargs())
             resp.raise_for_status()
             payload = resp.json()
             existing = payload if isinstance(payload, dict) else {}
@@ -256,6 +256,7 @@ class AivisSpeechBackend(TTSBackend):
                         "priority": self.user_dict_priority,
                     },
                     timeout=10,
+                    **self._proxy_kwargs(),
                 )
                 if add.status_code < 300:
                     registered.add(surface)
@@ -317,8 +318,14 @@ class AivisSpeechBackend(TTSBackend):
 
         return None, ""
 
+    def _proxy_kwargs(self) -> dict[str, Any]:
+        """Bypass HTTP(S)_PROXY env vars when talking to a local AivisSpeech engine."""
+        if _is_local_host(urlparse(self.base_url).hostname):
+            return {"proxies": {"http": "", "https": ""}}
+        return {}
+
     def _fetch_speakers(self, timeout: float = 3.0) -> list[dict[str, Any]]:
-        resp = requests.get(f"{self.base_url}/speakers", timeout=timeout)
+        resp = requests.get(f"{self.base_url}/speakers", timeout=timeout, **self._proxy_kwargs())
         resp.raise_for_status()
         data = resp.json()
         if not isinstance(data, list):
@@ -398,6 +405,7 @@ class AivisSpeechBackend(TTSBackend):
                     f"{self.base_url}/aivm_models/install",
                     data={"url": install_url},
                     timeout=max(180, self.timeout_sec),
+                    **self._proxy_kwargs(),
                 )
                 install_resp.raise_for_status()
                 speakers = self._fetch_speakers(timeout=10.0)
@@ -418,6 +426,7 @@ class AivisSpeechBackend(TTSBackend):
                 requests.post(
                     f"{self.base_url}/aivm_models/{self.model_uuid}/load",
                     timeout=max(60, self.timeout_sec),
+                    **self._proxy_kwargs(),
                 )
             except requests.RequestException:
                 pass
@@ -487,6 +496,7 @@ class AivisSpeechBackend(TTSBackend):
                 f"{self.base_url}/audio_query",
                 params={"text": text, "speaker": speaker_id},
                 timeout=self.timeout_sec,
+                **self._proxy_kwargs(),
             )
             query_resp.raise_for_status()
             audio_query = query_resp.json()
@@ -510,6 +520,7 @@ class AivisSpeechBackend(TTSBackend):
                 params={"speaker": speaker_id},
                 json=audio_query,
                 timeout=max(self.timeout_sec * 2, 180),
+                **self._proxy_kwargs(),
             )
             synth_resp.raise_for_status()
         except (requests.ConnectionError, requests.Timeout) as exc:
