@@ -15,10 +15,17 @@ export const TerrainProfileView: React.FC<TerrainProfileViewProps> = ({
   const frame = useCurrentFrame();
   if (!profile || !profile.points || profile.points.length < 2) return null;
 
-  const reveal = interpolate(frame, [4, Math.min(48, Math.max(18, durationFrames * 0.5))], [0, 1], {
+  const reveal = interpolate(frame, [4, Math.min(54, Math.max(20, durationFrames * 0.45))], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
+  // Gentle continuous trace along the terrain curve after initial reveal so the panel never freezes.
+  const traceFrac = interpolate(
+    frame,
+    [Math.min(54, Math.max(20, durationFrames * 0.45)), Math.max(60, durationFrames - 12)],
+    [0, 1],
+    { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
+  );
 
   const pts = profile.points;
   const maxElev = Math.max(50, profile.max_elevation_m * 1.15);
@@ -124,6 +131,29 @@ export const TerrainProfileView: React.FC<TerrainProfileViewProps> = ({
           <path d={areaPath} fill="url(#terrainGrad)" />
           <path d={linePath} fill="none" stroke={TOCHI_THEME.accentYellow} strokeWidth={4.5} strokeLinejoin="round" />
         </g>
+
+        {reveal >= 0.98 && coords.length >= 2 ? (() => {
+          const exactIdx = traceFrac * (coords.length - 1);
+          const i0 = Math.min(coords.length - 1, Math.floor(exactIdx));
+          const i1 = Math.min(coords.length - 1, i0 + 1);
+          const t = exactIdx - i0;
+          const cx = coords[i0].x + (coords[i1].x - coords[i0].x) * t;
+          const cy = coords[i0].y + (coords[i1].y - coords[i0].y) * t;
+          return (
+            <g>
+              <line
+                x1={cx}
+                y1={padT}
+                x2={cx}
+                y2={baselineY}
+                stroke="rgba(229, 179, 36, 0.35)"
+                strokeWidth={2}
+                strokeDasharray="4 4"
+              />
+              <circle cx={cx} cy={cy} r={6} fill={TOCHI_THEME.accentCyan} stroke="#FFFFFF" strokeWidth={2.5} />
+            </g>
+          );
+        })() : null}
 
         {reveal > 0.75 ? (
           <g transform={`translate(${peakCoord.x}, ${peakCoord.y})`}>

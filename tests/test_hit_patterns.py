@@ -364,7 +364,7 @@ def test_shorts_jargon_gate_compaction_and_enriched_metadata(tmp_path: Path):
 
     cfg = load_config(load_env=False)
     settings = shorts_settings(cfg)
-    assert settings["min_seconds"] == 30 and settings["max_seconds"] == 46 and settings["end_card_sec"] == 1.5
+    assert settings["min_seconds"] == 38 and settings["max_seconds"] == 48 and settings["end_card_sec"] == 1.5
 
     raw_schema = json.loads(cfg.resolve_path(cfg.schemas["shorts"]).read_text(encoding="utf-8"))
     slim = slim_schema(raw_schema)

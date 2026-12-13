@@ -137,6 +137,8 @@ export interface LiteratureCardData {
     | "official_record"
     | "other";
   excerpt_quote: string;
+  /** True only when `excerpt_quote` is a verified verbatim quote; otherwise rendered as a source summary (no 「」). */
+  is_verbatim?: boolean;
   key_points?: string[];
   highlight_phrases?: string[];
   commentary_focus: string;

@@ -699,10 +699,11 @@ def _measure_duration_safe(path: Path, ffprobe_executable: str | None) -> float:
         return 1.0 if path.parent.name == "se" else 30.0
 
 
-def _find_user_bgm_file(bgm_dir: Path) -> Path | None:
+def list_user_bgm_files(bgm_dir: Path) -> list[Path]:
+    """Return all user-placed BGM tracks in deterministic sorted order."""
     if not bgm_dir.is_dir():
-        return None
-    candidates = sorted(
+        return []
+    return sorted(
         p
         for p in bgm_dir.iterdir()
         if p.is_file()
@@ -710,7 +711,18 @@ def _find_user_bgm_file(bgm_dir: Path) -> Path | None:
         and p.stem.lower() not in AUTO_GENERATED_BGM_STEMS
         and not p.name.startswith(".")
     )
-    return candidates[0] if candidates else None
+
+
+def _find_user_bgm_file(bgm_dir: Path, selection_key: str = "") -> Path | None:
+    """Pick a user BGM track; rotates deterministically by selection_key when multiple tracks exist."""
+    candidates = list_user_bgm_files(bgm_dir)
+    if not candidates:
+        return None
+    if len(candidates) == 1 or not selection_key:
+        return candidates[0]
+    digest = hashlib.sha256(selection_key.encode("utf-8")).digest()
+    idx = int.from_bytes(digest[:4], "big") % len(candidates)
+    return candidates[idx]
 
 
 def _find_user_se_file(se_dir: Path, cue_type: str) -> Path | None:
@@ -790,6 +802,7 @@ def _fetch_single_audio_role(
     manifest_entry: dict[str, Any] | None = None,
     user_credits: dict[str, Any] | None = None,
     repo_root: Path | None = None,
+    selection_key: str = "",
 ) -> dict[str, Any]:
     retrieved_today = datetime.now(JST).strftime("%Y-%m-%d")
     target_dir.mkdir(parents=True, exist_ok=True)
@@ -805,7 +818,7 @@ def _fetch_single_audio_role(
 
     # 1. User-placed track in shared library takes highest priority (e.g. BGMer MP3)
     if cue_type == "bgm":
-        user_file = _find_user_bgm_file(target_dir)
+        user_file = _find_user_bgm_file(target_dir, selection_key=selection_key)
         if user_file is not None:
             return _build_user_credit_record(
                 role=role,
@@ -1027,6 +1040,7 @@ def fetch_audio_assets(
     enable_network_fetch: bool = True,
     ffmpeg_executable: str | None = None,
     ffprobe_executable: str | None = None,
+    selection_key: str = "",
 ) -> list[dict[str, Any]]:
     """Resolve centralized shared BGM + 12 SE tracks (user files -> shared cache -> download -> synthesized WAV)."""
     audio_cfg = assets_config.get("audio", {})
@@ -1091,6 +1105,7 @@ def fetch_audio_assets(
             manifest_entry=manifest_roles.get("bgm"),
             user_credits=user_credits,
             repo_root=repo_root,
+            selection_key=selection_key,
         )
         records.append(bgm_rec)
         if bgm_rec.get("status") != "user_local":

@@ -230,13 +230,19 @@ planning:
   max_unverified_sentences: 1
   # Closing line of every video: thanks + like / subscribe request, spoken at the END of the last
   # scene's narration (prompts/script.md asks for it; autofix_script appends it when the model
-  # forgot). Empty string disables both.
+  # forgot). Empty string disables both. `closing_cta_variants` rotates phrasing across runs to
+  # avoid identical mechanical boilerplate and gently encourage next-video / channel discovery.
   closing_cta: "ご視聴ありがとうございました。この動画が役に立ったら、高評価とチャンネル登録をお願いします。"
+  closing_cta_variants:
+    - "ご視聴ありがとうございました。他の街の地図や比較も公開していますので、よろしければ高評価とチャンネル登録をお願いします。"
+    - "最後までご覧いただきありがとうございました。気になった地域があればぜひコメントで教えていただき、高評価とチャンネル登録もお願いします。"
+    - "ご視聴ありがとうございました。次の動画でも地図と資料から街の成り立ちを掘り下げますので、高評価とチャンネル登録をお願いします。"
+    - "ご視聴いただきありがとうございました。関連動画でも別の地域の比較をまとめていますので、高評価とチャンネル登録をお願いします。"
   # Opening budget (src/duration_profile.py opening_budget → {{cold_open_max_chars}} etc.).
   # Measured on 20261128_matsuyama-vs-takamatsu-shikoku: retention dropped in 0:00–1:00 and then
   # stayed flat at ~40 %; its intro ran 84 s in 3 scenes (all 24 runs: 58–88 s). See docs/hit_analysis.md.
   opening:
-    cold_open_max_sec: 16       # scene 1: gap number + paradox, first cut by ~0:16
+    cold_open_max_sec: 15       # scene 1: gap number + paradox, first cut by ~0:15 (biggest drop is 0:00-0:20)
     intro_max_sec: 50           # chapter 0 total (also ≤ 9 % of the runtime, ≥ 30 s)
     intro_scene_max_sec: 20     # a new visual at least every 20 s in the intro
     intro_scenes: [3, 4]
@@ -259,6 +265,8 @@ tts:
   # A fallback mid-video used to switch narrators (AivisSpeech → Gemini → Edge in one video).
   # When that happens, every scene is re-voiced with the final backend so the video keeps ONE voice.
   single_voice_per_video: true
+  # Set true to abort instead of silently falling back to Edge/secondary TTS when primary is offline.
+  strict_primary_backend: false
   # TTS-only normalisation (tts/text_normalize.py): -2m → マイナス2m, 東京〜横浜 → 東京から横浜,
   # ——/…/（） → short pauses, vs → 対. Subtitles keep the original text.
   text_normalization: true
@@ -730,9 +738,9 @@ shorts:
   fps: 30
   composition_id: ShortVideo
   cover_composition_id: ShortCover
-  min_seconds: 30
-  max_seconds: 46
-  chars_per_second: 6.6    # narration budget = (seconds - end card) x this
+  min_seconds: 38
+  max_seconds: 48
+  chars_per_second: 5.2    # calibrated to measured 4.2-6.0 chars/sec so Shorts land in the 41-50 s sweet spot
   lead_in_sec: 0.15
   segment_padding_sec: 0.14
   end_card_sec: 1.5        # 「続きは本編で」 card (shorter to prevent swipe-offs before 100%)
@@ -748,8 +756,10 @@ shorts:
     early_heavy_terms: ["平方キロ", "平方メートル", "㎡", "㎢", "ヘクタール", "基準は", "とされます"]
     early_segments: 2
     discouraged_angles: ["myth_bust"]
+    discouraged_hook_patterns: ["生まれつき", "広いだけ", "の事実", "だけ？", "のせい？"]
     require_number_in_hook: true
     require_hook_tension: true
+    verify_hook_numbers_in_script: true
   # Slightly brisker delivery than the long-form narration (merged into tts.<backend>)
   tts_overrides:
     aivisspeech:

@@ -95,10 +95,15 @@ const SplitCard: React.FC<{
   /** Entry: -1 slides in from the left, +1 from the right; delay in frames. */
   enterFrom?: -1 | 1;
   enterDelay?: number;
-}> = ({ title, body, credit, assetBase, cardWidthPx, accent, enterFrom = -1, enterDelay = 0 }) => {
+  durationFrames?: number;
+}> = ({ title, body, credit, assetBase, cardWidthPx, accent, enterFrom = -1, enterDelay = 0, durationFrames = 240 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const enter = spring({ frame: frame - enterDelay, fps, config: { damping: 17, stiffness: 120 } });
+  const photoZoom = interpolate(frame, [0, Math.max(60, durationFrames)], [1.0, 1.045], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
   const textWidth = Math.max(200, cardWidthPx - SPLIT_CARD_PAD_X * 2);
   // Title pill has its own 16px side padding + 2px border on each side.
   const titleFit = fitTextToBox(title, { maxWidthPx: textWidth - 36, maxLines: 2, maxFontPx: 26, minFontPx: 20 });
@@ -145,6 +150,7 @@ const SplitCard: React.FC<{
               objectFit: contain ? "contain" : "cover",
               objectPosition: "center center",
               display: "block",
+              transform: contain ? undefined : `scale(${photoZoom})`,
             }}
           />
           {showBadge ? (
@@ -216,7 +222,8 @@ const ComparisonSplitPanel: React.FC<{
   primaryCredit?: ImageCredit;
   secondaryCredit?: ImageCredit;
   assetBase: string;
-}> = ({ scene, primaryCredit, secondaryCredit, assetBase }) => {
+  durationFrames: number;
+}> = ({ scene, primaryCredit, secondaryCredit, assetBase, durationFrames }) => {
   const events = scene.visual_spec.timeline_events;
   const items = scene.visual_spec.chart_data.items;
   const leftTitle =
@@ -270,6 +277,7 @@ const ComparisonSplitPanel: React.FC<{
         accent={false}
         enterFrom={-1}
         enterDelay={0}
+        durationFrames={durationFrames}
       />
       <div
         style={{
@@ -295,6 +303,7 @@ const ComparisonSplitPanel: React.FC<{
         accent
         enterFrom={1}
         enterDelay={20}
+        durationFrames={durationFrames}
       />
     </div>
   );
@@ -656,6 +665,7 @@ export const SceneView: React.FC<SceneViewProps> = ({
                 events={vspec.timeline_events}
                 title={vspec.headline}
                 subtitle={vspec.callout_label || vspec.callout_value}
+                durationFrames={contentFrames}
               />
             ) : null}
 
@@ -690,6 +700,7 @@ export const SceneView: React.FC<SceneViewProps> = ({
                 primaryCredit={imageCredit}
                 secondaryCredit={secondaryImageCredit}
                 assetBase={assetBase}
+                durationFrames={contentFrames}
               />
             ) : null}
 

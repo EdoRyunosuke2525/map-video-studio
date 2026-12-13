@@ -62,9 +62,9 @@ DEFAULT_SHORTS_SETTINGS: dict[str, Any] = {
     "fps": 30,
     "composition_id": "ShortVideo",
     "cover_composition_id": "ShortCover",
-    "min_seconds": 30,
-    "max_seconds": 46,
-    "chars_per_second": 6.6,
+    "min_seconds": 38,
+    "max_seconds": 48,
+    "chars_per_second": 5.2,
     "lead_in_sec": 0.15,
     "segment_padding_sec": 0.14,
     "end_card_sec": 1.5,
@@ -86,10 +86,14 @@ DEFAULT_SHORTS_QUALITY: dict[str, Any] = {
     "early_segments": 2,
     # myth_bust lost to its sibling Short in 5/5 runs (mean stayed-to-watch 41.6 % vs 56.2 %).
     "discouraged_angles": ["myth_bust"],
+    # Denial / premise-debunking phrasing in short_02 dropped stayed-to-watch to 22-30 %.
+    "discouraged_hook_patterns": ["生まれつき", "広いだけ", "の事実", "だけ？", "のせい？"],
     # Hooks without a concrete number: 45.3 % vs 51.3 %; one number in segments 0-1: 42.7 %.
     "require_number_in_hook": True,
     # Flat declarative spoilers ("〜は155年前まで川でした。" 24.3 % stayed-to-watch) lose viewers.
     "require_hook_tension": True,
+    # Ensure prominent population numbers in Short hooks/covers match or derive from the main script.
+    "verify_hook_numbers_in_script": True,
 }
 
 ANGLE_ORDER = ("cold_open_mystery", "aha_reveal", "surprising_number", "comparison", "myth_bust")
@@ -242,6 +246,64 @@ def autofix_shorts(payload: dict[str, Any], script_data: dict[str, Any] | None =
 _HOOK_NUMBER_RE = re.compile(r"[0-9０-９]|[一二三四五六七八九十百千]+(?:万|倍|割|年|人|か所|県|市|駅|本|分の)")
 _HOOK_TENSION_RE = re.compile(r"(なぜ|どうして|？|\?|のに|なのに|より|差|逆転|だけ|ゼロ|ない|実は|ところが|しかし|秘密|謎|矛盾|vs|VS|一番|最大|日本一|県内一|第[0-9０-９一二三四五]|[0-9０-９]+位|倍|かつて|当時)")
 _FLAT_DECLARATIVE_END_RE = re.compile(r"(?:でした|だった|です|ます)[。．]?$")
+_POP_NUM_RE = re.compile(
+    r"(?P<man>[0-9０-９]+(?:\.[0-9０-９]+)?)\s*万(?:\s*(?P<sen>[0-9０-９]+)\s*千)?(?:\s*(?P<rem>[0-9０-９,，]+))?\s*人"
+    r"|(?P<raw>[0-9０-９]{1,3}(?:[,，][0-9０-９]{3})+)\s*人"
+)
+
+
+def _to_ascii_digits(text: str) -> str:
+    return text.translate(str.maketrans("０１２３４５６７８９，．", "0123456789,."))
+
+
+def _extract_population_numbers(text: str) -> list[tuple[str, float]]:
+    """Extract (surface, numeric_value) for population figures like '98万人' / '51万8,000人' / '518,000人'."""
+    results: list[tuple[str, float]] = []
+    for m in _POP_NUM_RE.finditer(text or ""):
+        surf = m.group(0)
+        if m.group("man"):
+            val = float(_to_ascii_digits(m.group("man"))) * 10000.0
+            if m.group("sen"):
+                val += float(_to_ascii_digits(m.group("sen"))) * 1000.0
+            elif m.group("rem"):
+                rem = _to_ascii_digits(m.group("rem")).replace(",", "")
+                if rem.isdigit():
+                    val += float(rem)
+            results.append((surf, val))
+        elif m.group("raw"):
+            raw = _to_ascii_digits(m.group("raw")).replace(",", "")
+            if raw.isdigit():
+                val = float(raw)
+                if val >= 1000:
+                    results.append((surf, val))
+    return results
+
+
+def find_ungrounded_short_numbers(short: dict[str, Any], script_data: dict[str, Any]) -> list[str]:
+    """Return population numbers in Short hook/cover that neither appear in nor derive from main narration."""
+    main_text = " ".join(str(sc.get("narration") or "") for sc in (script_data.get("scenes") or []))
+    main_vals = [v for _, v in _extract_population_numbers(main_text)]
+    if not main_vals:
+        return []
+    segs = [s for s in short.get("segments") or [] if isinstance(s, dict)]
+    first_narr = str((segs[0] if segs else {}).get("narration") or "")
+    probe_text = " ".join(
+        [str(short.get("hook_text") or ""), str(short.get("cover_bottom") or ""), first_narr]
+    )
+    ungrounded: list[str] = []
+    for surf, val in _extract_population_numbers(probe_text):
+        tol = max(1500.0, val * 0.06)
+        direct_hit = any(abs(mv - val) <= tol for mv in main_vals)
+        if direct_hit:
+            continue
+        diff_hit = any(
+            abs(abs(a - b) - val) <= tol
+            for idx_a, a in enumerate(main_vals)
+            for b in main_vals[idx_a + 1 :]
+        )
+        if not diff_hit and surf not in ungrounded:
+            ungrounded.append(surf)
+    return ungrounded
 
 
 def shorts_quality(settings: dict[str, Any]) -> dict[str, Any]:
@@ -312,6 +374,20 @@ def validate_shorts(
                 f"shorts[{i}].angle '{short.get('angle')}' loses viewers (denying a premise they never held); "
                 "use cold_open_mystery / comparison / surprising_number with two well-known places and a number gap."
             )
+        hook_blob = f"{first} {short.get('hook_text') or ''} {short.get('title') or ''}"
+        bad_patterns = [p for p in quality.get("discouraged_hook_patterns") or [] if p and p in hook_blob]
+        if bad_patterns:
+            errors.append(
+                f"shorts[{i}] uses premise-denial/weak hook phrasing ({', '.join(bad_patterns)}); "
+                "frame around two well-known places and a concrete number gap instead."
+            )
+        if quality.get("verify_hook_numbers_in_script"):
+            ungrounded = find_ungrounded_short_numbers(short, script_data)
+            if ungrounded:
+                errors.append(
+                    f"shorts[{i}] hook/cover uses population figure(s) not grounded in the main script "
+                    f"({', '.join(ungrounded)}); use numbers spoken in (or directly differenced from) the main narration."
+                )
         if any(first.startswith(g) for g in GREETING_OPENERS):
             errors.append(f"shorts[{i}] opens with a greeting/preamble; start with the question or number.")
         for j, seg in enumerate(segs):

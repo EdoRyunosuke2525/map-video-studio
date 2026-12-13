@@ -9,6 +9,7 @@ interface TimelineBandProps {
   title?: string;
   subtitle?: string;
   footnote?: string;
+  durationFrames?: number;
 }
 
 export const TimelineBand: React.FC<TimelineBandProps> = ({
@@ -16,14 +17,20 @@ export const TimelineBand: React.FC<TimelineBandProps> = ({
   title,
   subtitle,
   footnote,
+  durationFrames = 240,
 }) => {
   const frame = useCurrentFrame();
   if (!events || events.length === 0) return null;
 
   const visibleEvents = events.slice(0, 6);
   const count = visibleEvents.length;
+  const safeDur = Math.max(60, durationFrames);
 
-  const axisProgress = interpolate(frame, [2, 32], [0, 1], {
+  const axisProgress = interpolate(frame, [2, Math.min(48, Math.round(safeDur * 0.2))], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+  const playheadFrac = interpolate(frame, [Math.min(48, Math.round(safeDur * 0.2)), Math.max(60, safeDur - 10)], [0.06, 0.94], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
@@ -150,17 +157,29 @@ export const TimelineBand: React.FC<TimelineBandProps> = ({
           strokeLinecap="round"
         />
         {axisProgress > 0.92 ? (
-          <polygon
-            points={`${endX + 20},${axisY} ${endX - 10},${axisY - 13} ${endX - 10},${axisY + 13}`}
-            fill={TOCHI_THEME.inkPrimary}
-          />
+          <>
+            <polygon
+              points={`${endX + 20},${axisY} ${endX - 10},${axisY - 13} ${endX - 10},${axisY + 13}`}
+              fill={TOCHI_THEME.inkPrimary}
+            />
+            <circle
+              cx={startX + usableW * playheadFrac}
+              cy={axisY}
+              r={7}
+              fill={TOCHI_THEME.accentYellow}
+              stroke={TOCHI_THEME.inkPrimary}
+              strokeWidth={3}
+            />
+          </>
         ) : null}
 
         {visibleEvents.map((ev, idx) => {
           const card = solvedCards[idx];
           const x = tickPositions[idx];
-          const cardDelay = idx * 6 + 8;
-          const reveal = interpolate(frame, [cardDelay, cardDelay + 12], [0, 1], {
+          const cardSpan = Math.min(Math.round(safeDur * 0.45), Math.max(36, count * 18));
+          const cardStep = count > 1 ? Math.round(cardSpan / count) : 0;
+          const cardDelay = idx * cardStep + 10;
+          const reveal = interpolate(frame, [cardDelay, cardDelay + 14], [0, 1], {
             extrapolateLeft: "clamp",
             extrapolateRight: "clamp",
           });

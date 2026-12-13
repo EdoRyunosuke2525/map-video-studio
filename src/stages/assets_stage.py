@@ -148,6 +148,7 @@ def run_assets_stage(
         enable_network_fetch=enable_network,
         ffmpeg_executable=ffmpeg_exe,
         ffprobe_executable=ffprobe_exe,
+        selection_key=run_paths.run_id,
     )
 
     credits = {

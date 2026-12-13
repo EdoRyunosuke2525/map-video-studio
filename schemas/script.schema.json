@@ -359,6 +359,7 @@
                     ]
                   },
                   "excerpt_quote": { "type": "string" },
+                  "is_verbatim": { "type": "boolean" },
                   "key_points": {
                     "type": "array",
                     "items": { "type": "string" }

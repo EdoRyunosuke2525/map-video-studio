@@ -20,7 +20,7 @@
 
 ## 冒頭60秒の予算（実測・最重要）
 最大のヒット（松山vs高松）は1:00以降の維持率が最後まで約40%で水平、離脱は0:00〜1:00に集中（導入84秒・3シーン、統計の定義3つ、答えの列挙）。
-1. **`cold_open` は {{cold_open_max_chars}} 字以内（約16秒）**: 〔常識・肩書き〕と〔裏切る差の数字〕をぶつける（「四国の玄関口、高松は約42万人。ところが松山は約51万人。9万4千人も多いんです。」）。サムネの差の数字はここで読む。
+1. **`cold_open` は {{cold_open_max_chars}} 字以内（約15秒）**: 〔常識・肩書き〕と〔裏切る差の数字〕をぶつけ、**サムネの差の数字を最初の10秒以内（1〜2文目）に必ず読む**。シーン1から動きのある地図・3D俯瞰（`earth_3d` / `map_vector_compare` / `map_elevation` 等）を使う。**毎回同じ構文（「〇〇県の県庁所在地、Aは〜。ところが隣のBは〜。なぜでしょうか？」）を使い回さず**、逆転した側から入る・歴史的順位から入る・差の数字から入るなど語り出しに変化をつける。
 2. **導入は合計 {{intro_max_chars}} 字・{{intro_scenes_min}}〜{{intro_scenes_max}}シーン・1シーン {{intro_scene_max_chars}} 字以内**。シーンごとに別の `visual_type` で20秒以内に画面を変え、第1章を1:00前に始める。
 3. **45秒までに小さな答えを1つ**（「1920年、両市の差は4,700人でした」）。専門用語の定義は使う章へ回し、導入は「まずは行政市域で比べ、後半で通勤圏・産業の物差しに切り替えると景色が一変します」のように**比較単位と逆転の予告**だけ簡潔に伝える（市域比較へのツッコミを先回り）。
 4. **遠距離の伏線（ダブル逆転）**: 終盤70〜85%で回収する約束を冒頭に1つ置き、`rehook`（「本当に〜と言い切れるでしょうか？」）で再点火して回収する（ヒットは0:20の約束を10:10で回収）。
@@ -88,7 +88,7 @@
    - **`document_archive`（一次資料・古地図プレート、最低 1〜2 シーン）**:
      - **`media_kind: "archive"`**、`image_query`、`document_meta` を設定する。
    - **`literature_quote`（文献抜粋シート、最低 1〜2 シーン）**:
-     - `visual_spec.literature_card` に `source_title`, `author_or_institution`, `publication_year`, `source_category`, `excerpt_quote`（40〜120文字）, `highlight_phrases`（1〜3語）, `key_points`（最大2〜3件）, `commentary_focus`（24文字以内）, `citation_text`, `source_url`, `page_or_section` を設定する。
+     - `visual_spec.literature_card` に `source_title`, `author_or_institution`, `publication_year`, `source_category`, `excerpt_quote`（40〜120文字）, `is_verbatim`（一次史料・法令等の正確な逐語抜粋のときのみ `true`、要旨・要約のときは `false` または省略）, `highlight_phrases`（1〜3語）, `key_points`（最大2〜3件）, `commentary_focus`（24文字以内）, `citation_text`, `source_url`, `page_or_section` を設定する。
    - **`photo_archive`（現地・建築・風景写真プレート、最低 2〜3 シーン）**:
      - **`media_kind: "photo"`**、重複しない具体的 `image_query` と `image_caption` を設定する。
    - **`comparison_split`（2要素並列比較）**: `image_query`（左）と `secondary_image_query`（右）を設定。

@@ -85,10 +85,14 @@ export const LiteratureCard: React.FC<LiteratureCardProps> = ({
   const safeDur = Math.max(durationFrames, 1);
   const entrance = spring({ frame, fps, config: { damping: 18, stiffness: 100 } });
   const opacity = interpolate(frame, [0, 10], [0, 1], { extrapolateRight: "clamp" });
-  const highlightReveal = interpolate(frame, [10, Math.min(36, safeDur * 0.5)], [0, 1], {
+  // Spread highlight emphasis across the first 60% of the scene + subtle continuous drift so the card never feels frozen.
+  const highlightReveal = interpolate(frame, [12, Math.min(Math.max(48, safeDur * 0.55), safeDur)], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
+  const cardDriftScale = interpolate(frame, [0, safeDur], [1.0, 1.018], { extrapolateRight: "clamp" });
+  const isVerbatim = Boolean(card.is_verbatim);
+  const excerptBadgeLabel = isVerbatim ? "資料抜粋" : "資料の要点";
 
   const mode = resolveDisplayStyle(card, imageCredit);
   const categoryLabel = CATEGORY_LABELS[card.source_category ?? "primary_document"] ?? "参考文献";
@@ -163,6 +167,19 @@ export const LiteratureCard: React.FC<LiteratureCardProps> = ({
             >
               {categoryLabel}
             </span>
+            <span
+              style={{
+                backgroundColor: isVerbatim ? "#DBEAFE" : "#FEF3C7",
+                color: TOCHI_THEME.inkPrimary,
+                fontSize: FONT_SIZES.minCaption,
+                fontFamily: TOCHI_THEME.displayFontFamily,
+                fontWeight: TOCHI_THEME.weightBold,
+                padding: "4px 12px",
+                borderRadius: 6,
+              }}
+            >
+              {excerptBadgeLabel}
+            </span>
             {linkedSource?.source_id ? (
               <span style={{ fontSize: FONT_SIZES.minCaption, fontWeight: TOCHI_THEME.weightBold, color: TOCHI_THEME.inkSecondary }}>
                 {linkedSource.source_id}
@@ -192,12 +209,12 @@ export const LiteratureCard: React.FC<LiteratureCardProps> = ({
           </div>
         </div>
 
-        {/* Center crisp white quote card */}
+        {/* Center crisp white quote / summary card */}
         <div
           style={{
             margin: "auto 0",
             alignSelf: "center",
-            transform: `scale(${0.95 + 0.05 * entrance})`,
+            transform: `scale(${(0.95 + 0.05 * entrance) * cardDriftScale})`,
             width: 1340,
             maxWidth: "92%",
             backgroundColor: "rgba(255, 255, 255, 0.97)",
@@ -216,7 +233,9 @@ export const LiteratureCard: React.FC<LiteratureCardProps> = ({
               letterSpacing: "0.01em",
             }}
           >
-            「{renderHighlightedQuote(card.excerpt_quote, card.highlight_phrases, highlightReveal)}」
+            {isVerbatim ? "「" : ""}
+            {renderHighlightedQuote(card.excerpt_quote, card.highlight_phrases, highlightReveal)}
+            {isVerbatim ? "」" : ""}
           </div>
           <div
             style={{
@@ -454,7 +473,7 @@ export const LiteratureCard: React.FC<LiteratureCardProps> = ({
             borderRadius: 8,
           }}
         >
-          {categoryLabel}
+          {categoryLabel}・{excerptBadgeLabel}
         </span>
         <span
           style={{
@@ -484,7 +503,7 @@ export const LiteratureCard: React.FC<LiteratureCardProps> = ({
           borderRadius: 10,
           padding: "34px 48px",
           boxShadow: "0 14px 36px rgba(22, 32, 44, 0.12)",
-          transform: `scale(${0.96 + 0.04 * entrance})`,
+          transform: `scale(${(0.96 + 0.04 * entrance) * cardDriftScale})`,
         }}
       >
         <div

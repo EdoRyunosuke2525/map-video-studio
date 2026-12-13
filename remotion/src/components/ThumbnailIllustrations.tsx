@@ -173,14 +173,14 @@ function getTagGeometry(
   anchorY: number;
 } {
   const clean = (tagText || "").trim();
-  let fontSize = clean.length >= 7 ? 33 : clean.length >= 5 ? 36 : 42;
+  let fontSize = clean.length >= 7 ? 38 : clean.length >= 5 ? 42 : 46;
   let estW = estimateTextWidth(clean, fontSize);
-  while (fontSize > 26 && estW + 64 > 340) {
+  while (fontSize > 32 && estW + 64 > 370) {
     fontSize -= 2;
     estW = estimateTextWidth(clean, fontSize);
   }
-  const tagW = Math.max(148, estW + 64);
-  const tagH = Math.max(66, Math.round(fontSize * 1.65));
+  const tagW = Math.max(164, estW + 64);
+  const tagH = Math.max(72, Math.round(fontSize * 1.65));
   const ext = getIconLocalExtent(icon);
 
   if (tagPlacement === "top") {

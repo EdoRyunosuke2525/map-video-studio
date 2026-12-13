@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import math
+import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -181,6 +182,106 @@ def _project_smooth_land_for_view(
             if len(simp) >= 4:
                 rings_out.append([[round(px, 2), round(py, 2)] for px, py in simp])
     return rings_out
+
+
+def _profile_haversine_km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
+    r = 6371.0
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    dp = math.radians(lat2 - lat1)
+    dl = math.radians(lon2 - lon1)
+    a = math.sin(dp / 2.0) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2.0) ** 2
+    return 2.0 * r * math.asin(min(1.0, math.sqrt(a)))
+
+
+def _compass_pair(s_lat: float, s_lon: float, e_lat: float, e_lon: float) -> tuple[str, str]:
+    """Derive human-readable Japanese compass endpoints from start->end vector."""
+    dlat = e_lat - s_lat
+    dlon = (e_lon - s_lon) * math.cos(math.radians((s_lat + e_lat) * 0.5))
+    if abs(dlat) < 1e-6 and abs(dlon) < 1e-6:
+        return "西端", "東端"
+    angle = math.degrees(math.atan2(dlat, dlon))  # 0=East, 90=North, -90=South, ±180=West
+    if -22.5 <= angle < 22.5:
+        return "西端", "東端"
+    if 22.5 <= angle < 67.5:
+        return "南西端", "北東端"
+    if 67.5 <= angle < 112.5:
+        return "南端", "北端"
+    if 112.5 <= angle < 157.5:
+        return "南東端", "北西端"
+    if angle >= 157.5 or angle < -157.5:
+        return "東端", "西端"
+    if -157.5 <= angle < -112.5:
+        return "北東端", "南西端"
+    if -112.5 <= angle < -67.5:
+        return "北端", "南端"
+    return "北西端", "南東端"
+
+
+def resolve_profile_endpoint_labels(
+    s_lat: float,
+    s_lon: float,
+    e_lat: float,
+    e_lon: float,
+    *,
+    route: dict[str, Any] | None = None,
+    markers: list[dict[str, Any]] | None = None,
+) -> tuple[str, str]:
+    """Match elevation-profile endpoints to actual coordinates instead of blind marker[0]/[1]."""
+    pts = (route or {}).get("points") or []
+    p_start = pts[0] if pts else {}
+    p_end = pts[-1] if len(pts) >= 2 else {}
+
+    start_label = str(p_start.get("label") or p_start.get("name") or "").strip()
+    end_label = str(p_end.get("label") or p_end.get("name") or "").strip()
+
+    route_km = max(0.5, _profile_haversine_km(s_lat, s_lon, e_lat, e_lon))
+    max_snap_km = min(35.0, max(5.0, route_km * 0.35))
+
+    valid_markers = [
+        m for m in (markers or [])
+        if isinstance(m, dict)
+        and m.get("name")
+        and m.get("lat") is not None
+        and m.get("lon") is not None
+    ]
+
+    def _nearest_marker(lat: float, lon: float, exclude_name: str = "") -> tuple[str, float]:
+        best_name = ""
+        best_dist = float("inf")
+        for m in valid_markers:
+            name = str(m["name"]).strip()
+            if not name or name == exclude_name:
+                continue
+            d = _profile_haversine_km(lat, lon, float(m["lat"]), float(m["lon"]))
+            if d < best_dist:
+                best_dist = d
+                best_name = name
+        return best_name, best_dist
+
+    if not start_label and valid_markers:
+        cand, dist = _nearest_marker(s_lat, s_lon)
+        if cand and dist <= max_snap_km:
+            start_label = cand
+    if not end_label and valid_markers:
+        cand, dist = _nearest_marker(e_lat, e_lon, exclude_name=start_label)
+        if cand and dist <= max_snap_km:
+            end_label = cand
+
+    if (not start_label or not end_label) and route:
+        rname = str(route.get("label") or route.get("name") or "").strip()
+        parts = [p.strip() for p in re.split(r"[〜～→—–]|(?:\s*-\s*)|から", rname, maxsplit=1) if p.strip()]
+        if len(parts) == 2:
+            if not start_label and len(parts[0]) <= 20:
+                start_label = parts[0]
+            if not end_label and len(parts[1]) <= 20:
+                end_label = parts[1]
+
+    comp_start, comp_end = _compass_pair(s_lat, s_lon, e_lat, e_lon)
+    if not start_label:
+        start_label = comp_start
+    if not end_label or end_label == start_label:
+        end_label = comp_end
+    return start_label, end_label
 
 
 def build_map_data(
@@ -1024,8 +1125,9 @@ def build_map_data(
                 p_end = routes[0]["points"][-1]
                 s_lat, s_lon = float(p_start["lat"]), float(p_start["lon"])
                 e_lat, e_lon = float(p_end["lat"]), float(p_end["lon"])
-                start_label = markers[0]["name"] if markers else "地点A"
-                end_label = markers[1]["name"] if len(markers) > 1 else "地点B"
+                start_label, end_label = resolve_profile_endpoint_labels(
+                    s_lat, s_lon, e_lat, e_lon, route=routes[0], markers=markers
+                )
             elif len(markers) >= 2:
                 s_lat, s_lon = float(markers[0]["lat"]), float(markers[0]["lon"])
                 e_lat, e_lon = float(markers[1]["lat"]), float(markers[1]["lon"])
@@ -1033,7 +1135,7 @@ def build_map_data(
             else:
                 s_lat, s_lon = v_lat - 0.08, v_lon - 0.12
                 e_lat, e_lon = v_lat + 0.08, v_lon + 0.12
-                start_label, end_label = "西端", "東端"
+                start_label, end_label = _compass_pair(s_lat, s_lon, e_lat, e_lon)
 
             elevation_profile = extract_elevation_profile(
                 start_lat=s_lat,

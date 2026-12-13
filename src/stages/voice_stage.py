@@ -395,6 +395,21 @@ def run_voice_stage(
         synth.close()
 
     used_backend_name = synth.used_backend_name
+    configured_primary = str(tts_backend_override or tts_cfg.get("backend") or "").strip().lower()
+    final_backend = synth.active_backend.name
+    fallback_used = bool(configured_primary and final_backend != configured_primary)
+    if fallback_used:
+        print(
+            f"[voice] WARNING: primary TTS '{configured_primary}' was unavailable; "
+            f"synthesized with fallback '{final_backend}' ({used_backend_name}). "
+            f"Check AivisSpeech engine before rendering/uploading.",
+            flush=True,
+        )
+        if bool(tts_cfg.get("strict_primary_backend", False)) and not tts_backend_override:
+            raise TTSUnavailableError(
+                f"Primary TTS '{configured_primary}' failed and tts.strict_primary_backend is enabled "
+                f"(fell back to '{final_backend}')."
+            )
     timings = {
         "fps": fps,
         "width": width,
@@ -426,6 +441,8 @@ def run_voice_stage(
             **({"opening_timing": opening} if opening else {}),
             "last_completed_stage": "voice",
             "audio_backend": used_backend_name,
+            "tts_primary_backend": configured_primary,
+            "tts_fallback_used": fallback_used,
             "total_duration_sec": timings["total_duration_sec"],
             "pronunciation_entries": len(pron_dict) if pron_dict is not None else 0,
             "pronunciation_applied": sorted(

@@ -447,6 +447,23 @@ def score_candidate(
         non_photo = (t_kinds & {"locator_map", "diagram", "logo", "emblem", "flag", "crest"}) - q_kinds
         if non_photo:
             reject = f"kind_conflict:{'/'.join(sorted(non_photo))}"
+    # Archival document scene returning an unrelated modern snapshot (e.g. 2010s/2020s DSC_ street photo).
+    if not reject and media_kind == "archive":
+        archive_blob = f"{title} {categories} {object_name}".lower()
+        has_archive_cue = bool(
+            re.search(
+                r"\b(map|maps|chart|document|archive|manuscript|book|page|print|woodblock|ukiyo|engraving|"
+                r"plan|blueprint|old|historic|historical|vintage|edo|meiji|taisho|showa|1[6-8]\d\d|19[0-6]\d)\b"
+                r"|古地図|絵図|地図|文書|史料|資料|記録|公報|統計|図面|明治|大正|昭和|江戸|旧版|戦前",
+                archive_blob,
+            )
+        )
+        looks_modern_camera = bool(
+            re.search(r"\b(?:dsc|dscn|img|p1\d{5}|pxl)[_-]?\d|\b20[0-2]\d[-_./]?\d{2}\b", title, re.IGNORECASE)
+        )
+        modern_photo_kinds = {"street", "station", "bus", "train", "skyline", "park", "mall", "hotel", "office", "city_hall"}
+        if not has_archive_cue and (looks_modern_camera or (t_kinds & modern_photo_kinds)):
+            reject = "archive_modern_photo"
 
     # 2. Named landmark mismatch: query asks for "Takasaki Castle" / "Tsu Castle", hit title names
     #    "Yamana-jo castle" / "Kiriyama Castle" (matched only via Commons city categories).

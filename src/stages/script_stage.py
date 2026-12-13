@@ -96,6 +96,23 @@ def strip_unverified_disclaimers(scenes: list[dict[str, Any]], allowance: int = 
 _THANKS_RE = re.compile(r"ご視聴(?:いただき)?[、,]?\s*(?:本当に)?ありがとうございま(?:した|す)")
 
 
+def select_closing_cta(planning_cfg: dict[str, Any], seed: str = "") -> str:
+    """Pick a deterministic closing CTA variant per run so videos do not repeat identical boilerplate."""
+    variants = [
+        str(v).strip()
+        for v in (planning_cfg.get("closing_cta_variants") or [])
+        if str(v).strip()
+    ]
+    if variants:
+        if not seed:
+            return variants[0]
+        import hashlib
+
+        digest = hashlib.sha256(seed.encode("utf-8")).digest()
+        return variants[int.from_bytes(digest[:4], "big") % len(variants)]
+    return str(planning_cfg.get("closing_cta") or "").strip()
+
+
 def ensure_closing_cta(scene: dict[str, Any], closing_cta: str) -> bool:
     """End the last scene with the thanks + like / subscribe request (`planning.closing_cta`).
 
@@ -649,7 +666,7 @@ def run_script_stage(
     # primary_sources reach the model once, as a numbered catalog without URLs / notes; scenes
     # cite them by index (`source_ids`) and autofix expands the full refs from the plan.
     plan_for_prompt = compact_plan_for_script(plan_obj)
-    closing_cta = str(cfg.planning.get("closing_cta") or "")
+    closing_cta = select_closing_cta(cfg.planning if isinstance(cfg.planning, dict) else {}, seed=run_paths.run_id)
     prompt_text = render_prompt_template(
         cfg.resolve_path(cfg.prompts["script"]),
         {
